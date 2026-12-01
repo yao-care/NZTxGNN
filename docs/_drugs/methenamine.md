@@ -56,7 +56,7 @@ but **no clinical trials and no supporting publications** were found, so this is
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Based on general pharmacology, methenamine is a urinary antiseptic prodrug. In acidic urine (pH below 6) it breaks down into formaldehyde, which has nonspecific antibacterial activity. Its efficacy in urinary tract infection is the basis for the prediction.
+ChEMBL (EMBL-EBI) records the mechanism of action of methenamine as: DNA inhibitor ([ChEMBL CHEMBL1201104 (methenamine hippurate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201104), CC BY-SA 3.0; accessed 2026-12-01.) Based on general pharmacology, methenamine is a urinary antiseptic prodrug. In acidic urine (pH below 6) it breaks down into formaldehyde, which has nonspecific antibacterial activity. Its efficacy in urinary tract infection is the basis for the prediction.
 
 Urethritis is also a lower urinary or genital tract infection, so a conceptual link exists. However, the link is weak in practice:
 
@@ -134,11 +134,12 @@ The prediction rests on a model score alone (L5), with no trials and no supporti
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Removed: "why both New Zealand licences were cancelled and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1201104 (methenamine hippurate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201104) |
 
 <!-- review:end log -->
 

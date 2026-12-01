@@ -56,7 +56,7 @@ but **no clinical trials and no publications** currently support this prediction
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism-of-action data for indacaterol is not available in the data compiled for this report. Based on its known drug class, indacaterol is a beta2-adrenergic agonist. It raises cAMP in airway smooth muscle, which produces sustained bronchodilation.
+ChEMBL (EMBL-EBI) records the mechanism of action of indacaterol as: Beta-2 adrenergic receptor agonist ([ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842), CC BY-SA 3.0; accessed 2026-12-01.) Based on its known drug class, indacaterol is a beta2-adrenergic agonist. It raises cAMP in airway smooth muscle, which produces sustained bronchodilation.
 
 NSIAD is caused by gain-of-function variants in the vasopressin V2 receptor (AVPR2), a Gs/cAMP-coupled receptor. Beta2 agonism also raises cAMP, but the score comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence. However, raising cAMP does not correct the underlying receptor defect and could plausibly be unhelpful.
 
@@ -114,6 +114,19 @@ The NSIAD prediction has a high model score but no trials, no literature, and a 
 - A cardiovascular and metabolic safety review, given the knowledge-graph contraindication signals
 
 **Note on other predictions:** The best-supported prediction for indacaterol is **bronchial disease** (rank 7), with 24 registered trials and 20 publications, including Phase 3 evidence (Evidence Level L1, Proceed with Guardrails). This is essentially the drug's established respiratory use rather than a new repurposing. Most of the Phase 3 evidence is for the indacaterol/glycopyrronium/mometasone combination rather than indacaterol alone.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Detailed mechanism-of-action data for indacaterol is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

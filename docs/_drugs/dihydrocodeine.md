@@ -56,7 +56,7 @@ The evidence is model-based only and the recommendation is to hold.
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not currently available for this drug. Dihydrocodeine is an opioid with antitussive and analgesic effects, so it offers symptomatic relief rather than disease modification.
+ChEMBL (EMBL-EBI) records the mechanism of action of dihydrocodeine as: Mu opioid receptor agonist ([ChEMBL CHEMBL2062266 (dihydrocodeine bitartrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2062266), CC BY-SA 3.0; accessed 2026-12-01.) Dihydrocodeine is an opioid with antitussive and analgesic effects, so it offers symptomatic relief rather than disease modification.
 
 The prediction score is very high (0.9999), but nothing in the data compiled for this report directly tests the drug in nasal cavity disease. The score most likely reflects the overlap between nasal cavity conditions and upper airway conditions such as rhinitis, nasopharyngitis and the common cold, which are associated with the drug in the model's network. Any benefit would probably be limited to relief of symptoms such as cough, and not treatment of the underlying nasal disease.
 
@@ -112,11 +112,12 @@ The TxGNN score is very high, but there are no clinical trials or publications o
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Removed: "The local data list one licence (a single-ingredient product), and its status is recorded as cancelled. The licence-level records and the ma" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-01 | "Detailed mechanism of action data is not currently available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL2062266 (dihydrocodeine bitartrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2062266) |
 
 <!-- review:end log -->
 

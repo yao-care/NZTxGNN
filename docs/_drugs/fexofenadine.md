@@ -58,7 +58,7 @@ but **no clinical trials and no publications** currently support this direction,
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Pharmacology data show that fexofenadine targets the histamine H1 receptor (HRH1). It is a selective peripheral H1 antagonist, which is used for seasonal allergies and other histamine-dependent conditions.
+ChEMBL (EMBL-EBI) records the mechanism of action of fexofenadine as: Histamine H1 receptor antagonist ([ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618), CC BY-SA 3.0; accessed 2026-12-01.) Pharmacology data show that fexofenadine targets the histamine H1 receptor (HRH1). It is a selective peripheral H1 antagonist, which is used for seasonal allergies and other histamine-dependent conditions.
 
 Fexofenadine is already used for several types of conjunctivitis (allergic, atopic, papillary, vernal). By blocking histamine, it may reduce itching, redness and vasodilation of the ocular surface. This closeness to known conjunctivitis indications is the plausible link to rosacea conjunctivitis.
 
@@ -123,11 +123,12 @@ The prediction is supported by model score alone (L5), with no clinical trials o
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Removed: "Only the Telfast 60 mg licence is currently valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618) |
 
 <!-- review:end log -->
 

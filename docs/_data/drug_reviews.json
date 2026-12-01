@@ -33981,6 +33981,236 @@
    ],
    "checked": "2026-12-01",
    "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "nz-moa-20261201-clavulanic_acid-1",
+   "drug": "clavulanic_acid",
+   "file": "clavulanic_acid.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism-of-action data are not available in the data compiled for this report.",
+   "replacement": "ChEMBL (EMBL-EBI) records the mechanism of action of clavulanic acid as: Bacterial beta-lactamase TEM inhibitor ([ChEMBL CHEMBL1003 (clavulanate potassium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1003), CC BY-SA 3.0; accessed 2026-12-01.)",
+   "summary": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1003 (clavulanate potassium): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1003",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial beta-lactamase TEM inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1003",
+     "note": "ChEMBL records this mechanism under the salt form (clavulanate potassium) of the same active substance"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "nz-moa-20261201-cyclizine-1",
+   "drug": "cyclizine",
+   "file": "cyclizine.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "ChEMBL (EMBL-EBI) records the mechanism of action of cyclizine as: Histamine H1 receptor antagonist ([ChEMBL CHEMBL1200497 (cyclizine lactate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200497), CC BY-SA 3.0; accessed 2026-12-01.)",
+   "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200497 (cyclizine lactate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200497",
+     "accessed": "2026-12-01",
+     "excerpt": "Histamine H1 receptor antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200497",
+     "note": "ChEMBL records this mechanism under the salt form (cyclizine lactate) of the same active substance"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "nz-moa-20261201-dihydrocodeine-1",
+   "drug": "dihydrocodeine",
+   "file": "dihydrocodeine.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not currently available for this drug.",
+   "replacement": "ChEMBL (EMBL-EBI) records the mechanism of action of dihydrocodeine as: Mu opioid receptor agonist ([ChEMBL CHEMBL2062266 (dihydrocodeine bitartrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2062266), CC BY-SA 3.0; accessed 2026-12-01.)",
+   "summary": "\"Detailed mechanism of action data is not currently available for this drug\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL2062266 (dihydrocodeine bitartrate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2062266",
+     "accessed": "2026-12-01",
+     "excerpt": "Mu opioid receptor agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL2062266",
+     "note": "ChEMBL records this mechanism under the salt form (dihydrocodeine bitartrate) of the same active substance"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "nz-moa-20261201-ethambutol-1",
+   "drug": "ethambutol",
+   "file": "ethambutol.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data was not available in the data compiled for this report, so this description is based on general pharmacological knowledge.",
+   "replacement": "This description is based on general pharmacological knowledge. ChEMBL (EMBL-EBI) records the mechanism of action of ethambutol as: Arabinosyltransferase A inhibitor ([ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361), CC BY-SA 3.0; accessed 2026-12-01.)",
+   "summary": "\"Detailed mechanism of action data was not available in the data compiled for this report, so this description is based on general pharmacological knowledge\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361",
+     "accessed": "2026-12-01",
+     "excerpt": "Arabinosyltransferase A inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL3140361",
+     "note": "ChEMBL records this mechanism under the salt form (ethambutol hydrochloride) of the same active substance"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "nz-moa-20261201-fexofenadine-1",
+   "drug": "fexofenadine",
+   "file": "fexofenadine.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "ChEMBL (EMBL-EBI) records the mechanism of action of fexofenadine as: Histamine H1 receptor antagonist ([ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618), CC BY-SA 3.0; accessed 2026-12-01.)",
+   "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618",
+     "accessed": "2026-12-01",
+     "excerpt": "Histamine H1 receptor antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200618",
+     "note": "ChEMBL records this mechanism under the salt form (fexofenadine hydrochloride) of the same active substance"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "nz-moa-20261201-indacaterol-1",
+   "drug": "indacaterol",
+   "file": "indacaterol.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism-of-action data for indacaterol is not available in the data compiled for this report.",
+   "replacement": "ChEMBL (EMBL-EBI) records the mechanism of action of indacaterol as: Beta-2 adrenergic receptor agonist ([ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842), CC BY-SA 3.0; accessed 2026-12-01.)",
+   "summary": "\"Detailed mechanism-of-action data for indacaterol is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842",
+     "accessed": "2026-12-01",
+     "excerpt": "Beta-2 adrenergic receptor agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1789842",
+     "note": "ChEMBL records this mechanism under the salt form (indacaterol maleate) of the same active substance"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "nz-moa-20261201-levocabastine-1",
+   "drug": "levocabastine",
+   "file": "levocabastine.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "ChEMBL (EMBL-EBI) records the mechanism of action of levocabastine as: Histamine H1 receptor antagonist ([ChEMBL CHEMBL1237102 (levocabastine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1237102), CC BY-SA 3.0; accessed 2026-12-01.)",
+   "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1237102 (levocabastine hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1237102",
+     "accessed": "2026-12-01",
+     "excerpt": "Histamine H1 receptor antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1237102",
+     "note": "ChEMBL records this mechanism under the salt form (levocabastine hydrochloride) of the same active substance"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "nz-moa-20261201-methenamine-1",
+   "drug": "methenamine",
+   "file": "methenamine.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "ChEMBL (EMBL-EBI) records the mechanism of action of methenamine as: DNA inhibitor ([ChEMBL CHEMBL1201104 (methenamine hippurate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201104), CC BY-SA 3.0; accessed 2026-12-01.)",
+   "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1201104 (methenamine hippurate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201104",
+     "accessed": "2026-12-01",
+     "excerpt": "DNA inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1201104",
+     "note": "ChEMBL records this mechanism under the salt form (methenamine hippurate) of the same active substance"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "nz-moa-20261201-paromomycin-1",
+   "drug": "paromomycin",
+   "file": "paromomycin.md",
+   "action": "mechanism",
+   "claim": "Currently, detailed mechanism of action data is not available.",
+   "replacement": "ChEMBL (EMBL-EBI) records the mechanism of action of paromomycin as: Bacterial 70S ribosome inhibitor ([ChEMBL CHEMBL2206196 (paromomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2206196), CC BY-SA 3.0; accessed 2026-12-01.)",
+   "summary": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL2206196 (paromomycin sulfate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2206196",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial 70S ribosome inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL2206196",
+     "note": "ChEMBL records this mechanism under the salt form (paromomycin sulfate) of the same active substance"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "nz-moa-20261201-procyclidine-1",
+   "drug": "procyclidine",
+   "file": "procyclidine.md",
+   "action": "mechanism",
+   "claim": "Currently, detailed mechanism of action data is not available.",
+   "replacement": "ChEMBL (EMBL-EBI) records the mechanism of action of procyclidine as: Muscarinic acetylcholine receptor M1 antagonist ([ChEMBL CHEMBL1761 (procyclidine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1761), CC BY-SA 3.0; accessed 2026-12-01.)",
+   "summary": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1761 (procyclidine hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1761",
+     "accessed": "2026-12-01",
+     "excerpt": "Muscarinic acetylcholine receptor M1 antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1761",
+     "note": "ChEMBL records this mechanism under the salt form (procyclidine hydrochloride) of the same active substance"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
   }
  ]
 }

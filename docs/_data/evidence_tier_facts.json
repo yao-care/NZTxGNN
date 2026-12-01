@@ -976,7 +976,7 @@
   "with_current": 364,
   "none_current": 0,
   "without_data": 1,
-  "with_reviews": 356,
+  "with_reviews": 358,
   "rows": [
    {
     "t": "Olanzapine",
@@ -2393,7 +2393,7 @@
     "i": "Ureaplasma urethritis",
     "lt": 3,
     "lv": 3,
-    "r": 2,
+    "r": 3,
     "rs": "Removed: \"The drug is marketed, with 3 valid licences of 3\"",
     "x": 0
    },
@@ -2415,8 +2415,8 @@
     "i": "allergic urticaria",
     "lt": 3,
     "lv": 3,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
     "x": 0
    },
    {
@@ -2525,7 +2525,7 @@
     "i": "rosacea conjunctivitis",
     "lt": 3,
     "lv": 3,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"Only the Telfast 60 mg licence is currently valid\"",
     "x": 0
    },
@@ -2580,8 +2580,8 @@
     "i": "nephrogenic syndrome of inappropriate antidiuresis",
     "lt": 3,
     "lv": 3,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Detailed mechanism-of-action data for indacaterol is not available in the data compiled for this report\"…",
     "x": 0
    },
    {
@@ -3372,7 +3372,7 @@
     "i": "epiglottitis",
     "lt": 2,
     "lv": 2,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"since the drug is marketed in New Zealand with 2 valid licences of 2\"",
     "x": 0
    },
@@ -3570,7 +3570,7 @@
     "i": "Ureaplasma urethritis",
     "lt": 2,
     "lv": 2,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"why both New Zealand licences were cancelled and\"",
     "x": 0
    },
@@ -4285,7 +4285,7 @@
     "i": "nasal cavity disease",
     "lt": 1,
     "lv": 1,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"The local data list one licence (a single-ingredient product), and its status is recorded as…",
     "x": 0
    },
@@ -4505,7 +4505,7 @@
     "i": "allergic urticaria",
     "lt": 1,
     "lv": 1,
-    "r": 2,
+    "r": 3,
     "rs": "\"The only marketed product is an eye drop…\" → Levocabastine eye drops have low systemic exposure",
     "x": 0
    },
@@ -4681,7 +4681,7 @@
     "i": "hepatoportal sclerosis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"The only New Zealand authorization has been cancelled, and l\"",
     "x": 0
    },
@@ -4769,7 +4769,7 @@
     "i": "Rasmussen subacute encephalitis",
     "lt": 1,
     "lv": 1,
-    "r": 2,
+    "r": 3,
     "rs": "Removed: \"given the cancelled licence\"",
     "x": 0
    },

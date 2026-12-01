@@ -56,7 +56,7 @@ but there are **0 registered clinical trials** and only **1 publication** (a cas
 
 ## Why is This Prediction Reasonable?
 
-Ethambutol is an anti-mycobacterial agent that inhibits arabinosyl transferase, which blocks synthesis of arabinogalactan in the mycobacterial cell wall. Detailed mechanism of action data was not available in the data compiled for this report, so this description is based on general pharmacological knowledge.
+Ethambutol is an anti-mycobacterial agent that inhibits arabinosyl transferase, which blocks synthesis of arabinogalactan in the mycobacterial cell wall. This description is based on general pharmacological knowledge. ChEMBL (EMBL-EBI) records the mechanism of action of ethambutol as: Arabinosyltransferase A inhibitor ([ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361), CC BY-SA 3.0; accessed 2026-12-01.)
 
 The only linked publication is a case series of laryngeal tuberculosis, in which the epiglottis was one of the affected sites and patients were treated with multi-drug anti-TB regimens that included ethambutol. This is tuberculosis at an adjacent anatomical site, not epiglottitis in the usual sense. Typical epiglottitis is caused by *Haemophilus influenzae* or other bacteria, which ethambutol does not cover.
 
@@ -115,11 +115,12 @@ No clinical trials exist, and the only supporting publication describes tubercul
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Removed: "since the drug is marketed in New Zealand with 2 valid licences of 2" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-01 | "Detailed mechanism of action data was not available in the data compiled for this report, so this description is based on general pharmacological knowledge" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361) |
 
 <!-- review:end log -->
 

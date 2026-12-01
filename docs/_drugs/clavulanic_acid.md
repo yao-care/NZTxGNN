@@ -59,7 +59,7 @@ The TxGNN model's top-ranked prediction is **Ureaplasma urethritis**, but this h
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism-of-action data are not available in the data compiled for this report. Based on known pharmacology, clavulanic acid is a beta-lactamase inhibitor with no meaningful antibacterial activity of its own. It is combined with amoxicillin to restore amoxicillin's activity against beta-lactamase-producing bacteria.
+ChEMBL (EMBL-EBI) records the mechanism of action of clavulanic acid as: Bacterial beta-lactamase TEM inhibitor ([ChEMBL CHEMBL1003 (clavulanate potassium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1003), CC BY-SA 3.0; accessed 2026-12-01.) Based on known pharmacology, clavulanic acid is a beta-lactamase inhibitor with no meaningful antibacterial activity of its own. It is combined with amoxicillin to restore amoxicillin's activity against beta-lactamase-producing bacteria.
 
 **Ureaplasma urethritis (rank 1):** The mechanistic case is weak. Ureaplasma has no cell wall, so beta-lactam antibiotics are not expected to work, and a beta-lactamase inhibitor would not change that. The high score most likely reflects a general association with urogenital infections rather than a true biological link. The retrieved literature covers urethritis in general (Pasteurella bettyae, empirical treatment, anaerobes in prostatitis) and contains nothing specific to Ureaplasma and clavulanic acid.
 
@@ -165,12 +165,13 @@ Package insert warnings and contraindications have not been retrieved. Please re
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Removed: "The drug is marketed, and all 3 of 3 licences are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "The drug is marketed, with 3 valid licences of 3" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-01 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1003 (clavulanate potassium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1003) |
 
 <!-- review:end log -->
 

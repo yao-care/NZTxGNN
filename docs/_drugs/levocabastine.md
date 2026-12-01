@@ -56,7 +56,7 @@ but there are currently **0 registered clinical trials** and only **3 loosely re
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Based on known pharmacology, levocabastine is a selective histamine H1-receptor antagonist. Histamine H1 signalling on dermal blood vessels and sensory nerves drives the wheal and flare of allergic urticaria, so the mechanism is biologically plausible.
+ChEMBL (EMBL-EBI) records the mechanism of action of levocabastine as: Histamine H1 receptor antagonist ([ChEMBL CHEMBL1237102 (levocabastine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1237102), CC BY-SA 3.0; accessed 2026-12-01.) Based on known pharmacology, levocabastine is a selective histamine H1-receptor antagonist. Histamine H1 signalling on dermal blood vessels and sensory nerves drives the wheal and flare of allergic urticaria, so the mechanism is biologically plausible.
 
 The original indications (allergic conjunctivitis) and urticaria are both histamine-mediated allergic conditions. However, levocabastine is used topically (as eye drops, and elsewhere as a nasal spray), so systemic exposure is low. Urticaria is a skin disease usually treated with oral H1 antihistamines, and efficacy of levocabastine in it has not been established.
 
@@ -123,12 +123,13 @@ The high TxGNN score is driven by class-level similarity to other H1 antagonists
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | "marketed only as topical eye drops" → used topically (eye drops; elsewhere nasal spray) | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-12-01 | "The only marketed product is an eye drop…" → Levocabastine eye drops have low systemic exposure | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1237102 (levocabastine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1237102) |
 
 <!-- review:end log -->
 

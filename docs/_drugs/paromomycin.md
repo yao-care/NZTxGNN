@@ -55,7 +55,7 @@ The TxGNN model (deep learning) predicts it may be effective for **hepatoportal 
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Based on known information, paromomycin is an oral aminoglycoside that is barely absorbed from the gut. It is used to reduce intestinal bacteria and the ammonia they produce, which is the basis for its use in hepatic encephalopathy.
+ChEMBL (EMBL-EBI) records the mechanism of action of paromomycin as: Bacterial 70S ribosome inhibitor ([ChEMBL CHEMBL2206196 (paromomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2206196), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, paromomycin is an oral aminoglycoside that is barely absorbed from the gut. It is used to reduce intestinal bacteria and the ammonia they produce, which is the basis for its use in hepatic encephalopathy.
 
 Hepatoportal sclerosis is a form of non-cirrhotic portal hypertension. A link to paromomycin is speculative and could only run through the gut-liver axis (for example, gut-derived bacteria or endotoxin affecting the liver). No data compiled for this report supports that idea.
 
@@ -116,11 +116,12 @@ The prediction rests on model score alone (Evidence Level L5). There are no clin
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Removed: "The only New Zealand authorization has been cancelled, and l" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL2206196 (paromomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2206196) |
 
 <!-- review:end log -->
 
