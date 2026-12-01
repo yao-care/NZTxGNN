@@ -23312,23 +23312,50 @@
    "file": "abacavir.md",
    "action": "mechanism",
    "claim": "Detailed mechanism-of-action data is not available in the data compiled for this report.",
-   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for abacavir and lamivudine (a combination product containing abacavir): \"Abacavir and lamivudine is an antiretroviral agent with activity against HIV-1.\" ([DailyMed: abacavir and lamivudine prescribing information, Laurus Labs Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d12e80eb-906c-4932-bb03-b4060ba1d31c), label version 2026-09-18; accessed 2026-11-19.)",
+   "replacement": "ChEMBL (EMBL-EBI) records the mechanism of action of abacavir as: Human immunodeficiency virus type 1 reverse transcriptase inhibitor ([ChEMBL CHEMBL4303288 (abacavir sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4303288), CC BY-SA 3.0; accessed 2026-12-01.)",
    "summary": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄取自美國複方仿單，內容講的是複方（主詞或療效）而不是本藥的作用機轉，改依 ChEMBL drug mechanism 表原文節錄補上，模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: abacavir and lamivudine prescribing information, Laurus Labs Limited",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d12e80eb-906c-4932-bb03-b4060ba1d31c",
-     "accessed": "2026-11-19",
-     "excerpt": "Abacavir and lamivudine is an antiretroviral agent with activity against HIV-1.",
-     "label_version": "2026-09-18",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "d12e80eb-906c-4932-bb03-b4060ba1d31c"
+     "title": "ChEMBL CHEMBL4303288 (abacavir sulfate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4303288",
+     "accessed": "2026-12-01",
+     "excerpt": "Human immunodeficiency virus type 1 reverse transcriptase inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL4303288",
+     "note": "ChEMBL records this mechanism under the salt form (abacavir sulfate) of the same active substance"
     }
    ],
-   "checked": "2026-11-19",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "nz-moa-20261119-abacavir-1",
+     "drug": "abacavir",
+     "file": "abacavir.md",
+     "action": "mechanism",
+     "claim": "Detailed mechanism-of-action data is not available in the data compiled for this report.",
+     "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for abacavir and lamivudine (a combination product containing abacavir): \"Abacavir and lamivudine is an antiretroviral agent with activity against HIV-1.\" ([DailyMed: abacavir and lamivudine prescribing information, Laurus Labs Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d12e80eb-906c-4932-bb03-b4060ba1d31c), label version 2026-09-18; accessed 2026-11-19.)",
+     "summary": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: abacavir and lamivudine prescribing information, Laurus Labs Limited",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d12e80eb-906c-4932-bb03-b4060ba1d31c",
+       "accessed": "2026-11-19",
+       "excerpt": "Abacavir and lamivudine is an antiretroviral agent with activity against HIV-1.",
+       "label_version": "2026-09-18",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "d12e80eb-906c-4932-bb03-b4060ba1d31c"
+      }
+     ],
+     "checked": "2026-11-19",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄取自美國複方仿單，內容講的是複方（主詞或療效）而不是本藥的作用機轉；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "nz-moa-20261119-acarbose-1",
@@ -23456,23 +23483,49 @@
    "file": "acitretin.md",
    "action": "mechanism",
    "claim": "Currently, detailed mechanism of action data is not available for this report.",
-   "replacement": "According to the Clinical Pharmacology section of the US FDA-approved prescribing information for acitretin: \"The mechanism of action of acitretin is unknown.\" ([DailyMed: acitretin prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af396c2-af3e-436d-ba9a-583637495910), label version 2026-10-20; accessed 2026-11-19.)",
+   "replacement": "ChEMBL (EMBL-EBI) records the mechanism of action of acitretin as: Retinoid receptor agonist ([ChEMBL CHEMBL1131 (acitretin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1131), CC BY-SA 3.0; accessed 2026-12-01.)",
    "summary": "\"Currently, detailed mechanism of action data is not available for this report\" replaced with a sourced mechanism-of-action statement",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上，模型預測與其他正文不動。",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄，改依 ChEMBL drug mechanism 表原文節錄補上，模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: acitretin prescribing information, AvKARE",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af396c2-af3e-436d-ba9a-583637495910",
-     "accessed": "2026-11-19",
-     "excerpt": "The mechanism of action of acitretin is unknown.",
-     "label_version": "2026-10-20",
-     "section": "Clinical Pharmacology",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "6af396c2-af3e-436d-ba9a-583637495910"
+     "title": "ChEMBL CHEMBL1131 (acitretin): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1131",
+     "accessed": "2026-12-01",
+     "excerpt": "Retinoid receptor agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1131"
     }
    ],
-   "checked": "2026-11-19",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "nz-moa-20261119-acitretin-1",
+     "drug": "acitretin",
+     "file": "acitretin.md",
+     "action": "mechanism",
+     "claim": "Currently, detailed mechanism of action data is not available for this report.",
+     "replacement": "According to the Clinical Pharmacology section of the US FDA-approved prescribing information for acitretin: \"The mechanism of action of acitretin is unknown.\" ([DailyMed: acitretin prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af396c2-af3e-436d-ba9a-583637495910), label version 2026-10-20; accessed 2026-11-19.)",
+     "summary": "\"Currently, detailed mechanism of action data is not available for this report\" replaced with a sourced mechanism-of-action statement",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上，模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: acitretin prescribing information, AvKARE",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af396c2-af3e-436d-ba9a-583637495910",
+       "accessed": "2026-11-19",
+       "excerpt": "The mechanism of action of acitretin is unknown.",
+       "label_version": "2026-10-20",
+       "section": "Clinical Pharmacology",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "6af396c2-af3e-436d-ba9a-583637495910"
+      }
+     ],
+     "checked": "2026-11-19",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "nz-moa-20261119-acyclovir-1",
@@ -27172,23 +27225,49 @@
    "file": "imiquimod.md",
    "action": "mechanism",
    "claim": "Detailed mechanism of action data is not available in the data compiled for this report.",
-   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for imiquimod: \"The mechanism of action of ZYCLARA in the treatment of AK and EGW is unknown.\" ([DailyMed: Zyclara (imiquimod) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=28cd9b5b-680b-480f-b33d-9c5b52bbf03d), label version 2025-05-23; accessed 2026-11-19.)",
+   "replacement": "ChEMBL (EMBL-EBI) records the mechanism of action of imiquimod as: Toll-like receptor 7 agonist ([ChEMBL CHEMBL1282 (imiquimod): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1282), CC BY-SA 3.0; accessed 2026-12-01.)",
    "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄，改依 ChEMBL drug mechanism 表原文節錄補上，模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: Zyclara (imiquimod) prescribing information, Bausch Health US, LLC",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=28cd9b5b-680b-480f-b33d-9c5b52bbf03d",
-     "accessed": "2026-11-19",
-     "excerpt": "The mechanism of action of ZYCLARA in the treatment of AK and EGW is unknown.",
-     "label_version": "2025-05-23",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "28cd9b5b-680b-480f-b33d-9c5b52bbf03d"
+     "title": "ChEMBL CHEMBL1282 (imiquimod): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1282",
+     "accessed": "2026-12-01",
+     "excerpt": "Toll-like receptor 7 agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1282"
     }
    ],
-   "checked": "2026-11-19",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "nz-moa-20261119-imiquimod-1",
+     "drug": "imiquimod",
+     "file": "imiquimod.md",
+     "action": "mechanism",
+     "claim": "Detailed mechanism of action data is not available in the data compiled for this report.",
+     "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for imiquimod: \"The mechanism of action of ZYCLARA in the treatment of AK and EGW is unknown.\" ([DailyMed: Zyclara (imiquimod) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=28cd9b5b-680b-480f-b33d-9c5b52bbf03d), label version 2025-05-23; accessed 2026-11-19.)",
+     "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: Zyclara (imiquimod) prescribing information, Bausch Health US, LLC",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=28cd9b5b-680b-480f-b33d-9c5b52bbf03d",
+       "accessed": "2026-11-19",
+       "excerpt": "The mechanism of action of ZYCLARA in the treatment of AK and EGW is unknown.",
+       "label_version": "2025-05-23",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "28cd9b5b-680b-480f-b33d-9c5b52bbf03d"
+      }
+     ],
+     "checked": "2026-11-19",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "nz-moa-20261119-insulin_glargine-1",
@@ -27920,23 +27999,49 @@
    "file": "lithium_carbonate.md",
    "action": "mechanism",
    "claim": "Detailed mechanism of action data is not available for this drug.",
-   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for lithium carbonate: \"The mechanism of action of lithium as a mood stabilizing agent is unknown.\" ([DailyMed: Lithium Carbonate Lithium Carbonate (lithium carbonate) prescribing information, Alembic Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ca2b977-b94c-4232-9b7e-835db97c9544), label version 2022-11-03; accessed 2026-11-19.)",
+   "replacement": "ChEMBL (EMBL-EBI) records the mechanism of action of lithium carbonate as: Inositol-1(or 4)-monophosphatase 1 inhibitor; Glycogen synthase kinase-3 inhibitor ([ChEMBL CHEMBL1200826 (lithium carbonate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200826), CC BY-SA 3.0; accessed 2026-12-01.)",
    "summary": "\"Detailed mechanism of action data is not available for this drug\" replaced with a sourced mechanism-of-action statement",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄，改依 ChEMBL drug mechanism 表原文節錄補上，模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: Lithium Carbonate Lithium Carbonate (lithium carbonate) prescribing information, Alembic Pharmaceuticals Inc.",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ca2b977-b94c-4232-9b7e-835db97c9544",
-     "accessed": "2026-11-19",
-     "excerpt": "The mechanism of action of lithium as a mood stabilizing agent is unknown.",
-     "label_version": "2022-11-03",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "4ca2b977-b94c-4232-9b7e-835db97c9544"
+     "title": "ChEMBL CHEMBL1200826 (lithium carbonate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200826",
+     "accessed": "2026-12-01",
+     "excerpt": "Inositol-1(or 4)-monophosphatase 1 inhibitor; Glycogen synthase kinase-3 inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200826"
     }
    ],
-   "checked": "2026-11-19",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "nz-moa-20261119-lithium_carbonate-1",
+     "drug": "lithium_carbonate",
+     "file": "lithium_carbonate.md",
+     "action": "mechanism",
+     "claim": "Detailed mechanism of action data is not available for this drug.",
+     "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for lithium carbonate: \"The mechanism of action of lithium as a mood stabilizing agent is unknown.\" ([DailyMed: Lithium Carbonate Lithium Carbonate (lithium carbonate) prescribing information, Alembic Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ca2b977-b94c-4232-9b7e-835db97c9544), label version 2022-11-03; accessed 2026-11-19.)",
+     "summary": "\"Detailed mechanism of action data is not available for this drug\" replaced with a sourced mechanism-of-action statement",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: Lithium Carbonate Lithium Carbonate (lithium carbonate) prescribing information, Alembic Pharmaceuticals Inc.",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ca2b977-b94c-4232-9b7e-835db97c9544",
+       "accessed": "2026-11-19",
+       "excerpt": "The mechanism of action of lithium as a mood stabilizing agent is unknown.",
+       "label_version": "2022-11-03",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "4ca2b977-b94c-4232-9b7e-835db97c9544"
+      }
+     ],
+     "checked": "2026-11-19",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "nz-moa-20261119-lomustine-1",
@@ -28452,23 +28557,50 @@
    "file": "minocycline.md",
    "action": "mechanism",
    "claim": "Currently, detailed mechanism of action data is not available.",
-   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for minocycline: \"The mechanism of action of ARESTIN as an adjunct to scaling and root planing procedures for reduction of pocket depth in patients with adult periodontitis is unknown.\" ([DailyMed: Arestin (minocycline hydrochloride) prescribing information, OraPharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8515df41-1936-4f3b-86ba-d2bb2a8441fb), label version 2024-05-31; accessed 2026-11-19.)",
+   "replacement": "ChEMBL (EMBL-EBI) records the mechanism of action of minocycline as: Bacterial 70S ribosome inhibitor ([ChEMBL CHEMBL1200881 (minocycline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200881), CC BY-SA 3.0; accessed 2026-12-01.)",
    "summary": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action statement",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄，改依 ChEMBL drug mechanism 表原文節錄補上，模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: Arestin (minocycline hydrochloride) prescribing information, OraPharma, Inc.",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8515df41-1936-4f3b-86ba-d2bb2a8441fb",
-     "accessed": "2026-11-19",
-     "excerpt": "The mechanism of action of ARESTIN as an adjunct to scaling and root planing procedures for reduction of pocket depth in patients with adult periodontitis is unknown.",
-     "label_version": "2024-05-31",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "8515df41-1936-4f3b-86ba-d2bb2a8441fb"
+     "title": "ChEMBL CHEMBL1200881 (minocycline hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200881",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial 70S ribosome inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200881",
+     "note": "ChEMBL records this mechanism under the salt form (minocycline hydrochloride) of the same active substance"
     }
    ],
-   "checked": "2026-11-19",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "nz-moa-20261119-minocycline-1",
+     "drug": "minocycline",
+     "file": "minocycline.md",
+     "action": "mechanism",
+     "claim": "Currently, detailed mechanism of action data is not available.",
+     "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for minocycline: \"The mechanism of action of ARESTIN as an adjunct to scaling and root planing procedures for reduction of pocket depth in patients with adult periodontitis is unknown.\" ([DailyMed: Arestin (minocycline hydrochloride) prescribing information, OraPharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8515df41-1936-4f3b-86ba-d2bb2a8441fb), label version 2024-05-31; accessed 2026-11-19.)",
+     "summary": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action statement",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: Arestin (minocycline hydrochloride) prescribing information, OraPharma, Inc.",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8515df41-1936-4f3b-86ba-d2bb2a8441fb",
+       "accessed": "2026-11-19",
+       "excerpt": "The mechanism of action of ARESTIN as an adjunct to scaling and root planing procedures for reduction of pocket depth in patients with adult periodontitis is unknown.",
+       "label_version": "2024-05-31",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "8515df41-1936-4f3b-86ba-d2bb2a8441fb"
+      }
+     ],
+     "checked": "2026-11-19",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "nz-moa-20261119-mirtazapine-1",
@@ -30236,23 +30368,49 @@
    "file": "riluzole.md",
    "action": "mechanism",
    "claim": "Detailed mechanism of action data is not available for this drug in the data compiled for this report.",
-   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for riluzole: \"The mechanism by which riluzole exerts its therapeutic effects in patients with ALS is unknown.\" ([DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857), label version 2026-07-27; accessed 2026-11-19.)",
+   "replacement": "ChEMBL (EMBL-EBI) records the mechanism of action of riluzole as: Sodium channel alpha subunit blocker ([ChEMBL CHEMBL744 (riluzole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL744), CC BY-SA 3.0; accessed 2026-12-01.)",
    "summary": "\"Detailed mechanism of action data is not available for this drug in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄，改依 ChEMBL drug mechanism 表原文節錄補上，模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857",
-     "accessed": "2026-11-19",
-     "excerpt": "The mechanism by which riluzole exerts its therapeutic effects in patients with ALS is unknown.",
-     "label_version": "2026-07-27",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "75d68f19-4208-109e-e053-2991aa0ac857"
+     "title": "ChEMBL CHEMBL744 (riluzole): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL744",
+     "accessed": "2026-12-01",
+     "excerpt": "Sodium channel alpha subunit blocker",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL744"
     }
    ],
-   "checked": "2026-11-19",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "nz-moa-20261119-riluzole-1",
+     "drug": "riluzole",
+     "file": "riluzole.md",
+     "action": "mechanism",
+     "claim": "Detailed mechanism of action data is not available for this drug in the data compiled for this report.",
+     "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for riluzole: \"The mechanism by which riluzole exerts its therapeutic effects in patients with ALS is unknown.\" ([DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857), label version 2026-07-27; accessed 2026-11-19.)",
+     "summary": "\"Detailed mechanism of action data is not available for this drug in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857",
+       "accessed": "2026-11-19",
+       "excerpt": "The mechanism by which riluzole exerts its therapeutic effects in patients with ALS is unknown.",
+       "label_version": "2026-07-27",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "75d68f19-4208-109e-e053-2991aa0ac857"
+      }
+     ],
+     "checked": "2026-11-19",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "nz-moa-20261119-risdiplam-1",
