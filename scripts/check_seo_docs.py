@@ -821,6 +821,14 @@ if _left:
     errors.append(f"重審撤回的預測仍對外發布 {len(_left)} 處：{'；'.join(_left[:5])}"
                   "（重產 search-index／FHIR／scripts/drug_list.json，撤回名單見 src/nztxgnn/regulatory/withdrawn.py）")
 
+import importlib.util as _ilso  # noqa: E402
+_spso = _ilso.spec_from_file_location("sync_search_index_originals", Path(__file__).resolve().parent / "sync_search_index_originals.py")
+_msso = _ilso.module_from_spec(_spso)
+_spso.loader.exec_module(_msso)
+_so = _msso.problems()
+if _so:
+    errors.append(f"搜尋索引的原適應症跟頁面不一致 {len(_so)} 個，請跑 python3 scripts/sync_search_index_originals.py：{'；'.join(_so[:5])}")  # 2026-12-01
+
 if errors:
     print(f"docs SEO 守門：✗ {len(errors)} 項")
     for e in errors:
