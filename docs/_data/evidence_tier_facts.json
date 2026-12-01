@@ -744,8 +744,8 @@
     "i": "simian immunodeficiency virus infection",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"The product's only New Zealand licence is cancelled\"",
+    "r": 3,
+    "rs": "\"marketed in a fixed-dose combination with ritonavir\" → formulated in a fixed-dose combination with ritonavir",
     "x": 0
    },
    {
@@ -976,7 +976,7 @@
   "with_current": 364,
   "none_current": 0,
   "without_data": 1,
-  "with_reviews": 355,
+  "with_reviews": 356,
   "rows": [
    {
     "t": "Olanzapine",
@@ -4021,8 +4021,8 @@
     "i": "post-bacterial disorder",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"The one authorization is a multi-ingredient jelly product with an applicator\"",
+    "r": 3,
+    "rs": "\"supplied in New Zealand as a combination jelly product\" → appears in the Pharmac Schedule data in a…",
     "x": 0
    },
    {
@@ -4043,8 +4043,8 @@
     "i": "coenurosis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"…marketed in New Zealand\" → no market status",
     "x": 0
    },
    {
@@ -4164,8 +4164,8 @@
     "i": "malformation syndrome with odontal and/or periodontal component",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"The local records list one single-ingredient licence\"",
+    "r": 3,
+    "rs": "\"since the only available form is an eye drop\" → since the form in the Pharmac Schedule data is an eye drop",
     "x": 0
    },
    {
@@ -4296,8 +4296,8 @@
     "i": "sick sinus syndrome 2, autosomal dominant",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"One licence is valid, for a single-ingredient product\"",
+    "r": 3,
+    "rs": "\"marketed in New Zealand as a modified-release capsule\" → appears in the Pharmac Schedule data as a…",
     "x": 0
    },
    {
@@ -4417,8 +4417,8 @@
     "i": "HIV infectious disease",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Removed: \"The licence is currently valid\"",
+    "r": 4,
+    "rs": "\"marketed in New Zealand as a fixed-dose combination\" → used in a fixed-dose combination with pibrentasvir",
     "x": 0
    },
    {
@@ -4439,8 +4439,8 @@
     "i": "serpinopathy with toxic serpin polymerization",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action text is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"marketed in New Zealand as Firazyr prefilled syringes\" → appears in the Pharmac Schedule data as a prefilled…",
     "x": 0
    },
    {
@@ -4450,8 +4450,8 @@
     "i": "autoimmune oophoritis",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Removed: \"since the Ryzodeg licence is cancelled\"",
+    "r": 5,
+    "rs": "\"supplied in New Zealand as … Ryzodeg\" → in the Pharmac Schedule data, as … Ryzodeg",
     "x": 0
    },
    {
@@ -4505,8 +4505,8 @@
     "i": "allergic urticaria",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "\"The only marketed product is an eye drop…\" → Levocabastine eye drops have low systemic exposure",
     "x": 0
    },
    {
@@ -4593,8 +4593,8 @@
     "i": "pleural empyema (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not currently available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"The marketed product is for skin or nasal use\" → Mupirocin is formulated for skin or nasal use",
     "x": 0
    },
    {
@@ -4978,8 +4978,8 @@
     "i": "visceral calciphylaxis",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"The only New Zealand authorization has been cancelled\"",
+    "r": 3,
+    "rs": "\"currently available only as an ophthalmic product\" → formulated as an ophthalmic product",
     "x": 0
    },
    {

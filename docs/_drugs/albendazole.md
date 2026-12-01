@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Albendazole is an anthelmintic medicine marketed in New Zealand. The TxGNN model predicts it may be useful for **coenurosis**, a rare infection caused by tapeworm larvae. No study in the compiled data looks at coenurosis directly: the 9 clinical trials and 20 publications are about neurocysticercosis, a related tapeworm larval infection.
+Albendazole is an anthelmintic medicine. The TxGNN model predicts it may be useful for **coenurosis**, a rare infection caused by tapeworm larvae. No study in the compiled data looks at coenurosis directly: the 9 clinical trials and 20 publications are about neurocysticercosis, a related tapeworm larval infection.
+
+<!-- review:begin nz-lic-20261201s-albendazole-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Albendazole is an anthelmintic medicine marketed in New Zealand." Removed fixed Schedule counts or status (review 2026-12-01): they change with the weekly Pharmac Schedule data. The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures. Source: [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/).
+
+<!-- review:end nz-lic-20261201s-albendazole-1 -->
 
 ## Quick Overview
 
@@ -128,11 +134,12 @@ No trial or publication in the data studies coenurosis itself. All evidence is f
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Albenza (albendazole) prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1977a867-0ee1-44c0-8da3-fe59c48699f5) |
+| 2026-12-01 | "…marketed in New Zealand" → no market status | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 
 <!-- review:end log -->
 

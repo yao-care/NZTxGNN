@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 ## One-Sentence Summary
 
-Acetic acid is a topical antimicrobial acid, supplied in New Zealand as a combination jelly product.
+Acetic acid is a topical antimicrobial acid; in the Pharmac Schedule data compiled for this report it appears in a combination jelly product.
 The TxGNN model predicts it may be relevant to **post-bacterial disorder**, but **no clinical trials and no publications** currently support this prediction.
 It is a computational prediction only.
+
+<!-- review:begin nz-lic-20261201s-acetic_acid-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Acetic acid is a topical antimicrobial acid, supplied in New Zealand as a combination jelly product." Removed fixed Schedule counts or status (review 2026-12-01): they change with the weekly Pharmac Schedule data. The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures. Source: [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/).
+
+<!-- review:end nz-lic-20261201s-acetic_acid-1 -->
 
 ## Quick Overview
 
@@ -80,11 +86,11 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
-It is currently valid.
+The Quick Overview and the table above show the current Pharmac Schedule figures.
 
 <!-- review:begin nz-lic-20261106-acetic_acid-1 -->
 
-> **Review correction (2026-11-06)**: Originally stated: "The one authorization is a multi-ingredient jelly product with an applicator. It is currently valid." Removed: the number or status of Schedule listings stated here did not match the Pharmac Schedule data (the Pharmaceutical Schedule as of 2026-11-06). The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures. Source: [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/).
+> **Review correction (2026-12-01)**: Originally stated: "The one authorization is a multi-ingredient jelly product with an applicator. It is currently valid." Removed: the number or status of Schedule listings stated here did not match the Pharmac Schedule data (the Pharmaceutical Schedule as of 2026-11-06). The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures. Updated 2026-12-01: fixed Schedule counts or status removed; the Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures. Source: [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/).
 
 <!-- review:end nz-lic-20261106-acetic_acid-1 -->
 
@@ -116,8 +122,9 @@ Below is the review log for this page: statements checked against official Pharm
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-06 | Removed: "The one authorization is a multi-ingredient jelly product with an applicator" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-01 | Removed: "The one authorization is a multi-ingredient jelly product with an applicator" | Corrected (revised 2026-12-01; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: acetic acid prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c1c28375-9b03-4590-9d39-ab28403da93d) |
+| 2026-12-01 | "supplied in New Zealand as a combination jelly product" → appears in the Pharmac Schedule data in a combination jelly product | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 
 <!-- review:end log -->
 

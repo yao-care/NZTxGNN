@@ -21,11 +21,11 @@
   "items_current": 1646
  },
  "reviews": {
-  "records": 940,
-  "pages": 441,
-  "public_pages_with_records": 438,
+  "records": 952,
+  "pages": 442,
+  "public_pages_with_records": 439,
   "by_action": {
-   "correct": 542,
+   "correct": 554,
    "mechanism": 398
   }
  },
@@ -129,6 +129,15 @@
    "i": "migraine disorder"
   },
   {
+   "t": "Insulin Degludec",
+   "u": "/drugs/insulin-degludec/",
+   "l": "L5",
+   "lt": 1,
+   "lv": 1,
+   "r": 5,
+   "i": "autoimmune oophoritis"
+  },
+  {
    "t": "Pegfilgrastim",
    "u": "/drugs/pegfilgrastim/",
    "l": "L5",
@@ -154,15 +163,6 @@
    "lv": 5,
    "r": 4,
    "i": "pneumocystosis"
-  },
-  {
-   "t": "Desogestrel",
-   "u": "/drugs/desogestrel/",
-   "l": "L5",
-   "lt": 2,
-   "lv": 2,
-   "r": 4,
-   "i": "amenorrhea (disease)"
   }
  ],
  "example": {
@@ -175,6 +175,84 @@
   "i": "Ewing sarcoma"
  },
  "recent_reviews": [
+  {
+   "t": "Travoprost",
+   "u": "/drugs/travoprost/",
+   "s": "\"currently available only as an ophthalmic product\" → formulated as an ophthalmic product",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Mupirocin",
+   "u": "/drugs/mupirocin/",
+   "s": "\"The marketed product is for skin or nasal use\" → Mupirocin is formulated for skin or nasal use",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Lopinavir",
+   "u": "/drugs/lopinavir/",
+   "s": "\"marketed in a fixed-dose combination with ritonavir\" → formulated in a fixed-dose combination with ritonavir",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Levocabastine",
+   "u": "/drugs/levocabastine/",
+   "s": "\"The only marketed product is an eye drop…\" → Levocabastine eye drops have low systemic exposure",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Insulin Degludec",
+   "u": "/drugs/insulin-degludec/",
+   "s": "\"supplied in New Zealand as … Ryzodeg\" → in the Pharmac Schedule data, as … Ryzodeg",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Icatibant",
+   "u": "/drugs/icatibant/",
+   "s": "\"marketed in New Zealand as Firazyr prefilled syringes\" → appears in the Pharmac Schedule data as a prefilled…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Glecaprevir",
+   "u": "/drugs/glecaprevir/",
+   "s": "\"marketed in New Zealand as a fixed-dose combination\" → used in a fixed-dose combination with pibrentasvir",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Dipyridamole",
+   "u": "/drugs/dipyridamole/",
+   "s": "\"marketed in New Zealand as a modified-release capsule\" → appears in the Pharmac Schedule data as a…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Bimatoprost",
+   "u": "/drugs/bimatoprost/",
+   "s": "\"since the only available form is an eye drop\" → since the form in the Pharmac Schedule data is an eye drop",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Albendazole",
+   "u": "/drugs/albendazole/",
+   "s": "\"…marketed in New Zealand\" → no market status",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Acetic Acid",
+   "u": "/drugs/acetic-acid/",
+   "s": "\"supplied in New Zealand as a combination jelly product\" → appears in the Pharmac Schedule data in a…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Caffeine",
+   "u": "/drugs/caffeine/",
+   "s": "Removed: \"The only licence on record is an oral liquid (20 mg per ml) product, Biomed (licence 461253)\"",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Ascorbic Acid",
+   "u": "/drugs/ascorbic-acid/",
+   "s": "Removed: \"where its only authorisation (1 of 1) is valid\"",
+   "d": "2026-12-01"
+  },
   {
    "t": "Prednisolone Acetate",
    "u": "/drugs/prednisolone-acetate/",
@@ -240,134 +318,56 @@
    "u": "/drugs/zuclopenthixol/",
    "s": "Removed: \"The drug is marketed in New Zealand, and its only licence is valid\"",
    "d": "2026-11-06"
-  },
-  {
-   "t": "Ziprasidone",
-   "u": "/drugs/ziprasidone/",
-   "s": "Removed: \"All four licences are single-ingredient ziprasidone products and all are currently valid\"",
-   "d": "2026-11-06"
-  },
-  {
-   "t": "Zidovudine",
-   "u": "/drugs/zidovudine/",
-   "s": "Removed: \"given the cancelled licences\"",
-   "d": "2026-11-06"
-  },
-  {
-   "t": "Warfarin",
-   "u": "/drugs/warfarin/",
-   "s": "Removed: \"A sixth licence (210609, Marevan Tab 5 mg) is also cancelled\"",
-   "d": "2026-11-06"
-  },
-  {
-   "t": "Vinorelbine",
-   "u": "/drugs/vinorelbine/",
-   "s": "Removed: \"The drug is marketed in New Zealand, with all 7 licences valid\"",
-   "d": "2026-11-06"
-  },
-  {
-   "t": "Vincristine",
-   "u": "/drugs/vincristine/",
-   "s": "Removed: \"The licence records compiled for this report contain no approved indication text. All three…",
-   "d": "2026-11-06"
-  },
-  {
-   "t": "Verapamil",
-   "u": "/drugs/verapamil/",
-   "s": "Removed: \"All six licences are valid\"",
-   "d": "2026-11-06"
-  },
-  {
-   "t": "Venetoclax",
-   "u": "/drugs/venetoclax/",
-   "s": "Removed: \"All four licences for the single-ingredient product Venclexta are cancelled\"",
-   "d": "2026-11-06"
-  },
-  {
-   "t": "Vancomycin",
-   "u": "/drugs/vancomycin/",
-   "s": "Removed: \"The only authorization in New Zealand has been cancelled\"",
-   "d": "2026-11-06"
-  },
-  {
-   "t": "Valsartan",
-   "u": "/drugs/valsartan/",
-   "s": "Removed: \"In New Zealand it is currently licensed within sacubitril/valsartan combination products\"",
-   "d": "2026-11-06"
-  },
-  {
-   "t": "Valine",
-   "u": "/drugs/valine/",
-   "s": "Removed: \"Clarification of the original approved indication and the reason the licence was cancelled\"",
-   "d": "2026-11-06"
-  },
-  {
-   "t": "Ursodeoxycholic Acid",
-   "u": "/drugs/ursodeoxycholic-acid/",
-   "s": "Removed: \"Clarification of the regulatory status and available formulations in New Zealand, since the sole…",
-   "d": "2026-11-06"
-  },
-  {
-   "t": "Upadacitinib",
-   "u": "/drugs/upadacitinib/",
-   "s": "Removed: \"Clarification of the regulatory position, given that all three Rinvoq authorizations in New Zealand…",
-   "d": "2026-11-06"
-  },
-  {
-   "t": "Tyrosine",
-   "u": "/drugs/tyrosine/",
-   "s": "Removed: \"and the reason for license cancellation\"",
-   "d": "2026-11-06"
   }
  ],
  "recent_licence_reviews": [
   {
-   "t": "Prednisolone Acetate",
-   "u": "/drugs/prednisolone-acetate/",
-   "s": "\"Only the ophthalmic route\" → acetate items are eye drops; an oral prednisolone liquid is also listed",
-   "d": "2026-11-25"
+   "t": "Travoprost",
+   "u": "/drugs/travoprost/",
+   "s": "\"currently available only as an ophthalmic product\" → formulated as an ophthalmic product",
+   "d": "2026-12-01"
   },
   {
-   "t": "Fluticasone Furoate",
-   "u": "/drugs/fluticasone-furoate/",
-   "s": "Premise corrected: the fluticasone furoate items on the Pharmac Schedule are inhaled",
-   "d": "2026-11-25"
+   "t": "Mupirocin",
+   "u": "/drugs/mupirocin/",
+   "s": "\"The marketed product is for skin or nasal use\" → Mupirocin is formulated for skin or nasal use",
+   "d": "2026-12-01"
   },
   {
-   "t": "Hydrocortisone Acetate",
-   "u": "/drugs/hydrocortisone-acetate/",
-   "s": "\"The only local product is a rectal foam\" → hydrocortisone acetate single-ingredient items are rectal foams…",
-   "d": "2026-11-25"
+   "t": "Lopinavir",
+   "u": "/drugs/lopinavir/",
+   "s": "\"marketed in a fixed-dose combination with ritonavir\" → formulated in a fixed-dose combination with ritonavir",
+   "d": "2026-12-01"
   },
   {
-   "t": "Methotrexate",
-   "u": "/drugs/methotrexate/",
-   "s": "Caption of the earlier table (\"Main licences\") removed",
-   "d": "2026-11-24"
+   "t": "Levocabastine",
+   "u": "/drugs/levocabastine/",
+   "s": "\"The only marketed product is an eye drop…\" → Levocabastine eye drops have low systemic exposure",
+   "d": "2026-12-01"
   },
   {
-   "t": "Mesalazine",
-   "u": "/drugs/mesalazine/",
-   "s": "Caption of the earlier table (\"Five representative entries\") removed",
-   "d": "2026-11-24"
+   "t": "Insulin Degludec",
+   "u": "/drugs/insulin-degludec/",
+   "s": "\"supplied in New Zealand as … Ryzodeg\" → in the Pharmac Schedule data, as … Ryzodeg",
+   "d": "2026-12-01"
   },
   {
-   "t": "Dexamethasone",
-   "u": "/drugs/dexamethasone/",
-   "s": "\"The remaining licences cover …\" → \"The listed items include …\" (these products are now in the table)",
-   "d": "2026-11-24"
+   "t": "Icatibant",
+   "u": "/drugs/icatibant/",
+   "s": "\"marketed in New Zealand as Firazyr prefilled syringes\" → appears in the Pharmac Schedule data as a prefilled…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Clozapine",
-   "u": "/drugs/clozapine/",
-   "s": "Caption of the earlier table (\"Main products\") removed",
-   "d": "2026-11-24"
+   "t": "Glecaprevir",
+   "u": "/drugs/glecaprevir/",
+   "s": "\"marketed in New Zealand as a fixed-dose combination\" → used in a fixed-dose combination with pibrentasvir",
+   "d": "2026-12-01"
   },
   {
-   "t": "Betamethasone",
-   "u": "/drugs/betamethasone/",
-   "s": "\"marketed in New Zealand as topical products\" → mainly topical; an injection is also listed",
-   "d": "2026-11-24"
+   "t": "Dipyridamole",
+   "u": "/drugs/dipyridamole/",
+   "s": "\"marketed in New Zealand as a modified-release capsule\" → appears in the Pharmac Schedule data as a…",
+   "d": "2026-12-01"
   }
  ],
  "files": {

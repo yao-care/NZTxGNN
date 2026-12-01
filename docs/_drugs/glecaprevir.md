@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Glecaprevir is a viral protease inhibitor marketed in New Zealand as a fixed-dose combination with pibrentasvir. The TxGNN model predicts it may be useful for **HIV infectious disease**, with a score of 0.9987. The 6 clinical trials and 20 publications linked to this prediction study hepatitis C treatment in people who also have HIV, not treatment of HIV itself. The evidence level is therefore **L5** (model prediction only).
+Glecaprevir is a viral protease inhibitor used in a fixed-dose combination with pibrentasvir. The TxGNN model predicts it may be useful for **HIV infectious disease**, with a score of 0.9987. The 6 clinical trials and 20 publications linked to this prediction study hepatitis C treatment in people who also have HIV, not treatment of HIV itself. The evidence level is therefore **L5** (model prediction only).
+
+<!-- review:begin nz-lic-20261201s-glecaprevir-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Glecaprevir is a viral protease inhibitor marketed in New Zealand as a fixed-dose combination with pibrentasvir." Removed fixed Schedule counts or status (review 2026-12-01): they change with the weekly Pharmac Schedule data. The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures. Source: [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/).
+
+<!-- review:end nz-lic-20261201s-glecaprevir-1 -->
 
 ## Quick Overview
 
@@ -138,6 +144,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-10-31 | Removed: "The only New Zealand licence is cancelled, and the other nine predictions are L5 or weaker, with no supporting evidence" | No longer present after the report was regenerated (2026-11-12: the report was regenerated in 2026-11 and no longer contains this statement; was: Corrected) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "The licence is currently valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL3545363 (glecaprevir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545363) |
+| 2026-12-01 | "marketed in New Zealand as a fixed-dose combination" → used in a fixed-dose combination with pibrentasvir | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 
 <!-- review:end log -->
 

@@ -96,9 +96,9 @@
    "file": "acetic_acid.md",
    "action": "correct",
    "claim": "The one authorization is a multi-ingredient jelly product with an applicator. It is currently valid.",
-   "replacement": "It is currently valid.",
-   "note": "Removed: the number or status of Schedule listings stated here did not match the Pharmac Schedule data (the Pharmaceutical Schedule as of 2026-11-06). The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures.",
-   "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：count）",
+   "replacement": "The Quick Overview and the table above show the current Pharmac Schedule figures.",
+   "note": "Removed: the number or status of Schedule listings stated here did not match the Pharmac Schedule data (the Pharmaceutical Schedule as of 2026-11-06). The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures. Updated 2026-12-01: fixed Schedule counts or status removed; the Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures.",
+   "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：count）；2026-12-01 寫死狀態句改寫：hard-coded current status of the single Schedule item",
    "sources": [
     {
      "title": "Pharmac Pharmaceutical Schedule",
@@ -106,9 +106,9 @@
      "accessed": "2026-11-06"
     }
    ],
-   "checked": "2026-11-06",
+   "checked": "2026-12-01",
    "summary": "Removed: \"The one authorization is a multi-ingredient jelly product with an applicator\"",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：80993f23（2026-11-06）",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
    "history": [
     {
      "id": "nz-lic-20261106-acetic_acid-1",
@@ -131,6 +131,28 @@
      "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：80993f23（2026-11-06）",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定：說明裡寫死的 Pharmac 品項張數（lists N listings…, N current）改成指向概覽表與程式表，不寫數字；更正內容不變"
+    },
+    {
+     "id": "nz-lic-20261106-acetic_acid-1",
+     "drug": "acetic_acid",
+     "file": "acetic_acid.md",
+     "action": "correct",
+     "claim": "The one authorization is a multi-ingredient jelly product with an applicator. It is currently valid.",
+     "replacement": "It is currently valid.",
+     "note": "Removed: the number or status of Schedule listings stated here did not match the Pharmac Schedule data (the Pharmaceutical Schedule as of 2026-11-06). The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures.",
+     "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：count）",
+     "sources": [
+      {
+       "title": "Pharmac Pharmaceutical Schedule",
+       "url": "https://schedule.pharmac.govt.nz/",
+       "accessed": "2026-11-06"
+      }
+     ],
+     "checked": "2026-11-06",
+     "summary": "Removed: \"The one authorization is a multi-ingredient jelly product with an applicator\"",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：80993f23（2026-11-06）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
     }
    ]
   },
@@ -850,9 +872,9 @@
    "file": "ascorbic_acid.md",
    "action": "correct",
    "claim": "The drug is marketed in New Zealand, where its only authorisation (1 of 1) is valid, but no label safety data were available, which blocks safety screening.",
-   "replacement": "The drug is marketed in New Zealand but no label safety data were available, which blocks safety screening.",
-   "note": "Removed: the number or status of Schedule listings stated here did not match the Pharmac Schedule data (the Pharmaceutical Schedule as of 2026-11-06). The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures.",
-   "finding": "本站資料是 Pharmac 給付清單（依成分重建），不是 Medsafe 許可證（舊頁把 Fully subsidised 空白誤讀成註銷）；只刪說許可有效／註銷／張數的片段，安全性、臨床理由與下一步保留",
+   "replacement": "No label safety data were available, which blocks safety screening.",
+   "note": "Removed: the number or status of Schedule listings stated here did not match the Pharmac Schedule data (the Pharmaceutical Schedule as of 2026-11-06). The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures. Updated 2026-12-01: fixed Schedule counts or status removed; the Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures.",
+   "finding": "本站資料是 Pharmac 給付清單（依成分重建），不是 Medsafe 許可證（舊頁把 Fully subsidised 空白誤讀成註銷）；只刪說許可有效／註銷／張數的片段，安全性、臨床理由與下一步保留；2026-12-01 寫死狀態句改寫：decision rationale: market-status premise removed; safety-data reason and decision kept",
    "sources": [
     {
      "title": "Pharmac Pharmaceutical Schedule",
@@ -860,9 +882,9 @@
      "accessed": "2026-11-06"
     }
    ],
-   "checked": "2026-11-06",
+   "checked": "2026-12-01",
    "summary": "Removed: \"where its only authorisation (1 of 1) is valid\"",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：80993f23（2026-11-06）",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
    "history": [
     {
      "id": "nz-lic-20261106-ascorbic_acid-1",
@@ -885,6 +907,28 @@
      "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：80993f23（2026-11-06）",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定：說明裡寫死的 Pharmac 品項張數（lists N listings…, N current）改成指向概覽表與程式表，不寫數字；更正內容不變"
+    },
+    {
+     "id": "nz-lic-20261106-ascorbic_acid-1",
+     "drug": "ascorbic_acid",
+     "file": "ascorbic_acid.md",
+     "action": "correct",
+     "claim": "The drug is marketed in New Zealand, where its only authorisation (1 of 1) is valid, but no label safety data were available, which blocks safety screening.",
+     "replacement": "The drug is marketed in New Zealand but no label safety data were available, which blocks safety screening.",
+     "note": "Removed: the number or status of Schedule listings stated here did not match the Pharmac Schedule data (the Pharmaceutical Schedule as of 2026-11-06). The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures.",
+     "finding": "本站資料是 Pharmac 給付清單（依成分重建），不是 Medsafe 許可證（舊頁把 Fully subsidised 空白誤讀成註銷）；只刪說許可有效／註銷／張數的片段，安全性、臨床理由與下一步保留",
+     "sources": [
+      {
+       "title": "Pharmac Pharmaceutical Schedule",
+       "url": "https://schedule.pharmac.govt.nz/",
+       "accessed": "2026-11-06"
+      }
+     ],
+     "checked": "2026-11-06",
+     "summary": "Removed: \"where its only authorisation (1 of 1) is valid\"",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：80993f23（2026-11-06）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
     }
    ]
   },
@@ -1494,9 +1538,9 @@
    "file": "caffeine.md",
    "action": "correct",
    "claim": "Caffeine is marketed in New Zealand. The only licence on record is an oral liquid (20 mg per ml) product, Biomed (licence 461253).",
-   "replacement": "Caffeine is marketed in New Zealand.",
-   "note": "Removed: the number or status of Schedule listings stated here did not match the Pharmac Schedule data (the Pharmaceutical Schedule as of 2026-11-06). The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures.",
-   "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：count）",
+   "replacement": "The Quick Overview and the table above show the current Pharmac Schedule figures for caffeine.",
+   "note": "Removed: the number or status of Schedule listings stated here did not match the Pharmac Schedule data (the Pharmaceutical Schedule as of 2026-11-06). The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures. Updated 2026-12-01: fixed Schedule counts or status removed; the Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures.",
+   "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：count）；2026-12-01 寫死狀態句改寫：hard-coded market status (single Schedule item)",
    "sources": [
     {
      "title": "Pharmac Pharmaceutical Schedule",
@@ -1504,9 +1548,9 @@
      "accessed": "2026-11-06"
     }
    ],
-   "checked": "2026-11-06",
+   "checked": "2026-12-01",
    "summary": "Removed: \"The only licence on record is an oral liquid (20 mg per ml) product, Biomed (licence 461253)\"",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：80993f23（2026-11-06）",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
    "history": [
     {
      "id": "nz-lic-20261106-caffeine-1",
@@ -1529,6 +1573,28 @@
      "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：80993f23（2026-11-06）",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定：說明裡寫死的 Pharmac 品項張數（lists N listings…, N current）改成指向概覽表與程式表，不寫數字；更正內容不變"
+    },
+    {
+     "id": "nz-lic-20261106-caffeine-1",
+     "drug": "caffeine",
+     "file": "caffeine.md",
+     "action": "correct",
+     "claim": "Caffeine is marketed in New Zealand. The only licence on record is an oral liquid (20 mg per ml) product, Biomed (licence 461253).",
+     "replacement": "Caffeine is marketed in New Zealand.",
+     "note": "Removed: the number or status of Schedule listings stated here did not match the Pharmac Schedule data (the Pharmaceutical Schedule as of 2026-11-06). The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures.",
+     "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：count）",
+     "sources": [
+      {
+       "title": "Pharmac Pharmaceutical Schedule",
+       "url": "https://schedule.pharmac.govt.nz/",
+       "accessed": "2026-11-06"
+      }
+     ],
+     "checked": "2026-11-06",
+     "summary": "Removed: \"The only licence on record is an oral liquid (20 mg per ml) product, Biomed (licence 461253)\"",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：80993f23（2026-11-06）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
     }
    ]
   },
@@ -33347,6 +33413,246 @@
    ],
    "checked": "2026-11-25",
    "method": "2026-11-25 第五輪（用戶決定）：依成分重建時拿掉鹽類／酯類字樣而收錯的另一個鐵鹽或酯依 config/bundle_record_exclusions.json 移出，正文因此矛盾的句子寫紀錄"
+  },
+  {
+   "id": "nz-lic-20261201s-albendazole-1",
+   "drug": "albendazole",
+   "file": "albendazole.md",
+   "action": "correct",
+   "claim": "Albendazole is an anthelmintic medicine marketed in New Zealand.",
+   "replacement": "Albendazole is an anthelmintic medicine.",
+   "summary": "\"…marketed in New Zealand\" → no market status",
+   "note": "Removed fixed Schedule counts or status (review 2026-12-01): they change with the weekly Pharmac Schedule data. The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures.",
+   "finding": "hard-coded market status (single Schedule item)",
+   "sources": [
+    {
+     "title": "Pharmac Pharmaceutical Schedule",
+     "url": "https://schedule.pharmac.govt.nz/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "nz-lic-20261201s-dipyridamole-1",
+   "drug": "dipyridamole",
+   "file": "dipyridamole.md",
+   "action": "correct",
+   "claim": "and it is marketed in New Zealand as a modified-release capsule.",
+   "replacement": "and in the Pharmac Schedule data compiled for this report it appears as a modified-release capsule.",
+   "summary": "\"marketed in New Zealand as a modified-release capsule\" → appears in the Pharmac Schedule data as a modified-release capsule",
+   "note": "Removed fixed Schedule counts or status (review 2026-12-01): they change with the weekly Pharmac Schedule data. The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures.",
+   "finding": "hard-coded market status; dosage form kept as shown in the table (Cap modified-release 200 mg)",
+   "sources": [
+    {
+     "title": "Pharmac Pharmaceutical Schedule",
+     "url": "https://schedule.pharmac.govt.nz/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "nz-lic-20261201s-glecaprevir-1",
+   "drug": "glecaprevir",
+   "file": "glecaprevir.md",
+   "action": "correct",
+   "claim": "Glecaprevir is a viral protease inhibitor marketed in New Zealand as a fixed-dose combination with pibrentasvir.",
+   "replacement": "Glecaprevir is a viral protease inhibitor used in a fixed-dose combination with pibrentasvir.",
+   "summary": "\"marketed in New Zealand as a fixed-dose combination\" → used in a fixed-dose combination with pibrentasvir",
+   "note": "Removed fixed Schedule counts or status (review 2026-12-01): they change with the weekly Pharmac Schedule data. The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures.",
+   "finding": "hard-coded market status; combination fact kept (Maviret in the table)",
+   "sources": [
+    {
+     "title": "Pharmac Pharmaceutical Schedule",
+     "url": "https://schedule.pharmac.govt.nz/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "nz-lic-20261201s-icatibant-1",
+   "drug": "icatibant",
+   "file": "icatibant.md",
+   "action": "correct",
+   "claim": "and is marketed in New Zealand as Firazyr prefilled syringes.",
+   "replacement": "and in the Pharmac Schedule data compiled for this report it appears as a prefilled syringe for injection.",
+   "summary": "\"marketed in New Zealand as Firazyr prefilled syringes\" → appears in the Pharmac Schedule data as a prefilled syringe for injection",
+   "note": "Removed fixed Schedule counts or status (review 2026-12-01): they change with the weekly Pharmac Schedule data. The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures.",
+   "finding": "hard-coded market status; also the item in the table is Icatibant Lupin, not Firazyr, so the brand is dropped and only the form shown in the table is kept",
+   "sources": [
+    {
+     "title": "Pharmac Pharmaceutical Schedule",
+     "url": "https://schedule.pharmac.govt.nz/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "nz-lic-20261201s-levocabastine-1",
+   "drug": "levocabastine",
+   "file": "levocabastine.md",
+   "action": "correct",
+   "claim": "However, levocabastine is marketed only as topical eye drops (and elsewhere as a nasal spray), so systemic exposure is low.",
+   "replacement": "However, levocabastine is used topically (as eye drops, and elsewhere as a nasal spray), so systemic exposure is low.",
+   "summary": "\"marketed only as topical eye drops\" → used topically (eye drops; elsewhere nasal spray)",
+   "note": "Removed fixed Schedule counts or status (review 2026-12-01): they change with the weekly Pharmac Schedule data. The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures.",
+   "finding": "hard-coded market status ('marketed only'); route facts kept",
+   "sources": [
+    {
+     "title": "Pharmac Pharmaceutical Schedule",
+     "url": "https://schedule.pharmac.govt.nz/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "nz-lic-20261201s-lopinavir-1",
+   "drug": "lopinavir",
+   "file": "lopinavir.md",
+   "action": "correct",
+   "claim": "Based on known information, lopinavir is an HIV-1 protease inhibitor, marketed in a fixed-dose combination with ritonavir (a pharmacokinetic booster).",
+   "replacement": "Based on known information, lopinavir is an HIV-1 protease inhibitor that is formulated in a fixed-dose combination with ritonavir (a pharmacokinetic booster).",
+   "summary": "\"marketed in a fixed-dose combination with ritonavir\" → formulated in a fixed-dose combination with ritonavir",
+   "note": "Removed fixed Schedule counts or status (review 2026-12-01): they change with the weekly Pharmac Schedule data. The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures.",
+   "finding": "'marketed' read as market status; pharmacology/formulation fact kept",
+   "sources": [
+    {
+     "title": "Pharmac Pharmaceutical Schedule",
+     "url": "https://schedule.pharmac.govt.nz/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "nz-lic-20261201s-acetic_acid-1",
+   "drug": "acetic_acid",
+   "file": "acetic_acid.md",
+   "action": "correct",
+   "claim": "Acetic acid is a topical antimicrobial acid, supplied in New Zealand as a combination jelly product.",
+   "replacement": "Acetic acid is a topical antimicrobial acid; in the Pharmac Schedule data compiled for this report it appears in a combination jelly product.",
+   "summary": "\"supplied in New Zealand as a combination jelly product\" → appears in the Pharmac Schedule data in a combination jelly product",
+   "note": "Removed fixed Schedule counts or status (review 2026-12-01): they change with the weekly Pharmac Schedule data. The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures.",
+   "finding": "wide: single Schedule item; 'supplied in New Zealand' becomes false if it is delisted; form kept (Aci-Jel jelly, combination)",
+   "sources": [
+    {
+     "title": "Pharmac Pharmaceutical Schedule",
+     "url": "https://schedule.pharmac.govt.nz/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "nz-lic-20261201s-insulin_degludec-1",
+   "drug": "insulin_degludec",
+   "file": "insulin_degludec.md",
+   "action": "correct",
+   "claim": "(supplied in New Zealand as the degludec/insulin aspart 70/30 co-formulation, Ryzodeg)",
+   "replacement": "(in the Pharmac Schedule data compiled for this report, as the degludec/insulin aspart 70/30 co-formulation, Ryzodeg)",
+   "summary": "\"supplied in New Zealand as … Ryzodeg\" → in the Pharmac Schedule data, as … Ryzodeg",
+   "note": "Removed fixed Schedule counts or status (review 2026-12-01): they change with the weekly Pharmac Schedule data. The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures.",
+   "finding": "wide: single Schedule item; 'supplied in New Zealand' becomes false if it is delisted; product kept (Ryzodeg 70/30 in the table)",
+   "sources": [
+    {
+     "title": "Pharmac Pharmaceutical Schedule",
+     "url": "https://schedule.pharmac.govt.nz/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "nz-lic-20261201s-levocabastine-2",
+   "drug": "levocabastine",
+   "file": "levocabastine.md",
+   "action": "correct",
+   "claim": "The only marketed product is an eye drop with low systemic exposure,",
+   "replacement": "Levocabastine eye drops have low systemic exposure,",
+   "summary": "\"The only marketed product is an eye drop…\" → Levocabastine eye drops have low systemic exposure",
+   "note": "Removed fixed Schedule counts or status (review 2026-12-01): they change with the weekly Pharmac Schedule data. The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures.",
+   "finding": "wide: decision rationale; 'the only marketed product' premise removed, reason (low systemic exposure) and decision kept",
+   "sources": [
+    {
+     "title": "Pharmac Pharmaceutical Schedule",
+     "url": "https://schedule.pharmac.govt.nz/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "nz-lic-20261201s-mupirocin-1",
+   "drug": "mupirocin",
+   "file": "mupirocin.md",
+   "action": "correct",
+   "claim": "The marketed product is for skin or nasal use,",
+   "replacement": "Mupirocin is formulated for skin or nasal use,",
+   "summary": "\"The marketed product is for skin or nasal use\" → Mupirocin is formulated for skin or nasal use",
+   "note": "Removed fixed Schedule counts or status (review 2026-12-01): they change with the weekly Pharmac Schedule data. The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures.",
+   "finding": "wide: single Schedule item; 'the marketed product' premise removed, route fact kept",
+   "sources": [
+    {
+     "title": "Pharmac Pharmaceutical Schedule",
+     "url": "https://schedule.pharmac.govt.nz/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "nz-lic-20261201s-bimatoprost-1",
+   "drug": "bimatoprost",
+   "file": "bimatoprost.md",
+   "action": "correct",
+   "claim": "since the only available form is an eye drop",
+   "replacement": "since the form in the Pharmac Schedule data is an eye drop",
+   "summary": "\"since the only available form is an eye drop\" → since the form in the Pharmac Schedule data is an eye drop",
+   "note": "Removed fixed Schedule counts or status (review 2026-12-01): they change with the weekly Pharmac Schedule data. The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures.",
+   "finding": "wide: to-do premise; single Schedule item, 'the only available form' becomes false if delisted; recommendation kept",
+   "sources": [
+    {
+     "title": "Pharmac Pharmaceutical Schedule",
+     "url": "https://schedule.pharmac.govt.nz/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "nz-lic-20261201s-travoprost-1",
+   "drug": "travoprost",
+   "file": "travoprost.md",
+   "action": "correct",
+   "claim": "since the drug is currently available only as an ophthalmic product",
+   "replacement": "since the drug is formulated as an ophthalmic product",
+   "summary": "\"currently available only as an ophthalmic product\" → formulated as an ophthalmic product",
+   "note": "Removed fixed Schedule counts or status (review 2026-12-01): they change with the weekly Pharmac Schedule data. The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures.",
+   "finding": "wide: to-do premise; single Schedule item, 'currently available' becomes false if delisted; recommendation kept",
+   "sources": [
+    {
+     "title": "Pharmac Pharmaceutical Schedule",
+     "url": "https://schedule.pharmac.govt.nz/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
   }
  ]
 }

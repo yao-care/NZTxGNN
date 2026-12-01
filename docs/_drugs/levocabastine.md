@@ -58,7 +58,13 @@ but there are currently **0 registered clinical trials** and only **3 loosely re
 
 Detailed mechanism of action data is not available in the data compiled for this report. Based on known pharmacology, levocabastine is a selective histamine H1-receptor antagonist. Histamine H1 signalling on dermal blood vessels and sensory nerves drives the wheal and flare of allergic urticaria, so the mechanism is biologically plausible.
 
-The original indications (allergic conjunctivitis) and urticaria are both histamine-mediated allergic conditions. However, levocabastine is marketed only as topical eye drops (and elsewhere as a nasal spray), so systemic exposure is low. Urticaria is a skin disease usually treated with oral H1 antihistamines, and efficacy of levocabastine in it has not been established.
+The original indications (allergic conjunctivitis) and urticaria are both histamine-mediated allergic conditions. However, levocabastine is used topically (as eye drops, and elsewhere as a nasal spray), so systemic exposure is low. Urticaria is a skin disease usually treated with oral H1 antihistamines, and efficacy of levocabastine in it has not been established.
+
+<!-- review:begin nz-lic-20261201s-levocabastine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "However, levocabastine is marketed only as topical eye drops (and elsewhere as a nasal spray), so systemic exposure is low." Removed fixed Schedule counts or status (review 2026-12-01): they change with the weekly Pharmac Schedule data. The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures. Source: [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/).
+
+<!-- review:end nz-lic-20261201s-levocabastine-1 -->
 
 The high TxGNN score reflects similarity to other H1 antagonists at the class level, not drug-specific evidence.
 
@@ -99,13 +105,33 @@ Please refer to the package insert for further safety information, including war
 **Decision: Hold**
 
 **Rationale:**
-The high TxGNN score is driven by class-level similarity to other H1 antagonists. There are no clinical trials or urticaria-specific literature. The only marketed product is an eye drop with low systemic exposure, which makes efficacy in skin disease doubtful, and the rosacea conjunctivitis prediction has no supporting evidence at all.
+The high TxGNN score is driven by class-level similarity to other H1 antagonists. There are no clinical trials or urticaria-specific literature. Levocabastine eye drops have low systemic exposure, which makes efficacy in skin disease doubtful, and the rosacea conjunctivitis prediction has no supporting evidence at all.
+
+<!-- review:begin nz-lic-20261201s-levocabastine-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The only marketed product is an eye drop with low systemic exposure," Removed fixed Schedule counts or status (review 2026-12-01): they change with the weekly Pharmac Schedule data. The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures. Source: [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/).
+
+<!-- review:end nz-lic-20261201s-levocabastine-2 -->
 
 **To proceed, the following is needed:**
 - Medsafe package insert warnings and contraindications (a blocking gap for safety screening)
 - Confirmed mechanism of action data from DrugBank
 - Evidence of adequate systemic exposure or a suitable formulation for urticaria
 - Any drug-specific clinical data in urticaria (or ocular rosacea) before further consideration
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "marketed only as topical eye drops" → used topically (eye drops; elsewhere nasal spray) | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-01 | "The only marketed product is an eye drop…" → Levocabastine eye drops have low systemic exposure | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

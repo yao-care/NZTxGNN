@@ -59,7 +59,13 @@ According to the Mechanism of Action and Microbiology sections of the US FDA-app
 
 These organisms are also among the pathogens found in pleural empyema, which is the plausible link behind the prediction. However, mupirocin is a topical agent with no meaningful systemic exposure. It is not suited to treating a deep-seated infection of the pleural space. The high TxGNN score (0.9949) is a computational output only. It should not be read as evidence of clinical benefit.
 
-A second prediction, **punctate epithelial keratoconjunctivitis** (score 0.9910), also has no supporting trials or literature. This condition is often viral (e.g. adenovirus), so an antibacterial would have limited relevance. The marketed product is for skin or nasal use, and ocular safety and tolerability are not established.
+A second prediction, **punctate epithelial keratoconjunctivitis** (score 0.9910), also has no supporting trials or literature. This condition is often viral (e.g. adenovirus), so an antibacterial would have limited relevance. Mupirocin is formulated for skin or nasal use, and ocular safety and tolerability are not established.
+
+<!-- review:begin nz-lic-20261201s-mupirocin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The marketed product is for skin or nasal use," Removed fixed Schedule counts or status (review 2026-12-01): they change with the weekly Pharmac Schedule data. The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures. Source: [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/).
+
+<!-- review:end nz-lic-20261201s-mupirocin-1 -->
 
 ## New Zealand Market Information
 
@@ -98,11 +104,12 @@ The prediction is supported only by the model score, with no clinical trials or 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism of action data is not currently available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Pirnuo (mupirocin) prescribing information, Glenmark Pharmaceuticals Inc., USA](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=89c43f7b-1a88-45bf-a356-07518d4e7870) |
+| 2026-12-01 | "The marketed product is for skin or nasal use" → Mupirocin is formulated for skin or nasal use | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 
 <!-- review:end log -->
 

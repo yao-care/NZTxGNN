@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **6**
 
 ## One-Sentence Summary
 
-Icatibant is a peptide that blocks the bradykinin B2 receptor and is marketed in New Zealand as Firazyr prefilled syringes.
+Icatibant is a peptide that blocks the bradykinin B2 receptor and in the Pharmac Schedule data compiled for this report it appears as a prefilled syringe for injection.
 The TxGNN model predicts it may be relevant to **serpinopathy with toxic serpin polymerization**, but the data compiled for this report contain **0 clinical trials** and **0 publications** on this disease, so the prediction rests on the model alone.
+
+<!-- review:begin nz-lic-20261201s-icatibant-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "and is marketed in New Zealand as Firazyr prefilled syringes." Removed fixed Schedule counts or status (review 2026-12-01): they change with the weekly Pharmac Schedule data. The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures. Source: [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/).
+
+<!-- review:end nz-lic-20261201s-icatibant-1 -->
 
 ## Quick Overview
 
@@ -104,11 +110,12 @@ The prediction has a high model score but no supporting clinical trials or publi
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action text is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Firazyr (icatibant acetate) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ed6657ca-ab68-477a-9968-e12dc928b540) |
+| 2026-12-01 | "marketed in New Zealand as Firazyr prefilled syringes" → appears in the Pharmac Schedule data as a prefilled syringe for injection | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 
 <!-- review:end log -->
 

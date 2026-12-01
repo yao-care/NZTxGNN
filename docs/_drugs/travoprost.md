@@ -109,8 +109,14 @@ The prediction rests on model output alone (evidence level L5). There are no tri
 - Mechanism of action data, to test whether any link to calcification or vascular pathology exists
 - Package insert warnings and contraindications, which are required for safety screening
 - Preclinical or mechanistic studies showing relevance to visceral calciphylaxis
-- A review of route compatibility, since the drug is currently available only as an ophthalmic product
+- A review of route compatibility, since the drug is formulated as an ophthalmic product
 - Re-evaluation of the vascular-related predictions only if new, indication-specific evidence emerges
+
+<!-- review:begin nz-lic-20261201s-travoprost-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "since the drug is currently available only as an ophthalmic product" Removed fixed Schedule counts or status (review 2026-12-01): they change with the weekly Pharmac Schedule data. The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures. Source: [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/).
+
+<!-- review:end nz-lic-20261201s-travoprost-1 -->
 
 <!-- review:begin log -->
 
@@ -122,6 +128,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "The only New Zealand authorization has been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Travoprost Ophthalmic Soluton (travoprost) prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=498a376e-a74e-48d8-a022-ad15a1ecadb5) |
+| 2026-12-01 | "currently available only as an ophthalmic product" → formulated as an ophthalmic product | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 
 <!-- review:end log -->
 

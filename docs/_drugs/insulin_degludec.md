@@ -38,7 +38,7 @@ Evidence Level: **L5** | Predicted Indications: **5**
 
 ## One-Sentence Summary
 
-Insulin degludec (supplied in New Zealand as the degludec/insulin aspart 70/30 co-formulation, Ryzodeg) is an ultra-long-acting insulin analogue originally used for diabetes mellitus and diabetic ketoacidosis.
+Insulin degludec (in the Pharmac Schedule data compiled for this report, as the degludec/insulin aspart 70/30 co-formulation, Ryzodeg) is an ultra-long-acting insulin analogue originally used for diabetes mellitus and diabetic ketoacidosis.
 This is essentially an established, on-label use of the drug rather than true repurposing.
 
 <!-- review:begin nz-lic-20261106-insulin_degludec-1 -->
@@ -46,6 +46,12 @@ This is essentially an established, on-label use of the drug rather than true re
 > **Review correction (2026-11-06)**: Originally stated: "This is essentially an established, on-label use of the drug rather than true repurposing, and the only New Zealand authorization on record is cancelled." Removed: it said the Schedule listings were cancelled, discontinued, or not current, which did not match the Pharmac Schedule data (the Pharmaceutical Schedule as of 2026-11-06). The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures. Source: [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/).
 
 <!-- review:end nz-lic-20261106-insulin_degludec-1 -->
+
+<!-- review:begin nz-lic-20261201s-insulin_degludec-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "(supplied in New Zealand as the degludec/insulin aspart 70/30 co-formulation, Ryzodeg)" Removed fixed Schedule counts or status (review 2026-12-01): they change with the weekly Pharmac Schedule data. The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures. Source: [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/).
+
+<!-- review:end nz-lic-20261201s-insulin_degludec-1 -->
 
 ---
 
@@ -178,6 +184,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "and the only New Zealand authorization for the Ryzodeg product is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "since the Ryzodeg licence is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism of action data is not currently available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tresiba (insulin degludec) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e8ccd2f4-6ba9-4839-87f8-4742dc9b1c17) |
+| 2026-12-01 | "supplied in New Zealand as … Ryzodeg" → in the Pharmac Schedule data, as … Ryzodeg | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 
 <!-- review:end log -->
 

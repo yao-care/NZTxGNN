@@ -108,7 +108,13 @@ The prediction has no supporting trials or literature and no credible mechanisti
 - A plausible biological rationale linking prostamide/FP receptor signalling to the condition
 - Detailed mechanism-of-action data
 - Package insert warnings and contraindications for safety screening
-- Evidence that topical ophthalmic dosing could reach the relevant tissue, since the only available form is an eye drop
+- Evidence that topical ophthalmic dosing could reach the relevant tissue, since the form in the Pharmac Schedule data is an eye drop
+
+<!-- review:begin nz-lic-20261201s-bimatoprost-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "since the only available form is an eye drop" Removed fixed Schedule counts or status (review 2026-12-01): they change with the weekly Pharmac Schedule data. The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures. Source: [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/).
+
+<!-- review:end nz-lic-20261201s-bimatoprost-1 -->
 
 <!-- review:begin log -->
 
@@ -120,6 +126,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "The local records list one single-ingredient licence" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Durysta (bimatoprost) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3f59da84-0bcc-4c84-b3e2-e215681ef341) |
+| 2026-12-01 | "since the only available form is an eye drop" → since the form in the Pharmac Schedule data is an eye drop | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 
 <!-- review:end log -->
 

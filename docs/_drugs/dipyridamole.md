@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **6**
 
 ## One-Sentence Summary
 
-Dipyridamole is an antiplatelet agent that raises adenosine levels, and it is marketed in New Zealand as a modified-release capsule.
+Dipyridamole is an antiplatelet agent that raises adenosine levels, and in the Pharmac Schedule data compiled for this report it appears as a modified-release capsule.
 The TxGNN model predicts it may be effective for **sick sinus syndrome 2, autosomal dominant**, with a score of **0.9989**.
 No clinical trials or publications were found for this disease, so the prediction rests on the model alone.
+
+<!-- review:begin nz-lic-20261201s-dipyridamole-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "and it is marketed in New Zealand as a modified-release capsule." Removed fixed Schedule counts or status (review 2026-12-01): they change with the weekly Pharmac Schedule data. The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures. Source: [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/).
+
+<!-- review:end nz-lic-20261201s-dipyridamole-1 -->
 
 ---
 
@@ -133,6 +139,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "One licence is valid, for a single-ingredient product" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: dipyridamole prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=226099e2-70bb-4b9b-bb52-c20fbca2aec5) |
+| 2026-12-01 | "marketed in New Zealand as a modified-release capsule" → appears in the Pharmac Schedule data as a modified-release capsule | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 
 <!-- review:end log -->
 
