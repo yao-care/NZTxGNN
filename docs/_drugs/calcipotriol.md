@@ -7,7 +7,7 @@ evidence_level: L3
 indication_count: 10
 monitor_inn: "CALCIPOTRIOL"
 predicted_indications: ["seborrheic keratosis", "vulvar inverted follicular keratosis", "vulvovaginitis", "vulvitis", "vulvar neoplasm", "ulceration of vulva", "vulvar squamous neoplasm", "postmenopausal atrophic vaginitis", "bone Paget disease", "breast fibrocystic disease"]
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-01
 description: "Calcipotriol: predicted new indication seborrheic keratosis (evidence level L3). In New Zealand: 4 Pharmac Schedule items"
 ---
 
@@ -55,7 +55,7 @@ The TxGNN model predicts it may be useful for **seborrheic keratosis**, with **n
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available in the compiled data. Based on general pharmacology, calcipotriol is a vitamin D3 analogue that binds the vitamin D receptor in keratinocytes. This slows cell proliferation, promotes differentiation and can induce apoptosis.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for calcipotriol: "Calcipotriene is a synthetic vitamin D3 analog that has a similar receptor binding affinity as natural vitamin D3. However, the exact mechanism of action contributing to the clinical efficacy in the treatment of psoriasis is unknown." ([DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe), label version 2024-05-09; accessed 2026-12-01.) Based on general pharmacology, calcipotriol is a vitamin D3 analogue that binds the vitamin D receptor in keratinocytes. This slows cell proliferation, promotes differentiation and can induce apoptosis.
 
 Seborrheic keratosis is a benign overgrowth of epidermal cells that is common in older adults. Because calcipotriol acts on exactly this kind of keratinocyte behaviour, it is mechanistically plausible that it could make these lesions regress. The published reports below are consistent with this idea, and the very high model score agrees with the literature signal. The studies are small and uncontrolled, so they suggest the direction but do not prove efficacy.
 
@@ -106,6 +106,19 @@ Only small, uncontrolled studies and case reports directly address seborrheic ke
 - Controlled trials (ideally randomised) of calcipotriol in seborrheic keratosis, with comparison against standard treatments such as cryotherapy
 - Detailed mechanism of action data
 - Assessment of the clinical relevance of the listed drug interactions and of local skin tolerability on facial skin
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

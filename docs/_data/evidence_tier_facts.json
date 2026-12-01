@@ -405,7 +405,7 @@
   "with_current": 50,
   "none_current": 0,
   "without_data": 0,
-  "with_reviews": 49,
+  "with_reviews": 50,
   "rows": [
    {
     "t": "Brentuximab Vedotin",
@@ -425,8 +425,8 @@
     "i": "seborrheic keratosis",
     "lt": 4,
     "lv": 4,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
     "x": 0
    },
    {
@@ -832,7 +832,7 @@
     "i": "renal tubular acidosis",
     "lt": 9,
     "lv": 9,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"One further cancelled injection licence (2678942, LumaCina) is also on record\"",
     "x": 0
    },
@@ -1392,7 +1392,7 @@
     "i": "zinc, elevated plasma",
     "lt": 7,
     "lv": 7,
-    "r": 3,
+    "r": 4,
     "rs": "Removed: \"In addition, this drug is marketed in this country, with 7 valid licences out of 7\"",
     "x": 0
    },
@@ -1612,7 +1612,7 @@
     "i": "malignant hypertensive renal disease",
     "lt": 6,
     "lv": 6,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"and the drug is marketed in New Zealand with 3 valid licences of 3\"",
     "x": 0
    },
@@ -1920,7 +1920,7 @@
     "i": "gastroparesis (disease)",
     "lt": 4,
     "lv": 4,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"The licence records compiled for this report list four single-ingredient arginine products (Biomed…",
     "x": 0
    },
@@ -4747,7 +4747,7 @@
     "i": "familial visceral myopathy",
     "lt": 1,
     "lv": 1,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"The only licence on record is cancelled, so current product availability in New Zealand needs…",
     "x": 0
    },

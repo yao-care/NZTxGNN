@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "ARGININE"
 predicted_indications: ["gastroparesis (disease)"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Arginine: predicted new indication gastroparesis (evidence level L5). In New Zealand: 4 Pharmac Schedule items"
 ---
 
@@ -56,7 +56,7 @@ but there are currently **no registered clinical trials** and only **preclinical
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Based on known biology, L-arginine is the substrate for neuronal nitric oxide synthase (nNOS), which produces nitric oxide (NO). NO is the main inhibitory neurotransmitter driving relaxation of the gastric fundus and pyloric sphincter.
+According to the Clinical Pharmacology section of the US FDA-approved prescribing information for arginine: "Intravenous infusion of R-Gene ® 10 often induces a pronounced rise in the plasma level of human growth hormone (HGH) in subjects with intact pituitary function. This rise is usually diminished or absent in patients with impairment of this function." ([DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12), label version 2024-04-02; accessed 2026-12-01.) Based on known biology, L-arginine is the substrate for neuronal nitric oxide synthase (nNOS), which produces nitric oxide (NO). NO is the main inhibitory neurotransmitter driving relaxation of the gastric fundus and pyloric sphincter.
 
 Loss of nNOS and impaired nitrergic signalling in myenteric neurons are recognised features of diabetic and other forms of gastroparesis. A mouse study reported that glucocorticoids induce gastroparesis through depletion of L-arginine, which suggests that replenishing the substrate could be a plausible approach. A rat Parkinson's disease model also shows impaired nitrergic relaxation in the pyloric sphincter, consistent with the same pathway.
 
@@ -126,11 +126,12 @@ The prediction score is high and the nitric oxide pathway gives a plausible mech
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Removed: "The licence records compiled for this report list four single-ingredient arginine products (Biomed powder, Solgar 500 mg capsule, Arginine20" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12) |
 
 <!-- review:end log -->
 

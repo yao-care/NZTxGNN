@@ -5,7 +5,7 @@ parent: Moderate Evidence (L3-L4)
 nav_order: 373
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "POTASSIUM CHLORIDE"
 predicted_indications: ["renal tubular acidosis"]
 description: "Potassium Chloride: predicted new indication Renal tubular acidosis (evidence level L4). In New Zealand: 9 Pharmac Schedule items"
@@ -55,7 +55,7 @@ The TxGNN model predicts it may be useful for **renal tubular acidosis**, but th
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Based on known information, potassium chloride is a potassium salt, its efficacy in potassium deficiency is well established, and it may be applicable to renal tubular acidosis because of the hypokalaemia that accompanies the condition.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for potassium chloride: "The potassium ion (K + ) is the principal intracellular cation of most body tissues. Potassium ions participate in a number of essential physiological processes including the maintenance of intracellular tonicity; the transmission of nerve impulse; the contraction of cardiac, skeletal and smooth muscle; and the maintenance of normal renal function." ([DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514), label version 2026-11-03; accessed 2026-12-01.) Based on known information, potassium chloride is a potassium salt, its efficacy in potassium deficiency is well established, and it may be applicable to renal tubular acidosis because of the hypokalaemia that accompanies the condition.
 
 Distal (type 1) renal tubular acidosis involves impaired distal H+ secretion and urinary potassium wasting. This often causes hypokalaemia, sometimes severe enough to cause periodic paralysis or respiratory failure. Several of the case reports describe patients treated with potassium chloride for exactly this problem.
 
@@ -135,11 +135,12 @@ Evidence is limited to model prediction, case reports and reviews (L4), with no 
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Removed: "One further cancelled injection licence (2678942, LumaCina) is also on record" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514) |
 
 <!-- review:end log -->
 

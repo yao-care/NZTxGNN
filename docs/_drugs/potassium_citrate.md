@@ -5,7 +5,7 @@ parent: Model Prediction Only (L5)
 nav_order: 374
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "POTASSIUM CITRATE"
 predicted_indications: ["familial visceral myopathy", "mitochondrial oxidative phosphorylation disorder due to nuclear DNA anomalies", "Pendred syndrome", "cystinosis", "autosomal recessive nonsyndromic deafness", "exocrine pancreatic insufficiency", "leukocyte adhesion deficiency", "adult Fanconi syndrome"]
 description: "Potassium Citrate: predicted new indication Familial visceral myopathy (evidence level L5). In New Zealand: 1 Pharmac Schedule item"
@@ -55,7 +55,7 @@ The TxGNN model predicts it may be relevant to **familial visceral myopathy**, b
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Based on known information, potassium citrate supplies potassium and is metabolised to bicarbonate, which makes it an alkalinising agent and a potassium replacement.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for potassium citrate: "When potassium citrate is given orally, the metabolism of absorbed citrate produces an alkaline load. The induced alkaline load in turn increases urinary pH and raises urinary citrate by augmenting citrate clearance without measurably altering ultrafilterable serum citrate." ([DailyMed: Potassium Citrate Extended Release (potassium citrate) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3dd9c9eb-df19-4ec9-bc77-f3a159b33d94), label version 2025-10-23; accessed 2026-12-01.) Based on known information, potassium citrate supplies potassium and is metabolised to bicarbonate, which makes it an alkalinising agent and a potassium replacement.
 
 A link to familial visceral myopathy, a disorder of the smooth muscle of the gut, is speculative. Low potassium can affect gut motility in theory, but nothing in the data compiled for this report shows that potassium citrate changes the course of an inherited visceral muscle disease. The high score is a computational output only and is not supported by any study of this disease.
 
@@ -112,11 +112,12 @@ The prediction has a very high model score but no trials, no literature and no e
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-10-31 | Removed: "The only licence on record is cancelled, so current product availability in New Zealand needs verification" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Potassium Citrate Extended Release (potassium citrate) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3dd9c9eb-df19-4ec9-bc77-f3a159b33d94) |
 
 <!-- review:end log -->
 
