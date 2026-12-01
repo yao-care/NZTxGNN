@@ -59,6 +59,7 @@ seo-ops 轉交：搜「<藥名> mechanism of action／moa」落在本站藥物�
   ChEMBL 恢復可連，待查的 71 頁重跑，27 頁補上紀錄（ChEMBL 26、仿單 1），44 頁仍查不到（待查清單更新原因、標已查 ChEMBL；補上的 27 筆標 resolved）；新偵測另找到 33 頁漏掉的句子，30 頁補上仿單節錄、3 頁列待查。合計 395 筆紀錄、47 頁待查。gate 第 21 項改成「仍寫不可得、又沒列待查」就擋（不再只看有沒有紀錄）。
 - 注意：節錄的是美國仿單，劑型與適應症可能跟紐西蘭產品不同（例 calcitriol、clobetasol 取到外用仿單）；文字上已寫明「US FDA-approved prescribing information」。sync_notes_to_docs.py 整頁重寫後會重套紀錄（claim 是頁面原句）；報告重產、原句改寫後要再跑 build_mechanism_reviews.py。
 - 2026-12-01 放寬比對重抓（用戶決定「放寬比對重跑，查不到的結案」）：`scripts/build_mechanism_reviews.py` 原規則不動，另加一組只在原規則找不到時才試的規則（PRODRUG_MOIETIES：前驅藥載體與鹽類字樣，例 olmesartan medoxomil、perindopril erbumine，每筆附理由，不同的活性酯照舊不放寬；US_NAME_EXTRA：INN→USAN 補表，例 calcipotriol→calcipotriene；keep_own_tokens：藥名本身就是鹽類字樣的 arginine、magnesium sulfate 等以前被當成沒有 INN），`--retry-uncertain` 重抓已列待查的頁。結果：作用機轉待查 open 47 項 → 0；找到來源 6 頁（6 筆：美國仿單 6、ChEMBL 0），仍查不到的 41 頁標 unresolvable（searched 列出試過的名稱與來源），頁面已不寫「不可得」的 0 項標 resolved。
+- 2026-12-01 補做（用戶要求不留待決事項）：ethinylestradiol 美國只有複方仿單，原節錄的 12.1 句子講的是複方與痤瘡改善的關係、不是本藥作用機轉，`nz-moa-20261201-ethinylestradiol-1` 同 id 重發改用 ChEMBL CHEMBL691（Estrogen receptor alpha agonist），前版存 history；`scripts/apply_drug_reviews.py` 的 mechanism 分支補上「頁面停在前版節錄時換成新版」（以前同 id 重發的 mechanism 紀錄套不上，要手改頁面）。
 
 ## 正文 Pharmac 品項張數由程式改寫（2026-11-24）
 
