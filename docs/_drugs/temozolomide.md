@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "TEMOZOLOMIDE"
 predicted_indications: ["cauda equina neoplasm"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Temozolomide: predicted new indication Cauda equina neoplasm (evidence level L5). In New Zealand: 9 Pharmac Schedule items"
 ---
 
@@ -51,7 +51,7 @@ The TxGNN model predicts it may be effective for **cauda equina neoplasm**, but 
 | Evidence Level | L5 |
 | New Zealand Market Status | Listed on the Pharmac Pharmaceutical Schedule (9 Community Medicines items) – Medsafe licence status is not included in this data |
 | Number of Pharmac Schedule Items | 9 |
-| Number of Approvals | 8 licences (all single-ingredient products) |
+| Number of Approvals | 9 |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

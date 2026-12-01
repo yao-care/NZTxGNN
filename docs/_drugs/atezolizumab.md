@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "ATEZOLIZUMAB"
 predicted_indications: ["uterine ligament adenocarcinoma", "endocervical carcinoma", "adenoid cystic carcinoma of the cervix uteri", "uterine ligament serous adenocarcinoma", "signet ring cell variant cervical mucinous adenocarcinoma", "intestinal variant cervical mucinous adenocarcinoma"]
-last_modified_at: 2026-11-19
+last_modified_at: 2026-12-01
 description: "Atezolizumab: predicted new indication Endocervical carcinoma (evidence level L5). Approved use: Transitional cell carcinoma"
 ---
 
@@ -52,7 +52,7 @@ No efficacy results are available in the data compiled for this report, so the p
 | Evidence Level | L5 |
 | New Zealand Market Status | Listed on the Pharmac Pharmaceutical Schedule (2 Community Medicines items) – Medsafe licence status is not included in this data |
 | Number of Pharmac Schedule Items | 2 |
-| Number of Approvals | 2 licences (both single-ingredient, both valid) |
+| Number of Approvals | 2 |
 | Recommended Decision | Hold |
 
 **Note on evidence level:** The two trials study cervical cancer broadly (recurrent, persistent or metastatic cervical cancer; node-positive locally advanced cervical cancer). Neither is shown to be restricted to endocervical carcinoma, and the one publication covers small cell neuroendocrine carcinoma of the cervix, a different histology. Because no cited study directly addresses endocervical carcinoma itself, the evidence level is capped at L5, even though the underlying data pack scored it L2.

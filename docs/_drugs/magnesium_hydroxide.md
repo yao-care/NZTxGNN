@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "MAGNESIUM HYDROXIDE"
 predicted_indications: ["stomach disease"]
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-01
 description: "Magnesium Hydroxide: predicted new indication Stomach disease (evidence level L5). Approved use: Peptic ulcer disease, gastroesophageal reflux disease, esophagitis…"
 ---
 
@@ -52,7 +52,7 @@ This prediction largely overlaps with its known acid-related uses and is not a d
 | Evidence Level | L5 |
 | New Zealand Market Status | Listed on the Pharmac Pharmaceutical Schedule (1 Community Medicines items) – Medsafe licence status is not included in this data |
 | Number of Pharmac Schedule Items | 1 |
-| Number of Approvals | 1 licence (single-ingredient product) |
+| Number of Approvals | 1 |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

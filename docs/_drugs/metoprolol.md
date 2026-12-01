@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "Metoprolol"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "Braddock syndrome", "chronic pulmonary heart disease", "trichotillomania"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Metoprolol: predicted new indication Malignant hypertensive renal disease (evidence level L5). Approved use: Hypertension, acute coronary syndrome, myocardial infarction"
 ---
 
@@ -52,7 +52,7 @@ However, **no clinical trials and no publications** directly study this disease,
 | Evidence Level | L5 |
 | New Zealand Market Status | Listed on the Pharmac Pharmaceutical Schedule (9 Community Medicines items) – Medsafe licence status is not included in this data |
 | Number of Pharmac Schedule Items | 9 |
-| Number of Approvals | 9 (single-ingredient licences) |
+| Number of Approvals | 9 |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

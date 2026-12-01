@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "EZETIMIBE"
 predicted_indications: ["cholesterol-ester transfer protein deficiency"]
-last_modified_at: 2026-11-19
+last_modified_at: 2026-12-01
 description: "Ezetimibe: predicted new indication Cholesterol-ester transfer protein deficiency (evidence level L5). Approved use: Hyperlipidaemia, familial hypercholesterolaemia, sitosterolemia"
 ---
 
@@ -54,7 +54,7 @@ This is a model prediction only, and the supporting evidence is weak.
 | Evidence Level | L5 |
 | New Zealand Market Status | Listed on the Pharmac Pharmaceutical Schedule (11 Community Medicines items) – Medsafe licence status is not included in this data |
 | Number of Pharmac Schedule Items | 11 |
-| Number of Approvals | 1 (single-ingredient licence) |
+| Number of Approvals | 11 |
 | Recommended Decision | Hold |
 
 ---

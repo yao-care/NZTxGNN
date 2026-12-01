@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "Fluoxetine"
 predicted_indications: ["schizoid personality disorder", "histrionic personality disorder (disease)", "schizotypal personality disorder", "paranoid personality disorder", "benign paroxysmal torticollis of infancy", "manic bipolar affective disorder", "phobic disorder", "Ohdo syndrome and variants"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Fluoxetine: predicted new indication Schizoid personality disorder (evidence level L5). Approved use: Relations recorded in the knowledge graph: major depressive disorder…"
 ---
 
@@ -53,7 +53,7 @@ The TxGNN model predicts it may be useful for **schizoid personality disorder**,
 | Evidence Level | L5 |
 | New Zealand Market Status | Listed on the Pharmac Pharmaceutical Schedule (2 Community Medicines items) – Medsafe licence status is not included in this data |
 | Number of Pharmac Schedule Items | 2 |
-| Number of Approvals | 2 (both single-ingredient products; list is complete) |
+| Number of Approvals | 2 |
 | Recommended Decision | Hold |
 
 ---

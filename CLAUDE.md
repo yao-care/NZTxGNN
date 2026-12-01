@@ -118,3 +118,10 @@ gate（licenses.py 的 page_problems 第 5 項）擋「公開頁快照有程式�
 - 部分收錄頁：逐頁掃過，沒有沒保留語的全稱或寫死張數的狀態句（「至少 N」這類保留句不動）。
 - 驗證：同一支模擬重掃 0 句；checker 全量 0、row-status 0；gate 通過；本機排程 exit 0（另註明者除外）；full_check.sh 通過。
 - 之後新寫或重產的報告若又出現這類句子，重跑模擬即可找出。
+
+## 概覽表同義列由程式同步（2026-12-01）
+
+用戶 2026-12-01 決定（30 站量測，有不一致的照 FRTxGNN／ThTxGNN 做法改程式同步）：報告（AI）在概覽表另寫了跟程式狀態列「New Zealand Market Status」、張數列「Number of Pharmac Schedule Items」同義的列，每週排程的 sync_market_rows 不認，一直停在舊值。
+- `scripts/sync_known_rows.py`：「Number of Approvals」（張數）、「Number of approvals」（張數），照同頁程式列的值同步（狀態類照狀態列、張數類照張數列）；寫「見上列」的指向寫法、頁上沒有程式列的頁、轉址頁、查核紀錄 claim／replacement／anchor 用到的列不動。`apply_drug_reviews.py`（非 --check）結尾每次跑（sync_notes_to_docs.py、每週排程 4b 都經過）；`check_seo_docs.py` 第 23 項擋兩列不一致。
+- 2026-12-01 套用：10 頁（noindex 0 頁）同步，last_modified_at 改 2026-12-01；受查核紀錄保護而沒同步的 0 列；正文沒有因此矛盾的句子，沒有新查核紀錄。
+- 驗證：apply --check 0、gate exit 0、full_check.sh 通過。

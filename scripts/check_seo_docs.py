@@ -797,6 +797,13 @@ errors += _moa_errors()
 # 22) 正文 Pharmac 品項張數＝程式改寫結果（2026-11-24；scripts/rewrite_license_counts.py、src/nztxgnn/regulatory/count_prose.py：再跑一次會變就擋）
 from rewrite_license_counts import check_errors as _count_errors  # noqa: E402
 errors += _count_errors()
+import importlib.util as _ilk  # noqa: E402
+_spk = _ilk.spec_from_file_location("sync_known_rows", Path(__file__).resolve().parent / "sync_known_rows.py")
+_skr = _ilk.module_from_spec(_spk)
+_spk.loader.exec_module(_skr)
+_kr = _skr.problems()
+if _kr:
+    errors.append(f"概覽表同義列跟程式狀態列／張數列不一致 {len(_kr)} 列：{'；'.join(_kr[:5])}")  # 23) 2026-12-01
 _lic_errs = _Lic.site_problems()
 if _lic_errs:
     errors.append(f"許可證資訊跟快照不一致 {len(_lic_errs)} 項：{'；'.join(_lic_errs[:5])}")
