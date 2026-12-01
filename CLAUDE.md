@@ -109,3 +109,12 @@ gate（licenses.py 的 page_problems 第 5 項）擋「公開頁快照有程式�
 - 排除表 `config/bundle_record_exclusions.json`（比照 CHTxGNN 第三輪；每條附 reason、basis）：證據包名在 bundles 裡，紀錄成分欄（Pharmac Chemical）沒有一段符合 require、或有一段符合 forbid 就排除；`src/nztxgnn/regulatory/record_exclusions.py` 判定，`scripts/exclude_mismatched_records.py` 移到 `tfda.excluded_records`（附 excluded、excluded_reason、excluded_basis；total_matches 扣掉；可重複執行）；rebuild_licenses_by_ingredient.py 重建時、collectors/nzfda.py 收集時照同一份規則不收（重建 dry-run 對這 8 個證據包 0 個要改）；`.github/workflows/license-refresh.yml` 在 license_refresh 之前跑（有移出就照常發新 Release）。
 - 量測：報告確認組 ferrous_fumarate 1 筆（Ferro-Liquid＝ferrous sulfate）；另寫的獨立偵測（全部證據包，紀錄成分欄沒有本藥名每個字的）逐組看過，同類另有 ferrous_sulfate、ferrous_sulfate_anhydrous（收到 Ferro-tab、Ferro-F-Tabs＝ferrous fumarate）、fluticasone_furoate（Pharmac「Fluticasone」＝Flixotide／Seretide 與 Flixonase 都是 propionate，11 筆）、fluticasone_propionate（Breo、Trelegy＝furoate）、hydrocortisone_acetate（Locoid＝butyrate 4 筆）、hydrocortisone_butyrate（acetate 3 筆）、prednisolone_acetate（Minims＝sodium phosphate）。照收的：本藥母體（hydrocortisone、prednisolone、dexamethasone 之於其酯）、鹽類（cyclizine、disopyramide、desmopressin）與寫法。沒有頁的證據包裡另有酯類互收（betamethasone valerate／dipropionate、methylprednisolone acetate／sodium succinate、metoprolol tartrate／succinate），不影響頁面，沒列。
 - 套用（證據包 Release data-20261116-083023）：8 個證據包移出 26 筆；證據包 local_regulatory 重算 5 個；ferrous_fumarate（3→2）、ferrous_sulfate_anhydrous（3→1）、fluticasone_furoate（13→2）、hydrocortisone_acetate（18→14）、prednisolone_acetate（4→3）概覽列、程式表、description 由程式同步；正文 2 筆新紀錄 `nz-lic-20261125-*`（fluticasone_furoate 待辦「available forms are inhaled and intranasal」、prednisolone_acetate「Only the ophthalmic route」——後者移出前就不成立，Redipred 口服液一直在表上）、`nz-lic-20261124b-hydrocortisone_acetate-1` 同 id 重發（說明拿掉 butyrate）。checker 前後 0；gate exit 0。
+
+## 正文寫死的許可證狀態改成不寫死（2026-12-01）
+
+用戶 2026-12-01 決定（DE、ES 試點後，其餘站照同做法分批做）：每週主管機關資料一改某張許可的狀態，正文寫死狀態或張數的句子（「全部有效」「唯一一張已註銷」「N 張中 N 張有效」「沒有註銷」等）就跟新事實矛盾，checker 擋頁、排程失敗；程式張數改寫（count_prose）管不到這類全稱／唯一／在市說法。
+- 找法：母目錄 `.claude/status_claim_sim.py <站> <輸出.json>` 模擬「每頁許可證狀態變一張（一張失效，或多一張新許可）」，先套 count_prose、再跑 checker M3，留下會被擋的句子（程式區塊不算）；另寫獨立寬掃（全稱／唯一＋許可＋狀態字樣）逐句讀過。
+- 2026-12-01 處理：新紀錄 `nz-lic-20261201s-*` 12 筆、既有紀錄同 id 重發約 3 筆（前版存 history）。只拿掉寫死的狀態與張數，其他事實保留，改成指向概覽表與程式許可證表；待辦與決策理由只拿掉前提，模型預測、證據等級、決策不動。
+- 部分收錄頁：逐頁掃過，沒有沒保留語的全稱或寫死張數的狀態句（「至少 N」這類保留句不動）。
+- 驗證：同一支模擬重掃 0 句；checker 全量 0、row-status 0；gate 通過；本機排程 exit 0（另註明者除外）；full_check.sh 通過。
+- 之後新寫或重產的報告若又出現這類句子，重跑模擬即可找出。
