@@ -29732,7 +29732,8 @@
      "label_version": "2025-12-05",
      "section": "12.1 Mechanism of Action",
      "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "2e8c3537-36d7-4de5-9b5c-7a624b9a9e6e"
+     "set_id": "2e8c3537-36d7-4de5-9b5c-7a624b9a9e6e",
+     "weak_kept": "US label excerpt has no drug-specific mechanism content; ChEMBL has no concrete mechanism either (checked 2026-12-01: Unknown)"
     }
    ],
    "checked": "2026-11-19",
