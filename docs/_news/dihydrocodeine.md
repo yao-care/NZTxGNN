@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/dihydrocodeine/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/dihydrocodeine/">
+<meta http-equiv="refresh" content="0; url=/drugs/dihydrocodeine/">
+<script>location="/drugs/dihydrocodeine/"</script>
+<a href="/drugs/dihydrocodeine/">/drugs/dihydrocodeine/</a>
+</html>

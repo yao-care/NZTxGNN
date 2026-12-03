@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/verapamil/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/verapamil/">
+<meta http-equiv="refresh" content="0; url=/drugs/verapamil/">
+<script>location="/drugs/verapamil/"</script>
+<a href="/drugs/verapamil/">/drugs/verapamil/</a>
+</html>

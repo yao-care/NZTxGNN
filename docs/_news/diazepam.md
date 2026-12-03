@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/diazepam/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/diazepam/">
+<meta http-equiv="refresh" content="0; url=/drugs/diazepam/">
+<script>location="/drugs/diazepam/"</script>
+<a href="/drugs/diazepam/">/drugs/diazepam/</a>
+</html>

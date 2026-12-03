@@ -1,1 +1,566 @@
-{}
+{
+  "/drugs/acetylcysteine/": [
+    {
+      "url": "/news/acetylcysteine/",
+      "title": "Acetylcysteine News",
+      "count": 1
+    },
+    {
+      "url": "/news/dry-eye-syndrome/",
+      "title": "dry eyes (dry eye syndrome) News",
+      "count": 1
+    }
+  ],
+  "/drugs/acyclovir/": [
+    {
+      "url": "/news/acyclovir/",
+      "title": "Acyclovir News",
+      "count": 6
+    },
+    {
+      "url": "/news/common-wart/",
+      "title": "warts (common wart) News",
+      "count": 6
+    }
+  ],
+  "/drugs/amlodipine/": [
+    {
+      "url": "/news/amlodipine/",
+      "title": "Amlodipine News",
+      "count": 1
+    },
+    {
+      "url": "/news/intracerebral-hemorrhage/",
+      "title": "brain bleed (intracerebral hemorrhage) News",
+      "count": 1
+    }
+  ],
+  "/drugs/aprepitant/": [
+    {
+      "url": "/news/aprepitant/",
+      "title": "Aprepitant News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/axitinib/": [
+    {
+      "url": "/news/axitinib/",
+      "title": "Axitinib News",
+      "count": 13
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "tumor (cancer) News",
+      "count": 13
+    }
+  ],
+  "/drugs/azathioprine/": [
+    {
+      "url": "/news/azathioprine/",
+      "title": "Azathioprine News",
+      "count": 1
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "osteoarthritis News",
+      "count": 1
+    }
+  ],
+  "/drugs/bendamustine/": [
+    {
+      "url": "/news/bendamustine/",
+      "title": "Bendamustine News",
+      "count": 13
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "tumor (cancer) News",
+      "count": 13
+    }
+  ],
+  "/drugs/bicalutamide/": [
+    {
+      "url": "/news/bicalutamide/",
+      "title": "Bicalutamide News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/bimatoprost/": [
+    {
+      "url": "/news/bimatoprost/",
+      "title": "Bimatoprost News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/budesonide/": [
+    {
+      "url": "/news/budesonide/",
+      "title": "Budesonide News",
+      "count": 1
+    },
+    {
+      "url": "/news/fibroepithelial-polyp/",
+      "title": "skin tags (fibroepithelial polyp) News",
+      "count": 1
+    }
+  ],
+  "/drugs/calcipotriol/": [
+    {
+      "url": "/news/calcipotriol/",
+      "title": "Calcipotriol News",
+      "count": 1
+    },
+    {
+      "url": "/news/vulvar-neoplasm/",
+      "title": "vulvar cancer (vulvar neoplasm) News",
+      "count": 1
+    }
+  ],
+  "/drugs/clopidogrel/": [
+    {
+      "url": "/news/clopidogrel/",
+      "title": "Clopidogrel News",
+      "count": 1
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "osteoarthritis News",
+      "count": 1
+    }
+  ],
+  "/drugs/clozapine/": [
+    {
+      "url": "/news/clozapine/",
+      "title": "Clozapine News",
+      "count": 1
+    },
+    {
+      "url": "/news/bipolar-disorder/",
+      "title": "bipolar disorder News",
+      "count": 1
+    }
+  ],
+  "/drugs/cytarabine/": [
+    {
+      "url": "/news/cytarabine/",
+      "title": "Cytarabine News",
+      "count": 13
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "tumor (cancer) News",
+      "count": 13
+    }
+  ],
+  "/drugs/dasatinib/": [
+    {
+      "url": "/news/dasatinib/",
+      "title": "Dasatinib News",
+      "count": 13
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "tumor (cancer) News",
+      "count": 13
+    }
+  ],
+  "/drugs/diazoxide/": [
+    {
+      "url": "/news/diazoxide/",
+      "title": "Diazoxide News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/docetaxel/": [
+    {
+      "url": "/news/docetaxel/",
+      "title": "Docetaxel News",
+      "count": 13
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "tumor (cancer) News",
+      "count": 13
+    }
+  ],
+  "/drugs/doxorubicin/": [
+    {
+      "url": "/news/doxorubicin/",
+      "title": "Doxorubicin News",
+      "count": 13
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "tumor (cancer) News",
+      "count": 13
+    }
+  ],
+  "/drugs/everolimus/": [
+    {
+      "url": "/news/everolimus/",
+      "title": "Everolimus News",
+      "count": 13
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "tumor (cancer) News",
+      "count": 13
+    }
+  ],
+  "/drugs/finasteride/": [
+    {
+      "url": "/news/finasteride/",
+      "title": "Finasteride News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/indacaterol/": [
+    {
+      "url": "/news/indacaterol/",
+      "title": "Indacaterol News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/iron/": [
+    {
+      "url": "/news/iron/",
+      "title": "Iron News",
+      "count": 3
+    },
+    {
+      "url": "/news/vitamin-deficiency-disorder/",
+      "title": "vitamin deficiency (vitamin deficiency disorder) News",
+      "count": 1
+    }
+  ],
+  "/drugs/lanreotide/": [
+    {
+      "url": "/news/lanreotide/",
+      "title": "Lanreotide News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/lenalidomide/": [
+    {
+      "url": "/news/lenalidomide/",
+      "title": "Lenalidomide News",
+      "count": 13
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "tumor (cancer) News",
+      "count": 13
+    }
+  ],
+  "/drugs/lenvatinib/": [
+    {
+      "url": "/news/lenvatinib/",
+      "title": "Lenvatinib News",
+      "count": 13
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "tumor (cancer) News",
+      "count": 13
+    }
+  ],
+  "/drugs/lisinopril/": [
+    {
+      "url": "/news/lisinopril/",
+      "title": "Lisinopril News",
+      "count": 2
+    },
+    {
+      "url": "/news/heart-disease/",
+      "title": "cardiovascular disease (heart disease) News",
+      "count": 2
+    }
+  ],
+  "/drugs/lomustine/": [
+    {
+      "url": "/news/lomustine/",
+      "title": "Lomustine News",
+      "count": 13
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "tumor (cancer) News",
+      "count": 13
+    }
+  ],
+  "/drugs/mercaptopurine/": [
+    {
+      "url": "/news/mercaptopurine/",
+      "title": "Mercaptopurine News",
+      "count": 13
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "tumor (cancer) News",
+      "count": 13
+    }
+  ],
+  "/drugs/mesalazine/": [
+    {
+      "url": "/news/mesalazine/",
+      "title": "Mesalazine News",
+      "count": 1
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "osteoarthritis News",
+      "count": 1
+    }
+  ],
+  "/drugs/methotrexate/": [
+    {
+      "url": "/news/methotrexate/",
+      "title": "Methotrexate News",
+      "count": 13
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "tumor (cancer) News",
+      "count": 13
+    }
+  ],
+  "/drugs/natamycin/": [
+    {
+      "url": "/news/natamycin/",
+      "title": "Natamycin News",
+      "count": 1
+    },
+    {
+      "url": "/news/vulvar-neoplasm/",
+      "title": "vulvar cancer (vulvar neoplasm) News",
+      "count": 1
+    }
+  ],
+  "/drugs/nicorandil/": [
+    {
+      "url": "/news/nicorandil/",
+      "title": "Nicorandil News",
+      "count": 1
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "osteoarthritis News",
+      "count": 1
+    }
+  ],
+  "/drugs/oxaliplatin/": [
+    {
+      "url": "/news/oxaliplatin/",
+      "title": "Oxaliplatin News",
+      "count": 13
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "tumor (cancer) News",
+      "count": 13
+    }
+  ],
+  "/drugs/papaverine/": [
+    {
+      "url": "/news/papaverine/",
+      "title": "Papaverine News",
+      "count": 1
+    },
+    {
+      "url": "/news/venous-thromboembolism/",
+      "title": "pulmonary embolism (venous thromboembolism) News",
+      "count": 1
+    }
+  ],
+  "/drugs/pazopanib/": [
+    {
+      "url": "/news/pazopanib/",
+      "title": "Pazopanib News",
+      "count": 13
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "tumor (cancer) News",
+      "count": 13
+    }
+  ],
+  "/drugs/phenol/": [
+    {
+      "url": "/news/phenol/",
+      "title": "Phenol News",
+      "count": 1
+    },
+    {
+      "url": "/news/dry-eye-syndrome/",
+      "title": "dry eyes (dry eye syndrome) News",
+      "count": 1
+    }
+  ],
+  "/drugs/procarbazine/": [
+    {
+      "url": "/news/procarbazine/",
+      "title": "Procarbazine News",
+      "count": 13
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "tumor (cancer) News",
+      "count": 13
+    }
+  ],
+  "/drugs/ramipril/": [
+    {
+      "url": "/news/ramipril/",
+      "title": "Ramipril News",
+      "count": 1
+    },
+    {
+      "url": "/news/intracerebral-hemorrhage/",
+      "title": "brain bleed (intracerebral hemorrhage) News",
+      "count": 1
+    }
+  ],
+  "/drugs/ribociclib/": [
+    {
+      "url": "/news/ribociclib/",
+      "title": "Ribociclib News",
+      "count": 13
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "tumor (cancer) News",
+      "count": 13
+    }
+  ],
+  "/drugs/roxithromycin/": [
+    {
+      "url": "/news/roxithromycin/",
+      "title": "Roxithromycin News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/sulfasalazine/": [
+    {
+      "url": "/news/sulfasalazine/",
+      "title": "Sulfasalazine News",
+      "count": 1
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "osteoarthritis News",
+      "count": 1
+    }
+  ],
+  "/drugs/sunitinib/": [
+    {
+      "url": "/news/sunitinib/",
+      "title": "Sunitinib News",
+      "count": 13
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "tumor (cancer) News",
+      "count": 13
+    }
+  ],
+  "/drugs/tamsulosin/": [
+    {
+      "url": "/news/tamsulosin/",
+      "title": "Tamsulosin News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/tolvaptan/": [
+    {
+      "url": "/news/tolvaptan/",
+      "title": "Tolvaptan News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/travoprost/": [
+    {
+      "url": "/news/travoprost/",
+      "title": "Travoprost News",
+      "count": 2
+    },
+    {
+      "url": "/news/vascular-disease/",
+      "title": "vascular disease News",
+      "count": 2
+    }
+  ],
+  "/drugs/tretinoin/": [
+    {
+      "url": "/news/tretinoin/",
+      "title": "Tretinoin News",
+      "count": 1
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "osteoarthritis News",
+      "count": 1
+    }
+  ],
+  "/drugs/vinorelbine/": [
+    {
+      "url": "/news/vinorelbine/",
+      "title": "Vinorelbine News",
+      "count": 13
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "tumor (cancer) News",
+      "count": 13
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/metoprolol/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/metoprolol/">
+<meta http-equiv="refresh" content="0; url=/drugs/metoprolol/">
+<script>location="/drugs/metoprolol/"</script>
+<a href="/drugs/metoprolol/">/drugs/metoprolol/</a>
+</html>

@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/losartan/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/losartan/">
+<meta http-equiv="refresh" content="0; url=/drugs/losartan/">
+<script>location="/drugs/losartan/"</script>
+<a href="/drugs/losartan/">/drugs/losartan/</a>
+</html>
