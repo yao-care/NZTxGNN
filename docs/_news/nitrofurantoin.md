@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Nitrofurantoin?">
-<strong>Nitrofurantoin</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Nitrofurantoin</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Nitrofurantoin with the late
 <li>rheumatoid arthritis</li>
 <li>autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome</li>
 <li>brain small vessel disease 1 with or without ocular anomalies</li>
-<li>diabetic nephropathy</li>
+<li class="indication-matched">diabetic nephropathy<span class="indication-tag">📰 diabetic kidney disease</span></li>
 <li>brachydactyly-syndactyly syndrome</li>
 <li>colobomatous microphthalmia-rhizomelic dysplasia syndrome</li>
 <li>sclerosing cholangitis</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Nitrofurantoin with the late
 <p><a href="{{ '/drugs/nitrofurantoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
 
 ### [A Common Presentation With an Uncommon Twist in a Neonate: A Case Report of Acquired Methemoglobinemia](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQW9ZSXZMUDJYalJvVmFJWm9WOTdOTlFhMUJfNTJHUDY3TTExXzVxOWhKRWJCUHhPVmVHOFVjM0I5STZWR1hpcGNBVmYxc19CZDc2N2l6QWc1NVhFeDVUR0R2bWlVUE5LUk1uNVExREttM1hJXzRVWVcyTWF6N3NkeXFyZmZHalkxT3Y0WlpaTFU3SFRMT2hPdzVvdUR0aWFMVkt5RWU3Rkx3YzAxX3dOc09pc1JkaGNxWExnel9GbHVzb2lBVEVVZ2k3bXU2ZVF4aXoyU19sTQ?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Nitrofurantoin with the late
 <span class="news-basis">Link: “methemoglobinemia” → predicted indication “methemoglobinemia” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQW9ZSXZMUDJYalJvVmFJWm9WOTdOTlFhMUJfNTJHUDY3TTExXzVxOWhKRWJCUHhPVmVHOFVjM0I5STZWR1hpcGNBVmYxc19CZDc2N2l6QWc1NVhFeDVUR0R2bWlVUE5LUk1uNVExREttM1hJXzRVWVcyTWF6N3NkeXFyZmZHalkxT3Y0WlpaTFU3SFRMT2hPdzVvdUR0aWFMVkt5RWU3Rkx3YzAxX3dOc09pc1JkaGNxWExnel9GbHVzb2lBVEVVZ2k3bXU2ZVF4aXoyU19sTQ?oc=5)
+
+---
+
+### [Maintenance Hemodialysis Linked to Improved Survival in Advanced Diabetic Kidney Disease](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSy1YQ0ZzUG1HdGVWaUdfc0N4VDBuZlZKSGxOODhRc2JRb0N0Q0xlNzBHaGZ3cndCZWJrS05KNDk2S0NIdFV4elJjN0VHM1FncEkzbmtKaWpPZWZ3TnJoc1A2LUVYZXJLY0VPdTNzWU5qNDRteUVxMWtOa210U3gzSjBrYWVwM2Z3ekNoN0otRm1VdDVKM0pTaHQ1TXlRS3poTXR2WXloWTl2a3RkQllja25aVQ?oc=5)
+
+2026-11-30 <span class="news-indication-tag">diabetic kidney disease</span>
+
+<span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSy1YQ0ZzUG1HdGVWaUdfc0N4VDBuZlZKSGxOODhRc2JRb0N0Q0xlNzBHaGZ3cndCZWJrS05KNDk2S0NIdFV4elJjN0VHM1FncEkzbmtKaWpPZWZ3TnJoc1A2LUVYZXJLY0VPdTNzWU5qNDRteUVxMWtOa210U3gzSjBrYWVwM2Z3ekNoN0otRm1VdDVKM0pTaHQ1TXlRS3poTXR2WXloWTl2a3RkQllja25aVQ?oc=5)
 
 ---
 

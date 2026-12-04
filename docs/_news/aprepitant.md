@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Aprepitant. 10 predicted indications."
 permalink: /news/aprepitant/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Aprepitant News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Aprepitant?">
-<strong>Aprepitant</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Aprepitant</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Aprepitant with the latest h
 <li>nephrogenic syndrome of inappropriate antidiuresis</li>
 <li>hypertrichosis (disease)</li>
 <li>pulmonary hypertension</li>
-<li>leprosy</li>
+<li class="indication-matched">leprosy<span class="indication-tag">📰 leprosy</span></li>
 <li>Ambras type hypertrichosis universalis congenita</li>
 <li>malformation syndrome with odontal and/or periodontal component</li>
 <li>kyphoscoliotic heart disease</li>
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Aprepitant with the latest h
 <p><a href="{{ '/drugs/aprepitant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Mistaking it for common dermatitis, the man contracted leprosy for two years.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQWxfNUxXcjMybTFlRUhrdHMwMzF1TlR1dENkQzlQSktuMFFPenpicW9NSlREcEptX3RMME5hWU9yTXB0SER1b09uZ0JBMUxCdkdlaTRCWEVFYm9mSXZVSE1YMzlVX3ctUFAzRUItZ1dnQlhUdWl6eVgzTGVmaEZvRHVYYkpQcXNWbWlZX0lFZGRMXzcwVl9n?oc=5)
+
+2026-12-03 <span class="news-indication-tag">leprosy</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQWxfNUxXcjMybTFlRUhrdHMwMzF1TlR1dENkQzlQSktuMFFPenpicW9NSlREcEptX3RMME5hWU9yTXB0SER1b09uZ0JBMUxCdkdlaTRCWEVFYm9mSXZVSE1YMzlVX3ctUFAzRUItZ1dnQlhUdWl6eVgzTGVmaEZvRHVYYkpQcXNWbWlZX0lFZGRMXzcwVl9n?oc=5)
+
+---
+
+### [Leprosy has not completely "disappeared" and is easily mistaken for dermatitis.](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWHZyQkF4SzNUcnp1bHlHbTNmYW4wODdkeGxkU2FtN1p3cVJDREpqbFZmSDJxMDRFRWZKU2M4TUMwcUl6cGFIRXRac1V6cDQ2cTBzTEppd0E3djE5X2hidmxFVHpLTzNPUjQ3Skt5U3FmNEJGMUY1OGpEdkR2YmVZMzF6NGZIZ0k?oc=5)
+
+2026-12-03 <span class="news-indication-tag">leprosy</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWHZyQkF4SzNUcnp1bHlHbTNmYW4wODdkeGxkU2FtN1p3cVJDREpqbFZmSDJxMDRFRWZKU2M4TUMwcUl6cGFIRXRac1V6cDQ2cTBzTEppd0E3djE5X2hidmxFVHpLTzNPUjQ3Skt5U3FmNEJGMUY1OGpEdkR2YmVZMzF6NGZIZ0k?oc=5)
+
+---
 
 ### ['World's hairiest man' shares heartbreaking story of living with 'werewolf syndrome' - The Mirror](https://news.google.com/rss/articles/CBMijgFBVV95cUxPelJrYjJJNUg4dXl2M0xySnVPYUlVZXJMcjhYVkZKZy00RklFYS1YNWdlVzNyc3hEemZtZXNNTXdNbEM2VjAydU1CYnRVaG1OdUZPeldmbUp0OXVwS0VSamZibTlSdVN6dEZveGhaeUxDMG9odkNqOTBsaFRFdDEzUWN3RlBmNkk2dzZxdE530gGTAUFVX3lxTE1GamZ0RnlhbXE4NTY4elp0aDRUSi1qWk1Ja2J1WWZpZmVGUmo3eEdDWllTWHRmWkxPYzdRaEpMY0RZS2tjRlZEa01hZGU2QjkyTWRubmdrVzRHSGpIM002X3ZZYzYweHNzTm4zZ1hHa2pOMm13MzNlbUg0dG1ydVZWNlRNSmY4SXA4R2xXLVNGbnlDQQ?oc=5)
 

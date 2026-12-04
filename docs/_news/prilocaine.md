@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Prilocaine?">
-<strong>Prilocaine</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Prilocaine</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,10 +30,10 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <li>papillary conjunctivitis</li>
 <li>manic bipolar affective disorder</li>
 <li>bronchitis</li>
-<li>migraine disorder</li>
+<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
 <li>neuralgia</li>
 <li>migraine with brainstem aura</li>
-<li>atopic eczema</li>
+<li class="indication-matched">atopic eczema<span class="indication-tag">📰 atopic dermatitis</span></li>
 <li>allergic asthma</li>
 <li class="indication-matched">rhinitis<span class="indication-tag">📰 rhinitis</span></li>
 <li>rosacea conjunctivitis</li>
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (5)
+
+### [Expert Consensus: Managing Pediatric Atopic Dermatitis in Primary Care - Patient Care Online](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYUV4eGhPT3ROVExPbjF5OW1rM1hTWDNvVDg4VWdMTm51THQ1VTdab194c0trb2NPRzN0RGJNcy1JbWZvbzEyenROZ2ZoWVV0bnBDOXhMallKQXRkSDR3R1N5bkZfeWJCdlYzc1J3enVua0VPajFwOHc4N1h5N2h0bzZVSk5rMUNZWTEyaWViOG5hd3lfcXFHNjJJYVBlblNVVHl4WVVvZVBCVG1L?oc=5)
+
+2026-12-03 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Patient Care Online](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYUV4eGhPT3ROVExPbjF5OW1rM1hTWDNvVDg4VWdMTm51THQ1VTdab194c0trb2NPRzN0RGJNcy1JbWZvbzEyenROZ2ZoWVV0bnBDOXhMallKQXRkSDR3R1N5bkZfeWJCdlYzc1J3enVua0VPajFwOHc4N1h5N2h0bzZVSk5rMUNZWTEyaWViOG5hd3lfcXFHNjJJYVBlblNVVHl4WVVvZVBCVG1L?oc=5)
+
+---
+
+### [Amlitelimab Improves Skin Clearance in New Phase 3 Atopic Dermatitis Data - Dermatology Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxOMzcyLXlReFJqaVZ2UHhkRmU5U1RwQzY1X1pRT2FwSU1qMDZUek9BNXBUelN5b0Q4LThaYjNhRThORXJodFJGWTBFOXQyUkszaVVwV0VHSGdNVWpSS3B2OXlOUGxRX2tCZHdoSF9vQjNEbEpxWTA1SUt2OWZBQVloTk1FQ0xwNlA0dWctQWFob2dQdXlzQmdILWJfa0ljdDNKS3AyZWVsRHdpUTUw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxOMzcyLXlReFJqaVZ2UHhkRmU5U1RwQzY1X1pRT2FwSU1qMDZUek9BNXBUelN5b0Q4LThaYjNhRThORXJodFJGWTBFOXQyUkszaVVwV0VHSGdNVWpSS3B2OXlOUGxRX2tCZHdoSF9vQjNEbEpxWTA1SUt2OWZBQVloTk1FQ0xwNlA0dWctQWFob2dQdXlzQmdILWJfa0ljdDNKS3AyZWVsRHdpUTUw?oc=5)
+
+---
+
+### [Q&A: What JNJ-7528's Phase 2b Data Mean for Atopic Dermatitis Care - Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOZGpzLWNzaHhrVFNMYVAzbmw0dFVVTjkxMXJkYkY3emtraWZLa2plN0p0WFZ0QXJVYm1NVWJLSWdJWXkxdkkyYUpkcHlaM2dpQ2ZsZWMxSWdhRGNpWW9PR0E2RTIzbmNGTmVVXzhfazRQZnNyaXgxWHBZTTF0UUd1YkQ4ckZXSFUyY2tHb3BKV2JNMmJKTWJHU1ZXMjBTdw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOZGpzLWNzaHhrVFNMYVAzbmw0dFVVTjkxMXJkYkY3emtraWZLa2plN0p0WFZ0QXJVYm1NVWJLSWdJWXkxdkkyYUpkcHlaM2dpQ2ZsZWMxSWdhRGNpWW9PR0E2RTIzbmNGTmVVXzhfazRQZnNyaXgxWHBZTTF0UUd1YkQ4ckZXSFUyY2tHb3BKV2JNMmJKTWJHU1ZXMjBTdw?oc=5)
+
+---
 
 ### [Health Talk: Dual Use of Cigarettes and E-Cigarettes Linked to Higher Rhinitis Risk](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1keXdTRjRCVlJ2cldLTEd2VnlBRHZLWm5zQV9fZXVMbWdFbjFId0x6bFc1SHZZeFhLdGhET3dWd2ZZa095bkJxRXExSzM0c04ycUtXQk9jR18?oc=5)
 
@@ -51,6 +81,16 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <span class="news-basis">Link: “rhinitis” → predicted indication “rhinitis” (L5)</span>
 
 Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1keXdTRjRCVlJ2cldLTEd2VnlBRHZLWm5zQV9fZXVMbWdFbjFId0x6bFc1SHZZeFhLdGhET3dWd2ZZa095bkJxRXExSzM0c04ycUtXQk9jR18?oc=5)
+
+---
+
+### [Confused About Headache & Its 3 Major Types Explained 🧠 | Migraine Tension & Cluster Headache.Watch](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iRHM1M01uX08zZ0d6amg4WUFGM05oX2JzM2RhT0tJSDhnVmhWcFV6eldnRklkREhuNGI2T0dPUE1COVpYTm1xWHdTLU5pTnlKMkhSeU5sWm9uTno2?oc=5)
+
+2026-11-30 <span class="news-indication-tag">cluster headache</span> <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [YouTube](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iRHM1M01uX08zZ0d6amg4WUFGM05oX2JzM2RhT0tJSDhnVmhWcFV6eldnRklkREhuNGI2T0dPUE1COVpYTm1xWHdTLU5pTnlKMkhSeU5sWm9uTno2?oc=5)
 
 ---
 

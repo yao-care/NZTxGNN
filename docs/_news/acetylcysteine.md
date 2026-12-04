@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetylcysteine. 10 predicted indications."
 permalink: /news/acetylcysteine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Acetylcysteine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Acetylcysteine?">
-<strong>Acetylcysteine</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Acetylcysteine</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,14 @@ This page combines the AI-predicted indications for Acetylcysteine with the late
 <li>acute laryngopharyngitis</li>
 <li>tracheal disease</li>
 <li>transient ischemic attack (disease)</li>
-<li>laryngotracheitis</li>
+<li class="indication-matched">laryngotracheitis<span class="indication-tag">📰 croup</span></li>
 <li>angle-closure glaucoma</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
 
 ### [Dry Eyes, Dry Mouth, and Bumpy Arms May Be One Message, Not Three Problems. The Vitamin Behind It Is One You Think You're Getting - BoxLife Magazine](https://news.google.com/rss/articles/CBMihgFBVV95cUxOakF3NXpGa3pzQzRwaGxlRHlQUm1qUVVDS0Mzd2x2aGV2ZmUxX2dVdmZhOHUySl9JU2FzTDdjRTgwYkpfbmwwcGVRaUx3dDgzMVBlaTNkWndGbG9ia3RaNGhjSG9Pa3FSSERUM2xJLXl6V0tRSXNlUlJpdEVhMHcxRnRkTWFvdw?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Acetylcysteine with the late
 <span class="news-basis">Link: “dry eyes” → predicted indication “dry eye syndrome” (L5)</span>
 
 Source: [BoxLife Magazine](https://news.google.com/rss/articles/CBMihgFBVV95cUxOakF3NXpGa3pzQzRwaGxlRHlQUm1qUVVDS0Mzd2x2aGV2ZmUxX2dVdmZhOHUySl9JU2FzTDdjRTgwYkpfbmwwcGVRaUx3dDgzMVBlaTNkWndGbG9ia3RaNGhjSG9Pa3FSSERUM2xJLXl6V0tRSXNlUlJpdEVhMHcxRnRkTWFvdw?oc=5)
+
+---
+
+### [What’s Going Around: Flu, COVID, croup](https://news.google.com/rss/articles/CBMif0FVX3lxTE5pODJQRXRIc0R1S194WXplSDFwN2NaZ3d4ejlqdmlVT0NPQTVaeTllalZuNm9MbTFBNDFFT3E0anhselBKVVVKN3pJVVIxY2s5cnFRRllHOGNJT1JZazgxOGRDQjZqaC1xMlFLTThFZmtqX2RfRHZwNzcxbjA2YjTSAYQBQVVfeXFMUGZhakkzN0JsS0NCZVRQa0k3V3FDV1E0NDlHbFhuMUlxaU4yVDMyYkx3UGVUS0VKZ1BJMV81RGhRS2UxLUlzb1dhSnZjMVJORXE0VERhc0FNYVh2dG9kQzJFQWhVMU5qT0ktb2ZTM0NEb0VTZ3ZNYnlhb2lpWEQ4Q0dIUkNv?oc=5)
+
+2026-12-03 <span class="news-indication-tag">croup</span>
+
+<span class="news-basis">Link: “croup” → predicted indication “laryngotracheitis” (L5)</span>
+
+Source: [ABC27](https://news.google.com/rss/articles/CBMif0FVX3lxTE5pODJQRXRIc0R1S194WXplSDFwN2NaZ3d4ejlqdmlVT0NPQTVaeTllalZuNm9MbTFBNDFFT3E0anhselBKVVVKN3pJVVIxY2s5cnFRRllHOGNJT1JZazgxOGRDQjZqaC1xMlFLTThFZmtqX2RfRHZwNzcxbjA2YjTSAYQBQVVfeXFMUGZhakkzN0JsS0NCZVRQa0k3V3FDV1E0NDlHbFhuMUlxaU4yVDMyYkx3UGVUS0VKZ1BJMV81RGhRS2UxLUlzb1dhSnZjMVJORXE0VERhc0FNYVh2dG9kQzJFQWhVMU5qT0ktb2ZTM0NEb0VTZ3ZNYnlhb2lpWEQ4Q0dIUkNv?oc=5)
 
 ---
 

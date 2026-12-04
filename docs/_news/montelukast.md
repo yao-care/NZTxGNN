@@ -1,16 +1,113 @@
 ---
-layout: id_redirect
-permalink: /news/montelukast/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Montelukast News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Montelukast. 2 predicted indications."
+permalink: /news/montelukast/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/montelukast/">
-<meta http-equiv="refresh" content="0; url=/drugs/montelukast/">
-<script>location="/drugs/montelukast/"</script>
-<a href="/drugs/montelukast/">/drugs/montelukast/</a>
-</html>
+
+# Montelukast News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Montelukast?">
+<strong>Montelukast</strong> currently has <strong>3 news articles</strong>, with 2 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Montelukast with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L2</li>
+<li><strong>Predicted indications (2)</strong>:<ul>
+<li>bronchitis</li>
+<li class="indication-matched">atopic eczema<span class="indication-tag">📰 atopic dermatitis</span></li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/montelukast/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (3)
+
+### [Expert Consensus: Managing Pediatric Atopic Dermatitis in Primary Care - Patient Care Online](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYUV4eGhPT3ROVExPbjF5OW1rM1hTWDNvVDg4VWdMTm51THQ1VTdab194c0trb2NPRzN0RGJNcy1JbWZvbzEyenROZ2ZoWVV0bnBDOXhMallKQXRkSDR3R1N5bkZfeWJCdlYzc1J3enVua0VPajFwOHc4N1h5N2h0bzZVSk5rMUNZWTEyaWViOG5hd3lfcXFHNjJJYVBlblNVVHl4WVVvZVBCVG1L?oc=5)
+
+2026-12-03 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Patient Care Online](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYUV4eGhPT3ROVExPbjF5OW1rM1hTWDNvVDg4VWdMTm51THQ1VTdab194c0trb2NPRzN0RGJNcy1JbWZvbzEyenROZ2ZoWVV0bnBDOXhMallKQXRkSDR3R1N5bkZfeWJCdlYzc1J3enVua0VPajFwOHc4N1h5N2h0bzZVSk5rMUNZWTEyaWViOG5hd3lfcXFHNjJJYVBlblNVVHl4WVVvZVBCVG1L?oc=5)
+
+---
+
+### [Amlitelimab Improves Skin Clearance in New Phase 3 Atopic Dermatitis Data - Dermatology Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxOMzcyLXlReFJqaVZ2UHhkRmU5U1RwQzY1X1pRT2FwSU1qMDZUek9BNXBUelN5b0Q4LThaYjNhRThORXJodFJGWTBFOXQyUkszaVVwV0VHSGdNVWpSS3B2OXlOUGxRX2tCZHdoSF9vQjNEbEpxWTA1SUt2OWZBQVloTk1FQ0xwNlA0dWctQWFob2dQdXlzQmdILWJfa0ljdDNKS3AyZWVsRHdpUTUw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxOMzcyLXlReFJqaVZ2UHhkRmU5U1RwQzY1X1pRT2FwSU1qMDZUek9BNXBUelN5b0Q4LThaYjNhRThORXJodFJGWTBFOXQyUkszaVVwV0VHSGdNVWpSS3B2OXlOUGxRX2tCZHdoSF9vQjNEbEpxWTA1SUt2OWZBQVloTk1FQ0xwNlA0dWctQWFob2dQdXlzQmdILWJfa0ljdDNKS3AyZWVsRHdpUTUw?oc=5)
+
+---
+
+### [Q&A: What JNJ-7528's Phase 2b Data Mean for Atopic Dermatitis Care - Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOZGpzLWNzaHhrVFNMYVAzbmw0dFVVTjkxMXJkYkY3emtraWZLa2plN0p0WFZ0QXJVYm1NVWJLSWdJWXkxdkkyYUpkcHlaM2dpQ2ZsZWMxSWdhRGNpWW9PR0E2RTIzbmNGTmVVXzhfazRQZnNyaXgxWHBZTTF0UUd1YkQ4ckZXSFUyY2tHb3BKV2JNMmJKTWJHU1ZXMjBTdw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOZGpzLWNzaHhrVFNMYVAzbmw0dFVVTjkxMXJkYkY3emtraWZLa2plN0p0WFZ0QXJVYm1NVWJLSWdJWXkxdkkyYUpkcHlaM2dpQ2ZsZWMxSWdhRGNpWW9PR0E2RTIzbmNGTmVVXzhfazRQZnNyaXgxWHBZTTF0UUd1YkQ4ckZXSFUyY2tHb3BKV2JNMmJKTWJHU1ZXMjBTdw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

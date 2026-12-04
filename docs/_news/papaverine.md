@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Papaverine. 10 predicted indications."
 permalink: /news/papaverine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Papaverine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Papaverine?">
-<strong>Papaverine</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Papaverine</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Papaverine with the latest h
 <p><a href="{{ '/drugs/papaverine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [The Deep Vein Thrombosis Market Is Projected to Grow Steadily with a 4.7% CAGR - EIN News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLWZFRUVRdS0wRXpheEgxTnBnaWtnVmxUSk4tZTl5b1I1TDJvNzZsaEFfZW1JWVRCX1RMb1hyLWRYdUhnaWhZX0dOQ2VYOHhoRHVBVXVSSXMwc2VjbnEwV05WNDdCai1mT25LclhZWjBKbUQyekxxUFdPREJ0bC1aX0h6OHV2QTc2SFdFdTNvbFdJSW9fN2JiV0ZNZzVVOTZFN1dYei1aUmJDeFYyTUdxUmNhSnN1eTBtYU04?oc=5)
+
+2026-12-03 <span class="news-indication-tag">deep vein thrombosis</span>
+
+<span class="news-basis">Link: “deep vein thrombosis” → predicted indication “venous thromboembolism” (L5)</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLWZFRUVRdS0wRXpheEgxTnBnaWtnVmxUSk4tZTl5b1I1TDJvNzZsaEFfZW1JWVRCX1RMb1hyLWRYdUhnaWhZX0dOQ2VYOHhoRHVBVXVSSXMwc2VjbnEwV05WNDdCai1mT25LclhZWjBKbUQyekxxUFdPREJ0bC1aX0h6OHV2QTc2SFdFdTNvbFdJSW9fN2JiV0ZNZzVVOTZFN1dYei1aUmJDeFYyTUdxUmNhSnN1eTBtYU04?oc=5)
+
+---
 
 ### [Bilateral Segmental Pulmonary Embolism With Marked Troponin Elevation and Preserved Right Ventricular Function in a 19-Year-Old With Rhinovirus-Positive Illness](https://news.google.com/rss/articles/CBMipgJBVV95cUxPMXZOd0ttRDV3Z3UybkgyQ0RoeFltb2lKakV0RW44OVluRFF2QXRyUjJpNEx2M01PX0FkdmZ1akcwNzNVdk1rb1NyMXBNQ1FNR1M1MkhyVTE2REtUdWp3SGhsdTViaTBQanFnRllYSmRaYVoxNFRvemdBbkVVaGZOR0wzWkV2Zk50NjJ0YTRTZzVDZjVoWHdZX0c1TUdhZnRPVzdmMVVXbjk3MU1ZSjNPTUg1MURkTzRYWHQtTFdOdXpHeUNRZFhmYlMweXhmZ0VwMjBFRlVoclN4NHluSkNYd095V2NPYkhubGo4MUhhVkcxajBySUwwc1d1MDBLd0h3UVF3Y0o3TmFZR3RPcElmYWhFdXlKYVM0U0ZpMm9yNm9ZZkVEX0E?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Flecainide?">
-<strong>Flecainide</strong> currently has <strong>1 news articles</strong>, with 9 predicted indications.
+<strong>Flecainide</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 <p><a href="{{ '/drugs/flecainide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [US Stroke Cases Could Nearly Double by 2050. Who’ll Be Most Affected?](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcFVybWNGNG81LWRBRmIwcUFBR0U4TkFEVEx0MUo1SGdsZVVTOUY3UlJkck1sOTMxM3lOX1BRM0pfUVJhYW9Cdy1vdnRLUFVvRHFYSEFuanpQRzdnSGJyc0t6V2xMSDNIUjBWcTdhbm9PaHBuOFVpWVRoaWR3SGRibTR4UEtMUnBYb01VVHRPTjFhdGc1dXptX0c4MW9OcDdOXzJwNGV4MA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcFVybWNGNG81LWRBRmIwcUFBR0U4TkFEVEx0MUo1SGdsZVVTOUY3UlJkck1sOTMxM3lOX1BRM0pfUVJhYW9Cdy1vdnRLUFVvRHFYSEFuanpQRzdnSGJyc0t6V2xMSDNIUjBWcTdhbm9PaHBuOFVpWVRoaWR3SGRibTR4UEtMUnBYb01VVHRPTjFhdGc1dXptX0c4MW9OcDdOXzJwNGV4MA?oc=5)
+
+---
 
 ### [Blood Pressure Meds Significantly Lower Risk of Heart Attack, Stroke](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ0RidzA0eDE2eEdYR1pSMTF4Z1ZoUWtvcXhIWE9YeVA4OTRDM1VXLUxJcTFid2VJakxnUVhKODR6Q2FXOHdkVE5QYW5VQ2ZxdEljYm02d19vSFpGU056U050Uk90MHpzLWNsNHdOQ0s4VXdJTWhnSGgwQXctWEI5aWFaa3RhZ0ZKLXFldGg1S05JQW5jMXc?oc=5)
 

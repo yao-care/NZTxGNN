@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Busulfan?">
-<strong>Busulfan</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Busulfan</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Busulfan with the latest hea
 <p><a href="{{ '/drugs/busulfan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [World AIDS Day : Why stigma remains a problem despite progress in prevention, treatment - The Kashmir Monitor](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdl9Vc25vZFNremVLeFNnWklGMEREaVNTZUZyelN3b25OVUdFc0tSN1pFakViSmlMdkdrRy0yTE5rTjJqVm1TOHcxa1pnU21CVE1DTW44VXZHQTY3dXVxWUNKc2w4WFdTMFFJaG9SOEVGdzE1WDRCcEo0S3lFVkRwSjBsRDBGNXByZWhhVzU1Umc5enhGTWE4cEszRzVrQVVlWVlwNWJJSTQ5c3lxYlFlek9zUE1lbWJsU3o0?oc=5)
+
+2026-11-30 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [The Kashmir Monitor](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdl9Vc25vZFNremVLeFNnWklGMEREaVNTZUZyelN3b25OVUdFc0tSN1pFakViSmlMdkdrRy0yTE5rTjJqVm1TOHcxa1pnU21CVE1DTW44VXZHQTY3dXVxWUNKc2w4WFdTMFFJaG9SOEVGdzE1WDRCcEo0S3lFVkRwSjBsRDBGNXByZWhhVzU1Umc5enhGTWE4cEszRzVrQVVlWVlwNWJJSTQ5c3lxYlFlek9zUE1lbWJsU3o0?oc=5)
+
+---
 
 ### [Myelodysplastic Syndrome: Marty's Story - BMT InfoNet](https://news.google.com/rss/articles/CBMidEFVX3lxTE5waWl4NUN0NXYxekxIYzZxZnJ1ZUtfOTV2emZRTFpQejZ1U2dKR2JDNWVYTWFhdm94dG9zZnJ3aGl0UEx3MDBtdzg2S045Zm1WdUtoWEwyU2dpREZmeTBZN3ZJWjRmeVctR29GaGd0S25RZzV0?oc=5)
 

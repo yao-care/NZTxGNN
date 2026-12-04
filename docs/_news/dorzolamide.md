@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Dorzolamide?">
-<strong>Dorzolamide</strong> currently has <strong>3 news articles</strong>, with 7 predicted indications.
+<strong>Dorzolamide</strong> currently has <strong>4 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <li>congenital hypotrichosis milia</li>
 <li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
 <li>diffuse alopecia areata</li>
-<li>congestive heart failure</li>
+<li class="indication-matched">congestive heart failure<span class="indication-tag">📰 congestive heart failure</span></li>
 <li>acute pulmonary heart disease</li>
 <li>respiratory failure</li>
 </ul></li>
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Growth in the Congestive Heart Failure (CHF) Market Driven](https://news.google.com/rss/articles/CBMilwFBVV95cUxOSVJGQ0RsTGpfLUZKOFNodTh1TFlSakFSTmpKdHFVRV9SRHUtWjRZczZVeURlX1M4dnlCTHRLYkt5Wm1QXzBZUF9hbmxmTXVHU3g2ZDhpUkwzWGxUSDBQd1BwajlxVmdQZ1JxdDlhaFVQQ05hN1RNb1J3bzQ3U0tDNElwcFB6UU92RVNPWnBTLVEtbzdfUXpR?oc=5)
+
+2026-12-03 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">congestive heart failure</span>
+
+<span class="news-basis">Link: “congestive heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxOSVJGQ0RsTGpfLUZKOFNodTh1TFlSakFSTmpKdHFVRV9SRHUtWjRZczZVeURlX1M4dnlCTHRLYkt5Wm1QXzBZUF9hbmxmTXVHU3g2ZDhpUkwzWGxUSDBQd1BwajlxVmdQZ1JxdDlhaFVQQ05hN1RNb1J3bzQ3U0tDNElwcFB6UU92RVNPWnBTLVEtbzdfUXpR?oc=5)
+
+---
 
 ### [The 4 Best DHT-Blocking Shampoos to Fight Hair Loss](https://news.google.com/rss/articles/CBMia0FVX3lxTE5mWThNOEtvT3oyTkUxekZlTXJ4VUl0MklPT2w5SmZSOEJuSG02RHZxWVFRVFAzOWNhdzZGNm01S2V0aUQ1ZFZFZ19pWUs2Qi15RkxXRjA1UGdFTmI5QTVWNzYtYS1qN0prWVdv?oc=5)
 

@@ -1,16 +1,107 @@
 ---
-layout: id_redirect
-permalink: /news/theophylline/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Theophylline News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Theophylline. 6 predicted indications."
+permalink: /news/theophylline/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/theophylline/">
-<meta http-equiv="refresh" content="0; url=/drugs/theophylline/">
-<script>location="/drugs/theophylline/"</script>
-<a href="/drugs/theophylline/">/drugs/theophylline/</a>
-</html>
+
+# Theophylline News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Theophylline?">
+<strong>Theophylline</strong> currently has <strong>2 news articles</strong>, with 6 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Theophylline with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (6)</strong>:<ul>
+<li>thrombotic disease</li>
+<li>nasal cavity disease</li>
+<li class="indication-matched">laryngotracheitis<span class="indication-tag">📰 croup</span></li>
+<li>tracheal disease</li>
+<li>pharyngitis</li>
+<li>acute laryngopharyngitis</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (2)
+
+### [What's Going Around in Metro Detroit: Influenza, COVID, asthma flare-ups - ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBMivwFBVV95cUxOWHo0UHQtVHg2OHJKUGljRFVqTWhCTEFEU09ZZ1pfS2ppc3dWdmgyNkNwLWZTX3hac1dHZThDUzcwajIxc1dnMjNCVGJFTzY3V1NXcVpKRmxsM1JaMzQ4MFJ0VTFnRUtieVoxVEhpVWRaenlxNzA3aVRFOVAyd3RQZkJHUHN4c3lIREZQTW5VQWszMDNvOWotMGJxNWlIX0pCY0dnU2VEVWs2TDJ6NUhMdVJuUkFJS085U2I2eDdMTQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBMivwFBVV95cUxOWHo0UHQtVHg2OHJKUGljRFVqTWhCTEFEU09ZZ1pfS2ppc3dWdmgyNkNwLWZTX3hac1dHZThDUzcwajIxc1dnMjNCVGJFTzY3V1NXcVpKRmxsM1JaMzQ4MFJ0VTFnRUtieVoxVEhpVWRaenlxNzA3aVRFOVAyd3RQZkJHUHN4c3lIREZQTW5VQWszMDNvOWotMGJxNWlIX0pCY0dnU2VEVWs2TDJ6NUhMdVJuUkFJS085U2I2eDdMTQ?oc=5)
+
+---
+
+### [What’s Going Around: Flu, COVID, croup](https://news.google.com/rss/articles/CBMif0FVX3lxTE5pODJQRXRIc0R1S194WXplSDFwN2NaZ3d4ejlqdmlVT0NPQTVaeTllalZuNm9MbTFBNDFFT3E0anhselBKVVVKN3pJVVIxY2s5cnFRRllHOGNJT1JZazgxOGRDQjZqaC1xMlFLTThFZmtqX2RfRHZwNzcxbjA2YjTSAYQBQVVfeXFMUGZhakkzN0JsS0NCZVRQa0k3V3FDV1E0NDlHbFhuMUlxaU4yVDMyYkx3UGVUS0VKZ1BJMV81RGhRS2UxLUlzb1dhSnZjMVJORXE0VERhc0FNYVh2dG9kQzJFQWhVMU5qT0ktb2ZTM0NEb0VTZ3ZNYnlhb2lpWEQ4Q0dIUkNv?oc=5)
+
+2026-12-03 <span class="news-indication-tag">croup</span>
+
+<span class="news-basis">Link: “croup” → predicted indication “laryngotracheitis” (L5)</span>
+
+Source: [ABC27](https://news.google.com/rss/articles/CBMif0FVX3lxTE5pODJQRXRIc0R1S194WXplSDFwN2NaZ3d4ejlqdmlVT0NPQTVaeTllalZuNm9MbTFBNDFFT3E0anhselBKVVVKN3pJVVIxY2s5cnFRRllHOGNJT1JZazgxOGRDQjZqaC1xMlFLTThFZmtqX2RfRHZwNzcxbjA2YjTSAYQBQVVfeXFMUGZhakkzN0JsS0NCZVRQa0k3V3FDV1E0NDlHbFhuMUlxaU4yVDMyYkx3UGVUS0VKZ1BJMV81RGhRS2UxLUlzb1dhSnZjMVJORXE0VERhc0FNYVh2dG9kQzJFQWhVMU5qT0ktb2ZTM0NEb0VTZ3ZNYnlhb2lpWEQ4Q0dIUkNv?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

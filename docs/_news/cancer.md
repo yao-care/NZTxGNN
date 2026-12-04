@@ -3,7 +3,7 @@ layout: default
 title: "oncology (cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about oncology (cancer). 36 articles, 19 related drugs."
+description: "Health news about oncology (cancer). 38 articles, 19 related drugs."
 permalink: /news/cancer/
 last_modified_at: 2026-12-04
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about oncology (cancer)?">
-<strong>oncology (cancer)</strong> currently has <strong>36 news articles</strong> and 19 related drugs.
+<strong>oncology (cancer)</strong> currently has <strong>38 news articles</strong> and 19 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -47,7 +47,23 @@ This page brings together the latest health news about “oncology” and lists 
 </ul>
 </div>
 
-## Related News (36)
+## Related News (38)
+
+### [What is biohacking, and can it lower your cancer risk? - UT MD Anderson](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRHItSzZMTkpPOEZMZFBrc3hfTHRqTlJibXd6cTlncTBIVVZ2NmIyeEJ5UDVCNC13bGRCTFlzY2pCRDJoNElPcVJnNTBwR1RnR0ctelBKTHVyOERtb0szUUV3WEZFaHBIWHRPSV8tM1BnS1c4LTJJYU1raXhkQUwtamRGTTZVTE1aNWU2T1ItbGJfSXZXWU9GdGgxU01NZVFIZUZoZHNhRF8tRnBzeXhn?oc=5)
+
+2026-12-04
+
+Source: [UT MD Anderson](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRHItSzZMTkpPOEZMZFBrc3hfTHRqTlJibXd6cTlncTBIVVZ2NmIyeEJ5UDVCNC13bGRCTFlzY2pCRDJoNElPcVJnNTBwR1RnR0ctelBKTHVyOERtb0szUUV3WEZFaHBIWHRPSV8tM1BnS1c4LTJJYU1raXhkQUwtamRGTTZVTE1aNWU2T1ItbGJfSXZXWU9GdGgxU01NZVFIZUZoZHNhRF8tRnBzeXhn?oc=5)
+
+---
+
+### [Cancer Care Runs on a Schedule, but Extreme Weather Doesn’t](https://news.google.com/rss/articles/CBMinwFBVV95cUxPUlZtVF9UTkpqdnpiR1owaVgxS004OGJQc0xaWmxhRllzOC1DRUdhRjRrVEJuaEd1cHF1VGtoaDhFaTZlLVR6QzlUQWowd0RnSUw3ZlRRTDJEMUxyUWNfaHBxVzc3QUE2Q1lueUg0dlhORlBTZ090MWV5TGl4QWVpZGZEOVJuMng1MnlFcGRaOGJiNmJhOXZWeVNlTE5qbFE?oc=5)
+
+2026-12-04
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMinwFBVV95cUxPUlZtVF9UTkpqdnpiR1owaVgxS004OGJQc0xaWmxhRllzOC1DRUdhRjRrVEJuaEd1cHF1VGtoaDhFaTZlLVR6QzlUQWowd0RnSUw3ZlRRTDJEMUxyUWNfaHBxVzc3QUE2Q1lueUg0dlhORlBTZ090MWV5TGl4QWVpZGZEOVJuMng1MnlFcGRaOGJiNmJhOXZWeVNlTE5qbFE?oc=5)
+
+---
 
 ### [End Brain Cancer Initiative Releases Caregiver Education Videos Featuring How to Support When Cognitive Changes Happen](https://news.google.com/rss/articles/CBMigAJBVV95cUxNQ3RUU2NCaUR0MGJtemtBNUNlcmR2bXdRNUZMQWgtRzg2LVVLT1ZReFVzc1VfLUxfVnUycFRpQ1d5YXd0Tm0xNHUzRDVjMnFNbS1weGVWNVBQYlJTcWo1MXY3YVhuX1dnSXJSVlg0d1hKaFE3VXRJLS1NQjg0VHVBVXVVbXN1cEFQUXEyUzYyUUprMm4zV1VnYnl6NGNsZmcyWFE3Xzd5c1BoYnUybG95SWNmVEtEZk5KdkpTVnkzaW5KLVA5V2ZKTVUzMlBpdmRFbWk1MW9idnlKWDdfMWNZcWxQY0hzT1BxLTNvX21UYmdXbkhoblB5MEVfZTJqZF9R?oc=5)
 
