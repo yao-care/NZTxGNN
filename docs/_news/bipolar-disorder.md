@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "bipolar disorder News"
+title: "bipolar (bipolar disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bipolar disorder. 2 articles, 1 related drugs."
+description: "Health news about bipolar (bipolar disorder). 3 articles, 1 related drugs."
 permalink: /news/bipolar-disorder/
 last_modified_at: 2026-12-04
 ---
 
-# bipolar disorder News
+# bipolar (bipolar disorder) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about bipolar disorder?">
-<strong>bipolar disorder</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about bipolar (bipolar disorder)?">
+<strong>bipolar (bipolar disorder)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “bipolar disorder” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “bipolar” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “bipolar disorder” an
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
 
 ### [Case report describes paraneoplastic encephalitis mimicking bipolar disorder after vulvar cancer](https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmlpMVlBcEJxQmh0UkdVbGRUeWdZa2x5cHpDN21BRWpIY0l6VWNLTm5MRTFaTjlZeHdCVUV2a3lZeVgtMU9QV200ZWtQUEpDbXpkRU4xeFNBSElIRXM3WkNvb202X2Rnbmc4cG5fd2RRSVBvN0VLTk5ld0RRbzU3R3ZPQVV0cXRuZUxIV0thWHJPLXg4TGVSQmI2dEhobko4LVQ4QkN4WXRQRkN2b0pMMldib0V2N2dyeFdmbENR?oc=5)
 
 2026-12-02
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmlpMVlBcEJxQmh0UkdVbGRUeWdZa2x5cHpDN21BRWpIY0l6VWNLTm5MRTFaTjlZeHdCVUV2a3lZeVgtMU9QV200ZWtQUEpDbXpkRU4xeFNBSElIRXM3WkNvb202X2Rnbmc4cG5fd2RRSVBvN0VLTk5ld0RRbzU3R3ZPQVV0cXRuZUxIV0thWHJPLXg4TGVSQmI2dEhobko4LVQ4QkN4WXRQRkN2b0pMMldib0V2N2dyeFdmbENR?oc=5)
+
+---
+
+### [Bipolar-Schizophrenic Woman Reported Missing Out Of Lindenwold: Authorities](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcGdVZUFMSGpWSTZaQUNRQ21sRkhQbWdoYlBRZ2pvMG1YQ0FLSk1PZV9aSVdTTFY3Qm5aOUV5UThKUkdDVHpMRTl0b2lYRTJFTHdGQUgyMHR1eUk2eHAtMTJzRjdJSGhxQ1dqQ0RyT19FdXhDd3RkRGNEVVUtWDB4Ri1hZm9PYmFnT3NHdkc0UWxjNkJEODBzRngzTEs2aEZKZmxiRFlVM0tBXzTSAdABQVVfeXFMUC1FNGk4Z04ta1JIMlBDYXZTY1BpLW9jWXdKY2RuMXJWYTB3ZS1BVW1oS1lzcEZ5LWRYX2ZpODZhTzlMcjFFdVh6aWFvWXI0LTdqcElYRzdPMFg0UGo4LWpVVUpQZzlfS29WTmNDSE1Nb1B2Unl4UUpod3BiYnRiTjVhTnk4TXJmR1UwYjR3MkpaaWUxYUVlNzYxSDV5XzVMWml1bXltM1RlSWlvbVJVNEEwM29ocHEtaUhMZVdjREVUNlFnbWZwbGZUYVhheERfSQ?oc=5)
+
+2026-12-01
+
+Source: [Patch](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcGdVZUFMSGpWSTZaQUNRQ21sRkhQbWdoYlBRZ2pvMG1YQ0FLSk1PZV9aSVdTTFY3Qm5aOUV5UThKUkdDVHpMRTl0b2lYRTJFTHdGQUgyMHR1eUk2eHAtMTJzRjdJSGhxQ1dqQ0RyT19FdXhDd3RkRGNEVVUtWDB4Ri1hZm9PYmFnT3NHdkc0UWxjNkJEODBzRngzTEs2aEZKZmxiRFlVM0tBXzTSAdABQVVfeXFMUC1FNGk4Z04ta1JIMlBDYXZTY1BpLW9jWXdKY2RuMXJWYTB3ZS1BVW1oS1lzcEZ5LWRYX2ZpODZhTzlMcjFFdVh6aWFvWXI0LTdqcElYRzdPMFg0UGo4LWpVVUpQZzlfS29WTmNDSE1Nb1B2Unl4UUpod3BiYnRiTjVhTnk4TXJmR1UwYjR3MkpaaWUxYUVlNzYxSDV5XzVMWml1bXltM1RlSWlvbVJVNEEwM29ocHEtaUhMZVdjREVUNlFnbWZwbGZUYVhheERfSQ?oc=5)
 
 ---
 

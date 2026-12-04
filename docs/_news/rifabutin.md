@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Rifabutin?">
-<strong>Rifabutin</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Rifabutin</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Rifabutin with the latest he
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>HIV infectious disease</li>
 <li>multiple endocrine neoplasia</li>
-<li>sclerosing cholangitis</li>
+<li class="indication-matched">sclerosing cholangitis<span class="indication-tag">📰 sclerosing cholangitis</span></li>
 <li>neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter</li>
 <li class="indication-matched">conjunctivitis<span class="indication-tag">📰 conjunctivitis</span></li>
 <li class="indication-matched">leprosy<span class="indication-tag">📰 leprosy</span></li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Rifabutin with the latest he
 <p><a href="{{ '/drugs/rifabutin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Primary Sclerosing Cholangitis (PSC) Market to Reach US$987.26](https://news.google.com/rss/articles/CBMinAFBVV95cUxQRUxOem9IUWFtckNDZHZ5MTVKa29GbUdsZHJTa3kyY016RkVGRlUxem1xQTRLLXJ0cVkxTFBSUVdEUEM0ZWxQUTM5VktyQ1RraEtlZS1CZmRrYUxqN0NMOWt1T3RRZjlLa0xyRmswTjBIWW5YTVBGMG1DVHM1TTVqXzhkZVcxSXd5Tm9pWVVKVkZ3R19sV25TRTA0ZDI?oc=5)
+
+2026-12-04 <span class="news-indication-tag">sclerosing cholangitis</span>
+
+<span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQRUxOem9IUWFtckNDZHZ5MTVKa29GbUdsZHJTa3kyY016RkVGRlUxem1xQTRLLXJ0cVkxTFBSUVdEUEM0ZWxQUTM5VktyQ1RraEtlZS1CZmRrYUxqN0NMOWt1T3RRZjlLa0xyRmswTjBIWW5YTVBGMG1DVHM1TTVqXzhkZVcxSXd5Tm9pWVVKVkZ3R19sV25TRTA0ZDI?oc=5)
+
+---
 
 ### [Mistaking it for common dermatitis, the man contracted leprosy for two years.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQWxfNUxXcjMybTFlRUhrdHMwMzF1TlR1dENkQzlQSktuMFFPenpicW9NSlREcEptX3RMME5hWU9yTXB0SER1b09uZ0JBMUxCdkdlaTRCWEVFYm9mSXZVSE1YMzlVX3ctUFAzRUItZ1dnQlhUdWl6eVgzTGVmaEZvRHVYYkpQcXNWbWlZX0lFZGRMXzcwVl9n?oc=5)
 

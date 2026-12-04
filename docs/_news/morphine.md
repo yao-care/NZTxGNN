@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Morphine?">
-<strong>Morphine</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Morphine</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Morphine with the latest hea
 <li>myofascial pain syndrome</li>
 <li>manic bipolar affective disorder</li>
 <li>Tourette syndrome</li>
-<li>restless legs syndrome</li>
+<li class="indication-matched">restless legs syndrome<span class="indication-tag">📰 restless legs</span></li>
 <li>attention deficit hyperactivity disorder, inattentive type</li>
 <li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
 <li>trichotillomania</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Morphine with the latest hea
 <p><a href="{{ '/drugs/morphine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (4)
 
 ### [A Common Presentation With an Uncommon Twist in a Neonate: A Case Report of Acquired Methemoglobinemia](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQW9ZSXZMUDJYalJvVmFJWm9WOTdOTlFhMUJfNTJHUDY3TTExXzVxOWhKRWJCUHhPVmVHOFVjM0I5STZWR1hpcGNBVmYxc19CZDc2N2l6QWc1NVhFeDVUR0R2bWlVUE5LUk1uNVExREttM1hJXzRVWVcyTWF6N3NkeXFyZmZHalkxT3Y0WlpaTFU3SFRMT2hPdzVvdUR0aWFMVkt5RWU3Rkx3YzAxX3dOc09pc1JkaGNxWExnel9GbHVzb2lBVEVVZ2k3bXU2ZVF4aXoyU19sTQ?oc=5)
 
@@ -51,6 +51,26 @@ This page combines the AI-predicted indications for Morphine with the latest hea
 <span class="news-basis">Link: “methemoglobinemia” → predicted indication “methemoglobinemia” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQW9ZSXZMUDJYalJvVmFJWm9WOTdOTlFhMUJfNTJHUDY3TTExXzVxOWhKRWJCUHhPVmVHOFVjM0I5STZWR1hpcGNBVmYxc19CZDc2N2l6QWc1NVhFeDVUR0R2bWlVUE5LUk1uNVExREttM1hJXzRVWVcyTWF6N3NkeXFyZmZHalkxT3Y0WlpaTFU3SFRMT2hPdzVvdUR0aWFMVkt5RWU3Rkx3YzAxX3dOc09pc1JkaGNxWExnel9GbHVzb2lBVEVVZ2k3bXU2ZVF4aXoyU19sTQ?oc=5)
+
+---
+
+### [RLStop, founded by a man who has lived with restless legs since 16, opens its website to Spanish speaking customers - WBOC TV](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQVlEybjNkbm9vOXI1Rk5BVUVFNHAweVdNamdfMDJ1Y3RrQVdpcVBFMUJ6ckhhMVRfUlkzWGExM0p1XzV4WmRadWpiRWN2Q0hSQVhGbkE4VVEyXzlVOHR2WDBRMzBlUjhoTFNERkczSlB4ZmNrX1piZ3NrUWMxM1lDdTZhQTlqYkZyMEdJOFBFbTZ0Q19CUUtGWjNnLW9WT1FnOVNkVUIxRlo4RFlkSk5lLVg3U2JoWGhiaElZUEtscC10QzBMSGRjSm9MNGNSNlp1bVNDbjhCUmpiWlZVamc0N3hnT1pZNERKVEhBVXpiang5enpMcm9WNmFVSDhfUmlBZnFBekFjZzg?oc=5)
+
+2026-11-30 <span class="news-indication-tag">restless legs</span>
+
+<span class="news-basis">Link: “restless legs” → predicted indication “restless legs syndrome” (L5)</span>
+
+Source: [WBOC TV](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQVlEybjNkbm9vOXI1Rk5BVUVFNHAweVdNamdfMDJ1Y3RrQVdpcVBFMUJ6ckhhMVRfUlkzWGExM0p1XzV4WmRadWpiRWN2Q0hSQVhGbkE4VVEyXzlVOHR2WDBRMzBlUjhoTFNERkczSlB4ZmNrX1piZ3NrUWMxM1lDdTZhQTlqYkZyMEdJOFBFbTZ0Q19CUUtGWjNnLW9WT1FnOVNkVUIxRlo4RFlkSk5lLVg3U2JoWGhiaElZUEtscC10QzBMSGRjSm9MNGNSNlp1bVNDbjhCUmpiWlZVamc0N3hnT1pZNERKVEhBVXpiang5enpMcm9WNmFVSDhfUmlBZnFBekFjZzg?oc=5)
+
+---
+
+### [Founder who has lived with restless legs since age 16 releases RLStrap, an adjustable foot wrap worn in bed](https://news.google.com/rss/articles/CBMinwFBVV95cUxQX2RNczlXSHhQMU5SY3N0YkZnMWJ0N1RqTXZUWXRneWdUTFlKcTBma2FQV1V1VlByVmFWMVVZYlBUQnE0ZTJyQVJzc3A2N1o3WlhnZXVrSllXR0ZsUzhaZXlxMFNsZEdzclI5SWswUkpTVDZuakxSa3VodG1ZQks1Nm9nbmhmYmpIMWJlN3dOMDJRYzFDMTRGZnc0N3hyQXM?oc=5)
+
+2026-11-30 <span class="news-indication-tag">restless legs</span>
+
+<span class="news-basis">Link: “restless legs” → predicted indication “restless legs syndrome” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQX2RNczlXSHhQMU5SY3N0YkZnMWJ0N1RqTXZUWXRneWdUTFlKcTBma2FQV1V1VlByVmFWMVVZYlBUQnE0ZTJyQVJzc3A2N1o3WlhnZXVrSllXR0ZsUzhaZXlxMFNsZEdzclI5SWswUkpTVDZuakxSa3VodG1ZQks1Nm9nbmhmYmpIMWJlN3dOMDJRYzFDMTRGZnc0N3hyQXM?oc=5)
 
 ---
 

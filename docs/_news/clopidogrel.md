@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Clopidogrel?">
-<strong>Clopidogrel</strong> currently has <strong>2 news articles</strong>, with 7 predicted indications.
+<strong>Clopidogrel</strong> currently has <strong>3 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,13 +33,23 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 <li>tendinitis</li>
 <li>myositis fibrosa</li>
 <li>idiopathic granulomatous myositis</li>
-<li>rheumatoid arthritis</li>
+<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Gilead and Eisai update on Jyseleca development in rheumatoid arthritis - The Pharma Letter](https://news.google.com/rss/articles/CBMitgFBVV95cUxPejVWeHYxMEVkRXRhZUFHVWZUektOYkxnejBxOTNreGktN1dnTnlpemdQaU9ocUx1eVAtcjZBSXg0U1lERXVIQmlQSFlYU0ZxNHE0TWk4djJ1OFJTakFTSjJVazhtRVVNb1A3dGtDOUs0NUhYTTdPWHNrMF9kMjBjU0lOa01TajEwNXA3Qmdxb0RuUUFaRUk2TXRVQnJ2QXdRekFzb0lUeFVzUnZmb1RyVENUODVMQQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMitgFBVV95cUxPejVWeHYxMEVkRXRhZUFHVWZUektOYkxnejBxOTNreGktN1dnTnlpemdQaU9ocUx1eVAtcjZBSXg0U1lERXVIQmlQSFlYU0ZxNHE0TWk4djJ1OFJTakFTSjJVazhtRVVNb1A3dGtDOUs0NUhYTTdPWHNrMF9kMjBjU0lOa01TajEwNXA3Qmdxb0RuUUFaRUk2TXRVQnJ2QXdRekFzb0lUeFVzUnZmb1RyVENUODVMQQ?oc=5)
+
+---
 
 ### [Groundbreaking PolyU research uncovers vascular mechanism behind osteoarthritis, opening up new therapeutic targets - The National Tribune](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQelZ0R0xuZjRjUktJd2FEMGJCOWNybWR4d2Y5Wk4xamxYT0l1bmNIWW9OWm9WLVVjRW9fX3hYajl1WHZJcU1VdWpSbko1Y3MxRmkwMzNjZG9PVzBacmF2TVpMOG9WdktGRlg0X29acHl5UjRrOGVNSkRrcXBOS1VSeDdjR2lpYm9RZDl4M0pYSjgyUFVyVmFBbHZHU19LRlRTME5VbzUya0F0S1hCYjBEb2h5Wkl3Z0I5TkRUMGFUQV9Td0dUN2Z0OFdjSnF0UTRUbDhJOWYwR0pXT3ZCdXFvVWx4RU0?oc=5)
 

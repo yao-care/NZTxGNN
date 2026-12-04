@@ -1,0 +1,46 @@
+---
+layout: default
+title: "salmonella poisoning (salmonellosis) News"
+parent: Health News
+nav_exclude: true
+description: "Health news about salmonella poisoning (salmonellosis). 1 articles, 1 related drugs."
+permalink: /news/salmonellosis/
+last_modified_at: 2026-12-04
+---
+
+# salmonella poisoning (salmonellosis) News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about salmonella poisoning (salmonellosis)?">
+<strong>salmonella poisoning (salmonellosis)</strong> currently has <strong>1 news articles</strong> and 1 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “salmonella poisoning” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
+<ul>
+<li><a href="{{ '/drugs/vancomycin/' | relative_url }}">Vancomycin</a></li>
+</ul>
+</div>
+
+## Related News (1)
+
+### [FDA upgrades recall of 19 million eggs to highest risk level for Salmonella poisoning](https://news.google.com/rss/articles/CBMi6gJBVV95cUxPSTJBSjJ0Y3E2Z2lXMkx4NUZ5T0l3SGdyZG1lbll6bjFyYXczaVN0UWpNejNwTDgzMlh0VDlMQmFsZUlOZ1JkcUVKa1BrS0trQllLem1VQm1rekNfcktqT1BGMHNLeXpwcXpsOVR6R3JwZ3ZyYmRLSENGdjJCTjVkYkdQQjEwdHJxbk9tSG0wekpITC01UmxldklMZlpORkU2Vnczb01pRmJGVDdrVGZyVVp3MjlBdGxtWmxxeXpIQjRCaFRjVm1NNlNyTlZhcU5SV1U0c2Nrd19zNndvWHV5ZGozNWlVUkt0RWtQckhZeXEtZGRpWmJCNTczTGFzQVJvY2JGZHhjZEQzS2lseFBEYkI2NWtwTEJoVWdZemQ3WEhxbFFiOWFCRWFxN0I4WFRGeUtqQUt4TVBGc2RoQ1FybDJoRGZDSnczcXJlbEZWVmcxbUxsZ2VOaFpwVUxCdWdUN2NieG5qV0VuQQ?oc=5)
+
+2026-12-02
+
+Source: [mynbc15.com](https://news.google.com/rss/articles/CBMi6gJBVV95cUxPSTJBSjJ0Y3E2Z2lXMkx4NUZ5T0l3SGdyZG1lbll6bjFyYXczaVN0UWpNejNwTDgzMlh0VDlMQmFsZUlOZ1JkcUVKa1BrS0trQllLem1VQm1rekNfcktqT1BGMHNLeXpwcXpsOVR6R3JwZ3ZyYmRLSENGdjJCTjVkYkdQQjEwdHJxbk9tSG0wekpITC01UmxldklMZlpORkU2Vnczb01pRmJGVDdrVGZyVVp3MjlBdGxtWmxxeXpIQjRCaFRjVm1NNlNyTlZhcU5SV1U0c2Nrd19zNndvWHV5ZGozNWlVUkt0RWtQckhZeXEtZGRpWmJCNTczTGFzQVJvY2JGZHhjZEQzS2lseFBEYkI2NWtwTEJoVWdZemQ3WEhxbFFiOWFCRWFxN0I4WFRGeUtqQUt4TVBGc2RoQ1FybDJoRGZDSnczcXJlbEZWVmcxbUxsZ2VOaFpwVUxCdWdUN2NieG5qV0VuQQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

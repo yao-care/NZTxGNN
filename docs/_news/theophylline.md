@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>2 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>3 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Specialists Taking Over as Medical Home for Kids With Asthma - MedPage Today](https://news.google.com/rss/articles/CBMiY0FVX3lxTFAzWVNMRm5CQWZGcWl5cUFHWGlpbWlwVjNtRnJiX0JiNDdRaVVsLVZIVk1CWnl3VEhGOG94eUFtVzNuMVhpWGpTNlI4VWZyZ1dQdHdJbFJyTllOdXV0RW8wWElNdw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMiY0FVX3lxTFAzWVNMRm5CQWZGcWl5cUFHWGlpbWlwVjNtRnJiX0JiNDdRaVVsLVZIVk1CWnl3VEhGOG94eUFtVzNuMVhpWGpTNlI4VWZyZ1dQdHdJbFJyTllOdXV0RW8wWElNdw?oc=5)
+
+---
 
 ### [What's Going Around in Metro Detroit: Influenza, COVID, asthma flare-ups - ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBMivwFBVV95cUxOWHo0UHQtVHg2OHJKUGljRFVqTWhCTEFEU09ZZ1pfS2ppc3dWdmgyNkNwLWZTX3hac1dHZThDUzcwajIxc1dnMjNCVGJFTzY3V1NXcVpKRmxsM1JaMzQ4MFJ0VTFnRUtieVoxVEhpVWRaenlxNzA3aVRFOVAyd3RQZkJHUHN4c3lIREZQTW5VQWszMDNvOWotMGJxNWlIX0pCY0dnU2VEVWs2TDJ6NUhMdVJuUkFJS085U2I2eDdMTQ?oc=5)
 
