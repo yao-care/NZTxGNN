@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Methotrexate. 7 predicted indications."
 permalink: /news/methotrexate/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Methotrexate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Methotrexate?">
-<strong>Methotrexate</strong> currently has <strong>13 news articles</strong>, with 7 predicted indications.
+<strong>Methotrexate</strong> currently has <strong>36 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,117 @@ This page combines the AI-predicted indications for Methotrexate with the latest
 <p><a href="{{ '/drugs/methotrexate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (36)
+
+### [End Brain Cancer Initiative Releases Caregiver Education Videos Featuring How to Support When Cognitive Changes Happen](https://news.google.com/rss/articles/CBMigAJBVV95cUxNQ3RUU2NCaUR0MGJtemtBNUNlcmR2bXdRNUZMQWgtRzg2LVVLT1ZReFVzc1VfLUxfVnUycFRpQ1d5YXd0Tm0xNHUzRDVjMnFNbS1weGVWNVBQYlJTcWo1MXY3YVhuX1dnSXJSVlg0d1hKaFE3VXRJLS1NQjg0VHVBVXVVbXN1cEFQUXEyUzYyUUprMm4zV1VnYnl6NGNsZmcyWFE3Xzd5c1BoYnUybG95SWNmVEtEZk5KdkpTVnkzaW5KLVA5V2ZKTVUzMlBpdmRFbWk1MW9idnlKWDdfMWNZcWxQY0hzT1BxLTNvX21UYmdXbkhoblB5MEVfZTJqZF9R?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L2)</span>
+
+Source: [IndyStar](https://news.google.com/rss/articles/CBMigAJBVV95cUxNQ3RUU2NCaUR0MGJtemtBNUNlcmR2bXdRNUZMQWgtRzg2LVVLT1ZReFVzc1VfLUxfVnUycFRpQ1d5YXd0Tm0xNHUzRDVjMnFNbS1weGVWNVBQYlJTcWo1MXY3YVhuX1dnSXJSVlg0d1hKaFE3VXRJLS1NQjg0VHVBVXVVbXN1cEFQUXEyUzYyUUprMm4zV1VnYnl6NGNsZmcyWFE3Xzd5c1BoYnUybG95SWNmVEtEZk5KdkpTVnkzaW5KLVA5V2ZKTVUzMlBpdmRFbWk1MW9idnlKWDdfMWNZcWxQY0hzT1BxLTNvX21UYmdXbkhoblB5MEVfZTJqZF9R?oc=5)
+
+---
+
+### [NPR’s Diane Rehm planning assisted suicide after cancer diagnosis - WORLD News Group](https://news.google.com/rss/articles/CBMinAFBVV95cUxOODFjMUtJT0cwUGtkaW5wYmRPUGVzeVQ5NnBmLXd2U2M2U3REUVljMVJVU1NkRzBhRTlVNFhaM1BkMzNIem1zTjRvXzBVcXk0MVd5Q1VLdWY2UE54OTZLdWF1dENUNWJ6UVJMRTR4VzVtd0h5SWlLdWxFSGdzVjFMYVpqVHAtMnpYdUFBVGQzbFZJaDB3MjNOUHRTV2o?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L2)</span>
+
+Source: [WORLD News Group](https://news.google.com/rss/articles/CBMinAFBVV95cUxOODFjMUtJT0cwUGtkaW5wYmRPUGVzeVQ5NnBmLXd2U2M2U3REUVljMVJVU1NkRzBhRTlVNFhaM1BkMzNIem1zTjRvXzBVcXk0MVd5Q1VLdWY2UE54OTZLdWF1dENUNWJ6UVJMRTR4VzVtd0h5SWlLdWxFSGdzVjFMYVpqVHAtMnpYdUFBVGQzbFZJaDB3MjNOUHRTV2o?oc=5)
+
+---
+
+### [NPR Host Diane Rehm Reveals Plans for Medically Assisted Death Following Cancer Diagnosis](https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0dlBfZnhMM3NIUmhVNDNQNG1XQWFpQU4tdUsxSEVtaHZQNk95YVBPMUQtZFI1cnZBX0RUVUhGVXV6SXlnbC1UaUFteXROaU1xdXRzSjJoYWlRZVJicHpDeU9Hd2owZw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L2)</span>
+
+Source: [IMDb](https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0dlBfZnhMM3NIUmhVNDNQNG1XQWFpQU4tdUsxSEVtaHZQNk95YVBPMUQtZFI1cnZBX0RUVUhGVXV6SXlnbC1UaUFteXROaU1xdXRzSjJoYWlRZVJicHpDeU9Hd2owZw?oc=5) · [Variety](https://news.google.com/rss/articles/CBMinAFBVV95cUxQT2lQRXJlREpSckV6VjQxNGQxWFJ4MHBUTGpjajU3VDVVMW43cUEwb0JzRkIyd1J6VUZBOVdnRzhodGlmZWFEVGJ2TVJTTUlVeWRocUxuT19Uek9uU3plVDBMSExlWHN4MlgzUXhTOTVkWTczSTF0d01MZ2dzV0NhVzZDaWZ3eUFGSXM2OVlJekluY2RuXzRyOXB2U2Q?oc=5)
+
+---
+
+### [Crew Studies Medicine for New Muscle and Cancer Treatments, Insights - NASA (.gov)](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ2dpTHNqbkMtTmFkS0VpMVppU29PNG1sWE1xU0RGM0NON0hNNlZBYVI3THExZUp4ZXUyN09uRXRQT3h4UnZZQVBOcWY0cEVYeXF0VFQxUkdHSnItaVlLQWs3RXFxWWEzd251U1ZjY2dzbnc4Y3VGWkgwVWt6c1BGRlZRUTFCVjRHaUVvY3dLQ3luak1rb19MaTlHLTdoT3lxVnRvOEhRVHdOTTVJbVE3UldqTzlxajVqanVV?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L2)</span>
+
+Source: [NASA (.gov)](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ2dpTHNqbkMtTmFkS0VpMVppU29PNG1sWE1xU0RGM0NON0hNNlZBYVI3THExZUp4ZXUyN09uRXRQT3h4UnZZQVBOcWY0cEVYeXF0VFQxUkdHSnItaVlLQWs3RXFxWWEzd251U1ZjY2dzbnc4Y3VGWkgwVWt6c1BGRlZRUTFCVjRHaUVvY3dLQ3luak1rb19MaTlHLTdoT3lxVnRvOEhRVHdOTTVJbVE3UldqTzlxajVqanVV?oc=5)
+
+---
+
+### [FDA Approves First Therapy for Primary CNS Lymphoma - Oncology News Central](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRVlkSHhOaHRQMWFkMnJ4MUFUeUJqRUhzR2tJNGdDT05aNlk3aE1CY0VLUXh6VEpPWEhGTVFLN0tISUlCR0xCVktVd3k2Mlg0Y1FBVmFkeTRraFJiSmZfTEZUYmV0Snp2R0xna1NLeEhHSmxINHF5R1lrR2luTUVfLUFlck5PYm5CNjJwUDUya1J5MHBFaEFhLVNJS3drNU0?oc=5)
+
+2026-12-03 <span class="news-indication-tag">oncology</span>
+
+<span class="news-basis">Link: “oncology” → predicted indication “Hodgkins lymphoma” (L2)</span>
+
+Source: [Oncology News Central](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRVlkSHhOaHRQMWFkMnJ4MUFUeUJqRUhzR2tJNGdDT05aNlk3aE1CY0VLUXh6VEpPWEhGTVFLN0tISUlCR0xCVktVd3k2Mlg0Y1FBVmFkeTRraFJiSmZfTEZUYmV0Snp2R0xna1NLeEhHSmxINHF5R1lrR2luTUVfLUFlck5PYm5CNjJwUDUya1J5MHBFaEFhLVNJS3drNU0?oc=5)
+
+---
+
+### [Molecular imaging opens up new possibilities for renal cell carcinoma with personalized care - Medical Xpress](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWDNUTnNxMmtUMXBQYlBackxRSXZtd2h2ci1ZRmZYYko5MUhHcGJZOUtEdGFCUlJmTWFBUE5ERmdoV1ZteGhuU3lGWk9qMUNmamt4bGZxdm5JMURxSDRJMWRjMXhxWTllYVBkcy1qMk1QTXAtRmVhblhpcHRFNEFRR0l4bUNXeThwdEtnd2dqTQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">carcinoma</span>
+
+<span class="news-basis">Link: “carcinoma” → predicted indication “Hodgkins lymphoma” (L2)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWDNUTnNxMmtUMXBQYlBackxRSXZtd2h2ci1ZRmZYYko5MUhHcGJZOUtEdGFCUlJmTWFBUE5ERmdoV1ZteGhuU3lGWk9qMUNmamt4bGZxdm5JMURxSDRJMWRjMXhxWTllYVBkcy1qMk1QTXAtRmVhblhpcHRFNEFRR0l4bUNXeThwdEtnd2dqTQ?oc=5)
+
+---
+
+### [Former NPR Host Diane Rehm Plans to Her End Life Via Assisted Suicide After Terminal Cancer Diagnosis - Us Weekly](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSjBGaXh0aHlZeDlIdFRYYzNiNlFnb2NWTkQyOWN2SmZnRjJOSjM4UWhqQTZPQWRFQU9YeXZmU01fQVdPVTF6Rm50NHJHdEp2Y0xrV183Z2Jmc09QR3liUWgtWmJYemEwaGRRdk80Z0VmU1VZNjdtYS0xZ0lpcFhLelNVQmpSdG1oS3piTUNxUWVKRlNKV3dCSUlmYkwtdUFmME5CM18tNzVNOHotdEE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L2)</span>
+
+Source: [Us Weekly](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSjBGaXh0aHlZeDlIdFRYYzNiNlFnb2NWTkQyOWN2SmZnRjJOSjM4UWhqQTZPQWRFQU9YeXZmU01fQVdPVTF6Rm50NHJHdEp2Y0xrV183Z2Jmc09QR3liUWgtWmJYemEwaGRRdk80Z0VmU1VZNjdtYS0xZ0lpcFhLelNVQmpSdG1oS3piTUNxUWVKRlNKV3dCSUlmYkwtdUFmME5CM18tNzVNOHotdEE?oc=5)
+
+---
+
+### [Biochemists find new ways to disrupt aggressive prostate cancer - Medical Xpress](https://news.google.com/rss/articles/CBMikgFBVV95cUxOUmJxT3NMMlg5Qk5pdFdYS3ZLOFBjRjFONUxUSzdZckkwVE00MUZaRmhBTS1sMGFDTDFBWkl5LUpUcUJocElfX3Q2Yl9aOTlYQy1IaUtCWnZtMUpHWnhmWWhQNkhRa1NPTTV5QUFleWtnSjdQcUZreW5TSDN4Y3JUeDE0UC1ZbVY4R2hqSGstMDZtdw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L2)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMikgFBVV95cUxOUmJxT3NMMlg5Qk5pdFdYS3ZLOFBjRjFONUxUSzdZckkwVE00MUZaRmhBTS1sMGFDTDFBWkl5LUpUcUJocElfX3Q2Yl9aOTlYQy1IaUtCWnZtMUpHWnhmWWhQNkhRa1NPTTV5QUFleWtnSjdQcUZreW5TSDN4Y3JUeDE0UC1ZbVY4R2hqSGstMDZtdw?oc=5)
+
+---
+
+### [Study finds biological sex can influence how cancer evades the immune system - Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxQM2dnZkQzVGpQZUFOWmlmbUdCQkQ0RERTQmF1Z0lsN00zQjBxVHVMYXRMSmhnb0hQRkt4M1p5a2pxcGFGZmtYeTR1RlVBZWdDcWxpeWV2UHRsSlBvcXZvTzlWbjhBZEVVNTdsOFo0WVZrNU8tSlBtYnBLdngtQjRGQ0pjNkNHUQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L2)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxQM2dnZkQzVGpQZUFOWmlmbUdCQkQ0RERTQmF1Z0lsN00zQjBxVHVMYXRMSmhnb0hQRkt4M1p5a2pxcGFGZmtYeTR1RlVBZWdDcWxpeWV2UHRsSlBvcXZvTzlWbjhBZEVVNTdsOFo0WVZrNU8tSlBtYnBLdngtQjRGQ0pjNkNHUQ?oc=5)
+
+---
+
+### [Longtime NPR host Diane Rehm to be euthanized in DC after cancer diagnosis - The Post Millennial](https://news.google.com/rss/articles/CBMisgFBVV95cUxOdE1MV3NSUVlLa2NtWVRHSUVzWVZIR1E0TDlRWnJZYmtKQ0dEaG9tcDg5RlBTa010M3JLZ2hmajFmZ3E3VGRHZFRFNC1sT21uS1FzQnVfT1VPYW5VUzZMd1lSMVZFRG15c1Y1UHJEdTl6VGR6bFFzN0pMbDNuNlozNFhtZ21GMUN2bV9jMWNMOWFtdFVJTy1SRm9HNjlmSlhNMEpxSEFWbk1aS2VfTU9TMFJR?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L2)</span>
+
+Source: [The Post Millennial](https://news.google.com/rss/articles/CBMisgFBVV95cUxOdE1MV3NSUVlLa2NtWVRHSUVzWVZIR1E0TDlRWnJZYmtKQ0dEaG9tcDg5RlBTa010M3JLZ2hmajFmZ3E3VGRHZFRFNC1sT21uS1FzQnVfT1VPYW5VUzZMd1lSMVZFRG15c1Y1UHJEdTl6VGR6bFFzN0pMbDNuNlozNFhtZ21GMUN2bV9jMWNMOWFtdFVJTy1SRm9HNjlmSlhNMEpxSEFWbk1aS2VfTU9TMFJR?oc=5)
+
+---
+
+### [DEVILDRIVER Frontman DEZ FAFARA Clarifies Non-Cancerous Salivary Gland Tumor Diagnosis, Opens Up About Near-Death Long COVID Battle](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNb2htcDlvLXNQREtSUnBQR3lvVENybzR6dnlfSkFqNDZBSjlTQk9LRHJPdC1XVk9pYkdnbEI3Y2YzLVVzN2g0bXMtNVNoMFlzSkQ5MGNQa2h6dUxHa1JOS2RENHFTUjc2UlBGUVQzSE53c2toRVFhU0FGNGVpZXVlVmY2bi1XWmZRMVFhbzY1eGYtVHhJelZyQ21zMmtuX0gzSUhjUFpmdTVXZURoV1Y5aWE2My13U1d4RWUzRmRwMlBCbHJVQjBMVUI4bEJOajZNY1NBSkxvQXZ4M2JlaWJWSGhCOUtLNllOVGJyV1R5NXVjZw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “Hodgkins lymphoma” (L2)</span>
+
+Source: [BLABBERMOUTH.NET](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNb2htcDlvLXNQREtSUnBQR3lvVENybzR6dnlfSkFqNDZBSjlTQk9LRHJPdC1XVk9pYkdnbEI3Y2YzLVVzN2g0bXMtNVNoMFlzSkQ5MGNQa2h6dUxHa1JOS2RENHFTUjc2UlBGUVQzSE53c2toRVFhU0FGNGVpZXVlVmY2bi1XWmZRMVFhbzY1eGYtVHhJelZyQ21zMmtuX0gzSUhjUFpmdTVXZURoV1Y5aWE2My13U1d4RWUzRmRwMlBCbHJVQjBMVUI4bEJOajZNY1NBSkxvQXZ4M2JlaWJWSGhCOUtLNllOVGJyV1R5NXVjZw?oc=5)
+
+---
 
 ### [New pancreatic cancer medicine daraxonrasib to be covered by Italian health service](https://news.google.com/rss/articles/CBMijwJBVV95cUxNZ1phdmRYYjdpTXZfbHB0aTVCRGVQQk81ei0ySkV1UFZQcjUyT3AyblNYRmJzT1dOdjI4Y055ellscC1fQ3FjeE95OTZUdG1ka1laUjdab0RYd2lpQUNNRk51bDg5UVFTTkF4dmE1YTlWTG4za0RFSTljaEJuYmtSWFk4cDNucFdCU3dDWlNUc1A5aWVCNFVfeFJrMGlTeFdsVmxJc2dPM19FZFl6UWhvZkdzdmg3TWNsRVRWZ3ZjcDQ4bFB1cGlONUdsYVNSSUNkS0loUm9LNHV6amN5REgwSEpsR0h2TXZWZVVqaUNKYVNOcFRfTDQxMmROOVBBa3k5S2hPYkNvMV93eEFLai040gGUAkFVX3lxTE1TN3ZUM2Z3ZjFLVGpyMGF0NUhvY2JuYmJnWm1OVjRVcUZOS3I0X3ZJZV9DcmpBVDNGRXB6N3preF91eVNWY0N4NUlQd0ZxQWpkcFlMaGUwb2s1ckUxZVRKcTRKMFRWb0o0ZEd2bGJLSW1wQ0JYMnpkT1U5VmRna29xajZZSGxIV0EyTlExV1U3b2M1SnhSblFlT1hlYVJUdXE4ajU4aGRhYXVsVHdpWWZtRVlZSGVBc1BJSUhHb0VOeGdVSzBlaHFhSEM3T1A0R0kweElkXy1SWVNaZnRqZEN5V3RReTlVR1lkMjdka1NDYjZTTVJielUtTzNYVklmWnN2LXB4UDVoOTY2b29JSnNwVzB6eg?oc=5)
 
@@ -48,6 +158,36 @@ This page combines the AI-predicted indications for Methotrexate with the latest
 <span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L2)</span>
 
 Source: [ANSA](https://news.google.com/rss/articles/CBMijwJBVV95cUxNZ1phdmRYYjdpTXZfbHB0aTVCRGVQQk81ei0ySkV1UFZQcjUyT3AyblNYRmJzT1dOdjI4Y055ellscC1fQ3FjeE95OTZUdG1ka1laUjdab0RYd2lpQUNNRk51bDg5UVFTTkF4dmE1YTlWTG4za0RFSTljaEJuYmtSWFk4cDNucFdCU3dDWlNUc1A5aWVCNFVfeFJrMGlTeFdsVmxJc2dPM19FZFl6UWhvZkdzdmg3TWNsRVRWZ3ZjcDQ4bFB1cGlONUdsYVNSSUNkS0loUm9LNHV6amN5REgwSEpsR0h2TXZWZVVqaUNKYVNOcFRfTDQxMmROOVBBa3k5S2hPYkNvMV93eEFLai040gGUAkFVX3lxTE1TN3ZUM2Z3ZjFLVGpyMGF0NUhvY2JuYmJnWm1OVjRVcUZOS3I0X3ZJZV9DcmpBVDNGRXB6N3preF91eVNWY0N4NUlQd0ZxQWpkcFlMaGUwb2s1ckUxZVRKcTRKMFRWb0o0ZEd2bGJLSW1wQ0JYMnpkT1U5VmRna29xajZZSGxIV0EyTlExV1U3b2M1SnhSblFlT1hlYVJUdXE4ajU4aGRhYXVsVHdpWWZtRVlZSGVBc1BJSUhHb0VOeGdVSzBlaHFhSEM3T1A0R0kweElkXy1SWVNaZnRqZEN5V3RReTlVR1lkMjdka1NDYjZTTVJielUtTzNYVklmWnN2LXB4UDVoOTY2b29JSnNwVzB6eg?oc=5)
+
+---
+
+### [Longtime NPR host Diane Rehm shares plan to end life with medical assistance after cancer diagnosis - Page Six](https://news.google.com/rss/articles/CBMilgJBVV95cUxOWDNoUzZqSUlKaXhTZm5PZmpqVWdqeDBtNHB6blhRQ1QyMmtFOTVfZVV0ZUlZM05FX3llVkt0djdWcVUtSk92TW1JdS1ZRnJ5cUZRdjBtbzlDaG5SckQ0WkhTY21jbVI5Sk53dzEtcUVKemMyTEY1VXlFamg1MVRIeTFnUmhxMmtlVjk4V18zUlBIUDZqV0pSSndqQ05MVXhjZjY2aGhDZmdmTEQ2VUEzb1pESU5JM25kelROaTg0QTl6RGJSamtHbDB1UlZSZ0lRaWZGbVIxMXUtN1RaRlc3dkpzY04xdGZwTWctdlhENE5iSXY5TUZmY2VQck5zYU9NaWZubkhraWhMeGJWY1Vpak9MTHJ5dw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L2)</span>
+
+Source: [Page Six](https://news.google.com/rss/articles/CBMilgJBVV95cUxOWDNoUzZqSUlKaXhTZm5PZmpqVWdqeDBtNHB6blhRQ1QyMmtFOTVfZVV0ZUlZM05FX3llVkt0djdWcVUtSk92TW1JdS1ZRnJ5cUZRdjBtbzlDaG5SckQ0WkhTY21jbVI5Sk53dzEtcUVKemMyTEY1VXlFamg1MVRIeTFnUmhxMmtlVjk4V18zUlBIUDZqV0pSSndqQ05MVXhjZjY2aGhDZmdmTEQ2VUEzb1pESU5JM25kelROaTg0QTl6RGJSamtHbDB1UlZSZ0lRaWZGbVIxMXUtN1RaRlc3dkpzY04xdGZwTWctdlhENE5iSXY5TUZmY2VQck5zYU9NaWZubkhraWhMeGJWY1Vpak9MTHJ5dw?oc=5)
+
+---
+
+### [UNSW academics secure $8.6m to research pandemics, cancer and First Nations health - UNSW Sydney](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNkItQ0xRbHNUUkJ0Qllua1ZwcUdXS1dpZnIwYjJYQzZQVkdqOHcxenFFUVZRQ2ptRDFvTXh1b3NKQXBoZGRqci1xcWV5QktqMkZLV0p3RjNZYlkwblkyMjRWblRrSUtYTWE5eXpHbmU4YkctTXlHUDJBMnBtbHI0amFOdDlNa0dERjBmVDNTWXFYVUk4ZnpzQkZyQ2RPUldfM3hYaU1FWTZTdldJb29QWWxjMzFYdzlrSVlDMDlQVkY0QQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L2)</span>
+
+Source: [UNSW Sydney](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNkItQ0xRbHNUUkJ0Qllua1ZwcUdXS1dpZnIwYjJYQzZQVkdqOHcxenFFUVZRQ2ptRDFvTXh1b3NKQXBoZGRqci1xcWV5QktqMkZLV0p3RjNZYlkwblkyMjRWblRrSUtYTWE5eXpHbmU4YkctTXlHUDJBMnBtbHI0amFOdDlNa0dERjBmVDNTWXFYVUk4ZnpzQkZyQ2RPUldfM3hYaU1FWTZTdldJb29QWWxjMzFYdzlrSVlDMDlQVkY0QQ?oc=5)
+
+---
+
+### [Metastatic Colorectal Cancer Pipeline: Exploring Emerging Drugs, Clinical Progress, and Future Opportunities](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSFpGU2V6UTQ5OFVVeXYybndpWmNrTTV2anZ6SHNmNk1GWTVQaVBTd0FZZ2I2cmxTbkpxSm1RZjJtOHhQMUxCZTJtZE5lU3lTR2lCSnBhUXgtMGVjMnFWbmYteDUxbFpwTmdYUGtoa1BiZGU1V1BoMlg2WmhybjNPNlhWUUlOckFTRTJvVktGdmdBbkt0YXpv?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L2)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSFpGU2V6UTQ5OFVVeXYybndpWmNrTTV2anZ6SHNmNk1GWTVQaVBTd0FZZ2I2cmxTbkpxSm1RZjJtOHhQMUxCZTJtZE5lU3lTR2lCSnBhUXgtMGVjMnFWbmYteDUxbFpwTmdYUGtoa1BiZGU1V1BoMlg2WmhybjNPNlhWUUlOckFTRTJvVktGdmdBbkt0YXpv?oc=5)
 
 ---
 
@@ -61,13 +201,13 @@ Source: [Medical Republic](https://news.google.com/rss/articles/CBMijgFBVV95cUxN
 
 ---
 
-### [UNSW academics secure $8.6m to research pandemics, cancer and First Nations health - UNSW Sydney](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNkItQ0xRbHNUUkJ0Qllua1ZwcUdXS1dpZnIwYjJYQzZQVkdqOHcxenFFUVZRQ2ptRDFvTXh1b3NKQXBoZGRqci1xcWV5QktqMkZLV0p3RjNZYlkwblkyMjRWblRrSUtYTWE5eXpHbmU4YkctTXlHUDJBMnBtbHI0amFOdDlNa0dERjBmVDNTWXFYVUk4ZnpzQkZyQ2RPUldfM3hYaU1FWTZTdldJb29QWWxjMzFYdzlrSVlDMDlQVkY0QQ?oc=5)
+### [Case Report Describes Probable IgG4-Related Liver Pseudotumor Mimicking Metastatic Cancer](https://news.google.com/rss/articles/CBMitAFBVV95cUxQN1R2c0lfYTJFa2U0Z3dKVnVsZUN6Ylc2Y3hzRWY0U0Q3VkFGUEtnZzBSU3lGZGlNS21pX0FFaVkxanJUNTdkMmlpOVFGaklQMFlaajNZSzRQV0Y5OTl1d002QzNoQlg3UU9PQjBHZzBabmo0T1h4RDR4S21rS18xcGFOWlNnS19TV0JnWjRsaVNMN1JxM2hKM0h0MEhwUjRPMGFHVzlETi1LeGQ0cFFxTHUxeFY?oc=5)
 
-2026-12-03 <span class="news-indication-tag">cancer</span>
+2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">metastatic cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L2)</span>
 
-Source: [UNSW Sydney](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNkItQ0xRbHNUUkJ0Qllua1ZwcUdXS1dpZnIwYjJYQzZQVkdqOHcxenFFUVZRQ2ptRDFvTXh1b3NKQXBoZGRqci1xcWV5QktqMkZLV0p3RjNZYlkwblkyMjRWblRrSUtYTWE5eXpHbmU4YkctTXlHUDJBMnBtbHI0amFOdDlNa0dERjBmVDNTWXFYVUk4ZnpzQkZyQ2RPUldfM3hYaU1FWTZTdldJb29QWWxjMzFYdzlrSVlDMDlQVkY0QQ?oc=5)
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitAFBVV95cUxQN1R2c0lfYTJFa2U0Z3dKVnVsZUN6Ylc2Y3hzRWY0U0Q3VkFGUEtnZzBSU3lGZGlNS21pX0FFaVkxanJUNTdkMmlpOVFGaklQMFlaajNZSzRQV0Y5OTl1d002QzNoQlg3UU9PQjBHZzBabmo0T1h4RDR4S21rS18xcGFOWlNnS19TV0JnWjRsaVNMN1JxM2hKM0h0MEhwUjRPMGFHVzlETi1LeGQ0cFFxTHUxeFY?oc=5)
 
 ---
 
@@ -121,6 +261,26 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQXZZ
 
 ---
 
+### [Novel CUX1::PDGFRA Fusion Responds to Imatinib in Eosinophilic Neoplasm Case](https://news.google.com/rss/articles/CBMioAFBVV95cUxNLVpVUXEtWXd4amwwemxBSXh2dEJ3WVdYY2ZtRmJsZ09FRkVXZ2VVTWpXQ0RQTC1jalpNRVJIN1ljNDJjWDAyMVJiY0hweS1vYkJYOUN1WEhPUENNQ0NLaVNWc1Z1amRVY1BMUlJJN3VvNERUSTdIWEp0dUdQNEN4Q284dm5kYzJlVks1NXdaSXVYSzBRWS1zdE5BM1l4NzU2?oc=5)
+
+2026-12-02 <span class="news-drug-tag">Imatinib</span> <span class="news-indication-tag">neoplasm</span>
+
+<span class="news-basis">Link: “neoplasm” → predicted indication “Hodgkins lymphoma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNLVpVUXEtWXd4amwwemxBSXh2dEJ3WVdYY2ZtRmJsZ09FRkVXZ2VVTWpXQ0RQTC1jalpNRVJIN1ljNDJjWDAyMVJiY0hweS1vYkJYOUN1WEhPUENNQ0NLaVNWc1Z1amRVY1BMUlJJN3VvNERUSTdIWEp0dUdQNEN4Q284dm5kYzJlVks1NXdaSXVYSzBRWS1zdE5BM1l4NzU2?oc=5)
+
+---
+
+### [Metastatic Cancer in America: New Data Reveal a Growing Survivor Population](https://news.google.com/rss/articles/CBMitwFBVV95cUxQeEg2Z2YwcDBHNTdFQmRldURGa2kyN3dWRTFVSEhoNG5OMENNMHN1dHo3eXZDXzdFSzJNWFVja0lyLWNHSHpHb3dhRjdXcGZLd1hKNUpBRm5VZ2pjUlJoUXdlNjJTbndURV93Q2hiNkc2NWE4WGVnMzk1VmFsLVZBYVBkNmlsZXg4THNkU1E3WEdXRjNvUVpXZ0lUTTZIVW9xUmQ2QmFUOHl6Z1NKRGJjd3VWRXREVWPSAbcBQVVfeXFMUHhINmdmMHAwRzU3RUJkZXVERmtpMjd3VkUxVUhIaDRuTjBDTTBzdXR6N3l2Q183RUsyTVhVY2tJci1jR0h6R293YUY3V3BmS3dYSjVKQUZuVWdqY1JSaFF3ZTYyU253VEVfd0NoYjZHNjVhOFhlZzM5NVZhbC1WQWFQZDZpbGV4OExzZFNRN1hHV0Yzb1FaV2dJVE02SFVvcVJkNkJhVDh5emdTSkRiY3d1VkV0RFVj?oc=5)
+
+2026-12-02 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">metastatic cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L2)</span>
+
+Source: [Labroots](https://news.google.com/rss/articles/CBMitwFBVV95cUxQeEg2Z2YwcDBHNTdFQmRldURGa2kyN3dWRTFVSEhoNG5OMENNMHN1dHo3eXZDXzdFSzJNWFVja0lyLWNHSHpHb3dhRjdXcGZLd1hKNUpBRm5VZ2pjUlJoUXdlNjJTbndURV93Q2hiNkc2NWE4WGVnMzk1VmFsLVZBYVBkNmlsZXg4THNkU1E3WEdXRjNvUVpXZ0lUTTZIVW9xUmQ2QmFUOHl6Z1NKRGJjd3VWRXREVWPSAbcBQVVfeXFMUHhINmdmMHAwRzU3RUJkZXVERmtpMjd3VkUxVUhIaDRuTjBDTTBzdXR6N3l2Q183RUsyTVhVY2tJci1jR0h6R293YUY3V3BmS3dYSjVKQUZuVWdqY1JSaFF3ZTYyU253VEVfd0NoYjZHNjVhOFhlZzM5NVZhbC1WQWFQZDZpbGV4OExzZFNRN1hHV0Yzb1FaV2dJVE02SFVvcVJkNkJhVDh5emdTSkRiY3d1VkV0RFVj?oc=5)
+
+---
+
 ### [Case report describes paraneoplastic encephalitis mimicking bipolar disorder after vulvar cancer](https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmlpMVlBcEJxQmh0UkdVbGRUeWdZa2x5cHpDN21BRWpIY0l6VWNLTm5MRTFaTjlZeHdCVUV2a3lZeVgtMU9QV200ZWtQUEpDbXpkRU4xeFNBSElIRXM3WkNvb202X2Rnbmc4cG5fd2RRSVBvN0VLTk5ld0RRbzU3R3ZPQVV0cXRuZUxIV0thWHJPLXg4TGVSQmI2dEhobko4LVQ4QkN4WXRQRkN2b0pMMldib0V2N2dyeFdmbENR?oc=5)
 
 2026-12-02 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">vulvar cancer</span> <span class="news-indication-tag">bipolar disorder</span>
@@ -128,6 +288,26 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQXZZ
 <span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L2)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmlpMVlBcEJxQmh0UkdVbGRUeWdZa2x5cHpDN21BRWpIY0l6VWNLTm5MRTFaTjlZeHdCVUV2a3lZeVgtMU9QV200ZWtQUEpDbXpkRU4xeFNBSElIRXM3WkNvb202X2Rnbmc4cG5fd2RRSVBvN0VLTk5ld0RRbzU3R3ZPQVV0cXRuZUxIV0thWHJPLXg4TGVSQmI2dEhobko4LVQ4QkN4WXRQRkN2b0pMMldib0V2N2dyeFdmbENR?oc=5)
+
+---
+
+### [Health Talk: Comedian Kim Bo-gyu Dies at 45 After Blood Cancer Battle](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HSGZGOU5ldVAzYU9RQ1pobngyU3I2c05jbnVrZXdEX3RheHJCZGZUYl8yeHZUZVNFU2Z3OFJHOFI4UXFITWtuYXZtcjJGRGFTZ3pHMl9FeG8?oc=5)
+
+2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L2)</span>
+
+Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HSGZGOU5ldVAzYU9RQ1pobngyU3I2c05jbnVrZXdEX3RheHJCZGZUYl8yeHZUZVNFU2Z3OFJHOFI4UXFITWtuYXZtcjJGRGFTZ3pHMl9FeG8?oc=5)
+
+---
+
+### [Novel Diagnostic Analyzes Cancer Biology to Help Clinicians Make More Informed Care Decisions - Polsky Center for Entrepreneurship and Innovation](https://news.google.com/rss/articles/CBMizgFBVV95cUxQTDhKdHlZTktDa2loSjNTaU50NFpKV2JmX0RLSmxfZVpQNThVNktaNWhpYWl2bUl5cEI0c3ZkcGZwR0FGYUxmeFB1dmtuWk9fV0FYaVljRzVNQVlndFFtcGF0bWUzT1gwX0U3YkZRVGc1YXFEMTB3WDJKcUh1ZHlOODhScWJNb2hLa1R1X1FYcmcxTTFJZVVxQU1jVGhLTzlrb1FHUHNLVjhRc2x5UGE2WG8zbW9kVHhhR0NNNzlyTWNrcnN6TU05czJodkVfQQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L2)</span>
+
+Source: [Polsky Center for Entrepreneurship and Innovation](https://news.google.com/rss/articles/CBMizgFBVV95cUxQTDhKdHlZTktDa2loSjNTaU50NFpKV2JmX0RLSmxfZVpQNThVNktaNWhpYWl2bUl5cEI0c3ZkcGZwR0FGYUxmeFB1dmtuWk9fV0FYaVljRzVNQVlndFFtcGF0bWUzT1gwX0U3YkZRVGc1YXFEMTB3WDJKcUh1ZHlOODhScWJNb2hLa1R1X1FYcmcxTTFJZVVxQU1jVGhLTzlrb1FHUHNLVjhRc2x5UGE2WG8zbW9kVHhhR0NNNzlyTWNrcnN6TU05czJodkVfQQ?oc=5)
 
 ---
 
@@ -158,6 +338,56 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WUF81cV9LWE1zd
 <span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L2)</span>
 
 Source: [UT MD Anderson](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWXM1NlN5ME1tVGpTYVRvVE0wRk9EUjctdUhwa2RoZDJDSk5TM3ZNbUZoaDV2RTJEWDhUbURPRy0zb3B2cU1HSlRkNDdhdWtOTUdMVlEwdno1MlpkanRVeEVtR1dfWlo1dGpsTFBRU2hfamdyTUpNWnB2MGxDb3dDdHBtVHVzY1pTY1dtejd2bTVORlFhRng2UjIyU3lYM3hFWkx0ZF9odnY4N1plTThWVWpwUHB0YlBhS2pQNkVTay0?oc=5)
+
+---
+
+### [Breast Cancer Diet: What to Eat and What to Avoid](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMU03TDZ0Tmh3dGxIVTFQX2IyWGl3TlNLMzltZHo3REVIZjV5QlpKWU9MVnZvbnpjbnE0NjFVOXh2Sl8tRlZjYXdNMHB3RkR5cWpIVUc0Wk5SWk5tZ216cUtWVDQ3TWEzVG1BZ1NNZTFwYUM1TDdpU0RiTHJGR2ZIcllOMWdfdWhkdHFuZEpyQW5IQQ?oc=5)
+
+2026-11-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L2)</span>
+
+Source: [HealthCentral](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMU03TDZ0Tmh3dGxIVTFQX2IyWGl3TlNLMzltZHo3REVIZjV5QlpKWU9MVnZvbnpjbnE0NjFVOXh2Sl8tRlZjYXdNMHB3RkR5cWpIVUc0Wk5SWk5tZ216cUtWVDQ3TWEzVG1BZ1NNZTFwYUM1TDdpU0RiTHJGR2ZIcllOMWdfdWhkdHFuZEpyQW5IQQ?oc=5)
+
+---
+
+### [4 Oncology Stocks to Watch This World Stomach Cancer Awareness Day - The Globe and Mail](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcllJYnkzbmJKU1pENVBoY2NHWTVvczN3UFVzeXVnY1JhVllNSVlEVGFuTk5EbFNlaThxTjVsbXExOU5NRGRISWNjcGZYaXg4RVF6bXBoaGtHZVBrWm5tbEFPekRwelZRT1ZEcmw2TE56Z3JGRlVyU2p6YzNuRnFuVGtWUnRnNFVKQV9LOHJ0QkRyRDVlYUJZS0x4VFZUQl9XblRyb2lHem5nSXlJaUo4UUNPamxWaVdqdkhFaGI3a0dTSzc4OExJTVdPLVNidE80UnFRQm1IN0hpLWptc055cklaRHI?oc=5)
+
+2026-11-30 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L2)</span>
+
+Source: [The Globe and Mail](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcllJYnkzbmJKU1pENVBoY2NHWTVvczN3UFVzeXVnY1JhVllNSVlEVGFuTk5EbFNlaThxTjVsbXExOU5NRGRISWNjcGZYaXg4RVF6bXBoaGtHZVBrWm5tbEFPekRwelZRT1ZEcmw2TE56Z3JGRlVyU2p6YzNuRnFuVGtWUnRnNFVKQV9LOHJ0QkRyRDVlYUJZS0x4VFZUQl9XblRyb2lHem5nSXlJaUo4UUNPamxWaVdqdkhFaGI3a0dTSzc4OExJTVdPLVNidE80UnFRQm1IN0hpLWptc055cklaRHI?oc=5)
+
+---
+
+### [Mitochondrial metabolic enzymes as drivers of metastasis and targets for cancer therapy](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1NEkxcHZ1YjdGWmV0dVVfWUw0Q3U1UnpSM2tOVlNaY1g2OHJFaE92d1U5UzJyVFRiWXBLakc5SVlJWmZBWVBzUEtDb0RUNEhMcEFxVzA3cy1xbWc0bENF?oc=5)
+
+2026-11-30 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L2)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1NEkxcHZ1YjdGWmV0dVVfWUw0Q3U1UnpSM2tOVlNaY1g2OHJFaE92d1U5UzJyVFRiWXBLakc5SVlJWmZBWVBzUEtDb0RUNEhMcEFxVzA3cy1xbWc0bENF?oc=5)
+
+---
+
+### [Screening Asymptomatic Breast and Lung Cancer Patients Detected No Choroidal Metastases](https://news.google.com/rss/articles/CBMisgFBVV95cUxONUQ3NlFIYWFuQk1MTDR0UnQ3TkRVS1ZYbE5IWVV5a3hleFBUQk4xQXY5MmpkeURINzZSMWItQ2UxcTIzdER5VUoyNmJrc3FHRUdTdVVGWkNWQTJlWkZGWUoyRnNyQVNJZ3lfT2lyNkcwbzlHZVp1MTBHa2FSVHdhbE5Td2NHcVNid3ZMSHJYUWM5SkdHaGlfbVVWQ05xUG1EOEl5eEYzVFJ6RzVLaVZ1QnRR?oc=5)
+
+2026-11-30 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxONUQ3NlFIYWFuQk1MTDR0UnQ3TkRVS1ZYbE5IWVV5a3hleFBUQk4xQXY5MmpkeURINzZSMWItQ2UxcTIzdER5VUoyNmJrc3FHRUdTdVVGWkNWQTJlWkZGWUoyRnNyQVNJZ3lfT2lyNkcwbzlHZVp1MTBHa2FSVHdhbE5Td2NHcVNid3ZMSHJYUWM5SkdHaGlfbVVWQ05xUG1EOEl5eEYzVFJ6RzVLaVZ1QnRR?oc=5)
+
+---
+
+### [Doctors Eliminated Cancer in a 3-Year-Old Boy That Had Survived Three Rounds of Chemotherapy Using His Own Immune Cells - ZME Science](https://news.google.com/rss/articles/CBMiekFVX3lxTFA3YWtGUjNGU2lvZXZRN3NCV1RVZzFDd1VvS0hHZEladXNPU2dlVHowUTB3eHFtYmNOWVFEOHpWTU95ZVAzTnIwOHBMcllwSkt0M3ZabUhTWGJWMWNNb0h1WWpWRnliSmgzTXdLb2xlTVB6Wkl0ZmlxQnJR?oc=5)
+
+2026-11-29 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L2)</span>
+
+Source: [ZME Science](https://news.google.com/rss/articles/CBMiekFVX3lxTFA3YWtGUjNGU2lvZXZRN3NCV1RVZzFDd1VvS0hHZEladXNPU2dlVHowUTB3eHFtYmNOWVFEOHpWTU95ZVAzTnIwOHBMcllwSkt0M3ZabUhTWGJWMWNNb0h1WWpWRnliSmgzTXdLb2xlTVB6Wkl0ZmlxQnJR?oc=5)
 
 ---
 

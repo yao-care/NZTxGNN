@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clozapine. 9 predicted indications."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Clozapine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Clozapine?">
-<strong>Clozapine</strong> currently has <strong>1 news articles</strong>, with 9 predicted indications.
+<strong>Clozapine</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Clozapine with the latest he
 <p><a href="{{ '/drugs/clozapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
 
 ### [Case report describes paraneoplastic encephalitis mimicking bipolar disorder after vulvar cancer](https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmlpMVlBcEJxQmh0UkdVbGRUeWdZa2x5cHpDN21BRWpIY0l6VWNLTm5MRTFaTjlZeHdCVUV2a3lZeVgtMU9QV200ZWtQUEpDbXpkRU4xeFNBSElIRXM3WkNvb202X2Rnbmc4cG5fd2RRSVBvN0VLTk5ld0RRbzU3R3ZPQVV0cXRuZUxIV0thWHJPLXg4TGVSQmI2dEhobko4LVQ4QkN4WXRQRkN2b0pMMldib0V2N2dyeFdmbENR?oc=5)
 
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Clozapine with the latest he
 <span class="news-basis">Link: “bipolar disorder” → predicted indication “bipolar disorder” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmlpMVlBcEJxQmh0UkdVbGRUeWdZa2x5cHpDN21BRWpIY0l6VWNLTm5MRTFaTjlZeHdCVUV2a3lZeVgtMU9QV200ZWtQUEpDbXpkRU4xeFNBSElIRXM3WkNvb202X2Rnbmc4cG5fd2RRSVBvN0VLTk5ld0RRbzU3R3ZPQVV0cXRuZUxIV0thWHJPLXg4TGVSQmI2dEhobko4LVQ4QkN4WXRQRkN2b0pMMldib0V2N2dyeFdmbENR?oc=5)
+
+---
+
+### [Bipolar Disorder Market to Reach US$ 6.39 Billion by 2033 at 2.7% CAGR | Persistence Market Research](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcy1CZmFKaWd3ZV9oblBwWVkxLURyRVBSUTJnVEdzTnRWWm1zTDdDVG1vNnlobTBaNWRwcWNKWnNYTV9wRGd3VlRsazcweUtNS3VUNE45MjRKeDZHS1laZzNFZmo1cmtHN25yR291c01xZzQ4MlJ4ekgzQUE0dkJ5ZVFVcDl5WEhxR3dxRVRDc2ExRnVjU0lxVldQS1BzczBD?oc=5)
+
+2026-12-01 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcy1CZmFKaWd3ZV9oblBwWVkxLURyRVBSUTJnVEdzTnRWWm1zTDdDVG1vNnlobTBaNWRwcWNKWnNYTV9wRGd3VlRsazcweUtNS3VUNE45MjRKeDZHS1laZzNFZmo1cmtHN25yR291c01xZzQ4MlJ4ekgzQUE0dkJ5ZVFVcDl5WEhxR3dxRVRDc2ExRnVjU0lxVldQS1BzczBD?oc=5)
 
 ---
 

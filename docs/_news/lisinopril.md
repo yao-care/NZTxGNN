@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lisinopril. 6 predicted indications."
 permalink: /news/lisinopril/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Lisinopril News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Lisinopril?">
-<strong>Lisinopril</strong> currently has <strong>2 news articles</strong>, with 6 predicted indications.
+<strong>Lisinopril</strong> currently has <strong>4 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ This page combines the AI-predicted indications for Lisinopril with the latest h
 <p><a href="{{ '/drugs/lisinopril/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [Liver patterns from existing CT scans may help identify people at higher risk for heart failure - Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE5ydjFXU0NTNW1Ca1c3MjFhOWgtZFdtZ0VfYTg5ZlFLMlByb0VyZ2lTR3gyREd6dXowOElSUmJkUlZHbktlazQ4TXNMTk1BdURJTW1DRzNRbVBHNzc5ZUZ2M2VGRjV0VV96elJoTlpjOTg3c0VKV1hiZ3lkOHdkRmM?oc=5)
+
+2026-12-03 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE5ydjFXU0NTNW1Ca1c3MjFhOWgtZFdtZ0VfYTg5ZlFLMlByb0VyZ2lTR3gyREd6dXowOElSUmJkUlZHbktlazQ4TXNMTk1BdURJTW1DRzNRbVBHNzc5ZUZ2M2VGRjV0VV96elJoTlpjOTg3c0VKV1hiZ3lkOHdkRmM?oc=5)
+
+---
+
+### [Blood Pressure And Heart Health: Study Finds Benefit Even In People Without Heart Disease](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaFJleGFYQTlkbDhzeUtualFqWi1xcGJjdmpxbmM5MWtTMVNiaFNXOXdab0ZLc0pkaXNlSG1VWEFMRHJLaGpLYmZYVTJBY0pzLTFSODdTODN3eFJXZHhwcm1ER0VGUTBXaUVPOGxzd1daVndBdTI1UU80MnJzZHZGWG50cFJ3NzdYaDhybGpBajA1enJKTzQxSmpGdXZVWjdtSF9Ob0c4bmZaU0tOVkFhNlNUdXBCY0J5cEMyMVMxbjFQMUZsemVkbVdvcEZrVm16bUM2bXRvQXY4YTkxd2x5ei04cE9QMDdJT2ZzTGxZR0_SAfYBQVVfeXFMT3MwUFV5Vld2SVB1R190UFNMd2dLRFhfNlU0TV9MYUNVWmg5Rzd0WmYzWVFaX3pTcElOWVFOck5CZnRzNTRtTk5vQ2xJZVpCRlhMZ3FMWlpIQThaTXdsR0dRMDE5VEZNbWVsYVdKMmFJMWtOWmMzNjJiazFYTF9lVFBKTmlKclJta0pxem1pUTJrSExBc1czem1fbUpXUWc1c2pxeHdNTE13SFB4S2l6U2t6SEtNYjRLVFJ0d0ZTZWhyaS01Mm5xQW5mSEZHamptNUdKblRJb1J2dVpabmx6ZTFuUFROTGloaDlSTmRFXzJGMjQ2bEZ3?oc=5)
+
+2026-12-03 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [News18](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaFJleGFYQTlkbDhzeUtualFqWi1xcGJjdmpxbmM5MWtTMVNiaFNXOXdab0ZLc0pkaXNlSG1VWEFMRHJLaGpLYmZYVTJBY0pzLTFSODdTODN3eFJXZHhwcm1ER0VGUTBXaUVPOGxzd1daVndBdTI1UU80MnJzZHZGWG50cFJ3NzdYaDhybGpBajA1enJKTzQxSmpGdXZVWjdtSF9Ob0c4bmZaU0tOVkFhNlNUdXBCY0J5cEMyMVMxbjFQMUZsemVkbVdvcEZrVm16bUM2bXRvQXY4YTkxd2x5ei04cE9QMDdJT2ZzTGxZR0_SAfYBQVVfeXFMT3MwUFV5Vld2SVB1R190UFNMd2dLRFhfNlU0TV9MYUNVWmg5Rzd0WmYzWVFaX3pTcElOWVFOck5CZnRzNTRtTk5vQ2xJZVpCRlhMZ3FMWlpIQThaTXdsR0dRMDE5VEZNbWVsYVdKMmFJMWtOWmMzNjJiazFYTF9lVFBKTmlKclJta0pxem1pUTJrSExBc1czem1fbUpXUWc1c2pxeHdNTE13SFB4S2l6U2t6SEtNYjRLVFJ0d0ZTZWhyaS01Mm5xQW5mSEZHamptNUdKblRJb1J2dVpabmx6ZTFuUFROTGloaDlSTmRFXzJGMjQ2bEZ3?oc=5)
+
+---
 
 ### [Multicenter Trial Evaluates GLP-1 Therapy for Cardiovascular Disease in People With HIV](https://news.google.com/rss/articles/CBMisgFBVV95cUxNcUQ2Tm1ZQzhoSnB1Y01oNUFuRm1nWVh4a1dzT1RhcU1LQTQ2dUdYNmx2UGtPS1JqYTItX1N2S2d0bGtSaTJoakdPR3VzVkt3bW9MYmN2cDR2TDI1cU1NNkxycUxIc01aTFE4bGdLX0NqUDZYTi1iemtpT1QySGtzWW0ydFRGZmd2UEZmbWNzYmU5NzJiMGNEajl2UTdPTDhuaDNsYW01VFZ5ZVdxclpta2ln?oc=5)
 

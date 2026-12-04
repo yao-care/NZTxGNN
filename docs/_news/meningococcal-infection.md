@@ -1,0 +1,102 @@
+---
+layout: default
+title: "meningococcal disease (meningococcal infection) News"
+parent: Health News
+nav_exclude: true
+description: "Health news about meningococcal disease (meningococcal infection). 8 articles, 1 related drugs."
+permalink: /news/meningococcal-infection/
+last_modified_at: 2026-12-04
+---
+
+# meningococcal disease (meningococcal infection) News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about meningococcal disease (meningococcal infection)?">
+<strong>meningococcal disease (meningococcal infection)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “meningococcal disease” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
+<ul>
+<li><a href="{{ '/drugs/ethambutol/' | relative_url }}">Ethambutol</a></li>
+</ul>
+</div>
+
+## Related News (8)
+
+### [Cal Poly student hospitalized with meningococcal disease - Mustang News](https://news.google.com/rss/articles/CBMid0FVX3lxTE02T0x1M0lMalZNcUFhb0hmcGVFZm8tOWxoeHFhLVhuTGJfRHZFeHlSenQ1ZkxYcERuVTVJbHFuaE1rYUg4WEJISEhxMGJQdlVYZS1DaFRFNlpKRmxpVGx6Rkx0THQ5MUw5amdLUHpJcEdnWkdmZWFZ?oc=5)
+
+2026-12-03
+
+Source: [Mustang News](https://news.google.com/rss/articles/CBMid0FVX3lxTE02T0x1M0lMalZNcUFhb0hmcGVFZm8tOWxoeHFhLVhuTGJfRHZFeHlSenQ1ZkxYcERuVTVJbHFuaE1rYUg4WEJISEhxMGJQdlVYZS1DaFRFNlpKRmxpVGx6Rkx0THQ5MUw5amdLUHpJcEdnWkdmZWFZ?oc=5)
+
+---
+
+### [Vietnam Isolates 33 Classmates Over Suspected Meningococcal Disease; Rapid Enterovirus Test Positive - Tech Times](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQR2xLY2Rpbk5JOVFJVEZHVjMyVHVxcFVnSC1wbmoyOExlSTBlV2ZpbjhBMGV5TTlDNGxRUGJHdzF5c3A4emxuWGlKaW1fZl85V3dCUk84V2plR0dBQnJRSFF1dnJteWs2bzc2ZXlFSVF2MEJib05pS3JNMy1pMnN4TXk1TXhDQzcyZF9oUEJvTDBlSXlEM3RSZFNmanl4Yzgyeml2bVB1RkNOYTdCRW91LXlBdXpmc3dpUm04MklSdzZWT2dUNU54d2UwZE5yYlZkSTZqQ1pDd1ozR0pBRzZ2SlZDZk9mMXRidkE?oc=5)
+
+2026-12-03
+
+Source: [Tech Times](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQR2xLY2Rpbk5JOVFJVEZHVjMyVHVxcFVnSC1wbmoyOExlSTBlV2ZpbjhBMGV5TTlDNGxRUGJHdzF5c3A4emxuWGlKaW1fZl85V3dCUk84V2plR0dBQnJRSFF1dnJteWs2bzc2ZXlFSVF2MEJib05pS3JNMy1pMnN4TXk1TXhDQzcyZF9oUEJvTDBlSXlEM3RSZFNmanl4Yzgyeml2bVB1RkNOYTdCRW91LXlBdXpmc3dpUm04MklSdzZWT2dUNU54d2UwZE5yYlZkSTZqQ1pDd1ozR0pBRzZ2SlZDZk9mMXRidkE?oc=5)
+
+---
+
+### [Rare meningococcal disease case confirmed at Ontario school — Here’s what you need to know - Inside Halton](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNVl0UDVQTDd1WXRsRFhUUHhXZXY1Y0xEVmFab2dkVnVqd1VXSlJ2TWpnMzJHaV9STUtkQUFiS0dacVZSYUFZdnM5Smo2TGVUZ1Q5bGJJMHNZdTNHOTdPMXBiNEE1WkdtRnp1d0RPeHpNaE9lNUE3QWlYMURxWks4X2RiTVF3LWp0djlDS25CaFpzeEhUMkE2S2tYdXF4X0RXeEhMeWQ5T0c1dkVJRnduem1LVzFKSVFY?oc=5)
+
+2026-12-02
+
+Source: [Inside Halton](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNVl0UDVQTDd1WXRsRFhUUHhXZXY1Y0xEVmFab2dkVnVqd1VXSlJ2TWpnMzJHaV9STUtkQUFiS0dacVZSYUFZdnM5Smo2TGVUZ1Q5bGJJMHNZdTNHOTdPMXBiNEE1WkdtRnp1d0RPeHpNaE9lNUE3QWlYMURxWks4X2RiTVF3LWp0djlDS25CaFpzeEhUMkE2S2tYdXF4X0RXeEhMeWQ5T0c1dkVJRnduem1LVzFKSVFY?oc=5)
+
+---
+
+### [Community risk 'low' following student's meningococcal disease diagnosis - Guelph News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNlhDSVctZ2hmWEtrLXZOSlpCMXlmTElBTTdZQW5mSkdwdFloTG9rSFhDOUMwUHBZSHlGTTI4aURlSzY3cDVLRVY4UVBRQmZTYV9EZVdiTXd6c0V6QlJSZGdfamFlOTZzem1kS0g1XzlmSjZDeUQxMGRmQ19LelBqM2lmSFJFbU5lNHZEM3VqWGlnR2Y5RTFrQ21EbUc0cklBb3dfQkRaOFNCZGN3Rzl3RnJHb21mRTVl?oc=5)
+
+2026-12-02
+
+Source: [Guelph News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNlhDSVctZ2hmWEtrLXZOSlpCMXlmTElBTTdZQW5mSkdwdFloTG9rSFhDOUMwUHBZSHlGTTI4aURlSzY3cDVLRVY4UVBRQmZTYV9EZVdiTXd6c0V6QlJSZGdfamFlOTZzem1kS0g1XzlmSjZDeUQxMGRmQ19LelBqM2lmSFJFbU5lNHZEM3VqWGlnR2Y5RTFrQ21EbUc0cklBb3dfQkRaOFNCZGN3Rzl3RnJHb21mRTVl?oc=5)
+
+---
+
+### [UK Detects Meningococcal Disease Outbreak in Southeast London - Tempo.co English](https://news.google.com/rss/articles/CBMimgFBVV95cUxOcWVfTDlHZlRUMTZybl9DcWV3bHJsNFNLR3pldXVqdEoza2FLRFB3ajlBSzM0MWZTY2pwcFJ5U05jbUdsdUJjSnVUZmlpLU91elpPYjVSejhsbDVJaWh6LUgwaHFFOXhkM3JpN3M1dWF4RmJhbXpfY0tNNkNNZHgwNl9tZU1BSjhUblRFcmZwRGpaM3RpekI3X1dR?oc=5)
+
+2026-12-02
+
+Source: [Tempo.co English](https://news.google.com/rss/articles/CBMimgFBVV95cUxOcWVfTDlHZlRUMTZybl9DcWV3bHJsNFNLR3pldXVqdEoza2FLRFB3ajlBSzM0MWZTY2pwcFJ5U05jbUdsdUJjSnVUZmlpLU91elpPYjVSejhsbDVJaWh6LUgwaHFFOXhkM3JpN3M1dWF4RmJhbXpfY0tNNkNNZHgwNl9tZU1BSjhUblRFcmZwRGpaM3RpekI3X1dR?oc=5)
+
+---
+
+### [Washington County meningococcal disease cases rise](https://news.google.com/rss/articles/CBMiigFBVV95cUxPVW0wZjZTY3ZIOU9IazQ4aGduZjVJVkhxYkxIZ0k3OUlCbVVtaDA0M3Y4WWtxSlhxc3VjVUo4N05TblVQM29xcEtXaUhRSnhvSXRXOGJJaVNwUjU4UkhGUXpuYjdnTFJxMC1jNE5URC1UWFVwWnIxZjdQWUotRXREYUhRaW5yOVlBbkHSAZ4BQVVfeXFMTTN1cUJseHItTWhjMkpTbHIwOGlNeGRTYk12bFNlcFZycHgxaVk2UTNTVWV0Q05mWjhhOHZyMUpfMjFSOU13c2NNSUQtV0F0Z04xZzc3UUtwOUY4Qjc2RnN6TVFWZTVzYWxraXB4YnlENHRUQURIZDJqZE4weW4wRnlkZ1ZsZGVHZnJ2YlQ3UGI1NFZNUXU1cGgyVW9RY2c?oc=5)
+
+2026-11-30
+
+Source: [WABI](https://news.google.com/rss/articles/CBMiigFBVV95cUxPVW0wZjZTY3ZIOU9IazQ4aGduZjVJVkhxYkxIZ0k3OUlCbVVtaDA0M3Y4WWtxSlhxc3VjVUo4N05TblVQM29xcEtXaUhRSnhvSXRXOGJJaVNwUjU4UkhGUXpuYjdnTFJxMC1jNE5URC1UWFVwWnIxZjdQWUotRXREYUhRaW5yOVlBbkHSAZ4BQVVfeXFMTTN1cUJseHItTWhjMkpTbHIwOGlNeGRTYk12bFNlcFZycHgxaVk2UTNTVWV0Q05mWjhhOHZyMUpfMjFSOU13c2NNSUQtV0F0Z04xZzc3UUtwOUY4Qjc2RnN6TVFWZTVzYWxraXB4YnlENHRUQURIZDJqZE4weW4wRnlkZ1ZsZGVHZnJ2YlQ3UGI1NFZNUXU1cGgyVW9RY2c?oc=5)
+
+---
+
+### [Update on Meningococcal Disease in Washington County](https://news.google.com/rss/articles/CBMizgFBVV95cUxQSmVyd1pyLUdINnlxejRBLWhPWUsxb2s0Y3VlTEptRFRGdVVsTWwwWGZVV0sxNnB4TURaSnlERXZ2Yjh5QklCcXJ6YzdjemZ0T1hGY2JTQ0RxeThhWDNXUXJBaWJHNmZxa2xzVzY1RmR5YU95dzFnSUhCNTYxRy1QM1JzMWVWSW9uOWZtVHRxNDZQckFST1BBdDFBUHdEbXZnX1JLY1NMazRURXBTaVRfUmstVnJBVWdzTERoYlBVT2J5UDF4Q2lES0VYaTg3Zw?oc=5)
+
+2026-11-27
+
+Source: [foxbangor.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxQSmVyd1pyLUdINnlxejRBLWhPWUsxb2s0Y3VlTEptRFRGdVVsTWwwWGZVV0sxNnB4TURaSnlERXZ2Yjh5QklCcXJ6YzdjemZ0T1hGY2JTQ0RxeThhWDNXUXJBaWJHNmZxa2xzVzY1RmR5YU95dzFnSUhCNTYxRy1QM1JzMWVWSW9uOWZtVHRxNDZQckFST1BBdDFBUHdEbXZnX1JLY1NMazRURXBTaVRfUmstVnJBVWdzTERoYlBVT2J5UDF4Q2lES0VYaTg3Zw?oc=5)
+
+---
+
+### [2 more infected with meningococcal disease in Washington County - Bangor Daily News](https://news.google.com/rss/articles/CBMixAFBVV95cUxOWnk5Tmlmc1BrSFI4SS01WThvTzh1VmczckFzUFNiMVA3bWZWNkF4dWdobk9xOVFmdWVMMS0zRWxpUVVSVWt2b0VIRmduQzlaWUpmenoxSXM3d3F4aFVOYUtiQi1qTlZ4eXJzd1hvWlhNdVZJZXFhRG8xX3JldkpHOXM4UDRtdDFtTmhHVWlMNW9PdFBDc01OMkJTWDU5MXhUalBhd0F3dDZuZDhhVl9FRVNWOWJtcVdSZnhsaVB1V2h6d0pZ?oc=5)
+
+2026-11-27
+
+Source: [Bangor Daily News](https://news.google.com/rss/articles/CBMixAFBVV95cUxOWnk5Tmlmc1BrSFI4SS01WThvTzh1VmczckFzUFNiMVA3bWZWNkF4dWdobk9xOVFmdWVMMS0zRWxpUVVSVWt2b0VIRmduQzlaWUpmenoxSXM3d3F4aFVOYUtiQi1qTlZ4eXJzd1hvWlhNdVZJZXFhRG8xX3JldkpHOXM4UDRtdDFtTmhHVWlMNW9PdFBDc01OMkJTWDU5MXhUalBhd0F3dDZuZDhhVl9FRVNWOWJtcVdSZnhsaVB1V2h6d0pZ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

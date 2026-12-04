@@ -1,16 +1,184 @@
 ---
-layout: id_redirect
-permalink: /news/clofazimine/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Clofazimine News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Clofazimine. 3 predicted indications."
+permalink: /news/clofazimine/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/clofazimine/">
-<meta http-equiv="refresh" content="0; url=/drugs/clofazimine/">
-<script>location="/drugs/clofazimine/"</script>
-<a href="/drugs/clofazimine/">/drugs/clofazimine/</a>
-</html>
+
+# Clofazimine News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Clofazimine?">
+<strong>Clofazimine</strong> currently has <strong>10 news articles</strong>, with 3 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Clofazimine with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (3)</strong>:<ul>
+<li>pneumocystosis</li>
+<li class="indication-matched">malaria<span class="indication-tag">📰 malaria</span></li>
+<li>gastrin secretion abnormality</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/clofazimine/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (10)
+
+### [ATM Network Seeks Action On HIV, TB, Malaria Service Delivery Gaps - News Agency of Nigeria](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUFB3Xzd0cUtLOEVGbVpHM2dieFhWcnF4QTlTa3lXMU4tV3dMX2U5TE9udnZXSjZoWUx5RnQzYzJwUXdGLXdfMVk0bUkyUTNrX0RrYnE3cUU5TTNDVmEyeXBZYmZ3d09LQXphQnd3X3VUWVZBV3BfcGpzWVRlMEhDeGVsU1hKUXRvZllxdA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [News Agency of Nigeria](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUFB3Xzd0cUtLOEVGbVpHM2dieFhWcnF4QTlTa3lXMU4tV3dMX2U5TE9udnZXSjZoWUx5RnQzYzJwUXdGLXdfMVk0bUkyUTNrX0RrYnE3cUU5TTNDVmEyeXBZYmZ3d09LQXphQnd3X3VUWVZBV3BfcGpzWVRlMEhDeGVsU1hKUXRvZllxdA?oc=5)
+
+---
+
+### [Pet apes in Gabon may increase the risk of malaria spreading between humans and animals - Medical Xpress](https://news.google.com/rss/articles/CBMifkFVX3lxTE5WeHcxSTZoNTlBcGRHTnZZSFlXTHA1dFlUTHlOOTI4U0ZyNkhzYi1jTjNmeFZBWjBFX1B3UHFjZVpRbnZfNXVwVGo4VXhHdlFjMTRPRy1NdXJ3djFiNWl6bW9EY21uTnBWajBxc0oxcUFnMUFuWVNXMjM3MGFCUQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMifkFVX3lxTE5WeHcxSTZoNTlBcGRHTnZZSFlXTHA1dFlUTHlOOTI4U0ZyNkhzYi1jTjNmeFZBWjBFX1B3UHFjZVpRbnZfNXVwVGo4VXhHdlFjMTRPRy1NdXJ3djFiNWl6bW9EY21uTnBWajBxc0oxcUFnMUFuWVNXMjM3MGFCUQ?oc=5)
+
+---
+
+### [Malaria After Africa Travel Sends 3 Vietnamese Men to Hanoi Hospital After Local Care Fails - Tech Times](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcFRjaE5lUkZyZnRoRU5DYTNEc3A4dUI0bnI1UHROWUpLaG9vNGcyNUdDaWNua0thVlQwUHlDUUt4VV90RWM1SjlfS2lNZl9LeEJHSm1XLUxpWUpwX3FVUnBtb0paVzFnTDE4a0FPa1dlZ21ZRlpjNkt4SndyOUlEcUFBeTFxMU40aXpqQVJRM3hKOUFsT2FHWk1rUDdJMEZHQ0lBVlBnbWkxWUVBbUlKYzR4T29ieEJIamIydldtUDBWM0pOV05McjM3NlI1YnZPRHRqQzFKNm43UTQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [Tech Times](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcFRjaE5lUkZyZnRoRU5DYTNEc3A4dUI0bnI1UHROWUpLaG9vNGcyNUdDaWNua0thVlQwUHlDUUt4VV90RWM1SjlfS2lNZl9LeEJHSm1XLUxpWUpwX3FVUnBtb0paVzFnTDE4a0FPa1dlZ21ZRlpjNkt4SndyOUlEcUFBeTFxMU40aXpqQVJRM3hKOUFsT2FHWk1rUDdJMEZHQ0lBVlBnbWkxWUVBbUlKYzR4T29ieEJIamIydldtUDBWM0pOV05McjM3NlI1YnZPRHRqQzFKNm43UTQ?oc=5)
+
+---
+
+### [Edo Records 154% Increase In Malaria Prevention Treatment For Pregnant Women – AYGF - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMipgFBVV95cUxOMTZtV1Q3R0h6MkRObWVWRW5XR0FhRlVZMlRLRWhkTmxwbmVybFNkVkxRZHVETEk2SG1pblNKeFVxYzg3TlNhNnFvSnRUTkdqVDM4LW9XWTIwdnZTSGk4ZTh0UmlpV1pIUUF6QnJXLTB2anRvY0tPenJscEduWGVuN0NtZUYxN1RYSWdsZ3VaeTZYTkVRSTI1ZTBuMFRsbDFHQ1dQcWln?oc=5)
+
+2026-12-03 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMipgFBVV95cUxOMTZtV1Q3R0h6MkRObWVWRW5XR0FhRlVZMlRLRWhkTmxwbmVybFNkVkxRZHVETEk2SG1pblNKeFVxYzg3TlNhNnFvSnRUTkdqVDM4LW9XWTIwdnZTSGk4ZTh0UmlpV1pIUUF6QnJXLTB2anRvY0tPenJscEduWGVuN0NtZUYxN1RYSWdsZ3VaeTZYTkVRSTI1ZTBuMFRsbDFHQ1dQcWln?oc=5)
+
+---
+
+### [Climate Change Threatens Malaria Gains in Asia Pacific](https://news.google.com/rss/articles/CBMimAFBVV95cUxQQnNSN0swM2E4aWZKb3dRVmtmVHBmM2VQLURzZHo1X1drdmpaRXVXcEQzMlpZYjJTcjJhVC1IUmFxbVpBV3NmbUZ5bU9HRjlMUGRSTXpXTGZqVk5BLVIzRkpjWGMxX2JPN01McjZlM0p6V0VESmdoMTh3b2JVRmJzNTZLLV96Z3JHMEJ1WjItVS1aSDFTZWhZcg?oc=5)
+
+2026-12-03 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMimAFBVV95cUxQQnNSN0swM2E4aWZKb3dRVmtmVHBmM2VQLURzZHo1X1drdmpaRXVXcEQzMlpZYjJTcjJhVC1IUmFxbVpBV3NmbUZ5bU9HRjlMUGRSTXpXTGZqVk5BLVIzRkpjWGMxX2JPN01McjZlM0p6V0VESmdoMTh3b2JVRmJzNTZLLV96Z3JHMEJ1WjItVS1aSDFTZWhZcg?oc=5)
+
+---
+
+### [Study proposes five steps against malaria in the Asia-Pacific region — News-Medical](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSUw3YmFMZm5jdjM2UUNRaF9uSUhJTEJIaFdGMGRHRFA0WXlGVi11TGE4S3VTNDFoSk5HQW4xNHp3S0ZFUnZFTkpFMEFILUZwczZWWHJEdVlhSGxZcWEweGxFVTRFVVJnSnpkMTZBNGdEY2EtRk9YeV9OWkRmOFM2azlJeGxSZGlneUhmcVZwckl3bV9lbS1ycUs4c0ZjbFVJNndHR2FGZFZhcGN5Umo4bjQ3NEZKRUdBd2FhT2hWUnFvaTZIdjFBUkJoSllsRUdl?oc=5)
+
+2026-12-03 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSUw3YmFMZm5jdjM2UUNRaF9uSUhJTEJIaFdGMGRHRFA0WXlGVi11TGE4S3VTNDFoSk5HQW4xNHp3S0ZFUnZFTkpFMEFILUZwczZWWHJEdVlhSGxZcWEweGxFVTRFVVJnSnpkMTZBNGdEY2EtRk9YeV9OWkRmOFM2azlJeGxSZGlneUhmcVZwckl3bV9lbS1ycUs4c0ZjbFVJNndHR2FGZFZhcGN5Umo4bjQ3NEZKRUdBd2FhT2hWUnFvaTZIdjFBUkJoSllsRUdl?oc=5)
+
+---
+
+### [Climate change can reshape malaria risks across the Asia Pacific](https://news.google.com/rss/articles/CBMisgFBVV95cUxPbnU0Z2RBemtfaERwOUZ1M05aWGtVa2p6VzhjaHU3djJTbTlCZlhDU2FhZUVsMDE2aHptOGZfWnhvM1RvbGE5X1JuTDMzV2hJR2RJSGZmUjVpcklDUHNmUk5CVU5La0N2SWw5cWU1andqWHlpcWR2SV85NEx4dXJHSkdZeElPeFVtVTFXdUhPTEJBdUVhcHdEZDN6Z2tzYmxZOVd4YTlTemZrRzRtN2RUa2J3?oc=5)
+
+2026-12-03 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMisgFBVV95cUxPbnU0Z2RBemtfaERwOUZ1M05aWGtVa2p6VzhjaHU3djJTbTlCZlhDU2FhZUVsMDE2aHptOGZfWnhvM1RvbGE5X1JuTDMzV2hJR2RJSGZmUjVpcklDUHNmUk5CVU5La0N2SWw5cWU1andqWHlpcWR2SV85NEx4dXJHSkdZeElPeFVtVTFXdUhPTEJBdUVhcHdEZDN6Z2tzYmxZOVd4YTlTemZrRzRtN2RUa2J3?oc=5)
+
+---
+
+### [Gabon malaria: new study finds 28-fold risk in pet apes - DNE Africa](https://news.google.com/rss/articles/CBMia0FVX3lxTFBhUXVZamZ3MmFKWmRZUmFqYXBibGwySXFpWTZuLWhnUXhjdEJ0VFQyRkZScTFBd2FPMGRWZjFxazRIS0pvSzFIeU1Wb1VINFdMdFgzZkNCN0NwRldaelRrbHVfNE1ONzFXemo0?oc=5)
+
+2026-12-03 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [DNE Africa](https://news.google.com/rss/articles/CBMia0FVX3lxTFBhUXVZamZ3MmFKWmRZUmFqYXBibGwySXFpWTZuLWhnUXhjdEJ0VFQyRkZScTFBd2FPMGRWZjFxazRIS0pvSzFIeU1Wb1VINFdMdFgzZkNCN0NwRldaelRrbHVfNE1ONzFXemo0?oc=5)
+
+---
+
+### [Man Remanded Over Government Malaria Kits Worth Shs2m](https://news.google.com/rss/articles/CBMikwFBVV95cUxNY2NsVGxpLWhTbXNHYUxKS2NnMVRoUlFLVUxvWjlMU3p4UHY0MkwyS0RIbl9leHFNZ2I5WnV4MTBXYVhmaV8wR2dnVE9SVkZObGhMU2kwaXI5Qkl2ZjJER2pTc0NDUWhwZmgyTlctLXhiMkpuR3Y1T183U2xpclB6Vmt6OXhJMl9keEg5Z0tTWU4wRWfSAZsBQVVfeXFMTXN5djQtRkN4eUpIcm5idEo2cXJTY3d2MVJZbUdUQWppcnJXNVRoXzdFWVJiYUhkT2o2dGJnRFFHNVZTQ1Y3eWFRRldUYVJaV19LV0ZNZWQ0OEx3dWlDOVJnOUVoSmI4c3MtQ2ppME8wNlM0M0Nsc2JvSVVmdHF0ckNHclpQN2pKZWh4MVNQdkhwNjdmSktkUy13clk?oc=5)
+
+2026-12-03 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [Nilepost](https://news.google.com/rss/articles/CBMikwFBVV95cUxNY2NsVGxpLWhTbXNHYUxKS2NnMVRoUlFLVUxvWjlMU3p4UHY0MkwyS0RIbl9leHFNZ2I5WnV4MTBXYVhmaV8wR2dnVE9SVkZObGhMU2kwaXI5Qkl2ZjJER2pTc0NDUWhwZmgyTlctLXhiMkpuR3Y1T183U2xpclB6Vmt6OXhJMl9keEg5Z0tTWU4wRWfSAZsBQVVfeXFMTXN5djQtRkN4eUpIcm5idEo2cXJTY3d2MVJZbUdUQWppcnJXNVRoXzdFWVJiYUhkT2o2dGJnRFFHNVZTQ1Y3eWFRRldUYVJaV19LV0ZNZWQ0OEx3dWlDOVJnOUVoSmI4c3MtQ2ppME8wNlM0M0Nsc2JvSVVmdHF0ckNHclpQN2pKZWh4MVNQdkhwNjdmSktkUy13clk?oc=5)
+
+---
+
+### [Can science spare Ghanaian families the heartbreak of Malaria?](https://news.google.com/rss/articles/CBMihwFBVV95cUxQdnBoY1psU0ktYTdHRVNQNFctUGJGdVkzMklyZm5UanVPMmVwWERnT01EZ3hnanpPT2RBWEQ3a3oxSkdabHdYTFpudWN6Z1F0VVA5dmkya0RHUWhEZVZQR0Vua1J4ekp0M0IzdkNhMlNMUUhuVEx5cHNuR0RCWi10LWdkZzgxRHM?oc=5)
+
+2026-12-03 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [3News](https://news.google.com/rss/articles/CBMihwFBVV95cUxQdnBoY1psU0ktYTdHRVNQNFctUGJGdVkzMklyZm5UanVPMmVwWERnT01EZ3hnanpPT2RBWEQ3a3oxSkdabHdYTFpudWN6Z1F0VVA5dmkya0RHUWhEZVZQR0Vua1J4ekp0M0IzdkNhMlNMUUhuVEx5cHNuR0RCWi10LWdkZzgxRHM?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

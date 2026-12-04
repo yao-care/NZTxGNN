@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bicalutamide. 10 predicted indications."
 permalink: /news/bicalutamide/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Bicalutamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Bicalutamide?">
-<strong>Bicalutamide</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Bicalutamide</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ This page combines the AI-predicted indications for Bicalutamide with the latest
 <li>leprosy</li>
 <li>multiple endocrine neoplasia</li>
 <li>pulmonary hypertension</li>
-<li>female breast carcinoma</li>
+<li class="indication-matched">female breast carcinoma<span class="indication-tag">📰 breast cancer</span></li>
 <li>nephrogenic syndrome of inappropriate antidiuresis</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/bicalutamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Breast Cancer Diet: What to Eat and What to Avoid](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMU03TDZ0Tmh3dGxIVTFQX2IyWGl3TlNLMzltZHo3REVIZjV5QlpKWU9MVnZvbnpjbnE0NjFVOXh2Sl8tRlZjYXdNMHB3RkR5cWpIVUc0Wk5SWk5tZ216cUtWVDQ3TWEzVG1BZ1NNZTFwYUM1TDdpU0RiTHJGR2ZIcllOMWdfdWhkdHFuZEpyQW5IQQ?oc=5)
+
+2026-11-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [HealthCentral](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMU03TDZ0Tmh3dGxIVTFQX2IyWGl3TlNLMzltZHo3REVIZjV5QlpKWU9MVnZvbnpjbnE0NjFVOXh2Sl8tRlZjYXdNMHB3RkR5cWpIVUc0Wk5SWk5tZ216cUtWVDQ3TWEzVG1BZ1NNZTFwYUM1TDdpU0RiTHJGR2ZIcllOMWdfdWhkdHFuZEpyQW5IQQ?oc=5)
+
+---
 
 ### ['World's hairiest man' shares heartbreaking story of living with 'werewolf syndrome' - The Mirror](https://news.google.com/rss/articles/CBMijgFBVV95cUxPelJrYjJJNUg4dXl2M0xySnVPYUlVZXJMcjhYVkZKZy00RklFYS1YNWdlVzNyc3hEemZtZXNNTXdNbEM2VjAydU1CYnRVaG1OdUZPeldmbUp0OXVwS0VSamZibTlSdVN6dEZveGhaeUxDMG9odkNqOTBsaFRFdDEzUWN3RlBmNkk2dzZxdE530gGTAUFVX3lxTE1GamZ0RnlhbXE4NTY4elp0aDRUSi1qWk1Ja2J1WWZpZmVGUmo3eEdDWllTWHRmWkxPYzdRaEpMY0RZS2tjRlZEa01hZGU2QjkyTWRubmdrVzRHSGpIM002X3ZZYzYweHNzTm4zZ1hHa2pOMm13MzNlbUg0dG1ydVZWNlRNSmY4SXA4R2xXLVNGbnlDQQ?oc=5)
 

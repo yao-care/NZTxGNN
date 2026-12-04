@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Acyclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (8)
+
+### [Strengthening brain research to address the effects of long COVID | BRAINN Project | Results in Brief | HORIZON](https://news.google.com/rss/articles/CBMirAFBVV95cUxObjNObzFtcmtrZVo4OUFrSnVreml3Nkx4Sm9kNC1OX0M0Zmw4Sy1DaXdoSzNZUllRNVU4ZWJmX2hJbU9HXzhFZENyTGVIT3NEajRBV1dwS0Y0eDRuRjI4N0QybzdtZnhDa2hJSlp5enJ6R2V1VnFYYU1vby1WcUR4NWtSbE9FblhwNC1Xc2JVS1JqWlZrMjlsVTZlUHNqeklRUmF2X2JLZVIyS3pq?oc=5)
+
+2026-12-03 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [CORDIS](https://news.google.com/rss/articles/CBMirAFBVV95cUxObjNObzFtcmtrZVo4OUFrSnVreml3Nkx4Sm9kNC1OX0M0Zmw4Sy1DaXdoSzNZUllRNVU4ZWJmX2hJbU9HXzhFZENyTGVIT3NEajRBV1dwS0Y0eDRuRjI4N0QybzdtZnhDa2hJSlp5enJ6R2V1VnFYYU1vby1WcUR4NWtSbE9FblhwNC1Xc2JVS1JqWlZrMjlsVTZlUHNqeklRUmF2X2JLZVIyS3pq?oc=5)
+
+---
+
+### [After long COVID, runner finishes first marathon in 2:45 - UW Medicine | Newsroom](https://news.google.com/rss/articles/CBMihwFBVV95cUxOTnpYQ2xZYVRSNENsQlhwTzRpWWZYVHdQbXRvVkxaVW8teG5GTWJDYlhxVmxhVzNKcUIzRU1UWGtPTF9pVVlXdXAzb25PdG9MVG44anhCdDhERjFobUV2T1JjTUJLSENDcU9iNUwxcllKYllQVFRfSFhjal91UU9xeGxHVU1lZ3c?oc=5)
+
+2026-12-03 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [UW Medicine | Newsroom](https://news.google.com/rss/articles/CBMihwFBVV95cUxOTnpYQ2xZYVRSNENsQlhwTzRpWWZYVHdQbXRvVkxaVW8teG5GTWJDYlhxVmxhVzNKcUIzRU1UWGtPTF9pVVlXdXAzb25PdG9MVG44anhCdDhERjFobUV2T1JjTUJLSENDcU9iNUwxcllKYllQVFRfSFhjal91UU9xeGxHVU1lZ3c?oc=5)
+
+---
 
 ### [Verrica Pharmaceuticals Announces Completion of Enrollment in COVE-3, the Second of Two Pivotal Phase 3 Trials of YCANTH® for the Treatment of Common Warts - The Manila Times](https://news.google.com/rss/articles/CBMi0AJBVV95cUxPZkN2aEZTR3BnSDNXTGNJS04zNHRZcFRuUDBiSDNyM29nWmk0YklUMVE4TUVnNkhPNEI4SnFLRUFfNGhvZFQ3ZEl3VTZfM1pFYTBLTmVHRVdwV1ZncEdMbDJLbW9BUHZtU2pVN014VHhTTGtxd1RUM20zV19ZNFpXX3ItSGZTYTlRRU5KVHhkblIyVFZKQjFUWVNYdG1PbDVEdlljY3VhckdEbkZRSDcwamJjLUNDQVpvbWxyQy1FdV9JQ3U2M3RSTGJMMnJtbWg5U1ppVXRxR2ZJX1h4VkF1LVBOWVpCeEE4UG9JbzBWZ2tKdy1fWVpRbWVFT0dLdDNkbDdRMDEwbU1GLS1JWXliYTNiTUI1SGxDNHNzS0hjMGd1UDhFNDNkUTNmNGtXRFc3MWFvSHNfMGlMbUk4dUNqd1psU3JNTGpVTGtodHlwYkvSAdACQVVfeXFMT2ZDdmhGU0dwZ0gzV0xjSUtOMzR0WXBUblAwYkgzcjNvZ1ppNGJJVDFROE1FZzZITzRCOEpxS0VBXzRob2RUN2RJd1U2XzNaRWEwS05lR0VXcFdWZ3BHTGwyS21vQVB2bVNqVTdNeFR4U0xrcXdUVDNtM1dfWTRaV19yLUhmU2E5UUVOSlR4ZG5SMlRWSkIxVFlTWHRtT2w1RHZZY2N1YXJHRG5GUUg3MGpiYy1DQ0Fab21sckMtRXVfSUN1NjN0UkxiTDJybW1oOVNaaVV0cUdmSV9YeFZBdS1QTllaQnhBOFBvSW8wVmdrSnctX1laUW1lRU9HS3QzZGw3UTAxMG1NRi0tSVl5YmEzYk1CNUhsQzRzc0tIYzBndVA4RTQzZFEzZjRrV0RXNzFhb0hzXzBpTG1JOHVDandabFNyTUxqVUxraHR5cGJL?oc=5)
 

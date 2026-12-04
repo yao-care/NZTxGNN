@@ -1,0 +1,118 @@
+---
+layout: default
+title: "malaria News"
+parent: Health News
+nav_exclude: true
+description: "Health news about malaria. 10 articles, 1 related drugs."
+permalink: /news/malaria/
+last_modified_at: 2026-12-04
+---
+
+# malaria News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about malaria?">
+<strong>malaria</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “malaria” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
+<ul>
+<li><a href="{{ '/drugs/clofazimine/' | relative_url }}">Clofazimine</a></li>
+</ul>
+</div>
+
+## Related News (10)
+
+### [ATM Network Seeks Action On HIV, TB, Malaria Service Delivery Gaps - News Agency of Nigeria](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUFB3Xzd0cUtLOEVGbVpHM2dieFhWcnF4QTlTa3lXMU4tV3dMX2U5TE9udnZXSjZoWUx5RnQzYzJwUXdGLXdfMVk0bUkyUTNrX0RrYnE3cUU5TTNDVmEyeXBZYmZ3d09LQXphQnd3X3VUWVZBV3BfcGpzWVRlMEhDeGVsU1hKUXRvZllxdA?oc=5)
+
+2026-12-04
+
+Source: [News Agency of Nigeria](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUFB3Xzd0cUtLOEVGbVpHM2dieFhWcnF4QTlTa3lXMU4tV3dMX2U5TE9udnZXSjZoWUx5RnQzYzJwUXdGLXdfMVk0bUkyUTNrX0RrYnE3cUU5TTNDVmEyeXBZYmZ3d09LQXphQnd3X3VUWVZBV3BfcGpzWVRlMEhDeGVsU1hKUXRvZllxdA?oc=5)
+
+---
+
+### [Pet apes in Gabon may increase the risk of malaria spreading between humans and animals - Medical Xpress](https://news.google.com/rss/articles/CBMifkFVX3lxTE5WeHcxSTZoNTlBcGRHTnZZSFlXTHA1dFlUTHlOOTI4U0ZyNkhzYi1jTjNmeFZBWjBFX1B3UHFjZVpRbnZfNXVwVGo4VXhHdlFjMTRPRy1NdXJ3djFiNWl6bW9EY21uTnBWajBxc0oxcUFnMUFuWVNXMjM3MGFCUQ?oc=5)
+
+2026-12-03
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMifkFVX3lxTE5WeHcxSTZoNTlBcGRHTnZZSFlXTHA1dFlUTHlOOTI4U0ZyNkhzYi1jTjNmeFZBWjBFX1B3UHFjZVpRbnZfNXVwVGo4VXhHdlFjMTRPRy1NdXJ3djFiNWl6bW9EY21uTnBWajBxc0oxcUFnMUFuWVNXMjM3MGFCUQ?oc=5)
+
+---
+
+### [Malaria After Africa Travel Sends 3 Vietnamese Men to Hanoi Hospital After Local Care Fails - Tech Times](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcFRjaE5lUkZyZnRoRU5DYTNEc3A4dUI0bnI1UHROWUpLaG9vNGcyNUdDaWNua0thVlQwUHlDUUt4VV90RWM1SjlfS2lNZl9LeEJHSm1XLUxpWUpwX3FVUnBtb0paVzFnTDE4a0FPa1dlZ21ZRlpjNkt4SndyOUlEcUFBeTFxMU40aXpqQVJRM3hKOUFsT2FHWk1rUDdJMEZHQ0lBVlBnbWkxWUVBbUlKYzR4T29ieEJIamIydldtUDBWM0pOV05McjM3NlI1YnZPRHRqQzFKNm43UTQ?oc=5)
+
+2026-12-03
+
+Source: [Tech Times](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcFRjaE5lUkZyZnRoRU5DYTNEc3A4dUI0bnI1UHROWUpLaG9vNGcyNUdDaWNua0thVlQwUHlDUUt4VV90RWM1SjlfS2lNZl9LeEJHSm1XLUxpWUpwX3FVUnBtb0paVzFnTDE4a0FPa1dlZ21ZRlpjNkt4SndyOUlEcUFBeTFxMU40aXpqQVJRM3hKOUFsT2FHWk1rUDdJMEZHQ0lBVlBnbWkxWUVBbUlKYzR4T29ieEJIamIydldtUDBWM0pOV05McjM3NlI1YnZPRHRqQzFKNm43UTQ?oc=5)
+
+---
+
+### [Edo Records 154% Increase In Malaria Prevention Treatment For Pregnant Women – AYGF - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMipgFBVV95cUxOMTZtV1Q3R0h6MkRObWVWRW5XR0FhRlVZMlRLRWhkTmxwbmVybFNkVkxRZHVETEk2SG1pblNKeFVxYzg3TlNhNnFvSnRUTkdqVDM4LW9XWTIwdnZTSGk4ZTh0UmlpV1pIUUF6QnJXLTB2anRvY0tPenJscEduWGVuN0NtZUYxN1RYSWdsZ3VaeTZYTkVRSTI1ZTBuMFRsbDFHQ1dQcWln?oc=5)
+
+2026-12-03
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMipgFBVV95cUxOMTZtV1Q3R0h6MkRObWVWRW5XR0FhRlVZMlRLRWhkTmxwbmVybFNkVkxRZHVETEk2SG1pblNKeFVxYzg3TlNhNnFvSnRUTkdqVDM4LW9XWTIwdnZTSGk4ZTh0UmlpV1pIUUF6QnJXLTB2anRvY0tPenJscEduWGVuN0NtZUYxN1RYSWdsZ3VaeTZYTkVRSTI1ZTBuMFRsbDFHQ1dQcWln?oc=5)
+
+---
+
+### [Climate Change Threatens Malaria Gains in Asia Pacific](https://news.google.com/rss/articles/CBMimAFBVV95cUxQQnNSN0swM2E4aWZKb3dRVmtmVHBmM2VQLURzZHo1X1drdmpaRXVXcEQzMlpZYjJTcjJhVC1IUmFxbVpBV3NmbUZ5bU9HRjlMUGRSTXpXTGZqVk5BLVIzRkpjWGMxX2JPN01McjZlM0p6V0VESmdoMTh3b2JVRmJzNTZLLV96Z3JHMEJ1WjItVS1aSDFTZWhZcg?oc=5)
+
+2026-12-03
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMimAFBVV95cUxQQnNSN0swM2E4aWZKb3dRVmtmVHBmM2VQLURzZHo1X1drdmpaRXVXcEQzMlpZYjJTcjJhVC1IUmFxbVpBV3NmbUZ5bU9HRjlMUGRSTXpXTGZqVk5BLVIzRkpjWGMxX2JPN01McjZlM0p6V0VESmdoMTh3b2JVRmJzNTZLLV96Z3JHMEJ1WjItVS1aSDFTZWhZcg?oc=5)
+
+---
+
+### [Study proposes five steps against malaria in the Asia-Pacific region — News-Medical](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSUw3YmFMZm5jdjM2UUNRaF9uSUhJTEJIaFdGMGRHRFA0WXlGVi11TGE4S3VTNDFoSk5HQW4xNHp3S0ZFUnZFTkpFMEFILUZwczZWWHJEdVlhSGxZcWEweGxFVTRFVVJnSnpkMTZBNGdEY2EtRk9YeV9OWkRmOFM2azlJeGxSZGlneUhmcVZwckl3bV9lbS1ycUs4c0ZjbFVJNndHR2FGZFZhcGN5Umo4bjQ3NEZKRUdBd2FhT2hWUnFvaTZIdjFBUkJoSllsRUdl?oc=5)
+
+2026-12-03
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSUw3YmFMZm5jdjM2UUNRaF9uSUhJTEJIaFdGMGRHRFA0WXlGVi11TGE4S3VTNDFoSk5HQW4xNHp3S0ZFUnZFTkpFMEFILUZwczZWWHJEdVlhSGxZcWEweGxFVTRFVVJnSnpkMTZBNGdEY2EtRk9YeV9OWkRmOFM2azlJeGxSZGlneUhmcVZwckl3bV9lbS1ycUs4c0ZjbFVJNndHR2FGZFZhcGN5Umo4bjQ3NEZKRUdBd2FhT2hWUnFvaTZIdjFBUkJoSllsRUdl?oc=5)
+
+---
+
+### [Climate change can reshape malaria risks across the Asia Pacific](https://news.google.com/rss/articles/CBMisgFBVV95cUxPbnU0Z2RBemtfaERwOUZ1M05aWGtVa2p6VzhjaHU3djJTbTlCZlhDU2FhZUVsMDE2aHptOGZfWnhvM1RvbGE5X1JuTDMzV2hJR2RJSGZmUjVpcklDUHNmUk5CVU5La0N2SWw5cWU1andqWHlpcWR2SV85NEx4dXJHSkdZeElPeFVtVTFXdUhPTEJBdUVhcHdEZDN6Z2tzYmxZOVd4YTlTemZrRzRtN2RUa2J3?oc=5)
+
+2026-12-03
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMisgFBVV95cUxPbnU0Z2RBemtfaERwOUZ1M05aWGtVa2p6VzhjaHU3djJTbTlCZlhDU2FhZUVsMDE2aHptOGZfWnhvM1RvbGE5X1JuTDMzV2hJR2RJSGZmUjVpcklDUHNmUk5CVU5La0N2SWw5cWU1andqWHlpcWR2SV85NEx4dXJHSkdZeElPeFVtVTFXdUhPTEJBdUVhcHdEZDN6Z2tzYmxZOVd4YTlTemZrRzRtN2RUa2J3?oc=5)
+
+---
+
+### [Gabon malaria: new study finds 28-fold risk in pet apes - DNE Africa](https://news.google.com/rss/articles/CBMia0FVX3lxTFBhUXVZamZ3MmFKWmRZUmFqYXBibGwySXFpWTZuLWhnUXhjdEJ0VFQyRkZScTFBd2FPMGRWZjFxazRIS0pvSzFIeU1Wb1VINFdMdFgzZkNCN0NwRldaelRrbHVfNE1ONzFXemo0?oc=5)
+
+2026-12-03
+
+Source: [DNE Africa](https://news.google.com/rss/articles/CBMia0FVX3lxTFBhUXVZamZ3MmFKWmRZUmFqYXBibGwySXFpWTZuLWhnUXhjdEJ0VFQyRkZScTFBd2FPMGRWZjFxazRIS0pvSzFIeU1Wb1VINFdMdFgzZkNCN0NwRldaelRrbHVfNE1ONzFXemo0?oc=5)
+
+---
+
+### [Man Remanded Over Government Malaria Kits Worth Shs2m](https://news.google.com/rss/articles/CBMikwFBVV95cUxNY2NsVGxpLWhTbXNHYUxKS2NnMVRoUlFLVUxvWjlMU3p4UHY0MkwyS0RIbl9leHFNZ2I5WnV4MTBXYVhmaV8wR2dnVE9SVkZObGhMU2kwaXI5Qkl2ZjJER2pTc0NDUWhwZmgyTlctLXhiMkpuR3Y1T183U2xpclB6Vmt6OXhJMl9keEg5Z0tTWU4wRWfSAZsBQVVfeXFMTXN5djQtRkN4eUpIcm5idEo2cXJTY3d2MVJZbUdUQWppcnJXNVRoXzdFWVJiYUhkT2o2dGJnRFFHNVZTQ1Y3eWFRRldUYVJaV19LV0ZNZWQ0OEx3dWlDOVJnOUVoSmI4c3MtQ2ppME8wNlM0M0Nsc2JvSVVmdHF0ckNHclpQN2pKZWh4MVNQdkhwNjdmSktkUy13clk?oc=5)
+
+2026-12-03
+
+Source: [Nilepost](https://news.google.com/rss/articles/CBMikwFBVV95cUxNY2NsVGxpLWhTbXNHYUxKS2NnMVRoUlFLVUxvWjlMU3p4UHY0MkwyS0RIbl9leHFNZ2I5WnV4MTBXYVhmaV8wR2dnVE9SVkZObGhMU2kwaXI5Qkl2ZjJER2pTc0NDUWhwZmgyTlctLXhiMkpuR3Y1T183U2xpclB6Vmt6OXhJMl9keEg5Z0tTWU4wRWfSAZsBQVVfeXFMTXN5djQtRkN4eUpIcm5idEo2cXJTY3d2MVJZbUdUQWppcnJXNVRoXzdFWVJiYUhkT2o2dGJnRFFHNVZTQ1Y3eWFRRldUYVJaV19LV0ZNZWQ0OEx3dWlDOVJnOUVoSmI4c3MtQ2ppME8wNlM0M0Nsc2JvSVVmdHF0ckNHclpQN2pKZWh4MVNQdkhwNjdmSktkUy13clk?oc=5)
+
+---
+
+### [Can science spare Ghanaian families the heartbreak of Malaria?](https://news.google.com/rss/articles/CBMihwFBVV95cUxQdnBoY1psU0ktYTdHRVNQNFctUGJGdVkzMklyZm5UanVPMmVwWERnT01EZ3hnanpPT2RBWEQ3a3oxSkdabHdYTFpudWN6Z1F0VVA5dmkya0RHUWhEZVZQR0Vua1J4ekp0M0IzdkNhMlNMUUhuVEx5cHNuR0RCWi10LWdkZzgxRHM?oc=5)
+
+2026-12-03
+
+Source: [3News](https://news.google.com/rss/articles/CBMihwFBVV95cUxQdnBoY1psU0ktYTdHRVNQNFctUGJGdVkzMklyZm5UanVPMmVwWERnT01EZ3hnanpPT2RBWEQ3a3oxSkdabHdYTFpudWN6Z1F0VVA5dmkya0RHUWhEZVZQR0Vua1J4ekp0M0IzdkNhMlNMUUhuVEx5cHNuR0RCWi10LWdkZzgxRHM?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

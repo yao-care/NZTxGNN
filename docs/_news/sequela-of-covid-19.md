@@ -1,0 +1,54 @@
+---
+layout: default
+title: "long COVID (sequela of covid-19) News"
+parent: Health News
+nav_exclude: true
+description: "Health news about long COVID (sequela of covid-19). 2 articles, 1 related drugs."
+permalink: /news/sequela-of-covid-19/
+last_modified_at: 2026-12-04
+---
+
+# long COVID (sequela of covid-19) News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about long COVID (sequela of covid-19)?">
+<strong>long COVID (sequela of covid-19)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “long COVID” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
+<ul>
+<li><a href="{{ '/drugs/acyclovir/' | relative_url }}">Acyclovir</a></li>
+</ul>
+</div>
+
+## Related News (2)
+
+### [Strengthening brain research to address the effects of long COVID | BRAINN Project | Results in Brief | HORIZON](https://news.google.com/rss/articles/CBMirAFBVV95cUxObjNObzFtcmtrZVo4OUFrSnVreml3Nkx4Sm9kNC1OX0M0Zmw4Sy1DaXdoSzNZUllRNVU4ZWJmX2hJbU9HXzhFZENyTGVIT3NEajRBV1dwS0Y0eDRuRjI4N0QybzdtZnhDa2hJSlp5enJ6R2V1VnFYYU1vby1WcUR4NWtSbE9FblhwNC1Xc2JVS1JqWlZrMjlsVTZlUHNqeklRUmF2X2JLZVIyS3pq?oc=5)
+
+2026-12-03
+
+Source: [CORDIS](https://news.google.com/rss/articles/CBMirAFBVV95cUxObjNObzFtcmtrZVo4OUFrSnVreml3Nkx4Sm9kNC1OX0M0Zmw4Sy1DaXdoSzNZUllRNVU4ZWJmX2hJbU9HXzhFZENyTGVIT3NEajRBV1dwS0Y0eDRuRjI4N0QybzdtZnhDa2hJSlp5enJ6R2V1VnFYYU1vby1WcUR4NWtSbE9FblhwNC1Xc2JVS1JqWlZrMjlsVTZlUHNqeklRUmF2X2JLZVIyS3pq?oc=5)
+
+---
+
+### [After long COVID, runner finishes first marathon in 2:45 - UW Medicine | Newsroom](https://news.google.com/rss/articles/CBMihwFBVV95cUxOTnpYQ2xZYVRSNENsQlhwTzRpWWZYVHdQbXRvVkxaVW8teG5GTWJDYlhxVmxhVzNKcUIzRU1UWGtPTF9pVVlXdXAzb25PdG9MVG44anhCdDhERjFobUV2T1JjTUJLSENDcU9iNUwxcllKYllQVFRfSFhjal91UU9xeGxHVU1lZ3c?oc=5)
+
+2026-12-03
+
+Source: [UW Medicine | Newsroom](https://news.google.com/rss/articles/CBMihwFBVV95cUxOTnpYQ2xZYVRSNENsQlhwTzRpWWZYVHdQbXRvVkxaVW8teG5GTWJDYlhxVmxhVzNKcUIzRU1UWGtPTF9pVVlXdXAzb25PdG9MVG44anhCdDhERjFobUV2T1JjTUJLSENDcU9iNUwxcllKYllQVFRfSFhjal91UU9xeGxHVU1lZ3c?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
