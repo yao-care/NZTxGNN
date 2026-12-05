@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Rivaroxaban?">
-<strong>Rivaroxaban</strong> currently has <strong>3 news articles</strong>, with 4 predicted indications.
+<strong>Rivaroxaban</strong> currently has <strong>5 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Rivaroxaban with the latest 
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (5)
 
 ### [Gout research leads to uncovering of Hawaiʻi’s health disparities - John A. Burns School of Medicine](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdGktMm9VNWs2aE5zemVpNlFQUTl4Y1hKWEs2bHpPN2ozY0lFNVR5X1RjS0F3dXFKWnpmRnFkN2dSVjVaTHRtUkRYT0YtSGVqaUkweFQ0UWJsOWZkNUNuSnBIajFjeEtzaW5ObmVMMVlkcEctZVlabXM3MlJxMWJVQ2RFQQ?oc=5)
 
@@ -55,6 +55,26 @@ Source: [John A. Burns School of Medicine](https://news.google.com/rss/articles/
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMitgFBVV95cUxPejVWeHYxMEVkRXRhZUFHVWZUektOYkxnejBxOTNreGktN1dnTnlpemdQaU9ocUx1eVAtcjZBSXg0U1lERXVIQmlQSFlYU0ZxNHE0TWk4djJ1OFJTakFTSjJVazhtRVVNb1A3dGtDOUs0NUhYTTdPWHNrMF9kMjBjU0lOa01TajEwNXA3Qmdxb0RuUUFaRUk2TXRVQnJ2QXdRekFzb0lUeFVzUnZmb1RyVENUODVMQQ?oc=5)
+
+---
+
+### [Whatever happened to AIDS? - American Council on Science and Health](https://news.google.com/rss/articles/CBMic0FVX3lxTFBUTGtucXJEUlIwU2haTVQwS0R4Z09ZN05nQ1lZbnBlNHk0MGpXajR4RllnZGROMXZkaDdoVkY5Q19IZTBmV0RrVll6YXJpRHFpTmtnTVc2OVJwQUxIWXIxdm9RWkJaQ3BaQmRBWWxsRkVHNlE?oc=5)
+
+2026-12-01 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [American Council on Science and Health](https://news.google.com/rss/articles/CBMic0FVX3lxTFBUTGtucXJEUlIwU2haTVQwS0R4Z09ZN05nQ1lZbnBlNHk0MGpXajR4RllnZGROMXZkaDdoVkY5Q19IZTBmV0RrVll6YXJpRHFpTmtnTVc2OVJwQUxIWXIxdm9RWkJaQ3BaQmRBWWxsRkVHNlE?oc=5)
+
+---
+
+### [World AIDS Day 2026: India Has Free HIV Treatment. Why Do Patients Still Reach Hospitals Late?](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNUN3RHJNT2ppeThyTkpWUVJGQnRVNEpGVk5XcDBGSEJnUDdQN0VtYWdwUXBRU2ZzaWxZc2tLZHIzaHJLQzFTaVU4cWprcm5mMzJDejlvUmUwQnduTHZiV3hmM2MyeUk2UkF2eVdqQmo4Sm9SMFFxSFJCVVFiTXNtaE5uLVRkYmhLZ3h2MXItVnN5QkhWcVE?oc=5)
+
+2026-12-01 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNUN3RHJNT2ppeThyTkpWUVJGQnRVNEpGVk5XcDBGSEJnUDdQN0VtYWdwUXBRU2ZzaWxZc2tLZHIzaHJLQzFTaVU4cWprcm5mMzJDejlvUmUwQnduTHZiV3hmM2MyeUk2UkF2eVdqQmo4Sm9SMFFxSFJCVVFiTXNtaE5uLVRkYmhLZ3h2MXItVnN5QkhWcVE?oc=5)
 
 ---
 

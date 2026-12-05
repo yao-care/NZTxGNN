@@ -1,8 +1,18 @@
 {
-  "fetched_at": "2026-12-05T03:42:39.890804+00:00",
+  "fetched_at": "2026-12-05T13:33:11.264048+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
+    {
+      "id": "a407aa5e1d80",
+      "title": "A little bit more on Waikato medical school admissions - New Zealand Doctor",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVXQwUzF2WXpnYzlkZXh4dGtySEVOdEhpbVdzYUkyNkZQS2ZQajB4UV9JdzB3NTYzX0lTTWp1SGt4VzlkdUViWE4yT1pRSVNlakJuR0xIX2hkb25BMFNSMWZBMWx2YXMySlY0NnZKZ2Fvd2psMU1peWNhX2RPM2R0ekJDMF9HOWZVMDN1d2RHdGxWX2Fta2s4?oc=5",
+      "published": "2026-12-04T09:18:00+00:00",
+      "source": {
+        "name": "New Zealand Doctor",
+        "url": "https://www.nzdoctor.co.nz"
+      }
+    },
     {
       "id": "2adf59be1979",
       "title": "Healthcare Costs Force One in Three Americans to Skip Needed Care - Gallup News",
@@ -17,50 +27,10 @@
       "id": "6d946bf65c6f",
       "title": "Don’t leave public health leaders isolated and exposed - Nature",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTR3Z0aUhLaDgyZTVuSjFjQUNfUmZZekhPTlpTVmF3ZGFfc0lJbWpLTmY0SlYxNE05TThUbm5zNjZZUFJwRUU2ZGJCZHVCWEh2RkdVazJqSktDQzBmWFNj?oc=5",
-      "published": "2026-12-04T10:53:51+00:00",
+      "published": "2026-12-04T12:04:06+00:00",
       "source": {
         "name": "Nature",
         "url": "https://www.nature.com"
-      }
-    },
-    {
-      "id": "e1b06df5bbe2",
-      "title": "DT Explains: UT Dell Medicine, Austin’s first academic health system - The Daily Texan",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWHZBcVRiNlVpdnNqT2V5aVp6YVhCWDl0bjRwa3dnV1FMTngzTllRWkhIR0RIaWFickZDeEdhcDdxV3ItSFNUdUFRbVpxOTBzVTVYSWVpYmtwOGNCVXpjRXRwMmZuNWpmZldlZWZSQndGV3JJbWlSb1BPSmUzRG5ldVJodENxemJtZFFfanRUckV2bmtvTGxueGNNWkpCTnFzMS1KYkxR?oc=5",
-      "published": "2026-12-04T18:52:58+00:00",
-      "source": {
-        "name": "The Daily Texan",
-        "url": "https://thedailytexan.com"
-      }
-    },
-    {
-      "id": "dae4af45ff82",
-      "title": "New AI app could help doctors identify airway problems sooner - Medical Xpress",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5ZmVnWXZuR0JyenlYMVFlVXgxV21lY1g2SnpDbVRoV2VvVXplM1lTOGNOYVlZamg2R3Y0ellWX2hmZlpYd1JLOHNudzdDTnhrZTZicTIyVkhaNE5sLVVZeTBrSzNrMVJidndobEQtbXRrSUYxRzVaZm5abmpZd2s?oc=5",
-      "published": "2026-12-04T18:30:01+00:00",
-      "source": {
-        "name": "Medical Xpress",
-        "url": "https://medicalxpress.com"
-      }
-    },
-    {
-      "id": "4d60c698a17b",
-      "title": "Standardized training enables consistent assessment of delirium severity - News-Medical",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNG9UeFFybUhBUEs2elRrSVdGaXJ6WUoxSFpOTUt2Sm43bGlJVTZiYzN0bHNpdmFFRlQ5d1MxUU9UN21jMVFvc3dFS3VYNHYzcElPQ0RhbUZjTDdxdktZd204TEhwbnVXRXJ3Nm9KanJveVBLaHFYc201V0s0SWh1RmhsbjVPOV81b0pDdUlwOXEydmZVRWRXY2kxN3dfUmhXUHY3NHdQQ2psVFJUdnNIZFNkY0xfZkY4VlRZMQ?oc=5",
-      "published": "2026-12-05T02:48:00+00:00",
-      "source": {
-        "name": "News-Medical",
-        "url": "https://www.news-medical.net"
-      }
-    },
-    {
-      "id": "d65b0caa2eca",
-      "title": "WHO South East Asia Announces Candidates for Regional Director, Hopes to Put Controversy Behind - Health Policy Watch",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPem50MWdhci1JelpSVFY3RElSSHhTb1hjYzR1aXE3UFl6aUdzbVl0RTZGR1RESnEyVC1hN0p2Q2ZoZS1seGlDM2lYN2Q2U2YwMTB1SkF5X0Fydmk3ejBNVG9Bd2hJLVRvV0JQOTV2XzhsUWIzaDZUS2hoWjlHTkpacW9WcUxyVXhIYnVyckkzOWFnWkdzYm9aZG9kdEZUNHcwX2JOU3Z4VEEzRmY1bVNqVDlTcU9jQVhKV2hvdnB1dEd3SzdHQXc?oc=5",
-      "published": "2026-12-04T15:59:43+00:00",
-      "source": {
-        "name": "Health Policy Watch",
-        "url": "https://healthpolicy-watch.news"
       }
     },
     {
@@ -74,13 +44,73 @@
       }
     },
     {
-      "id": "34cd89b42396",
-      "title": "Knowledge, Attitudes, Personal Health Practices, and Disordered Eating Behaviors Related to Obesity Among Final-Year Medical Students in Saudi Arabia: A Cross-Sectional Study - Cureus",
-      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPNEx1czE4ZUh6aVE2MEloMUxGc3JtdVNUREtmV093SUJpMDI1YWlzZDJkaFpQVUhUdURXTWRIVUlNUnBDRzdycFowUW1lUHhsc1NLcjZFOEVjSy1GRkp0elNIMzZOM1R4eXJwNGktUHZvb1pvdkxfMnV4NlJjYjM5Y1FmYlVpZHRUOUpYVkE5TUpfX29LaVRmVHNSR0Z4SGtVb2RlYWU3X1VDVHBUOXhNUy0wSTRyQ3RMOTNkek5ERlNjZEtiYXdmb2RkSEo4bFhIRTFvOFBJekotdnA3SXd3Mm9SMGdqeFVqcjMtaWlXVkdwZ0ZJcnlqOVk5MGhRdVZpdDhMbnhIM2M0MzlfYTltb3dWcUFHS2x5MU9rWW9HbnRFWkYzdFJVOHExYThDUzZmOWRB?oc=5",
-      "published": "2026-12-04T14:46:19+00:00",
+      "id": "ac900107f002",
+      "title": "Transforming healthcare with AI: Advancing personalized medicine and patient outcomes - News-Medical",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQlNIZ1RfdU1VbHJPTm9iRGl2cFZkZTdFS2Z4QlYxY3pxbGhfYnhiNjktWWxrZUZZcVVYci1LWm1WZkJHZVZCVkc0b29tLUFSYVdBZHlBYjcyV2VMVTNfY3BfcFNTZkZ6S0xvYXNlX3YxSkdoci1CQmVhejdySW9xWTdSUzcweU8tUUFRWExwNGU2bkNtam1UQ0NhZEUydkJPSTM3N2dkUlVFb1RDS1pJVlItMm1Jd003STUyX0gwTHVNeDh4enA1enFEbmM?oc=5",
+      "published": "2026-12-04T14:12:00+00:00",
       "source": {
-        "name": "Cureus",
-        "url": "https://www.cureus.com"
+        "name": "News-Medical",
+        "url": "https://www.news-medical.net"
+      }
+    },
+    {
+      "id": "e1b06df5bbe2",
+      "title": "DT Explains: UT Dell Medicine, Austin’s first academic health system - The Daily Texan",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWHZBcVRiNlVpdnNqT2V5aVp6YVhCWDl0bjRwa3dnV1FMTngzTllRWkhIR0RIaWFickZDeEdhcDdxV3ItSFNUdUFRbVpxOTBzVTVYSWVpYmtwOGNCVXpjRXRwMmZuNWpmZldlZWZSQndGV3JJbWlSb1BPSmUzRG5ldVJodENxemJtZFFfanRUckV2bmtvTGxueGNNWkpCTnFzMS1KYkxR?oc=5",
+      "published": "2026-12-04T18:52:58+00:00",
+      "source": {
+        "name": "The Daily Texan",
+        "url": "https://thedailytexan.com"
+      }
+    },
+    {
+      "id": "916e3f47ad13",
+      "title": "IARC classifies cannabis smoking as probably carcinogenic to humans - 2 Minute Medicine",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTXhpVzEyMFByLVIzWHRnMTkwYjBoLTVxamgxSjk2TURISkFOd0ZlS2lNNll1TlRXbHlEdjBFaHBDM1c2eHFyZXRnN3pleXA4VlNoakdsV3ktOGJLLTh3SUdvMUd2S1ZCOU42T0R3WWRETDZSOHlTT0VqSVJmOENEQWl0T0FvT3BJVzltU2o1Si02ZEFBVk1mdVRpeXIxbUZfUmc?oc=5",
+      "published": "2026-12-05T09:56:15+00:00",
+      "source": {
+        "name": "2 Minute Medicine",
+        "url": "https://www.2minutemedicine.com"
+      }
+    },
+    {
+      "id": "6c900c0999f6",
+      "title": "These 4 superbugs are urgent threats to public health: Q&A with infectious disease expert - Medical Xpress",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLS1NRGdNa0Eyd2lpUmxibGc0TEU0UWEwNW9hOVg2ODVFYnNSeEpqZU5ZOGlINWpvS3dHSkFMdzJTcjNMbElDVDVnZG9sbldPTGNyd3AwSEkxRVpDem1lOXo4TUctM0YtQXd0TVIzTGZGRTNMd0R0LVJkYmllcUZVRngyVTI?oc=5",
+      "published": "2026-12-05T04:20:02+00:00",
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com"
+      }
+    },
+    {
+      "id": "9bba663f01b4",
+      "title": "Fit for Duty: New Heart-Health Guidelines for Firefighters, Police, and Military Personnel | Newswise - Newswise",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMmxVMkxSTlhBYUxlSTkxTVF3aGYzNWJNX1dYN3NQX3lLN1k0Vk50dG5KVU5PZmcxNDB3bjdvWkFldnhTbE1IQ1pnZkxXRzBLMnU5Y0pHenFQN3BQdUF0b3U1T3FOTTljaTM5eHlRNGoyMndGS0NpS2Q0Zk9DMVQyaVdOUXg1d2xrQW0teXpfZDBhbWlVVWYzbnpyS2VESTZEWm1taTNIcnAtcmNjQV81SXlDM2FpY0VqVXhRRVVR0gG-AUFVX3lxTFAybFUyTFJOWEFhTGVJOTFNUXdoZjM1Yk1fV1g3c1BfeUs3WTRWTnR0bkpVTk9mZzE0MHduN29aQWV2eFNsTUhDWmdmTFdHMEsydTljSkd6cVA3cFB1QXRvdTVPcU5NOWNpMzl4eVE0ajIyd0ZLQ2lLZDRmT0MxVDJpV05ReDV3bGtBbS15el9kMGFtaVVVZjNuenJLZURJNkRabW1pM0hycC1yY2NBXzVJeUMzYWljRWpVeFFFVVE?oc=5",
+      "published": "2026-12-05T02:35:00+00:00",
+      "source": {
+        "name": "Newswise",
+        "url": "https://www.newswise.com"
+      }
+    },
+    {
+      "id": "418a7fc76f04",
+      "title": "AI predicts patient's risk of death by looking at their face - healthcare-in-europe.com",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8tLW84Z3JqbzlTbVJCRmpua2QwUUlnZE9xR3BSaGhKNTl2d2R3V3VZZVhNdkVWbHlhQ2hIQVpadGZtSDhCQkY3MnpZM0N2TExINkNTUms4RTcwc2FiRjhqbDZLRWd3YWsxTEFaSEJvUUVKNnpsWGk3S0dVQWs?oc=5",
+      "published": "2026-12-05T07:02:29+00:00",
+      "source": {
+        "name": "healthcare-in-europe.com",
+        "url": "https://healthcare-in-europe.com"
+      }
+    },
+    {
+      "id": "d65b0caa2eca",
+      "title": "WHO South East Asia Announces Candidates for Regional Director, Hopes to Put Controversy Behind - Health Policy Watch",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPem50MWdhci1JelpSVFY3RElSSHhTb1hjYzR1aXE3UFl6aUdzbVl0RTZGR1RESnEyVC1hN0p2Q2ZoZS1seGlDM2lYN2Q2U2YwMTB1SkF5X0Fydmk3ejBNVG9Bd2hJLVRvV0JQOTV2XzhsUWIzaDZUS2hoWjlHTkpacW9WcUxyVXhIYnVyckkzOWFnWkdzYm9aZG9kdEZUNHcwX2JOU3Z4VEEzRmY1bVNqVDlTcU9jQVhKV2hvdnB1dEd3SzdHQXc?oc=5",
+      "published": "2026-12-04T15:59:43+00:00",
+      "source": {
+        "name": "Health Policy Watch",
+        "url": "https://healthpolicy-watch.news"
       }
     },
     {
@@ -94,6 +124,16 @@
       }
     },
     {
+      "id": "91e5cb67c461",
+      "title": "Narratives in electronic health record notes of patients with Alzheimer’s disease and related dementias - Nature",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PS3R4dFlSRWk2bjlQOUdnSmtUVk1mNnhmaERKTWFGZnBlSlY5RDFfTl8ydC11RnFpcWZmUUotd2xhOGRtY0hicWZxRnN5bUgxQ0EyWkpfUE1icjRodjU4?oc=5",
+      "published": "2026-12-05T06:45:03+00:00",
+      "source": {
+        "name": "Nature",
+        "url": "https://www.nature.com"
+      }
+    },
+    {
       "id": "ff06fbe25b85",
       "title": "Former health workers urged to check if they are owed Holidays Act payments - New Zealand Doctor",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdlV1WG5fWlN5Vlk3NlFJaG9fV3VTR21jLTUyNmZpZDAyNlVGLXpfVm1VZjZqQmdCRXZjNlJnOHZ1amgyX2ZlRXZhWTRuZXFmYTh2cVMtT1MyeXNORUNzeklkVUFkTzRNRVRpTGFYaXN3OG5wclJ6THJTSW1FZUZGUmJTeDdsSktiR0U4SGxQN0JkS1k5QWFyd0JVSzVjU0phN0hMejVuam5lanZOYXc5Y2cwdmlLbWlERWc?oc=5",
@@ -104,100 +144,20 @@
       }
     },
     {
-      "id": "a90e98a72d90",
-      "title": "Integrating Mental Health Care Into Rare Disease Medicine - Medscape",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbncyT2pXWFA3cE1Rd21rSTE4UmpBLXdtdTdEb2hvUG1DUV9Vc1Jfc3lOdHRteU1LbWdlQldJOU1fdEQ0U3RiNFF1NkhSblFGX3lVd0ZuQmxlUmdIX09mY1NEeEZpTE5GbG8xRWJHTHNKV0paZzE1RUhnN2N0VzNLWHI2T3FjTDJJdXBQMWY0ekkxcXBlc1VxbGZHNU1UdUZZY1V5Mg?oc=5",
-      "published": "2026-12-03T07:37:55+00:00",
-      "source": {
-        "name": "Medscape",
-        "url": "https://www.medscape.com"
-      }
-    },
-    {
-      "id": "a6679ea2d540",
-      "title": "Drug Shortages: Trends, Impacts, and Adapting Patient Care - American Medical Association | AMA",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWW41OGR3VFRLXzhUSkZBcGJ2b1lQdzFOUDVYZ1BLQlBoeUc4YldJNVBqelhiTEtzLVlMMDJkR2k5ZkoxQWFvTHBOMkg4SFNma2RnVHpmTlVxd0h2dmw4bW5RNERueWxwamtXV0pNN3NzQllrdmZIdDR6RDhpRVRSTEE1QVFuamk0VlJBVkNzSW13VHRDcTZnU1dMMUtSSVk?oc=5",
-      "published": "2026-12-04T21:32:33+00:00",
-      "source": {
-        "name": "American Medical Association | AMA",
-        "url": "https://www.ama-assn.org"
-      }
-    },
-    {
-      "id": "e0025c0338a9",
-      "title": "Gout research leads to uncovering of Hawaiʻi’s health disparities - John A. Burns School of Medicine",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdGktMm9VNWs2aE5zemVpNlFQUTl4Y1hKWEs2bHpPN2ozY0lFNVR5X1RjS0F3dXFKWnpmRnFkN2dSVjVaTHRtUkRYT0YtSGVqaUkweFQ0UWJsOWZkNUNuSnBIajFjeEtzaW5ObmVMMVlkcEctZVlabXM3MlJxMWJVQ2RFQQ?oc=5",
-      "published": "2026-12-05T00:20:55+00:00",
-      "source": {
-        "name": "John A. Burns School of Medicine",
-        "url": "https://jabsom.hawaii.edu"
-      }
-    },
-    {
-      "id": "1a7464b8d844",
-      "title": "Dr. Nick Verne named dean of the WSU Elson S. Floyd College of Medicine - WSU Insider",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWnFOLTZ6S1dxS0tsNTd4dzZSRFhqWTRrNUkwOGxDNUsxWDl6c1pMdWF3WnZIR1VhSEFqei1qTjYtN2ZHR09ZTzNYNmE5aDFVRTNxSFp3N3JTaVd4Tjc1cHUzSXBoZFZaQ2o4cExUUlBFNzRDRlRMMXJHQ2FwdGlWMGpxNDNFNHlJM1cwaElRZnZmdDE1RDRCamQtUnRsMFdhMHFTOUlOUVZfRWM?oc=5",
-      "published": "2026-12-04T14:48:57+00:00",
-      "source": {
-        "name": "WSU Insider",
-        "url": "https://news.wsu.edu"
-      }
-    },
-    {
-      "id": "e9bcb429e8dc",
-      "title": "Remote support can help older people with health conditions reconnect with daily life - Medical Xpress",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaTIwT1pfREgwTWxxNVRwVEJMZHFMbnNwSjd0cVNENDdTTF9ZR1k5OGp5THBfV2xnTmczQkwyZEh4SEVnWjJwdWJmTV9adU55X2E5TTJTOXd2dndJd1hsNV9WN1htb3ktTTFMeXdQcXl3d0JfLTFoS1lHLVpUV1JnUGxmalBZdjdl?oc=5",
-      "published": "2026-12-04T14:40:01+00:00",
-      "source": {
-        "name": "Medical Xpress",
-        "url": "https://medicalxpress.com"
-      }
-    },
-    {
-      "id": "ac900107f002",
-      "title": "Transforming healthcare with AI: Advancing personalized medicine and patient outcomes - News-Medical",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQlNIZ1RfdU1VbHJPTm9iRGl2cFZkZTdFS2Z4QlYxY3pxbGhfYnhiNjktWWxrZUZZcVVYci1LWm1WZkJHZVZCVkc0b29tLUFSYVdBZHlBYjcyV2VMVTNfY3BfcFNTZkZ6S0xvYXNlX3YxSkdoci1CQmVhejdySW9xWTdSUzcweU8tUUFRWExwNGU2bkNtam1UQ0NhZEUydkJPSTM3N2dkUlVFb1RDS1pJVlItMm1Jd003STUyX0gwTHVNeDh4enA1enFEbmM?oc=5",
-      "published": "2026-12-04T14:12:00+00:00",
+      "id": "31e1af52e701",
+      "title": "Patient-derived tumor models demonstrate clinical relevance in drug testing - News-Medical",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdmhPa20yQkdNNTRObFZHTm0teU4yYnVfZzB5ZHExbFI4TmR4dXA0a1pqb2NXdWdVMC1LSkNwTXBsTE5oV3JXTEx0SE5SWFBaMHgxeDVpNUxjWFVUTHJCVC1Oam8xVndpNHNlUGZCcDJJNUhJS1QwRGtlblpTQWYybHRpaEpGQ2UtRko0S0hNTndjcjRtcnU5clV6dThmem94TW1ubjdWTlMzcVR5ekJ2OFdBd1hPdkdWWGc5Z08yOTU?oc=5",
+      "published": "2026-12-05T04:58:00+00:00",
       "source": {
         "name": "News-Medical",
         "url": "https://www.news-medical.net"
       }
     },
     {
-      "id": "1295e374ca71",
-      "title": "Pitt increasingly focused on safe, informed use of AI models in medicine, health sciences - University of Pittsburgh",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OdjVvMUEzN3NfLW1TMm5LQVlSTlNieVB5UW56Q19KdTVuNFVKbzFJbW85QVlGSUdPYnJldzJYVzNPQ1hwSG9WQ3RmbGxvZjRDd0hucUVJYXpjYXhjT2FmV09XTS1mamZ6bEE?oc=5",
-      "published": "2026-12-04T19:23:43+00:00",
-      "source": {
-        "name": "University of Pittsburgh",
-        "url": "https://www.utimes.pitt.edu"
-      }
-    },
-    {
-      "id": "4272bbbc2056",
-      "title": "From Waistline to Heart: GLP-1s for Heart Health - Medscape",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOU1E1YWhvcTg4NFpzNDlqQmstajB6cE45cUZ4NVR5RDBmaW03N0FGTlNiOUlJVHl0dkszNDBZYjh2bFhWa0pxZXI2alZKemtnTVdKakhmeTluSHVTczRmNHdTTWRlYXVqVndTb0lqOUQyREdtQmphVE4xRWM3SHR0X09FOXNrWGo5NGkyR3ZB?oc=5",
-      "published": "2026-12-04T08:31:01+00:00",
-      "source": {
-        "name": "Medscape",
-        "url": "https://www.medscape.com"
-      }
-    },
-    {
-      "id": "40e6996592ac",
-      "title": "LVAD weaning achieves promising long-term outcomes in heart failure patients - News-Medical",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUlkwYUpXMWl6U1hCSzhpbF96MDZUcDc5ZU9DU0lucEF4VThkRjZEcmQtcm9mWDB5MUdpX0pob1B1WDRxU2lQRUNfbFdhQjNfWlNSTy1qb0o5OWdYaUFfRktYQXRnN29PUjdrdEVUUERFbTZTS2ZyOXBNb0VpOW1jV3p2ZlpxYURfcnNkbVhHUjBZX2V4ZEJjRVVPc180SmNrcU82OVRhelpMRkNvbzJMZkZNSEs3Q011M2RRaWNWd25Rdw?oc=5",
-      "published": "2026-12-05T03:06:00+00:00",
-      "source": {
-        "name": "News-Medical",
-        "url": "https://www.news-medical.net"
-      }
-    },
-    {
-      "id": "76955a16264d",
-      "title": "Decoding dysfunction in aging lungs - Medical Xpress",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTHVUTlJsaWxRN1FDY3N3RS13WHZQSUlsdGFFWkR3bk5tV1BHdS01NnBCNnotNElTVU9uVDhGY2Iya1d1Ry1fYTRRR0cyX0tZcERQWmh6WFljRzlocEZINlVka0VMT2lHeXR0X2wzSlRKVDdmcDBRQ2JQT3FzU2FOSTBR?oc=5",
-      "published": "2026-12-04T21:20:06+00:00",
+      "id": "8eca516cc26f",
+      "title": "How does the uterus self-renew? Research demystifies the process - Medical Xpress",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OeUNkSFJSVG96ZGJBanlzSzNpalBrVzlfWmROM1RPVlhSaUp6WEgxTjlqdVVFN0NuckNtSnRCWWZHWjM2amMtQ0xMajZNMEp2SGc0SmxPYUI4RHJGeTcxbFB1WTQtRUdPWWVySU9GNFJaNWRybVpn?oc=5",
+      "published": "2026-12-04T20:00:03+00:00",
       "source": {
         "name": "Medical Xpress",
         "url": "https://medicalxpress.com"
@@ -214,53 +174,43 @@
       }
     },
     {
-      "id": "55fdccc56eef",
-      "title": "Women's pain gap: A blind spot in modern medicine - Medical Xpress",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VUFVraUVZUGZFaTNkcUxUMERHWUJrOEpBTzRwVVF1SUU4VWF2Zmw2TGxadHJqZVRjekhGSFFwckZoZHFiZ25zZmJYOVA5cHpjNG83TjYxeG5YdVFGQVYwUXE4QVVRbHV2Qk1HeTlEd01HUXBuM3RWZnR0TjRIZ0k?oc=5",
-      "published": "2026-12-02T13:00:06+00:00",
-      "source": {
-        "name": "Medical Xpress",
-        "url": "https://medicalxpress.com"
-      }
-    },
-    {
-      "id": "0d60b9a25749",
-      "title": "Cost of living forces San Diegans to put their health on hold - NBC 7 San Diego",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOckJ0NWoxN0w0RDJXSGpIdUlaUllUUFQ0aXBLWUs1MmxsbWgzdDZoZjlWT2FkZEhIdjlGLS1hZ0dDdDV5Ul9pMTJySmJXTlNTdWNiSklMOXZ5T1ptV1FOaU9Qc0FhMVYwNDkzaGFTWlFuMGN4VElMMkV5M0VCdEdCVk9fMGtnRGNtZXBzdjVHSWNHaHMzWk54cWdjRGN0YUk0ZDZEWHhDSDA5SWJ0Um8yZ3pB0gG6AUFVX3lxTE44dWNDRXRvX2xTZFE1a1ltcjdTd3dIOW9QUUJHWVNnczJjY2xTOFBJVmdiZnF0QS0xdWNQZ0hxVnV5bDNPYkx3dFdUUldBSUNPQnMyTUJFZ1Z1azVuSDhQRUpuODkyZHlZSVB2MEh3M08tN1V1cUtoS1BkalpwY2d6c2tpRkU1TkxXdE54T0hNME5LWlBmb1R6dU9uREJqdHc4SEtSZUVFdHpQLWE5dUZ2MWV2MUxOVk9kUQ?oc=5",
-      "published": "2026-12-04T22:59:45+00:00",
-      "source": {
-        "name": "NBC 7 San Diego",
-        "url": "https://www.nbcsandiego.com"
-      }
-    },
-    {
-      "id": "9dcd2463f501",
-      "title": "Transgender athlete ban requires girls to show medical proof of their sex | What this could mean - ABC7 Bay Area",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaDFhY3hCTEUzNWdfSDVFTEJvLTVua0VKekdrTzFCczhDSkk3eVhZQWx4T2ZrZmVnd0F2OGYyeV9uRGxWcUlJbFBYQWFxUXppZ0tTZUcyMkh6OFhIcUhpSE5hU2JIeHpIMXkxZ21CUER4MXNzRlc5ODBPV0NjamVoMkRpYWQ2TjRsZDRTUzFNZlhFNHM4aXU0NDlPZTdXUjV4a2tLX0NEOUVqZXNUc2RybmVaRS15OWhySm1RamNQTUlrTmxCbEdmOXNUVFhScjRhUkdjcjBjZG1LREZ0?oc=5",
-      "published": "2026-12-04T14:14:23+00:00",
-      "source": {
-        "name": "ABC7 Bay Area",
-        "url": "https://abc7news.com"
-      }
-    },
-    {
-      "id": "bf0e8471420f",
-      "title": "FDA approves first muscular dystrophy drug from Atrium Health - News-Medical",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX1E0cGpMOVpNd291ZlkxUkR2aWpVQUZOR05mbGRXdVdMbHoxMHBoeXN3a0xQTnE1V1V3YWpFUmVwQUpnZ0U3TUhmYlpuWHFrZlZLNkpFbm43VW5BdU1rY3JMMzZDLW8xRzBXSlJzbGNQVXVuZHQxaVZUdWtyTHdfVnFILXY3a0J2OUxFeFYyU2lKRi1DX3piR3JnR0czM3JidzF1WVdZRnBULXZkVWc?oc=5",
-      "published": "2026-12-04T12:50:00+00:00",
+      "id": "4d60c698a17b",
+      "title": "Standardized training enables consistent assessment of delirium severity - News-Medical",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNG9UeFFybUhBUEs2elRrSVdGaXJ6WUoxSFpOTUt2Sm43bGlJVTZiYzN0bHNpdmFFRlQ5d1MxUU9UN21jMVFvc3dFS3VYNHYzcElPQ0RhbUZjTDdxdktZd204TEhwbnVXRXJ3Nm9KanJveVBLaHFYc201V0s0SWh1RmhsbjVPOV81b0pDdUlwOXEydmZVRWRXY2kxN3dfUmhXUHY3NHdQQ2psVFJUdnNIZFNkY0xfZkY4VlRZMQ?oc=5",
+      "published": "2026-12-05T02:48:00+00:00",
       "source": {
         "name": "News-Medical",
         "url": "https://www.news-medical.net"
       }
     },
     {
-      "id": "1a77315ebab8",
-      "title": "Institute of Tropical Medicine opens exhibition on history of ebola - Belga English",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONDFJZ1loOWd2MVFkeVdTN1VfTFp6dk5la2swejZQelExRUFkRW9xcWVVejc5eFFyWnVNUllEZWtZMU5HZjRXN2ZzYjdydk12aUZzNEpoWWtPN3d6NkhLWGtLV0RUUF85eF9xRGtMMzdGWnF3WlhDbVVFWmlYVXFIbGZvOGczYzNJM1pCNWVfRldacGFqeW9ocDh5cC1nQXNNSTdmcjVZUHVoQ3k5OUNOeHhmeVNMTW0xTWlZVnUxODFtTVI4MnNxVXFwRVdSUQ?oc=5",
-      "published": "2026-12-04T09:44:03+00:00",
+      "id": "dae4af45ff82",
+      "title": "New AI app could help doctors identify airway problems sooner - Medical Xpress",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5ZmVnWXZuR0JyenlYMVFlVXgxV21lY1g2SnpDbVRoV2VvVXplM1lTOGNOYVlZamg2R3Y0ellWX2hmZlpYd1JLOHNudzdDTnhrZTZicTIyVkhaNE5sLVVZeTBrSzNrMVJidndobEQtbXRrSUYxRzVaZm5abmpZd2s?oc=5",
+      "published": "2026-12-04T18:30:01+00:00",
       "source": {
-        "name": "Belga English",
-        "url": "https://www.belganewsagency.eu"
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com"
+      }
+    },
+    {
+      "id": "40e6996592ac",
+      "title": "LVAD weaning achieves promising long-term outcomes in heart failure patients - News-Medical",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUlkwYUpXMWl6U1hCSzhpbF96MDZUcDc5ZU9DU0lucEF4VThkRjZEcmQtcm9mWDB5MUdpX0pob1B1WDRxU2lQRUNfbFdhQjNfWlNSTy1qb0o5OWdYaUFfRktYQXRnN29PUjdrdEVUUERFbTZTS2ZyOXBNb0VpOW1jV3p2ZlpxYURfcnNkbVhHUjBZX2V4ZEJjRVVPc180SmNrcU82OVRhelpMRkNvbzJMZkZNSEs3Q011M2RRaWNWd25Rdw?oc=5",
+      "published": "2026-12-05T03:06:00+00:00",
+      "source": {
+        "name": "News-Medical",
+        "url": "https://www.news-medical.net"
+      }
+    },
+    {
+      "id": "080be1c4228b",
+      "title": "On-demand bus services linked to lower healthcare spending in Japan - News-Medical",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdk11VDlJWUVCOHR1ZjRPekxVWG9xZU9Xa1dZcjBVWlZsS3llMXNUd1F2TnlTa001VXRjZzV3RlprcGNWTnVpdkJKcVk2MTRxUll1Y1FDZ1ZWaG1YdS0xV0hwQVVlczd2NmlTZkEyTnpuZDB2VTAycEI4SkZESXB5RUtBeVVlckM5TFdvaE85cUtuazBnRDN4WlRoNThRZFdaOXdzaEhjc2FvQVVqRzNfZF9lelA4QQ?oc=5",
+      "published": "2026-12-05T04:49:00+00:00",
+      "source": {
+        "name": "News-Medical",
+        "url": "https://www.news-medical.net"
       }
     },
     {
@@ -274,40 +224,20 @@
       }
     },
     {
-      "id": "fc0bf2fa410d",
-      "title": "Thomas Jefferson University clears key hurdle in creating Delaware’s first medical school - WHYY",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUWIxbTIzQ090ZWNHdXo4UkI2VmU0M3NURDNYMlE3ZnZaY29XVG9iZGFaa0ZzRnZHQ05mRzhxdm80cV85SHc1N3NWM3NTOXBCQTNDMGFsX0RHOVJYX29KZFdTZm1rNEs5VGljTFVzQ1lWTE05cktyelJJVUlvbkotNldJWmVKb0RZcHQ4aQ?oc=5",
-      "published": "2026-12-04T10:01:02+00:00",
+      "id": "1295e374ca71",
+      "title": "Pitt increasingly focused on safe, informed use of AI models in medicine, health sciences - University of Pittsburgh",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OdjVvMUEzN3NfLW1TMm5LQVlSTlNieVB5UW56Q19KdTVuNFVKbzFJbW85QVlGSUdPYnJldzJYVzNPQ1hwSG9WQ3RmbGxvZjRDd0hucUVJYXpjYXhjT2FmV09XTS1mamZ6bEE?oc=5",
+      "published": "2026-12-04T19:23:43+00:00",
       "source": {
-        "name": "WHYY",
-        "url": "https://whyy.org"
+        "name": "University of Pittsburgh",
+        "url": "https://www.utimes.pitt.edu"
       }
     },
     {
-      "id": "350176558194",
-      "title": "Osaka's on-demand bus pilot tracks with lower health care spending per patient - Medical Xpress",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvMkpRUHJnNC1iZG5YNTRkSG5QX2w2aU90Rnk3VTN5RGhaS0loYzRGc2szMEVGWnZIay0wMzFzRXlaVkhrMjFhUXRzUVFmNm9hdnY5dGhrb3R1YkJXaE45bHBKeE5wVjZPVXpScVRobzRhYjMxTGR4QW04d2xWenc?oc=5",
-      "published": "2026-12-04T13:00:08+00:00",
-      "source": {
-        "name": "Medical Xpress",
-        "url": "https://medicalxpress.com"
-      }
-    },
-    {
-      "id": "c12eb84887c1",
-      "title": "AI in Medicine: Is Clinical Adoption Outpacing Evidence? - Medscape",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQmpicnpscGVYejRQSGFGbzJxWVVJbTd5eXhIRDNzVlphMDJYSkZMNnBveWlpNUkyUU5TVU9jcVNPZzVhVmJOdlNvVUY2TGNqZnpKZGx1YjVvOUpVTVBRV19HdWtEaW5FSTZ5SkRLU25JajJZZmNqVFViRlRoYWN5YXdnVjMzMVVNOTVvSDVxTHdsOTQwcWJVbWdsdkwyQkk?oc=5",
-      "published": "2026-12-02T06:08:35+00:00",
-      "source": {
-        "name": "Medscape",
-        "url": "https://www.medscape.com"
-      }
-    },
-    {
-      "id": "4ecc0c797a7f",
-      "title": "Smoking linked to more than triple the risk of older adults getting flu - Medical Xpress",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hSVFLZ2dMZ1pZVEZoOFNZVkpZd0ZOMjBiS3Zqck00Q3BMVTVLMkZXZW13eDd6cHl2SXgxZlZRek9DSVdsdU9fbkxJbHg2ZlVNcU5XMWJEamtfNTE3Rno2Z2hxMzJ0WFg3NXZVSC1pS3BuVjBPWVRCbDg2NjE1czg?oc=5",
-      "published": "2026-12-04T17:40:04+00:00",
+      "id": "e9bcb429e8dc",
+      "title": "Remote support can help older people with health conditions reconnect with daily life - Medical Xpress",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaTIwT1pfREgwTWxxNVRwVEJMZHFMbnNwSjd0cVNENDdTTF9ZR1k5OGp5THBfV2xnTmczQkwyZEh4SEVnWjJwdWJmTV9adU55X2E5TTJTOXd2dndJd1hsNV9WN1htb3ktTTFMeXdQcXl3d0JfLTFoS1lHLVpUV1JnUGxmalBZdjdl?oc=5",
+      "published": "2026-12-04T14:40:01+00:00",
       "source": {
         "name": "Medical Xpress",
         "url": "https://medicalxpress.com"
@@ -324,83 +254,43 @@
       }
     },
     {
-      "id": "a4b6b4609ca3",
-      "title": "New consensus establishes perioperative standards for gouty arthritis surgery - News-Medical",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNODVvMndTSFlpeE5UVmdsMEFiX1g2NzR4c25rTWllWVRrYzA5LS1RZElRWl9zMS1DaUE0OG03N3AzMmJiX0NIRWpCaFh4QkFlOV9uSDJHdVBIbWc0UlRnWXVmNjJkUkI0MU5abXlGR09Vc3RpSTYtU084dmFmWDhKVU0tWG4teVJZYVJUZmhWYW5GZnJGODlteGNfcVRhYU5VMXFldVJwX1BfOEVBaXVGeEtTRkFhY25Ga2pOeUFVaXJ0NEE?oc=5",
-      "published": "2026-12-04T19:06:00+00:00",
+      "id": "b71a48da3f5a",
+      "title": "Longer rugby careers linked to heightened risk of dying from neurodegenerative disease - News-Medical",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQzlCZnlPNXZIS2FNbmdvMGYtZFBPMHJrM2Z3aFlLSW12N0w5dHdmY0g5RlgtZ25aak1IMl9JUmpLdGZZa3J2QkxEcDBNQUZxX2E2cVhyQmJoZkNiVk5yNEdQLVQxNURiZG5wMUhvQ0w1QWhsNUlOdDQ4SG92Qmpyd1pLcm5Vb2FTdHVBbUNNMFlYZ2EyQlhOYzNJbE5nSHFGWDNrNWJobE5yY2hzUmpRWXloTi1nMUtpYTZITWJGdkZEQzBSN1pLS3dJZk5mNjQ?oc=5",
+      "published": "2026-12-05T04:21:00+00:00",
       "source": {
         "name": "News-Medical",
         "url": "https://www.news-medical.net"
       }
     },
     {
-      "id": "f915e6a87235",
-      "title": "ACS launches first national registry to collect standardized clinical data on obesity treatment - News-Medical",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOGdIYlZ4SUQ2V2xVYXkzR2ZDZnhQNUs0WVNFdWxlYVc1ODEzdmR3ZFNKY093T2p1Uk9Ma0gtS3d2bHFVbkFqNWdNUFRqVjRWTWdOZi1sOWNFMm9mbnBiWjNQeXZFYWx1LVhtdVRqVnhCV2tfOGtWWm14NllqX2lLVkV2MUZpS1NZeV9vdE5XT2xibVB4SVlWQ2xSSkJ6UnVQNzFLYkhyZ0VnTXhsS2xfYVhxNVJDUkszY0tTVnUwU0NTd2hiUHRpR3hYQm5OVTlJWmM4Q3JfVkktcWs?oc=5",
-      "published": "2026-12-05T02:46:00+00:00",
+      "id": "76955a16264d",
+      "title": "Decoding dysfunction in aging lungs - Medical Xpress",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTHVUTlJsaWxRN1FDY3N3RS13WHZQSUlsdGFFWkR3bk5tV1BHdS01NnBCNnotNElTVU9uVDhGY2Iya1d1Ry1fYTRRR0cyX0tZcERQWmh6WFljRzlocEZINlVka0VMT2lHeXR0X2wzSlRKVDdmcDBRQ2JQT3FzU2FOSTBR?oc=5",
+      "published": "2026-12-04T21:20:06+00:00",
       "source": {
-        "name": "News-Medical",
-        "url": "https://www.news-medical.net"
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com"
       }
     },
     {
-      "id": "8b73ff69736c",
-      "title": "Emergency Medicine Training Moves Outdoors with UAMS South’s Adventure in Medicine - UAMS News",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcDJMYXl6dnRsWkt3T1FxOWd0eG5YQlQtLXIwb1NIRU9rTFQwLTJrV2sxX2FhUHlwN2RHY1ZVeU9hMXMzR2RGNHd1elJVN0NUTUpCLUhyR095YzJoQjlMYkxyM3RZeWs2NlVSZnduOWpxY3NqWGxNRWlsSFZiQi1aVFBVRWFrUEdFTG44NjJmYWxYQlZWRTYxdVBvMVQ2d1lyTmNnMGw4T1lCUEpwUTN3MVhMTDdRUQ?oc=5",
-      "published": "2026-12-04T16:57:57+00:00",
+      "id": "15eabdf9e24a",
+      "title": "Metastatic breast cancer patients survive years longer after experimental treatment - Medical Xpress",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa0hIbUtpLWVETFVMaEhwalpBTU9VeUlrRHFVNFh4bWFVRnFQQnlZR21OQUtkMWxrS0FiM0lrazdGT3JlVVlDYWg4WWhWQUROeE1XTUtla09xQWVZMWREYnlzOFlaZ3kyX1FnREVxR3hjUGlQNVVIamtWYzU4Zkh6ZS0wSFUtcmE0TjRNQnhn?oc=5",
+      "published": "2026-12-04T22:40:01+00:00",
       "source": {
-        "name": "UAMS News",
-        "url": "https://news.uams.edu"
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com"
       }
     },
     {
-      "id": "bbdc9e6ccba2",
-      "title": "Global review identifies what is needed to strengthen traditional medicine research - World Health Organization (WHO)",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOHk1bVdIc2Jqbm9PN2w3UUhOX1NMUHhkX0xNN083OThMZ1k2OVNiS1VQYlhzYzJvVFp2RG54WnpIeWNTUlpvNC1uR1BqVW83ekdhb1pDdU1EYVFVZGNIU1VOVzZVOXh6aHRiXzltZlBnQnZfanY5SVhLWUZyZk1SeVlNV1ZMT1VCOXRaMF9DMWhvLUI4WS1IWVJfWTVrVU1TRnNjOUNsUUJ6aDdSOEFHbl8zTk1KMTd2VVlVVXdRclRWUQ?oc=5",
-      "published": "2026-12-02T13:16:45+00:00",
+      "id": "a6679ea2d540",
+      "title": "Drug Shortages: Trends, Impacts, and Adapting Patient Care - American Medical Association | AMA",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWW41OGR3VFRLXzhUSkZBcGJ2b1lQdzFOUDVYZ1BLQlBoeUc4YldJNVBqelhiTEtzLVlMMDJkR2k5ZkoxQWFvTHBOMkg4SFNma2RnVHpmTlVxd0h2dmw4bW5RNERueWxwamtXV0pNN3NzQllrdmZIdDR6RDhpRVRSTEE1QVFuamk0VlJBVkNzSW13VHRDcTZnU1dMMUtSSVk?oc=5",
+      "published": "2026-12-04T21:32:33+00:00",
       "source": {
-        "name": "World Health Organization (WHO)",
-        "url": "https://www.who.int"
-      }
-    },
-    {
-      "id": "d69143782334",
-      "title": "Medical schools must build climate change into the curriculum - STAT",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYVJhQk5NTVFRZDBxTFFoQWxpZlRGeTdyX0EtVmhNNlQ5WUxTeG55UzB6VE9rYnMtNHlXWklLR3NDZTdPQUEwbW5UbmRYZVZFQ3hidEYzQXRha3llZW15ME5WSE5yT1RuaWU1LTY2ekhTeExqWkQ2MFVOV0dPMFd0LUQ1ZEhteUt1d3M2Q1NYWWVJZmFMWm43Z2xR?oc=5",
-      "published": "2026-12-03T09:30:37+00:00",
-      "source": {
-        "name": "STAT",
-        "url": "https://www.statnews.com"
-      }
-    },
-    {
-      "id": "32383535d67b",
-      "title": "60 years of the BNMS: The evolution and impact of nuclear medicine in patient care - Innovation News Network",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNanNHUHh2emtDY19YRW4xV0ZtNl9selhiMWFLMEZ0OWN5SWRmNnNwVm5kM2FEWHBhR01weDJSejBGdEljdVNLWlZ0MngzQnZ1RlUwWW1pWWljQ25wbXVQT081ZHhLR0tIM1RPd2o4U2MyLVVDVFY3b1Jic1BTZ1BlZFpTOHJrN1RCWW5nejkwLUFDNV9hTjVDSnRhR1VPN2Q4OG5fV1VuTlJVaHhjRUE?oc=5",
-      "published": "2026-12-04T10:28:23+00:00",
-      "source": {
-        "name": "Innovation News Network",
-        "url": "https://www.innovationnewsnetwork.com"
-      }
-    },
-    {
-      "id": "b88dfee005b4",
-      "title": "Fluorescent dye improves nerve visualization during complex tumor surgery - News-Medical",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNkI0RE9FcjRRWXVTbDUwTzQtMTJJRlU2bmhhTmRoeWJfV2VjSVlLX2Q5Y1V5OTJqMG9RMzY2bWxLcnlBWnNRTzg3MkxDNi1YOVNyczlWbWMtbGZNSXc3RDJualduVkpGMFVxYzVJelZRSVdURXV1VzQ0c05hNWxnWlJ0MGh4MVNkdFYyYjFSQUpWSEJXMDVkdTNJSEs0NHVXbkloLVF6Nm1ydlNlc0pDZ2syY25aSDA1Ty15VGRn?oc=5",
-      "published": "2026-12-04T18:15:00+00:00",
-      "source": {
-        "name": "News-Medical",
-        "url": "https://www.news-medical.net"
-      }
-    },
-    {
-      "id": "43de70612b7d",
-      "title": "Impostor Syndrome in Healthcare: What Drives It? - Medscape",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdWtvLVJXcE53a2NPZUpEbHB2T0U4TWFsR1NqVnpRWjA2dTJBdEpkcUxacTducEVuWFlvVFhsaEtfc1FPWExSLVF4YnJKZkFuYzV6b3g2RkxmNjlOMm1WRFRWOHByNTBlTzNDc3Z2ZHd3Z3g4TXBaczRpeTlkeVlTTjVjNnlILUlLOFdFdHA1a3luaGd1cUpuWg?oc=5",
-      "published": "2026-12-04T12:25:16+00:00",
-      "source": {
-        "name": "Medscape",
-        "url": "https://www.medscape.com"
+        "name": "American Medical Association | AMA",
+        "url": "https://www.ama-assn.org"
       }
     },
     {
@@ -414,36 +304,6 @@
       }
     },
     {
-      "id": "babd44f1fe11",
-      "title": "Better Tech, Better Care? Cayman’s Growing MedTech Community Explores The Future Of Healthcare - Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOeHA0Qng2eTJRMHlrSjQ0bFpVSUlMQlVCcHd5Rk00blhFbFFLcGpQem5VaU50aWxNMWpGR21DRmR5V1J6MUt1c2w4VUgycGU2dE1FWlY4NmJDLVFBZnUtRmxOcnJob3dPTzFIS2NqWVZyVTh5QVFodk53WExrT2FqYW9ibkw3WEQzSHQ3ZkpjTl9CbUE3R0NQbk9uMDlYd05ZTjlmLWo3cnhBdUdqY2RSSGhXb2RuVHdKeXJvNVJYMDBfQzB5ME5FeXV4RVMwc0RqZmdYRVY0UkFiY1ZOQ3JaNEFUbjlyeFVnSWtHSFlEaWduVGJwVEVLdk53MlhNcjR6aDExaENldnliQUx0?oc=5",
-      "published": "2026-12-04T19:24:31+00:00",
-      "source": {
-        "name": "Legal 500",
-        "url": "https://www.legal500.com"
-      }
-    },
-    {
-      "id": "e53fe7d76a6f",
-      "title": "These 4 Superbugs Are Urgent Threats to Public Health. Here’s Why - Tufts Now",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbkZreTdJWl9EWjNxTTlrdUNEb2ZQNFJ6N2xWcXc1OVp0TTk0S1k5RTVrWVVSOHNTR0tad3FIOGlxdk1aNW5MazRzeHlzcjVQemNzd0dmcDF3NDdKcHlZOFJjcXI3cDlzOEJSZjZBZy04WF9lZ2hRQ011S2F3TWJYTnVkT0tHQ29ObEROR1d0SXZBQU9sbU85ZA?oc=5",
-      "published": "2026-12-02T12:00:00+00:00",
-      "source": {
-        "name": "Tufts Now",
-        "url": "https://now.tufts.edu"
-      }
-    },
-    {
-      "id": "678eac901637",
-      "title": "This ancient herbal remedy could make it easier to drink less alcohol - Science Daily",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5kZDAwSUZ5Und6SWliNU9HMWx6eXEtRHczQ2VMc0xmcGxCN2E4MldFdGR2N0RGVnBCUXVJcTY5YnBaY2VCSlBwaC1POWlzUU5yZHQ4TDlkek14SVZtUHBuZ3R5ZEhNSkpqU051eGhvYw?oc=5",
-      "published": "2026-12-04T07:34:03+00:00",
-      "source": {
-        "name": "Science Daily",
-        "url": "https://www.sciencedaily.com"
-      }
-    },
-    {
       "id": "c2e30da62dd2",
       "title": "Is medicine ready for agentic AI? - Nature",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpakphZnFTUXBpb29pNE1zQmRJWWY3R19ZVmJJa3ZSbUFnSHVObDY3Z01xOTE0aXo2ZEVnZnlELVZkREh1UUpXNjJ4bnlLcXVKTE5sUnZwT2N2S2hFUWR3?oc=5",
@@ -454,23 +314,23 @@
       }
     },
     {
-      "id": "cd2778031573",
-      "title": "Mutations Seen in Blood-Forming Cells with Aging Provide Benefit | Newswise - Newswise",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUFdZNloyR0t3aTBKM3kydkh4cG9DVXZxdy1HeXktb05nU3lxVnMxWFVhY0RPdnlHUmdydFVEanpwb255LVc3V2tZcTVEY0s5dlhyWGktNDdFMjRaVG1Sa2lEeFp5TEd5MkRGTzhJdHZTR3RyS08wT2hXRERQR0hwMVVWaVpGeDhvWHBoNUs2dzQtZkZ2OUYtV1cyY1c5UzTSAZ8BQVVfeXFMUFBXWTZaMkdLd2kwSjN5MnZIeHBvQ1V2cXctR3l5LW9OZ1N5cVZzMVhVYWNET3Z5R1JncnRVRGp6cG9ueS1XN1drWXE1RGNLOXZYclhpLTQ3RTI0WlRtUmtpRHhaeUxHeTJERk84SXR2U0d0cktPME9oV0REUEdIcDFVVmlaRng4b1hwaDVLNnc0LWZGdjlGLVdXMmNXOVM0?oc=5",
-      "published": "2026-12-04T22:15:00+00:00",
+      "id": "34cd89b42396",
+      "title": "Knowledge, Attitudes, Personal Health Practices, and Disordered Eating Behaviors Related to Obesity Among Final-Year Medical Students in Saudi Arabia: A Cross-Sectional Study - Cureus",
+      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPNEx1czE4ZUh6aVE2MEloMUxGc3JtdVNUREtmV093SUJpMDI1YWlzZDJkaFpQVUhUdURXTWRIVUlNUnBDRzdycFowUW1lUHhsc1NLcjZFOEVjSy1GRkp0elNIMzZOM1R4eXJwNGktUHZvb1pvdkxfMnV4NlJjYjM5Y1FmYlVpZHRUOUpYVkE5TUpfX29LaVRmVHNSR0Z4SGtVb2RlYWU3X1VDVHBUOXhNUy0wSTRyQ3RMOTNkek5ERlNjZEtiYXdmb2RkSEo4bFhIRTFvOFBJekotdnA3SXd3Mm9SMGdqeFVqcjMtaWlXVkdwZ0ZJcnlqOVk5MGhRdVZpdDhMbnhIM2M0MzlfYTltb3dWcUFHS2x5MU9rWW9HbnRFWkYzdFJVOHExYThDUzZmOWRB?oc=5",
+      "published": "2026-12-04T14:46:19+00:00",
       "source": {
-        "name": "Newswise",
-        "url": "https://www.newswise.com"
+        "name": "Cureus",
+        "url": "https://www.cureus.com"
       }
     },
     {
-      "id": "b029f8ab6810",
-      "title": "Climate change threatens decades of progress on malaria elimination in the Asia-Pacific - Medical Xpress",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQVRKdFVDMk1RYmpqM185bHhPV3RmWEU0TWotclNSeFVOaU5XQTlkM3B3Y0hFMFZMbXpWckZGYmpJSng0S3B4cXVZb2hHTEhGRUNSUUlwc3FZY3BLT1VXNXdLaGVFUUVsUVZsSjFOdnlOOUtQWHdfVFpBdGFGYTJ2Y0w3M2kzS2lMOEE?oc=5",
-      "published": "2026-12-03T15:00:22+00:00",
+      "id": "e0025c0338a9",
+      "title": "Gout research leads to uncovering of Hawaiʻi’s health disparities - John A. Burns School of Medicine",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdGktMm9VNWs2aE5zemVpNlFQUTl4Y1hKWEs2bHpPN2ozY0lFNVR5X1RjS0F3dXFKWnpmRnFkN2dSVjVaTHRtUkRYT0YtSGVqaUkweFQ0UWJsOWZkNUNuSnBIajFjeEtzaW5ObmVMMVlkcEctZVlabXM3MlJxMWJVQ2RFQQ?oc=5",
+      "published": "2026-12-05T00:20:55+00:00",
       "source": {
-        "name": "Medical Xpress",
-        "url": "https://medicalxpress.com"
+        "name": "John A. Burns School of Medicine",
+        "url": "https://jabsom.hawaii.edu"
       }
     },
     {
@@ -484,53 +344,13 @@
       }
     },
     {
-      "id": "095142337e85",
-      "title": "Once shunned by traditional medicine, integrative healthcare is on the rise in Southern California - Orange County Register",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYXBaSUh0eVNCV01PR0o3ejZLSHlodjA5RTU3Z1hWZ1BjUFQ1Z3RpSjNCcG43Wl8tMEhYVEdXcTcxTk14aFlfNWU2VnNYR0ppaUMyRVRtemtkQ2E0ckNwaV92U284YVhWOGl3cUxmSkpGUTV5T2Ixb0xLaTd6ajhvVVpRdW1wMUhQM1VFTEVFalY1dVhpWFhiU191SDNrSzM4aDE2QUFOdWhFemxlQlFHWmZqZUxRdVhqYWYzT2tIaWJTYWxCU2JzSjRJVzBnaUVZMEE?oc=5",
-      "published": "2026-12-04T15:45:21+00:00",
+      "id": "3cdd028cec63",
+      "title": "Clinical placement locations confirmed for New Zealand Graduate School of Medicine - University of Waikato",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSmZXeWdyV3V6MmtrQWJtSER4dHNIcnVwMDVCRmQxaGZkeklGWThHSTRWc0d5cTZTdU9IN05iQ05PZWNSTWhUMXYxSDNuZzFVMFVWXzFWU1MtQmFJUk9iUXo5T3F0Vml4c2gwSC11aEtFT1VUNmZXLW4tdVl4Snhfb0I0MDE5SHpRTGNyWkc3RjRFXzFjZS1GTmdJNTMxaE44ZGRzeFRiaWZmWC1NdWl4X2ZSRmtuSno3TUVaODQ0SHlwS3RL?oc=5",
+      "published": "2026-06-11T03:56:06+00:00",
       "source": {
-        "name": "Orange County Register",
-        "url": "https://www.ocregister.com"
-      }
-    },
-    {
-      "id": "9e963f01a640",
-      "title": "The inforatio technique may improve wound healing in adults with diabetic foot ulcers - 2 Minute Medicine",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQUo2bi0wanZMelVta0pPSHB6TFZHNXB2a1FKbzg1SU9PQU5EdXY0Z3o1cDB0Wll4SnlILUJsRzNFTDF0SGlmT2pXanI4NEtDOUFRaFRuWW8xMWxUd2d0TFpRNUFfcDlaU3pDaGJQM05EYmNmV29tanV3TmY0R0ZxbHJhdk9WRS16N202STdzZnJKcWZzeW1mSV90WThKVzBhUW1mQTVfWGQ3cFN3QWxNcy12ZWdVTzQtN1E?oc=5",
-      "published": "2026-12-04T21:56:15+00:00",
-      "source": {
-        "name": "2 Minute Medicine",
-        "url": "https://www.2minutemedicine.com"
-      }
-    },
-    {
-      "id": "26f65e459895",
-      "title": "Multi-omics advances clinically actionable precision medicine in breast cancer - News-Medical",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTE8xaWRnd0Z5OTExV1k3ZmVHb1FjTi1Yc0FFU3hDOE9UWnFRZ0xmeHZjdkYyN1NESGE0d2YyR3F1WmFvellySmlrX3ZGR0tFTzFQc3p0Wk1wVi1VczF5MDlUbTl4Q0V0ZXJSQkptUlMwclRlZ09WOGk1TlQyN2lWcWMzYlhuR01uYlRNRGR5MVFQRlV3dFpFdS1GYVJXWGJPN1lJZkJYaEhLazBqdkcxcWNKYzdsS21fSXJMekdkQ3p2X2NG?oc=5",
-      "published": "2026-12-05T02:47:00+00:00",
-      "source": {
-        "name": "News-Medical",
-        "url": "https://www.news-medical.net"
-      }
-    },
-    {
-      "id": "98df9a10859e",
-      "title": "What Does PMOS Treatment Actually Look Like? - NewYork-Presbyterian",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kYm1qTzFNNUhmSHZQWmxOWktKTENzQTBQOFBzdnFCbmtlQS1qZkF4ZlMwR3pxejJ0cXpDWklKbU5nTk5JSllfMWtoakRGdUdjYy1Sb0xjRDl3X1hzMU5SWThpVFQ1bXdVVjQ3dWJuV05ja2pK?oc=5",
-      "published": "2026-12-04T17:54:07+00:00",
-      "source": {
-        "name": "NewYork-Presbyterian",
-        "url": "https://www.nyp.org"
-      }
-    },
-    {
-      "id": "33a73f53037d",
-      "title": "One body, two systems: Integrating dental and medical care improves dental follow-up - The University of Utah",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYWY0UXppY3JVcC1ISzN0WnlWU1pySGF2ODU5SExfSi0wVXlRRzM2cTA0aTlOQ2lSRUQ3cWpZMWtwLVBwVm5xSlVIS1dKS2JYSUk0VkxyYzZ4ckZ6REtIMmZMc2FxLVhhMkRhZFVoSVQ3eXV5THlhMXZxVzNkdEIxSlFjbmtqMm5CRTdBSC1oOENvdzR0T00wSzR4YWxSYnNkQTB5WUI4eDFkWGtXOWhTZWZnMVUxQXRqbUVJRkhlM2k?oc=5",
-      "published": "2026-12-02T21:59:27+00:00",
-      "source": {
-        "name": "The University of Utah",
-        "url": "https://attheu.utah.edu"
+        "name": "University of Waikato",
+        "url": "https://www.waikato.ac.nz"
       }
     },
     {
@@ -538,36 +358,6 @@
       "title": "Early-life adversity and adult abuse associated with women's reproductive health risks - News-Medical",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOb1BSYkxCRGpZR1ZKcnZ3QzYySzBPWVpTeGdzcUpqcXZjNHZ0RFZmR1R4TFFxcFZMbS1WeGI4NDRDU21VdEdaTlJubDVHQWtvcm0zdHFtaThIX182aUN3YzUtclRQX2xEcW1oNmV6MHlkbWFqUVBycm5zNGR4Q29tc0tZWUw1TWZIZEJwejZ3bXVISkdZWmpPV3lrZUtackNaRUhUd2oxZnhMMGZNYVRseEI2WjFPc3BpdW1ybHpRdzV0Q3Y2T1p3Q09tR0k2QQ?oc=5",
       "published": "2026-12-03T03:36:00+00:00",
-      "source": {
-        "name": "News-Medical",
-        "url": "https://www.news-medical.net"
-      }
-    },
-    {
-      "id": "57859b331be3",
-      "title": "Millions in US skip essentials to afford healthcare, survey finds - Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNG5UNUU1Q00tVWdPVURUZy1NRXlZc0F2bXU4LUdURFdLUVVxQWNaS21TaG9mUk1JUlNNRVVtQVF2U2kyOF9xTGF0a0pUYXJwWnVuN25GYUlSejFtMW1CM1FreEVoR1laZG5vMzZWX3VIbGhuQWEtdHFOZ01KUUFIMklhSldQdS1haTdYU3Vna3VOUWxkdm5SMFhUYTJfZUVEN3Q5NHFDdHXSAa4BQVVfeXFMTjkxR1RRYllSSWZnRWtoX1A1SkVBQWYtSm1iWU9ZY2hIMXptSERreTFMSW9kUFp0OUpmTHFJYkM4M0dqT0dYS3kyS1RaWWRvTHktRi1PcV9FOG04d3JWZWtMejIzVk1FQlJBZHdXcUxmNkQ1eUUySWw1SFJoeFctNEdtX1plaXZSMy13RzhEUlotWUFlcEJBSlpmU3VXZWFYa0pLaE1iVUZvX1UxZmpB?oc=5",
-      "published": "2026-12-03T18:53:11+00:00",
-      "source": {
-        "name": "Al Jazeera",
-        "url": "https://www.aljazeera.com"
-      }
-    },
-    {
-      "id": "6166c2c01611",
-      "title": "Healthcare Behind Bars - Hopkins Bloomberg Public Health Magazine",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16cDlUY0xsWGRlY3d1M1M1OWJnblFEQ3FXYVhoMlZHaXdrdWtOY1FON0JaYnR1bGZ2LW5XM0stSjg0MHpVcm9ROVRsRVZBMTJGR2dNZ0lsT3N6cXJlOFlFUVlfYzRpMDVCRWxkMGtOYzAxMWM?oc=5",
-      "published": "2026-12-04T09:36:46+00:00",
-      "source": {
-        "name": "Hopkins Bloomberg Public Health Magazine",
-        "url": "https://magazine.publichealth.jhu.edu"
-      }
-    },
-    {
-      "id": "bfb5b8fbf26e",
-      "title": "Nursing workforce shows recovery but workplace challenges remain widespread - News-Medical",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcTVJQUVId3pVU2h3em1DTUdJRkg4MHFYWE1xbnpVV1VyTzNGT3VaUlZlNml4RTQ2ZkMwTWdsek9BdWt4LWlGaUE0OEcwN1dIb002SXRYeTZ4UW1zUmdnQXBMOEJaUWFaMi0wWnBxNDdqWUs5LVNJZFQzZ19pSzVRcTBsYUtpM3ROZE5SakJRekVTZndITTRDUWdLT3dheHpMSkZVQVA3RXdVUEdDQ1o1VVU2eWdYb21xM2p2eDlWMVc?oc=5",
-      "published": "2026-12-05T02:47:00+00:00",
       "source": {
         "name": "News-Medical",
         "url": "https://www.news-medical.net"
@@ -584,33 +374,13 @@
       }
     },
     {
-      "id": "37f92222d831",
-      "title": "VCU and VCU Health host conversations on rural healthcare for National Rural Health Day - VCU Health",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSk9hQVZkMHRHOWl1bXBiZ0VqVk0yanl5bjVkVHZMMUFPTUFFajdqV1l3ajJ0TDg3VjdDQUxDWDF2a3ZjbFR5djMtTGdXRmRJOUlGN0xCVDVDNmFvV3ZKQ092NUg2SlVTNzF2NmRFcVFqd0k1NDNZVkZnOTNrR29HeXJfSndLRkJXMDNtRUpDNzlsRDU4WVNVcW0wX1Nra3FKUXJKaTROeVF2a1ZqdnV3UjREcUhxbmd2UjZF?oc=5",
-      "published": "2026-12-04T21:51:01+00:00",
+      "id": "57859b331be3",
+      "title": "Millions in US skip essentials to afford healthcare, survey finds - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNG5UNUU1Q00tVWdPVURUZy1NRXlZc0F2bXU4LUdURFdLUVVxQWNaS21TaG9mUk1JUlNNRVVtQVF2U2kyOF9xTGF0a0pUYXJwWnVuN25GYUlSejFtMW1CM1FreEVoR1laZG5vMzZWX3VIbGhuQWEtdHFOZ01KUUFIMklhSldQdS1haTdYU3Vna3VOUWxkdm5SMFhUYTJfZUVEN3Q5NHFDdHXSAa4BQVVfeXFMTjkxR1RRYllSSWZnRWtoX1A1SkVBQWYtSm1iWU9ZY2hIMXptSERreTFMSW9kUFp0OUpmTHFJYkM4M0dqT0dYS3kyS1RaWWRvTHktRi1PcV9FOG04d3JWZWtMejIzVk1FQlJBZHdXcUxmNkQ1eUUySWw1SFJoeFctNEdtX1plaXZSMy13RzhEUlotWUFlcEJBSlpmU3VXZWFYa0pLaE1iVUZvX1UxZmpB?oc=5",
+      "published": "2026-12-03T18:53:11+00:00",
       "source": {
-        "name": "VCU Health",
-        "url": "https://www.vcuhealth.org"
-      }
-    },
-    {
-      "id": "6df8deea29ca",
-      "title": "Filling Arizona's physician gap - ASU News",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYnI5bkdNU0Jfd05jQy0zVDZ5TUhZdmNBSzlORkhxeEx6NGVDWTg1a1A2Q05ORDZDRFh4OXNhaEJ2ZTQ3QWdqRXMwbW44NU85ZHNsblpWX2dieXMycTZWLTlvZ2xkbTg5Nkh6N1pwdGdSV2RhY29kMVBKN29QNEs2NHE5TVM1a0E?oc=5",
-      "published": "2026-12-03T19:21:52+00:00",
-      "source": {
-        "name": "ASU News",
-        "url": "https://news.asu.edu"
-      }
-    },
-    {
-      "id": "3cdd028cec63",
-      "title": "Clinical placement locations confirmed for New Zealand Graduate School of Medicine - University of Waikato",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSmZXeWdyV3V6MmtrQWJtSER4dHNIcnVwMDVCRmQxaGZkeklGWThHSTRWc0d5cTZTdU9IN05iQ05PZWNSTWhUMXYxSDNuZzFVMFVWXzFWU1MtQmFJUk9iUXo5T3F0Vml4c2gwSC11aEtFT1VUNmZXLW4tdVl4Snhfb0I0MDE5SHpRTGNyWkc3RjRFXzFjZS1GTmdJNTMxaE44ZGRzeFRiaWZmWC1NdWl4X2ZSRmtuSno3TUVaODQ0SHlwS3RL?oc=5",
-      "published": "2026-06-11T03:56:06+00:00",
-      "source": {
-        "name": "University of Waikato",
-        "url": "https://www.waikato.ac.nz"
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com"
       }
     },
     {
@@ -624,13 +394,13 @@
       }
     },
     {
-      "id": "ea5b381902b7",
-      "title": "University of Michigan Health absorbs Oakland County sports medicine practice - MLive.com",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTl9vQmdCaks4UThQUDlOU0FjSFpIZmF5REZqc1UzeWdFZWpHZ1dRMmlDbGZNNEs2ME0ySkV2bC14M2xNODllX2MxbWhvbWZEV0gxTGlXckdIQzlqb3Z4MWhGcDFuNF9kU20xRzFkQjIzU2xneWpyWVpjYS1LZXFRSk5MWER2bHNDMFZDbG51eEd5c3pFYi1yVkJpRzU4OHEwVE9QT0RnMms5dWwtbEhmRnVkc0Y0Z3NxMDg2SU9Qb0N2eGlJZmc?oc=5",
-      "published": "2026-12-04T19:13:00+00:00",
+      "id": "6df8deea29ca",
+      "title": "Filling Arizona's physician gap - ASU News",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYnI5bkdNU0Jfd05jQy0zVDZ5TUhZdmNBSzlORkhxeEx6NGVDWTg1a1A2Q05ORDZDRFh4OXNhaEJ2ZTQ3QWdqRXMwbW44NU85ZHNsblpWX2dieXMycTZWLTlvZ2xkbTg5Nkh6N1pwdGdSV2RhY29kMVBKN29QNEs2NHE5TVM1a0E?oc=5",
+      "published": "2026-12-03T19:21:52+00:00",
       "source": {
-        "name": "MLive.com",
-        "url": "https://www.mlive.com"
+        "name": "ASU News",
+        "url": "https://news.asu.edu"
       }
     },
     {
@@ -644,23 +414,23 @@
       }
     },
     {
-      "id": "efbca3ff4ace",
-      "title": "'Health Disparities: Defining and Addressing Requires All of Us' - The Pennsylvania State University",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNUJhSGFfSHRQMmpsQ3RvSEl4Zkd6WC1VaTlzOFk0b2FzSmZOb3JFdURpLUFjdWxvWDlZam9CRWRoUHpGREtPUVFIZlBhXzNkRFF6ckotWUwwcmt2cl80Y1Jvc0l3Tk5tMmM5dFR2Xy03dW1hd3lYWk5TQ3RLZlpBRkJxdWk2Vm5OZVpVNnpSVnRQZEFzZWRERUFJNHRSZW94Mkt3aXRGa0JWb3FRN2xTSw?oc=5",
-      "published": "2026-12-04T21:17:21+00:00",
+      "id": "1ec2c6479830",
+      "title": "Scientists discover a hidden backup power system inside the heart - Science Daily",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SQlR6ckxlVXZsLThRME52WmZWSWlmcWFmbkc4UHF0Z3l6dDJ5Mzl2YTBndnhNc0hyVUNveVpsMTVERmdNaHhDM0hZZjZVUFRXMEJwTmFqRkIyRkdXVzI3UHJNeVdfbDBRUWtONnZxTQ?oc=5",
+      "published": "2026-12-05T06:03:40+00:00",
       "source": {
-        "name": "The Pennsylvania State University",
-        "url": "https://www.psu.edu"
+        "name": "Science Daily",
+        "url": "https://www.sciencedaily.com"
       }
     },
     {
-      "id": "2201832ca8f3",
-      "title": "When patients become research partners - WashU Medicine",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4bTRhSThEZThxOUdPVWpDanRCdXNnbVl6WmZzall6aGU2OFc0dG5HSzBmT3ZENE5oM0ZwSDF2WC1Uaml1amx6OXJMZDNmZkJrYWdMOXFydU8tdjlKeHItbEVOTFgzY1lCOExOc0RRREFTZ1V5X2YzZkNPMA?oc=5",
-      "published": "2026-12-04T18:13:21+00:00",
+      "id": "0d60b9a25749",
+      "title": "Cost of living forces San Diegans to put their health on hold - NBC 7 San Diego",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOckJ0NWoxN0w0RDJXSGpIdUlaUllUUFQ0aXBLWUs1MmxsbWgzdDZoZjlWT2FkZEhIdjlGLS1hZ0dDdDV5Ul9pMTJySmJXTlNTdWNiSklMOXZ5T1ptV1FOaU9Qc0FhMVYwNDkzaGFTWlFuMGN4VElMMkV5M0VCdEdCVk9fMGtnRGNtZXBzdjVHSWNHaHMzWk54cWdjRGN0YUk0ZDZEWHhDSDA5SWJ0Um8yZ3pB0gG6AUFVX3lxTE44dWNDRXRvX2xTZFE1a1ltcjdTd3dIOW9QUUJHWVNnczJjY2xTOFBJVmdiZnF0QS0xdWNQZ0hxVnV5bDNPYkx3dFdUUldBSUNPQnMyTUJFZ1Z1azVuSDhQRUpuODkyZHlZSVB2MEh3M08tN1V1cUtoS1BkalpwY2d6c2tpRkU1TkxXdE54T0hNME5LWlBmb1R6dU9uREJqdHc4SEtSZUVFdHpQLWE5dUZ2MWV2MUxOVk9kUQ?oc=5",
+      "published": "2026-12-04T22:59:45+00:00",
       "source": {
-        "name": "WashU Medicine",
-        "url": "https://medicine.washu.edu"
+        "name": "NBC 7 San Diego",
+        "url": "https://www.nbcsandiego.com"
       }
     },
     {
@@ -674,43 +444,23 @@
       }
     },
     {
-      "id": "ab2b8243cf0e",
-      "title": "Discarded strawberry leaves show potential to help prevent Parkinson's disease - News-Medical",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb2RxUmI1bGZXWGNyZS1ZRlp0aEZDaTRhUFlxTVBFY2p1ZmxNNlo2VUxFNzE0N2FmZVc0Y0FBWkFVQ2R4R3MwOWZOMnBMQ19CNDN4ZW5BUktMaUczbmVsYy1KWlNxVEx3V21ENm5RLTZ6TDNjUjlqcWZNNVNURS11dVdWdC1aV2VVZ1lqWFlqQTFCc0ZKS3pxVk5KR2MxQlpkSDBkNVg1eGM5SmZ4cHFDc042eHhOWHJ4NWU1Y0JBTWF5eUU?oc=5",
-      "published": "2026-12-03T16:49:00+00:00",
-      "source": {
-        "name": "News-Medical",
-        "url": "https://www.news-medical.net"
-      }
-    },
-    {
-      "id": "3eccb510384a",
-      "title": "New protein discovery helps solve maternal DNA inheritance mystery - News-Medical",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZUNFX1p6YVFKZE1tNUhyeDEzclpCMUU4QkpwYUdnTG9MRkdEVGh4REhZMG9LUDRTazZOY3ZkbUQzQzVDNFBIYTl4T2ktdk05bjMzdW5LV1dqcGlObDBzOU8wMlJFYXA0LWEtMVZNOXBQZ0NTMzMxZ2RDeVFic0ROd25DdDdENkYyM2g2Smp4SEZ2ZDlTQTdRS3dDZk9pZVAxQ0tvSFZ1T1VoQXNwQ0hpN1gtaDQ?oc=5",
-      "published": "2026-12-04T13:58:00+00:00",
-      "source": {
-        "name": "News-Medical",
-        "url": "https://www.news-medical.net"
-      }
-    },
-    {
-      "id": "59c99d52d1bb",
-      "title": "Mongolian mind-body interaction therapy shows promise in supporting cancer patients - News-Medical",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOXgyZENzOTBtbWdMLUV4MnJSdWJCRGduZnB4M2ZYeGdjaFVKOVNHaXFrbnlydzh1WC1oZW9QOFdjam5xaGNGa0NPeUxpODVYVEVkeTg1ZzFtWERNQ2YxSGtwVzBkMmMzd3Rxdi1xUjRudUZQdzhVd0hudmJweEc4Z1Fwa0hEZlU5anVKWnBqaFdMWTQtc3J5RnViNFR4bFFxQ2Z1YzdzTlRiZFdHdjh5UlB0ZzhRTmdpRWRXTWYzR1N2a1Zta05aQko5WQ?oc=5",
-      "published": "2026-12-03T02:44:00+00:00",
-      "source": {
-        "name": "News-Medical",
-        "url": "https://www.news-medical.net"
-      }
-    },
-    {
-      "id": "edf28fa6c7f2",
-      "title": "Winter Health Tip Sheet: Penn Medicine Experts on Flu Season, Sleep, Holiday Stress and Cold-Weather Risks | Newswise - Newswise",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcmZ4Y0JhWFhLUnczRVVyUVhyYnp4ZjhnUkpDVmFwbTc5UGVwNkdXZml4bHJhcnJKRmVJV3ppeXp5QTY3N3dnR2ZRbkNaVERoVWU0ZDZ4VExBNThmVVFXN1NvRGFyTmJZejdXVFM3bTZra1Q2Wk5wNzd4MHM2UV91Wm1YbFlld0loY0hCTHhGOTNCVkFROUpjUWRLVHhfOWp6bFRCVFZOblkwc19fb3Qxb1VfRzFsVnJHa2kxOUtIbGlITTlvbXRzczBJdWRROGRUcXJZ0gHTAUFVX3lxTE9yZnhjQmFYWEtSdzNFVXJRWHJienhmOGdSSkNWYXBtNzlQZXA2R1dmaXhscmFyckpGZUlXeml5enlBNjc3d2dHZlFuQ1pURGhVZTRkNnhUTEE1OGZVUVc3U29EYXJOYll6N1dUUzdtNmtrVDZaTnA3N3gwczZRX3VabVhsWWV3SWhjSEJMeEY5M0JWQVE5SmNRZEtUeF85anpsVEJUVk5uWTBzX19vdDFvVV9HMWxWckdraTE5S0hsaUhNOW9tdHNzMEl1ZFE4ZFRxclk?oc=5",
-      "published": "2026-12-02T22:10:00+00:00",
+      "id": "cd2778031573",
+      "title": "Mutations Seen in Blood-Forming Cells with Aging Provide Benefit | Newswise - Newswise",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUFdZNloyR0t3aTBKM3kydkh4cG9DVXZxdy1HeXktb05nU3lxVnMxWFVhY0RPdnlHUmdydFVEanpwb255LVc3V2tZcTVEY0s5dlhyWGktNDdFMjRaVG1Sa2lEeFp5TEd5MkRGTzhJdHZTR3RyS08wT2hXRERQR0hwMVVWaVpGeDhvWHBoNUs2dzQtZkZ2OUYtV1cyY1c5UzTSAZ8BQVVfeXFMUFBXWTZaMkdLd2kwSjN5MnZIeHBvQ1V2cXctR3l5LW9OZ1N5cVZzMVhVYWNET3Z5R1JncnRVRGp6cG9ueS1XN1drWXE1RGNLOXZYclhpLTQ3RTI0WlRtUmtpRHhaeUxHeTJERk84SXR2U0d0cktPME9oV0REUEdIcDFVVmlaRng4b1hwaDVLNnc0LWZGdjlGLVdXMmNXOVM0?oc=5",
+      "published": "2026-12-05T02:45:00+00:00",
       "source": {
         "name": "Newswise",
         "url": "https://www.newswise.com"
+      }
+    },
+    {
+      "id": "423838920286",
+      "title": "World-first discovery of 'useless' muscle could improve women's health - Medical Xpress",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb2N2ZW9sWWVKa0pLZnloeHRnUVdRdUo5V0pRUWJSTUo1cHJEdTNyVUVycFRObnpPaDZaMDA1eTdCV1BGLXF4UEhVR0lXUnFncUVEb2c0cW4ydkZtRFYyR09LaXVzckZqelZyRGw1b0oyVTFkTmZyVVhDR3ZGQXZiNlNMN1NmaGc?oc=5",
+      "published": "2026-12-02T11:40:07+00:00",
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com"
       }
     },
     {
@@ -718,6 +468,96 @@
       "title": "Discrimination and low-quality health care linked to poor physical and mental health among disabled people - Medical Xpress",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMlNEVGJJdG9qWU1JZ0cyajdDSnRsV1MyWXpIQzdReVVZSlFYTkpfYzZZb2JwcTVfRzhWQzNwYlZPekk4Tm5vZ3pCRlRoaW1HVjBvakNvUlRvZ0JoYnJVaEFIVFBKRDQ5N2VoQkE2X1puWTRqX0N3ZldzSzNNM1JxM3ZNbFRxLUFjU1ZLcEln?oc=5",
       "published": "2026-12-03T19:40:08+00:00",
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com"
+      }
+    },
+    {
+      "id": "1a7464b8d844",
+      "title": "Dr. Nick Verne named dean of the WSU Elson S. Floyd College of Medicine - WSU Insider",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWnFOLTZ6S1dxS0tsNTd4dzZSRFhqWTRrNUkwOGxDNUsxWDl6c1pMdWF3WnZIR1VhSEFqei1qTjYtN2ZHR09ZTzNYNmE5aDFVRTNxSFp3N3JTaVd4Tjc1cHUzSXBoZFZaQ2o4cExUUlBFNzRDRlRMMXJHQ2FwdGlWMGpxNDNFNHlJM1cwaElRZnZmdDE1RDRCamQtUnRsMFdhMHFTOUlOUVZfRWM?oc=5",
+      "published": "2026-12-04T14:48:57+00:00",
+      "source": {
+        "name": "WSU Insider",
+        "url": "https://news.wsu.edu"
+      }
+    },
+    {
+      "id": "a4b6b4609ca3",
+      "title": "New consensus establishes perioperative standards for gouty arthritis surgery - News-Medical",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNODVvMndTSFlpeE5UVmdsMEFiX1g2NzR4c25rTWllWVRrYzA5LS1RZElRWl9zMS1DaUE0OG03N3AzMmJiX0NIRWpCaFh4QkFlOV9uSDJHdVBIbWc0UlRnWXVmNjJkUkI0MU5abXlGR09Vc3RpSTYtU084dmFmWDhKVU0tWG4teVJZYVJUZmhWYW5GZnJGODlteGNfcVRhYU5VMXFldVJwX1BfOEVBaXVGeEtTRkFhY25Ga2pOeUFVaXJ0NEE?oc=5",
+      "published": "2026-12-04T19:06:00+00:00",
+      "source": {
+        "name": "News-Medical",
+        "url": "https://www.news-medical.net"
+      }
+    },
+    {
+      "id": "369a60081ee6",
+      "title": "A not-for-profit medicine development model to address global health inequities - Devpolicy Blog from the Development Policy Centre",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVW5nY1pJTlJLb2ZjcnJDcDBpZG5sNzVqcUI2Z0tJZGNpbVBoc2NSS0gySk9jUzlyaVZLakhtSnlWQnhCZklVc3lBWDN0ckxHQ2xmUElXdWVBZzRmSlNxM000Q2JPd3NCVFB6R3VHU3Y1S3ZXYmo0dkJLdlBUaVpfSU8wLV82b1NwZ1BXVnM4aGFNc0VjUUNrc0R4dHZXR1ZNdEZsT3NZUkxFbGsxVVI4Nw?oc=5",
+      "published": "2026-07-28T07:00:00+00:00",
+      "source": {
+        "name": "Devpolicy Blog from the Development Policy Centre",
+        "url": "https://devpolicy.org"
+      }
+    },
+    {
+      "id": "cc260866e204",
+      "title": "Transperineal prostate biopsies improve cancer detection and safety - News-Medical",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUS1ONVBBQWdjbGd4d3VDR2hVa01rT0Zabl9fVEUzTzBvcFBNYkRoZjR1QTdpaE9jaXNkQUlGWjBGNl9aY3dIS2piN1M5MlRiZ0tfUF9VQS1fS0UtN0IzN3ktZUN6bWJ5YkZnQkpJMFR5U3ZrOWpmTEhkQ0d4RFB6VXN5TG5sYXdtRFBGVHM5c2xiVy03UzZIMkxTUHljdW1VVXZuRzJJUFB0REMxb2FBcGpTSmdYQQ?oc=5",
+      "published": "2026-12-03T08:00:00+00:00",
+      "source": {
+        "name": "News-Medical",
+        "url": "https://www.news-medical.net"
+      }
+    },
+    {
+      "id": "f915e6a87235",
+      "title": "ACS launches first national registry to collect standardized clinical data on obesity treatment - News-Medical",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOGdIYlZ4SUQ2V2xVYXkzR2ZDZnhQNUs0WVNFdWxlYVc1ODEzdmR3ZFNKY093T2p1Uk9Ma0gtS3d2bHFVbkFqNWdNUFRqVjRWTWdOZi1sOWNFMm9mbnBiWjNQeXZFYWx1LVhtdVRqVnhCV2tfOGtWWm14NllqX2lLVkV2MUZpS1NZeV9vdE5XT2xibVB4SVlWQ2xSSkJ6UnVQNzFLYkhyZ0VnTXhsS2xfYVhxNVJDUkszY0tTVnUwU0NTd2hiUHRpR3hYQm5OVTlJWmM4Q3JfVkktcWs?oc=5",
+      "published": "2026-12-05T02:46:00+00:00",
+      "source": {
+        "name": "News-Medical",
+        "url": "https://www.news-medical.net"
+      }
+    },
+    {
+      "id": "a597ddf45e63",
+      "title": "Medical Groups Push Back as ACGME Weighs Cutting Pain Management Mandate - MedPage Today",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpQjJfTEhPODVtWC1wcFFVV2U4bkV4Y3lwQWdWWERWRVlyUEtFNEE2ekxrOUtSU2dpUElQTkpva2FJbEpYTUtNVl9qbERwOF9CNmtKczREcE4yWmlIcFpJMUxwTlJUcTduSW9WSA?oc=5",
+      "published": "2026-12-04T17:39:05+00:00",
+      "source": {
+        "name": "MedPage Today",
+        "url": "https://www.medpagetoday.com"
+      }
+    },
+    {
+      "id": "24778dce80e3",
+      "title": "Gender Differences in National Institutes of Health Funding for Family Medicine Faculty - Journal of the American Board of Family Medicine",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1KYmI2QklhQkZFTGp3UVNJQkxObXNra0FTODk0Y1J4RDBFV052RmFEZVFJQ0NfeFNwRnpXMVNuZFlkaHgwSWRUUUlkZjRsZ2tvLUkw?oc=5",
+      "published": "2026-12-01T08:00:00+00:00",
+      "source": {
+        "name": "Journal of the American Board of Family Medicine",
+        "url": "https://www.jabfm.org"
+      }
+    },
+    {
+      "id": "b88dfee005b4",
+      "title": "Fluorescent dye improves nerve visualization during complex tumor surgery - News-Medical",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNkI0RE9FcjRRWXVTbDUwTzQtMTJJRlU2bmhhTmRoeWJfV2VjSVlLX2Q5Y1V5OTJqMG9RMzY2bWxLcnlBWnNRTzg3MkxDNi1YOVNyczlWbWMtbGZNSXc3RDJualduVkpGMFVxYzVJelZRSVdURXV1VzQ0c05hNWxnWlJ0MGh4MVNkdFYyYjFSQUpWSEJXMDVkdTNJSEs0NHVXbkloLVF6Nm1ydlNlc0pDZ2syY25aSDA1Ty15VGRn?oc=5",
+      "published": "2026-12-04T18:15:00+00:00",
+      "source": {
+        "name": "News-Medical",
+        "url": "https://www.news-medical.net"
+      }
+    },
+    {
+      "id": "4ecc0c797a7f",
+      "title": "Smoking linked to more than triple the risk of older adults getting flu - Medical Xpress",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hSVFLZ2dMZ1pZVEZoOFNZVkpZd0ZOMjBiS3Zqck00Q3BMVTVLMkZXZW13eDd6cHl2SXgxZlZRek9DSVdsdU9fbkxJbHg2ZlVNcU5XMWJEamtfNTE3Rno2Z2hxMzJ0WFg3NXZVSC1pS3BuVjBPWVRCbDg2NjE1czg?oc=5",
+      "published": "2026-12-04T17:40:04+00:00",
       "source": {
         "name": "Medical Xpress",
         "url": "https://medicalxpress.com"
@@ -734,133 +574,23 @@
       }
     },
     {
-      "id": "d9d892ac5127",
-      "title": "Artificial Intelligence In Healthcare: The Risks Behind The Promise - Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORUR3T0owcDZzR2xjWlpoWWthN1VSQjNvdUJwT2ozYW1VdWRmVGlDaVlwS1ZJb0tuaHFGd2VXZXZvSjFpcnBBcjNFeUNmdVl3RkJfbTVPWEJrSW15R2dGSmZnWUZMSUxSZ2ZPYzBMYnBSU2tIOTJqVzJRdmJZc2l6d0NrblZZMXVUZ0hUWFd4MlhjTTRELWdNcWg3WGFsbGJkaHdDejlBdS1WLXdMUlMwcUttZ2tMYS1iSnJPN3lUM1V1LXRLcGJoczV3XzJBSG9SNnlNektlV1Y2dG5oX0J0bkNDcURvUzA?oc=5",
-      "published": "2026-12-04T15:25:45+00:00",
+      "id": "babd44f1fe11",
+      "title": "Better Tech, Better Care? Cayman’s Growing MedTech Community Explores The Future Of Healthcare - Legal 500",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOeHA0Qng2eTJRMHlrSjQ0bFpVSUlMQlVCcHd5Rk00blhFbFFLcGpQem5VaU50aWxNMWpGR21DRmR5V1J6MUt1c2w4VUgycGU2dE1FWlY4NmJDLVFBZnUtRmxOcnJob3dPTzFIS2NqWVZyVTh5QVFodk53WExrT2FqYW9ibkw3WEQzSHQ3ZkpjTl9CbUE3R0NQbk9uMDlYd05ZTjlmLWo3cnhBdUdqY2RSSGhXb2RuVHdKeXJvNVJYMDBfQzB5ME5FeXV4RVMwc0RqZmdYRVY0UkFiY1ZOQ3JaNEFUbjlyeFVnSWtHSFlEaWduVGJwVEVLdk53MlhNcjR6aDExaENldnliQUx0?oc=5",
+      "published": "2026-12-04T19:24:31+00:00",
       "source": {
         "name": "Legal 500",
         "url": "https://www.legal500.com"
       }
     },
     {
-      "id": "34313cb94b17",
-      "title": "US Stroke Cases Could Nearly Double by 2050. Who’ll Be Most Affected? - Medscape",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcFVybWNGNG81LWRBRmIwcUFBR0U4TkFEVEx0MUo1SGdsZVVTOUY3UlJkck1sOTMxM3lOX1BRM0pfUVJhYW9Cdy1vdnRLUFVvRHFYSEFuanpQRzdnSGJyc0t6V2xMSDNIUjBWcTdhbm9PaHBuOFVpWVRoaWR3SGRibTR4UEtMUnBYb01VVHRPTjFhdGc1dXptX0c4MW9OcDdOXzJwNGV4MA?oc=5",
-      "published": "2026-12-04T11:26:21+00:00",
-      "source": {
-        "name": "Medscape",
-        "url": "https://www.medscape.com"
-      }
-    },
-    {
-      "id": "a3119ade26ba",
-      "title": "UAMS College of Public Health Faculty Participate in Annual PCORI Meeting - UAMS News",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZDBiQ2dwTEVKR3NfVnJZUjdwcWd3My1EU21xTDA3UEV5YzdFdWlQT1ZTSXJiaTI3MnNNVDlaaGlKNUFZSHpRNDBHalIzc1RyTlVUWFIyOXlGd0psWEN3YklBN3BkQzdkbVIxa0tyS0tSVVJBMWtqa3NYVE1lTEJjZjVLWmp0djZUVDB1Q3BoSjA2LXFZcHlsV1FPYm1LNXRwSzdybTMzenFnLWs?oc=5",
-      "published": "2026-12-04T17:46:46+00:00",
-      "source": {
-        "name": "UAMS News",
-        "url": "https://news.uams.edu"
-      }
-    },
-    {
-      "id": "cc260866e204",
-      "title": "Transperineal prostate biopsies improve cancer detection and safety - News-Medical",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUS1ONVBBQWdjbGd4d3VDR2hVa01rT0Zabl9fVEUzTzBvcFBNYkRoZjR1QTdpaE9jaXNkQUlGWjBGNl9aY3dIS2piN1M5MlRiZ0tfUF9VQS1fS0UtN0IzN3ktZUN6bWJ5YkZnQkpJMFR5U3ZrOWpmTEhkQ0d4RFB6VXN5TG5sYXdtRFBGVHM5c2xiVy03UzZIMkxTUHljdW1VVXZuRzJJUFB0REMxb2FBcGpTSmdYQQ?oc=5",
-      "published": "2026-12-03T08:00:00+00:00",
+      "id": "333c8f840dbf",
+      "title": "Expert shares red-flag headache symptoms that require urgent medical attention - News-Medical",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVWdVWXVSNWdJRWtWTXZ2aVB6b3plUnNUbHNWV3RIV2JORUFZd2ZEY2lUSlR0WDhYVC1JU3p5bTJYWmd0OFk1YU9sTFREVDNkYl9XNFY3SURIbW1QWHFlR3NzR1g1WkFSNEFvSGNZbGN3TE1UcWJnN3hSVTdKeGlSTjRfWFYtODk4cUc3VnRoRWdpbnhWVzZOR2MwSzBZM2pHQWlwa0UtRlZINVhLQUJ0Q1VHNTd0ZVdjblo4T1FTbE1ZQzQ5?oc=5",
+      "published": "2026-12-03T19:08:00+00:00",
       "source": {
         "name": "News-Medical",
         "url": "https://www.news-medical.net"
-      }
-    },
-    {
-      "id": "e911fdc67aae",
-      "title": "Lasting Impression: Bronze Relief Honors Dean Deborah German’s Legacy at UCF - University of Central Florida",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNS2NXSHFfbEwybWJzZzVReG84WEdHTEZFLWRIVFBtVE9PcXR4SW51TmtZUUx4WDRMdGYwSi1sVjZDbjRuZ0JQUWJsVnRFdjZrcDJuRXdhVGxVSzJ4VEZMTVllWmZ3bVJRdy1iUWF5N3lWMkM3SDhUakxZUlg5N2lVdm96b0VQZjM1MVBnYkJmek5vdi03MVVZbnNWV0VtdVJrLXc?oc=5",
-      "published": "2026-12-04T14:33:55+00:00",
-      "source": {
-        "name": "University of Central Florida",
-        "url": "https://www.ucf.edu"
-      }
-    },
-    {
-      "id": "24778dce80e3",
-      "title": "Gender Differences in National Institutes of Health Funding for Family Medicine Faculty - Journal of the American Board of Family Medicine",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1KYmI2QklhQkZFTGp3UVNJQkxObXNra0FTODk0Y1J4RDBFV052RmFEZVFJQ0NfeFNwRnpXMVNuZFlkaHgwSWRUUUlkZjRsZ2tvLUkw?oc=5",
-      "published": "2026-12-01T08:00:00+00:00",
-      "source": {
-        "name": "Journal of the American Board of Family Medicine",
-        "url": "https://www.jabfm.org"
-      }
-    },
-    {
-      "id": "0f44ee6ddbbd",
-      "title": "What is biohacking, and can it lower your cancer risk? - UT MD Anderson",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRHItSzZMTkpPOEZMZFBrc3hfTHRqTlJibXd6cTlncTBIVVZ2NmIyeEJ5UDVCNC13bGRCTFlzY2pCRDJoNElPcVJnNTBwR1RnR0ctelBKTHVyOERtb0szUUV3WEZFaHBIWHRPSV8tM1BnS1c4LTJJYU1raXhkQUwtamRGTTZVTE1aNWU2T1ItbGJfSXZXWU9GdGgxU01NZVFIZUZoZHNhRF8tRnBzeXhn?oc=5",
-      "published": "2026-12-04T18:55:59+00:00",
-      "source": {
-        "name": "UT MD Anderson",
-        "url": "https://www.mdanderson.org"
-      }
-    },
-    {
-      "id": "8c0060df1f13",
-      "title": "Halloween 2022 - John A. Burns School of Medicine",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWUFhHdGIyY1BCMXR0V1RZWFRkS19oem0tRUZSbU5PLV9WZlRlU1ZDeDN0eXFtWDVISjJVYWdlbEpLeGtycjdpOC1XdDAzWks2WU9CUnIyNEt1b1lTcmx0ZmZ5eFN5bFA1TTZQX2NEQjZQQmdpb3lEd0R3?oc=5",
-      "published": "2026-12-05T00:20:54+00:00",
-      "source": {
-        "name": "John A. Burns School of Medicine",
-        "url": "https://jabsom.hawaii.edu"
-      }
-    },
-    {
-      "id": "d4cb75776a3a",
-      "title": "Women’s pain gap: A blind spot in modern medicine - UC Riverside",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTEtVVmpkWVQ1N1pwVFdMeWVnNkdiVUlzLXZGNlhxNl9OME1rNjFsanV0VWxpb2pYdGF6OGhtS0E4TWRqWXZsV0xjZE9tLUZiVER4NW9HMUkyUmRHZDlnbGVOYXlHR3lUbGtFNm9WZllKRXFlaW1vS1ZyN2NTb243Q0V0NWNFR0lZQnRF?oc=5",
-      "published": "2026-12-01T16:59:56+00:00",
-      "source": {
-        "name": "UC Riverside",
-        "url": "https://news.ucr.edu"
-      }
-    },
-    {
-      "id": "369a60081ee6",
-      "title": "A not-for-profit medicine development model to address global health inequities - Devpolicy Blog from the Development Policy Centre",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVW5nY1pJTlJLb2ZjcnJDcDBpZG5sNzVqcUI2Z0tJZGNpbVBoc2NSS0gySk9jUzlyaVZLakhtSnlWQnhCZklVc3lBWDN0ckxHQ2xmUElXdWVBZzRmSlNxM000Q2JPd3NCVFB6R3VHU3Y1S3ZXYmo0dkJLdlBUaVpfSU8wLV82b1NwZ1BXVnM4aGFNc0VjUUNrc0R4dHZXR1ZNdEZsT3NZUkxFbGsxVVI4Nw?oc=5",
-      "published": "2026-07-28T07:00:00+00:00",
-      "source": {
-        "name": "Devpolicy Blog from the Development Policy Centre",
-        "url": "https://devpolicy.org"
-      }
-    },
-    {
-      "id": "f7a27f40e81a",
-      "title": "UVA’s Medical School names new dean - UVA Today",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12Z01BbmNXMFQwdFZRbGpKV19ycDJQUDR0bjRvQjluQlNRLUpuY1FDMElad2djaGswaU0xZ2h5WWY0M1hDMnlPRFBZVkVXR3c1WTVKVVlRM2ZRN19KbmFWSW9XQTh1ZUk2M2daUWN6bjM1T09ydERn?oc=5",
-      "published": "2026-12-02T18:51:40+00:00",
-      "source": {
-        "name": "UVA Today",
-        "url": "https://news.virginia.edu"
-      }
-    },
-    {
-      "id": "cf2b0b998869",
-      "title": "When a research year makes sense for medical students in the Match - American Medical Association | AMA",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYmw5OUREUy0tWmtKSm1yaTBWbUdmR1RCUVVHZlBsNEhNTzF2eFBUbmFRMVp6bi0yYmI1OEVaTGF0RUtsVVNTVnF3OGNNWlBER0YyMVlJUXdZQjRzbVhYcUIxU3dxbVZYQjl5MzNXeHRoX0V0V1l1NDFRbnhKdW02U1F3NEZfU3loZmhHSEM0QU5tRmt3bll0NXE5d3dfZmZ3TnBva1ltb1RXNGxwc3Y1eUJKQnkyUQ?oc=5",
-      "published": "2026-12-04T13:07:55+00:00",
-      "source": {
-        "name": "American Medical Association | AMA",
-        "url": "https://www.ama-assn.org"
-      }
-    },
-    {
-      "id": "01f351877202",
-      "title": "newsGP - TGA issues safety warning over common men’s health drugs - Royal Australian College of General Practitioners (RACGP)",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb3FqcUt0bVJKLTR1anhYU0ZjSTBCOEI4SmQ3bFRDdThBOFVuVk4yTVE4cFdWQ3lxbXFJUGZCaXdmZXNMYjlLNm80d1IyaTdwU3Z3U3RzdXVZU21PMk5rRVJMR0VGYks1b2Q3aHlONU9wNXBaUmRDZDZRT0NzTm1kd3d6VUppOU5fdzRSdGZNdHZZTlkxSVlrbVZuVVY?oc=5",
-      "published": "2026-12-02T05:29:27+00:00",
-      "source": {
-        "name": "Royal Australian College of General Practitioners (RACGP)",
-        "url": "https://www1.racgp.org.au"
       }
     },
     {
@@ -884,83 +614,23 @@
       }
     },
     {
-      "id": "34ed89c29860",
-      "title": "Health Sciences Librarian Sunny Chung Is a Rising Star - Stony Brook Medicine",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTHRVRDB4ZHR6b0E2WnFCdlZXUGVQNVdBeGpsVnY5WnZuVTdfVFlTNXZKLTFQM2xVbTdVMU9iN3I1cnJBczFzZDlEVVdSQU1rS2Q2YVJCMVFqT3dvUnFXbktMNEdUQllvUW5rTmw1THlEVHl0U3ZBSE9odXFoMmJOa240cWFkMXFNdFFRRW9sODQ2T2xPQl96ZjdoRQ?oc=5",
-      "published": "2026-12-04T15:55:40+00:00",
+      "id": "8b73ff69736c",
+      "title": "Emergency Medicine Training Moves Outdoors with UAMS South’s Adventure in Medicine - UAMS News",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcDJMYXl6dnRsWkt3T1FxOWd0eG5YQlQtLXIwb1NIRU9rTFQwLTJrV2sxX2FhUHlwN2RHY1ZVeU9hMXMzR2RGNHd1elJVN0NUTUpCLUhyR095YzJoQjlMYkxyM3RZeWs2NlVSZnduOWpxY3NqWGxNRWlsSFZiQi1aVFBVRWFrUEdFTG44NjJmYWxYQlZWRTYxdVBvMVQ2d1lyTmNnMGw4T1lCUEpwUTN3MVhMTDdRUQ?oc=5",
+      "published": "2026-12-04T16:57:57+00:00",
       "source": {
-        "name": "Stony Brook Medicine",
-        "url": "https://news.stonybrookmedicine.edu"
+        "name": "UAMS News",
+        "url": "https://news.uams.edu"
       }
     },
     {
-      "id": "ac217cae5a1f",
-      "title": "Bridging Emergency Departments and Addiction Care - Hopkins Bloomberg Public Health Magazine",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQR2hiOHVKb0M4T0xxNlhKUElaZEl6VW9XVXA3NTlhalE3Q3ZnbDdnQzBNcFp6Y0w1TjNhb2VzeXFVT01tclBuTFlleHhKUENTUGRaQktvaHBWdi1nTE1vMUNfTEhJMlFNcXFmVFAzMHF5UjI3NDdfOWpKQ0gyQlY2Wl92cmVtM09nV0diUklWejh0SC1rcXJj?oc=5",
-      "published": "2026-12-04T08:15:36+00:00",
+      "id": "d9e70583ad79",
+      "title": "Why Is Telehealth Still in Limbo? - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ndG1Bbld6dFVPSnpNZS1KWmpXQjlPV3ZoQ1F3YVgzV0JCMlNRRmxBRTJPZUxlbzUyV1g0TWcxRDhqZ0Z0U2hVa1oxS1hNekFhYmlRRkRmRzZrUEQ0ZmJuZmlCbnZlM2tDQXBzeVlfVzVXNGtx?oc=5",
+      "published": "2026-12-05T10:00:40+00:00",
       "source": {
-        "name": "Hopkins Bloomberg Public Health Magazine",
-        "url": "https://magazine.publichealth.jhu.edu"
-      }
-    },
-    {
-      "id": "3e9d225f6c1d",
-      "title": "What Causes Polyendocrine Metabolic Ovarian Syndrome (PMOS)? Insulin Resistance and More - NewYork-Presbyterian",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQzQ0Ny0wa0hFWV9fa01DcTRMM0pSZndLNEN4SFFPRFpuUG9FZlFWZ3A5WlhWWVNXSXFUNlJsTnZVUE1LYTlSWEFOV3NBTy1jWHdTczZHeXVxOURORHRFNjg3UlFCNHpkT2NHQ2tHbm1jb01DWGdZa0xDd3hUMTEyOFluUjNmU1B6Z2VlT2hGQmFVZWdUYzExQUZaRmhLT2pJUFdEZGtucEQ5MHNNN1FaZ3ltMjJlOE1rTnNR?oc=5",
-      "published": "2026-12-04T17:54:07+00:00",
-      "source": {
-        "name": "NewYork-Presbyterian",
-        "url": "https://www.nyp.org"
-      }
-    },
-    {
-      "id": "13d6353d63ce",
-      "title": "Required training in pain and addiction treatment is being dropped for medical residents - STAT",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb1psaGlNVTZrU1dUTU9meUZNZEdjcm9LMERSMWpjcHN3U3JOVllJd1gzYmlPMlVqX21OVkNHTVFjMmcyR3V5SDZnVWJ5RDhNbHFQMHd1emVMOWt6MUdJbnJnRm1Rb2JQY2RBV2xOOVEwVmctMkgtdExZSXRvT043X0RobVpoTHhOM01GZlZJRnlIX1JNT0dsN252YzNoc2ZmRGxvWjhR?oc=5",
-      "published": "2026-12-03T09:35:44+00:00",
-      "source": {
-        "name": "STAT",
-        "url": "https://www.statnews.com"
-      }
-    },
-    {
-      "id": "9b38e3e44e0f",
-      "title": "Parkinson’s initiative seeks to define a common language for patient data - Northwestern Now News",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeWRWSmhWMWR3UXZiQmlWc1o5VDBDMUh0XzZ5SWxsUHJGZ1RiTXo1cy1KOERpRFpwMEFPWTJEcXR4LUNUUks3SFV6RUJMVmVtcUpfemlSQnVpbnl6V0hFVWZrU29YQ2l4VmQwOFpaNzJCZDl3LVhZMUpXZDB3a2pNa09NY2hzeVJqdFFVdDJDQXUyNE42eklsZFBxRWRmMm90NURrYVZKUGxHMTBlZDAtZUFtRnNVS1V3LWZNcDJzQks?oc=5",
-      "published": "2026-12-04T18:06:53+00:00",
-      "source": {
-        "name": "Northwestern Now News",
-        "url": "https://news.northwestern.edu"
-      }
-    },
-    {
-      "id": "9284d39ea190",
-      "title": "Specialists Taking Over as Medical Home for Kids With Asthma - MedPage Today",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAzWVNMRm5CQWZGcWl5cUFHWGlpbWlwVjNtRnJiX0JiNDdRaVVsLVZIVk1CWnl3VEhGOG94eUFtVzNuMVhpWGpTNlI4VWZyZ1dQdHdJbFJyTllOdXV0RW8wWElNdw?oc=5",
-      "published": "2026-12-04T15:14:41+00:00",
-      "source": {
-        "name": "MedPage Today",
-        "url": "https://www.medpagetoday.com"
-      }
-    },
-    {
-      "id": "0c59ea82def8",
-      "title": "Inaugural One Health Systems Summit centers human-animal bond - American Animal Hospital Association - AAHA",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUkgtREd6b0h1VnhBTGt1N3YwRXJyYXlQdUlRLWNoNEMzdV8zMlNtUzgybVVOQk1uR3RlWTRZMFhIMTlFR0pEcG0tRDBuNnpVWXVPc3daUkc0ampHbzBvazZlM2VGQzRTY1llUzhtYk5uUnFSanZndUN3Szh0VW1vVHUwZXZBSDV0dUFMRnAtTExHX2lrMV9ZTmZrR0Q4WEhDWEhNSGNjNHUzNEZzcG1xWUVB?oc=5",
-      "published": "2026-12-04T19:18:38+00:00",
-      "source": {
-        "name": "American Animal Hospital Association - AAHA",
-        "url": "https://www.aaha.org"
-      }
-    },
-    {
-      "id": "423838920286",
-      "title": "World-first discovery of 'useless' muscle could improve women's health - Medical Xpress",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb2N2ZW9sWWVKa0pLZnloeHRnUVdRdUo5V0pRUWJSTUo1cHJEdTNyVUVycFRObnpPaDZaMDA1eTdCV1BGLXF4UEhVR0lXUnFncUVEb2c0cW4ydkZtRFYyR09LaXVzckZqelZyRGw1b0oyVTFkTmZyVVhDR3ZGQXZiNlNMN1NmaGc?oc=5",
-      "published": "2026-12-02T11:40:07+00:00",
-      "source": {
-        "name": "Medical Xpress",
-        "url": "https://medicalxpress.com"
+        "name": "The New York Times",
+        "url": "https://www.nytimes.com"
       }
     },
     {
@@ -974,33 +644,363 @@
       }
     },
     {
-      "id": "478b23b479ff",
-      "title": "UNE medical students showcase food as medicine program - WMTW",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd0RLUXFfb3VmMGk1TERvUUxucmxBc2VvMHFlTVNaSGlkempxUy0zUmRsUGdIQUJBWDZxalRaWFpZd0kzNUJUc0tOUU1BYUZDWXF6Q1UxbUp2X3pRSkhLTlFuVkxkNlNsN0pheW5hcEtISjA0bFY1MmVEZ0UtSWlNUjlWSDNfQTJjNEQwZXlub0ZEUzJjbG0w?oc=5",
-      "published": "2026-12-04T22:22:00+00:00",
+      "id": "fc0bf2fa410d",
+      "title": "Thomas Jefferson University clears key hurdle in creating Delaware’s first medical school - WHYY",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUWIxbTIzQ090ZWNHdXo4UkI2VmU0M3NURDNYMlE3ZnZaY29XVG9iZGFaa0ZzRnZHQ05mRzhxdm80cV85SHc1N3NWM3NTOXBCQTNDMGFsX0RHOVJYX29KZFdTZm1rNEs5VGljTFVzQ1lWTE05cktyelJJVUlvbkotNldJWmVKb0RZcHQ4aQ?oc=5",
+      "published": "2026-12-04T10:01:02+00:00",
       "source": {
-        "name": "WMTW",
-        "url": "https://www.wmtw.com"
+        "name": "WHYY",
+        "url": "https://whyy.org"
       }
     },
     {
-      "id": "ee65196fd3df",
-      "title": "What does a seizure really look like? 10 signs that can be easy to miss - Florida International University",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTFhDdXhzM1oxaXVQd0VOd05oWGQ4WElxbTFDNGF6UUZ5M3ViMERJOGFtSUd3M3dZaWptNWFYcmhBU0ZBZkpNM21ialpKdFZ0V05XR3hpV1N4djdFMDJTS0I0ZmI5Wktuc285VUdGbVh5MDM1SEl3TWg3WmpWdlRQOFUtUHpnejdlWHl0dVhsbERJdk9Damx5aDdxSkE?oc=5",
-      "published": "2026-12-04T15:36:00+00:00",
+      "id": "13d6353d63ce",
+      "title": "Required training in pain and addiction treatment is being dropped for medical residents - STAT",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb1psaGlNVTZrU1dUTU9meUZNZEdjcm9LMERSMWpjcHN3U3JOVllJd1gzYmlPMlVqX21OVkNHTVFjMmcyR3V5SDZnVWJ5RDhNbHFQMHd1emVMOWt6MUdJbnJnRm1Rb2JQY2RBV2xOOVEwVmctMkgtdExZSXRvT043X0RobVpoTHhOM01GZlZJRnlIX1JNT0dsN252YzNoc2ZmRGxvWjhR?oc=5",
+      "published": "2026-12-03T09:35:44+00:00",
       "source": {
-        "name": "Florida International University",
-        "url": "https://news.fiu.edu"
+        "name": "STAT",
+        "url": "https://www.statnews.com"
       }
     },
     {
-      "id": "9ddc87bbf617",
-      "title": "How to build a financial forecast for an independent medical practice - Medical Economics",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEVzZGhxcVlPOUlza3VXeXpCandRRmljSzZXUDlnMGV0UkYxVWw4VnpCMHRqb2pwZTdWOUFWX1NEWHZKNGlCYXBjT01KVkxHeEJlUUV3OE5VSkxpUk5vaUdpcllrTHNWR0lmNDluVUhQU1Y1XzVXZG80OHo1aF9WV3RtQ2JZaE5wM25zSjdzZ0Zla0RzazdoMzdySUtEZmVraUcyYXdBNDBPNjg?oc=5",
-      "published": "2026-12-04T14:21:19+00:00",
+      "id": "ab2b8243cf0e",
+      "title": "Discarded strawberry leaves show potential to help prevent Parkinson's disease - News-Medical",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb2RxUmI1bGZXWGNyZS1ZRlp0aEZDaTRhUFlxTVBFY2p1ZmxNNlo2VUxFNzE0N2FmZVc0Y0FBWkFVQ2R4R3MwOWZOMnBMQ19CNDN4ZW5BUktMaUczbmVsYy1KWlNxVEx3V21ENm5RLTZ6TDNjUjlqcWZNNVNURS11dVdWdC1aV2VVZ1lqWFlqQTFCc0ZKS3pxVk5KR2MxQlpkSDBkNVg1eGM5SmZ4cHFDc042eHhOWHJ4NWU1Y0JBTWF5eUU?oc=5",
+      "published": "2026-12-03T16:49:00+00:00",
+      "source": {
+        "name": "News-Medical",
+        "url": "https://www.news-medical.net"
+      }
+    },
+    {
+      "id": "26f65e459895",
+      "title": "Multi-omics advances clinically actionable precision medicine in breast cancer - News-Medical",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTE8xaWRnd0Z5OTExV1k3ZmVHb1FjTi1Yc0FFU3hDOE9UWnFRZ0xmeHZjdkYyN1NESGE0d2YyR3F1WmFvellySmlrX3ZGR0tFTzFQc3p0Wk1wVi1VczF5MDlUbTl4Q0V0ZXJSQkptUlMwclRlZ09WOGk1TlQyN2lWcWMzYlhuR01uYlRNRGR5MVFQRlV3dFpFdS1GYVJXWGJPN1lJZkJYaEhLazBqdkcxcWNKYzdsS21fSXJMekdkQ3p2X2NG?oc=5",
+      "published": "2026-12-05T02:47:00+00:00",
+      "source": {
+        "name": "News-Medical",
+        "url": "https://www.news-medical.net"
+      }
+    },
+    {
+      "id": "b55bc43539f2",
+      "title": "Integrating Behavioral Health and Medicine Makes Care Whole - Psychology Today",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPc3l6UmhXTjFtZHFuLU5yRUItMHdiR0U2ZFo3R2VvcGtmbGFTeWNmeF9MbFZBNUwzUlYwUE9sM3BFbHNRaVUwVERLaUtwMlNEa0JFNEFxZk93TkFKdzByYV9GS3dkNVVMLVI5N2thVkVvVkoyaEJPOUFRVmcxM0tOcVZSTWpsN0lYZnJXUHNGNWktd3F2V1h0UkR4MFNFZkRRRFFBSm1iLW5jN1BZRllKaU9lcWMxMmdLRVlTUUNHUkQ3Nk0?oc=5",
+      "published": "2026-09-30T07:00:00+00:00",
+      "source": {
+        "name": "Psychology Today",
+        "url": "https://www.psychologytoday.com"
+      }
+    },
+    {
+      "id": "9e5738f8ee68",
+      "title": "Workplace inclusion for autistic people goes beyond having a job - Medical Xpress",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNHNHMkZUY082N0R4aVd2Q0hqY0VGMV9FTExNbTh5ajdLcS05V3dyUDdpZHlXZnBZWk1WVUVzeEJIbS1iQ1lvc3hRdTRLdV84a0ozb0lHc1FCZElmZklCMUxpVkNFR2NiOGhKM21pWWd1ejQwcDJ5MHh2bDl1dXVnMnVKZ2lEa2hnbU9z?oc=5",
+      "published": "2026-12-03T17:20:06+00:00",
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com"
+      }
+    },
+    {
+      "id": "14f634cb01cf",
+      "title": "Blood pressure drugs tied to lower cardiovascular risk across spectrum - Medical News Today",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOVdGamNLZU9iWXUtaFQ1TlZodFJmU3NwX2NJdDJBaXZUbXZWczhTSXRRaGhEczNQeFRoV2hQRVMtT2JVYzZ0aXNaWkZrVFMwdGlaLU5zXzZIS25xVEdwUlBaLVpRdHl5YktGZDV3cW5xaFJHX0RiZ2ZpVjNzY1p0TXpEZDRWb3QzV3IyUkdMbXprWDBMdjZTUEpvSEJWS3BuNzJnLWxYd1ZHOGdkMUp2akNjSEtJVjQ4OGFr?oc=5",
+      "published": "2026-12-04T16:50:25+00:00",
+      "source": {
+        "name": "Medical News Today",
+        "url": "https://www.medicalnewstoday.com"
+      }
+    },
+    {
+      "id": "98df9a10859e",
+      "title": "What Does PMOS Treatment Actually Look Like? - NewYork-Presbyterian",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kYm1qTzFNNUhmSHZQWmxOWktKTENzQTBQOFBzdnFCbmtlQS1qZkF4ZlMwR3pxejJ0cXpDWklKbU5nTk5JSllfMWtoakRGdUdjYy1Sb0xjRDl3X1hzMU5SWThpVFQ1bXdVVjQ3dWJuV05ja2pK?oc=5",
+      "published": "2026-12-04T17:54:07+00:00",
+      "source": {
+        "name": "NewYork-Presbyterian",
+        "url": "https://www.nyp.org"
+      }
+    },
+    {
+      "id": "786911ac87c5",
+      "title": "Medical education expert, experienced GP and NHS researcher appointed to lead New Zealand Graduate School of Medicine - University of Waikato",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWGxlUmxHTmdfQ19aMGdIVHpWWnhyeGdqRUVqSGpoZGRNSXp6V1RLWW9jNlNKZlNDR085WUZwU0xEbGlEYi15NmI2RENsRHRHaWtXRF9Bc1Z5ZEMwcV82dUpWd0F5djRTc0FEMXVUOGNrS0tQaXpCQzRrbHFyaFRMTHMxVmpqVmRIdkJHOHFDaW1CX3pqTURfVXRZb1FlbWxYdmV5QkpzUFg3SFlqTkI0dW5EelV4dmhWd3RLdEJfQld1OGZoVDFfYnVOZC1EXzdpQVBtMmRrUzE0bEs0VjJIc3BTM19vb09GdDBkZ21OWDc1dw?oc=5",
+      "published": "2026-03-10T07:00:00+00:00",
+      "source": {
+        "name": "University of Waikato",
+        "url": "https://www.waikato.ac.nz"
+      }
+    },
+    {
+      "id": "37f92222d831",
+      "title": "VCU and VCU Health host conversations on rural healthcare for National Rural Health Day - VCU Health",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSk9hQVZkMHRHOWl1bXBiZ0VqVk0yanl5bjVkVHZMMUFPTUFFajdqV1l3ajJ0TDg3VjdDQUxDWDF2a3ZjbFR5djMtTGdXRmRJOUlGN0xCVDVDNmFvV3ZKQ092NUg2SlVTNzF2NmRFcVFqd0k1NDNZVkZnOTNrR29HeXJfSndLRkJXMDNtRUpDNzlsRDU4WVNVcW0wX1Nra3FKUXJKaTROeVF2a1ZqdnV3UjREcUhxbmd2UjZF?oc=5",
+      "published": "2026-12-04T21:51:01+00:00",
+      "source": {
+        "name": "VCU Health",
+        "url": "https://www.vcuhealth.org"
+      }
+    },
+    {
+      "id": "4272bbbc2056",
+      "title": "From Waistline to Heart: GLP-1s for Heart Health - Medscape",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOU1E1YWhvcTg4NFpzNDlqQmstajB6cE45cUZ4NVR5RDBmaW03N0FGTlNiOUlJVHl0dkszNDBZYjh2bFhWa0pxZXI2alZKemtnTVdKakhmeTluSHVTczRmNHdTTWRlYXVqVndTb0lqOUQyREdtQmphVE4xRWM3SHR0X09FOXNrWGo5NGkyR3ZB?oc=5",
+      "published": "2026-12-04T08:31:01+00:00",
+      "source": {
+        "name": "Medscape",
+        "url": "https://www.medscape.com"
+      }
+    },
+    {
+      "id": "e199739ab5ab",
+      "title": "7 Popular Cold Remedies, Ranked by What Actually Works - Hartford HealthCare",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYnA3VDFrN3VNN3FZLTloY0NOZVZrYWNiUG1IelB5ekszeVFEejN0R0hkenQ4RGxKcDl3VndhYVBRcVZIZXk1QXFXQ0wxQXZobkxBQXF4U1hMakVfMGNqWDJjWmV5aGNlTDd0elBjWDc5M2ZEWm5zOVVCaWdTTzlZVWNKNjI?oc=5",
+      "published": "2026-12-04T22:36:13+00:00",
+      "source": {
+        "name": "Hartford HealthCare",
+        "url": "https://hartfordhealthcare.org"
+      }
+    },
+    {
+      "id": "b4bbac21a1f6",
+      "title": "GPs forced to see fewer patients due to problems with new IT system - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10LXNDYlZXX01fZzRIMTFZTEh5X3pxd3ZLdDVGeUNwMTRUWU5QWUN3d21Od1ZtRWVwTzV2RnJUNVduZl9rOGdrZDkwMFFhLWJUTnR2ZlUzcVhNNkE?oc=5",
+      "published": "2026-12-03T13:27:50+00:00",
+      "source": {
+        "name": "BBC",
+        "url": "https://www.bbc.com"
+      }
+    },
+    {
+      "id": "cf363efa4493",
+      "title": "Waikato names experienced GP leader as Deputy Dean of Medicine - University of Waikato",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcGkwcE5IRDg5QmlDWVZmOEtBODlOV2ktdHdFMVM4ZmI2UFZnRFlobF9rdmN3MW9rRE5FX1Y4dGhNaUJyQVFPRHJTWkIycTZwUzVRY2tHZzhqNDNjdUlzbWxrNldSWjR2VURmOU5lRkd1V2JXOHFmMkctc2x1T3lobzBwazk0YV9SeEFxbjRVUkk4WGt5NFppNjYzQ2Y2T2JlLTh3anExUzdGUQ?oc=5",
+      "published": "2026-04-13T07:00:00+00:00",
+      "source": {
+        "name": "University of Waikato",
+        "url": "https://www.waikato.ac.nz"
+      }
+    },
+    {
+      "id": "ef0cc1c4e539",
+      "title": "Major review finds health care systems fuel patient safety inequities - Medical Xpress",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeUN4T0Zvc0JUQ2laZkIyUW8yV1VSUUtJTHJWallaa180SzE5T2FPSnpOWDNJSDJlM0hhVWJsOTBMNnNWaUhKZEhoUTNqRnZSd1l1eWs1bVRpNldvZHNtSmhPWDctdXBBOHZuNGJDUTNWSlM2VEVKQ1NfME96OFdNRWFR?oc=5",
+      "published": "2026-12-04T13:40:17+00:00",
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com"
+      }
+    },
+    {
+      "id": "d7d13c45cf39",
+      "title": "‘Maximum transparency’: The Trump administration plan to upend medical research - Politico",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYmRQYlF2MkJObnpSWTQzcjVycXJscGhTeTYyMElMV2lPd0E5OGxWU2tUcVo4dWJNWmhaN0NhNE8tX3prX293VTFEOEY2X0xvZTZqbWxBQkNUOEpOaE1vejU4OGh1SGJabGpmUWpoYUliX0ExZ0tjY0VUaW1NZU5oYmluYTgyZVR3SHdobTB1SElpSUpjY3k3WUtidE9wQUstOEUwOWxuRkQ?oc=5",
+      "published": "2026-12-03T18:00:00+00:00",
+      "source": {
+        "name": "Politico",
+        "url": "https://www.politico.com"
+      }
+    },
+    {
+      "id": "ea5b381902b7",
+      "title": "University of Michigan Health absorbs Oakland County sports medicine practice - MLive.com",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTl9vQmdCaks4UThQUDlOU0FjSFpIZmF5REZqc1UzeWdFZWpHZ1dRMmlDbGZNNEs2ME0ySkV2bC14M2xNODllX2MxbWhvbWZEV0gxTGlXckdIQzlqb3Z4MWhGcDFuNF9kU20xRzFkQjIzU2xneWpyWVpjYS1LZXFRSk5MWER2bHNDMFZDbG51eEd5c3pFYi1yVkJpRzU4OHEwVE9QT0RnMms5dWwtbEhmRnVkc0Y0Z3NxMDg2SU9Qb0N2eGlJZmc?oc=5",
+      "published": "2026-12-04T19:13:00+00:00",
+      "source": {
+        "name": "MLive.com",
+        "url": "https://www.mlive.com"
+      }
+    },
+    {
+      "id": "e666ca964bbd",
+      "title": "Hundreds of US businesses are selling unproven exosome treatments, study finds - Medical Xpress",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZDNGSTR1LXd5dy01WHV0WVZLLVJwVW1ZVjd2UG8tWEo3LXQ2V1Nudkt2R0IxQVFtOW1WRzZOeTJzR25hQTBtTk5RTmtUYi0xYkF2WlpiRXBJNGU4V1BjOE4yRUEyRTJ5dmNyTjVDWll3MXZFU0k0S0Y3Z3BCNV9pSHNYR1hmbS15NVRlX0JYOEFsR1VTTWc?oc=5",
+      "published": "2026-12-04T18:00:11+00:00",
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com"
+      }
+    },
+    {
+      "id": "3970d47e554a",
+      "title": "Can board games help level up physician residency training? - American Medical Association | AMA",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTjlxRTJ3VlBBdHhsVV83TzJxcThxeU1xaFZaWjUzQV9IbXROV0k5eXV5Z0ZKUmU2TVNDVHdUYXYwV0lxUG11WkM0Mm43Vzd4VUNTUU1nQ0FEQ2xNaWdPUlViNF95RlFCRG94Y3hpd3lFMVlQbC1KbWNraldxbG9YREVNTndIZklNWnpMbXpBLVo3YVVUbXVDc3RRX0trRUdaaDFCQ3o4YlpOODRtb214U3ZTbw?oc=5",
+      "published": "2026-12-03T13:52:01+00:00",
+      "source": {
+        "name": "American Medical Association | AMA",
+        "url": "https://www.ama-assn.org"
+      }
+    },
+    {
+      "id": "32383535d67b",
+      "title": "60 years of the BNMS: The evolution and impact of nuclear medicine in patient care - Innovation News Network",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNanNHUHh2emtDY19YRW4xV0ZtNl9selhiMWFLMEZ0OWN5SWRmNnNwVm5kM2FEWHBhR01weDJSejBGdEljdVNLWlZ0MngzQnZ1RlUwWW1pWWljQ25wbXVQT081ZHhLR0tIM1RPd2o4U2MyLVVDVFY3b1Jic1BTZ1BlZFpTOHJrN1RCWW5nejkwLUFDNV9hTjVDSnRhR1VPN2Q4OG5fV1VuTlJVaHhjRUE?oc=5",
+      "published": "2026-12-04T10:28:23+00:00",
+      "source": {
+        "name": "Innovation News Network",
+        "url": "https://www.innovationnewsnetwork.com"
+      }
+    },
+    {
+      "id": "095142337e85",
+      "title": "Once shunned by traditional medicine, integrative healthcare is on the rise in Southern California - Orange County Register",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYXBaSUh0eVNCV01PR0o3ejZLSHlodjA5RTU3Z1hWZ1BjUFQ1Z3RpSjNCcG43Wl8tMEhYVEdXcTcxTk14aFlfNWU2VnNYR0ppaUMyRVRtemtkQ2E0ckNwaV92U284YVhWOGl3cUxmSkpGUTV5T2Ixb0xLaTd6ajhvVVpRdW1wMUhQM1VFTEVFalY1dVhpWFhiU191SDNrSzM4aDE2QUFOdWhFemxlQlFHWmZqZUxRdVhqYWYzT2tIaWJTYWxCU2JzSjRJVzBnaUVZMEE?oc=5",
+      "published": "2026-12-04T15:45:21+00:00",
+      "source": {
+        "name": "Orange County Register",
+        "url": "https://www.ocregister.com"
+      }
+    },
+    {
+      "id": "1864a34f5d35",
+      "title": "How many patients use AI for health information? - Medical Economics",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUm03dklNNVJPWkFXYWVJNWdOWi1XYVhKU0Ffd2syU255a0VnZzFYQkprSDRnUUI0U1ltTURxcElCbGNna1R5ZHdHTUc4bXY1VGZ6QXZKM0tVdml5Z2FNeUdwV0xlejN2ZU5CN05oMV9LeUphdjh0WGFMM2RxdVRXN3FRV1ZicGRMTTltamxB?oc=5",
+      "published": "2026-12-04T16:58:57+00:00",
       "source": {
         "name": "Medical Economics",
         "url": "https://www.medicaleconomics.com"
+      }
+    },
+    {
+      "id": "efbca3ff4ace",
+      "title": "'Health Disparities: Defining and Addressing Requires All of Us' - The Pennsylvania State University",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNUJhSGFfSHRQMmpsQ3RvSEl4Zkd6WC1VaTlzOFk0b2FzSmZOb3JFdURpLUFjdWxvWDlZam9CRWRoUHpGREtPUVFIZlBhXzNkRFF6ckotWUwwcmt2cl80Y1Jvc0l3Tk5tMmM5dFR2Xy03dW1hd3lYWk5TQ3RLZlpBRkJxdWk2Vm5OZVpVNnpSVnRQZEFzZWRERUFJNHRSZW94Mkt3aXRGa0JWb3FRN2xTSw?oc=5",
+      "published": "2026-12-04T21:17:21+00:00",
+      "source": {
+        "name": "The Pennsylvania State University",
+        "url": "https://www.psu.edu"
+      }
+    },
+    {
+      "id": "653c54ea2416",
+      "title": "Addressing benchmarking gaps in large language models for health and medicine with dynamic red-teaming - Nature",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95SmM5SFBxdVN4QmJNenNsTnBSM0VlazVCbFNhdms4WlRUMHpJNkFYOFpYbkZ6akh2THprRl9hNDYwdUZ5OWFWeDFXT290U2hFc0t6eV9hOTlubFRXVXBz?oc=5",
+      "published": "2026-07-15T07:00:00+00:00",
+      "source": {
+        "name": "Nature",
+        "url": "https://www.nature.com"
+      }
+    },
+    {
+      "id": "43de70612b7d",
+      "title": "Impostor Syndrome in Healthcare: What Drives It? - Medscape",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdWtvLVJXcE53a2NPZUpEbHB2T0U4TWFsR1NqVnpRWjA2dTJBdEpkcUxacTducEVuWFlvVFhsaEtfc1FPWExSLVF4YnJKZkFuYzV6b3g2RkxmNjlOMm1WRFRWOHByNTBlTzNDc3Z2ZHd3Z3g4TXBaczRpeTlkeVlTTjVjNnlILUlLOFdFdHA1a3luaGd1cUpuWg?oc=5",
+      "published": "2026-12-04T12:25:16+00:00",
+      "source": {
+        "name": "Medscape",
+        "url": "https://www.medscape.com"
+      }
+    },
+    {
+      "id": "3918b5863fad",
+      "title": "Who participates in clinical trials? The world's wealthy nations - Medical Xpress",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRWFGQk1DLW5fMG5sUE9VOU9GV21GMm9od2xSSFVNblR2VjZwOWtRYm1fQWZWeWczeDJMQktCNGwxSC1GWUQzMF9QYXhqV3BMUXFXWHNxeEZKQjR5NDRQeU92MFFhTmhQeDcyVU5td1RjTTBJQ0M0TjdfbU4xODlRUVpyWnhSNGk1?oc=5",
+      "published": "2026-12-04T16:40:02+00:00",
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com"
+      }
+    },
+    {
+      "id": "6166c2c01611",
+      "title": "Healthcare Behind Bars - Hopkins Bloomberg Public Health Magazine",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16cDlUY0xsWGRlY3d1M1M1OWJnblFEQ3FXYVhoMlZHaXdrdWtOY1FON0JaYnR1bGZ2LW5XM0stSjg0MHpVcm9ROVRsRVZBMTJGR2dNZ0lsT3N6cXJlOFlFUVlfYzRpMDVCRWxkMGtOYzAxMWM?oc=5",
+      "published": "2026-12-04T09:36:46+00:00",
+      "source": {
+        "name": "Hopkins Bloomberg Public Health Magazine",
+        "url": "https://magazine.publichealth.jhu.edu"
+      }
+    },
+    {
+      "id": "d8532034df23",
+      "title": "DEA strikes balance in telemedicine rule for controlled substances - American Medical Association | AMA",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd2tjbUl4SWhUZmNsbUhWY19YYTRMN0hPYXRSX1IxSDJGSGdWRnFCYy1zYzVRMm1RU09GLS1qT0NQX0FDaTZMaHgzN21rOXg2RFd1MGIzZkgwTlI0aUktNjBuOUVjUGsta1puX2UxYnZNWGRYZm9rckhQWjdNRVU0OWxJU2pCTU4tOXdrWDc3a3E4aDhWajhOWGVsajFGRWRySktxRklxbG9ZUE11Qmd6bnJYUU42Nnc?oc=5",
+      "published": "2026-12-03T15:46:13+00:00",
+      "source": {
+        "name": "American Medical Association | AMA",
+        "url": "https://www.ama-assn.org"
+      }
+    },
+    {
+      "id": "2201832ca8f3",
+      "title": "When patients become research partners - WashU Medicine",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4bTRhSThEZThxOUdPVWpDanRCdXNnbVl6WmZzall6aGU2OFc0dG5HSzBmT3ZENE5oM0ZwSDF2WC1Uaml1amx6OXJMZDNmZkJrYWdMOXFydU8tdjlKeHItbEVOTFgzY1lCOExOc0RRREFTZ1V5X2YzZkNPMA?oc=5",
+      "published": "2026-12-04T18:13:21+00:00",
+      "source": {
+        "name": "WashU Medicine",
+        "url": "https://medicine.washu.edu"
+      }
+    },
+    {
+      "id": "7477a6d84c18",
+      "title": "Healing the future: Traditional medicine drives innovation, equity and planetary health at WHA79 - World Health Organization (WHO)",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbFFuN0ZsY0NVWUo2V01WRjVUVVZzZklvek51WlFuM0VjUWp5M3YwdEp5aGdFTUxabW8yTDJjcWZfampYbHlCaXdwY3NfbW9Pal9FeXlrMmpBYm1rdkdOcGphNEpPdnZ6STktc3FBSGRXeVJ4N0dDQlNYc3Z6SHE3OVd6aGpGYUFmcHZjTHlONmM1YWM3RlFGcXM5VWxKRlUzT2IyNTB1amtPVG9PeWJiT1AzcmkxLVpKY0p0Vk1LQTRrd2ZHZmpuTmdia3pkNGZ5WWJF?oc=5",
+      "published": "2026-05-22T07:00:00+00:00",
+      "source": {
+        "name": "World Health Organization (WHO)",
+        "url": "https://www.who.int"
+      }
+    },
+    {
+      "id": "365f291f404d",
+      "title": "Public health leaders explore how traditional medicine can support health system transformation - World Health Organization (WHO)",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbmt2NGEzb05sOXQ1ME9LOHpRNlB4Z3JaTWpRdWJFeVlMdGZvZm9WSzJUemdRd1IyU0QzQkxYTWs4aXJyZGRyaFBoOTJvclBPNzlDazROMmMwMi04d0tZVVg4d2lTOV9NdUJoNkpYWi05ZGlnN19iMXdSS0J4ZTFqdDNBd19lbTVWQXFxV1NSX0VJcjBmNjlTb2czNW5oTDlyN0EzaXF3S01MOEJTcWFzWVRuU1pJZGtaNDhwU1BQVEhxMjM2NWlEb1I0QTZ6MXFqd3c?oc=5",
+      "published": "2026-09-09T07:00:00+00:00",
+      "source": {
+        "name": "World Health Organization (WHO)",
+        "url": "https://www.who.int"
+      }
+    },
+    {
+      "id": "678eac901637",
+      "title": "This ancient herbal remedy could make it easier to drink less alcohol - Science Daily",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5kZDAwSUZ5Und6SWliNU9HMWx6eXEtRHczQ2VMc0xmcGxCN2E4MldFdGR2N0RGVnBCUXVJcTY5YnBaY2VCSlBwaC1POWlzUU5yZHQ4TDlkek14SVZtUHBuZ3R5ZEhNSkpqU051eGhvYw?oc=5",
+      "published": "2026-12-04T07:34:03+00:00",
+      "source": {
+        "name": "Science Daily",
+        "url": "https://www.sciencedaily.com"
+      }
+    },
+    {
+      "id": "f26aa67efd15",
+      "title": "Emory School of Medicine receives $15 million to study healthy aging in people with HIV - Emory News",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX2FSNjBZcE5EeEFfaVVENEVjLUIzWGZOMEZ3NFZqVTIyV1o3ZnV4bnF6dlh0OHk5OGR5TkhwRzRpY0hfN1Z2MTFncmhreHJPb1lXcjctQTJFWEN3dVlaeVVHNzUwdThCU0JSM0ZGMnROMTFxWUh2ZmxYUGh3N0ZDd3g1LWp2eTRBU0l6bnZoVHlUeEJvVnJLZXoySjZ0QQ?oc=5",
+      "published": "2026-12-03T20:14:18+00:00",
+      "source": {
+        "name": "Emory News",
+        "url": "https://news.emory.edu"
+      }
+    },
+    {
+      "id": "9d3dbaffce7c",
+      "title": "Chronic back pain may be linked to how the brain learns to avoid danger - Medical Xpress",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMVFZcjM4c0ZObzdubEVjVGtHT2lJeEtVN0RvMVMySDFpaEc5djdCVnRlcElKNWxEcWEyNktaTjVIS203UHY4QURuRHhBQmpWRy1DWndJeV9hSUw4ckVrWmFhRlhfbS1nMFUwRW9uelNoNVdvN1VwMkJ1VW40RElrOUxB?oc=5",
+      "published": "2026-12-03T18:20:05+00:00",
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com"
+      }
+    },
+    {
+      "id": "3f3a1af04dcc",
+      "title": "AI is not the goal. Better patient care is. - American Medical Association | AMA",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ0g5eHJ5bjJaNk1FZHBKbC05R3NkaWltMTRuVkhMMjRoQm1fY3JodVFnTlBfX0J5TVdoVHZrVW16SFlkNXRzVDhoX0pUeFAxR091dWVYZFVYamxoUHhiRW4xd0VjTGFHSmplS09ETWVsTTRxMkQ3NHk0ejlmU0d0S25BbVlEOEtMTmtoay1HamtST3RCcnc?oc=5",
+      "published": "2026-12-03T13:36:04+00:00",
+      "source": {
+        "name": "American Medical Association | AMA",
+        "url": "https://www.ama-assn.org"
+      }
+    },
+    {
+      "id": "9c1a6945963f",
+      "title": "From medical dramas to AI chatbots: how popular media shapes what we believe and do about our health - University of Oregon",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLVdFenhqaFNMaTlnbkh5ZFl1aGwwVmo4ZWJPcGFLOUVHeUp1TUhkeXd6Vk9TbEo2b2hPWEpqZkViMGhucVJxLUtpTGRaSUlfUU1qb3JyRFc0OU9laTExbVlzUXh0RF9Db01SSXg3TW54Qm9MczZyaGdyUGd4RHg4RENpZC0zN1NVWWQ3YVZkZGV5dElFejBPNlVKMldrLWdMNkctZnJQVjQwNVlEZmdiQThnNzhyWGM?oc=5",
+      "published": "2026-12-03T16:00:00+00:00",
+      "source": {
+        "name": "University of Oregon",
+        "url": "https://news.uoregon.edu"
       }
     }
   ]

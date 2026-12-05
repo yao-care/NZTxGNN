@@ -3,9 +3,9 @@ layout: default
 title: "malaria News"
 parent: Health News
 nav_exclude: true
-description: "Health news about malaria. 12 articles, 1 related drugs."
+description: "Health news about malaria. 15 articles, 1 related drugs."
 permalink: /news/malaria/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # malaria News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about malaria?">
-<strong>malaria</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<strong>malaria</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “malaria” and lists t
 </ul>
 </div>
 
-## Related News (12)
+## Related News (15)
 
 ### [When It Could Be Malaria, a VHF, or Both: Testing and Decisions on the Front Line - National Emerging Special Pathogens Training & Education Center](https://news.google.com/rss/articles/CBMirAFBVV95cUxPOWJkMDNVUlVZY0RsaWZsN0hWTUVrcm5PYzFGUDgyVGhmaUlGNEJSYXVKa1VmNVFhMFBvclRNMWpGaFpiRFROLUtnZ0x1bXhpbEIxOW05ekl0MkxiQzRIUFFWTDBILUFWdEltb0YzeExCeDEtQUctZXJjc0JybHJWbmd6V1p6YUpTSHpXZXEycWRwZTRTcW1PQ1FqX210clQyLU5qcGEtVDNDZHA5?oc=5)
 
@@ -125,6 +125,30 @@ Source: [3News](https://news.google.com/rss/articles/CBMihwFBVV95cUxQdnBoY1psU0k
 2026-12-03
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQVRKdFVDMk1RYmpqM185bHhPV3RmWEU0TWotclNSeFVOaU5XQTlkM3B3Y0hFMFZMbXpWckZGYmpJSng0S3B4cXVZb2hHTEhGRUNSUUlwc3FZY3BLT1VXNXdLaGVFUUVsUVZsSjFOdnlOOUtQWHdfVFpBdGFGYTJ2Y0w3M2kzS2lMOEE?oc=5)
+
+---
+
+### [Three people contracted malaria after returning from Africa, one case becoming severe.](https://news.google.com/rss/articles/CBMilgFBVV95cUxPYlk5WURlTjR5bzNwVW90b3lmM1RXRVVuZ0FUckZOdll0eVpJR3g5Zzlrb1VuVmlYdWNxLTNXMjFDaFpTODd5SDI5QXpVUnBYRFBxd1FOaU1tTnlHM3Y5dWZuUUs3aE1vNkxvclJOTWJmOWVsWlNiRUhmWjdkTXVLTkJDMXBOZDVubVRRRWlCcWVzcXZMY1E?oc=5)
+
+2026-12-03
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxPYlk5WURlTjR5bzNwVW90b3lmM1RXRVVuZ0FUckZOdll0eVpJR3g5Zzlrb1VuVmlYdWNxLTNXMjFDaFpTODd5SDI5QXpVUnBYRFBxd1FOaU1tTnlHM3Y5dWZuUUs3aE1vNkxvclJOTWJmOWVsWlNiRUhmWjdkTXVLTkJDMXBOZDVubVRRRWlCcWVzcXZMY1E?oc=5)
+
+---
+
+### [Three people returning from Tanzania contracted malaria, one case of which had progressed to a malignant form.](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdnoxcFRiWGQ0c3NiUmt5ak9uRTFvYkpHSXUxZzJPdE5OOHVBWndxNnJGbG1YRk93NUhHXzVfUEdWVUU3V3FxSzByRHY1NDZpdVIybVBzUV8tQWtaaHVTdG9IVUJkYVpFb0tYQzdOZnhGbG8xSFBXSWZYOUFQUnhkc1BkdF9tR3V0bTdNUVJfNXNGb1BwRFR6b3JiMHRSOE5y?oc=5)
+
+2026-12-03
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdnoxcFRiWGQ0c3NiUmt5ak9uRTFvYkpHSXUxZzJPdE5OOHVBWndxNnJGbG1YRk93NUhHXzVfUEdWVUU3V3FxSzByRHY1NDZpdVIybVBzUV8tQWtaaHVTdG9IVUJkYVpFb0tYQzdOZnhGbG8xSFBXSWZYOUFQUnhkc1BkdF9tR3V0bTdNUVJfNXNGb1BwRFR6b3JiMHRSOE5y?oc=5)
+
+---
+
+### [malaria](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJWFlXNXpWRlE4elN5c0V2WnpIWE1FMnpGdThZd2R3X2c1OUFTRzkxUV9xeWpTN0d3b01hZVdhTkVET1hRX3ZLbjhoNHU1UFZCcGw2TA?oc=5)
+
+2026-12-02
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJWFlXNXpWRlE4elN5c0V2WnpIWE1FMnpGdThZd2R3X2c1OUFTRzkxUV9xeWpTN0d3b01hZVdhTkVET1hRX3ZLbjhoNHU1UFZCcGw2TA?oc=5)
 
 ---
 

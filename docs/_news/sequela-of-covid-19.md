@@ -3,9 +3,9 @@ layout: default
 title: "long COVID (sequela of covid-19) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about long COVID (sequela of covid-19). 2 articles, 1 related drugs."
+description: "Health news about long COVID (sequela of covid-19). 3 articles, 1 related drugs."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # long COVID (sequela of covid-19) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about long COVID (sequela of covid-19)?">
-<strong>long COVID (sequela of covid-19)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<strong>long COVID (sequela of covid-19)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “long COVID” and list
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
 
 ### [Strengthening brain research to address the effects of long COVID | BRAINN Project | Results in Brief | HORIZON](https://news.google.com/rss/articles/CBMirAFBVV95cUxObjNObzFtcmtrZVo4OUFrSnVreml3Nkx4Sm9kNC1OX0M0Zmw4Sy1DaXdoSzNZUllRNVU4ZWJmX2hJbU9HXzhFZENyTGVIT3NEajRBV1dwS0Y0eDRuRjI4N0QybzdtZnhDa2hJSlp5enJ6R2V1VnFYYU1vby1WcUR4NWtSbE9FblhwNC1Xc2JVS1JqWlZrMjlsVTZlUHNqeklRUmF2X2JLZVIyS3pq?oc=5)
 
@@ -45,6 +45,14 @@ Source: [CORDIS](https://news.google.com/rss/articles/CBMirAFBVV95cUxObjNObzFtcm
 2026-12-03
 
 Source: [UW Medicine | Newsroom](https://news.google.com/rss/articles/CBMihwFBVV95cUxOTnpYQ2xZYVRSNENsQlhwTzRpWWZYVHdQbXRvVkxaVW8teG5GTWJDYlhxVmxhVzNKcUIzRU1UWGtPTF9pVVlXdXAzb25PdG9MVG44anhCdDhERjFobUV2T1JjTUJLSENDcU9iNUwxcllKYllQVFRfSFhjal91UU9xeGxHVU1lZ3c?oc=5)
+
+---
+
+### [RSNA: 7T MRI reveals brain changes in long COVID](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWVrNGJRRG1SZXJIaHhTVlZGRlFyQkRSWW1YSGxkS3BfSVJ4b0E5aGdMNTJTZnR2NnJlYjRpNkgzY2hpN1ZwM3VYbkRVSi1kdzY3RGxuWXI0QW9KNVdvdmZyRGZVSUY1bnY2LW93TWFiR1FhR1AwNW9rT3ROdWI0SXBVanNSTHZKTkNjZU8xdURCSkkyem1FbENIVjI?oc=5)
+
+2026-11-30
+
+Source: [AuntMinnie](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWVrNGJRRG1SZXJIaHhTVlZGRlFyQkRSWW1YSGxkS3BfSVJ4b0E5aGdMNTJTZnR2NnJlYjRpNkgzY2hpN1ZwM3VYbkRVSi1kdzY3RGxuWXI0QW9KNVdvdmZyRGZVSUY1bnY2LW93TWFiR1FhR1AwNW9rT3ROdWI0SXBVanNSTHZKTkNjZU8xdURCSkkyem1FbENIVjI?oc=5)
 
 ---
 
