@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Levocarnitine. 10 predicted indications."
 permalink: /news/levocarnitine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Levocarnitine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Levocarnitine?">
-<strong>Levocarnitine</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Levocarnitine</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Levocarnitine with the lates
 <li class="indication-matched">diabetic nephropathy<span class="indication-tag">📰 diabetic kidney disease</span></li>
 <li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
 <li class="indication-matched">sclerosing cholangitis<span class="indication-tag">📰 sclerosing cholangitis</span></li>
-<li>gout</li>
+<li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
 <li>brachydactyly-syndactyly syndrome</li>
 <li>colobomatous microphthalmia-rhizomelic dysplasia syndrome</li>
 <li class="indication-matched">congestive heart failure<span class="indication-tag">📰 congestive heart failure</span></li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Levocarnitine with the lates
 <p><a href="{{ '/drugs/levocarnitine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Gout research leads to uncovering of Hawaiʻi’s health disparities - John A. Burns School of Medicine](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdGktMm9VNWs2aE5zemVpNlFQUTl4Y1hKWEs2bHpPN2ozY0lFNVR5X1RjS0F3dXFKWnpmRnFkN2dSVjVaTHRtUkRYT0YtSGVqaUkweFQ0UWJsOWZkNUNuSnBIajFjeEtzaW5ObmVMMVlkcEctZVlabXM3MlJxMWJVQ2RFQQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [John A. Burns School of Medicine](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdGktMm9VNWs2aE5zemVpNlFQUTl4Y1hKWEs2bHpPN2ozY0lFNVR5X1RjS0F3dXFKWnpmRnFkN2dSVjVaTHRtUkRYT0YtSGVqaUkweFQ0UWJsOWZkNUNuSnBIajFjeEtzaW5ObmVMMVlkcEctZVlabXM3MlJxMWJVQ2RFQQ?oc=5)
+
+---
 
 ### [Primary Sclerosing Cholangitis (PSC) Market to Reach US$987.26](https://news.google.com/rss/articles/CBMinAFBVV95cUxQRUxOem9IUWFtckNDZHZ5MTVKa29GbUdsZHJTa3kyY016RkVGRlUxem1xQTRLLXJ0cVkxTFBSUVdEUEM0ZWxQUTM5VktyQ1RraEtlZS1CZmRrYUxqN0NMOWt1T3RRZjlLa0xyRmswTjBIWW5YTVBGMG1DVHM1TTVqXzhkZVcxSXd5Tm9pWVVKVkZ3R19sV25TRTA0ZDI?oc=5)
 

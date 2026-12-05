@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ribociclib. 4 predicted indications."
 permalink: /news/ribociclib/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Ribociclib News
@@ -37,6 +37,16 @@ This page combines the AI-predicted indications for Ribociclib with the latest h
 </div>
 
 ## Related News (50)
+
+### [Multi-omics advances clinically actionable precision medicine in breast cancer](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTE8xaWRnd0Z5OTExV1k3ZmVHb1FjTi1Yc0FFU3hDOE9UWnFRZ0xmeHZjdkYyN1NESGE0d2YyR3F1WmFvellySmlrX3ZGR0tFTzFQc3p0Wk1wVi1VczF5MDlUbTl4Q0V0ZXJSQkptUlMwclRlZ09WOGk1TlQyN2lWcWMzYlhuR01uYlRNRGR5MVFQRlV3dFpFdS1GYVJXWGJPN1lJZkJYaEhLazBqdkcxcWNKYzdsS21fSXJMekdkQ3p2X2NG?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTE8xaWRnd0Z5OTExV1k3ZmVHb1FjTi1Yc0FFU3hDOE9UWnFRZ0xmeHZjdkYyN1NESGE0d2YyR3F1WmFvellySmlrX3ZGR0tFTzFQc3p0Wk1wVi1VczF5MDlUbTl4Q0V0ZXJSQkptUlMwclRlZ09WOGk1TlQyN2lWcWMzYlhuR01uYlRNRGR5MVFQRlV3dFpFdS1GYVJXWGJPN1lJZkJYaEhLazBqdkcxcWNKYzdsS21fSXJMekdkQ3p2X2NG?oc=5)
+
+---
 
 ### [Jean-Charles Soria: A New Focus on Surface Targets in Small-Cell Lung Cancer](https://news.google.com/rss/articles/CBMibEFVX3lxTE9vOVhZN2tBMXdIbElsaTRTM2QzYXJzN0VqdkhOUXRpeW1kUFVzcUZ6dUVUR1FOOUFCNHdMeW5JX1poNXg3QVZSdFV1dXFCTUgxWlF1UHdFX3ljbWFyMUpLTlpHUl9UdW1zMm1Ocw?oc=5)
 
@@ -525,16 +535,6 @@ Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
 
 Source: [Polsky Center for Entrepreneurship and Innovation](https://news.google.com/rss/articles/CBMizgFBVV95cUxQTDhKdHlZTktDa2loSjNTaU50NFpKV2JmX0RLSmxfZVpQNThVNktaNWhpYWl2bUl5cEI0c3ZkcGZwR0FGYUxmeFB1dmtuWk9fV0FYaVljRzVNQVlndFFtcGF0bWUzT1gwX0U3YkZRVGc1YXFEMTB3WDJKcUh1ZHlOODhScWJNb2hLa1R1X1FYcmcxTTFJZVVxQU1jVGhLTzlrb1FHUHNLVjhRc2x5UGE2WG8zbW9kVHhhR0NNNzlyTWNrcnN6TU05czJodkVfQQ?oc=5)
-
----
-
-### [Study finds 10 AI skin cancer apps fail accuracy standards - Daily Beirut](https://news.google.com/rss/articles/CBMimAFBVV95cUxNLVRYWVBmRXUwME1EeEpPcTVHZnJlcXlCd3pxMXFvemZ6UG9NZXF5YVphT0stQVQ2MDlRd0lXcFpwcmlOQWQtYWFzWmdyVnJZX1hjdDEyRlg4RFJWS3JZbVVIZHcxUGRZVmYtTkZjWFNYLXU4b0VFcDlGLVZ1aHJYak1CVkZLWUFSc1dOWDRxZVpzX296UHN4aw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [Daily Beirut](https://news.google.com/rss/articles/CBMimAFBVV95cUxNLVRYWVBmRXUwME1EeEpPcTVHZnJlcXlCd3pxMXFvemZ6UG9NZXF5YVphT0stQVQ2MDlRd0lXcFpwcmlOQWQtYWFzWmdyVnJZX1hjdDEyRlg4RFJWS3JZbVVIZHcxUGRZVmYtTkZjWFNYLXU4b0VFcDlGLVZ1aHJYak1CVkZLWUFSc1dOWDRxZVpzX296UHN4aw?oc=5)
 
 ---
 

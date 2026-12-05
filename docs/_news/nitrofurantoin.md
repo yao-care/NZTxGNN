@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nitrofurantoin. 10 predicted indications."
 permalink: /news/nitrofurantoin/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Nitrofurantoin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Nitrofurantoin?">
-<strong>Nitrofurantoin</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Nitrofurantoin</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ This page combines the AI-predicted indications for Nitrofurantoin with the late
 <li>colobomatous microphthalmia-rhizomelic dysplasia syndrome</li>
 <li class="indication-matched">sclerosing cholangitis<span class="indication-tag">📰 sclerosing cholangitis</span></li>
 <li>methemoglobinemia, alpha type</li>
-<li>gout</li>
+<li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
 <li class="indication-matched">methemoglobinemia<span class="indication-tag">📰 methemoglobinemia</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/nitrofurantoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Gout research leads to uncovering of Hawaiʻi’s health disparities - John A. Burns School of Medicine](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdGktMm9VNWs2aE5zemVpNlFQUTl4Y1hKWEs2bHpPN2ozY0lFNVR5X1RjS0F3dXFKWnpmRnFkN2dSVjVaTHRtUkRYT0YtSGVqaUkweFQ0UWJsOWZkNUNuSnBIajFjeEtzaW5ObmVMMVlkcEctZVlabXM3MlJxMWJVQ2RFQQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [John A. Burns School of Medicine](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdGktMm9VNWs2aE5zemVpNlFQUTl4Y1hKWEs2bHpPN2ozY0lFNVR5X1RjS0F3dXFKWnpmRnFkN2dSVjVaTHRtUkRYT0YtSGVqaUkweFQ0UWJsOWZkNUNuSnBIajFjeEtzaW5ObmVMMVlkcEctZVlabXM3MlJxMWJVQ2RFQQ?oc=5)
+
+---
 
 ### [Primary Sclerosing Cholangitis (PSC) Market to Reach US$987.26](https://news.google.com/rss/articles/CBMinAFBVV95cUxQRUxOem9IUWFtckNDZHZ5MTVKa29GbUdsZHJTa3kyY016RkVGRlUxem1xQTRLLXJ0cVkxTFBSUVdEUEM0ZWxQUTM5VktyQ1RraEtlZS1CZmRrYUxqN0NMOWt1T3RRZjlLa0xyRmswTjBIWW5YTVBGMG1DVHM1TTVqXzhkZVcxSXd5Tm9pWVVKVkZ3R19sV25TRTA0ZDI?oc=5)
 

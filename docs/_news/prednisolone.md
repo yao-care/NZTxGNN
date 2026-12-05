@@ -1,16 +1,120 @@
 ---
-layout: id_redirect
-permalink: /news/prednisolone/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Prednisolone News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Prednisolone. 9 predicted indications."
+permalink: /news/prednisolone/
+last_modified_at: 2026-12-05
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/prednisolone/">
-<meta http-equiv="refresh" content="0; url=/drugs/prednisolone/">
-<script>location="/drugs/prednisolone/"</script>
-<a href="/drugs/prednisolone/">/drugs/prednisolone/</a>
-</html>
+
+# Prednisolone News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Prednisolone?">
+<strong>Prednisolone</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Prednisolone with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L2</li>
+<li><strong>Predicted indications (9)</strong>:<ul>
+<li class="indication-matched">alopecia areata<span class="indication-tag">📰 alopecia areata</span></li>
+<li>alopecia mucinosa</li>
+<li>telogen effluvium</li>
+<li>Quinquaud's folliculitis decalvans</li>
+<li>alopecia antibody deficiency</li>
+<li>hereditary hypotrichosis with recurrent skin vesicles</li>
+<li>alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome</li>
+<li>atrichia with papular lesions</li>
+<li>prolapse of lacrimal gland</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/prednisolone/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (3)
+
+### [Assessing Alopecia Areata Severity in Practice Beyond the SALT Score](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUVFDSUFaMk04M3YzRmViWXdxWHI4UUNWTU9VcWRKdW42MlpGeElQbHdmWWVWYmZYd21hUXNrVnNya2h4cVZUVWRSSWp2cVdpNFF6aDc3VXRMME5lZU8xdUttWWxqaDRNTVV4TTZzQi1YS3VLdUZjNmFDeXJSUmdqOEFYVGI4ODVkcWpvclQ0b2JsZUJpRHhveHRR?oc=5)
+
+2026-12-03 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L2)</span>
+
+Source: [AJMC](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUVFDSUFaMk04M3YzRmViWXdxWHI4UUNWTU9VcWRKdW42MlpGeElQbHdmWWVWYmZYd21hUXNrVnNya2h4cVZUVWRSSWp2cVdpNFF6aDc3VXRMME5lZU8xdUttWWxqaDRNTVV4TTZzQi1YS3VLdUZjNmFDeXJSUmdqOEFYVGI4ODVkcWpvclQ0b2JsZUJpRHhveHRR?oc=5)
+
+---
+
+### [Why Alopecia Areata Is an Autoimmune Disease, Not a Cosmetic Condition](https://news.google.com/rss/articles/CBMimwFBVV95cUxPR1lUN0xoR2UzdGFlMVFRaVdPWEYxaGNPNG01Vmh6aEw3YVdEVzM5MWlOeDVDdkMxSm42N0prcHgzVTdfN0lsVTVrZDBXZ0ZMel9BRWUyRW8xNXJqellhZjJvRXppUk9yUF85UHN2RFlsSTRadzVnQ3Bod2t5ZWxKTTZGMFZKSGRJRWNTZGc1R0Z3M1N3REtnZC1vdw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L2)</span>
+
+Source: [AJMC](https://news.google.com/rss/articles/CBMimwFBVV95cUxPR1lUN0xoR2UzdGFlMVFRaVdPWEYxaGNPNG01Vmh6aEw3YVdEVzM5MWlOeDVDdkMxSm42N0prcHgzVTdfN0lsVTVrZDBXZ0ZMel9BRWUyRW8xNXJqellhZjJvRXppUk9yUF85UHN2RFlsSTRadzVnQ3Bod2t5ZWxKTTZGMFZKSGRJRWNTZGc1R0Z3M1N3REtnZC1vdw?oc=5)
+
+---
+
+### [Ritlecitinib for severe alopecia areata: real-world prescribing and treatment outcomes - Hospital Pharmacy Europe](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNejh5RUIyUzU0VHBQaDFHMU9GcEVuMlVWRTM5ek9yYlhWSDM1OHlZUjRnRW5UWHh3bmUyZmpXeXBUeVFmNWRFTjI2N2pWelNoOFotT011RVJnamEtOEhrNzgwNlJJdHphZ2F2M04zT09KQW5JT3VFNTFzYWx0YXEwXzZKTlV1NGJnUFQ3dzNjZjE4NjFrd1h4bEJPNVVwM19kell5amxuaF82QlBWZ3NDTG85TG56VV9rVHZ0alhQd0FpNDJZUmhUS2FpQnBnY2podTlRZm44cVFmdw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L2)</span>
+
+Source: [Hospital Pharmacy Europe](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNejh5RUIyUzU0VHBQaDFHMU9GcEVuMlVWRTM5ek9yYlhWSDM1OHlZUjRnRW5UWHh3bmUyZmpXeXBUeVFmNWRFTjI2N2pWelNoOFotT011RVJnamEtOEhrNzgwNlJJdHphZ2F2M04zT09KQW5JT3VFNTFzYWx0YXEwXzZKTlV1NGJnUFQ3dzNjZjE4NjFrd1h4bEJPNVVwM19kell5amxuaF82QlBWZ3NDTG85TG56VV9rVHZ0alhQd0FpNDJZUmhUS2FpQnBnY2podTlRZm44cVFmdw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

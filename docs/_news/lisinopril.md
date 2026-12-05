@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lisinopril. 6 predicted indications."
 permalink: /news/lisinopril/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Lisinopril News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Lisinopril?">
-<strong>Lisinopril</strong> currently has <strong>7 news articles</strong>, with 6 predicted indications.
+<strong>Lisinopril</strong> currently has <strong>9 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ This page combines the AI-predicted indications for Lisinopril with the latest h
 <p><a href="{{ '/drugs/lisinopril/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [LVAD weaning achieves promising long-term outcomes in heart failure patients](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUlkwYUpXMWl6U1hCSzhpbF96MDZUcDc5ZU9DU0lucEF4VThkRjZEcmQtcm9mWDB5MUdpX0pob1B1WDRxU2lQRUNfbFdhQjNfWlNSTy1qb0o5OWdYaUFfRktYQXRnN29PUjdrdEVUUERFbTZTS2ZyOXBNb0VpOW1jV3p2ZlpxYURfcnNkbVhHUjBZX2V4ZEJjRVVPc180SmNrcU82OVRhelpMRkNvbzJMZkZNSEs3Q011M2RRaWNWd25Rdw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUlkwYUpXMWl6U1hCSzhpbF96MDZUcDc5ZU9DU0lucEF4VThkRjZEcmQtcm9mWDB5MUdpX0pob1B1WDRxU2lQRUNfbFdhQjNfWlNSTy1qb0o5OWdYaUFfRktYQXRnN29PUjdrdEVUUERFbTZTS2ZyOXBNb0VpOW1jV3p2ZlpxYURfcnNkbVhHUjBZX2V4ZEJjRVVPc180SmNrcU82OVRhelpMRkNvbzJMZkZNSEs3Q011M2RRaWNWd25Rdw?oc=5)
+
+---
+
+### [Beware of the vicious cycle of cardiovascular disease and anxiety.](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cardiovascular disease</span>
+
+<span class="news-basis">Link: “cardiovascular disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
+
+---
 
 ### [Liver patterns from existing CT scans may help identify people at higher risk for heart failure - Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE5ydjFXU0NTNW1Ca1c3MjFhOWgtZFdtZ0VfYTg5ZlFLMlByb0VyZ2lTR3gyREd6dXowOElSUmJkUlZHbktlazQ4TXNMTk1BdURJTW1DRzNRbVBHNzc5ZUZ2M2VGRjV0VV96elJoTlpjOTg3c0VKV1hiZ3lkOHdkRmM?oc=5)
 

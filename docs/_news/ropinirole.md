@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ropinirole. 10 predicted indications."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Ropinirole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Ropinirole?">
-<strong>Ropinirole</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
+<strong>Ropinirole</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Ropinirole with the latest h
 <p><a href="{{ '/drugs/ropinirole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (19)
 
 ### [How This Mother-Daughter Duo Handles Schizophrenia as a Team](https://news.google.com/rss/articles/CBMic0FVX3lxTFBiNndpX1hjbGpIem43bUoyQ0RDa0VkTTNHb0lsVFdod25oY3IyNDlLUkNici1RS29ONU9sMWN3dFBPYUY3Sy1SUGI3MHY2V3RLemFtNkx3bTE1UklxM1Q1SGxneWlsdURUeGluc2JlVE03ZVk?oc=5)
 
@@ -84,6 +84,16 @@ Source: [Новая газета Европа](https://news.google.com/rss/artic
 
 ---
 
+### [Nearly 8% of U.S. Adults Report an ADHD Diagnosis, Rising to 14.7% Among Those Ages 18 to 24](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjF2R0QxLWhNVWpVSU01Y2RYeUZkbk1iUTlXcElpd0FBNHduc09FNVExZ2NPWWl5anBTXzNIdUp5MnhYQWhZWjNlZDNxcm85TmtGRGVTcHctdHNHa0N4VkFkallrM0pWNFh3VzBZSGpWOTV4dUU3bExNdDk1UWtCWWRGNmc3eXpYcHVxSmRUZWFmZGZ5d3kyQUd1ckg5cGpfWWVfaHMtcXVvc1Awc3BUZEdsT0U?oc=5)
+
+2026-12-04 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [inkl](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjF2R0QxLWhNVWpVSU01Y2RYeUZkbk1iUTlXcElpd0FBNHduc09FNVExZ2NPWWl5anBTXzNIdUp5MnhYQWhZWjNlZDNxcm85TmtGRGVTcHctdHNHa0N4VkFkallrM0pWNFh3VzBZSGpWOTV4dUU3bExNdDk1UWtCWWRGNmc3eXpYcHVxSmRUZWFmZGZ5d3kyQUd1ckg5cGpfWWVfaHMtcXVvc1Awc3BUZEdsT0U?oc=5)
+
+---
+
 ### [Assessing the Standard of Care in Schizophrenia - Psychiatric Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxQWXJOVFJvRkppck1lMTc2bElSVWYtWnJENWxKVWlLYzFEcF9mODJvcjE3aFZHQ3ZSa1JlWWlyZVNIa0lyZVZwWU9RUUU3M2QzOWZkRDdMMFpfeWloZ1ZyNGczeUVpOC0wTnNKZkx2bHNIU2duZ201ZExmT1NYZVlCLTdwLXllODl1Q3k1Q0F3?oc=5)
 
 2026-12-04 <span class="news-indication-tag">schizophrenia</span>
@@ -111,6 +121,16 @@ Source: [Digg](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GUHpfUjhVQURY
 <span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMiggFBVV95cUxQeTBaSjN3WmFLTm5VNGNxRkVWOExSUGVZR2NfeFFZcHJLRjRNV1J6a1VrNU5CU3RLc0kxMEdJdUxrUjJGM1NtWExWMkZsS29MV2tuTF9HYURfR1FEeWZMcFNyV1QxTkhJa3F1Y21hS2FuVW13bGd4ZGlBdmh2ZFlyZWtn?oc=5)
+
+---
+
+### [ADHD signs women overlook for years and what actually helps - Rolling Out](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGZIM1JzX3dxMGp2VUNsclZ5Wnlodkk4SnpBYWVwdklGSnc5NS1qbUdvY1dxd1BCYmU3anp6Rk0teEdZdW9FbWhXTTdrZGtjQjdza3RqVTE1S3NtSW5hcHJMenVOMjM4bkpJRmZ1bU1VMzl0cHpIQWtDcFN5YXZyVw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [Rolling Out](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGZIM1JzX3dxMGp2VUNsclZ5Wnlodkk4SnpBYWVwdklGSnc5NS1qbUdvY1dxd1BCYmU3anp6Rk0teEdZdW9FbWhXTTdrZGtjQjdza3RqVTE1S3NtSW5hcHJMenVOMjM4bkpJRmZ1bU1VMzl0cHpIQWtDcFN5YXZyVw?oc=5)
 
 ---
 

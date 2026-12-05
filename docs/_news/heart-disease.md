@@ -3,9 +3,9 @@ layout: default
 title: "heart failure (heart disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure (heart disease). 7 articles, 1 related drugs."
+description: "Health news about heart failure (heart disease). 9 articles, 1 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # heart failure (heart disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure (heart disease)?">
-<strong>heart failure (heart disease)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
+<strong>heart failure (heart disease)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [LVAD weaning achieves promising long-term outcomes in heart failure patients](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUlkwYUpXMWl6U1hCSzhpbF96MDZUcDc5ZU9DU0lucEF4VThkRjZEcmQtcm9mWDB5MUdpX0pob1B1WDRxU2lQRUNfbFdhQjNfWlNSTy1qb0o5OWdYaUFfRktYQXRnN29PUjdrdEVUUERFbTZTS2ZyOXBNb0VpOW1jV3p2ZlpxYURfcnNkbVhHUjBZX2V4ZEJjRVVPc180SmNrcU82OVRhelpMRkNvbzJMZkZNSEs3Q011M2RRaWNWd25Rdw?oc=5)
+
+2026-12-05
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUlkwYUpXMWl6U1hCSzhpbF96MDZUcDc5ZU9DU0lucEF4VThkRjZEcmQtcm9mWDB5MUdpX0pob1B1WDRxU2lQRUNfbFdhQjNfWlNSTy1qb0o5OWdYaUFfRktYQXRnN29PUjdrdEVUUERFbTZTS2ZyOXBNb0VpOW1jV3p2ZlpxYURfcnNkbVhHUjBZX2V4ZEJjRVVPc180SmNrcU82OVRhelpMRkNvbzJMZkZNSEs3Q011M2RRaWNWd25Rdw?oc=5)
+
+---
+
+### [Beware of the vicious cycle of cardiovascular disease and anxiety.](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
+
+2026-12-04
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
+
+---
 
 ### [Liver patterns from existing CT scans may help identify people at higher risk for heart failure - Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE5ydjFXU0NTNW1Ca1c3MjFhOWgtZFdtZ0VfYTg5ZlFLMlByb0VyZ2lTR3gyREd6dXowOElSUmJkUlZHbktlazQ4TXNMTk1BdURJTW1DRzNRbVBHNzc5ZUZ2M2VGRjV0VV96elJoTlpjOTg3c0VKV1hiZ3lkOHdkRmM?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Travoprost News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Travoprost?">
-<strong>Travoprost</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Travoprost</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (6)
+
+### [The Glaucoma Market Is Projected to Grow to $10.62 Billion by 2030](https://news.google.com/rss/articles/CBMiowFBVV95cUxOVmphdU5QQjIxZHBPYmdfYjBORjRFNmJwQWFNZDVHTGpVRkhWQjBUaVRaWWZXM2x3Smx1aU9lU05BeEE3M2c2aW56eUc0U3BUN044WHluTUhoX2Nyb3hsMG82OFkza3N0bTBtWGVTUEVBZ1hOSjR2RmRPVE4yeTFJdlNEbkxTSW0waUZ6ODU1bnFFbkJUYU1qVzdFaXU1MktpamdR?oc=5)
+
+2026-12-04 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxOVmphdU5QQjIxZHBPYmdfYjBORjRFNmJwQWFNZDVHTGpVRkhWQjBUaVRaWWZXM2x3Smx1aU9lU05BeEE3M2c2aW56eUc0U3BUN044WHluTUhoX2Nyb3hsMG82OFkza3N0bTBtWGVTUEVBZ1hOSjR2RmRPVE4yeTFJdlNEbkxTSW0waUZ6ODU1bnFFbkJUYU1qVzdFaXU1MktpamdR?oc=5)
+
+---
 
 ### [Elevated blood pressure linked to arterial damage below hypertension threshold - Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUzVaMVVlS1dINVowanpuZGN0TkE5MW9ZakNDLXFsVnBodVZaOTNUUmNwNTBIdUZCUDVDc0phUm96Wmw2c3Ewb21Oci0xeWtGVGhfZzc4Zm9PREFvdG5MS3VEN2pUY1VMY1BnYi01T1JRUW9DeEFfSXNJa1B1YWJVb3BCbFJhTlNlNmxF?oc=5)
 
@@ -64,6 +74,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ0ZHUE
 
 ---
 
+### [Glaucoma: Understanding the disease - Santa Clarita Valley Signal](https://news.google.com/rss/articles/CBMic0FVX3lxTE9RQ1kyblZ6Um9VVkFFRFZROU1fUVpHM2VaY19obmNQbWg5SnJyMENlRjZqZkE0cVp3ckZzZXd3VWFucnJOeHVkNkJKMDdKT01DeUlFbV8xUmxJUkdacnN3RHdEQlV2TXo0cFo2ZFZQaHZSMWc?oc=5)
+
+2026-12-01 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Santa Clarita Valley Signal](https://news.google.com/rss/articles/CBMic0FVX3lxTE9RQ1kyblZ6Um9VVkFFRFZROU1fUVpHM2VaY19obmNQbWg5SnJyMENlRjZqZkE0cVp3ckZzZXd3VWFucnJOeHVkNkJKMDdKT01DeUlFbV8xUmxJUkdacnN3RHdEQlV2TXo0cFo2ZFZQaHZSMWc?oc=5)
+
+---
+
 ### [Study Links Regular Tea Drinking to Lower Risk of Vascular Disease - The Well News](https://news.google.com/rss/articles/CBMipAFBVV95cUxQeS1oWXFQeXVtaXdncFY0eENFV2NHNENscm9pcE54cXBnRkNnR0hjZlNZYmlYTHh4Ym1JeFF5RVVfeDNJUHoyZXVvS0JQOXVSSDIyRFNqR0g0NEcxcTY3OC1JdWxJQ0NEYUNTcGFXM01pWS1jOVduekxEMGFVbDJqaUI4WW5yWDROYTZhX1lHdHJaSFZEVmdtc05jTjNnMHAtaWpxQw?oc=5)
 
 2026-12-01 <span class="news-indication-tag">vascular disease</span>
@@ -71,6 +91,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ0ZHUE
 <span class="news-basis">Link: “vascular disease” → predicted indication “vascular disease” (L5)</span>
 
 Source: [The Well News](https://news.google.com/rss/articles/CBMipAFBVV95cUxQeS1oWXFQeXVtaXdncFY0eENFV2NHNENscm9pcE54cXBnRkNnR0hjZlNZYmlYTHh4Ym1JeFF5RVVfeDNJUHoyZXVvS0JQOXVSSDIyRFNqR0g0NEcxcTY3OC1JdWxJQ0NEYUNTcGFXM01pWS1jOVduekxEMGFVbDJqaUI4WW5yWDROYTZhX1lHdHJaSFZEVmdtc05jTjNnMHAtaWpxQw?oc=5)
+
+---
+
+### [Ultrasound Biomicroscopy Identifies Ciliary Cleft Narrowing in Glaucoma-Predisposed Canine Eyes](https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDd0N2VSOE1wV3FpdGtTaTlrOVpaX00wT0x6VTdyMGN3azk2SWFKQS1JamV3RVpRZVFibnVoZWJwOVdUZWpReWtfbVVUc2dyUnBiLWtMMnVNdU1Tcy0wekkzMUFYQW5xOGE4OUgteUNuRW9scnEzRHBNZm85VWNxR0ZhTHpMdGFaYUtZWUFOa3AtMk1LTFNocWc4TTJUTEZmUmpLN0xDMW5udmhhTGkwaUx6eE5wSzlVTnJGcw?oc=5)
+
+2026-11-30 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDd0N2VSOE1wV3FpdGtTaTlrOVpaX00wT0x6VTdyMGN3azk2SWFKQS1JamV3RVpRZVFibnVoZWJwOVdUZWpReWtfbVVUc2dyUnBiLWtMMnVNdU1Tcy0wekkzMUFYQW5xOGE4OUgteUNuRW9scnEzRHBNZm85VWNxR0ZhTHpMdGFaYUtZWUFOa3AtMk1LTFNocWc4TTJUTEZmUmpLN0xDMW5udmhhTGkwaUx6eE5wSzlVTnJGcw?oc=5)
 
 ---
 

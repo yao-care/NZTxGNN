@@ -1,16 +1,126 @@
 ---
-layout: id_redirect
-permalink: /news/tocilizumab/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Tocilizumab News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Tocilizumab. 5 predicted indications."
+permalink: /news/tocilizumab/
+last_modified_at: 2026-12-05
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/tocilizumab/">
-<meta http-equiv="refresh" content="0; url=/drugs/tocilizumab/">
-<script>location="/drugs/tocilizumab/"</script>
-<a href="/drugs/tocilizumab/">/drugs/tocilizumab/</a>
-</html>
+
+# Tocilizumab News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Tocilizumab?">
+<strong>Tocilizumab</strong> currently has <strong>4 news articles</strong>, with 5 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Tocilizumab with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L2</li>
+<li><strong>Predicted indications (5)</strong>:<ul>
+<li class="indication-matched">ankylosing spondylitis<span class="indication-tag">📰 ankylosing spondylitis</span></li>
+<li>hypermobility of coccyx</li>
+<li>inflammatory spondylopathy</li>
+<li>Kummell disease</li>
+<li>vertebral disease</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/tocilizumab/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (4)
+
+### [Korea expands coverage of UCB’s Bimzelx to treat psoriatic arthritis and ankylosing spondylitis - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16NDBoYWxnbU1LTDdHVnA2VzA2QXlSb1lmRWNkdmptMGVCdFpLelJneFV0X3FRSFFDbFB6NnBZSHoyNWVzUFBhTi1OWnNfSHhiZ0g4NEpoa1RXZ01kV2lmRURYYTRIdmpxMmdzX0ln0gFyQVVfeXFMTW1JSndBYkhEVExCMEpENHVEMVdZeEhHWmpPam0ycWc5elIwaTJOazd1RjVvYk5zUlQzYnk4Y3plSG9VdXJCbnJrUHpCZjZ2MHV3VE1BVUVRNUdLbVFKMzJnLUlqMko4Zi1BUEFIYU9penV3?oc=5)
+
+2026-12-03 <span class="news-indication-tag">ankylosing spondylitis</span>
+
+<span class="news-basis">Link: “ankylosing spondylitis” → predicted indication “ankylosing spondylitis” (L2)</span>
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16NDBoYWxnbU1LTDdHVnA2VzA2QXlSb1lmRWNkdmptMGVCdFpLelJneFV0X3FRSFFDbFB6NnBZSHoyNWVzUFBhTi1OWnNfSHhiZ0g4NEpoa1RXZ01kV2lmRURYYTRIdmpxMmdzX0ln0gFyQVVfeXFMTW1JSndBYkhEVExCMEpENHVEMVdZeEhHWmpPam0ycWc5elIwaTJOazd1RjVvYk5zUlQzYnk4Y3plSG9VdXJCbnJrUHpCZjZ2MHV3VE1BVUVRNUdLbVFKMzJnLUlqMko4Zi1BUEFIYU9penV3?oc=5)
+
+---
+
+### [Applying 2026 Guidance to Axial Spondyloarthritis Care - Physicians Weekly](https://news.google.com/rss/articles/CBMimgFBVV95cUxOZHJxendqbjFiYjhoTVNGZVpTcVhfSkVZdW9LUjdYcFJWMTJfWHBubEhBa2NTSmNoald0SGdHM25KeFR0NXI5VERyYUVVajA5ZWEwc0oyQWRwM3RQWlh5Y0ZRb3BpYW9ZVGJjRk1jN1F5azRsZjNhcHA1NVp3VVdidE1BbGZmcUN1S0J4WVZfamVieFJUd3RackFR?oc=5)
+
+2026-12-02 <span class="news-indication-tag">axial spondyloarthritis</span>
+
+<span class="news-basis">Link: “axial spondyloarthritis” → predicted indication “ankylosing spondylitis” (L2)</span>
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMimgFBVV95cUxOZHJxendqbjFiYjhoTVNGZVpTcVhfSkVZdW9LUjdYcFJWMTJfWHBubEhBa2NTSmNoald0SGdHM25KeFR0NXI5VERyYUVVajA5ZWEwc0oyQWRwM3RQWlh5Y0ZRb3BpYW9ZVGJjRk1jN1F5azRsZjNhcHA1NVp3VVdidE1BbGZmcUN1S0J4WVZfamVieFJUd3RackFR?oc=5)
+
+---
+
+### [The Axial Spondyloarthritis (axSpA) Market is Projected to Grow at an 8.5% CAGR Until 2030](https://news.google.com/rss/articles/CBMingFBVV95cUxQTkd0aWJNczZpRWlydjVWTFQ4YVdUT0pHOUpVWkRKdG1Bc2tZMzNicjFURmJISXA4aWhBY0JXRnRFV3V2TWZnekg3QVJPZEJHeW1obDg1OGNYZlVDYmYyeTZZTDNOTTh4bHpPQWRHTURQRDdvTWFWTERmeDgwNWZ0ZWROVFZ6TWgxdDhteEZXTWtuUkhpbld5cVRvUGVpUQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">axial spondyloarthritis</span>
+
+<span class="news-basis">Link: “axial spondyloarthritis” → predicted indication “ankylosing spondylitis” (L2)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxQTkd0aWJNczZpRWlydjVWTFQ4YVdUT0pHOUpVWkRKdG1Bc2tZMzNicjFURmJISXA4aWhBY0JXRnRFV3V2TWZnekg3QVJPZEJHeW1obDg1OGNYZlVDYmYyeTZZTDNOTTh4bHpPQWRHTURQRDdvTWFWTERmeDgwNWZ0ZWROVFZ6TWgxdDhteEZXTWtuUkhpbld5cVRvUGVpUQ?oc=5)
+
+---
+
+### [[Interview] ‘No reason to delay effective treatment’: EULAR chief on changing ankylosing spondylitis care - Korea Biomedical Review](https://news.google.com/rss/articles/CBMickFVX3lxTE5KSnhTNHVuTmR4dTZhRFpKanp3dE44YzNiXy1Fang0Z01iSjkxX2I1THFZd1lTc2NwSFVTem5TcDRJekMtOXlSR1dSRk5oNmFjVHJkWVByaXQ2XzFIN00tVUZLZ294SDUtX0JQck0xSnpMd9IBckFVX3lxTE5KSnhTNHVuTmR4dTZhRFpKanp3dE44YzNiXy1Fang0Z01iSjkxX2I1THFZd1lTc2NwSFVTem5TcDRJekMtOXlSR1dSRk5oNmFjVHJkWVByaXQ2XzFIN00tVUZLZ294SDUtX0JQck0xSnpMdw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">ankylosing spondylitis</span>
+
+<span class="news-basis">Link: “ankylosing spondylitis” → predicted indication “ankylosing spondylitis” (L2)</span>
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMickFVX3lxTE5KSnhTNHVuTmR4dTZhRFpKanp3dE44YzNiXy1Fang0Z01iSjkxX2I1THFZd1lTc2NwSFVTem5TcDRJekMtOXlSR1dSRk5oNmFjVHJkWVByaXQ2XzFIN00tVUZLZ294SDUtX0JQck0xSnpMd9IBckFVX3lxTE5KSnhTNHVuTmR4dTZhRFpKanp3dE44YzNiXy1Fang0Z01iSjkxX2I1THFZd1lTc2NwSFVTem5TcDRJekMtOXlSR1dSRk5oNmFjVHJkWVByaXQ2XzFIN00tVUZLZ294SDUtX0JQck0xSnpMdw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

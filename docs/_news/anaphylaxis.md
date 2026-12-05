@@ -1,0 +1,56 @@
+---
+layout: default
+title: "anaphylactic shock (anaphylaxis) News"
+parent: Health News
+nav_exclude: true
+description: "Health news about anaphylactic shock (anaphylaxis). 2 articles, 3 related drugs."
+permalink: /news/anaphylaxis/
+last_modified_at: 2026-12-05
+---
+
+# anaphylactic shock (anaphylaxis) News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about anaphylactic shock (anaphylaxis)?">
+<strong>anaphylactic shock (anaphylaxis)</strong> currently has <strong>2 news articles</strong> and 3 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “anaphylactic shock” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
+<ul>
+<li><a href="{{ '/drugs/indacaterol/' | relative_url }}">Indacaterol</a></li>
+<li><a href="{{ '/drugs/ipratropium/' | relative_url }}">Ipratropium</a></li>
+<li><a href="{{ '/drugs/salbutamol/' | relative_url }}">Salbutamol</a></li>
+</ul>
+</div>
+
+## Related News (2)
+
+### [Fatal Anaphylactic Shock in the US Linked to Alpha-Gal Syndrome Triggered by Tick Bite](https://news.google.com/rss/articles/CBMixgFBVV95cUxQcVJxOWpOdG1OcFJJbUZUWGQ3emdaZ0s0UFRYRjRmNHFwXy1rOTNmNFloUWtxRm9NaW45U3JPdzNDdUJfZ2ZpejlsTXc1Ym9MX0NodURqUVFyOUFTOFo3TURvMFo1dE4yOG04MWdtNmdEVzdKVHRkMDZubEpKT1h3MmFVZ1JnQ3IwMGVxcEE2ZWwtakhMc3Zab19idkxEUjhpaGFkdUNoaGpfeTRZZ3NzQUVzV3MtanBDOElJemxnX0xVRFc2ZGfSAcsBQVVfeXFMUEkwSC1XXy1rc0w2WGJDQzM5U2V3RzhIM2F4QVZvWkl1bGZ1R2xMOHRuZnF6M0VEeDE5N0NsV0Y4ZUFzVVByckNfaVRDeEYtR0VsQXJ1WWxkWFFMeFZzdXZ5b3dyd2M2UUJGN21BMmJ3OUxuNGlPTDFKaE1DeXBaOHFud1V4N2VRdmlxNDVPakRmZXpZa1JlQWlKTjZhUUdXWFd4MWlZT0JXc2J6WFNSZmttMlFXZlRTSW5aTEJVV2NkMzF4TVV6ZU1ZRGs?oc=5)
+
+2026-12-04
+
+Source: [Inkorr](https://news.google.com/rss/articles/CBMixgFBVV95cUxQcVJxOWpOdG1OcFJJbUZUWGQ3emdaZ0s0UFRYRjRmNHFwXy1rOTNmNFloUWtxRm9NaW45U3JPdzNDdUJfZ2ZpejlsTXc1Ym9MX0NodURqUVFyOUFTOFo3TURvMFo1dE4yOG04MWdtNmdEVzdKVHRkMDZubEpKT1h3MmFVZ1JnQ3IwMGVxcEE2ZWwtakhMc3Zab19idkxEUjhpaGFkdUNoaGpfeTRZZ3NzQUVzV3MtanBDOElJemxnX0xVRFc2ZGfSAcsBQVVfeXFMUEkwSC1XXy1rc0w2WGJDQzM5U2V3RzhIM2F4QVZvWkl1bGZ1R2xMOHRuZnF6M0VEeDE5N0NsV0Y4ZUFzVVByckNfaVRDeEYtR0VsQXJ1WWxkWFFMeFZzdXZ5b3dyd2M2UUJGN21BMmJ3OUxuNGlPTDFKaE1DeXBaOHFud1V4N2VRdmlxNDVPakRmZXpZa1JlQWlKTjZhUUdXWFd4MWlZT0JXc2J6WFNSZmttMlFXZlRTSW5aTEJVV2NkMzF4TVV6ZU1ZRGs?oc=5) · [Inkorr](https://news.google.com/rss/articles/CBMiywFBVV95cUxQSTBILVdfLWtzTDZYYkNDMzlTZXdHOEgzYXhBVm9aSXVsZnVHbEw4dG5mcXozRUR4MTk3Q2xXRjhlQXNVUHJyQ19pVEN4Ri1HRWxBcnVZbGRYUUx4VnN1dnlvd3J3YzZRQkY3bUEyYnc5TG40aU9MMUpoTUN5cFo4cW53VXg3ZVF2aXE0NU9qRGZlellrUmVBaUpONmFRR1dYV3gxaVlPQldzYnpYU1Jma20yUVdmVFNJblpMQlVXY2QzMXhNVXplTVlEa9IBywFBVV95cUxQSTBILVdfLWtzTDZYYkNDMzlTZXdHOEgzYXhBVm9aSXVsZnVHbEw4dG5mcXozRUR4MTk3Q2xXRjhlQXNVUHJyQ19pVEN4Ri1HRWxBcnVZbGRYUUx4VnN1dnlvd3J3YzZRQkY3bUEyYnc5TG40aU9MMUpoTUN5cFo4cW53VXg3ZVF2aXE0NU9qRGZlellrUmVBaUpONmFRR1dYV3gxaVlPQldzYnpYU1Jma20yUVdmVFNJblpMQlVXY2QzMXhNVXplTVlEaw?oc=5)
+
+---
+
+### [Fatal Anaphylactic Shock After Pizza: The Case of Michelle Valentino - Il Mattino](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUldSeDlQYVVvNFJkV1k4Q0syWUliSHRFbnBMMUI2LXlrMWpSQWp6MV8yRUJmQmtGdHVsOGRBMjZMdDZhV01fRjZZT1d5czFESnRJZjM3TEQtbUxRMHk0a2ZuTW9lSnRkYWRKVE1vN3N6VmxhZXRYOFd5SEdDT083d0RuX0p6d242dXpydW1JcVgyU205Ti00dE9SM19fUnZrSTFWNDBjLWI0bXFP0gGyAUFVX3lxTE5HaVlEVmpSOW01MlozMFpfM19GRGlHMDZESjl4Uk15bVBlWDZ4QThXR0tMQnMyeWt3ckpYeGpLODYwMnh5TGRnV3pRRTJ0cE1PclZILTl3eG1NRnlfdFplUjB5WUMyS09pTkl6Z3ZmRnk4VHk4NVVxU1dPX3FBN1hBbjBCcDV5RjA1elY1d3pzaVhtalpERGRvd2xkSlpHd1BkelowVXlnRHBkUndaZ2NFSmc?oc=5)
+
+2026-11-29
+
+Source: [Il Mattino](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUldSeDlQYVVvNFJkV1k4Q0syWUliSHRFbnBMMUI2LXlrMWpSQWp6MV8yRUJmQmtGdHVsOGRBMjZMdDZhV01fRjZZT1d5czFESnRJZjM3TEQtbUxRMHk0a2ZuTW9lSnRkYWRKVE1vN3N6VmxhZXRYOFd5SEdDT083d0RuX0p6d242dXpydW1JcVgyU205Ti00dE9SM19fUnZrSTFWNDBjLWI0bXFP0gGyAUFVX3lxTE5HaVlEVmpSOW01MlozMFpfM19GRGlHMDZESjl4Uk15bVBlWDZ4QThXR0tMQnMyeWt3ckpYeGpLODYwMnh5TGRnV3pRRTJ0cE1PclZILTl3eG1NRnlfdFplUjB5WUMyS09pTkl6Z3ZmRnk4VHk4NVVxU1dPX3FBN1hBbjBCcDV5RjA1elY1d3pzaVhtalpERGRvd2xkSlpHd1BkelowVXlnRHBkUndaZ2NFSmc?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
