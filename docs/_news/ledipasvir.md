@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Ledipasvir?">
-<strong>Ledipasvir</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Ledipasvir</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Ledipasvir with the latest h
 <p><a href="{{ '/drugs/ledipasvir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [FDA approves Hibsago for chronic hepatitis B - Briefs Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT0JJRUhhTV9mamlaWUtNU0N6TTlIWUFPWkpsS1lUaFNVcjdhMmZEUlZGMkpHZ28wa2JYVkJaSHl4enpUTWdsdzV5b0FaUlZ1SmI5MGFMR3d3c2pTcUM3ZDJmS3NHZURqbmhGcEE5Ni01WENjOWtpbS1Lb3g2T2M4YnRIQ2ZId3RHVlFYWjRXLTk?oc=5)
+
+2026-12-02 <span class="news-indication-tag">chronic hepatitis B</span>
+
+<span class="news-basis">Link: “chronic hepatitis B” → predicted indication “chronic hepatitis B virus infection” (L5)</span>
+
+Source: [Briefs Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT0JJRUhhTV9mamlaWUtNU0N6TTlIWUFPWkpsS1lUaFNVcjdhMmZEUlZGMkpHZ28wa2JYVkJaSHl4enpUTWdsdzV5b0FaUlZ1SmI5MGFMR3d3c2pTcUM3ZDJmS3NHZURqbmhGcEE5Ni01WENjOWtpbS1Lb3g2T2M4YnRIQ2ZId3RHVlFYWjRXLTk?oc=5) · [Briefs Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxPVXZIRVFleERlMUJteGtQcDNpbGZzZjFZT19BVThacGRpeDVTMnVRYnlnQ0RPY3NfaHIyTFA1czE3eGpWNU5LdTVyQnctTHBzOUhLMWxlUUlpQ2xtNFpvLTdGUWk0UXZQTXdkOHVwQ0JFWVhaVy1EbEpsR011REtDUzhmZF9oRXRERUd6eUItVm1pZw?oc=5)
+
+---
 
 ### [Whatever happened to AIDS? - American Council on Science and Health](https://news.google.com/rss/articles/CBMic0FVX3lxTFBUTGtucXJEUlIwU2haTVQwS0R4Z09ZN05nQ1lZbnBlNHk0MGpXajR4RllnZGROMXZkaDdoVkY5Q19IZTBmV0RrVll6YXJpRHFpTmtnTVc2OVJwQUxIWXIxdm9RWkJaQ3BaQmRBWWxsRkVHNlE?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amsacrine. 5 predicted indications."
 permalink: /news/amsacrine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Amsacrine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Amsacrine?">
-<strong>Amsacrine</strong> currently has <strong>4 news articles</strong>, with 5 predicted indications.
+<strong>Amsacrine</strong> currently has <strong>5 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,23 @@ This page combines the AI-predicted indications for Amsacrine with the latest he
 <li class="indication-matched">plasma cell myeloma<span class="indication-tag">📰 multiple myeloma</span></li>
 <li class="indication-matched">indolent plasma cell myeloma<span class="indication-tag">📰 smoldering myeloma</span></li>
 <li>resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta</li>
-<li>bronchitis</li>
+<li class="indication-matched">bronchitis<span class="indication-tag">📰 bronchitis</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/amsacrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Pollution-Induced Bronchitis: Why Persistent Cough During Winter Should Not Be Ignored](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRjBIX3VEV3I3djFfdEEwRWhsVWpOUlBvRGJtTDVDSnRyREVLNm9TN0NwSURCeE4wUDhmQXZFb1ZkTDZxQXA1MEdDZVd1NGZfblctOUEtaWxuTnZwY29XZnV3OHFBejdsMzNJR1g4QmxfVTFLdlJwdm5Ya3FuS21Hd09ZbXU4OUJBU3l1WXNDOXdvOE9zM1N0WEFvRFNrMXg3T09NUVI0MUlyLWJIYTZITDZfV045a2lzYVJMNUZsZlo2ODE2S0V6aE9tWmE3c2hVblY0?oc=5)
+
+2026-12-05 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRjBIX3VEV3I3djFfdEEwRWhsVWpOUlBvRGJtTDVDSnRyREVLNm9TN0NwSURCeE4wUDhmQXZFb1ZkTDZxQXA1MEdDZVd1NGZfblctOUEtaWxuTnZwY29XZnV3OHFBejdsMzNJR1g4QmxfVTFLdlJwdm5Ya3FuS21Hd09ZbXU4OUJBU3l1WXNDOXdvOE9zM1N0WEFvRFNrMXg3T09NUVI0MUlyLWJIYTZITDZfV045a2lzYVJMNUZsZlo2ODE2S0V6aE9tWmE3c2hVblY0?oc=5)
+
+---
 
 ### [Vincent Rajkumar: AQUILA Trial Shows Overall Survival Advantage With Daratumumab in Smoldering Myeloma](https://news.google.com/rss/articles/CBMic0FVX3lxTE45bUpxeE16MVNKeVJrYzZyRzlyak9VTWIwcnoxcFJKUEtSbTRRWnluRklBb1V0ek9SMmRvZTRvQ0R5TlZ6LUdVVXY1aVhVdXVsMHdnWDM3S2F5bllkcmUxVjZQZlRoRVJMVjJmcC1UZDdwMDg?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Alectinib. 9 predicted indications."
 permalink: /news/alectinib/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Alectinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Alectinib?">
-<strong>Alectinib</strong> currently has <strong>1 news articles</strong>, with 9 predicted indications.
+<strong>Alectinib</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,23 @@ This page combines the AI-predicted indications for Alectinib with the latest he
 <li>lung germ cell tumor</li>
 <li>Leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome</li>
 <li>inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia</li>
-<li>junctional epidermolysis bullosa</li>
+<li class="indication-matched">junctional epidermolysis bullosa<span class="indication-tag">📰 butterfly skin</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/alectinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (4)
+
+### [A Mom Says Her 4-Year-Old, Born With Butterfly Skin and Told Many Kids Don’t Survive Past 1, Asked Only for a Community Parade for His Make-A-Wish](https://news.google.com/rss/articles/CBMib0FVX3lxTE01Z2FLTmJ6UjBMVWZ5ekR1S3k2a0pQZ1hIUFotaWljTmJ0RmZWZktDMjlwQnAyOHY5d3o0SEd0NHF6ZzlXMTRTd1lwLW1jUzZidV9Ua3BwbnVNemU1RFJXOVlSNmd3WHJCQWEzM1A1Yw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">butterfly skin</span>
+
+<span class="news-basis">Link: “butterfly skin” → predicted indication “junctional epidermolysis bullosa” (L5)</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMib0FVX3lxTE01Z2FLTmJ6UjBMVWZ5ekR1S3k2a0pQZ1hIUFotaWljTmJ0RmZWZktDMjlwQnAyOHY5d3o0SEd0NHF6ZzlXMTRTd1lwLW1jUzZidV9Ua3BwbnVNemU1RFJXOVlSNmd3WHJCQWEzM1A1Yw?oc=5)
+
+---
 
 ### [Molecular Partners Reports Encouraging Initial Safety Data for MP0712 in Phase 1/2a Study in Small Cell Lung Cancer - Quiver Quantitative](https://news.google.com/rss/articles/CBMi5AFBVV95cUxONEJnckMyUFM5VUNyTUNjQWVLQjlIWEZiQTYtR2lPVlI1dEZIdDRDc25SdWFfZFYzUjZtMVd5WVZ4SFRZd1V4RkhIc19xNHRjVGNlTGlZZmxPbzJySGVGZnhHLWZDREZNdE9wVnN4Rm5Jc3Z6T0d0MDRrVVBnQk5MSGtzMmNWaVBFcjRZdnZUZUdMNUNWMEJqa3J3S0I2QmZ6ejQ0TmtQXzdKemg0U1poeEIwU051Yk9RdGp4YTBlMXRLRTBOR2ZLdDlIYURzcVZkcHBNYldNNm9tN2h5X19VLWtsSi0?oc=5)
 
@@ -50,6 +60,26 @@ This page combines the AI-predicted indications for Alectinib with the latest he
 <span class="news-basis">Link: “small cell lung cancer” → original (approved) indication</span>
 
 Source: [Quiver Quantitative](https://news.google.com/rss/articles/CBMi5AFBVV95cUxONEJnckMyUFM5VUNyTUNjQWVLQjlIWEZiQTYtR2lPVlI1dEZIdDRDc25SdWFfZFYzUjZtMVd5WVZ4SFRZd1V4RkhIc19xNHRjVGNlTGlZZmxPbzJySGVGZnhHLWZDREZNdE9wVnN4Rm5Jc3Z6T0d0MDRrVVBnQk5MSGtzMmNWaVBFcjRZdnZUZUdMNUNWMEJqa3J3S0I2QmZ6ejQ0TmtQXzdKemg0U1poeEIwU051Yk9RdGp4YTBlMXRLRTBOR2ZLdDlIYURzcVZkcHBNYldNNm9tN2h5X19VLWtsSi0?oc=5)
+
+---
+
+### [KC rallies again for Tucker, a 4-year-old with butterfly skin condition - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRXhpa1hJcTZsbmxwbU1VeVJGS25iSXBobDQyb0dmcVV0c0YzanM5U25jZGJVRkJPQ284bWd1XzVzZ3UyYmhTSy1adml1VjRSd2E4d2t1UnJTMFU3MDlFT2RLUFBiSUhBdmZSQVpONW01Tm1Dd21SSGFXOFJZSVZJQXB4RFpaYVR4WURmRU9OV2p5M0Q0MmVtQWY4bzIwWk1HZk9fT3dNdkhzUEJPVDdPdHQ0dTJ6LTZReU16WVA3LTEwRDVldlcxaU1DN1lBSFRBRVVv?oc=5)
+
+2026-12-03 <span class="news-indication-tag">butterfly skin</span>
+
+<span class="news-basis">Link: “butterfly skin” → predicted indication “junctional epidermolysis bullosa” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRXhpa1hJcTZsbmxwbU1VeVJGS25iSXBobDQyb0dmcVV0c0YzanM5U25jZGJVRkJPQ284bWd1XzVzZ3UyYmhTSy1adml1VjRSd2E4d2t1UnJTMFU3MDlFT2RLUFBiSUhBdmZSQVpONW01Tm1Dd21SSGFXOFJZSVZJQXB4RFpaYVR4WURmRU9OV2p5M0Q0MmVtQWY4bzIwWk1HZk9fT3dNdkhzUEJPVDdPdHQ0dTJ6LTZReU16WVA3LTEwRDVldlcxaU1DN1lBSFRBRVVv?oc=5)
+
+---
+
+### [Kansas City rallies again for Tucker, a 4-year-old with butterfly skin condition - KSHB 41 Kansas City](https://news.google.com/rss/articles/CBMixwFBVV95cUxPX3dSdm9VQ2l6UTI5UkYxdTBVa2d2TS1fdWcxMUV0TXhydFk2cy11elVBenRxZ0JmdlQ2aTZHNjZ2T0VzT3puaE1RLVBOdVl0VDdXX2RibWVuVTVlNms4RVBEWDRqQm95TXBGVGJzZHlQSUlpbmc1STJ5WEYxSGhGUTMxbzhvUmxnSnVjTGJYSE90SFMzczNUS0twS1FodUpNaEdvaU52VUl3SDR6aFd1RDhNMlJqcnNLU25rRzdGa3RSajVfSmhV?oc=5)
+
+2026-12-03 <span class="news-indication-tag">butterfly skin</span>
+
+<span class="news-basis">Link: “butterfly skin” → predicted indication “junctional epidermolysis bullosa” (L5)</span>
+
+Source: [KSHB 41 Kansas City](https://news.google.com/rss/articles/CBMixwFBVV95cUxPX3dSdm9VQ2l6UTI5UkYxdTBVa2d2TS1fdWcxMUV0TXhydFk2cy11elVBenRxZ0JmdlQ2aTZHNjZ2T0VzT3puaE1RLVBOdVl0VDdXX2RibWVuVTVlNms4RVBEWDRqQm95TXBGVGJzZHlQSUlpbmc1STJ5WEYxSGhGUTMxbzhvUmxnSnVjTGJYSE90SFMzczNUS0twS1FodUpNaEdvaU52VUl3SDR6aFd1RDhNMlJqcnNLU25rRzdGa3RSajVfSmhV?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMif0FVX3lxTE43c0tHaVc2YVZHVEdiN0lKakRTTTFySVp6LUsxckVKTkhQakRBZHNPSURDS09wektuaFpfUUpKR1g4ZG80bWVpWmh3ekc0b3dSNjI3bjR0a3huaWNCY3c1VzVzV1A0VG10UXUxdEdmUnFtSEVZam83LWNaNXNMQ1E?oc=5)
 
 ---
 

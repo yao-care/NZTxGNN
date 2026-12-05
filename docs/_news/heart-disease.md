@@ -3,7 +3,7 @@ layout: default
 title: "heart failure (heart disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure (heart disease). 9 articles, 1 related drugs."
+description: "Health news about heart failure (heart disease). 17 articles, 1 related drugs."
 permalink: /news/heart-disease/
 last_modified_at: 2026-12-05
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure (heart disease)?">
-<strong>heart failure (heart disease)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<strong>heart failure (heart disease)</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,61 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (9)
+## Related News (17)
+
+### [Is Heart Disease Written in Their DNA? New Research Explores Mitral Valve Disease in Maltese Dogs - Vet Candy](https://news.google.com/rss/articles/CBMilwFBVV95cUxQX1F6dzVQcWZYc0RFVXJWVHJ6SWt5WnV1Z1VtTjBtcWRlTmtiNFFYYVRsU25zS3EySkVhNC1xVDJLcXM5RjRDMHNSaUw5bnphQkphWEdQNUZ4UGRUUEtyU1dnS1JsWTlEaWlFbDJ6N3NFOVRpWlZqT3hhVEFBOW9WNUVVRG85Q2RjaXJabS1JdWlwLTRrTDhj?oc=5)
+
+2026-12-05
+
+Source: [Vet Candy](https://news.google.com/rss/articles/CBMilwFBVV95cUxQX1F6dzVQcWZYc0RFVXJWVHJ6SWt5WnV1Z1VtTjBtcWRlTmtiNFFYYVRsU25zS3EySkVhNC1xVDJLcXM5RjRDMHNSaUw5bnphQkphWEdQNUZ4UGRUUEtyU1dnS1JsWTlEaWlFbDJ6N3NFOVRpWlZqT3hhVEFBOW9WNUVVRG85Q2RjaXJabS1JdWlwLTRrTDhj?oc=5)
+
+---
 
 ### [LVAD weaning achieves promising long-term outcomes in heart failure patients](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUlkwYUpXMWl6U1hCSzhpbF96MDZUcDc5ZU9DU0lucEF4VThkRjZEcmQtcm9mWDB5MUdpX0pob1B1WDRxU2lQRUNfbFdhQjNfWlNSTy1qb0o5OWdYaUFfRktYQXRnN29PUjdrdEVUUERFbTZTS2ZyOXBNb0VpOW1jV3p2ZlpxYURfcnNkbVhHUjBZX2V4ZEJjRVVPc180SmNrcU82OVRhelpMRkNvbzJMZkZNSEs3Q011M2RRaWNWd25Rdw?oc=5)
 
 2026-12-05
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUlkwYUpXMWl6U1hCSzhpbF96MDZUcDc5ZU9DU0lucEF4VThkRjZEcmQtcm9mWDB5MUdpX0pob1B1WDRxU2lQRUNfbFdhQjNfWlNSTy1qb0o5OWdYaUFfRktYQXRnN29PUjdrdEVUUERFbTZTS2ZyOXBNb0VpOW1jV3p2ZlpxYURfcnNkbVhHUjBZX2V4ZEJjRVVPc180SmNrcU82OVRhelpMRkNvbzJMZkZNSEs3Q011M2RRaWNWd25Rdw?oc=5)
+
+---
+
+### [HEART DISEASE IN WOMEN: THE SYMPTOMS THAT OFTEN GO UNNOTICED | The Daily Guardian - newspaper](https://news.google.com/rss/articles/CBMivAFBVV95cUxQV25zSW9DUlo3SHQ1N1czcmlhOExDOWMtb3Z5WWNfWGpnVHF1MlFILWFXYXduekVsRVBnMHdZS1FFaER1dUgxOUVfaWFHNU02bVFKZGxmY0J6dHVfbVV6NzNTNWh2NDl6dmVWQ1RJbGoyNHcwcmdINGd6VVRmeWJUY3ZPR1BpM0lkNjBJdzBKOWtSNzBVMFVlVEFaOUdYaF85TEo1VW9BTnA5NE5FTlBhd0dDZUxncHlTaEt6Qw?oc=5)
+
+2026-12-05
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMivAFBVV95cUxQV25zSW9DUlo3SHQ1N1czcmlhOExDOWMtb3Z5WWNfWGpnVHF1MlFILWFXYXduekVsRVBnMHdZS1FFaER1dUgxOUVfaWFHNU02bVFKZGxmY0J6dHVfbVV6NzNTNWh2NDl6dmVWQ1RJbGoyNHcwcmdINGd6VVRmeWJUY3ZPR1BpM0lkNjBJdzBKOWtSNzBVMFVlVEFaOUdYaF85TEo1VW9BTnA5NE5FTlBhd0dDZUxncHlTaEt6Qw?oc=5)
+
+---
+
+### [The Role of Inflammation in Cardiovascular Disease](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZFJONjN5Q3NKQk5vdVlnVGhBQjJINjI5QkFtREE0ZGFnN0dVd1NwazhGeXlDVnQzMmFMRXE3YVlyVS14Q2JrUDcxMHhhTUlQbHFKUlUtb0txYzdwWUVWakxHVFQxMXlhMTh2Nm1OTXEwMlN4ODU2cnNJdHY1UV94ZkxYSm9sV2k5?oc=5)
+
+2026-12-05
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZFJONjN5Q3NKQk5vdVlnVGhBQjJINjI5QkFtREE0ZGFnN0dVd1NwazhGeXlDVnQzMmFMRXE3YVlyVS14Q2JrUDcxMHhhTUlQbHFKUlUtb0txYzdwWUVWakxHVFQxMXlhMTh2Nm1OTXEwMlN4ODU2cnNJdHY1UV94ZkxYSm9sV2k5?oc=5)
+
+---
+
+### [Preeclampsia Increases Cardiovascular Disease Risk for Life, With Cindy Anderson, PhD](https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2dHNGk0U3dfTUVFRUVYSlBmOTlfcVI5VWR1RmdadVMxcExaR2JxdUF3M01lcTMwT3pnaFZiMDZDc1NvOVRrcjlBMHV0dXFGeWRkWUhDdmc1LUpnYjBGNnlWdmlFSEhOdUl5M3pVQkhWcVBOaGxXekpoR0dBTmdTQkN5M3A4enB0YlM3Y0RmWFpEWTdmYzhSV21ac3JpdGFxMkJWVmt0MmZrMlFSYnUwT05n?oc=5)
+
+2026-12-04
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2dHNGk0U3dfTUVFRUVYSlBmOTlfcVI5VWR1RmdadVMxcExaR2JxdUF3M01lcTMwT3pnaFZiMDZDc1NvOVRrcjlBMHV0dXFGeWRkWUhDdmc1LUpnYjBGNnlWdmlFSEhOdUl5M3pVQkhWcVBOaGxXekpoR0dBTmdTQkN5M3A4enB0YlM3Y0RmWFpEWTdmYzhSV21ac3JpdGFxMkJWVmt0MmZrMlFSYnUwT05n?oc=5)
+
+---
+
+### [Mammograms Can Detect Early Heart Disease](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNXV4bHdycW1iQjBNaG9rZDZFYTZnZEpnUVB2YUM2LTU1U1VUT3JxSlNFemdWUWZWWHpnY08wYzl4YnBJWS1XdDlSYklwamVSZUJILWV3ODZFU2RpTjRqcDVKQWpjcVlYLVhCb29xM0lnZkp3MHBUZXVnbUFXcnRkdTBuanNaeFlnZU5LOW5SZ0lWV1hVdUtaN1ZnSmpVV0pwZjRiQ0dLRk1UNzRoSUlrNXVvTXhFeDFaTHVB?oc=5)
+
+2026-12-04
+
+Source: [Newsmax](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNXV4bHdycW1iQjBNaG9rZDZFYTZnZEpnUVB2YUM2LTU1U1VUT3JxSlNFemdWUWZWWHpnY08wYzl4YnBJWS1XdDlSYklwamVSZUJILWV3ODZFU2RpTjRqcDVKQWpjcVlYLVhCb29xM0lnZkp3MHBUZXVnbUFXcnRkdTBuanNaeFlnZU5LOW5SZ0lWV1hVdUtaN1ZnSmpVV0pwZjRiQ0dLRk1UNzRoSUlrNXVvTXhFeDFaTHVB?oc=5)
+
+---
+
+### [This snack could lower your risk of heart disease - Female First](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSlZDRGQtZE9teTlQb3ZYcTlZc2FaQWdOcW1MbUp3dWJOcXY0Y1p0V2tLSk9OM2pFaWpFZzJOam5jc1JWS29MdUltTXA1ZlZXUVV2TGM4Ry1mMHM5aEVYNE5QRGFiTmhZWkxxbXhrZG9CMGJ3ZUoySkdQQ3lycHc3MzlnSVc4TFdG?oc=5)
+
+2026-12-04
+
+Source: [Female First](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSlZDRGQtZE9teTlQb3ZYcTlZc2FaQWdOcW1MbUp3dWJOcXY0Y1p0V2tLSk9OM2pFaWpFZzJOam5jc1JWS29MdUltTXA1ZlZXUVV2TGM4Ry1mMHM5aEVYNE5QRGFiTmhZWkxxbXhrZG9CMGJ3ZUoySkdQQ3lycHc3MzlnSVc4TFdG?oc=5)
 
 ---
 
@@ -53,6 +101,14 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMG
 2026-12-03
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE5ydjFXU0NTNW1Ca1c3MjFhOWgtZFdtZ0VfYTg5ZlFLMlByb0VyZ2lTR3gyREd6dXowOElSUmJkUlZHbktlazQ4TXNMTk1BdURJTW1DRzNRbVBHNzc5ZUZ2M2VGRjV0VV96elJoTlpjOTg3c0VKV1hiZ3lkOHdkRmM?oc=5)
+
+---
+
+### [Q&A with Amanda Verma: When pregnancy and heart disease meet - WashU Medicine](https://news.google.com/rss/articles/CBMilgFBVV95cUxPVWh4a00wNmstejcxMFJ2NWQ3U2ZMQndaV0JrOEs3aWZUYTNxZEs4QVp5b25NY2x5WllqbFdRa0xHNmZxYzBqNWZVVFVGakVHZEprVkQzSUZMR0doekxOUW52UUdESVdzcHdrZDdPeXV1OFlqYTBvdURaRmxtdVdNT0RBZXlPOEhZN3ZlNklvOUpaRmhmdEE?oc=5)
+
+2026-12-03
+
+Source: [WashU Medicine](https://news.google.com/rss/articles/CBMilgFBVV95cUxPVWh4a00wNmstejcxMFJ2NWQ3U2ZMQndaV0JrOEs3aWZUYTNxZEs4QVp5b25NY2x5WllqbFdRa0xHNmZxYzBqNWZVVFVGakVHZEprVkQzSUZMR0doekxOUW52UUdESVdzcHdrZDdPeXV1OFlqYTBvdURaRmxtdVdNT0RBZXlPOEhZN3ZlNklvOUpaRmhmdEE?oc=5)
 
 ---
 
@@ -77,6 +133,14 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxOSVJGQ0
 2026-12-02
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVk5aWUlpYWpocGFFeVFaQVk1R1hMdkQ5Zi1CdVEzVHJFRGdKWkZyTzh5QUZ6dFR0ZGFrVjk5dUtuMkdyQjczU1lUNHVBamdGSVkyUS1xd2NfcjR1QklJWkhSV2tmTXVIV1U5eUREaWV0Qmc1MEs5ZWh5MEQ2NHlBYkNzdEtzQTE4T0ZR?oc=5)
+
+---
+
+### [Review Finds No Reliable Biomarker for Captive Great Ape Heart Disease](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSHV2MkMyLUJpQ2xTNWNzS1VkNHBnT29iQnU5Q1Q3VjFhZGdYaDdZeXMwaGV2cWw3MGsybktsOXJhN2VKVzEzRGg3eU4zSmtBLWUwLWxXZmg1c0NTSm9ybVdvemdyNGhxWVBIcldiNXp3RkduRnZ1Rjc4Wk1tdVd4YXRqSngzMnM2TndmQmd2ckpxSHdiQUVOZzMtNA?oc=5)
+
+2026-12-02
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSHV2MkMyLUJpQ2xTNWNzS1VkNHBnT29iQnU5Q1Q3VjFhZGdYaDdZeXMwaGV2cWw3MGsybktsOXJhN2VKVzEzRGg3eU4zSmtBLWUwLWxXZmg1c0NTSm9ybVdvemdyNGhxWVBIcldiNXp3RkduRnZ1Rjc4Wk1tdVd4YXRqSngzMnM2TndmQmd2ckpxSHdiQUVOZzMtNA?oc=5)
 
 ---
 

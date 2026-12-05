@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Cetuximab?">
-<strong>Cetuximab</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Cetuximab</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Cetuximab with the latest he
 <p><a href="{{ '/drugs/cetuximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Cetuximab Enhances Cisplatin Against EGFR-High Esophageal Cancer in Preclinical Models](https://news.google.com/rss/articles/CBMisAFBVV95cUxQQTZKR3EwWFgzLVJoUTI1M2tsN01BWnNlMnN2Zkc2SVY0c1ZOXzhWT3BHM0U0OFk1U1kxQWMyeWhVbGp2ZnJQMC05MTVlLV9FNHFhdUc5MGNOVmVsbTdRMmFaVVMtUUtmcGtBTm9OZVhXa2owb0RnX05MNlpBRTlvUTNrQ3lLLXR4SzZWVXY5eW00LUlXYnktV0p5cHhVU2RTa2tDYTU1MjVMZXhLaGx1QQ?oc=5)
+
+2026-12-04 <span class="news-drug-tag">Cetuximab</span> <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cetuximab” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxQQTZKR3EwWFgzLVJoUTI1M2tsN01BWnNlMnN2Zkc2SVY0c1ZOXzhWT3BHM0U0OFk1U1kxQWMyeWhVbGp2ZnJQMC05MTVlLV9FNHFhdUc5MGNOVmVsbTdRMmFaVVMtUUtmcGtBTm9OZVhXa2owb0RnX05MNlpBRTlvUTNrQ3lLLXR4SzZWVXY5eW00LUlXYnktV0p5cHhVU2RTa2tDYTU1MjVMZXhLaGx1QQ?oc=5)
+
+---
 
 ### [Poppin' Hyun Joon Looks Much Thinner, Credits Wife for Catching Precancerous Growth](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FY2dxVjlzQldzdi03cVVzQ3pyWG5EUFd2aF9FMEFFeHMwNVhyZFNRTWI0SzlwZW1wcmpTVWQtM1h4ZjBndGVZZE1IUGtnekJmVXIxSXd3?oc=5)
 

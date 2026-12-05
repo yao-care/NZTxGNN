@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "hypertension News"
+title: "high blood pressure (hypertension) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hypertension. 1 articles, 4 related drugs."
+description: "Health news about high blood pressure (hypertension). 4 articles, 4 related drugs."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
-# hypertension News
+# high blood pressure (hypertension) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about hypertension?">
-<strong>hypertension</strong> currently has <strong>1 news articles</strong> and 4 related drugs.
+<p class="key-answer" data-question="What news is there about high blood pressure (hypertension)?">
+<strong>high blood pressure (hypertension)</strong> currently has <strong>4 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “hypertension” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “high blood pressure” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -33,7 +33,31 @@ This page brings together the latest health news about “hypertension” and li
 </ul>
 </div>
 
-## Related News (1)
+## Related News (4)
+
+### [Single-Tooth Implant Rehabilitation After Blood Pressure Reassessment in a Patient With Hypertension and Dental Anxiety: A Case Report](https://news.google.com/rss/articles/CBMimwJBVV95cUxOSEJBaHowNVdxYzJvV0QwRmZaZnU5T2k2b3Jhb3dCeEhNWm9MLXdRNzJSaWlKd0NQcGd3eXFVVGF5bGZNZHZPb2dILWllNExaRkxDdDNUY1lsYUVQTVhYdUhNYjU5OTlSc25GSFNNSTNPSGZfRmtCWTBiSzg3TVBXNzhHYldYMm5QWUxRQ3NQNk9HZFk5T3FlSEFTMTdZTFZPSy1aTmJ0cnpoN3pfWG5sbmdYQnRPeVdYU1dEeGxnYWN2S0Jpc1piS2g3dGlvcVRfbzV5RklWVmIyeEJ6dEJEODhIZmtHMWpIa3dxVTJXbGJWel82UnhKWFplM05jNFZ0cDhOOERuUU1IYkEtcFFNQ3FSbGxmRm1hOHk4?oc=5)
+
+2026-12-05
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMimwJBVV95cUxOSEJBaHowNVdxYzJvV0QwRmZaZnU5T2k2b3Jhb3dCeEhNWm9MLXdRNzJSaWlKd0NQcGd3eXFVVGF5bGZNZHZPb2dILWllNExaRkxDdDNUY1lsYUVQTVhYdUhNYjU5OTlSc25GSFNNSTNPSGZfRmtCWTBiSzg3TVBXNzhHYldYMm5QWUxRQ3NQNk9HZFk5T3FlSEFTMTdZTFZPSy1aTmJ0cnpoN3pfWG5sbmdYQnRPeVdYU1dEeGxnYWN2S0Jpc1piS2g3dGlvcVRfbzV5RklWVmIyeEJ6dEJEODhIZmtHMWpIa3dxVTJXbGJWel82UnhKWFplM05jNFZ0cDhOOERuUU1IYkEtcFFNQ3FSbGxmRm1hOHk4?oc=5)
+
+---
+
+### [Over 154,000 People Living With Hypertension in Bono Region, Says Cardiologist - Modern Ghana](https://news.google.com/rss/articles/CBMilgFBVV95cUxPekI3NEtDanhERE5GWXIweVJwN3V1VDdpNUEzTDlraVdGUzJhWTJ5cDg2UHp6dDFCaUlmRTVLdENVXzUtYUNtRkpwZERKdGdhajhQM3N5ajV2YVZoYVlaN1FpcWFyWEdCRkp2cGJTLVRzQVV6bGxJNFM0UDhKZUdZRy1URTdCQnpkZWJsNzFDbzh6UURZVWfSAZYBQVVfeXFMT3pCNzRLQ2p4RERORllyMHlScDd1dVQ3aTVBM0w5a2lXRlMyYVkyeXA4NlB6enQxQmlJZkU1S3RDVV81LWFDbUZKcGRESnRnYWo4UDNzeWo1dmFWaGFZWjdRaXFhclhHQkZKdnBiUy1Uc0FVemxsSTRTNFA4SmVHWUctVEU3QkJ6ZGVibDcxQ284elFEWVVn?oc=5)
+
+2026-12-05
+
+Source: [Modern Ghana](https://news.google.com/rss/articles/CBMilgFBVV95cUxPekI3NEtDanhERE5GWXIweVJwN3V1VDdpNUEzTDlraVdGUzJhWTJ5cDg2UHp6dDFCaUlmRTVLdENVXzUtYUNtRkpwZERKdGdhajhQM3N5ajV2YVZoYVlaN1FpcWFyWEdCRkp2cGJTLVRzQVV6bGxJNFM0UDhKZUdZRy1URTdCQnpkZWJsNzFDbzh6UURZVWfSAZYBQVVfeXFMT3pCNzRLQ2p4RERORllyMHlScDd1dVQ3aTVBM0w5a2lXRlMyYVkyeXA4NlB6enQxQmlJZkU1S3RDVV81LWFDbUZKcGRESnRnYWo4UDNzeWo1dmFWaGFZWjdRaXFhclhHQkZKdnBiUy1Uc0FVemxsSTRTNFA4SmVHWUctVEU3QkJ6ZGVibDcxQ284elFEWVVn?oc=5)
+
+---
+
+### [High Blood Pressure in Pregnancy Doubles Heart Attack, Stroke Risk](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdWNzV1F6RHVBeE9Gb3VNVnFUdUs3T3pISzk4aGZXSlRUdVdTTmxMX3BvaTdRaFlmSm1rRFNUWEN4SXBCVHY5clRZdERjRkVPMnpzSjlzd2QxMUxFbTlLWnM2MDlNOE9ibHRxaEpYSDZUa3JDbkRINFNiQlphZlY5NFN5YklERDBCWXJ1OVNyVWFtRHNsOWd4dWZuUk1KNlBabHlGOFJTNC12SEtTbmJ1Q1ZRRVBsalVsa3AtRHZ1TU94VlBmay1xUnZPZjhUWlBL?oc=5)
+
+2026-12-04
+
+Source: [Labroots](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdWNzV1F6RHVBeE9Gb3VNVnFUdUs3T3pISzk4aGZXSlRUdVdTTmxMX3BvaTdRaFlmSm1rRFNUWEN4SXBCVHY5clRZdERjRkVPMnpzSjlzd2QxMUxFbTlLWnM2MDlNOE9ibHRxaEpYSDZUa3JDbkRINFNiQlphZlY5NFN5YklERDBCWXJ1OVNyVWFtRHNsOWd4dWZuUk1KNlBabHlGOFJTNC12SEtTbmJ1Q1ZRRVBsalVsa3AtRHZ1TU94VlBmay1xUnZPZjhUWlBL?oc=5)
+
+---
 
 ### [Elevated blood pressure linked to arterial damage below hypertension threshold - Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUzVaMVVlS1dINVowanpuZGN0TkE5MW9ZakNDLXFsVnBodVZaOTNUUmNwNTBIdUZCUDVDc0phUm96Wmw2c3Ewb21Oci0xeWtGVGhfZzc4Zm9PREFvdG5MS3VEN2pUY1VMY1BnYi01T1JRUW9DeEFfSXNJa1B1YWJVb3BCbFJhTlNlNmxF?oc=5)
 

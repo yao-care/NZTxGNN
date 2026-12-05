@@ -3,9 +3,9 @@ layout: default
 title: "stroke News"
 parent: Health News
 nav_exclude: true
-description: "Health news about stroke. 2 articles, 1 related drugs."
+description: "Health news about stroke. 7 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # stroke News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about stroke?">
-<strong>stroke</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<strong>stroke</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “stroke” and lists th
 </ul>
 </div>
 
-## Related News (2)
+## Related News (7)
+
+### [High Blood Pressure in Pregnancy Doubles Heart Attack, Stroke Risk](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdWNzV1F6RHVBeE9Gb3VNVnFUdUs3T3pISzk4aGZXSlRUdVdTTmxMX3BvaTdRaFlmSm1rRFNUWEN4SXBCVHY5clRZdERjRkVPMnpzSjlzd2QxMUxFbTlLWnM2MDlNOE9ibHRxaEpYSDZUa3JDbkRINFNiQlphZlY5NFN5YklERDBCWXJ1OVNyVWFtRHNsOWd4dWZuUk1KNlBabHlGOFJTNC12SEtTbmJ1Q1ZRRVBsalVsa3AtRHZ1TU94VlBmay1xUnZPZjhUWlBL?oc=5)
+
+2026-12-04
+
+Source: [Labroots](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdWNzV1F6RHVBeE9Gb3VNVnFUdUs3T3pISzk4aGZXSlRUdVdTTmxMX3BvaTdRaFlmSm1rRFNUWEN4SXBCVHY5clRZdERjRkVPMnpzSjlzd2QxMUxFbTlLWnM2MDlNOE9ibHRxaEpYSDZUa3JDbkRINFNiQlphZlY5NFN5YklERDBCWXJ1OVNyVWFtRHNsOWd4dWZuUk1KNlBabHlGOFJTNC12SEtTbmJ1Q1ZRRVBsalVsa3AtRHZ1TU94VlBmay1xUnZPZjhUWlBL?oc=5)
+
+---
 
 ### [US Stroke Cases Could Nearly Double by 2050. Who’ll Be Most Affected?](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcFVybWNGNG81LWRBRmIwcUFBR0U4TkFEVEx0MUo1SGdsZVVTOUY3UlJkck1sOTMxM3lOX1BRM0pfUVJhYW9Cdy1vdnRLUFVvRHFYSEFuanpQRzdnSGJyc0t6V2xMSDNIUjBWcTdhbm9PaHBuOFVpWVRoaWR3SGRibTR4UEtMUnBYb01VVHRPTjFhdGc1dXptX0c4MW9OcDdOXzJwNGV4MA?oc=5)
 
@@ -40,11 +48,43 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcFVybWNG
 
 ---
 
+### [Hubballi gets Karnataka’s first govt-run stroke care unit at KMCRI - The Hindu](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRHJIdkdWbHZhMVRsclBISlU3dTlXQzVXQWtWXzZYNFdlQzlXUzE2RXBodm9haERPVTZPQUNQelVUdEZYdnBELWxDT0EyWWlQMmxpQlFuUE1MeEdXZnRDT1pfTThxZDZTc09fSXdVQnFTMWRMRVFJVDRIWjhYaEZLbkViVGJhTU9CTGktT2taY1BxVFRNRTB1RTNnaF93WDlKSGpSc0tpdjhFbGFxTHNtNUFodXNFWWprdHJETE8zQWNKSS15a1BfVW05VmxxNC0xNnlZTEh0SXJRSGNKV3fSAd4BQVVfeXFMT0RySHZHVmx2YTFUbHJQSEpVN3U5V0M1V0FrVl82WDRXZUM5V1MxNkVwaHZvYWhET1U2T0FDUHpVVHRGWHZwRC1sQ09BMllpUDJsaUJRblBNTHhHV2Z0Q09aX004cWQ2U3NPX0l3VUJxUzFkTEVRSVQ0SFo4WGhGS25FYlRiYU1PQkxpLU9rWmNQcVRUTUUwdUUzZ2hfd1g5SkhqUnNLaXY4RWxhcUxzbTVBaHVzRVlqa3RyRExPM0FjSkkteWtQX1VtOVZscTQtMTZ5WUxIdElyUUhjSld3?oc=5)
+
+2026-12-04
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRHJIdkdWbHZhMVRsclBISlU3dTlXQzVXQWtWXzZYNFdlQzlXUzE2RXBodm9haERPVTZPQUNQelVUdEZYdnBELWxDT0EyWWlQMmxpQlFuUE1MeEdXZnRDT1pfTThxZDZTc09fSXdVQnFTMWRMRVFJVDRIWjhYaEZLbkViVGJhTU9CTGktT2taY1BxVFRNRTB1RTNnaF93WDlKSGpSc0tpdjhFbGFxTHNtNUFodXNFWWprdHJETE8zQWNKSS15a1BfVW05VmxxNC0xNnlZTEh0SXJRSGNKV3fSAd4BQVVfeXFMT0RySHZHVmx2YTFUbHJQSEpVN3U5V0M1V0FrVl82WDRXZUM5V1MxNkVwaHZvYWhET1U2T0FDUHpVVHRGWHZwRC1sQ09BMllpUDJsaUJRblBNTHhHV2Z0Q09aX004cWQ2U3NPX0l3VUJxUzFkTEVRSVQ0SFo4WGhGS25FYlRiYU1PQkxpLU9rWmNQcVRUTUUwdUUzZ2hfd1g5SkhqUnNLaXY4RWxhcUxzbTVBaHVzRVlqa3RyRExPM0FjSkkteWtQX1VtOVZscTQtMTZ5WUxIdElyUUhjSld3?oc=5)
+
+---
+
+### [Every minute counts: Tamil Nadu sets 60-minute target for stroke treatment - DT Next](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaGtZWjJaU0k5U1l6SVc0Y0E2cFVYWVVsbzRQN1M4ZnVUaUhnVzdzUDNmaVpUdnM1YlF6YllESUNITTlTOHp1ZTQwWU1fd09JcmtNZHBuLXlaUUZkdEt1U0gyUC05RjJGVW1hUzU4QWdLeFpWS0J2bTN6SXRPMjdfYlVTWW9iVFMxc3RvMno3b3Joa0hmN280RDlFNXlROHQ4QzBZcGNULW5QdFF5aVgw0gG8AUFVX3lxTE9KYmFKNkZUa2VtSGc2dkVaWmd3UFh5eXJPd0RQZTkwZW5Uc2JVUHdldnA5ZUpRelNOZDR4cVk1VGhWbUhEU1dCLW5fTTNfb3MweVhFaDM4WVNJSG9hWGVGOU00a3c4dmk5cVpYaTViNnZ2QklBNVM1Y2F0ZWJsUmxkUnp5MjNCc0ZVVWhQYy10VU15LThUR0hmcV9SWC1RTm01NUxaS0RYNW4yQ2lEdk1SZ0p4X2I3bkRwbVd4?oc=5)
+
+2026-12-04
+
+Source: [DT Next](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaGtZWjJaU0k5U1l6SVc0Y0E2cFVYWVVsbzRQN1M4ZnVUaUhnVzdzUDNmaVpUdnM1YlF6YllESUNITTlTOHp1ZTQwWU1fd09JcmtNZHBuLXlaUUZkdEt1U0gyUC05RjJGVW1hUzU4QWdLeFpWS0J2bTN6SXRPMjdfYlVTWW9iVFMxc3RvMno3b3Joa0hmN280RDlFNXlROHQ4QzBZcGNULW5QdFF5aVgw0gG8AUFVX3lxTE9KYmFKNkZUa2VtSGc2dkVaWmd3UFh5eXJPd0RQZTkwZW5Uc2JVUHdldnA5ZUpRelNOZDR4cVk1VGhWbUhEU1dCLW5fTTNfb3MweVhFaDM4WVNJSG9hWGVGOU00a3c4dmk5cVpYaTViNnZ2QklBNVM1Y2F0ZWJsUmxkUnp5MjNCc0ZVVWhQYy10VU15LThUR0hmcV9SWC1RTm01NUxaS0RYNW4yQ2lEdk1SZ0p4X2I3bkRwbVd4?oc=5)
+
+---
+
 ### [Blood Pressure Meds Significantly Lower Risk of Heart Attack, Stroke](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ0RidzA0eDE2eEdYR1pSMTF4Z1ZoUWtvcXhIWE9YeVA4OTRDM1VXLUxJcTFid2VJakxnUVhKODR6Q2FXOHdkVE5QYW5VQ2ZxdEljYm02d19vSFpGU056U050Uk90MHpzLWNsNHdOQ0s4VXdJTWhnSGgwQXctWEI5aWFaa3RhZ0ZKLXFldGg1S05JQW5jMXc?oc=5)
 
 2026-12-02
 
 Source: [Healthline](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ0RidzA0eDE2eEdYR1pSMTF4Z1ZoUWtvcXhIWE9YeVA4OTRDM1VXLUxJcTFid2VJakxnUVhKODR6Q2FXOHdkVE5QYW5VQ2ZxdEljYm02d19vSFpGU056U050Uk90MHpzLWNsNHdOQ0s4VXdJTWhnSGgwQXctWEI5aWFaa3RhZ0ZKLXFldGg1S05JQW5jMXc?oc=5)
+
+---
+
+### [NIMHANS AI Spectral CT Facility for Faster Stroke Diagnosis - Voice of Healthcare](https://news.google.com/rss/articles/CBMikAFBVV95cUxNcUp3aGJDeVJNMjVqMF9LbEJpMklTMzlQLTNjVHlLS281MmtjUHlPcVExVW5mX2czQkthRVAyVXpUOTJTamJoaGhFeWx2U2J1T0tFb3JJOGpFeHRpbzdBR1BCNmtqMS1yeFEwbC1NZnpWOTR1ODVwTXM3ZHN0MXFkUnBnWVprUWdBenpiVS1KbEs?oc=5)
+
+2026-12-02
+
+Source: [Voice of Healthcare](https://news.google.com/rss/articles/CBMikAFBVV95cUxNcUp3aGJDeVJNMjVqMF9LbEJpMklTMzlQLTNjVHlLS281MmtjUHlPcVExVW5mX2czQkthRVAyVXpUOTJTamJoaGhFeWx2U2J1T0tFb3JJOGpFeHRpbzdBR1BCNmtqMS1yeFEwbC1NZnpWOTR1ODVwTXM3ZHN0MXFkUnBnWVprUWdBenpiVS1KbEs?oc=5)
+
+---
+
+### [A Massage Gun Aimed at a Sore Neck for 2 Hours Preceded a 25-Year-Old's Brainstem Stroke - Medical Daily](https://news.google.com/rss/articles/CBMiggFBVV95cUxPRDk4OTFiZ1hWT1gxN2hzbFg4bzE3T21fQTVtQUlWSUJ2OHUxcnVKYTJkemMybnZoaEJmNHc2MzFvX1ZBT29BZ25Jem5saWg0U2FwdzEyVU5RcWVlSm9OYnl6RUpGZjJjNWx0ajJQQXd6emNsQm8tZkNlTVV5ZE1ZZF9B?oc=5)
+
+2026-11-30
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMiggFBVV95cUxPRDk4OTFiZ1hWT1gxN2hzbFg4bzE3T21fQTVtQUlWSUJ2OHUxcnVKYTJkemMybnZoaEJmNHc2MzFvX1ZBT29BZ25Jem5saWg0U2FwdzEyVU5RcWVlSm9OYnl6RUpGZjJjNWx0ajJQQXd6emNsQm8tZkNlTVV5ZE1ZZF9B?oc=5)
 
 ---
 
