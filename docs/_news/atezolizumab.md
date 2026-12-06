@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atezolizumab. 6 predicted indications."
 permalink: /news/atezolizumab/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Atezolizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Atezolizumab?">
-<strong>Atezolizumab</strong> currently has <strong>1 news articles</strong>, with 6 predicted indications.
+<strong>Atezolizumab</strong> currently has <strong>2 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Atezolizumab with the latest
 <p><a href="{{ '/drugs/atezolizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Immune Checkpoint Inhibitor-Associated Myositis Following Atezolizumab-Bevacizumab Therapy for Advanced Hepatocellular Carcinoma: A Case Report](https://news.google.com/rss/articles/CBMijgJBVV95cUxOTkNIcXdKdEhlLXVNU2NNdGZyZE8xTmhDNGpnMzl3S3N2ODJmeDU4ZHhKaVNPZVhwRmE5VG5NbnNRbkM2bnNDZkRHVXpaanNNTHhsVC1NN0FWc0F3U3RlaFJiM1cwVVFTUThGOGpLSWpxNTFib0VLN3p4aXM5WGhLQThrVGxJWkVPR0UxN2w1aXotNjRyc2s0cnJ2V0MzY1lvMXpOY1F5bUw2SHI4eGhkckd1Z2M4dEE4ajQwZGJHRWJQVTdxTUNRXzBuU05aby1HOVc1RnJxOXB1OUwtd193RElRMV8wMHZXVkd6YkpGSFlqbTZ5TjlGRlpqS2RpLTR2UlphaUhGSkg5bmVySGc?oc=5)
+
+2026-12-06 <span class="news-drug-tag">Atezolizumab</span> <span class="news-drug-tag">Bevacizumab</span> <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">myositis</span>
+
+<span class="news-basis">Link: “atezolizumab” → the news mentions this drug</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMijgJBVV95cUxOTkNIcXdKdEhlLXVNU2NNdGZyZE8xTmhDNGpnMzl3S3N2ODJmeDU4ZHhKaVNPZVhwRmE5VG5NbnNRbkM2bnNDZkRHVXpaanNNTHhsVC1NN0FWc0F3U3RlaFJiM1cwVVFTUThGOGpLSWpxNTFib0VLN3p4aXM5WGhLQThrVGxJWkVPR0UxN2w1aXotNjRyc2s0cnJ2V0MzY1lvMXpOY1F5bUw2SHI4eGhkckd1Z2M4dEE4ajQwZGJHRWJQVTdxTUNRXzBuU05aby1HOVc1RnJxOXB1OUwtd193RElRMV8wMHZXVkd6YkpGSFlqbTZ5TjlGRlpqS2RpLTR2UlphaUhGSkg5bmVySGc?oc=5)
+
+---
 
 ### [Patient-Reported Outcomes Support Lurbinectedin/Atezolizumab in ES-SCLC](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUGFzSlQ3c1B6amdoNzBwZG50VVhUazRQbzZ5U3BJWHNfbVhWYnRyOGMwRGVqZUVSZUR6dzhqaWo2cWI4MEViMHl5VGhSelZEdWhLdk80aTdRWHlLVHBxaTRtVHNmREQwdkVZbTQ4M0YybFQwaFdQUE1OOEktTURMRExPQXBHWXRwZjZ1dzJZRjJXaDVGNFhVVGNHbi0yYS1ZdlFpenVWUXczdw?oc=5)
 

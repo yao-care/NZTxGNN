@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nitrofurantoin. 10 predicted indications."
 permalink: /news/nitrofurantoin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Nitrofurantoin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Nitrofurantoin?">
-<strong>Nitrofurantoin</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Nitrofurantoin</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Nitrofurantoin with the late
 <p><a href="{{ '/drugs/nitrofurantoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [A Pediatric Case Series of Favism-Induced Methemoglobinemia and Acute Hemolysis Highlighting Emergency Department Recognition and Management Challenges](https://news.google.com/rss/articles/CBMimgJBVV95cUxOeFdlejRqUVRaeEh6SzZiRjUxYnVXQm9remRpOTdjeUF4R1ZwcDlqZjBrdXR6RWhkNlp1Mkk1UXdZZUxJazJmMW1WSHE3b01tdjBObHJFeXV6c1VkQjg3c0l5bl94R2VvYWxpY3BydVd1dE9hY1dKR1VwT2IyaXgxd0JkaVpXRXBLeWIyeC1GSkNwQUoxR0F2TzFQS29BdE5RNGptWGxTNmJxczBUc210UnlpQ2RtNEJaLUZkVTFzblVjQmlzazJDZi0xTTMzZnFNUTdZYW0xUS1DcG9LV1RHeU5RMTJjMUt3eEpjN0d5bXdpOWVoUUlLZ0V3YzZTMTlxWTJDUzQtaEhpOHhXM2Z2YkdEWmZqMXY3V0E?oc=5)
+
+2026-12-06 <span class="news-indication-tag">methemoglobinemia</span>
+
+<span class="news-basis">Link: “methemoglobinemia” → predicted indication “methemoglobinemia” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMimgJBVV95cUxOeFdlejRqUVRaeEh6SzZiRjUxYnVXQm9remRpOTdjeUF4R1ZwcDlqZjBrdXR6RWhkNlp1Mkk1UXdZZUxJazJmMW1WSHE3b01tdjBObHJFeXV6c1VkQjg3c0l5bl94R2VvYWxpY3BydVd1dE9hY1dKR1VwT2IyaXgxd0JkaVpXRXBLeWIyeC1GSkNwQUoxR0F2TzFQS29BdE5RNGptWGxTNmJxczBUc210UnlpQ2RtNEJaLUZkVTFzblVjQmlzazJDZi0xTTMzZnFNUTdZYW0xUS1DcG9LV1RHeU5RMTJjMUt3eEpjN0d5bXdpOWVoUUlLZ0V3YzZTMTlxWTJDUzQtaEhpOHhXM2Z2YkdEWmZqMXY3V0E?oc=5)
+
+---
 
 ### [Gout research leads to uncovering of Hawaiʻi’s health disparities - John A. Burns School of Medicine](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdGktMm9VNWs2aE5zemVpNlFQUTl4Y1hKWEs2bHpPN2ozY0lFNVR5X1RjS0F3dXFKWnpmRnFkN2dSVjVaTHRtUkRYT0YtSGVqaUkweFQ0UWJsOWZkNUNuSnBIajFjeEtzaW5ObmVMMVlkcEctZVlabXM3MlJxMWJVQ2RFQQ?oc=5)
 

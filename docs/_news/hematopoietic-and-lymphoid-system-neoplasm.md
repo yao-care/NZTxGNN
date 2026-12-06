@@ -3,9 +3,9 @@ layout: default
 title: "blood cancer (hematopoietic and lymphoid system neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 2 articles, 1 related drugs."
+description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 3 articles, 1 related drugs."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # blood cancer (hematopoietic and lymphoid system neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (hematopoietic and lymphoid system neoplasm)?">
-<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,29 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Jo thought her night sweats and exhaustion were simply the menopause, until doctors told her she had just weeks to live. 😢
+
+The 54-year-old mum-of-two had even asked to increase her hormone replacement therapy dosage to ease the fatigue and sweating she began feeling in late 2022.
+
+But when she lost her appetite and developed joint and bone pain, a bone marrow biopsy confirmed she had acute myeloid leukaemia.
+
+Jo, a former NHS mental health nurse, underwent round-the-clock chemotherapy that left her in critical care and barely conscious.
+
+She told her doctor: "You can do whatever you want with me, but you have to keep me alive for my children."
+
+Although Jo went into remission later that year, the blood cancer quickly returned and her brother was not a match for a life-saving transplant.
+
+She spent seven weeks in hospital receiving salvage chemotherapy and missed Christmas with her family while doctors searched for an unrelated donor.
+
+In Bradford, 26-year-old tyre fitter Harry Lewin h](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWHdNUmI5SmI3ZlFuM09ZV19wWFpLRHdrRnlrbF9uOXNIU3hvaC1HTmVYU2lLbFBKeXhmTVVKMURwczZlM0VYcHY4LVhXZG5BaHVoM2NnUmEyLV93NWFhWUVub25adWg2UWNZRFV0cTBrck1jUzZCOFIxLTVrMG9qRXE2QzB6S1lWTnJTQzlzQ19hbTIybEZMbm9TSUNIQTJSeWJpMFp0OHZvS3k1eC1Idk41YWRCTVhydEQzSXZXZFBHUzZnNlMtbG9GeVRWdGdwMXYzYmpOdmh0TkRnMVQxdw?oc=5)
+
+2026-12-06
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWHdNUmI5SmI3ZlFuM09ZV19wWFpLRHdrRnlrbF9uOXNIU3hvaC1HTmVYU2lLbFBKeXhmTVVKMURwczZlM0VYcHY4LVhXZG5BaHVoM2NnUmEyLV93NWFhWUVub25adWg2UWNZRFV0cTBrck1jUzZCOFIxLTVrMG9qRXE2QzB6S1lWTnJTQzlzQ19hbTIybEZMbm9TSUNIQTJSeWJpMFp0OHZvS3k1eC1Idk41YWRCTVhydEQzSXZXZFBHUzZnNlMtbG9GeVRWdGdwMXYzYmpOdmh0TkRnMVQxdw?oc=5)
+
+---
 
 ### [Health Talk: Comedian Kim Bo-gyu Dies at 45 After Blood Cancer Battle](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HSGZGOU5ldVAzYU9RQ1pobngyU3I2c05jbnVrZXdEX3RheHJCZGZUYl8yeHZUZVNFU2Z3OFJHOFI4UXFITWtuYXZtcjJGRGFTZ3pHMl9FeG8?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Epirubicin?">
-<strong>Epirubicin</strong> currently has <strong>4 news articles</strong>, with 7 predicted indications.
+<strong>Epirubicin</strong> currently has <strong>5 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,31 @@ This page combines the AI-predicted indications for Epirubicin with the latest h
 <p><a href="{{ '/drugs/epirubicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Jo thought her night sweats and exhaustion were simply the menopause, until doctors told her she had just weeks to live. 😢
+
+The 54-year-old mum-of-two had even asked to increase her hormone replacement therapy dosage to ease the fatigue and sweating she began feeling in late 2022.
+
+But when she lost her appetite and developed joint and bone pain, a bone marrow biopsy confirmed she had acute myeloid leukaemia.
+
+Jo, a former NHS mental health nurse, underwent round-the-clock chemotherapy that left her in critical care and barely conscious.
+
+She told her doctor: "You can do whatever you want with me, but you have to keep me alive for my children."
+
+Although Jo went into remission later that year, the blood cancer quickly returned and her brother was not a match for a life-saving transplant.
+
+She spent seven weeks in hospital receiving salvage chemotherapy and missed Christmas with her family while doctors searched for an unrelated donor.
+
+In Bradford, 26-year-old tyre fitter Harry Lewin h](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWHdNUmI5SmI3ZlFuM09ZV19wWFpLRHdrRnlrbF9uOXNIU3hvaC1HTmVYU2lLbFBKeXhmTVVKMURwczZlM0VYcHY4LVhXZG5BaHVoM2NnUmEyLV93NWFhWUVub25adWg2UWNZRFV0cTBrck1jUzZCOFIxLTVrMG9qRXE2QzB6S1lWTnJTQzlzQ19hbTIybEZMbm9TSUNIQTJSeWJpMFp0OHZvS3k1eC1Idk41YWRCTVhydEQzSXZXZFBHUzZnNlMtbG9GeVRWdGdwMXYzYmpOdmh0TkRnMVQxdw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">myeloid leukaemia</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “myeloid leukaemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWHdNUmI5SmI3ZlFuM09ZV19wWFpLRHdrRnlrbF9uOXNIU3hvaC1HTmVYU2lLbFBKeXhmTVVKMURwczZlM0VYcHY4LVhXZG5BaHVoM2NnUmEyLV93NWFhWUVub25adWg2UWNZRFV0cTBrck1jUzZCOFIxLTVrMG9qRXE2QzB6S1lWTnJTQzlzQ19hbTIybEZMbm9TSUNIQTJSeWJpMFp0OHZvS3k1eC1Idk41YWRCTVhydEQzSXZXZFBHUzZnNlMtbG9GeVRWdGdwMXYzYmpOdmh0TkRnMVQxdw?oc=5)
+
+---
 
 ### [Genomics of acute myeloid leukemia at diagnosis and remission](https://news.google.com/rss/articles/CBMiX0FVX3lxTE03VEdSY19xUTM2bFhET1JFNXVWVk9RYVV6OWlDZlJUaEtMcTgyRHZidE9Fb2g2amhpV0w5SVlvSmVMUzQxWWFCTzVvRWktMi1EWXB1OWtzTTVtQlNSN21B?oc=5)
 

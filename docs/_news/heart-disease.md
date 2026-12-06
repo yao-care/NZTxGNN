@@ -3,9 +3,9 @@ layout: default
 title: "heart failure (heart disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure (heart disease). 17 articles, 1 related drugs."
+description: "Health news about heart failure (heart disease). 18 articles, 1 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # heart failure (heart disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure (heart disease)?">
-<strong>heart failure (heart disease)</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
+<strong>heart failure (heart disease)</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (17)
+## Related News (18)
+
+### [Popular sleep supplement linked to a 90% higher risk of heart failure - Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oa2JyTE1VS1ZCdDUyajBqdTF1UWgtd1JEeTdjdmZNZzZISVhHRWs0ekFsV2Nic1QxUG5YbTZRZEhlemN4R2JiY3gyY3huT1VOTEo5bmFNbFdUNm90eWRsTkJjYTVJRW1XcXdXRVhR?oc=5)
+
+2026-12-06
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oa2JyTE1VS1ZCdDUyajBqdTF1UWgtd1JEeTdjdmZNZzZISVhHRWs0ekFsV2Nic1QxUG5YbTZRZEhlemN4R2JiY3gyY3huT1VOTEo5bmFNbFdUNm90eWRsTkJjYTVJRW1XcXdXRVhR?oc=5)
+
+---
 
 ### [Is Heart Disease Written in Their DNA? New Research Explores Mitral Valve Disease in Maltese Dogs - Vet Candy](https://news.google.com/rss/articles/CBMilwFBVV95cUxQX1F6dzVQcWZYc0RFVXJWVHJ6SWt5WnV1Z1VtTjBtcWRlTmtiNFFYYVRsU25zS3EySkVhNC1xVDJLcXM5RjRDMHNSaUw5bnphQkphWEdQNUZ4UGRUUEtyU1dnS1JsWTlEaWlFbDJ6N3NFOVRpWlZqT3hhVEFBOW9WNUVVRG85Q2RjaXJabS1JdWlwLTRrTDhj?oc=5)
 

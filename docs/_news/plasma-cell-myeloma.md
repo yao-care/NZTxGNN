@@ -3,7 +3,7 @@ layout: default
 title: "multiple myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about multiple myeloma (plasma cell myeloma). 6 articles, 1 related drugs."
+description: "Health news about multiple myeloma (plasma cell myeloma). 8 articles, 1 related drugs."
 permalink: /news/plasma-cell-myeloma/
 last_modified_at: 2026-12-06
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about multiple myeloma (plasma cell myeloma)?">
-<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “multiple myeloma” an
 </ul>
 </div>
 
-## Related News (6)
+## Related News (8)
+
+### [Ankit Kansagra: Elranatamab After Prior BCMA Therapy Shows 46% Response Rate in Relapsed Multiple Myeloma](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2TThTc2h0LU4tZ0tzX2xMbjh0UlMzQWRjZkRjTDJ4dmctamR3aUhMb1BILXQ5Z1dHYXJiVUpZRGVYdkJxMU9nOW1KaUhTdVk1QXdVQWl0LW9OQnlaVXF3?oc=5)
+
+2026-12-06
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2TThTc2h0LU4tZ0tzX2xMbjh0UlMzQWRjZkRjTDJ4dmctamR3aUhMb1BILXQ5Z1dHYXJiVUpZRGVYdkJxMU9nOW1KaUhTdVk1QXdVQWl0LW9OQnlaVXF3?oc=5)
+
+---
+
+### [Relocation, Caregiver Needs Limit CAR T Access in Multiple Myeloma](https://news.google.com/rss/articles/CBMilgFBVV95cUxNclY4MVBLMjdlSVNoNzVkRHQyVFlYVXNJQ3FhSUJiQl92YlVTOGdzU2VyZF9xSmQ3UnZJSzRlaG9DandmczZpdjNuMG1LY1VwcVhfWUhYWktWbmNCNE5TSHo3NEdFZ0NYN3daa1h0V1dCWTg0b01Hc1NSdWNqRnlPQktySURxM2ZQQlMzRzd2eFd5WFJOd0E?oc=5)
+
+2026-12-06
+
+Source: [AJMC](https://news.google.com/rss/articles/CBMilgFBVV95cUxNclY4MVBLMjdlSVNoNzVkRHQyVFlYVXNJQ3FhSUJiQl92YlVTOGdzU2VyZF9xSmQ3UnZJSzRlaG9DandmczZpdjNuMG1LY1VwcVhfWUhYWktWbmNCNE5TSHo3NEdFZ0NYN3daa1h0V1dCWTg0b01Hc1NSdWNqRnlPQktySURxM2ZQQlMzRzd2eFd5WFJOd0E?oc=5)
+
+---
 
 ### [Linvoseltamab Produces Durable Responses in R/R Multiple Myeloma: Updated LINKER-MM1 Results](https://news.google.com/rss/articles/CBMickFVX3lxTE5sMV9ORFJNR09RZXJwbWFHSXhSOS1LWDVkbE5TVDNwbEQyMll6WUpsNGJDY2tCUEt1OVRidGZreGs2WEdVbF9yLXdoRDZIYm9ZQ0Y3azFxdU5EV3lTV3hPdFNWLUJWaml5Nk11NmtTZDVfUQ?oc=5)
 

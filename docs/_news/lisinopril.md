@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lisinopril. 6 predicted indications."
 permalink: /news/lisinopril/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Lisinopril News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Lisinopril?">
-<strong>Lisinopril</strong> currently has <strong>17 news articles</strong>, with 6 predicted indications.
+<strong>Lisinopril</strong> currently has <strong>18 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Lisinopril with the latest h
 <p><a href="{{ '/drugs/lisinopril/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (18)
+
+### [Popular sleep supplement linked to a 90% higher risk of heart failure - Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oa2JyTE1VS1ZCdDUyajBqdTF1UWgtd1JEeTdjdmZNZzZISVhHRWs0ekFsV2Nic1QxUG5YbTZRZEhlemN4R2JiY3gyY3huT1VOTEo5bmFNbFdUNm90eWRsTkJjYTVJRW1XcXdXRVhR?oc=5)
+
+2026-12-06 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oa2JyTE1VS1ZCdDUyajBqdTF1UWgtd1JEeTdjdmZNZzZISVhHRWs0ekFsV2Nic1QxUG5YbTZRZEhlemN4R2JiY3gyY3huT1VOTEo5bmFNbFdUNm90eWRsTkJjYTVJRW1XcXdXRVhR?oc=5)
+
+---
 
 ### [Is Heart Disease Written in Their DNA? New Research Explores Mitral Valve Disease in Maltese Dogs - Vet Candy](https://news.google.com/rss/articles/CBMilwFBVV95cUxQX1F6dzVQcWZYc0RFVXJWVHJ6SWt5WnV1Z1VtTjBtcWRlTmtiNFFYYVRsU25zS3EySkVhNC1xVDJLcXM5RjRDMHNSaUw5bnphQkphWEdQNUZ4UGRUUEtyU1dnS1JsWTlEaWlFbDJ6N3NFOVRpWlZqT3hhVEFBOW9WNUVVRG85Q2RjaXJabS1JdWlwLTRrTDhj?oc=5)
 

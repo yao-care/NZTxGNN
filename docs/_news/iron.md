@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Iron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>4 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>5 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Clive Burr Cause Of Death: Iron Maiden Drummer Died Of MS In 2013 - Metalhead Zone](https://news.google.com/rss/articles/CBMilgFBVV95cUxOaE1jQkIwVjBFOFB5dEkwejJYaF95ekIzeG91WVJVWDJRNW5LZVdMenRSdUJjZVJDZGEwbHpaRU96TENqZi1LMjN6X1VVWTdWMTd1X0pabDUzWkJTRl8zZ3hTMEhRbmJaNkZTOEdxSTlTRk5EYWlaT05HaEdMb2J1STRZbE5MU0laZkI4TzNfbUUxZEhCaXc?oc=5)
+
+2026-12-06 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Metalhead Zone](https://news.google.com/rss/articles/CBMilgFBVV95cUxOaE1jQkIwVjBFOFB5dEkwejJYaF95ekIzeG91WVJVWDJRNW5LZVdMenRSdUJjZVJDZGEwbHpaRU96TENqZi1LMjN6X1VVWTdWMTd1X0pabDUzWkJTRl8zZ3hTMEhRbmJaNkZTOEdxSTlTRk5EYWlaT05HaEdMb2J1STRZbE5MU0laZkI4TzNfbUUxZEhCaXc?oc=5)
+
+---
 
 ### [Potential treatment may protect kidneys from excess iron - Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaTZfY1puWDFPRjVzUEw3UHhzazBBNkJpdGh1YmlZMmlMVFpjZlktQzMtTzJKdkFwbmRWREYwbS1WalRPS1o4UjdWZzhaWTh1VG1rTGk3SmZDUHFVR1IyeTAtNE43WmV1QjdXS21GMnhzU1NzRDR5RHNPZ2ZnaWMwQ2RINUJLeWZ0QmFF?oc=5)
 
