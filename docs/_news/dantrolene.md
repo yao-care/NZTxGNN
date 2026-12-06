@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dantrolene. 7 predicted indications."
 permalink: /news/dantrolene/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Dantrolene News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Dantrolene?">
-<strong>Dantrolene</strong> currently has <strong>1 news articles</strong>, with 7 predicted indications.
+<strong>Dantrolene</strong> currently has <strong>2 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Dantrolene with the latest h
 <p><a href="{{ '/drugs/dantrolene/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Cosette Pharmaceuticals Reaffirms Full Availability of RYANODEX® (dantrolene sodium) for Injectable Suspension to Support Healthcare Providers - Yahoo Finance](https://news.google.com/rss/articles/CBMisgFBVV95cUxNREFxdEpWX1RsajE5UWN6Tnpkd1ZrbGZUbTdMOUwyTnpkeTBCVHJqekM4aDRaWV94WVVqc3Z4cWhTVVhRQ3VlN09lTk9ocFFDWU5aTi1WVlpWMWpwVXV3TVpuaU51Z2JHc0k2ZnJYOUZUY1ZBU2xTbGpKTWtwS1NhakJldDBuS2l1dVVXdHpndGNxbGhJVXYtLUFzamhjWTBZbXotOGdZYWtMTTZ0a250RElB?oc=5)
+
+2026-12-02 <span class="news-drug-tag">Dantrolene</span>
+
+<span class="news-basis">Link: “dantrolene” → the news mentions this drug</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMisgFBVV95cUxNREFxdEpWX1RsajE5UWN6Tnpkd1ZrbGZUbTdMOUwyTnpkeTBCVHJqekM4aDRaWV94WVVqc3Z4cWhTVVhRQ3VlN09lTk9ocFFDWU5aTi1WVlpWMWpwVXV3TVpuaU51Z2JHc0k2ZnJYOUZUY1ZBU2xTbGpKTWtwS1NhakJldDBuS2l1dVVXdHpndGNxbGhJVXYtLUFzamhjWTBZbXotOGdZYWtMTTZ0a250RElB?oc=5)
+
+---
 
 ### [Cosette Pharmaceuticals Reaffirms Full Availability of RYANODEX® (dantrolene sodium) for Injectable Suspension to Support Healthcare Providers - Business Wire](https://news.google.com/rss/articles/CBMiogJBVV95cUxOMjZsMlRQaVItUXd6cTJfbW5fbTR1VFBuT2hKVU0zQ3ZDQjVaU25qWmlNblI5UVBaQTg0WU1xRmF2dGVXRmN0MmxvVzAxOWliS1J0SXZPVzdCbVZJRTlkbTRabjh5YTZoVlZXVE5uYnhaMTVTYmRKaFlDRXZRUVFHa3BUSEpiTUxINERFNzl4ZGlrN0c5S0gxYncxVUkxeW43TG1hSGV2NGktaHlxYm04a0NkblVIcGFuM1VaS0wydG1YNlFPMUZuWERZZnp0N0Y4UTBHV0lFcTFUQVpkV0drNXdWaGZ0WkZIZEdpYkdCRll2ZWVfNktLdjlFWWNqTVhuVUFERzUxbkpsaU1NNmdzckNnUDBfeGxOR3A3azlsYThBdw?oc=5)
 

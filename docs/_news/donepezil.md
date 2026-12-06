@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Donepezil. 8 predicted indications."
 permalink: /news/donepezil/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Donepezil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Donepezil?">
-<strong>Donepezil</strong> currently has <strong>1 news articles</strong>, with 8 predicted indications.
+<strong>Donepezil</strong> currently has <strong>2 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 <li>psychogenic movement disorders</li>
 <li>chronic tic disorder</li>
 <li>primary orthostatic tremor</li>
-<li>extrapyramidal and movement disease</li>
+<li class="indication-matched">extrapyramidal and movement disease<span class="indication-tag">📰 movement disorders</span></li>
 <li>benign shuddering attacks</li>
 <li>tremor-nystagmus-duodenal ulcer syndrome</li>
 <li>benign paroxysmal tonic upgaze of childhood with ataxia</li>
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 <p><a href="{{ '/drugs/donepezil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
 
 ### [How Tardive Dyskinesia Impacts Daily Productivity - Psychiatric Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxOTEdyNXZFdGdVbHhBRFpGS0JvMHNNQ3ExUDdKRlhaSkxRN3dOMFpzS0R6SUk5Uk9EMFZ5Q2ZmNU9ETU5iVDhUVEU5ZFp4V3BrUjRVM3ljZ1NWZ0ktdkQ2Y25uYVVYQXloUUl0eGxXZV96eHluRm92ZkpaY0Z5ajJiUVhBSlp4dnp3MXJyUG5SVEs2SE0?oc=5)
 
@@ -49,6 +49,16 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 <span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
 
 Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxOTEdyNXZFdGdVbHhBRFpGS0JvMHNNQ3ExUDdKRlhaSkxRN3dOMFpzS0R6SUk5Uk9EMFZ5Q2ZmNU9ETU5iVDhUVEU5ZFp4V3BrUjRVM3ljZ1NWZ0ktdkQ2Y25uYVVYQXloUUl0eGxXZV96eHluRm92ZkpaY0Z5ajJiUVhBSlp4dnp3MXJyUG5SVEs2SE0?oc=5)
+
+---
+
+### [World Movement Disorders Day 2026: Parkinson’s, essential tremor and other conditions explained - The Week](https://news.google.com/rss/articles/CBMi2wFBVV95cUxObGJlUGxyemhLX0g1YndrRW5IRDFDRFVwMEFmampTT1pDQ0JUYW1CX01QV2FCcHowbi1Zb3lwLU9rTGlaTEl1Q0psQURRanRwTGUwWTFoNUY0d1VLM3NfUG9OYnZxVlpQT3pyTkE5Y3dOOFRDWExpSkNldzViYWJmR1dPaUZFbFcxWlFfSWZlNU5WZURCSVNicW5zQjBYMWM5LUJfR2RXa05UMzZrak1KTGdtVW9ONnR2WF9rd3kta0R2WDV1Wlp0RjVabnpKZXBmZUpDT3cxZGF0dEnSAeABQVVfeXFMT0FramRhX0JTdWNsbm16TlpueXI3Rkl2MXB4eC1ObFFIbWJEUFlmY0MzUkx5eDEyVmFSQlVYVHZXNzlsU01yaWhkSE84VnREclNUb0hCZDNyWHBreTFITklLS0V3N0l3YlJxeGFxV3M1Rm02ZWZtS2c5OFQ5T0NVNEFIZ1VMN21YTEdsVEljb2x2eXpvV0dsMjR6SjAzVUNrb1FGdVczMmJYb2tOWUh3MzNKLWlCV0dxQl9tVzB0eFoycUJGcTZyWmczb2xqQXFwcXZWbDBfal9KRDNBMmliM3o?oc=5)
+
+2026-11-29 <span class="news-indication-tag">movement disorders</span>
+
+<span class="news-basis">Link: “movement disorders” → predicted indication “extrapyramidal and movement disease” (L5)</span>
+
+Source: [The Week](https://news.google.com/rss/articles/CBMi2wFBVV95cUxObGJlUGxyemhLX0g1YndrRW5IRDFDRFVwMEFmampTT1pDQ0JUYW1CX01QV2FCcHowbi1Zb3lwLU9rTGlaTEl1Q0psQURRanRwTGUwWTFoNUY0d1VLM3NfUG9OYnZxVlpQT3pyTkE5Y3dOOFRDWExpSkNldzViYWJmR1dPaUZFbFcxWlFfSWZlNU5WZURCSVNicW5zQjBYMWM5LUJfR2RXa05UMzZrak1KTGdtVW9ONnR2WF9rd3kta0R2WDV1Wlp0RjVabnpKZXBmZUpDT3cxZGF0dEnSAeABQVVfeXFMT0FramRhX0JTdWNsbm16TlpueXI3Rkl2MXB4eC1ObFFIbWJEUFlmY0MzUkx5eDEyVmFSQlVYVHZXNzlsU01yaWhkSE84VnREclNUb0hCZDNyWHBreTFITklLS0V3N0l3YlJxeGFxV3M1Rm02ZWZtS2c5OFQ5T0NVNEFIZ1VMN21YTEdsVEljb2x2eXpvV0dsMjR6SjAzVUNrb1FGdVczMmJYb2tOWUh3MzNKLWlCV0dxQl9tVzB0eFoycUJGcTZyWmczb2xqQXFwcXZWbDBfal9KRDNBMmliM3o?oc=5)
 
 ---
 

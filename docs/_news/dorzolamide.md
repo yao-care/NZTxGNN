@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dorzolamide. 7 predicted indications."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Dorzolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Dorzolamide?">
-<strong>Dorzolamide</strong> currently has <strong>20 news articles</strong>, with 7 predicted indications.
+<strong>Dorzolamide</strong> currently has <strong>21 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### ['Would You Date A Bald Guy?': Man In His 20s Seeks Women's Honest Opinion On Early Hair Loss; Reddit Reacts](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcjRNb2NPUzJRMnhWT3NwWnBldDlnR2hHbmZ6bkstVzJ6azBhNElYSVdmUVNFeTJFZFBMM0pnaUVnRHMtN3JQWnJ4Uml4UnpDOXlZMHR0R0RITVE0VzFlU0FuaW5tc0tIcnhaSTg1X3dpcWxZZ2NqYm1xOWpaRHpUUk5VVWY0NlZHaWFMY0tnZzF5OV9SdHRKSXpPSzBiNWF0bTZXcExxVWNkR2pDbmxtX3VTam4weEMwYXgwSDNoeElFMVBYR0hFcHNoYWkyT3BNRUlKUUpYT0lfaW1IZlBneHAxRnNWdGRr0gHoAUFVX3lxTE5yNE1vY09TMlEyeFZPc3BacGV0OWdHaEduZnpuSy1XMnprMGE0SVhJV2ZRU0V5MkVkUEwzSmdpRWdEcy03clBacnhSaXhSekM5eVkwdHRHREhNUTRXMWVTQW5pbm1zS0hyeFpJODVfd2lxbFlnY2pibXE5alpEelRSTlVVZjQ2VkdpYUxjS2dnMXk5X1J0dEpJek9LMGI1YXRtNldwTHFVY2RHakNubG1fdVNqbjB4QzBheDBIM2h4SUUxUFhHSEVwc2hhaTJPcE1FSUpRSlhPSV9pbUhmUGd4cDFGc1Z0ZGs?oc=5)
+
+2026-12-05 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [News18](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcjRNb2NPUzJRMnhWT3NwWnBldDlnR2hHbmZ6bkstVzJ6azBhNElYSVdmUVNFeTJFZFBMM0pnaUVnRHMtN3JQWnJ4Uml4UnpDOXlZMHR0R0RITVE0VzFlU0FuaW5tc0tIcnhaSTg1X3dpcWxZZ2NqYm1xOWpaRHpUUk5VVWY0NlZHaWFMY0tnZzF5OV9SdHRKSXpPSzBiNWF0bTZXcExxVWNkR2pDbmxtX3VTam4weEMwYXgwSDNoeElFMVBYR0hFcHNoYWkyT3BNRUlKUUpYT0lfaW1IZlBneHAxRnNWdGRr0gHoAUFVX3lxTE5yNE1vY09TMlEyeFZPc3BacGV0OWdHaEduZnpuSy1XMnprMGE0SVhJV2ZRU0V5MkVkUEwzSmdpRWdEcy03clBacnhSaXhSekM5eVkwdHRHREhNUTRXMWVTQW5pbm1zS0hyeFpJODVfd2lxbFlnY2pibXE5alpEelRSTlVVZjQ2VkdpYUxjS2dnMXk5X1J0dEpJek9LMGI1YXRtNldwTHFVY2RHakNubG1fdVNqbjB4QzBheDBIM2h4SUUxUFhHSEVwc2hhaTJPcE1FSUpRSlhPSV9pbUhmUGd4cDFGc1Z0ZGs?oc=5)
+
+---
 
 ### [Paige Gets Teary-Eyed Over Thea Hail Shaving Her Head For Alopecia At 23](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSFdaTGN4QlNRMU1Iem40aHdfYzZVY0Z1VzJTNHpuSG92MWlBTXFLUE4xRkwzVFRnQTlKN3lrX2V0NG1Temt1UXZWdUtUMUhPSmNtNldFT0JhTTVhZ2dwV1dUTmR5S0ZFT2FlNE5mWm5pLTkzMUN6NzFXazZuOFNiVnZOeWtpdmEtTnpqclpKeTZrTlNMUUhIZFlGRFMzREJlaElxLUhwbVY5X0ZyOFE?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amsacrine. 5 predicted indications."
 permalink: /news/amsacrine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Amsacrine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Amsacrine?">
-<strong>Amsacrine</strong> currently has <strong>5 news articles</strong>, with 5 predicted indications.
+<strong>Amsacrine</strong> currently has <strong>8 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ This page combines the AI-predicted indications for Amsacrine with the latest he
 <p><a href="{{ '/drugs/amsacrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (8)
+
+### [Linvoseltamab Produces Durable Responses in R/R Multiple Myeloma: Updated LINKER-MM1 Results](https://news.google.com/rss/articles/CBMickFVX3lxTE5sMV9ORFJNR09RZXJwbWFHSXhSOS1LWDVkbE5TVDNwbEQyMll6WUpsNGJDY2tCUEt1OVRidGZreGs2WEdVbF9yLXdoRDZIYm9ZQ0Y3azFxdU5EV3lTV3hPdFNWLUJWaml5Nk11NmtTZDVfUQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMickFVX3lxTE5sMV9ORFJNR09RZXJwbWFHSXhSOS1LWDVkbE5TVDNwbEQyMll6WUpsNGJDY2tCUEt1OVRidGZreGs2WEdVbF9yLXdoRDZIYm9ZQ0Y3azFxdU5EV3lTV3hPdFNWLUJWaml5Nk11NmtTZDVfUQ?oc=5)
+
+---
+
+### [FISH versus genome sequencing for classification and risk stratification of multiple myeloma in clinical practice](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0teVZkTVhiaHFCZEN6UGlkXzRDOGs2LW9sME9Zb1NnWjMyNkNMdFo4U185SEVSTVFPMk56SnNhbDc0LUlwTlBrZGx2NG9hZk5BQzhhZnBNc0p1eDh4azlR?oc=5)
+
+2026-12-05 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0teVZkTVhiaHFCZEN6UGlkXzRDOGs2LW9sME9Zb1NnWjMyNkNMdFo4U185SEVSTVFPMk56SnNhbDc0LUlwTlBrZGx2NG9hZk5BQzhhZnBNc0p1eDh4azlR?oc=5)
+
+---
 
 ### [Pollution-Induced Bronchitis: Why Persistent Cough During Winter Should Not Be Ignored](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRjBIX3VEV3I3djFfdEEwRWhsVWpOUlBvRGJtTDVDSnRyREVLNm9TN0NwSURCeE4wUDhmQXZFb1ZkTDZxQXA1MEdDZVd1NGZfblctOUEtaWxuTnZwY29XZnV3OHFBejdsMzNJR1g4QmxfVTFLdlJwdm5Ya3FuS21Hd09ZbXU4OUJBU3l1WXNDOXdvOE9zM1N0WEFvRFNrMXg3T09NUVI0MUlyLWJIYTZITDZfV045a2lzYVJMNUZsZlo2ODE2S0V6aE9tWmE3c2hVblY0?oc=5)
 
@@ -46,6 +66,16 @@ This page combines the AI-predicted indications for Amsacrine with the latest he
 <span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
 
 Source: [NDTV](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRjBIX3VEV3I3djFfdEEwRWhsVWpOUlBvRGJtTDVDSnRyREVLNm9TN0NwSURCeE4wUDhmQXZFb1ZkTDZxQXA1MEdDZVd1NGZfblctOUEtaWxuTnZwY29XZnV3OHFBejdsMzNJR1g4QmxfVTFLdlJwdm5Ya3FuS21Hd09ZbXU4OUJBU3l1WXNDOXdvOE9zM1N0WEFvRFNrMXg3T09NUVI0MUlyLWJIYTZITDZfV045a2lzYVJMNUZsZlo2ODE2S0V6aE9tWmE3c2hVblY0?oc=5)
+
+---
+
+### [Sequencing BCMA-Directed CAR T-Cell Therapy and Bispecific Antibodies in Multiple Myeloma](https://news.google.com/rss/articles/CBMivAFBVV95cUxQcHdUb2pId2NwMTVxLWxad05aaHZ4bVVYaU15ZFpDMDdoMVpNRXpJbkxSN3RvZ1JJVEFyUVFYTXFHX3RucE5nV1NIdEppT1d6MWF4ZFMzNWhrVVMtU0dYRUVzbklVZ3JXbmtMYUhfaVZ3UDI2Y0trVmtldWQ5VjBmYTd4ZGRRMU1tcXFoU1h1NktyVGdXcmVWMm9fTWgyaGhWZTJZSGtpLU9tZlFWMnRDSVNKY01JRU15N2lpcw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMivAFBVV95cUxQcHdUb2pId2NwMTVxLWxad05aaHZ4bVVYaU15ZFpDMDdoMVpNRXpJbkxSN3RvZ1JJVEFyUVFYTXFHX3RucE5nV1NIdEppT1d6MWF4ZFMzNWhrVVMtU0dYRUVzbklVZ3JXbmtMYUhfaVZ3UDI2Y0trVmtldWQ5VjBmYTd4ZGRRMU1tcXFoU1h1NktyVGdXcmVWMm9fTWgyaGhWZTJZSGtpLU9tZlFWMnRDSVNKY01JRU15N2lpcw?oc=5) · [OncLive](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdHdyOUJCZ09iRjVaOGF6YVA5Tmh4OExETXU1NXJibEpHeDFySjRoYkxwaHhKYlBLREFFRW1VME1MNGlGWW10TGl0Qkk0VUQwa0dGR0R1YjZ3M0wzbTJ3TjFQTVJ6QW1udy00X0JyODNVSmV4OWwwQ296aHF0TzIzYnNmZnB4Q3dDTURUYWVIOVhXYnAzOHE3bmh3SEhOdGxDQ2xWNmx4MXE2dG9kTnhYQThWbE96R1JXMkNTdDRsVkQ?oc=5)
 
 ---
 

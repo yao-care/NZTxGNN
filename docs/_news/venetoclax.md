@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Venetoclax. 6 predicted indications."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Venetoclax News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Venetoclax?">
-<strong>Venetoclax</strong> currently has <strong>2 news articles</strong>, with 6 predicted indications.
+<strong>Venetoclax</strong> currently has <strong>4 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Venetoclax with the latest h
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [Promote treatment from the beginning, a key challenge in chronic myeloid leukemia](https://news.google.com/rss/articles/CBMitwFBVV95cUxOR1N2VWNCaEkybGNqOTllZUNoc2FSbV9FYXpkbXF2OWpUeFFtUkNHOE52THFEclVXbnp5djhhczdoSFVnYnU1ZGREN1llSl9HelVNek52enoxOWtZdUFiRjFLd1RNYWJLbWFiZ0piZGxmQjFISWdzLUlzaDZhRTdXUFp1NTg3T2trMWdvRHhHSmVVMlFxdVpRZVRzcUtSQThQMjZaRmtFVG9qeDVOd0NQZFBSYnVNLVXSAbwBQVVfeXFMUFRvYmllSVN2elR1ZEhGX3hGQWtVZ0JJWTk4VkhWN3VFVklOZVBSckl2V0lTOE5jREY1VGtKUmFKc1RyMHBqM3YzU1pHQ0Uxb2ZhM05kREJXbHRGV0pKTE5sd2lWU2pXSThfVWF3NUJ2aDY2UC1lZlY0TDdSdVhRTFQzN09UQW1aLXNxb3U5dmV6UVBsOGtnRUlpUXRHS2ZrN0FzSFlGdlJEU2c5dDRMY2JTbGxRdGtYSXk2Q2o?oc=5)
+
+2026-12-04 <span class="news-indication-tag">chronic myeloid leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “chronic myeloid leukemia” → predicted indication “chronic myelogenous leukemia, BCR-ABL1 positive” (L5)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMitwFBVV95cUxOR1N2VWNCaEkybGNqOTllZUNoc2FSbV9FYXpkbXF2OWpUeFFtUkNHOE52THFEclVXbnp5djhhczdoSFVnYnU1ZGREN1llSl9HelVNek52enoxOWtZdUFiRjFLd1RNYWJLbWFiZ0piZGxmQjFISWdzLUlzaDZhRTdXUFp1NTg3T2trMWdvRHhHSmVVMlFxdVpRZVRzcUtSQThQMjZaRmtFVG9qeDVOd0NQZFBSYnVNLVXSAbwBQVVfeXFMUFRvYmllSVN2elR1ZEhGX3hGQWtVZ0JJWTk4VkhWN3VFVklOZVBSckl2V0lTOE5jREY1VGtKUmFKc1RyMHBqM3YzU1pHQ0Uxb2ZhM05kREJXbHRGV0pKTE5sd2lWU2pXSThfVWF3NUJ2aDY2UC1lZlY0TDdSdVhRTFQzN09UQW1aLXNxb3U5dmV6UVBsOGtnRUlpUXRHS2ZrN0FzSFlGdlJEU2c5dDRMY2JTbGxRdGtYSXk2Q2o?oc=5)
+
+---
 
 ### [Case Report Describes Probable IgG4-Related Liver Pseudotumor Mimicking Metastatic Cancer](https://news.google.com/rss/articles/CBMitAFBVV95cUxQN1R2c0lfYTJFa2U0Z3dKVnVsZUN6Ylc2Y3hzRWY0U0Q3VkFGUEtnZzBSU3lGZGlNS21pX0FFaVkxanJUNTdkMmlpOVFGaklQMFlaajNZSzRQV0Y5OTl1d002QzNoQlg3UU9PQjBHZzBabmo0T1h4RDR4S21rS18xcGFOWlNnS19TV0JnWjRsaVNMN1JxM2hKM0h0MEhwUjRPMGFHVzlETi1LeGQ0cFFxTHUxeFY?oc=5)
 
@@ -47,6 +57,16 @@ This page combines the AI-predicted indications for Venetoclax with the latest h
 <span class="news-basis">Link: “metastatic cancer” → predicted indication “metastatic neoplasm” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitAFBVV95cUxQN1R2c0lfYTJFa2U0Z3dKVnVsZUN6Ylc2Y3hzRWY0U0Q3VkFGUEtnZzBSU3lGZGlNS21pX0FFaVkxanJUNTdkMmlpOVFGaklQMFlaajNZSzRQV0Y5OTl1d002QzNoQlg3UU9PQjBHZzBabmo0T1h4RDR4S21rS18xcGFOWlNnS19TV0JnWjRsaVNMN1JxM2hKM0h0MEhwUjRPMGFHVzlETi1LeGQ0cFFxTHUxeFY?oc=5)
+
+---
+
+### [Metastatic Cancer in America: New Data Reveal a Growing Survivor Population](https://news.google.com/rss/articles/CBMisgFBVV95cUxOeTdwNFdXTmxlem9xUU1DNTBUa1o2MVhmNHhpMVJIbnMwTEZ6ZGQ5R19TN0x3SWZkTmFuVklCNXl6c2dxTGRNTWdmYkdVU0FRNFE3aWtnSlZJUVZDUHNhSEdIcUJJaWNlei1vbVI3bUduLU5TcW1wNE9MdW82YlYwMDladFpSMDhoRVR0TENaNnhDWEdnZFQ1VFVCZEZ3MkxMUy1zVlI5MXUxaElhZ1RZeGpB0gG3AUFVX3lxTFB4SDZnZjBwMEc1N0VCZGV1REZraTI3d1ZFMVVISGg0bk4wQ00wc3V0ejd5dkNfN0VLMk1YVWNrSXItY0dIekdvd2FGN1dwZkt3WEo1SkFGblVnamNSUmhRd2U2MlNud1RFX3dDaGI2RzY1YThYZWczOTVWYWwtVkFhUGQ2aWxleDhMc2RTUTdYR1dGM29RWldnSVRNNkhVb3FSZDZCYVQ4eXpnU0pEYmN3dVZFdERVYw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">metastatic cancer</span>
+
+<span class="news-basis">Link: “metastatic cancer” → predicted indication “metastatic neoplasm” (L5)</span>
+
+Source: [Labroots](https://news.google.com/rss/articles/CBMisgFBVV95cUxOeTdwNFdXTmxlem9xUU1DNTBUa1o2MVhmNHhpMVJIbnMwTEZ6ZGQ5R19TN0x3SWZkTmFuVklCNXl6c2dxTGRNTWdmYkdVU0FRNFE3aWtnSlZJUVZDUHNhSEdIcUJJaWNlei1vbVI3bUduLU5TcW1wNE9MdW82YlYwMDladFpSMDhoRVR0TENaNnhDWEdnZFQ1VFVCZEZ3MkxMUy1zVlI5MXUxaElhZ1RZeGpB0gG3AUFVX3lxTFB4SDZnZjBwMEc1N0VCZGV1REZraTI3d1ZFMVVISGg0bk4wQ00wc3V0ejd5dkNfN0VLMk1YVWNrSXItY0dIekdvd2FGN1dwZkt3WEo1SkFGblVnamNSUmhRd2U2MlNud1RFX3dDaGI2RzY1YThYZWczOTVWYWwtVkFhUGQ2aWxleDhMc2RTUTdYR1dGM29RWldnSVRNNkhVb3FSZDZCYVQ4eXpnU0pEYmN3dVZFdERVYw?oc=5)
 
 ---
 

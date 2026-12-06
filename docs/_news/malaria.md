@@ -3,9 +3,9 @@ layout: default
 title: "malaria News"
 parent: Health News
 nav_exclude: true
-description: "Health news about malaria. 15 articles, 1 related drugs."
+description: "Health news about malaria. 21 articles, 1 related drugs."
 permalink: /news/malaria/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # malaria News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about malaria?">
-<strong>malaria</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
+<strong>malaria</strong> currently has <strong>21 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,55 @@ This page brings together the latest health news about “malaria” and lists t
 </ul>
 </div>
 
-## Related News (15)
+## Related News (21)
+
+### [Launch of Early Screening and Detection Initiative for Tuberculosis and Malaria in Ibb - وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lY3g0aUl4UzZGaHNwbjhaUmoxLWNZU2JueFQ1dnM2Q1AtM2lQZWVGRDJBYW8tOGhHYUk2US1ELUltQWc0M05za3lZYS1BRXM?oc=5)
+
+2026-12-05
+
+Source: [وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lY3g0aUl4UzZGaHNwbjhaUmoxLWNZU2JueFQ1dnM2Q1AtM2lQZWVGRDJBYW8tOGhHYUk2US1ELUltQWc0M05za3lZYS1BRXM?oc=5)
+
+---
+
+### [𝐄𝐚𝐬𝐭𝐥𝐞𝐢𝐠𝐡 𝐕𝐨𝐢𝐜𝐞 𝐚𝐭 𝐍𝐢𝐧𝐞 - Busia County records 62 per cent drop in malaria prevalence - The Eastleigh Voice](https://news.google.com/rss/articles/CBMipAFBVV95cUxOejFJQjQ3cFB4NGRUcUc3bjRWVjc5RjFXZkFwalhHZThuTEZVWV9jU2pKbDh0SXNuaW5wVy1ZOTRJM3pjbjVJckUxa1pqOUxBRXY1RkRFcGlxZ2o5U3F2NHhEZEFrRTZ5U1R0Zl9DRmhaQkRNX1lodUZac1JrOHM0ZHJRdHNRUUFCTThYUkJxU1lMRWdvdU9uSERfdUpjNzNZeW5PWA?oc=5)
+
+2026-12-05
+
+Source: [The Eastleigh Voice](https://news.google.com/rss/articles/CBMipAFBVV95cUxOejFJQjQ3cFB4NGRUcUc3bjRWVjc5RjFXZkFwalhHZThuTEZVWV9jU2pKbDh0SXNuaW5wVy1ZOTRJM3pjbjVJckUxa1pqOUxBRXY1RkRFcGlxZ2o5U3F2NHhEZEFrRTZ5U1R0Zl9DRmhaQkRNX1lodUZac1JrOHM0ZHJRdHNRUUFCTThYUkJxU1lMRWdvdU9uSERfdUpjNzNZeW5PWA?oc=5)
+
+---
+
+### [Extreme weather could undo decades of progress against malaria](https://news.google.com/rss/articles/CBMimAFBVV95cUxPa2w1ZFFGVVVJZ1BaZzJFVmU2ek1oc0tGMFEzWVZGNnZoUGdRc3IwZWNvZmdhSGNPcXNPWnZEQmx1bEhVSHVQanZSdzJKVWdadVJ1TzBKSlc1V1NVOHhPdlpwUFl0b0RpM21xRE1IQThHQ2YxUVdadzlaVHVPTjFOWGJrLTlTbkhNZjh6WjhqS1NXMzNla0RKcQ?oc=5)
+
+2026-12-05
+
+Source: [Earth.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPa2w1ZFFGVVVJZ1BaZzJFVmU2ek1oc0tGMFEzWVZGNnZoUGdRc3IwZWNvZmdhSGNPcXNPWnZEQmx1bEhVSHVQanZSdzJKVWdadVJ1TzBKSlc1V1NVOHhPdlpwUFl0b0RpM21xRE1IQThHQ2YxUVdadzlaVHVPTjFOWGJrLTlTbkhNZjh6WjhqS1NXMzNla0RKcQ?oc=5)
+
+---
+
+### [El Niño's shadow may have fed a 2024 malaria surge in two low-risk districts of northeast India - Research Matters](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVkJ6b2RWemVPUFR4dDI3SGNGM2dVdW1Xc092aGVMZkR1UnZ4enB1RGoxQ0RyamVoUzM1eTJpNWpuVElUdFJLbWg1dU1xOW5JRDdjX3VoN3FaQWFSZHZlTTJRa0NwN0hzb3BPQXhrRkF3aDhVZlgxWWgzOG9lUG1SWGRpT0VZU1lkLVZUTWtuRnFmTXhTTkp5SEJXUHUyRjFSeWExSVo0WHJja3M1MC1tdnFlYUdudEFtSzZJWVJ0UVU4NGJ3?oc=5)
+
+2026-12-05
+
+Source: [Research Matters](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVkJ6b2RWemVPUFR4dDI3SGNGM2dVdW1Xc092aGVMZkR1UnZ4enB1RGoxQ0RyamVoUzM1eTJpNWpuVElUdFJLbWg1dU1xOW5JRDdjX3VoN3FaQWFSZHZlTTJRa0NwN0hzb3BPQXhrRkF3aDhVZlgxWWgzOG9lUG1SWGRpT0VZU1lkLVZUTWtuRnFmTXhTTkp5SEJXUHUyRjFSeWExSVo0WHJja3M1MC1tdnFlYUdudEFtSzZJWVJ0UVU4NGJ3?oc=5)
+
+---
+
+### [Ayo Maff – Malaria Ft. Zinoleesky](https://news.google.com/rss/articles/CBMie0FVX3lxTE5SQlQ2M0Z0MGRGaU0yaU9fUjh4eE9Nd0h2dnBjMFRJRkcyeHFRSjk5WGhMV3VQTWdjRHkta0tkYTRPMGtmUHpZRmtWV2JyUmJ4LXhIbzdPOTBDMnJBcXhLVG93Y2d4cmtMSGFJT20wbm5ySjZjS0xVMnJhUQ?oc=5)
+
+2026-12-05
+
+Source: [Voxtrendy](https://news.google.com/rss/articles/CBMie0FVX3lxTE5SQlQ2M0Z0MGRGaU0yaU9fUjh4eE9Nd0h2dnBjMFRJRkcyeHFRSjk5WGhMV3VQTWdjRHkta0tkYTRPMGtmUHpZRmtWV2JyUmJ4LXhIbzdPOTBDMnJBcXhLVG93Y2d4cmtMSGFJT20wbm5ySjZjS0xVMnJhUQ?oc=5) · [Voxtrendy](https://news.google.com/rss/articles/CBMie0FVX3lxTFB1OFNfRGw1djhKNG1ZMmNmOEZtOHM0RHJjdFh0VU44QktMSWdiNnpTMXh2ajhaWDdQVGFtcEtQX3ZVYXl2RzdwVjBTZHJsTHNPZUxvcjJFcFZsS2NyS1BIYWFYSVI4SjJiSDBBNkNZLVpuTmJRM2V4TFZOYw?oc=5)
+
+---
+
+### [Cambodia Records Eight Years Without Malaria Deaths](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVE9BeDE0QnZYcFExMEtnX2pEQWloSlNlVTYwREkwWmpPNV83UkdLLXR0ZmJnWVRnZkxOS3BIRjJvZElyM2NuMDdKS01QLUpINi1VZTY5U1kwWU05aHNrMWlCdFdFakhXdGlJRC10Wk56ZFZFbnZUS0lrSVptVFNDb0tmVEh3SzRMYUdhR3dVQTIyR3lQYzQxZF9R?oc=5)
+
+2026-12-04
+
+Source: [Cambodianess](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVE9BeDE0QnZYcFExMEtnX2pEQWloSlNlVTYwREkwWmpPNV83UkdLLXR0ZmJnWVRnZkxOS3BIRjJvZElyM2NuMDdKS01QLUpINi1VZTY5U1kwWU05aHNrMWlCdFdFakhXdGlJRC10Wk56ZFZFbnZUS0lrSVptVFNDb0tmVEh3SzRMYUdhR3dVQTIyR3lQYzQxZF9R?oc=5)
+
+---
 
 ### [When It Could Be Malaria, a VHF, or Both: Testing and Decisions on the Front Line - National Emerging Special Pathogens Training & Education Center](https://news.google.com/rss/articles/CBMirAFBVV95cUxPOWJkMDNVUlVZY0RsaWZsN0hWTUVrcm5PYzFGUDgyVGhmaUlGNEJSYXVKa1VmNVFhMFBvclRNMWpGaFpiRFROLUtnZ0x1bXhpbEIxOW05ekl0MkxiQzRIUFFWTDBILUFWdEltb0YzeExCeDEtQUctZXJjc0JybHJWbmd6V1p6YUpTSHpXZXEycWRwZTRTcW1PQ1FqX210clQyLU5qcGEtVDNDZHA5?oc=5)
 

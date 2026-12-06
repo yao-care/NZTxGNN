@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vinorelbine. 8 predicted indications."
 permalink: /news/vinorelbine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Vinorelbine News
@@ -59,6 +59,16 @@ Source: [ABC News & Headlines – Australian Broadcasting Corporation](https://n
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
 
 Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZnhMaXJIMzQ3cktSdDdNcWQ0RVJoaFV4aUR6OXA0RTdYeVFkSjJJWXVNZDl6ZUpPYi01VmpHSTFOcVh6dDRuMnlYeGFURkloTjhHZXZXOFhycHBSaXk4QjRTZFBSZ3RyTFZqQVN5Y2hhdzNpTV8teHM4a3RPLVVoTk9hTzlBNjQ4d3F4eHM5b0FEdHQ1SVRZM0xSUjJ1Vlg3QWZRTWpMSEVNMVE?oc=5)
+
+---
+
+### [This is Holly Vivian. She spent five years being dismissed by doctors who laughed in her face and called her a time-waster before she was diagnosed with stage 4 brain cancer. 😢 Holly first went to see a doctor in her early 30s with severe migraines and visual](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOU2RxOXZJSnhCZ2RjajJnTHkzb1ByQVV2cmxJQy0tbF9weUhHLXhQZXZCbl9kdTBwVFlsaFMxUTA0RTY3Y1BGRl9yYzhWQk42Z3hJc3VkTjRSNG1DY012OUdUSk5zYlprY1hFR3FIN0ZCc3R0YUlqQWJKQVdsajhhQ3VsZjZOWldWZXJpNndmQ3JLY18tUTAzZFF5QkVPRVJOTzVkMGVWamF6V2xjMkF1d1JwcW4wYUNCVWZ2LXhqaDVHMk9uRlAyeldfYWY2ZHVyc0Y5U0JpMk1ycUk3MXZKeg?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOU2RxOXZJSnhCZ2RjajJnTHkzb1ByQVV2cmxJQy0tbF9weUhHLXhQZXZCbl9kdTBwVFlsaFMxUTA0RTY3Y1BGRl9yYzhWQk42Z3hJc3VkTjRSNG1DY012OUdUSk5zYlprY1hFR3FIN0ZCc3R0YUlqQWJKQVdsajhhQ3VsZjZOWldWZXJpNndmQ3JLY18tUTAzZFF5QkVPRVJOTzVkMGVWamF6V2xjMkF1d1JwcW4wYUNCVWZ2LXhqaDVHMk9uRlAyeldfYWY2ZHVyc0Y5U0JpMk1ycUk3MXZKeg?oc=5)
 
 ---
 
@@ -132,6 +142,26 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMieEFVX3lxTE5GZkdndUx
 
 ---
 
+### [Beloved rock frontman is dying of cancer. Here’s why he decided not to treat it](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWi1zLUxtR0NPYWxMR2hPbFlpdHJBSHVlMGduV2dXRFdlMlpwNV9UWlBJay1ZWWJhZzdmajVWOFBJUFU4OFhTNWd1cjVqazdDeEVhdEFUbHo2SmRRZEZ4ME9XRmVtbG1tLTFMV3Aya0Q0OTA5RHZTb3JNZ0lOaHZzaGtpbTFIRWFFZUt5ODBnckxQVktxZ0RnU0l4bmNvNGJBRnVweEphWXdvYWtnaFFQVWNUY2Z1WlplUVFyMjBVX1I0cnVwc0t6UjVUWkpKTHhPRjlKRTd3cTJEODl30gHcAUFVX3lxTFBaLXMtTG1HQ09hbExHaE9sWWl0ckFIdWUwZ25XZ1dEV2UyWnA1X1RaUElrLVlZYmFnN2ZqNVY4UElQVTg4WFM1Z3VyNWprN0N4RWF0QVRsejZKZFFkRngwT1dGZW1sbW0tMUxXcDJrRDQ5MDlEdlNvck1nSU5odnNoa2ltMUhFYUVlS3k4MGdyTFBWS3FnRGdTSXhuY280YkFGdXB4SmFZd29ha2doUVBVY1RjZnVaWmVRUXIyMFVfUjRydXBzS3pSNVRaSkpMeE9GOUpFN3dxMkQ4OXc?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [PennLive.com](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWi1zLUxtR0NPYWxMR2hPbFlpdHJBSHVlMGduV2dXRFdlMlpwNV9UWlBJay1ZWWJhZzdmajVWOFBJUFU4OFhTNWd1cjVqazdDeEVhdEFUbHo2SmRRZEZ4ME9XRmVtbG1tLTFMV3Aya0Q0OTA5RHZTb3JNZ0lOaHZzaGtpbTFIRWFFZUt5ODBnckxQVktxZ0RnU0l4bmNvNGJBRnVweEphWXdvYWtnaFFQVWNUY2Z1WlplUVFyMjBVX1I0cnVwc0t6UjVUWkpKTHhPRjlKRTd3cTJEODl30gHcAUFVX3lxTFBaLXMtTG1HQ09hbExHaE9sWWl0ckFIdWUwZ25XZ1dEV2UyWnA1X1RaUElrLVlZYmFnN2ZqNVY4UElQVTg4WFM1Z3VyNWprN0N4RWF0QVRsejZKZFFkRngwT1dGZW1sbW0tMUxXcDJrRDQ5MDlEdlNvck1nSU5odnNoa2ltMUhFYUVlS3k4MGdyTFBWS3FnRGdTSXhuY280YkFGdXB4SmFZd29ha2doUVBVY1RjZnVaWmVRUXIyMFVfUjRydXBzS3pSNVRaSkpMeE9GOUpFN3dxMkQ4OXc?oc=5)
+
+---
+
+### [21-Year-Old Delhi Basketball Player Battling Cancer; Seeks Financial Support](https://news.google.com/rss/articles/CBMinAFBVV95cUxQdElHaHdldGVVTVVOV2hEV1VtYWxfRHhMSHFtQXZSNlFZSVJfSjNqdG50U1RNaklsWUZYLVhNV3hzbkVSMWQ3TEE1WWpGMG5Jck95QkRUVVlTdmFVMFE0TlVxRmk0NnV4eDBDak9GMGZncHVFRURIOE9OUURxZHZFeFlwU3Izc0d6YVRGLWZUY01CeDlwOG1JTTVhSnM?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Ekalavyas](https://news.google.com/rss/articles/CBMinAFBVV95cUxQdElHaHdldGVVTVVOV2hEV1VtYWxfRHhMSHFtQXZSNlFZSVJfSjNqdG50U1RNaklsWUZYLVhNV3hzbkVSMWQ3TEE1WWpGMG5Jck95QkRUVVlTdmFVMFE0TlVxRmk0NnV4eDBDak9GMGZncHVFRURIOE9OUURxZHZFeFlwU3Izc0d6YVRGLWZUY01CeDlwOG1JTTVhSnM?oc=5)
+
+---
+
 ### [Periostin promotes triple-negative breast cancer bone metastasis and osteolytic outgrowth](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtdEdBWUNya1hweVpYNWhsdVYya0pUNnlYSVd6SC1jTXM2ODBENjNpWXVtRFZRcXZJVUJ5THR5WFVuSGNhNWRzbndkd3UyV1UzajhFa0FiTW9jQmpYTlE0?oc=5)
 
 2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -149,6 +179,26 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtdEdBWUNya1
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
 
 Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMirgFBVV95cUxQXzVOaEFzN0VYZFQ1VGFmaFZsVUNRTmg5TGhOTk1MVDBSVENmejFfQmJta29jaDJ4Qk5NWTkxc2QzRUhpRDJleU9BZTkxYUV4YzZDRnNIY2tkeHJMcTF5S0ZKV3lGVFAwTXlGYkE4QXRna1VOQ2RmVXE4eTl6TjdRS09XUFlqaFBOQmN2aDN0d3E1Y1pvZDlfcmJSVlF0dVZwbFpUamhBLWIyUTVJVFHSAbMBQVVfeXFMUFFHQm1SOGhLWmFEZ29HVmNYSnEzcnAwZjdvMXhwT2pWbkhTMzY4ZkUxT1IwYlFVZy1oSXl6a0E0V3I1czJKdko2SHJaWUZSNU5OaDU5b1BfNkVRNjJ4aHFzN3NRYnNPZndPQmhoVXpOZEhmY0JvbmVKSWNaRnkxdlVNWHdoazhGY2lMSnpXZnZ4YTJ0Z19RNDdSQ0VsM3hoUm1YWjJuN0ZMdlphSkZNWWNGUmM?oc=5)
+
+---
+
+### [Doctor returns to same hospital where she was treated for cancer as a child - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiowFBVV95cUxPR2hrY3JMbURQWVNWa0t6YkZfUENRcjBtcktJLUlySDAzek5XZURkLThoM3JQNnpVWEI2d2xZd3k1SElzVmR0VXo1Q0Voa01qYlZjR05qRXkwQ3dzQ2JvemtYdVMzYm5MbGpYM1BUbzlRWFpZaXhQbE56M2sxSnZISEtDV05ZUnFCQlNnZk1RZEVWZXlHdFpuUFk4NzBJbnd1Zjh30gGoAUFVX3lxTE41WVVHeURGUlN5RXBJbGJjQUtyb3lTbVdoaExLRVN0U3Y4N001MHVxYUxfcU1HR3lRRHFLLVVtdlh0UDJESEd6WkdCQUljMTNjampveWVFWVZ1TFktQ1BIU3FySlowZGFEakdQR2JyekQxQy0zdEwtLVhMY01OT3gwZUVNaU9DM0hJOFd5ZmQ1dHpJRlhKejBDc3kwQkRmc055Y2o3bnZ3Mg?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiowFBVV95cUxPR2hrY3JMbURQWVNWa0t6YkZfUENRcjBtcktJLUlySDAzek5XZURkLThoM3JQNnpVWEI2d2xZd3k1SElzVmR0VXo1Q0Voa01qYlZjR05qRXkwQ3dzQ2JvemtYdVMzYm5MbGpYM1BUbzlRWFpZaXhQbE56M2sxSnZISEtDV05ZUnFCQlNnZk1RZEVWZXlHdFpuUFk4NzBJbnd1Zjh30gGoAUFVX3lxTE41WVVHeURGUlN5RXBJbGJjQUtyb3lTbVdoaExLRVN0U3Y4N001MHVxYUxfcU1HR3lRRHFLLVVtdlh0UDJESEd6WkdCQUljMTNjampveWVFWVZ1TFktQ1BIU3FySlowZGFEakdQR2JyekQxQy0zdEwtLVhMY01OT3gwZUVNaU9DM0hJOFd5ZmQ1dHpJRlhKejBDc3kwQkRmc055Y2o3bnZ3Mg?oc=5)
+
+---
+
+### [Marijuana joints may cause cancer in testicles: WHO finds cannabis smoking probably carcinogenic; vapes an - The Economic Times](https://news.google.com/rss/articles/CBMiqwJBVV95cUxPRTlPbnZkQnZxenZrejFhcVlza0pidS03OVc0OW84ZHZJd0VmNlg1Q3ZBTHdUVVZ3OFZOMUN0UzNZQzhDYWQ3RS1QbE9YbXZUZmI4QzdQaXhoSW5SLUlWUHhGb3NyR01DdTdIY1RVM1lNSjVFUmZoMktrRl9IZ3h4T0xKaHVMZUpEZEg4OS1ZaVhmMm1BYllCcUJVSnJETU1QSUhGc0FVT1hDR0QyY0VLakRUSERjOFdGVllWd25fdGY3dVY5bWFlT2ZOQlVJRnBQVldqSHZDaDc2MGg2TUU4bUczQUlkNHVaa1c4c2Z3alN4LTJqSDhWUWc0UzlpS2xLRmRKb2J0eGplWVM3YVJPWmJGaHJlVFZmQlZORzFUaWQ5elN2aTZhX0ZhWdIBsAJBVV95cUxPSmhqVzVJZzBwSTdlZjRCLTJ1elhTNnp2R1Npa2RRcHFBT2I2aktVSDhRUVdmYS1ndkJxNEpIdHZyeEVJYkFDem9peTVJQzYyQkNnMWdvZlRYd2l3aDQ1X01NWTlwczdHVmlxNWZhcjlzMERQQmE5bVFiSEJUOXdqRU5KN0s0R1lKdHpJenBLRlVQbTFqZWZYSEJHelRkM21mc3FoRGpiY3ZYZWppN2NZLTllQWVZeGNuTmJ5VHhBdHNYT08xcGh0M3pCOTVwT05hNVdoZ3loUDZvaGZYVnhTMlVvdTI2U0l0VlNRRmVZTU5tY3JxcHdEZ093VEVuQm5QSmx0Vk9qQ0loQWVHMjRkdnpYbDRrWnVFa2w2VUs3SksxQzI3azU2VVg2azAwSnpZ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [The Economic Times](https://news.google.com/rss/articles/CBMiqwJBVV95cUxPRTlPbnZkQnZxenZrejFhcVlza0pidS03OVc0OW84ZHZJd0VmNlg1Q3ZBTHdUVVZ3OFZOMUN0UzNZQzhDYWQ3RS1QbE9YbXZUZmI4QzdQaXhoSW5SLUlWUHhGb3NyR01DdTdIY1RVM1lNSjVFUmZoMktrRl9IZ3h4T0xKaHVMZUpEZEg4OS1ZaVhmMm1BYllCcUJVSnJETU1QSUhGc0FVT1hDR0QyY0VLakRUSERjOFdGVllWd25fdGY3dVY5bWFlT2ZOQlVJRnBQVldqSHZDaDc2MGg2TUU4bUczQUlkNHVaa1c4c2Z3alN4LTJqSDhWUWc0UzlpS2xLRmRKb2J0eGplWVM3YVJPWmJGaHJlVFZmQlZORzFUaWQ5elN2aTZhX0ZhWdIBsAJBVV95cUxPSmhqVzVJZzBwSTdlZjRCLTJ1elhTNnp2R1Npa2RRcHFBT2I2aktVSDhRUVdmYS1ndkJxNEpIdHZyeEVJYkFDem9peTVJQzYyQkNnMWdvZlRYd2l3aDQ1X01NWTlwczdHVmlxNWZhcjlzMERQQmE5bVFiSEJUOXdqRU5KN0s0R1lKdHpJenBLRlVQbTFqZWZYSEJHelRkM21mc3FoRGpiY3ZYZWppN2NZLTllQWVZeGNuTmJ5VHhBdHNYT08xcGh0M3pCOTVwT05hNVdoZ3loUDZvaGZYVnhTMlVvdTI2U0l0VlNRRmVZTU5tY3JxcHdEZ093VEVuQm5QSmx0Vk9qQ0loQWVHMjRkdnpYbDRrWnVFa2w2VUs3SksxQzI3azU2VVg2azAwSnpZ?oc=5)
 
 ---
 
@@ -259,6 +309,16 @@ Source: [Children's Hospital of Philadelphia](https://news.google.com/rss/articl
 <span class="news-basis">Link: “carcinoma” → predicted indication “Ewing sarcoma” (L2)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0Y25jVU5hcVloLXE1V3VqVlAwWms5ZUVyTldfSVdhM0RSQUZfeFI5a3hoUFFxOTNiNFNwWmUxU3RfN3ZtbU1rNzJwUWt1QmI1TjhRUU5fLVctLTJOSHprSU9fOTdrZw?oc=5)
+
+---
+
+### [Blocking selenium pathway forces cancer cells into dual self-destruction](https://news.google.com/rss/articles/CBMivAFBVV95cUxObFl4Rkd2eGhHWmtTMWVlazZZRWMyQ3ZNV1Y4WEtGcmJwX3pvang0RjEtWVlhazZwX2tLYmpPcGN1RHF5YUlidlAwWkR4cmRTVmxwUGdLRkMtcGYwNHdkQ2tJbWdiSXNkQXlmQVF5bkRhcnZDekR4dzhzSTJLYTFlLWFsSzVHT2pxN2QtSTJhR2NvRnh6M0ozbTJMSEN4QXdJaUFiZmozc1ZkUF9XNWpBMnBfX1Nrc05hMDBEeQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMivAFBVV95cUxObFl4Rkd2eGhHWmtTMWVlazZZRWMyQ3ZNV1Y4WEtGcmJwX3pvang0RjEtWVlhazZwX2tLYmpPcGN1RHF5YUlidlAwWkR4cmRTVmxwUGdLRkMtcGYwNHdkQ2tJbWdiSXNkQXlmQVF5bkRhcnZDekR4dzhzSTJLYTFlLWFsSzVHT2pxN2QtSTJhR2NvRnh6M0ozbTJMSEN4QXdJaUFiZmozc1ZkUF9XNWpBMnBfX1Nrc05hMDBEeQ?oc=5)
 
 ---
 
@@ -382,6 +442,16 @@ Source: [Cure Today](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTEp4Y0
 
 ---
 
+### [Racura Oncology Ltd. Company & People | FN3](https://news.google.com/rss/articles/CBMinAFBVV95cUxPUkpZMFJGQ2Z0M2xBUTJqT01pZG9ORmtxU2FOQ2VPcnE4eDdXUHJOSmIxMzNZSm5rWk5vUW9Ec0M4NnJfeDZVVXdLTl83cmFBaWdFTEIzV1A0UFR5ek9aMHZMNExBVWFfSndmZFdnaFAxbjE2Q3hRUVBTTzZKOGpzX3I1WEsxbmZNbTZlcDdzd0RIUXZQM2dNUGViS2c?oc=5)
+
+2026-12-04 <span class="news-indication-tag">oncology</span>
+
+<span class="news-basis">Link: “oncology” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Barron's](https://news.google.com/rss/articles/CBMinAFBVV95cUxPUkpZMFJGQ2Z0M2xBUTJqT01pZG9ORmtxU2FOQ2VPcnE4eDdXUHJOSmIxMzNZSm5rWk5vUW9Ec0M4NnJfeDZVVXdLTl83cmFBaWdFTEIzV1A0UFR5ek9aMHZMNExBVWFfSndmZFdnaFAxbjE2Q3hRUVBTTzZKOGpzX3I1WEsxbmZNbTZlcDdzd0RIUXZQM2dNUGViS2c?oc=5)
+
+---
+
 ### [EGFR-mutated lung cancer, 'with osimertinib plus chemo over 40% of patients alive at 5 years' (2) - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQaEc1X2d6dTVaX2xybnhJZHJBQ0UwSFZwZks0TzFGQVZVZU9TUHhvNmRURnVqVzVhS0JsMzZDS21PakFxS1E1ckt1OUMyQXRDeWVoMC1XbjVBNTk3MWhvb2VrdXJpckRuekl6YU5VOEVCczNCVjBjOTEtZVcyRDNEekJJaDI?oc=5)
 
 2026-12-04 <span class="news-indication-tag">cancer</span>
@@ -432,6 +502,16 @@ Source: [Healthcare IT News](https://news.google.com/rss/articles/CBMiuwFBVV95cU
 
 ---
 
+### [Scientists Discover How Cancer Cells Hide From the Immune System](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNE1BVVFJMlYxWHdXYzdPenhiTHVXTVdFcTVPNUhwaHZBdWdacFlkQlNhWjlNQUZfVlFvOGVPSEE3dHhJcjhGS3h5Z1AyMnF4WVdldkhFcE9nNTlfOXhYLUFULVE0ZllFSXZrT0ZuZ3g1QWZ2UmxvUUJwb3dETmhJdEU0a0tYY1NaSEZMUHlycWxTQWNoV1YwZmtaeVZCOTA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Newsweek](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNE1BVVFJMlYxWHdXYzdPenhiTHVXTVdFcTVPNUhwaHZBdWdacFlkQlNhWjlNQUZfVlFvOGVPSEE3dHhJcjhGS3h5Z1AyMnF4WVdldkhFcE9nNTlfOXhYLUFULVE0ZllFSXZrT0ZuZ3g1QWZ2UmxvUUJwb3dETmhJdEU0a0tYY1NaSEZMUHlycWxTQWNoV1YwZmtaeVZCOTA?oc=5)
+
+---
+
 ### [Cancer Care Runs on a Schedule, but Extreme Weather Doesn’t](https://news.google.com/rss/articles/CBMinwFBVV95cUxPUlZtVF9UTkpqdnpiR1owaVgxS004OGJQc0xaWmxhRllzOC1DRUdhRjRrVEJuaEd1cHF1VGtoaDhFaTZlLVR6QzlUQWowd0RnSUw3ZlRRTDJEMUxyUWNfaHBxVzc3QUE2Q1lueUg0dlhORlBTZ090MWV5TGl4QWVpZGZEOVJuMng1MnlFcGRaOGJiNmJhOXZWeVNlTE5qbFE?oc=5)
 
 2026-12-04 <span class="news-indication-tag">cancer</span>
@@ -452,93 +532,13 @@ Source: [Quiver Quantitative](https://news.google.com/rss/articles/CBMi5AFBVV95c
 
 ---
 
-### [Ambient Air Pollutants Associated With Upper Tract Urothelial Carcinoma Risk - Cancer Therapy Advisor](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdnZEc3ZQMjhoN0ZkR1RUZ3A4cC11bDRUWEtVV1FKeFltQkpuZ0g0LTRDaHdyYkM1R1EyT09SdGdyeVY5MXpKdm16QXo0NVlucnRCVzVwLW5ndm9xcjdHaDdiWm9kU3NNbVZOS2s5WkpIcDBvUkRrM2JDa09aMlhxYzRqM1g4bGN1M285cFM0SjF3c2ZXWk5idk93SU5Va3NObXFwejgzeUZzQQ?oc=5)
+### [Mum's loss fuels 100km Sahara trek for childhood cancer - Cotswold Journal](https://news.google.com/rss/articles/CBMingFBVV95cUxOOVN1QWZ5emdQUUFYaW1kZUs3bjBkVjdvaU03cFBWYVR3VjY1XzY2U1BWUzdDdEJQTi1CankwNlA1elNVYmcwa0ZoSTktdUczcjlsSWtqVzRSWkJQRTI0RW9LWF9Ra3VPWnlKWVJWdXBUNWR4TnlLdVl0ZHc0V3gtYVpBS29zcGFqYmpTOVppRlRnYjJVYXpNWS00dV9nZw?oc=5)
 
 2026-12-04 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
 
-Source: [Cancer Therapy Advisor](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdnZEc3ZQMjhoN0ZkR1RUZ3A4cC11bDRUWEtVV1FKeFltQkpuZ0g0LTRDaHdyYkM1R1EyT09SdGdyeVY5MXpKdm16QXo0NVlucnRCVzVwLW5ndm9xcjdHaDdiWm9kU3NNbVZOS2s5WkpIcDBvUkRrM2JDa09aMlhxYzRqM1g4bGN1M285cFM0SjF3c2ZXWk5idk93SU5Va3NObXFwejgzeUZzQQ?oc=5)
-
----
-
-### [End Brain Cancer Initiative Releases Caregiver Education Videos Featuring How to Support When Cognitive Changes Happen - Palm Beach Daily News](https://news.google.com/rss/articles/CBMijgJBVV95cUxOU1pacWptdmFHSkJMWDktSndnSG5kWEl5ZjBZdzZ2a2JpU0gzUkxGSFYtYm1SS3RNeHJGQ2s3ak5FOTg1YUxLeWhxeHRJVExfbUdhRnp5c1hDazJ5azF4bV9aOWVHNG9wV3BPeF9yVURGZG5nazVoQlRJbm5kbTJ2ZjduTU4tR1pjZWFXa1J5WmwwTnQ2YmRCS3VKZWVqbUVYSFRqSDkwb3ZNRFphM00tNkIya05XOHNmMDAwMVU0cF9HSkNiMk5TLTVjdHdyQmtqRVBkbGxaMzlwSG9vbGhrb08welJFLTlZSlI3OEUxb2Faa3ZQdkptWk5tcmJGN1RIcVNyeldrbTEwcE5qOHc?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [Palm Beach Daily News](https://news.google.com/rss/articles/CBMijgJBVV95cUxOU1pacWptdmFHSkJMWDktSndnSG5kWEl5ZjBZdzZ2a2JpU0gzUkxGSFYtYm1SS3RNeHJGQ2s3ak5FOTg1YUxLeWhxeHRJVExfbUdhRnp5c1hDazJ5azF4bV9aOWVHNG9wV3BPeF9yVURGZG5nazVoQlRJbm5kbTJ2ZjduTU4tR1pjZWFXa1J5WmwwTnQ2YmRCS3VKZWVqbUVYSFRqSDkwb3ZNRFphM00tNkIya05XOHNmMDAwMVU0cF9HSkNiMk5TLTVjdHdyQmtqRVBkbGxaMzlwSG9vbGhrb08welJFLTlZSlI3OEUxb2Faa3ZQdkptWk5tcmJGN1RIcVNyeldrbTEwcE5qOHc?oc=5)
-
----
-
-### [End Brain Cancer Initiative Releases Caregiver Education Videos Featuring How to Support When Cognitive Changes Happen](https://news.google.com/rss/articles/CBMigAJBVV95cUxNQ3RUU2NCaUR0MGJtemtBNUNlcmR2bXdRNUZMQWgtRzg2LVVLT1ZReFVzc1VfLUxfVnUycFRpQ1d5YXd0Tm0xNHUzRDVjMnFNbS1weGVWNVBQYlJTcWo1MXY3YVhuX1dnSXJSVlg0d1hKaFE3VXRJLS1NQjg0VHVBVXVVbXN1cEFQUXEyUzYyUUprMm4zV1VnYnl6NGNsZmcyWFE3Xzd5c1BoYnUybG95SWNmVEtEZk5KdkpTVnkzaW5KLVA5V2ZKTVUzMlBpdmRFbWk1MW9idnlKWDdfMWNZcWxQY0hzT1BxLTNvX21UYmdXbkhoblB5MEVfZTJqZF9R?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [IndyStar](https://news.google.com/rss/articles/CBMigAJBVV95cUxNQ3RUU2NCaUR0MGJtemtBNUNlcmR2bXdRNUZMQWgtRzg2LVVLT1ZReFVzc1VfLUxfVnUycFRpQ1d5YXd0Tm0xNHUzRDVjMnFNbS1weGVWNVBQYlJTcWo1MXY3YVhuX1dnSXJSVlg0d1hKaFE3VXRJLS1NQjg0VHVBVXVVbXN1cEFQUXEyUzYyUUprMm4zV1VnYnl6NGNsZmcyWFE3Xzd5c1BoYnUybG95SWNmVEtEZk5KdkpTVnkzaW5KLVA5V2ZKTVUzMlBpdmRFbWk1MW9idnlKWDdfMWNZcWxQY0hzT1BxLTNvX21UYmdXbkhoblB5MEVfZTJqZF9R?oc=5)
-
----
-
-### [NPR’s Diane Rehm planning assisted suicide after cancer diagnosis - WORLD News Group](https://news.google.com/rss/articles/CBMinAFBVV95cUxOODFjMUtJT0cwUGtkaW5wYmRPUGVzeVQ5NnBmLXd2U2M2U3REUVljMVJVU1NkRzBhRTlVNFhaM1BkMzNIem1zTjRvXzBVcXk0MVd5Q1VLdWY2UE54OTZLdWF1dENUNWJ6UVJMRTR4VzVtd0h5SWlLdWxFSGdzVjFMYVpqVHAtMnpYdUFBVGQzbFZJaDB3MjNOUHRTV2o?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [WORLD News Group](https://news.google.com/rss/articles/CBMinAFBVV95cUxOODFjMUtJT0cwUGtkaW5wYmRPUGVzeVQ5NnBmLXd2U2M2U3REUVljMVJVU1NkRzBhRTlVNFhaM1BkMzNIem1zTjRvXzBVcXk0MVd5Q1VLdWY2UE54OTZLdWF1dENUNWJ6UVJMRTR4VzVtd0h5SWlLdWxFSGdzVjFMYVpqVHAtMnpYdUFBVGQzbFZJaDB3MjNOUHRTV2o?oc=5)
-
----
-
-### [Gold in an old arthritis drug carries a compound that kills cancer cells in the lab](https://news.google.com/rss/articles/CBMiekFVX3lxTE4zVVdaR2dFV3hGemRzNFBfZ25KQ0JLRUx1cGFvWmZYc29EZy1RUXdpZTF3NW5wTXlvVEJLaUxFazV4UzdBOWl3ZGtLTEFDYjQzR2NmR2gzdmlUOG9TUWIxMnFDb3VfcTMzOXZEMnNQOUFEcVV4LTlfTTlB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [Phys.org](https://news.google.com/rss/articles/CBMiekFVX3lxTE4zVVdaR2dFV3hGemRzNFBfZ25KQ0JLRUx1cGFvWmZYc29EZy1RUXdpZTF3NW5wTXlvVEJLaUxFazV4UzdBOWl3ZGtLTEFDYjQzR2NmR2gzdmlUOG9TUWIxMnFDb3VfcTMzOXZEMnNQOUFEcVV4LTlfTTlB?oc=5)
-
----
-
-### [NPR Host Diane Rehm Reveals Plans for Medically Assisted Death Following Cancer Diagnosis](https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0dlBfZnhMM3NIUmhVNDNQNG1XQWFpQU4tdUsxSEVtaHZQNk95YVBPMUQtZFI1cnZBX0RUVUhGVXV6SXlnbC1UaUFteXROaU1xdXRzSjJoYWlRZVJicHpDeU9Hd2owZw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [IMDb](https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0dlBfZnhMM3NIUmhVNDNQNG1XQWFpQU4tdUsxSEVtaHZQNk95YVBPMUQtZFI1cnZBX0RUVUhGVXV6SXlnbC1UaUFteXROaU1xdXRzSjJoYWlRZVJicHpDeU9Hd2owZw?oc=5) · [Variety](https://news.google.com/rss/articles/CBMinAFBVV95cUxQT2lQRXJlREpSckV6VjQxNGQxWFJ4MHBUTGpjajU3VDVVMW43cUEwb0JzRkIyd1J6VUZBOVdnRzhodGlmZWFEVGJ2TVJTTUlVeWRocUxuT19Uek9uU3plVDBMSExlWHN4MlgzUXhTOTVkWTczSTF0d01MZ2dzV0NhVzZDaWZ3eUFGSXM2OVlJekluY2RuXzRyOXB2U2Q?oc=5)
-
----
-
-### [Crew Studies Medicine for New Muscle and Cancer Treatments, Insights - NASA (.gov)](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ2dpTHNqbkMtTmFkS0VpMVppU29PNG1sWE1xU0RGM0NON0hNNlZBYVI3THExZUp4ZXUyN09uRXRQT3h4UnZZQVBOcWY0cEVYeXF0VFQxUkdHSnItaVlLQWs3RXFxWWEzd251U1ZjY2dzbnc4Y3VGWkgwVWt6c1BGRlZRUTFCVjRHaUVvY3dLQ3luak1rb19MaTlHLTdoT3lxVnRvOEhRVHdOTTVJbVE3UldqTzlxajVqanVV?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [NASA (.gov)](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ2dpTHNqbkMtTmFkS0VpMVppU29PNG1sWE1xU0RGM0NON0hNNlZBYVI3THExZUp4ZXUyN09uRXRQT3h4UnZZQVBOcWY0cEVYeXF0VFQxUkdHSnItaVlLQWs3RXFxWWEzd251U1ZjY2dzbnc4Y3VGWkgwVWt6c1BGRlZRUTFCVjRHaUVvY3dLQ3luak1rb19MaTlHLTdoT3lxVnRvOEhRVHdOTTVJbVE3UldqTzlxajVqanVV?oc=5)
-
----
-
-### [FDA Approves First Therapy for Primary CNS Lymphoma - Oncology News Central](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRVlkSHhOaHRQMWFkMnJ4MUFUeUJqRUhzR2tJNGdDT05aNlk3aE1CY0VLUXh6VEpPWEhGTVFLN0tISUlCR0xCVktVd3k2Mlg0Y1FBVmFkeTRraFJiSmZfTEZUYmV0Snp2R0xna1NLeEhHSmxINHF5R1lrR2luTUVfLUFlck5PYm5CNjJwUDUya1J5MHBFaEFhLVNJS3drNU0?oc=5)
-
-2026-12-03 <span class="news-indication-tag">oncology</span>
-
-<span class="news-basis">Link: “oncology” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [Oncology News Central](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRVlkSHhOaHRQMWFkMnJ4MUFUeUJqRUhzR2tJNGdDT05aNlk3aE1CY0VLUXh6VEpPWEhGTVFLN0tISUlCR0xCVktVd3k2Mlg0Y1FBVmFkeTRraFJiSmZfTEZUYmV0Snp2R0xna1NLeEhHSmxINHF5R1lrR2luTUVfLUFlck5PYm5CNjJwUDUya1J5MHBFaEFhLVNJS3drNU0?oc=5)
-
----
-
-### [Medical Aid in Dying: What Oncology Nurses and PAs Need to Know - Oncology Nursing News](https://news.google.com/rss/articles/CBMinwFBVV95cUxPN2t3MDcyNHk4MEIxaWVsbDJQemxPb3hRSEd6ZWh2NkdrbEN0UThST3QxLXdhYnZVYTRURW5mb2lqQVhZNVFGWDFxbVJkRjJPcmdzOW9zdURpeDY4Zk5jbXhDTzJlbU5xYXNORnN2ZzZmazRCQ2x0T3lGX1RvOHBMVHhITEFURDVFRW9tQ0xCQllodjdhN3pEVDlKMWNWaU0?oc=5)
-
-2026-12-03 <span class="news-indication-tag">oncology</span>
-
-<span class="news-basis">Link: “oncology” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMinwFBVV95cUxPN2t3MDcyNHk4MEIxaWVsbDJQemxPb3hRSEd6ZWh2NkdrbEN0UThST3QxLXdhYnZVYTRURW5mb2lqQVhZNVFGWDFxbVJkRjJPcmdzOW9zdURpeDY4Zk5jbXhDTzJlbU5xYXNORnN2ZzZmazRCQ2x0T3lGX1RvOHBMVHhITEFURDVFRW9tQ0xCQllodjdhN3pEVDlKMWNWaU0?oc=5)
+Source: [Cotswold Journal](https://news.google.com/rss/articles/CBMingFBVV95cUxOOVN1QWZ5emdQUUFYaW1kZUs3bjBkVjdvaU03cFBWYVR3VjY1XzY2U1BWUzdDdEJQTi1CankwNlA1elNVYmcwa0ZoSTktdUczcjlsSWtqVzRSWkJQRTI0RW9LWF9Ra3VPWnlKWVJWdXBUNWR4TnlLdVl0ZHc0V3gtYVpBS29zcGFqYmpTOVppRlRnYjJVYXpNWS00dV9nZw?oc=5)
 
 ---
 
