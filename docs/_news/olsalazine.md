@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Olsalazine?">
-<strong>Olsalazine</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
+<strong>Olsalazine</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Olsalazine with the latest h
 <p><a href="{{ '/drugs/olsalazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (24)
+
+### [WWE Star Reveals How Bullying Affected Her While She Was Dealing With Alopecia And Hair Loss - NDTV Sports](https://news.google.com/rss/articles/CBMizAFBVV95cUxPeWIyb0RNaDU0TGpteFkwVENIdXpuMlY5Ri1hTTRfeW9LMi1kSWNiQ0NSbWY1cTM1VW1wWVVwMW9wT0R2MjJJdGd0QjRGdUo2X3hmT3dERUx3aU1aekZ6OE1wUUZLcURKTVA5S0VTb3B1OWNzbHRXODhDTmZ5bDBIUHJFU25ZeEhiV2NxSW1LZXp1UHQ0bkZlWHFfM1ZyUjljVUZQUkRkMGx2eWlMTUFVWm5BZ3JsMTBVdkI5b2x5dHNqVzhrTWp0TDc5YUU?oc=5)
+
+2026-12-05 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [NDTV Sports](https://news.google.com/rss/articles/CBMizAFBVV95cUxPeWIyb0RNaDU0TGpteFkwVENIdXpuMlY5Ri1hTTRfeW9LMi1kSWNiQ0NSbWY1cTM1VW1wWVVwMW9wT0R2MjJJdGd0QjRGdUo2X3hmT3dERUx3aU1aekZ6OE1wUUZLcURKTVA5S0VTb3B1OWNzbHRXODhDTmZ5bDBIUHJFU25ZeEhiV2NxSW1LZXp1UHQ0bkZlWHFfM1ZyUjljVUZQUkRkMGx2eWlMTUFVWm5BZ3JsMTBVdkI5b2x5dHNqVzhrTWp0TDc5YUU?oc=5)
+
+---
+
+### ['Would You Date A Bald Guy?': Man In His 20s Seeks Women's Honest Opinion On Early Hair Loss; Reddit Reacts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbW1PaDlIemxObDlSa1h1ZUxRczhHWXVLZ05ydjF5ZW9YSnhGWmZFWTZ6Y3ItUnJPUlRhMFI3c0RCR2h5ZGp1ZTF6U3B2WVdlRGZOVjRlNk5SMUVFdk96N3ZYaGNPcXFDSTd1LWZ3UmhRTk5ydnM2MGtaSFFkeEt4MTh2TmN6SnBoaTNmOVBRUGRRSm9rbzVQUy1tY2JRTEVvZTZnVVkwejBPUkoxTFpnMTJvWW1iYWFFMWpuOHpwSThVVlp6UnVvcXhrTEw0MWUyamppRnExMEg1YUtJOTFBN2RIWdIB6AFBVV95cUxOcjRNb2NPUzJRMnhWT3NwWnBldDlnR2hHbmZ6bkstVzJ6azBhNElYSVdmUVNFeTJFZFBMM0pnaUVnRHMtN3JQWnJ4Uml4UnpDOXlZMHR0R0RITVE0VzFlU0FuaW5tc0tIcnhaSTg1X3dpcWxZZ2NqYm1xOWpaRHpUUk5VVWY0NlZHaWFMY0tnZzF5OV9SdHRKSXpPSzBiNWF0bTZXcExxVWNkR2pDbmxtX3VTam4weEMwYXgwSDNoeElFMVBYR0hFcHNoYWkyT3BNRUlKUUpYT0lfaW1IZlBneHAxRnNWdGRr?oc=5)
+
+2026-12-05 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [News18](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbW1PaDlIemxObDlSa1h1ZUxRczhHWXVLZ05ydjF5ZW9YSnhGWmZFWTZ6Y3ItUnJPUlRhMFI3c0RCR2h5ZGp1ZTF6U3B2WVdlRGZOVjRlNk5SMUVFdk96N3ZYaGNPcXFDSTd1LWZ3UmhRTk5ydnM2MGtaSFFkeEt4MTh2TmN6SnBoaTNmOVBRUGRRSm9rbzVQUy1tY2JRTEVvZTZnVVkwejBPUkoxTFpnMTJvWW1iYWFFMWpuOHpwSThVVlp6UnVvcXhrTEw0MWUyamppRnExMEg1YUtJOTFBN2RIWdIB6AFBVV95cUxOcjRNb2NPUzJRMnhWT3NwWnBldDlnR2hHbmZ6bkstVzJ6azBhNElYSVdmUVNFeTJFZFBMM0pnaUVnRHMtN3JQWnJ4Uml4UnpDOXlZMHR0R0RITVE0VzFlU0FuaW5tc0tIcnhaSTg1X3dpcWxZZ2NqYm1xOWpaRHpUUk5VVWY0NlZHaWFMY0tnZzF5OV9SdHRKSXpPSzBiNWF0bTZXcExxVWNkR2pDbmxtX3VTam4weEMwYXgwSDNoeElFMVBYR0hFcHNoYWkyT3BNRUlKUUpYT0lfaW1IZlBneHAxRnNWdGRr?oc=5)
+
+---
 
 ### ['Would You Date A Bald Guy?': Man In His 20s Seeks Women's Honest Opinion On Early Hair Loss; Reddit Reacts](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcjRNb2NPUzJRMnhWT3NwWnBldDlnR2hHbmZ6bkstVzJ6azBhNElYSVdmUVNFeTJFZFBMM0pnaUVnRHMtN3JQWnJ4Uml4UnpDOXlZMHR0R0RITVE0VzFlU0FuaW5tc0tIcnhaSTg1X3dpcWxZZ2NqYm1xOWpaRHpUUk5VVWY0NlZHaWFMY0tnZzF5OV9SdHRKSXpPSzBiNWF0bTZXcExxVWNkR2pDbmxtX3VTam4weEMwYXgwSDNoeElFMVBYR0hFcHNoYWkyT3BNRUlKUUpYT0lfaW1IZlBneHAxRnNWdGRr0gHoAUFVX3lxTE5yNE1vY09TMlEyeFZPc3BacGV0OWdHaEduZnpuSy1XMnprMGE0SVhJV2ZRU0V5MkVkUEwzSmdpRWdEcy03clBacnhSaXhSekM5eVkwdHRHREhNUTRXMWVTQW5pbm1zS0hyeFpJODVfd2lxbFlnY2pibXE5alpEelRSTlVVZjQ2VkdpYUxjS2dnMXk5X1J0dEpJek9LMGI1YXRtNldwTHFVY2RHakNubG1fdVNqbjB4QzBheDBIM2h4SUUxUFhHSEVwc2hhaTJPcE1FSUpRSlhPSV9pbUhmUGd4cDFGc1Z0ZGs?oc=5)
 
@@ -51,6 +71,16 @@ This page combines the AI-predicted indications for Olsalazine with the latest h
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [News18](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcjRNb2NPUzJRMnhWT3NwWnBldDlnR2hHbmZ6bkstVzJ6azBhNElYSVdmUVNFeTJFZFBMM0pnaUVnRHMtN3JQWnJ4Uml4UnpDOXlZMHR0R0RITVE0VzFlU0FuaW5tc0tIcnhaSTg1X3dpcWxZZ2NqYm1xOWpaRHpUUk5VVWY0NlZHaWFMY0tnZzF5OV9SdHRKSXpPSzBiNWF0bTZXcExxVWNkR2pDbmxtX3VTam4weEMwYXgwSDNoeElFMVBYR0hFcHNoYWkyT3BNRUlKUUpYT0lfaW1IZlBneHAxRnNWdGRr0gHoAUFVX3lxTE5yNE1vY09TMlEyeFZPc3BacGV0OWdHaEduZnpuSy1XMnprMGE0SVhJV2ZRU0V5MkVkUEwzSmdpRWdEcy03clBacnhSaXhSekM5eVkwdHRHREhNUTRXMWVTQW5pbm1zS0hyeFpJODVfd2lxbFlnY2pibXE5alpEelRSTlVVZjQ2VkdpYUxjS2dnMXk5X1J0dEpJek9LMGI1YXRtNldwTHFVY2RHakNubG1fdVNqbjB4QzBheDBIM2h4SUUxUFhHSEVwc2hhaTJPcE1FSUpRSlhPSV9pbUhmUGd4cDFGc1Z0ZGs?oc=5)
+
+---
+
+### [Stephanie McMahon Recalls Terrifying WWE Botch, Thea Hail Details Painful Alopecia Battle](https://news.google.com/rss/articles/CBMizgFBVV95cUxNM3Q2bThMblNyeG5kd0pxVnU3RHBXZ0xYVEdqOWpDNmtWV0NWRUh2QWZzYnEtMXBIOE9BNDBZbEcydHJXcy13UFRFOXYzcHlyemE2T3REX1RoYmVxeldwNTJ2ZTFTZDFKT3BQdFZTaGV3OWF5YlNVaGlSX3hxU01MVE01LWZQTDB4bHN4MWhWY1p3ekZBTDlrdVNVMl8tU2xPMnlEbUlqQndSSzdFSGFNOF95djdTLW5fR2FGR193SDN1bWpNSkk1MHAtYnpPdw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [eWrestlingNews.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxNM3Q2bThMblNyeG5kd0pxVnU3RHBXZ0xYVEdqOWpDNmtWV0NWRUh2QWZzYnEtMXBIOE9BNDBZbEcydHJXcy13UFRFOXYzcHlyemE2T3REX1RoYmVxeldwNTJ2ZTFTZDFKT3BQdFZTaGV3OWF5YlNVaGlSX3hxU01MVE01LWZQTDB4bHN4MWhWY1p3ekZBTDlrdVNVMl8tU2xPMnlEbUlqQndSSzdFSGFNOF95djdTLW5fR2FGR193SDN1bWpNSkk1MHAtYnpPdw?oc=5)
 
 ---
 
@@ -81,16 +111,6 @@ Source: [Wrestling Headlines](https://news.google.com/rss/articles/CBMivgFBVV95c
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [411Mania.](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWFRIWjFzSzkwOC1aYTFRRlFFemFzNzFrTWNUV0dvSldhcFpPVjFxd1B2Rmd5dEZZMG5LMWxFenZpc3VqbXpaOGFzaWRERjdDMmpYRU5kYVc1SzZfMHd1SVZNNEZpeGF1UE1tNkZQZGxnMkYtelY0WGl3d3huWnNYOW5TcG53SGpfcnA5cmtpbFV1dDNtLXFz?oc=5)
-
----
-
-### [Stephanie McMahon Recalls Terrifying WWE Botch, Thea Hail Details Painful Alopecia Battle - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZEdOazJOSWtDS3NKalRYalJrRGg0ZjNjRkJrOFpJbDVNd2d3OFIzcklaNmJubjl0RHFVdTJwSW90NmQzOVdickVlZFlvWS1ubHlwcWtqOC1rMFI3SGZJTjZLRW1kXzZSTDNVT28tUFlpNWRsVTkwU1dkVXVPQWZ1UlFTNm5KLVphOVpKcndjN0xFdFVQUWRsTXZrdjNsaGtNY2FxbjJOWWp6WnJqamF5V3BJOVMxTTBOVjhQU29PcHdGV1FMWUhKZk5mdmx5dXRmYWJyaHdOeFUwdk10WVUzRjNvWXpsVXoy?oc=5)
-
-2026-12-04 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZEdOazJOSWtDS3NKalRYalJrRGg0ZjNjRkJrOFpJbDVNd2d3OFIzcklaNmJubjl0RHFVdTJwSW90NmQzOVdickVlZFlvWS1ubHlwcWtqOC1rMFI3SGZJTjZLRW1kXzZSTDNVT28tUFlpNWRsVTkwU1dkVXVPQWZ1UlFTNm5KLVphOVpKcndjN0xFdFVQUWRsTXZrdjNsaGtNY2FxbjJOWWp6WnJqamF5V3BJOVMxTTBOVjhQU29PcHdGV1FMWUhKZk5mdmx5dXRmYWJyaHdOeFUwdk10WVUzRjNvWXpsVXoy?oc=5) · [eWrestlingNews.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxNM3Q2bThMblNyeG5kd0pxVnU3RHBXZ0xYVEdqOWpDNmtWV0NWRUh2QWZzYnEtMXBIOE9BNDBZbEcydHJXcy13UFRFOXYzcHlyemE2T3REX1RoYmVxeldwNTJ2ZTFTZDFKT3BQdFZTaGV3OWF5YlNVaGlSX3hxU01MVE01LWZQTDB4bHN4MWhWY1p3ekZBTDlrdVNVMl8tU2xPMnlEbUlqQndSSzdFSGFNOF95djdTLW5fR2FGR193SDN1bWpNSkk1MHAtYnpPdw?oc=5)
 
 ---
 
@@ -184,16 +204,6 @@ Source: [GoodRx](https://news.google.com/rss/articles/CBMioAFBVV95cUxNT2dyT2Q1b1
 
 ---
 
-### [Best red light therapy for hair loss (2026): Devices and what actually works](https://news.google.com/rss/articles/CBMifkFVX3lxTE9uRWY5M3hnNWVqWW0tRUtGOUpUb2h4S2FfRi11clpHQVRqaUZIeFRrUlpTTlBWU05pQlFGV2MwZUs1ZU9lY0lkSDk3V3p4YlNrdHh0dnB4ajdLMVEtNmY2WjFObzFCRUFYcnVZZGx6T1dWM0ZGOGFmakp6STZNUQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Wareable](https://news.google.com/rss/articles/CBMifkFVX3lxTE9uRWY5M3hnNWVqWW0tRUtGOUpUb2h4S2FfRi11clpHQVRqaUZIeFRrUlpTTlBWU05pQlFGV2MwZUs1ZU9lY0lkSDk3V3p4YlNrdHh0dnB4ajdLMVEtNmY2WjFObzFCRUFYcnVZZGx6T1dWM0ZGOGFmakp6STZNUQ?oc=5)
-
----
-
 ### [FDA Grants Orphan Drug Designation to Lisaftoclax for Myelodysplastic Syndrome](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQlNLWFVQd0g5T0JxekNRLWpnaW5fZTNRTjFXM3ZVUHNBdHo2cUU2WERuNDdzRUxNUFVpMmJWWkdLSE4wX2V2WkVVdjRRdk1pZGNSem1aNTVKMUlFbks4MDl5TkdaWFZ4WmVxd1A4RnpDM0xtN2owZ1UwbFpTNC1EQjIzUVAxNXhiTFZmcTdSWU1Lbnlfam44RDlDemUwOWlLVWFnTHRXT3VvRWM?oc=5)
 
 2026-12-01 <span class="news-indication-tag">myelodysplastic syndrome</span>
@@ -201,6 +211,16 @@ Source: [Wareable](https://news.google.com/rss/articles/CBMifkFVX3lxTE9uRWY5M3hn
 <span class="news-basis">Link: “myelodysplastic syndrome” → predicted indication “myelodysplastic syndrome” (L5)</span>
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQlNLWFVQd0g5T0JxekNRLWpnaW5fZTNRTjFXM3ZVUHNBdHo2cUU2WERuNDdzRUxNUFVpMmJWWkdLSE4wX2V2WkVVdjRRdk1pZGNSem1aNTVKMUlFbks4MDl5TkdaWFZ4WmVxd1A4RnpDM0xtN2owZ1UwbFpTNC1EQjIzUVAxNXhiTFZmcTdSWU1Lbnlfam44RDlDemUwOWlLVWFnTHRXT3VvRWM?oc=5)
+
+---
+
+### [Best red light therapy for hair loss (2026): Devices and what actually works](https://news.google.com/rss/articles/CBMifkFVX3lxTE9uRWY5M3hnNWVqWW0tRUtGOUpUb2h4S2FfRi11clpHQVRqaUZIeFRrUlpTTlBWU05pQlFGV2MwZUs1ZU9lY0lkSDk3V3p4YlNrdHh0dnB4ajdLMVEtNmY2WjFObzFCRUFYcnVZZGx6T1dWM0ZGOGFmakp6STZNUQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Wareable](https://news.google.com/rss/articles/CBMifkFVX3lxTE9uRWY5M3hnNWVqWW0tRUtGOUpUb2h4S2FfRi11clpHQVRqaUZIeFRrUlpTTlBWU05pQlFGV2MwZUs1ZU9lY0lkSDk3V3p4YlNrdHh0dnB4ajdLMVEtNmY2WjFObzFCRUFYcnVZZGx6T1dWM0ZGOGFmakp6STZNUQ?oc=5)
 
 ---
 

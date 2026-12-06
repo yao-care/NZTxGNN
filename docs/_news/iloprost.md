@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Iloprost?">
-<strong>Iloprost</strong> currently has <strong>5 news articles</strong>, with 4 predicted indications.
+<strong>Iloprost</strong> currently has <strong>6 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Iloprost with the latest hea
 <p><a href="{{ '/drugs/iloprost/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [A hidden and potentially curable cause of high blood pressure may affect millions - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9RRlJxazVNZkNRMnVfU3FZY2VmZURFVWVGaTFrY2tCWFlmVHE5QlBsOHZta1lKV01SY0FNbFhUR3ExbE1FS2dGMmdFcUVpX2VyWjhOc3ItX0tjeWdkS3BWazQ5bHBmU0h3M3hfeC13OA?oc=5)
+
+2026-12-05 <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9RRlJxazVNZkNRMnVfU3FZY2VmZURFVWVGaTFrY2tCWFlmVHE5QlBsOHZta1lKV01SY0FNbFhUR3ExbE1FS2dGMmdFcUVpX2VyWjhOc3ItX0tjeWdkS3BWazQ5bHBmU0h3M3hfeC13OA?oc=5)
+
+---
 
 ### [A hidden and potentially curable cause of high blood pressure may affect millions - Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1lWVJtZ20tYmc3VFhfa29PQ1p6V0hMeFFRMkJfU1RBdzRiTFROTWN2VFlVM2VmQ3lHaUp2OFN6Y3ozdjFqb0t5d3ctVEFHem0xNHVEazg5cElFMzRlZlo2dzIxT3laREZMR3dhU093?oc=5)
 

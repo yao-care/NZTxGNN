@@ -3,9 +3,9 @@ layout: default
 title: "rhinitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about rhinitis. 3 articles, 2 related drugs."
+description: "Health news about rhinitis. 4 articles, 2 related drugs."
 permalink: /news/rhinitis/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # rhinitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about rhinitis?">
-<strong>rhinitis</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
+<strong>rhinitis</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ This page brings together the latest health news about “rhinitis” and lists 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Allergic Rhinitis Linked to Sex-Specific Corneal and Pupil Differences in Children](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHVnSm9FUFdhNllIdEx0Z0E4YnlSZ0xFZ2NvZ2JpSU1ycGFkUTEtdDlJRXBxYkM1algxYkV5WW1feGtCV3dxOVNtUVlLRWRIZzNSWWxhYXVJNVQ0OFJOeXQzQV84bmh5UjVncmJVMEhDcGhCRzV1SlRnQ01qbGNMTkw3Q2JCRS0zaE53ZEVHbXN5ZnhnUG1LX0RSUTFPVmw4by1mWDJ5UWlGQTA?oc=5)
+
+2026-12-06
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHVnSm9FUFdhNllIdEx0Z0E4YnlSZ0xFZ2NvZ2JpSU1ycGFkUTEtdDlJRXBxYkM1algxYkV5WW1feGtCV3dxOVNtUVlLRWRIZzNSWWxhYXVJNVQ0OFJOeXQzQV84bmh5UjVncmJVMEhDcGhCRzV1SlRnQ01qbGNMTkw3Q2JCRS0zaE53ZEVHbXN5ZnhnUG1LX0RSUTFPVmw4by1mWDJ5UWlGQTA?oc=5)
+
+---
 
 ### [Managing Allergic Rhinitis Nasal Symptoms Amid Rising Flu Season Cases](https://news.google.com/rss/articles/CBMivwFBVV95cUxNWnRsUm8wcFNOeldmV3hwcFk2dDdKS21QSXRrY2dReTBhZ21LVTkyaUlSTVlBbWJTOGNKb0M2TnpNUXJJbmJiUHEtci12bElkcmhSbmEtLTRSTG1PRVpESmY1X2JmQS01NkZCcThKZ3BFQm1rYUpRRHdkQ0x1cG4zYkU5VFhCVFpBa0twaUtxblU0NVExbXZHU2xEZnB5Vy01WDFzeWduMlFURGFDWTI5aUtQUDBxRjE3X1hHNGNpQQ?oc=5)
 

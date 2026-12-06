@@ -3,7 +3,7 @@ layout: default
 title: "high blood pressure (hypertension) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about high blood pressure (hypertension). 5 articles, 4 related drugs."
+description: "Health news about high blood pressure (hypertension). 6 articles, 4 related drugs."
 permalink: /news/hypertension/
 last_modified_at: 2026-12-06
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about high blood pressure (hypertension)?">
-<strong>high blood pressure (hypertension)</strong> currently has <strong>5 news articles</strong> and 4 related drugs.
+<strong>high blood pressure (hypertension)</strong> currently has <strong>6 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “high blood pressure”
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [A hidden and potentially curable cause of high blood pressure may affect millions - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9RRlJxazVNZkNRMnVfU3FZY2VmZURFVWVGaTFrY2tCWFlmVHE5QlBsOHZta1lKV01SY0FNbFhUR3ExbE1FS2dGMmdFcUVpX2VyWjhOc3ItX0tjeWdkS3BWazQ5bHBmU0h3M3hfeC13OA?oc=5)
+
+2026-12-05
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9RRlJxazVNZkNRMnVfU3FZY2VmZURFVWVGaTFrY2tCWFlmVHE5QlBsOHZta1lKV01SY0FNbFhUR3ExbE1FS2dGMmdFcUVpX2VyWjhOc3ItX0tjeWdkS3BWazQ5bHBmU0h3M3hfeC13OA?oc=5)
+
+---
 
 ### [A hidden and potentially curable cause of high blood pressure may affect millions - Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1lWVJtZ20tYmc3VFhfa29PQ1p6V0hMeFFRMkJfU1RBdzRiTFROTWN2VFlVM2VmQ3lHaUp2OFN6Y3ozdjFqb0t5d3ctVEFHem0xNHVEazg5cElFMzRlZlo2dzIxT3laREZMR3dhU093?oc=5)
 

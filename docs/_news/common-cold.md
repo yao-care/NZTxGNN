@@ -3,9 +3,9 @@ layout: default
 title: "common cold News"
 parent: Health News
 nav_exclude: true
-description: "Health news about common cold. 5 articles, 2 related drugs."
+description: "Health news about common cold. 6 articles, 2 related drugs."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # common cold News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about common cold?">
-<strong>common cold</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<strong>common cold</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “common cold” and lis
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
 
 ### [Common Cold: Symptoms, Treatment, and Prevention - Mass General Brigham](https://news.google.com/rss/articles/CBMigAFBVV95cUxOVFZxOF9BZ1ZhNGJoS2IwUTViVURjWmdybW1JV3RQNEJKZVUxUVpQZ08xcThickFaTG0xc1pNU3NqdUJfWWFoT1psVXZCS3R6cEt6ZHlFODY2SFg5MWt4UURhQzRXTTVhWWx3V0cwdGR2MXJJRkVvSlFWSnBmR0VEOQ?oc=5)
 
@@ -70,6 +70,14 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE50RVV1W
 2026-12-03
 
 Source: [Castanet](https://news.google.com/rss/articles/CBMi6gFBVV95cUxONVRFQzU3bzBucVhsSDRRUkZycENidXN4SVRUak94cEFPcTlXVjZzZmVPamF6V195bGI4QzNSdkJieFdiSjlrM2YxakhTQUpWNnd3dkZTR2sxb3Z3NEotVjVHTXYzU2taYlNjdmRfdDZrcnk2QUxjNDU5aDh6XzJHd2xJeWk3SF9UV3JvNkstaXNmQWpTVkFJNnhSVDJpbTFOVWJZQUUxektXMHVOZkdwYjU0NDNKSVo3bTZuZURsSFMxTU1XMnNDeU5WaE16RE12VUJtdmRmQ3VjM00xZnlCdkF6NFlBU2Rycnc?oc=5)
+
+---
+
+### [Why a common cold can trigger an asthma flare: A single protein may fuel two kinds of inflammation - Science X](https://news.google.com/rss/articles/CBMijAFBVV95cUxQMm01eDVrRkRDYmNoR3dCVm1SVEpyUzY4OElsS25uZ19ZSDRCZ01lV3hlYWNBYUdKZEJVZi1qYWdWeUZiZFBHSjJmaEdrcFBsMUg5Qko0ZkR6MFQ4M3pObnNQaEZtcmVPcmlON3lmOEpVXzRNeWVoM25CVUFRaXNqRkxSNG9zd2NGb2EwQdIBjAFBVV95cUxQMm01eDVrRkRDYmNoR3dCVm1SVEpyUzY4OElsS25uZ19ZSDRCZ01lV3hlYWNBYUdKZEJVZi1qYWdWeUZiZFBHSjJmaEdrcFBsMUg5Qko0ZkR6MFQ4M3pObnNQaEZtcmVPcmlON3lmOEpVXzRNeWVoM25CVUFRaXNqRkxSNG9zd2NGb2EwQQ?oc=5)
+
+2026-11-29
+
+Source: [Science X](https://news.google.com/rss/articles/CBMijAFBVV95cUxQMm01eDVrRkRDYmNoR3dCVm1SVEpyUzY4OElsS25uZ19ZSDRCZ01lV3hlYWNBYUdKZEJVZi1qYWdWeUZiZFBHSjJmaEdrcFBsMUg5Qko0ZkR6MFQ4M3pObnNQaEZtcmVPcmlON3lmOEpVXzRNeWVoM25CVUFRaXNqRkxSNG9zd2NGb2EwQdIBjAFBVV95cUxQMm01eDVrRkRDYmNoR3dCVm1SVEpyUzY4OElsS25uZ19ZSDRCZ01lV3hlYWNBYUdKZEJVZi1qYWdWeUZiZFBHSjJmaEdrcFBsMUg5Qko0ZkR6MFQ4M3pObnNQaEZtcmVPcmlON3lmOEpVXzRNeWVoM25CVUFRaXNqRkxSNG9zd2NGb2EwQQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "asthma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about asthma. 3 articles, 1 related drugs."
+description: "Health news about asthma. 5 articles, 1 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # asthma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about asthma?">
-<strong>asthma</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>asthma</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “asthma” and lists th
 </ul>
 </div>
 
-## Related News (3)
+## Related News (5)
 
 ### [Specialists Taking Over as Medical Home for Kids With Asthma - MedPage Today](https://news.google.com/rss/articles/CBMiY0FVX3lxTFAzWVNMRm5CQWZGcWl5cUFHWGlpbWlwVjNtRnJiX0JiNDdRaVVsLVZIVk1CWnl3VEhGOG94eUFtVzNuMVhpWGpTNlI4VWZyZ1dQdHdJbFJyTllOdXV0RW8wWElNdw?oc=5)
 
@@ -53,6 +53,22 @@ Source: [ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBM
 2026-12-03
 
 Source: [Наша Ніва](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBVaExHZkphNElJa1VkYlhXR2hoVS1qcjZuUnpZcHV4dTVxcVIyXzVVcGJEYU5Qa1BuOV9rc1hvZkRwdGhFdVHSAUtBVV95cUxOSVZ1b2w3NVNxWjliTkNWem5wMTluZGJqb1Fad0hra2p4X0dicUwzMHpKMm5QMU5aWUl4Q2g0cnBGTlFLYVFBdF8yZHc?oc=5)
+
+---
+
+### [Scientists discover why colds can trigger severe asthma attacks - Kursiv Media](https://news.google.com/rss/articles/CBMisgFBVV95cUxQcDBzS0lNcE9sV2xfTGlBT2ViWUxSTk1mZXV3SWZoaDBfUElzMzVHTHFTc1Y4VEN5YmdDbWU3enV0d2xlRHRBTEVtYmRrczBRSno0LWFsOTRKOFc5ZzFYVXJzcWtxMUFSenhMQmhRMnItWGdfZHpJMkFlb0U1WHRna0hYWHhjUFpuc25hQTVsdkR1ZWFuUktLQTRWQVdyUjFROEQzVl9Yam1hc3lYZ29ZMjBB?oc=5)
+
+2026-11-30
+
+Source: [Kursiv Media](https://news.google.com/rss/articles/CBMisgFBVV95cUxQcDBzS0lNcE9sV2xfTGlBT2ViWUxSTk1mZXV3SWZoaDBfUElzMzVHTHFTc1Y4VEN5YmdDbWU3enV0d2xlRHRBTEVtYmRrczBRSno0LWFsOTRKOFc5ZzFYVXJzcWtxMUFSenhMQmhRMnItWGdfZHpJMkFlb0U1WHRna0hYWHhjUFpuc25hQTVsdkR1ZWFuUktLQTRWQVdyUjFROEQzVl9Yam1hc3lYZ29ZMjBB?oc=5)
+
+---
+
+### [Why a common cold can trigger an asthma flare: A single protein may fuel two kinds of inflammation - Science X](https://news.google.com/rss/articles/CBMijAFBVV95cUxQMm01eDVrRkRDYmNoR3dCVm1SVEpyUzY4OElsS25uZ19ZSDRCZ01lV3hlYWNBYUdKZEJVZi1qYWdWeUZiZFBHSjJmaEdrcFBsMUg5Qko0ZkR6MFQ4M3pObnNQaEZtcmVPcmlON3lmOEpVXzRNeWVoM25CVUFRaXNqRkxSNG9zd2NGb2EwQdIBjAFBVV95cUxQMm01eDVrRkRDYmNoR3dCVm1SVEpyUzY4OElsS25uZ19ZSDRCZ01lV3hlYWNBYUdKZEJVZi1qYWdWeUZiZFBHSjJmaEdrcFBsMUg5Qko0ZkR6MFQ4M3pObnNQaEZtcmVPcmlON3lmOEpVXzRNeWVoM25CVUFRaXNqRkxSNG9zd2NGb2EwQQ?oc=5)
+
+2026-11-29
+
+Source: [Science X](https://news.google.com/rss/articles/CBMijAFBVV95cUxQMm01eDVrRkRDYmNoR3dCVm1SVEpyUzY4OElsS25uZ19ZSDRCZ01lV3hlYWNBYUdKZEJVZi1qYWdWeUZiZFBHSjJmaEdrcFBsMUg5Qko0ZkR6MFQ4M3pObnNQaEZtcmVPcmlON3lmOEpVXzRNeWVoM25CVUFRaXNqRkxSNG9zd2NGb2EwQdIBjAFBVV95cUxQMm01eDVrRkRDYmNoR3dCVm1SVEpyUzY4OElsS25uZ19ZSDRCZ01lV3hlYWNBYUdKZEJVZi1qYWdWeUZiZFBHSjJmaEdrcFBsMUg5Qko0ZkR6MFQ4M3pObnNQaEZtcmVPcmlON3lmOEpVXzRNeWVoM25CVUFRaXNqRkxSNG9zd2NGb2EwQQ?oc=5)
 
 ---
 
