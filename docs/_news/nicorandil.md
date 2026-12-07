@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nicorandil. 6 predicted indications."
 permalink: /news/nicorandil/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Nicorandil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Nicorandil?">
-<strong>Nicorandil</strong> currently has <strong>22 news articles</strong>, with 6 predicted indications.
+<strong>Nicorandil</strong> currently has <strong>23 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 <p><a href="{{ '/drugs/nicorandil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (23)
+
+### [Are you making your hair loss worse? A dermatologist reveals 6 men's haircare mistakes to avoid](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWEg2MUZZbmZYRjhZUXNDS1JWdHpNNnRNUDJZUkE1amIzR1lNODY3UkdzLURud0xyaE5DTzV5bl9uZ05KbExZYmVHVDNLdnpvbGpVckl4dk1SUTlBTVdtZmFHLTc1eWdpSXc3TS03eHJwcHNvWUNXN3ZhSXZxSUkxQ1YxY2hjVUd5aXRMMEFFWnJsWlJ0T1ZKWDhNdVFGZmtSdGNOOWNGd3FQYldNRXBnY0h5R2t1U05TenlHNkx6Z0V2cGVmVW14QQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [mensfitness.co.uk](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWEg2MUZZbmZYRjhZUXNDS1JWdHpNNnRNUDJZUkE1amIzR1lNODY3UkdzLURud0xyaE5DTzV5bl9uZ05KbExZYmVHVDNLdnpvbGpVckl4dk1SUTlBTVdtZmFHLTc1eWdpSXc3TS03eHJwcHNvWUNXN3ZhSXZxSUkxQ1YxY2hjVUd5aXRMMEFFWnJsWlJ0T1ZKWDhNdVFGZmtSdGNOOWNGd3FQYldNRXBnY0h5R2t1U05TenlHNkx6Z0V2cGVmVW14QQ?oc=5)
+
+---
 
 ### [WWE Star Reveals How Bullying Affected Her While She Was Dealing With Alopecia And Hair Loss - NDTV Sports](https://news.google.com/rss/articles/CBMizAFBVV95cUxPeWIyb0RNaDU0TGpteFkwVENIdXpuMlY5Ri1hTTRfeW9LMi1kSWNiQ0NSbWY1cTM1VW1wWVVwMW9wT0R2MjJJdGd0QjRGdUo2X3hmT3dERUx3aU1aekZ6OE1wUUZLcURKTVA5S0VTb3B1OWNzbHRXODhDTmZ5bDBIUHJFU25ZeEhiV2NxSW1LZXp1UHQ0bkZlWHFfM1ZyUjljVUZQUkRkMGx2eWlMTUFVWm5BZ3JsMTBVdkI5b2x5dHNqVzhrTWp0TDc5YUU?oc=5)
 

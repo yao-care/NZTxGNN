@@ -3,9 +3,9 @@ layout: default
 title: "multiple myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about multiple myeloma (plasma cell myeloma). 8 articles, 1 related drugs."
+description: "Health news about multiple myeloma (plasma cell myeloma). 11 articles, 1 related drugs."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # multiple myeloma (plasma cell myeloma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about multiple myeloma (plasma cell myeloma)?">
-<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
+<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “multiple myeloma” an
 </ul>
 </div>
 
-## Related News (8)
+## Related News (11)
+
+### [Ankit kansagra: Exploring Ocular Comorbidities in Multiple Myeloma](https://news.google.com/rss/articles/CBMid0FVX3lxTE11V0NxUFRsc1A4Y09wZ0xfcVdobE95Ml85MnZzRkdoNEVFN2F6T2ppZ0VESjRVd2dZZWt6ODAzSi1OOFpkOGRQYlpEVkVnVG1MOHUtSWstSHBOWUdaYzJhSS0yZEtlT0FNN0V4VnVrVWtHRzc3WlVV?oc=5)
+
+2026-12-07
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMid0FVX3lxTE11V0NxUFRsc1A4Y09wZ0xfcVdobE95Ml85MnZzRkdoNEVFN2F6T2ppZ0VESjRVd2dZZWt6ODAzSi1OOFpkOGRQYlpEVkVnVG1MOHUtSWstSHBOWUdaYzJhSS0yZEtlT0FNN0V4VnVrVWtHRzc3WlVV?oc=5)
+
+---
+
+### [Simplified serum Raman test flags multiple myeloma with 96 percent accuracy](https://news.google.com/rss/articles/CBMiogFBVV95cUxQeDhQdnJkUkRjNXJpQUZoN1RHSlpEN1VhbDhHbmxXWTFjT09EVEEzR1FDZTdkeDlrSEZBUDJ5emlGNjdPcjBxT3RWMnJEeXNsUjlyRmoyU0h5eS0ycTlyZlI1dGY2Yl9TMGJ0VTBvY1hsbGVJSy0wY0RWbUl4ODNDN2tCVVk0cmNCeEdRdkxhRkllclV4UjF3Sk54bzZobm44VkE?oc=5)
+
+2026-12-06
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQeDhQdnJkUkRjNXJpQUZoN1RHSlpEN1VhbDhHbmxXWTFjT09EVEEzR1FDZTdkeDlrSEZBUDJ5emlGNjdPcjBxT3RWMnJEeXNsUjlyRmoyU0h5eS0ycTlyZlI1dGY2Yl9TMGJ0VTBvY1hsbGVJSy0wY0RWbUl4ODNDN2tCVVk0cmNCeEdRdkxhRkllclV4UjF3Sk54bzZobm44VkE?oc=5)
+
+---
 
 ### [Ankit Kansagra: Elranatamab After Prior BCMA Therapy Shows 46% Response Rate in Relapsed Multiple Myeloma](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2TThTc2h0LU4tZ0tzX2xMbjh0UlMzQWRjZkRjTDJ4dmctamR3aUhMb1BILXQ5Z1dHYXJiVUpZRGVYdkJxMU9nOW1KaUhTdVk1QXdVQWl0LW9OQnlaVXF3?oc=5)
 
@@ -45,6 +61,14 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2TThTc2h
 2026-12-06
 
 Source: [AJMC](https://news.google.com/rss/articles/CBMilgFBVV95cUxNclY4MVBLMjdlSVNoNzVkRHQyVFlYVXNJQ3FhSUJiQl92YlVTOGdzU2VyZF9xSmQ3UnZJSzRlaG9DandmczZpdjNuMG1LY1VwcVhfWUhYWktWbmNCNE5TSHo3NEdFZ0NYN3daa1h0V1dCWTg0b01Hc1NSdWNqRnlPQktySURxM2ZQQlMzRzd2eFd5WFJOd0E?oc=5)
+
+---
+
+### [Should We Still Transplant in Multiple Myeloma? Evaluating the Role of Autologous Stem Cell Transplant in the Era of Novel Immunotherapies - Pharmacy Times](https://news.google.com/rss/articles/CBMiggJBVV95cUxOZ3VwUng4NVVqTHp4aEhGRHRHOVlTWVA5VTEzYWFlZ2w3b25aVG9KcjhrazBUczh6ck1GZVRxalFPVnJqQ0ZvQ2JxTnVSX2hxVmVwZDJua3hFcTJHUm9TRWx4a0pNWjNzZU1GUmJsLVZDZVpYcVF6NnlLNzFDR0t1SkRyejlFT3NjZG9iSENjZVBSMTQ2dG00Q2R1bzRpZDdlVXlPc05VeThjd0JGV2w2RG1wWHk1d0JycXNiLU9qNzFOUHkzX1JHS1dsR25UYjBOWEhDbVBONV90SE8tWDVrNXdJUVpaeE9pdzRHV01PZno3VHpNTWp5aGxZeVhKVjBoNEE?oc=5)
+
+2026-12-06
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMiggJBVV95cUxOZ3VwUng4NVVqTHp4aEhGRHRHOVlTWVA5VTEzYWFlZ2w3b25aVG9KcjhrazBUczh6ck1GZVRxalFPVnJqQ0ZvQ2JxTnVSX2hxVmVwZDJua3hFcTJHUm9TRWx4a0pNWjNzZU1GUmJsLVZDZVpYcVF6NnlLNzFDR0t1SkRyejlFT3NjZG9iSENjZVBSMTQ2dG00Q2R1bzRpZDdlVXlPc05VeThjd0JGV2w2RG1wWHk1d0JycXNiLU9qNzFOUHkzX1JHS1dsR25UYjBOWEhDbVBONV90SE8tWDVrNXdJUVpaeE9pdzRHV01PZno3VHpNTWp5aGxZeVhKVjBoNEE?oc=5)
 
 ---
 

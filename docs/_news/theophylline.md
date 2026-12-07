@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>6 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>7 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,14 +31,24 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <li>nasal cavity disease</li>
 <li class="indication-matched">laryngotracheitis<span class="indication-tag">📰 croup</span></li>
 <li>tracheal disease</li>
-<li>pharyngitis</li>
+<li class="indication-matched">pharyngitis<span class="indication-tag">📰 pharyngitis</span></li>
 <li>acute laryngopharyngitis</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Severe Acute Disseminated Encephalomyelitis Temporally Associated With Group A Streptococcal Pharyngitis in a Young Adult: A Case Report](https://news.google.com/rss/articles/CBMihAJBVV95cUxPUlZ2czhOYWxzd25CTHZQMXZTa182cWU4eDdRLUEtM25zWWJPSUE1MnVTcl9pT3dES2ZGWHFrZzBSWklQU0RkaU8zNW1yOXNYVU5xMW40a1dyX0pkT1BpcVFiVjJ1dUNmTU52dE1vUE81dzl5RE9HamxUSUlBWGZTamZuRC0yU1M2NFM0Mm5nZGYySThWLXpxLTVfM1pkMDBndUtKTUFDWHlUcndEMlNhTVdsRTNCZTlxTEZLSUdvdU80ZFVZMGtnbXluNjJfWTBGR0NkRjg0TkVTZTR4YlFsc0xCdEZHa2RGQ0JXZ3E1Q0RyY2QzSmNhUFJmekhzcVA1VDdtYw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">pharyngitis</span>
+
+<span class="news-basis">Link: “pharyngitis” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMihAJBVV95cUxPUlZ2czhOYWxzd25CTHZQMXZTa182cWU4eDdRLUEtM25zWWJPSUE1MnVTcl9pT3dES2ZGWHFrZzBSWklQU0RkaU8zNW1yOXNYVU5xMW40a1dyX0pkT1BpcVFiVjJ1dUNmTU52dE1vUE81dzl5RE9HamxUSUlBWGZTamZuRC0yU1M2NFM0Mm5nZGYySThWLXpxLTVfM1pkMDBndUtKTUFDWHlUcndEMlNhTVdsRTNCZTlxTEZLSUdvdU80ZFVZMGtnbXluNjJfWTBGR0NkRjg0TkVTZTR4YlFsc0xCdEZHa2RGQ0JXZ3E1Q0RyY2QzSmNhUFJmekhzcVA1VDdtYw?oc=5)
+
+---
 
 ### [Specialists Taking Over as Medical Home for Kids With Asthma - MedPage Today](https://news.google.com/rss/articles/CBMiY0FVX3lxTFAzWVNMRm5CQWZGcWl5cUFHWGlpbWlwVjNtRnJiX0JiNDdRaVVsLVZIVk1CWnl3VEhGOG94eUFtVzNuMVhpWGpTNlI4VWZyZ1dQdHdJbFJyTllOdXV0RW8wWElNdw?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "migraines (migraine disorder) News"
+title: "migraine (migraine disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about migraines (migraine disorder). 16 articles, 15 related drugs."
+description: "Health news about migraine (migraine disorder). 20 articles, 15 related drugs."
 permalink: /news/migraine-disorder/
 last_modified_at: 2026-12-07
 ---
 
-# migraines (migraine disorder) News
+# migraine (migraine disorder) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about migraines (migraine disorder)?">
-<strong>migraines (migraine disorder)</strong> currently has <strong>16 news articles</strong> and 15 related drugs.
+<p class="key-answer" data-question="What news is there about migraine (migraine disorder)?">
+<strong>migraine (migraine disorder)</strong> currently has <strong>20 news articles</strong> and 15 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “migraines” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “migraine” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -42,7 +42,39 @@ This page brings together the latest health news about “migraines” and lists
 </ul>
 </div>
 
-## Related News (16)
+## Related News (20)
+
+### [Alicia Wolf Uses Cooking to Raise Migraine Awareness](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeWg1QVRsbERoQ01HT1hwMlBnZTBlNzZ2NEp2NnE2S2MwanRId0ItdjZNUVZZa2VpbExaQkNoOWZFZWtnMWJvZlFZTUdTWEdDSlU5WWIwOUlPZWlLNzZfSTdsay1tR2RIQXhDUUZHY05QWU1kX1NJMXByQmJaQXJKelltNWRnNGtv?oc=5)
+
+2026-12-06
+
+Source: [WebMD](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeWg1QVRsbERoQ01HT1hwMlBnZTBlNzZ2NEp2NnE2S2MwanRId0ItdjZNUVZZa2VpbExaQkNoOWZFZWtnMWJvZlFZTUdTWEdDSlU5WWIwOUlPZWlLNzZfSTdsay1tR2RIQXhDUUZHY05QWU1kX1NJMXByQmJaQXJKelltNWRnNGtv?oc=5)
+
+---
+
+### [Video: What Is Migraine? - MSD Manuals](https://news.google.com/rss/articles/CBMic0FVX3lxTE0wdXZ2eFg5X1BtY19NUVlmdWhaR2FQRUxOb1VDNDJ6Yy0tUXFDbDdBZ1BVUUp1eXBRcmxWWVpmQXU2RVgtRnplSFpCaWNod2Rocmw5YkVScUtta2JkOXZQV0JPWTdPb0tjWkVwU05ocnBIVXc?oc=5)
+
+2026-12-06
+
+Source: [MSD Manuals](https://news.google.com/rss/articles/CBMic0FVX3lxTE0wdXZ2eFg5X1BtY19NUVlmdWhaR2FQRUxOb1VDNDJ6Yy0tUXFDbDdBZ1BVUUp1eXBRcmxWWVpmQXU2RVgtRnplSFpCaWNod2Rocmw5YkVScUtta2JkOXZQV0JPWTdPb0tjWkVwU05ocnBIVXc?oc=5)
+
+---
+
+### [Botulinum Toxin A Outlasts Oral Preventives in Medicare Chronic Migraine Study](https://news.google.com/rss/articles/CBMipgFBVV95cUxNMkVWa1kxdmwzNGpBV3Z2Q281TGZGZ1NMdDhqb0Jpb0xxUzVMQU92VGMxRHFkQ2Y4NVE0SmVERnVfeWNXTnlFTjBzN2pQWXFNVmxlZTFSRk1MVlpYU0pFZjJLcU8tY2pqTnVCQUQxYTRhaXZaUElmeFJHUTA3SGhrdnhxLVprU0tEdnE2Y2NqOXFKRnk3Qi1LTnd1SUJxX0E5VnkyNnZ3?oc=5)
+
+2026-12-06
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxNMkVWa1kxdmwzNGpBV3Z2Q281TGZGZ1NMdDhqb0Jpb0xxUzVMQU92VGMxRHFkQ2Y4NVE0SmVERnVfeWNXTnlFTjBzN2pQWXFNVmxlZTFSRk1MVlpYU0pFZjJLcU8tY2pqTnVCQUQxYTRhaXZaUElmeFJHUTA3SGhrdnhxLVprU0tEdnE2Y2NqOXFKRnk3Qi1LTnd1SUJxX0E5VnkyNnZ3?oc=5)
+
+---
+
+### [Finding Balance Between Your Social Life and Self-Care With Migraine](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOVVTbF9wS2NLckZiaS1DLVhCdENOQklDTFk2SHB5QjBQWnVqak1OTDRyQjdpdElVcWlrU3NoRE42aE1MVFpFNnc5eGlEQ3hrWWpYZDBBNlVla3VHR25iazNPUVVKeEJ3OGVuT1NSeGNXanJLaEZ5UW5ySTRYemRYOWtyVGdIa2lMUThJ?oc=5)
+
+2026-12-06
+
+Source: [WebMD](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOVVTbF9wS2NLckZiaS1DLVhCdENOQklDTFk2SHB5QjBQWnVqak1OTDRyQjdpdElVcWlrU3NoRE42aE1MVFpFNnc5eGlEQ3hrWWpYZDBBNlVla3VHR25iazNPUVVKeEJ3OGVuT1NSeGNXanJLaEZ5UW5ySTRYemRYOWtyVGdIa2lMUThJ?oc=5)
+
+---
 
 ### [Not all puzzle games have to be mind-bending migraines, some can just be straightforward fun like Woodo - PC Gamer](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbzM1SmRNU3VSTklPWXMzeGJQNk1xamxaTFM2X1BrVmxZNGdkUGNxWGctZE56OUxkZEhxd1FUN1phUHBGNEtKV3hlNU5zREdla21tLUxmZm10TjZFWE9UWUk2TVR0TjBYeHRwZmFGbzR5eEF0cjFtenBxb0NxakI4ZzFGdHNLR0tQSFFJeGdodVpDYUZvN0thdElxQVNzdHJnSjBsQThTelQwd1k5UUVhdHFEU015VmZ4amhJOVJMdmFHdUxKZW9yS2Y1NlNnQXU2alFvR1ZIdw?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "lyme disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lyme disease. 2 articles, 1 related drugs."
+description: "Health news about lyme disease. 6 articles, 1 related drugs."
 permalink: /news/lyme-disease/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-07
 ---
 
 # lyme disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about lyme disease?">
-<strong>lyme disease</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<strong>lyme disease</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ This page brings together the latest health news about “lyme disease” and li
 </ul>
 </div>
 
-## Related News (2)
+## Related News (6)
+
+### [Suffolk Closeup: Lyme Disease Update - The South Shore Press](https://news.google.com/rss/articles/CBMiigFBVV95cUxPTk85T2w0OXNZUWJBbzNQajNFMDlleTVLNFA2cmpCUXRpN0laVUJCY3Z0QlNLYmQ4T2pENEFRWGtFanlPMjM0allZaE9SQ043dE9Pdi1NbjE5Y2RZVjdlWnBORUp4UHlHNUZrM0lYZEltSDhGZUl6S3MyU0g3WHRqUkdLOV8wU3llQXc?oc=5)
+
+2026-12-06
+
+Source: [The South Shore Press](https://news.google.com/rss/articles/CBMiigFBVV95cUxPTk85T2w0OXNZUWJBbzNQajNFMDlleTVLNFA2cmpCUXRpN0laVUJCY3Z0QlNLYmQ4T2pENEFRWGtFanlPMjM0allZaE9SQ043dE9Pdi1NbjE5Y2RZVjdlWnBORUp4UHlHNUZrM0lYZEltSDhGZUl6S3MyU0g3WHRqUkdLOV8wU3llQXc?oc=5)
+
+---
+
+### [Zoetis Announces USDA Conditional Approval of First and Only Lyme Disease Vaccine for Horses](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLTYtM1RJNHJiUXBnU2tGbTNRUFRZY21PdzhsdjNZYnFNNVNnbUw3Q3F1clFYWDIyQ2x0R2pmNjRkNl9EVDlPMFhBN3B6RE5UT2lHZ2JIdXlyb05STjkxeno0TmpXSGxFTjhDZmpOVXN3VXRtVEd0aU5VR0ZqM3c0aUNxN1NxVjFqWmtxQ2Z3SlpNRVdSb3VHcW9lT01OSmFMWUFJZzVrbkIzWFFzazNIeW9BbnFwSzJOX2E2Vkt3N2VWWEE?oc=5)
+
+2026-12-06
+
+Source: [EquiManagement](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLTYtM1RJNHJiUXBnU2tGbTNRUFRZY21PdzhsdjNZYnFNNVNnbUw3Q3F1clFYWDIyQ2x0R2pmNjRkNl9EVDlPMFhBN3B6RE5UT2lHZ2JIdXlyb05STjkxeno0TmpXSGxFTjhDZmpOVXN3VXRtVEd0aU5VR0ZqM3c0aUNxN1NxVjFqWmtxQ2Z3SlpNRVdSb3VHcW9lT01OSmFMWUFJZzVrbkIzWFFzazNIeW9BbnFwSzJOX2E2Vkt3N2VWWEE?oc=5)
+
+---
+
+### [402 Lyme disease cases likely acquired in Estrie through Nov. 28 - The Pulse of the Eastern Townships](https://news.google.com/rss/articles/CBMifkFVX3lxTE9yVFlGX08tQlZFWm9ManRnWHRZckZra09VS0tvbGxMNzBkcTY4Tndzakg2bEg5WVRsNG1Db0JGR003dlBlZGp3LUVUblhCS1JyQTEwb1dtaERaa093S1hpOV91WHRVUXlBOUd3MHg0NEtWV29lWVlrM0ExSW05QQ?oc=5)
+
+2026-12-05
+
+Source: [The Pulse of the Eastern Townships](https://news.google.com/rss/articles/CBMifkFVX3lxTE9yVFlGX08tQlZFWm9ManRnWHRZckZra09VS0tvbGxMNzBkcTY4Tndzakg2bEg5WVRsNG1Db0JGR003dlBlZGp3LUVUblhCS1JyQTEwb1dtaERaa093S1hpOV91WHRVUXlBOUd3MHg0NEtWV29lWVlrM0ExSW05QQ?oc=5)
+
+---
+
+### [Maine reports over 4,300 Lyme disease cases this year - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxPR29nWG5xU3RuN29TUDVrSnRsZU5fLUpWZzIxMHZ4eTRNOEx2VWxIWHhlXzNPcERMcTZYVnRpUVlRSF9tZWZjRmNaNkVYbG5aRloySjBxdDhoRnlHcENjY1FLTkpVMFhERTI3cUQ1a2FqY3dUYWN3VEREMllqckRrbkV1UjV4eXJmMFRmYUcwQ24xSDhKODA1M25ZWVRQLU5tOWNpbUstU2NvaUtjWkZxWjg0YVNsdTVWREE?oc=5)
+
+2026-12-05
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxPR29nWG5xU3RuN29TUDVrSnRsZU5fLUpWZzIxMHZ4eTRNOEx2VWxIWHhlXzNPcERMcTZYVnRpUVlRSF9tZWZjRmNaNkVYbG5aRloySjBxdDhoRnlHcENjY1FLTkpVMFhERTI3cUQ1a2FqY3dUYWN3VEREMllqckRrbkV1UjV4eXJmMFRmYUcwQ24xSDhKODA1M25ZWVRQLU5tOWNpbUstU2NvaUtjWkZxWjg0YVNsdTVWREE?oc=5)
+
+---
 
 ### [PODCAST: Bartonella and Lyme disease — new research on brain symptoms, testing, and treatment](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTVoyVVNqcE1SbVVrZENJN3pPS0dSTHVaRHN0ZTNjTWxFckJWQlBaODBDSU5yVVcyaHZYU2Z3MEoyOWtNaVBCWVRqdkplMlBGTDlkX00xcVVyaEJZV2ZjU3NBMG9SbG9xXzFxNnloMHBpV1B5TmFtbEw2ZnFySFEwQ3c4WWpwd016RjI5NjZveDd2cjZnWTdtbDNXMERicDgxaHpndFpNRzdLaTQ0RTdvMl9ldTZKSHpS?oc=5)
 

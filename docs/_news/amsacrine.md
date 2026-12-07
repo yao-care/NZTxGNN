@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amsacrine. 5 predicted indications."
 permalink: /news/amsacrine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Amsacrine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Amsacrine?">
-<strong>Amsacrine</strong> currently has <strong>10 news articles</strong>, with 5 predicted indications.
+<strong>Amsacrine</strong> currently has <strong>13 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ This page combines the AI-predicted indications for Amsacrine with the latest he
 <p><a href="{{ '/drugs/amsacrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (13)
+
+### [Ankit kansagra: Exploring Ocular Comorbidities in Multiple Myeloma](https://news.google.com/rss/articles/CBMid0FVX3lxTE11V0NxUFRsc1A4Y09wZ0xfcVdobE95Ml85MnZzRkdoNEVFN2F6T2ppZ0VESjRVd2dZZWt6ODAzSi1OOFpkOGRQYlpEVkVnVG1MOHUtSWstSHBOWUdaYzJhSS0yZEtlT0FNN0V4VnVrVWtHRzc3WlVV?oc=5)
+
+2026-12-07 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMid0FVX3lxTE11V0NxUFRsc1A4Y09wZ0xfcVdobE95Ml85MnZzRkdoNEVFN2F6T2ppZ0VESjRVd2dZZWt6ODAzSi1OOFpkOGRQYlpEVkVnVG1MOHUtSWstSHBOWUdaYzJhSS0yZEtlT0FNN0V4VnVrVWtHRzc3WlVV?oc=5)
+
+---
+
+### [Simplified serum Raman test flags multiple myeloma with 96 percent accuracy](https://news.google.com/rss/articles/CBMiogFBVV95cUxQeDhQdnJkUkRjNXJpQUZoN1RHSlpEN1VhbDhHbmxXWTFjT09EVEEzR1FDZTdkeDlrSEZBUDJ5emlGNjdPcjBxT3RWMnJEeXNsUjlyRmoyU0h5eS0ycTlyZlI1dGY2Yl9TMGJ0VTBvY1hsbGVJSy0wY0RWbUl4ODNDN2tCVVk0cmNCeEdRdkxhRkllclV4UjF3Sk54bzZobm44VkE?oc=5)
+
+2026-12-06 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQeDhQdnJkUkRjNXJpQUZoN1RHSlpEN1VhbDhHbmxXWTFjT09EVEEzR1FDZTdkeDlrSEZBUDJ5emlGNjdPcjBxT3RWMnJEeXNsUjlyRmoyU0h5eS0ycTlyZlI1dGY2Yl9TMGJ0VTBvY1hsbGVJSy0wY0RWbUl4ODNDN2tCVVk0cmNCeEdRdkxhRkllclV4UjF3Sk54bzZobm44VkE?oc=5)
+
+---
 
 ### [Ankit Kansagra: Elranatamab After Prior BCMA Therapy Shows 46% Response Rate in Relapsed Multiple Myeloma](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2TThTc2h0LU4tZ0tzX2xMbjh0UlMzQWRjZkRjTDJ4dmctamR3aUhMb1BILXQ5Z1dHYXJiVUpZRGVYdkJxMU9nOW1KaUhTdVk1QXdVQWl0LW9OQnlaVXF3?oc=5)
 
@@ -56,6 +76,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2TThTc2h
 <span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
 
 Source: [AJMC](https://news.google.com/rss/articles/CBMilgFBVV95cUxNclY4MVBLMjdlSVNoNzVkRHQyVFlYVXNJQ3FhSUJiQl92YlVTOGdzU2VyZF9xSmQ3UnZJSzRlaG9DandmczZpdjNuMG1LY1VwcVhfWUhYWktWbmNCNE5TSHo3NEdFZ0NYN3daa1h0V1dCWTg0b01Hc1NSdWNqRnlPQktySURxM2ZQQlMzRzd2eFd5WFJOd0E?oc=5)
+
+---
+
+### [Should We Still Transplant in Multiple Myeloma? Evaluating the Role of Autologous Stem Cell Transplant in the Era of Novel Immunotherapies - Pharmacy Times](https://news.google.com/rss/articles/CBMiggJBVV95cUxOZ3VwUng4NVVqTHp4aEhGRHRHOVlTWVA5VTEzYWFlZ2w3b25aVG9KcjhrazBUczh6ck1GZVRxalFPVnJqQ0ZvQ2JxTnVSX2hxVmVwZDJua3hFcTJHUm9TRWx4a0pNWjNzZU1GUmJsLVZDZVpYcVF6NnlLNzFDR0t1SkRyejlFT3NjZG9iSENjZVBSMTQ2dG00Q2R1bzRpZDdlVXlPc05VeThjd0JGV2w2RG1wWHk1d0JycXNiLU9qNzFOUHkzX1JHS1dsR25UYjBOWEhDbVBONV90SE8tWDVrNXdJUVpaeE9pdzRHV01PZno3VHpNTWp5aGxZeVhKVjBoNEE?oc=5)
+
+2026-12-06 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMiggJBVV95cUxOZ3VwUng4NVVqTHp4aEhGRHRHOVlTWVA5VTEzYWFlZ2w3b25aVG9KcjhrazBUczh6ck1GZVRxalFPVnJqQ0ZvQ2JxTnVSX2hxVmVwZDJua3hFcTJHUm9TRWx4a0pNWjNzZU1GUmJsLVZDZVpYcVF6NnlLNzFDR0t1SkRyejlFT3NjZG9iSENjZVBSMTQ2dG00Q2R1bzRpZDdlVXlPc05VeThjd0JGV2w2RG1wWHk1d0JycXNiLU9qNzFOUHkzX1JHS1dsR25UYjBOWEhDbVBONV90SE8tWDVrNXdJUVpaeE9pdzRHV01PZno3VHpNTWp5aGxZeVhKVjBoNEE?oc=5)
 
 ---
 

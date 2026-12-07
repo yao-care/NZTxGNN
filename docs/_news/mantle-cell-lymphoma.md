@@ -3,9 +3,9 @@ layout: default
 title: "mantle cell lymphoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mantle cell lymphoma. 2 articles, 2 related drugs."
+description: "Health news about mantle cell lymphoma. 3 articles, 2 related drugs."
 permalink: /news/mantle-cell-lymphoma/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-07
 ---
 
 # mantle cell lymphoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about mantle cell lymphoma?">
-<strong>mantle cell lymphoma</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+<strong>mantle cell lymphoma</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about â€œmantle cell lymphomaâ€
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Mantle Cell Lymphoma Presenting With Diffuse Cutaneous and Breast Involvement: A Case Report](https://news.google.com/rss/articles/CBMiygFBVV95cUxPUGRYUlBDemNzZ29aRDREUFpyMnNGTllGeEZEeVJHS3hyd19JR056SmFzSThUUm93QzN5UU9xUnF4dEJVS3lvRmFGSnVENzRhZHBoQzJ3R3B4UFBTV044MW14OTJjUHdrdXJudnZXdzRKaDFtaU51MHRRRm1BblY0R1JhVTVLSk5RSlZIWl84dVJPVVpOUWR0cWdCTG1GQWtJVjNOeHQ1MUZiWEkzOVU4bENwQnV2S1NjWnk1ZTV1VnVDLWNDS0E5NnNR?oc=5)
+
+2026-12-06
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiygFBVV95cUxPUGRYUlBDemNzZ29aRDREUFpyMnNGTllGeEZEeVJHS3hyd19JR056SmFzSThUUm93QzN5UU9xUnF4dEJVS3lvRmFGSnVENzRhZHBoQzJ3R3B4UFBTV044MW14OTJjUHdrdXJudnZXdzRKaDFtaU51MHRRRm1BblY0R1JhVTVLSk5RSlZIWl84dVJPVVpOUWR0cWdCTG1GQWtJVjNOeHQ1MUZiWEkzOVU4bENwQnV2S1NjWnk1ZTV1VnVDLWNDS0E5NnNR?oc=5)
+
+---
 
 ### [Imugene (ASX:IMU) Records New Complete Response in Mantle Cell Lymphoma Ahead of ASH 2026 Poster Presentation](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeVc2MXVnNzAtVk00VDFFRE51VnBnRDZCeTFucFRfdnNpa2ZiT19rZ0FDSzJfbThWSjNhWFJTZ2FCOFctRzF0cE9OWEdYY2hCWDVxSV9lR2Z5N2NRWEt5cU1OMmJNSFlPVE5QdDFYb2Fqa3picy1yLXdVeTlWNXg1N3VWX0FidFZEZW52RlpwVV9fNDdGdU13UE8waVh0Z0p0VFVIS0dZWnIzQW93U1l0WjYxekk3aXROVmdEdloxMVppdjBBYVBxLVBHaUV5SXdPcHIwWl9iSnIxOGZ6bmc?oc=5)
 
