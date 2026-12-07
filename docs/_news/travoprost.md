@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Travoprost?">
-<strong>Travoprost</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
+<strong>Travoprost</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
 
 ### [A hidden and potentially curable cause of high blood pressure may affect millions - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9RRlJxazVNZkNRMnVfU3FZY2VmZURFVWVGaTFrY2tCWFlmVHE5QlBsOHZta1lKV01SY0FNbFhUR3ExbE1FS2dGMmdFcUVpX2VyWjhOc3ItX0tjeWdkS3BWazQ5bHBmU0h3M3hfeC13OA?oc=5)
 
@@ -131,6 +131,16 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUz
 <span class="news-basis">Link: “vascular disease” → predicted indication “vascular disease” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ0ZHUElEOXgzaUE1RU5id3cwMjRSNzBES29ycUVKdml2QldjdHVxZDBscm5GeXBhVHo0NnZqQnJ1dVZoQjFwY0pMNmF6cjVoSFluZHljeVFkSk10RlpyZUtkTlJlS1BqLXp4clJteDNlYWJqc0k5NzVLYlV2YU0tcEVqTWhjQ3NqeVFTSm83dWtyTnFZNjRtcnpaSExmUWNzbDhkWjZ3?oc=5)
+
+---
+
+### [Cigarette Smoke Partially Mediates Harmful Substance Link to COPD and Hypertension](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOTFnXzlTZTBNTzBkMUhiMm9Gc0V4XzZ2TFJFZHlpZXM0cXhNN3VCTHNOeTh4cEpkQWNBODBhUU5yWmlaMTQzV2Vkb2g0TWg2QVQ1Tzlpc21FZUdUTXgzb3pTR3VoelEwSzVoSjBHVFNiQUViQW9ONzJaSWI5bmdBNUp0cUYyb3hRTnktTFA5My15cmJsMUJtc0s1NlJVVmoyeDFKV1c1ckdtSEU?oc=5)
+
+2026-12-02 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOTFnXzlTZTBNTzBkMUhiMm9Gc0V4XzZ2TFJFZHlpZXM0cXhNN3VCTHNOeTh4cEpkQWNBODBhUU5yWmlaMTQzV2Vkb2g0TWg2QVQ1Tzlpc21FZUdUTXgzb3pTR3VoelEwSzVoSjBHVFNiQUViQW9ONzJaSWI5bmdBNUp0cUYyb3hRTnktTFA5My15cmJsMUJtc0s1NlJVVmoyeDFKV1c1ckdtSEU?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Epinephrine?">
-<strong>Epinephrine</strong> currently has <strong>3 news articles</strong>, with 3 predicted indications.
+<strong>Epinephrine</strong> currently has <strong>6 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Epinephrine with the latest 
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (6)
 
 ### [Metoprolol may Not Reduce Exacerbation Risk in COPD patients Without Established CVD: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOU09BaExaUWRWOEZhNE9pRERiMWhqbUhpaGR2TVRzS2ZOU25waVFpakRNV2VodEJ4MmNRZ3pMSDlZaWhlallJeHBmcS02aEFqdkEtUjJMYnJYLTVhUTYtcmN2aFJHTDRRUGs0RlVDMjFCVVQ1Q0ZmWnJkeXlFc2xsRGtydjJpOXZaRkltY1c2UHlaLWh1TXlFQldWUXlHLXhqMHBKSEU0anFGSWhtS1NuNktReGZnZjczTHBMeXlSaXdkSG1vQU4wTnNGNVZxV0pZbG5IeXFfYjQ4QdIB3wFBVV95cUxPWHV1S3p2OHlTYi1ic3F1enU4SVBYRHBTODhGczJIZFc1NzJJV05ZM2wzQXZCNElMeEZLZzF5LTMxZHdJaWlZd2J4RE9qT01mNkNKQzhqNUtuVmhLOThRNDBJdVp4T0c2WTJ1dU9XQUVHbHQzNENKTDhHMENqVnROVW5iR0xyU3FUbHROaVp4STlHTTJkbEpKTEV2RVdSTUlCU1J4NWxqODFFelYzbEdnT2RuZGt4Rk1JTXVjLTBnS2QzWHp1QjVaeWpONUVOM25FdGtRTVpCTlAxZFhwemRB?oc=5)
 
@@ -64,6 +64,36 @@ Source: [ERS - European Respiratory Society](https://news.google.com/rss/article
 <span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE90QWt5am9OQlRTSEs1UXBERFRlTnhKSzBILWZDd21CTjR6RWFGaUFrdG5RVE45TDZ1Z0NsT3IwYS0zeVh1NVh4bTlieVBfakdSRFZyWlVVSmlocS1DTVdEaW55UGhLUFFqc2Y3UDlsNXZaYmlJblhBREhvTWRfZEE?oc=5)
+
+---
+
+### [Study explains how air pollution can trigger COPD airway inflammation - COPD News Today](https://news.google.com/rss/articles/CBMikwFBVV95cUxNTXRxVUY1TTF2U09zMzUwbFdrVjFDVnd5a21xRGRJVUx0MmRTbTVkQzk1T0xmRURIbWx6bkZJWmdEa3JXN0VSaGRsTUc2dENOOGRIUG5WSzktdWJyTUltWUVtQVk2bGY3NVE4TEpzYnpIT1VPYTNnU0gwTzh5ZHNndFNKNFIwZXJCZllhY1haaHpTYkk?oc=5)
+
+2026-12-02 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
+
+Source: [COPD News Today](https://news.google.com/rss/articles/CBMikwFBVV95cUxNTXRxVUY1TTF2U09zMzUwbFdrVjFDVnd5a21xRGRJVUx0MmRTbTVkQzk1T0xmRURIbWx6bkZJWmdEa3JXN0VSaGRsTUc2dENOOGRIUG5WSzktdWJyTUltWUVtQVk2bGY3NVE4TEpzYnpIT1VPYTNnU0gwTzh5ZHNndFNKNFIwZXJCZllhY1haaHpTYkk?oc=5)
+
+---
+
+### [New Multidimensional COPD Criteria May Identify Patients at Increased Mortality Risk: JAMA - Medical Dialogues](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb0VuNUVCcjB0TG5kbGFlYlRnUElmaWtleUxxTk5JQ3VnR21lZVpyODV3d2R3SzZtNDRST1BKMlRXa3BhMndya09kU0tBY3J5NjZvczZ3SENmR3RLZ1Q4LVpRbHprMmZTMEpPM2RjQXREV3B5WHdKS0tHUVBxNFNZQWgta3UzZ0RtN2F2UXRtQmZ6UzY5d1ctd0taTFkwY21WdVpqUVJzY2o4NWtkNU5ZLUwyZzJyb01BMVVSMWhpV0Y2bVpVWGJWZVg1S05FcHh2ZjltYVJua3HSAd4BQVVfeXFMT09KdXBZMmM4a1NjNVozeUdSZDNnX282bE01eEx2RXhmZ0dLTkdPaWRzREtodnFWeHFodXdZa2Zkd05kdV9mZEdCZmxJNE5Eam9wV3c4YWZkR3ppTVZYMEFlRFA2SlMzUEJOOVBmeUl4Y3JXYWdsS1VIVVQzNzgwSmVPN2g4WnRWclhBd3pQbmluelBEOGtuWXRPY0x3WDBPREJaOW9YaEpFSTF4VWY2VDZFVU01XzZ3NVJEUkFjdGxoZmdyN2ZmR241WHctb0pnaXAtTWZnaEl3R3hLY3d3?oc=5)
+
+2026-12-02 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb0VuNUVCcjB0TG5kbGFlYlRnUElmaWtleUxxTk5JQ3VnR21lZVpyODV3d2R3SzZtNDRST1BKMlRXa3BhMndya09kU0tBY3J5NjZvczZ3SENmR3RLZ1Q4LVpRbHprMmZTMEpPM2RjQXREV3B5WHdKS0tHUVBxNFNZQWgta3UzZ0RtN2F2UXRtQmZ6UzY5d1ctd0taTFkwY21WdVpqUVJzY2o4NWtkNU5ZLUwyZzJyb01BMVVSMWhpV0Y2bVpVWGJWZVg1S05FcHh2ZjltYVJua3HSAd4BQVVfeXFMT09KdXBZMmM4a1NjNVozeUdSZDNnX282bE01eEx2RXhmZ0dLTkdPaWRzREtodnFWeHFodXdZa2Zkd05kdV9mZEdCZmxJNE5Eam9wV3c4YWZkR3ppTVZYMEFlRFA2SlMzUEJOOVBmeUl4Y3JXYWdsS1VIVVQzNzgwSmVPN2g4WnRWclhBd3pQbmluelBEOGtuWXRPY0x3WDBPREJaOW9YaEpFSTF4VWY2VDZFVU01XzZ3NVJEUkFjdGxoZmdyN2ZmR241WHctb0pnaXAtTWZnaEl3R3hLY3d3?oc=5)
+
+---
+
+### [Cigarette Smoke Partially Mediates Harmful Substance Link to COPD and Hypertension](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOTFnXzlTZTBNTzBkMUhiMm9Gc0V4XzZ2TFJFZHlpZXM0cXhNN3VCTHNOeTh4cEpkQWNBODBhUU5yWmlaMTQzV2Vkb2g0TWg2QVQ1Tzlpc21FZUdUTXgzb3pTR3VoelEwSzVoSjBHVFNiQUViQW9ONzJaSWI5bmdBNUp0cUYyb3hRTnktTFA5My15cmJsMUJtc0s1NlJVVmoyeDFKV1c1ckdtSEU?oc=5)
+
+2026-12-02 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOTFnXzlTZTBNTzBkMUhiMm9Gc0V4XzZ2TFJFZHlpZXM0cXhNN3VCTHNOeTh4cEpkQWNBODBhUU5yWmlaMTQzV2Vkb2g0TWg2QVQ1Tzlpc21FZUdUTXgzb3pTR3VoelEwSzVoSjBHVFNiQUViQW9ONzJaSWI5bmdBNUp0cUYyb3hRTnktTFA5My15cmJsMUJtc0s1NlJVVmoyeDFKV1c1ckdtSEU?oc=5)
 
 ---
 

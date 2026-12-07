@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Metoprolol?">
-<strong>Metoprolol</strong> currently has <strong>8 news articles</strong>, with 6 predicted indications.
+<strong>Metoprolol</strong> currently has <strong>9 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Metoprolol with the latest h
 <p><a href="{{ '/drugs/metoprolol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
 
 ### [Metoprolol may Not Reduce Exacerbation Risk in COPD patients Without Established CVD: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOU09BaExaUWRWOEZhNE9pRERiMWhqbUhpaGR2TVRzS2ZOU25waVFpakRNV2VodEJ4MmNRZ3pMSDlZaWhlallJeHBmcS02aEFqdkEtUjJMYnJYLTVhUTYtcmN2aFJHTDRRUGs0RlVDMjFCVVQ1Q0ZmWnJkeXlFc2xsRGtydjJpOXZaRkltY1c2UHlaLWh1TXlFQldWUXlHLXhqMHBKSEU0anFGSWhtS1NuNktReGZnZjczTHBMeXlSaXdkSG1vQU4wTnNGNVZxV0pZbG5IeXFfYjQ4QdIB3wFBVV95cUxPWHV1S3p2OHlTYi1ic3F1enU4SVBYRHBTODhGczJIZFc1NzJJV05ZM2wzQXZCNElMeEZLZzF5LTMxZHdJaWlZd2J4RE9qT01mNkNKQzhqNUtuVmhLOThRNDBJdVp4T0c2WTJ1dU9XQUVHbHQzNENKTDhHMENqVnROVW5iR0xyU3FUbHROaVp4STlHTTJkbEpKTEV2RVdSTUlCU1J4NWxqODFFelYzbEdnT2RuZGt4Rk1JTXVjLTBnS2QzWHp1QjVaeWpONUVOM25FdGtRTVpCTlAxZFhwemRB?oc=5)
 
@@ -117,6 +117,16 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUz
 <span class="news-basis">Link: “trichotillomania” → predicted indication “trichotillomania” (L5)</span>
 
 Source: [Tech Times](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU01kTGZuZ1lzUWN6Ukk0dUdFRnhMOWEzTnh5Um9hMjlxWFA0dEZlZk9MdXQ1RWxfUjZYX2YwR2xpS2N5dVdBLWZPWjRTY0J3VGl3MUxFWG5xdU1EOG54dU1OdV9xZDJCVmtxREFMTnFzMGhfZ1dFY0QzV1lPMHFWbGtlSVhpdDY0SGNrTkhJY0RNRGktYXVES3JjRUFyT3NGMnkzRE1IcVF1OXJKdFZKWEhibTNacXJOMU1GQ2VqUVAyTmtrY0k5blVXV2Zhem05UVRkMU13?oc=5)
+
+---
+
+### [Cigarette Smoke Partially Mediates Harmful Substance Link to COPD and Hypertension](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOTFnXzlTZTBNTzBkMUhiMm9Gc0V4XzZ2TFJFZHlpZXM0cXhNN3VCTHNOeTh4cEpkQWNBODBhUU5yWmlaMTQzV2Vkb2g0TWg2QVQ1Tzlpc21FZUdUTXgzb3pTR3VoelEwSzVoSjBHVFNiQUViQW9ONzJaSWI5bmdBNUp0cUYyb3hRTnktTFA5My15cmJsMUJtc0s1NlJVVmoyeDFKV1c1ckdtSEU?oc=5)
+
+2026-12-02 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOTFnXzlTZTBNTzBkMUhiMm9Gc0V4XzZ2TFJFZHlpZXM0cXhNN3VCTHNOeTh4cEpkQWNBODBhUU5yWmlaMTQzV2Vkb2g0TWg2QVQ1Tzlpc21FZUdUTXgzb3pTR3VoelEwSzVoSjBHVFNiQUViQW9ONzJaSWI5bmdBNUp0cUYyb3hRTnktTFA5My15cmJsMUJtc0s1NlJVVmoyeDFKV1c1ckdtSEU?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Epirubicin. 7 predicted indications."
 permalink: /news/epirubicin/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Epirubicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Epirubicin?">
-<strong>Epirubicin</strong> currently has <strong>5 news articles</strong>, with 7 predicted indications.
+<strong>Epirubicin</strong> currently has <strong>7 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ This page combines the AI-predicted indications for Epirubicin with the latest h
 <p><a href="{{ '/drugs/epirubicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [ADAM15 drives venetoclax resistance via HCK–AKT–FOXO3A signaling in acute myeloid leukemia](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XNzRmd2k0elBuM0I2dDB6MENObFhFMmdCenM1THBIMzVtaVJhU1laWUZWLTBibVdoaEcyZkVVR3EzZFhBS2FjR2x5VDV4ZTVyTnNmSjM0dGdKcUF3Y2p3?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Venetoclax</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XNzRmd2k0elBuM0I2dDB6MENObFhFMmdCenM1THBIMzVtaVJhU1laWUZWLTBibVdoaEcyZkVVR3EzZFhBS2FjR2x5VDV4ZTVyTnNmSjM0dGdKcUF3Y2p3?oc=5)
+
+---
+
+### [Why treatment sequencing deserves greater attention in chronic myeloid leukemia](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRGtFOXpsVHpxbFZVdVB5QWZPanpkWk55SkJhcVJLT1lCd3Q0QVByM3VZQll1VTQ2NDJsb3BIU2ZoWXFlbmwybG1wUXR3QThOM3piMkVEQ3c1YzJHUGRZcWNOSGswRlY3a1dxZ1BvSXQ3b3VqcUFUMktMYXB1eU9pQmp2Rk1sNHREZHA4NjNQcWs1UU95b3ZLUGtMX0ItV1ItZVZ5dlNkYw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">chronic myeloid leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRGtFOXpsVHpxbFZVdVB5QWZPanpkWk55SkJhcVJLT1lCd3Q0QVByM3VZQll1VTQ2NDJsb3BIU2ZoWXFlbmwybG1wUXR3QThOM3piMkVEQ3c1YzJHUGRZcWNOSGswRlY3a1dxZ1BvSXQ3b3VqcUFUMktMYXB1eU9pQmp2Rk1sNHREZHA4NjNQcWs1UU95b3ZLUGtMX0ItV1ItZVZ5dlNkYw?oc=5)
+
+---
 
 ### [Jo thought her night sweats and exhaustion were simply the menopause, until doctors told her she had just weeks to live. 😢
 

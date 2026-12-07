@@ -141,12 +141,12 @@
     {
       "url": "/news/amsacrine/",
       "title": "Amsacrine News",
-      "count": 13
+      "count": 16
     },
     {
       "url": "/news/plasma-cell-myeloma/",
       "title": "multiple myeloma (plasma cell myeloma) News",
-      "count": 11
+      "count": 14
     },
     {
       "url": "/news/bronchitis/",
@@ -163,12 +163,12 @@
     {
       "url": "/news/anastrozole/",
       "title": "Anastrozole News",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/neuroblastoma/",
       "title": "neuroblastoma News",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/apomorphine/": [
@@ -216,12 +216,12 @@
     {
       "url": "/news/atenolol/",
       "title": "Atenolol News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/atezolizumab/": [
@@ -317,12 +317,17 @@
     {
       "url": "/news/baclofen/",
       "title": "Baclofen News",
-      "count": 16
+      "count": 20
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
       "count": 16
+    },
+    {
+      "url": "/news/nicotine-dependence/",
+      "title": "nicotine addiction (nicotine dependence) News",
+      "count": 4
     }
   ],
   "/drugs/bedaquiline/": [
@@ -354,13 +359,13 @@
       "count": 3
     },
     {
-      "url": "/news/malt-lymphoma/",
-      "title": "malt lymphoma News",
-      "count": 1
-    },
-    {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
       "title": "chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive) News",
+      "count": 2
+    },
+    {
+      "url": "/news/malt-lymphoma/",
+      "title": "malt lymphoma News",
       "count": 1
     }
   ],
@@ -900,7 +905,7 @@
     {
       "url": "/news/neuroblastoma/",
       "title": "neuroblastoma News",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -953,12 +958,12 @@
     {
       "url": "/news/daunorubicin/",
       "title": "Daunorubicin News",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/neuroblastoma/",
       "title": "neuroblastoma News",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -1199,24 +1204,24 @@
     {
       "url": "/news/epinephrine/",
       "title": "Epinephrine News",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "COPD (obstructive lung disease) News",
-      "count": 3
+      "count": 6
     }
   ],
   "/drugs/epirubicin/": [
     {
       "url": "/news/epirubicin/",
       "title": "Epirubicin News",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "myeloid leukaemia (myeloid leukemia) News",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -1498,12 +1503,12 @@
     {
       "url": "/news/iloprost/",
       "title": "Iloprost News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/imatinib/": [
@@ -1747,7 +1752,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "myeloid leukaemia (myeloid leukemia) News",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/lenvatinib/": [
@@ -1868,7 +1873,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "myeloid leukaemia (myeloid leukemia) News",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -1914,12 +1919,12 @@
     {
       "url": "/news/metoprolol/",
       "title": "Metoprolol News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/trichotillomania/",
@@ -2035,12 +2040,12 @@
     {
       "url": "/news/moxifloxacin/",
       "title": "Moxifloxacin News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/hematopoietic-and-lymphoid-system-neoplasm/",
       "title": "blood cancer (hematopoietic and lymphoid system neoplasm) News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/monoclonal-gammopathy/",
@@ -2591,7 +2596,7 @@
     {
       "url": "/news/neuroblastoma/",
       "title": "neuroblastoma News",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/prochlorperazine/": [
@@ -2702,7 +2707,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "myeloid leukaemia (myeloid leukemia) News",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/thrombocytopenia/",
@@ -3194,12 +3199,12 @@
     {
       "url": "/news/travoprost/",
       "title": "Travoprost News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/vascular-disease/",
@@ -3271,7 +3276,7 @@
     {
       "url": "/news/venetoclax/",
       "title": "Venetoclax News",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/metastatic-neoplasm/",
@@ -3281,7 +3286,7 @@
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
       "title": "chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive) News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/vilanterol/": [
@@ -3300,12 +3305,12 @@
     {
       "url": "/news/vinblastine/",
       "title": "Vinblastine News",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/neuroblastoma/",
       "title": "neuroblastoma News",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/vincristine/": [

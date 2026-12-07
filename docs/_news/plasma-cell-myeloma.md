@@ -3,7 +3,7 @@ layout: default
 title: "multiple myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about multiple myeloma (plasma cell myeloma). 11 articles, 1 related drugs."
+description: "Health news about multiple myeloma (plasma cell myeloma). 14 articles, 1 related drugs."
 permalink: /news/plasma-cell-myeloma/
 last_modified_at: 2026-12-07
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about multiple myeloma (plasma cell myeloma)?">
-<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
+<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “multiple myeloma” an
 </ul>
 </div>
 
-## Related News (11)
+## Related News (14)
+
+### [Multiple myeloma survivor: TCR NK therapy changed my life - UT MD Anderson](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSUY1c3pXckh4OHdtUTJPQ08xZGlRSnVzazlUTDBKOWhlbFdQQ3RUZkZVOW9SUG1ZeXAwMFhOeEszMWRIcXV5aUpad3ktS0xDdVo3THRVbDlxOWpTWDk3MlFMY2RQWXZoUDBfUDdtV0FaLUFBOUpiZU9hcHlRNUQxSHVGaUlWWFkwNi1QQy1OTDhQanU3aGdUWVBSRU83UzI3TkZnMU14T3Nndkw5NTR1RnZoNlE?oc=5)
+
+2026-12-07
+
+Source: [UT MD Anderson](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSUY1c3pXckh4OHdtUTJPQ08xZGlRSnVzazlUTDBKOWhlbFdQQ3RUZkZVOW9SUG1ZeXAwMFhOeEszMWRIcXV5aUpad3ktS0xDdVo3THRVbDlxOWpTWDk3MlFMY2RQWXZoUDBfUDdtV0FaLUFBOUpiZU9hcHlRNUQxSHVGaUlWWFkwNi1QQy1OTDhQanU3aGdUWVBSRU83UzI3TkZnMU14T3Nndkw5NTR1RnZoNlE?oc=5)
+
+---
+
+### [The evidence reshaping multiple myeloma care ahead of ASH 2026 - Fierce Pharma](https://news.google.com/rss/articles/CBMihgFBVV95cUxQOTdpaHpIMEV5X2VaLVdkcWFUWnk5QVVsRkt3a1pQa2tmc0tHbFRoVVp5YUJfU1JURmJzb21YUTQ1a3JONkFERXV2bEhKbWg1bHhxdkN4aXhnWGhUU1E0dEg0di00Zm4xdUVuT2dPMTczRFpNc2xDazlaWXRVWUxmbkdQWWU4QQ?oc=5)
+
+2026-12-07
+
+Source: [Fierce Pharma](https://news.google.com/rss/articles/CBMihgFBVV95cUxQOTdpaHpIMEV5X2VaLVdkcWFUWnk5QVVsRkt3a1pQa2tmc0tHbFRoVVp5YUJfU1JURmJzb21YUTQ1a3JONkFERXV2bEhKbWg1bHhxdkN4aXhnWGhUU1E0dEg0di00Zm4xdUVuT2dPMTczRFpNc2xDazlaWXRVWUxmbkdQWWU4QQ?oc=5)
+
+---
+
+### [From bispecifics to trispecifics: Understanding the next wave of innovation in multiple myeloma - Endpoints News](https://news.google.com/rss/articles/CBMivgFBVV95cUxPQzJNbkNYT3o4THMyVVN4c0ZscDZuUlhZV2FCRW9JYW5NOV9HaHJsYlJiSWRGV0hkV1Fma0VHSkNsR1E1RHQ0REFOUHl5NE5oallqLXIzX2tINDZsc0swQXVCdlBScjF2OXdEZVlyRmJDTWZfM1gwRkJlc1JJQ1F1bTByT1dtZWFCOE5SWms4eE9MVHVkU09DNGJrdE5WZjE5ZmtKMWI4SzlSeFlEOUcwUVlHU3U2dzdNRjJxbkxB?oc=5)
+
+2026-12-07
+
+Source: [Endpoints News](https://news.google.com/rss/articles/CBMivgFBVV95cUxPQzJNbkNYT3o4THMyVVN4c0ZscDZuUlhZV2FCRW9JYW5NOV9HaHJsYlJiSWRGV0hkV1Fma0VHSkNsR1E1RHQ0REFOUHl5NE5oallqLXIzX2tINDZsc0swQXVCdlBScjF2OXdEZVlyRmJDTWZfM1gwRkJlc1JJQ1F1bTByT1dtZWFCOE5SWms4eE9MVHVkU09DNGJrdE5WZjE5ZmtKMWI4SzlSeFlEOUcwUVlHU3U2dzdNRjJxbkxB?oc=5)
+
+---
 
 ### [Ankit kansagra: Exploring Ocular Comorbidities in Multiple Myeloma](https://news.google.com/rss/articles/CBMid0FVX3lxTE11V0NxUFRsc1A4Y09wZ0xfcVdobE95Ml85MnZzRkdoNEVFN2F6T2ppZ0VESjRVd2dZZWt6ODAzSi1OOFpkOGRQYlpEVkVnVG1MOHUtSWstSHBOWUdaYzJhSS0yZEtlT0FNN0V4VnVrVWtHRzc3WlVV?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vinblastine. 10 predicted indications."
 permalink: /news/vinblastine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Vinblastine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Vinblastine?">
-<strong>Vinblastine</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Vinblastine</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Vinblastine with the latest 
 <p><a href="{{ '/drugs/vinblastine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [Experimental mRNA Vaccine Shows Promise Against Childhood Neuroblastoma in Preclinical Study](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV1JhNEEzZ0EzaUpZRjdZZExFRkdvQkdoTjR6ZlFPOFIyYWlScmFmSlZJZTU3c2pmUHJVamRPNS1BWHB4Q1dENU5pSVlRclBtRTJ2V0ZoU2lIWjBUenpnakJXem5PS1JYSlNuc0YzUXBocmxnZ3lqU2x6cGZyQVVXMnFEX0ZPVmxqUE5RN0V1d3R3ZGlEN28xNmRzeWVzR25ETnNJOXVxb3Y1cnpIMTJUa2ZQUlc4VGNzdE4w?oc=5)
+
+2026-12-07 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV1JhNEEzZ0EzaUpZRjdZZExFRkdvQkdoTjR6ZlFPOFIyYWlScmFmSlZJZTU3c2pmUHJVamRPNS1BWHB4Q1dENU5pSVlRclBtRTJ2V0ZoU2lIWjBUenpnakJXem5PS1JYSlNuc0YzUXBocmxnZ3lqU2x6cGZyQVVXMnFEX0ZPVmxqUE5RN0V1d3R3ZGlEN28xNmRzeWVzR25ETnNJOXVxb3Y1cnpIMTJUa2ZQUlc4VGNzdE4w?oc=5)
+
+---
+
+### [Sharing Lily’s Story on International Neuroblastoma Awareness Day - Alex's Lemonade Stand Foundation](https://news.google.com/rss/articles/CBMieEFVX3lxTE1GSmRwMzZUVlBESTN0Ym9zSEo2aU8zaWVWV0k4T1hmODdtREd4ME9ySXBHNmI0Vm1iNEJjQ0tpNlZxQ2RTdFRTdTdxZE41QW9KNVpTX041LWlqek4wczZSeW8xY0NNUDhzUWNvTVQ3ZTRETEZVV2Qtbw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMieEFVX3lxTE1GSmRwMzZUVlBESTN0Ym9zSEo2aU8zaWVWV0k4T1hmODdtREd4ME9ySXBHNmI0Vm1iNEJjQ0tpNlZxQ2RTdFRTdTdxZE41QW9KNVpTX041LWlqek4wczZSeW8xY0NNUDhzUWNvTVQ3ZTRETEZVV2Qtbw?oc=5)
+
+---
 
 ### [Community rallies for Allie (6) in neuroblastoma battle as GoFundMe nears €65k - Irish Mirror](https://news.google.com/rss/articles/CBMijgFBVV95cUxNVDVtY3F2TC1qUlg1dmdQcl9Ec21abDlKZDNYSVlLT3EzNEgwUXJPXzktc21EUW5SRTl0VkFfWEZsMlQtVUtPWE1UVC1hR3lrdFQ1RFA5TnR3TGltZ0VQUFdzcGJXSEh4ekdGTW1lUkR5dzV0Ni1ZWG14THUyVFlJUUdyX1FpRlFUeFp6UTNR?oc=5)
 
