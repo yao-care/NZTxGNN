@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "warts (common wart) News"
+title: "wart (common wart) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about warts (common wart). 6 articles, 1 related drugs."
+description: "Health news about wart (common wart). 8 articles, 1 related drugs."
 permalink: /news/common-wart/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-07
 ---
 
-# warts (common wart) News
+# wart (common wart) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about warts (common wart)?">
-<strong>warts (common wart)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about wart (common wart)?">
+<strong>wart (common wart)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “warts” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “wart” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “warts” and lists the
 </ul>
 </div>
 
-## Related News (6)
+## Related News (8)
+
+### [Y&R's Cane Ashby Made An Off The Books Call And The Wart Man Might Have Answered - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQY3VkakhIelJpWXpkdEdiNjAxeW5iUHNMSmVPVEtkb2NjVURJS0VPZW80V1hLN05kUHdPYzZGSmFHcGhWWFdMQW9rRUw1NDhhOFRFMmxTUHJqeUVvZnhQUG5BdVhMTzBrcloxRGxSZE9TdGtGNnlyelBDdnRUUW9GRTBGOFAyOVlGQ19mdGQyUnZSTE5QYjN3eTVlZGxkX3NpcGwyMGRiYUd0MG11RC1fOWJVVXpyd1hDRVAwLU1Rd1BYLXZ3WGUwY01GUEZYM1lLeDhRWjFZOW1XUm5JNGlHelFGSm0?oc=5)
+
+2026-12-06
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQY3VkakhIelJpWXpkdEdiNjAxeW5iUHNMSmVPVEtkb2NjVURJS0VPZW80V1hLN05kUHdPYzZGSmFHcGhWWFdMQW9rRUw1NDhhOFRFMmxTUHJqeUVvZnhQUG5BdVhMTzBrcloxRGxSZE9TdGtGNnlyelBDdnRUUW9GRTBGOFAyOVlGQ19mdGQyUnZSTE5QYjN3eTVlZGxkX3NpcGwyMGRiYUd0MG11RC1fOWJVVXpyd1hDRVAwLU1Rd1BYLXZ3WGUwY01GUEZYM1lLeDhRWjFZOW1XUm5JNGlHelFGSm0?oc=5)
+
+---
+
+### [Local Author Paul Feist Launches New Humour Book, Warts and All, at Bracebridge Library - South Muskoka Doppler](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaUtvZ04wS2szdlA0T3RSRnhJQlFqX3MtVkRHdHhJT1JzVEZ5UFFxZ2twWGZhWlhPcXZRaksxZmt2WDhFcU9GNk1lQzFvQnNTYTl3Tm1yaEtPVE82R3k4TS11QWE0YXhpYjJ2MXgxVXkxdm5NNVpCYlBidzVXYVVNX3d3UHgtNDgwR1c0U21CbTlBbEE3dTBXQXR4Q0cxWmVfUDJaVUlSd2s4aE90TGlyNUJrZ1hWTnZrbGZ4SFBydWxmUQ?oc=5)
+
+2026-12-04
+
+Source: [South Muskoka Doppler](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaUtvZ04wS2szdlA0T3RSRnhJQlFqX3MtVkRHdHhJT1JzVEZ5UFFxZ2twWGZhWlhPcXZRaksxZmt2WDhFcU9GNk1lQzFvQnNTYTl3Tm1yaEtPVE82R3k4TS11QWE0YXhpYjJ2MXgxVXkxdm5NNVpCYlBidzVXYVVNX3d3UHgtNDgwR1c0U21CbTlBbEE3dTBXQXR4Q0cxWmVfUDJaVUlSd2s4aE90TGlyNUJrZ1hWTnZrbGZ4SFBydWxmUQ?oc=5)
+
+---
 
 ### [Verrica Pharmaceuticals Announces Completion of Enrollment in COVE-3, the Second of Two Pivotal Phase 3 Trials of YCANTH® for the Treatment of Common Warts - The Manila Times](https://news.google.com/rss/articles/CBMi0AJBVV95cUxPZkN2aEZTR3BnSDNXTGNJS04zNHRZcFRuUDBiSDNyM29nWmk0YklUMVE4TUVnNkhPNEI4SnFLRUFfNGhvZFQ3ZEl3VTZfM1pFYTBLTmVHRVdwV1ZncEdMbDJLbW9BUHZtU2pVN014VHhTTGtxd1RUM20zV19ZNFpXX3ItSGZTYTlRRU5KVHhkblIyVFZKQjFUWVNYdG1PbDVEdlljY3VhckdEbkZRSDcwamJjLUNDQVpvbWxyQy1FdV9JQ3U2M3RSTGJMMnJtbWg5U1ppVXRxR2ZJX1h4VkF1LVBOWVpCeEE4UG9JbzBWZ2tKdy1fWVpRbWVFT0dLdDNkbDdRMDEwbU1GLS1JWXliYTNiTUI1SGxDNHNzS0hjMGd1UDhFNDNkUTNmNGtXRFc3MWFvSHNfMGlMbUk4dUNqd1psU3JNTGpVTGtodHlwYkvSAdACQVVfeXFMT2ZDdmhGU0dwZ0gzV0xjSUtOMzR0WXBUblAwYkgzcjNvZ1ppNGJJVDFROE1FZzZITzRCOEpxS0VBXzRob2RUN2RJd1U2XzNaRWEwS05lR0VXcFdWZ3BHTGwyS21vQVB2bVNqVTdNeFR4U0xrcXdUVDNtM1dfWTRaV19yLUhmU2E5UUVOSlR4ZG5SMlRWSkIxVFlTWHRtT2w1RHZZY2N1YXJHRG5GUUg3MGpiYy1DQ0Fab21sckMtRXVfSUN1NjN0UkxiTDJybW1oOVNaaVV0cUdmSV9YeFZBdS1QTllaQnhBOFBvSW8wVmdrSnctX1laUW1lRU9HS3QzZGw3UTAxMG1NRi0tSVl5YmEzYk1CNUhsQzRzc0tIYzBndVA4RTQzZFEzZjRrV0RXNzFhb0hzXzBpTG1JOHVDandabFNyTUxqVUxraHR5cGJL?oc=5)
 

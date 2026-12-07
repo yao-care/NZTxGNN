@@ -3,9 +3,9 @@ layout: default
 title: "vascular disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about vascular disease. 2 articles, 1 related drugs."
+description: "Health news about vascular disease. 3 articles, 1 related drugs."
 permalink: /news/vascular-disease/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-07
 ---
 
 # vascular disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about vascular disease?">
-<strong>vascular disease</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<strong>vascular disease</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “vascular disease” an
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Beyond triptans: Rethinking migraine rescue therapy in patients with vascular disease](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5)
+
+2026-12-04
+
+Source: [MDLinx](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5)
+
+---
 
 ### [Difficulty walking, urinary dysfunction: Dangerous spinal cord vascular disease detected.](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ0ZHUElEOXgzaUE1RU5id3cwMjRSNzBES29ycUVKdml2QldjdHVxZDBscm5GeXBhVHo0NnZqQnJ1dVZoQjFwY0pMNmF6cjVoSFluZHljeVFkSk10RlpyZUtkTlJlS1BqLXp4clJteDNlYWJqc0k5NzVLYlV2YU0tcEVqTWhjQ3NqeVFTSm83dWtyTnFZNjRtcnpaSExmUWNzbDhkWjZ3?oc=5)
 

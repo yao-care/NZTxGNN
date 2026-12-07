@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Procarbazine. 5 predicted indications."
 permalink: /news/procarbazine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Procarbazine News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Procarbazine with the latest
 
 ## Related News (50)
 
+### [Editorial Highlights Proactive Cardiovascular Care Framework for Brain Tumor Patients](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZlhaLVFWZXBOeVNzeDVkc3daTTJqNlBwVVBiRFZmNldzS3dzbm8zenRMb2NOY09PMDBlc0xvWEMwQXJwMS0xcTNxa2JrdGJoMWtieEV6ck93QjIwVlhYdWE5TmFWZjNnRGxPSlNfeF9NTFE0NlhlRlF6aVdTdmRaeXZzMlAxUFptQ25xNEszQld1UUVORlJFQ0FkdXUwSnNVdnY4bGNFempvOWlTUlMw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “follicular lymphoma” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZlhaLVFWZXBOeVNzeDVkc3daTTJqNlBwVVBiRFZmNldzS3dzbm8zenRMb2NOY09PMDBlc0xvWEMwQXJwMS0xcTNxa2JrdGJoMWtieEV6ck93QjIwVlhYdWE5TmFWZjNnRGxPSlNfeF9NTFE0NlhlRlF6aVdTdmRaeXZzMlAxUFptQ25xNEszQld1UUVORlJFQ0FkdXUwSnNVdnY4bGNFempvOWlTUlMw?oc=5)
+
+---
+
 ### [Jo thought her night sweats and exhaustion were simply the menopause, until doctors told her she had just weeks to live. 😢
 
 The 54-year-old mum-of-two had even asked to increase her hormone replacement therapy dosage to ease the fatigue and sweating she began feeling in late 2022.
@@ -60,6 +70,16 @@ In Bradford, 26-year-old tyre fitter Harry Lewin h](https://news.google.com/rss/
 <span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
 
 Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWHdNUmI5SmI3ZlFuM09ZV19wWFpLRHdrRnlrbF9uOXNIU3hvaC1HTmVYU2lLbFBKeXhmTVVKMURwczZlM0VYcHY4LVhXZG5BaHVoM2NnUmEyLV93NWFhWUVub25adWg2UWNZRFV0cTBrck1jUzZCOFIxLTVrMG9qRXE2QzB6S1lWTnJTQzlzQ19hbTIybEZMbm9TSUNIQTJSeWJpMFp0OHZvS3k1eC1Idk41YWRCTVhydEQzSXZXZFBHUzZnNlMtbG9GeVRWdGdwMXYzYmpOdmh0TkRnMVQxdw?oc=5)
+
+---
+
+### [New cancer drug shrinks tumors by targeting a once “undruggable” mutation - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5FYkZvem1XUUxYYzNncFhhY19uc3VPdDROYTlycUl5QTVCaGU5MzZzc2lLQzZfLVNSVWcteDBIUlNwMWw5dnk5YXFmaHhiUXdGaXc0YWV2aXZHMVBNRGpuUjRNSTVOLW9Zc2owUkstWQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5FYkZvem1XUUxYYzNncFhhY19uc3VPdDROYTlycUl5QTVCaGU5MzZzc2lLQzZfLVNSVWcteDBIUlNwMWw5dnk5YXFmaHhiUXdGaXc0YWV2aXZHMVBNRGpuUjRNSTVOLW9Zc2owUkstWQ?oc=5)
 
 ---
 
@@ -544,26 +564,6 @@ Source: [WKBW](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQU0NCZU1ORWtH
 <span class="news-basis">Link: “tumor” → predicted indication “follicular lymphoma” (L3)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMivgFBVV95cUxNNkI0RE9FcjRRWXVTbDUwTzQtMTJJRlU2bmhhTmRoeWJfV2VjSVlLX2Q5Y1V5OTJqMG9RMzY2bWxLcnlBWnNRTzg3MkxDNi1YOVNyczlWbWMtbGZNSXc3RDJualduVkpGMFVxYzVJelZRSVdURXV1VzQ0c05hNWxnWlJ0MGh4MVNkdFYyYjFSQUpWSEJXMDVkdTNJSEs0NHVXbkloLVF6Nm1ydlNlc0pDZ2syY25aSDA1Ty15VGRn?oc=5)
-
----
-
-### [AI tool detects every case of kidney cancer from CT scans](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQT3Z0WjFleXAzRVVTaGdlUDJBTlBWc2JIUDZnQ0NGTHV2Y2JWenoyUHV2aHNST1JUUHhGeXQ4b3JGck5talpRNVRqaXpobWs0eGxXNDA4LWVDUjNUeVBtZUVmdm5nNVFqTWJiaUNqa1IyRmlvME9HS0lxdDVJOHQ2MThOSzNEOEN0TkZRbzNjNXR6TU5FdUhyUURxaWs4MHctV2NZcXNmSXI?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQT3Z0WjFleXAzRVVTaGdlUDJBTlBWc2JIUDZnQ0NGTHV2Y2JWenoyUHV2aHNST1JUUHhGeXQ4b3JGck5talpRNVRqaXpobWs0eGxXNDA4LWVDUjNUeVBtZUVmdm5nNVFqTWJiaUNqa1IyRmlvME9HS0lxdDVJOHQ2MThOSzNEOEN0TkZRbzNjNXR6TU5FdUhyUURxaWs4MHctV2NZcXNmSXI?oc=5)
-
----
-
-### [AstraZeneca drug combination cuts lung cancer death risk by 28%](https://news.google.com/rss/articles/CBMisgFBVV95cUxQSEdQREdCRlktaUZ3cnJnSC02eUM1bVhDUlN1bVZwSGV3N2tKLVpKQnNKbkpGN2loMDN6cFNxckQ4RWtsRVh1NVZlYnRnYmRyY1EtdXk5VnREYXlmbTA1bzFDQlMtR0Y2eWx3bk5hV1E4U0d0SzV0d3lVWFZXb1JNeEM3VEJPMWRpOFI2b2FqdHc3cTJfQ2wxS2dKdU5iYTZhZlR1djFScXV1TFdvSWlVMlVn?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
-
-Source: [grafa.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxQSEdQREdCRlktaUZ3cnJnSC02eUM1bVhDUlN1bVZwSGV3N2tKLVpKQnNKbkpGN2loMDN6cFNxckQ4RWtsRVh1NVZlYnRnYmRyY1EtdXk5VnREYXlmbTA1bzFDQlMtR0Y2eWx3bk5hV1E4U0d0SzV0d3lVWFZXb1JNeEM3VEJPMWRpOFI2b2FqdHc3cTJfQ2wxS2dKdU5iYTZhZlR1djFScXV1TFdvSWlVMlVn?oc=5)
 
 ---
 

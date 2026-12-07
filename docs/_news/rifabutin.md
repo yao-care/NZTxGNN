@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifabutin. 10 predicted indications."
 permalink: /news/rifabutin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Rifabutin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Rifabutin?">
-<strong>Rifabutin</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Rifabutin</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,97 @@ This page combines the AI-predicted indications for Rifabutin with the latest he
 <p><a href="{{ '/drugs/rifabutin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (19)
+
+### [World AIDS Day 2026 | Ending AIDS starts with access. We are still here - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXUzcFZDa0pvd3dsTmxReWJ5U252bzhNLXM2TWlsXzI2emJUNlQwZHYtazlPT1NhLW9Cd3FYeFlDRWsxVTFUSTl6RGZsMTdPbEV6TlVmTC1lUHZrZHpyd01FRm1PU041Zm9Tdjh4Q05CZWNGZGJfVzZaUHQ1Ql9JRHRna0pvdklMTUctdDNJZE1BUkJHRDBhVnZYSQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXUzcFZDa0pvd3dsTmxReWJ5U252bzhNLXM2TWlsXzI2emJUNlQwZHYtazlPT1NhLW9Cd3FYeFlDRWsxVTFUSTl6RGZsMTdPbEV6TlVmTC1lUHZrZHpyd01FRm1PU041Zm9Tdjh4Q05CZWNGZGJfVzZaUHQ1Ql9JRHRna0pvdklMTUctdDNJZE1BUkJHRDBhVnZYSQ?oc=5)
+
+---
+
+### [Richard Renaldi's intimate memoir reflects on love and loss admist the AIDS epidemic](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOejF0bzlJTGhsbmtlbWwtbHctX1VhSmtNY0s4X3h5aE5zQXMtaVFvYlgxTEhweFN1cll2M3l0V3RIc0VZYnZnZ2dUUmdhM3lOTEFEby0yU24xdmJSQUZoeGQ2dHIySXU0dHdsNGwxYTZ4eEhad2NyMm5Sd28zTjFNM2w1RXFCaVB6MV9ZRGk2M2NOQ2dyOXQwLVlIOWFpSVlWeUF3ZUdUQVR0TF9KTHJLMUs3TnVTZ1d0dEgyQlo1TkZodkk?oc=5)
+
+2026-12-06 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Wallpaper*](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOejF0bzlJTGhsbmtlbWwtbHctX1VhSmtNY0s4X3h5aE5zQXMtaVFvYlgxTEhweFN1cll2M3l0V3RIc0VZYnZnZ2dUUmdhM3lOTEFEby0yU24xdmJSQUZoeGQ2dHIySXU0dHdsNGwxYTZ4eEhad2NyMm5Sd28zTjFNM2w1RXFCaVB6MV9ZRGk2M2NOQ2dyOXQwLVlIOWFpSVlWeUF3ZUdUQVR0TF9KTHJLMUs3TnVTZ1d0dEgyQlo1TkZodkk?oc=5)
+
+---
+
+### [The Lancet | World AIDS Day 2026: ending preventable deaths from advanced HIV disease - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiswFBVV95cUxORmFIeTA5WWxlaHd6V1NhOXVIazZaVVkyNkJFSHVaNC1meEtMeWFwUDJjcF9lMmkwMmlfbFFXZjJnZVYyRXZoSzFTYXpENVFESWtMVXB3TDFsZmZmckRvTUhjVldIbDFoLWhRRjJ4WEFXcm93SHlsU1BqbnNjQnEwQkJMX2xNcHRTR05KSjE1Y0lxQkV6RjFEMS1fLXdvelBFeHRzVG5rT1g2QTQwUFVVeEc3WQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiswFBVV95cUxORmFIeTA5WWxlaHd6V1NhOXVIazZaVVkyNkJFSHVaNC1meEtMeWFwUDJjcF9lMmkwMmlfbFFXZjJnZVYyRXZoSzFTYXpENVFESWtMVXB3TDFsZmZmckRvTUhjVldIbDFoLWhRRjJ4WEFXcm93SHlsU1BqbnNjQnEwQkJMX2xNcHRTR05KSjE1Y0lxQkV6RjFEMS1fLXdvelBFeHRzVG5rT1g2QTQwUFVVeEc3WQ?oc=5)
+
+---
+
+### [DIFFA marks World AIDS Day with health care awards - Windy City Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQbTUwT0lXb1FmYkpTVWNBMzJRS244dFRaMWRJcEQ5eDREMHJrQWhLTTJRdFZkOEIzNl8zbTAwdzdhOWR0enZ3b2VBX25Rd1RoR3ZXNTIyN3VJV21XSHp2YXNvU090MEJGNWZOdnhRZmhpWE9TbnZ6V21aVjFEWGVPay1ZckhoYnIxOWxTNllxWWlKZVk?oc=5)
+
+2026-12-05 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Windy City Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQbTUwT0lXb1FmYkpTVWNBMzJRS244dFRaMWRJcEQ5eDREMHJrQWhLTTJRdFZkOEIzNl8zbTAwdzdhOWR0enZ3b2VBX25Rd1RoR3ZXNTIyN3VJV21XSHp2YXNvU090MEJGNWZOdnhRZmhpWE9TbnZ6V21aVjFEWGVPay1ZckhoYnIxOWxTNllxWWlKZVk?oc=5)
+
+---
+
+### [Vivent Health + TPAN commemorates World AIDS Day with community gathering - Windy City Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxOWl9SU3JhdUxSUWtWX0lwbXN2MElST1FxZm1mV191cjVSbHVheUI0OXdQVUxDS1FDUWR5RmFzMjBRX285WkF1aTJGcWRqVlB6WHRJdUxhYWNTZXI4MFc2R1dQb3BRbkpKVEEtYWhxemczS3ZpXzA1bm9fVk9LYjQ4dWowVVpsYUxiMDZneUpQZUtuWkt4bVVPX01kd0FPakNwUXZDd2VjYUhhS2NKbE5V?oc=5)
+
+2026-12-05 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Windy City Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxOWl9SU3JhdUxSUWtWX0lwbXN2MElST1FxZm1mV191cjVSbHVheUI0OXdQVUxDS1FDUWR5RmFzMjBRX285WkF1aTJGcWRqVlB6WHRJdUxhYWNTZXI4MFc2R1dQb3BRbkpKVEEtYWhxemczS3ZpXzA1bm9fVk9LYjQ4dWowVVpsYUxiMDZneUpQZUtuWkt4bVVPX01kd0FPakNwUXZDd2VjYUhhS2NKbE5V?oc=5)
+
+---
+
+### [McKibben | AIDS: Why global health cuts threaten millions of lives - Tallahassee Democrat](https://news.google.com/rss/articles/CBMixwFBVV95cUxPeHc4LW9ySVI2LV83eUl2dzFPMXhRV1FiOEZ1RnFIa1ZnbjF0YXJYeHFmN2l3ZVBJZWs3eGEtSldwUmNMUDlmM0FxbnQzRnJmNllPNHBLX2FxU0VKUDNSN0lhVzFEMkVhR0NXTlczY1VpS2pjUVNWSjlnODZQRmR5QXp3dVpBb2VENTJEbU9IYzNsUDV2bzl6T0RsamxsMWpuWXl2eG9RZmRQbUlCUnl3QjMtYlFDU2p4MTZHaDZMelpUVlZLNTU4?oc=5)
+
+2026-12-05 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Tallahassee Democrat](https://news.google.com/rss/articles/CBMixwFBVV95cUxPeHc4LW9ySVI2LV83eUl2dzFPMXhRV1FiOEZ1RnFIa1ZnbjF0YXJYeHFmN2l3ZVBJZWs3eGEtSldwUmNMUDlmM0FxbnQzRnJmNllPNHBLX2FxU0VKUDNSN0lhVzFEMkVhR0NXTlczY1VpS2pjUVNWSjlnODZQRmR5QXp3dVpBb2VENTJEbU9IYzNsUDV2bzl6T0RsamxsMWpuWXl2eG9RZmRQbUlCUnl3QjMtYlFDU2p4MTZHaDZMelpUVlZLNTU4?oc=5)
+
+---
+
+### [JIAS viewpoint for World AIDS Day | The end of AIDS exceptionalism: What must survive? - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSjJybXhiTHdPdE1xQlJBRVFMZ2ZmcUVRTzh2V3NWTXd5Y29TLU82SzQyaGt4bXlyeU5fVWp6UnZZSzJTWkVWU0c5UkZ6N3JFN1ktYnpNNkNJQW5ka3JRbTNsNm10NnlidWQwOHkxcDRGV25JTlVhbGdrT2RFVUFPOTBsZURXSHlqamRldkpMdEJaMEtPb0YtUWxCZm5kVnhVQndxZGhXY203UFFpT0xTV2hEOA?oc=5)
+
+2026-12-05 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSjJybXhiTHdPdE1xQlJBRVFMZ2ZmcUVRTzh2V3NWTXd5Y29TLU82SzQyaGt4bXlyeU5fVWp6UnZZSzJTWkVWU0c5UkZ6N3JFN1ktYnpNNkNJQW5ka3JRbTNsNm10NnlidWQwOHkxcDRGV25JTlVhbGdrT2RFVUFPOTBsZURXSHlqamRldkpMdEJaMEtPb0YtUWxCZm5kVnhVQndxZGhXY203UFFpT0xTV2hEOA?oc=5)
+
+---
+
+### [Hamilton Library archive aids restoration of historic Allerton House on Kauaʻi - University of Hawaiʻi at Mānoa](https://news.google.com/rss/articles/CBMihAFBVV95cUxNTGlZWmlaTmdROUZObTFKbERzMEpTU0hFcW1NYnV1RVl4NmF2R0l2RVdkUlprbGxRSWtBVWxoaGh3RVV5aWVKRk1OWVNwdWpiQUw2bzF3YTYtbFVmMVdpUTRoY1NFTVlrY251R2MxbTlqMllEYlVwaWpmb0N0cFRwVTF5eVk?oc=5)
+
+2026-12-05 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [University of Hawaiʻi at Mānoa](https://news.google.com/rss/articles/CBMihAFBVV95cUxNTGlZWmlaTmdROUZObTFKbERzMEpTU0hFcW1NYnV1RVl4NmF2R0l2RVdkUlprbGxRSWtBVWxoaGh3RVV5aWVKRk1OWVNwdWpiQUw2bzF3YTYtbFVmMVdpUTRoY1NFTVlrY251R2MxbTlqMllEYlVwaWpmb0N0cFRwVTF5eVk?oc=5)
+
+---
+
+### [Witness to an epidemic: Dr. James Curran looks back on the AIDS crisis](https://news.google.com/rss/articles/CBMilAFBVV95cUxONFVlRGtWOUhzdkc0NDFOYWlTZGpfVHo3cU1FelJPR3U3S2NEV3dXVTBrNW92Z0g4U2oyZmdxbXRSQ2tOVjBLTGJXVTFZVkxiQkhoTzU1Z21zYlY4S0VodFYtT0tINmNGdnJRaEQtYjZOY3hJVVl3ZzczSGpqWVJOLXBDaHppSWpLVk1qNTFtUUxvS0tq?oc=5)
+
+2026-12-05 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [WABE](https://news.google.com/rss/articles/CBMilAFBVV95cUxONFVlRGtWOUhzdkc0NDFOYWlTZGpfVHo3cU1FelJPR3U3S2NEV3dXVTBrNW92Z0g4U2oyZmdxbXRSQ2tOVjBLTGJXVTFZVkxiQkhoTzU1Z21zYlY4S0VodFYtT0tINmNGdnJRaEQtYjZOY3hJVVl3ZzczSGpqWVJOLXBDaHppSWpLVk1qNTFtUUxvS0tq?oc=5)
+
+---
 
 ### [Primary Sclerosing Cholangitis (PSC) Market to Reach US$987.26](https://news.google.com/rss/articles/CBMinAFBVV95cUxQRUxOem9IUWFtckNDZHZ5MTVKa29GbUdsZHJTa3kyY016RkVGRlUxem1xQTRLLXJ0cVkxTFBSUVdEUEM0ZWxQUTM5VktyQ1RraEtlZS1CZmRrYUxqN0NMOWt1T3RRZjlLa0xyRmswTjBIWW5YTVBGMG1DVHM1TTVqXzhkZVcxSXd5Tm9pWVVKVkZ3R19sV25TRTA0ZDI?oc=5)
 
@@ -101,6 +191,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxOQUR6bk
 <span class="news-basis">Link: “pneumocystis pneumonia” → predicted indication “pneumocystosis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
+
+---
+
+### [HIV and Cancer: The Hidden Burden Beyond AIDS](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QZUxLVl9MaVBTYUptcXNIUzJ1NEpaQ0dYSHlzSzFNV2dFRnAtSU1scG9OVTFteGVtLTRVMzdvQU1YSlg2RXh0Mzk0TmltSllVRmVRTU9yaDNLQ1Ut?oc=5)
+
+2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QZUxLVl9MaVBTYUptcXNIUzJ1NEpaQ0dYSHlzSzFNV2dFRnAtSU1scG9OVTFteGVtLTRVMzdvQU1YSlg2RXh0Mzk0TmltSllVRmVRTU9yaDNLQ1Ut?oc=5)
 
 ---
 

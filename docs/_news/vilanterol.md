@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vilanterol. 6 predicted indications."
 permalink: /news/vilanterol/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-07
 ---
 
 # Vilanterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Vilanterol?">
-<strong>Vilanterol</strong> currently has <strong>1 news articles</strong>, with 6 predicted indications.
+<strong>Vilanterol</strong> currently has <strong>2 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Vilanterol with the latest h
 <p><a href="{{ '/drugs/vilanterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Lung function effects and safety of fluticasone furoate (FF)/vilanterol (VI) in patients with COPD: Mid-high dose assessment | European Respiratory Society - ERS - European Respiratory Society](https://news.google.com/rss/articles/CBMiggFBVV95cUxQd1hicExfaXRWSjd0NGMtRWRzNUctR3VRMlNuSkJJc1pldzl1Y3dGUjdJY1dyc3d1SlVmX0VOTm51cTZwa0J4M1BteU91X2NLVG9PekdGUUlqYmJnQkpQcEVrWWExXzF3S3hJMTJXcF9FZE1jUTZaN3hzNGRwTy1ZSTR3?oc=5)
+
+2026-12-05 <span class="news-drug-tag">Fluticasone</span> <span class="news-drug-tag">Fluticasone Furoate</span> <span class="news-drug-tag">Vilanterol</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “vilanterol” → the news mentions this drug</span>
+
+Source: [ERS - European Respiratory Society](https://news.google.com/rss/articles/CBMiggFBVV95cUxQd1hicExfaXRWSjd0NGMtRWRzNUctR3VRMlNuSkJJc1pldzl1Y3dGUjdJY1dyc3d1SlVmX0VOTm51cTZwa0J4M1BteU91X2NLVG9PekdGUUlqYmJnQkpQcEVrWWExXzF3S3hJMTJXcF9FZE1jUTZaN3hzNGRwTy1ZSTR3?oc=5)
+
+---
 
 ### [What’s Going Around: Flu, COVID, croup](https://news.google.com/rss/articles/CBMif0FVX3lxTE5pODJQRXRIc0R1S194WXplSDFwN2NaZ3d4ejlqdmlVT0NPQTVaeTllalZuNm9MbTFBNDFFT3E0anhselBKVVVKN3pJVVIxY2s5cnFRRllHOGNJT1JZazgxOGRDQjZqaC1xMlFLTThFZmtqX2RfRHZwNzcxbjA2YjTSAYQBQVVfeXFMUGZhakkzN0JsS0NCZVRQa0k3V3FDV1E0NDlHbFhuMUlxaU4yVDMyYkx3UGVUS0VKZ1BJMV81RGhRS2UxLUlzb1dhSnZjMVJORXE0VERhc0FNYVh2dG9kQzJFQWhVMU5qT0ktb2ZTM0NEb0VTZ3ZNYnlhb2lpWEQ4Q0dIUkNv?oc=5)
 

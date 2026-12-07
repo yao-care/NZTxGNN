@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sunitinib. 5 predicted indications."
 permalink: /news/sunitinib/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Sunitinib News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Sunitinib with the latest he
 
 ## Related News (50)
 
+### [Editorial Highlights Proactive Cardiovascular Care Framework for Brain Tumor Patients](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZlhaLVFWZXBOeVNzeDVkc3daTTJqNlBwVVBiRFZmNldzS3dzbm8zenRMb2NOY09PMDBlc0xvWEMwQXJwMS0xcTNxa2JrdGJoMWtieEV6ck93QjIwVlhYdWE5TmFWZjNnRGxPSlNfeF9NTFE0NlhlRlF6aVdTdmRaeXZzMlAxUFptQ25xNEszQld1UUVORlJFQ0FkdXUwSnNVdnY4bGNFempvOWlTUlMw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZlhaLVFWZXBOeVNzeDVkc3daTTJqNlBwVVBiRFZmNldzS3dzbm8zenRMb2NOY09PMDBlc0xvWEMwQXJwMS0xcTNxa2JrdGJoMWtieEV6ck93QjIwVlhYdWE5TmFWZjNnRGxPSlNfeF9NTFE0NlhlRlF6aVdTdmRaeXZzMlAxUFptQ25xNEszQld1UUVORlJFQ0FkdXUwSnNVdnY4bGNFempvOWlTUlMw?oc=5)
+
+---
+
 ### [Jo thought her night sweats and exhaustion were simply the menopause, until doctors told her she had just weeks to live. 😢
 
 The 54-year-old mum-of-two had even asked to increase her hormone replacement therapy dosage to ease the fatigue and sweating she began feeling in late 2022.
@@ -60,6 +70,16 @@ In Bradford, 26-year-old tyre fitter Harry Lewin h](https://news.google.com/rss/
 <span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
 
 Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWHdNUmI5SmI3ZlFuM09ZV19wWFpLRHdrRnlrbF9uOXNIU3hvaC1HTmVYU2lLbFBKeXhmTVVKMURwczZlM0VYcHY4LVhXZG5BaHVoM2NnUmEyLV93NWFhWUVub25adWg2UWNZRFV0cTBrck1jUzZCOFIxLTVrMG9qRXE2QzB6S1lWTnJTQzlzQ19hbTIybEZMbm9TSUNIQTJSeWJpMFp0OHZvS3k1eC1Idk41YWRCTVhydEQzSXZXZFBHUzZnNlMtbG9GeVRWdGdwMXYzYmpOdmh0TkRnMVQxdw?oc=5)
+
+---
+
+### [New cancer drug shrinks tumors by targeting a once “undruggable” mutation - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5FYkZvem1XUUxYYzNncFhhY19uc3VPdDROYTlycUl5QTVCaGU5MzZzc2lLQzZfLVNSVWcteDBIUlNwMWw5dnk5YXFmaHhiUXdGaXc0YWV2aXZHMVBNRGpuUjRNSTVOLW9Zc2owUkstWQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5FYkZvem1XUUxYYzNncFhhY19uc3VPdDROYTlycUl5QTVCaGU5MzZzc2lLQzZfLVNSVWcteDBIUlNwMWw5dnk5YXFmaHhiUXdGaXc0YWV2aXZHMVBNRGpuUjRNSTVOLW9Zc2owUkstWQ?oc=5)
 
 ---
 
@@ -544,26 +564,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ
 <span class="news-basis">Link: “tumor” → predicted indication “liposarcoma” (L2)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMijgJBVV95cUxNeGpVbE9HRkstdVJhX3lDdTlZQ2o0YjEwaXNRb0t2cVVwaHhJd3VlMzg5SlFDdEoyN3hyclNXRGV5Ul9hUjIwRUN5WFBPT2dSOGwxMWtVUHd4cVh4aWE4SklIYlUtR0dHZTlnZHZsWEVlTXlwNFNxME0ycDB6TXZRc0RxOE1oR29jXzVYX3JCYjFUVnVUX3prSnFwVzFvdmdaejBQaGhzMnlnOTQ2U2JBeGZYV25IWXVERG4tN2k1d2c2RFZqM0I2U0dTQVRsajA5SE9zVE5Ja3doaGo0NGl3Y2Q1LUhINHIwTjFtZjFHUWNwY1BmU01IRU96cFhNVy1IbEhQZEhKZmV4V25nTEE?oc=5)
-
----
-
-### [Intraductal Prostate Cancer Not Linked to Worse Outcomes](https://news.google.com/rss/articles/CBMikAFBVV95cUxNZUo3UGc5QzJyWVRvUHRsREtqYm5sQWZNb0FHNFNja1VMVkRWdWc5RE9YQjVNTUlJU29tQTdkX3plUWlrSFpZcmU5djJkRzk0OWdhYm90eHU2dDVwdmk5alE4Ry00T3hVd1hXdGRmUjlUb3p3SkQ0VHNxZF9fM3F1NnM5RVRGNjl6RFRySF9vdzE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMikAFBVV95cUxNZUo3UGc5QzJyWVRvUHRsREtqYm5sQWZNb0FHNFNja1VMVkRWdWc5RE9YQjVNTUlJU29tQTdkX3plUWlrSFpZcmU5djJkRzk0OWdhYm90eHU2dDVwdmk5alE4Ry00T3hVd1hXdGRmUjlUb3p3SkQ0VHNxZF9fM3F1NnM5RVRGNjl6RFRySF9vdzE?oc=5)
-
----
-
-### [A Doctor Says Skin Thickening, Not a Lump, Can Be the First Sign of Lobular Breast Cancer](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUpSNTNmci1SaWRCUXVOS3Q4U19ZdkFPZDlNU0FaMUFIemt3bmw2clNkWS1XUWdCeHBUR2dtNERGNlJNOGFPNEtXdnRDSUkxeml6djRRS2NvQ29tM21MTnJTRTY0cDk0OU1adTV6ajliR0NXbHhlbjZRYXZhUE1ORlFoNUd4emMzazNRWWpHR1AzYm5TUlJwOEZUckxPVi1XMXc?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [GreaterGood](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUpSNTNmci1SaWRCUXVOS3Q4U19ZdkFPZDlNU0FaMUFIemt3bmw2clNkWS1XUWdCeHBUR2dtNERGNlJNOGFPNEtXdnRDSUkxeml6djRRS2NvQ29tM21MTnJTRTY0cDk0OU1adTV6ajliR0NXbHhlbjZRYXZhUE1ORlFoNUd4emMzazNRWWpHR1AzYm5TUlJwOEZUckxPVi1XMXc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lisinopril. 6 predicted indications."
 permalink: /news/lisinopril/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Lisinopril News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Lisinopril?">
-<strong>Lisinopril</strong> currently has <strong>18 news articles</strong>, with 6 predicted indications.
+<strong>Lisinopril</strong> currently has <strong>20 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Lisinopril with the latest h
 <p><a href="{{ '/drugs/lisinopril/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (20)
 
 ### [Popular sleep supplement linked to a 90% higher risk of heart failure - Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oa2JyTE1VS1ZCdDUyajBqdTF1UWgtd1JEeTdjdmZNZzZISVhHRWs0ekFsV2Nic1QxUG5YbTZRZEhlemN4R2JiY3gyY3huT1VOTEo5bmFNbFdUNm90eWRsTkJjYTVJRW1XcXdXRVhR?oc=5)
 
@@ -47,6 +47,16 @@ This page combines the AI-predicted indications for Lisinopril with the latest h
 <span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oa2JyTE1VS1ZCdDUyajBqdTF1UWgtd1JEeTdjdmZNZzZISVhHRWs0ekFsV2Nic1QxUG5YbTZRZEhlemN4R2JiY3gyY3huT1VOTEo5bmFNbFdUNm90eWRsTkJjYTVJRW1XcXdXRVhR?oc=5)
+
+---
+
+### [Popular sleep supplement linked to a 90% higher risk of heart failure - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZVE5yNjUxX1E0T2tEdUpxZkpRV29QcWZnUFRyZHdlSy1CV3ZZdm55NFFqWG5PUjM0TjBvNzg3ZFppODItNHlPZ3NGS2Raby1nZ2M2d0JLdkgySWFOT200Q3ZBRE41N3pvTVltSi02QQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZVE5yNjUxX1E0T2tEdUpxZkpRV29QcWZnUFRyZHdlSy1CV3ZZdm55NFFqWG5PUjM0TjBvNzg3ZFppODItNHlPZ3NGS2Raby1nZ2M2d0JLdkgySWFOT200Q3ZBRE41N3pvTVltSi02QQ?oc=5)
 
 ---
 
@@ -187,6 +197,16 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVk
 <span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSHV2MkMyLUJpQ2xTNWNzS1VkNHBnT29iQnU5Q1Q3VjFhZGdYaDdZeXMwaGV2cWw3MGsybktsOXJhN2VKVzEzRGg3eU4zSmtBLWUwLWxXZmg1c0NTSm9ybVdvemdyNGhxWVBIcldiNXp3RkduRnZ1Rjc4Wk1tdVd4YXRqSngzMnM2TndmQmd2ckpxSHdiQUVOZzMtNA?oc=5)
+
+---
+
+### [Review finds preclinical PDE gene therapy outcomes depend on heart failure phenotype](https://news.google.com/rss/articles/CBMirgFBVV95cUxOc29aQXhhcnZ3U2EyX1Y5UHl6bXByczZzdFdzZjd1NFFUS2d5emliZFl4QUlIYnN1cjJMaXZnS0dLX0thTmtLUFlfU1F6b19sLWUzNldZRWhNT0daSUthdC1IYURMZjY3OWhXQi1aQl8wdzdmNU9WWVRkTFNmVzZqbXhKTXpJTGc5elN5c25YUUJOYlhjVU9GbGFybnJKODM5aUlrQ3Q1YWFXci1vZ3c?oc=5)
+
+2026-12-02 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxOc29aQXhhcnZ3U2EyX1Y5UHl6bXByczZzdFdzZjd1NFFUS2d5emliZFl4QUlIYnN1cjJMaXZnS0dLX0thTmtLUFlfU1F6b19sLWUzNldZRWhNT0daSUthdC1IYURMZjY3OWhXQi1aQl8wdzdmNU9WWVRkTFNmVzZqbXhKTXpJTGc5elN5c25YUUJOYlhjVU9GbGFybnJKODM5aUlrQ3Q1YWFXci1vZ3c?oc=5)
 
 ---
 

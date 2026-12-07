@@ -3,9 +3,9 @@ layout: default
 title: "heart failure (heart disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure (heart disease). 18 articles, 1 related drugs."
+description: "Health news about heart failure (heart disease). 20 articles, 1 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # heart failure (heart disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure (heart disease)?">
-<strong>heart failure (heart disease)</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
+<strong>heart failure (heart disease)</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (18)
+## Related News (20)
 
 ### [Popular sleep supplement linked to a 90% higher risk of heart failure - Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oa2JyTE1VS1ZCdDUyajBqdTF1UWgtd1JEeTdjdmZNZzZISVhHRWs0ekFsV2Nic1QxUG5YbTZRZEhlemN4R2JiY3gyY3huT1VOTEo5bmFNbFdUNm90eWRsTkJjYTVJRW1XcXdXRVhR?oc=5)
 
 2026-12-06
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oa2JyTE1VS1ZCdDUyajBqdTF1UWgtd1JEeTdjdmZNZzZISVhHRWs0ekFsV2Nic1QxUG5YbTZRZEhlemN4R2JiY3gyY3huT1VOTEo5bmFNbFdUNm90eWRsTkJjYTVJRW1XcXdXRVhR?oc=5)
+
+---
+
+### [Popular sleep supplement linked to a 90% higher risk of heart failure - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZVE5yNjUxX1E0T2tEdUpxZkpRV29QcWZnUFRyZHdlSy1CV3ZZdm55NFFqWG5PUjM0TjBvNzg3ZFppODItNHlPZ3NGS2Raby1nZ2M2d0JLdkgySWFOT200Q3ZBRE41N3pvTVltSi02QQ?oc=5)
+
+2026-12-06
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZVE5yNjUxX1E0T2tEdUpxZkpRV29QcWZnUFRyZHdlSy1CV3ZZdm55NFFqWG5PUjM0TjBvNzg3ZFppODItNHlPZ3NGS2Raby1nZ2M2d0JLdkgySWFOT200Q3ZBRE41N3pvTVltSi02QQ?oc=5)
 
 ---
 
@@ -149,6 +157,14 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVk
 2026-12-02
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSHV2MkMyLUJpQ2xTNWNzS1VkNHBnT29iQnU5Q1Q3VjFhZGdYaDdZeXMwaGV2cWw3MGsybktsOXJhN2VKVzEzRGg3eU4zSmtBLWUwLWxXZmg1c0NTSm9ybVdvemdyNGhxWVBIcldiNXp3RkduRnZ1Rjc4Wk1tdVd4YXRqSngzMnM2TndmQmd2ckpxSHdiQUVOZzMtNA?oc=5)
+
+---
+
+### [Review finds preclinical PDE gene therapy outcomes depend on heart failure phenotype](https://news.google.com/rss/articles/CBMirgFBVV95cUxOc29aQXhhcnZ3U2EyX1Y5UHl6bXByczZzdFdzZjd1NFFUS2d5emliZFl4QUlIYnN1cjJMaXZnS0dLX0thTmtLUFlfU1F6b19sLWUzNldZRWhNT0daSUthdC1IYURMZjY3OWhXQi1aQl8wdzdmNU9WWVRkTFNmVzZqbXhKTXpJTGc5elN5c25YUUJOYlhjVU9GbGFybnJKODM5aUlrQ3Q1YWFXci1vZ3c?oc=5)
+
+2026-12-02
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxOc29aQXhhcnZ3U2EyX1Y5UHl6bXByczZzdFdzZjd1NFFUS2d5emliZFl4QUlIYnN1cjJMaXZnS0dLX0thTmtLUFlfU1F6b19sLWUzNldZRWhNT0daSUthdC1IYURMZjY3OWhXQi1aQl8wdzdmNU9WWVRkTFNmVzZqbXhKTXpJTGc5elN5c25YUUJOYlhjVU9GbGFybnJKODM5aUlrQ3Q1YWFXci1vZ3c?oc=5)
 
 ---
 
