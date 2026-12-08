@@ -3,7 +3,7 @@ layout: default
 title: "breast cancer (female breast carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about breast cancer (female breast carcinoma). 21 articles, 4 related drugs."
+description: "Health news about breast cancer (female breast carcinoma). 22 articles, 4 related drugs."
 permalink: /news/female-breast-carcinoma/
 last_modified_at: 2026-12-08
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about breast cancer (female breast carcinoma)?">
-<strong>breast cancer (female breast carcinoma)</strong> currently has <strong>21 news articles</strong> and 4 related drugs.
+<strong>breast cancer (female breast carcinoma)</strong> currently has <strong>22 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “breast cancer” and l
 </ul>
 </div>
 
-## Related News (21)
+## Related News (22)
+
+### [Breast cancer experts gather to discuss treatment advances at the San Antonio Breast Cancer Symposium](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVW56ZFIyUVZiOEl2VVpkdGJlTTZBSmRIRi1MaG0wZV91ZUJvMF9CZHdDV2VPZEQxam9JaW1sRzl4YmNmbjNNYmtYWXF2SkpRV25VcWtnSkNvZURJM3B5UC1LSXQ5aXgyNG04S2h3eUg4LVdsb0VGaUhnYllnbTVrV2FPdTQxRjRFUll1T0xSRnFzZnlyM2ZaU1JsQTQyVlpLQ2hCTXQxTE1LNjg2LU5kRS1XczNtb0pzYnVsNmxTUk5IT2JCUVh1cmRrR20tdmlPdVNpZXowNW9menlyVmpQZHFVaw?oc=5)
+
+2026-12-08
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVW56ZFIyUVZiOEl2VVpkdGJlTTZBSmRIRi1MaG0wZV91ZUJvMF9CZHdDV2VPZEQxam9JaW1sRzl4YmNmbjNNYmtYWXF2SkpRV25VcWtnSkNvZURJM3B5UC1LSXQ5aXgyNG04S2h3eUg4LVdsb0VGaUhnYllnbTVrV2FPdTQxRjRFUll1T0xSRnFzZnlyM2ZaU1JsQTQyVlpLQ2hCTXQxTE1LNjg2LU5kRS1XczNtb0pzYnVsNmxTUk5IT2JCUVh1cmRrR20tdmlPdVNpZXowNW9menlyVmpQZHFVaw?oc=5)
+
+---
 
 ### [Adherence and Endocrine Therapy for Breast Cancer - The ASCO Post](https://news.google.com/rss/articles/CBMingFBVV95cUxQX3hwWUozUFpvdm4wMGtzSVB1Z1REVkFCVXFiVE9vU2dnZFBpS2ZGV1JhZXQ0Ql9qTU42OWpsdTVCeXQ0TkhBMUxWOVlQQTFtUkkxdHdwenJoWUh5N29hRkJEUXM5bnZMSVNyMHNiTVlIZ2pEX2MwdXdWaEtiTDV6bGJwSEFqQnFtNHBnSkd0Qm8zZm5LdTNTcU51cDVGQQ?oc=5)
 

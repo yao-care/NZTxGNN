@@ -38,6 +38,36 @@ This page combines the AI-predicted indications for Axitinib with the latest hea
 
 ## Related News (50)
 
+### [Pediatric cancer: Genomics reveals genetic predispositions in 1 in 10 affected children - Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxQeG9EOFJmeWxUX243bGU1WlFGTTM0X2d6QWNMUW9JWUlKT3VZMDhYemlfS3lHN3pOVjAxTEFrQTJ6Z0J1VFBreEtBY0ZhWVBLcHQ2S3pJTFRmQ1V0VFBwODVjSVBuWXo3YV9vaXlFR2toNzZlbUdhOXg1Si1BcVltUkFyR2I4d3NnVUN4X0pB?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L4)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxQeG9EOFJmeWxUX243bGU1WlFGTTM0X2d6QWNMUW9JWUlKT3VZMDhYemlfS3lHN3pOVjAxTEFrQTJ6Z0J1VFBreEtBY0ZhWVBLcHQ2S3pJTFRmQ1V0VFBwODVjSVBuWXo3YV9vaXlFR2toNzZlbUdhOXg1Si1BcVltUkFyR2I4d3NnVUN4X0pB?oc=5)
+
+---
+
+### [Review of the European Society for Medical Oncology (ESMO) 2026 Congress](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQURrRkxEdnFhaThSdV9PS0ZGcW5waENpdFktOFk1UkgwU3ZaTHNzeXBPaGNXN1lpb095ekh2M3g4eEFxNmRLdzR0NXJoRmpkOW5pSHN6MndtYlV0aDR0LTMxWXh0cTNSeXAycXpRNU83V0o0RzFHTWNVOUtCTTRvYjdYSWVnN1NKTk81SEdQRDZNcG9fSHVvU3BkcC11S2h1RGhpOUxBeTJBNUk5YXU5SUt1dDJ4SmxRZUdkQ25mR1Z5NUpQdlM2c0ZB?oc=5)
+
+2026-12-08 <span class="news-indication-tag">oncology</span>
+
+<span class="news-basis">Link: “oncology” → predicted indication “liposarcoma” (L4)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQURrRkxEdnFhaThSdV9PS0ZGcW5waENpdFktOFk1UkgwU3ZaTHNzeXBPaGNXN1lpb095ekh2M3g4eEFxNmRLdzR0NXJoRmpkOW5pSHN6MndtYlV0aDR0LTMxWXh0cTNSeXAycXpRNU83V0o0RzFHTWNVOUtCTTRvYjdYSWVnN1NKTk81SEdQRDZNcG9fSHVvU3BkcC11S2h1RGhpOUxBeTJBNUk5YXU5SUt1dDJ4SmxRZUdkQ25mR1Z5NUpQdlM2c0ZB?oc=5)
+
+---
+
+### [Breast cancer experts gather to discuss treatment advances at the San Antonio Breast Cancer Symposium](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVW56ZFIyUVZiOEl2VVpkdGJlTTZBSmRIRi1MaG0wZV91ZUJvMF9CZHdDV2VPZEQxam9JaW1sRzl4YmNmbjNNYmtYWXF2SkpRV25VcWtnSkNvZURJM3B5UC1LSXQ5aXgyNG04S2h3eUg4LVdsb0VGaUhnYllnbTVrV2FPdTQxRjRFUll1T0xSRnFzZnlyM2ZaU1JsQTQyVlpLQ2hCTXQxTE1LNjg2LU5kRS1XczNtb0pzYnVsNmxTUk5IT2JCUVh1cmRrR20tdmlPdVNpZXowNW9menlyVmpQZHFVaw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L4)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVW56ZFIyUVZiOEl2VVpkdGJlTTZBSmRIRi1MaG0wZV91ZUJvMF9CZHdDV2VPZEQxam9JaW1sRzl4YmNmbjNNYmtYWXF2SkpRV25VcWtnSkNvZURJM3B5UC1LSXQ5aXgyNG04S2h3eUg4LVdsb0VGaUhnYllnbTVrV2FPdTQxRjRFUll1T0xSRnFzZnlyM2ZaU1JsQTQyVlpLQ2hCTXQxTE1LNjg2LU5kRS1XczNtb0pzYnVsNmxTUk5IT2JCUVh1cmRrR20tdmlPdVNpZXowNW9menlyVmpQZHFVaw?oc=5)
+
+---
+
 ### [Adherence and Endocrine Therapy for Breast Cancer - The ASCO Post](https://news.google.com/rss/articles/CBMingFBVV95cUxQX3hwWUozUFpvdm4wMGtzSVB1Z1REVkFCVXFiVE9vU2dnZFBpS2ZGV1JhZXQ0Ql9qTU42OWpsdTVCeXQ0TkhBMUxWOVlQQTFtUkkxdHdwenJoWUh5N29hRkJEUXM5bnZMSVNyMHNiTVlIZ2pEX2MwdXdWaEtiTDV6bGJwSEFqQnFtNHBnSkd0Qm8zZm5LdTNTcU51cDVGQQ?oc=5)
 
 2026-12-07 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -75,6 +105,16 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxNRk
 <span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L4)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMDBSY1ZaSE5LenUwLUFZdUVfbjVzZVlrdTNzaElRVldOWWhrMVZPM3pRSmQ4M0ZEMTRRUVhHX3RTZ1l5VGRQRGdiTnFYTURwcFllcjNiTEc0WVBfWnhMOVVrUWVncXN3VnFfMEZvUC0wSkU1bkxHRlRQajdTekVuSnh4dFRtSDg4RnJ2cWZXM3dzbVloUU5tUkNnQXM4NU1tNXVWTGNXYkhBcXZqYXJ0SGx6V1gwZ3Vx?oc=5)
+
+---
+
+### [Meet Melody, the Blues’ 2026 Hockey Fights Cancer mystery puck artist](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZHpFVXdXNHNwOUNHNjZpcHE5dTFDTXlwR3lldVRabjc1SFhmVXViUE95X3I0TWN2WW5UUzlobk9QUWpxOVpFNFl3NTdCUEx4a2pqOUtLNDBwZU4xc0lKMC02S0ZBRFAzM0pERFRhV1pYa3NBQU9meVoyM2cxeHpTcWVNbmVvR0RsWHJIQllVbHJzREtQQURqUWQ4cXRnUHc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L4)</span>
+
+Source: [NHL.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZHpFVXdXNHNwOUNHNjZpcHE5dTFDTXlwR3lldVRabjc1SFhmVXViUE95X3I0TWN2WW5UUzlobk9QUWpxOVpFNFl3NTdCUEx4a2pqOUtLNDBwZU4xc0lKMC02S0ZBRFAzM0pERFRhV1pYa3NBQU9meVoyM2cxeHpTcWVNbmVvR0RsWHJIQllVbHJzREtQQURqUWQ4cXRnUHc?oc=5)
 
 ---
 
@@ -523,46 +563,6 @@ Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.c
 <span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L4)</span>
 
 Source: [The Economic Times](https://news.google.com/rss/articles/CBMiqwJBVV95cUxPRTlPbnZkQnZxenZrejFhcVlza0pidS03OVc0OW84ZHZJd0VmNlg1Q3ZBTHdUVVZ3OFZOMUN0UzNZQzhDYWQ3RS1QbE9YbXZUZmI4QzdQaXhoSW5SLUlWUHhGb3NyR01DdTdIY1RVM1lNSjVFUmZoMktrRl9IZ3h4T0xKaHVMZUpEZEg4OS1ZaVhmMm1BYllCcUJVSnJETU1QSUhGc0FVT1hDR0QyY0VLakRUSERjOFdGVllWd25fdGY3dVY5bWFlT2ZOQlVJRnBQVldqSHZDaDc2MGg2TUU4bUczQUlkNHVaa1c4c2Z3alN4LTJqSDhWUWc0UzlpS2xLRmRKb2J0eGplWVM3YVJPWmJGaHJlVFZmQlZORzFUaWQ5elN2aTZhX0ZhWdIBsAJBVV95cUxPSmhqVzVJZzBwSTdlZjRCLTJ1elhTNnp2R1Npa2RRcHFBT2I2aktVSDhRUVdmYS1ndkJxNEpIdHZyeEVJYkFDem9peTVJQzYyQkNnMWdvZlRYd2l3aDQ1X01NWTlwczdHVmlxNWZhcjlzMERQQmE5bVFiSEJUOXdqRU5KN0s0R1lKdHpJenBLRlVQbTFqZWZYSEJHelRkM21mc3FoRGpiY3ZYZWppN2NZLTllQWVZeGNuTmJ5VHhBdHNYT08xcGh0M3pCOTVwT05hNVdoZ3loUDZvaGZYVnhTMlVvdTI2U0l0VlNRRmVZTU5tY3JxcHdEZ093VEVuQm5QSmx0Vk9qQ0loQWVHMjRkdnpYbDRrWnVFa2w2VUs3SksxQzI3azU2VVg2azAwSnpZ?oc=5)
-
----
-
-### [James Paget Hospital's failure to spot cancer led to man's death](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwdUlhTnozcnV2cmJkNTBsU043al9pNzJqSmk0czRTSlVxei1iWVBabDFuTWEwZ3BOcjY0ZUZDdXRyZDJaLXpIeHBXNGR5OGpwV2F1UFNuQUtJNjA?oc=5)
-
-2026-12-05 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L4)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwdUlhTnozcnV2cmJkNTBsU043al9pNzJqSmk0czRTSlVxei1iWVBabDFuTWEwZ3BOcjY0ZUZDdXRyZDJaLXpIeHBXNGR5OGpwV2F1UFNuQUtJNjA?oc=5)
-
----
-
-### [Patient-derived tumor models demonstrate clinical relevance in drug testing](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdmhPa20yQkdNNTRObFZHTm0teU4yYnVfZzB5ZHExbFI4TmR4dXA0a1pqb2NXdWdVMC1LSkNwTXBsTE5oV3JXTEx0SE5SWFBaMHgxeDVpNUxjWFVUTHJCVC1Oam8xVndpNHNlUGZCcDJJNUhJS1QwRGtlblpTQWYybHRpaEpGQ2UtRko0S0hNTndjcjRtcnU5clV6dThmem94TW1ubjdWTlMzcVR5ekJ2OFdBd1hPdkdWWGc5Z08yOTU?oc=5)
-
-2026-12-05 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Link: “tumor” → predicted indication “liposarcoma” (L4)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdmhPa20yQkdNNTRObFZHTm0teU4yYnVfZzB5ZHExbFI4TmR4dXA0a1pqb2NXdWdVMC1LSkNwTXBsTE5oV3JXTEx0SE5SWFBaMHgxeDVpNUxjWFVUTHJCVC1Oam8xVndpNHNlUGZCcDJJNUhJS1QwRGtlblpTQWYybHRpaEpGQ2UtRko0S0hNTndjcjRtcnU5clV6dThmem94TW1ubjdWTlMzcVR5ekJ2OFdBd1hPdkdWWGc5Z08yOTU?oc=5)
-
----
-
-### [Multi-omics advances clinically actionable precision medicine in breast cancer](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTE8xaWRnd0Z5OTExV1k3ZmVHb1FjTi1Yc0FFU3hDOE9UWnFRZ0xmeHZjdkYyN1NESGE0d2YyR3F1WmFvellySmlrX3ZGR0tFTzFQc3p0Wk1wVi1VczF5MDlUbTl4Q0V0ZXJSQkptUlMwclRlZ09WOGk1TlQyN2lWcWMzYlhuR01uYlRNRGR5MVFQRlV3dFpFdS1GYVJXWGJPN1lJZkJYaEhLazBqdkcxcWNKYzdsS21fSXJMekdkQ3p2X2NG?oc=5)
-
-2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L4)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTE8xaWRnd0Z5OTExV1k3ZmVHb1FjTi1Yc0FFU3hDOE9UWnFRZ0xmeHZjdkYyN1NESGE0d2YyR3F1WmFvellySmlrX3ZGR0tFTzFQc3p0Wk1wVi1VczF5MDlUbTl4Q0V0ZXJSQkptUlMwclRlZ09WOGk1TlQyN2lWcWMzYlhuR01uYlRNRGR5MVFQRlV3dFpFdS1GYVJXWGJPN1lJZkJYaEhLazBqdkcxcWNKYzdsS21fSXJMekdkQ3p2X2NG?oc=5)
-
----
-
-### [Heartbroken Husband Details Betrayal After Dedicating His Life to Wife Now Accused of Faking Cancer - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1yc2ZRZkhtSDdEX3pONms3MGdaZ0t2eXdINlF0ZEptS25aenV4cTRacGFCUGZqUXViWDYtcjFuQmdnay1WNzhTd3JBcHhMZjhLVGdV?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L4)</span>
-
-Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1yc2ZRZkhtSDdEX3pONms3MGdaZ0t2eXdINlF0ZEptS25aenV4cTRacGFCUGZqUXViWDYtcjFuQmdnay1WNzhTd3JBcHhMZjhLVGdV?oc=5)
 
 ---
 

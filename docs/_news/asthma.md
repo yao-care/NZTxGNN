@@ -3,9 +3,9 @@ layout: default
 title: "asthma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about asthma. 5 articles, 1 related drugs."
+description: "Health news about asthma. 7 articles, 1 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # asthma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about asthma?">
-<strong>asthma</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>asthma</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “asthma” and lists th
 </ul>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [Asthma affects millions worldwide, WHO stresses timely diagnosis and proper treatment - Tribal News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ0JsWG55RHhNN2x6ZVRKaGQ1cXlLMGNOcVlUdDJWd0hickVRWEJKOXBhMGhuOTZsU0ZqOTE3NTcxN0owNFUxTUlkTE54ZzkzcThBQkJaUWpzRElTNDVGbFJ3MF9haUxxWHprWHpkbGpsQklldWZtOURaVmFhZ2pzSE1SS0V3S29ZOUVnVXB3bnU0UHBxdk82cnVyTGljRGtwRHVfbmZZN1k0b3M?oc=5)
+
+2026-12-08
+
+Source: [Tribal News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ0JsWG55RHhNN2x6ZVRKaGQ1cXlLMGNOcVlUdDJWd0hickVRWEJKOXBhMGhuOTZsU0ZqOTE3NTcxN0owNFUxTUlkTE54ZzkzcThBQkJaUWpzRElTNDVGbFJ3MF9haUxxWHprWHpkbGpsQklldWZtOURaVmFhZ2pzSE1SS0V3S29ZOUVnVXB3bnU0UHBxdk82cnVyTGljRGtwRHVfbmZZN1k0b3M?oc=5)
+
+---
+
+### [Treating allergic asthma with Tulane University School of Medicine - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNcGdHOUVKb2R3SEt3bEpNcTFZeVdiRFpUYV9xRmw1MzlaRFJLbTM1R0NrWi1WMmM5QTBPYkRSUU53LUJaMGVBM2R1UmlWaGs2UlRCeDB1eDZHQWJFZ19VTzRScV9qM2hkWXlKVU4tRjlyREk5UFFFMlU0X1duMHFJYUY3ZEhfaE1FaXh1d0FzYkJTQkRGVjlIUjZNay1UbS1LYXdWSm5tOVItdjBrQ19Cb25KUFhJTllxRXRlbg?oc=5)
+
+2026-12-07
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNcGdHOUVKb2R3SEt3bEpNcTFZeVdiRFpUYV9xRmw1MzlaRFJLbTM1R0NrWi1WMmM5QTBPYkRSUU53LUJaMGVBM2R1UmlWaGs2UlRCeDB1eDZHQWJFZ19VTzRScV9qM2hkWXlKVU4tRjlyREk5UFFFMlU0X1duMHFJYUY3ZEhfaE1FaXh1d0FzYkJTQkRGVjlIUjZNay1UbS1LYXdWSm5tOVItdjBrQ19Cb25KUFhJTllxRXRlbg?oc=5)
+
+---
 
 ### [Specialists Taking Over as Medical Home for Kids With Asthma - MedPage Today](https://news.google.com/rss/articles/CBMiY0FVX3lxTFAzWVNMRm5CQWZGcWl5cUFHWGlpbWlwVjNtRnJiX0JiNDdRaVVsLVZIVk1CWnl3VEhGOG94eUFtVzNuMVhpWGpTNlI4VWZyZ1dQdHdJbFJyTllOdXV0RW8wWElNdw?oc=5)
 

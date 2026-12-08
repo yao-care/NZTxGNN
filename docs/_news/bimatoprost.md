@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Bimatoprost?">
-<strong>Bimatoprost</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
+<strong>Bimatoprost</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Bimatoprost with the latest 
 <p><a href="{{ '/drugs/bimatoprost/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (32)
+
+### [Apply Now: Improving Clinical Management Processes in Alopecia Areata and Vitiligo (Italy) - fundsforNGOs - Grants and Resources for Sustainability](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWXhFSm1ZRVVIYUJtVTJaZFM4eVExSXlsaFB1VHlRVW9ZMkoydjUzbGxTV0ZpUW83ZGNZOVpRaUpLMnVoMEpySUstTjZRSHRveldURU9qRFY2OHRPNUFEUmx2RXFYbzdocDF2MEhva0hITG5rdHZwa2RVal9YemxQTDJKTkVXRG5QV094Z2lDZXc2T1hTQXRSTmZzSWxNazJtQ2JjdDZUWUJteEo0VXNmZU5rUnZvZFlMNkJvTDR1ZWQ0UTZMd0toTHR30gHPAUFVX3lxTE9hR0tpenRvSnMzUzVPOEVndENUMU1RdU8yekU4cUR5R1B0bTlNTWhpWUVJcmZEQU42dkY2cXNKS2JKMV9XS0diSVpYbzR1b2pxVzNWRmFBU291b3ltSXhXZkZ6b2tPcVIyZWYtUXZvS0NtX1Jmc0JOcExkQkhmRkwxeTlweng1bWVIWkVrd3VjQVltM1VrYmhKRXdZdkZmakZiNFFfWFE3LWZfYnBSbm9sU2JKVTd3dnlWYTFicExtUGhBTzBfZVc1UFpqdkZmTQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [fundsforNGOs - Grants and Resources for Sustainability](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWXhFSm1ZRVVIYUJtVTJaZFM4eVExSXlsaFB1VHlRVW9ZMkoydjUzbGxTV0ZpUW83ZGNZOVpRaUpLMnVoMEpySUstTjZRSHRveldURU9qRFY2OHRPNUFEUmx2RXFYbzdocDF2MEhva0hITG5rdHZwa2RVal9YemxQTDJKTkVXRG5QV094Z2lDZXc2T1hTQXRSTmZzSWxNazJtQ2JjdDZUWUJteEo0VXNmZU5rUnZvZFlMNkJvTDR1ZWQ0UTZMd0toTHR30gHPAUFVX3lxTE9hR0tpenRvSnMzUzVPOEVndENUMU1RdU8yekU4cUR5R1B0bTlNTWhpWUVJcmZEQU42dkY2cXNKS2JKMV9XS0diSVpYbzR1b2pxVzNWRmFBU291b3ltSXhXZkZ6b2tPcVIyZWYtUXZvS0NtX1Jmc0JOcExkQkhmRkwxeTlweng1bWVIWkVrd3VjQVltM1VrYmhKRXdZdkZmakZiNFFfWFE3LWZfYnBSbm9sU2JKVTd3dnlWYTFicExtUGhBTzBfZVc1UFpqdkZmTQ?oc=5)
+
+---
+
+### [Alopecia Areata Market to Reach US$8.65 Billion by 2035 as Eli](https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ2xNVWpOZ253SE1NQTZoU3J5M25UQV9zTlVTN0R6UVRPbXF6ZW9uWVNETU5RYWNfVG9KS2dmRDZrNDJ0X3FJWEx6RDJmMjdZcVd6STl5NEVJdXRxTERjZUpiTXRWZWpFRnZITl9pMXNHd1BIaHhjUnI0Zm9oUUcxR1FYRkgwUHRqd0RCOHoxbE4wR2pHR3NfZTdUS3llRDA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ2xNVWpOZ253SE1NQTZoU3J5M25UQV9zTlVTN0R6UVRPbXF6ZW9uWVNETU5RYWNfVG9KS2dmRDZrNDJ0X3FJWEx6RDJmMjdZcVd6STl5NEVJdXRxTERjZUpiTXRWZWpFRnZITl9pMXNHd1BIaHhjUnI0Zm9oUUcxR1FYRkgwUHRqd0RCOHoxbE4wR2pHR3NfZTdUS3llRDA?oc=5)
+
+---
 
 ### [South Africa makes global top 35 for male pattern baldness - Briefly News](https://news.google.com/rss/articles/CBMirAFBVV95cUxPd3FabENlcV9FZzhjSDFLTlhwSEIxREt0aUt5X0QyOE1LWHB1YjByYlhkN3ZqRGlyeUZZaFVtOHpKOFR3Tnd5bmsyQ3JjM1NuUkVMQU1TZ0UteVFvRkZ0U09hV0xKcVkwc0xITHZQS1ZGdGlNWmpLQVJ3VnhyVjFsQzhmT0NDMmpzSUZySkVXVVliVlRVT0pIRzhZdXF1eVhCcUdScmxiSVVzVHF2?oc=5)
 
@@ -81,6 +101,36 @@ Source: [EIN News](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVVlNQXA3
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [theflaremagazine.co.uk](https://news.google.com/rss/articles/CBMilgFBVV95cUxORnRJVW5LbW9YLWFXbEpmd1Jfd0xacmNPWVpXbURONFJRdnZBYzBZaktJbHBFb0RIRk0yUEtfekd3dHdLaVpQTXpHWEhVbTZaY3c2SVl1SUs5N19HSnFsWFVSSDI1ajBtQVJrT3F2UnpUWElhYVpzVmVUVUwyY1ZSUXZzeE52Vmh5TnJQb21YWVBBRkRZakE?oc=5)
+
+---
+
+### [An Artificial Sweetener Could Be the Next Big Breakthrough Against Hair Loss - ZME Science](https://news.google.com/rss/articles/CBMiekFVX3lxTFBCbzh4ZGFDX0FzTUY5T291aGlKRkllR2lrTWlMUFlIQm10RTFMdXhpRG15N3FndElobi1nbGhIcElJVHhSOERWNWllM0dvcmpGTjFzaHJvclNubjRBbnhrUENfQlExTG50LXhJZXZNcFVFMWM2eWI0SE53?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [ZME Science](https://news.google.com/rss/articles/CBMiekFVX3lxTFBCbzh4ZGFDX0FzTUY5T291aGlKRkllR2lrTWlMUFlIQm10RTFMdXhpRG15N3FndElobi1nbGhIcElJVHhSOERWNWllM0dvcmpGTjFzaHJvclNubjRBbnhrUENfQlExTG50LXhJZXZNcFVFMWM2eWI0SE53?oc=5)
+
+---
+
+### [WWE Star Thea Hail Reveals She Has No Regrets About Shaving Her Head Amid Alopecia Battle - NDTV Sports](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLXpMU2VYUWc1QllET1pia2hmTFhyZGhjNjBKN1Jya3UtaVFyQ3pkWlFIMk9UUTNUS1pwN1dnbjBCdGJHSHI5bEl5VGNSR0ctTzJCVTJuRWJVS1FfOXE0bFU4bjI1UVNMTHBJMl8xMlh3QzRZeXd4QlkySHRkVWtja1dteWlmZ3d1S0xNS3VLTVl3OWswTnVOeHVtSndiZnFiZlRSbDVhb084dW1oY3hHV2xmcm4tSlloZ0NXSUR3YmlMY0dHMlJ5SA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [NDTV Sports](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLXpMU2VYUWc1QllET1pia2hmTFhyZGhjNjBKN1Jya3UtaVFyQ3pkWlFIMk9UUTNUS1pwN1dnbjBCdGJHSHI5bEl5VGNSR0ctTzJCVTJuRWJVS1FfOXE0bFU4bjI1UVNMTHBJMl8xMlh3QzRZeXd4QlkySHRkVWtja1dteWlmZ3d1S0xNS3VLTVl3OWswTnVOeHVtSndiZnFiZlRSbDVhb084dW1oY3hHV2xmcm4tSlloZ0NXSUR3YmlMY0dHMlJ5SA?oc=5)
+
+---
+
+### [Topical Cetirizine Shows Promise in Androgenetic Alopecia, but Evidence Remains Limited: Review Shows - Medical Dialogues](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSl9BNFNhdlRyWU1FT1c4QzVIV1dTLXExZ2VQbGUtNHJ3Rk45ZFNXaUYxYl9fSVNSNEQwM0JtRjg1NTR0TVF1cHUyNmFUb29TZ0R6ZXpnWGpndkhaaHJnUEl5NVlZdzladk5QWUdVY2paSFZRNUlNelQ2czgxcVAyWUU4cURRY1JKQl9DUzFDaVlHcjhhWVY3OG5BUS03RUMwd3ZOM1ZLaE9MV2tnS0gyVFozSmxEUWp0UUt1RHdkSElSeGphQ2g2TkMxM3NRQ2ZBT2lscGUtQ1g4eHl2U0xwRTI3X1FtZ9IB6wFBVV95cUxNNTFGZWswNUNEd1RhbzBINXpwYUtBcWxBM0N4dXg3dG55WFVsa25TTjdpc2NCWkF5RjdDZXhheVF0RkdvWTRmZTRRUmlLN1NwU2RVY3ZsYVVYUmFfT2lwTGV1STVkaENGeXZLRHUzdW5IaHRTOTdlNE1CX3czc1U4a05Qb3ZHUVZ2TkVPRGRqUUh6RWZDNEFqWDJKZFo2cjk5SFIybTNzVkQ2dVhzSnljSDJaVXRhRzFZalM3T2hJaHVpbUQ2MTVacGx2Zk11T2N5MXYzcXdFUUZVSFFDNHJ6MjlfN0hmWVFTeUtn?oc=5)
+
+2026-12-06 <span class="news-drug-tag">Cetirizine</span> <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSl9BNFNhdlRyWU1FT1c4QzVIV1dTLXExZ2VQbGUtNHJ3Rk45ZFNXaUYxYl9fSVNSNEQwM0JtRjg1NTR0TVF1cHUyNmFUb29TZ0R6ZXpnWGpndkhaaHJnUEl5NVlZdzladk5QWUdVY2paSFZRNUlNelQ2czgxcVAyWUU4cURRY1JKQl9DUzFDaVlHcjhhWVY3OG5BUS03RUMwd3ZOM1ZLaE9MV2tnS0gyVFozSmxEUWp0UUt1RHdkSElSeGphQ2g2TkMxM3NRQ2ZBT2lscGUtQ1g4eHl2U0xwRTI3X1FtZ9IB6wFBVV95cUxNNTFGZWswNUNEd1RhbzBINXpwYUtBcWxBM0N4dXg3dG55WFVsa25TTjdpc2NCWkF5RjdDZXhheVF0RkdvWTRmZTRRUmlLN1NwU2RVY3ZsYVVYUmFfT2lwTGV1STVkaENGeXZLRHUzdW5IaHRTOTdlNE1CX3czc1U4a05Qb3ZHUVZ2TkVPRGRqUUh6RWZDNEFqWDJKZFo2cjk5SFIybTNzVkQ2dVhzSnljSDJaVXRhRzFZalM3T2hJaHVpbUQ2MTVacGx2Zk11T2N5MXYzcXdFUUZVSFFDNHJ6MjlfN0hmWVFTeUtn?oc=5)
 
 ---
 

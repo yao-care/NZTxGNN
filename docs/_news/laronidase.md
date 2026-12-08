@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Laronidase. 1 predicted indications."
 permalink: /news/laronidase/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Laronidase News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Laronidase?">
-<strong>Laronidase</strong> currently has <strong>4 news articles</strong>, with 1 predicted indications.
+<strong>Laronidase</strong> currently has <strong>12 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,87 @@ This page combines the AI-predicted indications for Laronidase with the latest h
 <p><a href="{{ '/drugs/laronidase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (12)
+
+### [Denali targets 2027 Sanfilippo A BLA after >90% drop in CSF heparan sulfate](https://news.google.com/rss/articles/CBMigwFBVV95cUxPU3h3T0xhMDZvRHFFb1Fka0E2N01JR0NHSndjQlhRM0JVd3dKTjNSRWt6UDFHcUotc0lIdU1XRktmR0lyR01YaXFac1BhbnVacGtjTktROXlvTXZBVFkyZ1ZteUNyanZwSEhEWkhvQ3RZT2FtNEdLWU5zM2poZHItRlRrZw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Sanfilippo</span>
+
+<span class="news-basis">Link: “Sanfilippo” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [AllSci](https://news.google.com/rss/articles/CBMigwFBVV95cUxPU3h3T0xhMDZvRHFFb1Fka0E2N01JR0NHSndjQlhRM0JVd3dKTjNSRWt6UDFHcUotc0lIdU1XRktmR0lyR01YaXFac1BhbnVacGtjTktROXlvTXZBVFkyZ1ZteUNyanZwSEhEWkhvQ3RZT2FtNEdLWU5zM2poZHItRlRrZw?oc=5)
+
+---
+
+### [Denali eyes 2027 filing for Sanfilippo drug after pivotal readout - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VVW5PYU5EVlhjdGtvcDVYMlJ0TjYtU29VcEdSWlk5S2lRelVHdnhtb3hObE13Y0gtVUltdWFjZE5ndDhnYmhadHFacXoyVkxTTTE4?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Sanfilippo</span>
+
+<span class="news-basis">Link: “Sanfilippo” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VVW5PYU5EVlhjdGtvcDVYMlJ0TjYtU29VcEdSWlk5S2lRelVHdnhtb3hObE13Y0gtVUltdWFjZE5ndDhnYmhadHFacXoyVkxTTTE4?oc=5)
+
+---
+
+### [Denali's Sanfilippo Enzyme Therapy Clears Pivotal Test, Setting Up 2027 FDA Filing - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBhdjZrcFprdDM0cnNGY3hmWFhJUVBUSk9kNzRYdDVSMnJBZVBtQnpweDE0QVdqelBNMUZXeHdRenc0TGMtQXhkUFFpQlBmd1BlcmVXMzQ1YkZmRnJVSkpCMi1hdk92aHd0bUVzaHJPVC1YTlFRTGc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Sanfilippo</span>
+
+<span class="news-basis">Link: “Sanfilippo” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBhdjZrcFprdDM0cnNGY3hmWFhJUVBUSk9kNzRYdDVSMnJBZVBtQnpweDE0QVdqelBNMUZXeHdRenc0TGMtQXhkUFFpQlBmd1BlcmVXMzQ1YkZmRnJVSkpCMi1hdk92aHd0bUVzaHJPVC1YTlFRTGc?oc=5)
+
+---
+
+### [Denali details plans to file for Sanfilippo approval in 2027 after positive pivotal readout](https://news.google.com/rss/articles/CBMizgFBVV95cUxOeFV0WHRmOEhjVUNnMVdfc1pPbjl0cjJhV1BieU1MSnhvd2xVYkxIemVxZlpSNDFlMU1wVjZxckVhaFMxZ0VZeXdhOXpQaXNjYU5oeV9YYUhuMUduYkJZbTlkMGZrYVRxUURDZXZjYjRGcGVMMEpmVXE5b2VfVlVRU0ozZ1NBNWxRaXpwWVZ2MWVjQkljc0ZkSTlOcU0ycFU2ZHZWdDdmZDlEb19Lc0tLU3g4aFZfclRVdFdyUlZKVTZ0NG9MVkpsZ1VCSG1IQQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Sanfilippo</span>
+
+<span class="news-basis">Link: “Sanfilippo” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMizgFBVV95cUxOeFV0WHRmOEhjVUNnMVdfc1pPbjl0cjJhV1BieU1MSnhvd2xVYkxIemVxZlpSNDFlMU1wVjZxckVhaFMxZ0VZeXdhOXpQaXNjYU5oeV9YYUhuMUduYkJZbTlkMGZrYVRxUURDZXZjYjRGcGVMMEpmVXE5b2VfVlVRU0ozZ1NBNWxRaXpwWVZ2MWVjQkljc0ZkSTlOcU0ycFU2ZHZWdDdmZDlEb19Lc0tLU3g4aFZfclRVdFdyUlZKVTZ0NG9MVkpsZ1VCSG1IQQ?oc=5)
+
+---
+
+### [Denali's Sanfilippo drug cuts key brain marker over 90%, BLA planned for 2027](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ1VuVS1CNTRFMHJPNDU0czk3UXZMbXEwZVZvY3pkUUN3NUg0UkJsMHVzcEVNbHViYWlFOU9WOExiOVo0Ry1JVksyTDZjdXVxZWQ2bjNaRnBIZHNnb3ZTSkMtRkI5azZndzM4N3hSVWw2Z3hPc0pjMURjTlgyWU1sVjBWYW1QRGcyLThjR3hLek1OcER0VzRZYlR0NA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Sanfilippo</span>
+
+<span class="news-basis">Link: “Sanfilippo” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [MLQ.ai](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ1VuVS1CNTRFMHJPNDU0czk3UXZMbXEwZVZvY3pkUUN3NUg0UkJsMHVzcEVNbHViYWlFOU9WOExiOVo0Ry1JVksyTDZjdXVxZWQ2bjNaRnBIZHNnb3ZTSkMtRkI5azZndzM4N3hSVWw2Z3hPc0pjMURjTlgyWU1sVjBWYW1QRGcyLThjR3hLek1OcER0VzRZYlR0NA?oc=5)
+
+---
+
+### [Denali's enzyme replacement therapy scales pivotal Sanfilippo test to climb closer to FDA filing - Fierce Biotech](https://news.google.com/rss/articles/CBMioAFBVV95cUxPM1pTZks2dlk3OXQ2ZUhYelctdVdiQ0JRMExCWG82cXFlRmFXLWdXRnJJVzI4SlRYOERPbDUteHpFX3N3Y1ZBVWpBSTlHaWVxaV9xNzhUNmxrZGthd1FLSDJWMlV6Y0tiUVBfZ1ZKTV8yeFZ6dEdlR2lXV0F4dktUQ2J2N2dMN2NPeDRkSXFXQ25JOW1rSUJJWlFFOXVlQS16?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Sanfilippo</span>
+
+<span class="news-basis">Link: “Sanfilippo” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [Fierce Biotech](https://news.google.com/rss/articles/CBMioAFBVV95cUxPM1pTZks2dlk3OXQ2ZUhYelctdVdiQ0JRMExCWG82cXFlRmFXLWdXRnJJVzI4SlRYOERPbDUteHpFX3N3Y1ZBVWpBSTlHaWVxaV9xNzhUNmxrZGthd1FLSDJWMlV6Y0tiUVBfZ1ZKTV8yeFZ6dEdlR2lXV0F4dktUQ2J2N2dMN2NPeDRkSXFXQ25JOW1rSUJJWlFFOXVlQS16?oc=5)
+
+---
+
+### [Denali Therapeutics Inc. Announces Positive Topline Results from Pivotal Phase 1/2 Study of Zafinofusp Alfa (DNL126) in Sanfilippo Syndrome Type A (MPS IIIA)](https://news.google.com/rss/articles/CBMitAFBVV95cUxQOFpBeTdHMU5WZWE1YnE1cEZadFVpYnAwTEwtanZETTVFenR5V3JvUEdCV3M1b01FRVRQSWlZcmhLVUFHNlota0h2eWc1SnVhT1oxRFlGVmVZSGVvcUx2ZWczMWQ0c0JZSi1LT29GQUhjWWJSR0ZKeXg0SmJCOVZrTklROFN0QVBUdXpkYzJ0LXZ2Nk0wT3dpVTRTVy16bmhhbEdjOVFkMlQ2ci1Bek9hSnJGa3g?oc=5)
+
+2026-12-07 <span class="news-indication-tag">sanfilippo syndrome</span>
+
+<span class="news-basis">Link: “sanfilippo syndrome” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [Nasdaq](https://news.google.com/rss/articles/CBMitAFBVV95cUxQOFpBeTdHMU5WZWE1YnE1cEZadFVpYnAwTEwtanZETTVFenR5V3JvUEdCV3M1b01FRVRQSWlZcmhLVUFHNlota0h2eWc1SnVhT1oxRFlGVmVZSGVvcUx2ZWczMWQ0c0JZSi1LT29GQUhjWWJSR0ZKeXg0SmJCOVZrTklROFN0QVBUdXpkYzJ0LXZ2Nk0wT3dpVTRTVy16bmhhbEdjOVFkMlQ2ci1Bek9hSnJGa3g?oc=5)
+
+---
+
+### [Denali Therapeutics (DNLI) Hits Primary Goal in Sanfilippo Type A Trial](https://news.google.com/rss/articles/CBMirAFBVV95cUxQVDN0dU90eVNQZllETlNSTzNjVUs0dUJZeU5ndUNmX19KX1FSZmdDam8yNVhKNElSVVZULUVZbmpQQ1FvQTBGOFRVZXpieXNoZEtsSDJrampHSGVlWmVIaWE0c2NETl9McHdlT29nYTZubGpGZEJMYS0zUjY2TnVmRjR6T2lPbmhFMXFMTlRGajFBTnBnWW5CUjkwbzJRMWFLSXFULTJxZ3AwNnpO?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Sanfilippo</span>
+
+<span class="news-basis">Link: “Sanfilippo” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [GuruFocus](https://news.google.com/rss/articles/CBMirAFBVV95cUxQVDN0dU90eVNQZllETlNSTzNjVUs0dUJZeU5ndUNmX19KX1FSZmdDam8yNVhKNElSVVZULUVZbmpQQ1FvQTBGOFRVZXpieXNoZEtsSDJrampHSGVlWmVIaWE0c2NETl9McHdlT29nYTZubGpGZEJMYS0zUjY2TnVmRjR6T2lPbmhFMXFMTlRGajFBTnBnWW5CUjkwbzJRMWFLSXFULTJxZ3AwNnpO?oc=5)
+
+---
 
 ### [A Michigan Mom Says Her 8-Year-Old Has ‘Childhood Dementia’ and Could Lose the Ability to Walk, Talk and Recognize Her Parents. Her Dad Left His Job to Fight for a Cure](https://news.google.com/rss/articles/CBMidkFVX3lxTFA4SGpXdzBnZWpoS3dFTVRpRU56cmtmMmdVZzRYaTlLWmFySTV6RDFWMGkyb1huSTAzWk1QQ0pvc0tma29iZTlwUWtQVXgzY3BNUFZIYkhJX24wdm1YWHRfYk5IWHdNb19fRnUtaWZaR2dlYkM3SkE?oc=5)
 
