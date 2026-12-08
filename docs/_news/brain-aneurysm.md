@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "cerebral aneurysm (brain aneurysm) News"
+title: "intracranial aneurysm (brain aneurysm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cerebral aneurysm (brain aneurysm). 9 articles, 1 related drugs."
+description: "Health news about intracranial aneurysm (brain aneurysm). 12 articles, 1 related drugs."
 permalink: /news/brain-aneurysm/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
-# cerebral aneurysm (brain aneurysm) News
+# intracranial aneurysm (brain aneurysm) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about cerebral aneurysm (brain aneurysm)?">
-<strong>cerebral aneurysm (brain aneurysm)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about intracranial aneurysm (brain aneurysm)?">
+<strong>intracranial aneurysm (brain aneurysm)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “cerebral aneurysm” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “intracranial aneurysm” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “cerebral aneurysm” a
 </ul>
 </div>
 
-## Related News (9)
+## Related News (12)
+
+### [Growth in the Intracranial Aneurysm Market Fueled by Shifting Industry Needs](https://news.google.com/rss/articles/CBMingFBVV95cUxPRm9VYnVCS0lIYW82cGQtRlBhWHllcEl6S2JRb0RNWEFKRktMckdrU0IzTWczMUpyalQtYlhpUDR1M3k0SHJaSXA1NHBQbHlOc0NQcFVVZHZVZUVBVVhBenVMYTl0UVdwdEkzNm95clpfZWt4RFlucENrSi1WTWU3NnhocDJJa3Q0ZnpVMWFxSXRhSTVFSVpZLXkxYzlXUQ?oc=5)
+
+2026-12-07
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxPRm9VYnVCS0lIYW82cGQtRlBhWHllcEl6S2JRb0RNWEFKRktMckdrU0IzTWczMUpyalQtYlhpUDR1M3k0SHJaSXA1NHBQbHlOc0NQcFVVZHZVZUVBVVhBenVMYTl0UVdwdEkzNm95clpfZWt4RFlucENrSi1WTWU3NnhocDJJa3Q0ZnpVMWFxSXRhSTVFSVpZLXkxYzlXUQ?oc=5)
+
+---
+
+### [Registry analysis links stent-assisted coiling to lower ruptured intracranial aneurysm recurrence](https://news.google.com/rss/articles/CBMivwFBVV95cUxPYkdQTnFKT0MxRU54RUM4bC1aWC1IYk1UZ2FicnlDY2V2WVJyXzB3c3N6RU1POGpONDdybnE0N2RrRjZEMnFFNno5N0hfRlVLYzJkaktmMTBka1V1T1RmYWd0dnNITjBRc0U0Q1UwYUtfMmJJbFZSZzBxR2s5QjdrVXdBSEQyMmFuVlp4Qzc3TC03enFmOWFXSV9mWkJYU2JKeHJmWFh0bkRaV2lZSDl5ajZ6YTlyMFk0VXhwNGo0Zw?oc=5)
+
+2026-12-06
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivwFBVV95cUxPYkdQTnFKT0MxRU54RUM4bC1aWC1IYk1UZ2FicnlDY2V2WVJyXzB3c3N6RU1POGpONDdybnE0N2RrRjZEMnFFNno5N0hfRlVLYzJkaktmMTBka1V1T1RmYWd0dnNITjBRc0U0Q1UwYUtfMmJJbFZSZzBxR2s5QjdrVXdBSEQyMmFuVlp4Qzc3TC03enFmOWFXSV9mWkJYU2JKeHJmWFh0bkRaV2lZSDl5ajZ6YTlyMFk0VXhwNGo0Zw?oc=5)
+
+---
 
 ### [Nemours Surgeons Treat 11-Year-Old for Brain Aneurysm](https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1RXdW5qbDViWTlfWFV1M3k1bF9LSlNBMWdxOVpIODk1eXM5ZzUxVm9WdFc4anpRcVA1d0dlajBHVGtYVmJXN0tUQ0dlSmhtd2g1RHluXzN0ZV8yckZJV1J5RU1pNk16QU80bl95Y2NmTzhVRU1ENk1hUVFwMkdtaVd4d01lalYxVGVYekJrQVNhc2xIdFVOUHgtWW1pMjhh?oc=5)
 
@@ -53,6 +69,14 @@ Source: [Hoodline](https://news.google.com/rss/articles/CBMirAFBVV95cUxQX2dJaGtC
 2026-12-04
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMihwFBVV95cUxPMGpsVDhsRFN2TkpZY3VJMzJZNGh3Qk9XWWRXLU9nYld2NTNGVTdNNTVxUFZDZ0RHOEZicnBySkhNakstN242WG1vQm5uQTFPSjFWV1Zja1VOcXlpMFVueXFEcFl1eE91YjFXb0toNVQzTVFldzhvSzBSS2NCc1hwMWNtVFhTM1U?oc=5)
+
+---
+
+### [Smoking History Raises Risk for New Intracranial Aneurysm Development - Neurology Advisor](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMlh6bTJsbWg2SERFRGZ1ZTczYjVHRU5PV2djX2pWWkhJSHNuRUp3cF9vUVYwcTZXOTVzaFZobFY3Z3pTZmFkM2l1VU5rWWpIWVJDbTk3bTFrSlJDeWRlSDhxYlMzemhpeFlGcngtUUlGTVNPdk5yRXBKU1JEemhORUtaSmhsMVhO?oc=5)
+
+2026-12-04
+
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMlh6bTJsbWg2SERFRGZ1ZTczYjVHRU5PV2djX2pWWkhJSHNuRUp3cF9vUVYwcTZXOTVzaFZobFY3Z3pTZmFkM2l1VU5rWWpIWVJDbTk3bTFrSlJDeWRlSDhxYlMzemhpeFlGcngtUUlGTVNPdk5yRXBKU1JEemhORUtaSmhsMVhO?oc=5)
 
 ---
 

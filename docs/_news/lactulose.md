@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lactulose. 8 predicted indications."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Lactulose News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Lactulose?">
-<strong>Lactulose</strong> currently has <strong>9 news articles</strong>, with 8 predicted indications.
+<strong>Lactulose</strong> currently has <strong>13 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,47 @@ This page combines the AI-predicted indications for Lactulose with the latest he
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (13)
+
+### [MONARCH robotic platform launches in the US for kidney stone procedures - Urology Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS2tQRWJwdlI5NGx5VEdiTUdsM3l2cEVTZ3YwOGZEdHhCcDZ6NjlWdjkzRk5tYjBjbEtOVnZjblctUHVaM3RzS0QxenVaMy11NXZYa05oZkVycGhLR0hENDcyMU15VVowbzAwWDNoY3RhYlhyZU5rZnhlSGVRdkRpV1BDVjVNSEpFc2R4TzRlbW9ONFRBYXRsSGhMYmw3SjB4bmQ2bjRzRVo?oc=5)
+
+2026-12-07 <span class="news-indication-tag">kidney stone</span>
+
+<span class="news-basis">Link: “kidney stone” → predicted indication “nephrolithiasis” (L5)</span>
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS2tQRWJwdlI5NGx5VEdiTUdsM3l2cEVTZ3YwOGZEdHhCcDZ6NjlWdjkzRk5tYjBjbEtOVnZjblctUHVaM3RzS0QxenVaMy11NXZYa05oZkVycGhLR0hENDcyMU15VVowbzAwWDNoY3RhYlhyZU5rZnhlSGVRdkRpV1BDVjVNSEpFc2R4TzRlbW9ONFRBYXRsSGhMYmw3SjB4bmQ2bjRzRVo?oc=5)
+
+---
+
+### [Can Drinking Too Much Sparkling Water Cause Kidney Stones? Here’s What Health Experts Say - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE51SEN4M3JMVUJHWUo4WVN6aG1wT1dmd0trNmtKZENRZVFjTXhTNFpPRXliUWsxUDdOTDlZNG5DVGxTV0RPMGZLTl80QmRhX0l6dlBF?oc=5)
+
+2026-12-07 <span class="news-indication-tag">kidney stones</span>
+
+<span class="news-basis">Link: “kidney stones” → predicted indication “nephrolithiasis” (L5)</span>
+
+Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE51SEN4M3JMVUJHWUo4WVN6aG1wT1dmd0trNmtKZENRZVFjTXhTNFpPRXliUWsxUDdOTDlZNG5DVGxTV0RPMGZLTl80QmRhX0l6dlBF?oc=5)
+
+---
+
+### [South Korean Surgeon Performs Robotic Kidney Stone Surgery From 450 Kilometers Away](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aZ0ctby13TDJ4eFpYTDJqMHZTQ0NXdHZtTEFzWk5FS3JaWGFPZFc3SkVZT3FKdzhzLUJGSWItaE14U0haeHlBQVlaa3R0YVp6bktV?oc=5)
+
+2026-12-07 <span class="news-indication-tag">kidney stone</span>
+
+<span class="news-basis">Link: “kidney stone” → predicted indication “nephrolithiasis” (L5)</span>
+
+Source: [매일경제](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aZ0ctby13TDJ4eFpYTDJqMHZTQ0NXdHZtTEFzWk5FS3JaWGFPZFc3SkVZT3FKdzhzLUJGSWItaE14U0haeHlBQVlaa3R0YVp6bktV?oc=5)
+
+---
+
+### [Can Drinking Too Much Sparkling Water Cause Kidney Stones? Here’s What Health Experts Say](https://news.google.com/rss/articles/CBMieEFVX3lxTFAzeHpMNW81bXBlQnJrME9vRDZrM2dYY2FVTjh1VjJFdWF3SWdIczZpVmNhS090YmMzVlh6eFlkVVd1a09yMTdBWVEtMjZHalh2SmM4U1B6ZUFkVkhDWExCZ3VubGpSWlZJWTRPVzhNYnh3UUI0NEIxeA?oc=5)
+
+2026-12-06 <span class="news-indication-tag">kidney stones</span>
+
+<span class="news-basis">Link: “kidney stones” → predicted indication “nephrolithiasis” (L5)</span>
+
+Source: [EatingWell](https://news.google.com/rss/articles/CBMieEFVX3lxTFAzeHpMNW81bXBlQnJrME9vRDZrM2dYY2FVTjh1VjJFdWF3SWdIczZpVmNhS090YmMzVlh6eFlkVVd1a09yMTdBWVEtMjZHalh2SmM4U1B6ZUFkVkhDWExCZ3VubGpSWlZJWTRPVzhNYnh3UUI0NEIxeA?oc=5)
+
+---
 
 ### [STRONG II Trial Highlights Challenges in Standardizing SBRT for Perihilar Cholangiocarcinoma](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkT2ctYzJ1WW52NHllX0ZZN0o0MUhNOHRJcWk2aHFXUjFTQ2gzVU8xelRWTTRoODNtSFgyeEJxVmFVR0p1QjBYanY0bGtfUm5ERTNZOXpzY1lBRWxnck5R?oc=5)
 

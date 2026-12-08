@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>6 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>10 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (10)
 
 ### [Ancient grain packed with iron reveals surprising gut health benefits - Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1LNUNmd0poeDAwVEhjeEstWm53N0VINlRjTEtPWkFicjlndkZQTDFMaXlTVlZmOC0zRjd6MGZ2VXk0UWZGOHlzZGpJcG90aDFGWl9CbUtRX0pHdnhUdzMwMXFpeUcyWHZENFRKNXVB?oc=5)
 
@@ -49,6 +49,26 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1LNUN
 
 ---
 
+### [Technological Advancements Drive Growth in the Iron Chelation Therapy Market](https://news.google.com/rss/articles/CBMingFBVV95cUxQbl9TckRlTHZGdnhrZWhzNHowN0dLaUpYc2JRZXI2VFlqSko4bUJsUmVBaW5LXzg4ejU1X2VkS0thTUsyZ1RNVERyU1R5eEdCN3R1b05QQWpDSVFEcXNEei1nOHlGUV96TDhPVFlIMkpzNllkcVh0Wm45RWtOV1N2bU1EUmE1cjE3eEk5ZXF4aEdrQ19KM3liNmVrT3p4QQ?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxQbl9TckRlTHZGdnhrZWhzNHowN0dLaUpYc2JRZXI2VFlqSko4bUJsUmVBaW5LXzg4ejU1X2VkS0thTUsyZ1RNVERyU1R5eEdCN3R1b05QQWpDSVFEcXNEei1nOHlGUV96TDhPVFlIMkpzNllkcVh0Wm45RWtOV1N2bU1EUmE1cjE3eEk5ZXF4aEdrQ19KM3liNmVrT3p4QQ?oc=5)
+
+---
+
+### [Always tired and told to take iron? Why tablets alone won't fix India's anaemia, and what families can do - The Times of India](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQY0dCNWhzbWFjV3hnZ3dzNllZTkF1S2thdW5vTFM4cEZZMlR3Zk1qU2cyYzF5d294WjBFeGlsWlV2cGdTZkVZNkxmemROeHh6NG9xNFRCTXZsVlhvOTRXcVl6eGQ1eTRnSFRxNlFDcDQxbmJWeGhodlE0aTdmcU1lS3JaODV4cTkxeHVid2xsYldqUHNra2Vvd19kdl9UczJ2b0xjUWxJWnN6dG5tX1c5Sms3VzFXMHZicGx0UHhBYmM1ZUE1VDhlbFhhNW83a01pejJiV2NJSDBxalljRUQwaUtYNW1GcWZvWkE0cmp5ODFrMzM3MXFSZ1BmdW41VTRHTWRCQldvR2RlR0XSAZACQVVfeXFMT3dqM2p0VjRKN2F6S0tOeU8wZ2YwWEQ3THBvOTNWNTlxM1I2dmhTNFI5WGVFRk01Tk5BdFVCeDZSMVQyNGIxT0FlWkUyMTVsd3J3MUt0bHo3YnUxbjJiM01EX296SlBBUlZ0RTBfcHJ5Mk9iWHZmYkF3dk8wQUxlV1E4NzNadGVJZWNJSURQZUFDQjYyRUFqaXR5Rmw1WUJiZW9naUNEWTR3Y2REZ3pzOXJpR3hzS1luc0tpYnkxVDA3MFhDbnZnUjFaemZJWkVrYndYX2p5cndwZ0pvUFpWZC1jcFF3US1DMUt2cWNlc19URDcwMFJzaDZ5LWdoYnNNc19LNmY4ZU5sQ3F0MlVYOHY?oc=5)
+
+2026-12-06 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQY0dCNWhzbWFjV3hnZ3dzNllZTkF1S2thdW5vTFM4cEZZMlR3Zk1qU2cyYzF5d294WjBFeGlsWlV2cGdTZkVZNkxmemROeHh6NG9xNFRCTXZsVlhvOTRXcVl6eGQ1eTRnSFRxNlFDcDQxbmJWeGhodlE0aTdmcU1lS3JaODV4cTkxeHVid2xsYldqUHNra2Vvd19kdl9UczJ2b0xjUWxJWnN6dG5tX1c5Sms3VzFXMHZicGx0UHhBYmM1ZUE1VDhlbFhhNW83a01pejJiV2NJSDBxalljRUQwaUtYNW1GcWZvWkE0cmp5ODFrMzM3MXFSZ1BmdW41VTRHTWRCQldvR2RlR0XSAZACQVVfeXFMT3dqM2p0VjRKN2F6S0tOeU8wZ2YwWEQ3THBvOTNWNTlxM1I2dmhTNFI5WGVFRk01Tk5BdFVCeDZSMVQyNGIxT0FlWkUyMTVsd3J3MUt0bHo3YnUxbjJiM01EX296SlBBUlZ0RTBfcHJ5Mk9iWHZmYkF3dk8wQUxlV1E4NzNadGVJZWNJSURQZUFDQjYyRUFqaXR5Rmw1WUJiZW9naUNEWTR3Y2REZ3pzOXJpR3hzS1luc0tpYnkxVDA3MFhDbnZnUjFaemZJWkVrYndYX2p5cndwZ0pvUFpWZC1jcFF3US1DMUt2cWNlc19URDcwMFJzaDZ5LWdoYnNNc19LNmY4ZU5sQ3F0MlVYOHY?oc=5)
+
+---
+
 ### [Clive Burr Cause Of Death: Iron Maiden Drummer Died Of MS In 2013 - Metalhead Zone](https://news.google.com/rss/articles/CBMilgFBVV95cUxOaE1jQkIwVjBFOFB5dEkwejJYaF95ekIzeG91WVJVWDJRNW5LZVdMenRSdUJjZVJDZGEwbHpaRU96TENqZi1LMjN6X1VVWTdWMTd1X0pabDUzWkJTRl8zZ3hTMEhRbmJaNkZTOEdxSTlTRk5EYWlaT05HaEdMb2J1STRZbE5MU0laZkI4TzNfbUUxZEhCaXc?oc=5)
 
 2026-12-06 <span class="news-drug-tag">Iron</span>
@@ -56,6 +76,16 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1LNUN
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
 Source: [Metalhead Zone](https://news.google.com/rss/articles/CBMilgFBVV95cUxOaE1jQkIwVjBFOFB5dEkwejJYaF95ekIzeG91WVJVWDJRNW5LZVdMenRSdUJjZVJDZGEwbHpaRU96TENqZi1LMjN6X1VVWTdWMTd1X0pabDUzWkJTRl8zZ3hTMEhRbmJaNkZTOEdxSTlTRk5EYWlaT05HaEdMb2J1STRZbE5MU0laZkI4TzNfbUUxZEhCaXc?oc=5)
+
+---
+
+### [Detecting iron the smart way - Chemistry World](https://news.google.com/rss/articles/CBMigwFBVV95cUxPU3A3SXh3M1o3Q1U3M2ZrQUdQcEZESjRMTk53M2s2SExSejNpQWs5SzRkclI0QkYzd0dXQnpLb0pDWHdOVFV3Y0NRU0hKQ2taUHJNWENZcFN1OUhmbE5wZlBxODVURTRaMUVCcGxNVi1wUGR1bXFKc1MybVhhcDlUeXpSUQ?oc=5)
+
+2026-12-04 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Chemistry World](https://news.google.com/rss/articles/CBMigwFBVV95cUxPU3A3SXh3M1o3Q1U3M2ZrQUdQcEZESjRMTk53M2s2SExSejNpQWs5SzRkclI0QkYzd0dXQnpLb0pDWHdOVFV3Y0NRU0hKQ2taUHJNWENZcFN1OUhmbE5wZlBxODVURTRaMUVCcGxNVi1wUGR1bXFKc1MybVhhcDlUeXpSUQ?oc=5)
 
 ---
 
@@ -86,6 +116,16 @@ Source: [University of Missouri School of Medicine](https://news.google.com/rss/
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdW5RbloyVDdfYmtNbVVIazBiOGRPdllYNFBVV2pVUl95LWh2b0dISG5yMnFsM2NjVjZZU0lrVS04a2k5SmYtellERDBRcFI1d0E3WFpnOVVBUzV6ajBGYnlOajhIMk12VWU1a29TQUI1ZnJOUHQzOTBJQUZYNklZeUNkcTZBV09kVFB1aXY3UTlFNjNpUENudmlkYWJjRUdXQllSMGV0Z3Y0UnBGbEVFZUlJQWJ3M0hPbUFzbDd3YjdaSk1mcXJrX0pnc1NwZHYwSGhLTzFn0gHbAUFVX3lxTFBFVzE4QUdOcUJZNnVrbXZYNi1wUW1WYWRzazZDZFBLNGhlbnNQeFJELVhEczdvakxjMlV1dUdIdXdFdDRXaGNJRUhEYVl5TTBsWi1UYUI0OEdGNE1iMVJIeVZGWFdyNkFMM2tiZ1BwUHYwTmZBckRpd191MlpDaTZvXzVQakJXWkZkOWM3bms3RGZqVy1zYXBXMURXSWJJc1pJM3BialJ4YlhYa2FYeG9hd3ZyWC11OW9uMnRYNDZoTkdpSEVqQ241SVNBMlI3VlVLOFdTT0NtVkRCYw?oc=5)
+
+---
+
+### [Excess iron weakens brain neuron defences: Study](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZzZyOFZibUVaMGlYeTJWczdDZEVwU3hldXBleDJpaDVEYlprSGdySEpxUmxvREFtNU1xWkRuZklRb3MwYWs0R0J1cmdXRkw4c3l3a0FCblQxNkloUWhMLTZhYzNESm14TmgybDI0UUppMVpnQXFFUTFpV056U25xMThFelhodjNYaVREZlduUXotZXlURTM5QWMySkZPTkM0ZGc?oc=5)
+
+2026-12-01 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [mahamedianews](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZzZyOFZibUVaMGlYeTJWczdDZEVwU3hldXBleDJpaDVEYlprSGdySEpxUmxvREFtNU1xWkRuZklRb3MwYWs0R0J1cmdXRkw4c3l3a0FCblQxNkloUWhMLTZhYzNESm14TmgybDI0UUppMVpnQXFFUTFpV056U25xMThFelhodjNYaVREZlduUXotZXlURTM5QWMySkZPTkM0ZGc?oc=5)
 
 ---
 

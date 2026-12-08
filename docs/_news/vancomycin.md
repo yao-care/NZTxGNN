@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vancomycin. 10 predicted indications."
 permalink: /news/vancomycin/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-08
 ---
 
 # Vancomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Vancomycin?">
-<strong>Vancomycin</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Vancomycin</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Vancomycin with the latest h
 <p><a href="{{ '/drugs/vancomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (3)
 
 ### [FDA upgrades recall of 19 million eggs to highest risk level for Salmonella poisoning](https://news.google.com/rss/articles/CBMi6gJBVV95cUxPSTJBSjJ0Y3E2Z2lXMkx4NUZ5T0l3SGdyZG1lbll6bjFyYXczaVN0UWpNejNwTDgzMlh0VDlMQmFsZUlOZ1JkcUVKa1BrS0trQllLem1VQm1rekNfcktqT1BGMHNLeXpwcXpsOVR6R3JwZ3ZyYmRLSENGdjJCTjVkYkdQQjEwdHJxbk9tSG0wekpITC01UmxldklMZlpORkU2Vnczb01pRmJGVDdrVGZyVVp3MjlBdGxtWmxxeXpIQjRCaFRjVm1NNlNyTlZhcU5SV1U0c2Nrd19zNndvWHV5ZGozNWlVUkt0RWtQckhZeXEtZGRpWmJCNTczTGFzQVJvY2JGZHhjZEQzS2lseFBEYkI2NWtwTEJoVWdZemQ3WEhxbFFiOWFCRWFxN0I4WFRGeUtqQUt4TVBGc2RoQ1FybDJoRGZDSnczcXJlbEZWVmcxbUxsZ2VOaFpwVUxCdWdUN2NieG5qV0VuQQ?oc=5)
 
@@ -51,6 +51,26 @@ This page combines the AI-predicted indications for Vancomycin with the latest h
 <span class="news-basis">Link: “salmonella poisoning” → predicted indication “salmonellosis” (L5)</span>
 
 Source: [mynbc15.com](https://news.google.com/rss/articles/CBMi6gJBVV95cUxPSTJBSjJ0Y3E2Z2lXMkx4NUZ5T0l3SGdyZG1lbll6bjFyYXczaVN0UWpNejNwTDgzMlh0VDlMQmFsZUlOZ1JkcUVKa1BrS0trQllLem1VQm1rekNfcktqT1BGMHNLeXpwcXpsOVR6R3JwZ3ZyYmRLSENGdjJCTjVkYkdQQjEwdHJxbk9tSG0wekpITC01UmxldklMZlpORkU2Vnczb01pRmJGVDdrVGZyVVp3MjlBdGxtWmxxeXpIQjRCaFRjVm1NNlNyTlZhcU5SV1U0c2Nrd19zNndvWHV5ZGozNWlVUkt0RWtQckhZeXEtZGRpWmJCNTczTGFzQVJvY2JGZHhjZEQzS2lseFBEYkI2NWtwTEJoVWdZemQ3WEhxbFFiOWFCRWFxN0I4WFRGeUtqQUt4TVBGc2RoQ1FybDJoRGZDSnczcXJlbEZWVmcxbUxsZ2VOaFpwVUxCdWdUN2NieG5qV0VuQQ?oc=5)
+
+---
+
+### [Avenacy releases vancomycin hydrochloride for injection - Drug Store News](https://news.google.com/rss/articles/CBMigwFBVV95cUxQcllfQng2em5ic1VyaF92VjVzU180MTZMMUI0cHYzTVNTcnp6VU5pM2ZjcEM3dUM2Z1lydjh0dUxEVXpmdTByaDR6Ym1JM1RRU1dpeE5aNm9sakJkVDg4VHo3MnlVZWxtZmNFOE05dnN1M0lXNGQwa3oyeVp4d3IxYU9Rbw?oc=5)
+
+2026-12-01 <span class="news-drug-tag">Vancomycin</span>
+
+<span class="news-basis">Link: “vancomycin” → the news mentions this drug</span>
+
+Source: [Drug Store News](https://news.google.com/rss/articles/CBMigwFBVV95cUxQcllfQng2em5ic1VyaF92VjVzU180MTZMMUI0cHYzTVNTcnp6VU5pM2ZjcEM3dUM2Z1lydjh0dUxEVXpmdTByaDR6Ym1JM1RRU1dpeE5aNm9sakJkVDg4VHo3MnlVZWxtZmNFOE05dnN1M0lXNGQwa3oyeVp4d3IxYU9Rbw?oc=5)
+
+---
+
+### [Avenacy Announces Launch of Vancomycin Hydrochloride for Injection in the U.S. Market - Business Wire](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaC0wQUduQXRDbkpyRGRVbnlkdWt0M3B2blRDSlFrX0Y0ZGlVYlJwMnNRU2NlaTV1MnZpT2FaMVFtdFVnQzU4ZnhQenFQYlc2Tm01WE9BOFVHZnJXTGczTTA2dzQybGo0bUltbkw4UHRVTWpZS1ZYdHUweGMySTJmTXR0YmswQ0J0UmJlUFZ5UmdmWlJhNkdkeko3V2hRa1JmNWhVZzZPTEVDa2ZfSVI1R21yamxEQUc0ckc2R2FOT1ZNU3pqQXZRdWJqRlhfQnQzMy1NUEdzN0tndw?oc=5)
+
+2026-12-01 <span class="news-drug-tag">Vancomycin</span>
+
+<span class="news-basis">Link: “vancomycin” → the news mentions this drug</span>
+
+Source: [Business Wire](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaC0wQUduQXRDbkpyRGRVbnlkdWt0M3B2blRDSlFrX0Y0ZGlVYlJwMnNRU2NlaTV1MnZpT2FaMVFtdFVnQzU4ZnhQenFQYlc2Tm01WE9BOFVHZnJXTGczTTA2dzQybGo0bUltbkw4UHRVTWpZS1ZYdHUweGMySTJmTXR0YmswQ0J0UmJlUFZ5UmdmWlJhNkdkeko3V2hRa1JmNWhVZzZPTEVDa2ZfSVI1R21yamxEQUc0ckc2R2FOT1ZNU3pqQXZRdWJqRlhfQnQzMy1NUEdzN0tndw?oc=5)
 
 ---
 

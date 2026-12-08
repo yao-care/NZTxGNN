@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bevacizumab. 10 predicted indications."
 permalink: /news/bevacizumab/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Bevacizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Bevacizumab?">
-<strong>Bevacizumab</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Bevacizumab</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Bevacizumab with the latest 
 <li>benign neoplasm of floor of mouth</li>
 <li>cervical neuroblastoma</li>
 <li>cystic neoplasm</li>
-<li>nasal cavity inverting papilloma</li>
+<li class="indication-matched">nasal cavity inverting papilloma<span class="indication-tag">📰 inverted papilloma</span></li>
 <li>mesenchymoma</li>
 <li>schwannoma of jugular foramen</li>
 </ul></li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Bevacizumab with the latest 
 <p><a href="{{ '/drugs/bevacizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
 
 ### [Immune Checkpoint Inhibitor-Associated Myositis Following Atezolizumab-Bevacizumab Therapy for Advanced Hepatocellular Carcinoma: A Case Report](https://news.google.com/rss/articles/CBMijgJBVV95cUxOTkNIcXdKdEhlLXVNU2NNdGZyZE8xTmhDNGpnMzl3S3N2ODJmeDU4ZHhKaVNPZVhwRmE5VG5NbnNRbkM2bnNDZkRHVXpaanNNTHhsVC1NN0FWc0F3U3RlaFJiM1cwVVFTUThGOGpLSWpxNTFib0VLN3p4aXM5WGhLQThrVGxJWkVPR0UxN2w1aXotNjRyc2s0cnJ2V0MzY1lvMXpOY1F5bUw2SHI4eGhkckd1Z2M4dEE4ajQwZGJHRWJQVTdxTUNRXzBuU05aby1HOVc1RnJxOXB1OUwtd193RElRMV8wMHZXVkd6YkpGSFlqbTZ5TjlGRlpqS2RpLTR2UlphaUhGSkg5bmVySGc?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Bevacizumab with the latest 
 <span class="news-basis">Link: “bevacizumab” → the news mentions this drug</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMijgJBVV95cUxOTkNIcXdKdEhlLXVNU2NNdGZyZE8xTmhDNGpnMzl3S3N2ODJmeDU4ZHhKaVNPZVhwRmE5VG5NbnNRbkM2bnNDZkRHVXpaanNNTHhsVC1NN0FWc0F3U3RlaFJiM1cwVVFTUThGOGpLSWpxNTFib0VLN3p4aXM5WGhLQThrVGxJWkVPR0UxN2w1aXotNjRyc2s0cnJ2V0MzY1lvMXpOY1F5bUw2SHI4eGhkckd1Z2M4dEE4ajQwZGJHRWJQVTdxTUNRXzBuU05aby1HOVc1RnJxOXB1OUwtd193RElRMV8wMHZXVkd6YkpGSFlqbTZ5TjlGRlpqS2RpLTR2UlphaUhGSkg5bmVySGc?oc=5)
+
+---
+
+### [Case report details nasal NUT carcinoma mimicking benign inverted papilloma](https://news.google.com/rss/articles/CBMiogFBVV95cUxQWDVyemMwaThPWTROeVZxd0tWdDNucVRMeGlKSlhPTkstRG4weW5sWXFmbjRsYUJwS2FyREFZbWMwOWU4V010T2dEdWJlMmxTRHFFWGJ2V3liVTFuUExoMloyTFJPakxrdzJfeWhmaC1pQm1DZzUwajg4aEt2Qk9zWVdid0NKcWFnU2hjUHhFZnI4Um1HUkdqd0llZ3ZpWVY2WHc?oc=5)
+
+2026-12-02 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">inverted papilloma</span>
+
+<span class="news-basis">Link: “inverted papilloma” → predicted indication “nasal cavity inverting papilloma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQWDVyemMwaThPWTROeVZxd0tWdDNucVRMeGlKSlhPTkstRG4weW5sWXFmbjRsYUJwS2FyREFZbWMwOWU4V010T2dEdWJlMmxTRHFFWGJ2V3liVTFuUExoMloyTFJPakxrdzJfeWhmaC1pQm1DZzUwajg4aEt2Qk9zWVdid0NKcWFnU2hjUHhFZnI4Um1HUkdqd0llZ3ZpWVY2WHc?oc=5)
 
 ---
 

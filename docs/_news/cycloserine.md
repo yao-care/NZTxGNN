@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cycloserine. 7 predicted indications."
 permalink: /news/cycloserine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Cycloserine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Cycloserine?">
-<strong>Cycloserine</strong> currently has <strong>3 news articles</strong>, with 7 predicted indications.
+<strong>Cycloserine</strong> currently has <strong>4 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Cycloserine with the latest 
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (7)</strong>:<ul>
-<li>irritable bowel syndrome</li>
+<li class="indication-matched">irritable bowel syndrome<span class="indication-tag">📰 irritable bowel syndrome</span></li>
 <li>acne (disease)</li>
 <li>gastroparesis (disease)</li>
 <li class="indication-matched">conjunctivitis<span class="indication-tag">📰 conjunctivitis</span></li>
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Cycloserine with the latest 
 <p><a href="{{ '/drugs/cycloserine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Irritable Bowel Syndrome (IBS) Treatment Market: Growth Projections and Industry Analysis Through 2030](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcVAzUmRaNWR1TUlHNzVqa0xZMm1nZmVSUnk5bjZhRHRqaW1JU01WbjlFaFpKdjhhdmNfdU5QaUROaEY1c1M4WXdQUzNGMzRlR1JrTkdlZmtYWDVycE84ZGYzOUNfTFNSLWFhX1QtbUJtTS01UV9NeF9KdEZlSWY3YmRHMm1QVkZkYW5jenVzeTU1Zw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">irritable bowel syndrome</span>
+
+<span class="news-basis">Link: “irritable bowel syndrome” → predicted indication “irritable bowel syndrome” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcVAzUmRaNWR1TUlHNzVqa0xZMm1nZmVSUnk5bjZhRHRqaW1JU01WbjlFaFpKdjhhdmNfdU5QaUROaEY1c1M4WXdQUzNGMzRlR1JrTkdlZmtYWDVycE84ZGYzOUNfTFNSLWFhX1QtbUJtTS01UV9NeF9KdEZlSWY3YmRHMm1QVkZkYW5jenVzeTU1Zw?oc=5)
+
+---
 
 ### [Severe Acute Disseminated Encephalomyelitis Temporally Associated With Group A Streptococcal Pharyngitis in a Young Adult: A Case Report](https://news.google.com/rss/articles/CBMihAJBVV95cUxPUlZ2czhOYWxzd25CTHZQMXZTa182cWU4eDdRLUEtM25zWWJPSUE1MnVTcl9pT3dES2ZGWHFrZzBSWklQU0RkaU8zNW1yOXNYVU5xMW40a1dyX0pkT1BpcVFiVjJ1dUNmTU52dE1vUE81dzl5RE9HamxUSUlBWGZTamZuRC0yU1M2NFM0Mm5nZGYySThWLXpxLTVfM1pkMDBndUtKTUFDWHlUcndEMlNhTVdsRTNCZTlxTEZLSUdvdU80ZFVZMGtnbXluNjJfWTBGR0NkRjg0TkVTZTR4YlFsc0xCdEZHa2RGQ0JXZ3E1Q0RyY2QzSmNhUFJmekhzcVA1VDdtYw?oc=5)
 

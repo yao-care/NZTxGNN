@@ -3,7 +3,7 @@ layout: default
 title: "insomnia (sleep disorder, initiating and maintaining sleep) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about insomnia (sleep disorder, initiating and maintaining sleep). 3 articles, 1 related drugs."
+description: "Health news about insomnia (sleep disorder, initiating and maintaining sleep). 9 articles, 1 related drugs."
 permalink: /news/sleep-disorder-initiating-and-maintaining-sleep/
 last_modified_at: 2026-12-08
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about insomnia (sleep disorder, initiating and maintaining sleep)?">
-<strong>insomnia (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>insomnia (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,61 @@ This page brings together the latest health news about “insomnia” and lists 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (9)
 
 ### [A popular remedy for insomnia linked to an increased risk of heart failure and death - Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX2dySUNLUnJRZFpTM0l6SFp5MkFrMTlfNlZQd0xUMFZxcmFvOTdWdE5xZ2Y4Z202MFllWTA1TjNsd1NjSm01UFZZeUJsX1puSW5HVXhQRHg2cEozNFk0WXFVaVZRX3ZHcm51dU1qcnpGM1hsakJYYjA4Z1lyUm5Eam5DbFBfeWtQTjBUYnVqc3dfdzBUSHRzZ0xBUVMxXzk5aDcwbEZCTGJFN2fSAaoBQVVfeXFMTjdXY2V4ZS1RT2QwNy1BWHVRaHVkOFloM3EySnNMRkhLR3ZQcFlrcnlRVFdXa2hHZXhyVXBBYno5VmpUT1FUUVhtdE1uYV9Ga1dzalJiUFhsdmdYX0tndVppbmFqNGlXRXVWUGFzRkZ1OGhQVXQ0RUJ5UEdxT1hfY0Q3OVAzcHgyWVplcEFFcDZHMmpxZ0tMWXF5Yjd0c2VCUl9TNThTMkhhbWc?oc=5)
 
 2026-12-07
 
 Source: [Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX2dySUNLUnJRZFpTM0l6SFp5MkFrMTlfNlZQd0xUMFZxcmFvOTdWdE5xZ2Y4Z202MFllWTA1TjNsd1NjSm01UFZZeUJsX1puSW5HVXhQRHg2cEozNFk0WXFVaVZRX3ZHcm51dU1qcnpGM1hsakJYYjA4Z1lyUm5Eam5DbFBfeWtQTjBUYnVqc3dfdzBUSHRzZ0xBUVMxXzk5aDcwbEZCTGJFN2fSAaoBQVVfeXFMTjdXY2V4ZS1RT2QwNy1BWHVRaHVkOFloM3EySnNMRkhLR3ZQcFlrcnlRVFdXa2hHZXhyVXBBYno5VmpUT1FUUVhtdE1uYV9Ga1dzalJiUFhsdmdYX0tndVppbmFqNGlXRXVWUGFzRkZ1OGhQVXQ0RUJ5UEdxT1hfY0Q3OVAzcHgyWVplcEFFcDZHMmpxZ0tMWXF5Yjd0c2VCUl9TNThTMkhhbWc?oc=5)
+
+---
+
+### [Question Everything Trivia @ Insomnia | twice a week because once - NOW Toronto](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQUM2ZXB5SVlLQ1Rfd2RkY2VKakt5MWt2ajR1RWlqTTByTExmanhBQjNWUTJoWWMzYUN1blViMFlMT1JEUF9oRnQ5NzhuS0o2bzlqV3NXMUQxM2s3SXpTekRiN0NxWWFCbGdTeUhlZGZnY2pReURVa0IwM3NwYXBFdzF6ZjFEdFhad0Fna3lIalQxOEVBTnc?oc=5)
+
+2026-12-07
+
+Source: [NOW Toronto](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQUM2ZXB5SVlLQ1Rfd2RkY2VKakt5MWt2ajR1RWlqTTByTExmanhBQjNWUTJoWWMzYUN1blViMFlMT1JEUF9oRnQ5NzhuS0o2bzlqV3NXMUQxM2s3SXpTekRiN0NxWWFCbGdTeUhlZGZnY2pReURVa0IwM3NwYXBFdzF6ZjFEdFhad0Fna3lIalQxOEVBTnc?oc=5)
+
+---
+
+### [Music Bingo @ Insomnia | because the start of your week should be - NOW Toronto](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeDN0RE83dHVEcEJFa1hSWU03bDVTeGdWRzV1SDRzTXpaamhyeEZJbV95TzJYb2tlRExWWk9tVkZOcXo1Nm9RUk1zYUpQYkVvaE9jbTdfZXA5cGRHckdESXY1N21nd1Vzd1lkVF9RM2J5NkFhUndOendSOUwwZGlMb0ZUUjYxcmp3YjA3M01EX09UTG12VHJPag?oc=5)
+
+2026-12-07
+
+Source: [NOW Toronto](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeDN0RE83dHVEcEJFa1hSWU03bDVTeGdWRzV1SDRzTXpaamhyeEZJbV95TzJYb2tlRExWWk9tVkZOcXo1Nm9RUk1zYUpQYkVvaE9jbTdfZXA5cGRHckdESXY1N21nd1Vzd1lkVF9RM2J5NkFhUndOendSOUwwZGlMb0ZUUjYxcmp3YjA3M01EX09UTG12VHJPag?oc=5)
+
+---
+
+### [Cochrane Review on Cannabis for Insomnia: 9 Studies, Little Reliable Benefit - Hanf Magazin](https://news.google.com/rss/articles/CBMiqwFBVV95cUxORXozdHliTXBSSEd3aG5EY3Vua3pMR1NFUUNXMXh5R1BsbGl1Zkd1eHFBVTJ2aXFBUTRNZFJ2bVp1UWF1cmdKalp4dHoyR3FsczRSTnEyUDFXRkpCdWlmU0laXzAwZUZVbHNxUkt1SUNURS0wZ054T0Q1X1kzdGVSRWZaUHhpV21pN3hrUG4yS05YaEVNVkdMakZIWmRCWUtyRnBQaFZld0NYcVk?oc=5)
+
+2026-12-07
+
+Source: [Hanf Magazin](https://news.google.com/rss/articles/CBMiqwFBVV95cUxORXozdHliTXBSSEd3aG5EY3Vua3pMR1NFUUNXMXh5R1BsbGl1Zkd1eHFBVTJ2aXFBUTRNZFJ2bVp1UWF1cmdKalp4dHoyR3FsczRSTnEyUDFXRkpCdWlmU0laXzAwZUZVbHNxUkt1SUNURS0wZ054T0Q1X1kzdGVSRWZaUHhpV21pN3hrUG4yS05YaEVNVkdMakZIWmRCWUtyRnBQaFZld0NYcVk?oc=5)
+
+---
+
+### [Council chief exec faced insomnia, life stressors before taking own life, coroner finds](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSjBVZFJ2cTg2U1hsdGZfRl9kS3d5QUdWeG9YRkUyU3YxRXBodDJ5NFFMdWJIODJ1ODAxYXhITVlra0YtQVE1RER1WGZlUko1R1k1SW9YT2JHY0I4M3hFWk16X0t2SUx3MzJHVGZ1SmlSSTN0cUlCOTBicVZUN0JXczNRVDJhczBGT1dGUWVUa3RTWGY1eFVDOVBzYy1uZHVqR0M3RU5scEVlZ3B6MFNCQzRZckk0Q1AtVEc4bkktUkdTUUFiWHhJUQ?oc=5)
+
+2026-12-07
+
+Source: [Stuff](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSjBVZFJ2cTg2U1hsdGZfRl9kS3d5QUdWeG9YRkUyU3YxRXBodDJ5NFFMdWJIODJ1ODAxYXhITVlra0YtQVE1RER1WGZlUko1R1k1SW9YT2JHY0I4M3hFWk16X0t2SUx3MzJHVGZ1SmlSSTN0cUlCOTBicVZUN0JXczNRVDJhczBGT1dGUWVUa3RTWGY1eFVDOVBzYy1uZHVqR0M3RU5scEVlZ3B6MFNCQzRZckk0Q1AtVEc4bkktUkdTUUFiWHhJUQ?oc=5)
+
+---
+
+### [Analysis of the Insomnia Market Highlights Major Growth Opportunities and Emerging Trends](https://news.google.com/rss/articles/CBMilgFBVV95cUxQeUQ2cHVhSlJYN2t4TTJOYWtPSDZsdDdRb0lRYkxTTnVQWEJRcFpCbE15OU02ZmY0bkstT3BuRzJfZnI2N09yd2Z3cDl6VG5hZFhfSm1UYXNBdlR5bnJsNzNCQmpOTmpSMTlqYTZWTEJFUnVzWmFwS1Z6dUprVVMydDFDckxMUGtvdWdGb0w0TGtiREt5MEE?oc=5)
+
+2026-12-07
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxQeUQ2cHVhSlJYN2t4TTJOYWtPSDZsdDdRb0lRYkxTTnVQWEJRcFpCbE15OU02ZmY0bkstT3BuRzJfZnI2N09yd2Z3cDl6VG5hZFhfSm1UYXNBdlR5bnJsNzNCQmpOTmpSMTlqYTZWTEJFUnVzWmFwS1Z6dUprVVMydDFDckxMUGtvdWdGb0w0TGtiREt5MEE?oc=5)
+
+---
+
+### [Insomnia Linked to Higher Odds of Exertional Dyspnea](https://news.google.com/rss/articles/CBMihgFBVV95cUxQQkVaX0pRNE5GMlUybG5IYjRJYVhsSVVoNDBHRmtMZWpKcThjRUVuSEtNNldXUGFHaGgzN0tzUjBJUHdoVEFYNThsdFZRMEFuZFVTVnJzS0hBVUU2RE4tcFI2TVRqbGhqZzR5c1VKQ0JxeFNtWlBWTHIwTGYxdXFEVGI4RC1VUQ?oc=5)
+
+2026-12-07
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMihgFBVV95cUxQQkVaX0pRNE5GMlUybG5IYjRJYVhsSVVoNDBHRmtMZWpKcThjRUVuSEtNNldXUGFHaGgzN0tzUjBJUHdoVEFYNThsdFZRMEFuZFVTVnJzS0hBVUU2RE4tcFI2TVRqbGhqZzR5c1VKQ0JxeFNtWlBWTHIwTGYxdXFEVGI4RC1VUQ?oc=5)
 
 ---
 

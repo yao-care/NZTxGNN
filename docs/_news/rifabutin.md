@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Rifabutin?">
-<strong>Rifabutin</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
+<strong>Rifabutin</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Rifabutin with the latest he
 <li>neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter</li>
 <li class="indication-matched">conjunctivitis<span class="indication-tag">📰 conjunctivitis</span></li>
 <li class="indication-matched">leprosy<span class="indication-tag">📰 leprosy</span></li>
-<li>endocarditis</li>
+<li class="indication-matched">endocarditis<span class="indication-tag">📰 endocarditis</span></li>
 <li class="indication-matched">pneumocystosis<span class="indication-tag">📰 pneumocystis pneumonia</span></li>
 <li>feline acquired immunodeficiency syndrome</li>
 <li>simian immunodeficiency virus infection</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Rifabutin with the latest he
 <p><a href="{{ '/drugs/rifabutin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (22)
+
+### [A preoperative nomogram for predicting the risk of in-hospital mortality in surgically treated patients with infective endocarditis](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaVlPVFp3Uzg0WVpraEhCSngyMWY4a0NxOTBhZXBIUFhtWjFWZmNTalN0b19hcXZUMDRicUM2dC1zMXNpZ3hKX0pmaXdEajZSYU9sRFhJRkR4TXdCR1dUbjJHSTZSV0JKV1hGaGJqQ2sxN2l5czE3VmdJVjMzTWlhU3JVcTB5dUJSbVJZaGE2ZjVJYWRCaldFX2prOTdsaFpxa2cwNEQ0M1IxUQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">endocarditis</span>
+
+<span class="news-basis">Link: “endocarditis” → predicted indication “endocarditis” (L5)</span>
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaVlPVFp3Uzg0WVpraEhCSngyMWY4a0NxOTBhZXBIUFhtWjFWZmNTalN0b19hcXZUMDRicUM2dC1zMXNpZ3hKX0pmaXdEajZSYU9sRFhJRkR4TXdCR1dUbjJHSTZSV0JKV1hGaGJqQ2sxN2l5czE3VmdJVjMzTWlhU3JVcTB5dUJSbVJZaGE2ZjVJYWRCaldFX2prOTdsaFpxa2cwNEQ0M1IxUQ?oc=5)
+
+---
 
 ### [World AIDS Day 2026 | Ending AIDS starts with access. We are still here - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXUzcFZDa0pvd3dsTmxReWJ5U252bzhNLXM2TWlsXzI2emJUNlQwZHYtazlPT1NhLW9Cd3FYeFlDRWsxVTFUSTl6RGZsMTdPbEV6TlVmTC1lUHZrZHpyd01FRm1PU041Zm9Tdjh4Q05CZWNGZGJfVzZaUHQ1Ql9JRHRna0pvdklMTUctdDNJZE1BUkJHRDBhVnZYSQ?oc=5)
 
@@ -61,6 +71,16 @@ Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Wallpaper*](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOejF0bzlJTGhsbmtlbWwtbHctX1VhSmtNY0s4X3h5aE5zQXMtaVFvYlgxTEhweFN1cll2M3l0V3RIc0VZYnZnZ2dUUmdhM3lOTEFEby0yU24xdmJSQUZoeGQ2dHIySXU0dHdsNGwxYTZ4eEhad2NyMm5Sd28zTjFNM2w1RXFCaVB6MV9ZRGk2M2NOQ2dyOXQwLVlIOWFpSVlWeUF3ZUdUQVR0TF9KTHJLMUs3TnVTZ1d0dEgyQlo1TkZodkk?oc=5)
+
+---
+
+### [Methicillin-Resistant Staphylococcus aureus Bacteremia and Septic Arthritis Complicated by Eustachian Valve Endocarditis in a Neonate](https://news.google.com/rss/articles/CBMiggJBVV95cUxQVC14NGpVWEk0NU9WYk4wMks2NjI0OUlJYWFLQkk5YmJRQ0JhWmU1V0RoLWJYM1otbGY3TTlFWmpsZFdoOTV2T0xPM2pUZm5EQTJyWjBwdlM0d2dKa2liNjNFNzhlc3lyRnZaVjRNWm1LVzNHZ19vbTMwYmh4UHVZVC1NeXdyekNjZjFfeDFsX2Q1UkY5Tl9XUkdxNHFISFJGUFZpakFqSlRqZlZFdDVIQzNoXzNjcGZQVVRmcFJHTkFVNDMzRUtnVlF2MV9UMUNDaXNmRm1JMGNRekE0WS16R0F0RDhKaGRSVFhrYjZ4a0NER1BNTEhsSWVpLWtlMmxwY2c?oc=5)
+
+2026-12-06 <span class="news-indication-tag">endocarditis</span>
+
+<span class="news-basis">Link: “endocarditis” → predicted indication “endocarditis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiggJBVV95cUxQVC14NGpVWEk0NU9WYk4wMks2NjI0OUlJYWFLQkk5YmJRQ0JhWmU1V0RoLWJYM1otbGY3TTlFWmpsZFdoOTV2T0xPM2pUZm5EQTJyWjBwdlM0d2dKa2liNjNFNzhlc3lyRnZaVjRNWm1LVzNHZ19vbTMwYmh4UHVZVC1NeXdyekNjZjFfeDFsX2Q1UkY5Tl9XUkdxNHFISFJGUFZpakFqSlRqZlZFdDVIQzNoXzNjcGZQVVRmcFJHTkFVNDMzRUtnVlF2MV9UMUNDaXNmRm1JMGNRekE0WS16R0F0RDhKaGRSVFhrYjZ4a0NER1BNTEhsSWVpLWtlMmxwY2c?oc=5)
 
 ---
 

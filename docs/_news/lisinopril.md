@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Lisinopril?">
-<strong>Lisinopril</strong> currently has <strong>34 news articles</strong>, with 6 predicted indications.
+<strong>Lisinopril</strong> currently has <strong>35 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Lisinopril with the latest h
 <p><a href="{{ '/drugs/lisinopril/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (35)
+
+### [GLP-1 drugs linked to lower heart failure risks in obese patients](https://news.google.com/rss/articles/CBMiswFBVV95cUxNa2d6MGt2b1Z5RGNDSF9nNUVCa293cHBJZTZVTWttS3h1ZGVlUnpoOW4wSE1sZm5oSXowV0lubTJjZkRRcjZXa18wUkFqMUVjc0lkQ0tDZ0RGYjZtQ1RwdEJBc1EwWUhRdHBQMDlRQ2k5LV9nU2EwUnZmcm0zQW9ON29uVFhRbk5jMWJYbFdYdXB0eFU4aEE1Y1g2Ti1fNjdVYnR6dHA4dnJ3RWtkRTRQWk5CZw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiswFBVV95cUxNa2d6MGt2b1Z5RGNDSF9nNUVCa293cHBJZTZVTWttS3h1ZGVlUnpoOW4wSE1sZm5oSXowV0lubTJjZkRRcjZXa18wUkFqMUVjc0lkQ0tDZ0RGYjZtQ1RwdEJBc1EwWUhRdHBQMDlRQ2k5LV9nU2EwUnZmcm0zQW9ON29uVFhRbk5jMWJYbFdYdXB0eFU4aEE1Y1g2Ti1fNjdVYnR6dHA4dnJ3RWtkRTRQWk5CZw?oc=5)
+
+---
 
 ### [Korean researchers develop AI tool for personalized heart failure treatment - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE81MzVrd0tEaWhQVXd6NjVkb1lEWktOTW11Y3RVRUw1SV8tWDNyNEt5ekJ1LXQ2WU52QnFXcXI4SGs3RVZGS05ta2xla1h3N2d0N3dxZ1dtWmtiUkt3ZDlBZFpQNmRJRTRERUlGaUJ30gFyQVVfeXFMTXhseC1qQ1FTNnFMdTFCSkpTemVDTXdqRloyRHFnbWpFRm5ZN283VTZ6YzBxNU5mQWszdzVzTEpTY3JHVWU3UnVnczJOTmI1RTJ1RDF4Q0FYb0p5aVZmQVNNR0FEMndiYTl2MFBudWtlTVRR?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cyclosporine. 7 predicted indications."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Cyclosporine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclosporine?">
-<strong>Cyclosporine</strong> currently has <strong>9 news articles</strong>, with 7 predicted indications.
+<strong>Cyclosporine</strong> currently has <strong>12 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (12)
+
+### [Growth in the Intracranial Aneurysm Market Fueled by Shifting Industry Needs](https://news.google.com/rss/articles/CBMingFBVV95cUxPRm9VYnVCS0lIYW82cGQtRlBhWHllcEl6S2JRb0RNWEFKRktMckdrU0IzTWczMUpyalQtYlhpUDR1M3k0SHJaSXA1NHBQbHlOc0NQcFVVZHZVZUVBVVhBenVMYTl0UVdwdEkzNm95clpfZWt4RFlucENrSi1WTWU3NnhocDJJa3Q0ZnpVMWFxSXRhSTVFSVpZLXkxYzlXUQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">intracranial aneurysm</span>
+
+<span class="news-basis">Link: “intracranial aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxPRm9VYnVCS0lIYW82cGQtRlBhWHllcEl6S2JRb0RNWEFKRktMckdrU0IzTWczMUpyalQtYlhpUDR1M3k0SHJaSXA1NHBQbHlOc0NQcFVVZHZVZUVBVVhBenVMYTl0UVdwdEkzNm95clpfZWt4RFlucENrSi1WTWU3NnhocDJJa3Q0ZnpVMWFxSXRhSTVFSVpZLXkxYzlXUQ?oc=5)
+
+---
+
+### [Registry analysis links stent-assisted coiling to lower ruptured intracranial aneurysm recurrence](https://news.google.com/rss/articles/CBMivwFBVV95cUxPYkdQTnFKT0MxRU54RUM4bC1aWC1IYk1UZ2FicnlDY2V2WVJyXzB3c3N6RU1POGpONDdybnE0N2RrRjZEMnFFNno5N0hfRlVLYzJkaktmMTBka1V1T1RmYWd0dnNITjBRc0U0Q1UwYUtfMmJJbFZSZzBxR2s5QjdrVXdBSEQyMmFuVlp4Qzc3TC03enFmOWFXSV9mWkJYU2JKeHJmWFh0bkRaV2lZSDl5ajZ6YTlyMFk0VXhwNGo0Zw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">intracranial aneurysm</span>
+
+<span class="news-basis">Link: “intracranial aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivwFBVV95cUxPYkdQTnFKT0MxRU54RUM4bC1aWC1IYk1UZ2FicnlDY2V2WVJyXzB3c3N6RU1POGpONDdybnE0N2RrRjZEMnFFNno5N0hfRlVLYzJkaktmMTBka1V1T1RmYWd0dnNITjBRc0U0Q1UwYUtfMmJJbFZSZzBxR2s5QjdrVXdBSEQyMmFuVlp4Qzc3TC03enFmOWFXSV9mWkJYU2JKeHJmWFh0bkRaV2lZSDl5ajZ6YTlyMFk0VXhwNGo0Zw?oc=5)
+
+---
 
 ### [Nemours Surgeons Treat 11-Year-Old for Brain Aneurysm](https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1RXdW5qbDViWTlfWFV1M3k1bF9LSlNBMWdxOVpIODk1eXM5ZzUxVm9WdFc4anpRcVA1d0dlajBHVGtYVmJXN0tUQ0dlSmhtd2g1RHluXzN0ZV8yckZJV1J5RU1pNk16QU80bl95Y2NmTzhVRU1ENk1hUVFwMkdtaVd4d01lalYxVGVYekJrQVNhc2xIdFVOUHgtWW1pMjhh?oc=5)
 
@@ -68,6 +88,16 @@ Source: [Hoodline](https://news.google.com/rss/articles/CBMirAFBVV95cUxQX2dJaGtC
 <span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMihwFBVV95cUxPMGpsVDhsRFN2TkpZY3VJMzJZNGh3Qk9XWWRXLU9nYld2NTNGVTdNNTVxUFZDZ0RHOEZicnBySkhNakstN242WG1vQm5uQTFPSjFWV1Zja1VOcXlpMFVueXFEcFl1eE91YjFXb0toNVQzTVFldzhvSzBSS2NCc1hwMWNtVFhTM1U?oc=5)
+
+---
+
+### [Smoking History Raises Risk for New Intracranial Aneurysm Development - Neurology Advisor](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMlh6bTJsbWg2SERFRGZ1ZTczYjVHRU5PV2djX2pWWkhJSHNuRUp3cF9vUVYwcTZXOTVzaFZobFY3Z3pTZmFkM2l1VU5rWWpIWVJDbTk3bTFrSlJDeWRlSDhxYlMzemhpeFlGcngtUUlGTVNPdk5yRXBKU1JEemhORUtaSmhsMVhO?oc=5)
+
+2026-12-04 <span class="news-indication-tag">intracranial aneurysm</span>
+
+<span class="news-basis">Link: “intracranial aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMlh6bTJsbWg2SERFRGZ1ZTczYjVHRU5PV2djX2pWWkhJSHNuRUp3cF9vUVYwcTZXOTVzaFZobFY3Z3pTZmFkM2l1VU5rWWpIWVJDbTk3bTFrSlJDeWRlSDhxYlMzemhpeFlGcngtUUlGTVNPdk5yRXBKU1JEemhORUtaSmhsMVhO?oc=5)
 
 ---
 
