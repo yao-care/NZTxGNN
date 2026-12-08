@@ -3,9 +3,9 @@ layout: default
 title: "stroke News"
 parent: Health News
 nav_exclude: true
-description: "Health news about stroke. 8 articles, 1 related drugs."
+description: "Health news about stroke. 12 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # stroke News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about stroke?">
-<strong>stroke</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
+<strong>stroke</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ This page brings together the latest health news about “stroke” and lists th
 </ul>
 </div>
 
-## Related News (8)
+## Related News (12)
+
+### [Confronting a stroke crisis in Africa, one big idea at a time | Newswise](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdWM3Qi1JSDgtaGFlMlJpQjNQZ09ubnVSQ2hhalFxb1U3aTV5OHdZMG1DZjRIZ3Q2aEJKMEt1dF9ubHctRF84RUhFS3Z0RFpuVjlZTmZRbERUVXk0OHpwODI1VGExY0tjU2RFT3BZNUs4ZGpYT0NSamx4QVQtajJrdl93Tm9zQTdlRzhSWU9UcGNqdGV2S2hmd0d30gGaAUFVX3lxTE51YzdCLUlIOC1oYWUyUmlCM1BnT25udVJDaGFqUXFvVTdpNXk4d1kwbUNmNEhndDZoQkowS3V0X25sdy1EXzhFSEVLdnREWm5WOVlOZlFsRFRVeTQ4enA4MjVUYTFjS2NTZEVPcFk1SzhkalhPQ1JqbHhBVC1qMmt2X3dOb3NBN2VHOFJZT1RwY2p0ZXZLaGZ3R3c?oc=5)
+
+2026-12-07
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdWM3Qi1JSDgtaGFlMlJpQjNQZ09ubnVSQ2hhalFxb1U3aTV5OHdZMG1DZjRIZ3Q2aEJKMEt1dF9ubHctRF84RUhFS3Z0RFpuVjlZTmZRbERUVXk0OHpwODI1VGExY0tjU2RFT3BZNUs4ZGpYT0NSamx4QVQtajJrdl93Tm9zQTdlRzhSWU9UcGNqdGV2S2hmd0d30gGaAUFVX3lxTE51YzdCLUlIOC1oYWUyUmlCM1BnT25udVJDaGFqUXFvVTdpNXk4d1kwbUNmNEhndDZoQkowS3V0X25sdy1EXzhFSEVLdnREWm5WOVlOZlFsRFRVeTQ4enA4MjVUYTFjS2NTZEVPcFk1SzhkalhPQ1JqbHhBVC1qMmt2X3dOb3NBN2VHOFJZT1RwY2p0ZXZLaGZ3R3c?oc=5)
+
+---
+
+### [Non-invasive brain stimulation therapy attempting to ‘break the stroke recovery plateau’ lands US$125,000 SVINnovation prize - NeuroNews International](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdlFHV1l4OFNxOUpxaWJKY2hwLXpEN3VnZlZ4Z1h5OUxJaUZEeks0dXduc1VORms5TFJVMmVwbVNwclN1dkItb2F2eVRyVHJ2bzBJYmpzSFpQOVpYSzZmbVVid3ZLRVZ4T3VycGZXS2VBdWhPb0tlMnRaZEhNLUZuRklKeXFEdDluZkp1LXdscEJXWFV2ZHMtOVJGTkFTemVLcF9IYzlGMkJndUdic2QxTUJteFVFYmdxbXpoS3BLZ2VDMmF6T0ZQRjduWmhqTWhtSmpzbTh2MVhqdTJERDlHVnRtaXpmUlpCWjc3Qg?oc=5)
+
+2026-12-07
+
+Source: [NeuroNews International](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdlFHV1l4OFNxOUpxaWJKY2hwLXpEN3VnZlZ4Z1h5OUxJaUZEeks0dXduc1VORms5TFJVMmVwbVNwclN1dkItb2F2eVRyVHJ2bzBJYmpzSFpQOVpYSzZmbVVid3ZLRVZ4T3VycGZXS2VBdWhPb0tlMnRaZEhNLUZuRklKeXFEdDluZkp1LXdscEJXWFV2ZHMtOVJGTkFTemVLcF9IYzlGMkJndUdic2QxTUJteFVFYmdxbXpoS3BLZ2VDMmF6T0ZQRjduWmhqTWhtSmpzbTh2MVhqdTJERDlHVnRtaXpmUlpCWjc3Qg?oc=5)
+
+---
+
+### [South London 30-year study finds widening ethnic gaps in stroke](https://news.google.com/rss/articles/CBMikgFBVV95cUxPM1hSNFFDYTVwUFljSmZtTUljRlQ3WUNZVHBhUmozQ2o0TlYtQWljVXhubnVqcmtwZTg5ZmJWV3BBdjVZMlEtbVp3N2ZRcjJ3eDEyZ0I1TDRRRWx3a0lJY0x3WVJYNVVuS1c5RUVMSzlRQmJ4dm1EQm00VUF3TVlGOWg5MFVRTjJRemxtVm9fMF9RQQ?oc=5)
+
+2026-12-06
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxPM1hSNFFDYTVwUFljSmZtTUljRlQ3WUNZVHBhUmozQ2o0TlYtQWljVXhubnVqcmtwZTg5ZmJWV3BBdjVZMlEtbVp3N2ZRcjJ3eDEyZ0I1TDRRRWx3a0lJY0x3WVJYNVVuS1c5RUVMSzlRQmJ4dm1EQm00VUF3TVlGOWg5MFVRTjJRemxtVm9fMF9RQQ?oc=5)
+
+---
+
+### [When someone has a stroke, the minutes before ambulance arrives matter most: Call for help and do not give food, water or aspirin | Health - Hindustan Times](https://news.google.com/rss/articles/CBMioAJBVV95cUxQUzBMSm96ZGZHV3VKd0h1c1JkMlEwTE1mZ2RFVC1fNVFkT2tzOG5HY1AwcVhkdUN6Y1phUVdWV3FzTEN4YUVHWWlDbV9tXzZuUWUyd1ZJbkxuLWtQZUF3TnEtdlRYWDR3TVVwQTZsMjlIU29RTEZTSVpxVGRELVBmRE1Sb05yUUtGZE8ybk9JWlB4UVFLNEkwSXNYdklQZEJBTTUxN0ZzSWFLLXVnalBXUWxIdWtRa2gwdzF0bmthUllkYUFrbTZEakZEQkZaNEhBcGpzWE9nRUJidlJfQnl0alBaREpaakVCUTlQeXcwZHo4TE13REdyaWRvUjAyQ2lJTXpvNVhHdlQ1eXNBU3RjSGpwdjFJSDU2YVhLM29ZdEjSAaYCQVVfeXFMTk9HamJLUUhEWVJ5NmhCNXJ4dXRhQUJZWUxkTER4MHRrTGtCWlhaQ3pfbU1LdS1wcE9Za0MxOEc5SDFCcThrRmhPWlZzOE9xWks0UDJWRi1TX3ZkRnBUQ3lOSlZQYzY3MzUyTVVFekRTYWtTdi1xdzhQYVJVOGt1Z2dZSWtQVjlBSXhIWVJxV2JYMkk3UWV5c08tWWdOakxocVNnWXFCVmZUZFlZOGRKdUt3V19WdmhNd0d2c2IyWGc4elJsWkk2SUE4N19RQnFNS2FCdUhpdWNGazZuVHpmR0RsS2VoY1F1blZocHBBU0RCNnJPbkRiWnJHeGhnZXZMcEg0MGx6SjBHbWNVMUtOZmJGZFFMNmVObFRLOExxMFdnUDBGSWRB?oc=5)
+
+2026-12-06
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMioAJBVV95cUxQUzBMSm96ZGZHV3VKd0h1c1JkMlEwTE1mZ2RFVC1fNVFkT2tzOG5HY1AwcVhkdUN6Y1phUVdWV3FzTEN4YUVHWWlDbV9tXzZuUWUyd1ZJbkxuLWtQZUF3TnEtdlRYWDR3TVVwQTZsMjlIU29RTEZTSVpxVGRELVBmRE1Sb05yUUtGZE8ybk9JWlB4UVFLNEkwSXNYdklQZEJBTTUxN0ZzSWFLLXVnalBXUWxIdWtRa2gwdzF0bmthUllkYUFrbTZEakZEQkZaNEhBcGpzWE9nRUJidlJfQnl0alBaREpaakVCUTlQeXcwZHo4TE13REdyaWRvUjAyQ2lJTXpvNVhHdlQ1eXNBU3RjSGpwdjFJSDU2YVhLM29ZdEjSAaYCQVVfeXFMTk9HamJLUUhEWVJ5NmhCNXJ4dXRhQUJZWUxkTER4MHRrTGtCWlhaQ3pfbU1LdS1wcE9Za0MxOEc5SDFCcThrRmhPWlZzOE9xWks0UDJWRi1TX3ZkRnBUQ3lOSlZQYzY3MzUyTVVFekRTYWtTdi1xdzhQYVJVOGt1Z2dZSWtQVjlBSXhIWVJxV2JYMkk3UWV5c08tWWdOakxocVNnWXFCVmZUZFlZOGRKdUt3V19WdmhNd0d2c2IyWGc4elJsWkk2SUE4N19RQnFNS2FCdUhpdWNGazZuVHpmR0RsS2VoY1F1blZocHBBU0RCNnJPbkRiWnJHeGhnZXZMcEg0MGx6SjBHbWNVMUtOZmJGZFFMNmVObFRLOExxMFdnUDBGSWRB?oc=5)
+
+---
 
 ### [High Blood Pressure in Pregnancy Doubles Heart Attack, Stroke Risk](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdWNzV1F6RHVBeE9Gb3VNVnFUdUs3T3pISzk4aGZXSlRUdVdTTmxMX3BvaTdRaFlmSm1rRFNUWEN4SXBCVHY5clRZdERjRkVPMnpzSjlzd2QxMUxFbTlLWnM2MDlNOE9ibHRxaEpYSDZUa3JDbkRINFNiQlphZlY5NFN5YklERDBCWXJ1OVNyVWFtRHNsOWd4dWZuUk1KNlBabHlGOFJTNC12SEtTbmJ1Q1ZRRVBsalVsa3AtRHZ1TU94VlBmay1xUnZPZjhUWlBL?oc=5)
 

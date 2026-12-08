@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Epinephrine. 3 predicted indications."
 permalink: /news/epinephrine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Epinephrine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Epinephrine?">
-<strong>Epinephrine</strong> currently has <strong>6 news articles</strong>, with 3 predicted indications.
+<strong>Epinephrine</strong> currently has <strong>7 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Epinephrine with the latest 
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Common painkillers may put COPD patients at risk](https://news.google.com/rss/articles/CBMijAFBVV95cUxQSHBoTU5ueldMVEZfOE1VT0lkd01SQzAzV1Nkd1M2QjJHcjJRYVZ5cnhucXJGaU55ZkR4NkNoVWlVYlA5cVNFVklVdU41ZHN4Z3VtZGt5ejhITGd5MXEwU01GdW5wSUhTa19OdmZVNW1FVXZBQnVHNDNUN1Z3Tm1LN3hUYWNkZUY1SnlRRQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
+
+Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxQSHBoTU5ueldMVEZfOE1VT0lkd01SQzAzV1Nkd1M2QjJHcjJRYVZ5cnhucXJGaU55ZkR4NkNoVWlVYlA5cVNFVklVdU41ZHN4Z3VtZGt5ejhITGd5MXEwU01GdW5wSUhTa19OdmZVNW1FVXZBQnVHNDNUN1Z3Tm1LN3hUYWNkZUY1SnlRRQ?oc=5)
+
+---
 
 ### [Metoprolol may Not Reduce Exacerbation Risk in COPD patients Without Established CVD: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOU09BaExaUWRWOEZhNE9pRERiMWhqbUhpaGR2TVRzS2ZOU25waVFpakRNV2VodEJ4MmNRZ3pMSDlZaWhlallJeHBmcS02aEFqdkEtUjJMYnJYLTVhUTYtcmN2aFJHTDRRUGs0RlVDMjFCVVQ1Q0ZmWnJkeXlFc2xsRGtydjJpOXZaRkltY1c2UHlaLWh1TXlFQldWUXlHLXhqMHBKSEU0anFGSWhtS1NuNktReGZnZjczTHBMeXlSaXdkSG1vQU4wTnNGNVZxV0pZbG5IeXFfYjQ4QdIB3wFBVV95cUxPWHV1S3p2OHlTYi1ic3F1enU4SVBYRHBTODhGczJIZFc1NzJJV05ZM2wzQXZCNElMeEZLZzF5LTMxZHdJaWlZd2J4RE9qT01mNkNKQzhqNUtuVmhLOThRNDBJdVp4T0c2WTJ1dU9XQUVHbHQzNENKTDhHMENqVnROVW5iR0xyU3FUbHROaVp4STlHTTJkbEpKTEV2RVdSTUlCU1J4NWxqODFFelYzbEdnT2RuZGt4Rk1JTXVjLTBnS2QzWHp1QjVaeWpONUVOM25FdGtRTVpCTlAxZFhwemRB?oc=5)
 

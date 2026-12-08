@@ -3,9 +3,9 @@ layout: default
 title: "high blood pressure (hypertension) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about high blood pressure (hypertension). 7 articles, 4 related drugs."
+description: "Health news about high blood pressure (hypertension). 8 articles, 4 related drugs."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # high blood pressure (hypertension) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about high blood pressure (hypertension)?">
-<strong>high blood pressure (hypertension)</strong> currently has <strong>7 news articles</strong> and 4 related drugs.
+<strong>high blood pressure (hypertension)</strong> currently has <strong>8 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page brings together the latest health news about “high blood pressure”
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
 
 ### [A hidden and potentially curable cause of high blood pressure may affect millions - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9RRlJxazVNZkNRMnVfU3FZY2VmZURFVWVGaTFrY2tCWFlmVHE5QlBsOHZta1lKV01SY0FNbFhUR3ExbE1FS2dGMmdFcUVpX2VyWjhOc3ItX0tjeWdkS3BWazQ5bHBmU0h3M3hfeC13OA?oc=5)
 
@@ -64,6 +64,14 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMimwJBVV95cUxOSEJBaHowNV
 2026-12-05
 
 Source: [Modern Ghana](https://news.google.com/rss/articles/CBMilgFBVV95cUxPekI3NEtDanhERE5GWXIweVJwN3V1VDdpNUEzTDlraVdGUzJhWTJ5cDg2UHp6dDFCaUlmRTVLdENVXzUtYUNtRkpwZERKdGdhajhQM3N5ajV2YVZoYVlaN1FpcWFyWEdCRkp2cGJTLVRzQVV6bGxJNFM0UDhKZUdZRy1URTdCQnpkZWJsNzFDbzh6UURZVWfSAZYBQVVfeXFMT3pCNzRLQ2p4RERORllyMHlScDd1dVQ3aTVBM0w5a2lXRlMyYVkyeXA4NlB6enQxQmlJZkU1S3RDVV81LWFDbUZKcGRESnRnYWo4UDNzeWo1dmFWaGFZWjdRaXFhclhHQkZKdnBiUy1Uc0FVemxsSTRTNFA4SmVHWUctVEU3QkJ6ZGVibDcxQ284elFEWVVn?oc=5)
+
+---
+
+### [Doctors flag kidney disease hypertension risks after Madan Mitra died of cardiac arrest in sleep - The Week](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTEUtQURUZ19QaGdLMkhYNTZBZ25yM3pXcl9LOGd2LURzZk84ZG5hSGMzYzVsRGZrSUswaWNycGN2eWJmSnFUNW5QZjZpcFgtZnlUS0djU1d0dmQ1NFZjaHYwcjRCRGkxTE9iamU1ZzZpZHNyUllTX2ZLOWdXdjhqVmJHeGtuTVZWUWZ5WWhjT1BPUUhJbjBnXzVySVpkTXo3eGVSZ0w3THgyeFp0UVlJOWdWSU9OejlNaS1Fb1N5WDFiLU03RkpzdEM3LTRtZktkOW1QXzJ2QWlWRjMyd0FyV3cwc25oZHAtelpxaGFB0gHzAUFVX3lxTFBvMkN1TzJYQzlRTkZEY0ZpanRzeHhMRGhoUXUyRXRBdWIwOFg5OGlvdURQbzlxRnNuSW1Qdm5NMm5zTUNKSmQxWlVWUklHay13NGZucVczYnoyb0dXNS1TdWY1VDVveHI3RGNpbVRCSnM2ZUZYWWFBM1c3OWxoLWcwdFp6RDRQUlZxS3BVMzZVWGhLZE5tUUtpdml6ejBLRFFBZFlHaHB3LVVGaENHSnhTTGt6clpGLUVhVVByVXo4VUt0Ry1ySDBSaVhIT29ELTFXbVJtNFVhRjhaeUYxTGNaeTZwaVFiYS1VNmFLYXhvd2paYw?oc=5)
+
+2026-12-04
+
+Source: [The Week](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTEUtQURUZ19QaGdLMkhYNTZBZ25yM3pXcl9LOGd2LURzZk84ZG5hSGMzYzVsRGZrSUswaWNycGN2eWJmSnFUNW5QZjZpcFgtZnlUS0djU1d0dmQ1NFZjaHYwcjRCRGkxTE9iamU1ZzZpZHNyUllTX2ZLOWdXdjhqVmJHeGtuTVZWUWZ5WWhjT1BPUUhJbjBnXzVySVpkTXo3eGVSZ0w3THgyeFp0UVlJOWdWSU9OejlNaS1Fb1N5WDFiLU03RkpzdEM3LTRtZktkOW1QXzJ2QWlWRjMyd0FyV3cwc25oZHAtelpxaGFB0gHzAUFVX3lxTFBvMkN1TzJYQzlRTkZEY0ZpanRzeHhMRGhoUXUyRXRBdWIwOFg5OGlvdURQbzlxRnNuSW1Qdm5NMm5zTUNKSmQxWlVWUklHay13NGZucVczYnoyb0dXNS1TdWY1VDVveHI3RGNpbVRCSnM2ZUZYWWFBM1c3OWxoLWcwdFp6RDRQUlZxS3BVMzZVWGhLZE5tUUtpdml6ejBLRFFBZFlHaHB3LVVGaENHSnhTTGt6clpGLUVhVVByVXo4VUt0Ry1ySDBSaVhIT29ELTFXbVJtNFVhRjhaeUYxTGNaeTZwaVFiYS1VNmFLYXhvd2paYw?oc=5)
 
 ---
 

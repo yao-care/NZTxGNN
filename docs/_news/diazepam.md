@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Diazepam. 10 predicted indications."
 permalink: /news/diazepam/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Diazepam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Diazepam?">
-<strong>Diazepam</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
+<strong>Diazepam</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Diazepam with the latest hea
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [A popular remedy for insomnia linked to an increased risk of heart failure and death - Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX2dySUNLUnJRZFpTM0l6SFp5MkFrMTlfNlZQd0xUMFZxcmFvOTdWdE5xZ2Y4Z202MFllWTA1TjNsd1NjSm01UFZZeUJsX1puSW5HVXhQRHg2cEozNFk0WXFVaVZRX3ZHcm51dU1qcnpGM1hsakJYYjA4Z1lyUm5Eam5DbFBfeWtQTjBUYnVqc3dfdzBUSHRzZ0xBUVMxXzk5aDcwbEZCTGJFN2fSAaoBQVVfeXFMTjdXY2V4ZS1RT2QwNy1BWHVRaHVkOFloM3EySnNMRkhLR3ZQcFlrcnlRVFdXa2hHZXhyVXBBYno5VmpUT1FUUVhtdE1uYV9Ga1dzalJiUFhsdmdYX0tndVppbmFqNGlXRXVWUGFzRkZ1OGhQVXQ0RUJ5UEdxT1hfY0Q3OVAzcHgyWVplcEFFcDZHMmpxZ0tMWXF5Yjd0c2VCUl9TNThTMkhhbWc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX2dySUNLUnJRZFpTM0l6SFp5MkFrMTlfNlZQd0xUMFZxcmFvOTdWdE5xZ2Y4Z202MFllWTA1TjNsd1NjSm01UFZZeUJsX1puSW5HVXhQRHg2cEozNFk0WXFVaVZRX3ZHcm51dU1qcnpGM1hsakJYYjA4Z1lyUm5Eam5DbFBfeWtQTjBUYnVqc3dfdzBUSHRzZ0xBUVMxXzk5aDcwbEZCTGJFN2fSAaoBQVVfeXFMTjdXY2V4ZS1RT2QwNy1BWHVRaHVkOFloM3EySnNMRkhLR3ZQcFlrcnlRVFdXa2hHZXhyVXBBYno5VmpUT1FUUVhtdE1uYV9Ga1dzalJiUFhsdmdYX0tndVppbmFqNGlXRXVWUGFzRkZ1OGhQVXQ0RUJ5UEdxT1hfY0Q3OVAzcHgyWVplcEFFcDZHMmpxZ0tMWXF5Yjd0c2VCUl9TNThTMkhhbWc?oc=5)
+
+---
 
 ### [5 Links Between ADHD, Autism, And Chronic Pain - HuffPost UK](https://news.google.com/rss/articles/CBMilgFBVV95cUxPbkxYTVk4Y2Vtc1AzOGdaa1hmRWE4aGJKU0d0TktjNTFPeFZxUVVSZ3BoNzBJZVV1MUxrWFY0MHctWEJTVEstel8xNjF6OG92Z25WanQ2TVpoZnl1eWZRdUhfTFZMaDRZbFNmMUQ3ek1GRDhBRHVRZ0VRTXl1QWlHaVlmNktPMkVGTmVaTFRabGIweEw0clE?oc=5)
 

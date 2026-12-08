@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ivermectin. 9 predicted indications."
 permalink: /news/ivermectin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Ivermectin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Ivermectin?">
-<strong>Ivermectin</strong> currently has <strong>1 news articles</strong>, with 9 predicted indications.
+<strong>Ivermectin</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Ivermectin with the latest h
 <li><strong>Predicted indications (9)</strong>:<ul>
 <li>vulvovaginal candidiasis</li>
 <li>esophageal candidiasis</li>
-<li>anogenital human papillomavirus infection</li>
+<li class="indication-matched">anogenital human papillomavirus infection<span class="indication-tag">📰 genital warts</span></li>
 <li>vulvovaginitis</li>
 <li>candida glabrata</li>
 <li>congenital candidiasis</li>
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Ivermectin with the latest h
 <p><a href="{{ '/drugs/ivermectin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Genital Warts Market Forecast to 2030: Size, Growth Rate, Trends, and Analysis - EIN News](https://news.google.com/rss/articles/CBMitwFBVV95cUxNYS1ubmpIcjN4djE1MThGX1JER0VyTUU0Y0hKbXQyVEZlTHFqYjNjLTRldDNuTE5FSjZKX1FHTC1LOVVmUkhjV3lnMUdoeVMxTkNOMC1oTGJfVjRCYndIRUJrUS1raGM0Z1N0ZXp0WmdXeDZ2N0VmZXdUa2toXzZYcnZScHFwMC1RdTNzQzY4NlN4RG9YcDRVVTVpdE1xRFVudnNjR0FkcEdrZ2JHS2RPWXFlT1VlUHM?oc=5)
+
+2026-12-07 <span class="news-indication-tag">warts</span> <span class="news-indication-tag">genital warts</span>
+
+<span class="news-basis">Link: “genital warts” → predicted indication “anogenital human papillomavirus infection” (L5)</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMitwFBVV95cUxNYS1ubmpIcjN4djE1MThGX1JER0VyTUU0Y0hKbXQyVEZlTHFqYjNjLTRldDNuTE5FSjZKX1FHTC1LOVVmUkhjV3lnMUdoeVMxTkNOMC1oTGJfVjRCYndIRUJrUS1raGM0Z1N0ZXp0WmdXeDZ2N0VmZXdUa2toXzZYcnZScHFwMC1RdTNzQzY4NlN4RG9YcDRVVTVpdE1xRFVudnNjR0FkcEdrZ2JHS2RPWXFlT1VlUHM?oc=5)
+
+---
+
+### [Growth in the Genital Warts Market Fueled by Evolving Industry Demand](https://news.google.com/rss/articles/CBMinwFBVV95cUxOZkxnMXFPRWRQdHZhcDYtQldwUExVanNxWnIzeklnLXlWLS1odHVndFhtZEhEWlBkTjFvc1B2dFk1ZUpTLWM1UGdKbzdMTGVXTjV5MGxTMEtFVTRadXp4Y1hYUkxuSEFJVTllMThxN3JDU1BNbjM5MktWeWdLcGczdmxweTY5eVBHdENJTVpvaE9jUE1WWXV1SE0yb2dXZU0?oc=5)
+
+2026-12-04 <span class="news-indication-tag">warts</span> <span class="news-indication-tag">genital warts</span>
+
+<span class="news-basis">Link: “genital warts” → predicted indication “anogenital human papillomavirus infection” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxOZkxnMXFPRWRQdHZhcDYtQldwUExVanNxWnIzeklnLXlWLS1odHVndFhtZEhEWlBkTjFvc1B2dFk1ZUpTLWM1UGdKbzdMTGVXTjV5MGxTMEtFVTRadXp4Y1hYUkxuSEFJVTllMThxN3JDU1BNbjM5MktWeWdLcGczdmxweTY5eVBHdENJTVpvaE9jUE1WWXV1SE0yb2dXZU0?oc=5)
+
+---
 
 ### [Safety and efficacy of amphotericin B cholesteryl sulfate complex in Chinese patients with invasive candidiasis and invasive aspergillosis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yamNrOEZnYXlnYjRId3lPYkdMZDd4VGhGR25UYjhXSUNDYnl6ZGxqMzIzelFSOHNacUdVQUhPaWo2LWZfZ3BydXN6TlVqUzBYMnIzWHJSR3hiQU1MSlZN?oc=5)
 

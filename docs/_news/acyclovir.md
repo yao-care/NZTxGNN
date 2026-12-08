@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Acyclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (13)
+
+### [Genital Warts Market Forecast to 2030: Size, Growth Rate, Trends, and Analysis - EIN News](https://news.google.com/rss/articles/CBMitwFBVV95cUxNYS1ubmpIcjN4djE1MThGX1JER0VyTUU0Y0hKbXQyVEZlTHFqYjNjLTRldDNuTE5FSjZKX1FHTC1LOVVmUkhjV3lnMUdoeVMxTkNOMC1oTGJfVjRCYndIRUJrUS1raGM0Z1N0ZXp0WmdXeDZ2N0VmZXdUa2toXzZYcnZScHFwMC1RdTNzQzY4NlN4RG9YcDRVVTVpdE1xRFVudnNjR0FkcEdrZ2JHS2RPWXFlT1VlUHM?oc=5)
+
+2026-12-07 <span class="news-indication-tag">warts</span> <span class="news-indication-tag">genital warts</span>
+
+<span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMitwFBVV95cUxNYS1ubmpIcjN4djE1MThGX1JER0VyTUU0Y0hKbXQyVEZlTHFqYjNjLTRldDNuTE5FSjZKX1FHTC1LOVVmUkhjV3lnMUdoeVMxTkNOMC1oTGJfVjRCYndIRUJrUS1raGM0Z1N0ZXp0WmdXeDZ2N0VmZXdUa2toXzZYcnZScHFwMC1RdTNzQzY4NlN4RG9YcDRVVTVpdE1xRFVudnNjR0FkcEdrZ2JHS2RPWXFlT1VlUHM?oc=5)
+
+---
 
 ### [Y&R's Cane Ashby Made An Off The Books Call And The Wart Man Might Have Answered - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQY3VkakhIelJpWXpkdEdiNjAxeW5iUHNMSmVPVEtkb2NjVURJS0VPZW80V1hLN05kUHdPYzZGSmFHcGhWWFdMQW9rRUw1NDhhOFRFMmxTUHJqeUVvZnhQUG5BdVhMTzBrcloxRGxSZE9TdGtGNnlyelBDdnRUUW9GRTBGOFAyOVlGQ19mdGQyUnZSTE5QYjN3eTVlZGxkX3NpcGwyMGRiYUd0MG11RC1fOWJVVXpyd1hDRVAwLU1Rd1BYLXZ3WGUwY01GUEZYM1lLeDhRWjFZOW1XUm5JNGlHelFGSm0?oc=5)
 
@@ -61,6 +71,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
 
 Source: [South Muskoka Doppler](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaUtvZ04wS2szdlA0T3RSRnhJQlFqX3MtVkRHdHhJT1JzVEZ5UFFxZ2twWGZhWlhPcXZRaksxZmt2WDhFcU9GNk1lQzFvQnNTYTl3Tm1yaEtPVE82R3k4TS11QWE0YXhpYjJ2MXgxVXkxdm5NNVpCYlBidzVXYVVNX3d3UHgtNDgwR1c0U21CbTlBbEE3dTBXQXR4Q0cxWmVfUDJaVUlSd2s4aE90TGlyNUJrZ1hWTnZrbGZ4SFBydWxmUQ?oc=5)
+
+---
+
+### [Growth in the Genital Warts Market Fueled by Evolving Industry Demand](https://news.google.com/rss/articles/CBMinwFBVV95cUxOZkxnMXFPRWRQdHZhcDYtQldwUExVanNxWnIzeklnLXlWLS1odHVndFhtZEhEWlBkTjFvc1B2dFk1ZUpTLWM1UGdKbzdMTGVXTjV5MGxTMEtFVTRadXp4Y1hYUkxuSEFJVTllMThxN3JDU1BNbjM5MktWeWdLcGczdmxweTY5eVBHdENJTVpvaE9jUE1WWXV1SE0yb2dXZU0?oc=5)
+
+2026-12-04 <span class="news-indication-tag">warts</span> <span class="news-indication-tag">genital warts</span>
+
+<span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxOZkxnMXFPRWRQdHZhcDYtQldwUExVanNxWnIzeklnLXlWLS1odHVndFhtZEhEWlBkTjFvc1B2dFk1ZUpTLWM1UGdKbzdMTGVXTjV5MGxTMEtFVTRadXp4Y1hYUkxuSEFJVTllMThxN3JDU1BNbjM5MktWeWdLcGczdmxweTY5eVBHdENJTVpvaE9jUE1WWXV1SE0yb2dXZU0?oc=5)
 
 ---
 

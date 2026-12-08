@@ -3,9 +3,9 @@ layout: default
 title: "malaria News"
 parent: Health News
 nav_exclude: true
-description: "Health news about malaria. 29 articles, 1 related drugs."
+description: "Health news about malaria. 30 articles, 1 related drugs."
 permalink: /news/malaria/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # malaria News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about malaria?">
-<strong>malaria</strong> currently has <strong>29 news articles</strong> and 1 related drugs.
+<strong>malaria</strong> currently has <strong>30 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “malaria” and lists t
 </ul>
 </div>
 
-## Related News (29)
+## Related News (30)
+
+### [Namibia records gains in child health and malaria control, report warns of regional disease threats Staff Reporter NAMIBIA has emerged as one of Southern Africa's stronger performers in child survival, malaria control and routine immunisation, but continued v](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tOV9Kc3FHREhvMjExS1RJdWdHU1lBNU0ySE5ldktBX3lpN3Bnd1RzbTNPc0xMdnVDUVBPU0gwdkNocEhjVEhzMXBmNndEOE1aZnc?oc=5)
+
+2026-12-08
+
+Source: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tOV9Kc3FHREhvMjExS1RJdWdHU1lBNU0ySE5ldktBX3lpN3Bnd1RzbTNPc0xMdnVDUVBPU0gwdkNocEhjVEhzMXBmNndEOE1aZnc?oc=5)
+
+---
 
 ### [How fruits and beer could turn the tide against malaria - The Standard](https://news.google.com/rss/articles/CBMixwFBVV95cUxOcVlQemRoZkpGTzB0Vms1OGpUdW5HY3RpSThKQi1od1lCa0hIeTN2MmotRzlsUi1IMkczMnBwaEo4cXA1MFR4akxuSDNoM05ub0d6ZVhJdTlxdmkxSGp5azBES05JbjdEalBoUkFVbDdST3pFQUc4NHZ0VjVRdkp2QlNwU3hRdTQ4S1BMd0RnUnJuTzdVSUd5XzJlbEJPX2MzRTNHU19kTnVERndnT0FoQ1JvbHhQeEt2OXA3UHpYRnBsbVlkd2tV?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Metoprolol. 6 predicted indications."
 permalink: /news/metoprolol/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Metoprolol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Metoprolol?">
-<strong>Metoprolol</strong> currently has <strong>9 news articles</strong>, with 6 predicted indications.
+<strong>Metoprolol</strong> currently has <strong>11 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Metoprolol with the latest h
 <p><a href="{{ '/drugs/metoprolol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (11)
 
 ### [Metoprolol may Not Reduce Exacerbation Risk in COPD patients Without Established CVD: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOU09BaExaUWRWOEZhNE9pRERiMWhqbUhpaGR2TVRzS2ZOU25waVFpakRNV2VodEJ4MmNRZ3pMSDlZaWhlallJeHBmcS02aEFqdkEtUjJMYnJYLTVhUTYtcmN2aFJHTDRRUGs0RlVDMjFCVVQ1Q0ZmWnJkeXlFc2xsRGtydjJpOXZaRkltY1c2UHlaLWh1TXlFQldWUXlHLXhqMHBKSEU0anFGSWhtS1NuNktReGZnZjczTHBMeXlSaXdkSG1vQU4wTnNGNVZxV0pZbG5IeXFfYjQ4QdIB3wFBVV95cUxPWHV1S3p2OHlTYi1ic3F1enU4SVBYRHBTODhGczJIZFc1NzJJV05ZM2wzQXZCNElMeEZLZzF5LTMxZHdJaWlZd2J4RE9qT01mNkNKQzhqNUtuVmhLOThRNDBJdVp4T0c2WTJ1dU9XQUVHbHQzNENKTDhHMENqVnROVW5iR0xyU3FUbHROaVp4STlHTTJkbEpKTEV2RVdSTUlCU1J4NWxqODFFelYzbEdnT2RuZGt4Rk1JTXVjLTBnS2QzWHp1QjVaeWpONUVOM25FdGtRTVpCTlAxZFhwemRB?oc=5)
 
@@ -90,6 +90,16 @@ Source: [Modern Ghana](https://news.google.com/rss/articles/CBMilgFBVV95cUxPekI3
 
 ---
 
+### [Doctors flag kidney disease hypertension risks after Madan Mitra died of cardiac arrest in sleep - The Week](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTEUtQURUZ19QaGdLMkhYNTZBZ25yM3pXcl9LOGd2LURzZk84ZG5hSGMzYzVsRGZrSUswaWNycGN2eWJmSnFUNW5QZjZpcFgtZnlUS0djU1d0dmQ1NFZjaHYwcjRCRGkxTE9iamU1ZzZpZHNyUllTX2ZLOWdXdjhqVmJHeGtuTVZWUWZ5WWhjT1BPUUhJbjBnXzVySVpkTXo3eGVSZ0w3THgyeFp0UVlJOWdWSU9OejlNaS1Fb1N5WDFiLU03RkpzdEM3LTRtZktkOW1QXzJ2QWlWRjMyd0FyV3cwc25oZHAtelpxaGFB0gHzAUFVX3lxTFBvMkN1TzJYQzlRTkZEY0ZpanRzeHhMRGhoUXUyRXRBdWIwOFg5OGlvdURQbzlxRnNuSW1Qdm5NMm5zTUNKSmQxWlVWUklHay13NGZucVczYnoyb0dXNS1TdWY1VDVveHI3RGNpbVRCSnM2ZUZYWWFBM1c3OWxoLWcwdFp6RDRQUlZxS3BVMzZVWGhLZE5tUUtpdml6ejBLRFFBZFlHaHB3LVVGaENHSnhTTGt6clpGLUVhVVByVXo4VUt0Ry1ySDBSaVhIT29ELTFXbVJtNFVhRjhaeUYxTGNaeTZwaVFiYS1VNmFLYXhvd2paYw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [The Week](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTEUtQURUZ19QaGdLMkhYNTZBZ25yM3pXcl9LOGd2LURzZk84ZG5hSGMzYzVsRGZrSUswaWNycGN2eWJmSnFUNW5QZjZpcFgtZnlUS0djU1d0dmQ1NFZjaHYwcjRCRGkxTE9iamU1ZzZpZHNyUllTX2ZLOWdXdjhqVmJHeGtuTVZWUWZ5WWhjT1BPUUhJbjBnXzVySVpkTXo3eGVSZ0w3THgyeFp0UVlJOWdWSU9OejlNaS1Fb1N5WDFiLU03RkpzdEM3LTRtZktkOW1QXzJ2QWlWRjMyd0FyV3cwc25oZHAtelpxaGFB0gHzAUFVX3lxTFBvMkN1TzJYQzlRTkZEY0ZpanRzeHhMRGhoUXUyRXRBdWIwOFg5OGlvdURQbzlxRnNuSW1Qdm5NMm5zTUNKSmQxWlVWUklHay13NGZucVczYnoyb0dXNS1TdWY1VDVveHI3RGNpbVRCSnM2ZUZYWWFBM1c3OWxoLWcwdFp6RDRQUlZxS3BVMzZVWGhLZE5tUUtpdml6ejBLRFFBZFlHaHB3LVVGaENHSnhTTGt6clpGLUVhVVByVXo4VUt0Ry1ySDBSaVhIT29ELTFXbVJtNFVhRjhaeUYxTGNaeTZwaVFiYS1VNmFLYXhvd2paYw?oc=5)
+
+---
+
 ### [High Blood Pressure in Pregnancy Doubles Heart Attack, Stroke Risk](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdWNzV1F6RHVBeE9Gb3VNVnFUdUs3T3pISzk4aGZXSlRUdVdTTmxMX3BvaTdRaFlmSm1rRFNUWEN4SXBCVHY5clRZdERjRkVPMnpzSjlzd2QxMUxFbTlLWnM2MDlNOE9ibHRxaEpYSDZUa3JDbkRINFNiQlphZlY5NFN5YklERDBCWXJ1OVNyVWFtRHNsOWd4dWZuUk1KNlBabHlGOFJTNC12SEtTbmJ1Q1ZRRVBsalVsa3AtRHZ1TU94VlBmay1xUnZPZjhUWlBL?oc=5)
 
 2026-12-04 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">stroke</span>
@@ -107,6 +117,16 @@ Source: [Labroots](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdWNzV1F6
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUzVaMVVlS1dINVowanpuZGN0TkE5MW9ZakNDLXFsVnBodVZaOTNUUmNwNTBIdUZCUDVDc0phUm96Wmw2c3Ewb21Oci0xeWtGVGhfZzc4Zm9PREFvdG5MS3VEN2pUY1VMY1BnYi01T1JRUW9DeEFfSXNJa1B1YWJVb3BCbFJhTlNlNmxF?oc=5)
+
+---
+
+### [Trichotillomania Linked to Higher Hospital Use](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWml5MGZEdzU0STZIM2o5dHZfekhmQkxkOENoVTY3Ynp6MGZ6WVlqRmpkYVMzakFEQUpPZUhlSFN5a04tcVRYbzh4d0NsVG9fODZyb284VW03WmY2MjNYU3QtTEhZSXhpQXNuLUZEQjdPSTNRaWkwS2QxWFZRZ2JYdnZjRXowUkRVWW5aN3BCdXkzdlNRXzRBRnduaw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">trichotillomania</span>
+
+<span class="news-basis">Link: “trichotillomania” → predicted indication “trichotillomania” (L5)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWml5MGZEdzU0STZIM2o5dHZfekhmQkxkOENoVTY3Ynp6MGZ6WVlqRmpkYVMzakFEQUpPZUhlSFN5a04tcVRYbzh4d0NsVG9fODZyb284VW03WmY2MjNYU3QtTEhZSXhpQXNuLUZEQjdPSTNRaWkwS2QxWFZRZ2JYdnZjRXowUkRVWW5aN3BCdXkzdlNRXzRBRnduaw?oc=5)
 
 ---
 

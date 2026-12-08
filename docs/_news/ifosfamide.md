@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ifosfamide. 10 predicted indications."
 permalink: /news/ifosfamide/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Ifosfamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Ifosfamide?">
-<strong>Ifosfamide</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
+<strong>Ifosfamide</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ This page combines the AI-predicted indications for Ifosfamide with the latest h
 <p><a href="{{ '/drugs/ifosfamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (24)
+
+### [Adherence and Endocrine Therapy for Breast Cancer - The ASCO Post](https://news.google.com/rss/articles/CBMingFBVV95cUxQX3hwWUozUFpvdm4wMGtzSVB1Z1REVkFCVXFiVE9vU2dnZFBpS2ZGV1JhZXQ0Ql9qTU42OWpsdTVCeXQ0TkhBMUxWOVlQQTFtUkkxdHdwenJoWUh5N29hRkJEUXM5bnZMSVNyMHNiTVlIZ2pEX2MwdXdWaEtiTDV6bGJwSEFqQnFtNHBnSkd0Qm8zZm5LdTNTcU51cDVGQQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMingFBVV95cUxQX3hwWUozUFpvdm4wMGtzSVB1Z1REVkFCVXFiVE9vU2dnZFBpS2ZGV1JhZXQ0Ql9qTU42OWpsdTVCeXQ0TkhBMUxWOVlQQTFtUkkxdHdwenJoWUh5N29hRkJEUXM5bnZMSVNyMHNiTVlIZ2pEX2MwdXdWaEtiTDV6bGJwSEFqQnFtNHBnSkd0Qm8zZm5LdTNTcU51cDVGQQ?oc=5)
+
+---
+
+### [Mays Cancer Center co-hosts international experts for 49th San Antonio Breast Cancer Symposium - UT Health San Antonio](https://news.google.com/rss/articles/CBMivAFBVV95cUxPcy1yWmRWZHZrX0Vla09HR1VZNFRsamRWQ2F5Y1FMY0NWd2VtMGNlcl90R1NCempFSkhvdVFkbU8wXzRncUgtOUppZXd6ODROampqbVpzUVo3bGJjWlFYUFBiSWFlRGFGOVpab2VlUzlZMVhUVVRubnYxZ1FOTTNxaDFFa1lreDRKRmswZEV2NmlYS1NFNjNId1BSd0FXY2lzQWI3OG53ZDNXdWlPYTRiNjdPd253dE1mMVFOag?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [UT Health San Antonio](https://news.google.com/rss/articles/CBMivAFBVV95cUxPcy1yWmRWZHZrX0Vla09HR1VZNFRsamRWQ2F5Y1FMY0NWd2VtMGNlcl90R1NCempFSkhvdVFkbU8wXzRncUgtOUppZXd6ODROampqbVpzUVo3bGJjWlFYUFBiSWFlRGFGOVpab2VlUzlZMVhUVVRubnYxZ1FOTTNxaDFFa1lreDRKRmswZEV2NmlYS1NFNjNId1BSd0FXY2lzQWI3OG53ZDNXdWlPYTRiNjdPd253dE1mMVFOag?oc=5)
+
+---
+
+### [Specialized PET scans reliably track breast cancer spread to the bone](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMDBSY1ZaSE5LenUwLUFZdUVfbjVzZVlrdTNzaElRVldOWWhrMVZPM3pRSmQ4M0ZEMTRRUVhHX3RTZ1l5VGRQRGdiTnFYTURwcFllcjNiTEc0WVBfWnhMOVVrUWVncXN3VnFfMEZvUC0wSkU1bkxHRlRQajdTekVuSnh4dFRtSDg4RnJ2cWZXM3dzbVloUU5tUkNnQXM4NU1tNXVWTGNXYkhBcXZqYXJ0SGx6V1gwZ3Vx?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMDBSY1ZaSE5LenUwLUFZdUVfbjVzZVlrdTNzaElRVldOWWhrMVZPM3pRSmQ4M0ZEMTRRUVhHX3RTZ1l5VGRQRGdiTnFYTURwcFllcjNiTEc0WVBfWnhMOVVrUWVncXN3VnFfMEZvUC0wSkU1bkxHRlRQajdTekVuSnh4dFRtSDg4RnJ2cWZXM3dzbVloUU5tUkNnQXM4NU1tNXVWTGNXYkhBcXZqYXJ0SGx6V1gwZ3Vx?oc=5)
+
+---
+
+### [Why breast cancer can return years after treatment](https://news.google.com/rss/articles/CBMiakFVX3lxTFBWZFo5Y3cxMTR2dUgybFlyWWxYekljaU1fVDBDOFN3T1hna09OLW5pVGFfOEJTc1d1S1VueElDX0RMaU9mdmVWejUzQl9nMGdYRnluNmR5bmllbmJuM0xfUk8xMHFuclRTcmc?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Ynetnews](https://news.google.com/rss/articles/CBMiakFVX3lxTFBWZFo5Y3cxMTR2dUgybFlyWWxYekljaU1fVDBDOFN3T1hna09OLW5pVGFfOEJTc1d1S1VueElDX0RMaU9mdmVWejUzQl9nMGdYRnluNmR5bmllbmJuM0xfUk8xMHFuclRTcmc?oc=5)
+
+---
 
 ### [Another delay means possible breast cancer risk for regional women - ABC News & Headlines – Australian Broadcasting Corporation](https://news.google.com/rss/articles/CBMioAFBVV95cUxQNFgzcE9SU3gwSUpWZmQxMmpWd3dDMmM3RVBxejBXRTlDNkQwaTA2SmFFaTJKZW82STQyV3RnM1EwSVB2a3l0UmtGbE56WWZjZVB4NmxsdTlnVjZVYUozNVozQktsN1JZZHdfdW00V3JWRFpralRvakw1MjF3bFlYMkJjZXlxSkIwTzNHaVJ1cEZGaE9WU2JMbkxWMGYzNmgy?oc=5)
 
@@ -154,6 +194,26 @@ Source: [Harvard Gazette](https://news.google.com/rss/articles/CBMinAFBVV95cUxNc
 
 ---
 
+### [Roswell Park Experts Report Latest Breast Cancer Discoveries at SABCS 2026 - Roswell Park Comprehensive Cancer Center](https://news.google.com/rss/articles/CBMivwFBVV95cUxNd0twSGVjZVRTYjAteDV1aU0xQnQ3RXV3VVpxdmJVell1dnlYZXQwWVEtb2ZEaWF1T1FWYzMxbTVFbUdwOW1jdmhSbzdHVnR5c3FiRldONWlYZE1HcDlwYUppQm1Pa2N6Q0Q2MVVibEotVzB6Y2dUUGwzRnlHc2VOT0k4aWJ2em00dTVwb3FxbHEzLUtGZXBUQzI3dmcyZnFJUEZra3pYeGNTenVMRmo0T3VwT3dxMkZsOXE3WDA5dw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Roswell Park Comprehensive Cancer Center](https://news.google.com/rss/articles/CBMivwFBVV95cUxNd0twSGVjZVRTYjAteDV1aU0xQnQ3RXV3VVpxdmJVell1dnlYZXQwWVEtb2ZEaWF1T1FWYzMxbTVFbUdwOW1jdmhSbzdHVnR5c3FiRldONWlYZE1HcDlwYUppQm1Pa2N6Q0Q2MVVibEotVzB6Y2dUUGwzRnlHc2VOT0k4aWJ2em00dTVwb3FxbHEzLUtGZXBUQzI3dmcyZnFJUEZra3pYeGNTenVMRmo0T3VwT3dxMkZsOXE3WDA5dw?oc=5)
+
+---
+
+### [Advances in the Management of HR+/HER2− Metastatic Breast Cancer: Key Data From the ESMO 2026 Annual Meeting](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTTZDTHRtd2FGNUgtWFcwMEpsLXROLTJrSnU5MmNINHZBdmRWQTdCcEJLWEk1dTE4YkFGa2xLNGRwNExCTm9xMjVXbU9PSk1raUMxX2U0T0gzRGs1bExialpNcENmV3NlLTgxYU5SaHZaTzZsS3BVcGJadTFVaENFYXdxSEcyWmNpMG1UN1ljWVlYZXE4Mm9JUExraFdfZlNVNWY0c3VIZF93QXdLU21FUlNXWGdsOG1nc2ZtMFZpNXZScDJ1aU5Eamg2WHE5MHNkRzhXTUxidU93d2ZpSmRfWnVTN3lQMFo4Y3UwQ1dfQW51U1ROWXlLb3I4c3Q?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTTZDTHRtd2FGNUgtWFcwMEpsLXROLTJrSnU5MmNINHZBdmRWQTdCcEJLWEk1dTE4YkFGa2xLNGRwNExCTm9xMjVXbU9PSk1raUMxX2U0T0gzRGs1bExialpNcENmV3NlLTgxYU5SaHZaTzZsS3BVcGJadTFVaENFYXdxSEcyWmNpMG1UN1ljWVlYZXE4Mm9JUExraFdfZlNVNWY0c3VIZF93QXdLU21FUlNXWGdsOG1nc2ZtMFZpNXZScDJ1aU5Eamg2WHE5MHNkRzhXTUxidU93d2ZpSmRfWnVTN3lQMFo4Y3UwQ1dfQW51U1ROWXlLb3I4c3Q?oc=5)
+
+---
+
 ### [A Doctor Says Skin Thickening, Not a Lump, Can Be the First Sign of Lobular Breast Cancer](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUpSNTNmci1SaWRCUXVOS3Q4U19ZdkFPZDlNU0FaMUFIemt3bmw2clNkWS1XUWdCeHBUR2dtNERGNlJNOGFPNEtXdnRDSUkxeml6djRRS2NvQ29tM21MTnJTRTY0cDk0OU1adTV6ajliR0NXbHhlbjZRYXZhUE1ORlFoNUd4emMzazNRWWpHR1AzYm5TUlJwOEZUckxPVi1XMXc?oc=5)
 
 2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -161,6 +221,26 @@ Source: [Harvard Gazette](https://news.google.com/rss/articles/CBMinAFBVV95cUxNc
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [GreaterGood](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUpSNTNmci1SaWRCUXVOS3Q4U19ZdkFPZDlNU0FaMUFIemt3bmw2clNkWS1XUWdCeHBUR2dtNERGNlJNOGFPNEtXdnRDSUkxeml6djRRS2NvQ29tM21MTnJTRTY0cDk0OU1adTV6ajliR0NXbHhlbjZRYXZhUE1ORlFoNUd4emMzazNRWWpHR1AzYm5TUlJwOEZUckxPVi1XMXc?oc=5)
+
+---
+
+### [Breast Cancer Research Highlights from ASCO 2026 - Breast Cancer.org](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5VnllQTBxSVdKbGxYekZIMGdNdnFPLTQ5eUhmZ0VnS09MOWZTZlQ1NFp6eEFjeFNKOHNQcTFNSGNWTGNIYl84dS02b091eXBpZ0lNNmFRMGRVMTloekJsdTRoX0NiNW1q?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5VnllQTBxSVdKbGxYekZIMGdNdnFPLTQ5eUhmZ0VnS09MOWZTZlQ1NFp6eEFjeFNKOHNQcTFNSGNWTGNIYl84dS02b091eXBpZ0lNNmFRMGRVMTloekJsdTRoX0NiNW1q?oc=5)
+
+---
+
+### [GLP-1 drugs show potential benefits beyond weight loss for breast cancer survivors](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdU5EVy15UThzSFhKNXFLX1ZhczRtd3J4RGtBaEVoYlNQZDRld1MzQV9UbTgtUFN1V1B2TWk1LUJXU0tZcXg0VTBxWEp5YjMxbTdlRm1FWkJ1Y1NMUFBLZmlZdUp3alQxNkY1S2NYSW85MjE2ZzFod2JVWUdUQnNPbDdCNjlPd0RuNlBCOU5KSENDS2tYdzJ0aC11Q2g4SHNOaW1USk5KVjkwNFpST2JObEJqeEd4MXhlbVZfbzFNSDRHMzZXTmUteVR3?oc=5)
+
+2026-12-02 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdU5EVy15UThzSFhKNXFLX1ZhczRtd3J4RGtBaEVoYlNQZDRld1MzQV9UbTgtUFN1V1B2TWk1LUJXU0tZcXg0VTBxWEp5YjMxbTdlRm1FWkJ1Y1NMUFBLZmlZdUp3alQxNkY1S2NYSW85MjE2ZzFod2JVWUdUQnNPbDdCNjlPd0RuNlBCOU5KSENDS2tYdzJ0aC11Q2g4SHNOaW1USk5KVjkwNFpST2JObEJqeEd4MXhlbVZfbzFNSDRHMzZXTmUteVR3?oc=5)
 
 ---
 

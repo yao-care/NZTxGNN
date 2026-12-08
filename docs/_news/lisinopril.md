@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lisinopril. 6 predicted indications."
 permalink: /news/lisinopril/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Lisinopril News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Lisinopril?">
-<strong>Lisinopril</strong> currently has <strong>20 news articles</strong>, with 6 predicted indications.
+<strong>Lisinopril</strong> currently has <strong>34 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,137 @@ This page combines the AI-predicted indications for Lisinopril with the latest h
 <p><a href="{{ '/drugs/lisinopril/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (34)
+
+### [Korean researchers develop AI tool for personalized heart failure treatment - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE81MzVrd0tEaWhQVXd6NjVkb1lEWktOTW11Y3RVRUw1SV8tWDNyNEt5ekJ1LXQ2WU52QnFXcXI4SGs3RVZGS05ta2xla1h3N2d0N3dxZ1dtWmtiUkt3ZDlBZFpQNmRJRTRERUlGaUJ30gFyQVVfeXFMTXhseC1qQ1FTNnFMdTFCSkpTemVDTXdqRloyRHFnbWpFRm5ZN283VTZ6YzBxNU5mQWszdzVzTEpTY3JHVWU3UnVnczJOTmI1RTJ1RDF4Q0FYb0p5aVZmQVNNR0FEMndiYTl2MFBudWtlTVRR?oc=5)
+
+2026-12-08 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE81MzVrd0tEaWhQVXd6NjVkb1lEWktOTW11Y3RVRUw1SV8tWDNyNEt5ekJ1LXQ2WU52QnFXcXI4SGs3RVZGS05ta2xla1h3N2d0N3dxZ1dtWmtiUkt3ZDlBZFpQNmRJRTRERUlGaUJ30gFyQVVfeXFMTXhseC1qQ1FTNnFMdTFCSkpTemVDTXdqRloyRHFnbWpFRm5ZN283VTZ6YzBxNU5mQWszdzVzTEpTY3JHVWU3UnVnczJOTmI1RTJ1RDF4Q0FYb0p5aVZmQVNNR0FEMndiYTl2MFBudWtlTVRR?oc=5)
+
+---
+
+### ['I could go into heart failure' | Milledgeville native goes on hunger strike to protest AI safety](https://news.google.com/rss/articles/CBMiogFBVV95cUxQazB0eHk2R0MxWURqQnFhNG11eDZjV1N1MGhFRDlhUWtHSDJkUjliTl8tRWQzeTFlZ1dndWlLc1pmVlFRaHlVTTFYbjVhYjFpU2NMN3JEa2VVa05fMklWeTdqd1FvS1h5amxvZnR6a0pCVWo1NVNhN1ZFeGItZzc1TWNINnQ1YjZQb3puLUJXRmpfQ0tKcllYTmVjWmJxRUF5MlE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMiogFBVV95cUxQazB0eHk2R0MxWURqQnFhNG11eDZjV1N1MGhFRDlhUWtHSDJkUjliTl8tRWQzeTFlZ1dndWlLc1pmVlFRaHlVTTFYbjVhYjFpU2NMN3JEa2VVa05fMklWeTdqd1FvS1h5amxvZnR6a0pCVWo1NVNhN1ZFeGItZzc1TWNINnQ1YjZQb3puLUJXRmpfQ0tKcllYTmVjWmJxRUF5MlE?oc=5)
+
+---
+
+### [Korea University Guro Hospital Performs First LVAD Implantation for End-Stage Heart Failure Patient](https://news.google.com/rss/articles/CBMiigFBVV95cUxNVzk2MVQtN0ZCNmMwUThOcFFGaVhDci1xS2hKV1I3Uzc0SDBCdTI2RmM4aXJXOUZyUndJclB6OUtTZ1RpWUpPTDZXTWM5SzZBWE03Rm92aF9aRVJoN0Q1X0VDbWpvVWh0YTBTWElrR2NnUl9BRXdxQ0tXcGpwOVRQb29BcTlzSzhrbGc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNVzk2MVQtN0ZCNmMwUThOcFFGaVhDci1xS2hKV1I3Uzc0SDBCdTI2RmM4aXJXOUZyUndJclB6OUtTZ1RpWUpPTDZXTWM5SzZBWE03Rm92aF9aRVJoN0Q1X0VDbWpvVWh0YTBTWElrR2NnUl9BRXdxQ0tXcGpwOVRQb29BcTlzSzhrbGc?oc=5)
+
+---
+
+### [Scientists Reverse Most Common Heart Failure by Flipping Metabolic Switch - Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM3FZOVdOYXZTRUhZNndpMm1rWS1Ebld0LU5fZGl4aGIySXV2T04yc3BJbjdMNnJhUzZ6alRzRnRlc19RS3Z2eHJMX2hUNHVWTGIxcmlmM1duX1RLQkZtOFcwTEtSUHpNR3RHNThwNXJ3UHlIejFRNldDN2NMUEFfTTU4dlRQVDY5NERr?oc=5)
+
+2026-12-08 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM3FZOVdOYXZTRUhZNndpMm1rWS1Ebld0LU5fZGl4aGIySXV2T04yc3BJbjdMNnJhUzZ6alRzRnRlc19RS3Z2eHJMX2hUNHVWTGIxcmlmM1duX1RLQkZtOFcwTEtSUHpNR3RHNThwNXJ3UHlIejFRNldDN2NMUEFfTTU4dlRQVDY5NERr?oc=5)
+
+---
+
+### [A popular remedy for insomnia linked to an increased risk of heart failure and death - Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX2dySUNLUnJRZFpTM0l6SFp5MkFrMTlfNlZQd0xUMFZxcmFvOTdWdE5xZ2Y4Z202MFllWTA1TjNsd1NjSm01UFZZeUJsX1puSW5HVXhQRHg2cEozNFk0WXFVaVZRX3ZHcm51dU1qcnpGM1hsakJYYjA4Z1lyUm5Eam5DbFBfeWtQTjBUYnVqc3dfdzBUSHRzZ0xBUVMxXzk5aDcwbEZCTGJFN2fSAaoBQVVfeXFMTjdXY2V4ZS1RT2QwNy1BWHVRaHVkOFloM3EySnNMRkhLR3ZQcFlrcnlRVFdXa2hHZXhyVXBBYno5VmpUT1FUUVhtdE1uYV9Ga1dzalJiUFhsdmdYX0tndVppbmFqNGlXRXVWUGFzRkZ1OGhQVXQ0RUJ5UEdxT1hfY0Q3OVAzcHgyWVplcEFFcDZHMmpxZ0tMWXF5Yjd0c2VCUl9TNThTMkhhbWc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX2dySUNLUnJRZFpTM0l6SFp5MkFrMTlfNlZQd0xUMFZxcmFvOTdWdE5xZ2Y4Z202MFllWTA1TjNsd1NjSm01UFZZeUJsX1puSW5HVXhQRHg2cEozNFk0WXFVaVZRX3ZHcm51dU1qcnpGM1hsakJYYjA4Z1lyUm5Eam5DbFBfeWtQTjBUYnVqc3dfdzBUSHRzZ0xBUVMxXzk5aDcwbEZCTGJFN2fSAaoBQVVfeXFMTjdXY2V4ZS1RT2QwNy1BWHVRaHVkOFloM3EySnNMRkhLR3ZQcFlrcnlRVFdXa2hHZXhyVXBBYno5VmpUT1FUUVhtdE1uYV9Ga1dzalJiUFhsdmdYX0tndVppbmFqNGlXRXVWUGFzRkZ1OGhQVXQ0RUJ5UEdxT1hfY0Q3OVAzcHgyWVplcEFFcDZHMmpxZ0tMWXF5Yjd0c2VCUl9TNThTMkhhbWc?oc=5)
+
+---
+
+### [Rheumatic fever and rheumatic heart disease](https://news.google.com/rss/articles/CBMiWEFVX3lxTE81cktKYWpSNE8xclh2ZG1OcmNmcG5lM3ozSDdvN3NFUGhoUFVWc2gzYmZaakFDV3lZaTlwVGJlOVMwTGFMYmwxSmFzRjRJTmRsNUtlcUlhMlE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiWEFVX3lxTE81cktKYWpSNE8xclh2ZG1OcmNmcG5lM3ozSDdvN3NFUGhoUFVWc2gzYmZaakFDV3lZaTlwVGJlOVMwTGFMYmwxSmFzRjRJTmRsNUtlcUlhMlE?oc=5)
+
+---
+
+### [Expanding Surgical Options for Children with Complex Congenital Heart Disease | Newswise](https://news.google.com/rss/articles/CBMisAFBVV95cUxQRjBCbmZKY2tHbTFad1R5dEpNYzh1alV1d0JvZDhhZXpTZ2RqdHhXVlJ2NlpNMGROXzRWQkd0Q2h6VFZNSW4tcXY2VnhoVUU0bi1CbkxCbm44UEpqck5rSTQwYXZXRVl4U084M0NfTVRoRUk5S2U1QVpCUWdQTWFmazVaOEw4WHpHcktHTV9WemtVUGtLbEotYk5HSWJ6RTl0cnZEc29GdURpdW4yTnBzTdIBsAFBVV95cUxQRjBCbmZKY2tHbTFad1R5dEpNYzh1alV1d0JvZDhhZXpTZ2RqdHhXVlJ2NlpNMGROXzRWQkd0Q2h6VFZNSW4tcXY2VnhoVUU0bi1CbkxCbm44UEpqck5rSTQwYXZXRVl4U084M0NfTVRoRUk5S2U1QVpCUWdQTWFmazVaOEw4WHpHcktHTV9WemtVUGtLbEotYk5HSWJ6RTl0cnZEc29GdURpdW4yTnBzTQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMisAFBVV95cUxQRjBCbmZKY2tHbTFad1R5dEpNYzh1alV1d0JvZDhhZXpTZ2RqdHhXVlJ2NlpNMGROXzRWQkd0Q2h6VFZNSW4tcXY2VnhoVUU0bi1CbkxCbm44UEpqck5rSTQwYXZXRVl4U084M0NfTVRoRUk5S2U1QVpCUWdQTWFmazVaOEw4WHpHcktHTV9WemtVUGtLbEotYk5HSWJ6RTl0cnZEc29GdURpdW4yTnBzTdIBsAFBVV95cUxQRjBCbmZKY2tHbTFad1R5dEpNYzh1alV1d0JvZDhhZXpTZ2RqdHhXVlJ2NlpNMGROXzRWQkd0Q2h6VFZNSW4tcXY2VnhoVUU0bi1CbkxCbm44UEpqck5rSTQwYXZXRVl4U084M0NfTVRoRUk5S2U1QVpCUWdQTWFmazVaOEw4WHpHcktHTV9WemtVUGtLbEotYk5HSWJ6RTl0cnZEc29GdURpdW4yTnBzTQ?oc=5)
+
+---
+
+### [Everyday Food Contaminants Tied to Higher Risk of Diabetes and Heart Disease - Around Prague](https://news.google.com/rss/articles/CBMitwFBVV95cUxOYk1EY0ZjNy1TemVGWVpCQjBhcTVKZ1Q3WVl5NHg0OXNGQldoVlhLUDV2aUxfWmJsVUFTS1NDMWRqMEc5WVF0bUp0N2lnYmVWV0Z6b1IyMUVRMEFzdm54aDVhc0x4ZVB0OHQ3WUkzNFdOOVc5ckFKU21FckI0eWUxYjVhQmZMVDRFNVBWQjg5QkE3Zy1JMkxRaHdhbVBTLVU4aTVlQy1CbndWdnhuSEE3Wk1wZV91YjA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Around Prague](https://news.google.com/rss/articles/CBMitwFBVV95cUxOYk1EY0ZjNy1TemVGWVpCQjBhcTVKZ1Q3WVl5NHg0OXNGQldoVlhLUDV2aUxfWmJsVUFTS1NDMWRqMEc5WVF0bUp0N2lnYmVWV0Z6b1IyMUVRMEFzdm54aDVhc0x4ZVB0OHQ3WUkzNFdOOVc5ckFKU21FckI0eWUxYjVhQmZMVDRFNVBWQjg5QkE3Zy1JMkxRaHdhbVBTLVU4aTVlQy1CbndWdnhuSEE3Wk1wZV91YjA?oc=5)
+
+---
+
+### [Food contaminants linked to diabetes and heart disease in France — ScienceAlert](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUzVHRTA3RnBQQm1jRExSRnBQZTd1SUNENkZlUDl5SkNJcFAwekYweDNQd1Fvc3FBdU9RVDZFbmxieENwVFJtODBmRUhnV0FweVNsb1U5RkpCMF90eDZHcExPYUVOSUlJYnllR0JocEVQcTFMNVBUUUVrWTd4WHp4OUlqYllVanFDNDFvOVJXZnpIcGRITDJPbUdVWlhHYXYwemVwSGdhSW11X3BZYzNnU3JPUDZzNTdiY0d4OWlFYkU?oc=5)
+
+2026-12-07 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUzVHRTA3RnBQQm1jRExSRnBQZTd1SUNENkZlUDl5SkNJcFAwekYweDNQd1Fvc3FBdU9RVDZFbmxieENwVFJtODBmRUhnV0FweVNsb1U5RkpCMF90eDZHcExPYUVOSUlJYnllR0JocEVQcTFMNVBUUUVrWTd4WHp4OUlqYllVanFDNDFvOVJXZnpIcGRITDJPbUdVWlhHYXYwemVwSGdhSW11X3BZYzNnU3JPUDZzNTdiY0d4OWlFYkU?oc=5)
+
+---
+
+### [Common Contaminants in Our Food Are Linked to Diabetes And Heart Disease, Major Study Finds](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVjFSWVpVSVdDX0tncDV2cUF4YW1ZbW5hdXdFSV9MN241NzNiQ1A2MFVTd1Zfemc5M2F0cjZkaDB5Qlk4OTc3RWpRc3I0dTF1T2pQSUstaWNldjhxME1NREJiZHVlWGxlZ3N5MF8xdjA4TzZPMVhES0d2WjllRUdoeW9pZ2EwbFpIRnd4Y3lYcG1NTmFMZUV6c05xMnZZSlVOUXpFMjAySWc0aklpNEZKSWhrajVIem1vSW5r?oc=5)
+
+2026-12-07 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVjFSWVpVSVdDX0tncDV2cUF4YW1ZbW5hdXdFSV9MN241NzNiQ1A2MFVTd1Zfemc5M2F0cjZkaDB5Qlk4OTc3RWpRc3I0dTF1T2pQSUstaWNldjhxME1NREJiZHVlWGxlZ3N5MF8xdjA4TzZPMVhES0d2WjllRUdoeW9pZ2EwbFpIRnd4Y3lYcG1NTmFMZUV6c05xMnZZSlVOUXpFMjAySWc0aklpNEZKSWhrajVIem1vSW5r?oc=5)
+
+---
+
+### [Liver CT imaging may detect early signs of heart failure - Cardiovascular Business](https://news.google.com/rss/articles/CBMiugFBVV95cUxPaXBZTHE1ekJwSnpGbEJnTFVXdEdvMF9PbU5jRkV4Q0dyaGlCdHJkMDBMOG12VkY1NFd6R0lYSUNMVDhBZUl5dWFyclpHMlVvM1NUUFZmT01LWnBnTGZJTFZuODZ0c24xWmZkSU9KRTNta21ITzBZQk5KeU1QUzc0aUVGNkJEYnZaaEx5ZjRLZmVlUlBzSXhWM19ZWElLczRha045LXVWalpBemFVSkUtQ0U1ZkVoWV9xUVE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Cardiovascular Business](https://news.google.com/rss/articles/CBMiugFBVV95cUxPaXBZTHE1ekJwSnpGbEJnTFVXdEdvMF9PbU5jRkV4Q0dyaGlCdHJkMDBMOG12VkY1NFd6R0lYSUNMVDhBZUl5dWFyclpHMlVvM1NUUFZmT01LWnBnTGZJTFZuODZ0c24xWmZkSU9KRTNta21ITzBZQk5KeU1QUzc0aUVGNkJEYnZaaEx5ZjRLZmVlUlBzSXhWM19ZWElLczRha045LXVWalpBemFVSkUtQ0U1ZkVoWV9xUVE?oc=5)
+
+---
+
+### [Heart failure drugs may also improve heart valve function, imaging study suggests - Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMFRnMW9ReUtfVTB0aDVTMTVSUUplM0R5RmxNNWZpTVJRcFJyUEFxTEJyaFM5aU1SajViSUcwa1E4ZG85T2xVX1E0UkQ4dUY1SUFUeGdBRE9vd1FtdVlZZ0RZOEVoRzN3ZF9BVkpGR1cyLVdfanJQcWFHR3BQRVVwOGZjME8?oc=5)
+
+2026-12-07 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMFRnMW9ReUtfVTB0aDVTMTVSUUplM0R5RmxNNWZpTVJRcFJyUEFxTEJyaFM5aU1SajViSUcwa1E4ZG85T2xVX1E0UkQ4dUY1SUFUeGdBRE9vd1FtdVlZZ0RZOEVoRzN3ZF9BVkpGR1cyLVdfanJQcWFHR3BQRVVwOGZjME8?oc=5)
+
+---
+
+### [GLP-1 drugs linked to fewer deaths and hospital stays in military veterans with heart failure - Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxQR0JDMWNLOTJwN1ExalJVV2FCYTdQUVllekx5ajdpbVVJWnd1MXoxVDJxcFExTlVaTWd1Ui1QYWJVTXM5TnlxT0JDcFlQTjZ5NDZOUTlDNWpUSmFycEs3TXd6cVpvb3VOZUhFQ2tVMzB4ejRWbDQ0amNBVHdpNjdsOXR3?oc=5)
+
+2026-12-07 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxQR0JDMWNLOTJwN1ExalJVV2FCYTdQUVllekx5ajdpbVVJWnd1MXoxVDJxcFExTlVaTWd1Ui1QYWJVTXM5TnlxT0JDcFlQTjZ5NDZOUTlDNWpUSmFycEs3TXd6cVpvb3VOZUhFQ2tVMzB4ejRWbDQ0amNBVHdpNjdsOXR3?oc=5)
+
+---
 
 ### [Popular sleep supplement linked to a 90% higher risk of heart failure - Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oa2JyTE1VS1ZCdDUyajBqdTF1UWgtd1JEeTdjdmZNZzZISVhHRWs0ekFsV2Nic1QxUG5YbTZRZEhlemN4R2JiY3gyY3huT1VOTEo5bmFNbFdUNm90eWRsTkJjYTVJRW1XcXdXRVhR?oc=5)
 
@@ -57,6 +187,16 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oa2J
 <span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZVE5yNjUxX1E0T2tEdUpxZkpRV29QcWZnUFRyZHdlSy1CV3ZZdm55NFFqWG5PUjM0TjBvNzg3ZFppODItNHlPZ3NGS2Raby1nZ2M2d0JLdkgySWFOT200Q3ZBRE41N3pvTVltSi02QQ?oc=5)
+
+---
+
+### [Bleeding Gums and Heart Disease: New Research Strengthens a Connection, but Questions Remain - Royal Examiner](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR2tPX0J4aGFvMWNsalRQOVJvQ3BwVTZqZm1KQ09acVJtVzNCbXBoQUo1aEhqN1pCZlBvYm5rbzQyS3cwb21DNmM3Xzh0SXZpMGFvNW5WSEFyRll5eGNfemtoR08xZTFRRHVadVFKSjBjcExzVXZfY2o5UzBiVmZmYWZ6NThoQkJHYWpEZFVuQm42eWxZTmtTc2FtcjdsbGdGNE5VdzhwUHdmMmVwRzhjMkN6SlR4bjdS?oc=5)
+
+2026-12-06 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">bleeding gums</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Royal Examiner](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR2tPX0J4aGFvMWNsalRQOVJvQ3BwVTZqZm1KQ09acVJtVzNCbXBoQUo1aEhqN1pCZlBvYm5rbzQyS3cwb21DNmM3Xzh0SXZpMGFvNW5WSEFyRll5eGNfemtoR08xZTFRRHVadVFKSjBjcExzVXZfY2o5UzBiVmZmYWZ6NThoQkJHYWpEZFVuQm42eWxZTmtTc2FtcjdsbGdGNE5VdzhwUHdmMmVwRzhjMkN6SlR4bjdS?oc=5)
 
 ---
 

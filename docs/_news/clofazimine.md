@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clofazimine. 3 predicted indications."
 permalink: /news/clofazimine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Clofazimine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Clofazimine?">
-<strong>Clofazimine</strong> currently has <strong>30 news articles</strong>, with 3 predicted indications.
+<strong>Clofazimine</strong> currently has <strong>31 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Clofazimine with the latest 
 <p><a href="{{ '/drugs/clofazimine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (31)
+
+### [Namibia records gains in child health and malaria control, report warns of regional disease threats Staff Reporter NAMIBIA has emerged as one of Southern Africa's stronger performers in child survival, malaria control and routine immunisation, but continued v](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tOV9Kc3FHREhvMjExS1RJdWdHU1lBNU0ySE5ldktBX3lpN3Bnd1RzbTNPc0xMdnVDUVBPU0gwdkNocEhjVEhzMXBmNndEOE1aZnc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tOV9Kc3FHREhvMjExS1RJdWdHU1lBNU0ySE5ldktBX3lpN3Bnd1RzbTNPc0xMdnVDUVBPU0gwdkNocEhjVEhzMXBmNndEOE1aZnc?oc=5)
+
+---
 
 ### [How fruits and beer could turn the tide against malaria - The Standard](https://news.google.com/rss/articles/CBMixwFBVV95cUxOcVlQemRoZkpGTzB0Vms1OGpUdW5HY3RpSThKQi1od1lCa0hIeTN2MmotRzlsUi1IMkczMnBwaEo4cXA1MFR4akxuSDNoM05ub0d6ZVhJdTlxdmkxSGp5azBES05JbjdEalBoUkFVbDdST3pFQUc4NHZ0VjVRdkp2QlNwU3hRdTQ4S1BMd0RnUnJuTzdVSUd5XzJlbEJPX2MzRTNHU19kTnVERndnT0FoQ1JvbHhQeEt2OXA3UHpYRnBsbVlkd2tV?oc=5)
 
