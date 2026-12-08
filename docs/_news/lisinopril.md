@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Lisinopril?">
-<strong>Lisinopril</strong> currently has <strong>35 news articles</strong>, with 6 predicted indications.
+<strong>Lisinopril</strong> currently has <strong>45 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,89 @@ This page combines the AI-predicted indications for Lisinopril with the latest h
 <p><a href="{{ '/drugs/lisinopril/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (45)
+
+### [French Study Links Food Contaminants to Heart Disease and Diabetes](https://news.google.com/rss/articles/CBMic0FVX3lxTE9EVTZ4U3NXTXZaNUh3V3dQN080NzdCUkZIUEJuYjE2ZGN6Qk1SWWNreGdxSWxGVlBiRXBveTNLaWVKVnR1dUdiT0RTTkRCbXl0eGV2bzZ2ZlVIMW5WN09aT21YX1g2ZXpobkVVM1kwejlpRmc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [SuaraGarut.ID](https://news.google.com/rss/articles/CBMic0FVX3lxTE9EVTZ4U3NXTXZaNUh3V3dQN080NzdCUkZIUEJuYjE2ZGN6Qk1SWWNreGdxSWxGVlBiRXBveTNLaWVKVnR1dUdiT0RTTkRCbXl0eGV2bzZ2ZlVIMW5WN09aT21YX1g2ZXpobkVVM1kwejlpRmc?oc=5)
+
+---
+
+### [Food Packaging Chemicals Linked to Diabetes and Heart Disease](https://news.google.com/rss/articles/CBMieEFVX3lxTE5QMlBYQnFQR05SNnkybnJmcDRfUXdWeXpnRTFSSnlzbXBYT1Y2bTBVNl9RNGg4Wlp0NVVxbS1KM3pxR19wWWxjMFYzV3hlMzBxeXU5NHZVaFgzcDM3MTU1MjdNTl9pTEhGbGVzUksyUVN2UThuZUowRQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Demokratis.co.id](https://news.google.com/rss/articles/CBMieEFVX3lxTE5QMlBYQnFQR05SNnkybnJmcDRfUXdWeXpnRTFSSnlzbXBYT1Y2bTBVNl9RNGg4Wlp0NVVxbS1KM3pxR19wWWxjMFYzV3hlMzBxeXU5NHZVaFgzcDM3MTU1MjdNTl9pTEhGbGVzUksyUVN2UThuZUowRQ?oc=5)
+
+---
+
+### [Food Packaging Contaminants Tied to Hypertension, Diabetes and Cardiovascular Disease - News and Statistics](https://news.google.com/rss/articles/CBMixgFBVV95cUxQckp0VHhIa19PSUZjVExfY3ZvdC1Kd3FSWVZiZXNqczFYY2hXZ0xtblhUZnB4WlBGQllINS0tOGlNZGwyN2lXQ2xWZGdxVUpjd05IV2xCUEdJaFFxdDV6bFVOSlhrNkhnWTl0VTRIMEdhUzZWcHZMSmRJeXRDRVlzVjNxTVY2VnNuSkRoQUlLdHNELTNKei1ucGhueldjNWpvOWx2UGI0SFVIVWp1c2xOM3V4NHZmVmZ6N0NaOWgxdl9LcUtyelE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">cardiovascular disease</span>
+
+<span class="news-basis">Link: “cardiovascular disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [IndexBox](https://news.google.com/rss/articles/CBMixgFBVV95cUxQckp0VHhIa19PSUZjVExfY3ZvdC1Kd3FSWVZiZXNqczFYY2hXZ0xtblhUZnB4WlBGQllINS0tOGlNZGwyN2lXQ2xWZGdxVUpjd05IV2xCUEdJaFFxdDV6bFVOSlhrNkhnWTl0VTRIMEdhUzZWcHZMSmRJeXRDRVlzVjNxTVY2VnNuSkRoQUlLdHNELTNKei1ucGhueldjNWpvOWx2UGI0SFVIVWp1c2xOM3V4NHZmVmZ6N0NaOWgxdl9LcUtyelE?oc=5)
+
+---
+
+### [Study Links Food Chemicals to Hypertension and Heart Disease](https://news.google.com/rss/articles/CBMiakFVX3lxTE5oTG80dEhEbWc4LVRNQ0xXQnppSUVoNVRWUXdBWm1QSDlvWVF5T293TmtycmRmUVFPTjZROGZxZW5VZ2dYQTJjQnlabEVFa0t0STVVb3N5bVA2VjRMSTgtOWlXTmUzRWdybUE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiakFVX3lxTE5oTG80dEhEbWc4LVRNQ0xXQnppSUVoNVRWUXdBWm1QSDlvWVF5T293TmtycmRmUVFPTjZROGZxZW5VZ2dYQTJjQnlabEVFa0t0STVVb3N5bVA2VjRMSTgtOWlXTmUzRWdybUE?oc=5)
+
+---
+
+### [Breakthrough Women in Science & Medicine Documentary Series features Odayme Quesada, MD and explores persistent gaps in the recognition and diagnosis of heart disease in women, including coronary microvascular dysfunction and heart failure - The Manila Times](https://news.google.com/rss/articles/CBMiuANBVV95cUxPdERRMW5vNVpWQURfZFpHZ3hzSzFZWGNOMmpoZ2R0WlN3anpIZXBZOVpEcXVSbG52clJNcXI0cEd5djRfRE4xcHpwVXhfOUNWeHhMZVpZOE1xTVNSVEoyUWw4aHFPSHliaUp2dXgtOFc2TGtvTEM0V2UyZmNWeU9TZ1Z1d0VrYXZDSFY4YTMwZ3FOd3AyTFNUakZORHl4T0FBRlJPVGQ2M0dsbjdJeW8xay1mRXRORTJZbmFod2xnU2h5MmRoMl85Y3dSU1J3WUlET1QyZDQ4ZGtpeG9xcWYwRmJPcHhMdklySTRlanpOdGdwMHB3UHBRbUhoY09pOE1aLVpFeGxLYzZXRE9YbTRuLWFuNzBYYVdNNjdBa1JLLWMzbklEU0hvQ0xBNkR0WElFaWxVcXZYYnhsVmxKeFA1RXV0T29pTVd0SzVMaDFpN2tBMkxhbGpaQzVDcWZNY0x1TzJQZnFsd0Y2UVJmb252OXY4S0FLeHBkXzladVhWRFIyNXdGSGFTOWZmNVNXTmh0RFUwbUp3Y3NyUTRjbTh5b3JKT3dabmV6d2xBNkx6eHRrbndROGwxRdIBvgNBVV95cUxNUzA5UndUbGJtTXBxZDhLMzBIVThwNDVRU2ZOaWZQdnljZ1R0ODJwVkdQUFNLSGNUVGpTUVN3eU1kZEdQR3hqZ25sSEtncW5KUng5U0ZRVHJYR2oyNDVOdEt5M1RDbDN3SDNlUEdOM0ZSVlNxN1JPMDZJdzZ2MkxOOVBYZ0NBVFQwSkNmeWdwZGVzbVlCVEQ5N0JpZXBzcENxNDhPanlFbnFpM29xenBDMVM0TlF0TG4xTl9YTUlORHVvck1fbXBJcjdnVDNLeEptMk9Yb1lkRHJncHNCZHdWMTJxbVFmTjhReDItSEJ3MHI2Umszb24tci10MkpsZVo3d2N5S2ptNV9ObzhXVGc4T2JxMUZKNFFkb3JnUENxYU9RcXkwUW9RaUtORURTMnFhV3JvelRMWC1HN0dzckxOR3BZUEh3cDBfU0dhRS0tSW5xZXd6d0NBVkhjeXhBTTQ3dEF6dHh0ajNRYzVnSm5wZkZWM1BYdTRORVRkN3dZY1VzdGxsMFp3LTVRaWhmSC1DM2F6LXRXQ3pjOUtFeC1yMkN0S0ZmbWZ3WFUzZFRzX3FEdldZeFNfT0syeVhvUQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMiuANBVV95cUxPdERRMW5vNVpWQURfZFpHZ3hzSzFZWGNOMmpoZ2R0WlN3anpIZXBZOVpEcXVSbG52clJNcXI0cEd5djRfRE4xcHpwVXhfOUNWeHhMZVpZOE1xTVNSVEoyUWw4aHFPSHliaUp2dXgtOFc2TGtvTEM0V2UyZmNWeU9TZ1Z1d0VrYXZDSFY4YTMwZ3FOd3AyTFNUakZORHl4T0FBRlJPVGQ2M0dsbjdJeW8xay1mRXRORTJZbmFod2xnU2h5MmRoMl85Y3dSU1J3WUlET1QyZDQ4ZGtpeG9xcWYwRmJPcHhMdklySTRlanpOdGdwMHB3UHBRbUhoY09pOE1aLVpFeGxLYzZXRE9YbTRuLWFuNzBYYVdNNjdBa1JLLWMzbklEU0hvQ0xBNkR0WElFaWxVcXZYYnhsVmxKeFA1RXV0T29pTVd0SzVMaDFpN2tBMkxhbGpaQzVDcWZNY0x1TzJQZnFsd0Y2UVJmb252OXY4S0FLeHBkXzladVhWRFIyNXdGSGFTOWZmNVNXTmh0RFUwbUp3Y3NyUTRjbTh5b3JKT3dabmV6d2xBNkx6eHRrbndROGwxRdIBvgNBVV95cUxNUzA5UndUbGJtTXBxZDhLMzBIVThwNDVRU2ZOaWZQdnljZ1R0ODJwVkdQUFNLSGNUVGpTUVN3eU1kZEdQR3hqZ25sSEtncW5KUng5U0ZRVHJYR2oyNDVOdEt5M1RDbDN3SDNlUEdOM0ZSVlNxN1JPMDZJdzZ2MkxOOVBYZ0NBVFQwSkNmeWdwZGVzbVlCVEQ5N0JpZXBzcENxNDhPanlFbnFpM29xenBDMVM0TlF0TG4xTl9YTUlORHVvck1fbXBJcjdnVDNLeEptMk9Yb1lkRHJncHNCZHdWMTJxbVFmTjhReDItSEJ3MHI2Umszb24tci10MkpsZVo3d2N5S2ptNV9ObzhXVGc4T2JxMUZKNFFkb3JnUENxYU9RcXkwUW9RaUtORURTMnFhV3JvelRMWC1HN0dzckxOR3BZUEh3cDBfU0dhRS0tSW5xZXd6d0NBVkhjeXhBTTQ3dEF6dHh0ajNRYzVnSm5wZkZWM1BYdTRORVRkN3dZY1VzdGxsMFp3LTVRaWhmSC1DM2F6LXRXQ3pjOUtFeC1yMkN0S0ZmbWZ3WFUzZFRzX3FEdldZeFNfT0syeVhvUQ?oc=5)
+
+---
+
+### [Chemicals in food and packaging may increase risk of diabetes and cardiovascular disease](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONnd4MVdEbEFlclcwaE8tRG9NX2VsNF9ReGFOOTFWUXduRUFTSWJscTF6LVpUSlFmQ3JxOHY5ekpMcTN0YWpBeXFlbkJDWGg0SnBMclVOSXpwTFJoLXpxV2dFNDFXTjQ4NnRqcld3ZmFPTlloQzQ2US00RDQyWGJiWFlXc01vWC1nckxVQkNMRmdWSTZ5ZkR0bXdMeGl6akl1VUNBaVVQWmtfUTVKaFNnOGZpQXNJUkFa?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cardiovascular disease</span>
+
+<span class="news-basis">Link: “cardiovascular disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [BGNES](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONnd4MVdEbEFlclcwaE8tRG9NX2VsNF9ReGFOOTFWUXduRUFTSWJscTF6LVpUSlFmQ3JxOHY5ekpMcTN0YWpBeXFlbkJDWGg0SnBMclVOSXpwTFJoLXpxV2dFNDFXTjQ4NnRqcld3ZmFPTlloQzQ2US00RDQyWGJiWFlXc01vWC1nckxVQkNMRmdWSTZ5ZkR0bXdMeGl6akl1VUNBaVVQWmtfUTVKaFNnOGZpQXNJUkFa?oc=5)
+
+---
+
+### [Council recommends regular health checks to prevent deaths from heart disease - Council, European Union](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOc0tWUC11T2duNTFYb1VWaGZmYVJsNEh3dzV6ZDBBWjYyMGRRRXFLR3RlOEZaZWNFNkxQXzFMeVpCbGVmNmNUNjVJcEpvQmNrckFhQUFoZE40MlFWREEtRE5aU1dOdXRUdE01enFFVWtJTUh3dXFsNVhGc05McE10VHlyWTdCMmhYd1h5ZTkzMVE4RUxVQ1JfYy1Bcl9Oc0tnNmxyckR2TWE2cS1wTWJ2Z1BVbURXMmI5OXJHdW5Qdm5FTzdvamtjd1dBc2s5Y2xCVmZqNVMwSXNBdkl6eVE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Council, European Union](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOc0tWUC11T2duNTFYb1VWaGZmYVJsNEh3dzV6ZDBBWjYyMGRRRXFLR3RlOEZaZWNFNkxQXzFMeVpCbGVmNmNUNjVJcEpvQmNrckFhQUFoZE40MlFWREEtRE5aU1dOdXRUdE01enFFVWtJTUh3dXFsNVhGc05McE10VHlyWTdCMmhYd1h5ZTkzMVE4RUxVQ1JfYy1Bcl9Oc0tnNmxyckR2TWE2cS1wTWJ2Z1BVbURXMmI5OXJHdW5Qdm5FTzdvamtjd1dBc2s5Y2xCVmZqNVMwSXNBdkl6eVE?oc=5)
+
+---
+
+### [Beach Boys co-founder Mike Love had been fighting heart disease and cancer in the months and years prior to his November 27 death 
+
+Read more below.](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeVhxOTJGQ21STTRYTjl0cVhqY2hYYjlMTE9Od3JHc1JxVFgya19tN2w0MWVtUVBLdkY3NG9HYXRkb29KdExqN29vOXBIQmpub2RpdFNOdGY4ZkpBSVByZV9BRjJuV3VtRmtTc2ZNMXlkeEtmQnVfV1p0cWczQ05LdGRfU0Z6T3k4Z2t6N2dLVGJWZFFLcTVhWWplZTlSYnU5aUV1eHRwb0VDZ0hCRDBpS3ljajYtek5CVUFWUUxhbmM5QldIZlhodnhtY0ZLRTZmcW5vdGZ3?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeVhxOTJGQ21STTRYTjl0cVhqY2hYYjlMTE9Od3JHc1JxVFgya19tN2w0MWVtUVBLdkY3NG9HYXRkb29KdExqN29vOXBIQmpub2RpdFNOdGY4ZkpBSVByZV9BRjJuV3VtRmtTc2ZNMXlkeEtmQnVfV1p0cWczQ05LdGRfU0Z6T3k4Z2t6N2dLVGJWZFFLcTVhWWplZTlSYnU5aUV1eHRwb0VDZ0hCRDBpS3ljajYtek5CVUFWUUxhbmM5QldIZlhodnhtY0ZLRTZmcW5vdGZ3?oc=5)
+
+---
 
 ### [GLP-1 drugs linked to lower heart failure risks in obese patients](https://news.google.com/rss/articles/CBMiswFBVV95cUxNa2d6MGt2b1Z5RGNDSF9nNUVCa293cHBJZTZVTWttS3h1ZGVlUnpoOW4wSE1sZm5oSXowV0lubTJjZkRRcjZXa18wUkFqMUVjc0lkQ0tDZ0RGYjZtQ1RwdEJBc1EwWUhRdHBQMDlRQ2k5LV9nU2EwUnZmcm0zQW9ON29uVFhRbk5jMWJYbFdYdXB0eFU4aEE1Y1g2Ti1fNjdVYnR6dHA4dnJ3RWtkRTRQWk5CZw?oc=5)
 
@@ -177,6 +259,26 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMF
 <span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxQR0JDMWNLOTJwN1ExalJVV2FCYTdQUVllekx5ajdpbVVJWnd1MXoxVDJxcFExTlVaTWd1Ui1QYWJVTXM5TnlxT0JDcFlQTjZ5NDZOUTlDNWpUSmFycEs3TXd6cVpvb3VOZUhFQ2tVMzB4ejRWbDQ0amNBVHdpNjdsOXR3?oc=5)
+
+---
+
+### [CD36 Variant Outweighs TTN in Heart Disease Risk](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUFNycFFOOUlSd2hYWXNlenBOWHFQbXpZcmMyQmdCTS1VNmJmdGNId1ZtOTBQdDBYM01uTFFTTTJHWW8wRDUzSzhQSjdJRVgzcDFhUW5lSzhab1BiTklSUU5MT1dsSExlekV5QjFyaHNDTW90MWY2NkZVaDh2ZmdDbzRSd0RQQnh6SUI0UTkxMEpyVW5kcDZqdmtn?oc=5)
+
+2026-12-07 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUFNycFFOOUlSd2hYWXNlenBOWHFQbXpZcmMyQmdCTS1VNmJmdGNId1ZtOTBQdDBYM01uTFFTTTJHWW8wRDUzSzhQSjdJRVgzcDFhUW5lSzhab1BiTklSUU5MT1dsSExlekV5QjFyaHNDTW90MWY2NkZVaDh2ZmdDbzRSd0RQQnh6SUI0UTkxMEpyVW5kcDZqdmtn?oc=5)
+
+---
+
+### [Unmasking Suspected Cardiac Sarcoidosis: A Complex Journey From Myocardial Infarction to Heart Failure and Takotsubo Cardiomyopathy](https://news.google.com/rss/articles/CBMilwJBVV95cUxNWXdJNUdFQWRVbTNMSWVnODQyS1dCeTBRT2d2WHktWXZYblAzRS1mZkZnUGZyRDludmQxUzJhTW96eDVJLWlQTUxFazVNRlFSZUZtbWo1bjd4RUs5MUxxaDQxTmFYeXBZZ2tjWG9MTjNBLTVHWTQtMm5JWF9vNFFGNDFmUE5xUUdmaXJFN2NsWkE3dVprcDhLVHB3cjZ1UHNGY09LTlpMZHRqbUhqWmhGUUE5Ul9xYk9QRWtWZmYyLTZwTzgwdW1nb0w4cEI5ckVwT2dheTVlQUhRSmhsS1lUT0NFdGktM0RlRndoTHBkMTdfWnhaMHV4ckhlcnYtLWRNQXhTTkQ5eFh6bDJXZWk5WjdEeEVnYmM?oc=5)
+
+2026-12-07 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMilwJBVV95cUxNWXdJNUdFQWRVbTNMSWVnODQyS1dCeTBRT2d2WHktWXZYblAzRS1mZkZnUGZyRDludmQxUzJhTW96eDVJLWlQTUxFazVNRlFSZUZtbWo1bjd4RUs5MUxxaDQxTmFYeXBZZ2tjWG9MTjNBLTVHWTQtMm5JWF9vNFFGNDFmUE5xUUdmaXJFN2NsWkE3dVprcDhLVHB3cjZ1UHNGY09LTlpMZHRqbUhqWmhGUUE5Ul9xYk9QRWtWZmYyLTZwTzgwdW1nb0w4cEI5ckVwT2dheTVlQUhRSmhsS1lUT0NFdGktM0RlRndoTHBkMTdfWnhaMHV4ckhlcnYtLWRNQXhTTkQ5eFh6bDJXZWk5WjdEeEVnYmM?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "stroke News"
 parent: Health News
 nav_exclude: true
-description: "Health news about stroke. 14 articles, 1 related drugs."
+description: "Health news about stroke. 17 articles, 1 related drugs."
 permalink: /news/stroke/
 last_modified_at: 2026-12-08
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about stroke?">
-<strong>stroke</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
+<strong>stroke</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ This page brings together the latest health news about “stroke” and lists th
 </ul>
 </div>
 
-## Related News (14)
+## Related News (17)
 
 ### [UT Southwestern doctor works to reduce African stroke burden](https://news.google.com/rss/articles/CBMirAFBVV95cUxPUHZyUkc1TEQxRFRXNFFDRGM1Mk9tYzdnQ1lNYVhaLUFrSGlfT0xSbTZ5LXlOVFV0NXdpQlc5V0N0YUxLaGctZEpjV0ZydzBCRnJyM2ZHWlllXzRaMG9hSkdEenhXaTQzZldEQTNMd2p3cDRvV3ZWMi1rbDZNb1ZRbldXNDVBOUc4WTZCQ3VsQm1PQXZ5TmNMVzU1bHNWeDc2ZlVBeEQxbmRSejlH?oc=5)
 
 2026-12-08
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMirAFBVV95cUxPUHZyUkc1TEQxRFRXNFFDRGM1Mk9tYzdnQ1lNYVhaLUFrSGlfT0xSbTZ5LXlOVFV0NXdpQlc5V0N0YUxLaGctZEpjV0ZydzBCRnJyM2ZHWlllXzRaMG9hSkdEenhXaTQzZldEQTNMd2p3cDRvV3ZWMi1rbDZNb1ZRbldXNDVBOUc4WTZCQ3VsQm1PQXZ5TmNMVzU1bHNWeDc2ZlVBeEQxbmRSejlH?oc=5)
+
+---
+
+### [Chronic hypertension and leptomeningeal collateral circulation in acute ischemic stroke](https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRklsWEEyR3BmSUYtdTRuWGgtOHpVaEVoUXpWRlNqYk02RENoeUhpcTR5WUtmSVk4ak1qOXhPdlNPVGJuNEwtZ2RUdUJvMkFoend0VldwaWtj?oc=5)
+
+2026-12-08
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRklsWEEyR3BmSUYtdTRuWGgtOHpVaEVoUXpWRlNqYk02RENoeUhpcTR5WUtmSVk4ak1qOXhPdlNPVGJuNEwtZ2RUdUJvMkFoend0VldwaWtj?oc=5)
+
+---
+
+### [Luke Perry Cause of Death: The Massive Stroke That Ended the '90210' Heartthrob's Life at 52](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcDdKdVhjaUpHV3lMS0YyUUtwY09pOTN2a1RuMmpXX3o3SHk0YXhZUXE5VzU5MTNvelVTaXcwY21SZ2MzNjdjRzZrN1kwT2tMUk9zTXhQVzJEcTN5dzByUVZtc3h5RjVCZzVsNXFUQ093LWdjUEhTRG9Xdkg4N1RyZlZhbndFaW5od0FzZk4wNi1jdU52LTdjdkRQZHRxZTl1RDVQeGZNem1kcWhHUFVDV2NDRW0?oc=5)
+
+2026-12-08
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcDdKdVhjaUpHV3lMS0YyUUtwY09pOTN2a1RuMmpXX3o3SHk0YXhZUXE5VzU5MTNvelVTaXcwY21SZ2MzNjdjRzZrN1kwT2tMUk9zTXhQVzJEcTN5dzByUVZtc3h5RjVCZzVsNXFUQ093LWdjUEhTRG9Xdkg4N1RyZlZhbndFaW5od0FzZk4wNi1jdU52LTdjdkRQZHRxZTl1RDVQeGZNem1kcWhHUFVDV2NDRW0?oc=5)
 
 ---
 
@@ -77,6 +93,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxPa
 2026-12-06
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMioAJBVV95cUxQUzBMSm96ZGZHV3VKd0h1c1JkMlEwTE1mZ2RFVC1fNVFkT2tzOG5HY1AwcVhkdUN6Y1phUVdWV3FzTEN4YUVHWWlDbV9tXzZuUWUyd1ZJbkxuLWtQZUF3TnEtdlRYWDR3TVVwQTZsMjlIU29RTEZTSVpxVGRELVBmRE1Sb05yUUtGZE8ybk9JWlB4UVFLNEkwSXNYdklQZEJBTTUxN0ZzSWFLLXVnalBXUWxIdWtRa2gwdzF0bmthUllkYUFrbTZEakZEQkZaNEhBcGpzWE9nRUJidlJfQnl0alBaREpaakVCUTlQeXcwZHo4TE13REdyaWRvUjAyQ2lJTXpvNVhHdlQ1eXNBU3RjSGpwdjFJSDU2YVhLM29ZdEjSAaYCQVVfeXFMTk9HamJLUUhEWVJ5NmhCNXJ4dXRhQUJZWUxkTER4MHRrTGtCWlhaQ3pfbU1LdS1wcE9Za0MxOEc5SDFCcThrRmhPWlZzOE9xWks0UDJWRi1TX3ZkRnBUQ3lOSlZQYzY3MzUyTVVFekRTYWtTdi1xdzhQYVJVOGt1Z2dZSWtQVjlBSXhIWVJxV2JYMkk3UWV5c08tWWdOakxocVNnWXFCVmZUZFlZOGRKdUt3V19WdmhNd0d2c2IyWGc4elJsWkk2SUE4N19RQnFNS2FCdUhpdWNGazZuVHpmR0RsS2VoY1F1blZocHBBU0RCNnJPbkRiWnJHeGhnZXZMcEg0MGx6SjBHbWNVMUtOZmJGZFFMNmVObFRLOExxMFdnUDBGSWRB?oc=5)
+
+---
+
+### [Effect of Bilateral Upper Extremity Training and Rhythmic Auditory Cueing on Motor Function and Functional Performance in Stroke Rehabilitation: A Systematic Review](https://news.google.com/rss/articles/CBMiqgJBVV95cUxPazAyYUlrblpvVWI5NkVYVE5aR0VWSG1sZnREVXhXT1VhY1BhbWdEUXZ3TDMzVnJvUEZ0SEhYSnFSYVpkQjU3bXF2a0F3SUEwU3NlUGNlWHhIM3JibWx0LU84c21kcnIwcllET3ZuaGFZY1J5c3l6cVJOWnJ0U1lvUzUxM1ppc0ZiTjkwRDZVdFdHdG9haXRZNkNXNV9RSXk4Vm81a1dzbXA2LUpRcHlGRGp6cUZTTnVUSW5EcWFhRGJGSFVFNkY2ZHc3RDJvaHYxWjJLR2pvbW12a0NQT1NFYllNOGtrWENDTWhjVkQ3Wmxzc1kwdnZaUzlISDF2eGM4dWJoZ21DS0lwWUp4X0lJY0pOT283QUV5TUVlaWptTEdSUVljd05Bbld3?oc=5)
+
+2026-12-06
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiqgJBVV95cUxPazAyYUlrblpvVWI5NkVYVE5aR0VWSG1sZnREVXhXT1VhY1BhbWdEUXZ3TDMzVnJvUEZ0SEhYSnFSYVpkQjU3bXF2a0F3SUEwU3NlUGNlWHhIM3JibWx0LU84c21kcnIwcllET3ZuaGFZY1J5c3l6cVJOWnJ0U1lvUzUxM1ppc0ZiTjkwRDZVdFdHdG9haXRZNkNXNV9RSXk4Vm81a1dzbXA2LUpRcHlGRGp6cUZTTnVUSW5EcWFhRGJGSFVFNkY2ZHc3RDJvaHYxWjJLR2pvbW12a0NQT1NFYllNOGtrWENDTWhjVkQ3Wmxzc1kwdnZaUzlISDF2eGM4dWJoZ21DS0lwWUp4X0lJY0pOT283QUV5TUVlaWptTEdSUVljd05Bbld3?oc=5)
 
 ---
 

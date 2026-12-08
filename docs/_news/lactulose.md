@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Lactulose?">
-<strong>Lactulose</strong> currently has <strong>13 news articles</strong>, with 8 predicted indications.
+<strong>Lactulose</strong> currently has <strong>16 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ This page combines the AI-predicted indications for Lactulose with the latest he
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (16)
+
+### [FDA Approved OncoSil Post-Approval Study Protocol for Distal Cholangiocarcinoma in the U.S](https://news.google.com/rss/articles/CBMid0FVX3lxTE5jaTdfcE9JRXN5Tm5UbzNoZERSZkUtLWNHVVdUYUJ0TFZZYW1IUDJOZkltZ2tCR2R3ck5NUGhiR1NsY1R3RUxvblVrVmZwem5WVkZSRkRWNmtLQ1hfNEtvejloQVZybzVLdzkzekxzbl9TMUo1X0VR?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cholangiocarcinoma</span>
+
+<span class="news-basis">Link: “cholangiocarcinoma” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMid0FVX3lxTE5jaTdfcE9JRXN5Tm5UbzNoZERSZkUtLWNHVVdUYUJ0TFZZYW1IUDJOZkltZ2tCR2R3ck5NUGhiR1NsY1R3RUxvblVrVmZwem5WVkZSRkRWNmtLQ1hfNEtvejloQVZybzVLdzkzekxzbl9TMUo1X0VR?oc=5)
+
+---
+
+### [GENFIT (GNFT) Advanced GNS561 Program After Positive Early-Stage Results In Bile Duct Cancer](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3diZTNwUmwxdG1ZZjZyV0N3OGNvSkZVQ2NmT2Vsd0dLbFh0WDBMSE1mZjRsUlE0MVlUUnRQMDFrbUVQYjkxX1BLb3MwZFpPT1E4cXZZM1M1eXRzTnk2VmhUb2d4VXdfTVhtY1ZibjBKcnI2dGh4NFl4WWozX1RoZ200dmhpWGxPOHNDc0J6TWhPSFJzclpuM2FlbE5NT3JCanFERzdRTEpuR282Y1JHQXp1aThRbkpqckMw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bile duct cancer</span>
+
+<span class="news-basis">Link: “bile duct cancer” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [Nasdaq](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3diZTNwUmwxdG1ZZjZyV0N3OGNvSkZVQ2NmT2Vsd0dLbFh0WDBMSE1mZjRsUlE0MVlUUnRQMDFrbUVQYjkxX1BLb3MwZFpPT1E4cXZZM1M1eXRzTnk2VmhUb2d4VXdfTVhtY1ZibjBKcnI2dGh4NFl4WWozX1RoZ200dmhpWGxPOHNDc0J6TWhPSFJzclpuM2FlbE5NT3JCanFERzdRTEpuR282Y1JHQXp1aThRbkpqckMw?oc=5)
+
+---
+
+### [GENFIT: Positive Data from Phase 1b Study of GNS561 in Cholangiocarcinoma Support Launch of Phase 2a - The Manila Times](https://news.google.com/rss/articles/CBMigwJBVV95cUxOLVN0dzUwQzV3Qmt5ZVBYajI5R2FtcDF0UDY2OWdYX2hwTEYxZGpaUDBoY0VWaVZuZnNVc1ZzLVdyRFNIelpiVGtFLWxjNXo1bm5SZFcybTVVRFpSekY2NjZlV08xNjhXQnlPeEk4MnE1RWR2M2Z4N2hiZjVOVFFoM3RabFpZSzhqV1lScm5wSm1YRlJqWThzOFBEWmZGZ3ZPdm9MekJDQzBVRUhNbkVLYlNMcmx3b3laSXBsQnplZW85SVNTMGsxTy10VjRwNnRYZzVCeUdIdHY5SzJzVXFNTDVneUR4RGJqS1ZCTllsenNILU9SSk5SVHNNdW0yX1ZnQlJB0gGIAkFVX3lxTE9VWkFXX0FTVHRiWmhvMTAwbXdnNjNqVTlOZmh1M3VVOF82a0lrSXo0YUxJdDIwN1pyNFg2bUNyYkxEMEsycS1VSjE5bzE0U3VkdXM5U25JeTBkWFg2TVdjeWdaRFJkWW90RGVKanVGblU3RlZRVTJMTmg3TGkwUThtNHU0QWQ4dUozZUJlcnFXTzhCTndNWWtWbFRqV3p6QVhSU1d6amRPLTc3b3JPb0VUYmFBNkJFa19LcGVTTXdWd0JHNVNpZEFhbVRqNXhnVG1yTGdOMF9heHR4dzRRUUlJdWNFSm92bGdOdGVKblZXYk5NQlZBTVFqbzlGeFdVRXRtcEdzNnJkRA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cholangiocarcinoma</span>
+
+<span class="news-basis">Link: “cholangiocarcinoma” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMigwJBVV95cUxOLVN0dzUwQzV3Qmt5ZVBYajI5R2FtcDF0UDY2OWdYX2hwTEYxZGpaUDBoY0VWaVZuZnNVc1ZzLVdyRFNIelpiVGtFLWxjNXo1bm5SZFcybTVVRFpSekY2NjZlV08xNjhXQnlPeEk4MnE1RWR2M2Z4N2hiZjVOVFFoM3RabFpZSzhqV1lScm5wSm1YRlJqWThzOFBEWmZGZ3ZPdm9MekJDQzBVRUhNbkVLYlNMcmx3b3laSXBsQnplZW85SVNTMGsxTy10VjRwNnRYZzVCeUdIdHY5SzJzVXFNTDVneUR4RGJqS1ZCTllsenNILU9SSk5SVHNNdW0yX1ZnQlJB0gGIAkFVX3lxTE9VWkFXX0FTVHRiWmhvMTAwbXdnNjNqVTlOZmh1M3VVOF82a0lrSXo0YUxJdDIwN1pyNFg2bUNyYkxEMEsycS1VSjE5bzE0U3VkdXM5U25JeTBkWFg2TVdjeWdaRFJkWW90RGVKanVGblU3RlZRVTJMTmg3TGkwUThtNHU0QWQ4dUozZUJlcnFXTzhCTndNWWtWbFRqV3p6QVhSU1d6amRPLTc3b3JPb0VUYmFBNkJFa19LcGVTTXdWd0JHNVNpZEFhbVRqNXhnVG1yTGdOMF9heHR4dzRRUUlJdWNFSm92bGdOdGVKblZXYk5NQlZBTVFqbzlGeFdVRXRtcEdzNnJkRA?oc=5)
+
+---
 
 ### [MONARCH robotic platform launches in the US for kidney stone procedures - Urology Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS2tQRWJwdlI5NGx5VEdiTUdsM3l2cEVTZ3YwOGZEdHhCcDZ6NjlWdjkzRk5tYjBjbEtOVnZjblctUHVaM3RzS0QxenVaMy11NXZYa05oZkVycGhLR0hENDcyMU15VVowbzAwWDNoY3RhYlhyZU5rZnhlSGVRdkRpV1BDVjVNSEpFc2R4TzRlbW9ONFRBYXRsSGhMYmw3SjB4bmQ2bjRzRVo?oc=5)
 
@@ -102,13 +132,13 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaFNReVV
 
 ---
 
-### [New machine learning method could make cholangiocarcinoma molecular subtyping faster, more accessible](https://news.google.com/rss/articles/CBMinwFBVV95cUxNV0QweWNPd0pPZjFzNS1mS0lvUzhqX3JualU4c1FqYmhadktBTVZleV9kS2hfQWprc0xPdXdKdThhb2FmUjUyLW9IV2JQekltbnBQWUV4cGRVOVZsY2R1R20wc2Vxc2VtcndpUjMyNVpqeFhXZkFmamk4Wmk2ejRmc0R1S0FmVWVySV9nV1Q5cldQQ2diMHQyMmoxY2dYVGM?oc=5)
+### [New machine learning method could make bile duct cancer molecular subtyping faster, more accessible - Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxPUXVUZ3VyS192bDN4Y1BMQkIyUFRGdWRiOGF0V2c4Y2VXejRieTBLZFo4SUZmbEVqaTZjVFcxZjU1WF9IV2dyX2VoY0o2SlBsRmgtcTlGMTVqWmM3OTRXMWxEYXNoandZdXgwZTJWcXh1N1F1Wl9iWm9ZdjBJQjJ5eg?oc=5)
 
-2026-12-04 <span class="news-indication-tag">cholangiocarcinoma</span>
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bile duct cancer</span>
 
-<span class="news-basis">Link: “cholangiocarcinoma” → predicted indication “bile duct neoplasm” (L5)</span>
+<span class="news-basis">Link: “bile duct cancer” → predicted indication “bile duct neoplasm” (L5)</span>
 
-Source: [cedarnews.net](https://news.google.com/rss/articles/CBMinwFBVV95cUxNV0QweWNPd0pPZjFzNS1mS0lvUzhqX3JualU4c1FqYmhadktBTVZleV9kS2hfQWprc0xPdXdKdThhb2FmUjUyLW9IV2JQekltbnBQWUV4cGRVOVZsY2R1R20wc2Vxc2VtcndpUjMyNVpqeFhXZkFmamk4Wmk2ejRmc0R1S0FmVWVySV9nV1Q5cldQQ2diMHQyMmoxY2dYVGM?oc=5) · [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxPUXVUZ3VyS192bDN4Y1BMQkIyUFRGdWRiOGF0V2c4Y2VXejRieTBLZFo4SUZmbEVqaTZjVFcxZjU1WF9IV2dyX2VoY0o2SlBsRmgtcTlGMTVqWmM3OTRXMWxEYXNoandZdXgwZTJWcXh1N1F1Wl9iWm9ZdjBJQjJ5eg?oc=5)
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxPUXVUZ3VyS192bDN4Y1BMQkIyUFRGdWRiOGF0V2c4Y2VXejRieTBLZFo4SUZmbEVqaTZjVFcxZjU1WF9IV2dyX2VoY0o2SlBsRmgtcTlGMTVqWmM3OTRXMWxEYXNoandZdXgwZTJWcXh1N1F1Wl9iWm9ZdjBJQjJ5eg?oc=5)
 
 ---
 

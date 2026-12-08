@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about butterfly skin (junctional epidermolysis bullosa). 3 articles, 3 related drugs."
 permalink: /news/junctional-epidermolysis-bullosa/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # butterfly skin (junctional epidermolysis bullosa) News
@@ -50,11 +50,11 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
-### [Kansas City rallies again for Tucker, a 4-year-old with butterfly skin condition - KSHB 41 Kansas City](https://news.google.com/rss/articles/CBMixwFBVV95cUxPX3dSdm9VQ2l6UTI5UkYxdTBVa2d2TS1fdWcxMUV0TXhydFk2cy11elVBenRxZ0JmdlQ2aTZHNjZ2T0VzT3puaE1RLVBOdVl0VDdXX2RibWVuVTVlNms4RVBEWDRqQm95TXBGVGJzZHlQSUlpbmc1STJ5WEYxSGhGUTMxbzhvUmxnSnVjTGJYSE90SFMzczNUS0twS1FodUpNaEdvaU52VUl3SDR6aFd1RDhNMlJqcnNLU25rRzdGa3RSajVfSmhV?oc=5)
+### [KC rallies again for Tucker, a 4-year-old with butterfly skin condition](https://news.google.com/rss/articles/CBMif0FVX3lxTE43c0tHaVc2YVZHVEdiN0lKakRTTTFySVp6LUsxckVKTkhQakRBZHNPSURDS09wektuaFpfUUpKR1g4ZG80bWVpWmh3ekc0b3dSNjI3bjR0a3huaWNCY3c1VzVzV1A0VG10UXUxdEdmUnFtSEVZam83LWNaNXNMQ1E?oc=5)
 
 2026-12-03
 
-Source: [KSHB 41 Kansas City](https://news.google.com/rss/articles/CBMixwFBVV95cUxPX3dSdm9VQ2l6UTI5UkYxdTBVa2d2TS1fdWcxMUV0TXhydFk2cy11elVBenRxZ0JmdlQ2aTZHNjZ2T0VzT3puaE1RLVBOdVl0VDdXX2RibWVuVTVlNms4RVBEWDRqQm95TXBGVGJzZHlQSUlpbmc1STJ5WEYxSGhGUTMxbzhvUmxnSnVjTGJYSE90SFMzczNUS0twS1FodUpNaEdvaU52VUl3SDR6aFd1RDhNMlJqcnNLU25rRzdGa3RSajVfSmhV?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMif0FVX3lxTE43c0tHaVc2YVZHVEdiN0lKakRTTTFySVp6LUsxckVKTkhQakRBZHNPSURDS09wektuaFpfUUpKR1g4ZG80bWVpWmh3ekc0b3dSNjI3bjR0a3huaWNCY3c1VzVzV1A0VG10UXUxdEdmUnFtSEVZam83LWNaNXNMQ1E?oc=5)
+Source: [Yahoo](https://news.google.com/rss/articles/CBMif0FVX3lxTE43c0tHaVc2YVZHVEdiN0lKakRTTTFySVp6LUsxckVKTkhQakRBZHNPSURDS09wektuaFpfUUpKR1g4ZG80bWVpWmh3ekc0b3dSNjI3bjR0a3huaWNCY3c1VzVzV1A0VG10UXUxdEdmUnFtSEVZam83LWNaNXNMQ1E?oc=5) · [KSHB 41 Kansas City](https://news.google.com/rss/articles/CBMixwFBVV95cUxPX3dSdm9VQ2l6UTI5UkYxdTBVa2d2TS1fdWcxMUV0TXhydFk2cy11elVBenRxZ0JmdlQ2aTZHNjZ2T0VzT3puaE1RLVBOdVl0VDdXX2RibWVuVTVlNms4RVBEWDRqQm95TXBGVGJzZHlQSUlpbmc1STJ5WEYxSGhGUTMxbzhvUmxnSnVjTGJYSE90SFMzczNUS0twS1FodUpNaEdvaU52VUl3SDR6aFd1RDhNMlJqcnNLU25rRzdGa3RSajVfSmhV?oc=5)
 
 ---
 

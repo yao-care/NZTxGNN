@@ -3,9 +3,9 @@ layout: default
 title: "long COVID (sequela of covid-19) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about long COVID (sequela of covid-19). 3 articles, 1 related drugs."
+description: "Health news about long COVID (sequela of covid-19). 4 articles, 1 related drugs."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # long COVID (sequela of covid-19) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about long COVID (sequela of covid-19)?">
-<strong>long COVID (sequela of covid-19)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>long COVID (sequela of covid-19)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “long COVID” and list
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Adults with long COVID have $1,800 in added health care costs over 4 years, new data suggest - Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxQbnVNV040WUVQMmNxTGV2eVMxX1Yza3E1SkQ1YXZhd2I0S2tYTGd0NG12U3l5WXpOQzhWc2hmdVFGMGRZSGhLTk9aYWxVNHVMMUIzbFlvdF9jTjB5NVoxZF96eHpRX2R1UXptY0xWcm5CZXM1U0hhcVVGa1dzNkRoNQ?oc=5)
+
+2026-12-08
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxQbnVNV040WUVQMmNxTGV2eVMxX1Yza3E1SkQ1YXZhd2I0S2tYTGd0NG12U3l5WXpOQzhWc2hmdVFGMGRZSGhLTk9aYWxVNHVMMUIzbFlvdF9jTjB5NVoxZF96eHpRX2R1UXptY0xWcm5CZXM1U0hhcVVGa1dzNkRoNQ?oc=5)
+
+---
 
 ### [Strengthening brain research to address the effects of long COVID | BRAINN Project | Results in Brief | HORIZON](https://news.google.com/rss/articles/CBMirAFBVV95cUxObjNObzFtcmtrZVo4OUFrSnVreml3Nkx4Sm9kNC1OX0M0Zmw4Sy1DaXdoSzNZUllRNVU4ZWJmX2hJbU9HXzhFZENyTGVIT3NEajRBV1dwS0Y0eDRuRjI4N0QybzdtZnhDa2hJSlp5enJ6R2V1VnFYYU1vby1WcUR4NWtSbE9FblhwNC1Xc2JVS1JqWlZrMjlsVTZlUHNqeklRUmF2X2JLZVIyS3pq?oc=5)
 

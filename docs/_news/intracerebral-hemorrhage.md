@@ -3,9 +3,9 @@ layout: default
 title: "brain bleed (intracerebral hemorrhage) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about brain bleed (intracerebral hemorrhage). 6 articles, 2 related drugs."
+description: "Health news about brain bleed (intracerebral hemorrhage). 10 articles, 2 related drugs."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # brain bleed (intracerebral hemorrhage) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about brain bleed (intracerebral hemorrhage)?">
-<strong>brain bleed (intracerebral hemorrhage)</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
+<strong>brain bleed (intracerebral hemorrhage)</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,39 @@ This page brings together the latest health news about “brain bleed” and lis
 </ul>
 </div>
 
-## Related News (6)
+## Related News (10)
+
+### [Mom claimed her starved, 35-pound 6-year-old 'ate well' despite brain bleed from abuse: Cops - Law and Crime News](https://news.google.com/rss/articles/CBMi3AFBVV95cUxONjBrY0ZrSlRQWk5fN3Fhbkx5czh3NGZiSnJPWWVUclFJWGpsMDZiSE05bEZER29yZ0dwbHo0MGFleXdfTF92WTJZeXEwZzlwa3Y1dFl0SUhWaGtkLW53QUM3XzlpREYyQlAzeXljaFE5Q2xMTlE5RHIzdXB2b09iT1RlZF9BbUI2RS1NRFk1LVBXOTBNZkl1Q3NZZGVJdm95T1c0YlRBQUNrUHZtb2xyUXk4blVOckdfcXZVV2x2aWZNbk1QZWpqbm1HbWtKc0dCdzQtcGdmdE92TGxy?oc=5)
+
+2026-12-07
+
+Source: [Law and Crime News](https://news.google.com/rss/articles/CBMi3AFBVV95cUxONjBrY0ZrSlRQWk5fN3Fhbkx5czh3NGZiSnJPWWVUclFJWGpsMDZiSE05bEZER29yZ0dwbHo0MGFleXdfTF92WTJZeXEwZzlwa3Y1dFl0SUhWaGtkLW53QUM3XzlpREYyQlAzeXljaFE5Q2xMTlE5RHIzdXB2b09iT1RlZF9BbUI2RS1NRFk1LVBXOTBNZkl1Q3NZZGVJdm95T1c0YlRBQUNrUHZtb2xyUXk4blVOckdfcXZVV2x2aWZNbk1QZWpqbm1HbWtKc0dCdzQtcGdmdE92TGxy?oc=5)
+
+---
+
+### [Update: Candlelight & prayer service set for Northwood boy who died from brain bleed](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdGJnT0lZcVdiRjBiX0x4MF9wX09zVC0tVVNtRWJaS1lPYTIyYVA3MlZrUVc4ampOUnFYRXViV2VTdUlwbmJZaUg3VTdiN1ltenFPMEJSd1VxNzRYRE1FS0Fmd0xaOWFfUEtSeDBsbHI4NjN3Qk5QNWpnOVQ5dE54d1doNmwwUlZkbG9hNmFXckZLNHprUFB0MHFXQndnLWxyUkc1ajQ0a2t2REp0eUxreFJzU3k1RWc4c25DNHhXel8yZWthZlota0FYYnhFQktPX0RnNkM0S1RCb2ZxV3M3aHdTYm1CeHFlUEpXcVRkemFWaVVSbkE?oc=5)
+
+2026-12-07
+
+Source: [kvrr.com](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdGJnT0lZcVdiRjBiX0x4MF9wX09zVC0tVVNtRWJaS1lPYTIyYVA3MlZrUVc4ampOUnFYRXViV2VTdUlwbmJZaUg3VTdiN1ltenFPMEJSd1VxNzRYRE1FS0Fmd0xaOWFfUEtSeDBsbHI4NjN3Qk5QNWpnOVQ5dE54d1doNmwwUlZkbG9hNmFXckZLNHprUFB0MHFXQndnLWxyUkc1ajQ0a2t2REp0eUxreFJzU3k1RWc4c25DNHhXel8yZWthZlota0FYYnhFQktPX0RnNkM0S1RCb2ZxV3M3aHdTYm1CeHFlUEpXcVRkemFWaVVSbkE?oc=5)
+
+---
+
+### [Dangerous driver left teenager with brain bleed after hit-and-run - The National Scot](https://news.google.com/rss/articles/CBMilwFBVV95cUxQX0otMXk1VjhuamtqUVdzTUpTNlFsRHNJV2tZRDhhWVZCaEdOaE45NzRkUUtocXRmc2hHRV8tWHRpakZ1d2RsS3Vqa3AyZER1T3k1RGpOZS13eFp4ZGdJaS15S201bTg0elBJRkJpWjBzalZDVmI2NW9kTmN4THFZcjNPbkc2dm1vbEdjcUdJUHQ4ZUU3TjZz?oc=5)
+
+2026-12-07
+
+Source: [The National Scot](https://news.google.com/rss/articles/CBMilwFBVV95cUxQX0otMXk1VjhuamtqUVdzTUpTNlFsRHNJV2tZRDhhWVZCaEdOaE45NzRkUUtocXRmc2hHRV8tWHRpakZ1d2RsS3Vqa3AyZER1T3k1RGpOZS13eFp4ZGdJaS15S201bTg0elBJRkJpWjBzalZDVmI2NW9kTmN4THFZcjNPbkc2dm1vbEdjcUdJUHQ4ZUU3TjZz?oc=5)
+
+---
+
+### [Danger driver left teenager with brain bleed after hit-and-run in Port Glasgow - Greenock Telegraph](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcENOS19LQkt4TEtRR1JjWXVTeXEtWjVaOGlzcl9Nemp4TDl4Q09mdE9tOHVJSHNBcGtVWEpMemxpYTM0TDB1dWR3TmdQZlFTNUpMS1lUd05ZRHllUW1yWTZWbzEycjF4aXphdUdUWXFtSy1LSXFNcXVOY1kxaHRQMWplVG95Tm0tNkwyLWY3cWc0YmsyZ09pcXpGY3JaUzZM?oc=5)
+
+2026-12-07
+
+Source: [Greenock Telegraph](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcENOS19LQkt4TEtRR1JjWXVTeXEtWjVaOGlzcl9Nemp4TDl4Q09mdE9tOHVJSHNBcGtVWEpMemxpYTM0TDB1dWR3TmdQZlFTNUpMS1lUd05ZRHllUW1yWTZWbzEycjF4aXphdUdUWXFtSy1LSXFNcXVOY1kxaHRQMWplVG95Tm0tNkwyLWY3cWc0YmsyZ09pcXpGY3JaUzZM?oc=5)
+
+---
 
 ### [Red Bank officer suffers brain bleed after charity boxing match: Family seeks help](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMF9Kbnoyb0xaclZzUDYwR1ozUEFRSlhYaUR1Z3psUGwzeFBhUURKSnlvXy05Mi1rNFdOUmRQdG80SHlBdlBydXNnVndIV0k2LW1kRVRHVlluX0h5LW91VmVtSElpal9mYmxxanVkT29nOTZqZXN3cURDRXoxb3VRdXJOdlRVbkV6VEFQRlZ0SmF6R3M4aUxBNllaRDBSY2c4SWd3akE3eHpaV0dqTFEtcjR2N2dWQmdMMTFMYTNXdG93LWtrdlpwRDNYS2ctQXBnWWc?oc=5)
 
