@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Laronidase. 1 predicted indications."
 permalink: /news/laronidase/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Laronidase News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Laronidase?">
-<strong>Laronidase</strong> currently has <strong>13 news articles</strong>, with 1 predicted indications.
+<strong>Laronidase</strong> currently has <strong>15 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ This page combines the AI-predicted indications for Laronidase with the latest h
 <p><a href="{{ '/drugs/laronidase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (15)
+
+### [Denali Therapeutics (NASDAQ:DNLI) Hits Its Main Goal In A Sanfilippo Study - Kalkine Media](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ3laa2otTktBdG1Nd1hJdHlZcEkxMDZwMUZ6NVNTTGU5Q2Q3cFF1bkpLZ0YtU1FtbDRaSG8tUDhmRG9pLUtEWnBMMlRLaWNaaWZDcFhpd3ZTNjhIVnQ5Uk9vN2x5S21lLW50dk0wWUk0MWh6SnhYbDhEa2lCV09VUmVnWUdfSFlWYlNZempHeF9rUlZOTWU3ajJJdWhucXJJNW9ENDZ2eGJzaUlOdWxuVFpvWk9qRmQ4?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Sanfilippo</span>
+
+<span class="news-basis">Link: “Sanfilippo” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [Kalkine Media](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ3laa2otTktBdG1Nd1hJdHlZcEkxMDZwMUZ6NVNTTGU5Q2Q3cFF1bkpLZ0YtU1FtbDRaSG8tUDhmRG9pLUtEWnBMMlRLaWNaaWZDcFhpd3ZTNjhIVnQ5Uk9vN2x5S21lLW50dk0wWUk0MWh6SnhYbDhEa2lCV09VUmVnWUdfSFlWYlNZempHeF9rUlZOTWU3ajJJdWhucXJJNW9ENDZ2eGJzaUlOdWxuVFpvWk9qRmQ4?oc=5)
+
+---
+
+### [Denali cues up 2027 filing for Sanfilippo type A therapy](https://news.google.com/rss/articles/CBMigwFBVV95cUxNMk1Xei1uTVZtNkRqMXBrMk1TblhlTHFpMS13U3dZejdkSWFKMEg5VWk0enpGQWk1djhrRzNFY05yZFJDczg5cHdFeHFralJPR0F6V0dTOW1jZUd5N1pCSEZOb1N6Y0VreGRocnZBdm55LUx5ZnVBR2l0aUg1ci0xRW5DZw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Sanfilippo</span>
+
+<span class="news-basis">Link: “Sanfilippo” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [pharmaphorum](https://news.google.com/rss/articles/CBMigwFBVV95cUxNMk1Xei1uTVZtNkRqMXBrMk1TblhlTHFpMS13U3dZejdkSWFKMEg5VWk0enpGQWk1djhrRzNFY05yZFJDczg5cHdFeHFralJPR0F6V0dTOW1jZUd5N1pCSEZOb1N6Y0VreGRocnZBdm55LUx5ZnVBR2l0aUg1ci0xRW5DZw?oc=5)
+
+---
 
 ### [Denali targets 2027 Sanfilippo A BLA after >90% drop in CSF heparan sulfate](https://news.google.com/rss/articles/CBMigwFBVV95cUxPU3h3T0xhMDZvRHFFb1Fka0E2N01JR0NHSndjQlhRM0JVd3dKTjNSRWt6UDFHcUotc0lIdU1XRktmR0lyR01YaXFac1BhbnVacGtjTktROXlvTXZBVFkyZ1ZteUNyanZwSEhEWkhvQ3RZT2FtNEdLWU5zM2poZHItRlRrZw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Levocarnitine. 10 predicted indications."
 permalink: /news/levocarnitine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Levocarnitine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Levocarnitine?">
-<strong>Levocarnitine</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Levocarnitine</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Levocarnitine with the lates
 <p><a href="{{ '/drugs/levocarnitine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (12)
+
+### [Interleukin-6 promotes blood clotting in rheumatoid arthritis - American Society for Biochemistry and Molecular Biology](https://news.google.com/rss/articles/CBMinwFBVV95cUxNRUdQR2xOMG0wc0tpQlZOT2tvTDlEbWxvTmR3YTlGU0NxUjl5dTlpWXJPclhMQll3SGh1Z01UMjN2UHI2OGhDS0VFY0xYUmZQV1pvWEdWLTc4VjhpVEE4bzh1a0MyaHVWa0tkcHo1b0Z3anBWelBwWkN2SkJQS0pHZVdKbHRVbUZJN2pVOTc5WmtESmk5VjV2b0xXTVo5eG8?oc=5)
+
+2026-12-08 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [American Society for Biochemistry and Molecular Biology](https://news.google.com/rss/articles/CBMinwFBVV95cUxNRUdQR2xOMG0wc0tpQlZOT2tvTDlEbWxvTmR3YTlGU0NxUjl5dTlpWXJPclhMQll3SGh1Z01UMjN2UHI2OGhDS0VFY0xYUmZQV1pvWEdWLTc4VjhpVEE4bzh1a0MyaHVWa0tkcHo1b0Z3anBWelBwWkN2SkJQS0pHZVdKbHRVbUZJN2pVOTc5WmtESmk5VjV2b0xXTVo5eG8?oc=5)
+
+---
 
 ### [Gout Therapeutics Market Revenue Expected to Surpass $5.6 Billion by 2030 Driven by Increasing Demand - EIN News](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSW1fdE9xbF85WVZncUlMMzBkQjY5YUQ3eTAwTFdqMXRCbWplSE5CbkRoLVRoWG8zbVlnQXV4RU50X0s3ek9zOFpqOHJycGZEeEpWSTRDb1FhWWZRc093c1JXcXJCR0hoS0dUNTNjVkpzRHF0cUlQSVNLbGdXR3NyUGVlcFBCUV9xN1Z5ZGRZcnE0UW9KVXYteHEzYm5OdnNSYnRDV0ZIT3M5bUR2TEZfZGRXTGFMMjJDRDA5SU10S25hbXVUOFh5X0U5V2lvcEJhdWRJNzRIZ2dvZw?oc=5)
 
@@ -81,6 +91,16 @@ Source: [Investing News Network](https://news.google.com/rss/articles/CBMi3wFBVV
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
 
 Source: [Investing.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYVFIYlNSYU5nRlBVUEdNVDBqQ203Y3NTZ1F3V3NlT0YzdEZBMGRTSE82ODVoS2hNSjVzZ2UzYzVsU21TbWxPZnY5RTJXci1OOElkV2hyaEwxckhSbURSTk55U3dDWWlCOWV4c1VCZGg0cnU1YTZRZVRpNnJxNno0eV95bm1ZajlCdGFENXFVc3psUlpiMVZmTWZXQlUyR2lHTHNnODUwbm94ZHlaNGYyQWU2MHRmdXJnRmdPOTB2eFc?oc=5)
+
+---
+
+### [Editorial reviewing 28 diabetic kidney disease articles finds no treatment trials](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMHlkYmRHM0hVdlRLUzBQSENZMUdiOGFDNU1maXRkU0I1QnZ1Z2pYZDlkT2FsS2J5MXdqRjlQenptZDlJX2pVbnE5X3E1QTNsT2F6djNsUUVfaE9ZQ2FOVGdTdVhtcGN2X3NjNTlGNUJUNU9iNzFuU0Vnenl0VzJGU3dsejROOThPTWp1MndHcHNvS1pJUS0wY2p6NVF0UEJ4LVZXZnBKV1VGdw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">diabetic kidney disease</span>
+
+<span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMHlkYmRHM0hVdlRLUzBQSENZMUdiOGFDNU1maXRkU0I1QnZ1Z2pYZDlkT2FsS2J5MXdqRjlQenptZDlJX2pVbnE5X3E1QTNsT2F6djNsUUVfaE9ZQ2FOVGdTdVhtcGN2X3NjNTlGNUJUNU9iNzFuU0Vnenl0VzJGU3dsejROOThPTWp1MndHcHNvS1pJUS0wY2p6NVF0UEJ4LVZXZnBKV1VGdw?oc=5)
 
 ---
 

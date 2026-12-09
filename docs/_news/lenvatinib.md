@@ -49,6 +49,16 @@ Source: [Baptist Health](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaF
 
 ---
 
+### [Bruno Mars’ Father Peter Hernandez Cause of Death Revealed as Respiratory Failure, Stroke and Cancer](https://news.google.com/rss/articles/CBMijAFBVV95cUxQd0xERklHT1YzSHFhUG9ZMkM2RXhLZHp6SUFZZGpzRzVuR0RUcTM5MThGUmV0VHBRZEF3ZjVtYmFtQl95UFdzNjJ3RzM5dWxSV204Mnl1SjRnX3FadXVHYkpsMmN0ZFdhWVhNbnN0VnJ0eU50R1VjaU1TYThOdmRQQ3V5U0hjNGp4OEc5dQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L3)</span>
+
+Source: [People.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxQd0xERklHT1YzSHFhUG9ZMkM2RXhLZHp6SUFZZGpzRzVuR0RUcTM5MThGUmV0VHBRZEF3ZjVtYmFtQl95UFdzNjJ3RzM5dWxSV204Mnl1SjRnX3FadXVHYkpsMmN0ZFdhWVhNbnN0VnJ0eU50R1VjaU1TYThOdmRQQ3V5U0hjNGp4OEc5dQ?oc=5)
+
+---
+
 ### [A clearer picture of cancer: ASU leads $1.8M statewide data initiative - ASU News](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZG9JMWdkWlc3cTVqSlhIaXdURjRBb2JxUkpiWE0tNEpGQ3lRZXdCV0RSQjdrb0ZjMThkYmd1Z08ycS1BMTNUZTJfd2xpVERXdDFBZDQ0T0NkS01SdnROZUotYXlELTQ5SWF5RDZ5NW44ZV9yOUdKa1ZoNjFxWDl5bEZraXJ2YkNvdHFDZWpiT0JBRUcxYXFDT24yY0J0cFI0eVU1Z3dNVDlxNmg2eXlaUEFn?oc=5)
 
 2026-12-08 <span class="news-indication-tag">cancer</span>
@@ -89,16 +99,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtVzNYTnd4WF
 
 ---
 
-### [Mount Sinai to Present Breast Cancer Research on AI Risk Prediction, Treatment Resistance, and Survival Rates at the 2026 San Antonio Breast Cancer Symposium - Mount Sinai](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaEJabUhXS0c2MGRLOHBhZHZwVTJ6dHBvc3JUUWdEb21YSUdUVE5aY0NZVjlCRXhSOU5RZXNNLTViRDJpNjdzZmVsbzRET1VUM28wNTNjTVZzN1YxcGZMRmhWMmRvMFVzSG1zeFpwYkIxVUJEckpYQVMtMWxEbGxvUThDYTJGRzFqRGlBd0Nta2FkRGFBcHlja2ZtYzZYclY5Nkp0aGlDZktxZ0FZdG56Q0xybWZTZVhNQW9oZW05dmFqYnk1OWZGdlRqcmRMbl9jNnlmaHVhYw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L3)</span>
-
-Source: [Mount Sinai](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaEJabUhXS0c2MGRLOHBhZHZwVTJ6dHBvc3JUUWdEb21YSUdUVE5aY0NZVjlCRXhSOU5RZXNNLTViRDJpNjdzZmVsbzRET1VUM28wNTNjTVZzN1YxcGZMRmhWMmRvMFVzSG1zeFpwYkIxVUJEckpYQVMtMWxEbGxvUThDYTJGRzFqRGlBd0Nta2FkRGFBcHlja2ZtYzZYclY5Nkp0aGlDZktxZ0FZdG56Q0xybWZTZVhNQW9oZW05dmFqYnk1OWZGdlRqcmRMbl9jNnlmaHVhYw?oc=5) · [Newswise](https://news.google.com/rss/articles/CBMimAJBVV95cUxOZ3BqY2pQSzBsc2dkTEdNSVg0eWFyUU5PR1R0ZTMzVU1qTllDb2NtRmllcGlVTHY1b3lpcWxiUU9UdnZLZklqY0lHRUY3cFZyZDdKWFFwOW1wV2hFQzVzX20wbFEyRHRYRHE5dURWT3dKNmpMN3ZiWWYycEhOQUtveHRzbHJ1emIxM2pmRE81YVQwdUZlbXJrRlhPN0JYRFV0ZFd3bXd0czZuVXV5ZzZVekM1WkVaT0R3Wms3YU9tcjlzS3dMS2NBUTdJdThDOHNkMnRuY0RrQlFScHNKZDR2dEV1MUwybHVyLTA1OFRuS2IxNTJCVzk3ZFdENkd1aG1meVpNR29JempHajRlZFVLMHU3SXZJUFJ10gGYAkFVX3lxTE5ncGpjalBLMGxzZ2RMR01JWDR5YXJRTk9HVHRlMzNVTWpOWUNvY21GaWVwaVVMdjVveWlxbGJRT1R2dktmSWpjSUdFRjdwVnJkN0pYUXA5bXBXaEVDNXNfbTBsUTJEdFhEcTl1RFZPd0o2akw3dmJZZjJwSE5BS294dHNscnV6YjEzamZETzVhVDB1RmVtcmtGWE83QlhEVXRkV3dtd3RzNm5VdXlnNlV6QzVaRVpPRHdaazdhT21yOXNLd0xLY0FRN0l1OEM4c2QydG5jRGtCUVJwc0pkNHZ0RXUxTDJsdXItMDU4VG5LYjE1MkJXOTdkV0Q2R3VobWZ5Wk1Hb0l6akdqNGVkVUswdTdJdklQUnU?oc=5)
-
----
-
 ### [Tip Sheet: New Funding for Critical Breast Cancer Research, Studying Liver Cancer in Veterans — and Confirmed Efficacy in RSV Treatment | Newswise](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNRjhwenZWcGEwY2VhdEJTaXU1UUFzdU1pSENEOU1QNmpYbkc2eW9wU3VnSW9WN3ZkMVZNUzBOZWhtS3lhV3pqUlpieWpiMWpKclpqVFNoRGltX3dwVlktTk1uRDZ4SktfZmJ0VGxqeXRuQm1JMlF6LTA0azcwdWc4bnRRMloxeEFqbXl1cGpZSmpTN1FXRWtBbnFYY1dvSE5wRFZGWVBxWmY1d0o2eVRVQ0lfb3htaFVneWdOdnc4TEtHaTk2MWpfWlY4Rm9LMDI4NEtzRXFjMlFZZzkwRE9wVm9Cb1hLQU1ZS0pwMjVzSkJDNjgtWG5hRdIB-AFBVV95cUxNRjhwenZWcGEwY2VhdEJTaXU1UUFzdU1pSENEOU1QNmpYbkc2eW9wU3VnSW9WN3ZkMVZNUzBOZWhtS3lhV3pqUlpieWpiMWpKclpqVFNoRGltX3dwVlktTk1uRDZ4SktfZmJ0VGxqeXRuQm1JMlF6LTA0azcwdWc4bnRRMloxeEFqbXl1cGpZSmpTN1FXRWtBbnFYY1dvSE5wRFZGWVBxWmY1d0o2eVRVQ0lfb3htaFVneWdOdnc4TEtHaTk2MWpfWlY4Rm9LMDI4NEtzRXFjMlFZZzkwRE9wVm9Cb1hLQU1ZS0pwMjVzSkJDNjgtWG5hRQ?oc=5)
 
 2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -106,6 +106,16 @@ Source: [Mount Sinai](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaEJab
 <span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L3)</span>
 
 Source: [Newswise](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNRjhwenZWcGEwY2VhdEJTaXU1UUFzdU1pSENEOU1QNmpYbkc2eW9wU3VnSW9WN3ZkMVZNUzBOZWhtS3lhV3pqUlpieWpiMWpKclpqVFNoRGltX3dwVlktTk1uRDZ4SktfZmJ0VGxqeXRuQm1JMlF6LTA0azcwdWc4bnRRMloxeEFqbXl1cGpZSmpTN1FXRWtBbnFYY1dvSE5wRFZGWVBxWmY1d0o2eVRVQ0lfb3htaFVneWdOdnc4TEtHaTk2MWpfWlY4Rm9LMDI4NEtzRXFjMlFZZzkwRE9wVm9Cb1hLQU1ZS0pwMjVzSkJDNjgtWG5hRdIB-AFBVV95cUxNRjhwenZWcGEwY2VhdEJTaXU1UUFzdU1pSENEOU1QNmpYbkc2eW9wU3VnSW9WN3ZkMVZNUzBOZWhtS3lhV3pqUlpieWpiMWpKclpqVFNoRGltX3dwVlktTk1uRDZ4SktfZmJ0VGxqeXRuQm1JMlF6LTA0azcwdWc4bnRRMloxeEFqbXl1cGpZSmpTN1FXRWtBbnFYY1dvSE5wRFZGWVBxWmY1d0o2eVRVQ0lfb3htaFVneWdOdnc4TEtHaTk2MWpfWlY4Rm9LMDI4NEtzRXFjMlFZZzkwRE9wVm9Cb1hLQU1ZS0pwMjVzSkJDNjgtWG5hRQ?oc=5)
+
+---
+
+### [Mount Sinai to Present Breast Cancer Research on AI Risk Prediction, Treatment Resistance, and Survival Rates at the 2026 San Antonio Breast Cancer Symposium - Mount Sinai](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaEJabUhXS0c2MGRLOHBhZHZwVTJ6dHBvc3JUUWdEb21YSUdUVE5aY0NZVjlCRXhSOU5RZXNNLTViRDJpNjdzZmVsbzRET1VUM28wNTNjTVZzN1YxcGZMRmhWMmRvMFVzSG1zeFpwYkIxVUJEckpYQVMtMWxEbGxvUThDYTJGRzFqRGlBd0Nta2FkRGFBcHlja2ZtYzZYclY5Nkp0aGlDZktxZ0FZdG56Q0xybWZTZVhNQW9oZW05dmFqYnk1OWZGdlRqcmRMbl9jNnlmaHVhYw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L3)</span>
+
+Source: [Mount Sinai](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaEJabUhXS0c2MGRLOHBhZHZwVTJ6dHBvc3JUUWdEb21YSUdUVE5aY0NZVjlCRXhSOU5RZXNNLTViRDJpNjdzZmVsbzRET1VUM28wNTNjTVZzN1YxcGZMRmhWMmRvMFVzSG1zeFpwYkIxVUJEckpYQVMtMWxEbGxvUThDYTJGRzFqRGlBd0Nta2FkRGFBcHlja2ZtYzZYclY5Nkp0aGlDZktxZ0FZdG56Q0xybWZTZVhNQW9oZW05dmFqYnk1OWZGdlRqcmRMbl9jNnlmaHVhYw?oc=5) · [Newswise](https://news.google.com/rss/articles/CBMimAJBVV95cUxOZ3BqY2pQSzBsc2dkTEdNSVg0eWFyUU5PR1R0ZTMzVU1qTllDb2NtRmllcGlVTHY1b3lpcWxiUU9UdnZLZklqY0lHRUY3cFZyZDdKWFFwOW1wV2hFQzVzX20wbFEyRHRYRHE5dURWT3dKNmpMN3ZiWWYycEhOQUtveHRzbHJ1emIxM2pmRE81YVQwdUZlbXJrRlhPN0JYRFV0ZFd3bXd0czZuVXV5ZzZVekM1WkVaT0R3Wms3YU9tcjlzS3dMS2NBUTdJdThDOHNkMnRuY0RrQlFScHNKZDR2dEV1MUwybHVyLTA1OFRuS2IxNTJCVzk3ZFdENkd1aG1meVpNR29JempHajRlZFVLMHU3SXZJUFJ10gGYAkFVX3lxTE5ncGpjalBLMGxzZ2RMR01JWDR5YXJRTk9HVHRlMzNVTWpOWUNvY21GaWVwaVVMdjVveWlxbGJRT1R2dktmSWpjSUdFRjdwVnJkN0pYUXA5bXBXaEVDNXNfbTBsUTJEdFhEcTl1RFZPd0o2akw3dmJZZjJwSE5BS294dHNscnV6YjEzamZETzVhVDB1RmVtcmtGWE83QlhEVXRkV3dtd3RzNm5VdXlnNlV6QzVaRVpPRHdaazdhT21yOXNLd0xLY0FRN0l1OEM4c2QydG5jRGtCUVJwc0pkNHZ0RXUxTDJsdXItMDU4VG5LYjE1MkJXOTdkV0Q2R3VobWZ5Wk1Hb0l6akdqNGVkVUswdTdJdklQUnU?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE53ck1
 <span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L3)</span>
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzVWp5RUllMVBaS2JvRGxrTFpoQUtDNS1PR2dkY3JTMnBDMnhORWpUNERYQ3FMRjQ0Qi1XTDZkcjZocHFFaTRqbGJQV0ZQUEp2ckRhOFBJVC03VXc?oc=5)
-
----
-
-### [Christian choir hosting concert in support of children’s cancer research charity - Inverness Courier](https://news.google.com/rss/articles/CBMirgFBVV95cUxOWTV4RGl2d0ZsZjlMTVl3blphOVcwTVFtRDBNRXFQWEM0X0R2Mm4xN0tRWjdEaWM1RUdUNGhnVVQzYU4wcTJZQXNNckpUMWRCcFZzS2MzZnNXMy05Rno2ajlLRHBoVnItb1ZJNENkS19ZbjQ2Y2NxbXpmTkVEeHJXWGJpOXhpQ2dWbzgtQTNKVi1tVzRob3BfOUc2Ni1NTU1lQUMzRzJjUDd3Rlhkc3c?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L3)</span>
-
-Source: [Inverness Courier](https://news.google.com/rss/articles/CBMirgFBVV95cUxOWTV4RGl2d0ZsZjlMTVl3blphOVcwTVFtRDBNRXFQWEM0X0R2Mm4xN0tRWjdEaWM1RUdUNGhnVVQzYU4wcTJZQXNNckpUMWRCcFZzS2MzZnNXMy05Rno2ajlLRHBoVnItb1ZJNENkS19ZbjQ2Y2NxbXpmTkVEeHJXWGJpOXhpQ2dWbzgtQTNKVi1tVzRob3BfOUc2Ni1NTU1lQUMzRzJjUDd3Rlhkc3c?oc=5)
 
 ---
 

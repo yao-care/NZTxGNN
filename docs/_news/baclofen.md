@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Baclofen. 2 predicted indications."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # Baclofen News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Baclofen?">
-<strong>Baclofen</strong> currently has <strong>20 news articles</strong>, with 2 predicted indications.
+<strong>Baclofen</strong> currently has <strong>21 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Baclofen with the latest hea
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [Only ADHD Symptoms Consistently Predict Mind Wandering in Non-Clinical Sample](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVZDY01NNUx4U1l5TTF0TUNLcnVPS0hzN29lbzRJM0dpODJnMHZGVGVBNjNfZURkV185Y3E5UkduYlprekh4UUQ3a1dtb0VobF9qenNhdnU5MEY0VU1seWpJNVJLcXV4VEF3T1dLeTlWSjV0ZFJOWnBpX0hMY3FrcnpTSERPcm1vZldCaFpKU0dpOEdkU1R3Ty1sNkZsQkJTYmR6bQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVZDY01NNUx4U1l5TTF0TUNLcnVPS0hzN29lbzRJM0dpODJnMHZGVGVBNjNfZURkV185Y3E5UkduYlprekh4UUQ3a1dtb0VobF9qenNhdnU5MEY0VU1seWpJNVJLcXV4VEF3T1dLeTlWSjV0ZFJOWnBpX0hMY3FrcnpTSERPcm1vZldCaFpKU0dpOEdkU1R3Ty1sNkZsQkJTYmR6bQ?oc=5)
+
+---
 
 ### [The Most Definitive and Unnecessarily Extensive Exposé of Robert Pattinson’s Nicotine Addiction - Thought Catalog](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcjloT3cya2J0TlRnVjRrSXo1aHo0bDZ2cHE5ZXJMRGRYbEpnckpKWVVjZE95TG5fa3ZIYkdBRHR3RW9HMUpvRlhzbEpTT2gyTERkYllrZEFsTmw5cUhORGJEdnBHYTlYMTQ5dHEwQ2V1WUZJazMyVVhSWnlkcHVERDR5M3pveUlyN21leTFMVGJhQndkQ3lyWTRTcjJTSUU5aG1jOGxPV0Q0SHFjR1ZNaWltOWtlbHQzd3QzSEg0WTVycHVZWTFLR2h0SFpSUzU0UzBNUlc2dHY5MWw2?oc=5)
 

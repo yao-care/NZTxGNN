@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Calcitriol. 5 predicted indications."
 permalink: /news/calcitriol/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # Calcitriol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Calcitriol?">
-<strong>Calcitriol</strong> currently has <strong>1 news articles</strong>, with 5 predicted indications.
+<strong>Calcitriol</strong> currently has <strong>2 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Calcitriol with the latest h
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (5)</strong>:<ul>
 <li>obsolete vitamin D deficiency</li>
-<li>renal tubular acidosis</li>
+<li class="indication-matched">renal tubular acidosis<span class="indication-tag">📰 renal tubular acidosis</span></li>
 <li>acromesomelic dysplasia, Campailla Martinelli type</li>
 <li>craniofacial conodysplasia</li>
 <li>hereditary hypophosphatemic rickets</li>
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Calcitriol with the latest h
 <p><a href="{{ '/drugs/calcitriol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Distal Renal Tubular Acidosis Drugs Market to Grow at 5.8% CAGR](https://news.google.com/rss/articles/CBMinwFBVV95cUxOVl9QVUdvTV9tZW5IXzh4M2FqdXFTS0REU2JwVUQyVDg0M1dZTm0tWXI1T1JHRmxpaS1sZ3RZVHhCWVUzY05Gc002UjZjSEhPZmpDRHhqczdmZVdrdDNYNFN6WjRKbk5DQXVabE1oem1RSWI2ZGRCa29iZXlvYndjYmh6b085ZWhvdGgxU1hZSHVCeVBwMXVoMHB0Ykl2SDQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">renal tubular acidosis</span>
+
+<span class="news-basis">Link: “renal tubular acidosis” → predicted indication “renal tubular acidosis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxOVl9QVUdvTV9tZW5IXzh4M2FqdXFTS0REU2JwVUQyVDg0M1dZTm0tWXI1T1JHRmxpaS1sZ3RZVHhCWVUzY05Gc002UjZjSEhPZmpDRHhqczdmZVdrdDNYNFN6WjRKbk5DQXVabE1oem1RSWI2ZGRCa29iZXlvYndjYmh6b085ZWhvdGgxU1hZSHVCeVBwMXVoMHB0Ykl2SDQ?oc=5)
+
+---
 
 ### [Retrospective study links severe vitamin D deficiency to geriatric inpatient mortality](https://news.google.com/rss/articles/CBMisAFBVV95cUxNekhiU1R1Ymg2d0IxbkNOYUY2XzBQWHlxa3dkdEhEMnJWYnhmOU9zWjJtWHN4QTdCdmNtd3NpWHhWdkZmMUVYaEZyQ0Qxd1NYNnZvYk4xcHVhajV2RmNGNTVWUXo1c3AzVl9HZnRtQ3hqN2xuT1NmcVhkM3RqWGkweGdvem9uSzE3Yi03MUVnNlFabERTRHZiRjBIcEhWdkdCcnJ2WDNCZDJPNlQtS1E4ZQ?oc=5)
 
