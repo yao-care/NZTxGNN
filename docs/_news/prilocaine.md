@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prilocaine. 10 predicted indications."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Prilocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Prilocaine?">
-<strong>Prilocaine</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
+<strong>Prilocaine</strong> currently has <strong>38 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (38)
+
+### [Institutional Innovations: Atopic Dermatitis Care Team Innovations in 2026](https://news.google.com/rss/articles/CBMioAFBVV95cUxOM0NyUTJ3dzRScGRLUEQzS3p1NkkwOTdBMzVuT0FOYVNITnZsa1pLVU9jZWR3Qmh1WUVlTUhoVVhFWnlkaTJpa3VfMUREOXVwRlFRcFlpMnpwM2tWQWlBSzVrTW5uaVRlOHcyQlRaaWJ6X3JJVmpGWlF0NjNsSzhJMzhIZndvZUhuYWV2VnBISllHTnB6RXZlSmdWd2pfQnli?oc=5)
+
+2026-12-08 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [AJMC](https://news.google.com/rss/articles/CBMioAFBVV95cUxOM0NyUTJ3dzRScGRLUEQzS3p1NkkwOTdBMzVuT0FOYVNITnZsa1pLVU9jZWR3Qmh1WUVlTUhoVVhFWnlkaTJpa3VfMUREOXVwRlFRcFlpMnpwM2tWQWlBSzVrTW5uaVRlOHcyQlRaaWJ6X3JJVmpGWlF0NjNsSzhJMzhIZndvZUhuYWV2VnBISllHTnB6RXZlSmdWd2pfQnli?oc=5)
+
+---
 
 ### [Treating allergic asthma with Tulane University School of Medicine - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNcGdHOUVKb2R3SEt3bEpNcTFZeVdiRFpUYV9xRmw1MzlaRFJLbTM1R0NrWi1WMmM5QTBPYkRSUU53LUJaMGVBM2R1UmlWaGs2UlRCeDB1eDZHQWJFZ19VTzRScV9qM2hkWXlKVU4tRjlyREk5UFFFMlU0X1duMHFJYUY3ZEhfaE1FaXh1d0FzYkJTQkRGVjlIUjZNay1UbS1LYXdWSm5tOVItdjBrQ19Cb25KUFhJTllxRXRlbg?oc=5)
 

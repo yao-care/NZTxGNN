@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oxaliplatin. 4 predicted indications."
 permalink: /news/oxaliplatin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Oxaliplatin News
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Oxaliplatin with the latest 
 <ul>
 <li><strong>Evidence level</strong>: L2</li>
 <li><strong>Predicted indications (4)</strong>:<ul>
-<li>malignant pleural mesothelioma</li>
+<li class="indication-matched">malignant pleural mesothelioma<span class="indication-tag">📰 malignant pleural mesothelioma</span></li>
 <li>malignant epithelioid mesothelioma</li>
 <li>sarcomatoid mesothelioma</li>
 <li>malignant visceral pleura tumor</li>
@@ -37,6 +37,26 @@ This page combines the AI-predicted indications for Oxaliplatin with the latest 
 </div>
 
 ## Related News (50)
+
+### [Healing Beyond Medicine: How Music and Art are Helping Her Navigate Cancer - Baptist Health](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaFVFNnZ1cjhPS3Rrbm9WZHdqWHRiS05YN2N2RXBHOElLMUVycXpTaE02MWNQX01SYjNyaWFPV2NmMzVBVVBmWTVyZktwMWVGeTloYy1tY2dZcEI0YmFlWWhSSlVxdDM4RWFrV0dCN0VOUUJyS1dDVjdVaDVHUjE0WkdYN1hXZTFYZW9ob3Z4THprX3duaUtDRy1JUHBGM1lyVlIzajhBMTBmcG5XcXEyLU9ZVkZMNFplWTZ3?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
+
+Source: [Baptist Health](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaFVFNnZ1cjhPS3Rrbm9WZHdqWHRiS05YN2N2RXBHOElLMUVycXpTaE02MWNQX01SYjNyaWFPV2NmMzVBVVBmWTVyZktwMWVGeTloYy1tY2dZcEI0YmFlWWhSSlVxdDM4RWFrV0dCN0VOUUJyS1dDVjdVaDVHUjE0WkdYN1hXZTFYZW9ob3Z4THprX3duaUtDRy1JUHBGM1lyVlIzajhBMTBmcG5XcXEyLU9ZVkZMNFplWTZ3?oc=5)
+
+---
+
+### [A clearer picture of cancer: ASU leads $1.8M statewide data initiative - ASU News](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZG9JMWdkWlc3cTVqSlhIaXdURjRBb2JxUkpiWE0tNEpGQ3lRZXdCV0RSQjdrb0ZjMThkYmd1Z08ycS1BMTNUZTJfd2xpVERXdDFBZDQ0T0NkS01SdnROZUotYXlELTQ5SWF5RDZ5NW44ZV9yOUdKa1ZoNjFxWDl5bEZraXJ2YkNvdHFDZWpiT0JBRUcxYXFDT24yY0J0cFI0eVU1Z3dNVDlxNmg2eXlaUEFn?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
+
+Source: [ASU News](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZG9JMWdkWlc3cTVqSlhIaXdURjRBb2JxUkpiWE0tNEpGQ3lRZXdCV0RSQjdrb0ZjMThkYmd1Z08ycS1BMTNUZTJfd2xpVERXdDFBZDQ0T0NkS01SdnROZUotYXlELTQ5SWF5RDZ5NW44ZV9yOUdKa1ZoNjFxWDl5bEZraXJ2YkNvdHFDZWpiT0JBRUcxYXFDT24yY0J0cFI0eVU1Z3dNVDlxNmg2eXlaUEFn?oc=5)
+
+---
 
 ### [More than half of high-risk breast cancer patients avoided chemotherapy in the RIBOLARIS trial—but survival results are still pending - Medical Daily](https://news.google.com/rss/articles/CBMipgFBVV95cUxNV3NvRUtOSEJsbDk5RDl6aS1jVnB5YlJsUnk0ZWlySU9HUUVHVldmVWVjOEFQTHRQdERhNGRtRUVYWmwwY0ptQWJFZUJZWFZZeno2ZWhuNXlFQm5RdlJPQjRTd20xcTdPcGNXYW1veGVaeTA5eFNmSkNBUUtRay14QkN4c25uZk9zOVFKbDQwS3pHb0pZakhBdXhFWkRtQURmbWhnQWpB?oc=5)
 
@@ -268,6 +288,16 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQURrRkxEdnFha
 
 ---
 
+### [Duration of First-Line Chemotherapy as a Critical Independent Prognostic Factor in Malignant Pleural Mesothelioma: Insights from a Resource-Challenged Setting](https://news.google.com/rss/articles/CBMitAJBVV95cUxPRzlScmNUNXFnUW1HbVBkd1N0OXZHaDdaQnVpdnl4d3JERHhXb0lMRmVuY1AtSVpWNE5MLWlLbmlESWI2MVVydDZ1WXNLcDVuVVY4clYwTUJCRlB0blNyakxTQ3ZSQmFNWGt6RTFkUXBzcl9XV0QtT1duajB0ZjNuZUFNSjR2REpSZ2RSc2JQSDBJVlFxT1h1bzcxVTF4NU1ERWVvOWdOQXBXZFk3czhpOHlVNmtfdkpIZ2FXTWJidlFVOWRHVXZuOGoyWkxycG5wdUlBeDVrM0VZMTZUNkVWZXFpRjdyLUk0S2QtUU9IR2hfMWs5Uk00cE9nbU1kNVhYQ1pjQ2NqRDVDX21Xbk9lUzE3VktoTHNsWXFHVnYtbHdmb2FyNFkxNUVRNFNGUWZvUkdtRw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">malignant pleural mesothelioma</span>
+
+<span class="news-basis">Link: “malignant pleural mesothelioma” → predicted indication “malignant pleural mesothelioma” (L2)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMitAJBVV95cUxPRzlScmNUNXFnUW1HbVBkd1N0OXZHaDdaQnVpdnl4d3JERHhXb0lMRmVuY1AtSVpWNE5MLWlLbmlESWI2MVVydDZ1WXNLcDVuVVY4clYwTUJCRlB0blNyakxTQ3ZSQmFNWGt6RTFkUXBzcl9XV0QtT1duajB0ZjNuZUFNSjR2REpSZ2RSc2JQSDBJVlFxT1h1bzcxVTF4NU1ERWVvOWdOQXBXZFk3czhpOHlVNmtfdkpIZ2FXTWJidlFVOWRHVXZuOGoyWkxycG5wdUlBeDVrM0VZMTZUNkVWZXFpRjdyLUk0S2QtUU9IR2hfMWs5Uk00cE9nbU1kNVhYQ1pjQ2NqRDVDX21Xbk9lUzE3VktoTHNsWXFHVnYtbHdmb2FyNFkxNUVRNFNGUWZvUkdtRw?oc=5)
+
+---
+
 ### [Bayer Lifts Regorafenib Barrier for Cancer Patient](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSU92ZWtpUmdkXzNvQzNRQVhwOVFjcTJSN0IxYXZmX1FzM2JDRkpfV1paVnRtbW41SExNcGo1SVY0cVVhaHRsWEJrbi03RlE3NzVmQnExWk9yS1BITVFhdVV2cHZSZHJ3VGQ5T2t2Z3R2QmpsWF9JT2VFZlhqM2dSOVdHYWVMbUJQ?oc=5)
 
 2026-12-08 <span class="news-indication-tag">cancer</span>
@@ -317,6 +347,16 @@ Source: [Facebook](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeVhxOTJG
 <span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
 
 Source: [Nasdaq](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3diZTNwUmwxdG1ZZjZyV0N3OGNvSkZVQ2NmT2Vsd0dLbFh0WDBMSE1mZjRsUlE0MVlUUnRQMDFrbUVQYjkxX1BLb3MwZFpPT1E4cXZZM1M1eXRzTnk2VmhUb2d4VXdfTVhtY1ZibjBKcnI2dGh4NFl4WWozX1RoZ200dmhpWGxPOHNDc0J6TWhPSFJzclpuM2FlbE5NT3JCanFERzdRTEpuR282Y1JHQXp1aThRbkpqckMw?oc=5)
+
+---
+
+### [A scan suggested a heart tumor—but surgeons found dangerous clots crossing a hole in the heart - Medical Daily](https://news.google.com/rss/articles/CBMiigFBVV95cUxNR28zUHFENjZvZzMtcV9TMFdNbS03QUZVdTVfUFZYU3VvalNmZ3M3Q0Q3emFyc0d0dFJUTTBCQzhtNkY4d3JscEdfVGRLOWh6d0JadlQ4akxqaHRrazl3X1dPMmxoT19vSEhZM0JmYmRKZjdWNDN0Rml6V3h6cWRJb0tWZEZoOFpoUGc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “malignant pleural mesothelioma” (L2)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMiigFBVV95cUxNR28zUHFENjZvZzMtcV9TMFdNbS03QUZVdTVfUFZYU3VvalNmZ3M3Q0Q3emFyc0d0dFJUTTBCQzhtNkY4d3JscEdfVGRLOWh6d0JadlQ4akxqaHRrazl3X1dPMmxoT19vSEhZM0JmYmRKZjdWNDN0Rml6V3h6cWRJb0tWZEZoOFpoUGc?oc=5)
 
 ---
 
@@ -497,46 +537,6 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE53ck1
 <span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzVWp5RUllMVBaS2JvRGxrTFpoQUtDNS1PR2dkY3JTMnBDMnhORWpUNERYQ3FMRjQ0Qi1XTDZkcjZocHFFaTRqbGJQV0ZQUEp2ckRhOFBJVC03VXc?oc=5)
-
----
-
-### [Christian choir hosting concert in support of children’s cancer research charity - Inverness Courier](https://news.google.com/rss/articles/CBMirgFBVV95cUxOWTV4RGl2d0ZsZjlMTVl3blphOVcwTVFtRDBNRXFQWEM0X0R2Mm4xN0tRWjdEaWM1RUdUNGhnVVQzYU4wcTJZQXNNckpUMWRCcFZzS2MzZnNXMy05Rno2ajlLRHBoVnItb1ZJNENkS19ZbjQ2Y2NxbXpmTkVEeHJXWGJpOXhpQ2dWbzgtQTNKVi1tVzRob3BfOUc2Ni1NTU1lQUMzRzJjUDd3Rlhkc3c?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
-
-Source: [Inverness Courier](https://news.google.com/rss/articles/CBMirgFBVV95cUxOWTV4RGl2d0ZsZjlMTVl3blphOVcwTVFtRDBNRXFQWEM0X0R2Mm4xN0tRWjdEaWM1RUdUNGhnVVQzYU4wcTJZQXNNckpUMWRCcFZzS2MzZnNXMy05Rno2ajlLRHBoVnItb1ZJNENkS19ZbjQ2Y2NxbXpmTkVEeHJXWGJpOXhpQ2dWbzgtQTNKVi1tVzRob3BfOUc2Ni1NTU1lQUMzRzJjUDd3Rlhkc3c?oc=5)
-
----
-
-### [Exact diagnosis, expertise and the right donor give patients a fresh start at Zydus Cancer Hospital, Ahmedabad - ANI News](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQ3NwWXdnandoWm5KVDVNVXQtZ3IySHlMYmIzOXNXR3l5MzdsU1UzWkgxNU0tY1l1Qkd6R1lyalFwMS1SYm5aZkVZZDYwZlR6Ul9tbVNncXRBX1NNaUpvcEMwWTg5T3ZBaHFuSjdRTW91LVAxdWg4QWpxajJtTnMyRnhkZWctR3BkMlRmZFZzb0RMTExuTTk2ZmFWd0lGUDRtQmcwd29sYVFaLWw5MHdUWF82WVpiTDN6bnBWSEk1ZmxBYkgtay1oV2Y1RGxQdTk2eTRfc3FOWEFWcFVOV2RHN3pZLWk3cldUUDY0QzdUZWg?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
-
-Source: [ANI News](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQ3NwWXdnandoWm5KVDVNVXQtZ3IySHlMYmIzOXNXR3l5MzdsU1UzWkgxNU0tY1l1Qkd6R1lyalFwMS1SYm5aZkVZZDYwZlR6Ul9tbVNncXRBX1NNaUpvcEMwWTg5T3ZBaHFuSjdRTW91LVAxdWg4QWpxajJtTnMyRnhkZWctR3BkMlRmZFZzb0RMTExuTTk2ZmFWd0lGUDRtQmcwd29sYVFaLWw5MHdUWF82WVpiTDN6bnBWSEk1ZmxBYkgtay1oV2Y1RGxQdTk2eTRfc3FOWEFWcFVOV2RHN3pZLWk3cldUUDY0QzdUZWg?oc=5)
-
----
-
-### [Grimsby mum's shock cancer diagnosis just before Christmas - Grimsby Live](https://news.google.com/rss/articles/CBMinwFBVV95cUxOU1JlS0ZsUlc3UHpMWXQ5dHM4RVQyQlpUTGVobklsMUl5dE9fbFc0Tk83TjE5SU5fT0NWZnRIaEFBajhSLThqczlyNGdrZWNoOXEyVEtqSEc0ME5MTXZaWHZTcjk0NDZkMzNrVkxwZFZiZklpVlFTSlJzeU5oVVdLUmtCZlhnNGlCMEVUaEwwejZQM1N5LWJLdUEzVzVvTGvSAZ8BQVVfeXFMTlNSZUtGbFJXN1B6TFl0OXRzOEVUMkJaVExlaG5JbDFJeXRPX2xXNE5PN04xOUlOX09DVmZ0SGhBQWo4Ui04anM5cjRna2VjaDlxMlRLakhHNDBOTE12Wlh2U3I5NDQ2ZDMza1ZMcGRWYmZJaVZRU0pSc3lOaFVXS1JrQmZYZzRpQjBFVGhMMHo2UDNTeS1iS3VBM1c1b0xr?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
-
-Source: [Grimsby Live](https://news.google.com/rss/articles/CBMinwFBVV95cUxOU1JlS0ZsUlc3UHpMWXQ5dHM4RVQyQlpUTGVobklsMUl5dE9fbFc0Tk83TjE5SU5fT0NWZnRIaEFBajhSLThqczlyNGdrZWNoOXEyVEtqSEc0ME5MTXZaWHZTcjk0NDZkMzNrVkxwZFZiZklpVlFTSlJzeU5oVVdLUmtCZlhnNGlCMEVUaEwwejZQM1N5LWJLdUEzVzVvTGvSAZ8BQVVfeXFMTlNSZUtGbFJXN1B6TFl0OXRzOEVUMkJaVExlaG5JbDFJeXRPX2xXNE5PN04xOUlOX09DVmZ0SGhBQWo4Ui04anM5cjRna2VjaDlxMlRLakhHNDBOTE12Wlh2U3I5NDQ2ZDMza1ZMcGRWYmZJaVZRU0pSc3lOaFVXS1JrQmZYZzRpQjBFVGhMMHo2UDNTeS1iS3VBM1c1b0xr?oc=5)
-
----
-
-### [An American veteran with cancer claims that Canada offered her euthanasia before she saw an oncologist](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb0h6Nmc2cERnb2IzMzczU3l5bWJLWk1ZOUR2YW8zRHBqUmtfemhkNVUzRkN5OHpHejJDR2FtR2d5Y3FQYkN3cXBDSXRTU25fLW9uUHpUZ0lGYUpIZlNBc3JpY3pvWEdTUDVGSk5Ka3hVbjR3Z29aa29qNjF3dFg5RXVLbEFtMkFYVFlyRVZCQ3ZIQ2pEVzE4OG03N1YtZFFWWEtHWVFGaEFlcHJucUJYbHE4Y240bDdPYjgyX0ktUlpCbE9KVGp5RQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
-
-Source: [Infovaticana.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb0h6Nmc2cERnb2IzMzczU3l5bWJLWk1ZOUR2YW8zRHBqUmtfemhkNVUzRkN5OHpHejJDR2FtR2d5Y3FQYkN3cXBDSXRTU25fLW9uUHpUZ0lGYUpIZlNBc3JpY3pvWEdTUDVGSk5Ka3hVbjR3Z29aa29qNjF3dFg5RXVLbEFtMkFYVFlyRVZCQ3ZIQ2pEVzE4OG03N1YtZFFWWEtHWVFGaEFlcHJucUJYbHE4Y240bDdPYjgyX0ktUlpCbE9KVGp5RQ?oc=5)
 
 ---
 

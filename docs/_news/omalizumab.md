@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Omalizumab. 9 predicted indications."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Omalizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Omalizumab?">
-<strong>Omalizumab</strong> currently has <strong>19 news articles</strong>, with 9 predicted indications.
+<strong>Omalizumab</strong> currently has <strong>20 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Omalizumab with the latest h
 <p><a href="{{ '/drugs/omalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (20)
+
+### [Institutional Innovations: Atopic Dermatitis Care Team Innovations in 2026](https://news.google.com/rss/articles/CBMioAFBVV95cUxOM0NyUTJ3dzRScGRLUEQzS3p1NkkwOTdBMzVuT0FOYVNITnZsa1pLVU9jZWR3Qmh1WUVlTUhoVVhFWnlkaTJpa3VfMUREOXVwRlFRcFlpMnpwM2tWQWlBSzVrTW5uaVRlOHcyQlRaaWJ6X3JJVmpGWlF0NjNsSzhJMzhIZndvZUhuYWV2VnBISllHTnB6RXZlSmdWd2pfQnli?oc=5)
+
+2026-12-08 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5); “dermatitis” → predicted indication “dermatitis” (L5)</span>
+
+Source: [AJMC](https://news.google.com/rss/articles/CBMioAFBVV95cUxOM0NyUTJ3dzRScGRLUEQzS3p1NkkwOTdBMzVuT0FOYVNITnZsa1pLVU9jZWR3Qmh1WUVlTUhoVVhFWnlkaTJpa3VfMUREOXVwRlFRcFlpMnpwM2tWQWlBSzVrTW5uaVRlOHcyQlRaaWJ6X3JJVmpGWlF0NjNsSzhJMzhIZndvZUhuYWV2VnBISllHTnB6RXZlSmdWd2pfQnli?oc=5)
+
+---
 
 ### [European Commission Approves Amneal’s Adcomfo®, An Omalizumab Biosimilar To XOLAIR - Legal 500](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRTJtUmZCdlMtVU9zNGZtbHRPSHRoN0Vyc0JJeTdfOFQ4TER2V0dvbDZFbWNLX29kSC1maDNXd00zXy1JaFpVdzNPRmhvNHdOZGJBOGhKSWxiaHVYUUlFSk5mWWYtVEdqUl82aWVRWnJINkxnSDFuME9nbXVraWczLUhqSC1ZeWpCby1mLVlUX0RqaXpjNk41U281RkRhc3VncXI3eHBLQ2NxN2J6M0RaZmR1NlhLdWlNWjRvNGw0N29aUGU1OVNhcjEwY0pYQnlPb1pROGNXZmxwVkdmNkx0SXV0VkRCbTJVdGt0U2xSNDV2SzQ2R2FVZ1ZJazE?oc=5)
 

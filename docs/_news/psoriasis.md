@@ -3,9 +3,9 @@ layout: default
 title: "psoriasis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about psoriasis. 8 articles, 1 related drugs."
+description: "Health news about psoriasis. 19 articles, 1 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 ---
 
 # psoriasis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about psoriasis?">
-<strong>psoriasis</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
+<strong>psoriasis</strong> currently has <strong>19 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,95 @@ This page brings together the latest health news about “psoriasis” and lists
 </ul>
 </div>
 
-## Related News (8)
+## Related News (19)
+
+### [The Psoriasis Treatment Puzzle: Balancing Efficacy and Reality - Dermatology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxONFZNa0VvemNSdTdBcW10ajBxX1hDRDNDaTFsLUs4MjFGZjhqZ2I0b3NfSENHeUlDdUNva3RYY21jbkhfYVc2aVVJMHZ6MkVXc3JuQmtJS1NfS2JBZHVMTW9pN05ZZHBHc1FMNzItQy1LZXhQT3ZySVE0LWF0ZHhSNDJLSzdnelZVMkpYZXJqQVFseFcwOVBsRng2VU1pZ29v?oc=5)
+
+2026-12-08
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxONFZNa0VvemNSdTdBcW10ajBxX1hDRDNDaTFsLUs4MjFGZjhqZ2I0b3NfSENHeUlDdUNva3RYY21jbkhfYVc2aVVJMHZ6MkVXc3JuQmtJS1NfS2JBZHVMTW9pN05ZZHBHc1FMNzItQy1LZXhQT3ZySVE0LWF0ZHhSNDJLSzdnelZVMkpYZXJqQVFseFcwOVBsRng2VU1pZ29v?oc=5)
+
+---
+
+### [New AI model can identify skin psoriasis with 93.1% accuracy - The Brighter Side of News](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNnBtREFhTWhnelFKUktLTEMwdEo2YWNHbm8zWGltYTI3TXFLZ295c1JTNXBYbWtfUmdJV21ybU82b3NIWk1pVF80b0RYVjdnYnZhelpYaGNIcnpaYWc1QUJsaUhiMEVseTJlMFhvbHppN29jZVFUT3I1Y1ZFR2RtRE9ZT0xvbDBycDRRWXdLR2hKMzl0TXBBX2NMYi1nVTg?oc=5)
+
+2026-12-08
+
+Source: [The Brighter Side of News](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNnBtREFhTWhnelFKUktLTEMwdEo2YWNHbm8zWGltYTI3TXFLZ295c1JTNXBYbWtfUmdJV21ybU82b3NIWk1pVF80b0RYVjdnYnZhelpYaGNIcnpaYWc1QUJsaUhiMEVseTJlMFhvbHppN29jZVFUT3I1Y1ZFR2RtRE9ZT0xvbDBycDRRWXdLR2hKMzl0TXBBX2NMYi1nVTg?oc=5)
+
+---
+
+### [Psoriasis: Can AI like ChatGPT support clinical decision-making? - Medical News Today](https://news.google.com/rss/articles/CBMipwFBVV95cUxNeThXY2M1anBDNlF4aGRtUmxkLWFaUU5JVTNydEJWSl9ZaGF2SW5LV2VUbEVTVzdaNHkxS1BQSDl1aUxyVlFTSVlKdG9yTzVIRjd3amp3SXEtN2RDZ29raGtyMzdKREZobmdILXpvNDc0RDZOckxxMzhZYnYxak9FNFBRemZNMy15el84dVJjaHNoV08yOE56YTM5bHVqSklISm1TN1V0RQ?oc=5)
+
+2026-12-08
+
+Source: [Medical News Today](https://news.google.com/rss/articles/CBMipwFBVV95cUxNeThXY2M1anBDNlF4aGRtUmxkLWFaUU5JVTNydEJWSl9ZaGF2SW5LV2VUbEVTVzdaNHkxS1BQSDl1aUxyVlFTSVlKdG9yTzVIRjd3amp3SXEtN2RDZ29raGtyMzdKREZobmdILXpvNDc0RDZOckxxMzhZYnYxak9FNFBRemZNMy15el84dVJjaHNoV08yOE56YTM5bHVqSklISm1TN1V0RQ?oc=5)
+
+---
+
+### [Baseline Neutrophil-to-Lymphocyte Ratio and Subsequent Development of Psoriatic Arthritis in Patients With Psoriasis: A Retrospective Cohort Study](https://news.google.com/rss/articles/CBMikgJBVV95cUxOT0c3d2tYSzhLSmZUQllxaDZhSDdFemQ5emoxS1NmSGttNHNDN3d6bGtXVF93M3o1THNzcV9xSE1OTTJxVGItT0c0MzZ2STU2SDRWaWJpMW1zX0tnSy1hWHNPVkpzTXo1WHQyWEpHSjJlRTd1MHYxY18tVVZKNy1YZk83eTFFcnVKQWRNdENndHd6UjFFbWZUcXZ2UDdha2VackwyLTV4Q29GZUhCbFJ1VTg5M1Z4NUxPLTJxYUt1VTgzWlJhOEZYOTdNUGVvb2xtMjNYZXBnRlFkbGt0T0VFZ1BPNWVEZ0hURkRUVERHM2tEdnRPbHh5WVpCQ1dldWVZNTFOM0NUdUFPM0h6SVNuejRn?oc=5)
+
+2026-12-08
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMikgJBVV95cUxOT0c3d2tYSzhLSmZUQllxaDZhSDdFemQ5emoxS1NmSGttNHNDN3d6bGtXVF93M3o1THNzcV9xSE1OTTJxVGItT0c0MzZ2STU2SDRWaWJpMW1zX0tnSy1hWHNPVkpzTXo1WHQyWEpHSjJlRTd1MHYxY18tVVZKNy1YZk83eTFFcnVKQWRNdENndHd6UjFFbWZUcXZ2UDdha2VackwyLTV4Q29GZUhCbFJ1VTg5M1Z4NUxPLTJxYUt1VTgzWlJhOEZYOTdNUGVvb2xtMjNYZXBnRlFkbGt0T0VFZ1BPNWVEZ0hURkRUVERHM2tEdnRPbHh5WVpCQ1dldWVZNTFOM0NUdUFPM0h6SVNuejRn?oc=5)
+
+---
+
+### [New Treatment for Psoriasis Being Studied](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOXpQOWU3b3hlWENHeHhGQ01jel9Hc01HeUJZVmdVWjUwVm16VG9SQy1NT2RMbDhFOVk2eTVjaVFWYlhpWjZEY0tKSWQ0UzA3SDdFb18zM3h6S0dqeUFQeTJNTUJZYVpZTUxTQU5vR2N4T3VsdDVRajIzRE5DYzlxbk530gGHAUFVX3lxTE1zMEpadG9nNXJNQzRDUTh0SV9TUmhuT2ROWGdPLWw5NzhCX2tXaU5RMldlQnBiY2FVQmRvRnJvUnRQM2I1eGV0TVVYYkR0QmhpZ0hEam9ISmo5MnpCcWVjSDNtcWIyVVBGemNYeFRwR214N3hZOVB4ZjRUWmNoV0RBWXFHV1NNRQ?oc=5)
+
+2026-12-08
+
+Source: [Labroots](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOXpQOWU3b3hlWENHeHhGQ01jel9Hc01HeUJZVmdVWjUwVm16VG9SQy1NT2RMbDhFOVk2eTVjaVFWYlhpWjZEY0tKSWQ0UzA3SDdFb18zM3h6S0dqeUFQeTJNTUJZYVpZTUxTQU5vR2N4T3VsdDVRajIzRE5DYzlxbk530gGHAUFVX3lxTE1zMEpadG9nNXJNQzRDUTh0SV9TUmhuT2ROWGdPLWw5NzhCX2tXaU5RMldlQnBiY2FVQmRvRnJvUnRQM2I1eGV0TVVYYkR0QmhpZ0hEam9ISmo5MnpCcWVjSDNtcWIyVVBGemNYeFRwR214N3hZOVB4ZjRUWmNoV0RBWXFHV1NNRQ?oc=5)
+
+---
+
+### [Ustekinumab Ranks Highest for Short-Term Pediatric Plaque Psoriasis Treatment](https://news.google.com/rss/articles/CBMipAFBVV95cUxQSm15NS1MV3dWUi1ZSFhPc2NNcWZQcWxvVDJuX2MtZUZ6cTFaM19jTVNSZ2w2Mmw5ck5jSlJvbUtWQ0o0TnhvdWhuMlVSQ1NHNFRzaEdnRVQ5Z2FmSUhjLXA1VWJaQVctOUdVZHEwYmdObGdSeUtLZ2QzNDRvMkZDdWZEVVcxMzRNZ3lWa0x6cXZkenNxLVFydVdLX3BqNGxYMWl0Zw?oc=5)
+
+2026-12-08
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQSm15NS1MV3dWUi1ZSFhPc2NNcWZQcWxvVDJuX2MtZUZ6cTFaM19jTVNSZ2w2Mmw5ck5jSlJvbUtWQ0o0TnhvdWhuMlVSQ1NHNFRzaEdnRVQ5Z2FmSUhjLXA1VWJaQVctOUdVZHEwYmdObGdSeUtLZ2QzNDRvMkZDdWZEVVcxMzRNZ3lWa0x6cXZkenNxLVFydVdLX3BqNGxYMWl0Zw?oc=5)
+
+---
+
+### [Can Health Canada's Expanded Approval of ZORYVE Cream Reach Younger Children With Psoriasis for Arcutis (Nasdaq:ARQT)?](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNT2FKbksxNl92Z1kzVXdQMC1tRmxDeHg2NEFWNjNVd1B1X0xVUTNwQjZxajNuUldCRks3NHR2enl4WDcxSEllSEpQVGFOVVBkc0VDVXdVdkRSMVhnVFd4LXBPNzFtTGhWczQ2TG1GWTJqLURZbXlKWUx4S3FCbU5GS2g5aHJPTDF4R1VwVWZyVEc3YkJlTGoyWGJvelNwZ2FWd1ZjVUpTSEFxRVMyV3cyc0RvRlhNazB3R19kM0FVVW93X2hrNnhmUnJPSXpzNXRGY1JPM0Y4ZE9UYk5HMjdGRTVBTVRWRms?oc=5)
+
+2026-12-08
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNT2FKbksxNl92Z1kzVXdQMC1tRmxDeHg2NEFWNjNVd1B1X0xVUTNwQjZxajNuUldCRks3NHR2enl4WDcxSEllSEpQVGFOVVBkc0VDVXdVdkRSMVhnVFd4LXBPNzFtTGhWczQ2TG1GWTJqLURZbXlKWUx4S3FCbU5GS2g5aHJPTDF4R1VwVWZyVEc3YkJlTGoyWGJvelNwZ2FWd1ZjVUpTSEFxRVMyV3cyc0RvRlhNazB3R19kM0FVVW93X2hrNnhmUnJPSXpzNXRGY1JPM0Y4ZE9UYk5HMjdGRTVBTVRWRms?oc=5)
+
+---
+
+### [Psoriasis Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2034 - DelveInsight](https://news.google.com/rss/articles/CBMikwFBVV95cUxPMjlQWV9BMHVSNGZhckg2TUoxMjEyLTU3UG8tSXB3X21JaVJOUGdyRVpKazg3Vlh3OG1YdUxRcnVkR0xZMkRHcG5vVXBxVF95ZzlqMU80bGI5MlhsaG1zYktZX0E3WDIxLVRmSHR1N01ubnktY2s4VEVzN3dGU1hQZmpwd29CUjMwWVBYQTVSMzNGbUU?oc=5)
+
+2026-12-08
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxPMjlQWV9BMHVSNGZhckg2TUoxMjEyLTU3UG8tSXB3X21JaVJOUGdyRVpKazg3Vlh3OG1YdUxRcnVkR0xZMkRHcG5vVXBxVF95ZzlqMU80bGI5MlhsaG1zYktZX0E3WDIxLVRmSHR1N01ubnktY2s4VEVzN3dGU1hQZmpwd29CUjMwWVBYQTVSMzNGbUU?oc=5)
+
+---
+
+### [Health Canada approves psoriasis cream for kids as young as 2 years old - Global News](https://news.google.com/rss/articles/CBMifkFVX3lxTE1NRDV0cWhxdElOZzllUXE1ZXk5TVg5VFlidjduS1RkbGwyb0NzSEhLd3JrUUg3dFhyYjFhTThyVWhkVXpJRnA0aEswdDBGSzlrcXZtMlV4cWJaekdXQ181NTFnWXE4TnZLLTlpc2lxdDEtemg4YW1nTWhYbHNKZw?oc=5)
+
+2026-12-07
+
+Source: [Global News](https://news.google.com/rss/articles/CBMifkFVX3lxTE1NRDV0cWhxdElOZzllUXE1ZXk5TVg5VFlidjduS1RkbGwyb0NzSEhLd3JrUUg3dFhyYjFhTThyVWhkVXpJRnA0aEswdDBGSzlrcXZtMlV4cWJaekdXQ181NTFnWXE4TnZLLTlpc2lxdDEtemg4YW1nTWhYbHNKZw?oc=5)
+
+---
+
+### [Takeda stock: FDA starts review of psoriasis drug](https://news.google.com/rss/articles/CBMisAFBVV95cUxNMVZldXktQkJWWkg1RThRRU5XdlVGTXViQ2g2aXduWF9yR1FoWHREOWJkVlNMLWxaY3NCM0J4R3ZUWkJnTVNsa1B2c3pwTk4yQ3VSWmlYd1M0LXlzcERRQ0tjbnlqdFFqRnIxRDZKR0UwY3JlWkZzTGsyZFUtYUZiVHNfMy1SdjY2eEJtalREZ213OVVoR3I4VVF4ejE2ZFNqcEpvT0JWQjdJQndCTEtSOQ?oc=5)
+
+2026-12-07
+
+Source: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMisAFBVV95cUxNMVZldXktQkJWWkg1RThRRU5XdlVGTXViQ2g2aXduWF9yR1FoWHREOWJkVlNMLWxaY3NCM0J4R3ZUWkJnTVNsa1B2c3pwTk4yQ3VSWmlYd1M0LXlzcERRQ0tjbnlqdFFqRnIxRDZKR0UwY3JlWkZzTGsyZFUtYUZiVHNfMy1SdjY2eEJtalREZ213OVVoR3I4VVF4ejE2ZFNqcEpvT0JWQjdJQndCTEtSOQ?oc=5)
+
+---
+
+### [Health Canada Approves PrZORYVE® Cream 0.3% for Children Down to 2 Years of Age Living with Plaque Psoriasis - PR Newswire Canada](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPV05Ua19sQnl5cTNoZkJFYTJuSVVOLXBqSjZQUHpmMWpkTWJ1ZHJTWmhQbzFOUS1aczVSclYxUmprcDNDSk11azJwM29GOU1fSGNsLUxIRzZ0blc3RWVOOXZIRFVMNm9aNnk1RlAzZnFCQWtPeUxmSWxEOUtITXZjRWYxb2tfRENFbElkUVViZlotZXQ5RzA5aGNoM0RVMEhQYUg2cDE5bVM0M1ozdlJ5NW5wQm02bzdyOHl6Y0tPZ1I1MExpRk9UakxxRkduNkp2dFY0RnNkYjI0ZzYtcHJ0a1dYclVwS3dhdkJYUUtCQXkzTzQ?oc=5)
+
+2026-12-07
+
+Source: [PR Newswire Canada](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPV05Ua19sQnl5cTNoZkJFYTJuSVVOLXBqSjZQUHpmMWpkTWJ1ZHJTWmhQbzFOUS1aczVSclYxUmprcDNDSk11azJwM29GOU1fSGNsLUxIRzZ0blc3RWVOOXZIRFVMNm9aNnk1RlAzZnFCQWtPeUxmSWxEOUtITXZjRWYxb2tfRENFbElkUVViZlotZXQ5RzA5aGNoM0RVMEhQYUg2cDE5bVM0M1ozdlJ5NW5wQm02bzdyOHl6Y0tPZ1I1MExpRk9UakxxRkduNkp2dFY0RnNkYjI0ZzYtcHJ0a1dYclVwS3dhdkJYUUtCQXkzTzQ?oc=5)
+
+---
 
 ### [Why Is Alumis (NASDAQ:ALMS) Penny Stock Down 7% as the Envudeucitinib Psoriasis NDA Filing Nears?](https://news.google.com/rss/articles/CBMixgFBVV95cUxQUGRfTWVma3J0eENIOThRX2luSnFZcF81YWkwTWVBSUEyNG9pZGRPOUtKTGtGd1E3bnhaNFVBd2hYSkxXc0MzaWxPSjBVclBwMktzeXBxMU9GRkU5cjFZTExDVjMtM01TTkhFWjZ4SF9QX28wdXdZbFpES3VWeHowOXdrcmJtMkpoZmtYNVZtYlFnRExsLXdWWUdIbV96NlVKYUc0TjJMVmpOQV9HVW5nMnZpLWE2R2N4djNrUVJ4a1dTVFJkOXc?oc=5)
 

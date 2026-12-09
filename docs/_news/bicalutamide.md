@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bicalutamide. 10 predicted indications."
 permalink: /news/bicalutamide/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Bicalutamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Bicalutamide?">
-<strong>Bicalutamide</strong> currently has <strong>35 news articles</strong>, with 10 predicted indications.
+<strong>Bicalutamide</strong> currently has <strong>38 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Bicalutamide with the latest
 <li>isolated genetic hair shaft abnormality</li>
 <li class="indication-matched">leprosy<span class="indication-tag">📰 leprosy</span></li>
 <li>multiple endocrine neoplasia</li>
-<li>pulmonary hypertension</li>
+<li class="indication-matched">pulmonary hypertension<span class="indication-tag">📰 pulmonary hypertension</span></li>
 <li class="indication-matched">female breast carcinoma<span class="indication-tag">📰 breast cancer</span></li>
 <li>nephrogenic syndrome of inappropriate antidiuresis</li>
 </ul></li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Bicalutamide with the latest
 <p><a href="{{ '/drugs/bicalutamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (38)
 
 ### [More than half of high-risk breast cancer patients avoided chemotherapy in the RIBOLARIS trial—but survival results are still pending - Medical Daily](https://news.google.com/rss/articles/CBMipgFBVV95cUxNV3NvRUtOSEJsbDk5RDl6aS1jVnB5YlJsUnk0ZWlySU9HUUVHVldmVWVjOEFQTHRQdERhNGRtRUVYWmwwY0ptQWJFZUJZWFZZeno2ZWhuNXlFQm5RdlJPQjRTd20xcTdPcGNXYW1veGVaeTA5eFNmSkNBUUtRay14QkN4c25uZk9zOVFKbDQwS3pHb0pZakhBdXhFWkRtQURmbWhnQWpB?oc=5)
 
@@ -144,6 +144,16 @@ Source: [Women's Health](https://news.google.com/rss/articles/CBMihwFBVV95cUxNUD
 
 ---
 
+### [A double-edged defect: Ventricular septal defect as a cause of severe pulmonary hypertension and a gate for left ventricular ablation | Skrzyńska-Kowalczyk | Polish Heart Journal (Kardiologia Polska) - Via Medica Journals](https://news.google.com/rss/articles/CBMiekFVX3lxTE43b1ZibHVfRlIxSjl2UnBocnJOLWVBd21NS0xfYU96d2dvVk16aDdBb3pUTGQ2OXdlZk1uemdiWnd2NVJVN2w5NjVKaFNVSFliY1ZUSS1FenJraVVNNU5EOVBScHVXMGMxbExGMWtUNXVTMDB3bTM4OWlB?oc=5)
+
+2026-12-08 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMiekFVX3lxTE43b1ZibHVfRlIxSjl2UnBocnJOLWVBd21NS0xfYU96d2dvVk16aDdBb3pUTGQ2OXdlZk1uemdiWnd2NVJVN2w5NjVKaFNVSFliY1ZUSS1FenJraVVNNU5EOVBScHVXMGMxbExGMWtUNXVTMDB3bTM4OWlB?oc=5)
+
+---
+
 ### [Breast cancer experts gather to discuss treatment advances at the San Antonio Breast Cancer Symposium](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVW56ZFIyUVZiOEl2VVpkdGJlTTZBSmRIRi1MaG0wZV91ZUJvMF9CZHdDV2VPZEQxam9JaW1sRzl4YmNmbjNNYmtYWXF2SkpRV25VcWtnSkNvZURJM3B5UC1LSXQ5aXgyNG04S2h3eUg4LVdsb0VGaUhnYllnbTVrV2FPdTQxRjRFUll1T0xSRnFzZnlyM2ZaU1JsQTQyVlpLQ2hCTXQxTE1LNjg2LU5kRS1XczNtb0pzYnVsNmxTUk5IT2JCUVh1cmRrR20tdmlPdVNpZXowNW9menlyVmpQZHFVaw?oc=5)
 
 2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -174,6 +184,16 @@ Source: [UT Health San Antonio](https://news.google.com/rss/articles/CBMivAFBVV9
 
 ---
 
+### [Participants sought for Phase 2 trial of experimental oral PAH treatment - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzg0bHJ6TzRMenV0Q3BmVll3YXE3Q0dhcHdZTUVIenhoS21LSURIcm1xUTNDVzFrQUJCZXlUbEJuZURkOWU4Yk81UE92RGtGYW1hRkUxSHRmRDBaNmQ3dEhhbDhvUVBmb3MtUGFJRWFfcnZtT29BejNiYnJPRDFhSVk3d0FfMVBlS3NwLU1jaVBvaXBvREtmVG5KRF85bDRpYVBN?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzg0bHJ6TzRMenV0Q3BmVll3YXE3Q0dhcHdZTUVIenhoS21LSURIcm1xUTNDVzFrQUJCZXlUbEJuZURkOWU4Yk81UE92RGtGYW1hRkUxSHRmRDBaNmQ3dEhhbDhvUVBmb3MtUGFJRWFfcnZtT29BejNiYnJPRDFhSVk3d0FfMVBlS3NwLU1jaVBvaXBvREtmVG5KRF85bDRpYVBN?oc=5)
+
+---
+
 ### [Specialized PET scans reliably track breast cancer spread to the bone](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMDBSY1ZaSE5LenUwLUFZdUVfbjVzZVlrdTNzaElRVldOWWhrMVZPM3pRSmQ4M0ZEMTRRUVhHX3RTZ1l5VGRQRGdiTnFYTURwcFllcjNiTEc0WVBfWnhMOVVrUWVncXN3VnFfMEZvUC0wSkU1bkxHRlRQajdTekVuSnh4dFRtSDg4RnJ2cWZXM3dzbVloUU5tUkNnQXM4NU1tNXVWTGNXYkhBcXZqYXJ0SGx6V1gwZ3Vx?oc=5)
 
 2026-12-07 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -181,6 +201,16 @@ Source: [UT Health San Antonio](https://news.google.com/rss/articles/CBMivAFBVV9
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMDBSY1ZaSE5LenUwLUFZdUVfbjVzZVlrdTNzaElRVldOWWhrMVZPM3pRSmQ4M0ZEMTRRUVhHX3RTZ1l5VGRQRGdiTnFYTURwcFllcjNiTEc0WVBfWnhMOVVrUWVncXN3VnFfMEZvUC0wSkU1bkxHRlRQajdTekVuSnh4dFRtSDg4RnJ2cWZXM3dzbVloUU5tUkNnQXM4NU1tNXVWTGNXYkhBcXZqYXJ0SGx6V1gwZ3Vx?oc=5)
+
+---
+
+### [TRPM6 variant rs3750425 linked to pulmonary hypertension risk in exploratory study](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYkVYVGVZLUNTX21JeW1LRlRlWmJnb3haRE1lYjdBbU1OOVVCSHQ4WmduS3V3c0lWSm9memY2T2xKbVgxemlrYmtKTkVGdlZVaGlXSEFJY1VYaHNwTnEtNXpoYjJZNXcxNWxjMEZzbXlKLWIxV2FybVFEOTVhSHFGS3BYcWZXNjZxZW5xdldxMFk4QXFyemQ4dWduV3RGV2xCYzhlcDZ1WWdXdDQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYkVYVGVZLUNTX21JeW1LRlRlWmJnb3haRE1lYjdBbU1OOVVCSHQ4WmduS3V3c0lWSm9memY2T2xKbVgxemlrYmtKTkVGdlZVaGlXSEFJY1VYaHNwTnEtNXpoYjJZNXcxNWxjMEZzbXlKLWIxV2FybVFEOTVhSHFGS3BYcWZXNjZxZW5xdldxMFk4QXFyemQ4dWduV3RGV2xCYzhlcDZ1WWdXdDQ?oc=5)
 
 ---
 

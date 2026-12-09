@@ -3,9 +3,9 @@ layout: default
 title: "atopic dermatitis (atopic eczema) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about atopic dermatitis (atopic eczema). 9 articles, 7 related drugs."
+description: "Health news about atopic dermatitis (atopic eczema). 10 articles, 7 related drugs."
 permalink: /news/atopic-eczema/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # atopic dermatitis (atopic eczema) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about atopic dermatitis (atopic eczema)?">
-<strong>atopic dermatitis (atopic eczema)</strong> currently has <strong>9 news articles</strong> and 7 related drugs.
+<strong>atopic dermatitis (atopic eczema)</strong> currently has <strong>10 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ This page brings together the latest health news about “atopic dermatitis” a
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Institutional Innovations: Atopic Dermatitis Care Team Innovations in 2026](https://news.google.com/rss/articles/CBMioAFBVV95cUxOM0NyUTJ3dzRScGRLUEQzS3p1NkkwOTdBMzVuT0FOYVNITnZsa1pLVU9jZWR3Qmh1WUVlTUhoVVhFWnlkaTJpa3VfMUREOXVwRlFRcFlpMnpwM2tWQWlBSzVrTW5uaVRlOHcyQlRaaWJ6X3JJVmpGWlF0NjNsSzhJMzhIZndvZUhuYWV2VnBISllHTnB6RXZlSmdWd2pfQnli?oc=5)
+
+2026-12-08
+
+Source: [AJMC](https://news.google.com/rss/articles/CBMioAFBVV95cUxOM0NyUTJ3dzRScGRLUEQzS3p1NkkwOTdBMzVuT0FOYVNITnZsa1pLVU9jZWR3Qmh1WUVlTUhoVVhFWnlkaTJpa3VfMUREOXVwRlFRcFlpMnpwM2tWQWlBSzVrTW5uaVRlOHcyQlRaaWJ6X3JJVmpGWlF0NjNsSzhJMzhIZndvZUhuYWV2VnBISllHTnB6RXZlSmdWd2pfQnli?oc=5)
+
+---
 
 ### [Tralokinumab Clears Hand Eczema in Phase III Trial of Atopic Dermatitis](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQjR6WGFSTGZCVktBZ2x3RF9xc1E4NTVIcm5SYnltRGxPSWJya3NQWklmZkk2OXRzNVpnNVlwUUVUNjlpbEdzQWxwRV96M1VXX0puLWZNUXpHN2ttSGZHNlNhSmllcTFoOGNPYlp4cld3czRxUVpsMTdJTFZZYWZhd0wxVC1ydFFMVFBoMHA5bHVHUC0yYkNaTWNsa0Q?oc=5)
 

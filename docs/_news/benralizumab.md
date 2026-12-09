@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Benralizumab. 5 predicted indications."
 permalink: /news/benralizumab/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Benralizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Benralizumab?">
-<strong>Benralizumab</strong> currently has <strong>17 news articles</strong>, with 5 predicted indications.
+<strong>Benralizumab</strong> currently has <strong>18 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Benralizumab with the latest
 <p><a href="{{ '/drugs/benralizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (18)
+
+### [Institutional Innovations: Atopic Dermatitis Care Team Innovations in 2026](https://news.google.com/rss/articles/CBMioAFBVV95cUxOM0NyUTJ3dzRScGRLUEQzS3p1NkkwOTdBMzVuT0FOYVNITnZsa1pLVU9jZWR3Qmh1WUVlTUhoVVhFWnlkaTJpa3VfMUREOXVwRlFRcFlpMnpwM2tWQWlBSzVrTW5uaVRlOHcyQlRaaWJ6X3JJVmpGWlF0NjNsSzhJMzhIZndvZUhuYWV2VnBISllHTnB6RXZlSmdWd2pfQnli?oc=5)
+
+2026-12-08 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
+
+Source: [AJMC](https://news.google.com/rss/articles/CBMioAFBVV95cUxOM0NyUTJ3dzRScGRLUEQzS3p1NkkwOTdBMzVuT0FOYVNITnZsa1pLVU9jZWR3Qmh1WUVlTUhoVVhFWnlkaTJpa3VfMUREOXVwRlFRcFlpMnpwM2tWQWlBSzVrTW5uaVRlOHcyQlRaaWJ6X3JJVmpGWlF0NjNsSzhJMzhIZndvZUhuYWV2VnBISllHTnB6RXZlSmdWd2pfQnli?oc=5)
+
+---
 
 ### [Tralokinumab Clears Hand Eczema in Phase III Trial of Atopic Dermatitis](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQjR6WGFSTGZCVktBZ2x3RF9xc1E4NTVIcm5SYnltRGxPSWJya3NQWklmZkk2OXRzNVpnNVlwUUVUNjlpbEdzQWxwRV96M1VXX0puLWZNUXpHN2ttSGZHNlNhSmllcTFoOGNPYlp4cld3czRxUVpsMTdJTFZZYWZhd0wxVC1ydFFMVFBoMHA5bHVHUC0yYkNaTWNsa0Q?oc=5)
 

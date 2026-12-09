@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lenalidomide. 4 predicted indications."
 permalink: /news/lenalidomide/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Lenalidomide News
@@ -37,6 +37,26 @@ This page combines the AI-predicted indications for Lenalidomide with the latest
 </div>
 
 ## Related News (50)
+
+### [Healing Beyond Medicine: How Music and Art are Helping Her Navigate Cancer - Baptist Health](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaFVFNnZ1cjhPS3Rrbm9WZHdqWHRiS05YN2N2RXBHOElLMUVycXpTaE02MWNQX01SYjNyaWFPV2NmMzVBVVBmWTVyZktwMWVGeTloYy1tY2dZcEI0YmFlWWhSSlVxdDM4RWFrV0dCN0VOUUJyS1dDVjdVaDVHUjE0WkdYN1hXZTFYZW9ob3Z4THprX3duaUtDRy1JUHBGM1lyVlIzajhBMTBmcG5XcXEyLU9ZVkZMNFplWTZ3?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Baptist Health](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaFVFNnZ1cjhPS3Rrbm9WZHdqWHRiS05YN2N2RXBHOElLMUVycXpTaE02MWNQX01SYjNyaWFPV2NmMzVBVVBmWTVyZktwMWVGeTloYy1tY2dZcEI0YmFlWWhSSlVxdDM4RWFrV0dCN0VOUUJyS1dDVjdVaDVHUjE0WkdYN1hXZTFYZW9ob3Z4THprX3duaUtDRy1JUHBGM1lyVlIzajhBMTBmcG5XcXEyLU9ZVkZMNFplWTZ3?oc=5)
+
+---
+
+### [A clearer picture of cancer: ASU leads $1.8M statewide data initiative - ASU News](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZG9JMWdkWlc3cTVqSlhIaXdURjRBb2JxUkpiWE0tNEpGQ3lRZXdCV0RSQjdrb0ZjMThkYmd1Z08ycS1BMTNUZTJfd2xpVERXdDFBZDQ0T0NkS01SdnROZUotYXlELTQ5SWF5RDZ5NW44ZV9yOUdKa1ZoNjFxWDl5bEZraXJ2YkNvdHFDZWpiT0JBRUcxYXFDT24yY0J0cFI0eVU1Z3dNVDlxNmg2eXlaUEFn?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [ASU News](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZG9JMWdkWlc3cTVqSlhIaXdURjRBb2JxUkpiWE0tNEpGQ3lRZXdCV0RSQjdrb0ZjMThkYmd1Z08ycS1BMTNUZTJfd2xpVERXdDFBZDQ0T0NkS01SdnROZUotYXlELTQ5SWF5RDZ5NW44ZV9yOUdKa1ZoNjFxWDl5bEZraXJ2YkNvdHFDZWpiT0JBRUcxYXFDT24yY0J0cFI0eVU1Z3dNVDlxNmg2eXlaUEFn?oc=5)
+
+---
 
 ### [More than half of high-risk breast cancer patients avoided chemotherapy in the RIBOLARIS trial—but survival results are still pending - Medical Daily](https://news.google.com/rss/articles/CBMipgFBVV95cUxNV3NvRUtOSEJsbDk5RDl6aS1jVnB5YlJsUnk0ZWlySU9HUUVHVldmVWVjOEFQTHRQdERhNGRtRUVYWmwwY0ptQWJFZUJZWFZZeno2ZWhuNXlFQm5RdlJPQjRTd20xcTdPcGNXYW1veGVaeTA5eFNmSkNBUUtRay14QkN4c25uZk9zOVFKbDQwS3pHb0pZakhBdXhFWkRtQURmbWhnQWpB?oc=5)
 
@@ -320,6 +340,16 @@ Source: [Nasdaq](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3diZTNwUm
 
 ---
 
+### [A scan suggested a heart tumor—but surgeons found dangerous clots crossing a hole in the heart - Medical Daily](https://news.google.com/rss/articles/CBMiigFBVV95cUxNR28zUHFENjZvZzMtcV9TMFdNbS03QUZVdTVfUFZYU3VvalNmZ3M3Q0Q3emFyc0d0dFJUTTBCQzhtNkY4d3JscEdfVGRLOWh6d0JadlQ4akxqaHRrazl3X1dPMmxoT19vSEhZM0JmYmRKZjdWNDN0Rml6V3h6cWRJb0tWZEZoOFpoUGc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMiigFBVV95cUxNR28zUHFENjZvZzMtcV9TMFdNbS03QUZVdTVfUFZYU3VvalNmZ3M3Q0Q3emFyc0d0dFJUTTBCQzhtNkY4d3JscEdfVGRLOWh6d0JadlQ4akxqaHRrazl3X1dPMmxoT19vSEhZM0JmYmRKZjdWNDN0Rml6V3h6cWRJb0tWZEZoOFpoUGc?oc=5)
+
+---
+
 ### [The Beach Boys' Mike Love battled cancer before his death - USA Today](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT1dLQnpHV3dQVkRaRHNHcXh5RERmSlRNWmhkbDhmRTdqQk4xZUN2dWZLOUljdTlwX0hta2M0X2dZZDVscVR5a3lGdTNEaG9WNEFmZVVZSVVmNks5V1lVWVdCck8xc05OU09VUlFuMWI5b01COGt3aDVPRTc0RVVNU2FFNEx5SlBwT0FJSlhqbEN2U2lDeFNtelFwU1NOcjg5VVVIUXVsb0Z5bWpma01ObTAzR1Jxazdi?oc=5)
 
 2026-12-08 <span class="news-indication-tag">cancer</span>
@@ -507,36 +537,6 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE53ck1
 <span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [BioSpace](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRGtFOXpsVHpxbFZVdVB5QWZPanpkWk55SkJhcVJLT1lCd3Q0QVByM3VZQll1VTQ2NDJsb3BIU2ZoWXFlbmwybG1wUXR3QThOM3piMkVEQ3c1YzJHUGRZcWNOSGswRlY3a1dxZ1BvSXQ3b3VqcUFUMktMYXB1eU9pQmp2Rk1sNHREZHA4NjNQcWs1UU95b3ZLUGtMX0ItV1ItZVZ5dlNkYw?oc=5)
-
----
-
-### [I found out I had incurable bowel cancer at 21 - you're never 'too young'](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzVWp5RUllMVBaS2JvRGxrTFpoQUtDNS1PR2dkY3JTMnBDMnhORWpUNERYQ3FMRjQ0Qi1XTDZkcjZocHFFaTRqbGJQV0ZQUEp2ckRhOFBJVC03VXc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzVWp5RUllMVBaS2JvRGxrTFpoQUtDNS1PR2dkY3JTMnBDMnhORWpUNERYQ3FMRjQ0Qi1XTDZkcjZocHFFaTRqbGJQV0ZQUEp2ckRhOFBJVC03VXc?oc=5)
-
----
-
-### [Christian choir hosting concert in support of children’s cancer research charity - Inverness Courier](https://news.google.com/rss/articles/CBMirgFBVV95cUxOWTV4RGl2d0ZsZjlMTVl3blphOVcwTVFtRDBNRXFQWEM0X0R2Mm4xN0tRWjdEaWM1RUdUNGhnVVQzYU4wcTJZQXNNckpUMWRCcFZzS2MzZnNXMy05Rno2ajlLRHBoVnItb1ZJNENkS19ZbjQ2Y2NxbXpmTkVEeHJXWGJpOXhpQ2dWbzgtQTNKVi1tVzRob3BfOUc2Ni1NTU1lQUMzRzJjUDd3Rlhkc3c?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [Inverness Courier](https://news.google.com/rss/articles/CBMirgFBVV95cUxOWTV4RGl2d0ZsZjlMTVl3blphOVcwTVFtRDBNRXFQWEM0X0R2Mm4xN0tRWjdEaWM1RUdUNGhnVVQzYU4wcTJZQXNNckpUMWRCcFZzS2MzZnNXMy05Rno2ajlLRHBoVnItb1ZJNENkS19ZbjQ2Y2NxbXpmTkVEeHJXWGJpOXhpQ2dWbzgtQTNKVi1tVzRob3BfOUc2Ni1NTU1lQUMzRzJjUDd3Rlhkc3c?oc=5)
-
----
-
-### [Exact diagnosis, expertise and the right donor give patients a fresh start at Zydus Cancer Hospital, Ahmedabad - ANI News](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQ3NwWXdnandoWm5KVDVNVXQtZ3IySHlMYmIzOXNXR3l5MzdsU1UzWkgxNU0tY1l1Qkd6R1lyalFwMS1SYm5aZkVZZDYwZlR6Ul9tbVNncXRBX1NNaUpvcEMwWTg5T3ZBaHFuSjdRTW91LVAxdWg4QWpxajJtTnMyRnhkZWctR3BkMlRmZFZzb0RMTExuTTk2ZmFWd0lGUDRtQmcwd29sYVFaLWw5MHdUWF82WVpiTDN6bnBWSEk1ZmxBYkgtay1oV2Y1RGxQdTk2eTRfc3FOWEFWcFVOV2RHN3pZLWk3cldUUDY0QzdUZWg?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [ANI News](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQ3NwWXdnandoWm5KVDVNVXQtZ3IySHlMYmIzOXNXR3l5MzdsU1UzWkgxNU0tY1l1Qkd6R1lyalFwMS1SYm5aZkVZZDYwZlR6Ul9tbVNncXRBX1NNaUpvcEMwWTg5T3ZBaHFuSjdRTW91LVAxdWg4QWpxajJtTnMyRnhkZWctR3BkMlRmZFZzb0RMTExuTTk2ZmFWd0lGUDRtQmcwd29sYVFaLWw5MHdUWF82WVpiTDN6bnBWSEk1ZmxBYkgtay1oV2Y1RGxQdTk2eTRfc3FOWEFWcFVOV2RHN3pZLWk3cldUUDY0QzdUZWg?oc=5)
 
 ---
 

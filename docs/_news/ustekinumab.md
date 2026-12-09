@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ustekinumab. 10 predicted indications."
 permalink: /news/ustekinumab/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Ustekinumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Ustekinumab?">
-<strong>Ustekinumab</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
+<strong>Ustekinumab</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Ustekinumab with the latest 
 <p><a href="{{ '/drugs/ustekinumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (19)
+
+### [Institutional Innovations: Atopic Dermatitis Care Team Innovations in 2026](https://news.google.com/rss/articles/CBMioAFBVV95cUxOM0NyUTJ3dzRScGRLUEQzS3p1NkkwOTdBMzVuT0FOYVNITnZsa1pLVU9jZWR3Qmh1WUVlTUhoVVhFWnlkaTJpa3VfMUREOXVwRlFRcFlpMnpwM2tWQWlBSzVrTW5uaVRlOHcyQlRaaWJ6X3JJVmpGWlF0NjNsSzhJMzhIZndvZUhuYWV2VnBISllHTnB6RXZlSmdWd2pfQnli?oc=5)
+
+2026-12-08 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
+
+Source: [AJMC](https://news.google.com/rss/articles/CBMioAFBVV95cUxOM0NyUTJ3dzRScGRLUEQzS3p1NkkwOTdBMzVuT0FOYVNITnZsa1pLVU9jZWR3Qmh1WUVlTUhoVVhFWnlkaTJpa3VfMUREOXVwRlFRcFlpMnpwM2tWQWlBSzVrTW5uaVRlOHcyQlRaaWJ6X3JJVmpGWlF0NjNsSzhJMzhIZndvZUhuYWV2VnBISllHTnB6RXZlSmdWd2pfQnli?oc=5)
+
+---
+
+### [Ustekinumab Ranks Highest for Short-Term Pediatric Plaque Psoriasis Treatment](https://news.google.com/rss/articles/CBMipAFBVV95cUxQSm15NS1MV3dWUi1ZSFhPc2NNcWZQcWxvVDJuX2MtZUZ6cTFaM19jTVNSZ2w2Mmw5ck5jSlJvbUtWQ0o0TnhvdWhuMlVSQ1NHNFRzaEdnRVQ5Z2FmSUhjLXA1VWJaQVctOUdVZHEwYmdObGdSeUtLZ2QzNDRvMkZDdWZEVVcxMzRNZ3lWa0x6cXZkenNxLVFydVdLX3BqNGxYMWl0Zw?oc=5)
+
+2026-12-08 <span class="news-drug-tag">Ustekinumab</span> <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “ustekinumab” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQSm15NS1MV3dWUi1ZSFhPc2NNcWZQcWxvVDJuX2MtZUZ6cTFaM19jTVNSZ2w2Mmw5ck5jSlJvbUtWQ0o0TnhvdWhuMlVSQ1NHNFRzaEdnRVQ5Z2FmSUhjLXA1VWJaQVctOUdVZHEwYmdObGdSeUtLZ2QzNDRvMkZDdWZEVVcxMzRNZ3lWa0x6cXZkenNxLVFydVdLX3BqNGxYMWl0Zw?oc=5)
+
+---
 
 ### [Tralokinumab Clears Hand Eczema in Phase III Trial of Atopic Dermatitis](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQjR6WGFSTGZCVktBZ2x3RF9xc1E4NTVIcm5SYnltRGxPSWJya3NQWklmZkk2OXRzNVpnNVlwUUVUNjlpbEdzQWxwRV96M1VXX0puLWZNUXpHN2ttSGZHNlNhSmllcTFoOGNPYlp4cld3czRxUVpsMTdJTFZZYWZhd0wxVC1ydFFMVFBoMHA5bHVHUC0yYkNaTWNsa0Q?oc=5)
 
