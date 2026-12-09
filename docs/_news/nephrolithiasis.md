@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "kidney stone (nephrolithiasis) News"
+title: "kidney stones (nephrolithiasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about kidney stone (nephrolithiasis). 5 articles, 1 related drugs."
+description: "Health news about kidney stones (nephrolithiasis). 6 articles, 1 related drugs."
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
-# kidney stone (nephrolithiasis) News
+# kidney stones (nephrolithiasis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about kidney stone (nephrolithiasis)?">
-<strong>kidney stone (nephrolithiasis)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about kidney stones (nephrolithiasis)?">
+<strong>kidney stones (nephrolithiasis)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “kidney stone” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “kidney stones” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “kidney stone” and li
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [When to consider genetic testing in patients with kidney stones - Urology Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxNNWo5VUplOUY0bWE3eXJPdFR2Q0xXaTVMalZEN2FhTW9OVWFrWTZ2cXVTMFZJQUpSZFdCSmhyX1JNYnVhaXdvVS1NYzQ1RExxeW1nOXdfb3RRSzhOaWhaTVBSNUcyeHZnektXcVgzUThVUHo5ZGpFN3RXdFdNck5SZVpfTVZHalBpdlZDOTNiUFBsa0JZa2FlZ3otd04?oc=5)
+
+2026-12-08
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxNNWo5VUplOUY0bWE3eXJPdFR2Q0xXaTVMalZEN2FhTW9OVWFrWTZ2cXVTMFZJQUpSZFdCSmhyX1JNYnVhaXdvVS1NYzQ1RExxeW1nOXdfb3RRSzhOaWhaTVBSNUcyeHZnektXcVgzUThVUHo5ZGpFN3RXdFdNck5SZVpfTVZHalBpdlZDOTNiUFBsa0JZa2FlZ3otd04?oc=5)
+
+---
 
 ### [MONARCH robotic platform launches in the US for kidney stone procedures - Urology Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS2tQRWJwdlI5NGx5VEdiTUdsM3l2cEVTZ3YwOGZEdHhCcDZ6NjlWdjkzRk5tYjBjbEtOVnZjblctUHVaM3RzS0QxenVaMy11NXZYa05oZkVycGhLR0hENDcyMU15VVowbzAwWDNoY3RhYlhyZU5rZnhlSGVRdkRpV1BDVjVNSEpFc2R4TzRlbW9ONFRBYXRsSGhMYmw3SjB4bmQ2bjRzRVo?oc=5)
 

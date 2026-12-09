@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Prilocaine?">
-<strong>Prilocaine</strong> currently has <strong>41 news articles</strong>, with 10 predicted indications.
+<strong>Prilocaine</strong> currently has <strong>42 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (42)
+
+### [The Neuralgia Treatment Market Is Expected to Grow to $3.38 Billion by 2030](https://news.google.com/rss/articles/CBMimgFBVV95cUxPa0JsRjkteWNnbGJYUmUzWEZNeHZsNU5lUjRuRUNianM0VlVuT3NqdnVxZXpNZUdyTllJT3NSeXRGaHpPOWpGeU42Z2JaVU1zYlRWY010VUJ4dWJma2ZQNWtwQlJSajlrN0ZGNV9ZNTVzS1EwZnZOZkxKamgwb1VWNkdEenhCYndNaHhHNUpjb0o0dWZqOTNRZUF3?oc=5)
+
+2026-12-09 <span class="news-indication-tag">neuralgia</span>
+
+<span class="news-basis">Link: “neuralgia” → predicted indication “neuralgia” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPa0JsRjkteWNnbGJYUmUzWEZNeHZsNU5lUjRuRUNianM0VlVuT3NqdnVxZXpNZUdyTllJT3NSeXRGaHpPOWpGeU42Z2JaVU1zYlRWY010VUJ4dWJma2ZQNWtwQlJSajlrN0ZGNV9ZNTVzS1EwZnZOZkxKamgwb1VWNkdEenhCYndNaHhHNUpjb0o0dWZqOTNRZUF3?oc=5)
+
+---
 
 ### [Institutional Innovations: Atopic Dermatitis Care Team Innovations in 2026](https://news.google.com/rss/articles/CBMioAFBVV95cUxOM0NyUTJ3dzRScGRLUEQzS3p1NkkwOTdBMzVuT0FOYVNITnZsa1pLVU9jZWR3Qmh1WUVlTUhoVVhFWnlkaTJpa3VfMUREOXVwRlFRcFlpMnpwM2tWQWlBSzVrTW5uaVRlOHcyQlRaaWJ6X3JJVmpGWlF0NjNsSzhJMzhIZndvZUhuYWV2VnBISllHTnB6RXZlSmdWd2pfQnli?oc=5)
 

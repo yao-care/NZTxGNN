@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Glycerin. 10 predicted indications."
 permalink: /news/glycerin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Glycerin News
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Glycerin with the latest hea
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>cauda equina syndrome</li>
-<li>open-angle glaucoma</li>
+<li class="indication-matched">open-angle glaucoma<span class="indication-tag">📰 open-angle glaucoma</span></li>
 <li>primary hereditary glaucoma</li>
 <li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
 <li>congenital hypotrichosis milia</li>
@@ -43,6 +43,36 @@ This page combines the AI-predicted indications for Glycerin with the latest hea
 </div>
 
 ## Related News (50)
+
+### [ViaLase reports 5-year data on incision-free FLIGHT procedure for open-angle glaucoma - Ophthalmology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTNDclZJMUxqUkxWSjczRndiOVBOci1kazUwb29BUGJpUmlnTFA5TVBjSFN2N1F3cTZoM0xyN3FmWWZKVTRYREdneVA4bVRxSGt1TmNVc3ZsSHgwUG9CdjB1VUl1ak4zbFM2UTAyQTlLMGN0QkRYLXBJTXYwamhULTVDUVhKTjFFcF9pLUFmbXBnWUh2TzhBeTVmeDI2ejhSUkI0eURSaEc2Z2t5QjQ4Mk9fVm9EOFlzZ211QURkbUN2WE0?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">open-angle glaucoma</span>
+
+<span class="news-basis">Link: “open-angle glaucoma” → predicted indication “open-angle glaucoma” (L5)</span>
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTNDclZJMUxqUkxWSjczRndiOVBOci1kazUwb29BUGJpUmlnTFA5TVBjSFN2N1F3cTZoM0xyN3FmWWZKVTRYREdneVA4bVRxSGt1TmNVc3ZsSHgwUG9CdjB1VUl1ak4zbFM2UTAyQTlLMGN0QkRYLXBJTXYwamhULTVDUVhKTjFFcF9pLUFmbXBnWUh2TzhBeTVmeDI2ejhSUkI0eURSaEc2Z2t5QjQ4Mk9fVm9EOFlzZ211QURkbUN2WE0?oc=5)
+
+---
+
+### [Efficacy of gonioscopy-assisted transluminal trabeculotomy (GATT) in advanced open-angle glaucoma: a prospective non-comparative study](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZFN6Z1NLRHpJSWdKSkJxX3RZVFlWaHV6VVFORDdiMlJDbmFpS1dYczNhZVlLaTVyS21ocTdNTmNyZ0NULWFKSmFuOHljVWtlcTdET0h2dWI3NFVxVmhlSkdxcHZpY1ZpOFlRbE1xcml4Ukloa29iX1FVWnk1d1dVRlQzY3lQNUNhYm91WFVvanJMLWpZVjB3Y0habFJHX1Z4MkNIR2NCQTEwUQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">open-angle glaucoma</span>
+
+<span class="news-basis">Link: “open-angle glaucoma” → predicted indication “open-angle glaucoma” (L5)</span>
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZFN6Z1NLRHpJSWdKSkJxX3RZVFlWaHV6VVFORDdiMlJDbmFpS1dYczNhZVlLaTVyS21ocTdNTmNyZ0NULWFKSmFuOHljVWtlcTdET0h2dWI3NFVxVmhlSkdxcHZpY1ZpOFlRbE1xcml4Ukloa29iX1FVWnk1d1dVRlQzY3lQNUNhYm91WFVvanJMLWpZVjB3Y0habFJHX1Z4MkNIR2NCQTEwUQ?oc=5)
+
+---
+
+### [Overview of the Open-Angle Glaucoma (OAG) Market Highlights Emerging Trends and Growth Opportunities](https://news.google.com/rss/articles/CBMimAFBVV95cUxOMGhqcGxOenRFcUV1R2NSQ2lPaXhqdzNGS1RPNGlnRWJJcUt4Mkp6TVM4TTNrM2JBNGYxRGxVd3NzUkxxMU1ER2pBLXl2X2FRYkx3NVJjRXZUNHF1MVdyeU0yY3Z0THBibzRDdHB2YVZIWFhQUVBOSWFDcUNkUk9zR1NpS2hsWVl3QUxCd21OeGdFSDNJNmw4RA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">open-angle glaucoma</span>
+
+<span class="news-basis">Link: “open-angle glaucoma” → predicted indication “open-angle glaucoma” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOMGhqcGxOenRFcUV1R2NSQ2lPaXhqdzNGS1RPNGlnRWJJcUt4Mkp6TVM4TTNrM2JBNGYxRGxVd3NzUkxxMU1ER2pBLXl2X2FRYkx3NVJjRXZUNHF1MVdyeU0yY3Z0THBibzRDdHB2YVZIWFhQUVBOSWFDcUNkUk9zR1NpS2hsWVl3QUxCd21OeGdFSDNJNmw4RA?oc=5)
+
+---
 
 ### [Apply Now: Improving Clinical Management Processes in Alopecia Areata and Vitiligo (Italy) - fundsforNGOs - Grants and Resources for Sustainability](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWXhFSm1ZRVVIYUJtVTJaZFM4eVExSXlsaFB1VHlRVW9ZMkoydjUzbGxTV0ZpUW83ZGNZOVpRaUpLMnVoMEpySUstTjZRSHRveldURU9qRFY2OHRPNUFEUmx2RXFYbzdocDF2MEhva0hITG5rdHZwa2RVal9YemxQTDJKTkVXRG5QV094Z2lDZXc2T1hTQXRSTmZzSWxNazJtQ2JjdDZUWUJteEo0VXNmZU5rUnZvZFlMNkJvTDR1ZWQ0UTZMd0toTHR30gHPAUFVX3lxTE9hR0tpenRvSnMzUzVPOEVndENUMU1RdU8yekU4cUR5R1B0bTlNTWhpWUVJcmZEQU42dkY2cXNKS2JKMV9XS0diSVpYbzR1b2pxVzNWRmFBU291b3ltSXhXZkZ6b2tPcVIyZWYtUXZvS0NtX1Jmc0JOcExkQkhmRkwxeTlweng1bWVIWkVrd3VjQVltM1VrYmhKRXdZdkZmakZiNFFfWFE3LWZfYnBSbm9sU2JKVTd3dnlWYTFicExtUGhBTzBfZVc1UFpqdkZmTQ?oc=5)
 
@@ -525,36 +555,6 @@ Source: [GoodRx](https://news.google.com/rss/articles/CBMioAFBVV95cUxNT2dyT2Q1b1
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Wareable](https://news.google.com/rss/articles/CBMifkFVX3lxTE9uRWY5M3hnNWVqWW0tRUtGOUpUb2h4S2FfRi11clpHQVRqaUZIeFRrUlpTTlBWU05pQlFGV2MwZUs1ZU9lY0lkSDk3V3p4YlNrdHh0dnB4ajdLMVEtNmY2WjFObzFCRUFYcnVZZGx6T1dWM0ZGOGFmakp6STZNUQ?oc=5)
-
----
-
-### [Suicide warning for men’s baldness, prostate medications: finasteride and dutasteride](https://news.google.com/rss/articles/CBMirwFBVV95cUxOTWVnOGxIWlNsS3FLeGpHc09DcWd3Y09IUGF2SlZwdmFrTHJ5dEFFdjF0VjJPYTN4LTRsY2dBc2NQeGc3Mnphakw0OUpNUTk5YWtuWUlsbk5PcmVBaUVCRjJvSkF2SGQzdmhEemZCTzBvckFYV2piN041QTNTYXQ3N2hSa1Z1Z29YSlFtN0tpTGJJZURCTE1iR081bVFSckloR2RuNE1ZLUI0V0N1TFVR?oc=5)
-
-2026-12-01 <span class="news-drug-tag">Finasteride</span> <span class="news-indication-tag">baldness</span>
-
-<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
-
-Source: [SMH.com.au](https://news.google.com/rss/articles/CBMirwFBVV95cUxOTWVnOGxIWlNsS3FLeGpHc09DcWd3Y09IUGF2SlZwdmFrTHJ5dEFFdjF0VjJPYTN4LTRsY2dBc2NQeGc3Mnphakw0OUpNUTk5YWtuWUlsbk5PcmVBaUVCRjJvSkF2SGQzdmhEemZCTzBvckFYV2piN041QTNTYXQ3N2hSa1Z1Z29YSlFtN0tpTGJJZURCTE1iR081bVFSckloR2RuNE1ZLUI0V0N1TFVR?oc=5) · [The Age](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNXJTeDE3TUVsZjA1TmFzQW1rNkJkbm43NUNYb2FIVDBvZzdZSWJUZy04TFdLZG9oYTY2VURIVm8tV2I3czB4Q0pEeTJ0NkpmRTJBVjBaSFJHbF9JN1Jyd3RVMjNHNHlXNFVZR0JsMXVna29LNUhSM3BtYWJBblRBSFM4azE2Sk5rODBIcGgyYktPSEhxeUhtQ18tdFdrNnk0NFJZclNTbWlka3V5a2xPSFViRQ?oc=5)
-
----
-
-### [The 4 Best DHT-Blocking Shampoos to Fight Hair Loss](https://news.google.com/rss/articles/CBMia0FVX3lxTE5mWThNOEtvT3oyTkUxekZlTXJ4VUl0MklPT2w5SmZSOEJuSG02RHZxWVFRVFAzOWNhdzZGNm01S2V0aUQ1ZFZFZ19pWUs2Qi15RkxXRjA1UGdFTmI5QTVWNzYtYS1qN0prWVdv?oc=5)
-
-2026-11-30 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Healthline](https://news.google.com/rss/articles/CBMia0FVX3lxTE5mWThNOEtvT3oyTkUxekZlTXJ4VUl0MklPT2w5SmZSOEJuSG02RHZxWVFRVFAzOWNhdzZGNm01S2V0aUQ1ZFZFZ19pWUs2Qi15RkxXRjA1UGdFTmI5QTVWNzYtYS1qN0prWVdv?oc=5)
-
----
-
-### [Confused About Headache & Its 3 Major Types Explained 🧠 | Migraine Tension & Cluster Headache.Watch](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iRHM1M01uX08zZ0d6amg4WUFGM05oX2JzM2RhT0tJSDhnVmhWcFV6eldnRklkREhuNGI2T0dPUE1COVpYTm1xWHdTLU5pTnlKMkhSeU5sWm9uTno2?oc=5)
-
-2026-11-30 <span class="news-indication-tag">cluster headache</span> <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [YouTube](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iRHM1M01uX08zZ0d6amg4WUFGM05oX2JzM2RhT0tJSDhnVmhWcFV6eldnRklkREhuNGI2T0dPUE1COVpYTm1xWHdTLU5pTnlKMkhSeU5sWm9uTno2?oc=5)
 
 ---
 

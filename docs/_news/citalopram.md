@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Citalopram. 5 predicted indications."
 permalink: /news/citalopram/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-09
 ---
 
 # Citalopram News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Citalopram?">
-<strong>Citalopram</strong> currently has <strong>1 news articles</strong>, with 5 predicted indications.
+<strong>Citalopram</strong> currently has <strong>2 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Citalopram with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L2</li>
 <li><strong>Predicted indications (5)</strong>:<ul>
-<li>obsessive-compulsive disorder</li>
+<li class="indication-matched">obsessive-compulsive disorder<span class="indication-tag">📰 obsessive-compulsive disorder</span></li>
 <li>histrionic personality disorder (disease)</li>
 <li class="indication-matched">schizoid personality disorder<span class="indication-tag">📰 schizoid personality disorder</span></li>
 <li>schizotypal personality disorder</li>
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Citalopram with the latest h
 <p><a href="{{ '/drugs/citalopram/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Obsessive-Compulsive Disorder Market: How Newport](https://news.google.com/rss/articles/CBMijAFBVV95cUxObTRWa0RPX1Z3bXdWR0NyQjZnZDZxcTNYVU9hSUxLSnVacGpzNEZNRC1MNklLZ2dQZVdRVDFqM0pOWm9qU0pGTlZlRlBDNXVDQnUyTTJBXzlRR2Y5MU0wZHlvTkowc2RUcHdrTFJ6ZEpHdURXUGl1b0ROS3BzaWdIZFUyc2xpdmd0YnJ6NQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">obsessive-compulsive disorder</span>
+
+<span class="news-basis">Link: “obsessive-compulsive disorder” → predicted indication “obsessive-compulsive disorder” (L2)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxObTRWa0RPX1Z3bXdWR0NyQjZnZDZxcTNYVU9hSUxLSnVacGpzNEZNRC1MNklLZ2dQZVdRVDFqM0pOWm9qU0pGTlZlRlBDNXVDQnUyTTJBXzlRR2Y5MU0wZHlvTkowc2RUcHdrTFJ6ZEpHdURXUGl1b0ROS3BzaWdIZFUyc2xpdmd0YnJ6NQ?oc=5)
+
+---
 
 ### [A soldier with schizoid personality disorder tried to prove the connection of the illness with defending the Homeland: why the court refused to intervene - Судово-юридична газета](https://news.google.com/rss/articles/CBMikwJBVV95cUxQOVdSakMtamR1UVlXQnZDYmhPYnZNMDBLTjhvTmR4a3Nod2FReGV6YVZqVHNKVExQVmU2YnI0MXl4U0dmaEFsMGRUb1FyV25DMFFWSlR2Q1VERUpHSktPWFhHNWVxWjFWRXZnNVpuUXBsalVkazJEc19iX2ZFbkJWWldZUUFKVDJQTjRRZDJSRjJDOFUtVUNlUUNXVVVzVGk0eGlwM0gwZy1iMkpDa01zZ1RDRDdWU01TYzNRQU81RTQtQlpXMGNoMDBYUnJFXy11cXAzdXhTakJOeHRMZlphM1ltbWk0ZlY1N2x2c3psSDN2WXlDUkFpbGlBTVUyQ3otLXQ1aURXV3RhMFprVkYxbmY2VQ?oc=5)
 

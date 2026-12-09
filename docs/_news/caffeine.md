@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Caffeine. 8 predicted indications."
 permalink: /news/caffeine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # Caffeine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Caffeine?">
-<strong>Caffeine</strong> currently has <strong>6 news articles</strong>, with 8 predicted indications.
+<strong>Caffeine</strong> currently has <strong>7 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <p><a href="{{ '/drugs/caffeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [The Neuralgia Treatment Market Is Expected to Grow to $3.38 Billion by 2030](https://news.google.com/rss/articles/CBMimgFBVV95cUxPa0JsRjkteWNnbGJYUmUzWEZNeHZsNU5lUjRuRUNianM0VlVuT3NqdnVxZXpNZUdyTllJT3NSeXRGaHpPOWpGeU42Z2JaVU1zYlRWY010VUJ4dWJma2ZQNWtwQlJSajlrN0ZGNV9ZNTVzS1EwZnZOZkxKamgwb1VWNkdEenhCYndNaHhHNUpjb0o0dWZqOTNRZUF3?oc=5)
+
+2026-12-09 <span class="news-indication-tag">neuralgia</span>
+
+<span class="news-basis">Link: “neuralgia” → predicted indication “neuralgia” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPa0JsRjkteWNnbGJYUmUzWEZNeHZsNU5lUjRuRUNianM0VlVuT3NqdnVxZXpNZUdyTllJT3NSeXRGaHpPOWpGeU42Z2JaVU1zYlRWY010VUJ4dWJma2ZQNWtwQlJSajlrN0ZGNV9ZNTVzS1EwZnZOZkxKamgwb1VWNkdEenhCYndNaHhHNUpjb0o0dWZqOTNRZUF3?oc=5)
+
+---
 
 ### [Duloxetine eases oxaliplatin nerve pain more than black seed oil in trial](https://news.google.com/rss/articles/CBMinwFBVV95cUxNMHhuaWdZdG15N19aZXFteG4zcFhzcTlXUXk5UG1YQnJmVVBzdUFxUHBDTEtjMUliN09XTC1SZUFiMVQ3MHlLdkJFNWd2VEFINW44SVZydTlSbHVsVkxrNVV2NEktNmowM084MnhjaDBqNjZwQ2lFNzI0dkoweE1BRTVybEY4dUhrUDFqczEyVnFucDZIUEp4TzZZU2duamM?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Travoprost?">
-<strong>Travoprost</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
+<strong>Travoprost</strong> currently has <strong>36 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,77 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (36)
+
+### [ViaLase reports 5-year data on incision-free FLIGHT procedure for open-angle glaucoma - Ophthalmology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTNDclZJMUxqUkxWSjczRndiOVBOci1kazUwb29BUGJpUmlnTFA5TVBjSFN2N1F3cTZoM0xyN3FmWWZKVTRYREdneVA4bVRxSGt1TmNVc3ZsSHgwUG9CdjB1VUl1ak4zbFM2UTAyQTlLMGN0QkRYLXBJTXYwamhULTVDUVhKTjFFcF9pLUFmbXBnWUh2TzhBeTVmeDI2ejhSUkI0eURSaEc2Z2t5QjQ4Mk9fVm9EOFlzZ211QURkbUN2WE0?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">open-angle glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication; “open-angle glaucoma” → original (approved) indication</span>
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTNDclZJMUxqUkxWSjczRndiOVBOci1kazUwb29BUGJpUmlnTFA5TVBjSFN2N1F3cTZoM0xyN3FmWWZKVTRYREdneVA4bVRxSGt1TmNVc3ZsSHgwUG9CdjB1VUl1ak4zbFM2UTAyQTlLMGN0QkRYLXBJTXYwamhULTVDUVhKTjFFcF9pLUFmbXBnWUh2TzhBeTVmeDI2ejhSUkI0eURSaEc2Z2t5QjQ4Mk9fVm9EOFlzZ211QURkbUN2WE0?oc=5)
+
+---
+
+### [Mostly Combined GATT Linked to Lower Eye Pressure in Advanced Glaucoma](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSUJyRWVmc0RxRWRqemUzSzlTNE5BLWpQQ05ta0NQTUF0dk5ySzBqeUFxUnFJTTF3VjJzdFk5TEJ5YlNGdHpLejNGRGZGc2F6aVhVUU1KWlJPZ29ZOXRGX21hcnczUnJtOHNubGRWaU54QmtjMDExX2dfY0FELVRkVHFLbGljT0Z2c2FNSnBvQVpXeGp4b05DUUVPOA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSUJyRWVmc0RxRWRqemUzSzlTNE5BLWpQQ05ta0NQTUF0dk5ySzBqeUFxUnFJTTF3VjJzdFk5TEJ5YlNGdHpLejNGRGZGc2F6aVhVUU1KWlJPZ29ZOXRGX21hcnczUnJtOHNubGRWaU54QmtjMDExX2dfY0FELVRkVHFLbGljT0Z2c2FNSnBvQVpXeGp4b05DUUVPOA?oc=5)
+
+---
+
+### [Efficacy of gonioscopy-assisted transluminal trabeculotomy (GATT) in advanced open-angle glaucoma: a prospective non-comparative study](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZFN6Z1NLRHpJSWdKSkJxX3RZVFlWaHV6VVFORDdiMlJDbmFpS1dYczNhZVlLaTVyS21ocTdNTmNyZ0NULWFKSmFuOHljVWtlcTdET0h2dWI3NFVxVmhlSkdxcHZpY1ZpOFlRbE1xcml4Ukloa29iX1FVWnk1d1dVRlQzY3lQNUNhYm91WFVvanJMLWpZVjB3Y0habFJHX1Z4MkNIR2NCQTEwUQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">open-angle glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication; “open-angle glaucoma” → original (approved) indication</span>
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZFN6Z1NLRHpJSWdKSkJxX3RZVFlWaHV6VVFORDdiMlJDbmFpS1dYczNhZVlLaTVyS21ocTdNTmNyZ0NULWFKSmFuOHljVWtlcTdET0h2dWI3NFVxVmhlSkdxcHZpY1ZpOFlRbE1xcml4Ukloa29iX1FVWnk1d1dVRlQzY3lQNUNhYm91WFVvanJMLWpZVjB3Y0habFJHX1Z4MkNIR2NCQTEwUQ?oc=5)
+
+---
+
+### [Overview of the Open-Angle Glaucoma (OAG) Market Highlights Emerging Trends and Growth Opportunities](https://news.google.com/rss/articles/CBMimAFBVV95cUxOMGhqcGxOenRFcUV1R2NSQ2lPaXhqdzNGS1RPNGlnRWJJcUt4Mkp6TVM4TTNrM2JBNGYxRGxVd3NzUkxxMU1ER2pBLXl2X2FRYkx3NVJjRXZUNHF1MVdyeU0yY3Z0THBibzRDdHB2YVZIWFhQUVBOSWFDcUNkUk9zR1NpS2hsWVl3QUxCd21OeGdFSDNJNmw4RA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">open-angle glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication; “open-angle glaucoma” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOMGhqcGxOenRFcUV1R2NSQ2lPaXhqdzNGS1RPNGlnRWJJcUt4Mkp6TVM4TTNrM2JBNGYxRGxVd3NzUkxxMU1ER2pBLXl2X2FRYkx3NVJjRXZUNHF1MVdyeU0yY3Z0THBibzRDdHB2YVZIWFhQUVBOSWFDcUNkUk9zR1NpS2hsWVl3QUxCd21OeGdFSDNJNmw4RA?oc=5)
+
+---
+
+### [Glaucoma Device Study’s 24-Month Results Rest on Only 19 of 29 Patients, Letter Warns](https://news.google.com/rss/articles/CBMirAFBVV95cUxOZWN4ZVdjWHEtN1BFc1dEQklPZW1rMnhhQWtNcUNmTERRdzNsaEQxOEQyWVQtRU1KVzNUYmdDRmdBU3pzS1YzWEZWNzRuRlBEMXd1a04wa0JrVmVSMl9jNERVRkJNNXloSmFwMldscmEzUmIxQzVEVHRzQkxLQzk0WkUteXR3MVhuUEpPY09YblNrdnpOT0FuY3RzVmJ1QVExZVJMcWdmcmhtNllR?oc=5)
+
+2026-12-08 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxOZWN4ZVdjWHEtN1BFc1dEQklPZW1rMnhhQWtNcUNmTERRdzNsaEQxOEQyWVQtRU1KVzNUYmdDRmdBU3pzS1YzWEZWNzRuRlBEMXd1a04wa0JrVmVSMl9jNERVRkJNNXloSmFwMldscmEzUmIxQzVEVHRzQkxLQzk0WkUteXR3MVhuUEpPY09YblNrdnpOT0FuY3RzVmJ1QVExZVJMcWdmcmhtNllR?oc=5)
+
+---
+
+### [ViaLase Announces Positive Five-Year Results From First-in-Human Trial of Novel FLIGHT Procedure in Glaucoma](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVXY2d2lvNEpROENTWVZrSEpWTFhVZVB4SDRzaFZubmh5UmI4eTBrMU9EU0dYTl9HNHZ5UjBiU2I0aG9QaHZHV2tUTW5lbEd5dkQyaW5TYTFFck9sZDRJXzlOQWtWc0pBQkxEZndzTUtZN3F1dVUtRGRmd0Ftc3B0N1cyaE9aOUJ4ODBqb1JFbGtFY3RLSWFDVndjSWFWdkFJbWgzTzg1ai1xTTdsR3ozV1BvQmZ0RU02N2d5YUdIblVJVHhLd2I3WlVWeVZSZXhIbVp0ZkcwdEZuaHI5R3lsY0Jn?oc=5)
+
+2026-12-08 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVXY2d2lvNEpROENTWVZrSEpWTFhVZVB4SDRzaFZubmh5UmI4eTBrMU9EU0dYTl9HNHZ5UjBiU2I0aG9QaHZHV2tUTW5lbEd5dkQyaW5TYTFFck9sZDRJXzlOQWtWc0pBQkxEZndzTUtZN3F1dVUtRGRmd0Ftc3B0N1cyaE9aOUJ4ODBqb1JFbGtFY3RLSWFDVndjSWFWdkFJbWgzTzg1ai1xTTdsR3ozV1BvQmZ0RU02N2d5YUdIblVJVHhLd2I3WlVWeVZSZXhIbVp0ZkcwdEZuaHI5R3lsY0Jn?oc=5)
+
+---
+
+### [ViaLase Reports Sustained IOP Reduction at 5 Years Following Incision-Free Glaucoma Procedure](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb3E2LTBhRVNxWkZqbi1VRDFEYVdxVm1nLUxYdWZjTlo5QmVkdHJqU0JZSVV4aUtlWndhSTZnVFJ4NHdCcXpTWE9aUGRhTEdNck5OR1dpLXoxYk9GUmtPVGJ1bDZIWWQtT1VuMEVSTDJ2RWNCWlREUEpmd1lmSm5NSVJJOXFjRGVvSFVqQWt2U2MwdDY5Y3h5QUR5TWxKc2QxMHQ1MUdFaEtGTUl5b3dWUlFscWlPdERDcGh3?oc=5)
+
+2026-12-08 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Eyewire+](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb3E2LTBhRVNxWkZqbi1VRDFEYVdxVm1nLUxYdWZjTlo5QmVkdHJqU0JZSVV4aUtlWndhSTZnVFJ4NHdCcXpTWE9aUGRhTEdNck5OR1dpLXoxYk9GUmtPVGJ1bDZIWWQtT1VuMEVSTDJ2RWNCWlREUEpmd1lmSm5NSVJJOXFjRGVvSFVqQWt2U2MwdDY5Y3h5QUR5TWxKc2QxMHQ1MUdFaEtGTUl5b3dWUlFscWlPdERDcGh3?oc=5)
+
+---
 
 ### [Food Packaging Contaminants Tied to Hypertension, Diabetes and Cardiovascular Disease - News and Statistics](https://news.google.com/rss/articles/CBMixgFBVV95cUxQckp0VHhIa19PSUZjVExfY3ZvdC1Kd3FSWVZiZXNqczFYY2hXZ0xtblhUZnB4WlBGQllINS0tOGlNZGwyN2lXQ2xWZGdxVUpjd05IV2xCUEdJaFFxdDV6bFVOSlhrNkhnWTl0VTRIMEdhUzZWcHZMSmRJeXRDRVlzVjNxTVY2VnNuSkRoQUlLdHNELTNKei1ucGhueldjNWpvOWx2UGI0SFVIVWp1c2xOM3V4NHZmVmZ6N0NaOWgxdl9LcUtyelE?oc=5)
 
@@ -261,6 +331,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxOVmphdU
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUzVaMVVlS1dINVowanpuZGN0TkE5MW9ZakNDLXFsVnBodVZaOTNUUmNwNTBIdUZCUDVDc0phUm96Wmw2c3Ewb21Oci0xeWtGVGhfZzc4Zm9PREFvdG5MS3VEN2pUY1VMY1BnYi01T1JRUW9DeEFfSXNJa1B1YWJVb3BCbFJhTlNlNmxF?oc=5)
+
+---
+
+### [Seonix Bio Tests Polygenic Risk Scoring for Glaucoma, Other Eye Diseases](https://news.google.com/rss/articles/CBMijgFBVV95cUxNaE00cTQ1Q2ktRmNBQVFlWS1hUTFHcVVJRi01Mmh4aElkb0JCU0NqRjJZeHh0UXJXM1JLUVMwNUdaMDdQNExXYzl1cFRZTkEyUFVxandwWUNUSElhMGdjNUZObUJoOEVodVphYjJJMW00amY1eExaX1dUbEt3OHJSazRGNHRjWDdxYzRuczFB?oc=5)
+
+2026-12-03 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [GenomeWeb](https://news.google.com/rss/articles/CBMijgFBVV95cUxNaE00cTQ1Q2ktRmNBQVFlWS1hUTFHcVVJRi01Mmh4aElkb0JCU0NqRjJZeHh0UXJXM1JLUVMwNUdaMDdQNExXYzl1cFRZTkEyUFVxandwWUNUSElhMGdjNUZObUJoOEVodVphYjJJMW00amY1eExaX1dUbEt3OHJSazRGNHRjWDdxYzRuczFB?oc=5)
 
 ---
 

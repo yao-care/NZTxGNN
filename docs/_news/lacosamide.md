@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lacosamide. 10 predicted indications."
 permalink: /news/lacosamide/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Lacosamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Lacosamide?">
-<strong>Lacosamide</strong> currently has <strong>25 news articles</strong>, with 10 predicted indications.
+<strong>Lacosamide</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ This page combines the AI-predicted indications for Lacosamide with the latest h
 <li>insomnia (disease)</li>
 <li>migraine with brainstem aura</li>
 <li>myofascial pain syndrome</li>
-<li>obsessive-compulsive disorder</li>
+<li class="indication-matched">obsessive-compulsive disorder<span class="indication-tag">📰 obsessive-compulsive disorder</span></li>
 <li>papillary conjunctivitis</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/lacosamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (26)
+
+### [Obsessive-Compulsive Disorder Market: How Newport](https://news.google.com/rss/articles/CBMijAFBVV95cUxObTRWa0RPX1Z3bXdWR0NyQjZnZDZxcTNYVU9hSUxLSnVacGpzNEZNRC1MNklLZ2dQZVdRVDFqM0pOWm9qU0pGTlZlRlBDNXVDQnUyTTJBXzlRR2Y5MU0wZHlvTkowc2RUcHdrTFJ6ZEpHdURXUGl1b0ROS3BzaWdIZFUyc2xpdmd0YnJ6NQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">obsessive-compulsive disorder</span>
+
+<span class="news-basis">Link: “obsessive-compulsive disorder” → predicted indication “obsessive-compulsive disorder” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxObTRWa0RPX1Z3bXdWR0NyQjZnZDZxcTNYVU9hSUxLSnVacGpzNEZNRC1MNklLZ2dQZVdRVDFqM0pOWm9qU0pGTlZlRlBDNXVDQnUyTTJBXzlRR2Y5MU0wZHlvTkowc2RUcHdrTFJ6ZEpHdURXUGl1b0ROS3BzaWdIZFUyc2xpdmd0YnJ6NQ?oc=5)
+
+---
 
 ### [Girl, 13, with Tourette's 'put in isolation' at school over racist tic](https://news.google.com/rss/articles/CBMilAFBVV95cUxQT0hjRUstdEpFMWxTbmNlWU84blZjWjRUV1hPTG53QUQwUWVHT29lRGRpNmhTaHgwcVhhRURBbVhteVdhVnhlWWFEOHFSeEFqV2x1V0NHVmtYbHVmZmFOckdteTNTYlNUMDhvcE5zeUJhbjk4dlBiekxhYmY4ZWVkREwzWUVWd3JJU040RjN0VHdPV2VX0gGaAUFVX3lxTE90M1Y0b2xFTURmaFh4Z0JvVmdkSE9VdDVpemQ3Y2Z1ejRQMFhhSlZHd3paQmtCamoySTdLVkhWcGFPU2tsOS05UGEtZWFMMHc0VmtqVVRGdFpKak5BeWR6NGNFS0VPZy0xa1pNVW9NTm5DcW1PMElDcktVNHRycWxvbDA2MWdKU3dtMThWYU1mYUlFUk9WNG1FOXc?oc=5)
 

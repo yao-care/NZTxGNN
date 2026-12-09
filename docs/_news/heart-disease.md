@@ -3,9 +3,9 @@ layout: default
 title: "cardiovascular disease (heart disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cardiovascular disease (heart disease). 45 articles, 1 related drugs."
+description: "Health news about cardiovascular disease (heart disease). 46 articles, 1 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # cardiovascular disease (heart disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about cardiovascular disease (heart disease)?">
-<strong>cardiovascular disease (heart disease)</strong> currently has <strong>45 news articles</strong> and 1 related drugs.
+<strong>cardiovascular disease (heart disease)</strong> currently has <strong>46 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “cardiovascular disease
 </ul>
 </div>
 
-## Related News (45)
+## Related News (46)
+
+### [New study reveals how heart disease drug improves heart muscle function within 12 weeks - Radcliffe Department of Medicine](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUlUyejA2TlhzV2N5eUR6MkZ4UGRsMTBPSW1WclBCQ0FCanlhX2pLeFZmSWRGdTFTQ212V2dMLWlBclpGZUVoX2pCRTVXR1d5V3RBZkgteFRXVWlKSHN0ZGI5UHFvUEtXcUxTWkc2cjI2Zk5BRWVyVTZOVHlxYlpPY3Z1bGJqV1ZFc0pnaHowdmM4WVFONUtZVnh6akpVWnRBT1dsRnN4Y1FudmJiaTMzVEtQTjd5V0FH?oc=5)
+
+2026-12-09
+
+Source: [Radcliffe Department of Medicine](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUlUyejA2TlhzV2N5eUR6MkZ4UGRsMTBPSW1WclBCQ0FCanlhX2pLeFZmSWRGdTFTQ212V2dMLWlBclpGZUVoX2pCRTVXR1d5V3RBZkgteFRXVWlKSHN0ZGI5UHFvUEtXcUxTWkc2cjI2Zk5BRWVyVTZOVHlxYlpPY3Z1bGJqV1ZFc0pnaHowdmM4WVFONUtZVnh6akpVWnRBT1dsRnN4Y1FudmJiaTMzVEtQTjd5V0FH?oc=5)
+
+---
 
 ### [French Study Links Food Contaminants to Heart Disease and Diabetes](https://news.google.com/rss/articles/CBMic0FVX3lxTE9EVTZ4U3NXTXZaNUh3V3dQN080NzdCUkZIUEJuYjE2ZGN6Qk1SWWNreGdxSWxGVlBiRXBveTNLaWVKVnR1dUdiT0RTTkRCbXl0eGV2bzZ2ZlVIMW5WN09aT21YX1g2ZXpobkVVM1kwejlpRmc?oc=5)
 

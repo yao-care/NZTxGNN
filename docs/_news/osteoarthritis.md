@@ -3,9 +3,9 @@ layout: default
 title: "osteoarthritis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about osteoarthritis. 3 articles, 6 related drugs."
+description: "Health news about osteoarthritis. 10 articles, 6 related drugs."
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # osteoarthritis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about osteoarthritis?">
-<strong>osteoarthritis</strong> currently has <strong>3 news articles</strong> and 6 related drugs.
+<strong>osteoarthritis</strong> currently has <strong>10 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,63 @@ This page brings together the latest health news about “osteoarthritis” and 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (10)
+
+### [Decline of chaperone-mediated autophagy with aging contributes to the pathogenesis of osteoarthritis](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBQUtZS3lyeVpzeVFpRy1IRUxRWFZfelhGa0tfNEgySHhqZHZPNExvb25tVl9PTGxPNGdSLTBvLW16VS1iWjQ0UmpQWE9SWjZUek1sTjlqMGkxOGJVc01J?oc=5)
+
+2026-12-09
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBQUtZS3lyeVpzeVFpRy1IRUxRWFZfelhGa0tfNEgySHhqZHZPNExvb25tVl9PTGxPNGdSLTBvLW16VS1iWjQ0UmpQWE9SWjZUek1sTjlqMGkxOGJVc01J?oc=5)
+
+---
+
+### [Osteoarthritis Therapeutics Market Analysis Reveals Major Growth Prospects](https://news.google.com/rss/articles/CBMimAFBVV95cUxPWE5EZFhiV19fVWNYLTljUnUtRHFNTDRQSVY5LTVQQ092ZHdqOEdLcHQ4Sk5jQ08tamoxeUo4M3JBRU1KLWEtR18ybUY0VWlkUnlob1ZjRzU2V2NzcGNWN0xud1F1WmIxZmZ3VV9VTnpHYTNiLUxvTktVZDR1aHd6UHNTU3dpWnpjRDgtMFA0TG4xMnlwa2o1UQ?oc=5)
+
+2026-12-09
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPWE5EZFhiV19fVWNYLTljUnUtRHFNTDRQSVY5LTVQQ092ZHdqOEdLcHQ4Sk5jQ08tamoxeUo4M3JBRU1KLWEtR18ybUY0VWlkUnlob1ZjRzU2V2NzcGNWN0xud1F1WmIxZmZ3VV9VTnpHYTNiLUxvTktVZDR1aHd6UHNTU3dpWnpjRDgtMFA0TG4xMnlwa2o1UQ?oc=5)
+
+---
+
+### [Taiwan Bio and Terumo Blood and Cell Technologies expand collaboration to late-stage MSC manufacturing for knee osteoarthritis - BioSpectrum Asia](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNUDVMWVZSSWRQSTRDMU9DaTd1UjBHV1V1ZG1JUGhmVkthdzY2Rk1EU2dCSHhkTjM3Rk05RHpPdzExdzVkdFdqakd3WVBLOWluNlJUUmpUZkpRZmhFTFJPNC1ZSjZOaWJXTGx3NmZvekR4Q2VxZkJ6VWI2T3ZsUFh1WnI1SUhMNzhDekd4VWI4bWZjbFRETFAxUDV4T1RLVUxEN3JKMXZPZ2p5Yzd4WG9wTlk5REdfYzl5N0xURkdjSWNrTklpcTlqNk5uSkJwRlhTaU1QQWpMWklSTnVPVEpqbzZCX2h5US14aVdOb3I1N3BibXEwV2xaM01IclcxVVpzZTZwT1puY3c?oc=5)
+
+2026-12-09
+
+Source: [BioSpectrum Asia](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNUDVMWVZSSWRQSTRDMU9DaTd1UjBHV1V1ZG1JUGhmVkthdzY2Rk1EU2dCSHhkTjM3Rk05RHpPdzExdzVkdFdqakd3WVBLOWluNlJUUmpUZkpRZmhFTFJPNC1ZSjZOaWJXTGx3NmZvekR4Q2VxZkJ6VWI2T3ZsUFh1WnI1SUhMNzhDekd4VWI4bWZjbFRETFAxUDV4T1RLVUxEN3JKMXZPZ2p5Yzd4WG9wTlk5REdfYzl5N0xURkdjSWNrTklpcTlqNk5uSkJwRlhTaU1QQWpMWklSTnVPVEpqbzZCX2h5US14aVdOb3I1N3BibXEwV2xaM01IclcxVVpzZTZwT1puY3c?oc=5)
+
+---
+
+### [Kolon TissueGene seeks US trial comeback for osteoarthritis treatment after two setbacks - The Korea Herald](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sU3lsQXlIcjcyaDFzSXFzTkFoUmtsR241MGFQbHZkeVVwakNjLXNMbndYWFEyRzgtOXM4TGJDSjNoTmlROWxmUklQVXQzOWlkajNjeXNsZw?oc=5)
+
+2026-12-09
+
+Source: [The Korea Herald](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sU3lsQXlIcjcyaDFzSXFzTkFoUmtsR241MGFQbHZkeVVwakNjLXNMbndYWFEyRzgtOXM4TGJDSjNoTmlROWxmUklQVXQzOWlkajNjeXNsZw?oc=5)
+
+---
+
+### [Kolon TissueGene Finds New TG-C Clues and Plans Follow-up Phase 3 Trial for Osteoarthritis - DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHSmNsQWlPWktHcDFLd0ZKN3ZldU9UN0g3T1BTVWIxcS1oekJMMDFkWHJxMnBMbWZNU1llMks3Q01ubFd5Z1ZncnBzV3ZEU3VETmg4NA?oc=5)
+
+2026-12-09
+
+Source: [DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHSmNsQWlPWktHcDFLd0ZKN3ZldU9UN0g3T1BTVWIxcS1oekJMMDFkWHJxMnBMbWZNU1llMks3Q01ubFd5Z1ZncnBzV3ZEU3VETmg4NA?oc=5)
+
+---
+
+### [Osteoarthritis Market Expansion Driven by Collaborative Strategies and Innovative Therapies Reshaping the Industry](https://news.google.com/rss/articles/CBMilgFBVV95cUxOaThNZUJJWm1QSVl4SS1DLWtzdGNLWUQwak11STRyRnJLOURCQmw1cE1qQXRCUXRYU21mR0N6SjR1OXdBd0hyMHY2c1JiMmdsWk94a0JSTXhFYjNTMWprOE1pMW5Cakh6dHUwUW02Wm1Vekk5Wm9sR1hkRlpVeXUyQ1djX2JQb1pSazNNUzFFRG5EVEZxY0E?oc=5)
+
+2026-12-09
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxOaThNZUJJWm1QSVl4SS1DLWtzdGNLWUQwak11STRyRnJLOURCQmw1cE1qQXRCUXRYU21mR0N6SjR1OXdBd0hyMHY2c1JiMmdsWk94a0JSTXhFYjNTMWprOE1pMW5Cakh6dHUwUW02Wm1Vekk5Wm9sR1hkRlpVeXUyQ1djX2JQb1pSazNNUzFFRG5EVEZxY0E?oc=5)
+
+---
+
+### [Kolon to Invest 100 Billion Won as TissueGene Plans Osteoarthritis Phase 3 Trial](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkTmM4Vkw1dFVtcDItYTc4b29kZkZILTVYNXdubF9YRkx2RTNDVEZTT1p4MHdoZDBnNjBuNGJEMEtSSmhheHpoTWlubw?oc=5)
+
+2026-12-09
+
+Source: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkTmM4Vkw1dFVtcDItYTc4b29kZkZILTVYNXdubF9YRkx2RTNDVEZTT1p4MHdoZDBnNjBuNGJEMEtSSmhheHpoTWlubw?oc=5)
+
+---
 
 ### [In topline phase 3 results, TG-C did not meet pain or function endpoints for knee osteoarthritis at Month 12 - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNERyMlNveTBxSHJoUHVfYzZTT1ViZTBzWnNFUHBFQkpiOVV5bXEtV1lVaWF5UklNQ0hxQTdsZDhtZHIxZVNvNFNjNkJvRGtUMnhtNFN6UzFtYVhHWUJTeFZaZTF3cmJNb3ZTZkpSdFJWcVZneFFtM3JoODdJc2kwRjVqRWtqTDg1Rk1DbmdYZWp5UHNrQ01DWnpZNVFkUUtzSlMxeXMzeTY2MXRoNmM4X1pWLVlYQlpUeXlCUi10ZnFvWGp2bnhIclNoY1hnc2licVR1Y2hGOA?oc=5)
 

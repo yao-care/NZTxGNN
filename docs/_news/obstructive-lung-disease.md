@@ -3,9 +3,9 @@ layout: default
 title: "COPD (obstructive lung disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about COPD (obstructive lung disease). 7 articles, 1 related drugs."
+description: "Health news about COPD (obstructive lung disease). 11 articles, 1 related drugs."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # COPD (obstructive lung disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about COPD (obstructive lung disease)?">
-<strong>COPD (obstructive lung disease)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
+<strong>COPD (obstructive lung disease)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “COPD” and lists the 
 </ul>
 </div>
 
-## Related News (7)
+## Related News (11)
+
+### [[Interview] Korea expands COPD screening, but access to biologics remains limited - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE4zMjEzX0VvVkV0bXVXQzFKNTFReTJCNUdWS0Z2UElPSUxWSzJWTXpJNS1rbDhUc3MwdE1lcnh6b0pPeUFDWDBCaXVpV0czTmlRaFlMeUoxUVUtZW5hLUkxbEVLcnh6UHFSZGhoR2NR0gFyQVVfeXFMT3hHN1BXOG9HVnI2blB1MEllUjdwdmtnbnl1NzVhT2RSdGNNN3h0LVpYLXhINjRMN2RtSDNsVlZQRlZ5SEhwcVJ0aElOQ3NtNzYza2JCMU1RMlRVb205NVVhTWlqMW4yZlZLbUFscDFLVTF3?oc=5)
+
+2026-12-08
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE4zMjEzX0VvVkV0bXVXQzFKNTFReTJCNUdWS0Z2UElPSUxWSzJWTXpJNS1rbDhUc3MwdE1lcnh6b0pPeUFDWDBCaXVpV0czTmlRaFlMeUoxUVUtZW5hLUkxbEVLcnh6UHFSZGhoR2NR0gFyQVVfeXFMT3hHN1BXOG9HVnI2blB1MEllUjdwdmtnbnl1NzVhT2RSdGNNN3h0LVpYLXhINjRMN2RtSDNsVlZQRlZ5SEhwcVJ0aElOQ3NtNzYza2JCMU1RMlRVb205NVVhTWlqMW4yZlZLbUFscDFLVTF3?oc=5)
+
+---
+
+### [AI-Assisted Spirometry in COPD, With Àlvar Agustí, MD - Patient Care Online](https://news.google.com/rss/articles/CBMikgFBVV95cUxNd0p5NHNaR2dBX21qQmNDQ2RsQUh0cG5tM3R3TlFMRzV0cWN5Q08tSlpocUxocGkzeWZnV3JidldEbDRZS1hoR255eUh6ckJmMHc4TVVtdW9UVlExTy1DQ0V5OVYtWVlyT2lHay12c0t0MGlYNjdrS2RteTkzajF2TG5EVFN0b2U2WWtyOWQtSWlVQQ?oc=5)
+
+2026-12-07
+
+Source: [Patient Care Online](https://news.google.com/rss/articles/CBMikgFBVV95cUxNd0p5NHNaR2dBX21qQmNDQ2RsQUh0cG5tM3R3TlFMRzV0cWN5Q08tSlpocUxocGkzeWZnV3JidldEbDRZS1hoR255eUh6ckJmMHc4TVVtdW9UVlExTy1DQ0V5OVYtWVlyT2lHay12c0t0MGlYNjdrS2RteTkzajF2TG5EVFN0b2U2WWtyOWQtSWlVQQ?oc=5)
+
+---
+
+### [UK Cohort Links Once-Daily Triple Inhaler to Fewer COPD Exacerbations](https://news.google.com/rss/articles/CBMimgFBVV95cUxNWVlDelhKby1VU0kzeXE1RVlpRk52d3NDRGdBN09PNFFsaG1LRFZXQ3ZLTVV3RUtQWUtzRi04c2tPUmZ4bEgtZ1ZlTVFIdkM4UFppckRmb0VtR2g5ZmRIdnRSRUxSWmhjMnFEZFlUOW1RMjdETkZiWUUwRGpBS3g0Sm4wUzNRYkpwM3lLU2x1NTJ0V0IxeWRRZ3R3?oc=5)
+
+2026-12-07
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNWVlDelhKby1VU0kzeXE1RVlpRk52d3NDRGdBN09PNFFsaG1LRFZXQ3ZLTVV3RUtQWUtzRi04c2tPUmZ4bEgtZ1ZlTVFIdkM4UFppckRmb0VtR2g5ZmRIdnRSRUxSWmhjMnFEZFlUOW1RMjdETkZiWUUwRGpBS3g0Sm4wUzNRYkpwM3lLU2x1NTJ0V0IxeWRRZ3R3?oc=5)
+
+---
 
 ### [Common painkillers may put COPD patients at risk](https://news.google.com/rss/articles/CBMijAFBVV95cUxQSHBoTU5ueldMVEZfOE1VT0lkd01SQzAzV1Nkd1M2QjJHcjJRYVZ5cnhucXJGaU55ZkR4NkNoVWlVYlA5cVNFVklVdU41ZHN4Z3VtZGt5ejhITGd5MXEwU01GdW5wSUhTa19OdmZVNW1FVXZBQnVHNDNUN1Z3Tm1LN3hUYWNkZUY1SnlRRQ?oc=5)
 
@@ -61,6 +85,14 @@ Source: [ERS - European Respiratory Society](https://news.google.com/rss/article
 2026-12-03
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE90QWt5am9OQlRTSEs1UXBERFRlTnhKSzBILWZDd21CTjR6RWFGaUFrdG5RVE45TDZ1Z0NsT3IwYS0zeVh1NVh4bTlieVBfakdSRFZyWlVVSmlocS1DTVdEaW55UGhLUFFqc2Y3UDlsNXZaYmlJblhBREhvTWRfZEE?oc=5)
+
+---
+
+### [2027 GOLD Report: Exacerbations Raise Cardiovascular Risk in COPD - Patient Care Online](https://news.google.com/rss/articles/CBMipgFBVV95cUxONzZCWWJ0RThERWhWaGhXNlZMaWpTbHpOS1JqaW4tQnJueklkTFBHUXVWa1IwQnhHWTlFOVpzLUJpTG1iSG9qM0hlaGJ0TjhDaDVueHNwZVBybFM5U19EcTlkTXI3ejc5WXJUajNPZTVXMjgtTXcxZFg3OUFmRGtzZDhhMjVSbXl1czFldHMyUHF2bU9PeWVlaldBUTBOMHhtaXE5d053?oc=5)
+
+2026-12-03
+
+Source: [Patient Care Online](https://news.google.com/rss/articles/CBMipgFBVV95cUxONzZCWWJ0RThERWhWaGhXNlZMaWpTbHpOS1JqaW4tQnJueklkTFBHUXVWa1IwQnhHWTlFOVpzLUJpTG1iSG9qM0hlaGJ0TjhDaDVueHNwZVBybFM5U19EcTlkTXI3ejc5WXJUajNPZTVXMjgtTXcxZFg3OUFmRGtzZDhhMjVSbXl1czFldHMyUHF2bU9PeWVlaldBUTBOMHhtaXE5d053?oc=5)
 
 ---
 

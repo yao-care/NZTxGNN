@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Mesalazine?">
-<strong>Mesalazine</strong> currently has <strong>6 news articles</strong>, with 6 predicted indications.
+<strong>Mesalazine</strong> currently has <strong>13 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,77 @@ This page combines the AI-predicted indications for Mesalazine with the latest h
 <p><a href="{{ '/drugs/mesalazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (13)
+
+### [Decline of chaperone-mediated autophagy with aging contributes to the pathogenesis of osteoarthritis](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBQUtZS3lyeVpzeVFpRy1IRUxRWFZfelhGa0tfNEgySHhqZHZPNExvb25tVl9PTGxPNGdSLTBvLW16VS1iWjQ0UmpQWE9SWjZUek1sTjlqMGkxOGJVc01J?oc=5)
+
+2026-12-09 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBQUtZS3lyeVpzeVFpRy1IRUxRWFZfelhGa0tfNEgySHhqZHZPNExvb25tVl9PTGxPNGdSLTBvLW16VS1iWjQ0UmpQWE9SWjZUek1sTjlqMGkxOGJVc01J?oc=5)
+
+---
+
+### [Osteoarthritis Therapeutics Market Analysis Reveals Major Growth Prospects](https://news.google.com/rss/articles/CBMimAFBVV95cUxPWE5EZFhiV19fVWNYLTljUnUtRHFNTDRQSVY5LTVQQ092ZHdqOEdLcHQ4Sk5jQ08tamoxeUo4M3JBRU1KLWEtR18ybUY0VWlkUnlob1ZjRzU2V2NzcGNWN0xud1F1WmIxZmZ3VV9VTnpHYTNiLUxvTktVZDR1aHd6UHNTU3dpWnpjRDgtMFA0TG4xMnlwa2o1UQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPWE5EZFhiV19fVWNYLTljUnUtRHFNTDRQSVY5LTVQQ092ZHdqOEdLcHQ4Sk5jQ08tamoxeUo4M3JBRU1KLWEtR18ybUY0VWlkUnlob1ZjRzU2V2NzcGNWN0xud1F1WmIxZmZ3VV9VTnpHYTNiLUxvTktVZDR1aHd6UHNTU3dpWnpjRDgtMFA0TG4xMnlwa2o1UQ?oc=5)
+
+---
+
+### [Taiwan Bio and Terumo Blood and Cell Technologies expand collaboration to late-stage MSC manufacturing for knee osteoarthritis - BioSpectrum Asia](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNUDVMWVZSSWRQSTRDMU9DaTd1UjBHV1V1ZG1JUGhmVkthdzY2Rk1EU2dCSHhkTjM3Rk05RHpPdzExdzVkdFdqakd3WVBLOWluNlJUUmpUZkpRZmhFTFJPNC1ZSjZOaWJXTGx3NmZvekR4Q2VxZkJ6VWI2T3ZsUFh1WnI1SUhMNzhDekd4VWI4bWZjbFRETFAxUDV4T1RLVUxEN3JKMXZPZ2p5Yzd4WG9wTlk5REdfYzl5N0xURkdjSWNrTklpcTlqNk5uSkJwRlhTaU1QQWpMWklSTnVPVEpqbzZCX2h5US14aVdOb3I1N3BibXEwV2xaM01IclcxVVpzZTZwT1puY3c?oc=5)
+
+2026-12-09 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [BioSpectrum Asia](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNUDVMWVZSSWRQSTRDMU9DaTd1UjBHV1V1ZG1JUGhmVkthdzY2Rk1EU2dCSHhkTjM3Rk05RHpPdzExdzVkdFdqakd3WVBLOWluNlJUUmpUZkpRZmhFTFJPNC1ZSjZOaWJXTGx3NmZvekR4Q2VxZkJ6VWI2T3ZsUFh1WnI1SUhMNzhDekd4VWI4bWZjbFRETFAxUDV4T1RLVUxEN3JKMXZPZ2p5Yzd4WG9wTlk5REdfYzl5N0xURkdjSWNrTklpcTlqNk5uSkJwRlhTaU1QQWpMWklSTnVPVEpqbzZCX2h5US14aVdOb3I1N3BibXEwV2xaM01IclcxVVpzZTZwT1puY3c?oc=5)
+
+---
+
+### [Kolon TissueGene seeks US trial comeback for osteoarthritis treatment after two setbacks - The Korea Herald](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sU3lsQXlIcjcyaDFzSXFzTkFoUmtsR241MGFQbHZkeVVwakNjLXNMbndYWFEyRzgtOXM4TGJDSjNoTmlROWxmUklQVXQzOWlkajNjeXNsZw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [The Korea Herald](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sU3lsQXlIcjcyaDFzSXFzTkFoUmtsR241MGFQbHZkeVVwakNjLXNMbndYWFEyRzgtOXM4TGJDSjNoTmlROWxmUklQVXQzOWlkajNjeXNsZw?oc=5)
+
+---
+
+### [Kolon TissueGene Finds New TG-C Clues and Plans Follow-up Phase 3 Trial for Osteoarthritis - DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHSmNsQWlPWktHcDFLd0ZKN3ZldU9UN0g3T1BTVWIxcS1oekJMMDFkWHJxMnBMbWZNU1llMks3Q01ubFd5Z1ZncnBzV3ZEU3VETmg4NA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHSmNsQWlPWktHcDFLd0ZKN3ZldU9UN0g3T1BTVWIxcS1oekJMMDFkWHJxMnBMbWZNU1llMks3Q01ubFd5Z1ZncnBzV3ZEU3VETmg4NA?oc=5)
+
+---
+
+### [Osteoarthritis Market Expansion Driven by Collaborative Strategies and Innovative Therapies Reshaping the Industry](https://news.google.com/rss/articles/CBMilgFBVV95cUxOaThNZUJJWm1QSVl4SS1DLWtzdGNLWUQwak11STRyRnJLOURCQmw1cE1qQXRCUXRYU21mR0N6SjR1OXdBd0hyMHY2c1JiMmdsWk94a0JSTXhFYjNTMWprOE1pMW5Cakh6dHUwUW02Wm1Vekk5Wm9sR1hkRlpVeXUyQ1djX2JQb1pSazNNUzFFRG5EVEZxY0E?oc=5)
+
+2026-12-09 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxOaThNZUJJWm1QSVl4SS1DLWtzdGNLWUQwak11STRyRnJLOURCQmw1cE1qQXRCUXRYU21mR0N6SjR1OXdBd0hyMHY2c1JiMmdsWk94a0JSTXhFYjNTMWprOE1pMW5Cakh6dHUwUW02Wm1Vekk5Wm9sR1hkRlpVeXUyQ1djX2JQb1pSazNNUzFFRG5EVEZxY0E?oc=5)
+
+---
+
+### [Kolon to Invest 100 Billion Won as TissueGene Plans Osteoarthritis Phase 3 Trial](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkTmM4Vkw1dFVtcDItYTc4b29kZkZILTVYNXdubF9YRkx2RTNDVEZTT1p4MHdoZDBnNjBuNGJEMEtSSmhheHpoTWlubw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkTmM4Vkw1dFVtcDItYTc4b29kZkZILTVYNXdubF9YRkx2RTNDVEZTT1p4MHdoZDBnNjBuNGJEMEtSSmhheHpoTWlubw?oc=5)
+
+---
 
 ### [Interleukin-6 promotes blood clotting in rheumatoid arthritis - American Society for Biochemistry and Molecular Biology](https://news.google.com/rss/articles/CBMinwFBVV95cUxNRUdQR2xOMG0wc0tpQlZOT2tvTDlEbWxvTmR3YTlGU0NxUjl5dTlpWXJPclhMQll3SGh1Z01UMjN2UHI2OGhDS0VFY0xYUmZQV1pvWEdWLTc4VjhpVEE4bzh1a0MyaHVWa0tkcHo1b0Z3anBWelBwWkN2SkJQS0pHZVdKbHRVbUZJN2pVOTc5WmtESmk5VjV2b0xXTVo5eG8?oc=5)
 

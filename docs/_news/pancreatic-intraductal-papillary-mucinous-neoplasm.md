@@ -1,0 +1,46 @@
+---
+layout: default
+title: "pancreatic cyst (pancreatic intraductal papillary-mucinous neoplasm) News"
+parent: Health News
+nav_exclude: true
+description: "Health news about pancreatic cyst (pancreatic intraductal papillary-mucinous neoplasm). 1 articles, 1 related drugs."
+permalink: /news/pancreatic-intraductal-papillary-mucinous-neoplasm/
+last_modified_at: 2026-12-09
+---
+
+# pancreatic cyst (pancreatic intraductal papillary-mucinous neoplasm) News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about pancreatic cyst (pancreatic intraductal papillary-mucinous neoplasm)?">
+<strong>pancreatic cyst (pancreatic intraductal papillary-mucinous neoplasm)</strong> currently has <strong>1 news articles</strong> and 1 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “pancreatic cyst” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
+<ul>
+<li><a href="{{ '/drugs/mitomycin/' | relative_url }}">Mitomycin</a></li>
+</ul>
+</div>
+
+## Related News (1)
+
+### [King's College Hospital London In Dubai Becomes First In MENA To Introduce Advanced Pancreatic Cyst Imaging Technology](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQM1NmS1ltRWUzekFSQTJBdmFtUXBqWnRIUzhhdjN3VmlkWXl5VGx1RkhPcXlHY0I4TjRObXZlT1hXZVNaSVlTR01pWFlTREFTVmkwSGxXNHR1UDZRZjZJeG1FZ0tVcFZjZHlVX2I2OVVVdmxWLUdrakpsNVpxb2E3djF1WXRkRF8xOHN6cmF3MlRUZ3dlNjJnSUNPQm03cWVWYy1EWmFnUFhvSUs2M2lQcUhFdFprYjh1VEJMRVR0SWdnZnVrTmZBM1pHVTBhdF8wWUo2dUlMMHoxUHZPR3pZag?oc=5)
+
+2026-12-09
+
+Source: [MENAFN.com](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQM1NmS1ltRWUzekFSQTJBdmFtUXBqWnRIUzhhdjN3VmlkWXl5VGx1RkhPcXlHY0I4TjRObXZlT1hXZVNaSVlTR01pWFlTREFTVmkwSGxXNHR1UDZRZjZJeG1FZ0tVcFZjZHlVX2I2OVVVdmxWLUdrakpsNVpxb2E3djF1WXRkRF8xOHN6cmF3MlRUZ3dlNjJnSUNPQm03cWVWYy1EWmFnUFhvSUs2M2lQcUhFdFprYjh1VEJMRVR0SWdnZnVrTmZBM1pHVTBhdF8wWUo2dUlMMHoxUHZPR3pZag?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
