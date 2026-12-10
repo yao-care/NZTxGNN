@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Acyclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [Amatica raises $3.7M to end "treatment roulette" for long COVID patients](https://news.google.com/rss/articles/CBMipgFBVV95cUxOSm9JZUpoLWRPMTRQdWp4NktGN19wa2ZSd0Fhdnp6YUctY3Q3MlFaWjNleWlURjVRY25OQndKWm4wS1hNX1BVTkNfQTFEbHNLYWwwblJzdWl3Yk12ODBCRXZ3MHJKVzgxUV8waDlGVXljand6eVdPT3dyc2U4bFlhdmNldUtlcXVRZmhwM2JZbGNHRHBPcmk1S25SWEhWSnlCUmtpMlZn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Dealroom](https://news.google.com/rss/articles/CBMipgFBVV95cUxOSm9JZUpoLWRPMTRQdWp4NktGN19wa2ZSd0Fhdnp6YUctY3Q3MlFaWjNleWlURjVRY25OQndKWm4wS1hNX1BVTkNfQTFEbHNLYWwwblJzdWl3Yk12ODBCRXZ3MHJKVzgxUV8waDlGVXljand6eVdPT3dyc2U4bFlhdmNldUtlcXVRZmhwM2JZbGNHRHBPcmk1S25SWEhWSnlCUmtpMlZn?oc=5)
+
+---
 
 ### [Adults with long COVID have $1,800 in added health care costs over 4 years, new data suggest - Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxQbnVNV040WUVQMmNxTGV2eVMxX1Yza3E1SkQ1YXZhd2I0S2tYTGd0NG12U3l5WXpOQzhWc2hmdVFGMGRZSGhLTk9aYWxVNHVMMUIzbFlvdF9jTjB5NVoxZF96eHpRX2R1UXptY0xWcm5CZXM1U0hhcVVGa1dzNkRoNQ?oc=5)
 

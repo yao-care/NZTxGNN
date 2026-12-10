@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Glycerin. 10 predicted indications."
 permalink: /news/glycerin/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Glycerin News
@@ -71,6 +71,16 @@ Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95
 <span class="news-basis">Link: “open-angle glaucoma” → predicted indication “open-angle glaucoma” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOMGhqcGxOenRFcUV1R2NSQ2lPaXhqdzNGS1RPNGlnRWJJcUt4Mkp6TVM4TTNrM2JBNGYxRGxVd3NzUkxxMU1ER2pBLXl2X2FRYkx3NVJjRXZUNHF1MVdyeU0yY3Z0THBibzRDdHB2YVZIWFhQUVBOSWFDcUNkUk9zR1NpS2hsWVl3QUxCd21OeGdFSDNJNmw4RA?oc=5)
+
+---
+
+### [Anxiety Independently Linked to Irritable Bowel Syndrome in Jordanian Clinic Study](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcnVTdkRZb1ZZYUc4ME13SlV2QXBpYmE4bEs1RmxmbVI3UFpUQVZwbFlDNE5tR05oVjl4eEJXVWcyc0JFM3hJcUZ3T183TjJLbzlobnVodkZQS0JFNmExeXI3NkF4RXRjOGlXOVI4OEg4LVdvWHVyanNFbnFMNzFHM2FfRGtWaXpsUjJ5SWxfMGtIQ0J1cnNMR2h4UmFWOV9CQk9ucFh2UEptSFE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">irritable bowel syndrome</span>
+
+<span class="news-basis">Link: “irritable bowel syndrome” → predicted indication “irritable bowel syndrome” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcnVTdkRZb1ZZYUc4ME13SlV2QXBpYmE4bEs1RmxmbVI3UFpUQVZwbFlDNE5tR05oVjl4eEJXVWcyc0JFM3hJcUZ3T183TjJLbzlobnVodkZQS0JFNmExeXI3NkF4RXRjOGlXOVI4OEg4LVdvWHVyanNFbnFMNzFHM2FfRGtWaXpsUjJ5SWxfMGtIQ0J1cnNMR2h4UmFWOV9CQk9ucFh2UEptSFE?oc=5)
 
 ---
 
@@ -545,16 +555,6 @@ Source: [Australian Journal of Pharmacy](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [GoodRx](https://news.google.com/rss/articles/CBMioAFBVV95cUxNT2dyT2Q1b1NPS3JzM2ttb19Ka1RZTFF4ZzlrVXRSc0phVjIzY0dRdUpUVzB2MFd4dm9STThyODJzZVNXRl9oVWZsdF81WlhISkxrVVl4TWxIaXZoTjJxTHdqZ1RhSURuemNZS3ZBZzF1SFloY3VLekg2N0hlcV9yZHh4bm1uZExkcUJ5dkZncmRBWHo4Vzl5MnBkVDREUW5r?oc=5)
-
----
-
-### [Best red light therapy for hair loss (2026): Devices and what actually works](https://news.google.com/rss/articles/CBMifkFVX3lxTE9uRWY5M3hnNWVqWW0tRUtGOUpUb2h4S2FfRi11clpHQVRqaUZIeFRrUlpTTlBWU05pQlFGV2MwZUs1ZU9lY0lkSDk3V3p4YlNrdHh0dnB4ajdLMVEtNmY2WjFObzFCRUFYcnVZZGx6T1dWM0ZGOGFmakp6STZNUQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Wareable](https://news.google.com/rss/articles/CBMifkFVX3lxTE9uRWY5M3hnNWVqWW0tRUtGOUpUb2h4S2FfRi11clpHQVRqaUZIeFRrUlpTTlBWU05pQlFGV2MwZUs1ZU9lY0lkSDk3V3p4YlNrdHh0dnB4ajdLMVEtNmY2WjFObzFCRUFYcnVZZGx6T1dWM0ZGOGFmakp6STZNUQ?oc=5)
 
 ---
 

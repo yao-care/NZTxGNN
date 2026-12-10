@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flecainide. 9 predicted indications."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Flecainide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Flecainide?">
-<strong>Flecainide</strong> currently has <strong>19 news articles</strong>, with 9 predicted indications.
+<strong>Flecainide</strong> currently has <strong>21 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 <p><a href="{{ '/drugs/flecainide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (21)
+
+### [Study reveals gaps in emergency imaging for eye stroke patients](https://news.google.com/rss/articles/CBMisAFBVV95cUxPWXpNT0U5R2pkVFFhbFRhUTE0c2lrSUEtRVo4RDU2TXlmcEh5MWN2YThLanhqNnJOUnNXY3l1UE93bHo4X2dQa0dkUzFMRVBsNm9CdTlOX1ZFUVdNWWhfSnNQbkVMZjl1NkFGUC1VTHhka0NoR05YUEJNQXRfNEw5em9yWXVlM0U5b2tqNHBUdnlyeVFwTDc5OUtVZG9hWlpiM1JvUUFRZFVNMldob2dlVA?oc=5)
+
+2026-12-10 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMisAFBVV95cUxPWXpNT0U5R2pkVFFhbFRhUTE0c2lrSUEtRVo4RDU2TXlmcEh5MWN2YThLanhqNnJOUnNXY3l1UE93bHo4X2dQa0dkUzFMRVBsNm9CdTlOX1ZFUVdNWWhfSnNQbkVMZjl1NkFGUC1VTHhka0NoR05YUEJNQXRfNEw5em9yWXVlM0U5b2tqNHBUdnlyeVFwTDc5OUtVZG9hWlpiM1JvUUFRZFVNMldob2dlVA?oc=5)
+
+---
+
+### [Dementia Risk Elevated After Stroke, With Time-Varying Hazard Ratios - Neurology Advisor](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUczVWg0Rjc3am5DdnhDdFJ0U3VHMU5veXdDUnJZZXBPeDdhUHRKNmFUbkZzaHY3XzVCZDNkNVRZMC1Tc3FNRTdVZWZ3aVV0Z0FsbnJNUGl0REdXQnlGOWpHdTdncVNtZ280Tkw0aWxoSF8xVi1oU2c4a1lsWkxtM0pVb2dQM29YSVRUekFYSDNxdTlONHZ2c2FqM3BheXEwMzQ0Q2ktSEV3Zw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUczVWg0Rjc3am5DdnhDdFJ0U3VHMU5veXdDUnJZZXBPeDdhUHRKNmFUbkZzaHY3XzVCZDNkNVRZMC1Tc3FNRTdVZWZ3aVV0Z0FsbnJNUGl0REdXQnlGOWpHdTdncVNtZ280Tkw0aWxoSF8xVi1oU2c4a1lsWkxtM0pVb2dQM29YSVRUekFYSDNxdTlONHZ2c2FqM3BheXEwMzQ0Q2ktSEV3Zw?oc=5)
+
+---
 
 ### [Winter's silent stroke surge - The New Indian Express](https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlZhLUVPSVoxX2hyLTRxdVFLb2Y5Vl9FR1k4VU1WbFEtR2FSOXo3STV4NGZ0azlDby1wV0tYWGpsZEUwN0Q4cEVIVWhWMmhIU00wdGlNLUdhSUhSODd5d01rQklWX3ZZbVB2LWgyV3NWODlSM2FJZ3dpcW9IcUhyQW4xNUd4Q0REamtjQzVsUUZYS2fSAaABQVVfeXFMTXhoSXFpSW81clFMT0FULS0tWS1IQlVYU0lpMHhhc3dmbDh1aW9iUVptUlJjeFBpN2FydzhkQWpwaDNLZElUMmhGWXBNcHAtWnNOVEtjODdWb0N5RW1pNF9MTlRGTTdDRjZRbUQwVG01cFFhUXB3T3BmQ1VHZVZqVVhJek1XVTl5YWk1cUlHcnNoejJIeDhNN1o0YkhNVkhSLQ?oc=5)
 

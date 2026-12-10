@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lisinopril. 6 predicted indications."
 permalink: /news/lisinopril/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Lisinopril News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Lisinopril?">
-<strong>Lisinopril</strong> currently has <strong>46 news articles</strong>, with 6 predicted indications.
+<strong>Lisinopril</strong> currently has <strong>48 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ This page combines the AI-predicted indications for Lisinopril with the latest h
 <p><a href="{{ '/drugs/lisinopril/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (48)
+
+### [2026: Nurses to help people with heart failure stay strong, independent and out of hospital - University of Wollongong - University of Wollongong](https://news.google.com/rss/articles/CBMivwFBVV95cUxOdUMtN2tiN1FCb0lQSDlBY1FPZUpSbUNDQVVUZTJQM2lZSWY0aFVYaTBJejFvRE00N3hsRzEtSnh3T3dQTlUyMk9kUWNBOFR3RVZOalJ3UG0zNkJZdTE3MF9hQ0pybExmX3pIQndQamxwVWxqcUk5SFBLUnpIcS1GOUl2X0tzMEtxN1JrMWlkaTNVUHlyOXJwMTdnbUU3ZzNqY0YwUGE0cTF5SV9WSng4MFVjcFdiQmtBM040Q2ZYUQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [University of Wollongong – UOW](https://news.google.com/rss/articles/CBMivwFBVV95cUxOdUMtN2tiN1FCb0lQSDlBY1FPZUpSbUNDQVVUZTJQM2lZSWY0aFVYaTBJejFvRE00N3hsRzEtSnh3T3dQTlUyMk9kUWNBOFR3RVZOalJ3UG0zNkJZdTE3MF9hQ0pybExmX3pIQndQamxwVWxqcUk5SFBLUnpIcS1GOUl2X0tzMEtxN1JrMWlkaTNVUHlyOXJwMTdnbUU3ZzNqY0YwUGE0cTF5SV9WSng4MFVjcFdiQmtBM040Q2ZYUQ?oc=5)
+
+---
+
+### [High blood pressure rewires the immune system to drive heart disease](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
+
+2026-12-09 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
+
+---
 
 ### [New study reveals how heart disease drug improves heart muscle function within 12 weeks - Radcliffe Department of Medicine](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUlUyejA2TlhzV2N5eUR6MkZ4UGRsMTBPSW1WclBCQ0FCanlhX2pLeFZmSWRGdTFTQ212V2dMLWlBclpGZUVoX2pCRTVXR1d5V3RBZkgteFRXVWlKSHN0ZGI5UHFvUEtXcUxTWkc2cjI2Zk5BRWVyVTZOVHlxYlpPY3Z1bGJqV1ZFc0pnaHowdmM4WVFONUtZVnh6akpVWnRBT1dsRnN4Y1FudmJiaTMzVEtQTjd5V0FH?oc=5)
 

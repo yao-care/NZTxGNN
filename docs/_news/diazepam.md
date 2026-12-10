@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Diazepam. 10 predicted indications."
 permalink: /news/diazepam/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Diazepam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Diazepam?">
-<strong>Diazepam</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
+<strong>Diazepam</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Diazepam with the latest hea
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (31)
+
+### [Avecho Biotechnology Doses 51 Participants in Final Cohort of Pivotal Phase III Insomnia Trial](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZmhpM1JMc0tqQjI5dlBhaENQeWVxUTZlZWtYSFk4U3h3LVhMYWlMd2E1amM5QUdQbnZJMkdiUTg1bGpOTGN6cXZEU0Y1TW5SemNRdElUSHcxY1FqVy1KUHBlQXVlVngzUDdrWVhab3ZCRnBULXF4YlRUejNxVHdoSndzNTlQN2llMjJWeVppRXZ6S2RGc3BUV2FwSldVaDFlLU55NGc5aG9SSW03MTgzd3J0VnJfZzViQjltOGJ3ajNrVXR1bmF5cDRwLUY4OHZzS2c?oc=5)
+
+2026-12-10 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZmhpM1JMc0tqQjI5dlBhaENQeWVxUTZlZWtYSFk4U3h3LVhMYWlMd2E1amM5QUdQbnZJMkdiUTg1bGpOTGN6cXZEU0Y1TW5SemNRdElUSHcxY1FqVy1KUHBlQXVlVngzUDdrWVhab3ZCRnBULXF4YlRUejNxVHdoSndzNTlQN2llMjJWeVppRXZ6S2RGc3BUV2FwSldVaDFlLU55NGc5aG9SSW03MTgzd3J0VnJfZzViQjltOGJ3ajNrVXR1bmF5cDRwLUY4OHZzS2c?oc=5)
+
+---
+
+### [Avecho Biotechnology (ASX:AVE): ASX Listed Biotech Lines Up Funding for the Final Stage of Its Insomnia Trial - Kalkine Media](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQamFDUlZlc0N3TUx6MGZ6YWtpWFVNdGFFaGJvaVVvYWpuTHRVY3FOQURaR2J3NGtuS2wtdVl5RHpZSWVkbl9GQW1KTE5DWlp6dXlVM01yd1BiQ3huMlRzbDhMaWJWTDVJQU1ldFhUeEIybjI0UWdKYm1SS2x2WGZqRkp6SHR2OHYwZHJHTThUbVlhVEJjeU9OZVNjQUt0U05aMXU4cnFlXy1Walp3WW1OSFlpTXMzMzlVN3FtSnZpLXBkQ29hWFVGRHlEV3lGM0R1WW1USnhUWEMxYk0xaUhMM1BGOA?oc=5)
+
+2026-12-10 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [Kalkine Media](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQamFDUlZlc0N3TUx6MGZ6YWtpWFVNdGFFaGJvaVVvYWpuTHRVY3FOQURaR2J3NGtuS2wtdVl5RHpZSWVkbl9GQW1KTE5DWlp6dXlVM01yd1BiQ3huMlRzbDhMaWJWTDVJQU1ldFhUeEIybjI0UWdKYm1SS2x2WGZqRkp6SHR2OHYwZHJHTThUbVlhVEJjeU9OZVNjQUt0U05aMXU4cnFlXy1Walp3WW1OSFlpTXMzMzlVN3FtSnZpLXBkQ29hWFVGRHlEV3lGM0R1WW1USnhUWEMxYk0xaUhMM1BGOA?oc=5)
+
+---
+
+### [Avecho Biotechnology Limited (ASX:AVE) Phase III CBD Insomnia Trial Accelerates Recruitment Across Ten Sites](https://news.google.com/rss/articles/CBMi3AFBVV95cUxONE43Skw2Rkc2NTZETHQ2dlRseWFfdmY4M2t2bDUwQ2t3clhjdHdvRXQ1Z1ZPc0FIYmlaRWdfWnlTYWpjM1h2RmNoS1RGQnFBUzFBc3U3NmlxZl9WSTlYM2FzdV9TNmFCLXp0MUJ0WmVqX3RBY0xMaUgzS0FKdmlaaXdlLWc2SkJJNUVFN0JydVI4Vk80RVFUdXRnUW1sQWhCT2JOYjE4My01RXhkMTROR1RaNlV2QklIekZhamNVTTVtT1pINlIzb3h6bWd1RWY4b1NHdVlBLUJ2MXpZ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMi3AFBVV95cUxONE43Skw2Rkc2NTZETHQ2dlRseWFfdmY4M2t2bDUwQ2t3clhjdHdvRXQ1Z1ZPc0FIYmlaRWdfWnlTYWpjM1h2RmNoS1RGQnFBUzFBc3U3NmlxZl9WSTlYM2FzdV9TNmFCLXp0MUJ0WmVqX3RBY0xMaUgzS0FKdmlaaXdlLWc2SkJJNUVFN0JydVI4Vk80RVFUdXRnUW1sQWhCT2JOYjE4My01RXhkMTROR1RaNlV2QklIekZhamNVTTVtT1pINlIzb3h6bWd1RWY4b1NHdVlBLUJ2MXpZ?oc=5)
+
+---
 
 ### [Extra time and frequent breaks for children with ADHD may not help as expected](https://news.google.com/rss/articles/CBMixAFBVV95cUxNTDZ3SWJXay1FZG9nX2hvc1lVN2hJZWJWVlFTNWhtZXdFbC0waGdPUU53T19CNHRWWENsSUlBUmVOT0ljaTI4eWhYdGNQZE1wZ2tGU2sweloxS2N0bndKYmZrMkxDNi03NTFRQi0yTnRueXFuYUtraFJtNF9MMVVzQ0lJSmZKNUhBV1JvS1BoR0FLMWJYTkdtX0NqclcyeXVvRVliS05rSWZHMEp5RjdFTTBQQ3M2d1cxSjE2Yl9WZms1d0pD?oc=5)
 

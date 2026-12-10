@@ -3,9 +3,9 @@ layout: default
 title: "blood cancer (hematopoietic and lymphoid system neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 6 articles, 1 related drugs."
+description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 7 articles, 1 related drugs."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # blood cancer (hematopoietic and lymphoid system neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (hematopoietic and lymphoid system neoplasm)?">
-<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [NYU Langone Health Welcomes Sanam Loghavi, MD, to Advance Blood Cancer Diagnostics and Research - NYU Langone Health](https://news.google.com/rss/articles/CBMiugFBVV95cUxQR29GdVdXWVpBclBpMllqSVlzQWl6OVdTNXo1Y2V6S1MwQ2JiS1cxakxrVEF6cUlLaW53dzVlZzV4OGF1dlhIcmI1STloN0tfZDFaSDB1aUh1YVEtSFFHc25KZi1GV3BPY0VPNGxMeGFLNTFnTXdlaHJodUx2bEx5WlFwOEowekJzdzMtVi1jS29oWWdVMTFHYjVlajl4MlQ0NVZhcThNOTN0XzBfNlhEWEoxbUtMaWpjWWc?oc=5)
+
+2026-12-10
+
+Source: [NYU Langone Health](https://news.google.com/rss/articles/CBMiugFBVV95cUxQR29GdVdXWVpBclBpMllqSVlzQWl6OVdTNXo1Y2V6S1MwQ2JiS1cxakxrVEF6cUlLaW53dzVlZzV4OGF1dlhIcmI1STloN0tfZDFaSDB1aUh1YVEtSFFHc25KZi1GV3BPY0VPNGxMeGFLNTFnTXdlaHJodUx2bEx5WlFwOEowekJzdzMtVi1jS29oWWdVMTFHYjVlajl4MlQ0NVZhcThNOTN0XzBfNlhEWEoxbUtMaWpjWWc?oc=5)
+
+---
 
 ### [AbbVie Showcases Leadership in Hematology at ASH 2026 With New Data Across Its Next-Generation Blood Cancer Portfolio - Yahoo Finance](https://news.google.com/rss/articles/CBMipgFBVV95cUxORWY5YVh6dEJUWXdpOC1FUVBUOHl5cVJ2azEwbUxMNDVURVRLQU93SXhXcy1fdkNCVG5TYURlNE1qajlTSEpUZERwRnFGTjMzY2Zpazlxa3lZSjRaRzIxNGhmZ3dRZVNyRmgtM0hRZkc2T2ducTNhSlNJUmNHbFl3U1lQaFo2ZjF4QTNZQlQ5Q0JsUzlsMGNRU2JJUThuV2RqTFVpZGJB?oc=5)
 

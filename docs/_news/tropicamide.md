@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tropicamide. 3 predicted indications."
 permalink: /news/tropicamide/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Tropicamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Tropicamide?">
-<strong>Tropicamide</strong> currently has <strong>1 news articles</strong>, with 3 predicted indications.
+<strong>Tropicamide</strong> currently has <strong>2 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Tropicamide with the latest 
 <p><a href="{{ '/drugs/tropicamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Anxiety Independently Linked to Irritable Bowel Syndrome in Jordanian Clinic Study](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcnVTdkRZb1ZZYUc4ME13SlV2QXBpYmE4bEs1RmxmbVI3UFpUQVZwbFlDNE5tR05oVjl4eEJXVWcyc0JFM3hJcUZ3T183TjJLbzlobnVodkZQS0JFNmExeXI3NkF4RXRjOGlXOVI4OEg4LVdvWHVyanNFbnFMNzFHM2FfRGtWaXpsUjJ5SWxfMGtIQ0J1cnNMR2h4UmFWOV9CQk9ucFh2UEptSFE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">irritable bowel syndrome</span>
+
+<span class="news-basis">Link: “irritable bowel syndrome” → predicted indication “irritable bowel syndrome” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcnVTdkRZb1ZZYUc4ME13SlV2QXBpYmE4bEs1RmxmbVI3UFpUQVZwbFlDNE5tR05oVjl4eEJXVWcyc0JFM3hJcUZ3T183TjJLbzlobnVodkZQS0JFNmExeXI3NkF4RXRjOGlXOVI4OEg4LVdvWHVyanNFbnFMNzFHM2FfRGtWaXpsUjJ5SWxfMGtIQ0J1cnNMR2h4UmFWOV9CQk9ucFh2UEptSFE?oc=5)
+
+---
 
 ### [Irritable Bowel Syndrome (IBS) Treatment Market: Growth Projections and Industry Analysis Through 2030](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcVAzUmRaNWR1TUlHNzVqa0xZMm1nZmVSUnk5bjZhRHRqaW1JU01WbjlFaFpKdjhhdmNfdU5QaUROaEY1c1M4WXdQUzNGMzRlR1JrTkdlZmtYWDVycE84ZGYzOUNfTFNSLWFhX1QtbUJtTS01UV9NeF9KdEZlSWY3YmRHMm1QVkZkYW5jenVzeTU1Zw?oc=5)
 

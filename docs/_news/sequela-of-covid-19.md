@@ -3,9 +3,9 @@ layout: default
 title: "long COVID (sequela of covid-19) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about long COVID (sequela of covid-19). 4 articles, 1 related drugs."
+description: "Health news about long COVID (sequela of covid-19). 5 articles, 1 related drugs."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # long COVID (sequela of covid-19) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about long COVID (sequela of covid-19)?">
-<strong>long COVID (sequela of covid-19)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<strong>long COVID (sequela of covid-19)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “long COVID” and list
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Amatica raises $3.7M to end "treatment roulette" for long COVID patients](https://news.google.com/rss/articles/CBMipgFBVV95cUxOSm9JZUpoLWRPMTRQdWp4NktGN19wa2ZSd0Fhdnp6YUctY3Q3MlFaWjNleWlURjVRY25OQndKWm4wS1hNX1BVTkNfQTFEbHNLYWwwblJzdWl3Yk12ODBCRXZ3MHJKVzgxUV8waDlGVXljand6eVdPT3dyc2U4bFlhdmNldUtlcXVRZmhwM2JZbGNHRHBPcmk1S25SWEhWSnlCUmtpMlZn?oc=5)
+
+2026-12-09
+
+Source: [Dealroom](https://news.google.com/rss/articles/CBMipgFBVV95cUxOSm9JZUpoLWRPMTRQdWp4NktGN19wa2ZSd0Fhdnp6YUctY3Q3MlFaWjNleWlURjVRY25OQndKWm4wS1hNX1BVTkNfQTFEbHNLYWwwblJzdWl3Yk12ODBCRXZ3MHJKVzgxUV8waDlGVXljand6eVdPT3dyc2U4bFlhdmNldUtlcXVRZmhwM2JZbGNHRHBPcmk1S25SWEhWSnlCUmtpMlZn?oc=5)
+
+---
 
 ### [Adults with long COVID have $1,800 in added health care costs over 4 years, new data suggest - Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxQbnVNV040WUVQMmNxTGV2eVMxX1Yza3E1SkQ1YXZhd2I0S2tYTGd0NG12U3l5WXpOQzhWc2hmdVFGMGRZSGhLTk9aYWxVNHVMMUIzbFlvdF9jTjB5NVoxZF96eHpRX2R1UXptY0xWcm5CZXM1U0hhcVVGa1dzNkRoNQ?oc=5)
 

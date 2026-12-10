@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tretinoin. 9 predicted indications."
 permalink: /news/tretinoin/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Tretinoin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Tretinoin?">
-<strong>Tretinoin</strong> currently has <strong>11 news articles</strong>, with 9 predicted indications.
+<strong>Tretinoin</strong> currently has <strong>12 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Tretinoin with the latest he
 <li><strong>Predicted indications (9)</strong>:<ul>
 <li>rheumatoid nodulosis</li>
 <li>rheumatoid factor-positive polyarticular juvenile idiopathic arthritis</li>
-<li class="indication-matched">juvenile idiopathic arthritis<span class="indication-tag">📰 juvenile arthritis</span></li>
+<li class="indication-matched">juvenile idiopathic arthritis<span class="indication-tag">📰 juvenile idiopathic arthritis</span></li>
 <li>juvenile chronic polyarthritis</li>
 <li>juvenile arthritis due to defect in LACC1</li>
 <li class="indication-matched">osteoarthritis<span class="indication-tag">📰 osteoarthritis</span></li>
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Tretinoin with the latest he
 <p><a href="{{ '/drugs/tretinoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
 
 ### [Decline of chaperone-mediated autophagy with aging contributes to the pathogenesis of osteoarthritis](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBQUtZS3lyeVpzeVFpRy1IRUxRWFZfelhGa0tfNEgySHhqZHZPNExvb25tVl9PTGxPNGdSLTBvLW16VS1iWjQ0UmpQWE9SWjZUek1sTjlqMGkxOGJVc01J?oc=5)
 
@@ -130,6 +130,16 @@ Source: [Royal Australian College of General Practitioners (RACGP)](https://news
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNERyMlNveTBxSHJoUHVfYzZTT1ViZTBzWnNFUHBFQkpiOVV5bXEtV1lVaWF5UklNQ0hxQTdsZDhtZHIxZVNvNFNjNkJvRGtUMnhtNFN6UzFtYVhHWUJTeFZaZTF3cmJNb3ZTZkpSdFJWcVZneFFtM3JoODdJc2kwRjVqRWtqTDg1Rk1DbmdYZWp5UHNrQ01DWnpZNVFkUUtzSlMxeXMzeTY2MXRoNmM4X1pWLVlYQlpUeXlCUi10ZnFvWGp2bnhIclNoY1hnc2licVR1Y2hGOA?oc=5)
+
+---
+
+### [Overview of the Juvenile Idiopathic Arthritis Diagnostic](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV204VFgyRExBN0lTZGdROU5XNjhSNzVTR3dqRHZtMnkwUWkyN29iVTZpaGs3dnFRRGJsYV9oRkJGcjBnY2dGRnZveWtWN0J2VDNzY2VtbFlZTklsWXBjcEUwWjFXeFJqRngtc1NpLUVURldQSFFpd1ZMNmpOalJXdTI0Ykd6alhtRGoxTUNGaHgydkdBMmJr?oc=5)
+
+2026-12-07 <span class="news-indication-tag">juvenile idiopathic arthritis</span>
+
+<span class="news-basis">Link: “juvenile idiopathic arthritis” → predicted indication “juvenile idiopathic arthritis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV204VFgyRExBN0lTZGdROU5XNjhSNzVTR3dqRHZtMnkwUWkyN29iVTZpaGs3dnFRRGJsYV9oRkJGcjBnY2dGRnZveWtWN0J2VDNzY2VtbFlZTklsWXBjcEUwWjFXeFJqRngtc1NpLUVURldQSFFpd1ZMNmpOalJXdTI0Ykd6alhtRGoxTUNGaHgydkdBMmJr?oc=5)
 
 ---
 

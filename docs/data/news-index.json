@@ -1,27 +1,1261 @@
 {
-  "generated": "2026-12-09T15:11:50.473457+00:00",
-  "count": 852,
+  "generated": "2026-12-10T05:53:30.704162+00:00",
+  "count": 895,
   "news": [
     {
-      "id": "7fc5c47394b2",
-      "title": "Delanie Crump: Youth nicotine addiction hitting eastern Kentucky hard - Daily Independent",
-      "published": "2026-12-09T14:27:00+00:00",
+      "id": "0806ec7281af",
+      "title": "Incheon Naeun Hospital Expands Urology Care With Four-Specialist Team for Kidney Stones, Prostate Disease and Urologic Cancers",
+      "published": "2026-12-10T04:28:24+00:00",
       "sources": [
         {
-          "name": "Daily Independent",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQOUtCQjllOEoteDIxc2p1QWlwbDl0LVhjbEZ3bkhLYVAwZWY5a0x2cEJJY0Z3dXBVTldlYUc5YmJEQzIxSUt2QVRxZlV0R1ZZcVBSRER0cFlfRHZWcnc0c05lUDBpSUYyeGI0aEpzUWRvdzRvbzdTaUk5S1JoblNqYkM1b1drTDFtZlBoYkN4Nkd1XzIzQ2swODdIOGJUcHl6c3ZVRTFiVlh1UTFtN21NTEVDT0Q2T2hRQUhWamZjV3RiNG1sSWtvc25VbXlzQ0dndmFKYXRwZUpubVBwVnJzQXc2V01QRHRfMHlMVWk0a0k?oc=5"
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLTVYMGJ2bDhDRnQ2dXk5WDlkY0RfUGZTenZScEtLdHNXcFJjVGV2aDNUbDJnZlk1NVpyY0VUVElCLURZQkgxc2xlU3hLcjVfOGVjT0dXX2JiNHhuRC1HTmNEemdLYUR0Vk9LS19FQ0d4SFpsdDZfX0x6Vmx2Q0JZUnVEZ3dPaGdlQ3c?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "nicotine dependence",
-          "keyword": "nicotine addiction",
+          "name": "nephrolithiasis",
+          "keyword": "kidney stones",
           "related_drugs": [
             {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "913cf015bd8b",
+      "title": "Avecho Biotechnology Doses 51 Participants in Final Cohort of Pivotal Phase III Insomnia Trial",
+      "published": "2026-12-10T04:25:31+00:00",
+      "sources": [
+        {
+          "name": "Kalkine",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZmhpM1JMc0tqQjI5dlBhaENQeWVxUTZlZWtYSFk4U3h3LVhMYWlMd2E1amM5QUdQbnZJMkdiUTg1bGpOTGN6cXZEU0Y1TW5SemNRdElUSHcxY1FqVy1KUHBlQXVlVngzUDdrWVhab3ZCRnBULXF4YlRUejNxVHdoSndzNTlQN2llMjJWeVppRXZ6S2RGc3BUV2FwSldVaDFlLU55NGc5aG9SSW03MTgzd3J0VnJfZzViQjltOGJ3ajNrVXR1bmF5cDRwLUY4OHZzS2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sleep disorder, initiating and maintaining sleep",
+          "keyword": "insomnia",
+          "related_drugs": [
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6a53b2b35ead",
+      "title": "Avecho Biotechnology (ASX:AVE): ASX Listed Biotech Lines Up Funding for the Final Stage of Its Insomnia Trial - Kalkine Media",
+      "published": "2026-12-10T03:59:00+00:00",
+      "sources": [
+        {
+          "name": "Kalkine Media",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQamFDUlZlc0N3TUx6MGZ6YWtpWFVNdGFFaGJvaVVvYWpuTHRVY3FOQURaR2J3NGtuS2wtdVl5RHpZSWVkbl9GQW1KTE5DWlp6dXlVM01yd1BiQ3huMlRzbDhMaWJWTDVJQU1ldFhUeEIybjI0UWdKYm1SS2x2WGZqRkp6SHR2OHYwZHJHTThUbVlhVEJjeU9OZVNjQUt0U05aMXU4cnFlXy1Walp3WW1OSFlpTXMzMzlVN3FtSnZpLXBkQ29hWFVGRHlEV3lGM0R1WW1USnhUWEMxYk0xaUhMM1BGOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sleep disorder, initiating and maintaining sleep",
+          "keyword": "insomnia",
+          "related_drugs": [
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3d2182a31e9d",
+      "title": "Avecho Biotechnology Limited (ASX:AVE) Phase III CBD Insomnia Trial Accelerates Recruitment Across Ten Sites",
+      "published": "2026-12-10T03:20:00+00:00",
+      "sources": [
+        {
+          "name": "Kalkine",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONE43Skw2Rkc2NTZETHQ2dlRseWFfdmY4M2t2bDUwQ2t3clhjdHdvRXQ1Z1ZPc0FIYmlaRWdfWnlTYWpjM1h2RmNoS1RGQnFBUzFBc3U3NmlxZl9WSTlYM2FzdV9TNmFCLXp0MUJ0WmVqX3RBY0xMaUgzS0FKdmlaaXdlLWc2SkJJNUVFN0JydVI4Vk80RVFUdXRnUW1sQWhCT2JOYjE4My01RXhkMTROR1RaNlV2QklIekZhamNVTTVtT1pINlIzb3h6bWd1RWY4b1NHdVlBLUJ2MXpZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sleep disorder, initiating and maintaining sleep",
+          "keyword": "insomnia",
+          "related_drugs": [
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ed183581976",
+      "title": "Study reveals gaps in emergency imaging for eye stroke patients",
+      "published": "2026-12-10T03:17:00+00:00",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWXpNT0U5R2pkVFFhbFRhUTE0c2lrSUEtRVo4RDU2TXlmcEh5MWN2YThLanhqNnJOUnNXY3l1UE93bHo4X2dQa0dkUzFMRVBsNm9CdTlOX1ZFUVdNWWhfSnNQbkVMZjl1NkFGUC1VTHhka0NoR05YUEJNQXRfNEw5em9yWXVlM0U5b2tqNHBUdnlyeVFwTDc5OUtVZG9hWlpiM1JvUUFRZFVNMldob2dlVA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba7ebb442c2d",
+      "title": "AP aims to become AIDS-free by 2030: Minister Satya Kumar Yadav - The New Indian Express",
+      "published": "2026-12-10T02:57:54+00:00",
+      "sources": [
+        {
+          "name": "The New Indian Express",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdllOTlN0Znh3WGdVd0NVanZRZlBwMzZrM1FMUUJRdktVNk54aXZWWmZ5UUk0WDJVM1pEaDNBNFJkUGxjajZoN01GTGI0dTFKekw5UjZGUTJkRFR1RjVkT2xLREdZZTBFQ3gxdEtOTTJWMFV6eDcwam1iOVB6YXEwOXdVRWJSWEJKeDNzWHppY05UWkRIU1FUNHI0RnpaZTlzM2lDb2hxbzRORzZnV2k4WVFKQ0R0WDdQVEtBQldpa0xLUHJobzFxNNIB1gFBVV95cUxObnNyeGx2Z0dQNFMyQy1qWUlhVzN1M3AtR3hUOUxwSVA4bGxiQWdUd0ltR1cwT29WeGdMOG1TVmg3eGpWckZUZnBsLXBPQmRrZ2Fqem9rSnpPWFk2b2xGUmZHMkp1U2RrbUFtVk1WR2xzRGd5Q0stMGNtTUdYWlBNc2dBVi1NU2Z2dElIU0NTTjlPbTVTOE1DNnJBVERGai1zQVpvQ2twZXo4RE5KOWh3amNHeFBLVlFrMlFGR3owSTJwSVlTZU5HNEk5bEJ1RWdlSnJtTElB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "AIDS",
+          "related_drugs": [
+            {
+              "slug": "atorvastatin",
+              "name": "Atorvastatin",
+              "url": "/drugs/atorvastatin/"
+            },
+            {
+              "slug": "busulfan",
+              "name": "Busulfan",
+              "url": "/drugs/busulfan/"
+            },
+            {
+              "slug": "deferasirox",
+              "name": "Deferasirox",
+              "url": "/drugs/deferasirox/"
+            },
+            {
+              "slug": "eltrombopag",
+              "name": "Eltrombopag",
+              "url": "/drugs/eltrombopag/"
+            },
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "flutamide",
+              "name": "Flutamide",
+              "url": "/drugs/flutamide/"
+            },
+            {
+              "slug": "fulvestrant",
+              "name": "Fulvestrant",
+              "url": "/drugs/fulvestrant/"
+            },
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "ledipasvir",
+              "name": "Ledipasvir",
+              "url": "/drugs/ledipasvir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "pravastatin",
+              "name": "Pravastatin",
+              "url": "/drugs/pravastatin/"
+            },
+            {
+              "slug": "remdesivir",
+              "name": "Remdesivir",
+              "url": "/drugs/remdesivir/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            },
+            {
+              "slug": "rosuvastatin",
+              "name": "Rosuvastatin",
+              "url": "/drugs/rosuvastatin/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "Simvastatin",
+              "url": "/drugs/simvastatin/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "tezacaftor",
+              "name": "Tezacaftor",
+              "url": "/drugs/tezacaftor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2032978a40f",
+      "title": "NYU Langone Health Welcomes Sanam Loghavi, MD, to Advance Blood Cancer Diagnostics and Research - NYU Langone Health",
+      "published": "2026-12-10T00:52:45+00:00",
+      "sources": [
+        {
+          "name": "NYU Langone Health",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR29GdVdXWVpBclBpMllqSVlzQWl6OVdTNXo1Y2V6S1MwQ2JiS1cxakxrVEF6cUlLaW53dzVlZzV4OGF1dlhIcmI1STloN0tfZDFaSDB1aUh1YVEtSFFHc25KZi1GV3BPY0VPNGxMeGFLNTFnTXdlaHJodUx2bEx5WlFwOEowekJzdzMtVi1jS29oWWdVMTFHYjVlajl4MlQ0NVZhcThNOTN0XzBfNlhEWEoxbUtMaWpjWWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "hematopoietic and lymphoid system neoplasm",
+          "keyword": "blood cancer",
+          "related_drugs": [
+            {
+              "slug": "moxifloxacin",
+              "name": "Moxifloxacin",
+              "url": "/drugs/moxifloxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "020095859998",
+      "title": "2026: Nurses to help people with heart failure stay strong, independent and out of hospital - University of Wollongong - University of Wollongong",
+      "published": "2026-12-09T23:10:27+00:00",
+      "sources": [
+        {
+          "name": "University of Wollongong – UOW",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdUMtN2tiN1FCb0lQSDlBY1FPZUpSbUNDQVVUZTJQM2lZSWY0aFVYaTBJejFvRE00N3hsRzEtSnh3T3dQTlUyMk9kUWNBOFR3RVZOalJ3UG0zNkJZdTE3MF9hQ0pybExmX3pIQndQamxwVWxqcUk5SFBLUnpIcS1GOUl2X0tzMEtxN1JrMWlkaTNVUHlyOXJwMTdnbUU3ZzNqY0YwUGE0cTF5SV9WSng4MFVjcFdiQmtBM040Q2ZYUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "heart failure",
+          "related_drugs": [
+            {
+              "slug": "lisinopril",
+              "name": "Lisinopril",
+              "url": "/drugs/lisinopril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4dc21909caa0",
+      "title": "Personalized blood test thresholds may improve early detection of pancreatic cancer - Medical Xpress",
+      "published": "2026-12-09T19:40:06+00:00",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUGRTOFZNVlJSaS1IQ0JGUldnRHhuLVliMXRpb1lNbzZwZWJPMVR6aVBfRUxPWnRKa0RBMlNyQnhDS21Nc3lZOTYxSWpWOGlFRzhrU2lGR2QyNlhqSFJPelNpcVl1YVhFTjhQdnhtQUowRlFwTWNIRW1BdGtabnc3ektHbDZybGVlOVE0Zm4yNUJRVXRM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08f11756565a",
+      "title": "High blood pressure rewires the immune system to drive heart disease",
+      "published": "2026-12-09T19:35:00+00:00",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "high blood pressure",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "heart disease",
+          "related_drugs": [
+            {
+              "slug": "lisinopril",
+              "name": "Lisinopril",
+              "url": "/drugs/lisinopril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "567ba49fe051",
+      "title": "Delhi leprosy reporting made compulsory as searches expand - Urban Acres",
+      "published": "2026-12-09T18:59:35+00:00",
+      "sources": [
+        {
+          "name": "Urban Acres",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE10cDVYekNZYlFZZjdtU2JnM0MzbXI1V0dxdWNIM2ItZEY5WkxqTHNXejNObDJhUHlXODFWUThZVWhwVjlKR1lEU3JINE1ZOHctLXRGZG5rX3lHaWVUaTA1UDE5cVZGdUlBU1lzRWQyUlJMTURNc0twR0VR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "leprosy",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "flucloxacillin",
+              "name": "Flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            },
+            {
+              "slug": "tezacaftor",
+              "name": "Tezacaftor",
+              "url": "/drugs/tezacaftor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "30c8d78a1e3a",
+      "title": "Govt makes reporting of leprosy cases mandatory",
+      "published": "2026-12-09T18:40:44+00:00",
+      "sources": [
+        {
+          "name": "MillenniumPost",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMGkwaHk5dzNVQXA0alZiTm5taWtLazZYRGtDNXFxYnFfN0FFZTl0M3JMcnhocjhIRlY5S3JHRWt1c2F0aXdYQnNERHRod1p1QnlwbDUwazRYYUhWNjJfMGZMN0JaV201VXBzTkRNR0NmWGxfTlNPblJLOGVNU1FFdGs4MUxrU0FDN2JuYmVoXzk3OUd50gGaAUFVX3lxTE5wdFpObml4TTcwMmFoaGFWMmptU3FLRzRsd1o2SDJ4S2d0bHNSaDUxRGFiVkx0U1NIcUpBSXgtd2xjMmQ4SGlqTy10Mnp0amsyVFhGZVZmd0o5T2dnb0JySUJscEVMTmpBSThPT3JhdmRHSVVheTVoX3BJd0xTRWRGekFJVVdOdUVwN3JFNDAwSllKel9YSHlzQXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "leprosy",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "flucloxacillin",
+              "name": "Flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            },
+            {
+              "slug": "tezacaftor",
+              "name": "Tezacaftor",
+              "url": "/drugs/tezacaftor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1e5b44ab48a9",
+      "title": "Kidney stones can be prevented with modest daily fluid increases",
+      "published": "2026-12-09T17:21:54+00:00",
+      "sources": [
+        {
+          "name": "ARYnews.tv",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRHc0a2dfSk5pY002SFUzRW9fQ0JOeXk4SjBBOVZCOEIxamJGZTFsc2lrNTRPbzh2SFJrYV8xVWN6OGV2ODdZa3FSVWdoT0JqSlQxTTZ4QjF2RVZRY1RrN1p0NjVPU21SbnNSZnREM1JDMllPZU9vbUg3VnlCQzdVclp5MFJYYUFhU1FF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "kidney stones",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ad3be0817bad",
+      "title": "Delhi govt launches leprosy survey, makes reporting of cases compulsory",
+      "published": "2026-12-09T16:57:44+00:00",
+      "sources": [
+        {
+          "name": "tennews.in",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSFQ4SUZGNTdYalptVDdKRHNRa3VSRFI5NTlUaVR6ektMSlVxUy15V1REY212NDk2NTRjWUlYLWZ4Uy1tMkFhcXU2eFdCN1JLX29aRTJzR3BXLS0xQU1jdnJiQUVRTDROT29udGdvQk05bEQzSEZReXpnQUN0ak14cDJPUDVlWXRic1dkdG1raWE4aDhj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "leprosy",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "flucloxacillin",
+              "name": "Flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            },
+            {
+              "slug": "tezacaftor",
+              "name": "Tezacaftor",
+              "url": "/drugs/tezacaftor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e1c6d0e83271",
+      "title": "Patients seek aid reforms as state rolls out leprosy detection drive - The Times of India",
+      "published": "2026-12-09T16:19:00+00:00",
+      "sources": [
+        {
+          "name": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTHEtbHpZS3dUYUx2Z2RfbGFpbGs5eG9VM0czcm1hYXBLM3BUbUlJS0lzTlpwaGpUQlZISWZZUkRWd1F1ODluWDJBTllSOWlTZjdHaEtLWGRTRWtiUWRCZUhORkMzaUstb3hwZ3FTZFFzbFJjVHdYYWxrYkV1cXA4NHZhM2hVS0VmU2RTN3V2aFJKaWIzcVlFcTFoSG1JSVNlZkczWXUzRWpmRTRLRlVwaXI2S3ZBQ1hKVks5V3BxNXQxNEhFakpmZzZpd2hzWTd0azZpa0t1R2dqQdIB3wFBVV95cUxNNUFRaHpWelI3WkFTZFlyNl9DSE5Ua1VDdThXSVFkeFhFUnVfUWlvd2FqRWVwY2syY1R1WmE0YjRzR3hpcTM5OEZKekdDSmVYWmtBRllJWHpQX0FrQzE2dWRBNmpSWUhRcUpKQUZiajIyR2c2QnkwYWxncEdDeDA5Yy1QdGtyb2NHaHJ3ZzVXcG44QjlMWWtXMHp0NTRxTkJmZTg2dnBVa2hPS3V4TTg1OWpGNFFrazdFNkJxMTdodnlNWnZIRzFSc2NSeHVHcnVUZjA3TEpnZUpmRHZfTkJR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "leprosy",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "flucloxacillin",
+              "name": "Flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            },
+            {
+              "slug": "tezacaftor",
+              "name": "Tezacaftor",
+              "url": "/drugs/tezacaftor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "818f55b209ed",
+      "title": "Narrative Review Finds No Validated Anticoagulation Window After Intracerebral Hemorrhage Surgery",
+      "published": "2026-12-09T16:11:39+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQenRMdmdLcTZQOXI5SVdoSDFJemVubWotdVVCRmE5NXR0RnlBcE01V2ZlZG5DUEh5WHZMSGhWNjhObThIczFlcVRVZEEzM25pU2NVcTlPSlFpcXNYdFlpRVBiQ3VxaVR6aFRfSFlQWFF5bjRPNThFLWE4Y1hSVENIay1PVEdkNFJlX2VDdmR3elR4RkpwM1VVX2xnOU5jSktucjdyRGhWUXcxZkkyeXYwRVNCV1hDZUFkWnNSREpZVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "intracerebral hemorrhage",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0178b7b64291",
+      "title": "Delhi makes leprosy reporting mandatory, steps up search for new cases - India Today",
+      "published": "2026-12-09T16:04:09+00:00",
+      "sources": [
+        {
+          "name": "India Today",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWnlYbUZNZzFHS1hheUlBOFRzWTEyZzlGbmxtNU1OaXBOclRYbWJnZ3o1LUtqVXA3LTd2eDdnbGtfWVpaM0s1NU5yNnlKWE9qbElUTHdYSlBxMlQ5SlNJUDQyUWdEN3ZOQmhNaHRTVmxpWS0tSFVIV29PSnprdmJWa1JyS0N6STlpcS1CQmt3Y2E5S3djYnpaWVYxdTg4U1NScHZlLVVCZnEyaVVGSHV4Sk5KWUFBdzN4dWw2eGlmZUdZM08x?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "leprosy",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "flucloxacillin",
+              "name": "Flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            },
+            {
+              "slug": "tezacaftor",
+              "name": "Tezacaftor",
+              "url": "/drugs/tezacaftor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6f1d26291510",
+      "title": "A surgeon’s take on J&J’s Monarch robot for kidney stones - The Robot Report",
+      "published": "2026-12-09T16:00:15+00:00",
+      "sources": [
+        {
+          "name": "The Robot Report",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM2hNUFJMV2R4Z2ZDX0hvOU1qT1hnTHhfRVF5eDVKQUF3RFlQUGdmQkg2THMxUFpjbndPU2wxckhIRUVSQ0hCRl9fUVVuLXhHWWdXRmhaeFEzamhOREJlTkpzQVF2ZS12eXQyek1EYUFNeWhicm1FLTAyTlh5YkpGZzVPQ25LS2owMGFEbWtiSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "kidney stones",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6b531247b340",
+      "title": "Delhi makes leprosy reporting mandatory - The Statesman",
+      "published": "2026-12-09T15:37:00+00:00",
+      "sources": [
+        {
+          "name": "The Statesman",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaXd3cDNpdEItcC02QUFuQl9BVzhiUFkzbmtBOXA4Sk12VHY5Q21fTTRRSmZuN20yQjlYM0pBVVZxVElGM2xQWVZHYkNPMlVsRTJIdnVTTWFyUWF2RWJyTDNMVHY4d2E0VFBMQVZRaHd5RWZ2Znh0a1ZyRUdjRl9HQTNXanQ5OTZuVDJjR0tIRFQzTTFkVVlMczZ0MVpTZ9IBowFBVV95cUxOZ0hhRkdMVDI5TUFsNlZRWWVBaUEwMy00aEdfRlFfXzJqWXpxTkVrYXM1LVR2aE9IM0RtRUp1RjlnZzc5QmxFOFk5LXVQUmVZQ0tOWUhWX3ZFMXBmbkhTYmZicWhRelJnaTczcjRZVVNMZzFHY1RjcXQ3VE9LZHp1NFdlVms2SEQtTXdSNUtFT1VhdzdGOE5mRXdIbC1Ub3EzMTI4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "leprosy",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "flucloxacillin",
+              "name": "Flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            },
+            {
+              "slug": "tezacaftor",
+              "name": "Tezacaftor",
+              "url": "/drugs/tezacaftor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7e9c0dd61370",
+      "title": "Canadian Study Shows Outpatient Medical Oncology Visits Outpace New Cancer Diagnoses",
+      "published": "2026-12-09T15:36:48+00:00",
+      "sources": [
+        {
+          "name": "OncLive",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOME5kYzdvMTRGMDlQQVNlMmE0TXROQTBHZmJtczVrNWtCR3ZUNFpuUVZfYzZVdkFtZWdyN2VxQVAxNDZqczBWVC0tSWpKbzlQMkRneEJXaHB0YXFFODl0VVBUZEVtSlNxb0diS00taEZYa0RwZG1HT05VSGZyVFQ4ZWZSSlJtdTFYRkJKY1J6M19JWVNTdVlMOUplS0stY1V2cjZKT3Ezb0F5MUdVV2dOcGR4WQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6de6ee261666",
+      "title": "Combination therapy for breast cancer cells in brain fluid increases survival",
+      "published": "2026-12-09T12:16:07+00:00",
+      "sources": [
+        {
+          "name": "WDEZ",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSndQbjB1VG1TTFBNR3Jja1VPWGNMSEI0Tk01RFl3Szk1RXB2c1ZFeVRPLURwSUFsbEtSSW53SlJjeHFhRWltUFEtLTh3MGlXNjBQOEFGc2JHWU9ITWw1R3IxVlg1NDFzb1NfdU1WWFp0dnFZY2wtczl4MEQtazV1dTJwc3VRbHMwR0hTTVJUUEMwaDh2UDdHVmp2UVRlVHdPWlRrT19WY25nUQ?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMS1oVkdLNzItUnUxdFlBOWMyeTQ4aXAwZ0hBQ1l4dTA5T3F2NHZfWGk1STFzbkFRSnZtaGJQdV8xY3FGMVR2MHR0bl9RNk80UDR1WWhvVVgtUlJ4cHRPT1JNSHRpNWJTaEVJNUxzc28xSHlVbENnQ1liYkJnQ08tUHVkbDZURVNEZFMwb0VLVV9WUVpSWEZGWjcybzYtU1JfQmV1UmlBQm4wdnBXS3d5RjdoZUVfeTdMamQxeHBuYnNubnBxc3FHWmxtTWp2bnd5b1dudnV1SjAzQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "breast cancer",
+          "related_drugs": [
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "ifosfamide",
+              "name": "Ifosfamide",
+              "url": "/drugs/ifosfamide/"
+            },
+            {
+              "slug": "irinotecan",
+              "name": "Irinotecan",
+              "url": "/drugs/irinotecan/"
+            },
+            {
+              "slug": "melphalan",
+              "name": "Melphalan",
+              "url": "/drugs/melphalan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6aa3537a8121",
+      "title": "Delhi govt makes reporting of leprosy cases mandatory, launches active case searches",
+      "published": "2026-12-09T15:24:27+00:00",
+      "sources": [
+        {
+          "name": "thesamaja.com",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR21MeFRaMG92UDRxV05IU2dkcXYxYUxuZzVWYVFYelA3MmpnaFNzRmFhbnlpSHhiYTgxdFB4NklJWnlBMzFwZVgxRnhHMFo5eG95cEloaWFySVFRZDd6cTA4OU1CODZ5UllXNklzWWlDcEV0VERPTEpYOFpaSE9LMHlMcWJzX0NGaTJNdXBiNkRPMVdfb25CRHJzRmVZY29TbjlNeUNLMm1zVm02U21WODF6RQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "leprosy",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "flucloxacillin",
+              "name": "Flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            },
+            {
+              "slug": "tezacaftor",
+              "name": "Tezacaftor",
+              "url": "/drugs/tezacaftor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edae2527ac33",
+      "title": "Khunti Leprosy Screening to Reach 6.43 Lakh People",
+      "published": "2026-12-09T15:12:08+00:00",
+      "sources": [
+        {
+          "name": "urbanacres.in",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jdHZCZDRMU0NPWlkzYWFJT0xOcXRiQzdxOXZlZW5qTWxiZkRTMThxRWwzZmpIMkd2aktlb281UmZtZlZqWVBCanhTS2theWdSUmtZbldjeWFia2pybkxoU2NvMzc2dkVORm5hUUJYRlVxalpGSEZBU213?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "leprosy",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "flucloxacillin",
+              "name": "Flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            },
+            {
+              "slug": "tezacaftor",
+              "name": "Tezacaftor",
+              "url": "/drugs/tezacaftor/"
             }
           ]
         }
@@ -132,6 +1366,1176 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fdd2ee55c75f",
+      "title": "Possible association of constipation with unfavorable outcomes and nicardipine administration after intracerebral hemorrhage",
+      "published": "2026-12-09T12:22:35+00:00",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAweHZYNTVVVUZxWVRydjdPdENlTEFaM3h4RlNTVjR2ck53bWVVdFExQ3NDcmhBY2w2d25BYzhxcGdkdm1aM0JtVm9faTRDbF84UzVOR0VkTVBGNEpjdDRB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "intracerebral hemorrhage",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4838685e7e1e",
+      "title": "J&J's MONARCH Robot Takes Flexible Surgery to Kidney Stones - Healthcare Digital",
+      "published": "2026-12-09T10:25:15+00:00",
+      "sources": [
+        {
+          "name": "Healthcare Digital",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTnJJTEpObGZqYXBkbUlPSjdiZXQzWEFXdUxKMGNMVkRtSEJOYXh3X1hldlljZ2JpRVh1czRiT280SVlGUHpXcmVtNFVRdTBqM1M3UFRFMlhjdFExdnBXZ1Uwb2NIN3I5QXdMcm1Xa05VSTI1bFRLTFNJQlZJZEgtVVBNXzRRSWlLS3I4UENLM1QzTl82R1NN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "kidney stones",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "326bbdd125a4",
+      "title": "Amatica raises $3.7M to end \"treatment roulette\" for long COVID patients",
+      "published": "2026-12-09T07:27:16+00:00",
+      "sources": [
+        {
+          "name": "Dealroom",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSm9JZUpoLWRPMTRQdWp4NktGN19wa2ZSd0Fhdnp6YUctY3Q3MlFaWjNleWlURjVRY25OQndKWm4wS1hNX1BVTkNfQTFEbHNLYWwwblJzdWl3Yk12ODBCRXZ3MHJKVzgxUV8waDlGVXljand6eVdPT3dyc2U4bFlhdmNldUtlcXVRZmhwM2JZbGNHRHBPcmk1S25SWEhWSnlCUmtpMlZn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "long COVID",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1b480b6563f9",
+      "title": "Antithrombotic status and intracerebral hemorrhage in the setting of extracorporeal membrane oxygenation - Baishideng Publishing Group",
+      "published": "2026-12-09T07:02:44+00:00",
+      "sources": [
+        {
+          "name": "Baishideng Publishing Group",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hN1BLRTVRaWRVQXl0LWd0MmVaXzBURkpCSGVGa084SEU1UHNZU1dhWE5MZldSNzduUlk5TTFPdG5qMlc4SmpIME45dkNEb1NYTkdqcy1aM1FoY09GQzlWU0paQnh4VnV0Vmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "intracerebral hemorrhage",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f40b2e67a986",
+      "title": "Successful operation at UCCK: Patient has 20 kidney stones removed - Bota Sot",
+      "published": "2026-12-09T05:36:55+00:00",
+      "sources": [
+        {
+          "name": "Bota Sot",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOW1fTVlkaWRXZDdGRnpCWnVfM0FRZ0RBd2wwNXRKdHlIcGtwZjF5UmxvNVo5NGZKeEFneVdkR0pZZzJoY2kzUEVpWVBsQnhJS1Q4RnQ5TUU5c2ZyaG13TU41LU5ibGd2Q0tETlBFekN5SVVTWWNsZUt2Q0RUd0tWYUhWMENoV3k2dnc0dXlVNU5vLVBnTzdCcTIyXy1STDNlN0pJTWYzVlRLNUJwd2Y2ZDRXVGhaVmtkNzRIdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "kidney stones",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6c3d01e70597",
+      "title": "Dementia Risk Elevated After Stroke, With Time-Varying Hazard Ratios - Neurology Advisor",
+      "published": "2026-12-09T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "Neurology Advisor",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUczVWg0Rjc3am5DdnhDdFJ0U3VHMU5veXdDUnJZZXBPeDdhUHRKNmFUbkZzaHY3XzVCZDNkNVRZMC1Tc3FNRTdVZWZ3aVV0Z0FsbnJNUGl0REdXQnlGOWpHdTdncVNtZ280Tkw0aWxoSF8xVi1oU2c4a1lsWkxtM0pVb2dQM29YSVRUekFYSDNxdTlONHZ2c2FqM3BheXEwMzQ0Q2ktSEV3Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c7b276cb2aa4",
+      "title": "Long COVID Linked to Incident Hypertension in Nonhospitalized Adults - Infectious Disease Advisor",
+      "published": "2026-12-09T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "Infectious Disease Advisor",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUzVpazFmNGF3cnZNRGpMZ0NwSm11dDU5b1FqWUxzc3pfOHltUGxLcE5Gb0sxaW9DZGFJdC1XcWhYX0ZkQ3JNOFhHZTRBMUdFV21rd09QOXY5MHhRODZLQkZZekFnMXRoUi1oMEtyRnNsWndBLVJMWjM2RmR3VDk4RnJNNl9lYTRoaV9WVXVucm1VVkYwa25NWkNZeDJFWUFocE1Tc3RKSHo1Rm8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "4914cb4b925f",
+      "title": "Doubling Daily Urine Output Cut Kidney Stone Recurrence by 24% in New Study",
+      "published": "2026-12-09T04:53:00+00:00",
+      "sources": [
+        {
+          "name": "Wisevoter",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT2hKTEVtUkVkbkdaVm9vTUtLeHZxT2VfVGdBd3dzOE1qNjEtdzBMci1TZHYtcEpiTVJla3V1OUFZTnZiWC1oc29pY0EyZFJJalZjQ0l0R0JQVTYzY1ZCWFBFTmsxZTIyenIyUHZNOHRSWEY0LXhhclQ4bF9hdWRfMWJvRmV2dmJ4VlFJZA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "kidney stone",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e120f5fc9fa9",
+      "title": "65-year-old man with possible kidney stones in Wharton, Wharton TX - NewsBreak: Local News & Alerts",
+      "published": "2026-12-09T03:39:38+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdHI3dE81WWZzUEpPVFVQcWVFeF9vdTRwRE1tUmw0WmdITU5JSzFfMkVuc0ZXZ0tkODJwV2lyUUVGQnZqOHN3dFNVb2dVbDd6X1J0YzFocVVsZmVzMzNFa19OdGVuenlpX1Z2NS1tTXFPRTJxUXZYRHR4b25ZQ0ljV0lOSHRJVWZsd3BIdThyRXhqRTV0ZGdQSi1pRmZQZzdwdEJVUFNUWnJEU3hlcGxsTXAyd1NsamtIZk12bm9sYWwxVjhjV1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "kidney stones",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bf04e90c41fd",
+      "title": "Tubeless mini-ECIRS completed without nephrostomy in 43% of selected kidney stone procedures",
+      "published": "2026-12-09T01:01:20+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd2JGLW0tcU9xXzA0S3BmSGZUOExNVlZLTjZwS1JNZ3cxZm9FeDc0a0NsZmEzRHFXelVxX0liSERKeFIzY0l2NUdyRVJZam9IYTlwY19hRmVuN3hhSzVFdzNaNWx6T1B1dmYzVWNvZ1dtbW9lS3dqRzV5cmUxckVUMEUycWc2R21GTlhuZHR3UHRVbXNCNE42SF90dGlONkNhYVdwS3gtRnJKWFpDQW85U3l4M01fak0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "kidney stone",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d63983883663",
+      "title": "Anxiety Independently Linked to Irritable Bowel Syndrome in Jordanian Clinic Study",
+      "published": "2026-12-08T19:18:34+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcnVTdkRZb1ZZYUc4ME13SlV2QXBpYmE4bEs1RmxmbVI3UFpUQVZwbFlDNE5tR05oVjl4eEJXVWcyc0JFM3hJcUZ3T183TjJLbzlobnVodkZQS0JFNmExeXI3NkF4RXRjOGlXOVI4OEg4LVdvWHVyanNFbnFMNzFHM2FfRGtWaXpsUjJ5SWxfMGtIQ0J1cnNMR2h4UmFWOV9CQk9ucFh2UEptSFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "irritable bowel syndrome",
+          "keyword": "irritable bowel syndrome",
+          "related_drugs": [
+            {
+              "slug": "cyclopentolate",
+              "name": "Cyclopentolate",
+              "url": "/drugs/cyclopentolate/"
+            },
+            {
+              "slug": "cycloserine",
+              "name": "Cycloserine",
+              "url": "/drugs/cycloserine/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "tropicamide",
+              "name": "Tropicamide",
+              "url": "/drugs/tropicamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bf5588082b3a",
+      "title": "When to consider genetic testing in patients with kidney stones - Urology Times",
+      "published": "2026-12-08T19:07:35+00:00",
+      "sources": [
+        {
+          "name": "Urology Times",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb0FYZkZtRV9ycnEzQV9WOHlxWDgyaUpyUlk2dTJ0eEwxb2w2M3FqdmgybGNuS2h3a2M3V0s1Y050cmZfb182ZXZfbWdEVEtLMWVFZVk2LThuczhLMkM2NnVJNmxZTHdnYzZfV3Azbi1FZkNYeml6dzU0eFIwWkx2MlE5aFctVEJZUUJXZVc5UHF5NVA3a2kyeUpadUFXUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "kidney stones",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5f8f2062f9c0",
+      "title": "Tip Sheet: New funding for critical breast cancer research, studying liver cancer in veterans — and confirmed efficacy in RSV treatment - Fred Hutchinson Cancer Center",
+      "published": "2026-12-08T17:21:24+00:00",
+      "sources": [
+        {
+          "name": "Fred Hutchinson Cancer Center",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNanM0T0pFN2t2LUlvQXF1azh1T0RkcmRwaG9fdkNpX1I3Tm1MY2lETEs1cUlKSkRqejdTb0NLc0tBaGF5LUlKWHhIR19LcEFxUHo3ZnJodmIzY0JNZlpzQkNDUE41Z1JVdG0yb2wwNF95TW8tNG1jTEI1dVRWOGwySVM2WkpaTno5VjdGcTVqNnB5QkxWX1RXWjJZWEhnYk5CdlNDRDA3bkkwN3IzRl9pTWJhMENTaFRiZDVSWXJ1ZjJhR0dSWTBLdXlhbHg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "breast cancer",
+          "related_drugs": [
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "ifosfamide",
+              "name": "Ifosfamide",
+              "url": "/drugs/ifosfamide/"
+            },
+            {
+              "slug": "irinotecan",
+              "name": "Irinotecan",
+              "url": "/drugs/irinotecan/"
+            },
+            {
+              "slug": "melphalan",
+              "name": "Melphalan",
+              "url": "/drugs/melphalan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "460bd7c117a6",
+      "title": "Sophie’s Journey: Beating Stage Four Colon Cancer at 22 - Il Mattino",
+      "published": "2026-12-08T15:00:37+00:00",
+      "sources": [
+        {
+          "name": "Il Mattino",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaGNwdlV4OU5zdVpta0g1VlBnYXNoWEFGZkdUVW1QZ1c3VEJIbjJDMDFCdE5SS2xEVlRaTm1OS0NKUndqNklNOW5FNkFDX0wzMGVNZHRNMC1ZNnd1bEFFRk5tNVd0M0ZhbldocThsWDBVQ2wxSHRpZVJ4Y1phQVg4Vld5Z04xektQMGNId3Izdm9BZnBsQjRoa0tXZ0ttWHJs0gGgAUFVX3lxTE5oY3B2VXg5TnN1Wm1rSDVWUGdhc2hYQUZmR1RVbVBnVzdUQkhuMkMwMUJ0TlJLbERWVFpObU5LQ0pSd2o2SU05bkU2QUNfTDMwZU1kdE0wLVk2d3VsQUVGTm01V3QzRmFuV2hxOGxYMFVDbDFIdGllUnhjWmFBWDhWV3lnTjF6S1AwY0h3cjN2b0FmcGxCNGhrS1dnS21Ycmw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "015cc8ef0157",
+      "title": "Lewy Body Dementia Treatment Market Drivers: Increasing",
+      "published": "2026-12-08T08:28:38+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRlNoV2JlQW90YzhvZlBHYTdzZWhlYWlGWGE5ekx0NzlFNTVNXzJmT1QxMGZoMV9jWG9PdDBXYkhiVm1GOVZmY0hnVnVxOFJNY0RueWxoX2VUREg2OHNnd00ycHk4S3FZN2xaalg0UFlVV3FEUFZRLXktSHhLTnpnWVhGNnNhUGI1QmZ3RVRUUTZrRUNy?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lewy body dementia",
+          "keyword": "lewy body dementia",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6a198220c2e1",
+      "title": "Lewy Body Dementia Market Outlook Analyzes Industry Opportunities and Growth Trends",
+      "published": "2026-12-08T08:26:41+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMm1vejJqVHBDMWEyV1pUMWtleUVmT2ROMFMzSERHTjhkWnJVempJbzd3aEY2QU1DaFFXWnQ3MjNNbFhXVTVaRnRzcVFIUTlhV3hSdjNudkxCVVEwZnF3eDZINFVPaDk2OUU1RFIydGR2QjFUSS1xR2tEbm5YLUd6Y3FBVWZKY1ZmMHRvc0FTNWg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lewy body dementia",
+          "keyword": "lewy body dementia",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "499ac016b5a8",
+      "title": "newsGP - New resources support effort to cut juvenile arthritis delays - Royal Australian College of General Practitioners (RACGP)",
+      "published": "2026-12-08T03:43:35+00:00",
+      "sources": [
+        {
+          "name": "Royal Australian College of General Practitioners (RACGP)",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS183WnZmcjFSQ2JBaGdnUWt4cTE5QlMzRXV0SnRQNkU4c0lmMlhndXpJd2JTVWREVjA5cFBSNDBmT25fMThzRjdzMVNkd2VqZEtuSlpvcTR6QkN0bDRFQUFma2EzTlJfdjNZRUZSQy1zREx2ajhtaklZOGU3RUpVNll5T0YyVlpUenpRSmhOZG9Kb0dzaHlB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "juvenile idiopathic arthritis",
+          "keyword": "juvenile arthritis",
+          "related_drugs": [
+            {
+              "slug": "diclofenac",
+              "name": "Diclofenac",
+              "url": "/drugs/diclofenac/"
+            },
+            {
+              "slug": "tramadol",
+              "name": "Tramadol",
+              "url": "/drugs/tramadol/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9b0b1c761700",
+      "title": "Always tired and told to take iron? Why tablets alone won't fix India's anaemia, and what families can do - The Times of India",
+      "published": "2026-12-07T22:52:00+00:00",
+      "sources": [
+        {
+          "name": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQY0dCNWhzbWFjV3hnZ3dzNllZTkF1S2thdW5vTFM4cEZZMlR3Zk1qU2cyYzF5d294WjBFeGlsWlV2cGdTZkVZNkxmemROeHh6NG9xNFRCTXZsVlhvOTRXcVl6eGQ1eTRnSFRxNlFDcDQxbmJWeGhodlE0aTdmcU1lS3JaODV4cTkxeHVid2xsYldqUHNra2Vvd19kdl9UczJ2b0xjUWxJWnN6dG5tX1c5Sms3VzFXMHZicGx0UHhBYmM1ZUE1VDhlbFhhNW83a01pejJiV2NJSDBxalljRUQwaUtYNW1GcWZvWkE0cmp5ODFrMzM3MXFSZ1BmdW41VTRHTWRCQldvR2RlR0XSAZACQVVfeXFMT3dqM2p0VjRKN2F6S0tOeU8wZ2YwWEQ3THBvOTNWNTlxM1I2dmhTNFI5WGVFRk01Tk5BdFVCeDZSMVQyNGIxT0FlWkUyMTVsd3J3MUt0bHo3YnUxbjJiM01EX296SlBBUlZ0RTBfcHJ5Mk9iWHZmYkF3dk8wQUxlV1E4NzNadGVJZWNJSURQZUFDQjYyRUFqaXR5Rmw1WUJiZW9naUNEWTR3Y2REZ3pzOXJpR3hzS1luc0tpYnkxVDA3MFhDbnZnUjFaemZJWkVrYndYX2p5cndwZ0pvUFpWZC1jcFF3US1DMUt2cWNlc19URDcwMFJzaDZ5LWdoYnNNc19LNmY4ZU5sQ3F0MlVYOHY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "iron",
+          "name": "Iron",
+          "slug": "iron",
+          "url": "/drugs/iron/"
+        }
+      ]
+    },
+    {
+      "id": "13e5883992fc",
+      "title": "Sophie Hoile-Davies was diagnosed with stage 4 bowel cancer at 21",
+      "published": "2026-12-07T19:43:19+00:00",
+      "sources": [
+        {
+          "name": "Periskopi",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaUlPRWY1ZTRyTEJlTzc1ODFUTWVDdG1uM3ZCRjlrQTd0enRMOVhMd2thRVBfN2RGT1JzYnJsN0g4S3VJOF9weUctY1R6R29MR1VuRXVwT0VINFZfWXVWR21Rck5YMXd3Q0ZBUk9idUpWSUxUek96bDBNczBLQnZVNFdKcXFCNjdZUE9JdTJSWDZHZlhPN1RWWnJ1cVBOdHZXaDlJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "720c55173b2d",
+      "title": "Do you have ferritin face? The truth about the viral health obsession and low iron levels - Get the Gloss",
+      "published": "2026-12-07T16:36:10+00:00",
+      "sources": [
+        {
+          "name": "Get the Gloss",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wQkRVajI5NHJmZURiOWJCSFRxaHh2TEZZLW9nV1c3dC1QeXZ0U2hFUW4wQlA0Nk9ZNDdQQ2JRZDc5TzJNXzJOc3R0RUdLSTFJYlVEbGpXaXJGNVpkd1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "iron",
+          "name": "Iron",
+          "slug": "iron",
+          "url": "/drugs/iron/"
+        }
+      ]
+    },
+    {
+      "id": "bc603a1b6c68",
+      "title": "MONARCH robotic platform launches in the US for kidney stone procedures - Urology Times",
+      "published": "2026-12-07T15:56:58+00:00",
+      "sources": [
+        {
+          "name": "Urology Times",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS2tQRWJwdlI5NGx5VEdiTUdsM3l2cEVTZ3YwOGZEdHhCcDZ6NjlWdjkzRk5tYjBjbEtOVnZjblctUHVaM3RzS0QxenVaMy11NXZYa05oZkVycGhLR0hENDcyMU15VVowbzAwWDNoY3RhYlhyZU5rZnhlSGVRdkRpV1BDVjVNSEpFc2R4TzRlbW9ONFRBYXRsSGhMYmw3SjB4bmQ2bjRzRVo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "kidney stone",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "797470c910d1",
+      "title": "Technological Advancements Drive Growth in the Iron Chelation Therapy Market",
+      "published": "2026-12-07T13:41:13+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbl9TckRlTHZGdnhrZWhzNHowN0dLaUpYc2JRZXI2VFlqSko4bUJsUmVBaW5LXzg4ejU1X2VkS0thTUsyZ1RNVERyU1R5eEdCN3R1b05QQWpDSVFEcXNEei1nOHlGUV96TDhPVFlIMkpzNllkcVh0Wm45RWtOV1N2bU1EUmE1cjE3eEk5ZXF4aEdrQ19KM3liNmVrT3p4QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "iron",
+          "name": "Iron",
+          "slug": "iron",
+          "url": "/drugs/iron/"
+        }
+      ]
+    },
+    {
+      "id": "ab600ab923d3",
+      "title": "Overview of the Juvenile Idiopathic Arthritis Diagnostic",
+      "published": "2026-12-07T13:21:37+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV204VFgyRExBN0lTZGdROU5XNjhSNzVTR3dqRHZtMnkwUWkyN29iVTZpaGs3dnFRRGJsYV9oRkJGcjBnY2dGRnZveWtWN0J2VDNzY2VtbFlZTklsWXBjcEUwWjFXeFJqRngtc1NpLUVURldQSFFpd1ZMNmpOalJXdTI0Ykd6alhtRGoxTUNGaHgydkdBMmJr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "juvenile idiopathic arthritis",
+          "keyword": "juvenile idiopathic arthritis",
+          "related_drugs": [
+            {
+              "slug": "diclofenac",
+              "name": "Diclofenac",
+              "url": "/drugs/diclofenac/"
+            },
+            {
+              "slug": "tramadol",
+              "name": "Tramadol",
+              "url": "/drugs/tramadol/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fc9782700b64",
+      "title": "Growth in the Intracranial Aneurysm Market Fueled by Shifting Industry Needs",
+      "published": "2026-12-07T12:20:22+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRm9VYnVCS0lIYW82cGQtRlBhWHllcEl6S2JRb0RNWEFKRktMckdrU0IzTWczMUpyalQtYlhpUDR1M3k0SHJaSXA1NHBQbHlOc0NQcFVVZHZVZUVBVVhBenVMYTl0UVdwdEkzNm95clpfZWt4RFlucENrSi1WTWU3NnhocDJJa3Q0ZnpVMWFxSXRhSTVFSVpZLXkxYzlXUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "intracranial aneurysm",
+          "related_drugs": [
+            {
+              "slug": "cyclosporine",
+              "name": "Cyclosporine",
+              "url": "/drugs/cyclosporine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "64fa66e005f2",
+      "title": "Registry analysis links stent-assisted coiling to lower ruptured intracranial aneurysm recurrence",
+      "published": "2026-12-06T12:49:53+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYkdQTnFKT0MxRU54RUM4bC1aWC1IYk1UZ2FicnlDY2V2WVJyXzB3c3N6RU1POGpONDdybnE0N2RrRjZEMnFFNno5N0hfRlVLYzJkaktmMTBka1V1T1RmYWd0dnNITjBRc0U0Q1UwYUtfMmJJbFZSZzBxR2s5QjdrVXdBSEQyMmFuVlp4Qzc3TC03enFmOWFXSV9mWkJYU2JKeHJmWFh0bkRaV2lZSDl5ajZ6YTlyMFk0VXhwNGo0Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "intracranial aneurysm",
+          "related_drugs": [
+            {
+              "slug": "cyclosporine",
+              "name": "Cyclosporine",
+              "url": "/drugs/cyclosporine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "34184d3d7678",
+      "title": "Brazil's Lula has skin cancer surgery, Bolsonaro back to house arrest",
+      "published": "2026-12-06T03:39:49+00:00",
+      "sources": [
+        {
+          "name": "RTE.ie",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sNVUxVmpzSWZkMUk0R3JlLU56TUZsa2t3YjRuVFNtdkJycmFmNFp1VHlfUmtfU09wVXEtQTJnYmlsN0VERmxYVVB4UXo3NnBMYzdJX2tmZElPbkFsdEhOM09QXy1DWGFOUXN3dklHeDM?oc=5"
+        },
+        {
+          "name": "Gulf News",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS2VpZ0cxNHRwN0pyUGlIcEFsNTRNbjdLbkRRdzRmSS1GcVBIM1JfdWdTV1gzaXR4NE9takJmUzlCNVJhQ2hkaktKTUxpeTRLYlpUYTA5M3pxYS1zQWFhQVNRZ1J2T1VubkRtMEtXV3dLcGdHdU9abEtfMUdHT2lLOHJIX2NrbDBwMHJkNThnZGdHeFlZSVQ2M2Z0OElWSGtVdjk0Q0tR0gG4AUFVX3lxTFAyQ0x1XzA3ZldyYkxtbGJDLS02c3RBUFVjcm1nVnI3OGhRTWR6cWEtUFdqdm9qdWhjUXFiOWljQlVHTHN4cDVxZkhHaF9LSmpiRjRwUW5URUEybDNJOER5Mko1Rl9JbjYxUkNtbkNYTU1JNHJSWWx2bVNUeDZ4Z2F4ZWp0RmNEUUo5Xzk0U3hhbWozbzJFM3VKeVVBS1NodTBhMUhQRHN0TmtwalgwZXB2YXRQQlA3MnA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "724e0636215f",
+      "title": "Bolsonaro leaves the hospital after 16 days admitted for intestinal obstruction and pneumonia",
+      "published": "2026-12-06T02:18:24+00:00",
+      "sources": [
+        {
+          "name": "Demócrata",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX1QwNDFuUXU0WTk4UGtHcUpJWDlfQnN3b2I0TWVCd1pzN1RvT19nQ1JGVE13a3Q5Z0tvWXFHVm80UmdDZ0ZGaUNkSkwzOWR2VEVqMjlZNS1KdGlUMU9FMkVlWnYtR3B6UGR5MWZ3R0xnWHJNbmpiTHAyVXotdHN3bHNKZEpLcmllR2FhUVhYbC1vUTlaSFpMMEZZalFCajRmM3BfRzhtVXVUOU5RY0tzT3QxazR0TlNkcklxMmI5ZHZ1ZlhoN3lFczluTzB6OEY3WGfSAdcBQVVfeXFMT0UxRE5rWnJZZng1QnhVYzZzbXgwMXVLSHNyeFkwOTJZNWEtN2cyOHU1OHV5QVpHRGV2cXhXV1RtTTdES1lZTGVhb3BFeVp4dGRjczBrdFNwVzdBT2dBcld3S0dHcF9aVEtPZHJqMThKMUFvNE1Qd29xVlVoT09OdkVSNmRhNDJPajhHWmFrQ05NNWl4VFJwUG0wTTFFRXFoTVpOa0xVNHBfejlKZWhyQ3Q5WG1yVjVHR1lTdU9xWlNBYTZSYXkzcUlUbTV6LThFV3Npdm9rdTA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "intestinal obstruction",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41a266e16ce0",
+      "title": "Smoking Linked to Higher Risk of Brain Aneurysm",
+      "published": "2026-12-04T19:49:00+00:00",
+      "sources": [
+        {
+          "name": "Wisevoter",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMGpsVDhsRFN2TkpZY3VJMzJZNGh3Qk9XWWRXLU9nYld2NTNGVTdNNTVxUFZDZ0RHOEZicnBySkhNakstN242WG1vQm5uQTFPSjFWV1Zja1VOcXlpMFVueXFEcFl1eE91YjFXb0toNVQzTVFldzhvSzBSS2NCc1hwMWNtVFhTM1U?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "brain aneurysm",
+          "related_drugs": [
+            {
+              "slug": "cyclosporine",
+              "name": "Cyclosporine",
+              "url": "/drugs/cyclosporine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "918b78267927",
+      "title": "Detecting iron the smart way - Chemistry World",
+      "published": "2026-12-04T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Chemistry World",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU3A3SXh3M1o3Q1U3M2ZrQUdQcEZESjRMTk53M2s2SExSejNpQWs5SzRkclI0QkYzd0dXQnpLb0pDWHdOVFV3Y0NRU0hKQ2taUHJNWENZcFN1OUhmbE5wZlBxODVURTRaMUVCcGxNVi1wUGR1bXFKc1MybVhhcDlUeXpSUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "iron",
+          "name": "Iron",
+          "slug": "iron",
+          "url": "/drugs/iron/"
+        }
+      ]
+    },
+    {
+      "id": "5caf549dc4fd",
+      "title": "Potential treatment may protect kidneys from excess iron - Medical Xpress",
+      "published": "2026-12-03T19:40:06+00:00",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaTZfY1puWDFPRjVzUEw3UHhzazBBNkJpdGh1YmlZMmlMVFpjZlktQzMtTzJKdkFwbmRWREYwbS1WalRPS1o4UjdWZzhaWTh1VG1rTGk3SmZDUHFVR1IyeTAtNE43WmV1QjdXS21GMnhzU1NzRDR5RHNPZ2ZnaWMwQ2RINUJLeWZ0QmFF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "iron",
+          "name": "Iron",
+          "slug": "iron",
+          "url": "/drugs/iron/"
+        }
+      ]
+    },
+    {
+      "id": "7fc5c47394b2",
+      "title": "Delanie Crump: Youth nicotine addiction hitting eastern Kentucky hard - Daily Independent",
+      "published": "2026-12-09T14:27:00+00:00",
+      "sources": [
+        {
+          "name": "Daily Independent",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQOUtCQjllOEoteDIxc2p1QWlwbDl0LVhjbEZ3bkhLYVAwZWY5a0x2cEJJY0Z3dXBVTldlYUc5YmJEQzIxSUt2QVRxZlV0R1ZZcVBSRER0cFlfRHZWcnc0c05lUDBpSUYyeGI0aEpzUWRvdzRvbzdTaUk5S1JoblNqYkM1b1drTDFtZlBoYkN4Nkd1XzIzQ2swODdIOGJUcHl6c3ZVRTFiVlh1UTFtN21NTEVDT0Q2T2hRQUhWamZjV3RiNG1sSWtvc25VbXlzQ0dndmFKYXRwZUpubVBwVnJzQXc2V01QRHRfMHlMVWk0a0k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "nicotine addiction",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
             }
           ]
         }
@@ -5746,31 +8150,6 @@
               "slug": "ropinirole",
               "name": "Ropinirole",
               "url": "/drugs/ropinirole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bc603a1b6c68",
-      "title": "MONARCH robotic platform launches in the US for kidney stone procedures - Urology Times",
-      "published": "2026-12-07T15:56:58+00:00",
-      "sources": [
-        {
-          "name": "Urology Times",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS2tQRWJwdlI5NGx5VEdiTUdsM3l2cEVTZ3YwOGZEdHhCcDZ6NjlWdjkzRk5tYjBjbEtOVnZjblctUHVaM3RzS0QxenVaMy11NXZYa05oZkVycGhLR0hENDcyMU15VVowbzAwWDNoY3RhYlhyZU5rZnhlSGVRdkRpV1BDVjVNSEpFc2R4TzRlbW9ONFRBYXRsSGhMYmw3SjB4bmQ2bjRzRVo?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "nephrolithiasis",
-          "keyword": "kidney stone",
-          "related_drugs": [
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
             }
           ]
         }
@@ -12500,31 +14879,6 @@
       ]
     },
     {
-      "id": "fc9782700b64",
-      "title": "Growth in the Intracranial Aneurysm Market Fueled by Shifting Industry Needs",
-      "published": "2026-12-07T12:20:22+00:00",
-      "sources": [
-        {
-          "name": "openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRm9VYnVCS0lIYW82cGQtRlBhWHllcEl6S2JRb0RNWEFKRktMckdrU0IzTWczMUpyalQtYlhpUDR1M3k0SHJaSXA1NHBQbHlOc0NQcFVVZHZVZUVBVVhBenVMYTl0UVdwdEkzNm95clpfZWt4RFlucENrSi1WTWU3NnhocDJJa3Q0ZnpVMWFxSXRhSTVFSVpZLXkxYzlXUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "intracranial aneurysm",
-          "related_drugs": [
-            {
-              "slug": "cyclosporine",
-              "name": "Cyclosporine",
-              "url": "/drugs/cyclosporine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "6939a35b48c0",
       "title": "Dangerous driver left teenager with brain bleed after hit-and-run - The National Scot",
       "published": "2026-12-07T08:45:07+00:00",
@@ -15758,41 +18112,6 @@
       ]
     },
     {
-      "id": "499ac016b5a8",
-      "title": "newsGP - New resources support effort to cut juvenile arthritis delays - Royal Australian College of General Practitioners (RACGP)",
-      "published": "2026-12-08T03:39:20+00:00",
-      "sources": [
-        {
-          "name": "Royal Australian College of General Practitioners (RACGP)",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS183WnZmcjFSQ2JBaGdnUWt4cTE5QlMzRXV0SnRQNkU4c0lmMlhndXpJd2JTVWREVjA5cFBSNDBmT25fMThzRjdzMVNkd2VqZEtuSlpvcTR6QkN0bDRFQUFma2EzTlJfdjNZRUZSQy1zREx2ajhtaklZOGU3RUpVNll5T0YyVlpUenpRSmhOZG9Kb0dzaHlB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "juvenile idiopathic arthritis",
-          "keyword": "juvenile arthritis",
-          "related_drugs": [
-            {
-              "slug": "diclofenac",
-              "name": "Diclofenac",
-              "url": "/drugs/diclofenac/"
-            },
-            {
-              "slug": "tramadol",
-              "name": "Tramadol",
-              "url": "/drugs/tramadol/"
-            },
-            {
-              "slug": "tretinoin",
-              "name": "Tretinoin",
-              "url": "/drugs/tretinoin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "a51924eea8cb",
       "title": "In topline phase 3 results, TG-C did not meet pain or function endpoints for knee osteoarthritis at Month 12 - 2 Minute Medicine",
       "published": "2026-12-08T00:28:37+00:00",
@@ -16247,26 +18566,6 @@
       ]
     },
     {
-      "id": "797470c910d1",
-      "title": "Technological Advancements Drive Growth in the Iron Chelation Therapy Market",
-      "published": "2026-12-07T13:41:13+00:00",
-      "sources": [
-        {
-          "name": "openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbl9TckRlTHZGdnhrZWhzNHowN0dLaUpYc2JRZXI2VFlqSko4bUJsUmVBaW5LXzg4ejU1X2VkS0thTUsyZ1RNVERyU1R5eEdCN3R1b05QQWpDSVFEcXNEei1nOHlGUV96TDhPVFlIMkpzNllkcVh0Wm45RWtOV1N2bU1EUmE1cjE3eEk5ZXF4aEdrQ19KM3liNmVrT3p4QQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "iron",
-          "name": "Iron",
-          "slug": "iron",
-          "url": "/drugs/iron/"
-        }
-      ]
-    },
-    {
       "id": "6b674cb3a169",
       "title": "Analysis of the Insomnia Market Highlights Major Growth Opportunities and Emerging Trends",
       "published": "2026-12-07T13:33:48+00:00",
@@ -16714,26 +19013,6 @@
       ]
     },
     {
-      "id": "9b0b1c761700",
-      "title": "Always tired and told to take iron? Why tablets alone won't fix India's anaemia, and what families can do - The Times of India",
-      "published": "2026-12-06T23:30:00+00:00",
-      "sources": [
-        {
-          "name": "The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQY0dCNWhzbWFjV3hnZ3dzNllZTkF1S2thdW5vTFM4cEZZMlR3Zk1qU2cyYzF5d294WjBFeGlsWlV2cGdTZkVZNkxmemROeHh6NG9xNFRCTXZsVlhvOTRXcVl6eGQ1eTRnSFRxNlFDcDQxbmJWeGhodlE0aTdmcU1lS3JaODV4cTkxeHVid2xsYldqUHNra2Vvd19kdl9UczJ2b0xjUWxJWnN6dG5tX1c5Sms3VzFXMHZicGx0UHhBYmM1ZUE1VDhlbFhhNW83a01pejJiV2NJSDBxalljRUQwaUtYNW1GcWZvWkE0cmp5ODFrMzM3MXFSZ1BmdW41VTRHTWRCQldvR2RlR0XSAZACQVVfeXFMT3dqM2p0VjRKN2F6S0tOeU8wZ2YwWEQ3THBvOTNWNTlxM1I2dmhTNFI5WGVFRk01Tk5BdFVCeDZSMVQyNGIxT0FlWkUyMTVsd3J3MUt0bHo3YnUxbjJiM01EX296SlBBUlZ0RTBfcHJ5Mk9iWHZmYkF3dk8wQUxlV1E4NzNadGVJZWNJSURQZUFDQjYyRUFqaXR5Rmw1WUJiZW9naUNEWTR3Y2REZ3pzOXJpR3hzS1luc0tpYnkxVDA3MFhDbnZnUjFaemZJWkVrYndYX2p5cndwZ0pvUFpWZC1jcFF3US1DMUt2cWNlc19URDcwMFJzaDZ5LWdoYnNNc19LNmY4ZU5sQ3F0MlVYOHY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "iron",
-          "name": "Iron",
-          "slug": "iron",
-          "url": "/drugs/iron/"
-        }
-      ]
-    },
-    {
       "id": "732104a32ee4",
       "title": "What Most People Get Wrong About Early Bowel Cancer In Young Adults - ИФЗ РАН",
       "published": "2026-12-06T23:20:20+00:00",
@@ -16960,145 +19239,6 @@
               "slug": "prilocaine",
               "name": "Prilocaine",
               "url": "/drugs/prilocaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "64fa66e005f2",
-      "title": "Registry analysis links stent-assisted coiling to lower ruptured intracranial aneurysm recurrence",
-      "published": "2026-12-06T12:49:53+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYkdQTnFKT0MxRU54RUM4bC1aWC1IYk1UZ2FicnlDY2V2WVJyXzB3c3N6RU1POGpONDdybnE0N2RrRjZEMnFFNno5N0hfRlVLYzJkaktmMTBka1V1T1RmYWd0dnNITjBRc0U0Q1UwYUtfMmJJbFZSZzBxR2s5QjdrVXdBSEQyMmFuVlp4Qzc3TC03enFmOWFXSV9mWkJYU2JKeHJmWFh0bkRaV2lZSDl5ajZ6YTlyMFk0VXhwNGo0Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "intracranial aneurysm",
-          "related_drugs": [
-            {
-              "slug": "cyclosporine",
-              "name": "Cyclosporine",
-              "url": "/drugs/cyclosporine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "34184d3d7678",
-      "title": "Brazil's Lula has skin cancer surgery, Bolsonaro back to house arrest",
-      "published": "2026-12-06T03:39:49+00:00",
-      "sources": [
-        {
-          "name": "RTE.ie",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sNVUxVmpzSWZkMUk0R3JlLU56TUZsa2t3YjRuVFNtdkJycmFmNFp1VHlfUmtfU09wVXEtQTJnYmlsN0VERmxYVVB4UXo3NnBMYzdJX2tmZElPbkFsdEhOM09QXy1DWGFOUXN3dklHeDM?oc=5"
-        },
-        {
-          "name": "Gulf News",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS2VpZ0cxNHRwN0pyUGlIcEFsNTRNbjdLbkRRdzRmSS1GcVBIM1JfdWdTV1gzaXR4NE9takJmUzlCNVJhQ2hkaktKTUxpeTRLYlpUYTA5M3pxYS1zQWFhQVNRZ1J2T1VubkRtMEtXV3dLcGdHdU9abEtfMUdHT2lLOHJIX2NrbDBwMHJkNThnZGdHeFlZSVQ2M2Z0OElWSGtVdjk0Q0tR0gG4AUFVX3lxTFAyQ0x1XzA3ZldyYkxtbGJDLS02c3RBUFVjcm1nVnI3OGhRTWR6cWEtUFdqdm9qdWhjUXFiOWljQlVHTHN4cDVxZkhHaF9LSmpiRjRwUW5URUEybDNJOER5Mko1Rl9JbjYxUkNtbkNYTU1JNHJSWWx2bVNUeDZ4Z2F4ZWp0RmNEUUo5Xzk0U3hhbWozbzJFM3VKeVVBS1NodTBhMUhQRHN0TmtwalgwZXB2YXRQQlA3MnA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "lomustine",
-              "name": "Lomustine",
-              "url": "/drugs/lomustine/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "methotrexate",
-              "name": "Methotrexate",
-              "url": "/drugs/methotrexate/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
             }
           ]
         }
@@ -17366,51 +19506,6 @@
       ]
     },
     {
-      "id": "41a266e16ce0",
-      "title": "Smoking Linked to Higher Risk of Brain Aneurysm",
-      "published": "2026-12-04T19:49:00+00:00",
-      "sources": [
-        {
-          "name": "Wisevoter",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMGpsVDhsRFN2TkpZY3VJMzJZNGh3Qk9XWWRXLU9nYld2NTNGVTdNNTVxUFZDZ0RHOEZicnBySkhNakstN242WG1vQm5uQTFPSjFWV1Zja1VOcXlpMFVueXFEcFl1eE91YjFXb0toNVQzTVFldzhvSzBSS2NCc1hwMWNtVFhTM1U?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "brain aneurysm",
-          "related_drugs": [
-            {
-              "slug": "cyclosporine",
-              "name": "Cyclosporine",
-              "url": "/drugs/cyclosporine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "918b78267927",
-      "title": "Detecting iron the smart way - Chemistry World",
-      "published": "2026-12-04T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Chemistry World",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU3A3SXh3M1o3Q1U3M2ZrQUdQcEZESjRMTk53M2s2SExSejNpQWs5SzRkclI0QkYzd0dXQnpLb0pDWHdOVFV3Y0NRU0hKQ2taUHJNWENZcFN1OUhmbE5wZlBxODVURTRaMUVCcGxNVi1wUGR1bXFKc1MybVhhcDlUeXpSUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "iron",
-          "name": "Iron",
-          "slug": "iron",
-          "url": "/drugs/iron/"
-        }
-      ]
-    },
-    {
       "id": "45e18c27f7cc",
       "title": "Smoking History Raises Risk for New Intracranial Aneurysm Development - Neurology Advisor",
       "published": "2026-12-04T05:00:00+00:00",
@@ -17432,26 +19527,6 @@
               "url": "/drugs/cyclosporine/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "5caf549dc4fd",
-      "title": "Potential treatment may protect kidneys from excess iron - Medical Xpress",
-      "published": "2026-12-03T19:40:06+00:00",
-      "sources": [
-        {
-          "name": "Medical Xpress",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaTZfY1puWDFPRjVzUEw3UHhzazBBNkJpdGh1YmlZMmlMVFpjZlktQzMtTzJKdkFwbmRWREYwbS1WalRPS1o4UjdWZzhaWTh1VG1rTGk3SmZDUHFVR1IyeTAtNE43WmV1QjdXS21GMnhzU1NzRDR5RHNPZ2ZnaWMwQ2RINUJLeWZ0QmFF?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "iron",
-          "name": "Iron",
-          "slug": "iron",
-          "url": "/drugs/iron/"
         }
       ]
     },

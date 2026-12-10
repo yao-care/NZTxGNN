@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "cardiovascular disease (heart disease) News"
+title: "heart failure (heart disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cardiovascular disease (heart disease). 46 articles, 1 related drugs."
+description: "Health news about heart failure (heart disease). 48 articles, 1 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
-# cardiovascular disease (heart disease) News
+# heart failure (heart disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about cardiovascular disease (heart disease)?">
-<strong>cardiovascular disease (heart disease)</strong> currently has <strong>46 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about heart failure (heart disease)?">
+<strong>heart failure (heart disease)</strong> currently has <strong>48 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “cardiovascular disease” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “heart failure” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “cardiovascular disease
 </ul>
 </div>
 
-## Related News (46)
+## Related News (48)
+
+### [2026: Nurses to help people with heart failure stay strong, independent and out of hospital - University of Wollongong - University of Wollongong](https://news.google.com/rss/articles/CBMivwFBVV95cUxOdUMtN2tiN1FCb0lQSDlBY1FPZUpSbUNDQVVUZTJQM2lZSWY0aFVYaTBJejFvRE00N3hsRzEtSnh3T3dQTlUyMk9kUWNBOFR3RVZOalJ3UG0zNkJZdTE3MF9hQ0pybExmX3pIQndQamxwVWxqcUk5SFBLUnpIcS1GOUl2X0tzMEtxN1JrMWlkaTNVUHlyOXJwMTdnbUU3ZzNqY0YwUGE0cTF5SV9WSng4MFVjcFdiQmtBM040Q2ZYUQ?oc=5)
+
+2026-12-09
+
+Source: [University of Wollongong – UOW](https://news.google.com/rss/articles/CBMivwFBVV95cUxOdUMtN2tiN1FCb0lQSDlBY1FPZUpSbUNDQVVUZTJQM2lZSWY0aFVYaTBJejFvRE00N3hsRzEtSnh3T3dQTlUyMk9kUWNBOFR3RVZOalJ3UG0zNkJZdTE3MF9hQ0pybExmX3pIQndQamxwVWxqcUk5SFBLUnpIcS1GOUl2X0tzMEtxN1JrMWlkaTNVUHlyOXJwMTdnbUU3ZzNqY0YwUGE0cTF5SV9WSng4MFVjcFdiQmtBM040Q2ZYUQ?oc=5)
+
+---
+
+### [High blood pressure rewires the immune system to drive heart disease](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
+
+2026-12-09
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
+
+---
 
 ### [New study reveals how heart disease drug improves heart muscle function within 12 weeks - Radcliffe Department of Medicine](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUlUyejA2TlhzV2N5eUR6MkZ4UGRsMTBPSW1WclBCQ0FCanlhX2pLeFZmSWRGdTFTQ212V2dMLWlBclpGZUVoX2pCRTVXR1d5V3RBZkgteFRXVWlKSHN0ZGI5UHFvUEtXcUxTWkc2cjI2Zk5BRWVyVTZOVHlxYlpPY3Z1bGJqV1ZFc0pnaHowdmM4WVFONUtZVnh6akpVWnRBT1dsRnN4Y1FudmJiaTMzVEtQTjd5V0FH?oc=5)
 

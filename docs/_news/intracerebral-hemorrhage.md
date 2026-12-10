@@ -3,9 +3,9 @@ layout: default
 title: "brain bleed (intracerebral hemorrhage) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about brain bleed (intracerebral hemorrhage). 10 articles, 2 related drugs."
+description: "Health news about brain bleed (intracerebral hemorrhage). 13 articles, 2 related drugs."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # brain bleed (intracerebral hemorrhage) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about brain bleed (intracerebral hemorrhage)?">
-<strong>brain bleed (intracerebral hemorrhage)</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
+<strong>brain bleed (intracerebral hemorrhage)</strong> currently has <strong>13 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,31 @@ This page brings together the latest health news about “brain bleed” and lis
 </ul>
 </div>
 
-## Related News (10)
+## Related News (13)
+
+### [Narrative Review Finds No Validated Anticoagulation Window After Intracerebral Hemorrhage Surgery](https://news.google.com/rss/articles/CBMivwFBVV95cUxQenRMdmdLcTZQOXI5SVdoSDFJemVubWotdVVCRmE5NXR0RnlBcE01V2ZlZG5DUEh5WHZMSGhWNjhObThIczFlcVRVZEEzM25pU2NVcTlPSlFpcXNYdFlpRVBiQ3VxaVR6aFRfSFlQWFF5bjRPNThFLWE4Y1hSVENIay1PVEdkNFJlX2VDdmR3elR4RkpwM1VVX2xnOU5jSktucjdyRGhWUXcxZkkyeXYwRVNCV1hDZUFkWnNSREpZVQ?oc=5)
+
+2026-12-09
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivwFBVV95cUxQenRMdmdLcTZQOXI5SVdoSDFJemVubWotdVVCRmE5NXR0RnlBcE01V2ZlZG5DUEh5WHZMSGhWNjhObThIczFlcVRVZEEzM25pU2NVcTlPSlFpcXNYdFlpRVBiQ3VxaVR6aFRfSFlQWFF5bjRPNThFLWE4Y1hSVENIay1PVEdkNFJlX2VDdmR3elR4RkpwM1VVX2xnOU5jSktucjdyRGhWUXcxZkkyeXYwRVNCV1hDZUFkWnNSREpZVQ?oc=5)
+
+---
+
+### [Possible association of constipation with unfavorable outcomes and nicardipine administration after intracerebral hemorrhage](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAweHZYNTVVVUZxWVRydjdPdENlTEFaM3h4RlNTVjR2ck53bWVVdFExQ3NDcmhBY2w2d25BYzhxcGdkdm1aM0JtVm9faTRDbF84UzVOR0VkTVBGNEpjdDRB?oc=5)
+
+2026-12-09
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAweHZYNTVVVUZxWVRydjdPdENlTEFaM3h4RlNTVjR2ck53bWVVdFExQ3NDcmhBY2w2d25BYzhxcGdkdm1aM0JtVm9faTRDbF84UzVOR0VkTVBGNEpjdDRB?oc=5)
+
+---
+
+### [Antithrombotic status and intracerebral hemorrhage in the setting of extracorporeal membrane oxygenation - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMiakFVX3lxTE1hN1BLRTVRaWRVQXl0LWd0MmVaXzBURkpCSGVGa084SEU1UHNZU1dhWE5MZldSNzduUlk5TTFPdG5qMlc4SmpIME45dkNEb1NYTkdqcy1aM1FoY09GQzlWU0paQnh4VnV0Vmc?oc=5)
+
+2026-12-09
+
+Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMiakFVX3lxTE1hN1BLRTVRaWRVQXl0LWd0MmVaXzBURkpCSGVGa084SEU1UHNZU1dhWE5MZldSNzduUlk5TTFPdG5qMlc4SmpIME45dkNEb1NYTkdqcy1aM1FoY09GQzlWU0paQnh4VnV0Vmc?oc=5)
+
+---
 
 ### [Mom claimed her starved, 35-pound 6-year-old 'ate well' despite brain bleed from abuse: Cops - Law and Crime News](https://news.google.com/rss/articles/CBMi3AFBVV95cUxONjBrY0ZrSlRQWk5fN3Fhbkx5czh3NGZiSnJPWWVUclFJWGpsMDZiSE05bEZER29yZ0dwbHo0MGFleXdfTF92WTJZeXEwZzlwa3Y1dFl0SUhWaGtkLW53QUM3XzlpREYyQlAzeXljaFE5Q2xMTlE5RHIzdXB2b09iT1RlZF9BbUI2RS1NRFk1LVBXOTBNZkl1Q3NZZGVJdm95T1c0YlRBQUNrUHZtb2xyUXk4blVOckdfcXZVV2x2aWZNbk1QZWpqbm1HbWtKc0dCdzQtcGdmdE92TGxy?oc=5)
 

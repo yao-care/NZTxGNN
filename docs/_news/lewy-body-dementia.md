@@ -3,9 +3,9 @@ layout: default
 title: "lewy body dementia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lewy body dementia. 1 articles, 2 related drugs."
+description: "Health news about lewy body dementia. 3 articles, 2 related drugs."
 permalink: /news/lewy-body-dementia/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-10
 ---
 
 # lewy body dementia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about lewy body dementia?">
-<strong>lewy body dementia</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>lewy body dementia</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “lewy body dementia” 
 </ul>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Lewy Body Dementia Treatment Market Drivers: Increasing](https://news.google.com/rss/articles/CBMilAFBVV95cUxQRlNoV2JlQW90YzhvZlBHYTdzZWhlYWlGWGE5ekx0NzlFNTVNXzJmT1QxMGZoMV9jWG9PdDBXYkhiVm1GOVZmY0hnVnVxOFJNY0RueWxoX2VUREg2OHNnd00ycHk4S3FZN2xaalg0UFlVV3FEUFZRLXktSHhLTnpnWVhGNnNhUGI1QmZ3RVRUUTZrRUNy?oc=5)
+
+2026-12-08
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxQRlNoV2JlQW90YzhvZlBHYTdzZWhlYWlGWGE5ekx0NzlFNTVNXzJmT1QxMGZoMV9jWG9PdDBXYkhiVm1GOVZmY0hnVnVxOFJNY0RueWxoX2VUREg2OHNnd00ycHk4S3FZN2xaalg0UFlVV3FEUFZRLXktSHhLTnpnWVhGNnNhUGI1QmZ3RVRUUTZrRUNy?oc=5)
+
+---
+
+### [Lewy Body Dementia Market Outlook Analyzes Industry Opportunities and Growth Trends](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMm1vejJqVHBDMWEyV1pUMWtleUVmT2ROMFMzSERHTjhkWnJVempJbzd3aEY2QU1DaFFXWnQ3MjNNbFhXVTVaRnRzcVFIUTlhV3hSdjNudkxCVVEwZnF3eDZINFVPaDk2OUU1RFIydGR2QjFUSS1xR2tEbm5YLUd6Y3FBVWZKY1ZmMHRvc0FTNWg?oc=5)
+
+2026-12-08
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMm1vejJqVHBDMWEyV1pUMWtleUVmT2ROMFMzSERHTjhkWnJVempJbzd3aEY2QU1DaFFXWnQ3MjNNbFhXVTVaRnRzcVFIUTlhV3hSdjNudkxCVVEwZnF3eDZINFVPaDk2OUU1RFIydGR2QjFUSS1xR2tEbm5YLUd6Y3FBVWZKY1ZmMHRvc0FTNWg?oc=5)
+
+---
 
 ### [Why Do Some People With Lewy Body Dementia Decline Faster? - Technology Networks](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSG0wd0d0LThkTUNHQnE2anI4VGZBdEk2V2pKSVdCeldiRkZ0YlA2NlJhSEphTnNULThILTVnR3RZR3NzWFo0YWRUSnlCb2NWMElKbDc4SEExdWduSVFuS1Q3SG1BWmtha21ITnNTcmpBTlMyNEhRUGhyV3FQY04wTzFvRmVZcUYxajFBNXU4by1LYkhWTWJMd2VDUE9QU1RRM0pyQjNEM01rNnc?oc=5)
 

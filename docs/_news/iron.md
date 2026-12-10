@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Iron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>10 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>11 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Always tired and told to take iron? Why tablets alone won't fix India's anaemia, and what families can do - The Times of India](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQY0dCNWhzbWFjV3hnZ3dzNllZTkF1S2thdW5vTFM4cEZZMlR3Zk1qU2cyYzF5d294WjBFeGlsWlV2cGdTZkVZNkxmemROeHh6NG9xNFRCTXZsVlhvOTRXcVl6eGQ1eTRnSFRxNlFDcDQxbmJWeGhodlE0aTdmcU1lS3JaODV4cTkxeHVid2xsYldqUHNra2Vvd19kdl9UczJ2b0xjUWxJWnN6dG5tX1c5Sms3VzFXMHZicGx0UHhBYmM1ZUE1VDhlbFhhNW83a01pejJiV2NJSDBxalljRUQwaUtYNW1GcWZvWkE0cmp5ODFrMzM3MXFSZ1BmdW41VTRHTWRCQldvR2RlR0XSAZACQVVfeXFMT3dqM2p0VjRKN2F6S0tOeU8wZ2YwWEQ3THBvOTNWNTlxM1I2dmhTNFI5WGVFRk01Tk5BdFVCeDZSMVQyNGIxT0FlWkUyMTVsd3J3MUt0bHo3YnUxbjJiM01EX296SlBBUlZ0RTBfcHJ5Mk9iWHZmYkF3dk8wQUxlV1E4NzNadGVJZWNJSURQZUFDQjYyRUFqaXR5Rmw1WUJiZW9naUNEWTR3Y2REZ3pzOXJpR3hzS1luc0tpYnkxVDA3MFhDbnZnUjFaemZJWkVrYndYX2p5cndwZ0pvUFpWZC1jcFF3US1DMUt2cWNlc19URDcwMFJzaDZ5LWdoYnNNc19LNmY4ZU5sQ3F0MlVYOHY?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQY0dCNWhzbWFjV3hnZ3dzNllZTkF1S2thdW5vTFM4cEZZMlR3Zk1qU2cyYzF5d294WjBFeGlsWlV2cGdTZkVZNkxmemROeHh6NG9xNFRCTXZsVlhvOTRXcVl6eGQ1eTRnSFRxNlFDcDQxbmJWeGhodlE0aTdmcU1lS3JaODV4cTkxeHVid2xsYldqUHNra2Vvd19kdl9UczJ2b0xjUWxJWnN6dG5tX1c5Sms3VzFXMHZicGx0UHhBYmM1ZUE1VDhlbFhhNW83a01pejJiV2NJSDBxalljRUQwaUtYNW1GcWZvWkE0cmp5ODFrMzM3MXFSZ1BmdW41VTRHTWRCQldvR2RlR0XSAZACQVVfeXFMT3dqM2p0VjRKN2F6S0tOeU8wZ2YwWEQ3THBvOTNWNTlxM1I2dmhTNFI5WGVFRk01Tk5BdFVCeDZSMVQyNGIxT0FlWkUyMTVsd3J3MUt0bHo3YnUxbjJiM01EX296SlBBUlZ0RTBfcHJ5Mk9iWHZmYkF3dk8wQUxlV1E4NzNadGVJZWNJSURQZUFDQjYyRUFqaXR5Rmw1WUJiZW9naUNEWTR3Y2REZ3pzOXJpR3hzS1luc0tpYnkxVDA3MFhDbnZnUjFaemZJWkVrYndYX2p5cndwZ0pvUFpWZC1jcFF3US1DMUt2cWNlc19URDcwMFJzaDZ5LWdoYnNNc19LNmY4ZU5sQ3F0MlVYOHY?oc=5)
+
+---
 
 ### [Ancient grain packed with iron reveals surprising gut health benefits - Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1LNUNmd0poeDAwVEhjeEstWm53N0VINlRjTEtPWkFicjlndkZQTDFMaXlTVlZmOC0zRjd6MGZ2VXk0UWZGOHlzZGpJcG90aDFGWl9CbUtRX0pHdnhUdzMwMXFpeUcyWHZENFRKNXVB?oc=5)
 
@@ -49,6 +59,16 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1LNUN
 
 ---
 
+### [Do you have ferritin face? The truth about the viral health obsession and low iron levels - Get the Gloss](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wQkRVajI5NHJmZURiOWJCSFRxaHh2TEZZLW9nV1c3dC1QeXZ0U2hFUW4wQlA0Nk9ZNDdQQ2JRZDc5TzJNXzJOc3R0RUdLSTFJYlVEbGpXaXJGNVpkd1E?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Get the Gloss](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wQkRVajI5NHJmZURiOWJCSFRxaHh2TEZZLW9nV1c3dC1QeXZ0U2hFUW4wQlA0Nk9ZNDdQQ2JRZDc5TzJNXzJOc3R0RUdLSTFJYlVEbGpXaXJGNVpkd1E?oc=5)
+
+---
+
 ### [Technological Advancements Drive Growth in the Iron Chelation Therapy Market](https://news.google.com/rss/articles/CBMingFBVV95cUxQbl9TckRlTHZGdnhrZWhzNHowN0dLaUpYc2JRZXI2VFlqSko4bUJsUmVBaW5LXzg4ejU1X2VkS0thTUsyZ1RNVERyU1R5eEdCN3R1b05QQWpDSVFEcXNEei1nOHlGUV96TDhPVFlIMkpzNllkcVh0Wm45RWtOV1N2bU1EUmE1cjE3eEk5ZXF4aEdrQ19KM3liNmVrT3p4QQ?oc=5)
 
 2026-12-07 <span class="news-drug-tag">Iron</span>
@@ -56,16 +76,6 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1LNUN
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxQbl9TckRlTHZGdnhrZWhzNHowN0dLaUpYc2JRZXI2VFlqSko4bUJsUmVBaW5LXzg4ejU1X2VkS0thTUsyZ1RNVERyU1R5eEdCN3R1b05QQWpDSVFEcXNEei1nOHlGUV96TDhPVFlIMkpzNllkcVh0Wm45RWtOV1N2bU1EUmE1cjE3eEk5ZXF4aEdrQ19KM3liNmVrT3p4QQ?oc=5)
-
----
-
-### [Always tired and told to take iron? Why tablets alone won't fix India's anaemia, and what families can do - The Times of India](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQY0dCNWhzbWFjV3hnZ3dzNllZTkF1S2thdW5vTFM4cEZZMlR3Zk1qU2cyYzF5d294WjBFeGlsWlV2cGdTZkVZNkxmemROeHh6NG9xNFRCTXZsVlhvOTRXcVl6eGQ1eTRnSFRxNlFDcDQxbmJWeGhodlE0aTdmcU1lS3JaODV4cTkxeHVid2xsYldqUHNra2Vvd19kdl9UczJ2b0xjUWxJWnN6dG5tX1c5Sms3VzFXMHZicGx0UHhBYmM1ZUE1VDhlbFhhNW83a01pejJiV2NJSDBxalljRUQwaUtYNW1GcWZvWkE0cmp5ODFrMzM3MXFSZ1BmdW41VTRHTWRCQldvR2RlR0XSAZACQVVfeXFMT3dqM2p0VjRKN2F6S0tOeU8wZ2YwWEQ3THBvOTNWNTlxM1I2dmhTNFI5WGVFRk01Tk5BdFVCeDZSMVQyNGIxT0FlWkUyMTVsd3J3MUt0bHo3YnUxbjJiM01EX296SlBBUlZ0RTBfcHJ5Mk9iWHZmYkF3dk8wQUxlV1E4NzNadGVJZWNJSURQZUFDQjYyRUFqaXR5Rmw1WUJiZW9naUNEWTR3Y2REZ3pzOXJpR3hzS1luc0tpYnkxVDA3MFhDbnZnUjFaemZJWkVrYndYX2p5cndwZ0pvUFpWZC1jcFF3US1DMUt2cWNlc19URDcwMFJzaDZ5LWdoYnNNc19LNmY4ZU5sQ3F0MlVYOHY?oc=5)
-
-2026-12-06 <span class="news-drug-tag">Iron</span>
-
-<span class="news-basis">Link: “iron” → the news mentions this drug</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQY0dCNWhzbWFjV3hnZ3dzNllZTkF1S2thdW5vTFM4cEZZMlR3Zk1qU2cyYzF5d294WjBFeGlsWlV2cGdTZkVZNkxmemROeHh6NG9xNFRCTXZsVlhvOTRXcVl6eGQ1eTRnSFRxNlFDcDQxbmJWeGhodlE0aTdmcU1lS3JaODV4cTkxeHVid2xsYldqUHNra2Vvd19kdl9UczJ2b0xjUWxJWnN6dG5tX1c5Sms3VzFXMHZicGx0UHhBYmM1ZUE1VDhlbFhhNW83a01pejJiV2NJSDBxalljRUQwaUtYNW1GcWZvWkE0cmp5ODFrMzM3MXFSZ1BmdW41VTRHTWRCQldvR2RlR0XSAZACQVVfeXFMT3dqM2p0VjRKN2F6S0tOeU8wZ2YwWEQ3THBvOTNWNTlxM1I2dmhTNFI5WGVFRk01Tk5BdFVCeDZSMVQyNGIxT0FlWkUyMTVsd3J3MUt0bHo3YnUxbjJiM01EX296SlBBUlZ0RTBfcHJ5Mk9iWHZmYkF3dk8wQUxlV1E4NzNadGVJZWNJSURQZUFDQjYyRUFqaXR5Rmw1WUJiZW9naUNEWTR3Y2REZ3pzOXJpR3hzS1luc0tpYnkxVDA3MFhDbnZnUjFaemZJWkVrYndYX2p5cndwZ0pvUFpWZC1jcFF3US1DMUt2cWNlc19URDcwMFJzaDZ5LWdoYnNNc19LNmY4ZU5sQ3F0MlVYOHY?oc=5)
 
 ---
 
