@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Propafenone. 6 predicted indications."
 permalink: /news/propafenone/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Propafenone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Propafenone?">
-<strong>Propafenone</strong> currently has <strong>3 news articles</strong>, with 6 predicted indications.
+<strong>Propafenone</strong> currently has <strong>4 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Propafenone with the latest 
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (6)</strong>:<ul>
-<li>manic bipolar affective disorder</li>
+<li class="indication-matched">manic bipolar affective disorder<span class="indication-tag">📰 bipolar mania</span></li>
 <li>periodic paralysis with transient compartment-like syndrome</li>
 <li>Prinzmetal angina</li>
 <li class="indication-matched">arrhythmogenic right ventricular cardiomyopathy<span class="indication-tag">📰 arrhythmogenic right ventricular cardiomyopathy</span></li>
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Propafenone with the latest 
 <p><a href="{{ '/drugs/propafenone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Lumateperone in Bipolar Mania: Early Response and Remaining Evidence Gaps - Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE0yQlhtZ2ZZZ2wxYlh2dVpHM1VNLUZMWFVKWXJQWlowSXJ2RDdWbDNJRFltU3JkY2lJb1h6a2o5bDV3Z3ZxeThpYzR2Ml9yMmRlcG9nd0pzX0o5NTRiU2hmemZaWnBNcElsRGFvcFctbDVNdi04Z2RCY0tidFJjZENXcmhTRVpsUGhmeVZYUE9EUWxhQWVRX1hVYWpUVVB1Mk1Vek5sU0NOOVdFVlJZ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">bipolar mania</span> <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar mania” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE0yQlhtZ2ZZZ2wxYlh2dVpHM1VNLUZMWFVKWXJQWlowSXJ2RDdWbDNJRFltU3JkY2lJb1h6a2o5bDV3Z3ZxeThpYzR2Ml9yMmRlcG9nd0pzX0o5NTRiU2hmemZaWnBNcElsRGFvcFctbDVNdi04Z2RCY0tidFJjZENXcmhTRVpsUGhmeVZYUE9EUWxhQWVRX1hVYWpUVVB1Mk1Vek5sU0NOOVdFVlJZ?oc=5)
+
+---
 
 ### [Sustained Wide-Complex Tachycardia as the Initial Presentation of Arrhythmogenic Right Ventricular Cardiomyopathy in an Adolescent: A Case Report](https://news.google.com/rss/articles/CBMikAJBVV95cUxPbVBSTktuVTEzcjhkeU5wT0hWNDBlU1hCMFJSOTU1RGhqb0QzSEU3bC1KNHYxWVB3S0NiSFRlVGJxTjdhZGVUNnJrVEpoTmxTSVhWcnFLcko1OE4taURWUmVXemcxcXI0MHJBc0tYMjRTWGlxUFN4VThncXFNQ0JmU0FBc096TllwMVRyUzJ1T3hoYzg5NHJYeXFkWV9jRV9WMnZ5OUtPdjRyZnk4NU9tdEZZMk1lUlpEOTZBeE9LMEJVWUd2bGlnUGdxV2Z5dEYtZWJTTEotcW5NX0JkNDl0UnNwbnVsbkNxOExyWWFQeE1kMlp4TTJ5OUV6ZmJfQkl2ay1ZRU1GVXZjSHdPd2t6OA?oc=5)
 

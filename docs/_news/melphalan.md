@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Melphalan?">
-<strong>Melphalan</strong> currently has <strong>35 news articles</strong>, with 6 predicted indications.
+<strong>Melphalan</strong> currently has <strong>38 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Melphalan with the latest he
 <p><a href="{{ '/drugs/melphalan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (38)
+
+### [New MSK tool separated metastatic breast cancer patients by progression risk—but it cannot yet guide treatment - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxNck9nUzdhN3BJVFNLdjJaVjVwSWlsYXhSanBPSXlWSFFrazlYNWF4Nks4aldsa19SMUZrdFFwdHh3eUx4OURyVXE4R3NDbGhLakNZcHNTTUhwdzMtZXZsZFM2YWpfdG43c1hJUEU4aGxMd0NmV2w0dnp6T2l4SjY0LThsNExGZ0FMcHlFcUlrWFd2Zw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxNck9nUzdhN3BJVFNLdjJaVjVwSWlsYXhSanBPSXlWSFFrazlYNWF4Nks4aldsa19SMUZrdFFwdHh3eUx4OURyVXE4R3NDbGhLakNZcHNTTUhwdzMtZXZsZFM2YWpfdG43c1hJUEU4aGxMd0NmV2w0dnp6T2l4SjY0LThsNExGZ0FMcHlFcUlrWFd2Zw?oc=5)
+
+---
 
 ### [Combination therapy for breast cancer cells in brain fluid increases survival](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSndQbjB1VG1TTFBNR3Jja1VPWGNMSEI0Tk01RFl3Szk1RXB2c1ZFeVRPLURwSUFsbEtSSW53SlJjeHFhRWltUFEtLTh3MGlXNjBQOEFGc2JHWU9ITWw1R3IxVlg1NDFzb1NfdU1WWFp0dnFZY2wtczl4MEQtazV1dTJwc3VRbHMwR0hTTVJUUEMwaDh2UDdHVmp2UVRlVHdPWlRrT19WY25nUQ?oc=5)
 
@@ -47,6 +57,26 @@ This page combines the AI-predicted indications for Melphalan with the latest he
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [WDEZ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSndQbjB1VG1TTFBNR3Jja1VPWGNMSEI0Tk01RFl3Szk1RXB2c1ZFeVRPLURwSUFsbEtSSW53SlJjeHFhRWltUFEtLTh3MGlXNjBQOEFGc2JHWU9ITWw1R3IxVlg1NDFzb1NfdU1WWFp0dnFZY2wtczl4MEQtazV1dTJwc3VRbHMwR0hTTVJUUEMwaDh2UDdHVmp2UVRlVHdPWlRrT19WY25nUQ?oc=5) · [Reuters](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMS1oVkdLNzItUnUxdFlBOWMyeTQ4aXAwZ0hBQ1l4dTA5T3F2NHZfWGk1STFzbkFRSnZtaGJQdV8xY3FGMVR2MHR0bl9RNk80UDR1WWhvVVgtUlJ4cHRPT1JNSHRpNWJTaEVJNUxzc28xSHlVbENnQ1liYkJnQ08tUHVkbDZURVNEZFMwb0VLVV9WUVpSWEZGWjcybzYtU1JfQmV1UmlBQm4wdnBXS3d5RjdoZUVfeTdMamQxeHBuYnNubnBxc3FHWmxtTWp2bnd5b1dudnV1SjAzQQ?oc=5)
+
+---
+
+### [Growth in the Metastatic HR+/HER2- Breast Cancer Market Fueled by Increasing Industry Demand Through 2030](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRmdVa1ZXOHN4aVNHWGRsdUQwMi1RY2lYQ1BmdUwxc01TbU5KXzJrUDMwZGQxNno1TUphYnJIZ0tCbDc4UkJCVGFJeE5BNS02RFFQLXVzdkwtNmotVkM0VnpzYVRpVmdpVE1UZldVQ1F1VjQwbllCejVBWFc5ZGEzZTQ2WkdoMnpfM2xQREw3Z1pmUkp5R3E1WUZ0c3k?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRmdVa1ZXOHN4aVNHWGRsdUQwMi1RY2lYQ1BmdUwxc01TbU5KXzJrUDMwZGQxNno1TUphYnJIZ0tCbDc4UkJCVGFJeE5BNS02RFFQLXVzdkwtNmotVkM0VnpzYVRpVmdpVE1UZldVQ1F1VjQwbllCejVBWFc5ZGEzZTQ2WkdoMnpfM2xQREw3Z1pmUkp5R3E1WUZ0c3k?oc=5)
+
+---
+
+### [My Recipe for Thriving With Metastatic Breast Cancer - Cure Today](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUV9DcDM2RXZJMXZzdWcwdHZEdE1MUU1lZmFuNXlVaGkwci1ZTmlaemxubGRNY3VmcWd6VHB0alR0UUNSU1dvOVJCRFg4YVhRR1cwdVZ3VUxFOHVjak5sb2VpQ29BZ1NVVXVveWNKRXFaOVpDT1NlVWI3c3RHcXFHN0Jfb25MamU4ZWVn?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Cure Today](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUV9DcDM2RXZJMXZzdWcwdHZEdE1MUU1lZmFuNXlVaGkwci1ZTmlaemxubGRNY3VmcWd6VHB0alR0UUNSU1dvOVJCRFg4YVhRR1cwdVZ3VUxFOHVjak5sb2VpQ29BZ1NVVXVveWNKRXFaOVpDT1NlVWI3c3RHcXFHN0Jfb25MamU4ZWVn?oc=5)
 
 ---
 

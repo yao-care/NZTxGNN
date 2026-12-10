@@ -3,9 +3,9 @@ layout: default
 title: "meningococcal disease (meningococcal infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about meningococcal disease (meningococcal infection). 12 articles, 1 related drugs."
+description: "Health news about meningococcal disease (meningococcal infection). 16 articles, 1 related drugs."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # meningococcal disease (meningococcal infection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about meningococcal disease (meningococcal infection)?">
-<strong>meningococcal disease (meningococcal infection)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<strong>meningococcal disease (meningococcal infection)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ This page brings together the latest health news about â€œmeningococcal diseaseâ
 </ul>
 </div>
 
-## Related News (12)
+## Related News (16)
+
+### [With over 300 people requiring prophylactic antibiotics to prevent meningococcal disease, what do experts recommend?](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZVVweTNyYk82YzUyWVJnVzVlQWZaZUI0MDhaRUtrMTNPTlpVMG9jMnlNUk1nYkdWdEhlN20yeE9LT2c1YUMxYUpXWGRpU2w4YUhOT25CMGI5NnN0U0Z1VXVURFFmYXpMTHNiV1RDVGE1N0FxZ3AwWU9QbThHTFZJd2xHVThsYXQ3b2ZCaHJ1bmQydnFFMHdyVk1BZTlXZm02MzdSVXpIcHZEc1Y1LWlF?oc=5)
+
+2026-12-09
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZVVweTNyYk82YzUyWVJnVzVlQWZaZUI0MDhaRUtrMTNPTlpVMG9jMnlNUk1nYkdWdEhlN20yeE9LT2c1YUMxYUpXWGRpU2w4YUhOT25CMGI5NnN0U0Z1VXVURFFmYXpMTHNiV1RDVGE1N0FxZ3AwWU9QbThHTFZJd2xHVThsYXQ3b2ZCaHJ1bmQydnFFMHdyVk1BZTlXZm02MzdSVXpIcHZEc1Y1LWlF?oc=5)
+
+---
+
+### [Growth in the Meningococcal Disease Vaccine Market Fueled by Shifts in Industry Demand](https://news.google.com/rss/articles/CBMimAFBVV95cUxPM2M1RlI3MzRUUURPZTVyVnJVVG5meVI2OW5sY2E2V3RRMmpHSi1sNW9WNzljZ0RZd1VPYjR4Y0xRRkxmYzk2SFhNOFdCd090QmR5RHphWHRJcTNxMzhqd184amE1aWFacWMwbHV0Uy1nZVVKX2hNTUZyQndVYkFMLThIZ0FINF9fN21fOXFQb1drbE9rNlp6Tg?oc=5)
+
+2026-12-08
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPM2M1RlI3MzRUUURPZTVyVnJVVG5meVI2OW5sY2E2V3RRMmpHSi1sNW9WNzljZ0RZd1VPYjR4Y0xRRkxmYzk2SFhNOFdCd090QmR5RHphWHRJcTNxMzhqd184amE1aWFacWMwbHV0Uy1nZVVKX2hNTUZyQndVYkFMLThIZ0FINF9fN21fOXFQb1drbE9rNlp6Tg?oc=5)
+
+---
+
+### [Systematic Review Finds Sparse Recent US Data on Meningococcal Disease Sequelae](https://news.google.com/rss/articles/CBMipwFBVV95cUxObk0xZ29UTXNubWoyU1Q0T3RfTUxtVmJEOG9OWmNMcldjWENObzhfWUNfN2NlY2s2cHhyWGlJN2xyNDdYenhNd29oaEtyb00zemd6SF9fSnUxQksxWHdoY0tYMkxMaWQwNDlCUlNtQWRnMzRDTjQtbXA4RVJKUmRKek9ITzcyUWxQTWU0cGZramZiQS0yMkhvODUycm9NeEFjUDVJRVlMaw?oc=5)
+
+2026-12-08
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxObk0xZ29UTXNubWoyU1Q0T3RfTUxtVmJEOG9OWmNMcldjWENObzhfWUNfN2NlY2s2cHhyWGlJN2xyNDdYenhNd29oaEtyb00zemd6SF9fSnUxQksxWHdoY0tYMkxMaWQwNDlCUlNtQWRnMzRDTjQtbXA4RVJKUmRKek9ITzcyUWxQTWU0cGZramZiQS0yMkhvODUycm9NeEFjUDVJRVlMaw?oc=5)
+
+---
+
+### [Proactively prevent the spread of meningococcal disease in the community.](https://news.google.com/rss/articles/CBMilAFBVV95cUxOb3RFektXdzgtZTBYTnpHN2xoc20xRWlhbk9Lby01a0wtMGF0LXE4dmFXdk5ObkVvUU1mRWgtdEVBQ3d1dl93VTJVaFdKSC1wN3pDaGctemxLWkVtUDkxM3BwckpXNlRvbHQwc3BpNW12bXExNl9Zc0VkNzhaWElKbURwLVctdzBBVEZUbFNoRktSU2Ex?oc=5)
+
+2026-12-08
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOb3RFektXdzgtZTBYTnpHN2xoc20xRWlhbk9Lby01a0wtMGF0LXE4dmFXdk5ObkVvUU1mRWgtdEVBQ3d1dl93VTJVaFdKSC1wN3pDaGctemxLWkVtUDkxM3BwckpXNlRvbHQwc3BpNW12bXExNl9Zc0VkNzhaWElKbURwLVctdzBBVEZUbFNoRktSU2Ex?oc=5)
+
+---
 
 ### [Hundreds of people have to take prophylactic antibiotics to prevent meningococcal disease, raising concerns about the risk of infection.](https://news.google.com/rss/articles/CBMitAFBVV95cUxNb0NSaF9pSU1jTjZKXzFWSWtXQXJVYUFIbUVpSmFMQ29LVTJBQlhSZFctU0xFSF9RYzlfZDFqYV9tS2t1aXJDSnRFa1hreEU0UWQ1aGxWcE5hTU9TRFBMX2ZpVWZZR3c2V2Z1T0FaeDJ3bzQ4LVlNNXNUb0xfeS1lT2tpcUF6S2RrQ29ndnBwNFdEaDhzSzI1aXc1dV9QX2trOXd4ZVZvYkxSZmVRbGtNMDhwZUs?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Bicalutamide?">
-<strong>Bicalutamide</strong> currently has <strong>49 news articles</strong>, with 10 predicted indications.
+<strong>Bicalutamide</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Bicalutamide with the latest
 <p><a href="{{ '/drugs/bicalutamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
 
 ### [Delhi leprosy reporting made compulsory as searches expand - Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTE10cDVYekNZYlFZZjdtU2JnM0MzbXI1V0dxdWNIM2ItZEY5WkxqTHNXejNObDJhUHlXODFWUThZVWhwVjlKR1lEU3JINE1ZOHctLXRGZG5rX3lHaWVUaTA1UDE5cVZGdUlBU1lzRWQyUlJMTURNc0twR0VR?oc=5)
 
@@ -124,6 +124,16 @@ Source: [urbanacres.in](https://news.google.com/rss/articles/CBMiekFVX3lxTE5jdHZ
 
 ---
 
+### [New MSK tool separated metastatic breast cancer patients by progression risk—but it cannot yet guide treatment - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxNck9nUzdhN3BJVFNLdjJaVjVwSWlsYXhSanBPSXlWSFFrazlYNWF4Nks4aldsa19SMUZrdFFwdHh3eUx4OURyVXE4R3NDbGhLakNZcHNTTUhwdzMtZXZsZFM2YWpfdG43c1hJUEU4aGxMd0NmV2w0dnp6T2l4SjY0LThsNExGZ0FMcHlFcUlrWFd2Zw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxNck9nUzdhN3BJVFNLdjJaVjVwSWlsYXhSanBPSXlWSFFrazlYNWF4Nks4aldsa19SMUZrdFFwdHh3eUx4OURyVXE4R3NDbGhLakNZcHNTTUhwdzMtZXZsZFM2YWpfdG43c1hJUEU4aGxMd0NmV2w0dnp6T2l4SjY0LThsNExGZ0FMcHlFcUlrWFd2Zw?oc=5)
+
+---
+
 ### [Combination therapy for breast cancer cells in brain fluid increases survival](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSndQbjB1VG1TTFBNR3Jja1VPWGNMSEI0Tk01RFl3Szk1RXB2c1ZFeVRPLURwSUFsbEtSSW53SlJjeHFhRWltUFEtLTh3MGlXNjBQOEFGc2JHWU9ITWw1R3IxVlg1NDFzb1NfdU1WWFp0dnFZY2wtczl4MEQtazV1dTJwc3VRbHMwR0hTTVJUUEMwaDh2UDdHVmp2UVRlVHdPWlRrT19WY25nUQ?oc=5)
 
 2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -131,6 +141,26 @@ Source: [urbanacres.in](https://news.google.com/rss/articles/CBMiekFVX3lxTE5jdHZ
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [WDEZ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSndQbjB1VG1TTFBNR3Jja1VPWGNMSEI0Tk01RFl3Szk1RXB2c1ZFeVRPLURwSUFsbEtSSW53SlJjeHFhRWltUFEtLTh3MGlXNjBQOEFGc2JHWU9ITWw1R3IxVlg1NDFzb1NfdU1WWFp0dnFZY2wtczl4MEQtazV1dTJwc3VRbHMwR0hTTVJUUEMwaDh2UDdHVmp2UVRlVHdPWlRrT19WY25nUQ?oc=5) · [Reuters](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMS1oVkdLNzItUnUxdFlBOWMyeTQ4aXAwZ0hBQ1l4dTA5T3F2NHZfWGk1STFzbkFRSnZtaGJQdV8xY3FGMVR2MHR0bl9RNk80UDR1WWhvVVgtUlJ4cHRPT1JNSHRpNWJTaEVJNUxzc28xSHlVbENnQ1liYkJnQ08tUHVkbDZURVNEZFMwb0VLVV9WUVpSWEZGWjcybzYtU1JfQmV1UmlBQm4wdnBXS3d5RjdoZUVfeTdMamQxeHBuYnNubnBxc3FHWmxtTWp2bnd5b1dudnV1SjAzQQ?oc=5)
+
+---
+
+### [Growth in the Metastatic HR+/HER2- Breast Cancer Market Fueled by Increasing Industry Demand Through 2030](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRmdVa1ZXOHN4aVNHWGRsdUQwMi1RY2lYQ1BmdUwxc01TbU5KXzJrUDMwZGQxNno1TUphYnJIZ0tCbDc4UkJCVGFJeE5BNS02RFFQLXVzdkwtNmotVkM0VnpzYVRpVmdpVE1UZldVQ1F1VjQwbllCejVBWFc5ZGEzZTQ2WkdoMnpfM2xQREw3Z1pmUkp5R3E1WUZ0c3k?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRmdVa1ZXOHN4aVNHWGRsdUQwMi1RY2lYQ1BmdUwxc01TbU5KXzJrUDMwZGQxNno1TUphYnJIZ0tCbDc4UkJCVGFJeE5BNS02RFFQLXVzdkwtNmotVkM0VnpzYVRpVmdpVE1UZldVQ1F1VjQwbllCejVBWFc5ZGEzZTQ2WkdoMnpfM2xQREw3Z1pmUkp5R3E1WUZ0c3k?oc=5)
+
+---
+
+### [My Recipe for Thriving With Metastatic Breast Cancer - Cure Today](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUV9DcDM2RXZJMXZzdWcwdHZEdE1MUU1lZmFuNXlVaGkwci1ZTmlaemxubGRNY3VmcWd6VHB0alR0UUNSU1dvOVJCRFg4YVhRR1cwdVZ3VUxFOHVjak5sb2VpQ29BZ1NVVXVveWNKRXFaOVpDT1NlVWI3c3RHcXFHN0Jfb25MamU4ZWVn?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Cure Today](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUV9DcDM2RXZJMXZzdWcwdHZEdE1MUU1lZmFuNXlVaGkwci1ZTmlaemxubGRNY3VmcWd6VHB0alR0UUNSU1dvOVJCRFg4YVhRR1cwdVZ3VUxFOHVjak5sb2VpQ29BZ1NVVXVveWNKRXFaOVpDT1NlVWI3c3RHcXFHN0Jfb25MamU4ZWVn?oc=5)
 
 ---
 
@@ -511,26 +541,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWHZyQk
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdU5EVy15UThzSFhKNXFLX1ZhczRtd3J4RGtBaEVoYlNQZDRld1MzQV9UbTgtUFN1V1B2TWk1LUJXU0tZcXg0VTBxWEp5YjMxbTdlRm1FWkJ1Y1NMUFBLZmlZdUp3alQxNkY1S2NYSW85MjE2ZzFod2JVWUdUQnNPbDdCNjlPd0RuNlBCOU5KSENDS2tYdzJ0aC11Q2g4SHNOaW1USk5KVjkwNFpST2JObEJqeEd4MXhlbVZfbzFNSDRHMzZXTmUteVR3?oc=5)
-
----
-
-### [Breast Cancer Diet: What to Eat and What to Avoid](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMU03TDZ0Tmh3dGxIVTFQX2IyWGl3TlNLMzltZHo3REVIZjV5QlpKWU9MVnZvbnpjbnE0NjFVOXh2Sl8tRlZjYXdNMHB3RkR5cWpIVUc0Wk5SWk5tZ216cUtWVDQ3TWEzVG1BZ1NNZTFwYUM1TDdpU0RiTHJGR2ZIcllOMWdfdWhkdHFuZEpyQW5IQQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [HealthCentral](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMU03TDZ0Tmh3dGxIVTFQX2IyWGl3TlNLMzltZHo3REVIZjV5QlpKWU9MVnZvbnpjbnE0NjFVOXh2Sl8tRlZjYXdNMHB3RkR5cWpIVUc0Wk5SWk5tZ216cUtWVDQ3TWEzVG1BZ1NNZTFwYUM1TDdpU0RiTHJGR2ZIcllOMWdfdWhkdHFuZEpyQW5IQQ?oc=5)
-
----
-
-### ['World's hairiest man' shares heartbreaking story of living with 'werewolf syndrome' - The Mirror](https://news.google.com/rss/articles/CBMijgFBVV95cUxPelJrYjJJNUg4dXl2M0xySnVPYUlVZXJMcjhYVkZKZy00RklFYS1YNWdlVzNyc3hEemZtZXNNTXdNbEM2VjAydU1CYnRVaG1OdUZPeldmbUp0OXVwS0VSamZibTlSdVN6dEZveGhaeUxDMG9odkNqOTBsaFRFdDEzUWN3RlBmNkk2dzZxdE530gGTAUFVX3lxTE1GamZ0RnlhbXE4NTY4elp0aDRUSi1qWk1Ja2J1WWZpZmVGUmo3eEdDWllTWHRmWkxPYzdRaEpMY0RZS2tjRlZEa01hZGU2QjkyTWRubmdrVzRHSGpIM002X3ZZYzYweHNzTm4zZ1hHa2pOMm13MzNlbUg0dG1ydVZWNlRNSmY4SXA4R2xXLVNGbnlDQQ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">werewolf syndrome</span>
-
-<span class="news-basis">Link: “werewolf syndrome” → predicted indication “Ambras type hypertrichosis universalis congenita” (L5)</span>
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMijgFBVV95cUxPelJrYjJJNUg4dXl2M0xySnVPYUlVZXJMcjhYVkZKZy00RklFYS1YNWdlVzNyc3hEemZtZXNNTXdNbEM2VjAydU1CYnRVaG1OdUZPeldmbUp0OXVwS0VSamZibTlSdVN6dEZveGhaeUxDMG9odkNqOTBsaFRFdDEzUWN3RlBmNkk2dzZxdE530gGTAUFVX3lxTE1GamZ0RnlhbXE4NTY4elp0aDRUSi1qWk1Ja2J1WWZpZmVGUmo3eEdDWllTWHRmWkxPYzdRaEpMY0RZS2tjRlZEa01hZGU2QjkyTWRubmdrVzRHSGpIM002X3ZZYzYweHNzTm4zZ1hHa2pOMm13MzNlbUg0dG1ydVZWNlRNSmY4SXA4R2xXLVNGbnlDQQ?oc=5)
 
 ---
 

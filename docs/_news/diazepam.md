@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Diazepam?">
-<strong>Diazepam</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
+<strong>Diazepam</strong> currently has <strong>33 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Diazepam with the latest hea
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (33)
 
 ### [Avecho Biotechnology Doses 51 Participants in Final Cohort of Pivotal Phase III Insomnia Trial](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZmhpM1JMc0tqQjI5dlBhaENQeWVxUTZlZWtYSFk4U3h3LVhMYWlMd2E1amM5QUdQbnZJMkdiUTg1bGpOTGN6cXZEU0Y1TW5SemNRdElUSHcxY1FqVy1KUHBlQXVlVngzUDdrWVhab3ZCRnBULXF4YlRUejNxVHdoSndzNTlQN2llMjJWeVppRXZ6S2RGc3BUV2FwSldVaDFlLU55NGc5aG9SSW03MTgzd3J0VnJfZzViQjltOGJ3ajNrVXR1bmF5cDRwLUY4OHZzS2c?oc=5)
 
@@ -94,6 +94,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd
 
 ---
 
+### [FDA Approves Atomoxetine Oral Solution for ADHD - Drug Topics](https://news.google.com/rss/articles/CBMihgFBVV95cUxOanR0NXZIbk1XX2ZhdEdiWHVMY2tpbk93R2dQS2p4Q3J1TjlMOUU1d1M2UWlKaUQxNG9pelJ1d1Vsc0t0cVdPbkp2dndxVlV2VllnSnZuWHpCeWRZVGtkZEhuV1RVbm1xQ1FjS1dGajZlTEFOYm4xUGZqbFJFcVlTR0ZlVVZ3UQ?oc=5)
+
+2026-12-08 <span class="news-drug-tag">Atomoxetine</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Drug Topics](https://news.google.com/rss/articles/CBMihgFBVV95cUxOanR0NXZIbk1XX2ZhdEdiWHVMY2tpbk93R2dQS2p4Q3J1TjlMOUU1d1M2UWlKaUQxNG9pelJ1d1Vsc0t0cVdPbkp2dndxVlV2VllnSnZuWHpCeWRZVGtkZEhuV1RVbm1xQ1FjS1dGajZlTEFOYm4xUGZqbFJFcVlTR0ZlVVZ3UQ?oc=5)
+
+---
+
 ### [A popular remedy for insomnia linked to an increased risk of heart failure and death - Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX2dySUNLUnJRZFpTM0l6SFp5MkFrMTlfNlZQd0xUMFZxcmFvOTdWdE5xZ2Y4Z202MFllWTA1TjNsd1NjSm01UFZZeUJsX1puSW5HVXhQRHg2cEozNFk0WXFVaVZRX3ZHcm51dU1qcnpGM1hsakJYYjA4Z1lyUm5Eam5DbFBfeWtQTjBUYnVqc3dfdzBUSHRzZ0xBUVMxXzk5aDcwbEZCTGJFN2fSAaoBQVVfeXFMTjdXY2V4ZS1RT2QwNy1BWHVRaHVkOFloM3EySnNMRkhLR3ZQcFlrcnlRVFdXa2hHZXhyVXBBYno5VmpUT1FUUVhtdE1uYV9Ga1dzalJiUFhsdmdYX0tndVppbmFqNGlXRXVWUGFzRkZ1OGhQVXQ0RUJ5UEdxT1hfY0Q3OVAzcHgyWVplcEFFcDZHMmpxZ0tMWXF5Yjd0c2VCUl9TNThTMkhhbWc?oc=5)
 
 2026-12-07 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">insomnia</span>
@@ -121,6 +131,16 @@ Source: [NOW Toronto](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQUM2Z
 <span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
 
 Source: [NOW Toronto](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeDN0RE83dHVEcEJFa1hSWU03bDVTeGdWRzV1SDRzTXpaamhyeEZJbV95TzJYb2tlRExWWk9tVkZOcXo1Nm9RUk1zYUpQYkVvaE9jbTdfZXA5cGRHckdESXY1N21nd1Vzd1lkVF9RM2J5NkFhUndOendSOUwwZGlMb0ZUUjYxcmp3YjA3M01EX09UTG12VHJPag?oc=5)
+
+---
+
+### [FDA Approves Atomoxetine Oral Solution Arayhu for ADHD - Pharmacy Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMmVlWm8yODFDeXNIS3Z0UnZmNTJlMFUzUlhKaXlPcVV1TFZyWktwOFJTRkgwTHFTTFcxbDREQVpmLWlMcU5xRWxEcjNnWUlIazUzOE5xNldPQ3lzV3owNmlWbWZLSGs4U25yRnRIWVUxbkJ3a09SZlVCQXZTQ0ZCb055d1FyRUNoc01IUWQ4WW4zeGs?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Atomoxetine</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMmVlWm8yODFDeXNIS3Z0UnZmNTJlMFUzUlhKaXlPcVV1TFZyWktwOFJTRkgwTHFTTFcxbDREQVpmLWlMcU5xRWxEcjNnWUlIazUzOE5xNldPQ3lzV3owNmlWbWZLSGs4U25yRnRIWVUxbkJ3a09SZlVCQXZTQ0ZCb055d1FyRUNoc01IUWQ4WW4zeGs?oc=5)
 
 ---
 

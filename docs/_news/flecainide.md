@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Flecainide?">
-<strong>Flecainide</strong> currently has <strong>21 news articles</strong>, with 9 predicted indications.
+<strong>Flecainide</strong> currently has <strong>26 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 <p><a href="{{ '/drugs/flecainide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (26)
+
+### [Why support matters after a stroke or serious heart event - Medical Xpress](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHSEhjX2tlTUZnVi1XUjlRMEtxQVhueHlLNlhJWmJ4S2VvUldYT1JwY0Z2cWpNajMzR3lJdG0yXzRaT3RyOGFRd21ZX2R2c294cEkyQlQ2czY0ZW5Ka0tvTWRvTVhyUQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHSEhjX2tlTUZnVi1XUjlRMEtxQVhueHlLNlhJWmJ4S2VvUldYT1JwY0Z2cWpNajMzR3lJdG0yXzRaT3RyOGFRd21ZX2R2c294cEkyQlQ2czY0ZW5Ka0tvTWRvTVhyUQ?oc=5)
+
+---
+
+### [Updated guideline emphasizes primary prevention of heart disease, stroke across the life course - Medical Xpress](https://news.google.com/rss/articles/CBMijwFBVV95cUxQQVlKb201VXVQV1FPVDZsa3JYNHZwRFBjVFNaS1VGcjUxOEstUmhseXhBZHZrRjJIcHZwU0VvenNWRkhLc2tYSEJpOWlQX0I4V0FJZjVKMWZNZGV5VFdPNjVzNDBveTZ6V1ZYZ0pndGMtdHpwSEI3WVo1dnYzeDZjWWczc3RaUjdWZ0F1LUY0bw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijwFBVV95cUxQQVlKb201VXVQV1FPVDZsa3JYNHZwRFBjVFNaS1VGcjUxOEstUmhseXhBZHZrRjJIcHZwU0VvenNWRkhLc2tYSEJpOWlQX0I4V0FJZjVKMWZNZGV5VFdPNjVzNDBveTZ6V1ZYZ0pndGMtdHpwSEI3WVo1dnYzeDZjWWczc3RaUjdWZ0F1LUY0bw?oc=5)
+
+---
+
+### [Women Who Smoke and Have Migraines Face Highest Stroke Risk, Study Finds](https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXh1S3U1NEdPQ3hZZTg3Q1hyNW43dURYSy1MSFZuWUROaWxUajRwa3hoakQ2RkxQWWs3SWlLajNwc2JlaHZOLUpBTkoxSkJYS2tRQjlvVUllYzlxRkxJdzFMZU5zS0ExQ3otSkJheUlJbVRPZzZkTDNMOXQwbjdIeXJjYWRDeHM?oc=5)
+
+2026-12-10 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXh1S3U1NEdPQ3hZZTg3Q1hyNW43dURYSy1MSFZuWUROaWxUajRwa3hoakQ2RkxQWWs3SWlLajNwc2JlaHZOLUpBTkoxSkJYS2tRQjlvVUllYzlxRkxJdzFMZU5zS0ExQ3otSkJheUlJbVRPZzZkTDNMOXQwbjdIeXJjYWRDeHM?oc=5)
+
+---
+
+### [Smoking and migraine together raise stroke risk in women](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2emtma25pam1POVRKQ1dGdlJQMGhTaXJTaGRlMW9WbDJ1MmZXX214cHc2Z0M5eFBSakc2VjRfd2lKUnRNV1d4cERB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [سانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2emtma25pam1POVRKQ1dGdlJQMGhTaXJTaGRlMW9WbDJ1MmZXX214cHc2Z0M5eFBSakc2VjRfd2lKUnRNV1d4cERB?oc=5)
+
+---
 
 ### [Study reveals gaps in emergency imaging for eye stroke patients](https://news.google.com/rss/articles/CBMisAFBVV95cUxPWXpNT0U5R2pkVFFhbFRhUTE0c2lrSUEtRVo4RDU2TXlmcEh5MWN2YThLanhqNnJOUnNXY3l1UE93bHo4X2dQa0dkUzFMRVBsNm9CdTlOX1ZFUVdNWWhfSnNQbkVMZjl1NkFGUC1VTHhka0NoR05YUEJNQXRfNEw5em9yWXVlM0U5b2tqNHBUdnlyeVFwTDc5OUtVZG9hWlpiM1JvUUFRZFVNMldob2dlVA?oc=5)
 
@@ -50,6 +90,16 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMisAFBVV95cUxPWXpNT0U5R2pkVFFhbFRhUTE0c2lrSUEtRVo4RDU2TXlmcEh5MWN2YThLanhqNnJOUnNXY3l1UE93bHo4X2dQa0dkUzFMRVBsNm9CdTlOX1ZFUVdNWWhfSnNQbkVMZjl1NkFGUC1VTHhka0NoR05YUEJNQXRfNEw5em9yWXVlM0U5b2tqNHBUdnlyeVFwTDc5OUtVZG9hWlpiM1JvUUFRZFVNMldob2dlVA?oc=5)
+
+---
+
+### [Bruno Mars' father's cause of death: aggressive cancer, stroke and Peter Hernandez's musical legacy in Hawaii](https://news.google.com/rss/articles/CBMitgFBVV95cUxOeS1oaWUwSzh1YmxGbUNBQXhNcXRzNUk1ZEFRVXRnYXN1RUhQM1FYRjktVkVNcDB4TklwWEtYZUFiXy1EYVEtbDBYNE1JU2NfSDdqS1Y2bWo1azBsTjdZQjd5N3FqNFdTYkF4U0x4endGREFOelc5YzRRX3J4cmw2aHRLSkp3emJBbHlIcl81R3BXTlQ5bVlLRjdTdXZwb3RrbjNVU1p2RjNNWFdfZ1pTa3VzbnViQQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [KarloBag.eu](https://news.google.com/rss/articles/CBMitgFBVV95cUxOeS1oaWUwSzh1YmxGbUNBQXhNcXRzNUk1ZEFRVXRnYXN1RUhQM1FYRjktVkVNcDB4TklwWEtYZUFiXy1EYVEtbDBYNE1JU2NfSDdqS1Y2bWo1azBsTjdZQjd5N3FqNFdTYkF4U0x4endGREFOelc5YzRRX3J4cmw2aHRLSkp3emJBbHlIcl81R3BXTlQ5bVlLRjdTdXZwb3RrbjNVU1p2RjNNWFdfZ1pTa3VzbnViQQ?oc=5)
 
 ---
 

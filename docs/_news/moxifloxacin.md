@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Moxifloxacin?">
-<strong>Moxifloxacin</strong> currently has <strong>8 news articles</strong>, with 9 predicted indications.
+<strong>Moxifloxacin</strong> currently has <strong>10 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Moxifloxacin with the latest
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (10)
+
+### [Mount Sinai Tisch Cancer Center to Showcase Advances in Blood Cancer Research at 68th ASH Annual Meeting - Mount Sinai](https://news.google.com/rss/articles/CBMi5gFBVV95cUxObXg4enFkMENrWS01Rmw4V3VpRG5BLW1OTzA0YU53N0poTklOalM4MkpTaC1Zd1lwMjU3SFpTSFlmMmxaY3BJOU15Mzl1cmdsazZIMVFMMWo4SFVoTUZEUVlOZ3FZVkt4V2tBN1RsZ1JkRy1MWldtWWVKVTJPbjBWX3dZOGNRdjlLVTFqZ0hQbkNrMFAtSnItcnlfR1p0QU03UTB1M1VpdkdUUElwQjZqQVFTOTZUc2NkTjRMOEx0MHU0c0NreXBlLUZ2TktHOU5ROXl5V3JLbEtiamtVTzJNakdjeEZpQQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [Mount Sinai](https://news.google.com/rss/articles/CBMi5gFBVV95cUxObXg4enFkMENrWS01Rmw4V3VpRG5BLW1OTzA0YU53N0poTklOalM4MkpTaC1Zd1lwMjU3SFpTSFlmMmxaY3BJOU15Mzl1cmdsazZIMVFMMWo4SFVoTUZEUVlOZ3FZVkt4V2tBN1RsZ1JkRy1MWldtWWVKVTJPbjBWX3dZOGNRdjlLVTFqZ0hQbkNrMFAtSnItcnlfR1p0QU03UTB1M1VpdkdUUElwQjZqQVFTOTZUc2NkTjRMOEx0MHU0c0NreXBlLUZ2TktHOU5ROXl5V3JLbEtiamtVTzJNakdjeEZpQQ?oc=5)
+
+---
 
 ### [NYU Langone Health Welcomes Sanam Loghavi, MD, to Advance Blood Cancer Diagnostics and Research - NYU Langone Health](https://news.google.com/rss/articles/CBMiugFBVV95cUxQR29GdVdXWVpBclBpMllqSVlzQWl6OVdTNXo1Y2V6S1MwQ2JiS1cxakxrVEF6cUlLaW53dzVlZzV4OGF1dlhIcmI1STloN0tfZDFaSDB1aUh1YVEtSFFHc25KZi1GV3BPY0VPNGxMeGFLNTFnTXdlaHJodUx2bEx5WlFwOEowekJzdzMtVi1jS29oWWdVMTFHYjVlajl4MlQ0NVZhcThNOTN0XzBfNlhEWEoxbUtMaWpjWWc?oc=5)
 
@@ -50,6 +60,16 @@ This page combines the AI-predicted indications for Moxifloxacin with the latest
 <span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
 
 Source: [NYU Langone Health](https://news.google.com/rss/articles/CBMiugFBVV95cUxQR29GdVdXWVpBclBpMllqSVlzQWl6OVdTNXo1Y2V6S1MwQ2JiS1cxakxrVEF6cUlLaW53dzVlZzV4OGF1dlhIcmI1STloN0tfZDFaSDB1aUh1YVEtSFFHc25KZi1GV3BPY0VPNGxMeGFLNTFnTXdlaHJodUx2bEx5WlFwOEowekJzdzMtVi1jS29oWWdVMTFHYjVlajl4MlQ0NVZhcThNOTN0XzBfNlhEWEoxbUtMaWpjWWc?oc=5)
+
+---
+
+### [Veterans With Agent Orange-Linked MGUS Not at Greater Risk for Subsequent Cancers - U.S. Medicine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd0dLanBPQ096a0ZaOVFiTHJCOE1kejVBeThRZWpHNEJLT1h5N0ZvSGNtZmNXMkk1V0poZUV5c3Yya0kybURHMkRPX0Utb0FkSmlDLVZ3eVZZaFpwOURQWWJ6eTdNMmkwMmFNMnNxY2MzOE5YU0N0cFJ0bnA2d2kwQ0E0X3p6ZVpqOXJTczJEQmJ0ZGFPMmp1WjJ3TUppTk1pS2FXNUNpbTBuSHFLUnFIaVEzUVJqVkNRTXA5RVMtcUJ0SVdKZUo2cFI3RzZFQTd2cWZyekN6aw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">MGUS</span>
+
+<span class="news-basis">Link: “MGUS” → predicted indication “monoclonal gammopathy” (L5)</span>
+
+Source: [U.S. Medicine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd0dLanBPQ096a0ZaOVFiTHJCOE1kejVBeThRZWpHNEJLT1h5N0ZvSGNtZmNXMkk1V0poZUV5c3Yya0kybURHMkRPX0Utb0FkSmlDLVZ3eVZZaFpwOURQWWJ6eTdNMmkwMmFNMnNxY2MzOE5YU0N0cFJ0bnA2d2kwQ0E0X3p6ZVpqOXJTczJEQmJ0ZGFPMmp1WjJ3TUppTk1pS2FXNUNpbTBuSHFLUnFIaVEzUVJqVkNRTXA5RVMtcUJ0SVdKZUo2cFI3RzZFQTd2cWZyekN6aw?oc=5)
 
 ---
 

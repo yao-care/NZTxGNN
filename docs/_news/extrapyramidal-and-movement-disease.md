@@ -3,9 +3,9 @@ layout: default
 title: "movement disorders (extrapyramidal and movement disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about movement disorders (extrapyramidal and movement disease). 2 articles, 2 related drugs."
+description: "Health news about movement disorders (extrapyramidal and movement disease). 4 articles, 2 related drugs."
 permalink: /news/extrapyramidal-and-movement-disease/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
 ---
 
 # movement disorders (extrapyramidal and movement disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about movement disorders (extrapyramidal and movement disease)?">
-<strong>movement disorders (extrapyramidal and movement disease)</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+<strong>movement disorders (extrapyramidal and movement disease)</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “movement disorders” 
 </ul>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [Is your handwriting shrinking? A neurologist reveals everything behind these movement disorders | Health - Hindustan Times](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdEp2dG9GdXRLVmpGOVphdlRlTnpGNzhXS0xlSVJGa3hKTWFVWUp5TkJ1SXNtOUI2MVpSZ1Y5WlVDdXp5QzRQd1lJczV5dWJnVmNpX09qZFZYRmJJeU5LNEN5VDJocXBDc3NFWUdHZVRLUmtkYUJqNWMwdG15Q2lqbUQ2aVZ3VERmaTlFbXFtNE5UU284eWNyUnE2cGtINEtXMTdhVDVCWFNYS19OMVBiVXFhMDJKNFhGbTVpdUZoa0JSdWxFZnduU2FxbVlrWVBmUGIwWUFwUnJoUTduMVEwZC1waU5zZlAw0gHuAUFVX3lxTE5RWnBBckhSeUNQdGdIN0hMQTI0OEdwNVBYSXFWTDNXN3Q4ZURNT1E3S1N2TlVLMExnRGZqVnlxd2N0czA2dVM3aGpybV9FNV8ta1IyVXdTOGFVOEx1LTJmdk9fVFBvUUQ0enNhMGxtbUpTX29ZemtmQVhOQ2lKZHZnQ20yckhxcS1WbndTUEtqRDl1VmpKa0FZbExXVnYwYU5nNENHc05qYkRlUzBWc0RfWHFSd242R3k3T3BjbG90SDR4bk4xcFNGa2lyeE1zVEsyaWFmczZqb0ttZVNfZnFjNU5ySUdsblR0eWdwd1E?oc=5)
+
+2026-12-10
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdEp2dG9GdXRLVmpGOVphdlRlTnpGNzhXS0xlSVJGa3hKTWFVWUp5TkJ1SXNtOUI2MVpSZ1Y5WlVDdXp5QzRQd1lJczV5dWJnVmNpX09qZFZYRmJJeU5LNEN5VDJocXBDc3NFWUdHZVRLUmtkYUJqNWMwdG15Q2lqbUQ2aVZ3VERmaTlFbXFtNE5UU284eWNyUnE2cGtINEtXMTdhVDVCWFNYS19OMVBiVXFhMDJKNFhGbTVpdUZoa0JSdWxFZnduU2FxbVlrWVBmUGIwWUFwUnJoUTduMVEwZC1waU5zZlAw0gHuAUFVX3lxTE5RWnBBckhSeUNQdGdIN0hMQTI0OEdwNVBYSXFWTDNXN3Q4ZURNT1E3S1N2TlVLMExnRGZqVnlxd2N0czA2dVM3aGpybV9FNV8ta1IyVXdTOGFVOEx1LTJmdk9fVFBvUUQ0enNhMGxtbUpTX29ZemtmQVhOQ2lKZHZnQ20yckhxcS1WbndTUEtqRDl1VmpKa0FZbExXVnYwYU5nNENHc05qYkRlUzBWc0RfWHFSd242R3k3T3BjbG90SDR4bk4xcFNGa2lyeE1zVEsyaWFmczZqb0ttZVNfZnFjNU5ySUdsblR0eWdwd1E?oc=5)
+
+---
+
+### [Updates from the International Congress of Parkinson’s Disease and Movement Disorders - Irish Medical Times](https://news.google.com/rss/articles/CBMizAFBVV95cUxPUFROVU5kNTkxeWd1dkdpYlU3OTdpSUxWekFqbHBtTm4zc2NkdHRtVFAwN2VQTFJOY01HWG9tdHVxVTB0QndUUXpFTXlpZjdNM1pYUThIcUQwLUJhcGF5a1hvRUJ3d25oODY1eTk1ZmlwdWwzZFpxRlB6T2JRWWxsUEstZGpZUzEtcC1nVEhNSjNNbTg5T0FxR2g1c1IxUGVEV0tGOUNhNmE1Y2VvSnJXc2pROVRkMnhLbkdLNzZ1cS1GMjB1UXFsREpFSEo?oc=5)
+
+2026-12-10
+
+Source: [Irish Medical Times](https://news.google.com/rss/articles/CBMizAFBVV95cUxPUFROVU5kNTkxeWd1dkdpYlU3OTdpSUxWekFqbHBtTm4zc2NkdHRtVFAwN2VQTFJOY01HWG9tdHVxVTB0QndUUXpFTXlpZjdNM1pYUThIcUQwLUJhcGF5a1hvRUJ3d25oODY1eTk1ZmlwdWwzZFpxRlB6T2JRWWxsUEstZGpZUzEtcC1nVEhNSjNNbTg5T0FxR2g1c1IxUGVEV0tGOUNhNmE1Y2VvSnJXc2pROVRkMnhLbkdLNzZ1cS1GMjB1UXFsREpFSEo?oc=5)
+
+---
 
 ### [When Medicines Stop Being Enough: How Advanced Therapies Are Changing The Treatment of Movement Disorders - ETV Bharat](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTlpKaEI3TXFqbVhwMDNBOEJjcFNFQ1BaUDY3VmZuVHFDRjRkUlJsUHBzVmNoTnlGQTBJS1hBUjRaRGxvNFAyVURYdzB0Mi1XX0ZCQ0ZuQzJ0Um9Fdm01OUZyZkhwb2gxNURaNU1YQmdmdllZdGpObWc1S1BfbGN4bXozSEJ4eFlpSmJ0UXdrMDNPNTBKY0hGamF1YkZid2Z0SlpPamh2dGxlVjdGanfSAbMBQVVfeXFMTml4SDZKRjBCVDNzS3RDOGRXS3VJS3ktSzYxVmIyZGkyeEJiR0puMW82ZDFGNXk0Z1A5QzVQSzJNNWRFenJnekFqQlAzeWNfTWdwc1JPNTZiOWJwUGRqQzl2eTgwRDBwOHFWR2dkeUpzUUdkZEcyWHBYdzZYbVNCcjVUYThJN3pudUlSa05TTUxmaWJ6WlNnNzRxcnd4aHh0Wk5MZDhIb0NEMWo4MXl0NG1IcU0?oc=5)
 

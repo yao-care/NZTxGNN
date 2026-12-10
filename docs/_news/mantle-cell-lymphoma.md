@@ -3,9 +3,9 @@ layout: default
 title: "mantle cell lymphoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mantle cell lymphoma. 3 articles, 2 related drugs."
+description: "Health news about mantle cell lymphoma. 6 articles, 2 related drugs."
 permalink: /news/mantle-cell-lymphoma/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
 ---
 
 # mantle cell lymphoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about mantle cell lymphoma?">
-<strong>mantle cell lymphoma</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
+<strong>mantle cell lymphoma</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about â€œmantle cell lymphomaâ€
 </ul>
 </div>
 
-## Related News (3)
+## Related News (6)
+
+### [Can You Drink Alcohol With Mantle Cell Lymphoma? - Everyday Health](https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ1ZpZ2pVbVpudDh3b2ZQSWFmd2xVYTNaYjVDdGlJby11bU43QVBNZ1Y0anlMSUt0cml2SF9GYzNGdU91Y0lJQWZwaEY2RTZVUzdNTExtS2c3VEIzeFpUM0lndUZiN0tNTTNRMmJRRllWc2MyZ0hPLVRsSDltVnlVcjRKRjhQRjkwLS0xa1ZsOEU3MmQxVVMxRDJ3?oc=5)
+
+2026-12-10
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ1ZpZ2pVbVpudDh3b2ZQSWFmd2xVYTNaYjVDdGlJby11bU43QVBNZ1Y0anlMSUt0cml2SF9GYzNGdU91Y0lJQWZwaEY2RTZVUzdNTExtS2c3VEIzeFpUM0lndUZiN0tNTTNRMmJRRllWc2MyZ0hPLVRsSDltVnlVcjRKRjhQRjkwLS0xa1ZsOEU3MmQxVVMxRDJ3?oc=5)
+
+---
+
+### [Mantle Cell Lymphoma Market Set for Transformation Through 2034](https://news.google.com/rss/articles/CBMioAFBVV95cUxOdEdFakNnZ1FTa1hPX2dfcTNOY3pYWXR5QlFQZFo1aGl1MTZlZWYzSFZnM1l0aHM5ZklqclRydmlDUmtJQ2dFS0xFeGpNUUlPRFhLQkpkTVJsLWtCWU10NnJNSHdWRklMbWpUZDNoenFGT09KdzFaWHdBYU5KOU04R2tCajVGdS1la3dWSEhMRWxLbVlGMnNCeTU2Z0hRRWN0?oc=5)
+
+2026-12-10
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxOdEdFakNnZ1FTa1hPX2dfcTNOY3pYWXR5QlFQZFo1aGl1MTZlZWYzSFZnM1l0aHM5ZklqclRydmlDUmtJQ2dFS0xFeGpNUUlPRFhLQkpkTVJsLWtCWU10NnJNSHdWRklMbWpUZDNoenFGT09KdzFaWHdBYU5KOU04R2tCajVGdS1la3dWSEhMRWxLbVlGMnNCeTU2Z0hRRWN0?oc=5)
+
+---
+
+### [Higher Eosinophil Counts Linked to Longer Survival in Mantle Cell Lymphoma, Study Finds](https://news.google.com/rss/articles/CBMijwFBVV95cUxNbVNzcHBSRlQzcUFva3FrbGZUdi1OdGdjVXNkelVTaDVOUDZaYVE2OXotbm1fVHZXQVZzQnlXWXpWQng1eEcxSklHcmlqaHFpY1MwT21feDZITmQ0OEx5amo3eGFpcENFYjg0NWNnVDhMenlwcTVaeE1BdEU2Uk94N0YxM2hlNXlGMWV0ck1Ldw?oc=5)
+
+2026-12-09
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMijwFBVV95cUxNbVNzcHBSRlQzcUFva3FrbGZUdi1OdGdjVXNkelVTaDVOUDZaYVE2OXotbm1fVHZXQVZzQnlXWXpWQng1eEcxSklHcmlqaHFpY1MwT21feDZITmQ0OEx5amo3eGFpcENFYjg0NWNnVDhMenlwcTVaeE1BdEU2Uk94N0YxM2hlNXlGMWV0ck1Ldw?oc=5)
+
+---
 
 ### [Mantle Cell Lymphoma Presenting With Diffuse Cutaneous and Breast Involvement: A Case Report](https://news.google.com/rss/articles/CBMiygFBVV95cUxPUGRYUlBDemNzZ29aRDREUFpyMnNGTllGeEZEeVJHS3hyd19JR056SmFzSThUUm93QzN5UU9xUnF4dEJVS3lvRmFGSnVENzRhZHBoQzJ3R3B4UFBTV044MW14OTJjUHdrdXJudnZXdzRKaDFtaU51MHRRRm1BblY0R1JhVTVLSk5RSlZIWl84dVJPVVpOUWR0cWdCTG1GQWtJVjNOeHQ1MUZiWEkzOVU4bENwQnV2S1NjWnk1ZTV1VnVDLWNDS0E5NnNR?oc=5)
 

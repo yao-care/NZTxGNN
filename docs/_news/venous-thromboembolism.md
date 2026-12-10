@@ -3,9 +3,9 @@ layout: default
 title: "pulmonary embolism (venous thromboembolism) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pulmonary embolism (venous thromboembolism). 5 articles, 1 related drugs."
+description: "Health news about pulmonary embolism (venous thromboembolism). 7 articles, 1 related drugs."
 permalink: /news/venous-thromboembolism/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # pulmonary embolism (venous thromboembolism) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about pulmonary embolism (venous thromboembolism)?">
-<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “pulmonary embolism” 
 </ul>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [Venous Thromboembolism in Multiple Myeloma Occurs Primarily After Diagnosis, ASH Research Shows - Physicians Weekly](https://news.google.com/rss/articles/CBMizAFBVV95cUxNN3dPMGZiTWpXVGtnOTRtN2w3MzJqTmdhdTAxaWpqekFfVXpHNlh6Zks0cGd6VXl6VmlLTloweHM5NUx3X01nbmFWS0t5STJTUFhIbl9CNlZNRDlVRTdmUkQ2YXNtdHBhdVV3VnZrQXF1MldYeUpEaHRmTzVjZGVueVBmZGFvTkxwQm5feS1UY3ZXQVVnTjlfZ0ttZ2dQSGZhQ0NVZjN6MlR6VEJpcFhPTWpmaEdNNllhQ09FOTE3S0Q2MlpFRlV3NkFqRzc?oc=5)
+
+2026-12-09
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMizAFBVV95cUxNN3dPMGZiTWpXVGtnOTRtN2w3MzJqTmdhdTAxaWpqekFfVXpHNlh6Zks0cGd6VXl6VmlLTloweHM5NUx3X01nbmFWS0t5STJTUFhIbl9CNlZNRDlVRTdmUkQ2YXNtdHBhdVV3VnZrQXF1MldYeUpEaHRmTzVjZGVueVBmZGFvTkxwQm5feS1UY3ZXQVVnTjlfZ0ttZ2dQSGZhQ0NVZjN6MlR6VEJpcFhPTWpmaEdNNllhQ09FOTE3S0Q2MlpFRlV3NkFqRzc?oc=5)
+
+---
+
+### [Indeterminate Bone Marrow MRI Findings and Elevated Immunoglobulin A (IgA) Preceding Postoperative Pulmonary Embolism: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMiogJBVV95cUxORkN0b0cxYWtzeW9pU203ZWZ3eGtMaGJzV1dwTzhENGpiaDA0bTI3YkFkRWZKUGc1R0xUdlI5Vm5hbDZkQlpGQnZJWFRNU2xtWUlVVGR1bHZKWEFISUhFX3NmemRBUnRGRVZyMjBnQXFKdENKQVFVTk9va2VfMzNfb0U4aEFBdWtPNWZtZmdtVmZzOWt3MHZFSWZTN2FPTzJVMHdNczVEaWRXVFNBZXVfRVl0eHI2QmxGNExYeEpsMkQxZElIMHBLTzhtN3NvTTRrUmc5TV9UX0UzREZTUFBEc3c2TU5IcFhnaWl5OEo4UkxJTE9HbFpaYnhLXzNWY2pEOWswZldJbkNnYktzZVh1OVpwWnR1QnNkcHN1YWd6WUh0Zw?oc=5)
+
+2026-12-09
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiogJBVV95cUxORkN0b0cxYWtzeW9pU203ZWZ3eGtMaGJzV1dwTzhENGpiaDA0bTI3YkFkRWZKUGc1R0xUdlI5Vm5hbDZkQlpGQnZJWFRNU2xtWUlVVGR1bHZKWEFISUhFX3NmemRBUnRGRVZyMjBnQXFKdENKQVFVTk9va2VfMzNfb0U4aEFBdWtPNWZtZmdtVmZzOWt3MHZFSWZTN2FPTzJVMHdNczVEaWRXVFNBZXVfRVl0eHI2QmxGNExYeEpsMkQxZElIMHBLTzhtN3NvTTRrUmc5TV9UX0UzREZTUFBEc3c2TU5IcFhnaWl5OEo4UkxJTE9HbFpaYnhLXzNWY2pEOWswZldJbkNnYktzZVh1OVpwWnR1QnNkcHN1YWd6WUh0Zw?oc=5)
+
+---
 
 ### [Treating Severe Pulmonary Embolism: New Review Warns Against Excessive Fluids and Early Intubation - Medical Dialogues](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOHFBekhmTnlyM2I4QVJ3b0hTc1dyWFBWb3VyMGltbE8xU0lyd1R5V2NFenNqR1BadHI5T1R4VlNybGNnazdRa1d6TzVTWFRCaVlJRm9rNHFiSTAxQ25xMHZsV0UwUmNqZDFLVE5idlM1aHVTT3ZKSjRLemJCR3ZhenhXUFFhcG1oWjBOWE4zVlNZYzZVYTJWTnU2eUFSdmVKckFHNDBNUm15YmxYeFFHeGk2RDd2ZkwwbjQ2eHBtSXN6bE9hcjRoY0ZZbk1kN2Q5ODZEN01DMlRncEdwQnpCZFVSTdIB6AFBVV95cUxNaDNyVUg4cnhNMmx1d3dLLUlwUUZxV2I2eElwSzBoeTZRRzkwaENBOWgxdWlYekd6bXN2LUJEQjdSY1NncHdUYlJhMFJSbnh1WnlMTkJMR2lxMnVJdFZjU0hlY09vYnU0VVZyWW92VkU1SnY5SHE5UmlvWGFnS0RpVjhXRy14bjRIV0l5enZZOG02VWtzZkxENUV0enJEZWtsWGdqalptZmxUM242V210c3czc01QY21CZmFmQ0RIVzRMZlBPX1gzcnRYa0lwWVQ1X1FtNjEyRUtDLTFJSVRnNVd5U1pMUF9Z?oc=5)
 

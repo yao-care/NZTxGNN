@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Busulfan?">
-<strong>Busulfan</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
+<strong>Busulfan</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Busulfan with the latest hea
 <p><a href="{{ '/drugs/busulfan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (23)
+
+### [BMS pays $1.8B for Halia and its mid-stage myelodysplastic syndrome drug - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE11N1RqMnRseTlaQTF1TWZuRUUyZzlQVGsxeWRnektQS3QwTk12QzRiNWpuQk1xMDJQVm9IVXRGMjJsdktQTXRwS0VyYV81UWdVb2gw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">myelodysplastic syndrome</span>
+
+<span class="news-basis">Link: “myelodysplastic syndrome” → predicted indication “myelodysplastic syndrome” (L1)</span>
+
+Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE11N1RqMnRseTlaQTF1TWZuRUUyZzlQVGsxeWRnektQS3QwTk12QzRiNWpuQk1xMDJQVm9IVXRGMjJsdktQTXRwS0VyYV81UWdVb2gw?oc=5)
+
+---
 
 ### [AP aims to become AIDS-free by 2030: Minister Satya Kumar Yadav - The New Indian Express](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdllOTlN0Znh3WGdVd0NVanZRZlBwMzZrM1FMUUJRdktVNk54aXZWWmZ5UUk0WDJVM1pEaDNBNFJkUGxjajZoN01GTGI0dTFKekw5UjZGUTJkRFR1RjVkT2xLREdZZTBFQ3gxdEtOTTJWMFV6eDcwam1iOVB6YXEwOXdVRWJSWEJKeDNzWHppY05UWkRIU1FUNHI0RnpaZTlzM2lDb2hxbzRORzZnV2k4WVFKQ0R0WDdQVEtBQldpa0xLUHJobzFxNNIB1gFBVV95cUxObnNyeGx2Z0dQNFMyQy1qWUlhVzN1M3AtR3hUOUxwSVA4bGxiQWdUd0ltR1cwT29WeGdMOG1TVmg3eGpWckZUZnBsLXBPQmRrZ2Fqem9rSnpPWFk2b2xGUmZHMkp1U2RrbUFtVk1WR2xzRGd5Q0stMGNtTUdYWlBNc2dBVi1NU2Z2dElIU0NTTjlPbTVTOE1DNnJBVERGai1zQVpvQ2twZXo4RE5KOWh3amNHeFBLVlFrMlFGR3owSTJwSVlTZU5HNEk5bEJ1RWdlSnJtTElB?oc=5)
 
@@ -54,6 +64,16 @@ Source: [The New Indian Express](https://news.google.com/rss/articles/CBMiyAFBVV
 
 ---
 
+### [Myelodysplastic Syndrome Market: Bristol Myers Squibb](https://news.google.com/rss/articles/CBMikgFBVV95cUxNY3RZOXR3dzJENkRtY0VBNVF2RkdrTjFaaDFnUXBDT1VsZ2ppcUpSanlOSFpGQkVob0FnU19HdURubVRSZkxmUUY3SFpudzN3OVlZM1c2SFhfcngtWERkcWVVZk52bnJqMk9xcDk2TDNucl9YV290MldTMVlqc2FqSHVPSlZ6OExKYThWWlNTMTFKQQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">myelodysplastic syndrome</span>
+
+<span class="news-basis">Link: “myelodysplastic syndrome” → predicted indication “myelodysplastic syndrome” (L1)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxNY3RZOXR3dzJENkRtY0VBNVF2RkdrTjFaaDFnUXBDT1VsZ2ppcUpSanlOSFpGQkVob0FnU19HdURubVRSZkxmUUY3SFpudzN3OVlZM1c2SFhfcngtWERkcWVVZk52bnJqMk9xcDk2TDNucl9YV290MldTMVlqc2FqSHVPSlZ6OExKYThWWlNTMTFKQQ?oc=5)
+
+---
+
 ### [Scoping Review Finds TROP-2 Aids Papillary Thyroid Cancer Diagnosis Despite Variability](https://news.google.com/rss/articles/CBMisgFBVV95cUxNdGRxWGs4dkxHaV9JYnpLZklpMHZ6cWY1dzdxaldNbDF6VmJTWUlDOEdWX2ctelZycTI4Q1V3Q1U4MThETVlsQ01HMXBLSXNEVE55c2ZMMlotVzdyRFo0Rm4ycWo1OU03Q3lqMDVZZE9FRk1fMlNNMEYxazlRVEdBZUpBcDkxQ1VON3FGTV9ZYVhxNDBaUnBmbV9FMUNoaGhuSy1sMzVESWtmUUZYdWxDam53?oc=5)
 
 2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">AIDS</span>
@@ -61,6 +81,16 @@ Source: [The New Indian Express](https://news.google.com/rss/articles/CBMiyAFBVV
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxNdGRxWGs4dkxHaV9JYnpLZklpMHZ6cWY1dzdxaldNbDF6VmJTWUlDOEdWX2ctelZycTI4Q1V3Q1U4MThETVlsQ01HMXBLSXNEVE55c2ZMMlotVzdyRFo0Rm4ycWo1OU03Q3lqMDVZZE9FRk1fMlNNMEYxazlRVEdBZUpBcDkxQ1VON3FGTV9ZYVhxNDBaUnBmbV9FMUNoaGhuSy1sMzVESWtmUUZYdWxDam53?oc=5)
+
+---
+
+### [Myelodysplastic Syndrome: Marty's Story - BMT InfoNet](https://news.google.com/rss/articles/CBMieEFVX3lxTE1TNVA5dTNSSlVYTmNESUZhVnJiYjloUFMtbWFWMnMtS0NqLTBXbnp5WmFnS2dINlVseHZ2dHpXb3UwV05fckxWTGJOUFdZTElOOE5aQ1RXbVZSY3o4WmpDem1uUTdHNHpvUWVleUxvN1VsVV85eFZZUA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">myelodysplastic syndrome</span>
+
+<span class="news-basis">Link: “myelodysplastic syndrome” → predicted indication “myelodysplastic syndrome” (L1)</span>
+
+Source: [BMT InfoNet](https://news.google.com/rss/articles/CBMieEFVX3lxTE1TNVA5dTNSSlVYTmNESUZhVnJiYjloUFMtbWFWMnMtS0NqLTBXbnp5WmFnS2dINlVseHZ2dHpXb3UwV05fckxWTGJOUFdZTElOOE5aQ1RXbVZSY3o4WmpDem1uUTdHNHpvUWVleUxvN1VsVV85eFZZUA?oc=5)
 
 ---
 

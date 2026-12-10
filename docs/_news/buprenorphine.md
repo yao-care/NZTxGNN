@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Buprenorphine. 6 predicted indications."
 permalink: /news/buprenorphine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Buprenorphine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Buprenorphine?">
-<strong>Buprenorphine</strong> currently has <strong>6 news articles</strong>, with 6 predicted indications.
+<strong>Buprenorphine</strong> currently has <strong>8 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ This page combines the AI-predicted indications for Buprenorphine with the lates
 <p><a href="{{ '/drugs/buprenorphine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (8)
+
+### [Is your handwriting shrinking? A neurologist reveals everything behind these movement disorders | Health - Hindustan Times](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdEp2dG9GdXRLVmpGOVphdlRlTnpGNzhXS0xlSVJGa3hKTWFVWUp5TkJ1SXNtOUI2MVpSZ1Y5WlVDdXp5QzRQd1lJczV5dWJnVmNpX09qZFZYRmJJeU5LNEN5VDJocXBDc3NFWUdHZVRLUmtkYUJqNWMwdG15Q2lqbUQ2aVZ3VERmaTlFbXFtNE5UU284eWNyUnE2cGtINEtXMTdhVDVCWFNYS19OMVBiVXFhMDJKNFhGbTVpdUZoa0JSdWxFZnduU2FxbVlrWVBmUGIwWUFwUnJoUTduMVEwZC1waU5zZlAw0gHuAUFVX3lxTE5RWnBBckhSeUNQdGdIN0hMQTI0OEdwNVBYSXFWTDNXN3Q4ZURNT1E3S1N2TlVLMExnRGZqVnlxd2N0czA2dVM3aGpybV9FNV8ta1IyVXdTOGFVOEx1LTJmdk9fVFBvUUQ0enNhMGxtbUpTX29ZemtmQVhOQ2lKZHZnQ20yckhxcS1WbndTUEtqRDl1VmpKa0FZbExXVnYwYU5nNENHc05qYkRlUzBWc0RfWHFSd242R3k3T3BjbG90SDR4bk4xcFNGa2lyeE1zVEsyaWFmczZqb0ttZVNfZnFjNU5ySUdsblR0eWdwd1E?oc=5)
+
+2026-12-10 <span class="news-indication-tag">movement disorders</span>
+
+<span class="news-basis">Link: “movement disorders” → predicted indication “extrapyramidal and movement disease” (L5)</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdEp2dG9GdXRLVmpGOVphdlRlTnpGNzhXS0xlSVJGa3hKTWFVWUp5TkJ1SXNtOUI2MVpSZ1Y5WlVDdXp5QzRQd1lJczV5dWJnVmNpX09qZFZYRmJJeU5LNEN5VDJocXBDc3NFWUdHZVRLUmtkYUJqNWMwdG15Q2lqbUQ2aVZ3VERmaTlFbXFtNE5UU284eWNyUnE2cGtINEtXMTdhVDVCWFNYS19OMVBiVXFhMDJKNFhGbTVpdUZoa0JSdWxFZnduU2FxbVlrWVBmUGIwWUFwUnJoUTduMVEwZC1waU5zZlAw0gHuAUFVX3lxTE5RWnBBckhSeUNQdGdIN0hMQTI0OEdwNVBYSXFWTDNXN3Q4ZURNT1E3S1N2TlVLMExnRGZqVnlxd2N0czA2dVM3aGpybV9FNV8ta1IyVXdTOGFVOEx1LTJmdk9fVFBvUUQ0enNhMGxtbUpTX29ZemtmQVhOQ2lKZHZnQ20yckhxcS1WbndTUEtqRDl1VmpKa0FZbExXVnYwYU5nNENHc05qYkRlUzBWc0RfWHFSd242R3k3T3BjbG90SDR4bk4xcFNGa2lyeE1zVEsyaWFmczZqb0ttZVNfZnFjNU5ySUdsblR0eWdwd1E?oc=5)
+
+---
+
+### [Updates from the International Congress of Parkinson’s Disease and Movement Disorders - Irish Medical Times](https://news.google.com/rss/articles/CBMizAFBVV95cUxPUFROVU5kNTkxeWd1dkdpYlU3OTdpSUxWekFqbHBtTm4zc2NkdHRtVFAwN2VQTFJOY01HWG9tdHVxVTB0QndUUXpFTXlpZjdNM1pYUThIcUQwLUJhcGF5a1hvRUJ3d25oODY1eTk1ZmlwdWwzZFpxRlB6T2JRWWxsUEstZGpZUzEtcC1nVEhNSjNNbTg5T0FxR2g1c1IxUGVEV0tGOUNhNmE1Y2VvSnJXc2pROVRkMnhLbkdLNzZ1cS1GMjB1UXFsREpFSEo?oc=5)
+
+2026-12-10 <span class="news-indication-tag">movement disorders</span>
+
+<span class="news-basis">Link: “movement disorders” → predicted indication “extrapyramidal and movement disease” (L5)</span>
+
+Source: [Irish Medical Times](https://news.google.com/rss/articles/CBMizAFBVV95cUxPUFROVU5kNTkxeWd1dkdpYlU3OTdpSUxWekFqbHBtTm4zc2NkdHRtVFAwN2VQTFJOY01HWG9tdHVxVTB0QndUUXpFTXlpZjdNM1pYUThIcUQwLUJhcGF5a1hvRUJ3d25oODY1eTk1ZmlwdWwzZFpxRlB6T2JRWWxsUEstZGpZUzEtcC1nVEhNSjNNbTg5T0FxR2g1c1IxUGVEV0tGOUNhNmE1Y2VvSnJXc2pROVRkMnhLbkdLNzZ1cS1GMjB1UXFsREpFSEo?oc=5)
+
+---
 
 ### [Gustavo Alva, MD, on Tardive Dyskinesia, Muscarinic Agents, and the Regional Meeting Model - Psychiatric Times](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWFlFX2lkejBvcUFZeXJIWUdUbDhSU3R4eVhSd1dDM1FuaVhsbkVUaFJVZmpsQldRR1hoaGl1ZzRCdU5MUHZjZTJPVFM2NDJzcVIyV1JGZnlseHFBdVJ1c0N1TTI0T2c1Q1hSQ1ZNWGlzMHdnOFp5Vk9QS3VZbm9BYVY0VC1HMHMtZ1lUdXVYekItWllEYzFvWlZ5NjlGU0d6Z3A3VjNQQUptQkV4WHRILV81S25KQWgtcnVsY3kyUy12UQ?oc=5)
 

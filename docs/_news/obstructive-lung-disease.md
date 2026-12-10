@@ -3,9 +3,9 @@ layout: default
 title: "COPD (obstructive lung disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about COPD (obstructive lung disease). 11 articles, 1 related drugs."
+description: "Health news about COPD (obstructive lung disease). 12 articles, 1 related drugs."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # COPD (obstructive lung disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about COPD (obstructive lung disease)?">
-<strong>COPD (obstructive lung disease)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
+<strong>COPD (obstructive lung disease)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “COPD” and lists the 
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [The Consult: long-term study into COPD, food insecurity and dementia…](https://news.google.com/rss/articles/CBMingFBVV95cUxQdDZjSXJZUmc5VU9KcHdleF90WWVSOXBCZHNodXJHOVh5MGlnWUU1cnJpUVlVZ042VDg4U1ZYU0ltX092TUZPSEFwQVMtQVE5ZWZSY0FwNGZPOFR5OGpHZU5mQTY3TW1YNGVoODkyWWRjVlBHZWIxYWluV2pxU2hVMVhCdmRfWEQtSXM0dUFKVTRwYW9sUE9HN0NQQU13dw?oc=5)
+
+2026-12-10
+
+Source: [InSight+](https://news.google.com/rss/articles/CBMingFBVV95cUxQdDZjSXJZUmc5VU9KcHdleF90WWVSOXBCZHNodXJHOVh5MGlnWUU1cnJpUVlVZ042VDg4U1ZYU0ltX092TUZPSEFwQVMtQVE5ZWZSY0FwNGZPOFR5OGpHZU5mQTY3TW1YNGVoODkyWWRjVlBHZWIxYWluV2pxU2hVMVhCdmRfWEQtSXM0dUFKVTRwYW9sUE9HN0NQQU13dw?oc=5)
+
+---
 
 ### [[Interview] Korea expands COPD screening, but access to biologics remains limited - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE4zMjEzX0VvVkV0bXVXQzFKNTFReTJCNUdWS0Z2UElPSUxWSzJWTXpJNS1rbDhUc3MwdE1lcnh6b0pPeUFDWDBCaXVpV0czTmlRaFlMeUoxUVUtZW5hLUkxbEVLcnh6UHFSZGhoR2NR0gFyQVVfeXFMT3hHN1BXOG9HVnI2blB1MEllUjdwdmtnbnl1NzVhT2RSdGNNN3h0LVpYLXhINjRMN2RtSDNsVlZQRlZ5SEhwcVJ0aElOQ3NtNzYza2JCMU1RMlRVb205NVVhTWlqMW4yZlZLbUFscDFLVTF3?oc=5)
 
