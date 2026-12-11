@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clofazimine. 3 predicted indications."
 permalink: /news/clofazimine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # Clofazimine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Clofazimine?">
-<strong>Clofazimine</strong> currently has <strong>31 news articles</strong>, with 3 predicted indications.
+<strong>Clofazimine</strong> currently has <strong>33 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ This page combines the AI-predicted indications for Clofazimine with the latest 
 <p><a href="{{ '/drugs/clofazimine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (33)
+
+### [Artemisinin-resistant malaria parasites evade the spleen by keeping infected red cells supple](https://news.google.com/rss/articles/CBMiugFBVV95cUxQYlJfRTNMV0VxbVBvMTNSY3RrRVhOdHNrdUNCRFZBWkJzY25mY3RSZEE2NjVWdGhqTTJDZWF4U056N3YtRXhZNF9HQWpNM3hFUkE4bElESTRvclNHbDVpYUR1bzl3V1laWVo4MzdJbm12NnhQeThUdHhMbFllQzNyTy1nc0daaHpNTmNzYmpkZ24ta3pjU0VuOG1GUWgwNWZGSzlMNlltSWdHUlpabkU0MXZmWWNJMTMyaFE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiugFBVV95cUxQYlJfRTNMV0VxbVBvMTNSY3RrRVhOdHNrdUNCRFZBWkJzY25mY3RSZEE2NjVWdGhqTTJDZWF4U056N3YtRXhZNF9HQWpNM3hFUkE4bElESTRvclNHbDVpYUR1bzl3V1laWVo4MzdJbm12NnhQeThUdHhMbFllQzNyTy1nc0daaHpNTmNzYmpkZ24ta3pjU0VuOG1GUWgwNWZGSzlMNlltSWdHUlpabkU0MXZmWWNJMTMyaFE?oc=5)
+
+---
+
+### [NR-7h Shows Potential Against Malaria and Kala-Azar - GK Today](https://news.google.com/rss/articles/CBMigAFBVV95cUxQaHc1eG13WkxhdnlPcGJxeE5CckNGMmRQd0dubnlNSjVKOU5wN0hZTHlOZXhEWF9GNFVtazdkNUFqTlhJNWVuZzVpRk1ZY0E0bVNCRmowWFBvQ0VNZG1pWVFpMU9PR1A3TDF0TW1OYzg0SXV0a09DZGI0enpwVGp5bQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [GK Today](https://news.google.com/rss/articles/CBMigAFBVV95cUxQaHc1eG13WkxhdnlPcGJxeE5CckNGMmRQd0dubnlNSjVKOU5wN0hZTHlOZXhEWF9GNFVtazdkNUFqTlhJNWVuZzVpRk1ZY0E0bVNCRmowWFBvQ0VNZG1pWVFpMU9PR1A3TDF0TW1OYzg0SXV0a09DZGI0enpwVGp5bQ?oc=5)
+
+---
 
 ### [Namibia records gains in child health and malaria control, report warns of regional disease threats Staff Reporter NAMIBIA has emerged as one of Southern Africa's stronger performers in child survival, malaria control and routine immunisation, but continued v](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tOV9Kc3FHREhvMjExS1RJdWdHU1lBNU0ySE5ldktBX3lpN3Bnd1RzbTNPc0xMdnVDUVBPU0gwdkNocEhjVEhzMXBmNndEOE1aZnc?oc=5)
 

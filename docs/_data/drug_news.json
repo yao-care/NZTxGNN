@@ -381,7 +381,7 @@
     {
       "url": "/news/baclofen/",
       "title": "Baclofen News",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -391,7 +391,7 @@
     {
       "url": "/news/nicotine-dependence/",
       "title": "nicotine addiction (nicotine dependence) News",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/bedaquiline/": [
@@ -634,12 +634,12 @@
     {
       "url": "/news/cabergoline/",
       "title": "Cabergoline News",
-      "count": 18
+      "count": 23
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 18
+      "count": 23
     }
   ],
   "/drugs/caffeine/": [
@@ -836,12 +836,12 @@
     {
       "url": "/news/clofazimine/",
       "title": "Clofazimine News",
-      "count": 31
+      "count": 33
     },
     {
       "url": "/news/malaria/",
       "title": "malaria News",
-      "count": 30
+      "count": 32
     },
     {
       "url": "/news/pneumocystosis/",
@@ -2425,12 +2425,12 @@
     {
       "url": "/news/moxifloxacin/",
       "title": "Moxifloxacin News",
-      "count": 10
+      "count": 12
     },
     {
       "url": "/news/hematopoietic-and-lymphoid-system-neoplasm/",
       "title": "blood cancer (hematopoietic and lymphoid system neoplasm) News",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/monoclonal-gammopathy/",
@@ -2500,12 +2500,17 @@
     {
       "url": "/news/nitisinone/",
       "title": "Nitisinone News",
+      "count": 9
+    },
+    {
+      "url": "/news/galactosemia/",
+      "title": "galactosemia News",
       "count": 4
     },
     {
       "url": "/news/glycogen-storage-disease/",
       "title": "glycogen storage disease News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/renal-tubular-acidosis/",
@@ -2586,6 +2591,13 @@
       "count": 21
     }
   ],
+  "/drugs/obinutuzumab/": [
+    {
+      "url": "/news/obinutuzumab/",
+      "title": "Obinutuzumab News",
+      "count": 1
+    }
+  ],
   "/drugs/octreotide/": [
     {
       "url": "/news/octreotide/",
@@ -2649,6 +2661,13 @@
       "count": 1
     }
   ],
+  "/drugs/omeprazole/": [
+    {
+      "url": "/news/omeprazole/",
+      "title": "Omeprazole News",
+      "count": 1
+    }
+  ],
   "/drugs/orphenadrine/": [
     {
       "url": "/news/orphenadrine/",
@@ -2682,17 +2701,17 @@
     {
       "url": "/news/oxybutynin/",
       "title": "Oxybutynin News",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/peptic-ulcer-disease/",
+      "title": "peptic ulcer (peptic ulcer disease) News",
+      "count": 2
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "restless legs (restless legs syndrome) News",
       "count": 2
-    },
-    {
-      "url": "/news/peptic-ulcer-disease/",
-      "title": "peptic ulcer (peptic ulcer disease) News",
-      "count": 1
     }
   ],
   "/drugs/palbociclib/": [
@@ -3302,12 +3321,12 @@
     {
       "url": "/news/rivastigmine/",
       "title": "Rivastigmine News",
-      "count": 18
+      "count": 23
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 18
+      "count": 23
     }
   ],
   "/drugs/ropinirole/": [
@@ -3528,12 +3547,12 @@
     {
       "url": "/news/sucralfate/",
       "title": "Sucralfate News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/peptic-ulcer-disease/",
       "title": "peptic ulcer (peptic ulcer disease) News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/sulfadiazine/": [
@@ -3762,12 +3781,12 @@
     {
       "url": "/news/travoprost/",
       "title": "Travoprost News",
-      "count": 38
+      "count": 43
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 18
+      "count": 23
     },
     {
       "url": "/news/hypertension/",

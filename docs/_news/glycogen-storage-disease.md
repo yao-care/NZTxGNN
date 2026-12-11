@@ -3,9 +3,9 @@ layout: default
 title: "glycogen storage disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about glycogen storage disease. 2 articles, 2 related drugs."
+description: "Health news about glycogen storage disease. 3 articles, 2 related drugs."
 permalink: /news/glycogen-storage-disease/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # glycogen storage disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about glycogen storage disease?">
-<strong>glycogen storage disease</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+<strong>glycogen storage disease</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “glycogen storage disea
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Gene Therapy Eases the Daily Burden of Glycogen Storage Disease - Cleveland Clinic](https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1ZicjQ3UmJuNUdWbXVNay1JZWNVeTFENmotRXJmSDlGRU5jWU1GdVRlUzdnN1JkZ0FPS25CdU56cEkyYjM2YThaU05Sbk1Jb3RuUFNHRlpodS1ZN01CUFU2VFZJMXVEenhFNHZVdnE3alU2MVRfeHcwa2tGaUdUMDhMVTRRanhYcjB1XzdPcjhTdFI3a0NTUnRPMA?oc=5)
+
+2026-12-11
+
+Source: [Cleveland Clinic](https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1ZicjQ3UmJuNUdWbXVNay1JZWNVeTFENmotRXJmSDlGRU5jWU1GdVRlUzdnN1JkZ0FPS25CdU56cEkyYjM2YThaU05Sbk1Jb3RuUFNHRlpodS1ZN01CUFU2VFZJMXVEenhFNHZVdnE3alU2MVRfeHcwa2tGaUdUMDhMVTRRanhYcjB1XzdPcjhTdFI3a0NTUnRPMA?oc=5)
+
+---
 
 ### [Glycogen Storage Disease Market to Expand During the Forecast Period (2026-2036) on the Back of Novel Therapeutic Developments | DelveInsight - Yahoo Finance](https://news.google.com/rss/articles/CBMioAFBVV95cUxPSTJNUkpuazNMa0ZuSVM4MFV4b2MtYndOZkh6OE9wQmcyYXVWZmQ0azNpcFFBcGVoMElkYkVaYlVtckpBX1I3S0ZNbTZiUWdySk81TEVCNE45cldPZ0tRYXVDVFhQdVJxa2VnLUVGNXZPWGlrQXpLVTFnWWg2QXE3Rld3bjVYWlpNT2hJeWZxM3QzZF9tQVQ4ZUdQaUExUXhP?oc=5)
 

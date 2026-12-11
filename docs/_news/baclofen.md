@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Baclofen. 2 predicted indications."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Baclofen News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Baclofen?">
-<strong>Baclofen</strong> currently has <strong>31 news articles</strong>, with 2 predicted indications.
+<strong>Baclofen</strong> currently has <strong>32 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Baclofen with the latest hea
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (32)
+
+### [Patterns of Tobacco Use and Factors Associated With Nicotine Dependence Among Healthcare Personnel at a Tertiary Care Institute in Patna, Bihar, India: A Cross-Sectional Study](https://news.google.com/rss/articles/CBMitgJBVV95cUxQTnlqdlpuOFp3RXB2Yl9fVVNUYnpnWWozcm9SbjRXOUJCSlUzQkQ2a1hIeFhEWG1SdVN4bU1MaUlqMG1aNC1hMFhKNlZCYTNKblc1VTBEYk9CbmR0clUtbVpFYlpsQWJZRTE1bWo3czhRQkJ3ZGFPd3hQdXA4akpYcHNfOEl4ZG55TElHY2MwNGRicWtCdG04UXR3WDl5dl8xMHdNbk13WkJiMnNDUnVtbXN0TlF1cE5yS1BKbHlacXA0WFU2QkI1d0w2a05hcDRoWlZMeUx0QWZ6Q0huT2hLZVdZSTdfTjJ4MUZkMU0xZnQ0TGRKUDB4b1BRRXdJaS1aTGhXZWNWWTdnaHNwLVh2NDVhYVdSUzE1S3RvSl9MLTNEV0VLb2JrUVYwUUd5ZzVyUmJsWG1n?oc=5)
+
+2026-12-11 <span class="news-indication-tag">nicotine dependence</span>
+
+<span class="news-basis">Link: “nicotine dependence” → predicted indication “nicotine dependence” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxQTnlqdlpuOFp3RXB2Yl9fVVNUYnpnWWozcm9SbjRXOUJCSlUzQkQ2a1hIeFhEWG1SdVN4bU1MaUlqMG1aNC1hMFhKNlZCYTNKblc1VTBEYk9CbmR0clUtbVpFYlpsQWJZRTE1bWo3czhRQkJ3ZGFPd3hQdXA4akpYcHNfOEl4ZG55TElHY2MwNGRicWtCdG04UXR3WDl5dl8xMHdNbk13WkJiMnNDUnVtbXN0TlF1cE5yS1BKbHlacXA0WFU2QkI1d0w2a05hcDRoWlZMeUx0QWZ6Q0huT2hLZVdZSTdfTjJ4MUZkMU0xZnQ0TGRKUDB4b1BRRXdJaS1aTGhXZWNWWTdnaHNwLVh2NDVhYVdSUzE1S3RvSl9MLTNEV0VLb2JrUVYwUUd5ZzVyUmJsWG1n?oc=5)
+
+---
 
 ### [Delanie Crump: Youth nicotine addiction hitting eastern Kentucky hard - Daily Independent](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQOUtCQjllOEoteDIxc2p1QWlwbDl0LVhjbEZ3bkhLYVAwZWY5a0x2cEJJY0Z3dXBVTldlYUc5YmJEQzIxSUt2QVRxZlV0R1ZZcVBSRER0cFlfRHZWcnc0c05lUDBpSUYyeGI0aEpzUWRvdzRvbzdTaUk5S1JoblNqYkM1b1drTDFtZlBoYkN4Nkd1XzIzQ2swODdIOGJUcHl6c3ZVRTFiVlh1UTFtN21NTEVDT0Q2T2hRQUhWamZjV3RiNG1sSWtvc25VbXlzQ0dndmFKYXRwZUpubVBwVnJzQXc2V01QRHRfMHlMVWk0a0k?oc=5)
 

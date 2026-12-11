@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vinorelbine. 8 predicted indications."
 permalink: /news/vinorelbine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Vinorelbine News
@@ -41,6 +41,26 @@ This page combines the AI-predicted indications for Vinorelbine with the latest 
 </div>
 
 ## Related News (50)
+
+### [Cancer Blood Tests Are Here. Primary Care Has Questions](https://news.google.com/rss/articles/CBMipgFBVV95cUxOYi1qTHNnb29yNVBPakQ2ekdCZDFqcUxjbEJUaXk0b0ZQbjdBTUFwMnhad2E5OFdkc0NjZlRNYWdTUDNYUDg3aHdFczFSMkd5MWNyWFhWdTY1NEdudUoyLTBfNVNmV3VvUWgyNUN1SjdUcE01WTdYZHowa0MtZzk1ZWQ1dnFVaTFoT1dCWEt4VU5Dd3dMdk5BMld0d21kazRrYTBuUlF3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxOYi1qTHNnb29yNVBPakQ2ekdCZDFqcUxjbEJUaXk0b0ZQbjdBTUFwMnhad2E5OFdkc0NjZlRNYWdTUDNYUDg3aHdFczFSMkd5MWNyWFhWdTY1NEdudUoyLTBfNVNmV3VvUWgyNUN1SjdUcE01WTdYZHowa0MtZzk1ZWQ1dnFVaTFoT1dCWEt4VU5Dd3dMdk5BMld0d21kazRrYTBuUlF3?oc=5)
+
+---
+
+### [Blood Cancer Therapies New and Expanded Approvals - Pharmacy Practice News](https://news.google.com/rss/articles/CBMivwFBVV95cUxNR1loLWNMbWlEWFN2VHVBd0FlLWZoVHJYUHR1TUN3VlhQMFUzaU5tQURfNy1aZ1hSakRQa0dwSWU0OFNULWhVTUFpVk5wdm5TVGx6aEplTldIUnM0eEpmVUNqY3Q5c0ZwNFFOUTFvY3Y2ZTVqSFJFOXdzbGFDd3NrV2xabzZSQk81UWlWcnpsVWlsWG1EdnNfaURXaXBsWV9aUFFUM1BKTFRSbXQwU1JOdWE1ODVyWlZyOUtFNGw0OA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Pharmacy Practice News](https://news.google.com/rss/articles/CBMivwFBVV95cUxNR1loLWNMbWlEWFN2VHVBd0FlLWZoVHJYUHR1TUN3VlhQMFUzaU5tQURfNy1aZ1hSakRQa0dwSWU0OFNULWhVTUFpVk5wdm5TVGx6aEplTldIUnM0eEpmVUNqY3Q5c0ZwNFFOUTFvY3Y2ZTVqSFJFOXdzbGFDd3NrV2xabzZSQk81UWlWcnpsVWlsWG1EdnNfaURXaXBsWV9aUFFUM1BKTFRSbXQwU1JOdWE1ODVyWlZyOUtFNGw0OA?oc=5)
+
+---
 
 ### [Mount Sinai Tisch Cancer Center to Showcase Advances in Blood Cancer Research at 68th ASH Annual Meeting - Mount Sinai](https://news.google.com/rss/articles/CBMi5gFBVV95cUxObXg4enFkMENrWS01Rmw4V3VpRG5BLW1OTzA0YU53N0poTklOalM4MkpTaC1Zd1lwMjU3SFpTSFlmMmxaY3BJOU15Mzl1cmdsazZIMVFMMWo4SFVoTUZEUVlOZ3FZVkt4V2tBN1RsZ1JkRy1MWldtWWVKVTJPbjBWX3dZOGNRdjlLVTFqZ0hQbkNrMFAtSnItcnlfR1p0QU03UTB1M1VpdkdUUElwQjZqQVFTOTZUc2NkTjRMOEx0MHU0c0NreXBlLUZ2TktHOU5ROXl5V3JLbEtiamtVTzJNakdjeEZpQQ?oc=5)
 
@@ -162,6 +182,16 @@ Source: [Yorkshire Post](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbW
 
 ---
 
+### [Adults over 30 who have never married face higher cancer rates – Study finds - Pulse Ghana](https://news.google.com/rss/articles/CBMingFBVV95cUxORGZSaGEtM04wMzdBVWJpeUFtODVpSU9oZUJDc0Qta2JlWGtVbEZQWHNiQW9XYVdneUd4c1lBR0FmcUVFTTNSb2d3YXNfdG1TeHlzM2U3YWJQUlJKRTFWR2ZmWGVNN19GTGlTLWE5NXl3a3lhajBFZXlTZkctQWFpUkFPRFVkM04tUDREb0NYUXJiUVpMZUJfeEpmOTV0QQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Pulse Ghana](https://news.google.com/rss/articles/CBMingFBVV95cUxORGZSaGEtM04wMzdBVWJpeUFtODVpSU9oZUJDc0Qta2JlWGtVbEZQWHNiQW9XYVdneUd4c1lBR0FmcUVFTTNSb2d3YXNfdG1TeHlzM2U3YWJQUlJKRTFWR2ZmWGVNN19GTGlTLWE5NXl3a3lhajBFZXlTZkctQWFpUkFPRFVkM04tUDREb0NYUXJiUVpMZUJfeEpmOTV0QQ?oc=5)
+
+---
+
 ### [Imugene (ASX:IMU): ASX Listed Immuno-Oncology Group Prepares an ASH Poster on Azer-Cel - Kalkine Media](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU3JycU9KM0E0ZjVoU0wzT0RwRGpEY3Ztc0ZjbG1IcVh3TDdEWnR5Yk9lRy04RVVmcF9DZjVoTHVCUV9YN0hJZExBYUVGSlRJMkZ6aHcxNDZsVHRNUVR2bWhMay1lVmpyd0xjTUU5NVlibW5DLTBJMlBpR2gxMUJuTDZnNUJXSFhWazZSRGh3QlJWdDZ2VEd5MExWMnFDcHhxRHJYOXlfWlBiczg1cmtUM3RJRW5wbkxWZE9sdHhWZS0?oc=5)
 
 2026-12-10 <span class="news-indication-tag">oncology</span>
@@ -189,6 +219,16 @@ Source: [NYU Langone Health](https://news.google.com/rss/articles/CBMiugFBVV95cU
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilAFBVV95cUxNUGRTOFZNVlJSaS1IQ0JGUldnRHhuLVliMXRpb1lNbzZwZWJPMVR6aVBfRUxPWnRKa0RBMlNyQnhDS21Nc3lZOTYxSWpWOGlFRzhrU2lGR2QyNlhqSFJPelNpcVl1YVhFTjhQdnhtQUowRlFwTWNIRW1BdGtabnc3ektHbDZybGVlOVE0Zm4yNUJRVXRM?oc=5)
+
+---
+
+### [AstraZeneca stock: ASH program puts blood cancer pipeline in focus](https://news.google.com/rss/articles/CBMixwFBVV95cUxQR0t0T0FROFhOSUhvUFc0MnNLcm15dDUzX2xhM1dpN25keHRSSjIxajFfNkN3UV9ob1NDVEpGX2VUc216bEo4T3AyOURCNlY2Y05ReFUxejREZnRibjhSZktOZUJPVnZDOHVmN1lSanZtaDdkRXB0YVdjd0Y4QTU1TE5OWHlwdS01NGJuVVc1MjM4YjFaXzFlNHhTUU9ITUw4N0pNcURlbDAyMDFUSi1UVjNkT2tPbkxSelVfbmRmVXBmczVqNFZr?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMixwFBVV95cUxQR0t0T0FROFhOSUhvUFc0MnNLcm15dDUzX2xhM1dpN25keHRSSjIxajFfNkN3UV9ob1NDVEpGX2VUc216bEo4T3AyOURCNlY2Y05ReFUxejREZnRibjhSZktOZUJPVnZDOHVmN1lSanZtaDdkRXB0YVdjd0Y4QTU1TE5OWHlwdS01NGJuVVc1MjM4YjFaXzFlNHhTUU9ITUw4N0pNcURlbDAyMDFUSi1UVjNkT2tPbkxSelVfbmRmVXBmczVqNFZr?oc=5)
 
 ---
 
@@ -499,46 +539,6 @@ Source: [Il Mattino](https://news.google.com/rss/articles/CBMioAFBVV95cUxOaGNwdl
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
 
 Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMivAFBVV95cUxNVzJfaEo4dGFBekQxSkMxU2RCbnZlTHdMYnlfZG5NQWtfZGQyamQ0RGh6SlRRY2NNRnZ3cmpoUExGMkFYUDBWUlFVSEswQmdDQVJKLUVHNDU0NmRvN3EwVEZWRjIxSGpLbHdINVdRaUZ2eDROeEpRZDBTTTBlU0trdVpBckNqSDJyQmp0c1JLR2F5SldodDhNYVF0bDN2ZENQeTVPbGZscTNjOWY0NEhzbGdFVDB0c09SWUMxUQ?oc=5)
-
----
-
-### [Camrelizumab in combination with apatinib for advanced adrenal cortical carcinoma: a single-arm, phase 2 trial](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtVzNYTnd4WFltSlEzbDA1VzVRSFJhTWM3X2R5T2JHSUJjaVlVMkVUUFJNZk9qNUlBdXdOVHNiOG5LcExleU1pNnhObHJMNm8wdXk0TW53b3VWOTRTNlFv?oc=5)
-
-2026-12-08 <span class="news-indication-tag">carcinoma</span>
-
-<span class="news-basis">Link: “carcinoma” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtVzNYTnd4WFltSlEzbDA1VzVRSFJhTWM3X2R5T2JHSUJjaVlVMkVUUFJNZk9qNUlBdXdOVHNiOG5LcExleU1pNnhObHJMNm8wdXk0TW53b3VWOTRTNlFv?oc=5)
-
----
-
-### [Tip Sheet: New Funding for Critical Breast Cancer Research, Studying Liver Cancer in Veterans — and Confirmed Efficacy in RSV Treatment | Newswise](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNRjhwenZWcGEwY2VhdEJTaXU1UUFzdU1pSENEOU1QNmpYbkc2eW9wU3VnSW9WN3ZkMVZNUzBOZWhtS3lhV3pqUlpieWpiMWpKclpqVFNoRGltX3dwVlktTk1uRDZ4SktfZmJ0VGxqeXRuQm1JMlF6LTA0azcwdWc4bnRRMloxeEFqbXl1cGpZSmpTN1FXRWtBbnFYY1dvSE5wRFZGWVBxWmY1d0o2eVRVQ0lfb3htaFVneWdOdnc4TEtHaTk2MWpfWlY4Rm9LMDI4NEtzRXFjMlFZZzkwRE9wVm9Cb1hLQU1ZS0pwMjVzSkJDNjgtWG5hRdIB-AFBVV95cUxNRjhwenZWcGEwY2VhdEJTaXU1UUFzdU1pSENEOU1QNmpYbkc2eW9wU3VnSW9WN3ZkMVZNUzBOZWhtS3lhV3pqUlpieWpiMWpKclpqVFNoRGltX3dwVlktTk1uRDZ4SktfZmJ0VGxqeXRuQm1JMlF6LTA0azcwdWc4bnRRMloxeEFqbXl1cGpZSmpTN1FXRWtBbnFYY1dvSE5wRFZGWVBxWmY1d0o2eVRVQ0lfb3htaFVneWdOdnc4TEtHaTk2MWpfWlY4Rm9LMDI4NEtzRXFjMlFZZzkwRE9wVm9Cb1hLQU1ZS0pwMjVzSkJDNjgtWG5hRQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [Newswise](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNRjhwenZWcGEwY2VhdEJTaXU1UUFzdU1pSENEOU1QNmpYbkc2eW9wU3VnSW9WN3ZkMVZNUzBOZWhtS3lhV3pqUlpieWpiMWpKclpqVFNoRGltX3dwVlktTk1uRDZ4SktfZmJ0VGxqeXRuQm1JMlF6LTA0azcwdWc4bnRRMloxeEFqbXl1cGpZSmpTN1FXRWtBbnFYY1dvSE5wRFZGWVBxWmY1d0o2eVRVQ0lfb3htaFVneWdOdnc4TEtHaTk2MWpfWlY4Rm9LMDI4NEtzRXFjMlFZZzkwRE9wVm9Cb1hLQU1ZS0pwMjVzSkJDNjgtWG5hRdIB-AFBVV95cUxNRjhwenZWcGEwY2VhdEJTaXU1UUFzdU1pSENEOU1QNmpYbkc2eW9wU3VnSW9WN3ZkMVZNUzBOZWhtS3lhV3pqUlpieWpiMWpKclpqVFNoRGltX3dwVlktTk1uRDZ4SktfZmJ0VGxqeXRuQm1JMlF6LTA0azcwdWc4bnRRMloxeEFqbXl1cGpZSmpTN1FXRWtBbnFYY1dvSE5wRFZGWVBxWmY1d0o2eVRVQ0lfb3htaFVneWdOdnc4TEtHaTk2MWpfWlY4Rm9LMDI4NEtzRXFjMlFZZzkwRE9wVm9Cb1hLQU1ZS0pwMjVzSkJDNjgtWG5hRQ?oc=5)
-
----
-
-### [Mount Sinai to Present Breast Cancer Research on AI Risk Prediction, Treatment Resistance, and Survival Rates at the 2026 San Antonio Breast Cancer Symposium - Mount Sinai](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaEJabUhXS0c2MGRLOHBhZHZwVTJ6dHBvc3JUUWdEb21YSUdUVE5aY0NZVjlCRXhSOU5RZXNNLTViRDJpNjdzZmVsbzRET1VUM28wNTNjTVZzN1YxcGZMRmhWMmRvMFVzSG1zeFpwYkIxVUJEckpYQVMtMWxEbGxvUThDYTJGRzFqRGlBd0Nta2FkRGFBcHlja2ZtYzZYclY5Nkp0aGlDZktxZ0FZdG56Q0xybWZTZVhNQW9oZW05dmFqYnk1OWZGdlRqcmRMbl9jNnlmaHVhYw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [Mount Sinai](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaEJabUhXS0c2MGRLOHBhZHZwVTJ6dHBvc3JUUWdEb21YSUdUVE5aY0NZVjlCRXhSOU5RZXNNLTViRDJpNjdzZmVsbzRET1VUM28wNTNjTVZzN1YxcGZMRmhWMmRvMFVzSG1zeFpwYkIxVUJEckpYQVMtMWxEbGxvUThDYTJGRzFqRGlBd0Nta2FkRGFBcHlja2ZtYzZYclY5Nkp0aGlDZktxZ0FZdG56Q0xybWZTZVhNQW9oZW05dmFqYnk1OWZGdlRqcmRMbl9jNnlmaHVhYw?oc=5) · [Newswise](https://news.google.com/rss/articles/CBMimAJBVV95cUxOZ3BqY2pQSzBsc2dkTEdNSVg0eWFyUU5PR1R0ZTMzVU1qTllDb2NtRmllcGlVTHY1b3lpcWxiUU9UdnZLZklqY0lHRUY3cFZyZDdKWFFwOW1wV2hFQzVzX20wbFEyRHRYRHE5dURWT3dKNmpMN3ZiWWYycEhOQUtveHRzbHJ1emIxM2pmRE81YVQwdUZlbXJrRlhPN0JYRFV0ZFd3bXd0czZuVXV5ZzZVekM1WkVaT0R3Wms3YU9tcjlzS3dMS2NBUTdJdThDOHNkMnRuY0RrQlFScHNKZDR2dEV1MUwybHVyLTA1OFRuS2IxNTJCVzk3ZFdENkd1aG1meVpNR29JempHajRlZFVLMHU3SXZJUFJ10gGYAkFVX3lxTE5ncGpjalBLMGxzZ2RMR01JWDR5YXJRTk9HVHRlMzNVTWpOWUNvY21GaWVwaVVMdjVveWlxbGJRT1R2dktmSWpjSUdFRjdwVnJkN0pYUXA5bXBXaEVDNXNfbTBsUTJEdFhEcTl1RFZPd0o2akw3dmJZZjJwSE5BS294dHNscnV6YjEzamZETzVhVDB1RmVtcmtGWE83QlhEVXRkV3dtd3RzNm5VdXlnNlV6QzVaRVpPRHdaazdhT21yOXNLd0xLY0FRN0l1OEM4c2QydG5jRGtCUVJwc0pkNHZ0RXUxTDJsdXItMDU4VG5LYjE1MkJXOTdkV0Q2R3VobWZ5Wk1Hb0l6akdqNGVkVUswdTdJdklQUnU?oc=5)
-
----
-
-### [Dynamic microfluidic culture enhances ATP-based viability and proliferation of 3D tumor models for pancreatic ductal adenocarcinoma and cholangiocellular carcinoma](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ub1BnX3JPUkhqZWxRY1NwZE1sQ29uU1pNR2J0dWZ4UEhfWFhtbG9NTmYzNkpycHlwaGljRmZpUk8tZ0RVSW80MW9mdUM0UU5RRE5lbjUwMWtvc0VPblhn?oc=5)
-
-2026-12-08 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Link: “tumor” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ub1BnX3JPUkhqZWxRY1NwZE1sQ29uU1pNR2J0dWZ4UEhfWFhtbG9NTmYzNkpycHlwaGljRmZpUk8tZ0RVSW80MW9mdUM0UU5RRE5lbjUwMWtvc0VPblhn?oc=5)
 
 ---
 
