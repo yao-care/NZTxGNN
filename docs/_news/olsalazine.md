@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Olsalazine. 10 predicted indications."
 permalink: /news/olsalazine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Olsalazine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Olsalazine?">
-<strong>Olsalazine</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
+<strong>Olsalazine</strong> currently has <strong>40 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Olsalazine with the latest h
 <p><a href="{{ '/drugs/olsalazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (40)
+
+### [Does creatine cause hair loss? Experts break down the biggest creatine myths - Yahoo Health](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjU2c1pNSGFmajBlSUNHYnZNLWdHOTBZd0tWNzQyT1ZGT3o3SnpBWUl1dWJxQktqUDQtbEFnM2NtZEJWcnNkakhKU2VFSHNNcnRtWDhnR3V1dUh3WHExRG5YZ1RQdXFtVmRkdnQ1NDBHdFFlYjRxdUcxcHoyMzBVS29tdTN4T3ExWnU0Z21DRW1vQk1SMllMOWd3RnNmTm01LUpPOE5Zdm55clpwR1F4eUZSY0NZVXo5?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjU2c1pNSGFmajBlSUNHYnZNLWdHOTBZd0tWNzQyT1ZGT3o3SnpBWUl1dWJxQktqUDQtbEFnM2NtZEJWcnNkakhKU2VFSHNNcnRtWDhnR3V1dUh3WHExRG5YZ1RQdXFtVmRkdnQ1NDBHdFFlYjRxdUcxcHoyMzBVS29tdTN4T3ExWnU0Z21DRW1vQk1SMllMOWd3RnNmTm01LUpPOE5Zdm55clpwR1F4eUZSY0NZVXo5?oc=5)
+
+---
+
+### [This $5 Billion Company Wants Its Anti-Baldness Pill To Be The ‘GLP-1 Of Hair’](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZkUzSjBBU2tHZXB2c0hlN2lPQzExVUUyNmtRNTZlQzc5TGZiYUtZZTZxOGJ3ZS0xc1Zqa3dSOXJCS2NBcmtKWkU4QlNERHN4cl9GR1lJc0JNZHQ3VENNYUsyektLZ3VScHZRUzc0NHNIaU56TFh4TVZVb0RsR2xEbEpmUzZ3SHZOMnFFOTBQVHpVQ3dOQXFIUkU5b1RJSGs4UzZfeFB3MHpuTzFMU0doTTRNT2sxS2dleUttNV9fdFdpazJPbHc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">baldness</span>
+
+<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
+
+Source: [Forbes](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZkUzSjBBU2tHZXB2c0hlN2lPQzExVUUyNmtRNTZlQzc5TGZiYUtZZTZxOGJ3ZS0xc1Zqa3dSOXJCS2NBcmtKWkU4QlNERHN4cl9GR1lJc0JNZHQ3VENNYUsyektLZ3VScHZRUzc0NHNIaU56TFh4TVZVb0RsR2xEbEpmUzZ3SHZOMnFFOTBQVHpVQ3dOQXFIUkU5b1RJSGs4UzZfeFB3MHpuTzFMU0doTTRNT2sxS2dleUttNV9fdFdpazJPbHc?oc=5)
+
+---
+
+### [GLP-1 hair loss: Causes, treatment, and how to prevent it - Black Hills Pioneer](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNanF6UXAzVFhTOG9sNTV6OUZsb2hUYlZyV2tUZjlNZHhwY3hiWVhaVmdDOXZQYTFobFVrZzV4QVhoWkdSRnppWXRobDJQc2ZQT3pMdHFnWGhwSl9yUlFNQi1EcC1jclNteGV5aEFtMTU2Ykg4N3pnUjBwU2hqUEw5blhtRktETTllMG5pZndPSThpYlRCWXVJbDRNT0NPdUxXekVmYkFXYUxOYjlVbzd0Nm9nRm5MUHFmdUhyeFB5X29weHRlbjllXzR1TllYZHJ4NDk5X2tJYk1CaXpsN2hmQkRB?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Black Hills Pioneer](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNanF6UXAzVFhTOG9sNTV6OUZsb2hUYlZyV2tUZjlNZHhwY3hiWVhaVmdDOXZQYTFobFVrZzV4QVhoWkdSRnppWXRobDJQc2ZQT3pMdHFnWGhwSl9yUlFNQi1EcC1jclNteGV5aEFtMTU2Ykg4N3pnUjBwU2hqUEw5blhtRktETTllMG5pZndPSThpYlRCWXVJbDRNT0NPdUxXekVmYkFXYUxOYjlVbzd0Nm9nRm5MUHFmdUhyeFB5X29weHRlbjllXzR1TllYZHJ4NDk5X2tJYk1CaXpsN2hmQkRB?oc=5)
+
+---
 
 ### [BMS pays $1.8B for Halia and its mid-stage myelodysplastic syndrome drug - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE11N1RqMnRseTlaQTF1TWZuRUUyZzlQVGsxeWRnektQS3QwTk12QzRiNWpuQk1xMDJQVm9IVXRGMjJsdktQTXRwS0VyYV81UWdVb2gw?oc=5)
 

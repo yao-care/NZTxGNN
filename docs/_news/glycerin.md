@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Glycerin. 10 predicted indications."
 permalink: /news/glycerin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Glycerin News
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Glycerin with the latest hea
 <li>cauda equina syndrome</li>
 <li class="indication-matched">open-angle glaucoma<span class="indication-tag">📰 open-angle glaucoma</span></li>
 <li>primary hereditary glaucoma</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
 <li>congenital hypotrichosis milia</li>
 <li class="indication-matched">irritable bowel syndrome<span class="indication-tag">📰 irritable bowel syndrome</span></li>
 <li>hypotrichosis simplex of the scalp</li>
@@ -43,6 +43,36 @@ This page combines the AI-predicted indications for Glycerin with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Does creatine cause hair loss? Experts break down the biggest creatine myths - Yahoo Health](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjU2c1pNSGFmajBlSUNHYnZNLWdHOTBZd0tWNzQyT1ZGT3o3SnpBWUl1dWJxQktqUDQtbEFnM2NtZEJWcnNkakhKU2VFSHNNcnRtWDhnR3V1dUh3WHExRG5YZ1RQdXFtVmRkdnQ1NDBHdFFlYjRxdUcxcHoyMzBVS29tdTN4T3ExWnU0Z21DRW1vQk1SMllMOWd3RnNmTm01LUpPOE5Zdm55clpwR1F4eUZSY0NZVXo5?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjU2c1pNSGFmajBlSUNHYnZNLWdHOTBZd0tWNzQyT1ZGT3o3SnpBWUl1dWJxQktqUDQtbEFnM2NtZEJWcnNkakhKU2VFSHNNcnRtWDhnR3V1dUh3WHExRG5YZ1RQdXFtVmRkdnQ1NDBHdFFlYjRxdUcxcHoyMzBVS29tdTN4T3ExWnU0Z21DRW1vQk1SMllMOWd3RnNmTm01LUpPOE5Zdm55clpwR1F4eUZSY0NZVXo5?oc=5)
+
+---
+
+### [This $5 Billion Company Wants Its Anti-Baldness Pill To Be The ‘GLP-1 Of Hair’](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZkUzSjBBU2tHZXB2c0hlN2lPQzExVUUyNmtRNTZlQzc5TGZiYUtZZTZxOGJ3ZS0xc1Zqa3dSOXJCS2NBcmtKWkU4QlNERHN4cl9GR1lJc0JNZHQ3VENNYUsyektLZ3VScHZRUzc0NHNIaU56TFh4TVZVb0RsR2xEbEpmUzZ3SHZOMnFFOTBQVHpVQ3dOQXFIUkU5b1RJSGs4UzZfeFB3MHpuTzFMU0doTTRNT2sxS2dleUttNV9fdFdpazJPbHc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">baldness</span>
+
+<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
+
+Source: [Forbes](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZkUzSjBBU2tHZXB2c0hlN2lPQzExVUUyNmtRNTZlQzc5TGZiYUtZZTZxOGJ3ZS0xc1Zqa3dSOXJCS2NBcmtKWkU4QlNERHN4cl9GR1lJc0JNZHQ3VENNYUsyektLZ3VScHZRUzc0NHNIaU56TFh4TVZVb0RsR2xEbEpmUzZ3SHZOMnFFOTBQVHpVQ3dOQXFIUkU5b1RJSGs4UzZfeFB3MHpuTzFMU0doTTRNT2sxS2dleUttNV9fdFdpazJPbHc?oc=5)
+
+---
+
+### [GLP-1 hair loss: Causes, treatment, and how to prevent it - Black Hills Pioneer](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNanF6UXAzVFhTOG9sNTV6OUZsb2hUYlZyV2tUZjlNZHhwY3hiWVhaVmdDOXZQYTFobFVrZzV4QVhoWkdSRnppWXRobDJQc2ZQT3pMdHFnWGhwSl9yUlFNQi1EcC1jclNteGV5aEFtMTU2Ykg4N3pnUjBwU2hqUEw5blhtRktETTllMG5pZndPSThpYlRCWXVJbDRNT0NPdUxXekVmYkFXYUxOYjlVbzd0Nm9nRm5MUHFmdUhyeFB5X29weHRlbjllXzR1TllYZHJ4NDk5X2tJYk1CaXpsN2hmQkRB?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Black Hills Pioneer](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNanF6UXAzVFhTOG9sNTV6OUZsb2hUYlZyV2tUZjlNZHhwY3hiWVhaVmdDOXZQYTFobFVrZzV4QVhoWkdSRnppWXRobDJQc2ZQT3pMdHFnWGhwSl9yUlFNQi1EcC1jclNteGV5aEFtMTU2Ykg4N3pnUjBwU2hqUEw5blhtRktETTllMG5pZndPSThpYlRCWXVJbDRNT0NPdUxXekVmYkFXYUxOYjlVbzd0Nm9nRm5MUHFmdUhyeFB5X29weHRlbjllXzR1TllYZHJ4NDk5X2tJYk1CaXpsN2hmQkRB?oc=5)
+
+---
 
 ### [AbobotulinumtoxinA reduced monthly migraine days versus placebo in adults with episodic and chronic migraine - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUWh6YkpSeHlUMEV1aEttR0Q4OXhWbmxaNFdkVVgxdHYxd2otOW1pMEszaENncVp2Tjh2eWVRZlNyWURuYkJlendQNE9oTEozWHNPQk5NdU4talZMemxjTDFCNEpqSngwdnVmTzVDSTV0a2pBdXl5REJzTllJR0tyWjBsc1JkMFJ6MUp5NzU2TWVWakZscVh3eU9HbkNXaVBIV1I5Z3Q5RERfUTdjUkpoLXRtNUlCdm9SaW51djV2cW8xU01ER3pKY2NJSmU2dG5vM3ZYS2N2RXM?oc=5)
 
@@ -161,6 +191,16 @@ Source: [Reporteri.net](https://news.google.com/rss/articles/CBMickFVX3lxTE5oMTl
 <span class="news-basis">Link: “open-angle glaucoma” → predicted indication “open-angle glaucoma” (L5)</span>
 
 Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTNDclZJMUxqUkxWSjczRndiOVBOci1kazUwb29BUGJpUmlnTFA5TVBjSFN2N1F3cTZoM0xyN3FmWWZKVTRYREdneVA4bVRxSGt1TmNVc3ZsSHgwUG9CdjB1VUl1ak4zbFM2UTAyQTlLMGN0QkRYLXBJTXYwamhULTVDUVhKTjFFcF9pLUFmbXBnWUh2TzhBeTVmeDI2ejhSUkI0eURSaEc2Z2t5QjQ4Mk9fVm9EOFlzZ211QURkbUN2WE0?oc=5)
+
+---
+
+### [Migraine: Contributing Factors; Healing Factors - Trial Site News](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdnNlV3V4MVdQSG9wbnFtWUFrOURRRmlTUmM2X29Ga2lVcm1lc1I4QTZ4cGEyZlZycUlPVFZST1FVOWJDekZ4WVVYblI2X2ZvTk5xajRFdzlEa1c3czh0QnY0ekZHdnBDVFZNSjB1cmE5OWpsNEs1Vi1yZ0wtVzNyMUNTSVNoaUQtQjdtNWotSQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Trial Site News](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdnNlV3V4MVdQSG9wbnFtWUFrOURRRmlTUmM2X29Ga2lVcm1lc1I4QTZ4cGEyZlZycUlPVFZST1FVOWJDekZ4WVVYblI2X2ZvTk5xajRFdzlEa1c3czh0QnY0ekZHdnBDVFZNSjB1cmE5OWpsNEs1Vi1yZ0wtVzNyMUNTSVNoaUQtQjdtNWotSQ?oc=5)
 
 ---
 
@@ -515,46 +555,6 @@ Source: [MDLinx](https://news.google.com/rss/articles/CBMivgFBVV95cUxNLTRBb3UxN1
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Wrestling Headlines](https://news.google.com/rss/articles/CBMivgFBVV95cUxNVzA0aUFDTXpuUGl3d1FKTkQ4TW80eC1oaE1fUWdJWjVpNjdTRkJaUERmbGJMd2llZS10NGVUbmNfdEUyNmwwenhiTWZNY0hLSl96dzF3N3VXMzlsYWJBZnBoQ2RBY2JJTDdiUFhLRlgtMm93X1RzeGZIRzlFNkw5U1R0Wk9LQm5CX0dJY1RRb0I2Wkd0UmZ1SU4ycGlQZi1GcmdhU1c1X0VmenJLY05oUFotYzFqcVZIZUptMWRB0gG-AUFVX3lxTE1XMDRpQUNNem5QaXd3UUpORDhNbzR4LWhoTV9RZ0laNWk2N1NGQlpQRGZsYkx3aWVlLXQ0ZVRuY190RTI2bDB6eGJNZk1jSEtKX3p3MXc3dVczOWxhYkFmcGhDZEFjYklMN2JQWEtGWC0yb3dfVHN4ZkhHOUU2TDlTVHRaT0tCbkJfR0ljVFFvQjZaR3RSZnVJTjJwaVBmLUZyZ2FTVzVfRWZ6cktjTmhQWi1jMWpxVkhlSm0xZEE?oc=5)
-
----
-
-### [Paige Got Emotional Over Thea Hail’s Alopecia Promo In NXT, Comments On Match With Kelani Jordan](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWFRIWjFzSzkwOC1aYTFRRlFFemFzNzFrTWNUV0dvSldhcFpPVjFxd1B2Rmd5dEZZMG5LMWxFenZpc3VqbXpaOGFzaWRERjdDMmpYRU5kYVc1SzZfMHd1SVZNNEZpeGF1UE1tNkZQZGxnMkYtelY0WGl3d3huWnNYOW5TcG53SGpfcnA5cmtpbFV1dDNtLXFz?oc=5)
-
-2026-12-04 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [411Mania.](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWFRIWjFzSzkwOC1aYTFRRlFFemFzNzFrTWNUV0dvSldhcFpPVjFxd1B2Rmd5dEZZMG5LMWxFenZpc3VqbXpaOGFzaWRERjdDMmpYRU5kYVc1SzZfMHd1SVZNNEZpeGF1UE1tNkZQZGxnMkYtelY0WGl3d3huWnNYOW5TcG53SGpfcnA5cmtpbFV1dDNtLXFz?oc=5)
-
----
-
-### [It’s more than just pain: A closer look at the prodrome, aura, and postdrome phases in migraine](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaS1PYklzSDhKVlVIZzlEaEFLWmRtMXJnZmdzUGNjNjFqTElOTkJrdTB0emJkY0hVNzIwbWVkdzJia245elRFS1BnSW9aYVg4UXNZenQtTjZSWXF5cGRYbS1LV0t3RXI1NS1iQXp0Q2hQb29OMUtfN0FLSFZTQm5qMjk5dC1tVHhIal9HYWVGS01aMlRuQ09qcHNmQVFENl9UUG84WHh4bTJpMVg1dmsydGI2QjNBc2d0enlFUWY1MU04THZmRXU5ZXlvalBETUIzWTJvcHd2aENVdEsxS2Z3?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [MDLinx](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaS1PYklzSDhKVlVIZzlEaEFLWmRtMXJnZmdzUGNjNjFqTElOTkJrdTB0emJkY0hVNzIwbWVkdzJia245elRFS1BnSW9aYVg4UXNZenQtTjZSWXF5cGRYbS1LV0t3RXI1NS1iQXp0Q2hQb29OMUtfN0FLSFZTQm5qMjk5dC1tVHhIal9HYWVGS01aMlRuQ09qcHNmQVFENl9UUG84WHh4bTJpMVg1dmsydGI2QjNBc2d0enlFUWY1MU04THZmRXU5ZXlvalBETUIzWTJvcHd2aENVdEsxS2Z3?oc=5)
-
----
-
-### [What Is Behind AbbVie (NYSE:ABBV) Edging Up 1.09% After Positive Phase 3 UBRELVY Menstrual Migraine Data?](https://news.google.com/rss/articles/CBMizwFBVV95cUxOWFhYWjNHOFdLcmlCSXkyRUIweVNfSVYtM0sxMndGWndmS0otNXN0c0kzcW8zb3NIMWFzUDJiRnlobDNTMXVRTk1BZjU2M0o1RzVTNE1qcGx1NWEyazJVU1VZMFJqRWJlMGQ0Sjg4dWJ4Q0dEUEx4R0g1Mklzd2Voa0syOWpNXzRRTUhYUkZoUXFkZUlPcVQ1OEh0NGc1UUFMTi1xbmVtckFUTHVwbzBKR0ZMZGhQOHNSRFZRaktjeEpvTnZvejlSWmlyUU1RNE0?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [kalkine.ca](https://news.google.com/rss/articles/CBMizwFBVV95cUxOWFhYWjNHOFdLcmlCSXkyRUIweVNfSVYtM0sxMndGWndmS0otNXN0c0kzcW8zb3NIMWFzUDJiRnlobDNTMXVRTk1BZjU2M0o1RzVTNE1qcGx1NWEyazJVU1VZMFJqRWJlMGQ0Sjg4dWJ4Q0dEUEx4R0g1Mklzd2Voa0syOWpNXzRRTUhYUkZoUXFkZUlPcVQ1OEh0NGc1UUFMTi1xbmVtckFUTHVwbzBKR0ZMZGhQOHNSRFZRaktjeEpvTnZvejlSWmlyUU1RNE0?oc=5)
-
----
-
-### [AbbVie (NYSE:ABBV) Stock Edges Up With Phase 3 UBRELVY Menstrual Migraine Win and Bretisilocin Update in Focus](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWkIzM3N0eGhlN1E3cnpDZ29rbnJvcVg5S2xoX1p4dWNGWXB4bzcyQ1hFc3lCeVA2Y2FpWHNJTnlLQUlhNWczTldqTzlPc290c1lNeUhLYkwtME05aG5vQmpFVGFpRGN6S0xVa2hGbWV3LTlNWVp4QzBGMWhhQmNZYkJhTi1yVUowUXMwZkhfdE5WYXJ5WU9sTzlmanM2V1BFb0NZZ1NRanRvVC0wUUZHUkZKN3hKSDBubnA5YUFLaG9UUTRQZkFXMV9JQXplOHhZZnVWQTM0dnNWbFE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [kalkine.com](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWkIzM3N0eGhlN1E3cnpDZ29rbnJvcVg5S2xoX1p4dWNGWXB4bzcyQ1hFc3lCeVA2Y2FpWHNJTnlLQUlhNWczTldqTzlPc290c1lNeUhLYkwtME05aG5vQmpFVGFpRGN6S0xVa2hGbWV3LTlNWVp4QzBGMWhhQmNZYkJhTi1yVUowUXMwZkhfdE5WYXJ5WU9sTzlmanM2V1BFb0NZZ1NRanRvVC0wUUZHUkZKN3hKSDBubnA5YUFLaG9UUTRQZkFXMV9JQXplOHhZZnVWQTM0dnNWbFE?oc=5)
 
 ---
 

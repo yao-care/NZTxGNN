@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clonidine. 10 predicted indications."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Clonidine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Clonidine?">
-<strong>Clonidine</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
+<strong>Clonidine</strong> currently has <strong>38 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Clonidine with the latest he
 <p><a href="{{ '/drugs/clonidine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (38)
 
 ### [AbobotulinumtoxinA reduced monthly migraine days versus placebo in adults with episodic and chronic migraine - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUWh6YkpSeHlUMEV1aEttR0Q4OXhWbmxaNFdkVVgxdHYxd2otOW1pMEszaENncVp2Tjh2eWVRZlNyWURuYkJlendQNE9oTEozWHNPQk5NdU4talZMemxjTDFCNEpqSngwdnVmTzVDSTV0a2pBdXl5REJzTllJR0tyWjBsc1JkMFJ6MUp5NzU2TWVWakZscVh3eU9HbkNXaVBIV1I5Z3Q5RERfUTdjUkpoLXRtNUlCdm9SaW51djV2cW8xU01ER3pKY2NJSmU2dG5vM3ZYS2N2RXM?oc=5)
 
@@ -161,6 +161,16 @@ Source: [WKRC](https://news.google.com/rss/articles/CBMi7AJBVV95cUxNSzdLMmQtcFVR
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Reporteri.net](https://news.google.com/rss/articles/CBMickFVX3lxTE5oMTlKa2R3YUtibDVrUjgwWU9JWFhhNGI0cnl1ZThvMTdNSVBVYklWdHY5VV9XVF9fczdOTzN1Tkdoeld6NGd3dnI1SmN1R0tLNGRaNHBvV0dWNWQyaWhUVnl6YTI2bEQ3MWxzTXVNX2lyQQ?oc=5)
+
+---
+
+### [Migraine: Contributing Factors; Healing Factors - Trial Site News](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdnNlV3V4MVdQSG9wbnFtWUFrOURRRmlTUmM2X29Ga2lVcm1lc1I4QTZ4cGEyZlZycUlPVFZST1FVOWJDekZ4WVVYblI2X2ZvTk5xajRFdzlEa1c3czh0QnY0ekZHdnBDVFZNSjB1cmE5OWpsNEs1Vi1yZ0wtVzNyMUNTSVNoaUQtQjdtNWotSQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Trial Site News](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdnNlV3V4MVdQSG9wbnFtWUFrOURRRmlTUmM2X29Ga2lVcm1lc1I4QTZ4cGEyZlZycUlPVFZST1FVOWJDekZ4WVVYblI2X2ZvTk5xajRFdzlEa1c3czh0QnY0ekZHdnBDVFZNSjB1cmE5OWpsNEs1Vi1yZ0wtVzNyMUNTSVNoaUQtQjdtNWotSQ?oc=5)
 
 ---
 

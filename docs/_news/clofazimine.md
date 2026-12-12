@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clofazimine. 3 predicted indications."
 permalink: /news/clofazimine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Clofazimine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Clofazimine?">
-<strong>Clofazimine</strong> currently has <strong>33 news articles</strong>, with 3 predicted indications.
+<strong>Clofazimine</strong> currently has <strong>34 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Clofazimine with the latest 
 <p><a href="{{ '/drugs/clofazimine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (34)
+
+### [Why We Need Long-Acting Injectables To Fight Malaria - Health Policy Watch](https://news.google.com/rss/articles/CBMijgFBVV95cUxQWk9yY3ZYazZOOWh1VVNfRkJ4Tk53a0RZN0Y0VUlQa3pVV1kycUpHb0RjTEFTS2VIT0ZudDFHZnJwRkRvYm1lVnFTdE43dUFPdGUtbmxxaklhcUw3RllnQ2I1QmExTG12WlpVNlJqMmd0MUZVSUx2RDdlelhOYzhtVFNKX3lnLVd5YlJFYlR3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [Health Policy Watch](https://news.google.com/rss/articles/CBMijgFBVV95cUxQWk9yY3ZYazZOOWh1VVNfRkJ4Tk53a0RZN0Y0VUlQa3pVV1kycUpHb0RjTEFTS2VIT0ZudDFHZnJwRkRvYm1lVnFTdE43dUFPdGUtbmxxaklhcUw3RllnQ2I1QmExTG12WlpVNlJqMmd0MUZVSUx2RDdlelhOYzhtVFNKX3lnLVd5YlJFYlR3?oc=5)
+
+---
 
 ### [Artemisinin-resistant malaria parasites evade the spleen by keeping infected red cells supple](https://news.google.com/rss/articles/CBMiugFBVV95cUxQYlJfRTNMV0VxbVBvMTNSY3RrRVhOdHNrdUNCRFZBWkJzY25mY3RSZEE2NjVWdGhqTTJDZWF4U056N3YtRXhZNF9HQWpNM3hFUkE4bElESTRvclNHbDVpYUR1bzl3V1laWVo4MzdJbm12NnhQeThUdHhMbFllQzNyTy1nc0daaHpNTmNzYmpkZ24ta3pjU0VuOG1GUWgwNWZGSzlMNlltSWdHUlpabkU0MXZmWWNJMTMyaFE?oc=5)
 

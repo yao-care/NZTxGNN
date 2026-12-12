@@ -3,9 +3,9 @@ layout: default
 title: "glaucoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about glaucoma. 23 articles, 3 related drugs."
+description: "Health news about glaucoma. 25 articles, 3 related drugs."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # glaucoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about glaucoma?">
-<strong>glaucoma</strong> currently has <strong>23 news articles</strong> and 3 related drugs.
+<strong>glaucoma</strong> currently has <strong>25 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,23 @@ This page brings together the latest health news about “glaucoma” and lists 
 </ul>
 </div>
 
-## Related News (23)
+## Related News (25)
+
+### [New study supports Seonix Bio’s genetic test for glaucoma risk prediction - Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMixAFBVV95cUxNWlBNRTRrWDNWbnhicjJjV1Y2bXJQdzBkX3p3b2tTS3NaSlRxWTRkd2EwQTFWQ2VvYmlZa24xdGZBT1pYYUJHZmhhU3VTaFlpV29UUlY5Z1JYaDBHZlFDN25xSFUxT0h4aWlabFJfODF4VDBQMXplVVkxZWRqNEVoYU5ablJCMTRTMzNkcUVoUFN0MUhqV0RBUDVCRG5Odnc0Z3VsaVc3cXdGVHhtR2k4cU1wUjFNdGR6VjVVdG45b3NmN1dH?oc=5)
+
+2026-12-11
+
+Source: [Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMixAFBVV95cUxNWlBNRTRrWDNWbnhicjJjV1Y2bXJQdzBkX3p3b2tTS3NaSlRxWTRkd2EwQTFWQ2VvYmlZa24xdGZBT1pYYUJHZmhhU3VTaFlpV29UUlY5Z1JYaDBHZlFDN25xSFUxT0h4aWlabFJfODF4VDBQMXplVVkxZWRqNEVoYU5ablJCMTRTMzNkcUVoUFN0MUhqV0RBUDVCRG5Odnc0Z3VsaVc3cXdGVHhtR2k4cU1wUjFNdGR6VjVVdG45b3NmN1dH?oc=5)
+
+---
+
+### [Glaucoma Surgery Devices Market in Australia: Size, Trends and Forecast to 2035](https://news.google.com/rss/articles/CBMitgFBVV95cUxNNEVLYTBTdGhIUFpmWEgzZmdlUW9FR2Z3RjdaWjF3TkxCbWlxSDVmVWs3VUVnMDJha0VqQmgxeW82Q3hpSEg3ellzV0pScXlHUkNGM2JzMzdfTk9RVWtEVlpZTUwyVUk0Y2hjaExwM015ZHA2OVNlSnJXMU5TM0l0RW9UTHNLdE85S1NXVDZqazd3cGxRTm9OcWxfbDgtYmdscGN0TGMwMkR3Sy1POTJ3NDg1MDQzUQ?oc=5)
+
+2026-12-11
+
+Source: [IndexBox](https://news.google.com/rss/articles/CBMitgFBVV95cUxNNEVLYTBTdGhIUFpmWEgzZmdlUW9FR2Z3RjdaWjF3TkxCbWlxSDVmVWs3VUVnMDJha0VqQmgxeW82Q3hpSEg3ellzV0pScXlHUkNGM2JzMzdfTk9RVWtEVlpZTUwyVUk0Y2hjaExwM015ZHA2OVNlSnJXMU5TM0l0RW9UTHNLdE85S1NXVDZqazd3cGxRTm9OcWxfbDgtYmdscGN0TGMwMkR3Sy1POTJ3NDg1MDQzUQ?oc=5)
+
+---
 
 ### [New hope for babies suffering from glaucoma - Hyderabad Mail](https://news.google.com/rss/articles/CBMikwFBVV95cUxOYl9jbFg0Rl9zZEI2RWw1YXRNRUFlaVlJYk9SZ1ZTUXpVRl8wdUdpVEhsdkJPQ01DcExDdEprOGo0NEREQ05LbnVuUWM0dzF5SWo0WUxPTmk3bjYxRm9paXFtSS1NSUxlZkpkM0FsdEo3eTlQN2FOMW9hV29COExLdmwzMXdnMktGRFNWTjdwRndCMzA?oc=5)
 

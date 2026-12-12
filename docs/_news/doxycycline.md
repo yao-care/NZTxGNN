@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Doxycycline. 10 predicted indications."
 permalink: /news/doxycycline/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-12
 ---
 
 # Doxycycline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Doxycycline?">
-<strong>Doxycycline</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Doxycycline</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Doxycycline with the latest 
 <li>post-infectious syndrome</li>
 <li>infective urethral stricture</li>
 <li>Chagas cardiomyopathy</li>
-<li>infection-related hemolytic uremic syndrome</li>
+<li class="indication-matched">infection-related hemolytic uremic syndrome<span class="indication-tag">📰 hemolytic uremic syndrome</span></li>
 <li>exposure keratitis</li>
 <li class="indication-matched">chronic gingivitis<span class="indication-tag">📰 bleeding gums</span></li>
 </ul></li>
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Doxycycline with the latest 
 <p><a href="{{ '/drugs/doxycycline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (6)
+
+### [Four Cases Show Diagnostic Challenges in Atypical Hemolytic Uremic Syndrome](https://news.google.com/rss/articles/CBMiogFBVV95cUxNaUp3Rnl0UVpSbmF5UnNpcVBHU0dXV2N1SDJJTUpNQm84R3dKcV9EQjdReXBPa3R5S0RkOWdSVUxEdkwwcFJfbF9Sd0gzQlRHcXU5ejc5d19Hb2hFSTVmZFlwZmh6LS15bWFPX0xDcEtVMkdCaWNwN1JaSjFFYXZqcmlYU2YzaW16Mmx2cGRhWS13SE4zUjZMalJTTHhTM3E1M0E?oc=5)
+
+2026-12-12 <span class="news-indication-tag">hemolytic uremic syndrome</span>
+
+<span class="news-basis">Link: “hemolytic uremic syndrome” → predicted indication “infection-related hemolytic uremic syndrome” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxNaUp3Rnl0UVpSbmF5UnNpcVBHU0dXV2N1SDJJTUpNQm84R3dKcV9EQjdReXBPa3R5S0RkOWdSVUxEdkwwcFJfbF9Sd0gzQlRHcXU5ejc5d19Hb2hFSTVmZFlwZmh6LS15bWFPX0xDcEtVMkdCaWNwN1JaSjFFYXZqcmlYU2YzaW16Mmx2cGRhWS13SE4zUjZMalJTTHhTM3E1M0E?oc=5)
+
+---
+
+### [UK cohort: self-reported gum disease associated with 5.3% higher cardiovascular risk](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbktTaEJ4MFBJaHo3T0FKeHlXYzhXTzB0VUM3WHFhc0hsRWpEdmZ4amdvX2stejhuRUp4TkNmUFlTRlNoTU42R1dQMDRCTHlfd2d2b05nSE1wZ19RR2xwOFphNjFua0o3NmhZQVhuRlBYQllNMTBIanVwdlJrNmwtQmJ6ZWZONDM1NG9fVEhDVzlZcWpPeE54SWxmeFFhMnVoMlJVSTRnV1BGWHc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">gum disease</span>
+
+<span class="news-basis">Link: “gum disease” → predicted indication “chronic gingivitis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbktTaEJ4MFBJaHo3T0FKeHlXYzhXTzB0VUM3WHFhc0hsRWpEdmZ4amdvX2stejhuRUp4TkNmUFlTRlNoTU42R1dQMDRCTHlfd2d2b05nSE1wZ19RR2xwOFphNjFua0o3NmhZQVhuRlBYQllNMTBIanVwdlJrNmwtQmJ6ZWZONDM1NG9fVEhDVzlZcWpPeE54SWxmeFFhMnVoMlJVSTRnV1BGWHc?oc=5)
+
+---
+
+### [Bleeding Gums Linked to 61% Higher Alzheimer's Risk, Study Finds - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GQ1F6QkQ0dUZ0Z1h3blFzX1U3TjZfN3drR3RLQTEtT2VUR1p6RXRiQmd1QTVQSTRoS2FRNWJ1aGxGMHBUN09SVXFlUUl6alkxRVZr?oc=5)
+
+2026-12-11 <span class="news-indication-tag">bleeding gums</span>
+
+<span class="news-basis">Link: “bleeding gums” → predicted indication “chronic gingivitis” (L5)</span>
+
+Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GQ1F6QkQ0dUZ0Z1h3blFzX1U3TjZfN3drR3RLQTEtT2VUR1p6RXRiQmd1QTVQSTRoS2FRNWJ1aGxGMHBUN09SVXFlUUl6alkxRVZr?oc=5)
+
+---
 
 ### [Scientists create breakthrough vaccine to fight canine Chagas disease](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUXhyTXM0aWFsSnBuUzMwMEFFYmFiaUhWc3k3am9odXJMam9yUlRHZDhPcnROQk05aklXaU1Ba3AzLUhKSEV1X1BjVWxuSTJSOV85Z1JIb0pBbW5uMUxhYWt4SlhwLTZXMTVGQXZDZU4wRFdTTHB4SVRVWGlMSU1LNEI1M0lKeldzZDI5UzRxd3liSEw1RHE3WkRrVi1ObnVBZzJqbkhhX1RTLWRLNDYxeVVwdWp1NW5x?oc=5)
 

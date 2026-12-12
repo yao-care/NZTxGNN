@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lenalidomide. 4 predicted indications."
 permalink: /news/lenalidomide/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Lenalidomide News
@@ -37,6 +37,26 @@ This page combines the AI-predicted indications for Lenalidomide with the latest
 </div>
 
 ## Related News (50)
+
+### [MD Anderson Blood Cancer Studies at 2026 ASH Meeting](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaDFIZ2Y3X2RodWJ1VkZTU2VQTHZxRVd1R2VMMVZlaV9JRzQtVkFuMi1Dc0dEcndYWFFuRGRwcUFtUXJtN1VpT3hZYzAxZTZVSXRuQkRJSlN6eG4wMGZsM2FFMUt1bFZQUDVKbHZZN0xERTlnczhsQ2FSVGJ5TTZ2Wkl2bXhEcVNhNUhQQmo3SQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaDFIZ2Y3X2RodWJ1VkZTU2VQTHZxRVd1R2VMMVZlaV9JRzQtVkFuMi1Dc0dEcndYWFFuRGRwcUFtUXJtN1VpT3hZYzAxZTZVSXRuQkRJSlN6eG4wMGZsM2FFMUt1bFZQUDVKbHZZN0xERTlnczhsQ2FSVGJ5TTZ2Wkl2bXhEcVNhNUhQQmo3SQ?oc=5)
+
+---
+
+### [Facing pancreatic cancer, one woman put her faith in medicine - University of Michigan Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxOY2dkOHpNUjczSlIyRzNHalBGdEdBMU05Y1gwVVEzUmNVQzBsa3pZdzRQNk1QdDhTaXZPbnJiWFl1UFkyWVRhbXVleXZ2NzdhcFJULUkweDhxZGZGb0ZkM1VxSzNmQ1JCY0xiRjJlQW1VaVZ2RVJSVVdESm9HY2tieVg3cGNaRmI1WGJwNG5IeXdTTnRwcmpTb1lISQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [University of Michigan Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxOY2dkOHpNUjczSlIyRzNHalBGdEdBMU05Y1gwVVEzUmNVQzBsa3pZdzRQNk1QdDhTaXZPbnJiWFl1UFkyWVRhbXVleXZ2NzdhcFJULUkweDhxZGZGb0ZkM1VxSzNmQ1JCY0xiRjJlQW1VaVZ2RVJSVVdESm9HY2tieVg3cGNaRmI1WGJwNG5IeXdTTnRwcmpTb1lISQ?oc=5)
+
+---
 
 ### [Cancer Blood Tests Are Here. Primary Care Has Questions](https://news.google.com/rss/articles/CBMipgFBVV95cUxOYi1qTHNnb29yNVBPakQ2ekdCZDFqcUxjbEJUaXk0b0ZQbjdBTUFwMnhad2E5OFdkc0NjZlRNYWdTUDNYUDg3aHdFczFSMkd5MWNyWFhWdTY1NEdudUoyLTBfNVNmV3VvUWgyNUN1SjdUcE01WTdYZHowa0MtZzk1ZWQ1dnFVaTFoT1dCWEt4VU5Dd3dMdk5BMld0d21kazRrYTBuUlF3?oc=5)
 
@@ -515,26 +535,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1vZVNjdS0
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxNdGRxWGs4dkxHaV9JYnpLZklpMHZ6cWY1dzdxaldNbDF6VmJTWUlDOEdWX2ctelZycTI4Q1V3Q1U4MThETVlsQ01HMXBLSXNEVE55c2ZMMlotVzdyRFo0Rm4ycWo1OU03Q3lqMDVZZE9FRk1fMlNNMEYxazlRVEdBZUpBcDkxQ1VON3FGTV9ZYVhxNDBaUnBmbV9FMUNoaGhuSy1sMzVESWtmUUZYdWxDam53?oc=5)
-
----
-
-### [My Recipe for Thriving With Metastatic Breast Cancer - Cure Today](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUV9DcDM2RXZJMXZzdWcwdHZEdE1MUU1lZmFuNXlVaGkwci1ZTmlaemxubGRNY3VmcWd6VHB0alR0UUNSU1dvOVJCRFg4YVhRR1cwdVZ3VUxFOHVjak5sb2VpQ29BZ1NVVXVveWNKRXFaOVpDT1NlVWI3c3RHcXFHN0Jfb25MamU4ZWVn?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [Cure Today](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUV9DcDM2RXZJMXZzdWcwdHZEdE1MUU1lZmFuNXlVaGkwci1ZTmlaemxubGRNY3VmcWd6VHB0alR0UUNSU1dvOVJCRFg4YVhRR1cwdVZ3VUxFOHVjak5sb2VpQ29BZ1NVVXVveWNKRXFaOVpDT1NlVWI3c3RHcXFHN0Jfb25MamU4ZWVn?oc=5)
-
----
-
-### [A clearer picture of cancer: ASU leads $1.8M statewide data initiative - ASU News](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZG9JMWdkWlc3cTVqSlhIaXdURjRBb2JxUkpiWE0tNEpGQ3lRZXdCV0RSQjdrb0ZjMThkYmd1Z08ycS1BMTNUZTJfd2xpVERXdDFBZDQ0T0NkS01SdnROZUotYXlELTQ5SWF5RDZ5NW44ZV9yOUdKa1ZoNjFxWDl5bEZraXJ2YkNvdHFDZWpiT0JBRUcxYXFDT24yY0J0cFI0eVU1Z3dNVDlxNmg2eXlaUEFn?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [ASU News](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZG9JMWdkWlc3cTVqSlhIaXdURjRBb2JxUkpiWE0tNEpGQ3lRZXdCV0RSQjdrb0ZjMThkYmd1Z08ycS1BMTNUZTJfd2xpVERXdDFBZDQ0T0NkS01SdnROZUotYXlELTQ5SWF5RDZ5NW44ZV9yOUdKa1ZoNjFxWDl5bEZraXJ2YkNvdHFDZWpiT0JBRUcxYXFDT24yY0J0cFI0eVU1Z3dNVDlxNmg2eXlaUEFn?oc=5)
 
 ---
 

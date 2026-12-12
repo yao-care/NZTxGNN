@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Procarbazine. 5 predicted indications."
 permalink: /news/procarbazine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Procarbazine News
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Procarbazine with the latest
 <ul>
 <li><strong>Evidence level</strong>: L3</li>
 <li><strong>Predicted indications (5)</strong>:<ul>
-<li>follicular lymphoma</li>
+<li class="indication-matched">follicular lymphoma<span class="indication-tag">📰 follicular lymphoma</span></li>
 <li class="indication-matched">neuroblastoma<span class="indication-tag">📰 neuroblastoma</span></li>
 <li>ganglioneuroblastoma (disease)</li>
 <li>retroperitoneal neoplasm</li>
@@ -38,6 +38,36 @@ This page combines the AI-predicted indications for Procarbazine with the latest
 </div>
 
 ## Related News (50)
+
+### [MD Anderson Blood Cancer Studies at 2026 ASH Meeting](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaDFIZ2Y3X2RodWJ1VkZTU2VQTHZxRVd1R2VMMVZlaV9JRzQtVkFuMi1Dc0dEcndYWFFuRGRwcUFtUXJtN1VpT3hZYzAxZTZVSXRuQkRJSlN6eG4wMGZsM2FFMUt1bFZQUDVKbHZZN0xERTlnczhsQ2FSVGJ5TTZ2Wkl2bXhEcVNhNUhQQmo3SQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaDFIZ2Y3X2RodWJ1VkZTU2VQTHZxRVd1R2VMMVZlaV9JRzQtVkFuMi1Dc0dEcndYWFFuRGRwcUFtUXJtN1VpT3hZYzAxZTZVSXRuQkRJSlN6eG4wMGZsM2FFMUt1bFZQUDVKbHZZN0xERTlnczhsQ2FSVGJ5TTZ2Wkl2bXhEcVNhNUhQQmo3SQ?oc=5)
+
+---
+
+### [Changing Treatment Landscape for Relapsed or Refractory Follicular Lymphoma](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZUQ4UzRIUDFZV0ZUNS01eTU0U1dBUlEwZjNCZzVseVRkeWRDM2NDaGoxYi1lbmZjelpVb056U1prcDNzZmU3dEt2TjJOQkwtdXZhbkFjNS1rNmRnNTJvZ3hzX0piM21mcUdwTWh2MlJabU5XZWgzRHNfVUp5dnpjSUhJWTgtcV9YLWdJaHE4eTdtdVNGbFNZeGJJakplZmdPZF9vb192TQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L3)</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZUQ4UzRIUDFZV0ZUNS01eTU0U1dBUlEwZjNCZzVseVRkeWRDM2NDaGoxYi1lbmZjelpVb056U1prcDNzZmU3dEt2TjJOQkwtdXZhbkFjNS1rNmRnNTJvZ3hzX0piM21mcUdwTWh2MlJabU5XZWgzRHNfVUp5dnpjSUhJWTgtcV9YLWdJaHE4eTdtdVNGbFNZeGJJakplZmdPZF9vb192TQ?oc=5)
+
+---
+
+### [Facing pancreatic cancer, one woman put her faith in medicine - University of Michigan Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxOY2dkOHpNUjczSlIyRzNHalBGdEdBMU05Y1gwVVEzUmNVQzBsa3pZdzRQNk1QdDhTaXZPbnJiWFl1UFkyWVRhbXVleXZ2NzdhcFJULUkweDhxZGZGb0ZkM1VxSzNmQ1JCY0xiRjJlQW1VaVZ2RVJSVVdESm9HY2tieVg3cGNaRmI1WGJwNG5IeXdTTnRwcmpTb1lISQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
+
+Source: [University of Michigan Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxOY2dkOHpNUjczSlIyRzNHalBGdEdBMU05Y1gwVVEzUmNVQzBsa3pZdzRQNk1QdDhTaXZPbnJiWFl1UFkyWVRhbXVleXZ2NzdhcFJULUkweDhxZGZGb0ZkM1VxSzNmQ1JCY0xiRjJlQW1VaVZ2RVJSVVdESm9HY2tieVg3cGNaRmI1WGJwNG5IeXdTTnRwcmpTb1lISQ?oc=5)
+
+---
 
 ### [Cancer Blood Tests Are Here. Primary Care Has Questions](https://news.google.com/rss/articles/CBMipgFBVV95cUxOYi1qTHNnb29yNVBPakQ2ekdCZDFqcUxjbEJUaXk0b0ZQbjdBTUFwMnhad2E5OFdkc0NjZlRNYWdTUDNYUDg3aHdFczFSMkd5MWNyWFhWdTY1NEdudUoyLTBfNVNmV3VvUWgyNUN1SjdUcE01WTdYZHowa0MtZzk1ZWQ1dnFVaTFoT1dCWEt4VU5Dd3dMdk5BMld0d21kazRrYTBuUlF3?oc=5)
 
@@ -369,6 +399,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlWEFsUjY
 
 ---
 
+### [CAR T Shows Durable Real-World Effectiveness in Follicular Lymphoma - The Medicine Maker](https://news.google.com/rss/articles/CBMixgFBVV95cUxPT0wybDZXeU02Vm9aNVhZbWRHNnR1UWRVaFVOaTIwbXRHbXFlV192NGVqSTl3Z2JzSGNqQ0Z4WFNEOU1LSG1qUGRidDhhWWRQUHZpZDhqVTA4emVFQ1F3RUpRLVJETFczUWNWX1YzejAxOURfdDc2U3dPdGFFSkI3azl6ZFF4dU1FdlJpeUUxRDRQS3h0LXVLUmxHMTlIX1VHeFBHU0tjS1lXUE0wVjJUTGFlQ2dZSVVUdUVDaldXUVBzNk5jcnc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L3)</span>
+
+Source: [The Medicine Maker](https://news.google.com/rss/articles/CBMixgFBVV95cUxPT0wybDZXeU02Vm9aNVhZbWRHNnR1UWRVaFVOaTIwbXRHbXFlV192NGVqSTl3Z2JzSGNqQ0Z4WFNEOU1LSG1qUGRidDhhWWRQUHZpZDhqVTA4emVFQ1F3RUpRLVJETFczUWNWX1YzejAxOURfdDc2U3dPdGFFSkI3azl6ZFF4dU1FdlJpeUUxRDRQS3h0LXVLUmxHMTlIX1VHeFBHU0tjS1lXUE0wVjJUTGFlQ2dZSVVUdUVDaldXUVBzNk5jcnc?oc=5)
+
+---
+
 ### [Arianna's Story from Neuroblastoma Diagnosis to Cancer-Free - Alex’s Lemonade Stand Foundation](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR2VRX3BEUy1HaGkydjJmQ0U3M1B1U2o5aVlhTlpKR09HMTliVktBQUxsOFA5ZnBtcjRRbURRUTJZRjcwRVFwMlFEQ2ZXV25YYk1VSEpvT1l3b0ZjY2QzZDY3VllDX2JOZG9hblhRVWlBblJBaWJxdG1oXzBOcFNURUpORDVjYUFy?oc=5)
 
 2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">neuroblastoma</span>
@@ -496,46 +536,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1vZVNjdS0
 <span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxNdGRxWGs4dkxHaV9JYnpLZklpMHZ6cWY1dzdxaldNbDF6VmJTWUlDOEdWX2ctelZycTI4Q1V3Q1U4MThETVlsQ01HMXBLSXNEVE55c2ZMMlotVzdyRFo0Rm4ycWo1OU03Q3lqMDVZZE9FRk1fMlNNMEYxazlRVEdBZUpBcDkxQ1VON3FGTV9ZYVhxNDBaUnBmbV9FMUNoaGhuSy1sMzVESWtmUUZYdWxDam53?oc=5)
-
----
-
-### [My Recipe for Thriving With Metastatic Breast Cancer - Cure Today](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUV9DcDM2RXZJMXZzdWcwdHZEdE1MUU1lZmFuNXlVaGkwci1ZTmlaemxubGRNY3VmcWd6VHB0alR0UUNSU1dvOVJCRFg4YVhRR1cwdVZ3VUxFOHVjak5sb2VpQ29BZ1NVVXVveWNKRXFaOVpDT1NlVWI3c3RHcXFHN0Jfb25MamU4ZWVn?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
-
-Source: [Cure Today](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUV9DcDM2RXZJMXZzdWcwdHZEdE1MUU1lZmFuNXlVaGkwci1ZTmlaemxubGRNY3VmcWd6VHB0alR0UUNSU1dvOVJCRFg4YVhRR1cwdVZ3VUxFOHVjak5sb2VpQ29BZ1NVVXVveWNKRXFaOVpDT1NlVWI3c3RHcXFHN0Jfb25MamU4ZWVn?oc=5)
-
----
-
-### [A clearer picture of cancer: ASU leads $1.8M statewide data initiative - ASU News](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZG9JMWdkWlc3cTVqSlhIaXdURjRBb2JxUkpiWE0tNEpGQ3lRZXdCV0RSQjdrb0ZjMThkYmd1Z08ycS1BMTNUZTJfd2xpVERXdDFBZDQ0T0NkS01SdnROZUotYXlELTQ5SWF5RDZ5NW44ZV9yOUdKa1ZoNjFxWDl5bEZraXJ2YkNvdHFDZWpiT0JBRUcxYXFDT24yY0J0cFI0eVU1Z3dNVDlxNmg2eXlaUEFn?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
-
-Source: [ASU News](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZG9JMWdkWlc3cTVqSlhIaXdURjRBb2JxUkpiWE0tNEpGQ3lRZXdCV0RSQjdrb0ZjMThkYmd1Z08ycS1BMTNUZTJfd2xpVERXdDFBZDQ0T0NkS01SdnROZUotYXlELTQ5SWF5RDZ5NW44ZV9yOUdKa1ZoNjFxWDl5bEZraXJ2YkNvdHFDZWpiT0JBRUcxYXFDT24yY0J0cFI0eVU1Z3dNVDlxNmg2eXlaUEFn?oc=5)
-
----
-
-### [Tip Sheet: New funding for critical breast cancer research, studying liver cancer in veterans — and confirmed efficacy in RSV treatment - Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMizAFBVV95cUxNanM0T0pFN2t2LUlvQXF1azh1T0RkcmRwaG9fdkNpX1I3Tm1MY2lETEs1cUlKSkRqejdTb0NLc0tBaGF5LUlKWHhIR19LcEFxUHo3ZnJodmIzY0JNZlpzQkNDUE41Z1JVdG0yb2wwNF95TW8tNG1jTEI1dVRWOGwySVM2WkpaTno5VjdGcTVqNnB5QkxWX1RXWjJZWEhnYk5CdlNDRDA3bkkwN3IzRl9pTWJhMENTaFRiZDVSWXJ1ZjJhR0dSWTBLdXlhbHg?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
-
-Source: [Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMizAFBVV95cUxNanM0T0pFN2t2LUlvQXF1azh1T0RkcmRwaG9fdkNpX1I3Tm1MY2lETEs1cUlKSkRqejdTb0NLc0tBaGF5LUlKWHhIR19LcEFxUHo3ZnJodmIzY0JNZlpzQkNDUE41Z1JVdG0yb2wwNF95TW8tNG1jTEI1dVRWOGwySVM2WkpaTno5VjdGcTVqNnB5QkxWX1RXWjJZWEhnYk5CdlNDRDA3bkkwN3IzRl9pTWJhMENTaFRiZDVSWXJ1ZjJhR0dSWTBLdXlhbHg?oc=5)
-
----
-
-### [More than half of high-risk breast cancer patients avoided chemotherapy in the RIBOLARIS trial—but survival results are still pending - Medical Daily](https://news.google.com/rss/articles/CBMipgFBVV95cUxNV3NvRUtOSEJsbDk5RDl6aS1jVnB5YlJsUnk0ZWlySU9HUUVHVldmVWVjOEFQTHRQdERhNGRtRUVYWmwwY0ptQWJFZUJZWFZZeno2ZWhuNXlFQm5RdlJPQjRTd20xcTdPcGNXYW1veGVaeTA5eFNmSkNBUUtRay14QkN4c25uZk9zOVFKbDQwS3pHb0pZakhBdXhFWkRtQURmbWhnQWpB?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMipgFBVV95cUxNV3NvRUtOSEJsbDk5RDl6aS1jVnB5YlJsUnk0ZWlySU9HUUVHVldmVWVjOEFQTHRQdERhNGRtRUVYWmwwY0ptQWJFZUJZWFZZeno2ZWhuNXlFQm5RdlJPQjRTd20xcTdPcGNXYW1veGVaeTA5eFNmSkNBUUtRay14QkN4c25uZk9zOVFKbDQwS3pHb0pZakhBdXhFWkRtQURmbWhnQWpB?oc=5)
 
 ---
 

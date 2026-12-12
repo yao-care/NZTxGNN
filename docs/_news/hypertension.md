@@ -3,9 +3,9 @@ layout: default
 title: "high blood pressure (hypertension) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about high blood pressure (hypertension). 17 articles, 4 related drugs."
+description: "Health news about high blood pressure (hypertension). 18 articles, 4 related drugs."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # high blood pressure (hypertension) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about high blood pressure (hypertension)?">
-<strong>high blood pressure (hypertension)</strong> currently has <strong>17 news articles</strong> and 4 related drugs.
+<strong>high blood pressure (hypertension)</strong> currently has <strong>18 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “high blood pressure”
 </ul>
 </div>
 
-## Related News (17)
+## Related News (18)
+
+### [Integrating Nurse-Led Hypertension Care Into Routine HIV Care Improved Blood Pressure Among People With HIV - NYU Langone Health](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZFdEamJTblBTSEZMQmNPOERMOWlXUUJpbmJlZU9nZFpfU1A5aVFfUTlMVWJtbUxPaTZKSGVJaXh3SEkxcFViMWlSOG5GY2lwV1hCTzZXX1d5NmZ0eFFYMThQLTlxM3AzdV9rMmE4S1dEcGZKUGFOVW1KbmNKbUFMU3gwQ0ZmTUpTdlluVmkyd0ZBZVpPbmEyakFuZEV2S09COFdGTUxfa3NrUm5CN2FWTE9acm1HYk9GMV9iRUgxQjRpVmM?oc=5)
+
+2026-12-11
+
+Source: [NYU Langone Health](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZFdEamJTblBTSEZMQmNPOERMOWlXUUJpbmJlZU9nZFpfU1A5aVFfUTlMVWJtbUxPaTZKSGVJaXh3SEkxcFViMWlSOG5GY2lwV1hCTzZXX1d5NmZ0eFFYMThQLTlxM3AzdV9rMmE4S1dEcGZKUGFOVW1KbmNKbUFMU3gwQ0ZmTUpTdlluVmkyd0ZBZVpPbmEyakFuZEV2S09COFdGTUxfa3NrUm5CN2FWTE9acm1HYk9GMV9iRUgxQjRpVmM?oc=5)
+
+---
 
 ### [High blood pressure rewires the immune system to drive heart disease](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
 

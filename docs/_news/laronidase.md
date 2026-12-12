@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Laronidase. 1 predicted indications."
 permalink: /news/laronidase/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-12
 ---
 
 # Laronidase News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Laronidase?">
-<strong>Laronidase</strong> currently has <strong>15 news articles</strong>, with 1 predicted indications.
+<strong>Laronidase</strong> currently has <strong>16 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Laronidase with the latest h
 <p><a href="{{ '/drugs/laronidase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
 
 ### [Denali Therapeutics (NASDAQ:DNLI) Hits Its Main Goal In A Sanfilippo Study - Kalkine Media](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ3laa2otTktBdG1Nd1hJdHlZcEkxMDZwMUZ6NVNTTGU5Q2Q3cFF1bkpLZ0YtU1FtbDRaSG8tUDhmRG9pLUtEWnBMMlRLaWNaaWZDcFhpd3ZTNjhIVnQ5Uk9vN2x5S21lLW50dk0wWUk0MWh6SnhYbDhEa2lCV09VUmVnWUdfSFlWYlNZempHeF9rUlZOTWU3ajJJdWhucXJJNW9ENDZ2eGJzaUlOdWxuVFpvWk9qRmQ4?oc=5)
 
@@ -132,6 +132,16 @@ Source: [Nasdaq](https://news.google.com/rss/articles/CBMitAFBVV95cUxQOFpBeTdHMU
 <span class="news-basis">Link: “Sanfilippo” → predicted indication “Sanfilippo syndrome” (L5)</span>
 
 Source: [GuruFocus](https://news.google.com/rss/articles/CBMirAFBVV95cUxQVDN0dU90eVNQZllETlNSTzNjVUs0dUJZeU5ndUNmX19KX1FSZmdDam8yNVhKNElSVVZULUVZbmpQQ1FvQTBGOFRVZXpieXNoZEtsSDJrampHSGVlWmVIaWE0c2NETl9McHdlT29nYTZubGpGZEJMYS0zUjY2TnVmRjR6T2lPbmhFMXFMTlRGajFBTnBnWW5CUjkwbzJRMWFLSXFULTJxZ3AwNnpO?oc=5)
+
+---
+
+### [5 first approvals for rare conditions, including Sanfilippo syndrome, Alexander disease](https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ1VxdTZnMm16RkhyUVJYU2pGOEJmd3NCbmR6ZnRFUUVPWGlxUmxoYW5WUDdJZzBfVHU5a0s3UldFME9JanNydjMzWjMxV3d3OHo5c1NrNzdYejJDTy04QXE1Y2Q1bTdZc0FMMWhwVjBvMjJwOUIyUnR2c3NyTXliV1lEZ25BbkViUW03cjBpYlB1MG9pejc3MEpSWUE4QklhTlN5VUdiRXhHSUFPTjgycloxNFM?oc=5)
+
+2026-12-07 <span class="news-indication-tag">sanfilippo syndrome</span>
+
+<span class="news-basis">Link: “sanfilippo syndrome” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ1VxdTZnMm16RkhyUVJYU2pGOEJmd3NCbmR6ZnRFUUVPWGlxUmxoYW5WUDdJZzBfVHU5a0s3UldFME9JanNydjMzWjMxV3d3OHo5c1NrNzdYejJDTy04QXE1Y2Q1bTdZc0FMMWhwVjBvMjJwOUIyUnR2c3NyTXliV1lEZ25BbkViUW03cjBpYlB1MG9pejc3MEpSWUE4QklhTlN5VUdiRXhHSUFPTjgycloxNFM?oc=5)
 
 ---
 

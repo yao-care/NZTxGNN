@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lomustine. 3 predicted indications."
 permalink: /news/lomustine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Lomustine News
@@ -36,6 +36,26 @@ This page combines the AI-predicted indications for Lomustine with the latest he
 </div>
 
 ## Related News (50)
+
+### [MD Anderson Blood Cancer Studies at 2026 ASH Meeting](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaDFIZ2Y3X2RodWJ1VkZTU2VQTHZxRVd1R2VMMVZlaV9JRzQtVkFuMi1Dc0dEcndYWFFuRGRwcUFtUXJtN1VpT3hZYzAxZTZVSXRuQkRJSlN6eG4wMGZsM2FFMUt1bFZQUDVKbHZZN0xERTlnczhsQ2FSVGJ5TTZ2Wkl2bXhEcVNhNUhQQmo3SQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “lymphosarcoma” (L4)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaDFIZ2Y3X2RodWJ1VkZTU2VQTHZxRVd1R2VMMVZlaV9JRzQtVkFuMi1Dc0dEcndYWFFuRGRwcUFtUXJtN1VpT3hZYzAxZTZVSXRuQkRJSlN6eG4wMGZsM2FFMUt1bFZQUDVKbHZZN0xERTlnczhsQ2FSVGJ5TTZ2Wkl2bXhEcVNhNUhQQmo3SQ?oc=5)
+
+---
+
+### [Facing pancreatic cancer, one woman put her faith in medicine - University of Michigan Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxOY2dkOHpNUjczSlIyRzNHalBGdEdBMU05Y1gwVVEzUmNVQzBsa3pZdzRQNk1QdDhTaXZPbnJiWFl1UFkyWVRhbXVleXZ2NzdhcFJULUkweDhxZGZGb0ZkM1VxSzNmQ1JCY0xiRjJlQW1VaVZ2RVJSVVdESm9HY2tieVg3cGNaRmI1WGJwNG5IeXdTTnRwcmpTb1lISQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “lymphosarcoma” (L4)</span>
+
+Source: [University of Michigan Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxOY2dkOHpNUjczSlIyRzNHalBGdEdBMU05Y1gwVVEzUmNVQzBsa3pZdzRQNk1QdDhTaXZPbnJiWFl1UFkyWVRhbXVleXZ2NzdhcFJULUkweDhxZGZGb0ZkM1VxSzNmQ1JCY0xiRjJlQW1VaVZ2RVJSVVdESm9HY2tieVg3cGNaRmI1WGJwNG5IeXdTTnRwcmpTb1lISQ?oc=5)
+
+---
 
 ### [Cancer Blood Tests Are Here. Primary Care Has Questions](https://news.google.com/rss/articles/CBMipgFBVV95cUxOYi1qTHNnb29yNVBPakQ2ekdCZDFqcUxjbEJUaXk0b0ZQbjdBTUFwMnhad2E5OFdkc0NjZlRNYWdTUDNYUDg3aHdFczFSMkd5MWNyWFhWdTY1NEdudUoyLTBfNVNmV3VvUWgyNUN1SjdUcE01WTdYZHowa0MtZzk1ZWQ1dnFVaTFoT1dCWEt4VU5Dd3dMdk5BMld0d21kazRrYTBuUlF3?oc=5)
 
@@ -514,26 +534,6 @@ Source: [Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “cancer” → predicted indication “lymphosarcoma” (L4)</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMipgFBVV95cUxNV3NvRUtOSEJsbDk5RDl6aS1jVnB5YlJsUnk0ZWlySU9HUUVHVldmVWVjOEFQTHRQdERhNGRtRUVYWmwwY0ptQWJFZUJZWFZZeno2ZWhuNXlFQm5RdlJPQjRTd20xcTdPcGNXYW1veGVaeTA5eFNmSkNBUUtRay14QkN4c25uZk9zOVFKbDQwS3pHb0pZakhBdXhFWkRtQURmbWhnQWpB?oc=5)
-
----
-
-### [Sophie’s Journey: Beating Stage Four Colon Cancer at 22 - Il Mattino](https://news.google.com/rss/articles/CBMioAFBVV95cUxOaGNwdlV4OU5zdVpta0g1VlBnYXNoWEFGZkdUVW1QZ1c3VEJIbjJDMDFCdE5SS2xEVlRaTm1OS0NKUndqNklNOW5FNkFDX0wzMGVNZHRNMC1ZNnd1bEFFRk5tNVd0M0ZhbldocThsWDBVQ2wxSHRpZVJ4Y1phQVg4Vld5Z04xektQMGNId3Izdm9BZnBsQjRoa0tXZ0ttWHJs0gGgAUFVX3lxTE5oY3B2VXg5TnN1Wm1rSDVWUGdhc2hYQUZmR1RVbVBnVzdUQkhuMkMwMUJ0TlJLbERWVFpObU5LQ0pSd2o2SU05bkU2QUNfTDMwZU1kdE0wLVk2d3VsQUVGTm01V3QzRmFuV2hxOGxYMFVDbDFIdGllUnhjWmFBWDhWV3lnTjF6S1AwY0h3cjN2b0FmcGxCNGhrS1dnS21Ycmw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “lymphosarcoma” (L4)</span>
-
-Source: [Il Mattino](https://news.google.com/rss/articles/CBMioAFBVV95cUxOaGNwdlV4OU5zdVpta0g1VlBnYXNoWEFGZkdUVW1QZ1c3VEJIbjJDMDFCdE5SS2xEVlRaTm1OS0NKUndqNklNOW5FNkFDX0wzMGVNZHRNMC1ZNnd1bEFFRk5tNVd0M0ZhbldocThsWDBVQ2wxSHRpZVJ4Y1phQVg4Vld5Z04xektQMGNId3Izdm9BZnBsQjRoa0tXZ0ttWHJs0gGgAUFVX3lxTE5oY3B2VXg5TnN1Wm1rSDVWUGdhc2hYQUZmR1RVbVBnVzdUQkhuMkMwMUJ0TlJLbERWVFpObU5LQ0pSd2o2SU05bkU2QUNfTDMwZU1kdE0wLVk2d3VsQUVGTm01V3QzRmFuV2hxOGxYMFVDbDFIdGllUnhjWmFBWDhWV3lnTjF6S1AwY0h3cjN2b0FmcGxCNGhrS1dnS21Ycmw?oc=5)
-
----
-
-### [US study shows correlation between housing discrimination and breast cancer screening - Clinical Trials Arena](https://news.google.com/rss/articles/CBMivAFBVV95cUxNVzJfaEo4dGFBekQxSkMxU2RCbnZlTHdMYnlfZG5NQWtfZGQyamQ0RGh6SlRRY2NNRnZ3cmpoUExGMkFYUDBWUlFVSEswQmdDQVJKLUVHNDU0NmRvN3EwVEZWRjIxSGpLbHdINVdRaUZ2eDROeEpRZDBTTTBlU0trdVpBckNqSDJyQmp0c1JLR2F5SldodDhNYVF0bDN2ZENQeTVPbGZscTNjOWY0NEhzbGdFVDB0c09SWUMxUQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “lymphosarcoma” (L4)</span>
-
-Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMivAFBVV95cUxNVzJfaEo4dGFBekQxSkMxU2RCbnZlTHdMYnlfZG5NQWtfZGQyamQ0RGh6SlRRY2NNRnZ3cmpoUExGMkFYUDBWUlFVSEswQmdDQVJKLUVHNDU0NmRvN3EwVEZWRjIxSGpLbHdINVdRaUZ2eDROeEpRZDBTTTBlU0trdVpBckNqSDJyQmp0c1JLR2F5SldodDhNYVF0bDN2ZENQeTVPbGZscTNjOWY0NEhzbGdFVDB0c09SWUMxUQ?oc=5)
 
 ---
 
