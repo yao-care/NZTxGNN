@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Travoprost?">
-<strong>Travoprost</strong> currently has <strong>46 news articles</strong>, with 10 predicted indications.
+<strong>Travoprost</strong> currently has <strong>47 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (47)
+
+### [Rising Hyperglycaemia Amid Stable or Declining Elevated Blood Pressure Among Indians Aged 15 Years and Older: A State-Level Analytical Cross-Sectional Study of National Family Health Surveys 5 (2019-21) and 6 (2023-24)](https://news.google.com/rss/articles/CBMi7AJBVV95cUxPbnhaNzhFSk0weVJqcUd3TUt0T1o0ZnplMk9FUk92aVNyNEQ3WHBpcm03RUZ3QjFwd3Z2SFJ6WWgyemNyekhObGFIT2doc3IwT3pKRXFrZ1pZWU9rN1pCclBlRUhGem84V1Z1YUt1NERHVmc4QjhWdHlkTnRfaEVjZzRXaW4ycGNsbHdLZDgzNnRpSVgtRkJGRWJaczhrcjg5MTVHdVJORDE1TUlIM3VIbG1xdWlPaWhvSDNXQWNSOXFDTG00cXhNcDI3WHl2ck90MzNxWjFKWW9QWGdBN3FQYzMtUGV0Yy1GWWNsdnpZNG5ubnNoV01WSmdTci1qMWFDYW9sYTlCMWJIMkJ0djB3dkw0Qy1nRWU5eWtYeENsM3YxODZFdGQxS1V6SDk1TGU4VVJSX3JwS19mRXRWZXZKQjZtcmNUMWZka2I1UHNvT2NMaTB2cThXLVEtRXBFTERiVmhKX05qaHBvSGxF?oc=5)
+
+2026-12-12 <span class="news-indication-tag">elevated blood pressure</span>
+
+<span class="news-basis">Link: “elevated blood pressure” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi7AJBVV95cUxPbnhaNzhFSk0weVJqcUd3TUt0T1o0ZnplMk9FUk92aVNyNEQ3WHBpcm03RUZ3QjFwd3Z2SFJ6WWgyemNyekhObGFIT2doc3IwT3pKRXFrZ1pZWU9rN1pCclBlRUhGem84V1Z1YUt1NERHVmc4QjhWdHlkTnRfaEVjZzRXaW4ycGNsbHdLZDgzNnRpSVgtRkJGRWJaczhrcjg5MTVHdVJORDE1TUlIM3VIbG1xdWlPaWhvSDNXQWNSOXFDTG00cXhNcDI3WHl2ck90MzNxWjFKWW9QWGdBN3FQYzMtUGV0Yy1GWWNsdnpZNG5ubnNoV01WSmdTci1qMWFDYW9sYTlCMWJIMkJ0djB3dkw0Qy1nRWU5eWtYeENsM3YxODZFdGQxS1V6SDk1TGU4VVJSX3JwS19mRXRWZXZKQjZtcmNUMWZka2I1UHNvT2NMaTB2cThXLVEtRXBFTERiVmhKX05qaHBvSGxF?oc=5)
+
+---
 
 ### [New study supports Seonix Bio’s genetic test for glaucoma risk prediction - Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMixAFBVV95cUxNWlBNRTRrWDNWbnhicjJjV1Y2bXJQdzBkX3p3b2tTS3NaSlRxWTRkd2EwQTFWQ2VvYmlZa24xdGZBT1pYYUJHZmhhU3VTaFlpV29UUlY5Z1JYaDBHZlFDN25xSFUxT0h4aWlabFJfODF4VDBQMXplVVkxZWRqNEVoYU5ablJCMTRTMzNkcUVoUFN0MUhqV0RBUDVCRG5Odnc0Z3VsaVc3cXdGVHhtR2k4cU1wUjFNdGR6VjVVdG45b3NmN1dH?oc=5)
 

@@ -32,6 +32,70 @@ This page brings together the latest health news about “heart failure” and l
 
 ## Related News (50)
 
+### [Exercise Helped Cut Heart Disease Risk By 50% — But Here’s The Catch](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMFBOV3I2ODhGaDVqakRFTGlwUTdlMFIzeVBkbWRnYXd0TG5zR1NHM0ZNa3ZoY1l0anBxTVozTFdkSVRGOUNYOTZqOXlJenRPQ2NNZFJ4RmZhYVBuRWhyNnZoZ2FucWI3RVpVQnFhVjJPcnMydzNnU3M3ZHpiMjlYMkdBelMwTFhqTGJ2SG5PRUF4RE5FWC1HOUlGN0RQV1p1dFB2WlBCc0tHVEVibHF5OV9UWWF3SmhOV0djSg?oc=5)
+
+2026-12-12
+
+Source: [MindBodyGreen](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMFBOV3I2ODhGaDVqakRFTGlwUTdlMFIzeVBkbWRnYXd0TG5zR1NHM0ZNa3ZoY1l0anBxTVozTFdkSVRGOUNYOTZqOXlJenRPQ2NNZFJ4RmZhYVBuRWhyNnZoZ2FucWI3RVpVQnFhVjJPcnMydzNnU3M3ZHpiMjlYMkdBelMwTFhqTGJ2SG5PRUF4RE5FWC1HOUlGN0RQV1p1dFB2WlBCc0tHVEVibHF5OV9UWWF3SmhOV0djSg?oc=5)
+
+---
+
+### [How Heart Disease Risk Differs Between Men and Women: New Guidelines](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTnFKc3lDSnJOb2Z0S2NVdmE5MkVsQldjbXc3eEpPZmMtcmZUblpCWWwwQVlTNmhaNTJUS3lOdmg1eHRhZnhJbklXUmpSUm9CeURpUkE1MU5OZFBxYTY1b2luYWJLM3Jjc2RaOVB1TVRwTHpiUDM2d2xFYzVoYjE3bjdJZXVjVEx6RjNoVjQzeFByWTRF?oc=5)
+
+2026-12-12
+
+Source: [Healthline](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTnFKc3lDSnJOb2Z0S2NVdmE5MkVsQldjbXc3eEpPZmMtcmZUblpCWWwwQVlTNmhaNTJUS3lOdmg1eHRhZnhJbklXUmpSUm9CeURpUkE1MU5OZFBxYTY1b2luYWJLM3Jjc2RaOVB1TVRwTHpiUDM2d2xFYzVoYjE3bjdJZXVjVEx6RjNoVjQzeFByWTRF?oc=5)
+
+---
+
+### [Phosphate-to-Albumin Ratio Linked to Short-Term Mortality in ICU Heart Failure](https://news.google.com/rss/articles/CBMipgFBVV95cUxNTWw3RFl5TjdRRVY5T042bnFDeDVuR28yTUdFQ0tRTmV2eHJLbVRuV25uZUZlTzdRd1drOHFJWFoxLTlyYkxYRW1iU1c0TC1tZUtqc3JEZzRzYk8yZWEtN2pwcTFRcVZuWHQyeXJRWVJrS2k4VjBtbmVudU11V2x4YnY0S2hhMVE3OFpKRjk1M3hNandXM3FucTZISFNOcU4tNVF3SnNB?oc=5)
+
+2026-12-12
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxNTWw3RFl5TjdRRVY5T042bnFDeDVuR28yTUdFQ0tRTmV2eHJLbVRuV25uZUZlTzdRd1drOHFJWFoxLTlyYkxYRW1iU1c0TC1tZUtqc3JEZzRzYk8yZWEtN2pwcTFRcVZuWHQyeXJRWVJrS2k4VjBtbmVudU11V2x4YnY0S2hhMVE3OFpKRjk1M3hNandXM3FucTZISFNOcU4tNVF3SnNB?oc=5)
+
+---
+
+### [Midlife sleep drug could almost double risk of heart failure - The Telegraph](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYmxBWnNpYzNMeTE2ODVaMTBTV3hLV0pGazBzWXlNcWVOeVE3enBLWDJfNl9qYjF4VzloNUFrLTMzV0w1ZDZLakpMb0NQbGkyLTZZemR2TzdSMU42YmNLZ213eW9hZUlXSDhUOE1jWlc4RWQ1R2pWcmwzQTFMN0NoR2I0QnV0cUpqeXhSY0N2VWVlalRubW55b0lScG0?oc=5)
+
+2026-12-12
+
+Source: [The Telegraph](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYmxBWnNpYzNMeTE2ODVaMTBTV3hLV0pGazBzWXlNcWVOeVE3enBLWDJfNl9qYjF4VzloNUFrLTMzV0w1ZDZLakpMb0NQbGkyLTZZemR2TzdSMU42YmNLZ213eW9hZUlXSDhUOE1jWlc4RWQ1R2pWcmwzQTFMN0NoR2I0QnV0cUpqeXhSY0N2VWVlalRubW55b0lScG0?oc=5)
+
+---
+
+### [Admission ePVS Added Little Risk Prediction in Acute Heart Failure](https://news.google.com/rss/articles/CBMilgFBVV95cUxPcnhUMmNYb1R2UTJ1VTdsYTd3SWdlOENveFBFM0lMa0VTREVqYVFCdWN3MnVmSGE0NklSRWFTczNHdHYxSjJkdFlPUXQwXzVKTmxkbmhhbGRDSk5HaU1jYzhXTEhoZms2dlNlcDdGLWF2RkNsczlFQjB0VFF5TS1PdXNNb1RtMGp5eFYtUGdLeVFYM0xUYWc?oc=5)
+
+2026-12-12
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPcnhUMmNYb1R2UTJ1VTdsYTd3SWdlOENveFBFM0lMa0VTREVqYVFCdWN3MnVmSGE0NklSRWFTczNHdHYxSjJkdFlPUXQwXzVKTmxkbmhhbGRDSk5HaU1jYzhXTEhoZms2dlNlcDdGLWF2RkNsczlFQjB0VFF5TS1PdXNNb1RtMGp5eFYtUGdLeVFYM0xUYWc?oc=5)
+
+---
+
+### [Discharge Teaching Quality Tracks Readiness in Chinese Heart Failure Patients](https://news.google.com/rss/articles/CBMipAFBVV95cUxOZE9RU1lIZ3JzQmFJTlNjSWdEWkhvbG90WnZSNHB5VGNUbW9zaEtWQ1lmVFB5aXBIelE0UVhDVEh4X0txVnk0ZXNqbkY3eDNNdzRUQ01teU14dkhYbDRURkxFcFE3MXJKdzZmY1RObHRERUhQSTN1SzVNSmNBSmFfX3dCLXVXb1BmOFlkMGRqOFdCVmlMRHYxNUNwVVFQWnZGTlhVeQ?oc=5)
+
+2026-12-12
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxOZE9RU1lIZ3JzQmFJTlNjSWdEWkhvbG90WnZSNHB5VGNUbW9zaEtWQ1lmVFB5aXBIelE0UVhDVEh4X0txVnk0ZXNqbkY3eDNNdzRUQ01teU14dkhYbDRURkxFcFE3MXJKdzZmY1RObHRERUhQSTN1SzVNSmNBSmFfX3dCLXVXb1BmOFlkMGRqOFdCVmlMRHYxNUNwVVFQWnZGTlhVeQ?oc=5)
+
+---
+
+### [Vitamin D Levels Track Cognitive Scores in Heart Failure Study](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaWM3cnBHV1RKekZqbnhzM242Y2hsakJ2YVRGLUtESHgySklvbnJONWhpa1dPQ3BXcWVGNkwyUzBUamxobVQxTV9BR3NBc1NOQzJYQUpjMlhKLUYyS1FkOUFBRjdJTVRNZU92eTFBcjlyYXN5VktrbTQzcXB0U0FOT2ZfemxXZ05YckpHYkNLdzc?oc=5)
+
+2026-12-12
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaWM3cnBHV1RKekZqbnhzM242Y2hsakJ2YVRGLUtESHgySklvbnJONWhpa1dPQ3BXcWVGNkwyUzBUamxobVQxTV9BR3NBc1NOQzJYQUpjMlhKLUYyS1FkOUFBRjdJTVRNZU92eTFBcjlyYXN5VktrbTQzcXB0U0FOT2ZfemxXZ05YckpHYkNLdzc?oc=5)
+
+---
+
+### [Discharge Without SGLT2i Linked to Worse One-Year Outcomes in Heart Failure](https://news.google.com/rss/articles/CBMiogFBVV95cUxQWVZPMTZzQ2lxbVZMR0VnVmZmZEt3QzRudFZPRnRtSUZmc0ZEOVY5VnNoNkF3cEc5YjNXTVRKY3pwRWlJRnd3RkJKMDJmS2hkUjVHZElubXJJUmYxSVFYbXZJN1B3Ty1iYUV4c3BlYXdBM1JOS0YzdVFxeV8wVzJEb2dKMmJXT1JQRGtSX3MzYlhKczlrb2kxXzZoZjRkSk1MT0E?oc=5)
+
+2026-12-12
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQWVZPMTZzQ2lxbVZMR0VnVmZmZEt3QzRudFZPRnRtSUZmc0ZEOVY5VnNoNkF3cEc5YjNXTVRKY3pwRWlJRnd3RkJKMDJmS2hkUjVHZElubXJJUmYxSVFYbXZJN1B3Ty1iYUV4c3BlYXdBM1JOS0YzdVFxeV8wVzJEb2dKMmJXT1JQRGtSX3MzYlhKczlrb2kxXzZoZjRkSk1MT0E?oc=5)
+
+---
+
 ### [Winter heart attack risk: Why cold weather can raise blood pressure, increase the heart's workload and put people with diabetes, high cholesterol or existing heart disease at greater risk, and what precautions can help protect your heart during the colder month - The Times of India](https://news.google.com/rss/articles/CBMizgNBVV95cUxPUmlwMVZqX0Z4bEdtbVpRQjlQNTJxRzd2cmtDdjNYSFQ2a2RXTDN4R0w0MDBvUVFhQUlGcUgtWTd5TUltcUltdFJTc3c0d3MyWnd2NEs2aXhSUWh4TVVCUFFWODR1QkpzWkNZUFF6dTRLTXYzeVB5UVdlQ1MxcW91bHdzX1VXOHl2c0NrWGxweWhUU1dyRzNWOGxEUVlPcHh1QzVWQ1ctSXRpUWxlQ1otaURKSkQzb2h0ZlA4T0ZSRXIxcmNrU3pJUEt0Y2dYck5SNlY0WEhIMjM2YlNGbUZHcjgzYTc1Vk9ONEhsdkZpWnZJSUFKM3VCTng1Q2xadmZOQmdSRUdQUU92ZklaellJZ0VqSlowREhMZFJpSDh1TnA3S25teF9JbzV1MmpEcnBfZ0ZaNWRGYUFjdkphYi1BYzZaRWFEb3Z6MjhVaTdqZ2VaT3l0eVhvYUc0UjNZU1YxeUtGOVRldEhqdGU5MW5fQmtMRWhHZFFzOGVaZzRnN2NqNUFscHMzVDlxbnE0dkxsdW5FRERFWjU2d3NSY3VCWm1GMDAySkNhLTY1TkdIY1RnYi1leFU0MGk4eHpleHM2N0hfVEoyRGdYZVVwdmfSAdYDQVVfeXFMTkxhNWlQT1NoaEpxNTJtb2xldG5uNG0xMEVPU3dISjBzREdPcTNLNjNveG9RbXpvNVV5bGxPUUVjcUJGdl9temI3dGlSQmtJZlp2NzJQS2JEMnBmQTJVWFV3UUd6eElUZUVucGdvdGZtS0pnanNPN09WZktDdVpyYUlYVlhESDM0ZmpwaEJWdmlwMHN0RFZCOXFiOEk1cFRUbWl6bE9WNnVvd3I4ODJDSTlWZlNJLWxZMHJjVnc2angtT29DWlJ5bzlFT1c5aUprTGp3dm9NWWRyRlY1M2JuMWdHNksweVJ6cWdlTjN3dWVwYUwzZUluRGQ3eVZuUmhfZmdtQnFzSkl4ZVNaNkE1Vl9ncnNPRFN6ZXM1a0VPRldJTlMzc2JvSGRHSUVfaDBnR0pjZWtwWmcyS1BJVGUzS0hEaG9JcF9Yb1B6aXdWVXM2cFhyNF9fLU5YZ205YnBWZERjd296NS1NSEd5Qm1jR3lENTVCMDZrMmhuZkpKUmU1VXNEaS0xZzJ1OV93UnRkWWlTc21icGdjbC1BM3ZiaXA2bGlkT1U5bjBGMk91MHMxNjZkSEFTeDJJeDMzcnZVOG5PdFg0ZDRabEpvdlRNUzd1dlp3LXc?oc=5)
 
 2026-12-12
@@ -125,6 +189,14 @@ Source: [CaloNews.com](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQZHBh
 2026-12-11
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaWpiQjhjYnJKSkxIenpTRTVDdUVBaGFHU3JlRXQtZW8wUFhwaTQ4RjQ0ZFhaVnVLUUEzeWtidE04T3RvV015NVo1NU5lZlMtd2NCbDFaM1FFRGpoNml0bTVuRnppWGZuRDd4cGJaZDl4NEFWY25xTEI4eVFMTEVOZ1VjNm1jWUdYS0NOZVVmcw?oc=5)
+
+---
+
+### [Men and Women Have Unique Risks When It Comes to Heart Disease - Everyday Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxObVVMQVBOeTBZdGdMLUE4amdZQ0pydzM0UDE3SC1TdnI5R3NveVRsNGlaWUF0R2ZBWlRiYzY2RWFxQW81bk1CdzJPOHlzUmUxbURpWHRmUEhfaTJsekdqZkJSazZWcThEYUNBcGRlamZXNUJ5NTMwZXNZNjVxQjZuc2FjY2x5ZHlTTWNKN2o0QW5hNGw1REh6UnRqWUJ0VmtiZURF?oc=5)
+
+2026-12-10
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxObVVMQVBOeTBZdGdMLUE4amdZQ0pydzM0UDE3SC1TdnI5R3NveVRsNGlaWUF0R2ZBWlRiYzY2RWFxQW81bk1CdzJPOHlzUmUxbURpWHRmUEhfaTJsekdqZkJSazZWcThEYUNBcGRlamZXNUJ5NTMwZXNZNjVxQjZuc2FjY2x5ZHlTTWNKN2o0QW5hNGw1REh6UnRqWUJ0VmtiZURF?oc=5)
 
 ---
 
@@ -359,78 +431,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMF
 2026-12-07
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxQR0JDMWNLOTJwN1ExalJVV2FCYTdQUVllekx5ajdpbVVJWnd1MXoxVDJxcFExTlVaTWd1Ui1QYWJVTXM5TnlxT0JDcFlQTjZ5NDZOUTlDNWpUSmFycEs3TXd6cVpvb3VOZUhFQ2tVMzB4ejRWbDQ0amNBVHdpNjdsOXR3?oc=5)
-
----
-
-### [CD36 Variant Outweighs TTN in Heart Disease Risk](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUFNycFFOOUlSd2hYWXNlenBOWHFQbXpZcmMyQmdCTS1VNmJmdGNId1ZtOTBQdDBYM01uTFFTTTJHWW8wRDUzSzhQSjdJRVgzcDFhUW5lSzhab1BiTklSUU5MT1dsSExlekV5QjFyaHNDTW90MWY2NkZVaDh2ZmdDbzRSd0RQQnh6SUI0UTkxMEpyVW5kcDZqdmtn?oc=5)
-
-2026-12-07
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUFNycFFOOUlSd2hYWXNlenBOWHFQbXpZcmMyQmdCTS1VNmJmdGNId1ZtOTBQdDBYM01uTFFTTTJHWW8wRDUzSzhQSjdJRVgzcDFhUW5lSzhab1BiTklSUU5MT1dsSExlekV5QjFyaHNDTW90MWY2NkZVaDh2ZmdDbzRSd0RQQnh6SUI0UTkxMEpyVW5kcDZqdmtn?oc=5)
-
----
-
-### [Unmasking Suspected Cardiac Sarcoidosis: A Complex Journey From Myocardial Infarction to Heart Failure and Takotsubo Cardiomyopathy](https://news.google.com/rss/articles/CBMilwJBVV95cUxNWXdJNUdFQWRVbTNMSWVnODQyS1dCeTBRT2d2WHktWXZYblAzRS1mZkZnUGZyRDludmQxUzJhTW96eDVJLWlQTUxFazVNRlFSZUZtbWo1bjd4RUs5MUxxaDQxTmFYeXBZZ2tjWG9MTjNBLTVHWTQtMm5JWF9vNFFGNDFmUE5xUUdmaXJFN2NsWkE3dVprcDhLVHB3cjZ1UHNGY09LTlpMZHRqbUhqWmhGUUE5Ul9xYk9QRWtWZmYyLTZwTzgwdW1nb0w4cEI5ckVwT2dheTVlQUhRSmhsS1lUT0NFdGktM0RlRndoTHBkMTdfWnhaMHV4ckhlcnYtLWRNQXhTTkQ5eFh6bDJXZWk5WjdEeEVnYmM?oc=5)
-
-2026-12-07
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMilwJBVV95cUxNWXdJNUdFQWRVbTNMSWVnODQyS1dCeTBRT2d2WHktWXZYblAzRS1mZkZnUGZyRDludmQxUzJhTW96eDVJLWlQTUxFazVNRlFSZUZtbWo1bjd4RUs5MUxxaDQxTmFYeXBZZ2tjWG9MTjNBLTVHWTQtMm5JWF9vNFFGNDFmUE5xUUdmaXJFN2NsWkE3dVprcDhLVHB3cjZ1UHNGY09LTlpMZHRqbUhqWmhGUUE5Ul9xYk9QRWtWZmYyLTZwTzgwdW1nb0w4cEI5ckVwT2dheTVlQUhRSmhsS1lUT0NFdGktM0RlRndoTHBkMTdfWnhaMHV4ckhlcnYtLWRNQXhTTkQ5eFh6bDJXZWk5WjdEeEVnYmM?oc=5)
-
----
-
-### [Popular sleep supplement linked to a 90% higher risk of heart failure - Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oa2JyTE1VS1ZCdDUyajBqdTF1UWgtd1JEeTdjdmZNZzZISVhHRWs0ekFsV2Nic1QxUG5YbTZRZEhlemN4R2JiY3gyY3huT1VOTEo5bmFNbFdUNm90eWRsTkJjYTVJRW1XcXdXRVhR?oc=5)
-
-2026-12-06
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oa2JyTE1VS1ZCdDUyajBqdTF1UWgtd1JEeTdjdmZNZzZISVhHRWs0ekFsV2Nic1QxUG5YbTZRZEhlemN4R2JiY3gyY3huT1VOTEo5bmFNbFdUNm90eWRsTkJjYTVJRW1XcXdXRVhR?oc=5)
-
----
-
-### [Popular sleep supplement linked to a 90% higher risk of heart failure - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZVE5yNjUxX1E0T2tEdUpxZkpRV29QcWZnUFRyZHdlSy1CV3ZZdm55NFFqWG5PUjM0TjBvNzg3ZFppODItNHlPZ3NGS2Raby1nZ2M2d0JLdkgySWFOT200Q3ZBRE41N3pvTVltSi02QQ?oc=5)
-
-2026-12-06
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZVE5yNjUxX1E0T2tEdUpxZkpRV29QcWZnUFRyZHdlSy1CV3ZZdm55NFFqWG5PUjM0TjBvNzg3ZFppODItNHlPZ3NGS2Raby1nZ2M2d0JLdkgySWFOT200Q3ZBRE41N3pvTVltSi02QQ?oc=5)
-
----
-
-### [Bleeding Gums and Heart Disease: New Research Strengthens a Connection, but Questions Remain - Royal Examiner](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR2tPX0J4aGFvMWNsalRQOVJvQ3BwVTZqZm1KQ09acVJtVzNCbXBoQUo1aEhqN1pCZlBvYm5rbzQyS3cwb21DNmM3Xzh0SXZpMGFvNW5WSEFyRll5eGNfemtoR08xZTFRRHVadVFKSjBjcExzVXZfY2o5UzBiVmZmYWZ6NThoQkJHYWpEZFVuQm42eWxZTmtTc2FtcjdsbGdGNE5VdzhwUHdmMmVwRzhjMkN6SlR4bjdS?oc=5)
-
-2026-12-06
-
-Source: [Royal Examiner](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR2tPX0J4aGFvMWNsalRQOVJvQ3BwVTZqZm1KQ09acVJtVzNCbXBoQUo1aEhqN1pCZlBvYm5rbzQyS3cwb21DNmM3Xzh0SXZpMGFvNW5WSEFyRll5eGNfemtoR08xZTFRRHVadVFKSjBjcExzVXZfY2o5UzBiVmZmYWZ6NThoQkJHYWpEZFVuQm42eWxZTmtTc2FtcjdsbGdGNE5VdzhwUHdmMmVwRzhjMkN6SlR4bjdS?oc=5)
-
----
-
-### [Is Heart Disease Written in Their DNA? New Research Explores Mitral Valve Disease in Maltese Dogs - Vet Candy](https://news.google.com/rss/articles/CBMilwFBVV95cUxQX1F6dzVQcWZYc0RFVXJWVHJ6SWt5WnV1Z1VtTjBtcWRlTmtiNFFYYVRsU25zS3EySkVhNC1xVDJLcXM5RjRDMHNSaUw5bnphQkphWEdQNUZ4UGRUUEtyU1dnS1JsWTlEaWlFbDJ6N3NFOVRpWlZqT3hhVEFBOW9WNUVVRG85Q2RjaXJabS1JdWlwLTRrTDhj?oc=5)
-
-2026-12-05
-
-Source: [Vet Candy](https://news.google.com/rss/articles/CBMilwFBVV95cUxQX1F6dzVQcWZYc0RFVXJWVHJ6SWt5WnV1Z1VtTjBtcWRlTmtiNFFYYVRsU25zS3EySkVhNC1xVDJLcXM5RjRDMHNSaUw5bnphQkphWEdQNUZ4UGRUUEtyU1dnS1JsWTlEaWlFbDJ6N3NFOVRpWlZqT3hhVEFBOW9WNUVVRG85Q2RjaXJabS1JdWlwLTRrTDhj?oc=5)
-
----
-
-### [LVAD weaning achieves promising long-term outcomes in heart failure patients](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUlkwYUpXMWl6U1hCSzhpbF96MDZUcDc5ZU9DU0lucEF4VThkRjZEcmQtcm9mWDB5MUdpX0pob1B1WDRxU2lQRUNfbFdhQjNfWlNSTy1qb0o5OWdYaUFfRktYQXRnN29PUjdrdEVUUERFbTZTS2ZyOXBNb0VpOW1jV3p2ZlpxYURfcnNkbVhHUjBZX2V4ZEJjRVVPc180SmNrcU82OVRhelpMRkNvbzJMZkZNSEs3Q011M2RRaWNWd25Rdw?oc=5)
-
-2026-12-05
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUlkwYUpXMWl6U1hCSzhpbF96MDZUcDc5ZU9DU0lucEF4VThkRjZEcmQtcm9mWDB5MUdpX0pob1B1WDRxU2lQRUNfbFdhQjNfWlNSTy1qb0o5OWdYaUFfRktYQXRnN29PUjdrdEVUUERFbTZTS2ZyOXBNb0VpOW1jV3p2ZlpxYURfcnNkbVhHUjBZX2V4ZEJjRVVPc180SmNrcU82OVRhelpMRkNvbzJMZkZNSEs3Q011M2RRaWNWd25Rdw?oc=5)
-
----
-
-### [HEART DISEASE IN WOMEN: THE SYMPTOMS THAT OFTEN GO UNNOTICED | The Daily Guardian - newspaper](https://news.google.com/rss/articles/CBMivAFBVV95cUxQV25zSW9DUlo3SHQ1N1czcmlhOExDOWMtb3Z5WWNfWGpnVHF1MlFILWFXYXduekVsRVBnMHdZS1FFaER1dUgxOUVfaWFHNU02bVFKZGxmY0J6dHVfbVV6NzNTNWh2NDl6dmVWQ1RJbGoyNHcwcmdINGd6VVRmeWJUY3ZPR1BpM0lkNjBJdzBKOWtSNzBVMFVlVEFaOUdYaF85TEo1VW9BTnA5NE5FTlBhd0dDZUxncHlTaEt6Qw?oc=5)
-
-2026-12-05
-
-Source: [Magzter](https://news.google.com/rss/articles/CBMivAFBVV95cUxQV25zSW9DUlo3SHQ1N1czcmlhOExDOWMtb3Z5WWNfWGpnVHF1MlFILWFXYXduekVsRVBnMHdZS1FFaER1dUgxOUVfaWFHNU02bVFKZGxmY0J6dHVfbVV6NzNTNWh2NDl6dmVWQ1RJbGoyNHcwcmdINGd6VVRmeWJUY3ZPR1BpM0lkNjBJdzBKOWtSNzBVMFVlVEFaOUdYaF85TEo1VW9BTnA5NE5FTlBhd0dDZUxncHlTaEt6Qw?oc=5)
-
----
-
-### [The Role of Inflammation in Cardiovascular Disease](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZFJONjN5Q3NKQk5vdVlnVGhBQjJINjI5QkFtREE0ZGFnN0dVd1NwazhGeXlDVnQzMmFMRXE3YVlyVS14Q2JrUDcxMHhhTUlQbHFKUlUtb0txYzdwWUVWakxHVFQxMXlhMTh2Nm1OTXEwMlN4ODU2cnNJdHY1UV94ZkxYSm9sV2k5?oc=5)
-
-2026-12-05
-
-Source: [HCPLive](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZFJONjN5Q3NKQk5vdVlnVGhBQjJINjI5QkFtREE0ZGFnN0dVd1NwazhGeXlDVnQzMmFMRXE3YVlyVS14Q2JrUDcxMHhhTUlQbHFKUlUtb0txYzdwWUVWakxHVFQxMXlhMTh2Nm1OTXEwMlN4ODU2cnNJdHY1UV94ZkxYSm9sV2k5?oc=5)
 
 ---
 
