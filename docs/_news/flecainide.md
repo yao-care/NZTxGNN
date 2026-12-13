@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flecainide. 9 predicted indications."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Flecainide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Flecainide?">
-<strong>Flecainide</strong> currently has <strong>29 news articles</strong>, with 9 predicted indications.
+<strong>Flecainide</strong> currently has <strong>32 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 <p><a href="{{ '/drugs/flecainide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (32)
+
+### [Brain Cooling During Stroke Thrombectomy Improves Recovery in One Trial but Not Another](https://news.google.com/rss/articles/CBMihgFBVV95cUxPOWdtZVRDMnJ1Zm5KSUYtenhGLWhZOUtCNm9UaUdKUGxxRTc0THNLc0JQeXhwN0NyQXUtLXhDQ2VLWktnVThCazRKYllwRDRLLVQ3a2VzeTVBNHBDdlNoWjdWdDBBUlRTNDM0Wmc2X1BCV3JDcGZuN3F1d2VQQmp2eWJSSEwwQQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMihgFBVV95cUxPOWdtZVRDMnJ1Zm5KSUYtenhGLWhZOUtCNm9UaUdKUGxxRTc0THNLc0JQeXhwN0NyQXUtLXhDQ2VLWktnVThCazRKYllwRDRLLVQ3a2VzeTVBNHBDdlNoWjdWdDBBUlRTNDM0Wmc2X1BCV3JDcGZuN3F1d2VQQmp2eWJSSEwwQQ?oc=5)
+
+---
+
+### [Petition · Scan First, Don't Dismiss: Fix Stroke Protocols in Queensland Emergency Departments - Australia](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLTVMVnVoN2thMzVSakFzdjhONVc2d3A2d0F5eDVCNG9kVHlQSGlCWUJ6dUtYX2g1eFNhZVpibEI1UVM0aURVUGVHRGNJZ2JhNlFnQzc2S0x2bEJDWFZFOWhEZ1lDU1BSREN0NW5iUU1QZ05DY3pOaGk5bWZHcFBxaTdreC0zTEZ4Zk5WaHc4S25SN2xsNUhfaXVKYXVBWlBoTXBmQ0lUd083QQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Change.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLTVMVnVoN2thMzVSakFzdjhONVc2d3A2d0F5eDVCNG9kVHlQSGlCWUJ6dUtYX2g1eFNhZVpibEI1UVM0aURVUGVHRGNJZ2JhNlFnQzc2S0x2bEJDWFZFOWhEZ1lDU1BSREN0NW5iUU1QZ05DY3pOaGk5bWZHcFBxaTdreC0zTEZ4Zk5WaHc4S25SN2xsNUhfaXVKYXVBWlBoTXBmQ0lUd083QQ?oc=5)
+
+---
 
 ### [Why support matters after a stroke or serious heart event - Medical Xpress](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHSEhjX2tlTUZnVi1XUjlRMEtxQVhueHlLNlhJWmJ4S2VvUldYT1JwY0Z2cWpNajMzR3lJdG0yXzRaT3RyOGFRd21ZX2R2c294cEkyQlQ2czY0ZW5Ka0tvTWRvTVhyUQ?oc=5)
 
@@ -100,6 +120,16 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXh1S3U
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [سانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2emtma25pam1POVRKQ1dGdlJQMGhTaXJTaGRlMW9WbDJ1MmZXX214cHc2Z0M5eFBSakc2VjRfd2lKUnRNV1d4cERB?oc=5)
+
+---
+
+### [Tragic loss: Coast teen dies after stroke and tumour - The Courier Mail](https://news.google.com/rss/articles/CBMiqAJBVV95cUxOSzRZSnBNWGptZk9BNTI4OWJJbk9JOTJRTDJRMWM1T21pQ1pPcHQzY1ZGbnZsLXc1MkpWNGxxX2hlbFdWRC13UDZuMW9xWEpDTENQWHlkX2s3UG5oQzVjNDlZdVMxcW5SeEpXa1NoOE03Z1cyT3I3bG5Damp1cVJSWVpIZnlrcU5LSkxRVFVGYzJ5ek5wcXBaT0x6RFJFZnFCQTBBR2ttZ256d3NRMFE5Z2pRaUV6bWo2VEN1NmpzZDU2emVvUUd0aUJPOTlOSE00X0xveFkyWDJXUkJDb2tHcU43ZmtxNk1hVkd3LWNzX1psS1V3M2FMVWFKZlUyR3RZRDBxSjFReW1rWS1wX2RwRlp4cTJpX1FhdXdaM05Xa2twNmlfbFU4eA?oc=5)
+
+2026-12-10 <span class="news-indication-tag">tumour</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [The Courier Mail](https://news.google.com/rss/articles/CBMiqAJBVV95cUxOSzRZSnBNWGptZk9BNTI4OWJJbk9JOTJRTDJRMWM1T21pQ1pPcHQzY1ZGbnZsLXc1MkpWNGxxX2hlbFdWRC13UDZuMW9xWEpDTENQWHlkX2s3UG5oQzVjNDlZdVMxcW5SeEpXa1NoOE03Z1cyT3I3bG5Damp1cVJSWVpIZnlrcU5LSkxRVFVGYzJ5ek5wcXBaT0x6RFJFZnFCQTBBR2ttZ256d3NRMFE5Z2pRaUV6bWo2VEN1NmpzZDU2emVvUUd0aUJPOTlOSE00X0xveFkyWDJXUkJDb2tHcU43ZmtxNk1hVkd3LWNzX1psS1V3M2FMVWFKZlUyR3RZRDBxSjFReW1rWS1wX2RwRlp4cTJpX1FhdXdaM05Xa2twNmlfbFU4eA?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "mantle cell lymphoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mantle cell lymphoma. 6 articles, 2 related drugs."
+description: "Health news about mantle cell lymphoma. 7 articles, 2 related drugs."
 permalink: /news/mantle-cell-lymphoma/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # mantle cell lymphoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about mantle cell lymphoma?">
-<strong>mantle cell lymphoma</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
+<strong>mantle cell lymphoma</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about â€œmantle cell lymphomaâ€
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Chemotherapy-free regimen outperforms standard first-line chemotherapy for mantle cell lymphoma - Medical Xpress](https://news.google.com/rss/articles/CBMilAFBVV95cUxPbXk5OGxkQmZsNW9DWHYwVl9USkkxUEJMcHZoNm50Q3lJZTVmSk9kbm9SczJZUmJyaFVUWllUZVoyQUIySlcyblluTW0zRXRoVGlxS3pwUjZwZFNfRk0tVU00TmtmMHpucmlKck8xeVVPZG5CZ1ZwQ2N0akdQY24wNEJsTkFkSmV4TEE4cGRiRmJGYWZP?oc=5)
+
+2026-12-12
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilAFBVV95cUxPbXk5OGxkQmZsNW9DWHYwVl9USkkxUEJMcHZoNm50Q3lJZTVmSk9kbm9SczJZUmJyaFVUWllUZVoyQUIySlcyblluTW0zRXRoVGlxS3pwUjZwZFNfRk0tVU00TmtmMHpucmlKck8xeVVPZG5CZ1ZwQ2N0akdQY24wNEJsTkFkSmV4TEE4cGRiRmJGYWZP?oc=5)
+
+---
 
 ### [Can You Drink Alcohol With Mantle Cell Lymphoma? - Everyday Health](https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ1ZpZ2pVbVpudDh3b2ZQSWFmd2xVYTNaYjVDdGlJby11bU43QVBNZ1Y0anlMSUt0cml2SF9GYzNGdU91Y0lJQWZwaEY2RTZVUzdNTExtS2c3VEIzeFpUM0lndUZiN0tNTTNRMmJRRllWc2MyZ0hPLVRsSDltVnlVcjRKRjhQRjkwLS0xa1ZsOEU3MmQxVVMxRDJ3?oc=5)
 

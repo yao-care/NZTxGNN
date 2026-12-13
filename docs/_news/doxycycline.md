@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Doxycycline. 10 predicted indications."
 permalink: /news/doxycycline/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Doxycycline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Doxycycline?">
-<strong>Doxycycline</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Doxycycline</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Doxycycline with the latest 
 <p><a href="{{ '/drugs/doxycycline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (9)
 
 ### [Four Cases Show Diagnostic Challenges in Atypical Hemolytic Uremic Syndrome](https://news.google.com/rss/articles/CBMiogFBVV95cUxNaUp3Rnl0UVpSbmF5UnNpcVBHU0dXV2N1SDJJTUpNQm84R3dKcV9EQjdReXBPa3R5S0RkOWdSVUxEdkwwcFJfbF9Sd0gzQlRHcXU5ejc5d19Hb2hFSTVmZFlwZmh6LS15bWFPX0xDcEtVMkdCaWNwN1JaSjFFYXZqcmlYU2YzaW16Mmx2cGRhWS13SE4zUjZMalJTTHhTM3E1M0E?oc=5)
 
@@ -71,6 +71,36 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb
 <span class="news-basis">Link: “bleeding gums” → predicted indication “chronic gingivitis” (L5)</span>
 
 Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GQ1F6QkQ0dUZ0Z1h3blFzX1U3TjZfN3drR3RLQTEtT2VUR1p6RXRiQmd1QTVQSTRoS2FRNWJ1aGxGMHBUN09SVXFlUUl6alkxRVZr?oc=5)
+
+---
+
+### [From bleeding gums to jaw pain – dental lasers can help!](https://news.google.com/rss/articles/CBMijwFBVV95cUxNa0JRdTJIcHBlR1FlS2RpMXo2UDIxa1BRdW5RYUkzOTlsQjdzdjhhUjFoYmIwbVNRUjZpaEhVSVV4TlFNaVBlU25lcC1iYUJjYVYtQmZNMmQyWUZNamJ2ZF9ndTF6SjZSRFppM3FmTDV2YWFpWUsyQWpTUURfVGRWTlhoWF9qRG1SY2dxMUJmcw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">bleeding gums</span>
+
+<span class="news-basis">Link: “bleeding gums” → predicted indication “chronic gingivitis” (L5)</span>
+
+Source: [expatliving.sg](https://news.google.com/rss/articles/CBMijwFBVV95cUxNa0JRdTJIcHBlR1FlS2RpMXo2UDIxa1BRdW5RYUkzOTlsQjdzdjhhUjFoYmIwbVNRUjZpaEhVSVV4TlFNaVBlU25lcC1iYUJjYVYtQmZNMmQyWUZNamJ2ZF9ndTF6SjZSRFppM3FmTDV2YWFpWUsyQWpTUURfVGRWTlhoWF9qRG1SY2dxMUJmcw?oc=5)
+
+---
+
+### [Bleeding Gums While Brushing: An Early Warning Sign of Dental Issues](https://news.google.com/rss/articles/CBMihwFBVV95cUxPOG4ycTFqaVlqeDdyeFg1WnhBODNDM2ZpYmhlM193RFFuUTVJd0tPQmdmUDg2eVBjdG9oOUc0a2lpTHF5eUNfdUM4NW1RRTF3QkhZUUZ0Mzl3S1JuVk41VkR4R3drUVZXT0pxbmk4NVE4d1ZwVlQ2RHRPcUg4WXlWcVUzazNRR0U?oc=5)
+
+2026-12-10 <span class="news-indication-tag">bleeding gums</span>
+
+<span class="news-basis">Link: “bleeding gums” → predicted indication “chronic gingivitis” (L5)</span>
+
+Source: [JurnalPost](https://news.google.com/rss/articles/CBMihwFBVV95cUxPOG4ycTFqaVlqeDdyeFg1WnhBODNDM2ZpYmhlM193RFFuUTVJd0tPQmdmUDg2eVBjdG9oOUc0a2lpTHF5eUNfdUM4NW1RRTF3QkhZUUZ0Mzl3S1JuVk41VkR4R3drUVZXT0pxbmk4NVE4d1ZwVlQ2RHRPcUg4WXlWcVUzazNRR0U?oc=5)
+
+---
+
+### [Bleeding Gums, Systemic Signal: Cloud-Clone Maps Periodontitis as a Model of Chronic Inflammation - Florida Today](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTFpsS3ltdHdySkxLM2FIalg0ZWRjVDBLVGVzcDdITzZKMjR6ZmJqS09FNmZtYTJVeVV4c29yQlN0ZjNIb2RzUXhjeGNkOWNOVVBnaHhqcjZUWjlRV3YwM3U3dzJOQ3BoNGtuSGdiODN5ckdKTTVwMUxSLTRmOVBZUzBlTTdjN0xoYWU5b3Rwb29hSHhtenRLYXk4ZnRaSkp0bGlBbUJOeHcwOU1fY3BJVHotWnI3OGUtWXd0SnNnbUtmVjF3U2k3Nzh0Rm5lQTVNWkJLb1ozRXJRYUpFc3Q3a3lkQjB6Z2s?oc=5)
+
+2026-12-09 <span class="news-indication-tag">bleeding gums</span>
+
+<span class="news-basis">Link: “bleeding gums” → predicted indication “chronic gingivitis” (L5)</span>
+
+Source: [Florida Today](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTFpsS3ltdHdySkxLM2FIalg0ZWRjVDBLVGVzcDdITzZKMjR6ZmJqS09FNmZtYTJVeVV4c29yQlN0ZjNIb2RzUXhjeGNkOWNOVVBnaHhqcjZUWjlRV3YwM3U3dzJOQ3BoNGtuSGdiODN5ckdKTTVwMUxSLTRmOVBZUzBlTTdjN0xoYWU5b3Rwb29hSHhtenRLYXk4ZnRaSkp0bGlBbUJOeHcwOU1fY3BJVHotWnI3OGUtWXd0SnNnbUtmVjF3U2k3Nzh0Rm5lQTVNWkJLb1ozRXJRYUpFc3Q3a3lkQjB6Z2s?oc=5)
 
 ---
 

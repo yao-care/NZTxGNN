@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amsacrine. 5 predicted indications."
 permalink: /news/amsacrine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Amsacrine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Amsacrine?">
-<strong>Amsacrine</strong> currently has <strong>22 news articles</strong>, with 5 predicted indications.
+<strong>Amsacrine</strong> currently has <strong>23 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Amsacrine with the latest he
 <p><a href="{{ '/drugs/amsacrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (23)
+
+### [Short-course immunotherapy eliminates detectable multiple myeloma in 92% of patients in clinical trial - Medical Xpress](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYWNtaXRhVUxhZzA1NnpHS3FhNkRQeDhZbzhJdEVPRFFKTTJhdXM2TjMtWDNoRmJ5UmR0SGNQWEhsM080WWwwS2ZkRTVyWlQwdkNhekFReG9ROXF0Wk1lTXQzRjBnOHdyQTQ5Z1lBTjNydENDcmpvMHZDMUJZMzNkSmJid1k2cF9XWndfVWhEV0xqYk0?oc=5)
+
+2026-12-12 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYWNtaXRhVUxhZzA1NnpHS3FhNkRQeDhZbzhJdEVPRFFKTTJhdXM2TjMtWDNoRmJ5UmR0SGNQWEhsM080WWwwS2ZkRTVyWlQwdkNhekFReG9ROXF0Wk1lTXQzRjBnOHdyQTQ5Z1lBTjNydENDcmpvMHZDMUJZMzNkSmJid1k2cF9XWndfVWhEV0xqYk0?oc=5)
+
+---
 
 ### [FDA Approves Teclistamab Monotherapy for R/R Multiple Myeloma at First Relapse Based on MajesTEC-9](https://news.google.com/rss/articles/CBMicEFVX3lxTFBacmVlWjdHWE5BaUQzeGxlYVh4Ry1lU1p1SkE1bThkaGt3NEJiemxNRXpZNzN2Y21QaDhBR2FaS2FrbTVxZENjbFNULTV3UG15MS1qejBnSkpfUW1iQXJOemxtOU5UclNqWG1HcGhNMFY?oc=5)
 

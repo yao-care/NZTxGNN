@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "cholangiocarcinoma (bile duct neoplasm) News"
+title: "bile duct cancer (bile duct neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cholangiocarcinoma (bile duct neoplasm). 11 articles, 1 related drugs."
+description: "Health news about bile duct cancer (bile duct neoplasm). 16 articles, 1 related drugs."
 permalink: /news/bile-duct-neoplasm/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-13
 ---
 
-# cholangiocarcinoma (bile duct neoplasm) News
+# bile duct cancer (bile duct neoplasm) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about cholangiocarcinoma (bile duct neoplasm)?">
-<strong>cholangiocarcinoma (bile duct neoplasm)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about bile duct cancer (bile duct neoplasm)?">
+<strong>bile duct cancer (bile duct neoplasm)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “cholangiocarcinoma” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “bile duct cancer” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,39 @@ This page brings together the latest health news about “cholangiocarcinoma” 
 </ul>
 </div>
 
-## Related News (11)
+## Related News (16)
+
+### [One Patient’s Bile Duct Cancer Was Confirmed After Surgery](https://news.google.com/rss/articles/CBMiigFBVV95cUxQY2d4TVN2S0hqYW5aNjJiaVNRMzFJSHYtcEtXUURZZHVoTC1Fd2t3bU9ZZDZNV1d5dFUtOUQ5d3FYMUpyUzVpb214ZmZFbFNuLWRpblNieWw3azlsQ0g0UFJkblB4cVREeUFRRkNIMFM2MnVvTkFWNDNmYllNdFlsZVllVUN2ZkZsc1E?oc=5)
+
+2026-12-12
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxQY2d4TVN2S0hqYW5aNjJiaVNRMzFJSHYtcEtXUURZZHVoTC1Fd2t3bU9ZZDZNV1d5dFUtOUQ5d3FYMUpyUzVpb214ZmZFbFNuLWRpblNieWw3azlsQ0g0UFJkblB4cVREeUFRRkNIMFM2MnVvTkFWNDNmYllNdFlsZVllVUN2ZkZsc1E?oc=5)
+
+---
+
+### [KKU Joins Forces with Udon Thani Network to Upgrade Liver Fluke-Free Fermented Fish Production, Aiming to Cut Bile Duct Cancer Risk and Build Sustainable Community Well-Being - มหาวิทยาลัยขอนแก่น (KKU)](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nczloNHJ6WXJ6bVRsQ0QxVXBqYXI3czR0ejlRTGMyTG9IdWRGRHpvYU5MZUV2MnJwZEJndUVwMXNpVm5Hb1lj?oc=5)
+
+2026-12-11
+
+Source: [มหาวิทยาลัยขอนแก่น (KKU)](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nczloNHJ6WXJ6bVRsQ0QxVXBqYXI3czR0ejlRTGMyTG9IdWRGRHpvYU5MZUV2MnJwZEJndUVwMXNpVm5Hb1lj?oc=5)
+
+---
+
+### [Mayo Clinic Develops Machine Learning Method With 84% Accuracy For Bile Duct Cancer Molecular Subtyping - Pulse 2.0](https://news.google.com/rss/articles/CBMivwFBVV95cUxNLUxlWTdWbEtVSEdkVUgybTlPWE9JLXdjcUhUcGprcndzZWV0X3lyemFYTFRQN05VNE14Y1VnZFY5aDI1UzZoOTBZWGRpc2NISU45VFI5OHpjaGoxT1dkMGJDSFFQTE5pRUlveS10T0hIQmR4TFFWeWxlMjVPeHBnVEE2dDEwdVFlYUNuazgxeDZFNUVNVWhpWW9hY2pnbkxCeTdtS2Jtd0pIeFNXRHdKMzllVzE2eDhTalRhMGhhcw?oc=5)
+
+2026-12-10
+
+Source: [Pulse 2.0](https://news.google.com/rss/articles/CBMivwFBVV95cUxNLUxlWTdWbEtVSEdkVUgybTlPWE9JLXdjcUhUcGprcndzZWV0X3lyemFYTFRQN05VNE14Y1VnZFY5aDI1UzZoOTBZWGRpc2NISU45VFI5OHpjaGoxT1dkMGJDSFFQTE5pRUlveS10T0hIQmR4TFFWeWxlMjVPeHBnVEE2dDEwdVFlYUNuazgxeDZFNUVNVWhpWW9hY2pnbkxCeTdtS2Jtd0pIeFNXRHdKMzllVzE2eDhTalRhMGhhcw?oc=5)
+
+---
+
+### [GENFIT Reports Two Confirmed Partial Responses for GNS561 With Trametinib in Advanced Bile Duct Cancer](https://news.google.com/rss/articles/CBMinAFBVV95cUxPXzNsZFc4MnJsT2x6T0pFMFFOY2dHSGxlSFlvNGx6YkZwNlVBckI5SnF0N0llR1Y0YzFJSFVlbm5fRDRoRnlpcWhsVGs4eXJfVDFIUDd3NWtRWEx4WnJkTWZWSTkxbko3VXRxaENhXzhHcG9ianZEMURhc1NQS080N0hrVE5Xc1FobXE3Y3VMLVdWaUlxak9lUEQ0N1M?oc=5)
+
+2026-12-10
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMinAFBVV95cUxPXzNsZFc4MnJsT2x6T0pFMFFOY2dHSGxlSFlvNGx6YkZwNlVBckI5SnF0N0llR1Y0YzFJSFVlbm5fRDRoRnlpcWhsVGs4eXJfVDFIUDd3NWtRWEx4WnJkTWZWSTkxbko3VXRxaENhXzhHcG9ianZEMURhc1NQS080N0hrVE5Xc1FobXE3Y3VMLVdWaUlxak9lUEQ0N1M?oc=5)
+
+---
 
 ### [FDA Approved OncoSil Post-Approval Study Protocol for Distal Cholangiocarcinoma in the U.S](https://news.google.com/rss/articles/CBMid0FVX3lxTE5jaTdfcE9JRXN5Tm5UbzNoZERSZkUtLWNHVVdUYUJ0TFZZYW1IUDJOZkltZ2tCR2R3ck5NUGhiR1NsY1R3RUxvblVrVmZwem5WVkZSRkRWNmtLQ1hfNEtvejloQVZybzVLdzkzekxzbl9TMUo1X0VR?oc=5)
 
@@ -53,6 +85,14 @@ Source: [Nasdaq](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3diZTNwUm
 2026-12-07
 
 Source: [The Manila Times](https://news.google.com/rss/articles/CBMigwJBVV95cUxOLVN0dzUwQzV3Qmt5ZVBYajI5R2FtcDF0UDY2OWdYX2hwTEYxZGpaUDBoY0VWaVZuZnNVc1ZzLVdyRFNIelpiVGtFLWxjNXo1bm5SZFcybTVVRFpSekY2NjZlV08xNjhXQnlPeEk4MnE1RWR2M2Z4N2hiZjVOVFFoM3RabFpZSzhqV1lScm5wSm1YRlJqWThzOFBEWmZGZ3ZPdm9MekJDQzBVRUhNbkVLYlNMcmx3b3laSXBsQnplZW85SVNTMGsxTy10VjRwNnRYZzVCeUdIdHY5SzJzVXFNTDVneUR4RGJqS1ZCTllsenNILU9SSk5SVHNNdW0yX1ZnQlJB0gGIAkFVX3lxTE9VWkFXX0FTVHRiWmhvMTAwbXdnNjNqVTlOZmh1M3VVOF82a0lrSXo0YUxJdDIwN1pyNFg2bUNyYkxEMEsycS1VSjE5bzE0U3VkdXM5U25JeTBkWFg2TVdjeWdaRFJkWW90RGVKanVGblU3RlZRVTJMTmg3TGkwUThtNHU0QWQ4dUozZUJlcnFXTzhCTndNWWtWbFRqV3p6QVhSU1d6amRPLTc3b3JPb0VUYmFBNkJFa19LcGVTTXdWd0JHNVNpZEFhbVRqNXhnVG1yTGdOMF9heHR4dzRRUUlJdWNFSm92bGdOdGVKblZXYk5NQlZBTVFqbzlGeFdVRXRtcEdzNnJkRA?oc=5)
+
+---
+
+### [Machine Learning Simplifies Classification of Cholangiocarcinoma Subtypes - Technology Networks](https://news.google.com/rss/articles/CBMizAFBVV95cUxPckc5UEhlSjRkMzJyNFp4UURxQ1MtM0N3ZmY2QWlqMzNQQ1o3V1NIZm1PeEtuM21CLXpjRTZGeW5yWWJ2bnRHeWlIY25tY1REdFZ1Um5nZ3pld1lHdmR6bzdtUjR4VjNvM3NTMGJXNF9xVy05THBpV3ZZUl9FYklBeU05UFptMGxMaUMweHBMR0ltTmlPRkU1amV2Tm5hVUhybTU0N3FEUi14bHpwbkM2YUlfY2x2aW1fY2tzSWxQR2s4dUpKOWp5RXlWRGw?oc=5)
+
+2026-12-07
+
+Source: [Technology Networks](https://news.google.com/rss/articles/CBMizAFBVV95cUxPckc5UEhlSjRkMzJyNFp4UURxQ1MtM0N3ZmY2QWlqMzNQQ1o3V1NIZm1PeEtuM21CLXpjRTZGeW5yWWJ2bnRHeWlIY25tY1REdFZ1Um5nZ3pld1lHdmR6bzdtUjR4VjNvM3NTMGJXNF9xVy05THBpV3ZZUl9FYklBeU05UFptMGxMaUMweHBMR0ltTmlPRkU1amV2Tm5hVUhybTU0N3FEUi14bHpwbkM2YUlfY2x2aW1fY2tzSWxQR2s4dUpKOWp5RXlWRGw?oc=5)
 
 ---
 

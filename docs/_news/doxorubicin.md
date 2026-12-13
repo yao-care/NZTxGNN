@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Doxorubicin. 8 predicted indications."
 permalink: /news/doxorubicin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Doxorubicin News
@@ -42,6 +42,76 @@ This page combines the AI-predicted indications for Doxorubicin with the latest 
 
 ## Related News (50)
 
+### [Glenmark's IGI, AbbVie eye Phase III trials after blood cancer drug success - Business Standard](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaTdESFJadUtoRjJySmVjY0dPZFYxeE05cHdUeE1RdmlLelh6NFBUdDNvdk55ZzBpVUdJLTFUSEQ4Ym9FRkxlREF4LU1CNlc5QVlBeE5zcEU1V2FVOGE0RlVtWERSaTZRUm91WUhZdWdlQ3lHdk5NTU9ocENWMlhxUXM4SXFySDN1blRsNE4tNWhZaWlkNDNaWHFEMmZmWEh5U0JIVFI4Wk0yNzJvaHZnajkxakJZdzhER3B5ODhqbmVlYVRqbGZ5WjlzOUx4UmYwRE1j0gHYAUFVX3lxTE5pMWRidkN6SGhYRm1OQ19tWXFiMldkY3BMQkNORGNRbmplWUh0dUxGVmlHaWk3NEY2SDROYURuNWRGRU53bUJ3Rnk4WFotUmxZWjlyR2ZKby10S21xUTFMNjhMb3BFSnQ4RVBnazBnVVNtUFRxQTRCUmtoT0ZVajFkX25qV1llWjhsenQ2cDZvclN0bjRLOWxCdDhYUTFzWkh0TElVRFJKb2xxTTZSUFBEM1RwRDZJRHZkaXppSG1CTW9UZHVmdWJTNHhib1pGZ3VseUJ1S24zbg?oc=5)
+
+2026-12-13 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [Business Standard](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaTdESFJadUtoRjJySmVjY0dPZFYxeE05cHdUeE1RdmlLelh6NFBUdDNvdk55ZzBpVUdJLTFUSEQ4Ym9FRkxlREF4LU1CNlc5QVlBeE5zcEU1V2FVOGE0RlVtWERSaTZRUm91WUhZdWdlQ3lHdk5NTU9ocENWMlhxUXM4SXFySDN1blRsNE4tNWhZaWlkNDNaWHFEMmZmWEh5U0JIVFI4Wk0yNzJvaHZnajkxakJZdzhER3B5ODhqbmVlYVRqbGZ5WjlzOUx4UmYwRE1j0gHYAUFVX3lxTE5pMWRidkN6SGhYRm1OQ19tWXFiMldkY3BMQkNORGNRbmplWUh0dUxGVmlHaWk3NEY2SDROYURuNWRGRU53bUJ3Rnk4WFotUmxZWjlyR2ZKby10S21xUTFMNjhMb3BFSnQ4RVBnazBnVVNtUFRxQTRCUmtoT0ZVajFkX25qV1llWjhsenQ2cDZvclN0bjRLOWxCdDhYUTFzWkh0TElVRFJKb2xxTTZSUFBEM1RwRDZJRHZkaXppSG1CTW9UZHVmdWJTNHhib1pGZ3VseUJ1S24zbg?oc=5)
+
+---
+
+### [As the Guardian’s advice columnist I know words can heal – and harm. Why didn’t the doctor who told me I had breast cancer? - The Guardian](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQmwzMkk1U3NsSEc2MVVua0IwTFJfb25yTE5JYzJ1djdiOHJYWWxHSE1oeFh3LU04bmRWOHVxdVB2WGJmOEFpOUpiM2w0Y3E1S1JDeGxNOWsyOHpqLV9mQWlTby1sUjBWTzJXc0FOcldMNUhiWmFaQXpNa1RhVmJTVFExNEo0cF9DTVMyZWdwZHJwc3h6RWdLUGFXWkJqYkh0ZW02bXY2eWFNaW5vOWV0OEFWQnR3UnNIS0E2aE11YUVSRWFSakZyTXVmM25WSlJKZEI0Vm5wWmk?oc=5)
+
+2026-12-13 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQmwzMkk1U3NsSEc2MVVua0IwTFJfb25yTE5JYzJ1djdiOHJYWWxHSE1oeFh3LU04bmRWOHVxdVB2WGJmOEFpOUpiM2w0Y3E1S1JDeGxNOWsyOHpqLV9mQWlTby1sUjBWTzJXc0FOcldMNUhiWmFaQXpNa1RhVmJTVFExNEo0cF9DTVMyZWdwZHJwc3h6RWdLUGFXWkJqYkh0ZW02bXY2eWFNaW5vOWV0OEFWQnR3UnNIS0E2aE11YUVSRWFSakZyTXVmM25WSlJKZEI0Vm5wWmk?oc=5)
+
+---
+
+### [Sophia's Story: Grief and Wonder: My Life With MBC - Breast Cancer.org](https://news.google.com/rss/articles/CBMib0FVX3lxTE5tUTNnRUpuUUJZWWlud0pTNEdtcHRxVDEyYXRScXRJaUZqSEhGdXFpWjMzV0RLVzVxalppd3JzYk8wVlBnYnd3X0dOMHlKY0hnTXZRZVJxYU1mdnlIRmtTOTlUT1ZIUGFJbXBHc280Zw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMib0FVX3lxTE5tUTNnRUpuUUJZWWlud0pTNEdtcHRxVDEyYXRScXRJaUZqSEhGdXFpWjMzV0RLVzVxalppd3JzYk8wVlBnYnd3X0dOMHlKY0hnTXZRZVJxYU1mdnlIRmtTOTlUT1ZIUGFJbXBHc280Zw?oc=5)
+
+---
+
+### [Scientists crack nature’s secret recipe for a lifesaving cancer drug - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFB5SUk1TWJPT0pqaEpaNmdsTTZXZUVNekQ4UjZIMFlEMXZQV25jZHljVGVyYk4yQkhVc3lJT2MwNk5jV0Rhc0xPa29mODlRTTk0YXRjbzJWdjd4c0s4aFk5VzdsVEtIR0pMbDdGYWE2VQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFB5SUk1TWJPT0pqaEpaNmdsTTZXZUVNekQ4UjZIMFlEMXZQV25jZHljVGVyYk4yQkhVc3lJT2MwNk5jV0Rhc0xPa29mODlRTTk0YXRjbzJWdjd4c0s4aFk5VzdsVEtIR0pMbDdGYWE2VQ?oc=5)
+
+---
+
+### [A forgotten part of the female body may hold clues to infertility and cancer - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1BVXBBeWRTa2h4WHRpREFGcTVkZ01nNjVyclRnU2h6TUNHazA0UE45Rl9xZktPNm5zeVFFT2NQVkNVdmtMRk1GZm1XRWQ1dGZaM2lMMlltaU4wMFhQZ0NYeWpiNk1BMjkyS0xnXzVMcw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1BVXBBeWRTa2h4WHRpREFGcTVkZ01nNjVyclRnU2h6TUNHazA0UE45Rl9xZktPNm5zeVFFT2NQVkNVdmtMRk1GZm1XRWQ1dGZaM2lMMlltaU4wMFhQZ0NYeWpiNk1BMjkyS0xnXzVMcw?oc=5)
+
+---
+
+### [Comparative analysis of female breast cancer burden in China along the global sociodemographic gradient: risk attribution, decomposition, and age-period-cohort evidence from GBD 2021](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSFhtenBuWWYxU3NmOXhtXzVqcHdCT1JRQmthY1gwUm5EaXRMbWVjYlJrcTdfSmFuY2ZNVjZ6MlNBaVJEem50Y1VYRXFmTkFsRm9Fd0pwRUtHdHl5Z3loblZrNDFQTVYyQWVSOWU0aHJZOVExYkpMcV9RdEJyQ3FIQktoMElPOERSWTlUTUpJaVJJcW5jZ1ZRX3lGOW9CaWxJckVUc20yMTA2eE5pU1JSdEFLT2o?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [www.elsevier.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSFhtenBuWWYxU3NmOXhtXzVqcHdCT1JRQmthY1gwUm5EaXRMbWVjYlJrcTdfSmFuY2ZNVjZ6MlNBaVJEem50Y1VYRXFmTkFsRm9Fd0pwRUtHdHl5Z3loblZrNDFQTVYyQWVSOWU0aHJZOVExYkpMcV9RdEJyQ3FIQktoMElPOERSWTlUTUpJaVJJcW5jZ1ZRX3lGOW9CaWxJckVUc20yMTA2eE5pU1JSdEFLT2o?oc=5)
+
+---
+
+### [It’s a ‘day for them:’ Children with cancer get to meet Santa after special flight from Lehigh Valley airport - The Morning Call](https://news.google.com/rss/articles/CBMijgFBVV95cUxOTmo5VlBkWnJrMUJsOTlUcGJKTzBoeURLdmpZVkZKR1lLYTdFOHQxcUFwVmltVDFKMjZLMzRWSjdka1U0dmRCMzZfQzhpOXlsaUdodThVX3hTN0ZISHpad2dtR3JlclJiUUR0dnhTQTFMdTlUOFFlYXg4Vk5ycGc3YWFESEMwQkt5WVM3RWhR?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [The Morning Call](https://news.google.com/rss/articles/CBMijgFBVV95cUxOTmo5VlBkWnJrMUJsOTlUcGJKTzBoeURLdmpZVkZKR1lLYTdFOHQxcUFwVmltVDFKMjZLMzRWSjdka1U0dmRCMzZfQzhpOXlsaUdodThVX3hTN0ZISHpad2dtR3JlclJiUUR0dnhTQTFMdTlUOFFlYXg4Vk5ycGc3YWFESEMwQkt5WVM3RWhR?oc=5)
+
+---
+
 ### [Agent Orange exposure linked to 30% higher odds of blood cancer in Vietnam veterans - Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxPckE0VWRTakdTa21CMjBfYk5ISmlULVNlTkpFa2tHb3BQcE4yWlZwVk1qb0tTRWFic0FVMDU0NTlfZVVYM2FIenBFenJCSkNFTzFDajJWZm5yck9zOExWOGtRcE1TakRGZTA3Wm45OXhwT2RNeXkzc3RCVHM3cUNWYUpMMFBqQQ?oc=5)
 
 2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
@@ -52,6 +122,116 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxPck
 
 ---
 
+### [Optical Genome Mapping Finds Cryptic Variants in Blood Cancer Cohort](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdEZnUk1uNUpFb3FNTlh5UDJUdGM1dzYtMW9LUHNITWFaQUVKR1FWQ0YzUmFvRkl3UFFoclNXekEya1RudlQxTVg4R2Z0eXdBYS1mSGgyREtaZnNNMDdXOGJ4dXRRSk9ISF9mVy03YUx0bnJiZjU2a0NScUFQclphU3RvM043c0xIWVBLS0l0Q3dyMm5tSW1sWg?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdEZnUk1uNUpFb3FNTlh5UDJUdGM1dzYtMW9LUHNITWFaQUVKR1FWQ0YzUmFvRkl3UFFoclNXekEya1RudlQxTVg4R2Z0eXdBYS1mSGgyREtaZnNNMDdXOGJ4dXRRSk9ISF9mVy03YUx0bnJiZjU2a0NScUFQclphU3RvM043c0xIWVBLS0l0Q3dyMm5tSW1sWg?oc=5)
+
+---
+
+### [CURE and Blood Cancer United Name Four 2026 Blood Cancer Honorees in New Orleans](https://news.google.com/rss/articles/CBMilwFBVV95cUxNb3RySjRHcGkzNHhTa3Nuc0VQRXQ2MnluNXZXNlZLX2pRT2s1cG5SRWVpSVdoclRVZGhweVpXODlqZW5CQXN2QUhIRE1qcnNqTXNyOUpwV2xYdjFwQmZrc3ZodnpNT2tGRHM5OXM2M19ROUhjSmhpcWZMRXVjR3dDYWVlVTJncC11MmluZ0JSUHNNMWtDMDFZ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMilwFBVV95cUxNb3RySjRHcGkzNHhTa3Nuc0VQRXQ2MnluNXZXNlZLX2pRT2s1cG5SRWVpSVdoclRVZGhweVpXODlqZW5CQXN2QUhIRE1qcnNqTXNyOUpwV2xYdjFwQmZrc3ZodnpNT2tGRHM5OXM2M19ROUhjSmhpcWZMRXVjR3dDYWVlVTJncC11MmluZ0JSUHNNMWtDMDFZ?oc=5)
+
+---
+
+### [Olubukola Ayodele: Are We Ready to Rethink Breast Cancer Treatment Strategies?](https://news.google.com/rss/articles/CBMidkFVX3lxTE5vVGlQVUQ1OTBhMDZyLWZvaDVveUJwNDROQjhXNGZISzAtdWZMYjQwajhYTjZKTEFsc1NDTS1VU0NtOVU0Y1E1bjNBcXAtUnh0c2t0VlRXZWYzMGZha3d0SEJFTnQ0X0dwQTl2Y2c0UGhrc3lwNlE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMidkFVX3lxTE5vVGlQVUQ1OTBhMDZyLWZvaDVveUJwNDROQjhXNGZISzAtdWZMYjQwajhYTjZKTEFsc1NDTS1VU0NtOVU0Y1E1bjNBcXAtUnh0c2t0VlRXZWYzMGZha3d0SEJFTnQ0X0dwQTl2Y2c0UGhrc3lwNlE?oc=5)
+
+---
+
+### [Isabella Drumond: Body Weight May Influence T-DXd Tolerability in Breast Cancer](https://news.google.com/rss/articles/CBMidkFVX3lxTFBfOXBuaDd0eVFibVZXMXNTa3lGcTJ5cFlQeENqdFBCakxXdHB6MFlPcC1qUENqaUNVS2lpNWpDVFhVb25tVnJXRXlGYkFkN2VjX1VidmRZUHJoNV9sekJORkhydnBUX0Z2c0tzVi1UQkd1MEVZY0E?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMidkFVX3lxTFBfOXBuaDd0eVFibVZXMXNTa3lGcTJ5cFlQeENqdFBCakxXdHB6MFlPcC1qUENqaUNVS2lpNWpDVFhVb25tVnJXRXlGYkFkN2VjX1VidmRZUHJoNV9sekJORkhydnBUX0Z2c0tzVi1UQkd1MEVZY0E?oc=5)
+
+---
+
+### [APBCS 2027: Celebrating 15 Years of Advancing Breast Cancer Care Across Asia-Pacific](https://news.google.com/rss/articles/CBMiV0FVX3lxTE90WlpYNHFJclYya3ZheU5paGI4eXExMnQ0dU9IaU95OVhQX2pxWDR2RVJHN0I1NlFTUFhLVjFkSUt4SnBPQ294RmVvekJzNXdTYTNRT1Z5aw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiV0FVX3lxTE90WlpYNHFJclYya3ZheU5paGI4eXExMnQ0dU9IaU95OVhQX2pxWDR2RVJHN0I1NlFTUFhLVjFkSUt4SnBPQ294RmVvekJzNXdTYTNRT1Z5aw?oc=5)
+
+---
+
+### [Ramantamig: Blood cancer drug combo shrank cancer in all patients](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRHhaV2NfaXV2ZU9xUmw4bmpDeVNxMDFDUDJuU09rWjRra1dNQzdoR01uZGFnUFo1ODI0SFl3WDUwUnhRQXg5T0U4M1kxNjBUUXlUSVFPb1JPb3RDelcyaGVERHNaaVQ1Njd3UWFRTkVISEtDRTBmNEtWUEN1Z05FMWoyak5ZU1V3Q2tZ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [ARYnews.tv](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRHhaV2NfaXV2ZU9xUmw4bmpDeVNxMDFDUDJuU09rWjRra1dNQzdoR01uZGFnUFo1ODI0SFl3WDUwUnhRQXg5T0U4M1kxNjBUUXlUSVFPb1JPb3RDelcyaGVERHNaaVQ1Njd3UWFRTkVISEtDRTBmNEtWUEN1Z05FMWoyak5ZU1V3Q2tZ?oc=5)
+
+---
+
+### [Sustained GLP-1 Use, Weight Loss Tied to Lower Breast Cancer Incidence](https://news.google.com/rss/articles/CBMipwFBVV95cUxQWjVPZmo4WjkweXV4dDN4c0d0M2RhaDQxNHhaWU44dkdtd1lFTkJzSE9KTmlnSXA0S1ZnTnJSSXp6RS1CNXFBNEhOdmVqMnlTU2RaYkI3UkNYMVZGSDRKMnlhYzF6MXZEa1RTYTBYeWw5c2VKZ3BwZE1tdllFcjFEY05CVVdmWkdvdkdBUUJ2UXVpTWRCdEFuTDlxcTdDckhDR0dMb3dOZw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMipwFBVV95cUxQWjVPZmo4WjkweXV4dDN4c0d0M2RhaDQxNHhaWU44dkdtd1lFTkJzSE9KTmlnSXA0S1ZnTnJSSXp6RS1CNXFBNEhOdmVqMnlTU2RaYkI3UkNYMVZGSDRKMnlhYzF6MXZEa1RTYTBYeWw5c2VKZ3BwZE1tdllFcjFEY05CVVdmWkdvdkdBUUJ2UXVpTWRCdEFuTDlxcTdDckhDR0dMb3dOZw?oc=5)
+
+---
+
+### [Dow quietly dumped a record amount of likely cancer-causing toxin into the Mississippi River - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbUdGajBGQk8yMVY1dU9MbDRnT285ME1NemdSWDA3a2tRaGplUGhtVHJVbTlDV2ZqMFlkYXJNNTR1S01LaUtlQXAzVkIxTEtNSXpqTDNvNzVEZ0FuRTUzbkgzbVRWM1g1RXE5Z0lZLWp4Zk50YUlQV0kwYWV0RU84eXhOYjRaM1BMVHhPZ3IwSHNsT084SlVDam9mcU9kbTJHdXpZU2FwQVMtUm1tRVZTSFpWNGQ5QkxaWlVlRzJxakJKZWU0THVkc1Q3NTloT1h6ZUstdmRVOGo2cS1Manc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbUdGajBGQk8yMVY1dU9MbDRnT285ME1NemdSWDA3a2tRaGplUGhtVHJVbTlDV2ZqMFlkYXJNNTR1S01LaUtlQXAzVkIxTEtNSXpqTDNvNzVEZ0FuRTUzbkgzbVRWM1g1RXE5Z0lZLWp4Zk50YUlQV0kwYWV0RU84eXhOYjRaM1BMVHhPZ3IwSHNsT084SlVDam9mcU9kbTJHdXpZU2FwQVMtUm1tRVZTSFpWNGQ5QkxaWlVlRzJxakJKZWU0THVkc1Q3NTloT1h6ZUstdmRVOGo2cS1Manc?oc=5)
+
+---
+
+### [Olubukola Ayodele: Does Metastatic Breast Cancer Always Require Lifelong Treatment?](https://news.google.com/rss/articles/CBMidkFVX3lxTE01aW1URjdfdEtUOTFfb1h2alZNYThpeHBPZ1dnTnBzdkkyVWJuekV3WnZ6a1c5b1Q3WjVaMWgwRUw5c3dYMkNjVEk2SU95S3d6U1Z1VFktTEpYdEpqSEVOcFpMdEpMdmNFNlBzWVA1WF90eVlnNUE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMidkFVX3lxTE01aW1URjdfdEtUOTFfb1h2alZNYThpeHBPZ1dnTnBzdkkyVWJuekV3WnZ6a1c5b1Q3WjVaMWgwRUw5c3dYMkNjVEk2SU95S3d6U1Z1VFktTEpYdEpqSEVOcFpMdEpMdmNFNlBzWVA1WF90eVlnNUE?oc=5)
+
+---
+
+### [CURE Celebrates 2026 Extraordinary Honors in Blood Cancer Honorees - Cure Today](https://news.google.com/rss/articles/CBMingFBVV95cUxOTEpqVS1YQkg5ZlU0UVYwalR5bTZFdjFPYlROT040blV3REIwRjdtVHA4RG4wdTRwRHcyamJxYnR0eGRMdERsanhmVTJGaFd2cEpKaEUwYy1vTEVYc3pXUHg5Rl9OWHpIcTFDQlBMdUFWNnhSM1BTQUtpbm1vWGtKYXUzSFV3NHRoZ2lJa09lWDFPcXFhbFlMZzJEOVFUQQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [Cure Today](https://news.google.com/rss/articles/CBMingFBVV95cUxOTEpqVS1YQkg5ZlU0UVYwalR5bTZFdjFPYlROT040blV3REIwRjdtVHA4RG4wdTRwRHcyamJxYnR0eGRMdERsanhmVTJGaFd2cEpKaEUwYy1vTEVYc3pXUHg5Rl9OWHpIcTFDQlBMdUFWNnhSM1BTQUtpbm1vWGtKYXUzSFV3NHRoZ2lJa09lWDFPcXFhbFlMZzJEOVFUQQ?oc=5)
+
+---
+
+### [J&J blood cancer drug combo shrank cancer in all patients in small study - SRN News](https://news.google.com/rss/articles/CBMilwFBVV95cUxNR2FSYXY0Y0I3NktlNE9YSmxRU2lmb2tOd3VRSmtRUi1VUXdaQWFoT3daeE51TXBxVFRKdFZmeHd0N0piUXlRQVpSSjlXTGRCd2RXSXZINmYyd1BFdDFvT0hzWEtVUmlZb2RJcTRnc0pIcG9GSHBqY29yaWhBU1NtRFp1WmJRclJfeWRoZlZCdHJwVEhBSTU4?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [SRN News](https://news.google.com/rss/articles/CBMilwFBVV95cUxNR2FSYXY0Y0I3NktlNE9YSmxRU2lmb2tOd3VRSmtRUi1VUXdaQWFoT3daeE51TXBxVFRKdFZmeHd0N0piUXlRQVpSSjlXTGRCd2RXSXZINmYyd1BFdDFvT0hzWEtVUmlZb2RJcTRnc0pIcG9GSHBqY29yaWhBU1NtRFp1WmJRclJfeWRoZlZCdHJwVEhBSTU4?oc=5) · [Reuters](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTWItaE1nWFNLMkt4NENwWlZIdkJXUGxicjZxTElLajdjZElYVDZHTm5aZkRuSHVhenpTTUtCcEF5cFR6QjFsT25yVGQwWkhBSDRBWEZTbmxSNmZEQ2lrM3AyYzdDLW1QZ0RNemFUVmlldmdudzZYZS01ZEZvTnZTSWdJYlRMMTVvUDFtQ0Q5RUxzcmw4SGFRRmxFUEdFOVBQanVwQTVidnhrXy1USEt3cXZwdUZ3OW12Z3MzNlg3b1Fkc253TGstZWYydWtudTExaVU4?oc=5)
+
+---
+
 ### [A vitamin B2 compound could unlock a hidden immune defense against cancer - Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE9GZFNnYkw3bEY2b1NBMWV1a1RSTWdJQ0Zfdnk0bmd6VWlUMzBJMnZxdDViajRScUE3UTM5VktXXzQ5MUlnTXNiUFdyOVNGQ29kZ3dCbGNYcnZtUHd2bWRuZ2ZERlBKbURQNl81QkxB?oc=5)
 
 2026-12-12 <span class="news-indication-tag">cancer</span>
@@ -59,6 +239,16 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxPck
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE9GZFNnYkw3bEY2b1NBMWV1a1RSTWdJQ0Zfdnk0bmd6VWlUMzBJMnZxdDViajRScUE3UTM5VktXXzQ5MUlnTXNiUFdyOVNGQ29kZ3dCbGNYcnZtUHd2bWRuZ2ZERlBKbURQNl81QkxB?oc=5)
+
+---
+
+### [Opinion | Donate This Holiday Season: Children With Cancer Need Your Help - The New York Times](https://news.google.com/rss/articles/CBMikgFBVV95cUxQc3NudGRUbUVZd1F4bnNYNjh3TGhQLU53dTFVQVV4OVlZWlZQS2Vsa0x5R0NSY19EZ3JpY0ZpaTBoMHotMVpWWEd4ckRWb0xYQ1diZ1FSMDNjV2R5Vm1ZMUs5bUo0OUVlSWZadEdEdDFOeVBpeW5EY0ZYbGdtMHg4dkE2NEZqMVFDTVlGc1QzcE5VZw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [The New York Times](https://news.google.com/rss/articles/CBMikgFBVV95cUxQc3NudGRUbUVZd1F4bnNYNjh3TGhQLU53dTFVQVV4OVlZWlZQS2Vsa0x5R0NSY19EZ3JpY0ZpaTBoMHotMVpWWEd4ckRWb0xYQ1diZ1FSMDNjV2R5Vm1ZMUs5bUo0OUVlSWZadEdEdDFOeVBpeW5EY0ZYbGdtMHg4dkE2NEZqMVFDTVlGc1QzcE5VZw?oc=5)
 
 ---
 
@@ -82,6 +272,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DS2VqazMtWE
 
 ---
 
+### [One Patient’s Bile Duct Cancer Was Confirmed After Surgery](https://news.google.com/rss/articles/CBMiigFBVV95cUxQY2d4TVN2S0hqYW5aNjJiaVNRMzFJSHYtcEtXUURZZHVoTC1Fd2t3bU9ZZDZNV1d5dFUtOUQ5d3FYMUpyUzVpb214ZmZFbFNuLWRpblNieWw3azlsQ0g0UFJkblB4cVREeUFRRkNIMFM2MnVvTkFWNDNmYllNdFlsZVllVUN2ZkZsc1E?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bile duct cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxQY2d4TVN2S0hqYW5aNjJiaVNRMzFJSHYtcEtXUURZZHVoTC1Fd2t3bU9ZZDZNV1d5dFUtOUQ5d3FYMUpyUzVpb214ZmZFbFNuLWRpblNieWw3azlsQ0g0UFJkblB4cVREeUFRRkNIMFM2MnVvTkFWNDNmYllNdFlsZVllVUN2ZkZsc1E?oc=5)
+
+---
+
 ### [MD Anderson Blood Cancer Studies at 2026 ASH Meeting](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaDFIZ2Y3X2RodWJ1VkZTU2VQTHZxRVd1R2VMMVZlaV9JRzQtVkFuMi1Dc0dEcndYWFFuRGRwcUFtUXJtN1VpT3hZYzAxZTZVSXRuQkRJSlN6eG4wMGZsM2FFMUt1bFZQUDVKbHZZN0xERTlnczhsQ2FSVGJ5TTZ2Wkl2bXhEcVNhNUhQQmo3SQ?oc=5)
 
 2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
@@ -89,6 +289,26 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DS2VqazMtWE
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaDFIZ2Y3X2RodWJ1VkZTU2VQTHZxRVd1R2VMMVZlaV9JRzQtVkFuMi1Dc0dEcndYWFFuRGRwcUFtUXJtN1VpT3hZYzAxZTZVSXRuQkRJSlN6eG4wMGZsM2FFMUt1bFZQUDVKbHZZN0xERTlnczhsQ2FSVGJ5TTZ2Wkl2bXhEcVNhNUhQQmo3SQ?oc=5)
+
+---
+
+### [Dr Bachelot on AI-Based Risk Stratification in High-Risk, Node-Positive, HR+/HER2– Breast Cancer](https://news.google.com/rss/articles/CBMivgFBVV95cUxQbnk0STVMYW83UkluRC1hbDNmbzJCbjRvNU83Nzh3a3U1d0ozMm1ZTkVRLS16Uk9rYjJ0TnBKZDl2OHhzc29yM2VJTVJEMlRTSEd3UVJKV0dhYWcxOGFIeDhVUlAtTTJFZzhNUUtXb2JmU2xOYTBXZERXTkRzR08tNDM2U2ZyaUVlZF9lQ1Yya1R6UTFMTXJYVkFDRlRHcjNOMVpub1Fld3QwcHp1SXllWS1RU0M3aHFpU2xiT3hB?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMivgFBVV95cUxQbnk0STVMYW83UkluRC1hbDNmbzJCbjRvNU83Nzh3a3U1d0ozMm1ZTkVRLS16Uk9rYjJ0TnBKZDl2OHhzc29yM2VJTVJEMlRTSEd3UVJKV0dhYWcxOGFIeDhVUlAtTTJFZzhNUUtXb2JmU2xOYTBXZERXTkRzR08tNDM2U2ZyaUVlZF9lQ1Yya1R6UTFMTXJYVkFDRlRHcjNOMVpub1Fld3QwcHp1SXllWS1RU0M3aHFpU2xiT3hB?oc=5)
+
+---
+
+### [Selected breast cancer patients may safely discontinue long-term HER2-targeted treatment](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOT0U5RmJOTWhnTE5XSXcwV1l2YTRza1pMSFhMbzZ0S3R3UFNYTWpOV2EwWjFNT1MzZ0V3VDMxNUQzZ19FbDFueHdUcU84X05mazNaNkNNT1RPc1JNYUhObFZZaktHV2gzaEtQX0FDb0NnRTJiQl9vVTBEZVZoT3gteVdyZ1AzSUwtSTZld1U1N0hLSmN4MUlEdVJqSk5sX2NWLXQ0Y2lpNTFTQ3lFU01RR1pJNi1fTExsZWFLT0JhZG1ySEVheVRCb1IydmNidzh1aFE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOT0U5RmJOTWhnTE5XSXcwV1l2YTRza1pMSFhMbzZ0S3R3UFNYTWpOV2EwWjFNT1MzZ0V3VDMxNUQzZ19FbDFueHdUcU84X05mazNaNkNNT1RPc1JNYUhObFZZaktHV2gzaEtQX0FDb0NnRTJiQl9vVTBEZVZoT3gteVdyZ1AzSUwtSTZld1U1N0hLSmN4MUlEdVJqSk5sX2NWLXQ0Y2lpNTFTQ3lFU01RR1pJNi1fTExsZWFLT0JhZG1ySEVheVRCb1IydmNidzh1aFE?oc=5)
 
 ---
 
@@ -119,6 +339,16 @@ Source: [Michigan Medicine](https://news.google.com/rss/articles/CBMiowFBVV95cUx
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
 
 Source: [University of Michigan Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxOY2dkOHpNUjczSlIyRzNHalBGdEdBMU05Y1gwVVEzUmNVQzBsa3pZdzRQNk1QdDhTaXZPbnJiWFl1UFkyWVRhbXVleXZ2NzdhcFJULUkweDhxZGZGb0ZkM1VxSzNmQ1JCY0xiRjJlQW1VaVZ2RVJSVVdESm9HY2tieVg3cGNaRmI1WGJwNG5IeXdTTnRwcmpTb1lISQ?oc=5)
+
+---
+
+### [Medical imaging utilization in preterm and term infants and associated cancer risk](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FSWp5YU5lempuRDYyVEJ6LUNKSHdfM0tleUJ4Vk9JUzBEMjAtc1N4bm9TVDZXUUNrUlVwZ04zUWR2dkZTcXdMQ0xraWdjR0k3aEpRdGJybGlDXzRBaXE4?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FSWp5YU5lempuRDYyVEJ6LUNKSHdfM0tleUJ4Vk9JUzBEMjAtc1N4bm9TVDZXUUNrUlVwZ04zUWR2dkZTcXdMQ0xraWdjR0k3aEpRdGJybGlDXzRBaXE4?oc=5)
 
 ---
 
@@ -159,6 +389,26 @@ Source: [Pharmacy Practice News](https://news.google.com/rss/articles/CBMivwFBVV
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ1EwbG5seXR5WnJfTVAzYWxXa2JxRHBwNERBNXdQbDh3ZmJteEgweUVaREdjT1I0WVRXSERkNjVIa0hHa2JLQnl3aVFKT0poREJoX000eGZmWURNaGpEZWFnY0cyRG14MWN0MXpuNHlEMHRJdTV4cUN5RGdWanZsRkFUaFQ0cWJqZ055TTduZkdJZkswQ2Q5T0dHRjhja2FxNnU5RlY3SUNmeEpwc0cwOWZ1Vk5fNVk?oc=5)
+
+---
+
+### [KKU Joins Forces with Udon Thani Network to Upgrade Liver Fluke-Free Fermented Fish Production, Aiming to Cut Bile Duct Cancer Risk and Build Sustainable Community Well-Being - มหาวิทยาลัยขอนแก่น (KKU)](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nczloNHJ6WXJ6bVRsQ0QxVXBqYXI3czR0ejlRTGMyTG9IdWRGRHpvYU5MZUV2MnJwZEJndUVwMXNpVm5Hb1lj?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver fluke</span> <span class="news-indication-tag">bile duct cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [มหาวิทยาลัยขอนแก่น (KKU)](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nczloNHJ6WXJ6bVRsQ0QxVXBqYXI3czR0ejlRTGMyTG9IdWRGRHpvYU5MZUV2MnJwZEJndUVwMXNpVm5Hb1lj?oc=5)
+
+---
+
+### [Selective Drainage Clarified Bile Duct Tumor Extent in One Case](https://news.google.com/rss/articles/CBMikgFBVV95cUxOUVFscUJmcEhyM3ptNnZ3ZTU1a2tlelJ3aW1lX3kxVmxqaFA4djZKa1FodkhfMVgtRFh5d21qczVmMWVJeE54aEsyYUVIMEx0Sm13dWhrX2I1NzJMSVBLdVo0QlkzTHpfbDROc2tRZHhtMlBhMHctNVFtWnFxQzl1NlBpRFZucm1BOTdIazNjV3h1dw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxOUVFscUJmcEhyM3ptNnZ3ZTU1a2tlelJ3aW1lX3kxVmxqaFA4djZKa1FodkhfMVgtRFh5d21qczVmMWVJeE54aEsyYUVIMEx0Sm13dWhrX2I1NzJMSVBLdVo0QlkzTHpfbDROc2tRZHhtMlBhMHctNVFtWnFxQzl1NlBpRFZucm1BOTdIazNjV3h1dw?oc=5)
 
 ---
 
@@ -222,6 +472,26 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMicEFVX3lxTFBaRU
 
 ---
 
+### [Avenzo broadens Phase I/II ORION-1 breast cancer trial into Europe - Clinical Trials Arena](https://news.google.com/rss/articles/CBMihAFBVV95cUxPZkE3YnE4MEg0ME4yUUZXeHFTbzdfRzljMW8wZTRHM29lM1F0SWtBNWlEYWpjOEptTUNHemd0M1hrdVdMek5ra0J4ZEJWOS1jakpzdkJtYXMyc0F3S0ZMTDBhd1dnYW9VTS1XcjNKR1hkbFc2UVVqTGNZMWprdUFkSm1yT3U?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMihAFBVV95cUxPZkE3YnE4MEg0ME4yUUZXeHFTbzdfRzljMW8wZTRHM29lM1F0SWtBNWlEYWpjOEptTUNHemd0M1hrdVdMek5ra0J4ZEJWOS1jakpzdkJtYXMyc0F3S0ZMTDBhd1dnYW9VTS1XcjNKR1hkbFc2UVVqTGNZMWprdUFkSm1yT3U?oc=5)
+
+---
+
+### [Mayo Clinic Develops Machine Learning Method With 84% Accuracy For Bile Duct Cancer Molecular Subtyping - Pulse 2.0](https://news.google.com/rss/articles/CBMivwFBVV95cUxNLUxlWTdWbEtVSEdkVUgybTlPWE9JLXdjcUhUcGprcndzZWV0X3lyemFYTFRQN05VNE14Y1VnZFY5aDI1UzZoOTBZWGRpc2NISU45VFI5OHpjaGoxT1dkMGJDSFFQTE5pRUlveS10T0hIQmR4TFFWeWxlMjVPeHBnVEE2dDEwdVFlYUNuazgxeDZFNUVNVWhpWW9hY2pnbkxCeTdtS2Jtd0pIeFNXRHdKMzllVzE2eDhTalRhMGhhcw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bile duct cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [Pulse 2.0](https://news.google.com/rss/articles/CBMivwFBVV95cUxNLUxlWTdWbEtVSEdkVUgybTlPWE9JLXdjcUhUcGprcndzZWV0X3lyemFYTFRQN05VNE14Y1VnZFY5aDI1UzZoOTBZWGRpc2NISU45VFI5OHpjaGoxT1dkMGJDSFFQTE5pRUlveS10T0hIQmR4TFFWeWxlMjVPeHBnVEE2dDEwdVFlYUNuazgxeDZFNUVNVWhpWW9hY2pnbkxCeTdtS2Jtd0pIeFNXRHdKMzllVzE2eDhTalRhMGhhcw?oc=5)
+
+---
+
 ### [Emergence of a Lymphoplasmacytic Lymphoma-Like Neoplasm During Ibrutinib Therapy in a Patient With Chronic Lymphocytic Leukemia and Clinically Suspected Cold Agglutinin Syndrome](https://news.google.com/rss/articles/CBMi1gJBVV95cUxQWjBkSUl3ZDB6UVJBY2FVU0FxLUg2WjV6cVhxcERZaXljb0JWNWp6SGFZQ2hCTlFGXzc1aVJfSnhBMzZFQXZ1QkhQYWNlYzRpdnlIdUtkOWFWYUFqSmk2UE9LcHdrQW11azRSalRkdUxxN2ZBck85bDNkRzhrRTBIVEhheDVhNGhRYUFWY1BIdFZicmM3dU8wb1BOZUFyVURDU3VKZEFPS0hfckcxYkYzLURZT0JZanZtQVZ5TlNXOG8xb0x1dUxXTjUxUVFfem5XMjMxRnEwQ0Z1alNrUG1iV2hlNjU3NkNpUmV6TVk0UHZQdmJoRHl0cFpYMzMySFFKZzNOaVZPX1pyNmlld3lVRDlFS3IyYVlaa1hQYnlXS2I1NnVBeUREckFHYkQ2VzZlY2FqbGw5YkZ3TENPTkwxamVBR3pxVl8wNHRIYmV4NGxBNWl5Mmc?oc=5)
 
 2026-12-10 <span class="news-indication-tag">neoplasm</span>
@@ -262,283 +532,13 @@ Source: [Voice of Healthcare](https://news.google.com/rss/articles/CBMikgFBVV95c
 
 ---
 
-### [US doctor joins hospital where she fought cancer as a child 20 years ago - India Today](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRWM3cjVQRDdzNUNXRm1RUElFdGF1ZXI1QWZQbEhHZldtRzNUbW04bl9YMFVlczVvMDdMNUFkTlkxd0NfQkR0NEhYSDJkUmNSX2EzNzFLc0RIelpEc3ZlTDdQYThmTmVWdy10ZHdKeFpPZDFqTldFZ3Jmcld1MVRhTi1UNldZVVVPd3haWFN2cktxVmJtVFNpTUtFVmtRa2lHYktuTUZ1REhzRVlRcjVoNE5HZzQxTU5GOFFnaDBGRWhOd0FJR2lVdGhLRHl4akRKMjc00gHYAUFVX3lxTE51ODRUSTZaNElsREpfYjc4TGE1LUVJY0lVYnFycUpJUHUxclczX2pHWm5DazViUmlUNWhDUmZHV3BET29GSGNYR3F6dmxoV0pCa2JQOFdnR2cyYmdvS05yLWVoVkQtNFlLX2tESVhIZkFDU0kzd0VGY0xnaDNQUS1La29mUG03N01RTHAzclpXdGtXbG80RUdkRWdmVDFMX3lRY2dMV1dsVHBwSkhGVVJBaEJVdmtfalc1VjZPMFBGLWh3X25ha2FqYURZSmlEQmQ3OFZyREpHTQ?oc=5)
+### [Caroline was exhausted - it was bowel cancer that killed her in weeks - Daily Mail](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUEg5VTBqQkwwWk9nQ1BWbGoySEVlTUlVcmlWdmJYX055NkVQNWZydnE2dHlXOTRCaThNSmVybXdBWmRzSVZmUXdzdFdoSnF2Xy1oY2QtMUpZQVhIZjlNUGp2S0hUOHZBc3cwLV9Dbnlsa2d4RXZETi1pMUNZSkFsbTdENkZ5Q0lFZ2toaWNTeDRBS3JOOG9vemI5WTlJQXVybS1ZUzQtRQ?oc=5)
 
 2026-12-10 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
 
-Source: [India Today](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRWM3cjVQRDdzNUNXRm1RUElFdGF1ZXI1QWZQbEhHZldtRzNUbW04bl9YMFVlczVvMDdMNUFkTlkxd0NfQkR0NEhYSDJkUmNSX2EzNzFLc0RIelpEc3ZlTDdQYThmTmVWdy10ZHdKeFpPZDFqTldFZ3Jmcld1MVRhTi1UNldZVVVPd3haWFN2cktxVmJtVFNpTUtFVmtRa2lHYktuTUZ1REhzRVlRcjVoNE5HZzQxTU5GOFFnaDBGRWhOd0FJR2lVdGhLRHl4akRKMjc00gHYAUFVX3lxTE51ODRUSTZaNElsREpfYjc4TGE1LUVJY0lVYnFycUpJUHUxclczX2pHWm5DazViUmlUNWhDUmZHV3BET29GSGNYR3F6dmxoV0pCa2JQOFdnR2cyYmdvS05yLWVoVkQtNFlLX2tESVhIZkFDU0kzd0VGY0xnaDNQUS1La29mUG03N01RTHAzclpXdGtXbG80RUdkRWdmVDFMX3lRY2dMV1dsVHBwSkhGVVJBaEJVdmtfalc1VjZPMFBGLWh3X25ha2FqYURZSmlEQmQ3OFZyREpHTQ?oc=5)
-
----
-
-### [Childhood Cancer Survivor Returns As Doctor To Same Hospital 20 Years Later](https://news.google.com/rss/articles/CBMiswFBVV95cUxNMlFTaG50RnFxa01hcm02QzVOZFdWVjBwRldOZHhnWTMyNHFFRmZmZGlITzI1bWxndHJIaHA3MTZGaDhGNUFHci04OHFVUGxpcTc3Ujd4R0V1U1lkTlRsd05BU0hwNndyTTVBV2FlYk9Lclk4YXFRUFpDZWt5ZHNFVkFTNldIenk0MnVEUUlaY0hCOGFHM0F2WGNVTHNNZnRkal80VEs1WUVTaFhxTUplSzlhRdIBuwFBVV95cUxQQmJqZ0FLem5kc051MVZld1pYT0lWd0owcUF2azE3SGl2eW9hRDVvMU1pMDlnNXNDQ1hnRUlZTVVwbDdOTUQxa204Mk1RQ2FGdXNLWnRaUzhvS1pxX25JZGhaVVBuZ3JBcC1pOER5S2R3R1VtcVE0dHNCdVZyaGZwb3hDRDRvMi1Vd1h0YlRkZ01uZ2FJb3lwNUpqUG1hdzlYTWpwRjh4dWRPM2xuajU2Y3R4dGNsWnRKU1lz?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
-
-Source: [NDTV](https://news.google.com/rss/articles/CBMiswFBVV95cUxNMlFTaG50RnFxa01hcm02QzVOZFdWVjBwRldOZHhnWTMyNHFFRmZmZGlITzI1bWxndHJIaHA3MTZGaDhGNUFHci04OHFVUGxpcTc3Ujd4R0V1U1lkTlRsd05BU0hwNndyTTVBV2FlYk9Lclk4YXFRUFpDZWt5ZHNFVkFTNldIenk0MnVEUUlaY0hCOGFHM0F2WGNVTHNNZnRkal80VEs1WUVTaFhxTUplSzlhRdIBuwFBVV95cUxQQmJqZ0FLem5kc051MVZld1pYT0lWd0owcUF2azE3SGl2eW9hRDVvMU1pMDlnNXNDQ1hnRUlZTVVwbDdOTUQxa204Mk1RQ2FGdXNLWnRaUzhvS1pxX25JZGhaVVBuZ3JBcC1pOER5S2R3R1VtcVE0dHNCdVZyaGZwb3hDRDRvMi1Vd1h0YlRkZ01uZ2FJb3lwNUpqUG1hdzlYTWpwRjh4dWRPM2xuajU2Y3R4dGNsWnRKU1lz?oc=5)
-
----
-
-### [Yorkshire mother left blind in one eye due to tumour after using contraceptive - Yorkshire Post](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbWJ5ZVJmT012Y3JIenloWVBfbU1KZWNQZ2lJSnFFbXpIeHFTQkdLZm9QOVczT1piVjlRU2NHSTNpb3JTd0g2REJ6dGQ5VUs2bkx0ZEFrRlV4RlZhY0gwSFJmbHdFaWxXblc3cUFPcFhPRWlBdzBPbXliYmE1ZURFOFJSQnFRWHBRVXB6U2kyMFZVWjNPQ19BMmxDcW0wVEpvZVFlbE5PUmZaYVRNMGdJMjY3UTFBTFc0R1g2bGt6TG5OMEk?oc=5)
-
-2026-12-10 <span class="news-indication-tag">tumour</span>
-
-<span class="news-basis">Link: “tumour” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
-
-Source: [Yorkshire Post](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbWJ5ZVJmT012Y3JIenloWVBfbU1KZWNQZ2lJSnFFbXpIeHFTQkdLZm9QOVczT1piVjlRU2NHSTNpb3JTd0g2REJ6dGQ5VUs2bkx0ZEFrRlV4RlZhY0gwSFJmbHdFaWxXblc3cUFPcFhPRWlBdzBPbXliYmE1ZURFOFJSQnFRWHBRVXB6U2kyMFZVWjNPQ19BMmxDcW0wVEpvZVFlbE5PUmZaYVRNMGdJMjY3UTFBTFc0R1g2bGt6TG5OMEk?oc=5)
-
----
-
-### [Adults over 30 who have never married face higher cancer rates – Study finds - Pulse Ghana](https://news.google.com/rss/articles/CBMingFBVV95cUxORGZSaGEtM04wMzdBVWJpeUFtODVpSU9oZUJDc0Qta2JlWGtVbEZQWHNiQW9XYVdneUd4c1lBR0FmcUVFTTNSb2d3YXNfdG1TeHlzM2U3YWJQUlJKRTFWR2ZmWGVNN19GTGlTLWE5NXl3a3lhajBFZXlTZkctQWFpUkFPRFVkM04tUDREb0NYUXJiUVpMZUJfeEpmOTV0QQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
-
-Source: [Pulse Ghana](https://news.google.com/rss/articles/CBMingFBVV95cUxORGZSaGEtM04wMzdBVWJpeUFtODVpSU9oZUJDc0Qta2JlWGtVbEZQWHNiQW9XYVdneUd4c1lBR0FmcUVFTTNSb2d3YXNfdG1TeHlzM2U3YWJQUlJKRTFWR2ZmWGVNN19GTGlTLWE5NXl3a3lhajBFZXlTZkctQWFpUkFPRFVkM04tUDREb0NYUXJiUVpMZUJfeEpmOTV0QQ?oc=5)
-
----
-
-### [Adherence and Endocrine Therapy for Breast Cancer - The ASCO Post](https://news.google.com/rss/articles/CBMingFBVV95cUxQX3hwWUozUFpvdm4wMGtzSVB1Z1REVkFCVXFiVE9vU2dnZFBpS2ZGV1JhZXQ0Ql9qTU42OWpsdTVCeXQ0TkhBMUxWOVlQQTFtUkkxdHdwenJoWUh5N29hRkJEUXM5bnZMSVNyMHNiTVlIZ2pEX2MwdXdWaEtiTDV6bGJwSEFqQnFtNHBnSkd0Qm8zZm5LdTNTcU51cDVGQQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
-
-Source: [The ASCO Post](https://news.google.com/rss/articles/CBMingFBVV95cUxQX3hwWUozUFpvdm4wMGtzSVB1Z1REVkFCVXFiVE9vU2dnZFBpS2ZGV1JhZXQ0Ql9qTU42OWpsdTVCeXQ0TkhBMUxWOVlQQTFtUkkxdHdwenJoWUh5N29hRkJEUXM5bnZMSVNyMHNiTVlIZ2pEX2MwdXdWaEtiTDV6bGJwSEFqQnFtNHBnSkd0Qm8zZm5LdTNTcU51cDVGQQ?oc=5)
-
----
-
-### [Imugene (ASX:IMU): ASX Listed Immuno-Oncology Group Prepares an ASH Poster on Azer-Cel - Kalkine Media](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU3JycU9KM0E0ZjVoU0wzT0RwRGpEY3Ztc0ZjbG1IcVh3TDdEWnR5Yk9lRy04RVVmcF9DZjVoTHVCUV9YN0hJZExBYUVGSlRJMkZ6aHcxNDZsVHRNUVR2bWhMay1lVmpyd0xjTUU5NVlibW5DLTBJMlBpR2gxMUJuTDZnNUJXSFhWazZSRGh3QlJWdDZ2VEd5MExWMnFDcHhxRHJYOXlfWlBiczg1cmtUM3RJRW5wbkxWZE9sdHhWZS0?oc=5)
-
-2026-12-10 <span class="news-indication-tag">oncology</span>
-
-<span class="news-basis">Link: “oncology” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
-
-Source: [Kalkine Media](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU3JycU9KM0E0ZjVoU0wzT0RwRGpEY3Ztc0ZjbG1IcVh3TDdEWnR5Yk9lRy04RVVmcF9DZjVoTHVCUV9YN0hJZExBYUVGSlRJMkZ6aHcxNDZsVHRNUVR2bWhMay1lVmpyd0xjTUU5NVlibW5DLTBJMlBpR2gxMUJuTDZnNUJXSFhWazZSRGh3QlJWdDZ2VEd5MExWMnFDcHhxRHJYOXlfWlBiczg1cmtUM3RJRW5wbkxWZE9sdHhWZS0?oc=5)
-
----
-
-### [NYU Langone Health Welcomes Sanam Loghavi, MD, to Advance Blood Cancer Diagnostics and Research - NYU Langone Health](https://news.google.com/rss/articles/CBMiugFBVV95cUxQR29GdVdXWVpBclBpMllqSVlzQWl6OVdTNXo1Y2V6S1MwQ2JiS1cxakxrVEF6cUlLaW53dzVlZzV4OGF1dlhIcmI1STloN0tfZDFaSDB1aUh1YVEtSFFHc25KZi1GV3BPY0VPNGxMeGFLNTFnTXdlaHJodUx2bEx5WlFwOEowekJzdzMtVi1jS29oWWdVMTFHYjVlajl4MlQ0NVZhcThNOTN0XzBfNlhEWEoxbUtMaWpjWWc?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
-
-Source: [NYU Langone Health](https://news.google.com/rss/articles/CBMiugFBVV95cUxQR29GdVdXWVpBclBpMllqSVlzQWl6OVdTNXo1Y2V6S1MwQ2JiS1cxakxrVEF6cUlLaW53dzVlZzV4OGF1dlhIcmI1STloN0tfZDFaSDB1aUh1YVEtSFFHc25KZi1GV3BPY0VPNGxMeGFLNTFnTXdlaHJodUx2bEx5WlFwOEowekJzdzMtVi1jS29oWWdVMTFHYjVlajl4MlQ0NVZhcThNOTN0XzBfNlhEWEoxbUtMaWpjWWc?oc=5)
-
----
-
-### [AI Tumor Slide Tool Predicted Late Breast Cancer Spread Beyond Oncotype Scores in 7,642 TAILORx Trial Patients - Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc1dNb1BZTFB2UmtYdmsxX2lRN2FfR3JZZGNWcWRFWmpRcXZWRDFwdURqdXptNU1jVUY4Njhrenh5c0swZ29UNV9DY192cm00ZzBNakdINGtKRjNrTjVCQnpXOHdBX0JPdFNxRDJENk9EY1o1bllPZG5zeGdhdGFQdTByOHU4dDEtbVc0?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc1dNb1BZTFB2UmtYdmsxX2lRN2FfR3JZZGNWcWRFWmpRcXZWRDFwdURqdXptNU1jVUY4Njhrenh5c0swZ29UNV9DY192cm00ZzBNakdINGtKRjNrTjVCQnpXOHdBX0JPdFNxRDJENk9EY1o1bllPZG5zeGdhdGFQdTByOHU4dDEtbVc0?oc=5)
-
----
-
-### [Personalized blood test thresholds may improve early detection of pancreatic cancer - Medical Xpress](https://news.google.com/rss/articles/CBMilAFBVV95cUxNUGRTOFZNVlJSaS1IQ0JGUldnRHhuLVliMXRpb1lNbzZwZWJPMVR6aVBfRUxPWnRKa0RBMlNyQnhDS21Nc3lZOTYxSWpWOGlFRzhrU2lGR2QyNlhqSFJPelNpcVl1YVhFTjhQdnhtQUowRlFwTWNIRW1BdGtabnc3ektHbDZybGVlOVE0Zm4yNUJRVXRM?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilAFBVV95cUxNUGRTOFZNVlJSaS1IQ0JGUldnRHhuLVliMXRpb1lNbzZwZWJPMVR6aVBfRUxPWnRKa0RBMlNyQnhDS21Nc3lZOTYxSWpWOGlFRzhrU2lGR2QyNlhqSFJPelNpcVl1YVhFTjhQdnhtQUowRlFwTWNIRW1BdGtabnc3ektHbDZybGVlOVE0Zm4yNUJRVXRM?oc=5)
-
----
-
-### [AstraZeneca stock: ASH program puts blood cancer pipeline in focus](https://news.google.com/rss/articles/CBMixwFBVV95cUxQR0t0T0FROFhOSUhvUFc0MnNLcm15dDUzX2xhM1dpN25keHRSSjIxajFfNkN3UV9ob1NDVEpGX2VUc216bEo4T3AyOURCNlY2Y05ReFUxejREZnRibjhSZktOZUJPVnZDOHVmN1lSanZtaDdkRXB0YVdjd0Y4QTU1TE5OWHlwdS01NGJuVVc1MjM4YjFaXzFlNHhTUU9ITUw4N0pNcURlbDAyMDFUSi1UVjNkT2tPbkxSelVfbmRmVXBmczVqNFZr?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
-
-Source: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMixwFBVV95cUxQR0t0T0FROFhOSUhvUFc0MnNLcm15dDUzX2xhM1dpN25keHRSSjIxajFfNkN3UV9ob1NDVEpGX2VUc216bEo4T3AyOURCNlY2Y05ReFUxejREZnRibjhSZktOZUJPVnZDOHVmN1lSanZtaDdkRXB0YVdjd0Y4QTU1TE5OWHlwdS01NGJuVVc1MjM4YjFaXzFlNHhTUU9ITUw4N0pNcURlbDAyMDFUSi1UVjNkT2tPbkxSelVfbmRmVXBmczVqNFZr?oc=5)
-
----
-
-### [Akeso Updates AK117 Blood-Cancer Trial: What Investors Need to Know](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdEctSVJ1Y21uRVhQOXVZb2pBbTBndXRQYjJoY1F3SFVFYUlLYWxTMUwwWEp6S05ocG40cl9haEoxVFNZOW9xQ0VQME8xVjFEaDRhUWRBY21UTGdfd0xtS25sQnZPM0xDZFZ1QUozRjZ6YWFCeEhKUTJjNmJPSXpOTUFwTW8wN3dQZVctVER4QnJldURmaGFRZElodGszVlFPazNxdi1TSE1lVUxrWTN6OVN0el9Wakt4ZXc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
-
-Source: [TipRanks](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdEctSVJ1Y21uRVhQOXVZb2pBbTBndXRQYjJoY1F3SFVFYUlLYWxTMUwwWEp6S05ocG40cl9haEoxVFNZOW9xQ0VQME8xVjFEaDRhUWRBY21UTGdfd0xtS25sQnZPM0xDZFZ1QUozRjZ6YWFCeEhKUTJjNmJPSXpOTUFwTW8wN3dQZVctVER4QnJldURmaGFRZElodGszVlFPazNxdi1TSE1lVUxrWTN6OVN0el9Wakt4ZXc?oc=5)
-
----
-
-### [Bruno Mars' father's cause of death: aggressive cancer, stroke and Peter Hernandez's musical legacy in Hawaii](https://news.google.com/rss/articles/CBMitgFBVV95cUxOeS1oaWUwSzh1YmxGbUNBQXhNcXRzNUk1ZEFRVXRnYXN1RUhQM1FYRjktVkVNcDB4TklwWEtYZUFiXy1EYVEtbDBYNE1JU2NfSDdqS1Y2bWo1azBsTjdZQjd5N3FqNFdTYkF4U0x4endGREFOelc5YzRRX3J4cmw2aHRLSkp3emJBbHlIcl81R3BXTlQ5bVlLRjdTdXZwb3RrbjNVU1p2RjNNWFdfZ1pTa3VzbnViQQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
-
-Source: [KarloBag.eu](https://news.google.com/rss/articles/CBMitgFBVV95cUxOeS1oaWUwSzh1YmxGbUNBQXhNcXRzNUk1ZEFRVXRnYXN1RUhQM1FYRjktVkVNcDB4TklwWEtYZUFiXy1EYVEtbDBYNE1JU2NfSDdqS1Y2bWo1azBsTjdZQjd5N3FqNFdTYkF4U0x4endGREFOelc5YzRRX3J4cmw2aHRLSkp3emJBbHlIcl81R3BXTlQ5bVlLRjdTdXZwb3RrbjNVU1p2RjNNWFdfZ1pTa3VzbnViQQ?oc=5)
-
----
-
-### [Newborn screening for cancer risk could save lives. Should it be done?](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPc0ppMk8yM0pCZk1nVENzVGhiSk1HbzBUS0phZFpaVDc1WFdidkFISzNjRm5wNFhObG1ESDFsTS1xSUhtcnRPZ3h2eF9QUURYQnA2NHZxR2dWaEhNZjhCaXNKX0U4YXNwMWt1N0psS25wWjR6SUhxSENnMFJjLWlqM3JVVmx3OFg4N2pkc3JESE5xMHFpdXd2Nm84R1NlZGFEYVh6WEE4REhuZ1d1bjRyaXd2SmtyRU81b1hWR21nWG5udlFxbmcyaDlucUtEWTY3VDZ4dXpyOWxMRTJYZ0RDLW1weEljaG9ZYjZF?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
-
-Source: [TAPinto](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPc0ppMk8yM0pCZk1nVENzVGhiSk1HbzBUS0phZFpaVDc1WFdidkFISzNjRm5wNFhObG1ESDFsTS1xSUhtcnRPZ3h2eF9QUURYQnA2NHZxR2dWaEhNZjhCaXNKX0U4YXNwMWt1N0psS25wWjR6SUhxSENnMFJjLWlqM3JVVmx3OFg4N2pkc3JESE5xMHFpdXd2Nm84R1NlZGFEYVh6WEE4REhuZ1d1bjRyaXd2SmtyRU81b1hWR21nWG5udlFxbmcyaDlucUtEWTY3VDZ4dXpyOWxMRTJYZ0RDLW1weEljaG9ZYjZF?oc=5)
-
----
-
-### [Canadian Study Shows Outpatient Medical Oncology Visits Outpace New Cancer Diagnoses](https://news.google.com/rss/articles/CBMiswFBVV95cUxOME5kYzdvMTRGMDlQQVNlMmE0TXROQTBHZmJtczVrNWtCR3ZUNFpuUVZfYzZVdkFtZWdyN2VxQVAxNDZqczBWVC0tSWpKbzlQMkRneEJXaHB0YXFFODl0VVBUZEVtSlNxb0diS00taEZYa0RwZG1HT05VSGZyVFQ4ZWZSSlJtdTFYRkJKY1J6M19JWVNTdVlMOUplS0stY1V2cjZKT3Ezb0F5MUdVV2dOcGR4WQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMiswFBVV95cUxOME5kYzdvMTRGMDlQQVNlMmE0TXROQTBHZmJtczVrNWtCR3ZUNFpuUVZfYzZVdkFtZWdyN2VxQVAxNDZqczBWVC0tSWpKbzlQMkRneEJXaHB0YXFFODl0VVBUZEVtSlNxb0diS00taEZYa0RwZG1HT05VSGZyVFQ4ZWZSSlJtdTFYRkJKY1J6M19JWVNTdVlMOUplS0stY1V2cjZKT3Ezb0F5MUdVV2dOcGR4WQ?oc=5)
-
----
-
-### [New MSK tool separated metastatic breast cancer patients by progression risk—but it cannot yet guide treatment - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxNck9nUzdhN3BJVFNLdjJaVjVwSWlsYXhSanBPSXlWSFFrazlYNWF4Nks4aldsa19SMUZrdFFwdHh3eUx4OURyVXE4R3NDbGhLakNZcHNTTUhwdzMtZXZsZFM2YWpfdG43c1hJUEU4aGxMd0NmV2w0dnp6T2l4SjY0LThsNExGZ0FMcHlFcUlrWFd2Zw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxNck9nUzdhN3BJVFNLdjJaVjVwSWlsYXhSanBPSXlWSFFrazlYNWF4Nks4aldsa19SMUZrdFFwdHh3eUx4OURyVXE4R3NDbGhLakNZcHNTTUhwdzMtZXZsZFM2YWpfdG43c1hJUEU4aGxMd0NmV2w0dnp6T2l4SjY0LThsNExGZ0FMcHlFcUlrWFd2Zw?oc=5)
-
----
-
-### [ESMO 2026 Breast Cancer Highlights: Neoadjuvant T-DXd, Ribociclib Survival, and a New HER2-Low ADC - Oncology News Central](https://news.google.com/rss/articles/CBMivwFBVV95cUxOcGx5UG9Tb2pnWnpwX0JkNmRDTHBMdlY5Zk1sSkNGcVpJX0lBYUhUa00xRzd5em40dkJxeEw4OFFiS3JTdVhTZlZTU3hlSVd6VGFYYmd4QTh4OVQwSTdvczhHdUtDWWgzNnQ5bTNyWjRNWnBzSnFzU3dxLXBCaGVXcTloVlNYSklTZTUzTmlCRFdwUDJsNHhiRjNwbDAyNTRqZ1dBX2VNc1FMX0NkQW9hMXZZTEJsU2Qta25acEVlYw?oc=5)
-
-2026-12-09 <span class="news-drug-tag">Ribociclib</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
-
-Source: [Oncology News Central](https://news.google.com/rss/articles/CBMivwFBVV95cUxOcGx5UG9Tb2pnWnpwX0JkNmRDTHBMdlY5Zk1sSkNGcVpJX0lBYUhUa00xRzd5em40dkJxeEw4OFFiS3JTdVhTZlZTU3hlSVd6VGFYYmd4QTh4OVQwSTdvczhHdUtDWWgzNnQ5bTNyWjRNWnBzSnFzU3dxLXBCaGVXcTloVlNYSklTZTUzTmlCRFdwUDJsNHhiRjNwbDAyNTRqZ1dBX2VNc1FMX0NkQW9hMXZZTEJsU2Qta25acEVlYw?oc=5)
-
----
-
-### [GLP-1s May Lower Risk of Breast Cancer Recurrence - Sandra Rose](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYWMtSC1hUmR3SEx4SkFrRXZURHg2dld3ZE8tbklBbFF4Q0gxeUtLa05KeHFuRUw4S01IZFB1eHhBb1JDYlkxalp2amJib19uRkp3UnF5SmRsSjNlNGpOWlIyMmJwMGdKM255WlU5aWFaZGhxZ0FPMDlvVlUwRmNGU01vNTdMSXRy?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
-
-Source: [Sandra Rose](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYWMtSC1hUmR3SEx4SkFrRXZURHg2dld3ZE8tbklBbFF4Q0gxeUtLa05KeHFuRUw4S01IZFB1eHhBb1JDYlkxalp2amJib19uRkp3UnF5SmRsSjNlNGpOWlIyMmJwMGdKM255WlU5aWFaZGhxZ0FPMDlvVlUwRmNGU01vNTdMSXRy?oc=5)
-
----
-
-### [UChicago Medicine Ralph Lauren Center opens, bringing expanded cancer support services to Chicago’s Southland | Newswise](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUGRLYV9OV3RGUVdMX05tOUJxem1OYU4tdkxlanFUQy1wSzM0VWhDTWltcmV5Q2ZBOGtSM2MwWWZkZm1xRGRLdEVaN2FpZ082QVFXWG9QSHZJNFVRdXdvWE5oaE9qYThjUG96cnJSbjFJVjJrMlhZeUwyZE5wYmxwb0s3NWhsQlJVUHZ2U0tKdFJuV3NPNnFUN21GVkNHc0ROQ2hocUFkOFhDUmZuTzYxVFZyTmhiREVpVXRLTU5UcmJJNjZBRGRhM1RONDFpbWV5WDllTldxWmtnUdIB2gFBVV95cUxPUGRLYV9OV3RGUVdMX05tOUJxem1OYU4tdkxlanFUQy1wSzM0VWhDTWltcmV5Q2ZBOGtSM2MwWWZkZm1xRGRLdEVaN2FpZ082QVFXWG9QSHZJNFVRdXdvWE5oaE9qYThjUG96cnJSbjFJVjJrMlhZeUwyZE5wYmxwb0s3NWhsQlJVUHZ2U0tKdFJuV3NPNnFUN21GVkNHc0ROQ2hocUFkOFhDUmZuTzYxVFZyTmhiREVpVXRLTU5UcmJJNjZBRGRhM1RONDFpbWV5WDllTldxWmtnUQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
-
-Source: [Newswise](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUGRLYV9OV3RGUVdMX05tOUJxem1OYU4tdkxlanFUQy1wSzM0VWhDTWltcmV5Q2ZBOGtSM2MwWWZkZm1xRGRLdEVaN2FpZ082QVFXWG9QSHZJNFVRdXdvWE5oaE9qYThjUG96cnJSbjFJVjJrMlhZeUwyZE5wYmxwb0s3NWhsQlJVUHZ2U0tKdFJuV3NPNnFUN21GVkNHc0ROQ2hocUFkOFhDUmZuTzYxVFZyTmhiREVpVXRLTU5UcmJJNjZBRGRhM1RONDFpbWV5WDllTldxWmtnUdIB2gFBVV95cUxPUGRLYV9OV3RGUVdMX05tOUJxem1OYU4tdkxlanFUQy1wSzM0VWhDTWltcmV5Q2ZBOGtSM2MwWWZkZm1xRGRLdEVaN2FpZ082QVFXWG9QSHZJNFVRdXdvWE5oaE9qYThjUG96cnJSbjFJVjJrMlhZeUwyZE5wYmxwb0s3NWhsQlJVUHZ2U0tKdFJuV3NPNnFUN21GVkNHc0ROQ2hocUFkOFhDUmZuTzYxVFZyTmhiREVpVXRLTU5UcmJJNjZBRGRhM1RONDFpbWV5WDllTldxWmtnUQ?oc=5)
-
----
-
-### [Cost Kept 1 in 3 US Adults From Needed Medical Care - Oncology Nursing News](https://news.google.com/rss/articles/CBMikAFBVV95cUxQZmlRN25ERHUzWEdQZElPeUZQRXozZVNGOFMyTDBmTFpzQXhFeUtPQmZOREVjeWJaUlNnRTVUa1hqdXRuaW5PVmdmZWFnMWxQdm9lTFExMUtQYnNrR3ZoZnJuT05JYTZfa0pFVGdQaDdUVEFIOFoySmVsNDNfN0ZJVHRaaHNULTNRY2dlaEpaenY?oc=5)
-
-2026-12-09 <span class="news-indication-tag">oncology</span>
-
-<span class="news-basis">Link: “oncology” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
-
-Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMikAFBVV95cUxQZmlRN25ERHUzWEdQZElPeUZQRXozZVNGOFMyTDBmTFpzQXhFeUtPQmZOREVjeWJaUlNnRTVUa1hqdXRuaW5PVmdmZWFnMWxQdm9lTFExMUtQYnNrR3ZoZnJuT05JYTZfa0pFVGdQaDdUVEFIOFoySmVsNDNfN0ZJVHRaaHNULTNRY2dlaEpaenY?oc=5)
-
----
-
-### [Sanofi cuts 16 assets in major R&D overhaul that pushes out oncology, neurology - Endpoints News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQSVhNanl0NUlzQ0h4VC1PcEtaRzBNcWRYcmVpVUJYZDRseHFKYnpBYmhHUjQ0N1dxUzdxb2NJMVZBb1pnWGJFWWozV2U0Q2pwU0Zwa3lwUVFmVWpXZUtfVWJMVEl0SDBiczhJMGtSLW9jSFhqb3Blb1VTZ29aaktQNm5CSF9JcW56Yl8yWXYtNkZ1UTlvX2x2LVJqUVM0QnVHVmxN?oc=5)
-
-2026-12-09 <span class="news-indication-tag">oncology</span>
-
-<span class="news-basis">Link: “oncology” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
-
-Source: [Endpoints News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQSVhNanl0NUlzQ0h4VC1PcEtaRzBNcWRYcmVpVUJYZDRseHFKYnpBYmhHUjQ0N1dxUzdxb2NJMVZBb1pnWGJFWWozV2U0Q2pwU0Zwa3lwUVFmVWpXZUtfVWJMVEl0SDBiczhJMGtSLW9jSFhqb3Blb1VTZ29aaktQNm5CSF9JcW56Yl8yWXYtNkZ1UTlvX2x2LVJqUVM0QnVHVmxN?oc=5)
-
----
-
-### [Gertjan Rasschaert: Looking Forward to the 2026 Autumn Symposium on Gastrointestinal Oncology](https://news.google.com/rss/articles/CBMidkFVX3lxTE93a0NPN09aWEhnWmhqZVdIaC13NVVKcG1HNTVfbmtwWVFGRXFiRHB2clNMXzJaUjRuNzU0Z0tpdkE1Z1plWkphN0lEdWZ4Y0s0b0ZzLU9tM1d1elAxOWhQanE4VzdSbkZjc1FJQUtyWElaV05Jc3c?oc=5)
-
-2026-12-09 <span class="news-indication-tag">oncology</span>
-
-<span class="news-basis">Link: “oncology” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMidkFVX3lxTE93a0NPN09aWEhnWmhqZVdIaC13NVVKcG1HNTVfbmtwWVFGRXFiRHB2clNMXzJaUjRuNzU0Z0tpdkE1Z1plWkphN0lEdWZ4Y0s0b0ZzLU9tM1d1elAxOWhQanE4VzdSbkZjc1FJQUtyWElaV05Jc3c?oc=5)
-
----
-
-### [Combination therapy for breast cancer cells in brain fluid increases survival](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSndQbjB1VG1TTFBNR3Jja1VPWGNMSEI0Tk01RFl3Szk1RXB2c1ZFeVRPLURwSUFsbEtSSW53SlJjeHFhRWltUFEtLTh3MGlXNjBQOEFGc2JHWU9ITWw1R3IxVlg1NDFzb1NfdU1WWFp0dnFZY2wtczl4MEQtazV1dTJwc3VRbHMwR0hTTVJUUEMwaDh2UDdHVmp2UVRlVHdPWlRrT19WY25nUQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
-
-Source: [WDEZ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSndQbjB1VG1TTFBNR3Jja1VPWGNMSEI0Tk01RFl3Szk1RXB2c1ZFeVRPLURwSUFsbEtSSW53SlJjeHFhRWltUFEtLTh3MGlXNjBQOEFGc2JHWU9ITWw1R3IxVlg1NDFzb1NfdU1WWFp0dnFZY2wtczl4MEQtazV1dTJwc3VRbHMwR0hTTVJUUEMwaDh2UDdHVmp2UVRlVHdPWlRrT19WY25nUQ?oc=5) · [Reuters](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMS1oVkdLNzItUnUxdFlBOWMyeTQ4aXAwZ0hBQ1l4dTA5T3F2NHZfWGk1STFzbkFRSnZtaGJQdV8xY3FGMVR2MHR0bl9RNk80UDR1WWhvVVgtUlJ4cHRPT1JNSHRpNWJTaEVJNUxzc28xSHlVbENnQ1liYkJnQ08tUHVkbDZURVNEZFMwb0VLVV9WUVpSWEZGWjcybzYtU1JfQmV1UmlBQm4wdnBXS3d5RjdoZUVfeTdMamQxeHBuYnNubnBxc3FHWmxtTWp2bnd5b1dudnV1SjAzQQ?oc=5)
-
----
-
-### [The Growth of the Metastatic Urothelial Carcinoma Market Driven](https://news.google.com/rss/articles/CBMioAFBVV95cUxQLW56N2xKamVWcjFsV1V6UnhiUzg1Vk1UbFIwNlQydGZxaDBiUFNzNkQ3cFc1dF96ZnB6ZEtDOXBmTVBFcWNjN0JRRGdmdm5TWTk3cFdvLUZfNU92UjNfcm9nX09ZS2pvazFReG9TVDFnMkJvazRWeHRhbmdQSlpZcEdkOTM4dDRtYnF0YVJHekdSVzJQYjhsQndwdkxvRVlI?oc=5)
-
-2026-12-09 <span class="news-indication-tag">carcinoma</span>
-
-<span class="news-basis">Link: “carcinoma” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxQLW56N2xKamVWcjFsV1V6UnhiUzg1Vk1UbFIwNlQydGZxaDBiUFNzNkQ3cFc1dF96ZnB6ZEtDOXBmTVBFcWNjN0JRRGdmdm5TWTk3cFdvLUZfNU92UjNfcm9nX09ZS2pvazFReG9TVDFnMkJvazRWeHRhbmdQSlpZcEdkOTM4dDRtYnF0YVJHekdSVzJQYjhsQndwdkxvRVlI?oc=5)
-
----
-
-### [Growth in the Metastatic HR+/HER2- Breast Cancer Market Fueled by Increasing Industry Demand Through 2030](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRmdVa1ZXOHN4aVNHWGRsdUQwMi1RY2lYQ1BmdUwxc01TbU5KXzJrUDMwZGQxNno1TUphYnJIZ0tCbDc4UkJCVGFJeE5BNS02RFFQLXVzdkwtNmotVkM0VnpzYVRpVmdpVE1UZldVQ1F1VjQwbllCejVBWFc5ZGEzZTQ2WkdoMnpfM2xQREw3Z1pmUkp5R3E1WUZ0c3k?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRmdVa1ZXOHN4aVNHWGRsdUQwMi1RY2lYQ1BmdUwxc01TbU5KXzJrUDMwZGQxNno1TUphYnJIZ0tCbDc4UkJCVGFJeE5BNS02RFFQLXVzdkwtNmotVkM0VnpzYVRpVmdpVE1UZldVQ1F1VjQwbllCejVBWFc5ZGEzZTQ2WkdoMnpfM2xQREw3Z1pmUkp5R3E1WUZ0c3k?oc=5)
-
----
-
-### [Cardiff Oncology Announces Updated Clinical Data from Investigator-Sponsored Trial with Onvansertib in Chronic Myelomonocytic Leukemia at ASH 2026 - Yahoo Finance Australia](https://news.google.com/rss/articles/CBMilwFBVV95cUxQS3BqNll6RjU0NC1yeXBqTHlJZVBjeG1XeElTaFB0UFNFS3c0SHA1cmtNM2ZsdEJnS196QVo2UENBVE5yeElkdHphRGVlZXdKbjZTenJyMUdpbnNhQ2ZLRzBrSEViVVFNQlF0SUVscm5WREVFTkUxeUlCMjN1NW95c2xoVm9VQURmMkRhcGlENnJTb0YzRWtJ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">oncology</span>
-
-<span class="news-basis">Link: “oncology” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
-
-Source: [Yahoo Finance Australia](https://news.google.com/rss/articles/CBMilwFBVV95cUxQS3BqNll6RjU0NC1yeXBqTHlJZVBjeG1XeElTaFB0UFNFS3c0SHA1cmtNM2ZsdEJnS196QVo2UENBVE5yeElkdHphRGVlZXdKbjZTenJyMUdpbnNhQ2ZLRzBrSEViVVFNQlF0SUVscm5WREVFTkUxeUlCMjN1NW95c2xoVm9VQURmMkRhcGlENnJTb0YzRWtJ?oc=5)
-
----
-
-### [20th Annual Ontario Thoracic Cancer Conference 2027](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlWEFsUjYxVElXNi16YTA2XzVWU1FZdHAwT2FGUnNTVnJBRDhtUGdvRXM3QkNnOTQxWFZjTlpMNnpHZE1lLUEtYjJXb1cwQnFpcWlLdmhhWXBfMEw2Q1Nv?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlWEFsUjYxVElXNi16YTA2XzVWU1FZdHAwT2FGUnNTVnJBRDhtUGdvRXM3QkNnOTQxWFZjTlpMNnpHZE1lLUEtYjJXb1cwQnFpcWlLdmhhWXBfMEw2Q1Nv?oc=5)
-
----
-
-### [Breast cancer trial tracks who might safely skip chemotherapy - Antigua News](https://news.google.com/rss/articles/CBMilgFBVV95cUxOOG5nUF9YTWkzR1FCck9sVl8wc3dBeHJoRmd2ZnVldFNOOHR1a0U5dlR2My1yd3g1SXk1RkY3YW5KM3VYSzVEZm5Ed3JGYkhvLXFDVnJEcTZrZWU5eTZLS1dnMW5WQUpNSzIzYllkczBZV21KbWZSdm15Z3cxNVV6SzFQOTYwVHp1RTFmUHZDNmotRVJtSHc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
-
-Source: [Antigua News](https://news.google.com/rss/articles/CBMilgFBVV95cUxOOG5nUF9YTWkzR1FCck9sVl8wc3dBeHJoRmd2ZnVldFNOOHR1a0U5dlR2My1yd3g1SXk1RkY3YW5KM3VYSzVEZm5Ed3JGYkhvLXFDVnJEcTZrZWU5eTZLS1dnMW5WQUpNSzIzYllkczBZV21KbWZSdm15Z3cxNVV6SzFQOTYwVHp1RTFmUHZDNmotRVJtSHc?oc=5)
-
----
-
-### [Arianna's Story from Neuroblastoma Diagnosis to Cancer-Free - Alex’s Lemonade Stand Foundation](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR2VRX3BEUy1HaGkydjJmQ0U3M1B1U2o5aVlhTlpKR09HMTliVktBQUxsOFA5ZnBtcjRRbURRUTJZRjcwRVFwMlFEQ2ZXV25YYk1VSEpvT1l3b0ZjY2QzZDY3VllDX2JOZG9hblhRVWlBblJBaWJxdG1oXzBOcFNURUpORDVjYUFy?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">neuroblastoma</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR2VRX3BEUy1HaGkydjJmQ0U3M1B1U2o5aVlhTlpKR09HMTliVktBQUxsOFA5ZnBtcjRRbURRUTJZRjcwRVFwMlFEQ2ZXV25YYk1VSEpvT1l3b0ZjY2QzZDY3VllDX2JOZG9hblhRVWlBblJBaWJxdG1oXzBOcFNURUpORDVjYUFy?oc=5)
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUEg5VTBqQkwwWk9nQ1BWbGoySEVlTUlVcmlWdmJYX055NkVQNWZydnE2dHlXOTRCaThNSmVybXdBWmRzSVZmUXdzdFdoSnF2Xy1oY2QtMUpZQVhIZjlNUGp2S0hUOHZBc3cwLV9Dbnlsa2d4RXZETi1pMUNZSkFsbTdENkZ5Q0lFZ2toaWNTeDRBS3JOOG9vemI5WTlJQXVybS1ZUzQtRQ?oc=5)
 
 ---
 

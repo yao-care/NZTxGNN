@@ -3,9 +3,9 @@ layout: default
 title: "intracranial aneurysm (brain aneurysm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about intracranial aneurysm (brain aneurysm). 15 articles, 1 related drugs."
+description: "Health news about intracranial aneurysm (brain aneurysm). 18 articles, 1 related drugs."
 permalink: /news/brain-aneurysm/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-13
 ---
 
 # intracranial aneurysm (brain aneurysm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about intracranial aneurysm (brain aneurysm)?">
-<strong>intracranial aneurysm (brain aneurysm)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
+<strong>intracranial aneurysm (brain aneurysm)</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “intracranial aneurysm�
 </ul>
 </div>
 
-## Related News (15)
+## Related News (18)
+
+### [Photon-Counting CT Improves Image Metrics Around Brain Aneurysm Implants](https://news.google.com/rss/articles/CBMingFBVV95cUxQSjFIVko5dlVtVmtsU0JITF9fR0EyS2VOcUxSbmt0VEd4LTRyemVKeXdWN3VKZkFyYXdOdWZoaEJPVk9pQThVNFdkN0VCbW9wYlIyNGJKX2lzc1pKNVU5djZWQkJUQy1iQkh2S2RVU1Z3cnFnY1Y4WGxfNUVCVHhQUV9kUkloQk1hV0pOTmh1TDhUdEhSdDZZTXpRY0JGZw?oc=5)
+
+2026-12-13
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQSjFIVko5dlVtVmtsU0JITF9fR0EyS2VOcUxSbmt0VEd4LTRyemVKeXdWN3VKZkFyYXdOdWZoaEJPVk9pQThVNFdkN0VCbW9wYlIyNGJKX2lzc1pKNVU5djZWQkJUQy1iQkh2S2RVU1Z3cnFnY1Y4WGxfNUVCVHhQUV9kUkloQk1hV0pOTmh1TDhUdEhSdDZZTXpRY0JGZw?oc=5)
+
+---
+
+### [Amid brain aneurysm scare, acting was Penélope Cruz's 'savior.' Always has been](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNamtpdjFHN0swR29vZEMxMVBQeWctVHdSc2diajJJenkxSGVpeXpFS3VRY1NYT2JOc2hrMy1CSlZkbXpWNUZ0R2l5ZHdFMm9ieG1UX2hzdGpOejIzLVlfVWNxN3ZfX3NxWVpZNGpMMU44TTVkaUFlUlhEb3JmWE51TzQ0RjlmcURuZm1oVzRRWTUyOWtaRjVvdUE4ME9iNmUwTmJxbVp5aDgtVlRDRmprRnBnbVJlRS1zeUQ3bnF6aFlKc1RkNXpIQkVuQWZUV2FPS1NwZU1KaWp0enJ3dGxXNW1n?oc=5)
+
+2026-12-12
+
+Source: [yoursun.com](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNamtpdjFHN0swR29vZEMxMVBQeWctVHdSc2diajJJenkxSGVpeXpFS3VRY1NYT2JOc2hrMy1CSlZkbXpWNUZ0R2l5ZHdFMm9ieG1UX2hzdGpOejIzLVlfVWNxN3ZfX3NxWVpZNGpMMU44TTVkaUFlUlhEb3JmWE51TzQ0RjlmcURuZm1oVzRRWTUyOWtaRjVvdUE4ME9iNmUwTmJxbVp5aDgtVlRDRmprRnBnbVJlRS1zeUQ3bnF6aFlKc1RkNXpIQkVuQWZUV2FPS1NwZU1KaWp0enJ3dGxXNW1n?oc=5)
+
+---
+
+### [Donation expands critical access to advanced brain aneurysm care - Quinte News](https://news.google.com/rss/articles/CBMipgFBVV95cUxNSnh4UjdNU0ptNnM4WEVpaFAzTTZnbHo5bUIwa0dXV0JpQnl5WFBGcW9SMkY4SXI0RkNRcFp1Z1p3Z19QSmNlQkc4NmRQa0g0eHM4X2h5OVYyc1hWU3ROYmVyOFNfLUdRamc2dWI1Z2VRdEF0b2psT3FPS0s1MU43eFNIRjNEZE8tWWI5N2VkMXVHQTNXNGs2d0t0SWlya0Q0R3BnX1d3?oc=5)
+
+2026-12-11
+
+Source: [Quinte News](https://news.google.com/rss/articles/CBMipgFBVV95cUxNSnh4UjdNU0ptNnM4WEVpaFAzTTZnbHo5bUIwa0dXV0JpQnl5WFBGcW9SMkY4SXI0RkNRcFp1Z1p3Z19QSmNlQkc4NmRQa0g0eHM4X2h5OVYyc1hWU3ROYmVyOFNfLUdRamc2dWI1Z2VRdEF0b2psT3FPS0s1MU43eFNIRjNEZE8tWWI5N2VkMXVHQTNXNGs2d0t0SWlya0Q0R3BnX1d3?oc=5)
+
+---
 
 ### [LODD: N.Y. firefighter suffers brain aneurysm after brush fire](https://news.google.com/rss/articles/CBMisgFBVV95cUxNN2QtcEs2NjJTWllSaXQzVk13dVZ4bTRiX0dJQmtINzVvek1MTWprbk1Rcm1Ebnk2b1RleFZqSndIelJXQ2xrUzBVSU92bFZvWEUzZmZiS1ZqVHF6bEFtSUMyeGwycWloalR6WGktT1g3aXJ0U2NLSUV6VjNWTFF6a1BGSjRPQWdhS1k2WG5uRmpHT2lhVlNsM3ZEZEpkaDhGU3hPYTI2ZldtZTZ1R1dYRnlR?oc=5)
 
