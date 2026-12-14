@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bicalutamide. 10 predicted indications."
 permalink: /news/bicalutamide/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Bicalutamide News
@@ -171,6 +171,16 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ1EwbG5se
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMihAFBVV95cUxPZkE3YnE4MEg0ME4yUUZXeHFTbzdfRzljMW8wZTRHM29lM1F0SWtBNWlEYWpjOEptTUNHemd0M1hrdVdMek5ra0J4ZEJWOS1jakpzdkJtYXMyc0F3S0ZMTDBhd1dnYW9VTS1XcjNKR1hkbFc2UVVqTGNZMWprdUFkSm1yT3U?oc=5)
+
+---
+
+### [Avenzo broadens Phase I/II ORION-1 breast cancer trial into Europe - Clinical Trials Arena](https://news.google.com/rss/articles/CBMihgFBVV95cUxOS0lYTkk3T0k3NGljN09rMzNDdmwyclZsa0hrREtJZmFDc3BUQmJaTWk0N0tkTlgybHdORDgxNGhQd01ZU0xzZS16TkNJSHFJMmFEZW9sSkVFeWVuRElBYUJLQ1lYVVZHRldodGUxUE4tc2FqQ3hhUnphMjl0aHh2UVJYQUk0dw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMihgFBVV95cUxOS0lYTkk3T0k3NGljN09rMzNDdmwyclZsa0hrREtJZmFDc3BUQmJaTWk0N0tkTlgybHdORDgxNGhQd01ZU0xzZS16TkNJSHFJMmFEZW9sSkVFeWVuRElBYUJLQ1lYVVZHRldodGUxUE4tc2FqQ3hhUnphMjl0aHh2UVJYQUk0dw?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMio
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMDBSY1ZaSE5LenUwLUFZdUVfbjVzZVlrdTNzaElRVldOWWhrMVZPM3pRSmQ4M0ZEMTRRUVhHX3RTZ1l5VGRQRGdiTnFYTURwcFllcjNiTEc0WVBfWnhMOVVrUWVncXN3VnFfMEZvUC0wSkU1bkxHRlRQajdTekVuSnh4dFRtSDg4RnJ2cWZXM3dzbVloUU5tUkNnQXM4NU1tNXVWTGNXYkhBcXZqYXJ0SGx6V1gwZ3Vx?oc=5)
-
----
-
-### [TRPM6 variant rs3750425 linked to pulmonary hypertension risk in exploratory study](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYkVYVGVZLUNTX21JeW1LRlRlWmJnb3haRE1lYjdBbU1OOVVCSHQ4WmduS3V3c0lWSm9memY2T2xKbVgxemlrYmtKTkVGdlZVaGlXSEFJY1VYaHNwTnEtNXpoYjJZNXcxNWxjMEZzbXlKLWIxV2FybVFEOTVhSHFGS3BYcWZXNjZxZW5xdldxMFk4QXFyemQ4dWduV3RGV2xCYzhlcDZ1WWdXdDQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYkVYVGVZLUNTX21JeW1LRlRlWmJnb3haRE1lYjdBbU1OOVVCSHQ4WmduS3V3c0lWSm9memY2T2xKbVgxemlrYmtKTkVGdlZVaGlXSEFJY1VYaHNwTnEtNXpoYjJZNXcxNWxjMEZzbXlKLWIxV2FybVFEOTVhSHFGS3BYcWZXNjZxZW5xdldxMFk4QXFyemQ4dWduV3RGV2xCYzhlcDZ1WWdXdDQ?oc=5)
 
 ---
 

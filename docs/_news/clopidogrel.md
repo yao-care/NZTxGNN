@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clopidogrel. 7 predicted indications."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # Clopidogrel News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Clopidogrel?">
-<strong>Clopidogrel</strong> currently has <strong>44 news articles</strong>, with 7 predicted indications.
+<strong>Clopidogrel</strong> currently has <strong>45 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (45)
+
+### [Widely used osteoarthritis drug just failed its biggest clinical test yet - Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBkUFBwd3pzZG9aT3FXN2lhOTJnbk0zMGRxTFFja2dYQzFtQXJQTmlxMjItcjBnOXpvYVNIR0xjb3AxYWJSTDhQNEZFZ2xNMVZDM3ZXbDlFRVFYRjVVV1JEYnEzT2pWbU96QUdUenpn?oc=5)
+
+2026-12-14 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBkUFBwd3pzZG9aT3FXN2lhOTJnbk0zMGRxTFFja2dYQzFtQXJQTmlxMjItcjBnOXpvYVNIR0xjb3AxYWJSTDhQNEZFZ2xNMVZDM3ZXbDlFRVFYRjVVV1JEYnEzT2pWbU96QUdUenpn?oc=5)
+
+---
 
 ### [AbobotulinumtoxinA reduced monthly migraine days versus placebo in adults with episodic and chronic migraine - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUWh6YkpSeHlUMEV1aEttR0Q4OXhWbmxaNFdkVVgxdHYxd2otOW1pMEszaENncVp2Tjh2eWVRZlNyWURuYkJlendQNE9oTEozWHNPQk5NdU4talZMemxjTDFCNEpqSngwdnVmTzVDSTV0a2pBdXl5REJzTllJR0tyWjBsc1JkMFJ6MUp5NzU2TWVWakZscVh3eU9HbkNXaVBIV1I5Z3Q5RERfUTdjUkpoLXRtNUlCdm9SaW51djV2cW8xU01ER3pKY2NJSmU2dG5vM3ZYS2N2RXM?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "atopic dermatitis (atopic eczema) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about atopic dermatitis (atopic eczema). 16 articles, 7 related drugs."
+description: "Health news about atopic dermatitis (atopic eczema). 17 articles, 7 related drugs."
 permalink: /news/atopic-eczema/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # atopic dermatitis (atopic eczema) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about atopic dermatitis (atopic eczema)?">
-<strong>atopic dermatitis (atopic eczema)</strong> currently has <strong>16 news articles</strong> and 7 related drugs.
+<strong>atopic dermatitis (atopic eczema)</strong> currently has <strong>17 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ This page brings together the latest health news about “atopic dermatitis” a
 </ul>
 </div>
 
-## Related News (16)
+## Related News (17)
+
+### [Atopic Dermatitis Market to Reach US$33.86 Billion by 2033 as](https://news.google.com/rss/articles/CBMingFBVV95cUxNZ3h5OHAwekVNZXgyRFgzX2w0Y0tzTnI0TkZxZUlfZ3VUMm9xbl94Ri1yTWJsVldDbXhhSE82bzRoMkdMOW1YNGM0OG5lWjI1eDBSd2tXWGpVOWVoRHQ3MGZzWndOMW5xOXZvbFNLYUdlTWFNaHdXWEpBMnd0TTBQNnVXVi03ZVZOc0FjYVpNRGpScUdhLW5LUlFJdlN2dw?oc=5)
+
+2026-12-13
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxNZ3h5OHAwekVNZXgyRFgzX2w0Y0tzTnI0TkZxZUlfZ3VUMm9xbl94Ri1yTWJsVldDbXhhSE82bzRoMkdMOW1YNGM0OG5lWjI1eDBSd2tXWGpVOWVoRHQ3MGZzWndOMW5xOXZvbFNLYUdlTWFNaHdXWEpBMnd0TTBQNnVXVi03ZVZOc0FjYVpNRGpScUdhLW5LUlFJdlN2dw?oc=5)
+
+---
 
 ### [Small Study Links Atopic Dermatitis Drug Response to Blood Gene Profiles](https://news.google.com/rss/articles/CBMingFBVV95cUxQM1VleEd5ckg5Qy0yN09fdktrZnYxUkFSRjQ3QjlwYU8wNWtnMkZxMjQ1SjVzampTSzlfcU9XVGdMZXV2d2tWVVJ3R1pxaTJEbEFpcWFQQ2UtN0loRzEwYUZNZWtsYUdTeUJBN0pwX0hiZEEyV1VhZ3h0OFNNbGpzLWpSeTA3MTdaUWR1TXpaQm1iemVSYW9LM3c0c3RWZw?oc=5)
 

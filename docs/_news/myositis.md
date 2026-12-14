@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about myositis. 7 articles, 1 related drugs."
 permalink: /news/myositis/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-14
 ---
 
 # myositis News
@@ -32,11 +32,11 @@ This page brings together the latest health news about “myositis” and lists 
 
 ## Related News (7)
 
-### [The Myositis Association awards $575,000 to fuel new discoveries - The Des Moines Register](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVHlLQmVmZXRoMHZLNWd3Mm9ZaXlQdm9TY2JjcnJRNk0yY3Y0Z1NKVm5YWkp0TXFZT0xXMlowMU9Jc2FUN0ktMFhfampBWm54MkRGeTdOMVJweEtPeVRaamxnTll5d3ptTmM5Nkxlakw2WjUtVENxQ2RyTW5aREdMTWRiTzBUOXVFMHF0TDFxTW5SaWlFdmtSTDlXc2E0dmRwd3BJaC1jVWdFQ2pLemxCTnBjMlpQS01GT0EwNmJWclNZQQ?oc=5)
+### [The Myositis Association awards $575,000 to fuel new discoveries](https://news.google.com/rss/articles/CBMitgFBVV95cUxOSUxqOWhNb0QyMC1ZMzN3cnhqNm1tTVNZLVFoeEUwX1A4Rlo0N21lOFV1TGpacjNVRmhqaTZSeklidGpWV0thVE84Q2czbFB6UnZZRnZlX2JFaUtodkFUUEhyZDJKNDVXRlRfR0ZBZF9CcUNBSVZDRExBQ2dLZHNVX2xFUks4Ry1hZWVJd3VBSXROTVZjN0JyOEFHWm5oUXlMdnBDX3VsdGRWUlFIQ3BTSnpfbExfdw?oc=5)
 
 2026-12-10
 
-Source: [The Des Moines Register](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVHlLQmVmZXRoMHZLNWd3Mm9ZaXlQdm9TY2JjcnJRNk0yY3Y0Z1NKVm5YWkp0TXFZT0xXMlowMU9Jc2FUN0ktMFhfampBWm54MkRGeTdOMVJweEtPeVRaamxnTll5d3ptTmM5Nkxlakw2WjUtVENxQ2RyTW5aREdMTWRiTzBUOXVFMHF0TDFxTW5SaWlFdmtSTDlXc2E0dmRwd3BJaC1jVWdFQ2pLemxCTnBjMlpQS01GT0EwNmJWclNZQQ?oc=5) · [IndyStar](https://news.google.com/rss/articles/CBMitgFBVV95cUxOSUxqOWhNb0QyMC1ZMzN3cnhqNm1tTVNZLVFoeEUwX1A4Rlo0N21lOFV1TGpacjNVRmhqaTZSeklidGpWV0thVE84Q2czbFB6UnZZRnZlX2JFaUtodkFUUEhyZDJKNDVXRlRfR0ZBZF9CcUNBSVZDRExBQ2dLZHNVX2xFUks4Ry1hZWVJd3VBSXROTVZjN0JyOEFHWm5oUXlMdnBDX3VsdGRWUlFIQ3BTSnpfbExfdw?oc=5)
+Source: [IndyStar](https://news.google.com/rss/articles/CBMitgFBVV95cUxOSUxqOWhNb0QyMC1ZMzN3cnhqNm1tTVNZLVFoeEUwX1A4Rlo0N21lOFV1TGpacjNVRmhqaTZSeklidGpWV0thVE84Q2czbFB6UnZZRnZlX2JFaUtodkFUUEhyZDJKNDVXRlRfR0ZBZF9CcUNBSVZDRExBQ2dLZHNVX2xFUks4Ry1hZWVJd3VBSXROTVZjN0JyOEFHWm5oUXlMdnBDX3VsdGRWUlFIQ3BTSnpfbExfdw?oc=5)
 
 ---
 

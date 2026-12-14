@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Salbutamol. 8 predicted indications."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-14
 ---
 
 # Salbutamol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Salbutamol?">
-<strong>Salbutamol</strong> currently has <strong>14 news articles</strong>, with 8 predicted indications.
+<strong>Salbutamol</strong> currently has <strong>20 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,67 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (20)
+
+### [Person suffering anaphylactic reaction in Sylvania apartment, Sylvania OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOREpXMmtYV0FmSDZyM1Zrd0hDNHhRb1ZYVW5SZTRuVzc2VDM2ZEd5QUl0WkhaSHY3WW44cktKUVRZUk5aUDRfUDJNb19zSnVTcnhob1RzZGFqVkE4TU9reU5kckFqeDB2YUIxcG96Ylc2SlpxcVp3bEJDMXM3a1huSktjRjBSSkxvakdIY0lzU09sa2hjMkktMWZvZWlLRERxdS1mT1BQTkVzbHJ1RVlmVDNTN1FpYzJWNVljbzdvaldRR2hPS3ZMV2NFa0V0VUpP?oc=5)
+
+2026-12-13 <span class="news-indication-tag">anaphylactic reaction</span>
+
+<span class="news-basis">Link: “anaphylactic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOREpXMmtYV0FmSDZyM1Zrd0hDNHhRb1ZYVW5SZTRuVzc2VDM2ZEd5QUl0WkhaSHY3WW44cktKUVRZUk5aUDRfUDJNb19zSnVTcnhob1RzZGFqVkE4TU9reU5kckFqeDB2YUIxcG96Ylc2SlpxcVp3bEJDMXM3a1huSktjRjBSSkxvakdIY0lzU09sa2hjMkktMWZvZWlLRERxdS1mT1BQTkVzbHJ1RVlmVDNTN1FpYzJWNVljbzdvaldRR2hPS3ZMV2NFa0V0VUpP?oc=5)
+
+---
+
+### [Person with anaphylactic shock near Lampwick Place, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSlhOWFFyYUswRkJYUGNnaTBQY3dBVVBscHpIejBlYU15RnQwUkxUb0dSamhZYUNMLURrRHQzc2paMkNBdlBSczdleWVwUENmVjNEU2dyYTFyY29xZVZ5Vy1rdHJ0Zmt5OERzeWNzZXZ2RFMzUE9DMlhMbFc4Mm14R094Q1VHbUNpOU8tc1FEbjlpWFJ4bkVJVDIyLXJON3M2Y3dmaXhQQmk3WlZvQW1YaGlMQVZPVnMzeGZyeks0RVI?oc=5)
+
+2026-12-13 <span class="news-indication-tag">anaphylactic shock</span>
+
+<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSlhOWFFyYUswRkJYUGNnaTBQY3dBVVBscHpIejBlYU15RnQwUkxUb0dSamhZYUNMLURrRHQzc2paMkNBdlBSczdleWVwUENmVjNEU2dyYTFyY29xZVZ5Vy1rdHJ0Zmt5OERzeWNzZXZ2RFMzUE9DMlhMbFc4Mm14R094Q1VHbUNpOU8tc1FEbjlpWFJ4bkVJVDIyLXJON3M2Y3dmaXhQQmk3WlZvQW1YaGlMQVZPVnMzeGZyeks0RVI?oc=5)
+
+---
+
+### [Preventing anaphylactic shock: How one family is helping to save others after tragic loss](https://news.google.com/rss/articles/CBMiggJBVV95cUxQNXp6ZkYyaWlxZ0JJWUQyYjRDVmhfS1pnM3dpSWxnbjZOUmptNlYtb1ZySVZTMHhHTEFGa2pfRHhIeXdxZHhoRDY4Um9BZ3J2QTZqWXZwMXVnYlZpbjJBbFNhaE14VFctV3ktYUt1aFJYdG5ZdF9VQTUxbHdWNVBvT2tEMUxpWHZvMHNtT2taRHp6a1NQVHY0amxzcktxOWs0ZDZ4OFlqOV9waW9PVWphWmF1WmFxRXpRdzZJbUNwREliSmR4YWZydkhua3ZKd1RDcXM5dGdnUDJvS3NWNGY0N3E2NmZzbHZkcmN0by02VjZNSm5veWxmb1E1dFBOWk85SXc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">anaphylactic shock</span>
+
+<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [WFMZ.com](https://news.google.com/rss/articles/CBMiggJBVV95cUxQNXp6ZkYyaWlxZ0JJWUQyYjRDVmhfS1pnM3dpSWxnbjZOUmptNlYtb1ZySVZTMHhHTEFGa2pfRHhIeXdxZHhoRDY4Um9BZ3J2QTZqWXZwMXVnYlZpbjJBbFNhaE14VFctV3ktYUt1aFJYdG5ZdF9VQTUxbHdWNVBvT2tEMUxpWHZvMHNtT2taRHp6a1NQVHY0amxzcktxOWs0ZDZ4OFlqOV9waW9PVWphWmF1WmFxRXpRdzZJbUNwREliSmR4YWZydkhua3ZKd1RDcXM5dGdnUDJvS3NWNGY0N3E2NmZzbHZkcmN0by02VjZNSm5veWxmb1E1dFBOWk85SXc?oc=5)
+
+---
+
+### [Coil Embolization for Bilateral Internal Thoracic Artery Bleeding After Brief Chest Compressions During Cardiac Arrest Following Suspected Protamine-Associated Anaphylaxis: A Case Report](https://news.google.com/rss/articles/CBMixwJBVV95cUxNNnpJeE92ODhtYzJHbjJQbHgwUE9oRkE3bEZycU5Ua0pxa1JyQnFHWm8zbDVreHVVNnQ3OXFvanlvV1plLUtCdVhoamd6UHNacTBwNlYzQkNMRUNzcnZpdWYxZVBjalNETUJPdE5Da3JSajNLMXpubXRIWlNQdzREdm85R1VQSnFReWdnQW8xZ0d0Y0dSemliWG1vdGhFcFRrd0tHSFhZcE9CVnRuWDNSWVVGcXNDX01HbDZyQVlvUTNST25hVFVncHkyRXY4OTg3STJ3bF9tV0RfSS01b3paV2FNaVB3X1BDSFh2YVJnNTF1amUteEVLRTk5TlFIVmo5RkplUTY5YzBJVFI4c2JPU2pubGVKRGxHbjc0Wk1VWmFxZGJKajdheFlkMmZUb3cwT2ZnOHVONThIUVpQMnZzRVRLeWxZVW8?oc=5)
+
+2026-12-11 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMixwJBVV95cUxNNnpJeE92ODhtYzJHbjJQbHgwUE9oRkE3bEZycU5Ua0pxa1JyQnFHWm8zbDVreHVVNnQ3OXFvanlvV1plLUtCdVhoamd6UHNacTBwNlYzQkNMRUNzcnZpdWYxZVBjalNETUJPdE5Da3JSajNLMXpubXRIWlNQdzREdm85R1VQSnFReWdnQW8xZ0d0Y0dSemliWG1vdGhFcFRrd0tHSFhZcE9CVnRuWDNSWVVGcXNDX01HbDZyQVlvUTNST25hVFVncHkyRXY4OTg3STJ3bF9tV0RfSS01b3paV2FNaVB3X1BDSFh2YVJnNTF1amUteEVLRTk5TlFIVmo5RkplUTY5YzBJVFI4c2JPU2pubGVKRGxHbjc0Wk1VWmFxZGJKajdheFlkMmZUb3cwT2ZnOHVONThIUVpQMnZzRVRLeWxZVW8?oc=5)
+
+---
+
+### [Ontario bill proposes reviewing allergy regulations at summer camps after teen died of anaphylaxis - Frequency News](https://news.google.com/rss/articles/CBMizgFBVV95cUxQWVJWY2lheWVFTjg5ZWp2ZmRXeVJ4dEk5bUkyeEplR0tOSEZQRFViNFh2a2I4M09hRzhXd3R4MzJpX29rbDNKVFo0UDBLVVlCWGlxMXpZUmp5T3VIa3c1LWdwNG9zUGpyR0hnc3otQ2xqaEVNZHJsSkFtTDU4UUR0RWhhOXpUd2RtdUphU3hDQ0xkc09tS25WdGVoREJCTU45NUtzVmV6SmlGdWxLR3dYSjRsVFFjbGp2Yi1WcDRERXVNREZTR2FsRUJqY18yZw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Frequency News](https://news.google.com/rss/articles/CBMizgFBVV95cUxQWVJWY2lheWVFTjg5ZWp2ZmRXeVJ4dEk5bUkyeEplR0tOSEZQRFViNFh2a2I4M09hRzhXd3R4MzJpX29rbDNKVFo0UDBLVVlCWGlxMXpZUmp5T3VIa3c1LWdwNG9zUGpyR0hnc3otQ2xqaEVNZHJsSkFtTDU4UUR0RWhhOXpUd2RtdUphU3hDQ0xkc09tS25WdGVoREJCTU45NUtzVmV6SmlGdWxLR3dYSjRsVFFjbGp2Yi1WcDRERXVNREZTR2FsRUJqY18yZw?oc=5)
+
+---
+
+### [Alaska Airlines Sued After Crew Calls Pasta Salad Nut-Free, Boy and Woman Go Into Anaphylaxis](https://news.google.com/rss/articles/CBMivwFBVV95cUxNcEVhU1BCV0xCVVVnaThZdXY4VVdXdTE1Yy1qZUlMUjFvbFNqb3prM2JvbHc5QlJGRHN6dW1tOW1qLUU0MHBRV2ZwVGR0SUxTa0o5aFhLdmpkYWltX2VpZUFrSVBRdWxPMDRuVEw3SzFNdUFEY0NRRFVZWld1QmVjX213VU03aFBkS3I0aHJqTVYwOWJSQzhnb3dPVDRaakdqWmN3cW1oZHhMbl9OeVNBblppMTZRWXF2bC1SSFl4OA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Hoodline](https://news.google.com/rss/articles/CBMivwFBVV95cUxNcEVhU1BCV0xCVVVnaThZdXY4VVdXdTE1Yy1qZUlMUjFvbFNqb3prM2JvbHc5QlJGRHN6dW1tOW1qLUU0MHBRV2ZwVGR0SUxTa0o5aFhLdmpkYWltX2VpZUFrSVBRdWxPMDRuVEw3SzFNdUFEY0NRRFVZWld1QmVjX213VU03aFBkS3I0aHJqTVYwOWJSQzhnb3dPVDRaakdqWmN3cW1oZHhMbl9OeVNBblppMTZRWXF2bC1SSFl4OA?oc=5)
+
+---
 
 ### [Top Allergy News of 2026: 7 Most-Read Stories on HAE, Anaphylaxis, AGS](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hczcyZ241VUU2NHFrMW93bjZteU1GUTE3RE5WZEtxVlFTeUNQcS00LU9IV2dzMkZ4TklVczEyd2hnSEt0ZjdkMndWOXNWVXlGN2JaN1I0eUVOR1Y5SHk4?oc=5)
 

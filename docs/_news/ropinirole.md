@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ropinirole. 10 predicted indications."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Ropinirole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Ropinirole?">
-<strong>Ropinirole</strong> currently has <strong>49 news articles</strong>, with 10 predicted indications.
+<strong>Ropinirole</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Ropinirole with the latest h
 <p><a href="{{ '/drugs/ropinirole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
+
+### [Claims are for anxiety, depression, bad backs and ADHD are out of control - The Telegraph](https://news.google.com/rss/articles/CBMingFBVV95cUxQR0tDTm9VMFpEQUF3OHNadl9MTjB1WGg0WlgwVlhqdVRaUk44MjlvaHh2OF9tQlpXOXlSZVJpSHluWFU0OW5mTEw5cUt0RC1yZUdlUEZmZS1nSElfbm1iRS1JdmtpRFJDY1BVR3l6RHRSM0tLTjVzQjBxeldqQmpRc0hFNDE4NzlWMFZFVDQzd3hDNEdYcldNc1BLYS1kUQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [The Telegraph](https://news.google.com/rss/articles/CBMingFBVV95cUxQR0tDTm9VMFpEQUF3OHNadl9MTjB1WGg0WlgwVlhqdVRaUk44MjlvaHh2OF9tQlpXOXlSZVJpSHluWFU0OW5mTEw5cUt0RC1yZUdlUEZmZS1nSElfbm1iRS1JdmtpRFJDY1BVR3l6RHRSM0tLTjVzQjBxeldqQmpRc0hFNDE4NzlWMFZFVDQzd3hDNEdYcldNc1BLYS1kUQ?oc=5)
+
+---
+
+### [School-Age ADHD Reward-Delay Difference Shrinks After Bias Adjustment](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZW1aSy1vYzNvckJiNkd3aF93VmVJSF9yQVlPYXVadFh2clppVnk2UXlfR05Nc3hjWVV1c1JZcUZGRzJMcXdFZ1BIX2lyaGV3TjNpWjI2TkxSVDdMSUdtMEpSNTFVRk9tbEc5X0l2TFYxTmh1YWVSeFNGWkpYVjJOYkQzTmlIcFdReXZPeno2Wmpfa2R4N3lac05B?oc=5)
+
+2026-12-12 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZW1aSy1vYzNvckJiNkd3aF93VmVJSF9yQVlPYXVadFh2clppVnk2UXlfR05Nc3hjWVV1c1JZcUZGRzJMcXdFZ1BIX2lyaGV3TjNpWjI2TkxSVDdMSUdtMEpSNTFVRk9tbEc5X0l2TFYxTmh1YWVSeFNGWkpYVjJOYkQzTmlIcFdReXZPeno2Wmpfa2R4N3lac05B?oc=5)
+
+---
 
 ### [Warwickshire mum tells of devastating impact of diagnosis delays with son’s ADHD - Stratford Herald](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVUZSNW1BbjVSczNCUmFzWHJvbk1DaXVjNTlrNkptSElEY0JTOVJ3WWJPNEVMV0JIMDBOX2VJaUNKQzJrbElZT0VlQXJxWmhTa1kyel9xdlJJSnRNaHB2TXBodEMzaXVjVlUtR2hDeTlOd2x2bHVMeC1aRlU5QmZ4bDcwNmlxajNmb1o4TzFYRlM5RTFhZ1NNQXE1RHJwRDZEZU52RnZzR2hUTGc?oc=5)
 
@@ -521,16 +541,6 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMitwFBVV95cUxPaER
 <span class="news-basis">Link: “schizophrenic” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [The Sun](https://news.google.com/rss/articles/CBMijgFBVV95cUxPYkNOY3ItYUYxME9oZ2dZVHpJUkZrY0UydzFCUW94TWVYU3dLZjM5UUt5NlQ5UTRyaHUxQXdVLVJkVUxaRklJalRycnJwSmNGQzgtQmdSbHR2RXFzRFNDTm4wMExoQkktYTVHd2xMYkUtbFFLRmRfdy1zQnpTTU1iUmdVZVE4czV6Q1lXS2ZB?oc=5)
-
----
-
-### [Why Your ADHD Brain Won’t Switch Off At Bedtime – And What To Do About It - HuffPost UK](https://news.google.com/rss/articles/CBMimAFBVV95cUxPam81MnpfSExJWDVjNW1rcHFXZVBMdS0ydm5ZdnZQUmpFeVQ5Yk9odFBSa0xFWmw0dEhYTnlxXzZVSWVzMTNoT1ZBaW02a292WTZnY0hNb2hYUnJCYTdjR01lekMzd2xHeWJIYWR6WHNTNHJsTDVMQk82S2FtNlRrTm5XU2VzZ2VaaDI5TFRtbGJrTllJMTJnSw?oc=5)
-
-2026-11-28 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [HuffPost UK](https://news.google.com/rss/articles/CBMimAFBVV95cUxPam81MnpfSExJWDVjNW1rcHFXZVBMdS0ydm5ZdnZQUmpFeVQ5Yk9odFBSa0xFWmw0dEhYTnlxXzZVSWVzMTNoT1ZBaW02a292WTZnY0hNb2hYUnJCYTdjR01lekMzd2xHeWJIYWR6WHNTNHJsTDVMQk82S2FtNlRrTm5XU2VzZ2VaaDI5TFRtbGJrTllJMTJnSw?oc=5)
 
 ---
 

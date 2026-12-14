@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lenalidomide. 4 predicted indications."
 permalink: /news/lenalidomide/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Lenalidomide News
@@ -37,6 +37,26 @@ This page combines the AI-predicted indications for Lenalidomide with the latest
 </div>
 
 ## Related News (50)
+
+### [Young doctor's cancer journey prompts medical graduate to stay regional - ABC News & Headlines – Australian Broadcasting Corporation](https://news.google.com/rss/articles/CBMioAFBVV95cUxObVhIWm1DTFMyNTRvNldQQmxMMUlKakZLTGhneVN4SUdNdlljWkdyT0FsdmdfbFRjWWRjbXBpejJYa1hyeVBLV0laYl9FUDJ5d0NVWXhSX0ZNVjFLbHZsbGRpbmlZTUhkYWdMMV95TTI2YURPOXlKcFZLd3JfSndhekV1ZDRSMTVjQWREVXZkMS1wMEZuc2prOE5aQXBKQUVQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [ABC News & Headlines – Australian Broadcasting Corporation](https://news.google.com/rss/articles/CBMioAFBVV95cUxObVhIWm1DTFMyNTRvNldQQmxMMUlKakZLTGhneVN4SUdNdlljWkdyT0FsdmdfbFRjWWRjbXBpejJYa1hyeVBLV0laYl9FUDJ5d0NVWXhSX0ZNVjFLbHZsbGRpbmlZTUhkYWdMMV95TTI2YURPOXlKcFZLd3JfSndhekV1ZDRSMTVjQWREVXZkMS1wMEZuc2prOE5aQXBKQUVQ?oc=5)
+
+---
+
+### [Immune Cell Balance in Bile Duct Tumours Linked to Cancer Recurrence After Surgery](https://news.google.com/rss/articles/CBMijwFBVV95cUxOQjNQYThnOUg2b1dCc0wyblp4OG9YTk05Vk1JR0pqMHcwREFycXcyZ19oaUE3TldpcUZaUTROTFkzQTh1VHozVlExZlk1b0V1ODU0alM0eFk2LVV1SHhmX1VDWmRjUE8xRWs3SU45dENaTWlxTE01TmFoRTdjR1FBOHNhcGExZ0tzNjBueUo2cw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMijwFBVV95cUxOQjNQYThnOUg2b1dCc0wyblp4OG9YTk05Vk1JR0pqMHcwREFycXcyZ19oaUE3TldpcUZaUTROTFkzQTh1VHozVlExZlk1b0V1ODU0alM0eFk2LVV1SHhmX1VDWmRjUE8xRWs3SU45dENaTWlxTE01TmFoRTdjR1FBOHNhcGExZ0tzNjBueUo2cw?oc=5)
+
+---
 
 ### [Glenmark's IGI, AbbVie eye Phase III trials after blood cancer drug success - Business Standard](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaTdESFJadUtoRjJySmVjY0dPZFYxeE05cHdUeE1RdmlLelh6NFBUdDNvdk55ZzBpVUdJLTFUSEQ4Ym9FRkxlREF4LU1CNlc5QVlBeE5zcEU1V2FVOGE0RlVtWERSaTZRUm91WUhZdWdlQ3lHdk5NTU9ocENWMlhxUXM4SXFySDN1blRsNE4tNWhZaWlkNDNaWHFEMmZmWEh5U0JIVFI4Wk0yNzJvaHZnajkxakJZdzhER3B5ODhqbmVlYVRqbGZ5WjlzOUx4UmYwRE1j0gHYAUFVX3lxTE5pMWRidkN6SGhYRm1OQ19tWXFiMldkY3BMQkNORGNRbmplWUh0dUxGVmlHaWk3NEY2SDROYURuNWRGRU53bUJ3Rnk4WFotUmxZWjlyR2ZKby10S21xUTFMNjhMb3BFSnQ4RVBnazBnVVNtUFRxQTRCUmtoT0ZVajFkX25qV1llWjhsenQ2cDZvclN0bjRLOWxCdDhYUTFzWkh0TElVRFJKb2xxTTZSUFBEM1RwRDZJRHZkaXppSG1CTW9UZHVmdWJTNHhib1pGZ3VseUJ1S24zbg?oc=5)
 
@@ -408,6 +428,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxOU
 
 ---
 
+### [Which events helped scientists establish links between ionizing radiation and cancer?](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZWRvb1RfaUJmY3RRNktaQ0d5ZHZ2a0s0NnJKbHpHZ2RHTjd4TUtucmVTejQtcG80YUxMa1AzVmg3c1ZPRUk2Q3htdVBjM1pBQURoRzVIS2pMOUVGWm42YjNTemtIQ3A1N3YzQWpQWENGdEZZaWVHb2hOdm4xaFFrTUNMWGNLTzJUSXlwTm5jc1cxRG9JTm5NSmt5RnNtN1YzVW45bVdnU0ZtOGVtbVJXQ2U4bEM4V0hXc0d3?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZWRvb1RfaUJmY3RRNktaQ0d5ZHZ2a0s0NnJKbHpHZ2RHTjd4TUtucmVTejQtcG80YUxMa1AzVmg3c1ZPRUk2Q3htdVBjM1pBQURoRzVIS2pMOUVGWm42YjNTemtIQ3A1N3YzQWpQWENGdEZZaWVHb2hOdm4xaFFrTUNMWGNLTzJUSXlwTm5jc1cxRG9JTm5NSmt5RnNtN1YzVW45bVdnU0ZtOGVtbVJXQ2U4bEM4V0hXc0d3?oc=5)
+
+---
+
 ### [Mount Sinai Tisch Cancer Center to Showcase Advances in Blood Cancer Research at 68th ASH Annual Meeting - Mount Sinai](https://news.google.com/rss/articles/CBMi5gFBVV95cUxObXg4enFkMENrWS01Rmw4V3VpRG5BLW1OTzA0YU53N0poTklOalM4MkpTaC1Zd1lwMjU3SFpTSFlmMmxaY3BJOU15Mzl1cmdsazZIMVFMMWo4SFVoTUZEUVlOZ3FZVkt4V2tBN1RsZ1JkRy1MWldtWWVKVTJPbjBWX3dZOGNRdjlLVTFqZ0hQbkNrMFAtSnItcnlfR1p0QU03UTB1M1VpdkdUUElwQjZqQVFTOTZUc2NkTjRMOEx0MHU0c0NreXBlLUZ2TktHOU5ROXl5V3JLbEtiamtVTzJNakdjeEZpQQ?oc=5)
 
 2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
@@ -505,36 +535,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi1gJBVV95cUxQWjBkSUl3ZD
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [Penticton Western News](https://news.google.com/rss/articles/CBMiugFBVV95cUxOUkYxeU1WYU5Hc0F4bzRXTy02WjRyc3hDU1VRWWNFSlZVVEtSdDF4MzZFOTA3M3VTTVliNVE5dTBkR0ZVdmtsWjBWa0xNMnVyR3ZoQ3pkVDdpV2JLR1JGRTBYMUVPZHFEWG1SQWJ2c3FGLUJQeHIzanBRMlB6eFVqY1JiVVZtTUFtSGp5cXp0M2lzY3g5T1pVUVMtMjNuZEZuRHI4UjVHOC1OOElSa1RPbFdrMEtjOWJtYWc?oc=5)
-
----
-
-### [Mount Sinai Researchers Develop Nanobody Platform to Target Multiple Cancer Receptors - Mount Sinai](https://news.google.com/rss/articles/CBMizAFBVV95cUxPWHRNYzlBSUNGX0NDMFhxSzl2NDZROW0wa2ZGTlJtVW9pb1NTVnVFNERET3B3dHlVOEJBV2lBVDNjZmYyLTZGSHFLSU5HVWZQdGNZb0RxSEpSYTRJZWF0WmNiU2FMT2ZDTHlETFVodE5TZy1qd2tjbWlYamdNNHRXLUVTc2pWaGo0dHMxcTdLZzNOZDN5b2NyTXVmeGF6Vnl3NmtITDZ5UnZ0YlhsRkZROEh0ZGRNdFZkTFhrSGZsbjZPWDZvWU9CM3FHdkc?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [Mount Sinai](https://news.google.com/rss/articles/CBMizAFBVV95cUxPWHRNYzlBSUNGX0NDMFhxSzl2NDZROW0wa2ZGTlJtVW9pb1NTVnVFNERET3B3dHlVOEJBV2lBVDNjZmYyLTZGSHFLSU5HVWZQdGNZb0RxSEpSYTRJZWF0WmNiU2FMT2ZDTHlETFVodE5TZy1qd2tjbWlYamdNNHRXLUVTc2pWaGo0dHMxcTdLZzNOZDN5b2NyTXVmeGF6Vnl3NmtITDZ5UnZ0YlhsRkZROEh0ZGRNdFZkTFhrSGZsbjZPWDZvWU9CM3FHdkc?oc=5)
-
----
-
-### [Roche to Present Wilserdly Breast Cancer Data at SABCS 2026 - Voice of Healthcare](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYWQ5YlFkRm9VTzdPaWE2NERlMUZ4QTVnclVOdnRmdDBNODNGNWpOOU04c1BfYllkZWJ0Zlk2QVZXcXdhZ1UxcFJFTUtkM1VyXzBBOHVSWlluUlhYT2U5NFlJNjVPTWdUMXcyMEMtMVRGTHV4UUJDR1g0RU1jeWdGR1lLMlQwN0VCX0NmaWxXZV9VQQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [Voice of Healthcare](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYWQ5YlFkRm9VTzdPaWE2NERlMUZ4QTVnclVOdnRmdDBNODNGNWpOOU04c1BfYllkZWJ0Zlk2QVZXcXdhZ1UxcFJFTUtkM1VyXzBBOHVSWlluUlhYT2U5NFlJNjVPTWdUMXcyMEMtMVRGTHV4UUJDR1g0RU1jeWdGR1lLMlQwN0VCX0NmaWxXZV9VQQ?oc=5)
-
----
-
-### [Caroline was exhausted - it was bowel cancer that killed her in weeks - Daily Mail](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUEg5VTBqQkwwWk9nQ1BWbGoySEVlTUlVcmlWdmJYX055NkVQNWZydnE2dHlXOTRCaThNSmVybXdBWmRzSVZmUXdzdFdoSnF2Xy1oY2QtMUpZQVhIZjlNUGp2S0hUOHZBc3cwLV9Dbnlsa2d4RXZETi1pMUNZSkFsbTdENkZ5Q0lFZ2toaWNTeDRBS3JOOG9vemI5WTlJQXVybS1ZUzQtRQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [Daily Mail](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUEg5VTBqQkwwWk9nQ1BWbGoySEVlTUlVcmlWdmJYX055NkVQNWZydnE2dHlXOTRCaThNSmVybXdBWmRzSVZmUXdzdFdoSnF2Xy1oY2QtMUpZQVhIZjlNUGp2S0hUOHZBc3cwLV9Dbnlsa2d4RXZETi1pMUNZSkFsbTdENkZ5Q0lFZ2toaWNTeDRBS3JOOG9vemI5WTlJQXVybS1ZUzQtRQ?oc=5)
 
 ---
 

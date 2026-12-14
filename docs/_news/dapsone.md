@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dapsone. 1 predicted indications."
 permalink: /news/dapsone/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Dapsone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Dapsone?">
-<strong>Dapsone</strong> currently has <strong>33 news articles</strong>, with 1 predicted indications.
+<strong>Dapsone</strong> currently has <strong>34 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Dapsone with the latest heal
 <p><a href="{{ '/drugs/dapsone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (34)
+
+### [Atopic Dermatitis Market to Reach US$33.86 Billion by 2033 as](https://news.google.com/rss/articles/CBMingFBVV95cUxNZ3h5OHAwekVNZXgyRFgzX2w0Y0tzTnI0TkZxZUlfZ3VUMm9xbl94Ri1yTWJsVldDbXhhSE82bzRoMkdMOW1YNGM0OG5lWjI1eDBSd2tXWGpVOWVoRHQ3MGZzWndOMW5xOXZvbFNLYUdlTWFNaHdXWEpBMnd0TTBQNnVXVi03ZVZOc0FjYVpNRGpScUdhLW5LUlFJdlN2dw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxNZ3h5OHAwekVNZXgyRFgzX2w0Y0tzTnI0TkZxZUlfZ3VUMm9xbl94Ri1yTWJsVldDbXhhSE82bzRoMkdMOW1YNGM0OG5lWjI1eDBSd2tXWGpVOWVoRHQ3MGZzWndOMW5xOXZvbFNLYUdlTWFNaHdXWEpBMnd0TTBQNnVXVi03ZVZOc0FjYVpNRGpScUdhLW5LUlFJdlN2dw?oc=5)
+
+---
 
 ### [Small Study Links Atopic Dermatitis Drug Response to Blood Gene Profiles](https://news.google.com/rss/articles/CBMingFBVV95cUxQM1VleEd5ckg5Qy0yN09fdktrZnYxUkFSRjQ3QjlwYU8wNWtnMkZxMjQ1SjVzampTSzlfcU9XVGdMZXV2d2tWVVJ3R1pxaTJEbEFpcWFQQ2UtN0loRzEwYUZNZWtsYUdTeUJBN0pwX0hiZEEyV1VhZ3h0OFNNbGpzLWpSeTA3MTdaUWR1TXpaQm1iemVSYW9LM3c0c3RWZw?oc=5)
 

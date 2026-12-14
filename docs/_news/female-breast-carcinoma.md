@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about breast cancer (female breast carcinoma). 50 articles, 4 related drugs."
 permalink: /news/female-breast-carcinoma/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # breast cancer (female breast carcinoma) News
@@ -136,6 +136,14 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ1EwbG5se
 2026-12-10
 
 Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMihAFBVV95cUxPZkE3YnE4MEg0ME4yUUZXeHFTbzdfRzljMW8wZTRHM29lM1F0SWtBNWlEYWpjOEptTUNHemd0M1hrdVdMek5ra0J4ZEJWOS1jakpzdkJtYXMyc0F3S0ZMTDBhd1dnYW9VTS1XcjNKR1hkbFc2UVVqTGNZMWprdUFkSm1yT3U?oc=5)
+
+---
+
+### [Avenzo broadens Phase I/II ORION-1 breast cancer trial into Europe - Clinical Trials Arena](https://news.google.com/rss/articles/CBMihgFBVV95cUxOS0lYTkk3T0k3NGljN09rMzNDdmwyclZsa0hrREtJZmFDc3BUQmJaTWk0N0tkTlgybHdORDgxNGhQd01ZU0xzZS16TkNJSHFJMmFEZW9sSkVFeWVuRElBYUJLQ1lYVVZHRldodGUxUE4tc2FqQ3hhUnphMjl0aHh2UVJYQUk0dw?oc=5)
+
+2026-12-10
+
+Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMihgFBVV95cUxOS0lYTkk3T0k3NGljN09rMzNDdmwyclZsa0hrREtJZmFDc3BUQmJaTWk0N0tkTlgybHdORDgxNGhQd01ZU0xzZS16TkNJSHFJMmFEZW9sSkVFeWVuRElBYUJLQ1lYVVZHRldodGUxUE4tc2FqQ3hhUnphMjl0aHh2UVJYQUk0dw?oc=5)
 
 ---
 
@@ -424,14 +432,6 @@ Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMiqwFBVV95cUx
 2026-12-05
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtdEdBWUNya1hweVpYNWhsdVYya0pUNnlYSVd6SC1jTXM2ODBENjNpWXVtRFZRcXZJVUJ5THR5WFVuSGNhNWRzbndkd3UyV1UzajhFa0FiTW9jQmpYTlE0?oc=5)
-
----
-
-### [Multi-omics advances clinically actionable precision medicine in breast cancer](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTE8xaWRnd0Z5OTExV1k3ZmVHb1FjTi1Yc0FFU3hDOE9UWnFRZ0xmeHZjdkYyN1NESGE0d2YyR3F1WmFvellySmlrX3ZGR0tFTzFQc3p0Wk1wVi1VczF5MDlUbTl4Q0V0ZXJSQkptUlMwclRlZ09WOGk1TlQyN2lWcWMzYlhuR01uYlRNRGR5MVFQRlV3dFpFdS1GYVJXWGJPN1lJZkJYaEhLazBqdkcxcWNKYzdsS21fSXJMekdkQ3p2X2NG?oc=5)
-
-2026-12-05
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTE8xaWRnd0Z5OTExV1k3ZmVHb1FjTi1Yc0FFU3hDOE9UWnFRZ0xmeHZjdkYyN1NESGE0d2YyR3F1WmFvellySmlrX3ZGR0tFTzFQc3p0Wk1wVi1VczF5MDlUbTl4Q0V0ZXJSQkptUlMwclRlZ09WOGk1TlQyN2lWcWMzYlhuR01uYlRNRGR5MVFQRlV3dFpFdS1GYVJXWGJPN1lJZkJYaEhLazBqdkcxcWNKYzdsS21fSXJMekdkQ3p2X2NG?oc=5)
 
 ---
 

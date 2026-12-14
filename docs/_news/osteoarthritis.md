@@ -3,9 +3,9 @@ layout: default
 title: "osteoarthritis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about osteoarthritis. 10 articles, 6 related drugs."
+description: "Health news about osteoarthritis. 11 articles, 6 related drugs."
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-14
 ---
 
 # osteoarthritis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about osteoarthritis?">
-<strong>osteoarthritis</strong> currently has <strong>10 news articles</strong> and 6 related drugs.
+<strong>osteoarthritis</strong> currently has <strong>11 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ This page brings together the latest health news about “osteoarthritis” and 
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Widely used osteoarthritis drug just failed its biggest clinical test yet - Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBkUFBwd3pzZG9aT3FXN2lhOTJnbk0zMGRxTFFja2dYQzFtQXJQTmlxMjItcjBnOXpvYVNIR0xjb3AxYWJSTDhQNEZFZ2xNMVZDM3ZXbDlFRVFYRjVVV1JEYnEzT2pWbU96QUdUenpn?oc=5)
+
+2026-12-14
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBkUFBwd3pzZG9aT3FXN2lhOTJnbk0zMGRxTFFja2dYQzFtQXJQTmlxMjItcjBnOXpvYVNIR0xjb3AxYWJSTDhQNEZFZ2xNMVZDM3ZXbDlFRVFYRjVVV1JEYnEzT2pWbU96QUdUenpn?oc=5)
+
+---
 
 ### [Decline of chaperone-mediated autophagy with aging contributes to the pathogenesis of osteoarthritis](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBQUtZS3lyeVpzeVFpRy1IRUxRWFZfelhGa0tfNEgySHhqZHZPNExvb25tVl9PTGxPNGdSLTBvLW16VS1iWjQ0UmpQWE9SWjZUek1sTjlqMGkxOGJVc01J?oc=5)
 

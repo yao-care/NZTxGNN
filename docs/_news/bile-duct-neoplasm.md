@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "bile duct cancer (bile duct neoplasm) News"
+title: "cholangiocarcinoma (bile duct neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bile duct cancer (bile duct neoplasm). 16 articles, 1 related drugs."
+description: "Health news about cholangiocarcinoma (bile duct neoplasm). 17 articles, 1 related drugs."
 permalink: /news/bile-duct-neoplasm/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
-# bile duct cancer (bile duct neoplasm) News
+# cholangiocarcinoma (bile duct neoplasm) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about bile duct cancer (bile duct neoplasm)?">
-<strong>bile duct cancer (bile duct neoplasm)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about cholangiocarcinoma (bile duct neoplasm)?">
+<strong>cholangiocarcinoma (bile duct neoplasm)</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “bile duct cancer” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “cholangiocarcinoma” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “bile duct cancer” an
 </ul>
 </div>
 
-## Related News (16)
+## Related News (17)
+
+### [Immune Suppression Linked to Poorer Cholangiocarcinoma Outcomes](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM0RoMmItZExwVzI4dkw3dmlqUWpqV2J2UUFkMEtLWFEwLTZ1TzhXeGZXTlBFTmxfeXcxekFKQXItbXBoaUttUXZncEpubWl0LXlKZnlSVUFqbEpMb3ZhYTJFaDJXOHotTDFsaU0yb3JUby1ERV8zX0c5NnRVQ0M2WXlVSmxhd1FFdUpkSTkwTklrWV9vWjQxUWZqOWlyU19YT1ZGZTROS2R0TW8?oc=5)
+
+2026-12-13
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM0RoMmItZExwVzI4dkw3dmlqUWpqV2J2UUFkMEtLWFEwLTZ1TzhXeGZXTlBFTmxfeXcxekFKQXItbXBoaUttUXZncEpubWl0LXlKZnlSVUFqbEpMb3ZhYTJFaDJXOHotTDFsaU0yb3JUby1ERV8zX0c5NnRVQ0M2WXlVSmxhd1FFdUpkSTkwTklrWV9vWjQxUWZqOWlyU19YT1ZGZTROS2R0TW8?oc=5)
+
+---
 
 ### [One Patient’s Bile Duct Cancer Was Confirmed After Surgery](https://news.google.com/rss/articles/CBMiigFBVV95cUxQY2d4TVN2S0hqYW5aNjJiaVNRMzFJSHYtcEtXUURZZHVoTC1Fd2t3bU9ZZDZNV1d5dFUtOUQ5d3FYMUpyUzVpb214ZmZFbFNuLWRpblNieWw3azlsQ0g0UFJkblB4cVREeUFRRkNIMFM2MnVvTkFWNDNmYllNdFlsZVllVUN2ZkZsc1E?oc=5)
 
