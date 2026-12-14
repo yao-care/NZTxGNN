@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atomoxetine. 10 predicted indications."
 permalink: /news/atomoxetine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-14
 ---
 
 # Atomoxetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Atomoxetine?">
-<strong>Atomoxetine</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Atomoxetine</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Atomoxetine with the latest 
 <p><a href="{{ '/drugs/atomoxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### ['I feel so alone'- Bolton girl, 13, with Tourette's speaks out - The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVkNLU1RQVUV3Q3FCVDhFSWIxSWZSZ01EdVZScU9QbjJiVUczYnlvV3prakNfTWYyd0RSVFJuR0FRT1hjOVlIVGNCbWgxNVM1d201eFpkNUlyb0dfREtoRUJEV0gxVGdJME1XUjY0NlJjNzk3SExKa3E5Vk9RaEhfcmlDMkM5WU16akhJekxJLWdQYlBkdmdZaGtNb044UEU?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Tourette's</span>
+
+<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVkNLU1RQVUV3Q3FCVDhFSWIxSWZSZ01EdVZScU9QbjJiVUczYnlvV3prakNfTWYyd0RSVFJuR0FRT1hjOVlIVGNCbWgxNVM1d201eFpkNUlyb0dfREtoRUJEV0gxVGdJME1XUjY0NlJjNzk3SExKa3E5Vk9RaEhfcmlDMkM5WU16akhJekxJLWdQYlBkdmdZaGtNb044UEU?oc=5)
+
+---
 
 ### [Lumateperone in Bipolar Mania: Early Response and Remaining Evidence Gaps - Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE0yQlhtZ2ZZZ2wxYlh2dVpHM1VNLUZMWFVKWXJQWlowSXJ2RDdWbDNJRFltU3JkY2lJb1h6a2o5bDV3Z3ZxeThpYzR2Ml9yMmRlcG9nd0pzX0o5NTRiU2hmemZaWnBNcElsRGFvcFctbDVNdi04Z2RCY0tidFJjZENXcmhTRVpsUGhmeVZYUE9EUWxhQWVRX1hVYWpUVVB1Mk1Vek5sU0NOOVdFVlJZ?oc=5)
 

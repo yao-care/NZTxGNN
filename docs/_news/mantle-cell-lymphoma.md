@@ -3,7 +3,7 @@ layout: default
 title: "mantle cell lymphoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mantle cell lymphoma. 11 articles, 2 related drugs."
+description: "Health news about mantle cell lymphoma. 13 articles, 2 related drugs."
 permalink: /news/mantle-cell-lymphoma/
 last_modified_at: 2026-12-14
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about mantle cell lymphoma?">
-<strong>mantle cell lymphoma</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
+<strong>mantle cell lymphoma</strong> currently has <strong>13 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “mantle cell lymphoma�
 </ul>
 </div>
 
-## Related News (11)
+## Related News (13)
+
+### [Treatment Options for Newly Diagnosed Mantle Cell Lymphoma - Everyday Health](https://news.google.com/rss/articles/CBMid0FVX3lxTE10eXVqZ05RbDBDVDFMVERfUjZqUE5ZUDIxT2hxN09oVV8zNmdGWFFmUGRPNkh3TWVGdGdIU2R3aktQQ2xKcDZfekhuejFTUU1EN2Nkb2d6aVBtWFRtUnloVllsMlhVWTlqbGZoZ2twY1VxS1ZDSHVj?oc=5)
+
+2026-12-14
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMid0FVX3lxTE10eXVqZ05RbDBDVDFMVERfUjZqUE5ZUDIxT2hxN09oVV8zNmdGWFFmUGRPNkh3TWVGdGdIU2R3aktQQ2xKcDZfekhuejFTUU1EN2Nkb2d6aVBtWFRtUnloVllsMlhVWTlqbGZoZ2twY1VxS1ZDSHVj?oc=5)
+
+---
+
+### [Mantle cell lymphoma, with first-line chemotherapy-free treatment—43% reduction in the risk of progression or death - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTno0YlliWWlLdW9TWkFZRm8xUGNCQkNLSVQtZjYzWVEzTWF4SmE3NldNZkxlMXBJTUVwVHNIYXVtMF9hV3FoRnpiT1Jid3hsejU3cWFDTzBpYlNSUURnekx4TEFrUzkyU0xLS0N2SXNRU0o4UTBQVnhzaGwteDViQzhCRzk?oc=5)
+
+2026-12-14
+
+Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTno0YlliWWlLdW9TWkFZRm8xUGNCQkNLSVQtZjYzWVEzTWF4SmE3NldNZkxlMXBJTUVwVHNIYXVtMF9hV3FoRnpiT1Jid3hsejU3cWFDTzBpYlNSUURnekx4TEFrUzkyU0xLS0N2SXNRU0o4UTBQVnhzaGwteDViQzhCRzk?oc=5)
+
+---
 
 ### [Chemotherapy-Free Treatment Shows Durable Disease Control in Mantle Cell Lymphoma - Cancer Health](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSlhILXQzNTRPS3VaQ3E0TmJxaG1WakxxX2VSWkExc1hEMmU4RlpBdlhwS01JWFdEVExvMUZyM3VBZUFGbFRuMVJsUlZYbmlReU82eUVFSm9jdnUzYVlCZEhDWTZzS3M5UjZaV2tfRTJaUjg4OWQxLU00Vi11ejlQS0k4STBZbzZiM3diUVNvT3pxcF9jbGFiYldNQlhQYWJHR1pxUXN1TlVLTUtHQ0traGlHSUs?oc=5)
 

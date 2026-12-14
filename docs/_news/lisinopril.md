@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Lisinopril with the latest h
 
 ## Related News (50)
 
+### [UC San Diego Health Leads Research for AI in Heart Failure Treatment | Newswise](https://news.google.com/rss/articles/CBMipAFBVV95cUxOM2xVVVNlcEhxNjk0ejlaMG1xQ0hjWmdGZkllWDlhRGV0cThnRFFTQVUydTU5LVh0SzNLM00zVFlzbnVuMnE0dDVyTzFKdndEczVsOWM1X2p2Mmo3ZWRvYVpZTmkwM016MXVGS2pOV2hldGZwWGJyTC1yOE5ucHAwZldVZjVFMENOa1pyQ0F3bmtFcGVuLVJoQzRLSVNpaklqWVp1NdIBpAFBVV95cUxOM2xVVVNlcEhxNjk0ejlaMG1xQ0hjWmdGZkllWDlhRGV0cThnRFFTQVUydTU5LVh0SzNLM00zVFlzbnVuMnE0dDVyTzFKdndEczVsOWM1X2p2Mmo3ZWRvYVpZTmkwM016MXVGS2pOV2hldGZwWGJyTC1yOE5ucHAwZldVZjVFMENOa1pyQ0F3bmtFcGVuLVJoQzRLSVNpaklqWVp1NQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMipAFBVV95cUxOM2xVVVNlcEhxNjk0ejlaMG1xQ0hjWmdGZkllWDlhRGV0cThnRFFTQVUydTU5LVh0SzNLM00zVFlzbnVuMnE0dDVyTzFKdndEczVsOWM1X2p2Mmo3ZWRvYVpZTmkwM016MXVGS2pOV2hldGZwWGJyTC1yOE5ucHAwZldVZjVFMENOa1pyQ0F3bmtFcGVuLVJoQzRLSVNpaklqWVp1NdIBpAFBVV95cUxOM2xVVVNlcEhxNjk0ejlaMG1xQ0hjWmdGZkllWDlhRGV0cThnRFFTQVUydTU5LVh0SzNLM00zVFlzbnVuMnE0dDVyTzFKdndEczVsOWM1X2p2Mmo3ZWRvYVpZTmkwM016MXVGS2pOV2hldGZwWGJyTC1yOE5ucHAwZldVZjVFMENOa1pyQ0F3bmtFcGVuLVJoQzRLSVNpaklqWVp1NQ?oc=5)
+
+---
+
 ### [Exercise Helped Cut Heart Disease Risk By 50% — But Here’s The Catch](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMFBOV3I2ODhGaDVqakRFTGlwUTdlMFIzeVBkbWRnYXd0TG5zR1NHM0ZNa3ZoY1l0anBxTVozTFdkSVRGOUNYOTZqOXlJenRPQ2NNZFJ4RmZhYVBuRWhyNnZoZ2FucWI3RVpVQnFhVjJPcnMydzNnU3M3ZHpiMjlYMkdBelMwTFhqTGJ2SG5PRUF4RE5FWC1HOUlGN0RQV1p1dFB2WlBCc0tHVEVibHF5OV9UWWF3SmhOV0djSg?oc=5)
 
 2026-12-12 <span class="news-indication-tag">heart disease</span>
@@ -529,16 +539,6 @@ Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVjFS
 <span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
 
 Source: [Cardiovascular Business](https://news.google.com/rss/articles/CBMiugFBVV95cUxPaXBZTHE1ekJwSnpGbEJnTFVXdEdvMF9PbU5jRkV4Q0dyaGlCdHJkMDBMOG12VkY1NFd6R0lYSUNMVDhBZUl5dWFyclpHMlVvM1NUUFZmT01LWnBnTGZJTFZuODZ0c24xWmZkSU9KRTNta21ITzBZQk5KeU1QUzc0aUVGNkJEYnZaaEx5ZjRLZmVlUlBzSXhWM19ZWElLczRha045LXVWalpBemFVSkUtQ0U1ZkVoWV9xUVE?oc=5)
-
----
-
-### [Heart failure drugs may also improve heart valve function, imaging study suggests - Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMFRnMW9ReUtfVTB0aDVTMTVSUUplM0R5RmxNNWZpTVJRcFJyUEFxTEJyaFM5aU1SajViSUcwa1E4ZG85T2xVX1E0UkQ4dUY1SUFUeGdBRE9vd1FtdVlZZ0RZOEVoRzN3ZF9BVkpGR1cyLVdfanJQcWFHR3BQRVVwOGZjME8?oc=5)
-
-2026-12-07 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMFRnMW9ReUtfVTB0aDVTMTVSUUplM0R5RmxNNWZpTVJRcFJyUEFxTEJyaFM5aU1SajViSUcwa1E4ZG85T2xVX1E0UkQ4dUY1SUFUeGdBRE9vd1FtdVlZZ0RZOEVoRzN3ZF9BVkpGR1cyLVdfanJQcWFHR3BQRVVwOGZjME8?oc=5)
 
 ---
 

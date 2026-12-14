@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Remdesivir. 6 predicted indications."
 permalink: /news/remdesivir/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Remdesivir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Remdesivir?">
-<strong>Remdesivir</strong> currently has <strong>18 news articles</strong>, with 6 predicted indications.
+<strong>Remdesivir</strong> currently has <strong>19 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Remdesivir with the latest h
 <p><a href="{{ '/drugs/remdesivir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
 
 ### [Lomitapide Review Finds Near-50% LDL-C Reduction in HoFH](https://news.google.com/rss/articles/CBMihwFBVV95cUxNeWI0YktMY1RlMzk0OEk4YWpJVDB4bF9Qc21iVHduS1ZEQ3dnVVZfX3EydlIzZ1JYVjk3d3ZTRVVBZUtNQzJSYWphajU3RzBUMEp0bmVvcjh6TWZocjFTYmhKTjJ0MGtaZFRtR0ttRXpCT0hobmhqNERORmpMTEdsbFJLOGttSWM?oc=5)
 
@@ -47,6 +47,16 @@ This page combines the AI-predicted indications for Remdesivir with the latest h
 <span class="news-basis">Link: “HoFH” → predicted indication “homozygous familial hypercholesterolemia” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihwFBVV95cUxNeWI0YktMY1RlMzk0OEk4YWpJVDB4bF9Qc21iVHduS1ZEQ3dnVVZfX3EydlIzZ1JYVjk3d3ZTRVVBZUtNQzJSYWphajU3RzBUMEp0bmVvcjh6TWZocjFTYmhKTjJ0MGtaZFRtR0ttRXpCT0hobmhqNERORmpMTEdsbFJLOGttSWM?oc=5)
+
+---
+
+### [LS&Co. Honored for Four Decades of Leadership in the Fight Against HIV/AIDS - Levi Strauss & Co](https://news.google.com/rss/articles/CBMidEFVX3lxTE5DZFZUbVg2dmpoYUFHX0pCeGRCbjNpQmd1bUFRQmlGVy1oSF9WNmlKV3p6dFJ4dHVwTkNKXzlhcW0telp6cXN4d09ISWVYeVFHWGJNTnZPXzFJM2FtWExONFl0N3RQQ3hXdmVDdVpfOFNPYmhD?oc=5)
+
+2026-12-10 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Levi Strauss & Co](https://news.google.com/rss/articles/CBMidEFVX3lxTE5DZFZUbVg2dmpoYUFHX0pCeGRCbjNpQmd1bUFRQmlGVy1oSF9WNmlKV3p6dFJ4dHVwTkNKXzlhcW0telp6cXN4d09ISWVYeVFHWGJNTnZPXzFJM2FtWExONFl0N3RQQ3hXdmVDdVpfOFNPYmhD?oc=5)
 
 ---
 

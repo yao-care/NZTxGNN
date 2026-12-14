@@ -3,9 +3,9 @@ layout: default
 title: "MGUS (monoclonal gammopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about MGUS (monoclonal gammopathy). 2 articles, 6 related drugs."
+description: "Health news about MGUS (monoclonal gammopathy). 3 articles, 6 related drugs."
 permalink: /news/monoclonal-gammopathy/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-14
 ---
 
 # MGUS (monoclonal gammopathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about MGUS (monoclonal gammopathy)?">
-<strong>MGUS (monoclonal gammopathy)</strong> currently has <strong>2 news articles</strong> and 6 related drugs.
+<strong>MGUS (monoclonal gammopathy)</strong> currently has <strong>3 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ This page brings together the latest health news about “MGUS” and lists the 
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Is It Time to Screen for Monoclonal Gammopathy of Undetermined Significance? - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVE9WS3hiOTJiWHpWbzhHRUFuX19aY3gxR011RTJQTmc5cnkxNjk3VXBsYkVqRGluWXpldHVhS0w5Q2x3YkRFM0pkalZlcUxNdHRjallPczBpcUdXU0VvWEIzYVhlZ2l2Z1g3VlpLRlpyT1V1ZE5SRFp5X0tLMGJGWGhUWDNGRlpNLXBzcnZUZ1g3RlFuOURjM2laZENxNVp1WFMtOEhtRHE5aUVCVFVSWnhJdUluMWNqa2l0OThQeE5jTzQ1X0gtVndwT01RM2xwa25Zb2x3?oc=5)
+
+2026-12-11
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVE9WS3hiOTJiWHpWbzhHRUFuX19aY3gxR011RTJQTmc5cnkxNjk3VXBsYkVqRGluWXpldHVhS0w5Q2x3YkRFM0pkalZlcUxNdHRjallPczBpcUdXU0VvWEIzYVhlZ2l2Z1g3VlpLRlpyT1V1ZE5SRFp5X0tLMGJGWGhUWDNGRlpNLXBzcnZUZ1g3RlFuOURjM2laZENxNVp1WFMtOEhtRHE5aUVCVFVSWnhJdUluMWNqa2l0OThQeE5jTzQ1X0gtVndwT01RM2xwa25Zb2x3?oc=5)
+
+---
 
 ### [Veterans With Agent Orange-Linked MGUS Not at Greater Risk for Subsequent Cancers - U.S. Medicine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd0dLanBPQ096a0ZaOVFiTHJCOE1kejVBeThRZWpHNEJLT1h5N0ZvSGNtZmNXMkk1V0poZUV5c3Yya0kybURHMkRPX0Utb0FkSmlDLVZ3eVZZaFpwOURQWWJ6eTdNMmkwMmFNMnNxY2MzOE5YU0N0cFJ0bnA2d2kwQ0E0X3p6ZVpqOXJTczJEQmJ0ZGFPMmp1WjJ3TUppTk1pS2FXNUNpbTBuSHFLUnFIaVEzUVJqVkNRTXA5RVMtcUJ0SVdKZUo2cFI3RzZFQTd2cWZyekN6aw?oc=5)
 

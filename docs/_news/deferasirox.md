@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Deferasirox. 5 predicted indications."
 permalink: /news/deferasirox/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Deferasirox News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Deferasirox?">
-<strong>Deferasirox</strong> currently has <strong>17 news articles</strong>, with 5 predicted indications.
+<strong>Deferasirox</strong> currently has <strong>18 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Deferasirox with the latest 
 <p><a href="{{ '/drugs/deferasirox/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (18)
+
+### [LS&Co. Honored for Four Decades of Leadership in the Fight Against HIV/AIDS - Levi Strauss & Co](https://news.google.com/rss/articles/CBMidEFVX3lxTE5DZFZUbVg2dmpoYUFHX0pCeGRCbjNpQmd1bUFRQmlGVy1oSF9WNmlKV3p6dFJ4dHVwTkNKXzlhcW0telp6cXN4d09ISWVYeVFHWGJNTnZPXzFJM2FtWExONFl0N3RQQ3hXdmVDdVpfOFNPYmhD?oc=5)
+
+2026-12-10 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L4)</span>
+
+Source: [Levi Strauss & Co](https://news.google.com/rss/articles/CBMidEFVX3lxTE5DZFZUbVg2dmpoYUFHX0pCeGRCbjNpQmd1bUFRQmlGVy1oSF9WNmlKV3p6dFJ4dHVwTkNKXzlhcW0telp6cXN4d09ISWVYeVFHWGJNTnZPXzFJM2FtWExONFl0N3RQQ3hXdmVDdVpfOFNPYmhD?oc=5)
+
+---
 
 ### [AP aims to become AIDS-free by 2030: Minister Satya Kumar Yadav - The New Indian Express](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdllOTlN0Znh3WGdVd0NVanZRZlBwMzZrM1FMUUJRdktVNk54aXZWWmZ5UUk0WDJVM1pEaDNBNFJkUGxjajZoN01GTGI0dTFKekw5UjZGUTJkRFR1RjVkT2xLREdZZTBFQ3gxdEtOTTJWMFV6eDcwam1iOVB6YXEwOXdVRWJSWEJKeDNzWHppY05UWkRIU1FUNHI0RnpaZTlzM2lDb2hxbzRORzZnV2k4WVFKQ0R0WDdQVEtBQldpa0xLUHJobzFxNNIB1gFBVV95cUxObnNyeGx2Z0dQNFMyQy1qWUlhVzN1M3AtR3hUOUxwSVA4bGxiQWdUd0ltR1cwT29WeGdMOG1TVmg3eGpWckZUZnBsLXBPQmRrZ2Fqem9rSnpPWFk2b2xGUmZHMkp1U2RrbUFtVk1WR2xzRGd5Q0stMGNtTUdYWlBNc2dBVi1NU2Z2dElIU0NTTjlPbTVTOE1DNnJBVERGai1zQVpvQ2twZXo4RE5KOWh3amNHeFBLVlFrMlFGR3owSTJwSVlTZU5HNEk5bEJ1RWdlSnJtTElB?oc=5)
 

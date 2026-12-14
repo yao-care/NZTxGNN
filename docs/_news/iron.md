@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-14
 ---
 
 # Iron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>12 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>14 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (14)
+
+### [Study finds vast majority of pregnant participants had iron deficiency - Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNN2Zud1h4ZjVfSUNraE9Yb2RvRmRKdUVCQUV3YzUwbWFsb3NaUXY3TTIwOXhqNTMxelh3emQ0UG9JRm5zMFYtOVVrV0VKel9talhVcTJiSDlHWVo0MWZIdzVwRjAxQ2FFeG5hUVpUbUk2Vng1QWRlQi1hamFSOFVHaVNibmtLWkNaZEE?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNN2Zud1h4ZjVfSUNraE9Yb2RvRmRKdUVCQUV3YzUwbWFsb3NaUXY3TTIwOXhqNTMxelh3emQ0UG9JRm5zMFYtOVVrV0VKel9talhVcTJiSDlHWVo0MWZIdzVwRjAxQ2FFeG5hUVpUbUk2Vng1QWRlQi1hamFSOFVHaVNibmtLWkNaZEE?oc=5)
+
+---
+
+### [Hebei company ships enameled cast iron pots to Russia and beyond - China Daily](https://news.google.com/rss/articles/CBMifkFVX3lxTE1UMkRTcUVPY21sQVY2NXg2cWNmNlpBcXFzM2hVSzllRW82UldFdlp2LXQzazdhR0Z1MkFpT3lzd0RmVmtJMVQyRGc5d1h6dVJ6b2NUTjdWenRwdWVXcC1IbW9wYW0ySWducUg0aHZVUmQ3dnliU20zcWc0Umh3QQ?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [China Daily](https://news.google.com/rss/articles/CBMifkFVX3lxTE1UMkRTcUVPY21sQVY2NXg2cWNmNlpBcXFzM2hVSzllRW82UldFdlp2LXQzazdhR0Z1MkFpT3lzd0RmVmtJMVQyRGc5d1h6dVJ6b2NUTjdWenRwdWVXcC1IbW9wYW0ySWducUg0aHZVUmQ3dnliU20zcWc0Umh3QQ?oc=5)
+
+---
 
 ### [New research could help tailor iron deficiency treatment to women’s individual needs - Radcliffe Department of Medicine](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ1M3N0swRjBBLXhlZF9NM1poSXBfUzZjWFRRalBrV0Q4ak81UG0wWXMtcGdWUFJZejZwY21sdnhHOWdVWHFxN0p4Y0Z3RlpnWkMxNEJ5UWlZbGNhM1RLSmZhdWh5SHFhNlRXNEZYWnVfRC0tUXlObkFweDZFbkxjTjNEUVVVZWREVjN2X09DdUNFUDJMbU5SMlJ3Z096MzFRRnRyd0lFRkxTbTM4NFZDR3hJOXZWZ1k1SDlrSTV5ODU?oc=5)
 

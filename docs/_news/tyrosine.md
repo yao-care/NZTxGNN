@@ -1,16 +1,181 @@
 ---
-layout: id_redirect
-permalink: /news/tyrosine/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Tyrosine News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Tyrosine. 10 predicted indications."
+permalink: /news/tyrosine/
+last_modified_at: 2026-12-14
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/tyrosine/">
-<meta http-equiv="refresh" content="0; url=/drugs/tyrosine/">
-<script>location="/drugs/tyrosine/"</script>
-<a href="/drugs/tyrosine/">/drugs/tyrosine/</a>
-</html>
+
+# Tyrosine News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Tyrosine?">
+<strong>Tyrosine</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Tyrosine with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (10)</strong>:<ul>
+<li>cauda equina syndrome</li>
+<li>obsolete neurogenic bladder (disease)</li>
+<li>angle-closure glaucoma</li>
+<li>hyperthyroidism</li>
+<li class="indication-matched">postural orthostatic tachycardia syndrome<span class="indication-tag">📰 POTS</span></li>
+<li>hyperthyroxinemia</li>
+<li>resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta</li>
+<li>aqueous misdirection</li>
+<li>traumatic glaucoma</li>
+<li>neovascular glaucoma</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/tyrosine/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (9)
+
+### [ONLYPLAY launches 3 Crowned Pots X-MAS and 4 Royal Pots X-MAS for the holiday season](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeEVqcDNwM2ZLYy1BbGJIRHZIa0F3UUJWeGNGcGFMVXVXcTZSWjdtZFEwbXVYSERZQzRnTWFicno2dHpBbENxNnpCQWlSM3NpbUZoakNLcWZ0bWVjbXRSSnkyajVwVWZ4a1FsbnB1bXRoNzFETVZ5Y05UVlpEQWVkZ2lRYnZidTF2aXc0LTQ3UmlsVTBIX3E3TnpXeV9ubzdydk80aVBjalZkU0Jydmc3MS03RTllQVNyQS04SW92ZTQ5QmllSHcyR3RLZk1qdW00dGxJS0o1Sl9EMFE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Yogonet](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeEVqcDNwM2ZLYy1BbGJIRHZIa0F3UUJWeGNGcGFMVXVXcTZSWjdtZFEwbXVYSERZQzRnTWFicno2dHpBbENxNnpCQWlSM3NpbUZoakNLcWZ0bWVjbXRSSnkyajVwVWZ4a1FsbnB1bXRoNzFETVZ5Y05UVlpEQWVkZ2lRYnZidTF2aXc0LTQ3UmlsVTBIX3E3TnpXeV9ubzdydk80aVBjalZkU0Jydmc3MS03RTllQVNyQS04SW92ZTQ5QmllSHcyR3RLZk1qdW00dGxJS0o1Sl9EMFE?oc=5)
+
+---
+
+### [Hebei company ships enameled cast iron pots to Russia and beyond - China Daily](https://news.google.com/rss/articles/CBMifkFVX3lxTE1UMkRTcUVPY21sQVY2NXg2cWNmNlpBcXFzM2hVSzllRW82UldFdlp2LXQzazdhR0Z1MkFpT3lzd0RmVmtJMVQyRGc5d1h6dVJ6b2NUTjdWenRwdWVXcC1IbW9wYW0ySWducUg0aHZVUmQ3dnliU20zcWc0Umh3QQ?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [China Daily](https://news.google.com/rss/articles/CBMifkFVX3lxTE1UMkRTcUVPY21sQVY2NXg2cWNmNlpBcXFzM2hVSzllRW82UldFdlp2LXQzazdhR0Z1MkFpT3lzd0RmVmtJMVQyRGc5d1h6dVJ6b2NUTjdWenRwdWVXcC1IbW9wYW0ySWducUg0aHZVUmQ3dnliU20zcWc0Umh3QQ?oc=5)
+
+---
+
+### [In Pots, W2 Helped Bermudagrass Keep Sodium in Roots](https://news.google.com/rss/articles/CBMiggFBVV95cUxOMjZfbTM0b2hDTFVYN3hwOW5nU1lUNUtNZVhkVmFxbnhyWjU3bGlsdzJ1NDY4Q2haQUsxbnhGYU1vS2FMbVVlVHpRODRaMFQzUDREWjZ5eEtrQ1ByX2E2blB3Z2s1NDN6NUl2dHREeEtuNHFYbjMzTTcwdGVGYVNBUHJn?oc=5)
+
+2026-12-14 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiggFBVV95cUxOMjZfbTM0b2hDTFVYN3hwOW5nU1lUNUtNZVhkVmFxbnhyWjU3bGlsdzJ1NDY4Q2haQUsxbnhGYU1vS2FMbVVlVHpRODRaMFQzUDREWjZ5eEtrQ1ByX2E2blB3Z2s1NDN6NUl2dHREeEtuNHFYbjMzTTcwdGVGYVNBUHJn?oc=5)
+
+---
+
+### [Undercover New York: Could POTS Spring an Ohio Murderer? - The South Shore Press](https://news.google.com/rss/articles/CBMipgFBVV95cUxNTzJHRGk5TDFVOFp5QVNWXzJrVE82SUkzbThXcDZxcXNlWUg5dEQxZkRVekpIRk4ydkFucWFYREl3NXJTdjg1OGRPU0pjRWZWV3d6dXBKNzZSMzNVY0IxUHc0Njk4Y3FWWE9RZ1BEZUFhbW9nSTJBeFFDamR6aFVhSnBHb2tvR0J0dHUwZG5MdHlUdEkxWWVrYTlrRU5ob1JpeWgxRFJB?oc=5)
+
+2026-12-14 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [The South Shore Press](https://news.google.com/rss/articles/CBMipgFBVV95cUxNTzJHRGk5TDFVOFp5QVNWXzJrVE82SUkzbThXcDZxcXNlWUg5dEQxZkRVekpIRk4ydkFucWFYREl3NXJTdjg1OGRPU0pjRWZWV3d6dXBKNzZSMzNVY0IxUHc0Njk4Y3FWWE9RZ1BEZUFhbW9nSTJBeFFDamR6aFVhSnBHb2tvR0J0dHUwZG5MdHlUdEkxWWVrYTlrRU5ob1JpeWgxRFJB?oc=5)
+
+---
+
+### [The memory, meaning, and heritage simmering in Grandmas’ Pots - The Sun Nigeria](https://news.google.com/rss/articles/CBMigwFBVV95cUxOSy1xRzJwQVF0VU5MTG1SNDNnTGt4UkhUalBDdjhzSnVUN1FMb253YWR1RU81emRtYldTVXdnLTUwZ014emZTRngyYVdJQjBDbTBoVkJMbkVSSUlRcV9tQ01GbEduSFlQQ1hnS0xZcDNNSnFlWHNERWxZZnlTSHh4cVYyVQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [The Sun Nigeria](https://news.google.com/rss/articles/CBMigwFBVV95cUxOSy1xRzJwQVF0VU5MTG1SNDNnTGt4UkhUalBDdjhzSnVUN1FMb253YWR1RU81emRtYldTVXdnLTUwZ014emZTRngyYVdJQjBDbTBoVkJMbkVSSUlRcV9tQ01GbEduSFlQQ1hnS0xZcDNNSnFlWHNERWxZZnlTSHh4cVYyVQ?oc=5)
+
+---
+
+### [Blue Jackets' Matthew Knies: Pots goal in loss - CBS Sports](https://news.google.com/rss/articles/CBMilgFBVV95cUxPOFlnTXVuWGM0Z0VOazZ0SlBFN0ItSEphRWNLNGQwZVpkTVFBdUVtQjM2YjctVk12ODhTLW9JcFRaQnNUSHU5QndlakZDNEo2ZHREcklXcm5hTHViMnJjVkZfalNSYjU2Y2FFa0pnQjUyNHV2ZVJuX1FfRVFpQXR1NV9YX2U2ZXp2VzIwUm5od1JtOHpRTUE?oc=5)
+
+2026-12-13 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [CBS Sports](https://news.google.com/rss/articles/CBMilgFBVV95cUxPOFlnTXVuWGM0Z0VOazZ0SlBFN0ItSEphRWNLNGQwZVpkTVFBdUVtQjM2YjctVk12ODhTLW9JcFRaQnNUSHU5QndlakZDNEo2ZHREcklXcm5hTHViMnJjVkZfalNSYjU2Y2FFa0pnQjUyNHV2ZVJuX1FfRVFpQXR1NV9YX2U2ZXp2VzIwUm5od1JtOHpRTUE?oc=5)
+
+---
+
+### [Yorkshire Coast Restaurant Owners Forced To Wash Their Own Pots As Youth Employment Drops - This is the Coast](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY29qU3VmUUc1dGE2MXdNd2JwOU5USlQ1eFpmc2s4QXA3LWs5bEZiMWVieGNiVnJlaTlWYnN0UUc0NnREU3NtVG45b1BWUEZwakNpRFAtODNZUVZ1cHVxY2M5dVg4WTR2QW9ZUUhBbTRXTVUteER6OGRITmpHY2dnVTcxcTFmX2JyNG1oNkFTMVJrOXRsN202cmoyaEpLdVNQd2QzYklORTNVZkZ2bm5HUXdaWXFsa3JoMWJVR3hNalk?oc=5)
+
+2026-12-13 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [This is the Coast](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY29qU3VmUUc1dGE2MXdNd2JwOU5USlQ1eFpmc2s4QXA3LWs5bEZiMWVieGNiVnJlaTlWYnN0UUc0NnREU3NtVG45b1BWUEZwakNpRFAtODNZUVZ1cHVxY2M5dVg4WTR2QW9ZUUhBbTRXTVUteER6OGRITmpHY2dnVTcxcTFmX2JyNG1oNkFTMVJrOXRsN202cmoyaEpLdVNQd2QzYklORTNVZkZ2bm5HUXdaWXFsa3JoMWJVR3hNalk?oc=5)
+
+---
+
+### [3 Pots of Kalyady Slot Review](https://news.google.com/rss/articles/CBMia0FVX3lxTE5mVkdhSUU5dmNNY3JpQi03RTkwRW9nN0U0blJxLW5VRHdsVXdmSDU2MFkxVGg1NS1QUXRiNDQ1N1NiZzhSMHpEOUtqUHRXc0JCckNOS013Q080THRsVmxIZk9yWDBBSHJOcVJn?oc=5)
+
+2026-12-13 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [iGamingToday.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE5mVkdhSUU5dmNNY3JpQi03RTkwRW9nN0U0blJxLW5VRHdsVXdmSDU2MFkxVGg1NS1QUXRiNDQ1N1NiZzhSMHpEOUtqUHRXc0JCckNOS013Q080THRsVmxIZk9yWDBBSHJOcVJn?oc=5)
+
+---
+
+### [Ibasenice Antique Wooden Display Stand | Vintage Style Shelf For Tea Pots, Collectibles, Home & Office Decor](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVFduQXZyT1F2ZllmOWNWUjBPT1pJTnFuRWlub0JUdGNuYzBncHZ0eVVPS2p2Z2F6QVVrQkZCT0hQdHdRMTFNbnNXZzlsUXR1WDBla21YMGUzRzlkZF9wcXAwdzktYkpmYTRSNUxrR1FCMzI1VVpwZzJIM3lyd3NobDRlanJmblg0SXowbWwxWV9zYnNpYWp0MTB4dVM?oc=5)
+
+2026-12-13 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [umlconnector.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVFduQXZyT1F2ZllmOWNWUjBPT1pJTnFuRWlub0JUdGNuYzBncHZ0eVVPS2p2Z2F6QVVrQkZCT0hQdHdRMTFNbnNXZzlsUXR1WDBla21YMGUzRzlkZF9wcXAwdzktYkpmYTRSNUxrR1FCMzI1VVpwZzJIM3lyd3NobDRlanJmblg0SXowbWwxWV9zYnNpYWp0MTB4dVM?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>
