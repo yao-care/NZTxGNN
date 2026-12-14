@@ -68,7 +68,24 @@ Reports by evidence level:
 
 <!-- local-home:end -->
 
-## About the Developer
+<!-- home-lists:start（母目錄 .claude/gen_home_lists_20261214.py 產生，勿手改；清單內容由 docs/_data/local_facts.json 經 Liquid 帶入，資料檔重算後自動更新）-->
+### Medicines with the most Pharmac Schedule items in these data
 
-This platform is developed and operated by **藥提醒科技有限公司** (yao.care). See the
-<a href="{{ '/about/' | relative_url }}">About</a> page for the full company and methodology background.
+| Medicine | Pharmac Schedule items | Evidence level |
+|---|---|---|
+{% for d in site.data.local_facts.top_licensed %}| [{{ d.t }}]({{ d.u | relative_url }}) | {{ d.lt }} | {{ d.l }} |
+{% endfor %}
+{% if site.data.local_facts.recent_licence_reviews.size > 0 %}
+### Latest corrections in the review logs
+
+Facts on a report page that were checked against the Pharmac Pharmaceutical Schedule and corrected; each page lists its corrections in its Review Log.
+
+| Medicine | Corrected on |
+|---|---|
+{% for d in site.data.local_facts.recent_licence_reviews limit: 8 %}| [{{ d.t }}]({{ d.u | relative_url }}) | {{ d.d }} |
+{% endfor %}{% endif %}
+<!-- home-lists:end -->
+
+## More about this site
+
+How the predictions are made is on [Methodology]({{ '/methodology/' | relative_url }}); the data behind them on [Data Sources]({{ '/sources/' | relative_url }}); the FHIR R4 API and open data files on [Downloads]({{ '/downloads/' | relative_url }}); the developer and contact details on [About]({{ '/about/' | relative_url }}).
