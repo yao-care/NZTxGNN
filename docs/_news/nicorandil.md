@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (6)</strong>:<ul>
 <li>benign prostatic hyperplasia (disease)</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 baldness</span></li>
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 </div>
 
 ## Related News (50)
+
+### [Widely used osteoarthritis drug just failed its biggest clinical test yet - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZaEJ5LXR5ZDByMlpZQnVIWlc1SXctRU9KaWZLcEJna0FjTHpxVEpfcFphd21MR05wbTBWWk5ZNDVpXzNYZjJzTHR1ZHNuVTFqUWZuWTE5aDVsMDgwcVdtb21pY2hnQ0lRQ0tWam9paw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZaEJ5LXR5ZDByMlpZQnVIWlc1SXctRU9KaWZLcEJna0FjTHpxVEpfcFphd21MR05wbTBWWk5ZNDVpXzNYZjJzTHR1ZHNuVTFqUWZuWTE5aDVsMDgwcVdtb21pY2hnQ0lRQ0tWam9paw?oc=5)
+
+---
 
 ### [Widely used osteoarthritis drug just failed its biggest clinical test yet - Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBkUFBwd3pzZG9aT3FXN2lhOTJnbk0zMGRxTFFja2dYQzFtQXJQTmlxMjItcjBnOXpvYVNIR0xjb3AxYWJSTDhQNEZFZ2xNMVZDM3ZXbDlFRVFYRjVVV1JEYnEzT2pWbU96QUdUenpn?oc=5)
 
@@ -157,6 +167,16 @@ Source: [DocWireNews](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSUtqb
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWDNVUHRpOXVmNXRybEFLTXJnVEVqNnFrcnM3aHdaQ3RkRzdEaDJJNHI0X09yWVk4MVdjY3YwX0FnODktdGJZLVJzZGVJVW1CRXdDYW1LWEJZZjd6VzBOOTNYRS1icm5xRm1sX0tmdUNwTkdJYlh2NWRaTmx5WkVkMnpRRjVfOWNWVFBzckZiSGxzVTJ5Q0l5MFc3NWtXWjE4TkZ1ajhn?oc=5)
+
+---
+
+### [Dermatologist explains hair loss in men can be early sign of hormonal imbalance and nutritional deficiency | Health - Hindustan Times](https://news.google.com/rss/articles/CBMihgJBVV95cUxOUk5ZZm8wRE1hS0N6S2o1Z2g1T055MURKQ1BVSjBBR2JvM3hUUkVvd2lHNmZuTnk4aTRlYUlIV3d0bWFrdDNWaU9tVU54VmE0R1FBZG9tSXZrU3h0UUJZd2dqTHQzV0x1S1V5ZTNKVVBsMzZVNjFVYWhlRU16a1J4cnRoNUF0dG44ZXpxUE9XWlZDVUpIWmYxek1qTjJodXJFYUJYbnVqTUJZQ2NLRXZkNHVRcnFoNDZWZ2Z6RVQ5b3lQSXpEZzNNdnRDdmtGQmF0NHFWcEo1alFUWFNWSXdGZmFjaERtLVExNVF1dm1VSEJsdDVwUDBlbUFFbjJwOFNzdEUwelFR0gGLAkFVX3lxTE9JckJlaFM2SDJfQVdoOUxDckhacDNsN0VmMGE1ZDhnQU9VVXVDN182RjY3UmxFUDZMV1ljSmEyUmhtZ1psYWpxczFyaEQyRlVzRGJzanM4dmVLdnllTHI2WUg5c29oV29hcHRVUGpYNTh2cE5IZ0ZRWDJkc2p6d21UNTZwWWFaS2dGZml4Tms5QVhqNXA4QnZVZ0VTUzYzcmZwSVNmZGxURGJWMndEMV9QRXNtVnlvS0ZHbmhBbFhKMEMyaTIxLUk5MWVzV1hsdVUwaWpreTNyVmFvbVgwbmsxVjd4dU5hQzBOb2N3UEd6M1VpT0dZY3RPYm9WUkxOdTM2dlVSelpzemVGOA?oc=5)
+
+2026-12-10 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMihgJBVV95cUxOUk5ZZm8wRE1hS0N6S2o1Z2g1T055MURKQ1BVSjBBR2JvM3hUUkVvd2lHNmZuTnk4aTRlYUlIV3d0bWFrdDNWaU9tVU54VmE0R1FBZG9tSXZrU3h0UUJZd2dqTHQzV0x1S1V5ZTNKVVBsMzZVNjFVYWhlRU16a1J4cnRoNUF0dG44ZXpxUE9XWlZDVUpIWmYxek1qTjJodXJFYUJYbnVqTUJZQ2NLRXZkNHVRcnFoNDZWZ2Z6RVQ5b3lQSXpEZzNNdnRDdmtGQmF0NHFWcEo1alFUWFNWSXdGZmFjaERtLVExNVF1dm1VSEJsdDVwUDBlbUFFbjJwOFNzdEUwelFR0gGLAkFVX3lxTE9JckJlaFM2SDJfQVdoOUxDckhacDNsN0VmMGE1ZDhnQU9VVXVDN182RjY3UmxFUDZMV1ljSmEyUmhtZ1psYWpxczFyaEQyRlVzRGJzanM4dmVLdnllTHI2WUg5c29oV29hcHRVUGpYNTh2cE5IZ0ZRWDJkc2p6d21UNTZwWWFaS2dGZml4Tms5QVhqNXA4QnZVZ0VTUzYzcmZwSVNmZGxURGJWMndEMV9QRXNtVnlvS0ZHbmhBbFhKMEMyaTIxLUk5MWVzV1hsdVUwaWpreTNyVmFvbVgwbmsxVjd4dU5hQzBOb2N3UEd6M1VpT0dZY3RPYm9WUkxOdTM2dlVSelpzemVGOA?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ Source: [The National Tribune](https://news.google.com/rss/articles/CBMi5AFBVV95
 <span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
 
 Source: [Australian Journal of Pharmacy](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNW1kZGZuRzVkWklOX0RWV2NVTl9UdnBjQmhhOUNQdmZDTHk2a1N0dVVDZ29UUGswYTZQYndyLVFFc05wTnVhcFh3eXJ5RjJRcDV4U0hSZ2NzV1NScXNKVWgxLWFjMS1oZDluNFFnRVZ3M1BfS1dvdVU3dzBTQWNZZjhsR0RZZWJo?oc=5)
-
----
-
-### [6 Shampoos That May Cause Hair Loss](https://news.google.com/rss/articles/CBMioAFBVV95cUxNT2dyT2Q1b1NPS3JzM2ttb19Ka1RZTFF4ZzlrVXRSc0phVjIzY0dRdUpUVzB2MFd4dm9STThyODJzZVNXRl9oVWZsdF81WlhISkxrVVl4TWxIaXZoTjJxTHdqZ1RhSURuemNZS3ZBZzF1SFloY3VLekg2N0hlcV9yZHh4bm1uZExkcUJ5dkZncmRBWHo4Vzl5MnBkVDREUW5r?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [GoodRx](https://news.google.com/rss/articles/CBMioAFBVV95cUxNT2dyT2Q1b1NPS3JzM2ttb19Ka1RZTFF4ZzlrVXRSc0phVjIzY0dRdUpUVzB2MFd4dm9STThyODJzZVNXRl9oVWZsdF81WlhISkxrVVl4TWxIaXZoTjJxTHdqZ1RhSURuemNZS3ZBZzF1SFloY3VLekg2N0hlcV9yZHh4bm1uZExkcUJ5dkZncmRBWHo4Vzl5MnBkVDREUW5r?oc=5)
-
----
-
-### [Best red light therapy for hair loss (2026): Devices and what actually works](https://news.google.com/rss/articles/CBMifkFVX3lxTE9uRWY5M3hnNWVqWW0tRUtGOUpUb2h4S2FfRi11clpHQVRqaUZIeFRrUlpTTlBWU05pQlFGV2MwZUs1ZU9lY0lkSDk3V3p4YlNrdHh0dnB4ajdLMVEtNmY2WjFObzFCRUFYcnVZZGx6T1dWM0ZGOGFmakp6STZNUQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Wareable](https://news.google.com/rss/articles/CBMifkFVX3lxTE9uRWY5M3hnNWVqWW0tRUtGOUpUb2h4S2FfRi11clpHQVRqaUZIeFRrUlpTTlBWU05pQlFGV2MwZUs1ZU9lY0lkSDk3V3p4YlNrdHh0dnB4ajdLMVEtNmY2WjFObzFCRUFYcnVZZGx6T1dWM0ZGOGFmakp6STZNUQ?oc=5)
 
 ---
 

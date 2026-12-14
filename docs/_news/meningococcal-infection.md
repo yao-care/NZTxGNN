@@ -3,9 +3,9 @@ layout: default
 title: "meningococcal disease (meningococcal infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about meningococcal disease (meningococcal infection). 16 articles, 1 related drugs."
+description: "Health news about meningococcal disease (meningococcal infection). 17 articles, 1 related drugs."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-14
 ---
 
 # meningococcal disease (meningococcal infection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about meningococcal disease (meningococcal infection)?">
-<strong>meningococcal disease (meningococcal infection)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
+<strong>meningococcal disease (meningococcal infection)</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about â€œmeningococcal diseaseâ
 </ul>
 </div>
 
-## Related News (16)
+## Related News (17)
+
+### [Proactive prevention of meningococcal disease helps prevent its spread in the community.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNTlJUXl1dVZxQlp2Rnc4aW93dVd1V3JQMjZPVUYtVmZ4SnU1TjdhTC00ckM4WnhHN0xzMDFOUUVVb0lnUko1SWtXXzVvaC1wdmg3TXVpRnBoaDBlbWhzd1U3SVdsYnNJdUZKTWlraFpjci1JdWxTZDA5azdJSWJCMmo3cWh6RFBHeE1KdXFiQkJKc1dsWUt2WDZtNks?oc=5)
+
+2026-12-13
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNTlJUXl1dVZxQlp2Rnc4aW93dVd1V3JQMjZPVUYtVmZ4SnU1TjdhTC00ckM4WnhHN0xzMDFOUUVVb0lnUko1SWtXXzVvaC1wdmg3TXVpRnBoaDBlbWhzd1U3SVdsYnNJdUZKTWlraFpjci1JdWxTZDA5azdJSWJCMmo3cWh6RFBHeE1KdXFiQkJKc1dsWUt2WDZtNks?oc=5)
+
+---
 
 ### [With over 300 people requiring prophylactic antibiotics to prevent meningococcal disease, what do experts recommend?](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZVVweTNyYk82YzUyWVJnVzVlQWZaZUI0MDhaRUtrMTNPTlpVMG9jMnlNUk1nYkdWdEhlN20yeE9LT2c1YUMxYUpXWGRpU2w4YUhOT25CMGI5NnN0U0Z1VXVURFFmYXpMTHNiV1RDVGE1N0FxZ3AwWU9QbThHTFZJd2xHVThsYXQ3b2ZCaHJ1bmQydnFFMHdyVk1BZTlXZm02MzdSVXpIcHZEc1Y1LWlF?oc=5)
 

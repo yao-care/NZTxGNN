@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tolcapone. 10 predicted indications."
 permalink: /news/tolcapone/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-14
 ---
 
 # Tolcapone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Tolcapone?">
-<strong>Tolcapone</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Tolcapone</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Tolcapone with the latest he
 <p><a href="{{ '/drugs/tolcapone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Why Lewy Body Dementia Is More Difficult to Diagnose in Women - University of Colorado Anschutz](https://news.google.com/rss/articles/CBMitAFBVV95cUxQcWY3NVV6OERnOWhHcGplTXN4TDV0bHlvNWpLdnhndXVsVWkyeUt6dFoxVkIwakdVR21MbG5BSlRKd3hmQ096VXFtVDVVcFFlR05TcTRvOE1vY09sR3FQVE9zeDcteUFxS0EtTTNQNmdfbzhObzIxWWU1b0loTnZqY2VPdUNrUmFRMGdQNTEwcnJTemJZTkpMQlVxcnNlUTBJSFpBTTFrXzl5a2hsbjJ3UkdKd2_SAbQBQVVfeXFMUHFmNzVVejhEZzloR3BqZU1zeEw1dGx5bzVqS3Z4Z3V1bFVpMnlLenRaMVZCMGpHVUdtTGxuQUpUSnd4ZkNPelVxbVQ1VXBRZUdOU3E0bzhNb2NPbEdxUFRPc3g3LXlBcUtBLU0zUDZnX284Tm8yMVllNW9JaE52amNlT3VDa1JhUTBnUDUxMHJyU3piWU5KTEJVcXJzZVEwSUhaQU0xa185eWtobG4yd1JHSndv?oc=5)
+
+2026-12-11 <span class="news-indication-tag">lewy body dementia</span>
+
+<span class="news-basis">Link: “lewy body dementia” → predicted indication “Lewy body dementia” (L5)</span>
+
+Source: [University of Colorado Anschutz](https://news.google.com/rss/articles/CBMitAFBVV95cUxQcWY3NVV6OERnOWhHcGplTXN4TDV0bHlvNWpLdnhndXVsVWkyeUt6dFoxVkIwakdVR21MbG5BSlRKd3hmQ096VXFtVDVVcFFlR05TcTRvOE1vY09sR3FQVE9zeDcteUFxS0EtTTNQNmdfbzhObzIxWWU1b0loTnZqY2VPdUNrUmFRMGdQNTEwcnJTemJZTkpMQlVxcnNlUTBJSFpBTTFrXzl5a2hsbjJ3UkdKd2_SAbQBQVVfeXFMUHFmNzVVejhEZzloR3BqZU1zeEw1dGx5bzVqS3Z4Z3V1bFVpMnlLenRaMVZCMGpHVUdtTGxuQUpUSnd4ZkNPelVxbVQ1VXBRZUdOU3E0bzhNb2NPbEdxUFRPc3g3LXlBcUtBLU0zUDZnX284Tm8yMVllNW9JaE52amNlT3VDa1JhUTBnUDUxMHJyU3piWU5KTEJVcXJzZVEwSUhaQU0xa185eWtobG4yd1JHSndv?oc=5)
+
+---
 
 ### [Lewy Body Dementia Treatment Market Drivers: Increasing](https://news.google.com/rss/articles/CBMilAFBVV95cUxQRlNoV2JlQW90YzhvZlBHYTdzZWhlYWlGWGE5ekx0NzlFNTVNXzJmT1QxMGZoMV9jWG9PdDBXYkhiVm1GOVZmY0hnVnVxOFJNY0RueWxoX2VUREg2OHNnd00ycHk4S3FZN2xaalg0UFlVV3FEUFZRLXktSHhLTnpnWVhGNnNhUGI1QmZ3RVRUUTZrRUNy?oc=5)
 

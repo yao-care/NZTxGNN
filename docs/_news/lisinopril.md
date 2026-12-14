@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lisinopril. 6 predicted indications."
 permalink: /news/lisinopril/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # Lisinopril News
@@ -57,6 +57,16 @@ Source: [MindBodyGreen](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMFB
 <span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
 
 Source: [Healthline](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTnFKc3lDSnJOb2Z0S2NVdmE5MkVsQldjbXc3eEpPZmMtcmZUblpCWWwwQVlTNmhaNTJUS3lOdmg1eHRhZnhJbklXUmpSUm9CeURpUkE1MU5OZFBxYTY1b2luYWJLM3Jjc2RaOVB1TVRwTHpiUDM2d2xFYzVoYjE3bjdJZXVjVEx6RjNoVjQzeFByWTRF?oc=5)
+
+---
+
+### [High ultraprocessed food intake doubles the risk of a certain type of heart failure](https://news.google.com/rss/articles/CBMiywFBVV95cUxNa0pIcGp1RzJ3TVFyWVB0WVAycENnT01LTC1OZjNuQ2FIYkdua3FfdlVSNlJHWGtOcjNZZ1g2TFFpSTBYaUIxWjhURktSVzNZSTNSU19ZMTdfbUtkc2Z5WlRRR01nNFJNV2dXcm9SN0tvUmFqN2o2WDhaV2xmbjBYZU5HTTI2dFE0b0FSQkdXRWwyMmgwQ1hCTEw3OGFXZ1JGczYzQm81TFhUemtvaDhNTS03SEFwSk9sN1hIRy11NTFVcVVzUnRZU09Saw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiywFBVV95cUxNa0pIcGp1RzJ3TVFyWVB0WVAycENnT01LTC1OZjNuQ2FIYkdua3FfdlVSNlJHWGtOcjNZZ1g2TFFpSTBYaUIxWjhURktSVzNZSTNSU19ZMTdfbUtkc2Z5WlRRR01nNFJNV2dXcm9SN0tvUmFqN2o2WDhaV2xmbjBYZU5HTTI2dFE0b0FSQkdXRWwyMmgwQ1hCTEw3OGFXZ1JGczYzQm81TFhUemtvaDhNTS03SEFwSk9sN1hIRy11NTFVcVVzUnRZU09Saw?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Source: [Cardiovascular Business](https://news.google.com/rss/articles/CBMiugFBV
 <span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMFRnMW9ReUtfVTB0aDVTMTVSUUplM0R5RmxNNWZpTVJRcFJyUEFxTEJyaFM5aU1SajViSUcwa1E4ZG85T2xVX1E0UkQ4dUY1SUFUeGdBRE9vd1FtdVlZZ0RZOEVoRzN3ZF9BVkpGR1cyLVdfanJQcWFHR3BQRVVwOGZjME8?oc=5)
-
----
-
-### [GLP-1 drugs linked to fewer deaths and hospital stays in military veterans with heart failure - Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxQR0JDMWNLOTJwN1ExalJVV2FCYTdQUVllekx5ajdpbVVJWnd1MXoxVDJxcFExTlVaTWd1Ui1QYWJVTXM5TnlxT0JDcFlQTjZ5NDZOUTlDNWpUSmFycEs3TXd6cVpvb3VOZUhFQ2tVMzB4ejRWbDQ0amNBVHdpNjdsOXR3?oc=5)
-
-2026-12-07 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxQR0JDMWNLOTJwN1ExalJVV2FCYTdQUVllekx5ajdpbVVJWnd1MXoxVDJxcFExTlVaTWd1Ui1QYWJVTXM5TnlxT0JDcFlQTjZ5NDZOUTlDNWpUSmFycEs3TXd6cVpvb3VOZUhFQ2tVMzB4ejRWbDQ0amNBVHdpNjdsOXR3?oc=5)
 
 ---
 

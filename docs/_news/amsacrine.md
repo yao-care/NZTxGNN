@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Amsacrine?">
-<strong>Amsacrine</strong> currently has <strong>24 news articles</strong>, with 5 predicted indications.
+<strong>Amsacrine</strong> currently has <strong>25 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Amsacrine with the latest he
 <p><a href="{{ '/drugs/amsacrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (25)
+
+### [Short-course immunotherapy eliminates residual cancer in multiple myeloma patients](https://news.google.com/rss/articles/CBMiygFBVV95cUxNY1gtSkJOaGxpWFpnVUMybFd5c2ZHWTFhSDdHcTc3Z01OUTNIZWxGSnYyMDk2ajl3RHVMUUFjMHhEVzVZZHB1VE1wX1RlRVlUSVB6cnkycWxfaHRkVGY3RVlsVDJaT095eW12VzZOeHVpaURvaHRheHl5TXd2QnhMcGd5XzdkcXJJcFpDWmNZbUh3Zy16NlpoRnQwajRWaEptd0hwNzZEXzhmTDFEaU9wSUVGWDJMdnoxdGc1S3NJMUZuaDJSSlVzdURB?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiygFBVV95cUxNY1gtSkJOaGxpWFpnVUMybFd5c2ZHWTFhSDdHcTc3Z01OUTNIZWxGSnYyMDk2ajl3RHVMUUFjMHhEVzVZZHB1VE1wX1RlRVlUSVB6cnkycWxfaHRkVGY3RVlsVDJaT095eW12VzZOeHVpaURvaHRheHl5TXd2QnhMcGd5XzdkcXJJcFpDWmNZbUh3Zy16NlpoRnQwajRWaEptd0hwNzZEXzhmTDFEaU9wSUVGWDJMdnoxdGc1S3NJMUZuaDJSSlVzdURB?oc=5)
+
+---
 
 ### [Short-course immunotherapy eliminates detectable multiple myeloma in 92% of patients in clinical trial - Medical Xpress](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYWNtaXRhVUxhZzA1NnpHS3FhNkRQeDhZbzhJdEVPRFFKTTJhdXM2TjMtWDNoRmJ5UmR0SGNQWEhsM080WWwwS2ZkRTVyWlQwdkNhekFReG9ROXF0Wk1lTXQzRjBnOHdyQTQ5Z1lBTjNydENDcmpvMHZDMUJZMzNkSmJid1k2cF9XWndfVWhEV0xqYk0?oc=5)
 

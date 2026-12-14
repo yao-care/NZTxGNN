@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flecainide. 9 predicted indications."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Flecainide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Flecainide?">
-<strong>Flecainide</strong> currently has <strong>32 news articles</strong>, with 9 predicted indications.
+<strong>Flecainide</strong> currently has <strong>33 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 <p><a href="{{ '/drugs/flecainide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (33)
+
+### [Stroke Risk May Be Increased by This Common Activity](https://news.google.com/rss/articles/CBMikgFBVV95cUxPMV82cF82QkRzOWxMWGhSdXhWT0JidzQ1WThKM0RuSFJERmtyZEotbzdEOXBtWDE1R0MyMmg5WU5LVjFnamhBODhZVHpYUl9pTzMtbC1IaFk0UkZDclE4Q01sYmpxdDBHLVdlQkszbHBBNmt5UVdSOTR5TF9YeUFYWGFyNWRIcmNRUUZaZ0Q5RThLQQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [EatingWell](https://news.google.com/rss/articles/CBMikgFBVV95cUxPMV82cF82QkRzOWxMWGhSdXhWT0JidzQ1WThKM0RuSFJERmtyZEotbzdEOXBtWDE1R0MyMmg5WU5LVjFnamhBODhZVHpYUl9pTzMtbC1IaFk0UkZDclE4Q01sYmpxdDBHLVdlQkszbHBBNmt5UVdSOTR5TF9YeUFYWGFyNWRIcmNRUUZaZ0Q5RThLQQ?oc=5)
+
+---
 
 ### [Brain Cooling During Stroke Thrombectomy Improves Recovery in One Trial but Not Another](https://news.google.com/rss/articles/CBMihgFBVV95cUxPOWdtZVRDMnJ1Zm5KSUYtenhGLWhZOUtCNm9UaUdKUGxxRTc0THNLc0JQeXhwN0NyQXUtLXhDQ2VLWktnVThCazRKYllwRDRLLVQ3a2VzeTVBNHBDdlNoWjdWdDBBUlRTNDM0Wmc2X1BCV3JDcGZuN3F1d2VQQmp2eWJSSEwwQQ?oc=5)
 

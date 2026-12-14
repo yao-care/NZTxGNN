@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-14
 ---
 
 # Acyclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (18)
+
+### [Startup raises US$3.7m to investigate long COVID and ME/CFS - Health Tech World](https://news.google.com/rss/articles/CBMimwFBVV95cUxQTzZscndhUEpTaGdGUmg4MHlpYVlLZ2ZQcUlLMXVnSlJoV2J1NkJ5QnB4VHFGVEtvelA0TFd2SG1GYWd5T29rX013QWstWlhON2c0MzZtT0Z5MWd2eDBIdHVoQTFPNlNSMEJoU1hrTkxVMkVyQjM3SjJZOWdfWFRNaGxSV0M5REZUU3ZjNkU2VFNRQ3BFMU1vUGpuRQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Health Tech World](https://news.google.com/rss/articles/CBMimwFBVV95cUxQTzZscndhUEpTaGdGUmg4MHlpYVlLZ2ZQcUlLMXVnSlJoV2J1NkJ5QnB4VHFGVEtvelA0TFd2SG1GYWd5T29rX013QWstWlhON2c0MzZtT0Z5MWd2eDBIdHVoQTFPNlNSMEJoU1hrTkxVMkVyQjM3SjJZOWdfWFRNaGxSV0M5REZUU3ZjNkU2VFNRQ3BFMU1vUGpuRQ?oc=5)
+
+---
+
+### [Weekly Recap: Wegovy patent and price risks and NIH long COVID trial](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWWlKamtJaHZra1dGcHo4XzdhZWo1c2F3Q1VUbDdxdjllUUFLbFdMSUhmSHk2dHJtdWZBVHlkdGloS1hRSjZJbFZLajJGUHZRLU1Ebmhjd2pMZ1NEN3JZT1RDLTE1cTE5RWsxTGd2U3pfeEVNZVpNbE92MUpSTUVjYTBMSE5IYlZrTGJXaFYyQlhpcElfN0ZWZ3B4aXNLcFFJeUVnTmM5VWxubmk2cXc1Nnd2YkZZQ0ZKWnBwZUZXZXNpeEl5dVM4cw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWWlKamtJaHZra1dGcHo4XzdhZWo1c2F3Q1VUbDdxdjllUUFLbFdMSUhmSHk2dHJtdWZBVHlkdGloS1hRSjZJbFZLajJGUHZRLU1Ebmhjd2pMZ1NEN3JZT1RDLTE1cTE5RWsxTGd2U3pfeEVNZVpNbE92MUpSTUVjYTBMSE5IYlZrTGJXaFYyQlhpcElfN0ZWZ3B4aXNLcFFJeUVnTmM5VWxubmk2cXc1Nnd2YkZZQ0ZKWnBwZUZXZXNpeEl5dVM4cw?oc=5)
+
+---
+
+### [BioVie targets 2027 launches of Phase 3 trials for Bezisterim in Parkinson’s disease and long COVID.](https://news.google.com/rss/articles/CBMihwFBVV95cUxQdmppT3VtYlpYLVlHRi1QeGpDUFFJbThnTWo1bFNYNDZmOEpmUXFWYnh5dm1seGxBU0NnQnJiQzNPVC1VaDk1V3VrdUVKTGdCQWFWNHZYbkFvY1dGc0pUOEhCNnRpajBTRkVOenNKZkxvczljV0lBbUg0NURhMWJxTUxvU2ZLekU?oc=5)
+
+2026-12-12 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Pluang](https://news.google.com/rss/articles/CBMihwFBVV95cUxQdmppT3VtYlpYLVlHRi1QeGpDUFFJbThnTWo1bFNYNDZmOEpmUXFWYnh5dm1seGxBU0NnQnJiQzNPVC1VaDk1V3VrdUVKTGdCQWFWNHZYbkFvY1dGc0pUOEhCNnRpajBTRkVOenNKZkxvczljV0lBbUg0NURhMWJxTUxvU2ZLekU?oc=5)
+
+---
 
 ### [Amatica raises $3.7M to end "treatment roulette" for long COVID patients](https://news.google.com/rss/articles/CBMipgFBVV95cUxOSm9JZUpoLWRPMTRQdWp4NktGN19wa2ZSd0Fhdnp6YUctY3Q3MlFaWjNleWlURjVRY25OQndKWm4wS1hNX1BVTkNfQTFEbHNLYWwwblJzdWl3Yk12ODBCRXZ3MHJKVzgxUV8waDlGVXljand6eVdPT3dyc2U4bFlhdmNldUtlcXVRZmhwM2JZbGNHRHBPcmk1S25SWEhWSnlCUmtpMlZn?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "mantle cell lymphoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mantle cell lymphoma. 7 articles, 2 related drugs."
+description: "Health news about mantle cell lymphoma. 11 articles, 2 related drugs."
 permalink: /news/mantle-cell-lymphoma/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # mantle cell lymphoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about mantle cell lymphoma?">
-<strong>mantle cell lymphoma</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
+<strong>mantle cell lymphoma</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ This page brings together the latest health news about “mantle cell lymphoma�
 </ul>
 </div>
 
-## Related News (7)
+## Related News (11)
+
+### [Chemotherapy-Free Treatment Shows Durable Disease Control in Mantle Cell Lymphoma - Cancer Health](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSlhILXQzNTRPS3VaQ3E0TmJxaG1WakxxX2VSWkExc1hEMmU4RlpBdlhwS01JWFdEVExvMUZyM3VBZUFGbFRuMVJsUlZYbmlReU82eUVFSm9jdnUzYVlCZEhDWTZzS3M5UjZaV2tfRTJaUjg4OWQxLU00Vi11ejlQS0k4STBZbzZiM3diUVNvT3pxcF9jbGFiYldNQlhQYWJHR1pxUXN1TlVLTUtHQ0traGlHSUs?oc=5)
+
+2026-12-14
+
+Source: [Cancer Health](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSlhILXQzNTRPS3VaQ3E0TmJxaG1WakxxX2VSWkExc1hEMmU4RlpBdlhwS01JWFdEVExvMUZyM3VBZUFGbFRuMVJsUlZYbmlReU82eUVFSm9jdnUzYVlCZEhDWTZzS3M5UjZaV2tfRTJaUjg4OWQxLU00Vi11ejlQS0k4STBZbzZiM3diUVNvT3pxcF9jbGFiYldNQlhQYWJHR1pxUXN1TlVLTUtHQ0traGlHSUs?oc=5)
+
+---
+
+### [Zanubrutinib-Rituximab Cuts Mantle Cell Lymphoma Progression Risk by 43% in Phase 3 Trial - Medical Daily](https://news.google.com/rss/articles/CBMijgFBVV95cUxNek5RdW9LOTFZUXNTS0hLWkV6Wk5teUtHSTRIQ05USGNTUmdxb0w4WkxpRU15QVFXQVZlVHBfNkwyb29fLUl3cVhXOUpKRm9vX2dFcDlzbDgzakY0QnZhbkRTQ0ZLWXBGQVdWSng3XzY3emlqQjRXb25sZ01kZTc5QXAtYU5EeXBjMEFLVnhB?oc=5)
+
+2026-12-14
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMijgFBVV95cUxNek5RdW9LOTFZUXNTS0hLWkV6Wk5teUtHSTRIQ05USGNTUmdxb0w4WkxpRU15QVFXQVZlVHBfNkwyb29fLUl3cVhXOUpKRm9vX2dFcDlzbDgzakY0QnZhbkRTQ0ZLWXBGQVdWSng3XzY3emlqQjRXb25sZ01kZTc5QXAtYU5EeXBjMEFLVnhB?oc=5)
+
+---
+
+### [BeOne BRUKINSA Phase 3 MANGROVE Data at ASH Show Unprecedented Progression-Free Survival in Treatment-Naïve Mantle Cell Lymphoma](https://news.google.com/rss/articles/CBMi_AFBVV95cUxObHpJcFhyZmt3bUZwTkkyNGNUWXNYRTNudG5oeW1lRFRhNXRZdmtFNHA0T1RLZk5tM3JnNF9iOUZVSmNERDVOdG5mNkNKRG9NWXNsVzNjZHpnNG9XOE5iM2N0OGR6UU9jNUtxalUzaEFEcDZsa0dFcFgwaFczczBsTFNtM3pkYmFqXzNMbVh4Njg5MFZBTTlYZ29jMGVyQUg0WjNMX0J6Zm1ESWkxdEZhS3hoeHA0YlhnUmRVMDd5SnRUWGNyazJPR0lRd25EVHBmeDB3X1NuU1lvYjhfMmVUMzk2dGd6ZG4wT25JSVZSLWd3Qzh0RDV6OVh5a1U?oc=5)
+
+2026-12-14
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMi_AFBVV95cUxObHpJcFhyZmt3bUZwTkkyNGNUWXNYRTNudG5oeW1lRFRhNXRZdmtFNHA0T1RLZk5tM3JnNF9iOUZVSmNERDVOdG5mNkNKRG9NWXNsVzNjZHpnNG9XOE5iM2N0OGR6UU9jNUtxalUzaEFEcDZsa0dFcFgwaFczczBsTFNtM3pkYmFqXzNMbVh4Njg5MFZBTTlYZ29jMGVyQUg0WjNMX0J6Zm1ESWkxdEZhS3hoeHA0YlhnUmRVMDd5SnRUWGNyazJPR0lRd25EVHBmeDB3X1NuU1lvYjhfMmVUMzk2dGd6ZG4wT25JSVZSLWd3Qzh0RDV6OVh5a1U?oc=5)
+
+---
+
+### [ASH 2026 Day 2 Highlights: Key Phase 3 Data in AML and Mantle Cell Lymphoma - Oncology News Central](https://news.google.com/rss/articles/CBMinAFBVV95cUxQWDJCMWpWLWxPMFNHeEN2a29IclliVUNlZE1rM0ZYVkFmR2VNNS1MbV9CQ3Fqb1F1Y2J4RmNzYjdMdDBhWUpSdWp5NUFMd1ZUdTFPWGJCaWwxVXVmVmlTWG0xVE1NbDNqVHc0czVsSFdkNmdob0JXSlhrMWRpWXlHWDJXbC1LUGdjTGFpMXg1b0VXN0VVby1DVk1YNUI?oc=5)
+
+2026-12-13
+
+Source: [Oncology News Central](https://news.google.com/rss/articles/CBMinAFBVV95cUxQWDJCMWpWLWxPMFNHeEN2a29IclliVUNlZE1rM0ZYVkFmR2VNNS1MbV9CQ3Fqb1F1Y2J4RmNzYjdMdDBhWUpSdWp5NUFMd1ZUdTFPWGJCaWwxVXVmVmlTWG0xVE1NbDNqVHc0czVsSFdkNmdob0JXSlhrMWRpWXlHWDJXbC1LUGdjTGFpMXg1b0VXN0VVby1DVk1YNUI?oc=5)
+
+---
 
 ### [Chemotherapy-free regimen outperforms standard first-line chemotherapy for mantle cell lymphoma - Medical Xpress](https://news.google.com/rss/articles/CBMilAFBVV95cUxPbXk5OGxkQmZsNW9DWHYwVl9USkkxUEJMcHZoNm50Q3lJZTVmSk9kbm9SczJZUmJyaFVUWllUZVoyQUIySlcyblluTW0zRXRoVGlxS3pwUjZwZFNfRk0tVU00TmtmMHpucmlKck8xeVVPZG5CZ1ZwQ2N0akdQY24wNEJsTkFkSmV4TEE4cGRiRmJGYWZP?oc=5)
 
