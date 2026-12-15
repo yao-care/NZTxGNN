@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dihydrocodeine. 8 predicted indications."
 permalink: /news/dihydrocodeine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-15
 ---
 
 # Dihydrocodeine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Dihydrocodeine?">
-<strong>Dihydrocodeine</strong> currently has <strong>4 news articles</strong>, with 8 predicted indications.
+<strong>Dihydrocodeine</strong> currently has <strong>5 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Dihydrocodeine with the late
 <li>allergic urticaria</li>
 <li>papillary conjunctivitis</li>
 <li>faucial diphtheria</li>
-<li>cervical disc degenerative disorder</li>
+<li class="indication-matched">cervical disc degenerative disorder<span class="indication-tag">📰 degenerative disc disease</span></li>
 <li>headache disorder</li>
 <li>cold urticaria</li>
 <li class="indication-matched">trigeminal autonomic cephalalgia<span class="indication-tag">📰 cluster headache</span></li>
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Dihydrocodeine with the late
 <p><a href="{{ '/drugs/dihydrocodeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Dr. Jordan Burns Tested 40+ Mattresses to Find the 10 Best Mattresses for Degenerative Disc Disease of 2026](https://news.google.com/rss/articles/CBMiigFBVV95cUxOMmxpeVFNSXpvYTZtdVowa2dJN3VrbHVlX3ktQVN1Sklxby1iWjJTdlZvNWV0WEdtY0RsaklCWHdmQmM5WlR1c2pVZTRkS3hJblByQVFTb3BvQnRTbzJvVjBaTmRlbHFaVzI5Vm9lUUk4cDRmSmtqczF1OGloUGZZQXFRNmdJbGhmOHc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">degenerative disc disease</span>
+
+<span class="news-basis">Link: “degenerative disc disease” → predicted indication “cervical disc degenerative disorder” (L5)</span>
+
+Source: [eachnight](https://news.google.com/rss/articles/CBMiigFBVV95cUxOMmxpeVFNSXpvYTZtdVowa2dJN3VrbHVlX3ktQVN1Sklxby1iWjJTdlZvNWV0WEdtY0RsaklCWHdmQmM5WlR1c2pVZTRkS3hJblByQVFTb3BvQnRTbzJvVjBaTmRlbHFaVzI5Vm9lUUk4cDRmSmtqczF1OGloUGZZQXFRNmdJbGhmOHc?oc=5)
+
+---
 
 ### [Cluster Headache Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZmVWZzE5Q3p6dVUxU0pzclBRaWp1WjBTY25FV09GMHl4RU5tSmt6ZFNkVkVONkhSdnE0MDNzd1hYZ2o2U3Nvb1JwOVdXdTdTTE5zTldlc3BIRGZ5SHJuMHRSM1ltOUE2THNpNkN0Y3BGUmtPTUZpNFByZGtsRHB0cmQ5WkVlekdZZkZCcTliYw?oc=5)
 

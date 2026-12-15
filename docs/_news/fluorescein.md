@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluorescein. 10 predicted indications."
 permalink: /news/fluorescein/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-15
 ---
 
 # Fluorescein News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Fluorescein?">
-<strong>Fluorescein</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Fluorescein</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Fluorescein with the latest 
 <p><a href="{{ '/drugs/fluorescein/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [AI could help prevent rheumatoid arthritis before the pain begins - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBfRW4tU2l1TmYzc3lwM0lURGdwTFlVVllxQlA2YVp3SEJBci1kY3l3YU9Bb19zTUpvSEJiY1Q3YzM0MXVJX2g2QW1YVHZIQUVsc2tXR1d3SjI2Q09qWHNNbzhEeHByajRCSFdCTEEwOA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBfRW4tU2l1TmYzc3lwM0lURGdwTFlVVllxQlA2YVp3SEJBci1kY3l3YU9Bb19zTUpvSEJiY1Q3YzM0MXVJX2g2QW1YVHZIQUVsc2tXR1d3SjI2Q09qWHNNbzhEeHByajRCSFdCTEEwOA?oc=5)
+
+---
 
 ### [Interleukin-6 promotes blood clotting in rheumatoid arthritis - American Society for Biochemistry and Molecular Biology](https://news.google.com/rss/articles/CBMinwFBVV95cUxNRUdQR2xOMG0wc0tpQlZOT2tvTDlEbWxvTmR3YTlGU0NxUjl5dTlpWXJPclhMQll3SGh1Z01UMjN2UHI2OGhDS0VFY0xYUmZQV1pvWEdWLTc4VjhpVEE4bzh1a0MyaHVWa0tkcHo1b0Z3anBWelBwWkN2SkJQS0pHZVdKbHRVbUZJN2pVOTc5WmtESmk5VjV2b0xXTVo5eG8?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "rheumatoid arthritis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about rheumatoid arthritis. 2 articles, 14 related drugs."
+description: "Health news about rheumatoid arthritis. 3 articles, 14 related drugs."
 permalink: /news/rheumatoid-arthritis/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-15
 ---
 
 # rheumatoid arthritis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about rheumatoid arthritis?">
-<strong>rheumatoid arthritis</strong> currently has <strong>2 news articles</strong> and 14 related drugs.
+<strong>rheumatoid arthritis</strong> currently has <strong>3 news articles</strong> and 14 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,15 @@ This page brings together the latest health news about â€œrheumatoid arthritisâ€
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [AI could help prevent rheumatoid arthritis before the pain begins - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBfRW4tU2l1TmYzc3lwM0lURGdwTFlVVllxQlA2YVp3SEJBci1kY3l3YU9Bb19zTUpvSEJiY1Q3YzM0MXVJX2g2QW1YVHZIQUVsc2tXR1d3SjI2Q09qWHNNbzhEeHByajRCSFdCTEEwOA?oc=5)
+
+2026-12-15
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBfRW4tU2l1TmYzc3lwM0lURGdwTFlVVllxQlA2YVp3SEJBci1kY3l3YU9Bb19zTUpvSEJiY1Q3YzM0MXVJX2g2QW1YVHZIQUVsc2tXR1d3SjI2Q09qWHNNbzhEeHByajRCSFdCTEEwOA?oc=5)
+
+---
 
 ### [Interleukin-6 promotes blood clotting in rheumatoid arthritis - American Society for Biochemistry and Molecular Biology](https://news.google.com/rss/articles/CBMinwFBVV95cUxNRUdQR2xOMG0wc0tpQlZOT2tvTDlEbWxvTmR3YTlGU0NxUjl5dTlpWXJPclhMQll3SGh1Z01UMjN2UHI2OGhDS0VFY0xYUmZQV1pvWEdWLTc4VjhpVEE4bzh1a0MyaHVWa0tkcHo1b0Z3anBWelBwWkN2SkJQS0pHZVdKbHRVbUZJN2pVOTc5WmtESmk5VjV2b0xXTVo5eG8?oc=5)
 

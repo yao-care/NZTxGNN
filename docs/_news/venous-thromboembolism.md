@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "pulmonary embolism (venous thromboembolism) News"
+title: "deep vein thrombosis (venous thromboembolism) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pulmonary embolism (venous thromboembolism). 7 articles, 1 related drugs."
+description: "Health news about deep vein thrombosis (venous thromboembolism). 8 articles, 1 related drugs."
 permalink: /news/venous-thromboembolism/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-15
 ---
 
-# pulmonary embolism (venous thromboembolism) News
+# deep vein thrombosis (venous thromboembolism) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about pulmonary embolism (venous thromboembolism)?">
-<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about deep vein thrombosis (venous thromboembolism)?">
+<strong>deep vein thrombosis (venous thromboembolism)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “pulmonary embolism” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “deep vein thrombosis” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “pulmonary embolism” 
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [From Deep Vein Thrombosis to a Diagnosis of Systemic Lupus Erythematosus Complicated by Probable Myositis and Lupus Pericarditis: A Case Report](https://news.google.com/rss/articles/CBMijgJBVV95cUxPOWxod2tpd3FncXJGd2ZBVk05Ym4zRnRPVFkwbUhYMWpiS0QyRG4zcGFvVXdJT3NTWHBWMTdyUVhVR2d0M01Jbk54YWJyc0NLaVNCOHJJLTZtMTEzajN2Z0VBNlFjalF2cERHZGpXSEJ1bE9OTng0OHBISk9DVTFPVmt4UG5UNlB0dlI5QkZTVmxaS3h5WGRzaTJuYzlGbV95SXV6aW9nRElXMG1kUUx1STRaX2dqMGhWWk1XTTE2S1J0Y1Z6YlpWM1NyUmh0aHpxVGk4RVZZMG5wdUl6UWMzSG91VUVOWHpkN0lkRzg2T3JoWGNPOUhIUUI3Q1p6elJRenlQTkFrU0xYTkp3aHc?oc=5)
+
+2026-12-14
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMijgJBVV95cUxPOWxod2tpd3FncXJGd2ZBVk05Ym4zRnRPVFkwbUhYMWpiS0QyRG4zcGFvVXdJT3NTWHBWMTdyUVhVR2d0M01Jbk54YWJyc0NLaVNCOHJJLTZtMTEzajN2Z0VBNlFjalF2cERHZGpXSEJ1bE9OTng0OHBISk9DVTFPVmt4UG5UNlB0dlI5QkZTVmxaS3h5WGRzaTJuYzlGbV95SXV6aW9nRElXMG1kUUx1STRaX2dqMGhWWk1XTTE2S1J0Y1Z6YlpWM1NyUmh0aHpxVGk4RVZZMG5wdUl6UWMzSG91VUVOWHpkN0lkRzg2T3JoWGNPOUhIUUI3Q1p6elJRenlQTkFrU0xYTkp3aHc?oc=5)
+
+---
 
 ### [Venous Thromboembolism in Multiple Myeloma Occurs Primarily After Diagnosis, ASH Research Shows - Physicians Weekly](https://news.google.com/rss/articles/CBMizAFBVV95cUxNN3dPMGZiTWpXVGtnOTRtN2w3MzJqTmdhdTAxaWpqekFfVXpHNlh6Zks0cGd6VXl6VmlLTloweHM5NUx3X01nbmFWS0t5STJTUFhIbl9CNlZNRDlVRTdmUkQ2YXNtdHBhdVV3VnZrQXF1MldYeUpEaHRmTzVjZGVueVBmZGFvTkxwQm5feS1UY3ZXQVVnTjlfZ0ttZ2dQSGZhQ0NVZjN6MlR6VEJpcFhPTWpmaEdNNllhQ09FOTE3S0Q2MlpFRlV3NkFqRzc?oc=5)
 

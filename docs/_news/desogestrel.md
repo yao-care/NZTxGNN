@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Desogestrel. 10 predicted indications."
 permalink: /news/desogestrel/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Desogestrel News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Desogestrel?">
-<strong>Desogestrel</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Desogestrel</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,15 +42,25 @@ This page combines the AI-predicted indications for Desogestrel with the latest 
 <p><a href="{{ '/drugs/desogestrel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
 
-### [School of Medicine to study early menopause in rural Georgia cancer survivors - Mercer University](https://news.google.com/rss/articles/CBMiowFBVV95cUxQSnRBX3NHN0lEQ2MyRzJxa29QaVFEVVNJenVvbXg0TlMzdlB5dEhmN1FiRFpaTE9YeWgzbVdfcjVCOWZTTUpqcUh0TGt2ckd4UklEWmNXckcwb1RnRlhNNFNoS2Q1NTNuV3lYVGJLa2J5bGU2cGNFcWdwNzR6RVhyYWdieDc1TjF4ZXFtQ2d4d0JuWHJwOFJISWlkLTgxSzg0S3BJ?oc=5)
+### [School of Medicine to study early menopause in rural Georgia cancer survivors](https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVJNSmFkY0o1cDJfclpob0tTdmhQckdNUHN6MWRGejcxOF8xLUl3T0JsOE41bkZyNjVpclY2Y0dsXzZqRzQ3a1pOa3RacXJ6QmNaYVRuR0hSajRJWFVqOGktUWxNSkswbzYyVjJzYjJpWlY4RENwZjI0cWJ6OTZKaU8zS25NaVlSQ3ZjXzR6UjVZb1Y5Mjhv?oc=5)
 
 2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">early menopause</span>
 
 <span class="news-basis">Link: “early menopause” → predicted indication “primary ovarian failure” (L5)</span>
 
-Source: [Mercer University](https://news.google.com/rss/articles/CBMiowFBVV95cUxQSnRBX3NHN0lEQ2MyRzJxa29QaVFEVVNJenVvbXg0TlMzdlB5dEhmN1FiRFpaTE9YeWgzbVdfcjVCOWZTTUpqcUh0TGt2ckd4UklEWmNXckcwb1RnRlhNNFNoS2Q1NTNuV3lYVGJLa2J5bGU2cGNFcWdwNzR6RVhyYWdieDc1TjF4ZXFtQ2d4d0JuWHJwOFJISWlkLTgxSzg0S3BJ?oc=5)
+Source: [cedarnews.net](https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVJNSmFkY0o1cDJfclpob0tTdmhQckdNUHN6MWRGejcxOF8xLUl3T0JsOE41bkZyNjVpclY2Y0dsXzZqRzQ3a1pOa3RacXJ6QmNaYVRuR0hSajRJWFVqOGktUWxNSkswbzYyVjJzYjJpWlY4RENwZjI0cWJ6OTZKaU8zS25NaVlSQ3ZjXzR6UjVZb1Y5Mjhv?oc=5) · [Mercer University](https://news.google.com/rss/articles/CBMiowFBVV95cUxQSnRBX3NHN0lEQ2MyRzJxa29QaVFEVVNJenVvbXg0TlMzdlB5dEhmN1FiRFpaTE9YeWgzbVdfcjVCOWZTTUpqcUh0TGt2ckd4UklEWmNXckcwb1RnRlhNNFNoS2Q1NTNuV3lYVGJLa2J5bGU2cGNFcWdwNzR6RVhyYWdieDc1TjF4ZXFtQ2d4d0JuWHJwOFJISWlkLTgxSzg0S3BJ?oc=5)
+
+---
+
+### [Erectile Dysfunction and Early Menopause May Signal Cardiovascular Disease Risk](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQVF0ejNfcUxEamh0TUlxMEs3VHpma2ZRVjI0LVVLdFJTR2o3OFpiODNjMVZMMGZKMldvVGJFbGk1d3NOVkktcF9ScDYyTDhxU091d2NvOXAzNmFyNGdDOGRQbkdHcThNTnltb3BMWTFWQmw1aGttZkQ4OHdzNFdYdEo5QmF6MGFwLVE?oc=5)
+
+2026-12-13 <span class="news-indication-tag">cardiovascular disease</span> <span class="news-indication-tag">early menopause</span>
+
+<span class="news-basis">Link: “early menopause” → predicted indication “primary ovarian failure” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQVF0ejNfcUxEamh0TUlxMEs3VHpma2ZRVjI0LVVLdFJTR2o3OFpiODNjMVZMMGZKMldvVGJFbGk1d3NOVkktcF9ScDYyTDhxU091d2NvOXAzNmFyNGdDOGRQbkdHcThNTnltb3BMWTFWQmw1aGttZkQ4OHdzNFdYdEo5QmF6MGFwLVE?oc=5)
 
 ---
 

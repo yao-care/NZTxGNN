@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Rifabutin?">
-<strong>Rifabutin</strong> currently has <strong>36 news articles</strong>, with 10 predicted indications.
+<strong>Rifabutin</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Rifabutin with the latest he
 <p><a href="{{ '/drugs/rifabutin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (37)
 
 ### [US cuts to HIV funds could lead to 200,000 AIDS deaths, more cervical cancer in Kenya, analysis finds - Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE5Ob1lHNTQ1MlpMaW1vdk9RYy10X3ZrU09TOXh2bzlmNG5nd2JFR0t2QzlVNnotZ1E2ZXpyREJwLXI2cS00Y0lsWF9zTnl0MDlQVkFsT0NWa1R3cUJ4M2U3dnA4N1JTUlFQUTA3Vl9Janpwc3l1RnE0azRyemdpZzA?oc=5)
 
@@ -101,6 +101,16 @@ Source: [Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTE10cDVYe
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [MillenniumPost](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMGkwaHk5dzNVQXA0alZiTm5taWtLazZYRGtDNXFxYnFfN0FFZTl0M3JMcnhocjhIRlY5S3JHRWt1c2F0aXdYQnNERHRod1p1QnlwbDUwazRYYUhWNjJfMGZMN0JaV201VXBzTkRNR0NmWGxfTlNPblJLOGVNU1FFdGs4MUxrU0FDN2JuYmVoXzk3OUd50gGaAUFVX3lxTE5wdFpObml4TTcwMmFoaGFWMmptU3FLRzRsd1o2SDJ4S2d0bHNSaDUxRGFiVkx0U1NIcUpBSXgtd2xjMmQ4SGlqTy10Mnp0amsyVFhGZVZmd0o5T2dnb0JySUJscEVMTmpBSThPT3JhdmRHSVVheTVoX3BJd0xTRWRGekFJVVdOdUVwN3JFNDAwSllKel9YSHlzQXc?oc=5)
+
+---
+
+### [Addiction Consults Linked to Better Outcomes in Drug Use Endocarditis - Contagion Live](https://news.google.com/rss/articles/CBMipwFBVV95cUxQbWtXTzlHX2dtX1RrR0ktVEVEeEM5NUFFUVVaSmM0Y2duV09RQ2t2ckcwY0ZxWW1qc1NwLVhkb2JZTmdmT1plcUtlQ2VIWlo1NjM2YlU5d0tab2NYS19HOVQtdU8yS0VwSTZsZ05WcjB0X2pQTlNrc0VKcmYwX0VXSEZXaUZoU0FBVmZmTXQxTmpHdXBwSVhKR18yMUpOYXlLQ1ZwQ1Nhcw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">endocarditis</span>
+
+<span class="news-basis">Link: “endocarditis” → predicted indication “endocarditis” (L5)</span>
+
+Source: [Contagion Live](https://news.google.com/rss/articles/CBMipwFBVV95cUxQbWtXTzlHX2dtX1RrR0ktVEVEeEM5NUFFUVVaSmM0Y2duV09RQ2t2ckcwY0ZxWW1qc1NwLVhkb2JZTmdmT1plcUtlQ2VIWlo1NjM2YlU5d0tab2NYS19HOVQtdU8yS0VwSTZsZ05WcjB0X2pQTlNrc0VKcmYwX0VXSEZXaUZoU0FBVmZmTXQxTmpHdXBwSVhKR18yMUpOYXlLQ1ZwQ1Nhcw?oc=5)
 
 ---
 

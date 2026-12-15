@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Indacaterol. 10 predicted indications."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Indacaterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Indacaterol?">
-<strong>Indacaterol</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
+<strong>Indacaterol</strong> currently has <strong>25 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (25)
+
+### [From Deep Vein Thrombosis to a Diagnosis of Systemic Lupus Erythematosus Complicated by Probable Myositis and Lupus Pericarditis: A Case Report](https://news.google.com/rss/articles/CBMijgJBVV95cUxPOWxod2tpd3FncXJGd2ZBVk05Ym4zRnRPVFkwbUhYMWpiS0QyRG4zcGFvVXdJT3NTWHBWMTdyUVhVR2d0M01Jbk54YWJyc0NLaVNCOHJJLTZtMTEzajN2Z0VBNlFjalF2cERHZGpXSEJ1bE9OTng0OHBISk9DVTFPVmt4UG5UNlB0dlI5QkZTVmxaS3h5WGRzaTJuYzlGbV95SXV6aW9nRElXMG1kUUx1STRaX2dqMGhWWk1XTTE2S1J0Y1Z6YlpWM1NyUmh0aHpxVGk4RVZZMG5wdUl6UWMzSG91VUVOWHpkN0lkRzg2T3JoWGNPOUhIUUI3Q1p6elJRenlQTkFrU0xYTkp3aHc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">myositis</span> <span class="news-indication-tag">deep vein thrombosis</span>
+
+<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMijgJBVV95cUxPOWxod2tpd3FncXJGd2ZBVk05Ym4zRnRPVFkwbUhYMWpiS0QyRG4zcGFvVXdJT3NTWHBWMTdyUVhVR2d0M01Jbk54YWJyc0NLaVNCOHJJLTZtMTEzajN2Z0VBNlFjalF2cERHZGpXSEJ1bE9OTng0OHBISk9DVTFPVmt4UG5UNlB0dlI5QkZTVmxaS3h5WGRzaTJuYzlGbV95SXV6aW9nRElXMG1kUUx1STRaX2dqMGhWWk1XTTE2S1J0Y1Z6YlpWM1NyUmh0aHpxVGk4RVZZMG5wdUl6UWMzSG91VUVOWHpkN0lkRzg2T3JoWGNPOUhIUUI3Q1p6elJRenlQTkFrU0xYTkp3aHc?oc=5)
+
+---
 
 ### [Person suffering anaphylactic reaction in Sylvania apartment, Sylvania OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOREpXMmtYV0FmSDZyM1Zrd0hDNHhRb1ZYVW5SZTRuVzc2VDM2ZEd5QUl0WkhaSHY3WW44cktKUVRZUk5aUDRfUDJNb19zSnVTcnhob1RzZGFqVkE4TU9reU5kckFqeDB2YUIxcG96Ylc2SlpxcVp3bEJDMXM3a1huSktjRjBSSkxvakdIY0lzU09sa2hjMkktMWZvZWlLRERxdS1mT1BQTkVzbHJ1RVlmVDNTN1FpYzJWNVljbzdvaldRR2hPS3ZMV2NFa0V0VUpP?oc=5)
 

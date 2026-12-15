@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ropinirole. 10 predicted indications."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Ropinirole News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Ropinirole with the latest h
 </div>
 
 ## Related News (50)
+
+### [ADHD traits associated with persistent depressive symptoms around childbirth](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVkJBOFFJQzZ0dzJGZm5hdTFvdDlIM2Qyc1RselVzY2ktdUw2TFNpRU9mRV82YUI3Q1Q3MjdMRHMxN1B2SUZRdEhDMm9lVTBpaDdQZ295anFacTNzS3NXMkE4VDJ0NVZ2ZXY1d3pCZmlPd09DeWlhMlNpOW51RGtPRlBrUk1hNk5ZVnNobUFkQy1EMU02UmY2dUZuSFIwcmIwa0pHX3ZMRkd1T091LXlKSy0wN25KeGNsWDQ0dGdTT0V1UQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVkJBOFFJQzZ0dzJGZm5hdTFvdDlIM2Qyc1RselVzY2ktdUw2TFNpRU9mRV82YUI3Q1Q3MjdMRHMxN1B2SUZRdEhDMm9lVTBpaDdQZ295anFacTNzS3NXMkE4VDJ0NVZ2ZXY1d3pCZmlPd09DeWlhMlNpOW51RGtPRlBrUk1hNk5ZVnNobUFkQy1EMU02UmY2dUZuSFIwcmIwa0pHX3ZMRkd1T091LXlKSy0wN25KeGNsWDQ0dGdTT0V1UQ?oc=5)
+
+---
 
 ### [Can I treat my ADHD without medication? - Loma Linda University](https://news.google.com/rss/articles/CBMigAFBVV95cUxOclhfN1FpN0JncldTOVNuUjNwRUJ3QWVxYTlJTWVhbzUzMFJydVJwS201MENOSEI0MHdydWJ0bXptMlZLVTRweWh6WktsNFd2YV90UGJxTWRpY0JjZHFFdWhFVERlYjVFczMyRE5KdVFYYnk4Ty03R1lWclFudEUxSQ?oc=5)
 
@@ -531,16 +541,6 @@ Source: [NewsGhana](https://news.google.com/rss/articles/CBMimAFBVV95cUxQa2Nsc2R
 <span class="news-basis">Link: “schizophrenic” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [X](https://news.google.com/rss/articles/CBMibEFVX3lxTE03YWc0UGRTU3MyWWhIOXRlc2EyeFNxYzV1U1V3a1lBck5qTGt6ZG91b1c1RmVza19wMENTeXEyM1NaQkhlOFZITXlabkYwSTVORUlfX2xTYUtRU2d0SW9sS251WHhxc2hFMWJTXw?oc=5)
-
----
-
-### [Schizophrenic man found guilty of 14 attempted murders in stabbing attack on high-speed train - New York Post](https://news.google.com/rss/articles/CBMitwFBVV95cUxPaER6c25Jd2UwTThFVm1XVzY0MFRwSjVDQl94YXAxN1NIOXlNYS1CTkd3S3hzLTJGSlpMQTRSMktvR0xaZlpsejdXdU1nR2ctbkJWUEZSUjBSdWdjekVkdngyVHpPb1NyOEZuRzgwc2Z6TFVfNWtURm4wX01KOGtmV0VfZWVhdV84dzRFZExIMXdQMDZSSnZwVU1pOWRUTmpoOVczcWFPVXFYa0tSWnJNQ0JCX0kyR28?oc=5)
-
-2026-11-29 <span class="news-indication-tag">schizophrenic</span>
-
-<span class="news-basis">Link: “schizophrenic” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMitwFBVV95cUxPaER6c25Jd2UwTThFVm1XVzY0MFRwSjVDQl94YXAxN1NIOXlNYS1CTkd3S3hzLTJGSlpMQTRSMktvR0xaZlpsejdXdU1nR2ctbkJWUEZSUjBSdWdjekVkdngyVHpPb1NyOEZuRzgwc2Z6TFVfNWtURm4wX01KOGtmV0VfZWVhdV84dzRFZExIMXdQMDZSSnZwVU1pOWRUTmpoOVczcWFPVXFYa0tSWnJNQ0JCX0kyR28?oc=5)
 
 ---
 

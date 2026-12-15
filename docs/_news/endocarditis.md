@@ -3,9 +3,9 @@ layout: default
 title: "endocarditis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about endocarditis. 2 articles, 1 related drugs."
+description: "Health news about endocarditis. 3 articles, 1 related drugs."
 permalink: /news/endocarditis/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-15
 ---
 
 # endocarditis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about endocarditis?">
-<strong>endocarditis</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<strong>endocarditis</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “endocarditis” and li
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Addiction Consults Linked to Better Outcomes in Drug Use Endocarditis - Contagion Live](https://news.google.com/rss/articles/CBMipwFBVV95cUxQbWtXTzlHX2dtX1RrR0ktVEVEeEM5NUFFUVVaSmM0Y2duV09RQ2t2ckcwY0ZxWW1qc1NwLVhkb2JZTmdmT1plcUtlQ2VIWlo1NjM2YlU5d0tab2NYS19HOVQtdU8yS0VwSTZsZ05WcjB0X2pQTlNrc0VKcmYwX0VXSEZXaUZoU0FBVmZmTXQxTmpHdXBwSVhKR18yMUpOYXlLQ1ZwQ1Nhcw?oc=5)
+
+2026-12-09
+
+Source: [Contagion Live](https://news.google.com/rss/articles/CBMipwFBVV95cUxQbWtXTzlHX2dtX1RrR0ktVEVEeEM5NUFFUVVaSmM0Y2duV09RQ2t2ckcwY0ZxWW1qc1NwLVhkb2JZTmdmT1plcUtlQ2VIWlo1NjM2YlU5d0tab2NYS19HOVQtdU8yS0VwSTZsZ05WcjB0X2pQTlNrc0VKcmYwX0VXSEZXaUZoU0FBVmZmTXQxTmpHdXBwSVhKR18yMUpOYXlLQ1ZwQ1Nhcw?oc=5)
+
+---
 
 ### [A preoperative nomogram for predicting the risk of in-hospital mortality in surgically treated patients with infective endocarditis](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaVlPVFp3Uzg0WVpraEhCSngyMWY4a0NxOTBhZXBIUFhtWjFWZmNTalN0b19hcXZUMDRicUM2dC1zMXNpZ3hKX0pmaXdEajZSYU9sRFhJRkR4TXdCR1dUbjJHSTZSV0JKV1hGaGJqQ2sxN2l5czE3VmdJVjMzTWlhU3JVcTB5dUJSbVJZaGE2ZjVJYWRCaldFX2prOTdsaFpxa2cwNEQ0M1IxUQ?oc=5)
 

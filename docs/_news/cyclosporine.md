@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cyclosporine. 7 predicted indications."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Cyclosporine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclosporine?">
-<strong>Cyclosporine</strong> currently has <strong>18 news articles</strong>, with 7 predicted indications.
+<strong>Cyclosporine</strong> currently has <strong>19 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [Cyclosporine Market Analysis Explores Industry Growth Patterns and Potential Opportunities](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZm05d296MUFLbmk2azFpaWZRTUtHQ1VpVE9zdGpIZHg1TU5pN3ltcFVxY2VSRWd0Y1ZfdVlTT0ZmMWRuNkxaN3VJVUViTUVIWXdvcldpS25fNVFWVW45UkFHU2lUeVdub3ZDSUlJNzFXdzZ0YlRWSm9jWU42WUlrODBGanllWnFmd25Hb09NNHhFalE?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Cyclosporine</span>
+
+<span class="news-basis">Link: “cyclosporine” → the news mentions this drug</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZm05d296MUFLbmk2azFpaWZRTUtHQ1VpVE9zdGpIZHg1TU5pN3ltcFVxY2VSRWd0Y1ZfdVlTT0ZmMWRuNkxaN3VJVUViTUVIWXdvcldpS25fNVFWVW45UkFHU2lUeVdub3ZDSUlJNzFXdzZ0YlRWSm9jWU42WUlrODBGanllWnFmd25Hb09NNHhFalE?oc=5)
+
+---
 
 ### [Photon-Counting CT Improves Image Metrics Around Brain Aneurysm Implants](https://news.google.com/rss/articles/CBMingFBVV95cUxQSjFIVko5dlVtVmtsU0JITF9fR0EyS2VOcUxSbmt0VEd4LTRyemVKeXdWN3VKZkFyYXdOdWZoaEJPVk9pQThVNFdkN0VCbW9wYlIyNGJKX2lzc1pKNVU5djZWQkJUQy1iQkh2S2RVU1Z3cnFnY1Y4WGxfNUVCVHhQUV9kUkloQk1hV0pOTmh1TDhUdEhSdDZZTXpRY0JGZw?oc=5)
 

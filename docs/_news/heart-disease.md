@@ -32,6 +32,14 @@ This page brings together the latest health news about “heart failure” and l
 
 ## Related News (50)
 
+### [A simple five-minute ultrasound could reveal hidden heart disease - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZVzB0T2hWcl9WQTVDNkxMckhEdnhGbHN2R0dHb1ZPelc1aGY4S0hKa0RVRU80RHcwSU9xTXJ1V1ByeFNfeXo0c21EZXVqcnJ5aEZGMWxfaG0yY3JsUmVHNVhvbnBCSk9XZzRESFdFYw?oc=5)
+
+2026-12-15
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZVzB0T2hWcl9WQTVDNkxMckhEdnhGbHN2R0dHb1ZPelc1aGY4S0hKa0RVRU80RHcwSU9xTXJ1V1ByeFNfeXo0c21EZXVqcnJ5aEZGMWxfaG0yY3JsUmVHNVhvbnBCSk9XZzRESFdFYw?oc=5)
+
+---
+
 ### [Food color additives draw new scrutiny for links to high blood pressure and heart disease - Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxOYldOTGN2TjF5MGtrckhxcTBKSmR6d25FMndvR19jWG9lc09ST0lMREpyb1NMNUI2aUtLRmhOZk1YMHE2aS1HLTBkZU9sTzNucmg3SGkyLTB5Z2tERHZndE1aV19oMS0zOHVWd3hxaXBDNUE4bktJMWZrTmQ5NVF5VlpPT3M?oc=5)
 
 2026-12-14
@@ -40,11 +48,27 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxOYl
 
 ---
 
+### [UC San Diego Health leads effort to ensure AI provides safe heart failure treatments](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNG5OQm5uMDB1QVJqSV9EVjh5TW1xbTJYNzVQbXpZelJ4cmtCNVdoRmZwZGVZNVV2WENLdDVLblFlQ2h3ZjJ4X1ZaME02X2Jra0FjOFFyTVVOLWd4aDJCbmhrNUhDVW0ydEVUQzNfSmQxUWRhMzQyUk02UkQwNmFqaFFkOXlLT1R0VGZSU2Y1d24wM3lBVzRIQVFjc0ZfdHFSRGZWaF9OYUxudzlxNGtQb0RFM2hHcXVrSEltU2ZZOGQxVEFGSUFScXA1SF8?oc=5)
+
+2026-12-14
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNG5OQm5uMDB1QVJqSV9EVjh5TW1xbTJYNzVQbXpZelJ4cmtCNVdoRmZwZGVZNVV2WENLdDVLblFlQ2h3ZjJ4X1ZaME02X2Jra0FjOFFyTVVOLWd4aDJCbmhrNUhDVW0ydEVUQzNfSmQxUWRhMzQyUk02UkQwNmFqaFFkOXlLT1R0VGZSU2Y1d24wM3lBVzRIQVFjc0ZfdHFSRGZWaF9OYUxudzlxNGtQb0RFM2hHcXVrSEltU2ZZOGQxVEFGSUFScXA1SF8?oc=5)
+
+---
+
 ### [UC San Diego Health Leads Research for AI in Heart Failure Treatment | Newswise](https://news.google.com/rss/articles/CBMipAFBVV95cUxOM2xVVVNlcEhxNjk0ejlaMG1xQ0hjWmdGZkllWDlhRGV0cThnRFFTQVUydTU5LVh0SzNLM00zVFlzbnVuMnE0dDVyTzFKdndEczVsOWM1X2p2Mmo3ZWRvYVpZTmkwM016MXVGS2pOV2hldGZwWGJyTC1yOE5ucHAwZldVZjVFMENOa1pyQ0F3bmtFcGVuLVJoQzRLSVNpaklqWVp1NdIBpAFBVV95cUxOM2xVVVNlcEhxNjk0ejlaMG1xQ0hjWmdGZkllWDlhRGV0cThnRFFTQVUydTU5LVh0SzNLM00zVFlzbnVuMnE0dDVyTzFKdndEczVsOWM1X2p2Mmo3ZWRvYVpZTmkwM016MXVGS2pOV2hldGZwWGJyTC1yOE5ucHAwZldVZjVFMENOa1pyQ0F3bmtFcGVuLVJoQzRLSVNpaklqWVp1NQ?oc=5)
 
 2026-12-14
 
 Source: [Newswise](https://news.google.com/rss/articles/CBMipAFBVV95cUxOM2xVVVNlcEhxNjk0ejlaMG1xQ0hjWmdGZkllWDlhRGV0cThnRFFTQVUydTU5LVh0SzNLM00zVFlzbnVuMnE0dDVyTzFKdndEczVsOWM1X2p2Mmo3ZWRvYVpZTmkwM016MXVGS2pOV2hldGZwWGJyTC1yOE5ucHAwZldVZjVFMENOa1pyQ0F3bmtFcGVuLVJoQzRLSVNpaklqWVp1NdIBpAFBVV95cUxOM2xVVVNlcEhxNjk0ejlaMG1xQ0hjWmdGZkllWDlhRGV0cThnRFFTQVUydTU5LVh0SzNLM00zVFlzbnVuMnE0dDVyTzFKdndEczVsOWM1X2p2Mmo3ZWRvYVpZTmkwM016MXVGS2pOV2hldGZwWGJyTC1yOE5ucHAwZldVZjVFMENOa1pyQ0F3bmtFcGVuLVJoQzRLSVNpaklqWVp1NQ?oc=5)
+
+---
+
+### [Erectile Dysfunction and Early Menopause May Signal Cardiovascular Disease Risk](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQVF0ejNfcUxEamh0TUlxMEs3VHpma2ZRVjI0LVVLdFJTR2o3OFpiODNjMVZMMGZKMldvVGJFbGk1d3NOVkktcF9ScDYyTDhxU091d2NvOXAzNmFyNGdDOGRQbkdHcThNTnltb3BMWTFWQmw1aGttZkQ4OHdzNFdYdEo5QmF6MGFwLVE?oc=5)
+
+2026-12-13
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQVF0ejNfcUxEamh0TUlxMEs3VHpma2ZRVjI0LVVLdFJTR2o3OFpiODNjMVZMMGZKMldvVGJFbGk1d3NOVkktcF9ScDYyTDhxU091d2NvOXAzNmFyNGdDOGRQbkdHcThNTnltb3BMWTFWQmw1aGttZkQ4OHdzNFdYdEo5QmF6MGFwLVE?oc=5)
 
 ---
 
@@ -232,6 +256,14 @@ Source: [STAT](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ0NVV1NtV2lz
 
 ---
 
+### [Let’s talk about sex: men and women have different cardiovascular disease risk factors](https://news.google.com/rss/articles/CBMitwFBVV95cUxQX3RtcVozRzNPNXRyR3QzZXB0U3BuckMxQzlvUE5XODVhVHpfdVc3N0tUNldUTHZoalhmU21fVktST0RGTTRoVDJwTFF1UFlOdDFWQVVKVlZ4ZEFPeVRYbXpDR1BEd1Z3blVNOVlrRmRPTWotb1FNd1h1TWJoVUdFOU54WFRKTlZDeExXXzViSHVzRDNyT2MyczZHcmRsdnd4UlpGaW10UTd2bTRvcG5ZV0lLRzRkcjQ?oc=5)
+
+2026-12-10
+
+Source: [www.heart.org](https://news.google.com/rss/articles/CBMitwFBVV95cUxQX3RtcVozRzNPNXRyR3QzZXB0U3BuckMxQzlvUE5XODVhVHpfdVc3N0tUNldUTHZoalhmU21fVktST0RGTTRoVDJwTFF1UFlOdDFWQVVKVlZ4ZEFPeVRYbXpDR1BEd1Z3blVNOVlrRmRPTWotb1FNd1h1TWJoVUdFOU54WFRKTlZDeExXXzViSHVzRDNyT2MyczZHcmRsdnd4UlpGaW10UTd2bTRvcG5ZV0lLRzRkcjQ?oc=5)
+
+---
+
 ### [Updated guideline emphasizes primary prevention of heart disease, stroke across the life course - Medical Xpress](https://news.google.com/rss/articles/CBMijwFBVV95cUxQQVlKb201VXVQV1FPVDZsa3JYNHZwRFBjVFNaS1VGcjUxOEstUmhseXhBZHZrRjJIcHZwU0VvenNWRkhLc2tYSEJpOWlQX0I4V0FJZjVKMWZNZGV5VFdPNjVzNDBveTZ6V1ZYZ0pndGMtdHpwSEI3WVo1dnYzeDZjWWczc3RaUjdWZ0F1LUY0bw?oc=5)
 
 2026-12-10
@@ -399,38 +431,6 @@ Source: [Українські Національні Новини (УНН)](http
 2026-12-07
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiWEFVX3lxTE81cktKYWpSNE8xclh2ZG1OcmNmcG5lM3ozSDdvN3NFUGhoUFVWc2gzYmZaakFDV3lZaTlwVGJlOVMwTGFMYmwxSmFzRjRJTmRsNUtlcUlhMlE?oc=5)
-
----
-
-### [Expanding Surgical Options for Children with Complex Congenital Heart Disease | Newswise](https://news.google.com/rss/articles/CBMisAFBVV95cUxQRjBCbmZKY2tHbTFad1R5dEpNYzh1alV1d0JvZDhhZXpTZ2RqdHhXVlJ2NlpNMGROXzRWQkd0Q2h6VFZNSW4tcXY2VnhoVUU0bi1CbkxCbm44UEpqck5rSTQwYXZXRVl4U084M0NfTVRoRUk5S2U1QVpCUWdQTWFmazVaOEw4WHpHcktHTV9WemtVUGtLbEotYk5HSWJ6RTl0cnZEc29GdURpdW4yTnBzTdIBsAFBVV95cUxQRjBCbmZKY2tHbTFad1R5dEpNYzh1alV1d0JvZDhhZXpTZ2RqdHhXVlJ2NlpNMGROXzRWQkd0Q2h6VFZNSW4tcXY2VnhoVUU0bi1CbkxCbm44UEpqck5rSTQwYXZXRVl4U084M0NfTVRoRUk5S2U1QVpCUWdQTWFmazVaOEw4WHpHcktHTV9WemtVUGtLbEotYk5HSWJ6RTl0cnZEc29GdURpdW4yTnBzTQ?oc=5)
-
-2026-12-07
-
-Source: [Newswise](https://news.google.com/rss/articles/CBMisAFBVV95cUxQRjBCbmZKY2tHbTFad1R5dEpNYzh1alV1d0JvZDhhZXpTZ2RqdHhXVlJ2NlpNMGROXzRWQkd0Q2h6VFZNSW4tcXY2VnhoVUU0bi1CbkxCbm44UEpqck5rSTQwYXZXRVl4U084M0NfTVRoRUk5S2U1QVpCUWdQTWFmazVaOEw4WHpHcktHTV9WemtVUGtLbEotYk5HSWJ6RTl0cnZEc29GdURpdW4yTnBzTdIBsAFBVV95cUxQRjBCbmZKY2tHbTFad1R5dEpNYzh1alV1d0JvZDhhZXpTZ2RqdHhXVlJ2NlpNMGROXzRWQkd0Q2h6VFZNSW4tcXY2VnhoVUU0bi1CbkxCbm44UEpqck5rSTQwYXZXRVl4U084M0NfTVRoRUk5S2U1QVpCUWdQTWFmazVaOEw4WHpHcktHTV9WemtVUGtLbEotYk5HSWJ6RTl0cnZEc29GdURpdW4yTnBzTQ?oc=5)
-
----
-
-### [Everyday Food Contaminants Tied to Higher Risk of Diabetes and Heart Disease - Around Prague](https://news.google.com/rss/articles/CBMitwFBVV95cUxOYk1EY0ZjNy1TemVGWVpCQjBhcTVKZ1Q3WVl5NHg0OXNGQldoVlhLUDV2aUxfWmJsVUFTS1NDMWRqMEc5WVF0bUp0N2lnYmVWV0Z6b1IyMUVRMEFzdm54aDVhc0x4ZVB0OHQ3WUkzNFdOOVc5ckFKU21FckI0eWUxYjVhQmZMVDRFNVBWQjg5QkE3Zy1JMkxRaHdhbVBTLVU4aTVlQy1CbndWdnhuSEE3Wk1wZV91YjA?oc=5)
-
-2026-12-07
-
-Source: [Around Prague](https://news.google.com/rss/articles/CBMitwFBVV95cUxOYk1EY0ZjNy1TemVGWVpCQjBhcTVKZ1Q3WVl5NHg0OXNGQldoVlhLUDV2aUxfWmJsVUFTS1NDMWRqMEc5WVF0bUp0N2lnYmVWV0Z6b1IyMUVRMEFzdm54aDVhc0x4ZVB0OHQ3WUkzNFdOOVc5ckFKU21FckI0eWUxYjVhQmZMVDRFNVBWQjg5QkE3Zy1JMkxRaHdhbVBTLVU4aTVlQy1CbndWdnhuSEE3Wk1wZV91YjA?oc=5)
-
----
-
-### [Food contaminants linked to diabetes and heart disease in France — ScienceAlert](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUzVHRTA3RnBQQm1jRExSRnBQZTd1SUNENkZlUDl5SkNJcFAwekYweDNQd1Fvc3FBdU9RVDZFbmxieENwVFJtODBmRUhnV0FweVNsb1U5RkpCMF90eDZHcExPYUVOSUlJYnllR0JocEVQcTFMNVBUUUVrWTd4WHp4OUlqYllVanFDNDFvOVJXZnpIcGRITDJPbUdVWlhHYXYwemVwSGdhSW11X3BZYzNnU3JPUDZzNTdiY0d4OWlFYkU?oc=5)
-
-2026-12-07
-
-Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUzVHRTA3RnBQQm1jRExSRnBQZTd1SUNENkZlUDl5SkNJcFAwekYweDNQd1Fvc3FBdU9RVDZFbmxieENwVFJtODBmRUhnV0FweVNsb1U5RkpCMF90eDZHcExPYUVOSUlJYnllR0JocEVQcTFMNVBUUUVrWTd4WHp4OUlqYllVanFDNDFvOVJXZnpIcGRITDJPbUdVWlhHYXYwemVwSGdhSW11X3BZYzNnU3JPUDZzNTdiY0d4OWlFYkU?oc=5)
-
----
-
-### [Common Contaminants in Our Food Are Linked to Diabetes And Heart Disease, Major Study Finds](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVjFSWVpVSVdDX0tncDV2cUF4YW1ZbW5hdXdFSV9MN241NzNiQ1A2MFVTd1Zfemc5M2F0cjZkaDB5Qlk4OTc3RWpRc3I0dTF1T2pQSUstaWNldjhxME1NREJiZHVlWGxlZ3N5MF8xdjA4TzZPMVhES0d2WjllRUdoeW9pZ2EwbFpIRnd4Y3lYcG1NTmFMZUV6c05xMnZZSlVOUXpFMjAySWc0aklpNEZKSWhrajVIem1vSW5r?oc=5)
-
-2026-12-07
-
-Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVjFSWVpVSVdDX0tncDV2cUF4YW1ZbW5hdXdFSV9MN241NzNiQ1A2MFVTd1Zfemc5M2F0cjZkaDB5Qlk4OTc3RWpRc3I0dTF1T2pQSUstaWNldjhxME1NREJiZHVlWGxlZ3N5MF8xdjA4TzZPMVhES0d2WjllRUdoeW9pZ2EwbFpIRnd4Y3lYcG1NTmFMZUV6c05xMnZZSlVOUXpFMjAySWc0aklpNEZKSWhrajVIem1vSW5r?oc=5)
 
 ---
 
