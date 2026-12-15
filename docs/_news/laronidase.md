@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Laronidase. 1 predicted indications."
 permalink: /news/laronidase/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Laronidase News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Laronidase?">
-<strong>Laronidase</strong> currently has <strong>20 news articles</strong>, with 1 predicted indications.
+<strong>Laronidase</strong> currently has <strong>21 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Laronidase with the latest h
 <p><a href="{{ '/drugs/laronidase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
 
 ### ['My daughter's struggle to learn her ABCs was a sign of childhood dementia' - The Mirror](https://news.google.com/rss/articles/CBMilAFBVV95cUxONnJQMG9CZ0tHY0NuVGtDU3g4LWFna0djUFZmTlF5a005SEpySmd6LUFtejZNRDRXZEFEOVgyTUt5RVFZUllETE1QZ1paWldmWXNCN3ZhbmdpYi1FdWJfUDB4RjNrUFl4V0YzcmZ0bXUzcE5ORW9KbTdEWW9jbk02NjN1WFlLWl9lUEtHQ1Nrd3RwZkQ3?oc=5)
 
@@ -62,6 +62,16 @@ Source: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMizAFBVV95cUxNNG
 <span class="news-basis">Link: “sanfilippo syndrome” → predicted indication “Sanfilippo syndrome” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOQjNjWWFsNTNNNFZEVkgyTmQtYllHMmZqOXhNS08tbWtlNFhSRmZSVm5mY1hCUHkzU3JwR2RISFFQLWc4Wkt6Q2pYZGRCVC0xTnZpUWhsZE9YVU9xWllTSmFxekJBWGo5akgtcy13ckNvSi1scTh1eHBYUDBubVRSTzJnWkxUZWg1UHZndWtld3VaNEFSamk4NA?oc=5)
+
+---
+
+### [New study targets childhood dementia risk - Flinders University](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVzh4MXhYUUwzc1NqclFieG83bzk3SjZBQjllSmEzZTd6RzBJTndQQWVCWThiQ2JmWGpCbzJ4ZUUwbFhaMFdTem1ZWEJDLWR6THQ4YkY5clhXeDI3S2pybEdHWERZVjB4clRTZFVQUEFZdVp4dXZjdDVoV1JWbXYzOWFTV1o1MHZIZWFfVllEZTc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">childhood dementia</span>
+
+<span class="news-basis">Link: “childhood dementia” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [Flinders University](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVzh4MXhYUUwzc1NqclFieG83bzk3SjZBQjllSmEzZTd6RzBJTndQQWVCWThiQ2JmWGpCbzJ4ZUUwbFhaMFdTem1ZWEJDLWR6THQ4YkY5clhXeDI3S2pybEdHWERZVjB4clRTZFVQUEFZdVp4dXZjdDVoV1JWbXYzOWFTV1o1MHZIZWFfVllEZTc?oc=5)
 
 ---
 

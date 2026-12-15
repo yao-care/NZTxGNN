@@ -3,7 +3,7 @@ layout: default
 title: "rheumatoid arthritis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about rheumatoid arthritis. 3 articles, 14 related drugs."
+description: "Health news about rheumatoid arthritis. 5 articles, 14 related drugs."
 permalink: /news/rheumatoid-arthritis/
 last_modified_at: 2026-12-15
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about rheumatoid arthritis?">
-<strong>rheumatoid arthritis</strong> currently has <strong>3 news articles</strong> and 14 related drugs.
+<strong>rheumatoid arthritis</strong> currently has <strong>5 news articles</strong> and 14 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,23 @@ This page brings together the latest health news about â€œrheumatoid arthritisâ€
 </ul>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [AI Could Help Predict and Prevent Rheumatoid Arthritis Before Symptoms Begin](https://news.google.com/rss/articles/CBMipgFBVV95cUxOUUhpRG8xQTZyTHFpYmdrYkVWTXlVREZhVkxzWW5KMWRZd1JTSEs1SFJOQVZPQ2toZmVKaUN4WU5YNjctRWlnYjE4SXlRUnlrYTI2WDNWa2RyVERCQ0g2MW12QkRVNl80U2lrU3o3VGRiMUVLa1FKWmk2YUxHazdaRTFIa0tpUFFZeF9TRTJZdUhaS0ZGbER2NG1JSlVKM2pFWWxEbjV3?oc=5)
+
+2026-12-15
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMipgFBVV95cUxOUUhpRG8xQTZyTHFpYmdrYkVWTXlVREZhVkxzWW5KMWRZd1JTSEs1SFJOQVZPQ2toZmVKaUN4WU5YNjctRWlnYjE4SXlRUnlrYTI2WDNWa2RyVERCQ0g2MW12QkRVNl80U2lrU3o3VGRiMUVLa1FKWmk2YUxHazdaRTFIa0tpUFFZeF9TRTJZdUhaS0ZGbER2NG1JSlVKM2pFWWxEbjV3?oc=5)
+
+---
+
+### [Merck Reports Phase 3 Success in Ulcerative Colitis but Misses Rheumatoid Arthritis Goal](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVktZXzBQNG9yenNwUFlqSDloN1E3Uk4xSk1GUVhDa3lMaVA1RlE2TTVERDcybGR1WlhmVmxVb3h2cFNOcVJ6RG9pZ0cwS1BnSWpTZkpTRDZFVmNrVmhUNEg5TEZGR3JYd2dtWW4yemxhUzUzX0QwTU1yT3g3TXZKai1Lb2lGQzVlVzFBYjhyTmRMcTRndGNKVE9oQzdvZjdyRGJOZGhyeWVQd3lnd2dlbjFBMmN4d1Q1QzdnWU5mcVdyZ0FGZGg2V3ZkdW1zUWVTMUFPLUpNSXBuNlhT?oc=5)
+
+2026-12-15
+
+Source: [Benzinga](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVktZXzBQNG9yenNwUFlqSDloN1E3Uk4xSk1GUVhDa3lMaVA1RlE2TTVERDcybGR1WlhmVmxVb3h2cFNOcVJ6RG9pZ0cwS1BnSWpTZkpTRDZFVmNrVmhUNEg5TEZGR3JYd2dtWW4yemxhUzUzX0QwTU1yT3g3TXZKai1Lb2lGQzVlVzFBYjhyTmRMcTRndGNKVE9oQzdvZjdyRGJOZGhyeWVQd3lnd2dlbjFBMmN4d1Q1QzdnWU5mcVdyZ0FGZGg2V3ZkdW1zUWVTMUFPLUpNSXBuNlhT?oc=5)
+
+---
 
 ### [AI could help prevent rheumatoid arthritis before the pain begins - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBfRW4tU2l1TmYzc3lwM0lURGdwTFlVVllxQlA2YVp3SEJBci1kY3l3YU9Bb19zTUpvSEJiY1Q3YzM0MXVJX2g2QW1YVHZIQUVsc2tXR1d3SjI2Q09qWHNNbzhEeHByajRCSFdCTEEwOA?oc=5)
 

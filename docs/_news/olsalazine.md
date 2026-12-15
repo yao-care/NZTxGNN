@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Olsalazine. 10 predicted indications."
 permalink: /news/olsalazine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Olsalazine News
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Olsalazine with the latest h
 <li class="indication-matched">myelodysplastic syndrome<span class="indication-tag">📰 myelodysplastic syndrome</span></li>
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 baldness</span></li>
 <li>diffuse alopecia areata</li>
 <li>partial deletion of the long arm of chromosome 5</li>
 <li>unclassified myelodysplastic syndrome</li>
@@ -161,6 +161,16 @@ Source: [The American Journal of Managed Care](https://news.google.com/rss/artic
 <span class="news-basis">Link: “myelodysplastic syndrome” → predicted indication “myelodysplastic syndrome” (L5)</span>
 
 Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE11N1RqMnRseTlaQTF1TWZuRUUyZzlQVGsxeWRnektQS3QwTk12QzRiNWpuQk1xMDJQVm9IVXRGMjJsdktQTXRwS0VyYV81UWdVb2gw?oc=5)
+
+---
+
+### [How Shaina Rainford's Hair Loss Nightmare Inspired Bask & Lather](https://news.google.com/rss/articles/CBMihwFBVV95cUxOczBDWi1XQTM4TzZ0eUI1ZlVabHFiWGVlQ01MNExVeUlvWWVLX2gwUjQxMlZHMlAtaDZ0bmJlcTAtWDBTd3Vfa01MMFVyYWdjb3l1cktmNXl5Y0o4NG0xTzc1NVIwc0JPRW9GQ0Q4QmhTbFdpc3RsenhheTRIU2lPeVA5d3lTN2M?oc=5)
+
+2026-12-10 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [MadameNoire](https://news.google.com/rss/articles/CBMihwFBVV95cUxOczBDWi1XQTM4TzZ0eUI1ZlVabHFiWGVlQ01MNExVeUlvWWVLX2gwUjQxMlZHMlAtaDZ0bmJlcTAtWDBTd3Vfa01MMFVyYWdjb3l1cktmNXl5Y0o4NG0xTzc1NVIwc0JPRW9GQ0Q4QmhTbFdpc3RsenhheTRIU2lPeVA5d3lTN2M?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [The National](https://news.google.com/rss/articles/CBMiigFBVV95cUxOd1Jf
 <span class="news-basis">Link: “myelodysplastic syndrome” → predicted indication “myelodysplastic syndrome” (L5)</span>
 
 Source: [BMT InfoNet](https://news.google.com/rss/articles/CBMidEFVX3lxTE5waWl4NUN0NXYxekxIYzZxZnJ1ZUtfOTV2emZRTFpQejZ1U2dKR2JDNWVYTWFhdm94dG9zZnJ3aGl0UEx3MDBtdzg2S045Zm1WdUtoWEwyU2dpREZmeTBZN3ZJWjRmeVctR29GaGd0S25RZzV0?oc=5)
-
----
-
-### [Welsh rugby legend Alyn Wyn Jones encourages men to talk about hair loss after transplant](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yNlU2eGpXeVlKcVRJbi16NEF6ZWRGTGFwakJJemRvNTBJMTVnQ24wQmNaRE5lV3U0REh2NzNyVE5WY19oazNVTUpXZHRLSmtNNHoybWZva1ZPRXdzVWc?oc=5)
-
-2026-11-27 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yNlU2eGpXeVlKcVRJbi16NEF6ZWRGTGFwakJJemRvNTBJMTVnQ24wQmNaRE5lV3U0REh2NzNyVE5WY19oazNVTUpXZHRLSmtNNHoybWZva1ZPRXdzVWc?oc=5)
 
 ---
 

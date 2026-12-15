@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ifosfamide. 10 predicted indications."
 permalink: /news/ifosfamide/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Ifosfamide News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Ifosfamide with the latest h
 </div>
 
 ## Related News (50)
+
+### [New project aims to study exercise approaches to manage fatigue during breast cancer treatment](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZUM2QzhKY0dZSkRObUZVM2xiNG1sM25MSE0xenR4ZUxtVFMtN3cySVM3UHNBcVFWMWRoWHpaa2Y5elotY0dwTmU0al9VQU5LemYxdlVFMmVjbTh4eDRteFhTVmhER3RuZTZKVDhRTTkxSnNNYWpmMWUwY194ZWh3VG1ucDVTLVNrd1Q2NUUyZ01VUFhCWGZUekdLdV9qeDFoemN4SVhUZ3pRWFF2TGlxN1JPNllRa1lKMEF2TGQwU0xqUFhMLUF3aW03aG96TXZnSUo3QnFnNFFoZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZUM2QzhKY0dZSkRObUZVM2xiNG1sM25MSE0xenR4ZUxtVFMtN3cySVM3UHNBcVFWMWRoWHpaa2Y5elotY0dwTmU0al9VQU5LemYxdlVFMmVjbTh4eDRteFhTVmhER3RuZTZKVDhRTTkxSnNNYWpmMWUwY194ZWh3VG1ucDVTLVNrd1Q2NUUyZ01VUFhCWGZUekdLdV9qeDFoemN4SVhUZ3pRWFF2TGlxN1JPNllRa1lKMEF2TGQwU0xqUFhMLUF3aW03aG96TXZnSUo3QnFnNFFoZw?oc=5)
+
+---
 
 ### [As the Guardian’s advice columnist I know words can heal – and harm. Why didn’t the doctor who told me I had breast cancer? - The Guardian](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQmwzMkk1U3NsSEc2MVVua0IwTFJfb25yTE5JYzJ1djdiOHJYWWxHSE1oeFh3LU04bmRWOHVxdVB2WGJmOEFpOUpiM2w0Y3E1S1JDeGxNOWsyOHpqLV9mQWlTby1sUjBWTzJXc0FOcldMNUhiWmFaQXpNa1RhVmJTVFExNEo0cF9DTVMyZWdwZHJwc3h6RWdLUGFXWkJqYkh0ZW02bXY2eWFNaW5vOWV0OEFWQnR3UnNIS0E2aE11YUVSRWFSakZyTXVmM25WSlJKZEI0Vm5wWmk?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Ynetnews](https://news.google.com/rss/articles/CBMiakFVX3lxTFBWZFo5Y3cx
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [ABC News & Headlines – Australian Broadcasting Corporation](https://news.google.com/rss/articles/CBMioAFBVV95cUxQNFgzcE9SU3gwSUpWZmQxMmpWd3dDMmM3RVBxejBXRTlDNkQwaTA2SmFFaTJKZW82STQyV3RnM1EwSVB2a3l0UmtGbE56WWZjZVB4NmxsdTlnVjZVYUozNVozQktsN1JZZHdfdW00V3JWRFpralRvakw1MjF3bFlYMkJjZXlxSkIwTzNHaVJ1cEZGaE9WU2JMbkxWMGYzNmgy?oc=5)
-
----
-
-### [Two Common 'Forever Chemicals' Linked to Higher Risk of Aggressive Breast Cancer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZnhMaXJIMzQ3cktSdDdNcWQ0RVJoaFV4aUR6OXA0RTdYeVFkSjJJWXVNZDl6ZUpPYi01VmpHSTFOcVh6dDRuMnlYeGFURkloTjhHZXZXOFhycHBSaXk4QjRTZFBSZ3RyTFZqQVN5Y2hhdzNpTV8teHM4a3RPLVVoTk9hTzlBNjQ4d3F4eHM5b0FEdHQ1SVRZM0xSUjJ1Vlg3QWZRTWpMSEVNMVE?oc=5)
-
-2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZnhMaXJIMzQ3cktSdDdNcWQ0RVJoaFV4aUR6OXA0RTdYeVFkSjJJWXVNZDl6ZUpPYi01VmpHSTFOcVh6dDRuMnlYeGFURkloTjhHZXZXOFhycHBSaXk4QjRTZFBSZ3RyTFZqQVN5Y2hhdzNpTV8teHM4a3RPLVVoTk9hTzlBNjQ4d3F4eHM5b0FEdHQ1SVRZM0xSUjJ1Vlg3QWZRTWpMSEVNMVE?oc=5)
 
 ---
 

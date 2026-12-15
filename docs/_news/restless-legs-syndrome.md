@@ -3,9 +3,9 @@ layout: default
 title: "restless legs (restless legs syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about restless legs (restless legs syndrome). 2 articles, 5 related drugs."
+description: "Health news about restless legs (restless legs syndrome). 4 articles, 5 related drugs."
 permalink: /news/restless-legs-syndrome/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-15
 ---
 
 # restless legs (restless legs syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about restless legs (restless legs syndrome)?">
-<strong>restless legs (restless legs syndrome)</strong> currently has <strong>2 news articles</strong> and 5 related drugs.
+<strong>restless legs (restless legs syndrome)</strong> currently has <strong>4 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,23 @@ This page brings together the latest health news about “restless legs” and l
 </ul>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [RLStop shares customer data: Median age of its restless legs customers who shared a birthday is 71](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWld6a1V4WnhTWV9nZGFXWXZnRC1JZFlXdXowd1dSTjdyY1Bjbnd0NlVZMkxWT0J3QS0zNlFOdFNiaDMyd28xLS1ENWRvWVRtd1hNQUE5NTRrUkZiX1Q3SnlaSWRtM1dvc3o1VFFwYVJlN0szVThZS0tRenhaYmwza3RpOFJiSjlWdWJ1ME1aX3d4ZlFQeHltem9tdw?oc=5)
+
+2026-12-15
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWld6a1V4WnhTWV9nZGFXWXZnRC1JZFlXdXowd1dSTjdyY1Bjbnd0NlVZMkxWT0J3QS0zNlFOdFNiaDMyd28xLS1ENWRvWVRtd1hNQUE5NTRrUkZiX1Q3SnlaSWRtM1dvc3o1VFFwYVJlN0szVThZS0tRenhaYmwza3RpOFJiSjlWdWJ1ME1aX3d4ZlFQeHltem9tdw?oc=5)
+
+---
+
+### [Restless Legs Syndrome Treatment: 5 Things Neurologists Should Know](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdWlCc2oxY0lxMjZ2dGtaN1l4SGJ1LUxuaW1WLW9WT1dOMkNVNzhuTGdnZGd0MUZMRlpNbVhIT3hjNXVUcTJiQURONDhGTW9vOU1wa3pGR1RfMXFGZlMwZEdDRlA0Q2dpZE9oeXZTVTBELTBMU3Q1RlJKQ216T1hvUHFoMjFfTGlUZWljbDNmejJCV21sbXQtaHkyaVJjQUliMDloSTN1MDI2c1JxNThoMjN5WDJlODNHNmZkeWZCSk0yUzhLR0dN?oc=5)
+
+2026-12-14
+
+Source: [practicalneurology.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdWlCc2oxY0lxMjZ2dGtaN1l4SGJ1LUxuaW1WLW9WT1dOMkNVNzhuTGdnZGd0MUZMRlpNbVhIT3hjNXVUcTJiQURONDhGTW9vOU1wa3pGR1RfMXFGZlMwZEdDRlA0Q2dpZE9oeXZTVTBELTBMU3Q1RlJKQ216T1hvUHFoMjFfTGlUZWljbDNmejJCV21sbXQtaHkyaVJjQUliMDloSTN1MDI2c1JxNThoMjN5WDJlODNHNmZkeWZCSk0yUzhLR0dN?oc=5)
+
+---
 
 ### [RLStop, founded by a man who has lived with restless legs since 16, opens its website to Spanish speaking customers - WBOC TV](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQVlEybjNkbm9vOXI1Rk5BVUVFNHAweVdNamdfMDJ1Y3RrQVdpcVBFMUJ6ckhhMVRfUlkzWGExM0p1XzV4WmRadWpiRWN2Q0hSQVhGbkE4VVEyXzlVOHR2WDBRMzBlUjhoTFNERkczSlB4ZmNrX1piZ3NrUWMxM1lDdTZhQTlqYkZyMEdJOFBFbTZ0Q19CUUtGWjNnLW9WT1FnOVNkVUIxRlo4RFlkSk5lLVg3U2JoWGhiaElZUEtscC10QzBMSGRjSm9MNGNSNlp1bVNDbjhCUmpiWlZVamc0N3hnT1pZNERKVEhBVXpiang5enpMcm9WNmFVSDhfUmlBZnFBekFjZzg?oc=5)
 

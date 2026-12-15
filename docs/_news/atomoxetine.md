@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Atomoxetine?">
-<strong>Atomoxetine</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
+<strong>Atomoxetine</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Atomoxetine with the latest 
 <p><a href="{{ '/drugs/atomoxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (16)
+
+### [RLStop shares customer data: Median age of its restless legs customers who shared a birthday is 71](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWld6a1V4WnhTWV9nZGFXWXZnRC1JZFlXdXowd1dSTjdyY1Bjbnd0NlVZMkxWT0J3QS0zNlFOdFNiaDMyd28xLS1ENWRvWVRtd1hNQUE5NTRrUkZiX1Q3SnlaSWRtM1dvc3o1VFFwYVJlN0szVThZS0tRenhaYmwza3RpOFJiSjlWdWJ1ME1aX3d4ZlFQeHltem9tdw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">restless legs</span>
+
+<span class="news-basis">Link: “restless legs” → predicted indication “restless legs syndrome” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWld6a1V4WnhTWV9nZGFXWXZnRC1JZFlXdXowd1dSTjdyY1Bjbnd0NlVZMkxWT0J3QS0zNlFOdFNiaDMyd28xLS1ENWRvWVRtd1hNQUE5NTRrUkZiX1Q3SnlaSWRtM1dvc3o1VFFwYVJlN0szVThZS0tRenhaYmwza3RpOFJiSjlWdWJ1ME1aX3d4ZlFQeHltem9tdw?oc=5)
+
+---
 
 ### [Queensland tribunal permanently bars teacher over violent manic episode - The Educator](https://news.google.com/rss/articles/CBMivgFBVV95cUxOd2szaXVmWGFnQVYySDI4aDlGSHNZTWExTVVkcHVkWW9ITDNvaV91WkJhUmpFX2FqY2NyU094T04zbUpvY2RtQVlpM2Y1VDliM2dxdnlwbHBwWTItU1NFeTNuNGdsVU4xTFRkUVdoU21vVDR6VVppRWpCMTN6MXMyMG9BV0dPNm9KQkZ0YW9NU2FBd1dYWG14VE4za0d4eUJqWmpqMHRkRkxaTGVmaVk0dFM1U2JpVUFhYlNRUEN3?oc=5)
 
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Atomoxetine with the latest 
 <span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
 
 Source: [The Educator](https://news.google.com/rss/articles/CBMivgFBVV95cUxOd2szaXVmWGFnQVYySDI4aDlGSHNZTWExTVVkcHVkWW9ITDNvaV91WkJhUmpFX2FqY2NyU094T04zbUpvY2RtQVlpM2Y1VDliM2dxdnlwbHBwWTItU1NFeTNuNGdsVU4xTFRkUVdoU21vVDR6VVppRWpCMTN6MXMyMG9BV0dPNm9KQkZ0YW9NU2FBd1dYWG14VE4za0d4eUJqWmpqMHRkRkxaTGVmaVk0dFM1U2JpVUFhYlNRUEN3?oc=5)
+
+---
+
+### [Restless Legs Syndrome Treatment: 5 Things Neurologists Should Know](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdWlCc2oxY0lxMjZ2dGtaN1l4SGJ1LUxuaW1WLW9WT1dOMkNVNzhuTGdnZGd0MUZMRlpNbVhIT3hjNXVUcTJiQURONDhGTW9vOU1wa3pGR1RfMXFGZlMwZEdDRlA0Q2dpZE9oeXZTVTBELTBMU3Q1RlJKQ216T1hvUHFoMjFfTGlUZWljbDNmejJCV21sbXQtaHkyaVJjQUliMDloSTN1MDI2c1JxNThoMjN5WDJlODNHNmZkeWZCSk0yUzhLR0dN?oc=5)
+
+2026-12-14 <span class="news-indication-tag">restless legs syndrome</span>
+
+<span class="news-basis">Link: “restless legs syndrome” → predicted indication “restless legs syndrome” (L5)</span>
+
+Source: [practicalneurology.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdWlCc2oxY0lxMjZ2dGtaN1l4SGJ1LUxuaW1WLW9WT1dOMkNVNzhuTGdnZGd0MUZMRlpNbVhIT3hjNXVUcTJiQURONDhGTW9vOU1wa3pGR1RfMXFGZlMwZEdDRlA0Q2dpZE9oeXZTVTBELTBMU3Q1RlJKQ216T1hvUHFoMjFfTGlUZWljbDNmejJCV21sbXQtaHkyaVJjQUliMDloSTN1MDI2c1JxNThoMjN5WDJlODNHNmZkeWZCSk0yUzhLR0dN?oc=5)
 
 ---
 

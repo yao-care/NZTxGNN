@@ -80,6 +80,16 @@ Source: [Newswise](https://news.google.com/rss/articles/CBMipAFBVV95cUxOM2xVVVNl
 
 ---
 
+### [After only two days of fever and cough, the woman developed severe heart failure, with a poor prognosis.](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNEQ2ZlFaTjU0RXV4RTFkYTFxb1N1ZlZXbTNVR1VNaGpNZE9uc3JSdmZyNHJrbncxLWhTVFBSTEZSbjVaSXhmOWc0bEZ6QTZPcUZsTHJCN1lHeFZIZVRrM3VnSGJ0V3BDcDhxa0dNY2RFNG1GWTc4V0hMZXFlZjVSa29laG9YNzRRdks0Wk9QU2ljdnBkRlNF?oc=5)
+
+2026-12-13 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNEQ2ZlFaTjU0RXV4RTFkYTFxb1N1ZlZXbTNVR1VNaGpNZE9uc3JSdmZyNHJrbncxLWhTVFBSTEZSbjVaSXhmOWc0bEZ6QTZPcUZsTHJCN1lHeFZIZVRrM3VnSGJ0V3BDcDhxa0dNY2RFNG1GWTc4V0hMZXFlZjVSa29laG9YNzRRdks0Wk9QU2ljdnBkRlNF?oc=5)
+
+---
+
 ### [Erectile Dysfunction and Early Menopause May Signal Cardiovascular Disease Risk](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQVF0ejNfcUxEamh0TUlxMEs3VHpma2ZRVjI0LVVLdFJTR2o3OFpiODNjMVZMMGZKMldvVGJFbGk1d3NOVkktcF9ScDYyTDhxU091d2NvOXAzNmFyNGdDOGRQbkdHcThNTnltb3BMWTFWQmw1aGttZkQ4OHdzNFdYdEo5QmF6MGFwLVE?oc=5)
 
 2026-12-13 <span class="news-indication-tag">cardiovascular disease</span> <span class="news-indication-tag">early menopause</span>
@@ -529,16 +539,6 @@ Source: [Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM3FZO
 <span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
 
 Source: [Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX2dySUNLUnJRZFpTM0l6SFp5MkFrMTlfNlZQd0xUMFZxcmFvOTdWdE5xZ2Y4Z202MFllWTA1TjNsd1NjSm01UFZZeUJsX1puSW5HVXhQRHg2cEozNFk0WXFVaVZRX3ZHcm51dU1qcnpGM1hsakJYYjA4Z1lyUm5Eam5DbFBfeWtQTjBUYnVqc3dfdzBUSHRzZ0xBUVMxXzk5aDcwbEZCTGJFN2fSAaoBQVVfeXFMTjdXY2V4ZS1RT2QwNy1BWHVRaHVkOFloM3EySnNMRkhLR3ZQcFlrcnlRVFdXa2hHZXhyVXBBYno5VmpUT1FUUVhtdE1uYV9Ga1dzalJiUFhsdmdYX0tndVppbmFqNGlXRXVWUGFzRkZ1OGhQVXQ0RUJ5UEdxT1hfY0Q3OVAzcHgyWVplcEFFcDZHMmpxZ0tMWXF5Yjd0c2VCUl9TNThTMkhhbWc?oc=5)
-
----
-
-### [Rheumatic fever and rheumatic heart disease](https://news.google.com/rss/articles/CBMiWEFVX3lxTE81cktKYWpSNE8xclh2ZG1OcmNmcG5lM3ozSDdvN3NFUGhoUFVWc2gzYmZaakFDV3lZaTlwVGJlOVMwTGFMYmwxSmFzRjRJTmRsNUtlcUlhMlE?oc=5)
-
-2026-12-07 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiWEFVX3lxTE81cktKYWpSNE8xclh2ZG1OcmNmcG5lM3ozSDdvN3NFUGhoUFVWc2gzYmZaakFDV3lZaTlwVGJlOVMwTGFMYmwxSmFzRjRJTmRsNUtlcUlhMlE?oc=5)
 
 ---
 

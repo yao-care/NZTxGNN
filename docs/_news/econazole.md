@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Econazole. 2 predicted indications."
 permalink: /news/econazole/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-15
 ---
 
 # Econazole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Econazole?">
-<strong>Econazole</strong> currently has <strong>1 news articles</strong>, with 2 predicted indications.
+<strong>Econazole</strong> currently has <strong>2 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Econazole with the latest he
 <p><a href="{{ '/drugs/econazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Ziggy the hedgehog was left with hardly any prickles by ringworm](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQVRsOVpwaWlPMlFqMTQtY3hQWDBzU0NmZnN5ZTZqYjFlUE9YVm9mVzNkd0J1Uzg1MGNxeC1KeVFfZFVWMHYwZzFoejE4dlluTGZRcmxFM1ZQTExiMXk4Tmg4VVlva1NCTTFDWElJSDhYMHFSR2t2WkkzZzE0cDl0eUR0MnNfem9VeXRGYjBmMjdmT2U0QVhONWNfbkVnU2dC?oc=5)
+
+2026-12-15 <span class="news-indication-tag">ringworm</span>
+
+<span class="news-basis">Link: “ringworm” → original (approved) indication</span>
+
+Source: [CornishStuff](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQVRsOVpwaWlPMlFqMTQtY3hQWDBzU0NmZnN5ZTZqYjFlUE9YVm9mVzNkd0J1Uzg1MGNxeC1KeVFfZFVWMHYwZzFoejE4dlluTGZRcmxFM1ZQTExiMXk4Tmg4VVlva1NCTTFDWElJSDhYMHFSR2t2WkkzZzE0cDl0eUR0MnNfem9VeXRGYjBmMjdmT2U0QVhONWNfbkVnU2dC?oc=5)
+
+---
 
 ### [From Jalen Hurts to 'Ringworm', here are the most memorable 'Abbott Elementary' guest stars and episodes](https://news.google.com/rss/articles/CBMijgFBVV95cUxPSnpRZVdLMUhLenhTaDJUbHBtYUdsVnpIZjJ4VnpWYUZqSWlBTzc1QXY2MFdQTDZ3Nm96NWNpdk1YYlJuYnNLaVhOc2JMa2xQQVN5SWVzMFNSYl8wRlEtYXVYQ2FRaXZTLTBBZFN0Wl9OM0ZTYm03VmhMZzJkdnhWMzdKejlJUkVrX2NwMUFn?oc=5)
 

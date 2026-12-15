@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Metoprolol?">
-<strong>Metoprolol</strong> currently has <strong>23 news articles</strong>, with 6 predicted indications.
+<strong>Metoprolol</strong> currently has <strong>28 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Metoprolol with the latest h
 <p><a href="{{ '/drugs/metoprolol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (28)
+
+### [Treprostinil (Atybry) approved to treat pulmonary hypertension associated with interstitial lung disease](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVJQWjNlNHp6ZVJ3R2RXNVNHdXNxaUktTWVHcTVHMy1oWkdiZXNHaFZaNDkyUkpJUm9yc1B1ZjVBaHhfYUFuY2VTa2RZZnVYeXhpTlQ4dVhrQnNydU9xUXdIQ3gyVlZybEZCc3ZIcU9tQ24tV0h5LTN6b1VSS1NoMXZEc1hHS2txZ1M3enVOTzlOUGlKUGRwNWxuNVY4U0FQcE1PRUlEcFVnVjRUVHlBSHgzM3kwUU56SWtwdlNfRE9PdEFjenRtQ1ppT2dtb21FSUIw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [GOV.UK](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVJQWjNlNHp6ZVJ3R2RXNVNHdXNxaUktTWVHcTVHMy1oWkdiZXNHaFZaNDkyUkpJUm9yc1B1ZjVBaHhfYUFuY2VTa2RZZnVYeXhpTlQ4dVhrQnNydU9xUXdIQ3gyVlZybEZCc3ZIcU9tQ24tV0h5LTN6b1VSS1NoMXZEc1hHS2txZ1M3enVOTzlOUGlKUGRwNWxuNVY4U0FQcE1PRUlEcFVnVjRUVHlBSHgzM3kwUU56SWtwdlNfRE9PdEFjenRtQ1ppT2dtb21FSUIw?oc=5)
+
+---
 
 ### [Food color additives draw new scrutiny for links to high blood pressure and heart disease - Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxOYldOTGN2TjF5MGtrckhxcTBKSmR6d25FMndvR19jWG9lc09ST0lMREpyb1NMNUI2aUtLRmhOZk1YMHE2aS1HLTBkZU9sTzNucmg3SGkyLTB5Z2tERHZndE1aV19oMS0zOHVWd3hxaXBDNUE4bktJMWZrTmQ5NVF5VlpPT3M?oc=5)
 
@@ -47,6 +57,16 @@ This page combines the AI-predicted indications for Metoprolol with the latest h
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxOYldOTGN2TjF5MGtrckhxcTBKSmR6d25FMndvR19jWG9lc09ST0lMREpyb1NMNUI2aUtLRmhOZk1YMHE2aS1HLTBkZU9sTzNucmg3SGkyLTB5Z2tERHZndE1aV19oMS0zOHVWd3hxaXBDNUE4bktJMWZrTmQ5NVF5VlpPT3M?oc=5)
+
+---
+
+### [Short exercise test may help predict pulmonary hypertension progression - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdUlVejR2b3FnUTF4VVBUeXJkdVByakRtcUdNSmZXUnpfMDU3X0dwOUVfcXBpMWY5TFp1XzV2OFB1c0VjaFVOb193LWxMM0xEN3JLSGtoNEc0c1JaSVlOT0hEUS14V3lmWUlENjUwZV9mdFd1RnBzdk0zbDd4SnZheldub0VyQnNOTG1BYnBPOEhIUm5JNVN5eVJJZW9zRHJOd1pXQnRnb3hpbDZXckE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdUlVejR2b3FnUTF4VVBUeXJkdVByakRtcUdNSmZXUnpfMDU3X0dwOUVfcXBpMWY5TFp1XzV2OFB1c0VjaFVOb193LWxMM0xEN3JLSGtoNEc0c1JaSVlOT0hEUS14V3lmWUlENjUwZV9mdFd1RnBzdk0zbDd4SnZheldub0VyQnNOTG1BYnBPOEhIUm5JNVN5eVJJZW9zRHJOd1pXQnRnb3hpbDZXckE?oc=5)
 
 ---
 
@@ -60,6 +80,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi7AJBVV95cUxPbnhaNzhFSk
 
 ---
 
+### [Protein may help curb abnormal growth of blood vessel cells in PAH - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMipwFBVV95cUxOUmNzRzhkU0Y2UlhQVmtJZ1lYaDN2LUdsUHhMVDRZTlVNcl9xZVEzbEx5QmpCejhHUzNCSVg3UFVfVVV2NU05bDhwckUycklESkZGTXpJRXF0VzdvSFc5a0pPVlBVZzVzTXRPU2FDQUJmbTVjS1ZMQjVuUDFkTE9maGtrdl9XQnYyNnNzWVJYOW9PTlV2MWhqLUJIdTgzbkVJM3pidkI3Zw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMipwFBVV95cUxOUmNzRzhkU0Y2UlhQVmtJZ1lYaDN2LUdsUHhMVDRZTlVNcl9xZVEzbEx5QmpCejhHUzNCSVg3UFVfVVV2NU05bDhwckUycklESkZGTXpJRXF0VzdvSFc5a0pPVlBVZzVzTXRPU2FDQUJmbTVjS1ZMQjVuUDFkTE9maGtrdl9XQnYyNnNzWVJYOW9PTlV2MWhqLUJIdTgzbkVJM3pidkI3Zw?oc=5)
+
+---
+
 ### [Integrating Nurse-Led Hypertension Care Into Routine HIV Care Improved Blood Pressure Among People With HIV - NYU Langone Health](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZFdEamJTblBTSEZMQmNPOERMOWlXUUJpbmJlZU9nZFpfU1A5aVFfUTlMVWJtbUxPaTZKSGVJaXh3SEkxcFViMWlSOG5GY2lwV1hCTzZXX1d5NmZ0eFFYMThQLTlxM3AzdV9rMmE4S1dEcGZKUGFOVW1KbmNKbUFMU3gwQ0ZmTUpTdlluVmkyd0ZBZVpPbmEyakFuZEV2S09COFdGTUxfa3NrUm5CN2FWTE9acm1HYk9GMV9iRUgxQjRpVmM?oc=5)
 
 2026-12-11 <span class="news-indication-tag">hypertension</span>
@@ -67,6 +97,26 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi7AJBVV95cUxPbnhaNzhFSk
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [NYU Langone Health](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZFdEamJTblBTSEZMQmNPOERMOWlXUUJpbmJlZU9nZFpfU1A5aVFfUTlMVWJtbUxPaTZKSGVJaXh3SEkxcFViMWlSOG5GY2lwV1hCTzZXX1d5NmZ0eFFYMThQLTlxM3AzdV9rMmE4S1dEcGZKUGFOVW1KbmNKbUFMU3gwQ0ZmTUpTdlluVmkyd0ZBZVpPbmEyakFuZEV2S09COFdGTUxfa3NrUm5CN2FWTE9acm1HYk9GMV9iRUgxQjRpVmM?oc=5)
+
+---
+
+### [Chinese Medical Journal article review explores tailored hemodynamic criteria for severe pulmonary hypertension in chronic lung disease](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mTmRTYjY3LTZnVC1xYnlLM2tWakpabncxS3k1ZEpISllPRWEwSkhLSlJoYi1nXzRSaXZQQUdydjl4UzFtRDFTYmtVa2lRQ29yRXhickFSZGQxX1pF?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mTmRTYjY3LTZnVC1xYnlLM2tWakpabncxS3k1ZEpISllPRWEwSkhLSlJoYi1nXzRSaXZQQUdydjl4UzFtRDFTYmtVa2lRQ29yRXhickFSZGQxX1pF?oc=5)
+
+---
+
+### [The Pulmonary Hypertension Foundation expands the funding of PASION-HP and EMPATHY](https://news.google.com/rss/articles/CBMivwFBVV95cUxQSmNiR3NpMWlTTDlEUVhNNGlBRXNIY3kxVGhUU0NET1p5Y0Ntcm8zSmtzeFY1VFJDVUp2WE5MS1ZKN28yTG80ekNzeDNOXzJLbjgzLUdfNFhXZXktWERfWDhQaGFLN0hQWjQtZlpRX1ZmUDFfRTJDVm51allVTXdSdmVpSXlFbkJzT09MNlFBXzlvSkRyLWdKU3EyVVF5aTVvWEwzeGxDTk45bGdfMDRHYkY0Nk5fZ1ZxUWRvTWJnVdIBvwFBVV95cUxQSmNiR3NpMWlTTDlEUVhNNGlBRXNIY3kxVGhUU0NET1p5Y0Ntcm8zSmtzeFY1VFJDVUp2WE5MS1ZKN28yTG80ekNzeDNOXzJLbjgzLUdfNFhXZXktWERfWDhQaGFLN0hQWjQtZlpRX1ZmUDFfRTJDVm51allVTXdSdmVpSXlFbkJzT09MNlFBXzlvSkRyLWdKU3EyVVF5aTVvWEwzeGxDTk45bGdfMDRHYkY0Nk5fZ1ZxUWRvTWJnVQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMivwFBVV95cUxQSmNiR3NpMWlTTDlEUVhNNGlBRXNIY3kxVGhUU0NET1p5Y0Ntcm8zSmtzeFY1VFJDVUp2WE5MS1ZKN28yTG80ekNzeDNOXzJLbjgzLUdfNFhXZXktWERfWDhQaGFLN0hQWjQtZlpRX1ZmUDFfRTJDVm51allVTXdSdmVpSXlFbkJzT09MNlFBXzlvSkRyLWdKU3EyVVF5aTVvWEwzeGxDTk45bGdfMDRHYkY0Nk5fZ1ZxUWRvTWJnVdIBvwFBVV95cUxQSmNiR3NpMWlTTDlEUVhNNGlBRXNIY3kxVGhUU0NET1p5Y0Ntcm8zSmtzeFY1VFJDVUp2WE5MS1ZKN28yTG80ekNzeDNOXzJLbjgzLUdfNFhXZXktWERfWDhQaGFLN0hQWjQtZlpRX1ZmUDFfRTJDVm51allVTXdSdmVpSXlFbkJzT09MNlFBXzlvSkRyLWdKU3EyVVF5aTVvWEwzeGxDTk45bGdfMDRHYkY0Nk5fZ1ZxUWRvTWJnVQ?oc=5)
 
 ---
 

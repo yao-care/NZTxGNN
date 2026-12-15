@@ -3,9 +3,9 @@ layout: default
 title: "childhood dementia (sanfilippo syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about childhood dementia (sanfilippo syndrome). 20 articles, 1 related drugs."
+description: "Health news about childhood dementia (sanfilippo syndrome). 21 articles, 1 related drugs."
 permalink: /news/sanfilippo-syndrome/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # childhood dementia (sanfilippo syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about childhood dementia (sanfilippo syndrome)?">
-<strong>childhood dementia (sanfilippo syndrome)</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
+<strong>childhood dementia (sanfilippo syndrome)</strong> currently has <strong>21 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “childhood dementia” 
 </ul>
 </div>
 
-## Related News (20)
+## Related News (21)
 
 ### ['My daughter's struggle to learn her ABCs was a sign of childhood dementia' - The Mirror](https://news.google.com/rss/articles/CBMilAFBVV95cUxONnJQMG9CZ0tHY0NuVGtDU3g4LWFna0djUFZmTlF5a005SEpySmd6LUFtejZNRDRXZEFEOVgyTUt5RVFZUllETE1QZ1paWldmWXNCN3ZhbmdpYi1FdWJfUDB4RjNrUFl4V0YzcmZ0bXUzcE5ORW9KbTdEWW9jbk02NjN1WFlLWl9lUEtHQ1Nrd3RwZkQ3?oc=5)
 
@@ -53,6 +53,14 @@ Source: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMizAFBVV95cUxNNG
 2026-12-11
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOQjNjWWFsNTNNNFZEVkgyTmQtYllHMmZqOXhNS08tbWtlNFhSRmZSVm5mY1hCUHkzU3JwR2RISFFQLWc4Wkt6Q2pYZGRCVC0xTnZpUWhsZE9YVU9xWllTSmFxekJBWGo5akgtcy13ckNvSi1scTh1eHBYUDBubVRSTzJnWkxUZWg1UHZndWtld3VaNEFSamk4NA?oc=5)
+
+---
+
+### [New study targets childhood dementia risk - Flinders University](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVzh4MXhYUUwzc1NqclFieG83bzk3SjZBQjllSmEzZTd6RzBJTndQQWVCWThiQ2JmWGpCbzJ4ZUUwbFhaMFdTem1ZWEJDLWR6THQ4YkY5clhXeDI3S2pybEdHWERZVjB4clRTZFVQUEFZdVp4dXZjdDVoV1JWbXYzOWFTV1o1MHZIZWFfVllEZTc?oc=5)
+
+2026-12-11
+
+Source: [Flinders University](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVzh4MXhYUUwzc1NqclFieG83bzk3SjZBQjllSmEzZTd6RzBJTndQQWVCWThiQ2JmWGpCbzJ4ZUUwbFhaMFdTem1ZWEJDLWR6THQ4YkY5clhXeDI3S2pybEdHWERZVjB4clRTZFVQUEFZdVp4dXZjdDVoV1JWbXYzOWFTV1o1MHZIZWFfVllEZTc?oc=5)
 
 ---
 

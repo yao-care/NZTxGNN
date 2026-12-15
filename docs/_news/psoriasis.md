@@ -3,9 +3,9 @@ layout: default
 title: "psoriasis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about psoriasis. 19 articles, 1 related drugs."
+description: "Health news about psoriasis. 28 articles, 1 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-15
 ---
 
 # psoriasis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about psoriasis?">
-<strong>psoriasis</strong> currently has <strong>19 news articles</strong> and 1 related drugs.
+<strong>psoriasis</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,79 @@ This page brings together the latest health news about “psoriasis” and lists
 </ul>
 </div>
 
-## Related News (19)
+## Related News (28)
+
+### [Psoriasis in 2026: Therapeutic Advances and the Challenges Ahead - Dermatology Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbnFUYzFuejlnRGR6SGQtNU4tWDhtRjJGVEdLSDA2WmMybWxYa1hURDZUWW1VVkRDbS05aXBuNXhFT3ZKdklicnZsb3gtUXZrSDJWXzRwdEp5TXFYal83RTlnS1VoQWZOMVhaODlSYWQ2QkZudG8xaXU3S2kyQ1dUcXFjSkVnd0dNc2pXMlFneVlzSkVPVHp4SHhmYzhHdThpNWpV?oc=5)
+
+2026-12-15
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbnFUYzFuejlnRGR6SGQtNU4tWDhtRjJGVEdLSDA2WmMybWxYa1hURDZUWW1VVkRDbS05aXBuNXhFT3ZKdklicnZsb3gtUXZrSDJWXzRwdEp5TXFYal83RTlnS1VoQWZOMVhaODlSYWQ2QkZudG8xaXU3S2kyQ1dUcXFjSkVnd0dNc2pXMlFneVlzSkVPVHp4SHhmYzhHdThpNWpV?oc=5)
+
+---
+
+### [Alumis: A Brutal Selloff Has Left Its Psoriasis Opportunity Undervalued (NASDAQ:ALMS) - Seeking Alpha](https://news.google.com/rss/articles/CBMisAFBVV95cUxNNUhOSnRFcWJWNGtlcldRendEcjg3aUJrYXJPQjlmVXJkcklkdTFIelBpaGNQeTQ4M1JmYnFQRWI2dkU1dlRfdDRFcU5VTmZRS3NXOGNsd3dXMS1rSWdkMnJTQUN6dXVJWkdmZzFyaG5OVGtPWHRhSFR2SVVqNW5xalVPcF82UWY2VW81YzlUZE91SXVHdzBFM1NUYlJHbTJwQWZmS3EzVGpxZ2xwaEF3aw?oc=5)
+
+2026-12-15
+
+Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMisAFBVV95cUxNNUhOSnRFcWJWNGtlcldRendEcjg3aUJrYXJPQjlmVXJkcklkdTFIelBpaGNQeTQ4M1JmYnFQRWI2dkU1dlRfdDRFcU5VTmZRS3NXOGNsd3dXMS1rSWdkMnJTQUN6dXVJWkdmZzFyaG5OVGtPWHRhSFR2SVVqNW5xalVPcF82UWY2VW81YzlUZE91SXVHdzBFM1NUYlJHbTJwQWZmS3EzVGpxZ2xwaEF3aw?oc=5)
+
+---
+
+### [Does What You Eat Affect Psoriasis?](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QMWMzeHlJTXNwMWtOYVlmZHJxMnMzYTFabHlMZ2o5WXdRY3F6bjBfcjFNaDdjVGVKOFNNQVg1ZjEzMTFLRnVLRmpDdmFCam9NcEZKTWhuTQ?oc=5)
+
+2026-12-15
+
+Source: [Glamour](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QMWMzeHlJTXNwMWtOYVlmZHJxMnMzYTFabHlMZ2o5WXdRY3F6bjBfcjFNaDdjVGVKOFNNQVg1ZjEzMTFLRnVLRmpDdmFCam9NcEZKTWhuTQ?oc=5)
+
+---
+
+### [Caloric Restriction and Keto Diet May Improve Psoriasis, Reports Research - Medical Dialogues](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb3pBeVpUdUhGOXRyazNZRXBCNld3WXJHS3FvLXlJQkQtM1BLQ3lBX1BmcFRMZHA1WWQwOC1Qa3dXZWFjUXBYRzg1YWsxT0VDaUNqN2RnNlBrYzhFeEhzcHI4bTNOdW9nZm8wSkhRTVdkRzlZUmZYY2pKc01ScjdrTGx1U2hyeTRQLWp6MjE5azZDc05fdkgybVloc294TFdZaktyNGRibW9DYmxJa1I0U1BwVXN5cWxqeWFLNGJKUXUtZ9IBxwFBVV95cUxOYVFmckliSWR0TElGd1hsd3NGdVF5aUR6aGhCUWYtMHk5TGFKTnFjM0NiNERHdjBSTWRzWGZIUkdkdElVNVR6cG53bmxjVzRQd2VUblpKZ3BXRHpRVjFZTlZIaXdwY0Izc3JtZlQ2OEdGXzNNVFp5RXlaSTdhRkFqOVVvYzlrdm8wYXUtNU9yQWxMZUphNURTbGhkRGhhZFZlNFMwdWxiMXlObkpDN0M3cXNSZmhpaVdaTW9nUy1xQldXLU1ENVdF?oc=5)
+
+2026-12-15
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb3pBeVpUdUhGOXRyazNZRXBCNld3WXJHS3FvLXlJQkQtM1BLQ3lBX1BmcFRMZHA1WWQwOC1Qa3dXZWFjUXBYRzg1YWsxT0VDaUNqN2RnNlBrYzhFeEhzcHI4bTNOdW9nZm8wSkhRTVdkRzlZUmZYY2pKc01ScjdrTGx1U2hyeTRQLWp6MjE5azZDc05fdkgybVloc294TFdZaktyNGRibW9DYmxJa1I0U1BwVXN5cWxqeWFLNGJKUXUtZ9IBxwFBVV95cUxOYVFmckliSWR0TElGd1hsd3NGdVF5aUR6aGhCUWYtMHk5TGFKTnFjM0NiNERHdjBSTWRzWGZIUkdkdElVNVR6cG53bmxjVzRQd2VUblpKZ3BXRHpRVjFZTlZIaXdwY0Izc3JtZlQ2OEdGXzNNVFp5RXlaSTdhRkFqOVVvYzlrdm8wYXUtNU9yQWxMZUphNURTbGhkRGhhZFZlNFMwdWxiMXlObkpDN0M3cXNSZmhpaVdaTW9nUy1xQldXLU1ENVdF?oc=5)
+
+---
+
+### [Oruka's ORKA-001 holds psoriasis clearance at one year, supporting annual dosing and Phase III start - The Pharma Letter](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSFlDdnE1Yzh2MjJDMmxFUWJMRWR0V0FvWXFKaGpaQ0VabDVPRTZUSnF1WmxFdmVwRTVudkRqa3Q0Zk5BQkl1aS11ZzMzbVlRM0pxM2ZCVUhsazlGNXF0OHdDTXFHb1ZMN0FWdG9zQ0M2UzdfOFBCQjlsTkMyNVNHRklEeDMwQmswdFdQRXhueGFNT3FQejd1VWVKdXh4UEttbDMxcHVQUVRWcDJ1WHU3LWZPOTZ2YjNKMkN5YWdPWm4tSXA1MldDWW9VZEVHQWZwOFNhX1BHcFZzOUE?oc=5)
+
+2026-12-15
+
+Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSFlDdnE1Yzh2MjJDMmxFUWJMRWR0V0FvWXFKaGpaQ0VabDVPRTZUSnF1WmxFdmVwRTVudkRqa3Q0Zk5BQkl1aS11ZzMzbVlRM0pxM2ZCVUhsazlGNXF0OHdDTXFHb1ZMN0FWdG9zQ0M2UzdfOFBCQjlsTkMyNVNHRklEeDMwQmswdFdQRXhueGFNT3FQejd1VWVKdXh4UEttbDMxcHVQUVRWcDJ1WHU3LWZPOTZ2YjNKMkN5YWdPWm4tSXA1MldDWW9VZEVHQWZwOFNhX1BHcFZzOUE?oc=5)
+
+---
+
+### [Oruka Stock Rallies 16% on Positive Psoriasis Data as Phase III Nears](https://news.google.com/rss/articles/CBMimgFBVV95cUxPN2pUM3JBeXF0SjdZRVNBR3NhekVFSGpXWHJGLXAxeWwzVEl4ZV9LVUt0T2xEUFhQWGUzb3ZBQm5yNU9sQ3BmWHVYeEhjUFYyOTItMGt3dzhOUmlQSmxEM2p1WldPRzQ4eVRGQ295UkdTd29KcXVOSjFzV0U3QndKQnVIX1pWMC1teG5NR2lCOVBJcWRMVElfMXdB?oc=5)
+
+2026-12-15
+
+Source: [Nasdaq](https://news.google.com/rss/articles/CBMimgFBVV95cUxPN2pUM3JBeXF0SjdZRVNBR3NhekVFSGpXWHJGLXAxeWwzVEl4ZV9LVUt0T2xEUFhQWGUzb3ZBQm5yNU9sQ3BmWHVYeEhjUFYyOTItMGt3dzhOUmlQSmxEM2p1WldPRzQ4eVRGQ295UkdTd29KcXVOSjFzV0U3QndKQnVIX1pWMC1teG5NR2lCOVBJcWRMVElfMXdB?oc=5)
+
+---
+
+### [Did Oruka Therapeutics (NASDAQ:ORKA) Earn Its 16.26% Lift From Week 52 Psoriasis Durability Data?](https://news.google.com/rss/articles/CBMiygFBVV95cUxPNkJxUUM3VEc1cnl3NG9nUzF2REtlS0hSb2c0WmNPWTc5OVdjc3RobGdzTmgtZi1sd2kzekRqOXp1U2ZzenltZ1EwR0dvdWpZQXNKMjM4cjhwWWNhN0ppX3VNTEpLSUE3N3VPM2hUQi1FQ2Z6LVFaUVF2ZnY1WGpkRGVmZEd2MExDTUNFWVFVbG5VS09JLWdfTkdlTl9hSVNtTzYzeDJVWEZCbndoVUpfZUgxeGFLUGFFWWU2YXJkRm5GRkNhNy1tbGZn?oc=5)
+
+2026-12-15
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMiygFBVV95cUxPNkJxUUM3VEc1cnl3NG9nUzF2REtlS0hSb2c0WmNPWTc5OVdjc3RobGdzTmgtZi1sd2kzekRqOXp1U2ZzenltZ1EwR0dvdWpZQXNKMjM4cjhwWWNhN0ppX3VNTEpLSUE3N3VPM2hUQi1FQ2Z6LVFaUVF2ZnY1WGpkRGVmZEd2MExDTUNFWVFVbG5VS09JLWdfTkdlTl9hSVNtTzYzeDJVWEZCbndoVUpfZUgxeGFLUGFFWWU2YXJkRm5GRkNhNy1tbGZn?oc=5)
+
+---
+
+### [Is Oruka Therapeutics (NASDAQ:ORKA) Positioned to Hold Monday's 16.26% Gain After Week 52 Psoriasis Results?](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUU1PWFlEeDAxc3c0RmljV3hrb01UUkppSnM2X3pOT28wdnFHRVFqZTJRdk9UVTVxVXc1c2o5RkpIRWhVbDlOeUk4NmdOUTZmaldIc181b0I0SnhTb3hsSDdmSzFVbTZVYzRzLUFPc19YMTV3RFJyOU9yVTFoTmliYVpCZDNKRzk4VmZIY04zQy0zSGY5aU52ajVkanduTFNSWWk2dEk3dGdrLXZxVEZvT3ZtSTNiOUp1Ukt1Z0xnNUhtaWNhdFdyeWhvMlFIbFdFQVE?oc=5)
+
+2026-12-15
+
+Source: [kalkine.ca](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUU1PWFlEeDAxc3c0RmljV3hrb01UUkppSnM2X3pOT28wdnFHRVFqZTJRdk9UVTVxVXc1c2o5RkpIRWhVbDlOeUk4NmdOUTZmaldIc181b0I0SnhTb3hsSDdmSzFVbTZVYzRzLUFPc19YMTV3RFJyOU9yVTFoTmliYVpCZDNKRzk4VmZIY04zQy0zSGY5aU52ajVkanduTFNSWWk2dEk3dGdrLXZxVEZvT3ZtSTNiOUp1Ukt1Z0xnNUhtaWNhdFdyeWhvMlFIbFdFQVE?oc=5)
+
+---
+
+### [A soldier was diagnosed with psoriasis affecting over 70% of the skin, but the medical commission twice declared him fit: what the court decided - Судово-юридична газета](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVFBWQ3A5UjlkQzN2TmpPS3JzWXNyT0ZkTHZwLVRxR0U5b2RMX3ZrZUVtWHRKSDFDMXNUQ25wUzNJS3ZmN2o2OVhXU29MQ0ZLWENHWXJMNzI5QkFKOXhRZHRqbWUxcU1ybGE5SDlZZ2ktczhOZnNuTHF5b1FkQWRIYktvR3gxcTFxcXlHRW5JZnprNEJleHRLVTdBZVdzREhXdFdMYl9ITllTNjN4bXZFSmVXTzZzOVJTN3hvUmxScjB0NWpKMnVGa01xa0Q1MU5qNklUS3d5WnFUb1M5TlctTnNtSEJnM3M1RmhkTDhRQkV1TGZLZ3EtOA?oc=5)
+
+2026-12-15
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVFBWQ3A5UjlkQzN2TmpPS3JzWXNyT0ZkTHZwLVRxR0U5b2RMX3ZrZUVtWHRKSDFDMXNUQ25wUzNJS3ZmN2o2OVhXU29MQ0ZLWENHWXJMNzI5QkFKOXhRZHRqbWUxcU1ybGE5SDlZZ2ktczhOZnNuTHF5b1FkQWRIYktvR3gxcTFxcXlHRW5JZnprNEJleHRLVTdBZVdzREhXdFdMYl9ITllTNjN4bXZFSmVXTzZzOVJTN3hvUmxScjB0NWpKMnVGa01xa0Q1MU5qNklUS3d5WnFUb1M5TlctTnNtSEJnM3M1RmhkTDhRQkV1TGZLZ3EtOA?oc=5)
+
+---
 
 ### [The Psoriasis Treatment Puzzle: Balancing Efficacy and Reality - Dermatology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxONFZNa0VvemNSdTdBcW10ajBxX1hDRDNDaTFsLUs4MjFGZjhqZ2I0b3NfSENHeUlDdUNva3RYY21jbkhfYVc2aVVJMHZ6MkVXc3JuQmtJS1NfS2JBZHVMTW9pN05ZZHBHc1FMNzItQy1LZXhQT3ZySVE0LWF0ZHhSNDJLSzdnelZVMkpYZXJqQVFseFcwOVBsRng2VU1pZ29v?oc=5)
 

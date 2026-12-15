@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Irinotecan. 1 predicted indications."
 permalink: /news/irinotecan/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Irinotecan News
@@ -34,6 +34,16 @@ This page combines the AI-predicted indications for Irinotecan with the latest h
 </div>
 
 ## Related News (50)
+
+### [New project aims to study exercise approaches to manage fatigue during breast cancer treatment](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZUM2QzhKY0dZSkRObUZVM2xiNG1sM25MSE0xenR4ZUxtVFMtN3cySVM3UHNBcVFWMWRoWHpaa2Y5elotY0dwTmU0al9VQU5LemYxdlVFMmVjbTh4eDRteFhTVmhER3RuZTZKVDhRTTkxSnNNYWpmMWUwY194ZWh3VG1ucDVTLVNrd1Q2NUUyZ01VUFhCWGZUekdLdV9qeDFoemN4SVhUZ3pRWFF2TGlxN1JPNllRa1lKMEF2TGQwU0xqUFhMLUF3aW03aG96TXZnSUo3QnFnNFFoZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZUM2QzhKY0dZSkRObUZVM2xiNG1sM25MSE0xenR4ZUxtVFMtN3cySVM3UHNBcVFWMWRoWHpaa2Y5elotY0dwTmU0al9VQU5LemYxdlVFMmVjbTh4eDRteFhTVmhER3RuZTZKVDhRTTkxSnNNYWpmMWUwY194ZWh3VG1ucDVTLVNrd1Q2NUUyZ01VUFhCWGZUekdLdV9qeDFoemN4SVhUZ3pRWFF2TGlxN1JPNllRa1lKMEF2TGQwU0xqUFhMLUF3aW03aG96TXZnSUo3QnFnNFFoZw?oc=5)
+
+---
 
 ### [As the Guardian’s advice columnist I know words can heal – and harm. Why didn’t the doctor who told me I had breast cancer? - The Guardian](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQmwzMkk1U3NsSEc2MVVua0IwTFJfb25yTE5JYzJ1djdiOHJYWWxHSE1oeFh3LU04bmRWOHVxdVB2WGJmOEFpOUpiM2w0Y3E1S1JDeGxNOWsyOHpqLV9mQWlTby1sUjBWTzJXc0FOcldMNUhiWmFaQXpNa1RhVmJTVFExNEo0cF9DTVMyZWdwZHJwc3h6RWdLUGFXWkJqYkh0ZW02bXY2eWFNaW5vOWV0OEFWQnR3UnNIS0E2aE11YUVSRWFSakZyTXVmM25WSlJKZEI0Vm5wWmk?oc=5)
 
@@ -522,16 +532,6 @@ Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMihAFBVV95cUx
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijwFBVV95cUxOT0JxWnM4NzNLVEdMSDJqbnM2NkFwMlVRZm9WMDlUb1ZpVzU2ZExmdHRoc19pOHBPaFhSVnNZSlRGZ0ZqamVzbHFWc19ldmlELVpXTmNEY3RZNmRtbmZXclVSeThPTzBCb0ctRmdMb3RYZDE2cVBXaTZUTVpubGtEcEh3Y0x6R1VXSTd1SjI4QQ?oc=5)
-
----
-
-### [Kefah Mokbel: A New Study Examines Axillary Staging Omission in Men With Early Breast Cancer](https://news.google.com/rss/articles/CBMicEFVX3lxTE9La0JEeXY2Z095eXJWaUIwbzh1UDFKNDNJVWZqbkZMUjZFS0E1YjRwNEMzS1B0cE9xVG55UHQ3NUNjSEhMQXVETTRYOGlvQWtmX1B6eXNRNFo1X1Z3ZW9TMjNGLXNjaHByZFVEeUtnM3I?oc=5)
-
-2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTE9La0JEeXY2Z095eXJWaUIwbzh1UDFKNDNJVWZqbkZMUjZFS0E1YjRwNEMzS1B0cE9xVG55UHQ3NUNjSEhMQXVETTRYOGlvQWtmX1B6eXNRNFo1X1Z3ZW9TMjNGLXNjaHByZFVEeUtnM3I?oc=5)
 
 ---
 

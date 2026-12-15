@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Orphenadrine. 7 predicted indications."
 permalink: /news/orphenadrine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-15
 ---
 
 # Orphenadrine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Orphenadrine?">
-<strong>Orphenadrine</strong> currently has <strong>24 news articles</strong>, with 7 predicted indications.
+<strong>Orphenadrine</strong> currently has <strong>32 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,87 @@ This page combines the AI-predicted indications for Orphenadrine with the latest
 <p><a href="{{ '/drugs/orphenadrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (32)
+
+### [Her Family Won't Let Her Near Her Sister's Baby Because She Has Schizophrenia - Chip Chick](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9uRDBhcFBzbkFleVV6c3Y3WVdJN29VbTJBX0NWSy1CeGYzSkFQckFSY1JfZEVQaGQ0NGV5MkpWZlIwRzFRTmtpMnhCMUxrTEct?oc=5)
+
+2026-12-15 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Chip Chick](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9uRDBhcFBzbkFleVV6c3Y3WVdJN29VbTJBX0NWSy1CeGYzSkFQckFSY1JfZEVQaGQ0NGV5MkpWZlIwRzFRTmtpMnhCMUxrTEct?oc=5)
+
+---
+
+### [Surrey killer diagnosed with schizophrenia - North Delta Reporter](https://news.google.com/rss/articles/CBMijgFBVV95cUxPUi0tMEc2WGRiTm9HMnJ1cVBta3BSUk5DWU90YmZmOGJJQmYxMF9BN2p0aHdMTmdGNWlQVk5qQ1lrckpXX2dUWWltLVBUU2VmZFBQakFJbGsyZm5udHZnbFFPbG43Q21CakEtWDkzeEdiLV9qSlo5cU9tLTRWYUZFV3JKd2NxR3VpQVpESUtB?oc=5)
+
+2026-12-15 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [North Delta Reporter](https://news.google.com/rss/articles/CBMijgFBVV95cUxPUi0tMEc2WGRiTm9HMnJ1cVBta3BSUk5DWU90YmZmOGJJQmYxMF9BN2p0aHdMTmdGNWlQVk5qQ1lrckpXX2dUWWltLVBUU2VmZFBQakFJbGsyZm5udHZnbFFPbG43Q21CakEtWDkzeEdiLV9qSlo5cU9tLTRWYUZFV3JKd2NxR3VpQVpESUtB?oc=5)
+
+---
+
+### [Study Finds More Negative Gray Matter Deviations in Schizophrenia Spectrum Disorders](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN0xLUjNlRnozTjRlMlJWNi0xQVp1LWJZQVQwWHhiRDdWaDFxdnEzS01wTWptR2k1TG1LSWlzem9Gdjg4SGlVSndySXF6eFItMzRJS1JGRE9vNnhsOXBzLUwyS05wWWxQVS1yblo2bV9SeXZrOTFVQzRSUWZxUXNVTjhnTllUUk5WYTAyOUo4bGMzUF81di1pTE1QZm1JMWFRRk1PczRha3JjdWFpRmc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN0xLUjNlRnozTjRlMlJWNi0xQVp1LWJZQVQwWHhiRDdWaDFxdnEzS01wTWptR2k1TG1LSWlzem9Gdjg4SGlVSndySXF6eFItMzRJS1JGRE9vNnhsOXBzLUwyS05wWWxQVS1yblo2bV9SeXZrOTFVQzRSUWZxUXNVTjhnTllUUk5WYTAyOUo4bGMzUF81di1pTE1QZm1JMWFRRk1PczRha3JjdWFpRmc?oc=5)
+
+---
+
+### [FDA Approves of sNDA for Erzofri, Expanding Maintenance Dosing Options in Schizophrenia and Schizoaffective Disorder - Psychiatric Times](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYmIyV2VQMEgwM0pmeXdSUVIyb1lmeDFpaXYxaTNiUmJpS0ZOaTliaGdQd1hvOGZZQVlrbzZnU29sS1lTWFlEemxHSlNkS296Q2U3VlhRbWNxbGNIOFktbnVMX0hNM0VjLWZweXJIZHhEUFFoUmt5OU1BOFhERWN3a0JFUldDamNCVFVoRl9zRjlCNVNWT011ZGJkNy1pTVpJYlgwQWpYSlFnd1hYRDVuVkRlZ2pTNDlLb1BSMkZub1NJdmczUDI3YkxaUVdGSlZBUzA3VExQbjN6MVFZM1ZZd1JmVTMzLWty?oc=5)
+
+2026-12-15 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYmIyV2VQMEgwM0pmeXdSUVIyb1lmeDFpaXYxaTNiUmJpS0ZOaTliaGdQd1hvOGZZQVlrbzZnU29sS1lTWFlEemxHSlNkS296Q2U3VlhRbWNxbGNIOFktbnVMX0hNM0VjLWZweXJIZHhEUFFoUmt5OU1BOFhERWN3a0JFUldDamNCVFVoRl9zRjlCNVNWT011ZGJkNy1pTVpJYlgwQWpYSlFnd1hYRDVuVkRlZ2pTNDlLb1BSMkZub1NJdmczUDI3YkxaUVdGSlZBUzA3VExQbjN6MVFZM1ZZd1JmVTMzLWty?oc=5)
+
+---
+
+### [FDA Approves Every-6-Week Paliperidone Palmitate for Schizophrenia](https://news.google.com/rss/articles/CBMijgFBVV95cUxNODNCWEtrcEEzR2JsX2RDSkhXWWZDM3lpb1pWeHp1aHhfTTVWaHBmMUpuQ25yMThrNFRISEFCV1g4SE9UbjlxMWo3LUdlbU9OLWRXb1I1eFoyblpCNmJBVzdxMkNCN3VYOFUtc3Q3ZjhLM2NodUctdDBFQ2RFVDJWUFdjTUR1NlBBZm1yRTRR?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Paliperidone</span> <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMijgFBVV95cUxNODNCWEtrcEEzR2JsX2RDSkhXWWZDM3lpb1pWeHp1aHhfTTVWaHBmMUpuQ25yMThrNFRISEFCV1g4SE9UbjlxMWo3LUdlbU9OLWRXb1I1eFoyblpCNmJBVzdxMkNCN3VYOFUtc3Q3ZjhLM2NodUctdDBFQ2RFVDJWUFdjTUR1NlBBZm1yRTRR?oc=5)
+
+---
+
+### [Hollywood Tax Credit Reflects Trump’s ‘Schizophrenia’ on Support for Culture](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcUphcGdLZmFRaHJLQWRZanNBR0lQSzh3eEFjcXFUNzRubjlRNkVTd3NLUDYySFlPMVlVMlJXTVZFNDNKWmh2SElCb01YWHBiZUpqYkFNZHpMdWV4MU0tUDl0V2FBSTBDQTRuV3lwSUZQSi1DMVdlcnZQNFNoQkt4bTl3NEZiNXdJX2txYUk5ei1EbHVheEVpTjdxdw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Variety](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcUphcGdLZmFRaHJLQWRZanNBR0lQSzh3eEFjcXFUNzRubjlRNkVTd3NLUDYySFlPMVlVMlJXTVZFNDNKWmh2SElCb01YWHBiZUpqYkFNZHpMdWV4MU0tUDl0V2FBSTBDQTRuV3lwSUZQSi1DMVdlcnZQNFNoQkt4bTl3NEZiNXdJX2txYUk5ei1EbHVheEVpTjdxdw?oc=5)
+
+---
+
+### [Blood Gene Signals in Schizophrenia Shifted With Analysis Choices](https://news.google.com/rss/articles/CBMilAFBVV95cUxNY1RBX244YkJyYXBiRkVSdUg4YTRsME5NTVJBaDA2Y0k0WldxY1lyOUwzdnBsWGczbjBXMEJtWTVmYWk2czB4Q1d6Q1phUjYwQ09vczJSM2tfamU3aTF4N0dXVlVJWTVmMkZTQXoxalREczFNUDN6UnFJWG1TQkRCVzNVTXFuVnVsNUNHVnIwMjNucVpD?oc=5)
+
+2026-12-15 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxNY1RBX244YkJyYXBiRkVSdUg4YTRsME5NTVJBaDA2Y0k0WldxY1lyOUwzdnBsWGczbjBXMEJtWTVmYWk2czB4Q1d6Q1phUjYwQ09vczJSM2tfamU3aTF4N0dXVlVJWTVmMkZTQXoxalREczFNUDN6UnFJWG1TQkRCVzNVTXFuVnVsNUNHVnIwMjNucVpD?oc=5)
+
+---
+
+### [Luye Pharma Announces U.S. FDA Approval of Supplemental New Drug Application for ERZOFRI® (paliperidone palmitate), Expanding Maintenance Dosing Options for Adults with Schizophrenia and Schizoaffective Disorder - Yahoo Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbXdfdUh6aTJmdEhudC1UOHI4TFY5SUY2c3dDMU9mOE0xT2F5c2x3bWlVQ3h6NkplZ1BPTThEVUJfTEdiOWFnODVPRzVFNGhTbk9raFRrdF9UazhPTE14YmxuWXNVZlk1djQ3X3lBRENLbEJVN0xZTFZ5QTM4aENMU3NJVGd3ZXUxR1RfMjJadlo2dw?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Paliperidone</span> <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbXdfdUh6aTJmdEhudC1UOHI4TFY5SUY2c3dDMU9mOE0xT2F5c2x3bWlVQ3h6NkplZ1BPTThEVUJfTEdiOWFnODVPRzVFNGhTbk9raFRrdF9UazhPTE14YmxuWXNVZlk1djQ3X3lBRENLbEJVN0xZTFZ5QTM4aENMU3NJVGd3ZXUxR1RfMjJadlo2dw?oc=5)
+
+---
 
 ### [How Black Patients May Experience Schizophrenia Spectrum Disorders - Psychology Today](https://news.google.com/rss/articles/CBMizwFBVV95cUxOb0tSWjdKcHFKMndjNGhfTFdUV1pBLW5nUmU2b0JzbmhlWUhySFdRLTNzRF9mVm0xaXY2VzZqVF9NcDBJUFp4XzVkLWw2a3BJMzVudWg0dUVnRDhhZVJWOVFRNUNEZmVoVUM0TzIxNTVKQnpGSm9Tb2RrM25TbDM0bmhQQmxMRnFxcUpDOW5MRzdRVjVLbFpSVnpwdGVNUGFkR1pzZ1JHS200djdxR21MM2QyTUVmT3BTMTRmb01NQkdjSkZCMTU3Rjl4T29fZHc?oc=5)
 

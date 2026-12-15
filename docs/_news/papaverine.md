@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Papaverine?">
-<strong>Papaverine</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Papaverine</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Papaverine with the latest h
 <p><a href="{{ '/drugs/papaverine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (11)
+
+### [UC Davis Health named Comprehensive Care Pulmonary Embolism Center of Excellence - UC Davis Health](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQT3VIRTVSOUpMSFlFSERNajBwNXJxcVRFcDZ3QzdYbHBpLTNnNXlEY1ZldnZNaGxlcjRkR0p5RktBX2ZWRDR0R0FvU1VlVXM3eWNWanpPb3o3QkpSZUdGQjRRS0duZzE1dDUxS3FiV1VPazc4TVdQMlk1MXJ0NDFNdkpPSDh0cHA3YlhzTTR0cm1LaHdYcEFHNUhCNjZvbHZyZUhZdUk0YVROVTFZVGNGRWVQTjNvQkZXb29hN0w1Qm9CUTRQOXo3aWxnRDQxWENqbVQ3Vg?oc=5)
+
+2026-12-15 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → predicted indication “venous thromboembolism” (L5)</span>
+
+Source: [UC Davis Health](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQT3VIRTVSOUpMSFlFSERNajBwNXJxcVRFcDZ3QzdYbHBpLTNnNXlEY1ZldnZNaGxlcjRkR0p5RktBX2ZWRDR0R0FvU1VlVXM3eWNWanpPb3o3QkpSZUdGQjRRS0duZzE1dDUxS3FiV1VPazc4TVdQMlk1MXJ0NDFNdkpPSDh0cHA3YlhzTTR0cm1LaHdYcEFHNUhCNjZvbHZyZUhZdUk0YVROVTFZVGNGRWVQTjNvQkZXb29hN0w1Qm9CUTRQOXo3aWxnRDQxWENqbVQ3Vg?oc=5)
+
+---
+
+### [Inquis Medical Completes Enrollment in IDE Study of Next-Generation Powered AVENTUS™ Thrombectomy System for Pulmonary Embolism - Business Wire](https://news.google.com/rss/articles/CBMikAJBVV95cUxPYlg3WkVzQl9kbElhM0hYUW4tQlZENWtqOGJJQ3VtU3lpeDZfa1dFbTNZQm5naGFNX2xtQlFoTGJFSnpKLXhMVTE1ZEV0YUhqb0JWQXU4LTlfY3EzemltYjVhLU5pRkNTekJ1aDFsRjRMMVhvTEk5ZjB5djRjbnJyQ0NaQ1d5U2xHNWtTbmd1T1JWR0NyQUN6eUFob0t0M1o2THRNcGNGM2x3dUpWTzgteXRDQTFQV2lPdEx3SlRnNjdyZFBPOTllc1VXYWFuRzNPbnpFVDhVZWpqc1I2S3NCbGpwN3J0cVVWTVF5RFBmY21lT3g2cmREWkdHcEl1WDctYkVzaEhqX3JPdGF0YkVjSQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → predicted indication “venous thromboembolism” (L5)</span>
+
+Source: [Business Wire](https://news.google.com/rss/articles/CBMikAJBVV95cUxPYlg3WkVzQl9kbElhM0hYUW4tQlZENWtqOGJJQ3VtU3lpeDZfa1dFbTNZQm5naGFNX2xtQlFoTGJFSnpKLXhMVTE1ZEV0YUhqb0JWQXU4LTlfY3EzemltYjVhLU5pRkNTekJ1aDFsRjRMMVhvTEk5ZjB5djRjbnJyQ0NaQ1d5U2xHNWtTbmd1T1JWR0NyQUN6eUFob0t0M1o2THRNcGNGM2x3dUpWTzgteXRDQTFQV2lPdEx3SlRnNjdyZFBPOTllc1VXYWFuRzNPbnpFVDhVZWpqc1I2S3NCbGpwN3J0cVVWTVF5RFBmY21lT3g2cmREWkdHcEl1WDctYkVzaEhqX3JPdGF0YkVjSQ?oc=5)
+
+---
+
+### [CT for pulmonary embolism climbs, diagnostic yield falls](https://news.google.com/rss/articles/CBMitwFBVV95cUxPeXhMT2d5alg1RVRBOGJqLUlqQ1JVQTlHTlNtZTB0WG9COWxHMHh3dnBhQnFyd0Q5WWYtak83dHBlOGNEdU5WLTZUMTBRVGV5b2RXUkJxM3Q2M19qaVd4YUNRRjI4eHVnUDhjSGFiOEpJdkxad251aV9VakR6MTY3S2ZZX2Vycl9EdmlkczB0Yl91dXNPNzhBTjlncjVSZ25TOVFfcDloQVdockUteXNORjJFQWVpOWM?oc=5)
+
+2026-12-14 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → predicted indication “venous thromboembolism” (L5)</span>
+
+Source: [AuntMinnie](https://news.google.com/rss/articles/CBMitwFBVV95cUxPeXhMT2d5alg1RVRBOGJqLUlqQ1JVQTlHTlNtZTB0WG9COWxHMHh3dnBhQnFyd0Q5WWYtak83dHBlOGNEdU5WLTZUMTBRVGV5b2RXUkJxM3Q2M19qaVd4YUNRRjI4eHVnUDhjSGFiOEpJdkxad251aV9VakR6MTY3S2ZZX2Vycl9EdmlkczB0Yl91dXNPNzhBTjlncjVSZ25TOVFfcDloQVdockUteXNORjJFQWVpOWM?oc=5)
+
+---
 
 ### [From Deep Vein Thrombosis to a Diagnosis of Systemic Lupus Erythematosus Complicated by Probable Myositis and Lupus Pericarditis: A Case Report](https://news.google.com/rss/articles/CBMijgJBVV95cUxPOWxod2tpd3FncXJGd2ZBVk05Ym4zRnRPVFkwbUhYMWpiS0QyRG4zcGFvVXdJT3NTWHBWMTdyUVhVR2d0M01Jbk54YWJyc0NLaVNCOHJJLTZtMTEzajN2Z0VBNlFjalF2cERHZGpXSEJ1bE9OTng0OHBISk9DVTFPVmt4UG5UNlB0dlI5QkZTVmxaS3h5WGRzaTJuYzlGbV95SXV6aW9nRElXMG1kUUx1STRaX2dqMGhWWk1XTTE2S1J0Y1Z6YlpWM1NyUmh0aHpxVGk4RVZZMG5wdUl6UWMzSG91VUVOWHpkN0lkRzg2T3JoWGNPOUhIUUI3Q1p6elJRenlQTkFrU0xYTkp3aHc?oc=5)
 
