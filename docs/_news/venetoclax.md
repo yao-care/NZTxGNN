@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Venetoclax. 6 predicted indications."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Venetoclax News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Venetoclax?">
-<strong>Venetoclax</strong> currently has <strong>11 news articles</strong>, with 6 predicted indications.
+<strong>Venetoclax</strong> currently has <strong>14 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ This page combines the AI-predicted indications for Venetoclax with the latest h
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (14)
+
+### [Phase 1 Data for HC-7366, HiberCell's GCN2 Activator, to Be Presented at the 2026 ASH Annual Meeting, Showing Single-Agent Activity in Relapsed/Refractory Acute Myeloid Leukemia, Including Activity in TP53-Mutant and Venetoclax-Refractory Disease - The Manila Times](https://news.google.com/rss/articles/CBMivwNBVV95cUxPY0JqenhUV0ZxOThoQkh0QzByZld5M1dkRmJrSW1idGs4WTVCUHRDeUFjTXg5TmNWZUdDMzNUYjRRMGdMRTZsOHcyN21zR085amFPVkVIdHp0dXM2RGlGcVprai1MNVNocHUySlZCZVFGZUh3ZUxkamxYTzRjZ1ZPcW1PMWUzczQ1cnZnMURDc2lKeWRTZ2lwWTFkRDFvZ3I1RXJJQ2xuOGJtZ2VnbjJNenl2UlhsRlg3OVdSU1U3NkticjNTZS1EQ2E5Qk9OM2JTSWtTaUY0QnNqUkRYdFJINmtlcFFHMXRvSE1YTjMxd1MwOHlIMVp1ZFNPdXhLVG5rRXRaTkVfaTdFTTJncVZRR2JTVUJQamR2RlVDUGZNSEw1QWt4QW1GT2k4RUZ2NU1oTl92dUtVMFBUMUp0UkpHUjdRVFB6RUk5QzFmRnJ0QVR0U2h6aHIwakdodEdxaUl4WEptNFBfRVd4Mjd4dHQ5Q1RreV9mY3NkZUljZWJVZ1hyTWc4TzA1NkZwOHlBQmw5SE9zS2I5TGtiRnE5bXpCeHZYc0xzTUpWcnVzOTg5enozOXo3TjBPZm0wZkRRY03SAcQDQVVfeXFMTnhpZE9LREFxbEtnN3dZOXNqOTVQQVZtVXBxLUdwQUF5N3h4X3YyMHVtbVYwakZ2dWtkNTNJSUNXX2JIbjg3b3hLNlBQUDRkNFgzdFAzUU5sUW0ycUlMbDBTc0hRdEFQTlhmTUcyOXl2M0xCeHhWdlJNS2RnNC1INEpCeUJ3MWZaOFdTTGlVdUdMY01MTDdOVHA4ME05R3dmc19QTU1hWHNBOVNCNnFwdjkzUXptZVFZVFU2Wmg4MTQ3YlpGT0d3U0gyMVcyUkM5bWg0RE9ZdDVHeVFpalQ5MHVRYy1hSjF2azJBVGlHaG1NaW5SRkJkNVliYmMtXzBmYVNvejYzX2QxVmlzRU96OWFZNHBaVEdJZXRfWDVHZHUzX1FLckJCQmVBYm9KS0l3NnlHOU9wUXBuV3VxeW8tZzlKMjY0QnJ0MGFSSE5VVmRPNDlIXzVTSW4tOTNqY08yWW4xUVBfWk5mTjNrRzEzVzNHMlUwM011Y0twQldoMGo3T0w2NTIwTWd1bzlLeEp5TlZhak8zcEVzeldKVUV3UFBsSmYwQ0FFdW1VR1VBOWZvSUNGN2tsa3pqcG5aRXdoVF9sSkM?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Venetoclax</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “venetoclax” → the news mentions this drug</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMivwNBVV95cUxPY0JqenhUV0ZxOThoQkh0QzByZld5M1dkRmJrSW1idGs4WTVCUHRDeUFjTXg5TmNWZUdDMzNUYjRRMGdMRTZsOHcyN21zR085amFPVkVIdHp0dXM2RGlGcVprai1MNVNocHUySlZCZVFGZUh3ZUxkamxYTzRjZ1ZPcW1PMWUzczQ1cnZnMURDc2lKeWRTZ2lwWTFkRDFvZ3I1RXJJQ2xuOGJtZ2VnbjJNenl2UlhsRlg3OVdSU1U3NkticjNTZS1EQ2E5Qk9OM2JTSWtTaUY0QnNqUkRYdFJINmtlcFFHMXRvSE1YTjMxd1MwOHlIMVp1ZFNPdXhLVG5rRXRaTkVfaTdFTTJncVZRR2JTVUJQamR2RlVDUGZNSEw1QWt4QW1GT2k4RUZ2NU1oTl92dUtVMFBUMUp0UkpHUjdRVFB6RUk5QzFmRnJ0QVR0U2h6aHIwakdodEdxaUl4WEptNFBfRVd4Mjd4dHQ5Q1RreV9mY3NkZUljZWJVZ1hyTWc4TzA1NkZwOHlBQmw5SE9zS2I5TGtiRnE5bXpCeHZYc0xzTUpWcnVzOTg5enozOXo3TjBPZm0wZkRRY03SAcQDQVVfeXFMTnhpZE9LREFxbEtnN3dZOXNqOTVQQVZtVXBxLUdwQUF5N3h4X3YyMHVtbVYwakZ2dWtkNTNJSUNXX2JIbjg3b3hLNlBQUDRkNFgzdFAzUU5sUW0ycUlMbDBTc0hRdEFQTlhmTUcyOXl2M0xCeHhWdlJNS2RnNC1INEpCeUJ3MWZaOFdTTGlVdUdMY01MTDdOVHA4ME05R3dmc19QTU1hWHNBOVNCNnFwdjkzUXptZVFZVFU2Wmg4MTQ3YlpGT0d3U0gyMVcyUkM5bWg0RE9ZdDVHeVFpalQ5MHVRYy1hSjF2azJBVGlHaG1NaW5SRkJkNVliYmMtXzBmYVNvejYzX2QxVmlzRU96OWFZNHBaVEdJZXRfWDVHZHUzX1FLckJCQmVBYm9KS0l3NnlHOU9wUXBuV3VxeW8tZzlKMjY0QnJ0MGFSSE5VVmRPNDlIXzVTSW4tOTNqY08yWW4xUVBfWk5mTjNrRzEzVzNHMlUwM011Y0twQldoMGo3T0w2NTIwTWd1bzlLeEp5TlZhak8zcEVzeldKVUV3UFBsSmYwQ0FFdW1VR1VBOWZvSUNGN2tsa3pqcG5aRXdoVF9sSkM?oc=5)
+
+---
+
+### [Novel STAMP Inhibitor Shows Meaningful Efficacy in Chronic Myeloid Leukemia](https://news.google.com/rss/articles/CBMirwFBVV95cUxNTTB2Rnc2NmNyOHE2Rjd3bVZBTjZCX1JSaUJpUXFDc2c2Y3NkR3daSGIwUi1ESGQ0Q0h5eFlHZlRraEt6ZWxtclFsWDIteEZGbTVFZW5rdFdHNzNWaU1Za0JFU3ZuQzllR0l0VVZQR0E1Vy1rQU9wVHhRZU1MZFN6UEp0Y2czRV9oQjdBSndhUWM5TUN1M3BENVctVTZCUG9tcnh2ZzFSZkxubWdqQXF3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">chronic myeloid leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “chronic myeloid leukemia” → predicted indication “chronic myelogenous leukemia, BCR-ABL1 positive” (L5)</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirwFBVV95cUxNTTB2Rnc2NmNyOHE2Rjd3bVZBTjZCX1JSaUJpUXFDc2c2Y3NkR3daSGIwUi1ESGQ0Q0h5eFlHZlRraEt6ZWxtclFsWDIteEZGbTVFZW5rdFdHNzNWaU1Za0JFU3ZuQzllR0l0VVZQR0E1Vy1rQU9wVHhRZU1MZFN6UEp0Y2czRV9oQjdBSndhUWM5TUN1M3BENVctVTZCUG9tcnh2ZzFSZkxubWdqQXF3?oc=5)
+
+---
 
 ### [EQS-News: Menarini Group and Ryvu Therapeutics Present Initial Phase II JASPIS-01 Data in Heavily Pretreated Relapsed/Refractory Aggressive B-cell non-Hodgkin Lymphoma at the 2026 American Society of Hematology (ASH) Annual Meeting](https://news.google.com/rss/articles/CBMihgNBVV95cUxQNmE2azBxeHp1eTBUT2pwdjdQM3Y0SjdqU3oya2ZmeEZUS2FIQ0NsTS1UVnVDLUxsZ0dYcEd1MDdkd1dCRFJVTGxPa2RUalZmem9EMHBnMXVpcFlxa195Y0NuQUNtWjZUZVZwaXUwWkU3Z1F2Z1ZOSlJCZURhRGw4dDJpYy1YbXBNVEFLVnk3WVE3dTRHTmFCYklCdUg0ODhRM3FTU1BDaG9nQktWSVY3aEhRSzVNMEYtV2c2NEdaRUE2c3A5b1ViWjlqWF93d283QklBZWFobnZwbHVtSHJoR3FnLTItMnM2NW81d2R4ZHRFZHN6YjREb3dhTFVISWdZWWtjVVVQWno3OGdJLXk0cmZrbW9JRWZBcktMRVNxb25wWWRnRHg3M3FsVXJEWXp5SUZEWGhqeFhDeGd5N01ZdS1oaTdMUHdSNkhHRkpEYjdWbmJfTm5MZm9KbVA5ZkM2WWNJYXlWOE5CV21rdmk3WW9KOVd0a0d6a1JLcmM3Y1RSWG1oTlHSAYsDQVVfeXFMT2FRM1NfWjUzOFEzT210em5jUFFSY1hSTXhLTVRnQWpYOVkxLWxFSnFwYlV0eS1ES2ZXSkRzZUxWSWtpaS00dkN5QlM1RjllWnBlZVplaHVLZTFscXNYcV9XeGhNRGNCelRXSjM0NzFIOERRcWF3ZjM4blVINFBicGdtQWxpMXd1OXcwd3czTkhGRmF4WE15b2xzSlgtblFZb2VsQ18teXZEMlBNM3JTSHlnSTdpLUdhVnBBQkpvVjNrWmlsYWZic3RlajZWbkhZcWNEYTJKaFBXRWFhQjhUdHpJUjd2eXkyVmkwcG9laVFFaHk4ZkZGdHhoRXhoR3I4bnIyVkhHSXR3VzBlY2NlbFFxWEd1NHluYXI2VmM1Umt0X0lOZVczc0lxWTlicDlpajJ4dkZ1MVI1dnlRdlg4dzFVSmlmRGVNc3dMajByNFRzUTd0TG1wZDBMWGluTjJ4bExRVnFhQUgzaHBFbHFESXZ5UlBrRl9kRU5MS25jRlV2bXVndTNOS0hqRzA?oc=5)
 
@@ -57,6 +77,16 @@ Source: [boerse.de](https://news.google.com/rss/articles/CBMihgNBVV95cUxQNmE2azB
 <span class="news-basis">Link: “Hodgkin lymphoma” → predicted indication “Hodgkins lymphoma” (L5)</span>
 
 Source: [Quiver Quantitative](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZjhFS0VBZGdJM1BPX0oyTHFFTjU3Zko0QWdOMEU0Vk9IMkp0ZWEzRTlpRkxLZjlIMi1jZUVDcFJWY3BqemFaTF9lbjRHUlBJQ2Z4cE01Q0x5anFOZTFrem5WQWYzUjdJd29VcHpsTXhJXy0tVHJLWVFtT1hQemZVdTdULXVqc2JuN21qczNZVmVlUlpqZkhaR1ZLTlNhaFVyV3gxMi13Wk1oVkM5eTBSQkF2bkZFekQzR0tDZ0U3T01pamcwMGRPVHhmMDZEWXhBNC1WRFUzY2tiMU5mb0xRdU5KUzlESFI0NjZ3bjNpOFkzamctYjk2VjlB?oc=5)
+
+---
+
+### [Factors associated with receiving early palliative care among patients with metastatic cancer: a retrospective cohort study using routinely collected data from a tertiary hospital in Thailand | Thatayu | Palliative Medicine in Practice - Via Medica Journals](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ2FZVWNkblA1Ni1qbmQ5U2prMDhqRlVWd0wtYWpLcDlsMjV0Ym9Ya3ZFWTFrVjFkRGFpMS1xQW5pTy1KcHYxYzk1Y2JQYS1xX3dpQncxRGMzTzFxNEMxclJtcnRkWmlGbFBvSlJWOGVHTUVFNmJaZXhZMGt0UnN0ZHYwUGczdFoz?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">metastatic cancer</span>
+
+<span class="news-basis">Link: “metastatic cancer” → predicted indication “metastatic neoplasm” (L5)</span>
+
+Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ2FZVWNkblA1Ni1qbmQ5U2prMDhqRlVWd0wtYWpLcDlsMjV0Ym9Ya3ZFWTFrVjFkRGFpMS1xQW5pTy1KcHYxYzk1Y2JQYS1xX3dpQncxRGMzTzFxNEMxclJtcnRkWmlGbFBvSlJWOGVHTUVFNmJaZXhZMGt0UnN0ZHYwUGczdFoz?oc=5)
 
 ---
 

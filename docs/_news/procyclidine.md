@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Procyclidine. 10 predicted indications."
 permalink: /news/procyclidine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Procyclidine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Procyclidine?">
-<strong>Procyclidine</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
+<strong>Procyclidine</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Procyclidine with the latest
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>Rasmussen subacute encephalitis</li>
-<li>myelitis</li>
+<li class="indication-matched">myelitis<span class="indication-tag">📰 myelitis</span></li>
 <li>PLA2G6-associated neurodegeneration</li>
 <li class="indication-matched">attention deficit-hyperactivity disorder<span class="indication-tag">📰 ADHD</span></li>
 <li>faciodigitogenital syndrome</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Procyclidine with the latest
 <p><a href="{{ '/drugs/procyclidine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (30)
+
+### [Sepsis Mimic: Aquaporin-4-Positive Neuromyelitis Optica With Longitudinally Extensive Transverse Myelitis (LETM)](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbmRkYkhKWHdMay1GZXJyTFV5a1V0RWdPMXIxNDdVYlNMT2dxQVpmZUhxR0FlSVEzeWtSeHpSakZ1OENOODlkdzZwM3VDYTZNcWI0SVJSWHhtYU94MDJEWFp4Vmx1MDNROERodWhFRUoxQjB2UmFoVGlzTGdmZnRsYmdQUHIzZzlvRGltZ3VjbVB2SlhpaXNKMEVnSUdaMmtjSG5oUzV4cXNPSmt3eWMtMGdKZkNtaC1PemVFY0F6bEpyeWJmTlhnV1Y0eG9PS0c4Snp1RmdkeHNRd3h1c0hSbXZR?oc=5)
+
+2026-12-14 <span class="news-indication-tag">myelitis</span>
+
+<span class="news-basis">Link: “myelitis” → predicted indication “myelitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbmRkYkhKWHdMay1GZXJyTFV5a1V0RWdPMXIxNDdVYlNMT2dxQVpmZUhxR0FlSVEzeWtSeHpSakZ1OENOODlkdzZwM3VDYTZNcWI0SVJSWHhtYU94MDJEWFp4Vmx1MDNROERodWhFRUoxQjB2UmFoVGlzTGdmZnRsYmdQUHIzZzlvRGltZ3VjbVB2SlhpaXNKMEVnSUdaMmtjSG5oUzV4cXNPSmt3eWMtMGdKZkNtaC1PemVFY0F6bEpyeWJmTlhnV1Y0eG9PS0c4Snp1RmdkeHNRd3h1c0hSbXZR?oc=5)
+
+---
 
 ### [Can I treat my ADHD without medication? - Loma Linda University](https://news.google.com/rss/articles/CBMigAFBVV95cUxOclhfN1FpN0JncldTOVNuUjNwRUJ3QWVxYTlJTWVhbzUzMFJydVJwS201MENOSEI0MHdydWJ0bXptMlZLVTRweWh6WktsNFd2YV90UGJxTWRpY0JjZHFFdWhFVERlYjVFczMyRE5KdVFYYnk4Ty03R1lWclFudEUxSQ?oc=5)
 
@@ -101,6 +111,16 @@ Source: [The Channels](https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1ZJ
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Contemporary Pediatrics](https://news.google.com/rss/articles/CBMivAFBVV95cUxNSGJnb2JJYkJRTDk3YlZHY3ZsWkJYbUs4QkpmSXB5eHBDR2dIRmV6blAzUnNyeFZ3ektEZko1azF1dTdlU0RiWEU4amlpeDV2ZVd6cUxuMjVUTFJWdG5PcThwcEJRcnFtNmZqRkVRX3lzR0thVWREZlZ6ODA2RWc4YWNGUGFQYno4VW4waW1ydUtaRkJ3c19zRnhGdW55UWNUM2dTSXprTTMwMUJhMzhERk9qN1RLUnJPdm9hWg?oc=5)
+
+---
+
+### [Simultaneous Lung and Central Nervous System Involvement in Aquaporin-4-Positive Neuromyelitis Optica Spectrum Disorder (NMOSD): A Case of Organizing Pneumonia With Optic Neuritis and Myelitis](https://news.google.com/rss/articles/CBMi5gJBVV95cUxNMEJvYzQ3Z0hBWG5tcXpYUEVyMHowTEgwVWpGNWtDc3gwVEdxMi1XZWN5aUZuRDZLNGljOXR5QnR2VVFLNEVYeEhHWXdOSG5XUjdnVU50b180UjRJbDh2V3ZCZVRhZVplV2FHSXpoMGtnemt2Tm53UnJQbTBHNjd2dTBZaEFzaWlMZ0xKSzJRenQ1SjhkUm92MXo1X1BmU2VUdllNQ0JfUjRVREYtVnIweFVtMU5Zcm5oOUhCb0pOSkt4ekJBbUp6TEZPTmpBTlo0R2FEWmlXNUdobEFVV0ZkcjN1RGZQbVkwbXFSVTZZZGNUeE9XRlJpWDE2VTR3dHlRVGZlaU5mUWZnMHZIcGMwZGdENjk5b1hEb2gwMWhoV090WnhONnd1U2RlQmw4aVl6Vk9DYUEtcXFXb0JleGk1dV9uTFlveGljUHI5bFZLXzI4UXAxRDVTX1ZacDRXMEFoM0cwNExn?oc=5)
+
+2026-12-11 <span class="news-indication-tag">myelitis</span>
+
+<span class="news-basis">Link: “myelitis” → predicted indication “myelitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi5gJBVV95cUxNMEJvYzQ3Z0hBWG5tcXpYUEVyMHowTEgwVWpGNWtDc3gwVEdxMi1XZWN5aUZuRDZLNGljOXR5QnR2VVFLNEVYeEhHWXdOSG5XUjdnVU50b180UjRJbDh2V3ZCZVRhZVplV2FHSXpoMGtnemt2Tm53UnJQbTBHNjd2dTBZaEFzaWlMZ0xKSzJRenQ1SjhkUm92MXo1X1BmU2VUdllNQ0JfUjRVREYtVnIweFVtMU5Zcm5oOUhCb0pOSkt4ekJBbUp6TEZPTmpBTlo0R2FEWmlXNUdobEFVV0ZkcjN1RGZQbVkwbXFSVTZZZGNUeE9XRlJpWDE2VTR3dHlRVGZlaU5mUWZnMHZIcGMwZGdENjk5b1hEb2gwMWhoV090WnhONnd1U2RlQmw4aVl6Vk9DYUEtcXFXb0JleGk1dV9uTFlveGljUHI5bFZLXzI4UXAxRDVTX1ZacDRXMEFoM0cwNExn?oc=5)
 
 ---
 

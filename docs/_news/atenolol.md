@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atenolol. 5 predicted indications."
 permalink: /news/atenolol/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # Atenolol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Atenolol?">
-<strong>Atenolol</strong> currently has <strong>19 news articles</strong>, with 5 predicted indications.
+<strong>Atenolol</strong> currently has <strong>20 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 <p><a href="{{ '/drugs/atenolol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (20)
+
+### [Food color additives draw new scrutiny for links to high blood pressure and heart disease - Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxOYldOTGN2TjF5MGtrckhxcTBKSmR6d25FMndvR19jWG9lc09ST0lMREpyb1NMNUI2aUtLRmhOZk1YMHE2aS1HLTBkZU9sTzNucmg3SGkyLTB5Z2tERHZndE1aV19oMS0zOHVWd3hxaXBDNUE4bktJMWZrTmQ5NVF5VlpPT3M?oc=5)
+
+2026-12-14 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxOYldOTGN2TjF5MGtrckhxcTBKSmR6d25FMndvR19jWG9lc09ST0lMREpyb1NMNUI2aUtLRmhOZk1YMHE2aS1HLTBkZU9sTzNucmg3SGkyLTB5Z2tERHZndE1aV19oMS0zOHVWd3hxaXBDNUE4bktJMWZrTmQ5NVF5VlpPT3M?oc=5)
+
+---
 
 ### [Rising Hyperglycaemia Amid Stable or Declining Elevated Blood Pressure Among Indians Aged 15 Years and Older: A State-Level Analytical Cross-Sectional Study of National Family Health Surveys 5 (2019-21) and 6 (2023-24)](https://news.google.com/rss/articles/CBMi7AJBVV95cUxPbnhaNzhFSk0weVJqcUd3TUt0T1o0ZnplMk9FUk92aVNyNEQ3WHBpcm03RUZ3QjFwd3Z2SFJ6WWgyemNyekhObGFIT2doc3IwT3pKRXFrZ1pZWU9rN1pCclBlRUhGem84V1Z1YUt1NERHVmc4QjhWdHlkTnRfaEVjZzRXaW4ycGNsbHdLZDgzNnRpSVgtRkJGRWJaczhrcjg5MTVHdVJORDE1TUlIM3VIbG1xdWlPaWhvSDNXQWNSOXFDTG00cXhNcDI3WHl2ck90MzNxWjFKWW9QWGdBN3FQYzMtUGV0Yy1GWWNsdnpZNG5ubnNoV01WSmdTci1qMWFDYW9sYTlCMWJIMkJ0djB3dkw0Qy1nRWU5eWtYeENsM3YxODZFdGQxS1V6SDk1TGU4VVJSX3JwS19mRXRWZXZKQjZtcmNUMWZka2I1UHNvT2NMaTB2cThXLVEtRXBFTERiVmhKX05qaHBvSGxF?oc=5)
 

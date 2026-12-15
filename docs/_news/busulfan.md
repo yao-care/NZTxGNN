@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Busulfan. 10 predicted indications."
 permalink: /news/busulfan/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Busulfan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Busulfan?">
-<strong>Busulfan</strong> currently has <strong>25 news articles</strong>, with 10 predicted indications.
+<strong>Busulfan</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Busulfan with the latest hea
 <p><a href="{{ '/drugs/busulfan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (26)
+
+### [US cuts to HIV funds could lead to 200,000 AIDS deaths, more cervical cancer in Kenya, analysis finds - Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE5Ob1lHNTQ1MlpMaW1vdk9RYy10X3ZrU09TOXh2bzlmNG5nd2JFR0t2QzlVNnotZ1E2ZXpyREJwLXI2cS00Y0lsWF9zTnl0MDlQVkFsT0NWa1R3cUJ4M2U3dnA4N1JTUlFQUTA3Vl9Janpwc3l1RnE0azRyemdpZzA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE5Ob1lHNTQ1MlpMaW1vdk9RYy10X3ZrU09TOXh2bzlmNG5nd2JFR0t2QzlVNnotZ1E2ZXpyREJwLXI2cS00Y0lsWF9zTnl0MDlQVkFsT0NWa1R3cUJ4M2U3dnA4N1JTUlFQUTA3Vl9Janpwc3l1RnE0azRyemdpZzA?oc=5)
+
+---
 
 ### [BMS pays $1.8B for Halia and its mid-stage myelodysplastic syndrome drug - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE11N1RqMnRseTlaQTF1TWZuRUUyZzlQVGsxeWRnektQS3QwTk12QzRiNWpuQk1xMDJQVm9IVXRGMjJsdktQTXRwS0VyYV81UWdVb2gw?oc=5)
 

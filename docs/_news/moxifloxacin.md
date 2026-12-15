@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Moxifloxacin. 9 predicted indications."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Moxifloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Moxifloxacin?">
-<strong>Moxifloxacin</strong> currently has <strong>22 news articles</strong>, with 9 predicted indications.
+<strong>Moxifloxacin</strong> currently has <strong>23 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Moxifloxacin with the latest
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (23)
 
 ### [Incyte's Blood Cancer Drug Shows Early Promise as Phase 3 Trial Nears - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSFFlZWlSQmZROGhabm5RWnpIRG9haGI4QmVuZW5OVS1CLTJWVTZ1NzB3NWpSd29xM2NlMDFjUlhEMHhZa18zSlRNeWxCQm5Qd1lIMU5XeG9QaTNXdm9tbkkwUUZBZnpMb05wMWU5RnBJbGZBVlQyeERaanFxNHNhY09DWVZmVzNFV2lPUFMxcW5OWmUxWEdTMzdTSHh3WlYxZ0NSaWd5bHdOa2V5dXZXNW5JdF9LNnZ3QUEtcG5XbE9LckVucmJkR2dn?oc=5)
 
@@ -140,6 +140,16 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaDFIZ2Y
 <span class="news-basis">Link: “monoclonal gammopathy” → predicted indication “monoclonal gammopathy” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVE9WS3hiOTJiWHpWbzhHRUFuX19aY3gxR011RTJQTmc5cnkxNjk3VXBsYkVqRGluWXpldHVhS0w5Q2x3YkRFM0pkalZlcUxNdHRjallPczBpcUdXU0VvWEIzYVhlZ2l2Z1g3VlpLRlpyT1V1ZE5SRFp5X0tLMGJGWGhUWDNGRlpNLXBzcnZUZ1g3RlFuOURjM2laZENxNVp1WFMtOEhtRHE5aUVCVFVSWnhJdUluMWNqa2l0OThQeE5jTzQ1X0gtVndwT01RM2xwa25Zb2x3?oc=5)
+
+---
+
+### [Elevated cases of blood cancer found near Aliso Canyon - Los Angeles Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMmJCSDREaTJNbkJLRzZmdkNGTFB5ZFdBY1ItU3FvRnFQUUFxeDFfUGFZRTZkaG1lRENqQlFNS1J1R0p5eTdtRExCS2xuZWx2bkJvS3labWc4Y1hGbGxoODlNbzlqSEVoWHJ5dHZxQ1dHVEY0Sk1kcWhvUUY5UTc0ZGdHdFJkYUl6aXdEOWZJS25fV1QwOTF5QVpsS0htNmxuTjRjNzRvc2kxV0U?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [Los Angeles Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMmJCSDREaTJNbkJLRzZmdkNGTFB5ZFdBY1ItU3FvRnFQUUFxeDFfUGFZRTZkaG1lRENqQlFNS1J1R0p5eTdtRExCS2xuZWx2bkJvS3labWc4Y1hGbGxoODlNbzlqSEVoWHJ5dHZxQ1dHVEY0Sk1kcWhvUUY5UTc0ZGdHdFJkYUl6aXdEOWZJS25fV1QwOTF5QVpsS0htNmxuTjRjNzRvc2kxV0U?oc=5)
 
 ---
 

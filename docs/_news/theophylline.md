@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>10 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>11 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Nasal swabs reveal airway patterns tied to asthma and allergy risk in infancy - Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxNalRhXzlqVUQ1YXhjenJ6cExIaGFNY1hjN01jaWtQLWRFOU1ES2l0UnlRVEpncDlJdVNPa0libDZSeXJ5R1V0dGJibFBzdVgtQmx3RWNiQkZUZFNZT3pTWjh4eHdNd3NhVXBVQ1dUMEYzakljVkVDSEd0RUkxWXUtQTVhWGg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxNalRhXzlqVUQ1YXhjenJ6cExIaGFNY1hjN01jaWtQLWRFOU1ES2l0UnlRVEpncDlJdVNPa0libDZSeXJ5R1V0dGJibFBzdVgtQmx3RWNiQkZUZFNZT3pTWjh4eHdNd3NhVXBVQ1dUMEYzakljVkVDSEd0RUkxWXUtQTVhWGg?oc=5)
+
+---
 
 ### [Gyeonggi Province Operates 982 Atopy and Asthma Safe Schools, the Most in the Country](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9leXlRaEFxYkNvUXpaek0tR1RwZW9MNWhFOGIza2hEYjV5OVEyNjNxZkxSQ013elUzazkzRUMtd0Zua2R1SXpYa2Y4anFrMzdQRFl5YjYzeThBTUVhek5EYjBOODM?oc=5)
 

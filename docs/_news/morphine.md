@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Morphine. 10 predicted indications."
 permalink: /news/morphine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Morphine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Morphine?">
-<strong>Morphine</strong> currently has <strong>43 news articles</strong>, with 10 predicted indications.
+<strong>Morphine</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Morphine with the latest hea
 <li>myofascial pain syndrome</li>
 <li class="indication-matched">manic bipolar affective disorder<span class="indication-tag">📰 bipolar mania</span></li>
 <li>Tourette syndrome</li>
-<li class="indication-matched">restless legs syndrome<span class="indication-tag">📰 restless legs</span></li>
+<li>restless legs syndrome</li>
 <li>attention deficit hyperactivity disorder, inattentive type</li>
 <li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
 <li class="indication-matched">trichotillomania<span class="indication-tag">📰 trichotillomania</span></li>
@@ -42,7 +42,117 @@ This page combines the AI-predicted indications for Morphine with the latest hea
 <p><a href="{{ '/drugs/morphine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (43)
+## Related News (50)
+
+### [Can Electrical Neuromodulation Therapy Replace Migraine Drugs? Kaiser Study Adds to Growing Evidence - MedCity News](https://news.google.com/rss/articles/CBMizAFBVV95cUxOamNSQ1JoZ0l6WW1DTlo0alpuT3dtWnAwTXUxRGN2LWlRQXQybWd1bkh0UGphczlrZ3pENG1CN1d6ZzZiUFpidWM0Rklxei11TkpNR1dFTXRqcmlpV2dDZjhndmpDTk5JNFNidjRMUmk4bGl0THNPRW5wUFVKaVVFVExkU2RWTHVNLUE3Uy1qVlJjS0tQU2J6aXJTY25lTmNyd2JvSUhPQVVPTFMyZThCU2VnUjhOWGplUjg0OEtfOENKN21EUFNoaVNNY0Y?oc=5)
+
+2026-12-14 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [MedCity News](https://news.google.com/rss/articles/CBMizAFBVV95cUxOamNSQ1JoZ0l6WW1DTlo0alpuT3dtWnAwTXUxRGN2LWlRQXQybWd1bkh0UGphczlrZ3pENG1CN1d6ZzZiUFpidWM0Rklxei11TkpNR1dFTXRqcmlpV2dDZjhndmpDTk5JNFNidjRMUmk4bGl0THNPRW5wUFVKaVVFVExkU2RWTHVNLUE3Uy1qVlJjS0tQU2J6aXJTY25lTmNyd2JvSUhPQVVPTFMyZThCU2VnUjhOWGplUjg0OEtfOENKN21EUFNoaVNNY0Y?oc=5)
+
+---
+
+### [Queensland tribunal permanently bars teacher over violent manic episode - The Educator](https://news.google.com/rss/articles/CBMivgFBVV95cUxOd2szaXVmWGFnQVYySDI4aDlGSHNZTWExTVVkcHVkWW9ITDNvaV91WkJhUmpFX2FqY2NyU094T04zbUpvY2RtQVlpM2Y1VDliM2dxdnlwbHBwWTItU1NFeTNuNGdsVU4xTFRkUVdoU21vVDR6VVppRWpCMTN6MXMyMG9BV0dPNm9KQkZ0YW9NU2FBd1dYWG14VE4za0d4eUJqWmpqMHRkRkxaTGVmaVk0dFM1U2JpVUFhYlNRUEN3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [The Educator](https://news.google.com/rss/articles/CBMivgFBVV95cUxOd2szaXVmWGFnQVYySDI4aDlGSHNZTWExTVVkcHVkWW9ITDNvaV91WkJhUmpFX2FqY2NyU094T04zbUpvY2RtQVlpM2Y1VDliM2dxdnlwbHBwWTItU1NFeTNuNGdsVU4xTFRkUVdoU21vVDR6VVppRWpCMTN6MXMyMG9BV0dPNm9KQkZ0YW9NU2FBd1dYWG14VE4za0d4eUJqWmpqMHRkRkxaTGVmaVk0dFM1U2JpVUFhYlNRUEN3?oc=5)
+
+---
+
+### [IPN: BEOND showed phase III efficacy across migraine types; regulatory update expected H2 2027](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNSnQwY0lXSE1JY3dJTy11UEVDY2s4b3VCRlRjZFZoZ2trdzFab2xob3YxUEFod2d0ajBpZlRxUXJjNDlvNzFSWTBJZXlKRm1wLU1oM0llalBPemw0UWptdm1YajBMX2hZTlQxMUxsVkNtVE5UaXUtWUZCLTUyOGNETjlKOHpsUThMVXZ5SHdnNzF2ZEZrSUZ2eDRJMkFuR0szRmJSc0JfTXNQSWthZjVhUHBlTFdlc1pmY3ZQcFBwYnBab0szTXZuUkx2SGY0bHBiLWNWaV9wUUpGWjhqQU5Vd2EzTGpDTjR5V1JaNDgzNUxfY0ttSkg5ajl3N1RucjNSb1FCYXA4ZVlsZW8?oc=5)
+
+2026-12-14 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNSnQwY0lXSE1JY3dJTy11UEVDY2s4b3VCRlRjZFZoZ2trdzFab2xob3YxUEFod2d0ajBpZlRxUXJjNDlvNzFSWTBJZXlKRm1wLU1oM0llalBPemw0UWptdm1YajBMX2hZTlQxMUxsVkNtVE5UaXUtWUZCLTUyOGNETjlKOHpsUThMVXZ5SHdnNzF2ZEZrSUZ2eDRJMkFuR0szRmJSc0JfTXNQSWthZjVhUHBlTFdlc1pmY3ZQcFBwYnBab0szTXZuUkx2SGY0bHBiLWNWaV9wUUpGWjhqQU5Vd2EzTGpDTjR5V1JaNDgzNUxfY0ttSkg5ajl3N1RucjNSb1FCYXA4ZVlsZW8?oc=5)
+
+---
+
+### [Marijana Mikulić Shares Health Struggles: Migraine, Chronic Exhaustion and Rest During Her Days Off at Home](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTmVLZHRrVDFYS0xtdld3OFdfNGl3Qi1jV1l6enNIelhxamtzcjNEV2d3cHdZbUxjQzVoaElkZDZ0TE9CRllhMXVScVVqNHVDS3llNFB0azkwRy1oOXRYaUZQQVFBYXdKTnNMckJHTm42VC1qR295aDNHVXcxMUNzb0pmMWpYSXRJdXNDbWdvMmtUamlSbGg1bnh0VklFblZpYkRycDFGZ3N4bm1OZzVMdUY3YVlwbXY4aXhiV1BtM0R5Zw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [KarloBag.eu](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTmVLZHRrVDFYS0xtdld3OFdfNGl3Qi1jV1l6enNIelhxamtzcjNEV2d3cHdZbUxjQzVoaElkZDZ0TE9CRllhMXVScVVqNHVDS3llNFB0azkwRy1oOXRYaUZQQVFBYXdKTnNMckJHTm42VC1qR295aDNHVXcxMUNzb0pmMWpYSXRJdXNDbWdvMmtUamlSbGg1bnh0VklFblZpYkRycDFGZ3N4bm1OZzVMdUY3YVlwbXY4aXhiV1BtM0R5Zw?oc=5)
+
+---
+
+### [Pam Oliver Finishes Interview Despite Severe Migraine](https://news.google.com/rss/articles/CBMigwFBVV95cUxPNXIyVk9XeE1KNWlKcFRKUS1HdklaMm5KQTQ1Z3B1U29KRHJhX3Foc3ZJU2JRWlkwcFRFNFdRM2oyaFg4bHotRlFTeFFBblZJUlhDLUFqX1dCOHpZbkRRRXNIb0FZY3hIeVVPYWZ5dzluR0luQnRfVURKM1l5NDRrOERXdw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [TotalProSports](https://news.google.com/rss/articles/CBMigwFBVV95cUxPNXIyVk9XeE1KNWlKcFRKUS1HdklaMm5KQTQ1Z3B1U29KRHJhX3Foc3ZJU2JRWlkwcFRFNFdRM2oyaFg4bHotRlFTeFFBblZJUlhDLUFqX1dCOHpZbkRRRXNIb0FZY3hIeVVPYWZ5dzluR0luQnRfVURKM1l5NDRrOERXdw?oc=5)
+
+---
+
+### [José Miguel Láinez recommends keeping eating and sleeping routines to avoid migraines at Christmas](https://news.google.com/rss/articles/CBMizwFBVV95cUxOU3JVVWNnVk5OaEpmS0hFU0VNR2piV1hqUjJCOXFfRU5SWnU2WnI0OFg5YlBfMUZSSW1EcWtPQy1UaGFETV9SdkpJZ0hsOF9kNGxrZzd4bEFGN0lBMTUxd2wxN3VPRlNqVDFZZ3VucXAyQmlvX28zUUVGc01CQUEtMjhZUnA0Yy1nUzFmRnBjbml5ckNZSFFpMUVQWV9ON0k4UWZTV2prZldMRnJBMU5DY3RnYU1qNVRqQjJReDdqaFlqcWR4YjY5SHNoWTc3bmPSAdQBQVVfeXFMTThKRGJZZnRwdThYUl9va2RvelhwTjFZQk9WdnR5STBkXzg0OHRsRHBuWEE3UXVlYW5RcXoxeUlVR0NBbmladG1mZGwwRjV1WnBtcVh0djFnbDhvUV9EN2JxZHVCMnBhSUZiVmF4QVYwajl0ckluVkhxaU9mYXp1OHQ1dFNaTVlVSU14OUVqWXB4akpzbFRGSXZrMFFJbUV0VU9uTWo1OFNnT1ZaS2RCZm1ub2puWjljVktDMnlwTWR6OXRPVWJOQU5jV3d3VFlWdUtVaHc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMizwFBVV95cUxOU3JVVWNnVk5OaEpmS0hFU0VNR2piV1hqUjJCOXFfRU5SWnU2WnI0OFg5YlBfMUZSSW1EcWtPQy1UaGFETV9SdkpJZ0hsOF9kNGxrZzd4bEFGN0lBMTUxd2wxN3VPRlNqVDFZZ3VucXAyQmlvX28zUUVGc01CQUEtMjhZUnA0Yy1nUzFmRnBjbml5ckNZSFFpMUVQWV9ON0k4UWZTV2prZldMRnJBMU5DY3RnYU1qNVRqQjJReDdqaFlqcWR4YjY5SHNoWTc3bmPSAdQBQVVfeXFMTThKRGJZZnRwdThYUl9va2RvelhwTjFZQk9WdnR5STBkXzg0OHRsRHBuWEE3UXVlYW5RcXoxeUlVR0NBbmladG1mZGwwRjV1WnBtcVh0djFnbDhvUV9EN2JxZHVCMnBhSUZiVmF4QVYwajl0ckluVkhxaU9mYXp1OHQ1dFNaTVlVSU14OUVqWXB4akpzbFRGSXZrMFFJbUV0VU9uTWo1OFNnT1ZaS2RCZm1ub2puWjljVktDMnlwTWR6OXRPVWJOQU5jV3d3VFlWdUtVaHc?oc=5)
+
+---
+
+### [Doctors warn against treating jalebi as a migraine remedy](https://news.google.com/rss/articles/CBMiogFBVV95cUxNSEZUbl81VTNIcHgyaVlzNUZ2cUI5N2lMV1JZdlJVa3FPcTVZR2ZrZTMzZHFyRVpWNkxrcWNQRHZDWFR6eUZKRDN6cGdYa0lYcmhlc096Z3I4Z0J6ZUZrUTI4S0RWTXVxMWI0UlJ3SHhyeWFEZUk1Wmp4UUhjekUyLUg4Vk9WYk9VcHQzZXFvWTdGQ0RGUTJFNk0xMXIzM3Vqbmc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Inshorts](https://news.google.com/rss/articles/CBMiogFBVV95cUxNSEZUbl81VTNIcHgyaVlzNUZ2cUI5N2lMV1JZdlJVa3FPcTVZR2ZrZTMzZHFyRVpWNkxrcWNQRHZDWFR6eUZKRDN6cGdYa0lYcmhlc096Z3I4Z0J6ZUZrUTI4S0RWTXVxMWI0UlJ3SHhyeWFEZUk1Wmp4UUhjekUyLUg4Vk9WYk9VcHQzZXFvWTdGQ0RGUTJFNk0xMXIzM3Vqbmc?oc=5)
+
+---
+
+### [Can Jalebi and Rabri Cure Migraine? Doctors Explain The Truth - Asianet Newsable](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRGU1WDJOVjhPVDF1UDBET2pPeHVIT09IUmhIVGZXblBrXzZPZHVnaW5ycktLT1N1dTFmZEN5RVJZM1pONm0xbHRPeGVNcGMwMDhZb1FnOEVTZHozRldwOEFwZHAxM3JqVXB4Y1ZvYlhPcWQtcl9fN3NvRmhCbnZrRGtXWko3R2p0M3R2WVhHOHlDQ01NalY4OTdBME5lS0VMLXk3Ui1XSXNoYS1yX2ktLXZib3gzVVJiaDBfcnRLR2VoT2VRdWJ4amVXOExQYzBMZ09HSEgxNmdqU2NIOGtWTkd5TFhWR0JqQ3fSAe8BQVVfeXFMTWxfSFc1Q2stVjhFLTdVTFZWVVhJb0JyVkZ3UHVWN1RQOWJ1M0h0Vy1CeUgzQlVFN28yMWlINHRkRHhKTVo4X0J0bF9aVGx0NTBzMG9YaDNKV0tGME5aNVNjbTY5RU9TTnU5aDNNSEh5UGRDUXAwWkl0SGk2b1FzR0M3MlJGQkl6S1RwS19Pd2dfWVEzVzNxaHRfSkh5QV9SV1MzWkNrdEZrQTAzMkk0RC1iMElkb3lTLW1PYk5XTzNCSUZobGJsWjM1Z1BtcHNBOGpIYWRPYjZqNVF5Ym9MN2Q0UzZSSDhqRFBNWVQ1SlU?oc=5)
+
+2026-12-14 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Asianet Newsable](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRGU1WDJOVjhPVDF1UDBET2pPeHVIT09IUmhIVGZXblBrXzZPZHVnaW5ycktLT1N1dTFmZEN5RVJZM1pONm0xbHRPeGVNcGMwMDhZb1FnOEVTZHozRldwOEFwZHAxM3JqVXB4Y1ZvYlhPcWQtcl9fN3NvRmhCbnZrRGtXWko3R2p0M3R2WVhHOHlDQ01NalY4OTdBME5lS0VMLXk3Ui1XSXNoYS1yX2ktLXZib3gzVVJiaDBfcnRLR2VoT2VRdWJ4amVXOExQYzBMZ09HSEgxNmdqU2NIOGtWTkd5TFhWR0JqQ3fSAe8BQVVfeXFMTWxfSFc1Q2stVjhFLTdVTFZWVVhJb0JyVkZ3UHVWN1RQOWJ1M0h0Vy1CeUgzQlVFN28yMWlINHRkRHhKTVo4X0J0bF9aVGx0NTBzMG9YaDNKV0tGME5aNVNjbTY5RU9TTnU5aDNNSEh5UGRDUXAwWkl0SGk2b1FzR0M3MlJGQkl6S1RwS19Pd2dfWVEzVzNxaHRfSkh5QV9SV1MzWkNrdEZrQTAzMkk0RC1iMElkb3lTLW1PYk5XTzNCSUZobGJsWjM1Z1BtcHNBOGpIYWRPYjZqNVF5Ym9MN2Q0UzZSSDhqRFBNWVQ1SlU?oc=5)
+
+---
+
+### [Swami Ramdev Calls Jalebi A Migraine Remedy: Does It Really Relieve Headaches? - ABP Live English](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdklnOFNVLUkwYjdDenI3R1MtNGdXX25aLXJ3NncyMW5YNDlDT3lzdWlzVnE5Sk1KMFA4blJpcjRpVjN0bk9KaWVvZ1ZHMnRpemNHTDc0VHY4a3kzY2VYaHROTnROMHhUbFZPV0NZX3ZMdW4tWVZPem9BODBiSktKU3R6djk1Tzd5VG1lMER4anZBRjZvUzR5Sm5jMHRCakhtMzUxNzVRLXlFdC1yeVEyQnh6bklPWkt0SlVNS9IBvAFBVV95cUxNdklnOFNVLUkwYjdDenI3R1MtNGdXX25aLXJ3NncyMW5YNDlDT3lzdWlzVnE5Sk1KMFA4blJpcjRpVjN0bk9KaWVvZ1ZHMnRpemNHTDc0VHY4a3kzY2VYaHROTnROMHhUbFZPV0NZX3ZMdW4tWVZPem9BODBiSktKU3R6djk1Tzd5VG1lMER4anZBRjZvUzR5Sm5jMHRCakhtMzUxNzVRLXlFdC1yeVEyQnh6bklPWkt0SlVNSw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [ABP Live English](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdklnOFNVLUkwYjdDenI3R1MtNGdXX25aLXJ3NncyMW5YNDlDT3lzdWlzVnE5Sk1KMFA4blJpcjRpVjN0bk9KaWVvZ1ZHMnRpemNHTDc0VHY4a3kzY2VYaHROTnROMHhUbFZPV0NZX3ZMdW4tWVZPem9BODBiSktKU3R6djk1Tzd5VG1lMER4anZBRjZvUzR5Sm5jMHRCakhtMzUxNzVRLXlFdC1yeVEyQnh6bklPWkt0SlVNS9IBvAFBVV95cUxNdklnOFNVLUkwYjdDenI3R1MtNGdXX25aLXJ3NncyMW5YNDlDT3lzdWlzVnE5Sk1KMFA4blJpcjRpVjN0bk9KaWVvZ1ZHMnRpemNHTDc0VHY4a3kzY2VYaHROTnROMHhUbFZPV0NZX3ZMdW4tWVZPem9BODBiSktKU3R6djk1Tzd5VG1lMER4anZBRjZvUzR5Sm5jMHRCakhtMzUxNzVRLXlFdC1yeVEyQnh6bklPWkt0SlVNSw?oc=5)
+
+---
+
+### [Woman having manic episode during welfare check, Houston TX - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPajRubTJjTUJwOFh5dldyX2lndTQ0dWdMU3hmZGdRdGxEakFWRUNOQlRvY00tME4zSG02dnY3Y3phMkxKZER4N2JZUFRwT0ZvakZnSWhNb25jSE1DUFdZM3JKYVhrZWpiRkl3UHBWZVFBZ1lhd3k0bzQ5NjBhcnQ1V3ZGX1BMTlNlb0JzOG9ySWZ4N2ZaZDQ2aHBxVUpGNEZOakFRZGZnbVgxWTcwcEItSkNVNmx2S2M?oc=5)
+
+2026-12-14 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPajRubTJjTUJwOFh5dldyX2lndTQ0dWdMU3hmZGdRdGxEakFWRUNOQlRvY00tME4zSG02dnY3Y3phMkxKZER4N2JZUFRwT0ZvakZnSWhNb25jSE1DUFdZM3JKYVhrZWpiRkl3UHBWZVFBZ1lhd3k0bzQ5NjBhcnQ1V3ZGX1BMTlNlb0JzOG9ySWZ4N2ZaZDQ2aHBxVUpGNEZOakFRZGZnbVgxWTcwcEItSkNVNmx2S2M?oc=5)
+
+---
+
+### [Man in manic episode at Denny's on Wade Hampton Blvd, Greenville SC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNi1FX1h1ckFlUEoxc3ZVWjFfRXdGQ3J5VXJ6dk5TMG9Qel9nblRaektCX3JUdFhVUFM5T2F1MWVYVkhkc3NVdEE2VndsY3JYUWg5RHA3ZWJ4UjZTSFd2NTFLU2c5ekRPSGl2VmRwbi1HRnlEZFBKaWhCZzN4bFlDdmlqekZfeURIQjg4TW5JeW4xZ09tS1V5R2hnMG9Vcmw3NTRmT3JieFpoU1pKVW1nRXFRTVM4VWxFaU9PdFY4bnZmZw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNi1FX1h1ckFlUEoxc3ZVWjFfRXdGQ3J5VXJ6dk5TMG9Qel9nblRaektCX3JUdFhVUFM5T2F1MWVYVkhkc3NVdEE2VndsY3JYUWg5RHA3ZWJ4UjZTSFd2NTFLU2c5ekRPSGl2VmRwbi1HRnlEZFBKaWhCZzN4bFlDdmlqekZfeURIQjg4TW5JeW4xZ09tS1V5R2hnMG9Vcmw3NTRmT3JieFpoU1pKVW1nRXFRTVM4VWxFaU9PdFY4bnZmZw?oc=5)
+
+---
 
 ### ['I feel so alone'- Bolton girl, 13, with Tourette's speaks out - The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVkNLU1RQVUV3Q3FCVDhFSWIxSWZSZ01EdVZScU9QbjJiVUczYnlvV3prakNfTWYyd0RSVFJuR0FRT1hjOVlIVGNCbWgxNVM1d201eFpkNUlyb0dfREtoRUJEV0gxVGdJME1XUjY0NlJjNzk3SExKa3E5Vk9RaEhfcmlDMkM5WU16akhJekxJLWdQYlBkdmdZaGtNb044UEU?oc=5)
 
@@ -445,46 +555,6 @@ Source: [Tech Times](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU01kTG
 <span class="news-basis">Link: “methemoglobinemia” → predicted indication “methemoglobinemia” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQW9ZSXZMUDJYalJvVmFJWm9WOTdOTlFhMUJfNTJHUDY3TTExXzVxOWhKRWJCUHhPVmVHOFVjM0I5STZWR1hpcGNBVmYxc19CZDc2N2l6QWc1NVhFeDVUR0R2bWlVUE5LUk1uNVExREttM1hJXzRVWVcyTWF6N3NkeXFyZmZHalkxT3Y0WlpaTFU3SFRMT2hPdzVvdUR0aWFMVkt5RWU3Rkx3YzAxX3dOc09pc1JkaGNxWExnel9GbHVzb2lBVEVVZ2k3bXU2ZVF4aXoyU19sTQ?oc=5)
-
----
-
-### [Mum's heartbreaking plea as daughter with Tourette's is left isolated at school - The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTJ1SFZLUWlwWXFYSmR5dnNfa09OMDhWZ05zRE95WjJPenBlaG93NWZ1ay1ydTdYR1hLaDRGazlCT0ZkV0doUWFQM1NJVG5sVkdnbFVWVGJxRnJRQ3FXY2xSbEpzOVoxbllpWTk2X0tlUzBuWXdfeXVhZ1JMbVR1elEzdGk0SWhhYU5LdF9FaFk3UlVaQ3FFcWVyZjRaajg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTJ1SFZLUWlwWXFYSmR5dnNfa09OMDhWZ05zRE95WjJPenBlaG93NWZ1ay1ydTdYR1hLaDRGazlCT0ZkV0doUWFQM1NJVG5sVkdnbFVWVGJxRnJRQ3FXY2xSbEpzOVoxbllpWTk2X0tlUzBuWXdfeXVhZ1JMbVR1elEzdGk0SWhhYU5LdF9FaFk3UlVaQ3FFcWVyZjRaajg?oc=5)
-
----
-
-### [RLStop, founded by a man who has lived with restless legs since 16, opens its website to Spanish speaking customers - WBOC TV](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQVlEybjNkbm9vOXI1Rk5BVUVFNHAweVdNamdfMDJ1Y3RrQVdpcVBFMUJ6ckhhMVRfUlkzWGExM0p1XzV4WmRadWpiRWN2Q0hSQVhGbkE4VVEyXzlVOHR2WDBRMzBlUjhoTFNERkczSlB4ZmNrX1piZ3NrUWMxM1lDdTZhQTlqYkZyMEdJOFBFbTZ0Q19CUUtGWjNnLW9WT1FnOVNkVUIxRlo4RFlkSk5lLVg3U2JoWGhiaElZUEtscC10QzBMSGRjSm9MNGNSNlp1bVNDbjhCUmpiWlZVamc0N3hnT1pZNERKVEhBVXpiang5enpMcm9WNmFVSDhfUmlBZnFBekFjZzg?oc=5)
-
-2026-11-30 <span class="news-indication-tag">restless legs</span>
-
-<span class="news-basis">Link: “restless legs” → predicted indication “restless legs syndrome” (L5)</span>
-
-Source: [WBOC TV](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQVlEybjNkbm9vOXI1Rk5BVUVFNHAweVdNamdfMDJ1Y3RrQVdpcVBFMUJ6ckhhMVRfUlkzWGExM0p1XzV4WmRadWpiRWN2Q0hSQVhGbkE4VVEyXzlVOHR2WDBRMzBlUjhoTFNERkczSlB4ZmNrX1piZ3NrUWMxM1lDdTZhQTlqYkZyMEdJOFBFbTZ0Q19CUUtGWjNnLW9WT1FnOVNkVUIxRlo4RFlkSk5lLVg3U2JoWGhiaElZUEtscC10QzBMSGRjSm9MNGNSNlp1bVNDbjhCUmpiWlZVamc0N3hnT1pZNERKVEhBVXpiang5enpMcm9WNmFVSDhfUmlBZnFBekFjZzg?oc=5)
-
----
-
-### [Founder who has lived with restless legs since age 16 releases RLStrap, an adjustable foot wrap worn in bed](https://news.google.com/rss/articles/CBMinwFBVV95cUxQX2RNczlXSHhQMU5SY3N0YkZnMWJ0N1RqTXZUWXRneWdUTFlKcTBma2FQV1V1VlByVmFWMVVZYlBUQnE0ZTJyQVJzc3A2N1o3WlhnZXVrSllXR0ZsUzhaZXlxMFNsZEdzclI5SWswUkpTVDZuakxSa3VodG1ZQks1Nm9nbmhmYmpIMWJlN3dOMDJRYzFDMTRGZnc0N3hyQXM?oc=5)
-
-2026-11-30 <span class="news-indication-tag">restless legs</span>
-
-<span class="news-basis">Link: “restless legs” → predicted indication “restless legs syndrome” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQX2RNczlXSHhQMU5SY3N0YkZnMWJ0N1RqTXZUWXRneWdUTFlKcTBma2FQV1V1VlByVmFWMVVZYlBUQnE0ZTJyQVJzc3A2N1o3WlhnZXVrSllXR0ZsUzhaZXlxMFNsZEdzclI5SWswUkpTVDZuakxSa3VodG1ZQks1Nm9nbmhmYmpIMWJlN3dOMDJRYzFDMTRGZnc0N3hyQXM?oc=5)
-
----
-
-### [Confused About Headache & Its 3 Major Types Explained 🧠 | Migraine Tension & Cluster Headache.Watch](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iRHM1M01uX08zZ0d6amg4WUFGM05oX2JzM2RhT0tJSDhnVmhWcFV6eldnRklkREhuNGI2T0dPUE1COVpYTm1xWHdTLU5pTnlKMkhSeU5sWm9uTno2?oc=5)
-
-2026-11-30 <span class="news-indication-tag">cluster headache</span> <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [YouTube](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iRHM1M01uX08zZ0d6amg4WUFGM05oX2JzM2RhT0tJSDhnVmhWcFV6eldnRklkREhuNGI2T0dPUE1COVpYTm1xWHdTLU5pTnlKMkhSeU5sWm9uTno2?oc=5)
 
 ---
 

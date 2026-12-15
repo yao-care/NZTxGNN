@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lisinopril. 6 predicted indications."
 permalink: /news/lisinopril/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Lisinopril News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Lisinopril with the latest h
 </div>
 
 ## Related News (50)
+
+### [Food color additives draw new scrutiny for links to high blood pressure and heart disease - Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxOYldOTGN2TjF5MGtrckhxcTBKSmR6d25FMndvR19jWG9lc09ST0lMREpyb1NMNUI2aUtLRmhOZk1YMHE2aS1HLTBkZU9sTzNucmg3SGkyLTB5Z2tERHZndE1aV19oMS0zOHVWd3hxaXBDNUE4bktJMWZrTmQ5NVF5VlpPT3M?oc=5)
+
+2026-12-14 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxOYldOTGN2TjF5MGtrckhxcTBKSmR6d25FMndvR19jWG9lc09ST0lMREpyb1NMNUI2aUtLRmhOZk1YMHE2aS1HLTBkZU9sTzNucmg3SGkyLTB5Z2tERHZndE1aV19oMS0zOHVWd3hxaXBDNUE4bktJMWZrTmQ5NVF5VlpPT3M?oc=5)
+
+---
 
 ### [UC San Diego Health Leads Research for AI in Heart Failure Treatment | Newswise](https://news.google.com/rss/articles/CBMipAFBVV95cUxOM2xVVVNlcEhxNjk0ejlaMG1xQ0hjWmdGZkllWDlhRGV0cThnRFFTQVUydTU5LVh0SzNLM00zVFlzbnVuMnE0dDVyTzFKdndEczVsOWM1X2p2Mmo3ZWRvYVpZTmkwM016MXVGS2pOV2hldGZwWGJyTC1yOE5ucHAwZldVZjVFMENOa1pyQ0F3bmtFcGVuLVJoQzRLSVNpaklqWVp1NdIBpAFBVV95cUxOM2xVVVNlcEhxNjk0ejlaMG1xQ0hjWmdGZkllWDlhRGV0cThnRFFTQVUydTU5LVh0SzNLM00zVFlzbnVuMnE0dDVyTzFKdndEczVsOWM1X2p2Mmo3ZWRvYVpZTmkwM016MXVGS2pOV2hldGZwWGJyTC1yOE5ucHAwZldVZjVFMENOa1pyQ0F3bmtFcGVuLVJoQzRLSVNpaklqWVp1NQ?oc=5)
 
@@ -529,16 +539,6 @@ Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUzVHRTA3R
 <span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
 
 Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVjFSWVpVSVdDX0tncDV2cUF4YW1ZbW5hdXdFSV9MN241NzNiQ1A2MFVTd1Zfemc5M2F0cjZkaDB5Qlk4OTc3RWpRc3I0dTF1T2pQSUstaWNldjhxME1NREJiZHVlWGxlZ3N5MF8xdjA4TzZPMVhES0d2WjllRUdoeW9pZ2EwbFpIRnd4Y3lYcG1NTmFMZUV6c05xMnZZSlVOUXpFMjAySWc0aklpNEZKSWhrajVIem1vSW5r?oc=5)
-
----
-
-### [Liver CT imaging may detect early signs of heart failure - Cardiovascular Business](https://news.google.com/rss/articles/CBMiugFBVV95cUxPaXBZTHE1ekJwSnpGbEJnTFVXdEdvMF9PbU5jRkV4Q0dyaGlCdHJkMDBMOG12VkY1NFd6R0lYSUNMVDhBZUl5dWFyclpHMlVvM1NUUFZmT01LWnBnTGZJTFZuODZ0c24xWmZkSU9KRTNta21ITzBZQk5KeU1QUzc0aUVGNkJEYnZaaEx5ZjRLZmVlUlBzSXhWM19ZWElLczRha045LXVWalpBemFVSkUtQ0U1ZkVoWV9xUVE?oc=5)
-
-2026-12-07 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
-
-Source: [Cardiovascular Business](https://news.google.com/rss/articles/CBMiugFBVV95cUxPaXBZTHE1ekJwSnpGbEJnTFVXdEdvMF9PbU5jRkV4Q0dyaGlCdHJkMDBMOG12VkY1NFd6R0lYSUNMVDhBZUl5dWFyclpHMlVvM1NUUFZmT01LWnBnTGZJTFZuODZ0c24xWmZkSU9KRTNta21ITzBZQk5KeU1QUzc0aUVGNkJEYnZaaEx5ZjRLZmVlUlBzSXhWM19ZWElLczRha045LXVWalpBemFVSkUtQ0U1ZkVoWV9xUVE?oc=5)
 
 ---
 

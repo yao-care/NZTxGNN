@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Metyrapone. 9 predicted indications."
 permalink: /news/metyrapone/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-15
 ---
 
 # Metyrapone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Metyrapone?">
-<strong>Metyrapone</strong> currently has <strong>1 news articles</strong>, with 9 predicted indications.
+<strong>Metyrapone</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,23 @@ This page combines the AI-predicted indications for Metyrapone with the latest h
 <li>myopathy, centronuclear</li>
 <li>familial periodic paralysis</li>
 <li class="indication-matched">renal tubular acidosis<span class="indication-tag">📰 renal tubular acidosis</span></li>
-<li>malignant hyperthermia of anesthesia</li>
+<li class="indication-matched">malignant hyperthermia of anesthesia<span class="indication-tag">📰 malignant hyperthermia</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/metyrapone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Malignant Hyperthermia After Spine Surgery: Court Orders Hospital to Pay More Than 120 Million Won](https://news.google.com/rss/articles/CBMiigFBVV95cUxQRTQwTDlNX1lYbUhXYnMxOUdOc1NBbWllZXEySXBGMUpZeUV0SHE4bVBkeEswVF9zUjZ0eDg2Vl9hbzJJR0hyamVWRVVDMUF6cTRmQzI0YVQ5MkZxTnF3b2dwb1dMUGpwbC1heHlncGFJaEFkTjRFRDJIRUtFeWhjZDZrUWlEZXIybUE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">malignant hyperthermia</span>
+
+<span class="news-basis">Link: “malignant hyperthermia” → predicted indication “malignant hyperthermia of anesthesia” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQRTQwTDlNX1lYbUhXYnMxOUdOc1NBbWllZXEySXBGMUpZeUV0SHE4bVBkeEswVF9zUjZ0eDg2Vl9hbzJJR0hyamVWRVVDMUF6cTRmQzI0YVQ5MkZxTnF3b2dwb1dMUGpwbC1heHlncGFJaEFkTjRFRDJIRUtFeWhjZDZrUWlEZXIybUE?oc=5)
+
+---
 
 ### [Distal Renal Tubular Acidosis Drugs Market to Grow at 5.8% CAGR](https://news.google.com/rss/articles/CBMinwFBVV95cUxOVl9QVUdvTV9tZW5IXzh4M2FqdXFTS0REU2JwVUQyVDg0M1dZTm0tWXI1T1JHRmxpaS1sZ3RZVHhCWVUzY05Gc002UjZjSEhPZmpDRHhqczdmZVdrdDNYNFN6WjRKbk5DQXVabE1oem1RSWI2ZGRCa29iZXlvYndjYmh6b085ZWhvdGgxU1hZSHVCeVBwMXVoMHB0Ykl2SDQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pyrazinamide. 10 predicted indications."
 permalink: /news/pyrazinamide/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Pyrazinamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Pyrazinamide?">
-<strong>Pyrazinamide</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Pyrazinamide</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Pyrazinamide with the latest
 <p><a href="{{ '/drugs/pyrazinamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [How Lyme disease evades the immune system—and why it matters - Medical Xpress](https://news.google.com/rss/articles/CBMiekFVX3lxTFBLYXlZNUpfeXVtc0xrSWItNW5mT0FLcUpRZ1YzMUF0WENsNFVONDl4UEd4alpqM29xdUs5SFZ3N1A1RHR2eU51SjBHNXk2YnFLNFVkZGNGaHVsYWlkSHF3c05IQl9ZTkVBaE9EbVpnb3JaZTdUREIyS2dB?oc=5)
+
+2026-12-14 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiekFVX3lxTFBLYXlZNUpfeXVtc0xrSWItNW5mT0FLcUpRZ1YzMUF0WENsNFVONDl4UEd4alpqM29xdUs5SFZ3N1A1RHR2eU51SjBHNXk2YnFLNFVkZGNGaHVsYWlkSHF3c05IQl9ZTkVBaE9EbVpnb3JaZTdUREIyS2dB?oc=5)
+
+---
 
 ### [Winter tick bite: Lyme disease risk from deer ticks - The Weather Channel](https://news.google.com/rss/articles/CBMiekFVX3lxTE9fRW16Qjk3UkRtVTRJXzN0a2UzU3pHbGtmR19rZjhiZXJtdEIyVnpOX1BQdkF5RGl6SlluMDhxRTAtTHA4WVAzRUo5Z2tLZzdIZHVESFEzSDZQWmtBX1JFMldMTVJHdVhvWnVZY0l6RGhONHlxTXdTcFJn?oc=5)
 
