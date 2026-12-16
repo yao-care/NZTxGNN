@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about malaria. 50 articles, 1 related drugs."
 permalink: /news/malaria/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # malaria News
@@ -116,7 +116,7 @@ Source: [DNE Africa](https://news.google.com/rss/articles/CBMifEFVX3lxTE8zdEtab0
 
 2026-12-13
 
-Source: [Our World in Data](https://news.google.com/rss/articles/CBMiywFBVV95cUxOaXVoS0pWRHVRSG1YazVtMk9iOGJ5ZHNwdUhQME1hbTF3Zmg2bWp5Rmppak16aUlRTGpxOWRuTEI3SkNMaHRjd1JidHNlVXRFRmZuckNMcEQxYTdHeU53TEFkSGZTcWllWTlrenJlekYtY1ZCektYcEdaRzJMQy1MOGRKVEZ5a0dEYkNaZEZZTnN6M0pzWTJxSmxPbDZtU2RDY0VEMFJmdXFxbmVpbG5fcFdVbURnZC1zOXJCOXRhT2cyU05HMDRqXzc4QQ?oc=5) · [Our World in Data](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYTJJS3d0bnlGT28yWktWTVBfWUhMRFZWdlIxU3NqSjZ4ZlZPVmxkX0FUemk1bWxBeTJycTZTam9CQTlmTk1mSkZwcjV3NS0zaDg4ZDlXaTc5RkRBQW1MaGQ2dFpsWTVBcFNPa1NvT3NEelVxbDQ0blZNeEZvMWJEdGdLUm1CaENKSC1nOVhlTHJSRHJfYmgtX0g1aEcwTE16aHBYNXlaZ1hBOEo5dHg0TFZfWUQzNEx5amFGQjAxUml3Q2NSdmJsY004SXFKSDFGb3lv?oc=5)
+Source: [Our World in Data](https://news.google.com/rss/articles/CBMiywFBVV95cUxOaXVoS0pWRHVRSG1YazVtMk9iOGJ5ZHNwdUhQME1hbTF3Zmg2bWp5Rmppak16aUlRTGpxOWRuTEI3SkNMaHRjd1JidHNlVXRFRmZuckNMcEQxYTdHeU53TEFkSGZTcWllWTlrenJlekYtY1ZCektYcEdaRzJMQy1MOGRKVEZ5a0dEYkNaZEZZTnN6M0pzWTJxSmxPbDZtU2RDY0VEMFJmdXFxbmVpbG5fcFdVbURnZC1zOXJCOXRhT2cyU05HMDRqXzc4QQ?oc=5)
 
 ---
 
@@ -205,6 +205,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiugFBVV95cUxQY
 2026-12-10
 
 Source: [GK Today](https://news.google.com/rss/articles/CBMigAFBVV95cUxQaHc1eG13WkxhdnlPcGJxeE5CckNGMmRQd0dubnlNSjVKOU5wN0hZTHlOZXhEWF9GNFVtazdkNUFqTlhJNWVuZzVpRk1ZY0E0bVNCRmowWFBvQ0VNZG1pWVFpMU9PR1A3TDF0TW1OYzg0SXV0a09DZGI0enpwVGp5bQ?oc=5)
+
+---
+
+### [Fact sheet about malaria - World Health Organization (WHO)](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkQ1FJUzEyY0JCRjEteVZfQjM0ZzNtdG5fZEJVeXZTcnJ6cFQ3ckV0Y0tpalBPd0tKWGt2cm5OdG54bng5Sm04UExwalZfdU0wa2pGdTBNaXZxNkRXRFpsdV94N0ZtcXc?oc=5)
+
+2026-12-09
+
+Source: [World Health Organization (WHO)](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkQ1FJUzEyY0JCRjEteVZfQjM0ZzNtdG5fZEJVeXZTcnJ6cFQ3ckV0Y0tpalBPd0tKWGt2cm5OdG54bng5Sm04UExwalZfdU0wa2pGdTBNaXZxNkRXRFpsdV94N0ZtcXc?oc=5)
 
 ---
 
@@ -421,14 +429,6 @@ Source: [3News](https://news.google.com/rss/articles/CBMihwFBVV95cUxQdnBoY1psU0k
 2026-12-03
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQVRKdFVDMk1RYmpqM185bHhPV3RmWEU0TWotclNSeFVOaU5XQTlkM3B3Y0hFMFZMbXpWckZGYmpJSng0S3B4cXVZb2hHTEhGRUNSUUlwc3FZY3BLT1VXNXdLaGVFUUVsUVZsSjFOdnlOOUtQWHdfVFpBdGFGYTJ2Y0w3M2kzS2lMOEE?oc=5)
-
----
-
-### [Three people contracted malaria after returning from Africa, one case becoming severe.](https://news.google.com/rss/articles/CBMilgFBVV95cUxPYlk5WURlTjR5bzNwVW90b3lmM1RXRVVuZ0FUckZOdll0eVpJR3g5Zzlrb1VuVmlYdWNxLTNXMjFDaFpTODd5SDI5QXpVUnBYRFBxd1FOaU1tTnlHM3Y5dWZuUUs3aE1vNkxvclJOTWJmOWVsWlNiRUhmWjdkTXVLTkJDMXBOZDVubVRRRWlCcWVzcXZMY1E?oc=5)
-
-2026-12-03
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxPYlk5WURlTjR5bzNwVW90b3lmM1RXRVVuZ0FUckZOdll0eVpJR3g5Zzlrb1VuVmlYdWNxLTNXMjFDaFpTODd5SDI5QXpVUnBYRFBxd1FOaU1tTnlHM3Y5dWZuUUs3aE1vNkxvclJOTWJmOWVsWlNiRUhmWjdkTXVLTkJDMXBOZDVubVRRRWlCcWVzcXZMY1E?oc=5)
 
 ---
 

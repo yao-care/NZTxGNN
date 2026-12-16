@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ethambutol. 5 predicted indications."
 permalink: /news/ethambutol/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Ethambutol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Ethambutol?">
-<strong>Ethambutol</strong> currently has <strong>18 news articles</strong>, with 5 predicted indications.
+<strong>Ethambutol</strong> currently has <strong>19 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Ethambutol with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (5)</strong>:<ul>
-<li>epiglottitis</li>
+<li class="indication-matched">epiglottitis<span class="indication-tag">📰 epiglottitis</span></li>
 <li>laryngitis</li>
 <li class="indication-matched">meningococcal infection<span class="indication-tag">📰 meningococcal disease</span></li>
 <li class="indication-matched">peritonitis<span class="indication-tag">📰 peritonitis</span></li>
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Ethambutol with the latest h
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
 
 ### [Proactive prevention of meningococcal disease helps prevent its spread in the community.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNTlJUXl1dVZxQlp2Rnc4aW93dVd1V3JQMjZPVUYtVmZ4SnU1TjdhTC00ckM4WnhHN0xzMDFOUUVVb0lnUko1SWtXXzVvaC1wdmg3TXVpRnBoaDBlbWhzd1U3SVdsYnNJdUZKTWlraFpjci1JdWxTZDA5azdJSWJCMmo3cWh6RFBHeE1KdXFiQkJKc1dsWUt2WDZtNks?oc=5)
 
@@ -46,6 +46,16 @@ This page combines the AI-predicted indications for Ethambutol with the latest h
 <span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNTlJUXl1dVZxQlp2Rnc4aW93dVd1V3JQMjZPVUYtVmZ4SnU1TjdhTC00ckM4WnhHN0xzMDFOUUVVb0lnUko1SWtXXzVvaC1wdmg3TXVpRnBoaDBlbWhzd1U3SVdsYnNJdUZKTWlraFpjci1JdWxTZDA5azdJSWJCMmo3cWh6RFBHeE1KdXFiQkJKc1dsWUt2WDZtNks?oc=5)
+
+---
+
+### [Drooling, tripod position, muffled voice 🚨 Which findings need follow-up now?Most students want to look in the throat first. In suspected epiglottitis, that can trigger complete airway obstruction. Keep the child calm and upright, no tongue blade, get airway help.F - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgNBVV95cUxPd0dyMWdsS1FJTkE0NlJZQzlZZmMzaHVrS2N1WFJEQjRsaGZ3aHk4SkNTTFNtd2Jwc3ZLMXdTUHRUaExWRVFhRFJQUFhKc2hOaXZPX2NKNGZtakwtdXpYRHF0RlJHV21kbDllck1zYzd1ZEN5XzFlTGZodFYxT1d4MFZfVmRRUDB4TWE1dl91ekxIVFdCRzZkU181MG9JVjFycC1wMFJPUmlTajhiRkRSTjlvakJxSEV3M0ZTX2lJOFB6TGwyS0F4RFh5SFA4OHpxNUVSd1lKRUN4QWZRejNTRXlTUHpFVEpHVkN6eTExYVJaQ2QzMDZoMk12eV9EdnU2TGtFQmloXzl5ZTRHTEdGQk0yamZPM3JNeHBGdGI2TTdBTDU2dVFJN0t3RzhoQ3ZBS1RncmFhQlZTY0xmOFk5ZmJZVk80ZTl1dFJNZkk5c2Eyb0NVM2xrelhBc002TllzWHc3MEVQdjh2OUtFYXlxZ0RTR0d2RkdiSXZGdHRscHN2Nk1vcDctYXljYjRpYkJFamVnNWFaZHlCS19ZLVFTOWNGSVpjekdMdktrRXdIT01YQ21lLUt4SzhlZHlzSzUwQUE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">epiglottitis</span>
+
+<span class="news-basis">Link: “epiglottitis” → predicted indication “epiglottitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgNBVV95cUxPd0dyMWdsS1FJTkE0NlJZQzlZZmMzaHVrS2N1WFJEQjRsaGZ3aHk4SkNTTFNtd2Jwc3ZLMXdTUHRUaExWRVFhRFJQUFhKc2hOaXZPX2NKNGZtakwtdXpYRHF0RlJHV21kbDllck1zYzd1ZEN5XzFlTGZodFYxT1d4MFZfVmRRUDB4TWE1dl91ekxIVFdCRzZkU181MG9JVjFycC1wMFJPUmlTajhiRkRSTjlvakJxSEV3M0ZTX2lJOFB6TGwyS0F4RFh5SFA4OHpxNUVSd1lKRUN4QWZRejNTRXlTUHpFVEpHVkN6eTExYVJaQ2QzMDZoMk12eV9EdnU2TGtFQmloXzl5ZTRHTEdGQk0yamZPM3JNeHBGdGI2TTdBTDU2dVFJN0t3RzhoQ3ZBS1RncmFhQlZTY0xmOFk5ZmJZVk80ZTl1dFJNZkk5c2Eyb0NVM2xrelhBc002TllzWHc3MEVQdjh2OUtFYXlxZ0RTR0d2RkdiSXZGdHRscHN2Nk1vcDctYXljYjRpYkJFamVnNWFaZHlCS19ZLVFTOWNGSVpjekdMdktrRXdIT01YQ21lLUt4SzhlZHlzSzUwQUE?oc=5)
 
 ---
 

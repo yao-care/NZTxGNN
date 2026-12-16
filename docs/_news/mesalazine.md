@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mesalazine. 6 predicted indications."
 permalink: /news/mesalazine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Mesalazine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Mesalazine?">
-<strong>Mesalazine</strong> currently has <strong>18 news articles</strong>, with 6 predicted indications.
+<strong>Mesalazine</strong> currently has <strong>19 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Mesalazine with the latest h
 <p><a href="{{ '/drugs/mesalazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [Strengthening family medicine through the ARNELI Model: preventing knee osteoarthritis among older adults in primary health care](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbmJRek13V1djVmJRZlNnZ1NVVGM5cmZuZjdSLV9tSkhGb1V3UkhxM2oxdGw4VWNHWVdCZDM5MWFNTmxpaEFWYzNMU3dNRkVJQ29OZ3pEZHNqcEp5VU1yQWVYMWRwTDM1U2l6Y045NTdrYkwtOGE4NGVCcjZkMGNvb25kazYtSE1aMVN1RXVpSTliek91Q0Y0WVJJZnFWTVZXYm4yRm9qdWR3dkYxXzhVNnMzQW5ZOHliV2ZqeFN0QnhEZVRTSDJYVTBWNG1zUVRTOWFqaWx3dkFJNlpQMkppUmFLX1d3ZUQ2aDZiemt3QlA2eW9tWlZLZFg1dWczUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Termedia](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbmJRek13V1djVmJRZlNnZ1NVVGM5cmZuZjdSLV9tSkhGb1V3UkhxM2oxdGw4VWNHWVdCZDM5MWFNTmxpaEFWYzNMU3dNRkVJQ29OZ3pEZHNqcEp5VU1yQWVYMWRwTDM1U2l6Y045NTdrYkwtOGE4NGVCcjZkMGNvb25kazYtSE1aMVN1RXVpSTliek91Q0Y0WVJJZnFWTVZXYm4yRm9qdWR3dkYxXzhVNnMzQW5ZOHliV2ZqeFN0QnhEZVRTSDJYVTBWNG1zUVRTOWFqaWx3dkFJNlpQMkppUmFLX1d3ZUQ2aDZiemt3QlA2eW9tWlZLZFg1dWczUQ?oc=5)
+
+---
 
 ### [AI Could Help Predict and Prevent Rheumatoid Arthritis Before Symptoms Begin](https://news.google.com/rss/articles/CBMipgFBVV95cUxOUUhpRG8xQTZyTHFpYmdrYkVWTXlVREZhVkxzWW5KMWRZd1JTSEs1SFJOQVZPQ2toZmVKaUN4WU5YNjctRWlnYjE4SXlRUnlrYTI2WDNWa2RyVERCQ0g2MW12QkRVNl80U2lrU3o3VGRiMUVLa1FKWmk2YUxHazdaRTFIa0tpUFFZeF9TRTJZdUhaS0ZGbER2NG1JSlVKM2pFWWxEbjV3?oc=5)
 

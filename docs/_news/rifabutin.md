@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifabutin. 10 predicted indications."
 permalink: /news/rifabutin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Rifabutin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Rifabutin?">
-<strong>Rifabutin</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
+<strong>Rifabutin</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Rifabutin with the latest he
 <p><a href="{{ '/drugs/rifabutin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (39)
+
+### [Dog survives rare case of tricuspid valve infective endocarditis - American Animal Hospital Association](https://news.google.com/rss/articles/CBMivgFBVV95cUxPLW9lWUd1eDVkek1QcGNNX3pYTzQ0c2JlWjFCY21sSGdtemNSQndTQjFaYmFFdWp1OVNPVVl6VVVmaHQtUjlTS096bmVhRHB6a0oxVkx3OW8tZm5qanpBR1VMV1RRMjM1amZ6dG52cU83VnhvdVgtVEVPbUE0ZTFBaXk2akF3QnNpYjIyeGphbjZQOUoxS25BT3VGaTRIMWNUVlNzc3ZVQkNxNk9YSmZIaTh5UDI0dTVjQXFXdmh3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">endocarditis</span>
+
+<span class="news-basis">Link: “endocarditis” → predicted indication “endocarditis” (L5)</span>
+
+Source: [American Animal Hospital Association - AAHA](https://news.google.com/rss/articles/CBMivgFBVV95cUxPLW9lWUd1eDVkek1QcGNNX3pYTzQ0c2JlWjFCY21sSGdtemNSQndTQjFaYmFFdWp1OVNPVVl6VVVmaHQtUjlTS096bmVhRHB6a0oxVkx3OW8tZm5qanpBR1VMV1RRMjM1amZ6dG52cU83VnhvdVgtVEVPbUE0ZTFBaXk2akF3QnNpYjIyeGphbjZQOUoxS25BT3VGaTRIMWNUVlNzc3ZVQkNxNk9YSmZIaTh5UDI0dTVjQXFXdmh3?oc=5)
+
+---
+
+### [Indolent Presentation of Cardiobacterium Endocarditis](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMklmVWt0VkF2LWFLT3FodUJva24ySW5fWVJwMjdvZ0JNM21uZnFkOGdfbEtrLXBseEJJOXplWGFLVVZ5ZjU5QU5QSnZUY0llMWY1bTF4aF9kRkhQQlg3Vk5xWWRQMFpfdi1IWUlzNE83b0M2em84VHlVXzV4R3RYOEI3dHZnY09mZUl3bGNoRkVWNkN4eGxV?oc=5)
+
+2026-12-15 <span class="news-indication-tag">endocarditis</span>
+
+<span class="news-basis">Link: “endocarditis” → predicted indication “endocarditis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMklmVWt0VkF2LWFLT3FodUJva24ySW5fWVJwMjdvZ0JNM21uZnFkOGdfbEtrLXBseEJJOXplWGFLVVZ5ZjU5QU5QSnZUY0llMWY1bTF4aF9kRkhQQlg3Vk5xWWRQMFpfdi1IWUlzNE83b0M2em84VHlVXzV4R3RYOEI3dHZnY09mZUl3bGNoRkVWNkN4eGxV?oc=5)
+
+---
 
 ### [US cuts to HIV funds could lead to 200,000 AIDS deaths, more cervical cancer in Kenya, analysis finds - Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE5Ob1lHNTQ1MlpMaW1vdk9RYy10X3ZrU09TOXh2bzlmNG5nd2JFR0t2QzlVNnotZ1E2ZXpyREJwLXI2cS00Y0lsWF9zTnl0MDlQVkFsT0NWa1R3cUJ4M2U3dnA4N1JTUlFQUTA3Vl9Janpwc3l1RnE0azRyemdpZzA?oc=5)
 

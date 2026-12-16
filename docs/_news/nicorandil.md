@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nicorandil. 6 predicted indications."
 permalink: /news/nicorandil/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Nicorandil News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 </div>
 
 ## Related News (50)
+
+### [Strengthening family medicine through the ARNELI Model: preventing knee osteoarthritis among older adults in primary health care](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbmJRek13V1djVmJRZlNnZ1NVVGM5cmZuZjdSLV9tSkhGb1V3UkhxM2oxdGw4VWNHWVdCZDM5MWFNTmxpaEFWYzNMU3dNRkVJQ29OZ3pEZHNqcEp5VU1yQWVYMWRwTDM1U2l6Y045NTdrYkwtOGE4NGVCcjZkMGNvb25kazYtSE1aMVN1RXVpSTliek91Q0Y0WVJJZnFWTVZXYm4yRm9qdWR3dkYxXzhVNnMzQW5ZOHliV2ZqeFN0QnhEZVRTSDJYVTBWNG1zUVRTOWFqaWx3dkFJNlpQMkppUmFLX1d3ZUQ2aDZiemt3QlA2eW9tWlZLZFg1dWczUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Termedia](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbmJRek13V1djVmJRZlNnZ1NVVGM5cmZuZjdSLV9tSkhGb1V3UkhxM2oxdGw4VWNHWVdCZDM5MWFNTmxpaEFWYzNMU3dNRkVJQ29OZ3pEZHNqcEp5VU1yQWVYMWRwTDM1U2l6Y045NTdrYkwtOGE4NGVCcjZkMGNvb25kazYtSE1aMVN1RXVpSTliek91Q0Y0WVJJZnFWTVZXYm4yRm9qdWR3dkYxXzhVNnMzQW5ZOHliV2ZqeFN0QnhEZVRTSDJYVTBWNG1zUVRTOWFqaWx3dkFJNlpQMkppUmFLX1d3ZUQ2aDZiemt3QlA2eW9tWlZLZFg1dWczUQ?oc=5)
+
+---
 
 ### [Widely used osteoarthritis drug just failed its biggest clinical test yet - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZaEJ5LXR5ZDByMlpZQnVIWlc1SXctRU9KaWZLcEJna0FjTHpxVEpfcFphd21MR05wbTBWWk5ZNDVpXzNYZjJzTHR1ZHNuVTFqUWZuWTE5aDVsMDgwcVdtb21pY2hnQ0lRQ0tWam9paw?oc=5)
 
@@ -527,16 +537,6 @@ Source: [Hospital Pharmacy Europe](https://news.google.com/rss/articles/CBMi2gFB
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Bol News](https://news.google.com/rss/articles/CBMieEFVX3lxTE1GS2M2WURzM29IbGd4YVVZWDN1MGVYNV9PVUd4aFhySTF5YkwyQzlzV29COVpZOHF0OHZSUHlCb3RJVGRId2RZR1ljcXA3c2V0OURYQUc5TFVqN3hpdi1LeWk3VnAtR1Y0VHZlN3NNSUxzdnpVdW1VNw?oc=5)
-
----
-
-### [Groundbreaking PolyU research uncovers vascular mechanism behind osteoarthritis, opening up new therapeutic targets - The National Tribune](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQelZ0R0xuZjRjUktJd2FEMGJCOWNybWR4d2Y5Wk4xamxYT0l1bmNIWW9OWm9WLVVjRW9fX3hYajl1WHZJcU1VdWpSbko1Y3MxRmkwMzNjZG9PVzBacmF2TVpMOG9WdktGRlg0X29acHl5UjRrOGVNSkRrcXBOS1VSeDdjR2lpYm9RZDl4M0pYSjgyUFVyVmFBbHZHU19LRlRTME5VbzUya0F0S1hCYjBEb2h5Wkl3Z0I5TkRUMGFUQV9Td0dUN2Z0OFdjSnF0UTRUbDhJOWYwR0pXT3ZCdXFvVWx4RU0?oc=5)
-
-2026-12-03 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [The National Tribune](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQelZ0R0xuZjRjUktJd2FEMGJCOWNybWR4d2Y5Wk4xamxYT0l1bmNIWW9OWm9WLVVjRW9fX3hYajl1WHZJcU1VdWpSbko1Y3MxRmkwMzNjZG9PVzBacmF2TVpMOG9WdktGRlg0X29acHl5UjRrOGVNSkRrcXBOS1VSeDdjR2lpYm9RZDl4M0pYSjgyUFVyVmFBbHZHU19LRlRTME5VbzUya0F0S1hCYjBEb2h5Wkl3Z0I5TkRUMGFUQV9Td0dUN2Z0OFdjSnF0UTRUbDhJOWYwR0pXT3ZCdXFvVWx4RU0?oc=5)
 
 ---
 

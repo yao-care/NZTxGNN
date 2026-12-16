@@ -3,9 +3,9 @@ layout: default
 title: "osteoarthritis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about osteoarthritis. 12 articles, 6 related drugs."
+description: "Health news about osteoarthritis. 13 articles, 6 related drugs."
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # osteoarthritis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about osteoarthritis?">
-<strong>osteoarthritis</strong> currently has <strong>12 news articles</strong> and 6 related drugs.
+<strong>osteoarthritis</strong> currently has <strong>13 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ This page brings together the latest health news about “osteoarthritis” and 
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Strengthening family medicine through the ARNELI Model: preventing knee osteoarthritis among older adults in primary health care](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbmJRek13V1djVmJRZlNnZ1NVVGM5cmZuZjdSLV9tSkhGb1V3UkhxM2oxdGw4VWNHWVdCZDM5MWFNTmxpaEFWYzNMU3dNRkVJQ29OZ3pEZHNqcEp5VU1yQWVYMWRwTDM1U2l6Y045NTdrYkwtOGE4NGVCcjZkMGNvb25kazYtSE1aMVN1RXVpSTliek91Q0Y0WVJJZnFWTVZXYm4yRm9qdWR3dkYxXzhVNnMzQW5ZOHliV2ZqeFN0QnhEZVRTSDJYVTBWNG1zUVRTOWFqaWx3dkFJNlpQMkppUmFLX1d3ZUQ2aDZiemt3QlA2eW9tWlZLZFg1dWczUQ?oc=5)
+
+2026-12-16
+
+Source: [Termedia](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbmJRek13V1djVmJRZlNnZ1NVVGM5cmZuZjdSLV9tSkhGb1V3UkhxM2oxdGw4VWNHWVdCZDM5MWFNTmxpaEFWYzNMU3dNRkVJQ29OZ3pEZHNqcEp5VU1yQWVYMWRwTDM1U2l6Y045NTdrYkwtOGE4NGVCcjZkMGNvb25kazYtSE1aMVN1RXVpSTliek91Q0Y0WVJJZnFWTVZXYm4yRm9qdWR3dkYxXzhVNnMzQW5ZOHliV2ZqeFN0QnhEZVRTSDJYVTBWNG1zUVRTOWFqaWx3dkFJNlpQMkppUmFLX1d3ZUQ2aDZiemt3QlA2eW9tWlZLZFg1dWczUQ?oc=5)
+
+---
 
 ### [Widely used osteoarthritis drug just failed its biggest clinical test yet - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZaEJ5LXR5ZDByMlpZQnVIWlc1SXctRU9KaWZLcEJna0FjTHpxVEpfcFphd21MR05wbTBWWk5ZNDVpXzNYZjJzTHR1ZHNuVTFqUWZuWTE5aDVsMDgwcVdtb21pY2hnQ0lRQ0tWam9paw?oc=5)
 

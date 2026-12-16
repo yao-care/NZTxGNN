@@ -3,9 +3,9 @@ layout: default
 title: "endocarditis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about endocarditis. 3 articles, 1 related drugs."
+description: "Health news about endocarditis. 5 articles, 1 related drugs."
 permalink: /news/endocarditis/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # endocarditis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about endocarditis?">
-<strong>endocarditis</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>endocarditis</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “endocarditis” and li
 </ul>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [Dog survives rare case of tricuspid valve infective endocarditis - American Animal Hospital Association](https://news.google.com/rss/articles/CBMivgFBVV95cUxPLW9lWUd1eDVkek1QcGNNX3pYTzQ0c2JlWjFCY21sSGdtemNSQndTQjFaYmFFdWp1OVNPVVl6VVVmaHQtUjlTS096bmVhRHB6a0oxVkx3OW8tZm5qanpBR1VMV1RRMjM1amZ6dG52cU83VnhvdVgtVEVPbUE0ZTFBaXk2akF3QnNpYjIyeGphbjZQOUoxS25BT3VGaTRIMWNUVlNzc3ZVQkNxNk9YSmZIaTh5UDI0dTVjQXFXdmh3?oc=5)
+
+2026-12-15
+
+Source: [American Animal Hospital Association - AAHA](https://news.google.com/rss/articles/CBMivgFBVV95cUxPLW9lWUd1eDVkek1QcGNNX3pYTzQ0c2JlWjFCY21sSGdtemNSQndTQjFaYmFFdWp1OVNPVVl6VVVmaHQtUjlTS096bmVhRHB6a0oxVkx3OW8tZm5qanpBR1VMV1RRMjM1amZ6dG52cU83VnhvdVgtVEVPbUE0ZTFBaXk2akF3QnNpYjIyeGphbjZQOUoxS25BT3VGaTRIMWNUVlNzc3ZVQkNxNk9YSmZIaTh5UDI0dTVjQXFXdmh3?oc=5)
+
+---
+
+### [Indolent Presentation of Cardiobacterium Endocarditis](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMklmVWt0VkF2LWFLT3FodUJva24ySW5fWVJwMjdvZ0JNM21uZnFkOGdfbEtrLXBseEJJOXplWGFLVVZ5ZjU5QU5QSnZUY0llMWY1bTF4aF9kRkhQQlg3Vk5xWWRQMFpfdi1IWUlzNE83b0M2em84VHlVXzV4R3RYOEI3dHZnY09mZUl3bGNoRkVWNkN4eGxV?oc=5)
+
+2026-12-15
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMklmVWt0VkF2LWFLT3FodUJva24ySW5fWVJwMjdvZ0JNM21uZnFkOGdfbEtrLXBseEJJOXplWGFLVVZ5ZjU5QU5QSnZUY0llMWY1bTF4aF9kRkhQQlg3Vk5xWWRQMFpfdi1IWUlzNE83b0M2em84VHlVXzV4R3RYOEI3dHZnY09mZUl3bGNoRkVWNkN4eGxV?oc=5)
+
+---
 
 ### [Addiction Consults Linked to Better Outcomes in Drug Use Endocarditis - Contagion Live](https://news.google.com/rss/articles/CBMipwFBVV95cUxQbWtXTzlHX2dtX1RrR0ktVEVEeEM5NUFFUVVaSmM0Y2duV09RQ2t2ckcwY0ZxWW1qc1NwLVhkb2JZTmdmT1plcUtlQ2VIWlo1NjM2YlU5d0tab2NYS19HOVQtdU8yS0VwSTZsZ05WcjB0X2pQTlNrc0VKcmYwX0VXSEZXaUZoU0FBVmZmTXQxTmpHdXBwSVhKR18yMUpOYXlLQ1ZwQ1Nhcw?oc=5)
 

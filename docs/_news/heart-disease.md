@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "heart failure (heart disease) News"
+title: "cardiovascular disease (heart disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure (heart disease). 50 articles, 1 related drugs."
+description: "Health news about cardiovascular disease (heart disease). 50 articles, 1 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
-# heart failure (heart disease) News
+# cardiovascular disease (heart disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about heart failure (heart disease)?">
-<strong>heart failure (heart disease)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about cardiovascular disease (heart disease)?">
+<strong>cardiovascular disease (heart disease)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “heart failure” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “cardiovascular disease” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ This page brings together the latest health news about “heart failure” and l
 </div>
 
 ## Related News (50)
+
+### [Vanderbilt Health receives CMS Innovation Center Award to study impact of lifestyle medicine on cardiovascular disease - Vanderbilt Health News](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT0pjclJveHFWQ2lMcUd5OE45VVZFRDdQR292TnFVZVI2bHRKX3FOY093NWgwdmR6bEtVeGQ4S3Nzam5mWkdJYUFrSENybGZHN2hfVVdWcnBFM0o1Y05yUmhDMWhTLTdKTHVyLVJqdExocGJWX29GVFZWMVVpYjFaQVdBRTNsRU1hZ1drYXo3VEZTWWYtc25HQ1ZxejJrSk56YW53SDJFZVcxeWdleHVDSFFvVVBxeFFNZ0c4dzczbmxoVlcteWt2eks5eFZzWHF6cDFkZnNOcWVHYzZZakY1RUFHanlrcTQ?oc=5)
+
+2026-12-15
+
+Source: [Vanderbilt Health News](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT0pjclJveHFWQ2lMcUd5OE45VVZFRDdQR292TnFVZVI2bHRKX3FOY093NWgwdmR6bEtVeGQ4S3Nzam5mWkdJYUFrSENybGZHN2hfVVdWcnBFM0o1Y05yUmhDMWhTLTdKTHVyLVJqdExocGJWX29GVFZWMVVpYjFaQVdBRTNsRU1hZ1drYXo3VEZTWWYtc25HQ1ZxejJrSk56YW53SDJFZVcxeWdleHVDSFFvVVBxeFFNZ0c4dzczbmxoVlcteWt2eks5eFZzWHF6cDFkZnNOcWVHYzZZakY1RUFHanlrcTQ?oc=5)
+
+---
 
 ### [A simple five-minute ultrasound could reveal hidden heart disease - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZVzB0T2hWcl9WQTVDNkxMckhEdnhGbHN2R0dHb1ZPelc1aGY4S0hKa0RVRU80RHcwSU9xTXJ1V1ByeFNfeXo0c21EZXVqcnJ5aEZGMWxfaG0yY3JsUmVHNVhvbnBCSk9XZzRESFdFYw?oc=5)
 
@@ -248,6 +256,14 @@ Source: [Yahoo](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaWpiQjhjYnJ
 
 ---
 
+### [Toxic Multinodular Goiter Complicated by Atrial Fibrillation and Acute Heart Failure: Preoperative Management With Thiamazole and Potassium Iodide](https://news.google.com/rss/articles/CBMikgJBVV95cUxQZ1NmZVF2RTlPcXhEcFBZQ2FXY3hOdUZKX2lvdjhFRV9IZlhsM2g4WFhyQk5leWlPRnRyLVVMZWVuY09lTXRmTHV6WmppbW1YUnlNVE1kejMxSjBIdTIzTEY1OVlCdVExd3VmWnFFMkY3cmwyQVp0S1VVQWIyMzA3dGR0UWNfMHJwYVhUTHZvcGFfR3lFVzFBZTloUWI4VDVhdGtSQXI0TG9uSzl2dlhlQURFclIwTXFjZEhSaHdRdTFzYUR3bWxNT1BDNHNxMlozVGYwcElIR0MxVDhFQUxYWC1oTFFQLVNRR180aFl5cGlscWdDOTgxMXZkb2d2bFEtcFRkY0FxOVl0OUhsaHZWbm53?oc=5)
+
+2026-12-11
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMikgJBVV95cUxQZ1NmZVF2RTlPcXhEcFBZQ2FXY3hOdUZKX2lvdjhFRV9IZlhsM2g4WFhyQk5leWlPRnRyLVVMZWVuY09lTXRmTHV6WmppbW1YUnlNVE1kejMxSjBIdTIzTEY1OVlCdVExd3VmWnFFMkY3cmwyQVp0S1VVQWIyMzA3dGR0UWNfMHJwYVhUTHZvcGFfR3lFVzFBZTloUWI4VDVhdGtSQXI0TG9uSzl2dlhlQURFclIwTXFjZEhSaHdRdTFzYUR3bWxNT1BDNHNxMlozVGYwcElIR0MxVDhFQUxYWC1oTFFQLVNRR180aFl5cGlscWdDOTgxMXZkb2d2bFEtcFRkY0FxOVl0OUhsaHZWbm53?oc=5)
+
+---
+
 ### [Men and Women Have Unique Risks When It Comes to Heart Disease - Everyday Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxObVVMQVBOeTBZdGdMLUE4amdZQ0pydzM0UDE3SC1TdnI5R3NveVRsNGlaWUF0R2ZBWlRiYzY2RWFxQW81bk1CdzJPOHlzUmUxbURpWHRmUEhfaTJsekdqZkJSazZWcThEYUNBcGRlamZXNUJ5NTMwZXNZNjVxQjZuc2FjY2x5ZHlTTWNKN2o0QW5hNGw1REh6UnRqWUJ0VmtiZURF?oc=5)
 
 2026-12-10
@@ -415,22 +431,6 @@ Source: [Yahoo](https://news.google.com/rss/articles/CBMiogFBVV95cUxQazB0eHk2R0M
 2026-12-08
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNVzk2MVQtN0ZCNmMwUThOcFFGaVhDci1xS2hKV1I3Uzc0SDBCdTI2RmM4aXJXOUZyUndJclB6OUtTZ1RpWUpPTDZXTWM5SzZBWE03Rm92aF9aRVJoN0Q1X0VDbWpvVWh0YTBTWElrR2NnUl9BRXdxQ0tXcGpwOVRQb29BcTlzSzhrbGc?oc=5)
-
----
-
-### [Scientists Reverse Most Common Heart Failure by Flipping Metabolic Switch - Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM3FZOVdOYXZTRUhZNndpMm1rWS1Ebld0LU5fZGl4aGIySXV2T04yc3BJbjdMNnJhUzZ6alRzRnRlc19RS3Z2eHJMX2hUNHVWTGIxcmlmM1duX1RLQkZtOFcwTEtSUHpNR3RHNThwNXJ3UHlIejFRNldDN2NMUEFfTTU4dlRQVDY5NERr?oc=5)
-
-2026-12-08
-
-Source: [Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM3FZOVdOYXZTRUhZNndpMm1rWS1Ebld0LU5fZGl4aGIySXV2T04yc3BJbjdMNnJhUzZ6alRzRnRlc19RS3Z2eHJMX2hUNHVWTGIxcmlmM1duX1RLQkZtOFcwTEtSUHpNR3RHNThwNXJ3UHlIejFRNldDN2NMUEFfTTU4dlRQVDY5NERr?oc=5)
-
----
-
-### [A popular remedy for insomnia linked to an increased risk of heart failure and death - Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX2dySUNLUnJRZFpTM0l6SFp5MkFrMTlfNlZQd0xUMFZxcmFvOTdWdE5xZ2Y4Z202MFllWTA1TjNsd1NjSm01UFZZeUJsX1puSW5HVXhQRHg2cEozNFk0WXFVaVZRX3ZHcm51dU1qcnpGM1hsakJYYjA4Z1lyUm5Eam5DbFBfeWtQTjBUYnVqc3dfdzBUSHRzZ0xBUVMxXzk5aDcwbEZCTGJFN2fSAaoBQVVfeXFMTjdXY2V4ZS1RT2QwNy1BWHVRaHVkOFloM3EySnNMRkhLR3ZQcFlrcnlRVFdXa2hHZXhyVXBBYno5VmpUT1FUUVhtdE1uYV9Ga1dzalJiUFhsdmdYX0tndVppbmFqNGlXRXVWUGFzRkZ1OGhQVXQ0RUJ5UEdxT1hfY0Q3OVAzcHgyWVplcEFFcDZHMmpxZ0tMWXF5Yjd0c2VCUl9TNThTMkhhbWc?oc=5)
-
-2026-12-07
-
-Source: [Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX2dySUNLUnJRZFpTM0l6SFp5MkFrMTlfNlZQd0xUMFZxcmFvOTdWdE5xZ2Y4Z202MFllWTA1TjNsd1NjSm01UFZZeUJsX1puSW5HVXhQRHg2cEozNFk0WXFVaVZRX3ZHcm51dU1qcnpGM1hsakJYYjA4Z1lyUm5Eam5DbFBfeWtQTjBUYnVqc3dfdzBUSHRzZ0xBUVMxXzk5aDcwbEZCTGJFN2fSAaoBQVVfeXFMTjdXY2V4ZS1RT2QwNy1BWHVRaHVkOFloM3EySnNMRkhLR3ZQcFlrcnlRVFdXa2hHZXhyVXBBYno5VmpUT1FUUVhtdE1uYV9Ga1dzalJiUFhsdmdYX0tndVppbmFqNGlXRXVWUGFzRkZ1OGhQVXQ0RUJ5UEdxT1hfY0Q3OVAzcHgyWVplcEFFcDZHMmpxZ0tMWXF5Yjd0c2VCUl9TNThTMkhhbWc?oc=5)
 
 ---
 

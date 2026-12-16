@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetylcysteine. 10 predicted indications."
 permalink: /news/acetylcysteine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Acetylcysteine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Acetylcysteine?">
-<strong>Acetylcysteine</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Acetylcysteine</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Acetylcysteine with the late
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (8)
+
+### [Reinventing dry eye relief: U of A students win big in Paris - University of Alberta](https://news.google.com/rss/articles/CBMirwFBVV95cUxOQmJmaFVQNEd5Tnh6dV9UN3RlbXhVbnUyTHpGOGNHbVNEdGFYVi1SMGlJZjRfTm9CQ0Z5Y0c1UmVldzJNYU52Vlcyd2h2RGdjdTBqT3pTWlJENWlzQUxXX1k2Zm1zZkxQbGR0SVVxazhxSC0xdXA0YTVKaWszLTZWWS1nNEhSLUlpbkczajktbHg1d1hBWGdybk9GbEtqMVlKMXJIeWVUUWJvQ2pBbWpj?oc=5)
+
+2026-12-16 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [University of Alberta](https://news.google.com/rss/articles/CBMirwFBVV95cUxOQmJmaFVQNEd5Tnh6dV9UN3RlbXhVbnUyTHpGOGNHbVNEdGFYVi1SMGlJZjRfTm9CQ0Z5Y0c1UmVldzJNYU52Vlcyd2h2RGdjdTBqT3pTWlJENWlzQUxXX1k2Zm1zZkxQbGR0SVVxazhxSC0xdXA0YTVKaWszLTZWWS1nNEhSLUlpbkczajktbHg1d1hBWGdybk9GbEtqMVlKMXJIeWVUUWJvQ2pBbWpj?oc=5)
+
+---
+
+### [Ex-IN FLAMES Bassist PETER IWERS On 'Gothenburg Sound' Tribute By Swedish National Philharmonic Orchestra: 'There Was Not A Dry Eye In The Hall'](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPVzQxMnRsNFZTb2NrNzdBbkpTXy05N2sxY0JOMmZMZlRQOVdUNTMwaWF5ak05THk2dTItdHJ0SlRTVkFKVkRNS28yWjJGU2RmQkstREFIeGJjMkRzZkdUdFBjV1ZHTUVsZ1I3VDBNazM2Ulh2SHR6QmlDa3R1czFZRzJPbGhIMTRhRE9uRWxvbG1Gbkt4bXhneHNaNDNPVVRiM1FhSFk5aDFyZExYdzF0QXoydDl5SVQxZzN0R3BNZkZDbzVZSW9Sb3QyZUtxYkphSVZKLWc0bUpycF9PRGJUMGM3dnE0dnduZUY4dnZEVlF1SW00UWR3Tjh5YlFOQQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [BLABBERMOUTH.NET](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPVzQxMnRsNFZTb2NrNzdBbkpTXy05N2sxY0JOMmZMZlRQOVdUNTMwaWF5ak05THk2dTItdHJ0SlRTVkFKVkRNS28yWjJGU2RmQkstREFIeGJjMkRzZkdUdFBjV1ZHTUVsZ1I3VDBNazM2Ulh2SHR6QmlDa3R1czFZRzJPbGhIMTRhRE9uRWxvbG1Gbkt4bXhneHNaNDNPVVRiM1FhSFk5aDFyZExYdzF0QXoydDl5SVQxZzN0R3BNZkZDbzVZSW9Sb3QyZUtxYkphSVZKLWc0bUpycF9PRGJUMGM3dnE0dnduZUY4dnZEVlF1SW00UWR3Tjh5YlFOQQ?oc=5)
+
+---
 
 ### [Dry Eye Diagnostic Insights from OSS 2026 - Review of Optometry](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVy1wMTQzWk15ODItTUI4UUFOSzlER2ZhcFNQOXZuUVk0T0dKZTRKbkRpNEVacU05aXBXS3RiU1RCZnZtZm5XbG1KQ0ZGNFNMQ1hZRm9wdnBPajJxZHcyTGJkSHU1bVBjTTVBM0J4bE1uZTBHTFRndWJSdk1TMG1GQTcxRWtMdkRCSnFR?oc=5)
 

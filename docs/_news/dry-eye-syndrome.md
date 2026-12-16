@@ -3,9 +3,9 @@ layout: default
 title: "dry eye (dry eye syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dry eye (dry eye syndrome). 4 articles, 3 related drugs."
+description: "Health news about dry eye (dry eye syndrome). 6 articles, 3 related drugs."
 permalink: /news/dry-eye-syndrome/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # dry eye (dry eye syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about dry eye (dry eye syndrome)?">
-<strong>dry eye (dry eye syndrome)</strong> currently has <strong>4 news articles</strong> and 3 related drugs.
+<strong>dry eye (dry eye syndrome)</strong> currently has <strong>6 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “dry eye” and lists t
 </ul>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Reinventing dry eye relief: U of A students win big in Paris - University of Alberta](https://news.google.com/rss/articles/CBMirwFBVV95cUxOQmJmaFVQNEd5Tnh6dV9UN3RlbXhVbnUyTHpGOGNHbVNEdGFYVi1SMGlJZjRfTm9CQ0Z5Y0c1UmVldzJNYU52Vlcyd2h2RGdjdTBqT3pTWlJENWlzQUxXX1k2Zm1zZkxQbGR0SVVxazhxSC0xdXA0YTVKaWszLTZWWS1nNEhSLUlpbkczajktbHg1d1hBWGdybk9GbEtqMVlKMXJIeWVUUWJvQ2pBbWpj?oc=5)
+
+2026-12-16
+
+Source: [University of Alberta](https://news.google.com/rss/articles/CBMirwFBVV95cUxOQmJmaFVQNEd5Tnh6dV9UN3RlbXhVbnUyTHpGOGNHbVNEdGFYVi1SMGlJZjRfTm9CQ0Z5Y0c1UmVldzJNYU52Vlcyd2h2RGdjdTBqT3pTWlJENWlzQUxXX1k2Zm1zZkxQbGR0SVVxazhxSC0xdXA0YTVKaWszLTZWWS1nNEhSLUlpbkczajktbHg1d1hBWGdybk9GbEtqMVlKMXJIeWVUUWJvQ2pBbWpj?oc=5)
+
+---
+
+### [Ex-IN FLAMES Bassist PETER IWERS On 'Gothenburg Sound' Tribute By Swedish National Philharmonic Orchestra: 'There Was Not A Dry Eye In The Hall'](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPVzQxMnRsNFZTb2NrNzdBbkpTXy05N2sxY0JOMmZMZlRQOVdUNTMwaWF5ak05THk2dTItdHJ0SlRTVkFKVkRNS28yWjJGU2RmQkstREFIeGJjMkRzZkdUdFBjV1ZHTUVsZ1I3VDBNazM2Ulh2SHR6QmlDa3R1czFZRzJPbGhIMTRhRE9uRWxvbG1Gbkt4bXhneHNaNDNPVVRiM1FhSFk5aDFyZExYdzF0QXoydDl5SVQxZzN0R3BNZkZDbzVZSW9Sb3QyZUtxYkphSVZKLWc0bUpycF9PRGJUMGM3dnE0dnduZUY4dnZEVlF1SW00UWR3Tjh5YlFOQQ?oc=5)
+
+2026-12-15
+
+Source: [BLABBERMOUTH.NET](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPVzQxMnRsNFZTb2NrNzdBbkpTXy05N2sxY0JOMmZMZlRQOVdUNTMwaWF5ak05THk2dTItdHJ0SlRTVkFKVkRNS28yWjJGU2RmQkstREFIeGJjMkRzZkdUdFBjV1ZHTUVsZ1I3VDBNazM2Ulh2SHR6QmlDa3R1czFZRzJPbGhIMTRhRE9uRWxvbG1Gbkt4bXhneHNaNDNPVVRiM1FhSFk5aDFyZExYdzF0QXoydDl5SVQxZzN0R3BNZkZDbzVZSW9Sb3QyZUtxYkphSVZKLWc0bUpycF9PRGJUMGM3dnE0dnduZUY4dnZEVlF1SW00UWR3Tjh5YlFOQQ?oc=5)
+
+---
 
 ### [Dry Eye Diagnostic Insights from OSS 2026 - Review of Optometry](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVy1wMTQzWk15ODItTUI4UUFOSzlER2ZhcFNQOXZuUVk0T0dKZTRKbkRpNEVacU05aXBXS3RiU1RCZnZtZm5XbG1KQ0ZGNFNMQ1hZRm9wdnBPajJxZHcyTGJkSHU1bVBjTTVBM0J4bE1uZTBHTFRndWJSdk1TMG1GQTcxRWtMdkRCSnFR?oc=5)
 
