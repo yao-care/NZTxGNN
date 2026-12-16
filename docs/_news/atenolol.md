@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atenolol. 5 predicted indications."
 permalink: /news/atenolol/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Atenolol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Atenolol?">
-<strong>Atenolol</strong> currently has <strong>25 news articles</strong>, with 5 predicted indications.
+<strong>Atenolol</strong> currently has <strong>26 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 <p><a href="{{ '/drugs/atenolol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (26)
+
+### [New treatment approved for people with pulmonary hypertension linked to lung disease - Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
+
+---
 
 ### [Treprostinil (Atybry) approved to treat pulmonary hypertension associated with interstitial lung disease](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVJQWjNlNHp6ZVJ3R2RXNVNHdXNxaUktTWVHcTVHMy1oWkdiZXNHaFZaNDkyUkpJUm9yc1B1ZjVBaHhfYUFuY2VTa2RZZnVYeXhpTlQ4dVhrQnNydU9xUXdIQ3gyVlZybEZCc3ZIcU9tQ24tV0h5LTN6b1VSS1NoMXZEc1hHS2txZ1M3enVOTzlOUGlKUGRwNWxuNVY4U0FQcE1PRUlEcFVnVjRUVHlBSHgzM3kwUU56SWtwdlNfRE9PdEFjenRtQ1ppT2dtb21FSUIw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flecainide. 9 predicted indications."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Flecainide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Flecainide?">
-<strong>Flecainide</strong> currently has <strong>33 news articles</strong>, with 9 predicted indications.
+<strong>Flecainide</strong> currently has <strong>35 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 <p><a href="{{ '/drugs/flecainide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (35)
+
+### [UAMS Invests Krishna C. Nalleballe, M.D., in Jonathan S. Fitch Chair in Stroke & Neurocritical Care - UAMS News](https://news.google.com/rss/articles/CBMixAFBVV95cUxNcFBMMVE1VUVHOXdlczdtbFJPMnNEWE1OOUtya2lpU05jZG9mMzNEUTlFMEYyY3hQZXhLME5LWWNjejNXdWlWQ21YblVuYTdhWUEtNUFTU0ZneGhEQTd5RERVdFI2cmNGZXJPZDE1Vl9NdjE4WGNHTVdqU0dRNDNPcm9yYUVzS0thbXV0UmVRLUpnV3ZBUGx6WU1STllobEdwQWdWRE15NFB1VlZ1VC1uSE93RzFIVFh6cTJfdXJ6VXdFQzN3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [UAMS News](https://news.google.com/rss/articles/CBMixAFBVV95cUxNcFBMMVE1VUVHOXdlczdtbFJPMnNEWE1OOUtya2lpU05jZG9mMzNEUTlFMEYyY3hQZXhLME5LWWNjejNXdWlWQ21YblVuYTdhWUEtNUFTU0ZneGhEQTd5RERVdFI2cmNGZXJPZDE1Vl9NdjE4WGNHTVdqU0dRNDNPcm9yYUVzS0thbXV0UmVRLUpnV3ZBUGx6WU1STllobEdwQWdWRE15NFB1VlZ1VC1uSE93RzFIVFh6cTJfdXJ6VXdFQzN3?oc=5)
+
+---
+
+### [Low blood sodium alters heart's electrical activity in patients taking flecainide](https://news.google.com/rss/articles/CBMixwFBVV95cUxQYUFaSGNyaVNWSzlST0JvMjUtNGV0cGw1eE5CNm85VUZSRVpHMmVOb2dOS3hhYTlEaDZZcUpjeERIRkFFdUtOQ2JBM0ppNFFjMHRUS3Vqd0swRm5RNGtTV0FpNmFTOU5hWXBDb24tc2JtSUpncEhxYUpoY2JkOFhwSDNwWWsyc2NWODUwa04xZE5lcGZZeGdocnM4MV9STDZ1SlE4V0YzaGc3NTRIRU1BNnQ4V1hLbVN2dXJNNGZKNEFPZWFPQkY4?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Flecainide</span>
+
+<span class="news-basis">Link: “flecainide” → the news mentions this drug</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxQYUFaSGNyaVNWSzlST0JvMjUtNGV0cGw1eE5CNm85VUZSRVpHMmVOb2dOS3hhYTlEaDZZcUpjeERIRkFFdUtOQ2JBM0ppNFFjMHRUS3Vqd0swRm5RNGtTV0FpNmFTOU5hWXBDb24tc2JtSUpncEhxYUpoY2JkOFhwSDNwWWsyc2NWODUwa04xZE5lcGZZeGdocnM4MV9STDZ1SlE4V0YzaGc3NTRIRU1BNnQ4V1hLbVN2dXJNNGZKNEFPZWFPQkY4?oc=5)
+
+---
 
 ### [Stroke Risk May Be Increased by This Common Activity](https://news.google.com/rss/articles/CBMikgFBVV95cUxPMV82cF82QkRzOWxMWGhSdXhWT0JidzQ1WThKM0RuSFJERmtyZEotbzdEOXBtWDE1R0MyMmg5WU5LVjFnamhBODhZVHpYUl9pTzMtbC1IaFk0UkZDclE4Q01sYmpxdDBHLVdlQkszbHBBNmt5UVdSOTR5TF9YeUFYWGFyNWRIcmNRUUZaZ0Q5RThLQQ?oc=5)
 

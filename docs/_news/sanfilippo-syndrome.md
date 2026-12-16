@@ -3,9 +3,9 @@ layout: default
 title: "childhood dementia (sanfilippo syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about childhood dementia (sanfilippo syndrome). 21 articles, 1 related drugs."
+description: "Health news about childhood dementia (sanfilippo syndrome). 22 articles, 1 related drugs."
 permalink: /news/sanfilippo-syndrome/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # childhood dementia (sanfilippo syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about childhood dementia (sanfilippo syndrome)?">
-<strong>childhood dementia (sanfilippo syndrome)</strong> currently has <strong>21 news articles</strong> and 1 related drugs.
+<strong>childhood dementia (sanfilippo syndrome)</strong> currently has <strong>22 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “childhood dementia” 
 </ul>
 </div>
 
-## Related News (21)
+## Related News (22)
+
+### [Sanfilippo syndrome: a nasal peptide to restore some neurological functions - Université de Montréal](https://news.google.com/rss/articles/CBMixgFBVV95cUxPV2l6SVhHLUpLVDNaN3NpamdEYWppTjdFZHo3VlIwZWVHX1FMZ1ZkeUNSTHF5azQtTmJ2VDNMOEhXblp0b05FNzRxV1N5dG9hdWlHVFVOV1paRG1TaDE5R0N2Z016TEFRenpRaEJGS3o1SXlRSk42Z0JESkExbWZaZ3I4R0owTlBSMFdjeFRQdS1QRDM5NEZHZmMwOHBLeFMtSjZlM1RaeGtoS2NSZFhYOFFlU3YzOVhibk1IeVh6b3drUkQ3bkE?oc=5)
+
+2026-12-15
+
+Source: [Université de Montréal](https://news.google.com/rss/articles/CBMixgFBVV95cUxPV2l6SVhHLUpLVDNaN3NpamdEYWppTjdFZHo3VlIwZWVHX1FMZ1ZkeUNSTHF5azQtTmJ2VDNMOEhXblp0b05FNzRxV1N5dG9hdWlHVFVOV1paRG1TaDE5R0N2Z016TEFRenpRaEJGS3o1SXlRSk42Z0JESkExbWZaZ3I4R0owTlBSMFdjeFRQdS1QRDM5NEZHZmMwOHBLeFMtSjZlM1RaeGtoS2NSZFhYOFFlU3YzOVhibk1IeVh6b3drUkQ3bkE?oc=5)
+
+---
 
 ### ['My daughter's struggle to learn her ABCs was a sign of childhood dementia' - The Mirror](https://news.google.com/rss/articles/CBMilAFBVV95cUxONnJQMG9CZ0tHY0NuVGtDU3g4LWFna0djUFZmTlF5a005SEpySmd6LUFtejZNRDRXZEFEOVgyTUt5RVFZUllETE1QZ1paWldmWXNCN3ZhbmdpYi1FdWJfUDB4RjNrUFl4V0YzcmZ0bXUzcE5ORW9KbTdEWW9jbk02NjN1WFlLWl9lUEtHQ1Nrd3RwZkQ3?oc=5)
 

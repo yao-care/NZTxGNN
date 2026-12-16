@@ -37,6 +37,16 @@ This page combines the AI-predicted indications for Clofazimine with the latest 
 
 ## Related News (50)
 
+### [The U.S. & The Global Fund to Fight AIDS, Tuberculosis and Malaria](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQlRhRzhWd2xwS09QTzF3ZWRGbW9KbG9EdGVhM3lQbndKMmNkcmVaTjN2Vm9zc1pKa3oxdWhXZm4tM2FwaGVoLXpPUDVVYmFVaUlVUkU5MDY1VlkxVnNMLVdqc09ZOU02M1JpZGtGX25GU2xTM3hqUkJlSi1fSXctOXhSdmlsR0VFaEx5eGtHVkk1WnFZMnQzQ2czRnB1aTNMc0tlU0hXRQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [KFF](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQlRhRzhWd2xwS09QTzF3ZWRGbW9KbG9EdGVhM3lQbndKMmNkcmVaTjN2Vm9zc1pKa3oxdWhXZm4tM2FwaGVoLXpPUDVVYmFVaUlVUkU5MDY1VlkxVnNMLVdqc09ZOU02M1JpZGtGX25GU2xTM3hqUkJlSi1fSXctOXhSdmlsR0VFaEx5eGtHVkk1WnFZMnQzQ2czRnB1aTNMc0tlU0hXRQ?oc=5)
+
+---
+
 ### [Two contacts of Sirsa villagers who died test positive for malaria - The Times of India](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeGpkMWdPRjhqSWFnVjNnMk5ZSGxxang2NWVycEdscjBReWRzQkdFZG9pUWlWemZEcEZlUEJzMW1BTVd3MHBpQV9vbTU3M2NzVEF1WmpkVlJwSWRlekZFcmNPQThNYWxNMlZic3NBUzFQVXY1RURsN2xqZms4R2x3NWdKbXB0WDloNjczV0tRRWtEdjNnMWZwajJuNDBQYkVLbXJSWU1iYkJaTmZVVnZvdjJlQXFkaFlHXzRLQWNFU0RWNTFvREI5Q1B5WHZPTWZKVGtsSDlZc3XSAd4BQVVfeXFMTWVVdVJNMDktZHNleHlXWVVHOGRtVDE3dlNUU0llQmloS2ZabTVsNVBBV3ktbEN5UkNQX1NMZjZxbzIxTHNoT2NFN0ctM1k2WFBmVmprQ0xsTkgxb0ZUb2VmVllkOC0tZ1ZTRHdWNk5VT0ZDVWhPVGxRb2UxV0VYVHZ5a0psclRERHh2RXVYTjBtTTNQbHVBcVc3dWpJVXd2NGp3enNmNE1sY3AxcVhyOXp5T3VLQVFsMHlEWkpUZGVJMzRmWldpbTJTVGlnMFV1dWVMYTE3M2s0QlZNU3d3?oc=5)
 
 2026-12-14 <span class="news-indication-tag">malaria</span>
@@ -524,16 +534,6 @@ Source: [Nilepost](https://news.google.com/rss/articles/CBMikwFBVV95cUxNY2NsVGxp
 <span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
 
 Source: [3News](https://news.google.com/rss/articles/CBMihwFBVV95cUxQdnBoY1psU0ktYTdHRVNQNFctUGJGdVkzMklyZm5UanVPMmVwWERnT01EZ3hnanpPT2RBWEQ3a3oxSkdabHdYTFpudWN6Z1F0VVA5dmkya0RHUWhEZVZQR0Vua1J4ekp0M0IzdkNhMlNMUUhuVEx5cHNuR0RCWi10LWdkZzgxRHM?oc=5)
-
----
-
-### [Climate change threatens decades of progress on malaria elimination in the Asia-Pacific - Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQVRKdFVDMk1RYmpqM185bHhPV3RmWEU0TWotclNSeFVOaU5XQTlkM3B3Y0hFMFZMbXpWckZGYmpJSng0S3B4cXVZb2hHTEhGRUNSUUlwc3FZY3BLT1VXNXdLaGVFUUVsUVZsSjFOdnlOOUtQWHdfVFpBdGFGYTJ2Y0w3M2kzS2lMOEE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQVRKdFVDMk1RYmpqM185bHhPV3RmWEU0TWotclNSeFVOaU5XQTlkM3B3Y0hFMFZMbXpWckZGYmpJSng0S3B4cXVZb2hHTEhGRUNSUUlwc3FZY3BLT1VXNXdLaGVFUUVsUVZsSjFOdnlOOUtQWHdfVFpBdGFGYTJ2Y0w3M2kzS2lMOEE?oc=5)
 
 ---
 

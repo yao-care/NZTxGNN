@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "cardiovascular disease (heart disease) News"
+title: "heart failure (heart disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cardiovascular disease (heart disease). 50 articles, 1 related drugs."
+description: "Health news about heart failure (heart disease). 50 articles, 1 related drugs."
 permalink: /news/heart-disease/
 last_modified_at: 2026-12-16
 ---
 
-# cardiovascular disease (heart disease) News
+# heart failure (heart disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about cardiovascular disease (heart disease)?">
-<strong>cardiovascular disease (heart disease)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about heart failure (heart disease)?">
+<strong>heart failure (heart disease)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “cardiovascular disease” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “heart failure” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,22 @@ This page brings together the latest health news about “cardiovascular disease
 </div>
 
 ## Related News (50)
+
+### [Nanotechnology brings lab-grade heart failure testing to smartphones](https://news.google.com/rss/articles/CBMitwFBVV95cUxNNml0ZmdRMGZNbTh5ZHFuNWk4ZjJ6UC1FSExCZFRmRHFaMFN2Q25OTmVPZ19EdGcxd2tQUFowQ1I3Tm5ZMXNwVUNrSnRCUU5DMHZ6eHZTVkhIRmQxMTd6TmNhNTJpTVN2eDdYODV2MUk1UkpvQldNdTloNzUyUGFGcS1MMURMWnlHX1JINFFjaVpqcl85dnVTQllKODQxZXkwNmtJQTdzT0s1ejVNNzBTVjZPX0dxVlU?oc=5)
+
+2026-12-16
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMitwFBVV95cUxNNml0ZmdRMGZNbTh5ZHFuNWk4ZjJ6UC1FSExCZFRmRHFaMFN2Q25OTmVPZ19EdGcxd2tQUFowQ1I3Tm5ZMXNwVUNrSnRCUU5DMHZ6eHZTVkhIRmQxMTd6TmNhNTJpTVN2eDdYODV2MUk1UkpvQldNdTloNzUyUGFGcS1MMURMWnlHX1JINFFjaVpqcl85dnVTQllKODQxZXkwNmtJQTdzT0s1ejVNNzBTVjZPX0dxVlU?oc=5)
+
+---
+
+### [Heart disease risk factors also promote cognitive decline in people with HIV](https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWV3WjBnU2NNVjhQeGFienBKVHR0VkVENGN4RWRUNUhOZExVQW9adDVYRi1GaDlCX0F5SEpjXzZNQURkeTNteXprNHR3UXRKU2x5WWE0djRmZm0zMDBiZzR2cTR1bDdUWjBweDBubFlYdzVvRnFyTWVyV1N4UEZKQUFaTC1SRml1MGI1TkVjbkxrNnYyRmw5XzQ3blp4dXpTOUlj?oc=5)
+
+2026-12-16
+
+Source: [Aidsmap](https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWV3WjBnU2NNVjhQeGFienBKVHR0VkVENGN4RWRUNUhOZExVQW9adDVYRi1GaDlCX0F5SEpjXzZNQURkeTNteXprNHR3UXRKU2x5WWE0djRmZm0zMDBiZzR2cTR1bDdUWjBweDBubFlYdzVvRnFyTWVyV1N4UEZKQUFaTC1SRml1MGI1TkVjbkxrNnYyRmw5XzQ3blp4dXpTOUlj?oc=5)
+
+---
 
 ### [Vanderbilt Health receives CMS Innovation Center Award to study impact of lifestyle medicine on cardiovascular disease - Vanderbilt Health News](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT0pjclJveHFWQ2lMcUd5OE45VVZFRDdQR292TnFVZVI2bHRKX3FOY093NWgwdmR6bEtVeGQ4S3Nzam5mWkdJYUFrSENybGZHN2hfVVdWcnBFM0o1Y05yUmhDMWhTLTdKTHVyLVJqdExocGJWX29GVFZWMVVpYjFaQVdBRTNsRU1hZ1drYXo3VEZTWWYtc25HQ1ZxejJrSk56YW53SDJFZVcxeWdleHVDSFFvVVBxeFFNZ0c4dzczbmxoVlcteWt2eks5eFZzWHF6cDFkZnNOcWVHYzZZakY1RUFHanlrcTQ?oc=5)
 
@@ -45,6 +61,14 @@ Source: [Vanderbilt Health News](https://news.google.com/rss/articles/CBMi5wFBVV
 2026-12-15
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZVzB0T2hWcl9WQTVDNkxMckhEdnhGbHN2R0dHb1ZPelc1aGY4S0hKa0RVRU80RHcwSU9xTXJ1V1ByeFNfeXo0c21EZXVqcnJ5aEZGMWxfaG0yY3JsUmVHNVhvbnBCSk9XZzRESFdFYw?oc=5)
+
+---
+
+### [Tectonic Therapeutic: Downgrading To Hold Despite Major Heart Disease Catalyst Due Q1 2027 - Seeking Alpha](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUXZxM0RTUEFqUFUxTHFiQmFlYmdJNmZpdW9vMkpCaVNRVHRocmpUT2x5cVNEZGIyTERKck5Ja1l2Rm1rNzlxamhDVHFBOGNycHh6ZXpSY0VWbF9NMldqb09aRGoxUlJJaG8teHk2VmFMQzY0N2xpSFdROGxFcXVhRUxWQnc0cUxyMnFNYklLQkJadGJSQm5mVTVqRnc5RVN6TldLUVlUXzFjVEZYVXRXSTVGZUg0M2gwZTZxSmJPc2V3VmM5dGVGVDhJRl9LSnFJdlZjdzhxMFktODg?oc=5)
+
+2026-12-14
+
+Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUXZxM0RTUEFqUFUxTHFiQmFlYmdJNmZpdW9vMkpCaVNRVHRocmpUT2x5cVNEZGIyTERKck5Ja1l2Rm1rNzlxamhDVHFBOGNycHh6ZXpSY0VWbF9NMldqb09aRGoxUlJJaG8teHk2VmFMQzY0N2xpSFdROGxFcXVhRUxWQnc0cUxyMnFNYklLQkJadGJSQm5mVTVqRnc5RVN6TldLUVlUXzFjVEZYVXRXSTVGZUg0M2gwZTZxSmJPc2V3VmM5dGVGVDhJRl9LSnFJdlZjdzhxMFktODg?oc=5)
 
 ---
 
@@ -407,30 +431,6 @@ Source: [Facebook](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeVhxOTJG
 2026-12-08
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiswFBVV95cUxNa2d6MGt2b1Z5RGNDSF9nNUVCa293cHBJZTZVTWttS3h1ZGVlUnpoOW4wSE1sZm5oSXowV0lubTJjZkRRcjZXa18wUkFqMUVjc0lkQ0tDZ0RGYjZtQ1RwdEJBc1EwWUhRdHBQMDlRQ2k5LV9nU2EwUnZmcm0zQW9ON29uVFhRbk5jMWJYbFdYdXB0eFU4aEE1Y1g2Ti1fNjdVYnR6dHA4dnJ3RWtkRTRQWk5CZw?oc=5)
-
----
-
-### [Korean researchers develop AI tool for personalized heart failure treatment - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE81MzVrd0tEaWhQVXd6NjVkb1lEWktOTW11Y3RVRUw1SV8tWDNyNEt5ekJ1LXQ2WU52QnFXcXI4SGs3RVZGS05ta2xla1h3N2d0N3dxZ1dtWmtiUkt3ZDlBZFpQNmRJRTRERUlGaUJ30gFyQVVfeXFMTXhseC1qQ1FTNnFMdTFCSkpTemVDTXdqRloyRHFnbWpFRm5ZN283VTZ6YzBxNU5mQWszdzVzTEpTY3JHVWU3UnVnczJOTmI1RTJ1RDF4Q0FYb0p5aVZmQVNNR0FEMndiYTl2MFBudWtlTVRR?oc=5)
-
-2026-12-08
-
-Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE81MzVrd0tEaWhQVXd6NjVkb1lEWktOTW11Y3RVRUw1SV8tWDNyNEt5ekJ1LXQ2WU52QnFXcXI4SGs3RVZGS05ta2xla1h3N2d0N3dxZ1dtWmtiUkt3ZDlBZFpQNmRJRTRERUlGaUJ30gFyQVVfeXFMTXhseC1qQ1FTNnFMdTFCSkpTemVDTXdqRloyRHFnbWpFRm5ZN283VTZ6YzBxNU5mQWszdzVzTEpTY3JHVWU3UnVnczJOTmI1RTJ1RDF4Q0FYb0p5aVZmQVNNR0FEMndiYTl2MFBudWtlTVRR?oc=5)
-
----
-
-### ['I could go into heart failure' | Milledgeville native goes on hunger strike to protest AI safety](https://news.google.com/rss/articles/CBMiogFBVV95cUxQazB0eHk2R0MxWURqQnFhNG11eDZjV1N1MGhFRDlhUWtHSDJkUjliTl8tRWQzeTFlZ1dndWlLc1pmVlFRaHlVTTFYbjVhYjFpU2NMN3JEa2VVa05fMklWeTdqd1FvS1h5amxvZnR6a0pCVWo1NVNhN1ZFeGItZzc1TWNINnQ1YjZQb3puLUJXRmpfQ0tKcllYTmVjWmJxRUF5MlE?oc=5)
-
-2026-12-08
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMiogFBVV95cUxQazB0eHk2R0MxWURqQnFhNG11eDZjV1N1MGhFRDlhUWtHSDJkUjliTl8tRWQzeTFlZ1dndWlLc1pmVlFRaHlVTTFYbjVhYjFpU2NMN3JEa2VVa05fMklWeTdqd1FvS1h5amxvZnR6a0pCVWo1NVNhN1ZFeGItZzc1TWNINnQ1YjZQb3puLUJXRmpfQ0tKcllYTmVjWmJxRUF5MlE?oc=5)
-
----
-
-### [Korea University Guro Hospital Performs First LVAD Implantation for End-Stage Heart Failure Patient](https://news.google.com/rss/articles/CBMiigFBVV95cUxNVzk2MVQtN0ZCNmMwUThOcFFGaVhDci1xS2hKV1I3Uzc0SDBCdTI2RmM4aXJXOUZyUndJclB6OUtTZ1RpWUpPTDZXTWM5SzZBWE03Rm92aF9aRVJoN0Q1X0VDbWpvVWh0YTBTWElrR2NnUl9BRXdxQ0tXcGpwOVRQb29BcTlzSzhrbGc?oc=5)
-
-2026-12-08
-
-Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNVzk2MVQtN0ZCNmMwUThOcFFGaVhDci1xS2hKV1I3Uzc0SDBCdTI2RmM4aXJXOUZyUndJclB6OUtTZ1RpWUpPTDZXTWM5SzZBWE03Rm92aF9aRVJoN0Q1X0VDbWpvVWh0YTBTWElrR2NnUl9BRXdxQ0tXcGpwOVRQb29BcTlzSzhrbGc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>12 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>13 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Asthma and COPD Patients Should Track Pressurized Inhaler Use as Sprays May Continue After Medication Runs Out](https://news.google.com/rss/articles/CBMiigFBVV95cUxOaEZJU19PTXlPLWFXWHRTeEhZOG1YSkhFVWp6cUNhZTRST2UwYXJpckJKNEYyYl9DcEV5YzZad1JHenB6b19yYkgwSXFtTU82LWVqRUdaX2dDRFVRR2hTV3NqT29GUHVzbVBDY1lOWVJrVEEwSU1mbS05dVctSldGM0kwNV96cDNLUHc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOaEZJU19PTXlPLWFXWHRTeEhZOG1YSkhFVWp6cUNhZTRST2UwYXJpckJKNEYyYl9DcEV5YzZad1JHenB6b19yYkgwSXFtTU82LWVqRUdaX2dDRFVRR2hTV3NqT29GUHVzbVBDY1lOWVJrVEEwSU1mbS05dVctSldGM0kwNV96cDNLUHc?oc=5)
+
+---
 
 ### [Asthma-COPD Overlap Driven by Race and Residence](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTUxLODg2clBrSlk0WmVJNWVjSW1tZS1pT3I3dnA4YXYtaXl0dDlDQks0ZW45eURoWk43UnoxTmw4YUE5VlVOSTdXbXh1UjlGQUkxdmZLRnFSOTdySnI0N1h5RXNBcGJZSFdqdjlSQmNPeEUwN2hNeng5ZXBKVzNjRnBLU1JqSzgzaE9tU3JJbjUxNC04MllhY1l5aw?oc=5)
 

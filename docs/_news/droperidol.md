@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Droperidol?">
-<strong>Droperidol</strong> currently has <strong>47 news articles</strong>, with 10 predicted indications.
+<strong>Droperidol</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,77 @@ This page combines the AI-predicted indications for Droperidol with the latest h
 <p><a href="{{ '/drugs/droperidol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (50)
+
+### [Wastewater exposes hidden toll of ADHD medicine shortages - Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxNekhOTHNfT2hvQWppdkkxZFB6ZmdsejJtTjBYcWg1dS1JOW4yUUVrNklYOTB3Z2x2R3JIQUxCQkdFRnhySXJHM0J5WUFmcGlBS2M5ZElWSnVvMktSMFFsZkNud1Vsd0FfcHdGVExOajBvaEEwd05BVEJUWkZDeG5HZDNMMUxSdw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxNekhOTHNfT2hvQWppdkkxZFB6ZmdsejJtTjBYcWg1dS1JOW4yUUVrNklYOTB3Z2x2R3JIQUxCQkdFRnhySXJHM0J5WUFmcGlBS2M5ZElWSnVvMktSMFFsZkNud1Vsd0FfcHdGVExOajBvaEEwd05BVEJUWkZDeG5HZDNMMUxSdw?oc=5)
+
+---
+
+### [​ADHD in law: we encourage lawyers to disclose. Then what? - The Law Society Gazette](https://news.google.com/rss/articles/CBMivwFBVV95cUxPUlhSTXRBcWdNYkMtdUJRU1VXam1URXpiUWVoUlJDRk5PVXk2QWhscktRLUxPLVpuRUxncTJmaW9QZGd1OHRKTnYwSUowOWgxcU01RjVZUTdqS3NwZDQwcTF6ekdnN2VlVXVOd1plLWlrMGNvaWZwNVpwRlMzUWhzVXVqV2wxeHdtWHNaNHZmX2hDWXR5Z2hKRHZjWV9OSmR2RDZzaGZrWHFrM2RiRmpmQnk5S1p6WTNFdUQ2ckgzZw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [The Law Society Gazette](https://news.google.com/rss/articles/CBMivwFBVV95cUxPUlhSTXRBcWdNYkMtdUJRU1VXam1URXpiUWVoUlJDRk5PVXk2QWhscktRLUxPLVpuRUxncTJmaW9QZGd1OHRKTnYwSUowOWgxcU01RjVZUTdqS3NwZDQwcTF6ekdnN2VlVXVOd1plLWlrMGNvaWZwNVpwRlMzUWhzVXVqV2wxeHdtWHNaNHZmX2hDWXR5Z2hKRHZjWV9OSmR2RDZzaGZrWHFrM2RiRmpmQnk5S1p6WTNFdUQ2ckgzZw?oc=5)
+
+---
+
+### [New ADHD Graphic Novel Fidget Started Close to Home for Author Abigail Hing Wen — See Inside! (Exclusive)](https://news.google.com/rss/articles/CBMikgFBVV95cUxNei0wbi1Sem9pUU5FNHNrOW84ck9KSy1kX2lnNzVScHk2TW93b19tUF9fVVFQQ3hza2ZDaVpTTG9IUTU4MDhfbDNhMmpiMDBoM2luejVYSDJkZDJJajZ5RjdJUVBNaGlMTzVKbTdidzV2OERBeEI1MkdvNlp0NlFlZERmYW9Za2Z5d19zUDYtV2Fzdw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [People.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxNei0wbi1Sem9pUU5FNHNrOW84ck9KSy1kX2lnNzVScHk2TW93b19tUF9fVVFQQ3hza2ZDaVpTTG9IUTU4MDhfbDNhMmpiMDBoM2luejVYSDJkZDJJajZ5RjdJUVBNaGlMTzVKbTdidzV2OERBeEI1MkdvNlp0NlFlZERmYW9Za2Z5d19zUDYtV2Fzdw?oc=5)
+
+---
+
+### [Far-right activist Tommy Robinson spared jail after court told ‘reckless behaviour’ is due to ADHD - Yahoo News New Zealand](https://news.google.com/rss/articles/CBMigAFBVV95cUxNUllPa3N5bXAyTE9CYkpxOVBFS0hieDZfT3RLX1JPMXpjTmpzdFYzSjljWklNQ0NSUURkM2hGc0pjLU1wU1BkMkZkSUR6TEpJdEVfSmI5Uk5BNEt6R3ZzZmxkcFJrZ1NmNjhybFVhcUI4a0VPRE9iVVBFVTI3d2lUaQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Yahoo News New Zealand](https://news.google.com/rss/articles/CBMigAFBVV95cUxNUllPa3N5bXAyTE9CYkpxOVBFS0hieDZfT3RLX1JPMXpjTmpzdFYzSjljWklNQ0NSUURkM2hGc0pjLU1wU1BkMkZkSUR6TEpJdEVfSmI5Uk5BNEt6R3ZzZmxkcFJrZ1NmNjhybFVhcUI4a0VPRE9iVVBFVTI3d2lUaQ?oc=5)
+
+---
+
+### ['Couldn't Shut My Brain Down': Alia Bhatt On ADHD Diagnosis After Raha's Birth](https://news.google.com/rss/articles/CBMiswFBVV95cUxPU3JFMS1vc1FFUlhCc2ljTDdwRFlaZHNFeWViZ19VVEJUQnlEZ3hkWk4xbFRPZElJNVVmZExuWW12a1VJQ0tnMGk5MUxuRkhyV2VwZjdoUThGLWt2cFd5NW9sOV96SDRva1BmU1d3eDdYQUc2S09xZW9LcHpVRk9PNlkwWjR0bmtWOTlrRmhudmFCWi1uVklZb0hNNXZSOGFZMVZmeVNnTU5BRlRGczBhZ0lvTdIBuwFBVV95cUxQU2VpYklpLVJ2Rm9CRjVSeUNhRGdiZWxVaUl4WDl1ZVRiM3d0QkZhcDhNUkVUaXIxWUZJUHp5dGlLMWtudTN0RjhoRXE5RWtMQlFIam5LeFM2S2VNVmdtZFpWSGtKNUdWZDdHcnBIQ21VOTE3M0NySnBqcExWUTdoemRBWTQtTHRHSmtrWHBUaTJrWUdYT1JOemUxNlFzeHJjU2ppTWdTR3VlWU1WUEphQy1BTFZOY3piOVBJ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMiswFBVV95cUxPU3JFMS1vc1FFUlhCc2ljTDdwRFlaZHNFeWViZ19VVEJUQnlEZ3hkWk4xbFRPZElJNVVmZExuWW12a1VJQ0tnMGk5MUxuRkhyV2VwZjdoUThGLWt2cFd5NW9sOV96SDRva1BmU1d3eDdYQUc2S09xZW9LcHpVRk9PNlkwWjR0bmtWOTlrRmhudmFCWi1uVklZb0hNNXZSOGFZMVZmeVNnTU5BRlRGczBhZ0lvTdIBuwFBVV95cUxQU2VpYklpLVJ2Rm9CRjVSeUNhRGdiZWxVaUl4WDl1ZVRiM3d0QkZhcDhNUkVUaXIxWUZJUHp5dGlLMWtudTN0RjhoRXE5RWtMQlFIam5LeFM2S2VNVmdtZFpWSGtKNUdWZDdHcnBIQ21VOTE3M0NySnBqcExWUTdoemRBWTQtTHRHSmtrWHBUaTJrWUdYT1JOemUxNlFzeHJjU2ppTWdTR3VlWU1WUEphQy1BTFZOY3piOVBJ?oc=5)
+
+---
+
+### [Mums with ADHD traits more likely to experience symptoms of depression during pregnancy and after birth, study finds](https://news.google.com/rss/articles/CBMiigFBVV95cUxPWWFzNDYtNzZBMDZuT3JGUnhHeV9jVlNGeU92S0JTWHEzYXptdWt0QXVMTjRQWk5rUjI4SENGc0VzdDdQNzRmUjY4bGNGYk5HMmFva3YweV90MWxkdERfYUZ1bUdRSk5lOXF3U0NrLUlzTVRaZjRpVFl4dnNoRWVWN3hhd0ZnNldsM3c?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [MadeForMums](https://news.google.com/rss/articles/CBMiigFBVV95cUxPWWFzNDYtNzZBMDZuT3JGUnhHeV9jVlNGeU92S0JTWHEzYXptdWt0QXVMTjRQWk5rUjI4SENGc0VzdDdQNzRmUjY4bGNGYk5HMmFva3YweV90MWxkdERfYUZ1bUdRSk5lOXF3U0NrLUlzTVRaZjRpVFl4dnNoRWVWN3hhd0ZnNldsM3c?oc=5)
+
+---
+
+### [Lalal Stopped ADHD Medication and Tried to Tough It Out, but Eventually... Doctor’s Prescription: ‘Take It Every Day and Live a Long Life’](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQks0RGdTdXo4M1FES2JPbVB0OTBHSHZhdmY2Z09OTTJUemxtSlZWeEZCaXh6Z045RzhiTzFwYzFweWlTWUE2RDlIbmVNV1dWYzZ1OFFnT3NJcjJibG50blkwLTlsQl9NU2ZmM1p3TUdMNE9sTWZuX1NCeDZOcDMtMWRNMA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQks0RGdTdXo4M1FES2JPbVB0OTBHSHZhdmY2Z09OTTJUemxtSlZWeEZCaXh6Z045RzhiTzFwYzFweWlTWUE2RDlIbmVNV1dWYzZ1OFFnT3NJcjJibG50blkwLTlsQl9NU2ZmM1p3TUdMNE9sTWZuX1NCeDZOcDMtMWRNMA?oc=5)
+
+---
 
 ### [newsGP - Wastewater offers clear view into ADHD medication shortage impact - Royal Australian College of General Practitioners (RACGP)](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZUwta1FDcEIteVlDU1NSUEc3cEYtdEppa1g3SmhTWlR6cUVZcUE2RXFZcS1kRC1meW5ob3NQaEpIdzF4c3VfZ3JFRXZ6R2hDRmhaamgyR3R2ZmxnMy1uV0lKSHJNWjNlLTBBZVliNXJFSXVScW9NUEE5LWc5N0NTSG54bmpWeGFkMC1mTWlkczJjb2w3ckZOY3RyZw?oc=5)
 
@@ -471,46 +541,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWml5MGZ
 <span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
 
 Source: [Castanet](https://news.google.com/rss/articles/CBMi6gFBVV95cUxONVRFQzU3bzBucVhsSDRRUkZycENidXN4SVRUak94cEFPcTlXVjZzZmVPamF6V195bGI4QzNSdkJieFdiSjlrM2YxakhTQUpWNnd3dkZTR2sxb3Z3NEotVjVHTXYzU2taYlNjdmRfdDZrcnk2QUxjNDU5aDh6XzJHd2xJeWk3SF9UV3JvNkstaXNmQWpTVkFJNnhSVDJpbTFOVWJZQUUxektXMHVOZkdwYjU0NDNKSVo3bTZuZURsSFMxTU1XMnNDeU5WaE16RE12VUJtdmRmQ3VjM00xZnlCdkF6NFlBU2Rycnc?oc=5)
-
----
-
-### [Study Ties Trichotillomania Hair-Pulling Diagnosis to 2.3 Times Likelier Hospital and ER Use - Tech Times](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU01kTGZuZ1lzUWN6Ukk0dUdFRnhMOWEzTnh5Um9hMjlxWFA0dEZlZk9MdXQ1RWxfUjZYX2YwR2xpS2N5dVdBLWZPWjRTY0J3VGl3MUxFWG5xdU1EOG54dU1OdV9xZDJCVmtxREFMTnFzMGhfZ1dFY0QzV1lPMHFWbGtlSVhpdDY0SGNrTkhJY0RNRGktYXVES3JjRUFyT3NGMnkzRE1IcVF1OXJKdFZKWEhibTNacXJOMU1GQ2VqUVAyTmtrY0k5blVXV2Zhem05UVRkMU13?oc=5)
-
-2026-12-03 <span class="news-indication-tag">trichotillomania</span>
-
-<span class="news-basis">Link: “trichotillomania” → predicted indication “trichotillomania” (L5)</span>
-
-Source: [Tech Times](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU01kTGZuZ1lzUWN6Ukk0dUdFRnhMOWEzTnh5Um9hMjlxWFA0dEZlZk9MdXQ1RWxfUjZYX2YwR2xpS2N5dVdBLWZPWjRTY0J3VGl3MUxFWG5xdU1EOG54dU1OdV9xZDJCVmtxREFMTnFzMGhfZ1dFY0QzV1lPMHFWbGtlSVhpdDY0SGNrTkhJY0RNRGktYXVES3JjRUFyT3NGMnkzRE1IcVF1OXJKdFZKWEhibTNacXJOMU1GQ2VqUVAyTmtrY0k5blVXV2Zhem05UVRkMU13?oc=5)
-
----
-
-### [Mum's heartbreaking plea as daughter with Tourette's is left isolated at school - The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTJ1SFZLUWlwWXFYSmR5dnNfa09OMDhWZ05zRE95WjJPenBlaG93NWZ1ay1ydTdYR1hLaDRGazlCT0ZkV0doUWFQM1NJVG5sVkdnbFVWVGJxRnJRQ3FXY2xSbEpzOVoxbllpWTk2X0tlUzBuWXdfeXVhZ1JMbVR1elEzdGk0SWhhYU5LdF9FaFk3UlVaQ3FFcWVyZjRaajg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTJ1SFZLUWlwWXFYSmR5dnNfa09OMDhWZ05zRE95WjJPenBlaG93NWZ1ay1ydTdYR1hLaDRGazlCT0ZkV0doUWFQM1NJVG5sVkdnbFVWVGJxRnJRQ3FXY2xSbEpzOVoxbllpWTk2X0tlUzBuWXdfeXVhZ1JMbVR1elEzdGk0SWhhYU5LdF9FaFk3UlVaQ3FFcWVyZjRaajg?oc=5)
-
----
-
-### [Why a common cold can trigger an asthma flare: A single protein may fuel two kinds of inflammation - Science X](https://news.google.com/rss/articles/CBMijAFBVV95cUxQMm01eDVrRkRDYmNoR3dCVm1SVEpyUzY4OElsS25uZ19ZSDRCZ01lV3hlYWNBYUdKZEJVZi1qYWdWeUZiZFBHSjJmaEdrcFBsMUg5Qko0ZkR6MFQ4M3pObnNQaEZtcmVPcmlON3lmOEpVXzRNeWVoM25CVUFRaXNqRkxSNG9zd2NGb2EwQdIBjAFBVV95cUxQMm01eDVrRkRDYmNoR3dCVm1SVEpyUzY4OElsS25uZ19ZSDRCZ01lV3hlYWNBYUdKZEJVZi1qYWdWeUZiZFBHSjJmaEdrcFBsMUg5Qko0ZkR6MFQ4M3pObnNQaEZtcmVPcmlON3lmOEpVXzRNeWVoM25CVUFRaXNqRkxSNG9zd2NGb2EwQQ?oc=5)
-
-2026-11-29 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">common cold</span>
-
-<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
-
-Source: [Science X](https://news.google.com/rss/articles/CBMijAFBVV95cUxQMm01eDVrRkRDYmNoR3dCVm1SVEpyUzY4OElsS25uZ19ZSDRCZ01lV3hlYWNBYUdKZEJVZi1qYWdWeUZiZFBHSjJmaEdrcFBsMUg5Qko0ZkR6MFQ4M3pObnNQaEZtcmVPcmlON3lmOEpVXzRNeWVoM25CVUFRaXNqRkxSNG9zd2NGb2EwQdIBjAFBVV95cUxQMm01eDVrRkRDYmNoR3dCVm1SVEpyUzY4OElsS25uZ19ZSDRCZ01lV3hlYWNBYUdKZEJVZi1qYWdWeUZiZFBHSjJmaEdrcFBsMUg5Qko0ZkR6MFQ4M3pObnNQaEZtcmVPcmlON3lmOEpVXzRNeWVoM25CVUFRaXNqRkxSNG9zd2NGb2EwQQ?oc=5)
-
----
-
-### [Why Your ADHD Brain Won’t Switch Off At Bedtime – And What To Do About It - HuffPost UK](https://news.google.com/rss/articles/CBMimAFBVV95cUxPam81MnpfSExJWDVjNW1rcHFXZVBMdS0ydm5ZdnZQUmpFeVQ5Yk9odFBSa0xFWmw0dEhYTnlxXzZVSWVzMTNoT1ZBaW02a292WTZnY0hNb2hYUnJCYTdjR01lekMzd2xHeWJIYWR6WHNTNHJsTDVMQk82S2FtNlRrTm5XU2VzZ2VaaDI5TFRtbGJrTllJMTJnSw?oc=5)
-
-2026-11-28 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [HuffPost UK](https://news.google.com/rss/articles/CBMimAFBVV95cUxPam81MnpfSExJWDVjNW1rcHFXZVBMdS0ydm5ZdnZQUmpFeVQ5Yk9odFBSa0xFWmw0dEhYTnlxXzZVSWVzMTNoT1ZBaW02a292WTZnY0hNb2hYUnJCYTdjR01lekMzd2xHeWJIYWR6WHNTNHJsTDVMQk82S2FtNlRrTm5XU2VzZ2VaaDI5TFRtbGJrTllJMTJnSw?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "stroke News"
 parent: Health News
 nav_exclude: true
-description: "Health news about stroke. 33 articles, 1 related drugs."
+description: "Health news about stroke. 34 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # stroke News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about stroke?">
-<strong>stroke</strong> currently has <strong>33 news articles</strong> and 1 related drugs.
+<strong>stroke</strong> currently has <strong>34 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “stroke” and lists th
 </ul>
 </div>
 
-## Related News (33)
+## Related News (34)
+
+### [UAMS Invests Krishna C. Nalleballe, M.D., in Jonathan S. Fitch Chair in Stroke & Neurocritical Care - UAMS News](https://news.google.com/rss/articles/CBMixAFBVV95cUxNcFBMMVE1VUVHOXdlczdtbFJPMnNEWE1OOUtya2lpU05jZG9mMzNEUTlFMEYyY3hQZXhLME5LWWNjejNXdWlWQ21YblVuYTdhWUEtNUFTU0ZneGhEQTd5RERVdFI2cmNGZXJPZDE1Vl9NdjE4WGNHTVdqU0dRNDNPcm9yYUVzS0thbXV0UmVRLUpnV3ZBUGx6WU1STllobEdwQWdWRE15NFB1VlZ1VC1uSE93RzFIVFh6cTJfdXJ6VXdFQzN3?oc=5)
+
+2026-12-16
+
+Source: [UAMS News](https://news.google.com/rss/articles/CBMixAFBVV95cUxNcFBMMVE1VUVHOXdlczdtbFJPMnNEWE1OOUtya2lpU05jZG9mMzNEUTlFMEYyY3hQZXhLME5LWWNjejNXdWlWQ21YblVuYTdhWUEtNUFTU0ZneGhEQTd5RERVdFI2cmNGZXJPZDE1Vl9NdjE4WGNHTVdqU0dRNDNPcm9yYUVzS0thbXV0UmVRLUpnV3ZBUGx6WU1STllobEdwQWdWRE15NFB1VlZ1VC1uSE93RzFIVFh6cTJfdXJ6VXdFQzN3?oc=5)
+
+---
 
 ### [Stroke Risk May Be Increased by This Common Activity](https://news.google.com/rss/articles/CBMikgFBVV95cUxPMV82cF82QkRzOWxMWGhSdXhWT0JidzQ1WThKM0RuSFJERmtyZEotbzdEOXBtWDE1R0MyMmg5WU5LVjFnamhBODhZVHpYUl9pTzMtbC1IaFk0UkZDclE4Q01sYmpxdDBHLVdlQkszbHBBNmt5UVdSOTR5TF9YeUFYWGFyNWRIcmNRUUZaZ0Q5RThLQQ?oc=5)
 

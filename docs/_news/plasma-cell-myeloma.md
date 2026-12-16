@@ -3,9 +3,9 @@ layout: default
 title: "multiple myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about multiple myeloma (plasma cell myeloma). 35 articles, 1 related drugs."
+description: "Health news about multiple myeloma (plasma cell myeloma). 37 articles, 1 related drugs."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # multiple myeloma (plasma cell myeloma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about multiple myeloma (plasma cell myeloma)?">
-<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>35 news articles</strong> and 1 related drugs.
+<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>37 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “multiple myeloma” an
 </ul>
 </div>
 
-## Related News (35)
+## Related News (37)
+
+### [NEWSLETTER: Pfizer drug helps halt disease progression in relapsed multiple myeloma patients](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQelVqYkhaWEs0TnhEZ0g3VVRmODg2NnB4QWlUc1padFhEa0Y2aTlPeTBaOVpoLVc3MllZNlIzZ05pZk05eXJMOXRyWllZM0RpM3RZSVJncGRBU1A4YldvUi0yZzFsbVNWbDB4Vm0tUVdvZDJCZlljMjQ1cXl3OUlwTjViRS1xNGhKYzRXT1dKR3U2Vy11YkF0aDZuSnJ2OVVZN1M2UXBLQVZfWkc4RlRBQmQ3UTF1VzdDUktUQnI2cXFNb0ZubE5yUUVpdFZYSHlDN0l1YVRzOXNUY1ZTbldiZndZZw?oc=5)
+
+2026-12-16
+
+Source: [Reuters](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQelVqYkhaWEs0TnhEZ0g3VVRmODg2NnB4QWlUc1padFhEa0Y2aTlPeTBaOVpoLVc3MllZNlIzZ05pZk05eXJMOXRyWllZM0RpM3RZSVJncGRBU1A4YldvUi0yZzFsbVNWbDB4Vm0tUVdvZDJCZlljMjQ1cXl3OUlwTjViRS1xNGhKYzRXT1dKR3U2Vy11YkF0aDZuSnJ2OVVZN1M2UXBLQVZfWkc4RlRBQmQ3UTF1VzdDUktUQnI2cXFNb0ZubE5yUUVpdFZYSHlDN0l1YVRzOXNUY1ZTbldiZndZZw?oc=5)
+
+---
 
 ### [Immunotherapy significantly improves progression-free survival in multiple myeloma - Medical Xpress](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcEZNUEN1RVRyNWwtb1c2Yy1kODd6R0lmX0lKWkVOcWNNT1JsZ0wzZjZGdHU1UUQ0ek5BSGVwVlRWclMzTWNfTUpMalZzWF92MUJmdkFQdk1xSUVPU28zUmJFXzVpOUpwU1dMbTlqM2cyU0tHNUQ3VUNYeDA4WUhEbXR3dVNTOS1QUzdPdV9aWDk4V0VOV1l5ekNB?oc=5)
 
@@ -149,6 +157,14 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYW
 2026-12-12
 
 Source: [mtairynews.com](https://news.google.com/rss/articles/CBMivgJBVV95cUxQVU5BbHctUkg0UkktY2l3LW5ZUE5mcENGVjRJV0xtb2VOUWszUHpTZ291QjlGbUkxQXE3bXhDMzR2WG1kaS0zNE1nRG5STUV5dklDYlRXU1R0c2xBSGotU1JxMVpmTVlZc0V0Y1BsOW1TclAzOFFZWmZIblBKZ3dFN3ViZVZnbmI3TURKMExWNDJJMTZXYXhrMTBaSWZWaHRIMWV0S3libFE0b2Z1Q2V5eUxvN011NENHM1VKdkJiUGZtb0ttNHJZWnBORklxTWtFaTZIa3k2T1BhMlMzREFRcThIOHVRQ1NYVGQtUTUxcFZsaE1hNkk5cjRNSkszWXdiM1huZ3NBN2NIWHp3RmlEeVA5MWIxRmNzeHNPcXhmbHRtZjFCRW5HSEpfR0FMNUoyOEN1V2l5djQ5bWU2WGc?oc=5)
+
+---
+
+### [DVRd Improves PFS in Transplant-Ineligible Multiple Myeloma - Physicians Weekly](https://news.google.com/rss/articles/CBMingFBVV95cUxOcHpzbVgxVEt2dFJDVndEUVdxaEp5MHEyWDVPZEZGNVp0dmdnVnRUcmx4V2NaY3hheFh6NEx3MmZnNVdHUVVKVGs4czdBN2VaSkpwbmFtMHhSR05MWEFNZVVzOGVrVjZrQ3pZV3RteXFyY2tLYTV0V0dSaHRpM2lxWUlRS21BZWxubXR6QmxhVFhua3FMXzNwcFJ0cEQtdw?oc=5)
+
+2026-12-12
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMingFBVV95cUxOcHpzbVgxVEt2dFJDVndEUVdxaEp5MHEyWDVPZEZGNVp0dmdnVnRUcmx4V2NaY3hheFh6NEx3MmZnNVdHUVVKVGs4czdBN2VaSkpwbmFtMHhSR05MWEFNZVVzOGVrVjZrQ3pZV3RteXFyY2tLYTV0V0dSaHRpM2lxWUlRS21BZWxubXR6QmxhVFhua3FMXzNwcFJ0cEQtdw?oc=5)
 
 ---
 

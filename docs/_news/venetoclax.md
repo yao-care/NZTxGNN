@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Venetoclax. 6 predicted indications."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Venetoclax News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Venetoclax?">
-<strong>Venetoclax</strong> currently has <strong>14 news articles</strong>, with 6 predicted indications.
+<strong>Venetoclax</strong> currently has <strong>19 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,57 @@ This page combines the AI-predicted indications for Venetoclax with the latest h
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (19)
+
+### [The Global Non Hodgkin Lymphoma (NHL) Market is projected to grow at a CAGR of 8.8% throughout the forecast period - EIN Presswire](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVmVSOFQwX3gtNGVCV1NoQXh0b3YwNWNXZWxQU1lEdlNveWo3Q0h1X3ZsWFpIT25HRGU2R0gtNGNwa1F2S21VYXg4UnM3YUFyN25KOHJqbXN2c1pqUzVGaWEtQkM3UHhvVlBOUXBFd2dPalU1cFZJc1RpRkFTck1uNGZwUzNSdnp2S0VFQkhmYWRMLVBIUDlvSnVYOG1Oal9tN3FRLTdlMXMwdHFUamVITUJhTWNJRlJHTmRfTUE4Z3BXX1RkNmV5Z29qeWZIeEVtOEdVUjJQcG1QZFVYZFd1MlhPcGFZa08zekZ2b19Sdw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Hodgkin lymphoma</span>
+
+<span class="news-basis">Link: “Hodgkin lymphoma” → predicted indication “Hodgkins lymphoma” (L5)</span>
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVmVSOFQwX3gtNGVCV1NoQXh0b3YwNWNXZWxQU1lEdlNveWo3Q0h1X3ZsWFpIT25HRGU2R0gtNGNwa1F2S21VYXg4UnM3YUFyN25KOHJqbXN2c1pqUzVGaWEtQkM3UHhvVlBOUXBFd2dPalU1cFZJc1RpRkFTck1uNGZwUzNSdnp2S0VFQkhmYWRMLVBIUDlvSnVYOG1Oal9tN3FRLTdlMXMwdHFUamVITUJhTWNJRlJHTmRfTUE4Z3BXX1RkNmV5Z29qeWZIeEVtOEdVUjJQcG1QZFVYZFd1MlhPcGFZa08zekZ2b19Sdw?oc=5)
+
+---
+
+### [Hodgkin Lymphoma Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMijwFBVV95cUxNb2JrSk1RRDdzSFVTa21XWDVpamVDZzBFWGJQMDFBbms0RmlCTko1V3BTN3pIS1p5ZUZNOFd2bnN3VjladnV6NE56Q3IxLUJPeS1uYlQtc3RwUWN4VGJ6X2I5d0N1SVV1dTBEcFB3MU92ZkNEanVaWDJQd2NydmFfTWxVQXJQTGIxVVo3TVVobw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Hodgkin lymphoma</span>
+
+<span class="news-basis">Link: “Hodgkin lymphoma” → predicted indication “Hodgkins lymphoma” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxNb2JrSk1RRDdzSFVTa21XWDVpamVDZzBFWGJQMDFBbms0RmlCTko1V3BTN3pIS1p5ZUZNOFd2bnN3VjladnV6NE56Q3IxLUJPeS1uYlQtc3RwUWN4VGJ6X2I5d0N1SVV1dTBEcFB3MU92ZkNEanVaWDJQd2NydmFfTWxVQXJQTGIxVVo3TVVobw?oc=5)
+
+---
+
+### [John Leonard: Sarah Rutherford Highlights Indolent B-Cell and Hodgkin Lymphoma Trials at ASH 2026](https://news.google.com/rss/articles/CBMia0FVX3lxTE1jY0ZQeDVMSGVMcno3TWprVlNoN25pbldZVVgyRVhDeWYxMlpQM3BUQUdSb0hGRXpVTXRPb1hLc1VQNlZUeGFXZWFINVdFdU9qQ0l2bFBnQWZINHBjWTBOQnJGajVwOGdxRlgw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Hodgkin lymphoma</span>
+
+<span class="news-basis">Link: “Hodgkin lymphoma” → predicted indication “Hodgkins lymphoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMia0FVX3lxTE1jY0ZQeDVMSGVMcno3TWprVlNoN25pbldZVVgyRVhDeWYxMlpQM3BUQUdSb0hGRXpVTXRPb1hLc1VQNlZUeGFXZWFINVdFdU9qQ0l2bFBnQWZINHBjWTBOQnJGajVwOGdxRlgw?oc=5)
+
+---
+
+### [Atrazine Non-Hodgkin Lymphoma Lawsuit](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VS2ZYLWNqRmI3SmVRYVhKeG1Mb3FXWHQxRmFtbEFfTnp4S29kM3JQNkd5RmttY3JmS0M2QTRNS1RYaU80d0pFekRjeHQ0NmkxcVBQOEVQcjFhRG8?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Hodgkin lymphoma</span>
+
+<span class="news-basis">Link: “Hodgkin lymphoma” → predicted indication “Hodgkins lymphoma” (L5)</span>
+
+Source: [AboutLawsuits.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VS2ZYLWNqRmI3SmVRYVhKeG1Mb3FXWHQxRmFtbEFfTnp4S29kM3JQNkd5RmttY3JmS0M2QTRNS1RYaU80d0pFekRjeHQ0NmkxcVBQOEVQcjFhRG8?oc=5)
+
+---
+
+### [BrECADD vs Nivolumab-AVD in Advanced-Stage Classic Hodgkin Lymphoma: Joint GHSG/SWOG Analysis](https://news.google.com/rss/articles/CBMib0FVX3lxTE5yd0JNb2EtSHJBaVk5N0cxajI1OE04R2lkZ0w1OF9iVFR6Q3VVRjhnckM5QjJ3cE5KclNGRUhkUldzX1FKdWJfZ0JHeF9KMERiVFNkTUVoTWZiVy1NRlNGejNNWVY4WVdfd0preEpmaw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Hodgkin lymphoma</span>
+
+<span class="news-basis">Link: “Hodgkin lymphoma” → predicted indication “Hodgkins lymphoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5yd0JNb2EtSHJBaVk5N0cxajI1OE04R2lkZ0w1OF9iVFR6Q3VVRjhnckM5QjJ3cE5KclNGRUhkUldzX1FKdWJfZ0JHeF9KMERiVFNkTUVoTWZiVy1NRlNGejNNWVY4WVdfd0preEpmaw?oc=5)
+
+---
 
 ### [Phase 1 Data for HC-7366, HiberCell's GCN2 Activator, to Be Presented at the 2026 ASH Annual Meeting, Showing Single-Agent Activity in Relapsed/Refractory Acute Myeloid Leukemia, Including Activity in TP53-Mutant and Venetoclax-Refractory Disease - The Manila Times](https://news.google.com/rss/articles/CBMivwNBVV95cUxPY0JqenhUV0ZxOThoQkh0QzByZld5M1dkRmJrSW1idGs4WTVCUHRDeUFjTXg5TmNWZUdDMzNUYjRRMGdMRTZsOHcyN21zR085amFPVkVIdHp0dXM2RGlGcVprai1MNVNocHUySlZCZVFGZUh3ZUxkamxYTzRjZ1ZPcW1PMWUzczQ1cnZnMURDc2lKeWRTZ2lwWTFkRDFvZ3I1RXJJQ2xuOGJtZ2VnbjJNenl2UlhsRlg3OVdSU1U3NkticjNTZS1EQ2E5Qk9OM2JTSWtTaUY0QnNqUkRYdFJINmtlcFFHMXRvSE1YTjMxd1MwOHlIMVp1ZFNPdXhLVG5rRXRaTkVfaTdFTTJncVZRR2JTVUJQamR2RlVDUGZNSEw1QWt4QW1GT2k4RUZ2NU1oTl92dUtVMFBUMUp0UkpHUjdRVFB6RUk5QzFmRnJ0QVR0U2h6aHIwakdodEdxaUl4WEptNFBfRVd4Mjd4dHQ5Q1RreV9mY3NkZUljZWJVZ1hyTWc4TzA1NkZwOHlBQmw5SE9zS2I5TGtiRnE5bXpCeHZYc0xzTUpWcnVzOTg5enozOXo3TjBPZm0wZkRRY03SAcQDQVVfeXFMTnhpZE9LREFxbEtnN3dZOXNqOTVQQVZtVXBxLUdwQUF5N3h4X3YyMHVtbVYwakZ2dWtkNTNJSUNXX2JIbjg3b3hLNlBQUDRkNFgzdFAzUU5sUW0ycUlMbDBTc0hRdEFQTlhmTUcyOXl2M0xCeHhWdlJNS2RnNC1INEpCeUJ3MWZaOFdTTGlVdUdMY01MTDdOVHA4ME05R3dmc19QTU1hWHNBOVNCNnFwdjkzUXptZVFZVFU2Wmg4MTQ3YlpGT0d3U0gyMVcyUkM5bWg0RE9ZdDVHeVFpalQ5MHVRYy1hSjF2azJBVGlHaG1NaW5SRkJkNVliYmMtXzBmYVNvejYzX2QxVmlzRU96OWFZNHBaVEdJZXRfWDVHZHUzX1FLckJCQmVBYm9KS0l3NnlHOU9wUXBuV3VxeW8tZzlKMjY0QnJ0MGFSSE5VVmRPNDlIXzVTSW4tOTNqY08yWW4xUVBfWk5mTjNrRzEzVzNHMlUwM011Y0twQldoMGo3T0w2NTIwTWd1bzlLeEp5TlZhak8zcEVzeldKVUV3UFBsSmYwQ0FFdW1VR1VBOWZvSUNGN2tsa3pqcG5aRXdoVF9sSkM?oc=5)
 

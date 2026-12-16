@@ -3,9 +3,9 @@ layout: default
 title: "Hodgkin lymphoma (hodgkins lymphoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Hodgkin lymphoma (hodgkins lymphoma). 3 articles, 9 related drugs."
+description: "Health news about Hodgkin lymphoma (hodgkins lymphoma). 8 articles, 9 related drugs."
 permalink: /news/hodgkins-lymphoma/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Hodgkin lymphoma (hodgkins lymphoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Hodgkin lymphoma (hodgkins lymphoma)?">
-<strong>Hodgkin lymphoma (hodgkins lymphoma)</strong> currently has <strong>3 news articles</strong> and 9 related drugs.
+<strong>Hodgkin lymphoma (hodgkins lymphoma)</strong> currently has <strong>8 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,47 @@ This page brings together the latest health news about “Hodgkin lymphoma” an
 </ul>
 </div>
 
-## Related News (3)
+## Related News (8)
+
+### [The Global Non Hodgkin Lymphoma (NHL) Market is projected to grow at a CAGR of 8.8% throughout the forecast period - EIN Presswire](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVmVSOFQwX3gtNGVCV1NoQXh0b3YwNWNXZWxQU1lEdlNveWo3Q0h1X3ZsWFpIT25HRGU2R0gtNGNwa1F2S21VYXg4UnM3YUFyN25KOHJqbXN2c1pqUzVGaWEtQkM3UHhvVlBOUXBFd2dPalU1cFZJc1RpRkFTck1uNGZwUzNSdnp2S0VFQkhmYWRMLVBIUDlvSnVYOG1Oal9tN3FRLTdlMXMwdHFUamVITUJhTWNJRlJHTmRfTUE4Z3BXX1RkNmV5Z29qeWZIeEVtOEdVUjJQcG1QZFVYZFd1MlhPcGFZa08zekZ2b19Sdw?oc=5)
+
+2026-12-16
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVmVSOFQwX3gtNGVCV1NoQXh0b3YwNWNXZWxQU1lEdlNveWo3Q0h1X3ZsWFpIT25HRGU2R0gtNGNwa1F2S21VYXg4UnM3YUFyN25KOHJqbXN2c1pqUzVGaWEtQkM3UHhvVlBOUXBFd2dPalU1cFZJc1RpRkFTck1uNGZwUzNSdnp2S0VFQkhmYWRMLVBIUDlvSnVYOG1Oal9tN3FRLTdlMXMwdHFUamVITUJhTWNJRlJHTmRfTUE4Z3BXX1RkNmV5Z29qeWZIeEVtOEdVUjJQcG1QZFVYZFd1MlhPcGFZa08zekZ2b19Sdw?oc=5)
+
+---
+
+### [Hodgkin Lymphoma Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMijwFBVV95cUxNb2JrSk1RRDdzSFVTa21XWDVpamVDZzBFWGJQMDFBbms0RmlCTko1V3BTN3pIS1p5ZUZNOFd2bnN3VjladnV6NE56Q3IxLUJPeS1uYlQtc3RwUWN4VGJ6X2I5d0N1SVV1dTBEcFB3MU92ZkNEanVaWDJQd2NydmFfTWxVQXJQTGIxVVo3TVVobw?oc=5)
+
+2026-12-16
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxNb2JrSk1RRDdzSFVTa21XWDVpamVDZzBFWGJQMDFBbms0RmlCTko1V3BTN3pIS1p5ZUZNOFd2bnN3VjladnV6NE56Q3IxLUJPeS1uYlQtc3RwUWN4VGJ6X2I5d0N1SVV1dTBEcFB3MU92ZkNEanVaWDJQd2NydmFfTWxVQXJQTGIxVVo3TVVobw?oc=5)
+
+---
+
+### [John Leonard: Sarah Rutherford Highlights Indolent B-Cell and Hodgkin Lymphoma Trials at ASH 2026](https://news.google.com/rss/articles/CBMia0FVX3lxTE1jY0ZQeDVMSGVMcno3TWprVlNoN25pbldZVVgyRVhDeWYxMlpQM3BUQUdSb0hGRXpVTXRPb1hLc1VQNlZUeGFXZWFINVdFdU9qQ0l2bFBnQWZINHBjWTBOQnJGajVwOGdxRlgw?oc=5)
+
+2026-12-15
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMia0FVX3lxTE1jY0ZQeDVMSGVMcno3TWprVlNoN25pbldZVVgyRVhDeWYxMlpQM3BUQUdSb0hGRXpVTXRPb1hLc1VQNlZUeGFXZWFINVdFdU9qQ0l2bFBnQWZINHBjWTBOQnJGajVwOGdxRlgw?oc=5)
+
+---
+
+### [Atrazine Non-Hodgkin Lymphoma Lawsuit](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VS2ZYLWNqRmI3SmVRYVhKeG1Mb3FXWHQxRmFtbEFfTnp4S29kM3JQNkd5RmttY3JmS0M2QTRNS1RYaU80d0pFekRjeHQ0NmkxcVBQOEVQcjFhRG8?oc=5)
+
+2026-12-15
+
+Source: [AboutLawsuits.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VS2ZYLWNqRmI3SmVRYVhKeG1Mb3FXWHQxRmFtbEFfTnp4S29kM3JQNkd5RmttY3JmS0M2QTRNS1RYaU80d0pFekRjeHQ0NmkxcVBQOEVQcjFhRG8?oc=5)
+
+---
+
+### [BrECADD vs Nivolumab-AVD in Advanced-Stage Classic Hodgkin Lymphoma: Joint GHSG/SWOG Analysis](https://news.google.com/rss/articles/CBMib0FVX3lxTE5yd0JNb2EtSHJBaVk5N0cxajI1OE04R2lkZ0w1OF9iVFR6Q3VVRjhnckM5QjJ3cE5KclNGRUhkUldzX1FKdWJfZ0JHeF9KMERiVFNkTUVoTWZiVy1NRlNGejNNWVY4WVdfd0preEpmaw?oc=5)
+
+2026-12-15
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5yd0JNb2EtSHJBaVk5N0cxajI1OE04R2lkZ0w1OF9iVFR6Q3VVRjhnckM5QjJ3cE5KclNGRUhkUldzX1FKdWJfZ0JHeF9KMERiVFNkTUVoTWZiVy1NRlNGejNNWVY4WVdfd0preEpmaw?oc=5)
+
+---
 
 ### [EQS-News: Menarini Group and Ryvu Therapeutics Present Initial Phase II JASPIS-01 Data in Heavily Pretreated Relapsed/Refractory Aggressive B-cell non-Hodgkin Lymphoma at the 2026 American Society of Hematology (ASH) Annual Meeting](https://news.google.com/rss/articles/CBMihgNBVV95cUxQNmE2azBxeHp1eTBUT2pwdjdQM3Y0SjdqU3oya2ZmeEZUS2FIQ0NsTS1UVnVDLUxsZ0dYcEd1MDdkd1dCRFJVTGxPa2RUalZmem9EMHBnMXVpcFlxa195Y0NuQUNtWjZUZVZwaXUwWkU3Z1F2Z1ZOSlJCZURhRGw4dDJpYy1YbXBNVEFLVnk3WVE3dTRHTmFCYklCdUg0ODhRM3FTU1BDaG9nQktWSVY3aEhRSzVNMEYtV2c2NEdaRUE2c3A5b1ViWjlqWF93d283QklBZWFobnZwbHVtSHJoR3FnLTItMnM2NW81d2R4ZHRFZHN6YjREb3dhTFVISWdZWWtjVVVQWno3OGdJLXk0cmZrbW9JRWZBcktMRVNxb25wWWRnRHg3M3FsVXJEWXp5SUZEWGhqeFhDeGd5N01ZdS1oaTdMUHdSNkhHRkpEYjdWbmJfTm5MZm9KbVA5ZkM2WWNJYXlWOE5CV21rdmk3WW9KOVd0a0d6a1JLcmM3Y1RSWG1oTlHSAYsDQVVfeXFMT2FRM1NfWjUzOFEzT210em5jUFFSY1hSTXhLTVRnQWpYOVkxLWxFSnFwYlV0eS1ES2ZXSkRzZUxWSWtpaS00dkN5QlM1RjllWnBlZVplaHVLZTFscXNYcV9XeGhNRGNCelRXSjM0NzFIOERRcWF3ZjM4blVINFBicGdtQWxpMXd1OXcwd3czTkhGRmF4WE15b2xzSlgtblFZb2VsQ18teXZEMlBNM3JTSHlnSTdpLUdhVnBBQkpvVjNrWmlsYWZic3RlajZWbkhZcWNEYTJKaFBXRWFhQjhUdHpJUjd2eXkyVmkwcG9laVFFaHk4ZkZGdHhoRXhoR3I4bnIyVkhHSXR3VzBlY2NlbFFxWEd1NHluYXI2VmM1Umt0X0lOZVczc0lxWTlicDlpajJ4dkZ1MVI1dnlRdlg4dzFVSmlmRGVNc3dMajByNFRzUTd0TG1wZDBMWGluTjJ4bExRVnFhQUgzaHBFbHFESXZ5UlBrRl9kRU5MS25jRlV2bXVndTNOS0hqRzA?oc=5)
 

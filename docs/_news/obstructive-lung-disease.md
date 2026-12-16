@@ -3,9 +3,9 @@ layout: default
 title: "COPD (obstructive lung disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about COPD (obstructive lung disease). 13 articles, 1 related drugs."
+description: "Health news about COPD (obstructive lung disease). 18 articles, 1 related drugs."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # COPD (obstructive lung disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about COPD (obstructive lung disease)?">
-<strong>COPD (obstructive lung disease)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
+<strong>COPD (obstructive lung disease)</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ This page brings together the latest health news about “COPD” and lists the 
 </ul>
 </div>
 
-## Related News (13)
+## Related News (18)
+
+### [COPD Inhaler Technique Informs Switch to Nebulizer](https://news.google.com/rss/articles/CBMingFBVV95cUxOQ3pxeDhIWHhPZ1RKTEJiNjRZb2hBRm55UFRTV1FUcWwwQTU1UEZhS0JLbFhCWE9oaGVWZkNMZzRzYnJLeS1OdmhIcE1USm5yVnIxUXRwdGdCVDBoMmpqUWZuUVYxN3RnanV6UmNkeDBLY1VZNXAtMzJhWGVvRktuVzBOcmM5TTI2XzQ2WVFZTGlFdmdzN21oVUtPUXhnQQ?oc=5)
+
+2026-12-16
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMingFBVV95cUxOQ3pxeDhIWHhPZ1RKTEJiNjRZb2hBRm55UFRTV1FUcWwwQTU1UEZhS0JLbFhCWE9oaGVWZkNMZzRzYnJLeS1OdmhIcE1USm5yVnIxUXRwdGdCVDBoMmpqUWZuUVYxN3RnanV6UmNkeDBLY1VZNXAtMzJhWGVvRktuVzBOcmM5TTI2XzQ2WVFZTGlFdmdzN21oVUtPUXhnQQ?oc=5)
+
+---
+
+### [Asthma and COPD Patients Should Track Pressurized Inhaler Use as Sprays May Continue After Medication Runs Out](https://news.google.com/rss/articles/CBMiigFBVV95cUxOaEZJU19PTXlPLWFXWHRTeEhZOG1YSkhFVWp6cUNhZTRST2UwYXJpckJKNEYyYl9DcEV5YzZad1JHenB6b19yYkgwSXFtTU82LWVqRUdaX2dDRFVRR2hTV3NqT29GUHVzbVBDY1lOWVJrVEEwSU1mbS05dVctSldGM0kwNV96cDNLUHc?oc=5)
+
+2026-12-16
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOaEZJU19PTXlPLWFXWHRTeEhZOG1YSkhFVWp6cUNhZTRST2UwYXJpckJKNEYyYl9DcEV5YzZad1JHenB6b19yYkgwSXFtTU82LWVqRUdaX2dDRFVRR2hTV3NqT29GUHVzbVBDY1lOWVJrVEEwSU1mbS05dVctSldGM0kwNV96cDNLUHc?oc=5)
+
+---
+
+### [The Tragedy of a Missed Breath: Why Ghana is losing the war against COPD](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZjhTLXhhdEMwZTZmSUI1bFpqMExMTEo1ckk0SlFsY0lPcUxfRGttRGt4U1Y5aFlWNWZlS2prb3gzcnBqdG9TYk1RRnBqMVJYVmpuQS1rYWRLb0o2SkJqTUFsZDRFNnhDWi1LMlRfYzJXdlRsZmtWMnBneHlSVzRaRGZ3Z1hsUGRKTExlTVpJemRSSGtOaTVRZ29NeXJ0eFpLUG5hWTFsaWctY0FsdW1HZ1JfV2J4VGYwTHRWcU8xMDFZemR0OWwyanZZSUhEMzJwTTdB?oc=5)
+
+2026-12-16
+
+Source: [GhanaWeb](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZjhTLXhhdEMwZTZmSUI1bFpqMExMTEo1ckk0SlFsY0lPcUxfRGttRGt4U1Y5aFlWNWZlS2prb3gzcnBqdG9TYk1RRnBqMVJYVmpuQS1rYWRLb0o2SkJqTUFsZDRFNnhDWi1LMlRfYzJXdlRsZmtWMnBneHlSVzRaRGZ3Z1hsUGRKTExlTVpJemRSSGtOaTVRZ29NeXJ0eFpLUG5hWTFsaWctY0FsdW1HZ1JfV2J4VGYwTHRWcU8xMDFZemR0OWwyanZZSUhEMzJwTTdB?oc=5)
+
+---
+
+### [Man with COPD has difficulty breathing at apartment, Hartford CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZUJLYlZuNzFVLXlxbHNCZmhnNFp3Ymp1cmxwWVI5bER3YU5XdWFyWTVpSWxTY0ExcFVnOE1ueWFPRkhzX3J5UE9MaElOSmF3ZUJrWFBJRldnazNwdmN1VEswOS1tSE5FSUQ3c0RaU29IOEx3U3kycHRsT3Z1MzBzS2lkSXAtZTlZcUVGVjhuZ2ZJTks4Q0ZXY3RPOENma2ZpV2VCOGt6cWhzcFY1Y2l1bEpiN05rMXIxclZtOGc4bkF0Wjhm?oc=5)
+
+2026-12-16
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZUJLYlZuNzFVLXlxbHNCZmhnNFp3Ymp1cmxwWVI5bER3YU5XdWFyWTVpSWxTY0ExcFVnOE1ueWFPRkhzX3J5UE9MaElOSmF3ZUJrWFBJRldnazNwdmN1VEswOS1tSE5FSUQ3c0RaU29IOEx3U3kycHRsT3Z1MzBzS2lkSXAtZTlZcUVGVjhuZ2ZJTks4Q0ZXY3RPOENma2ZpV2VCOGt6cWhzcFY1Y2l1bEpiN05rMXIxclZtOGc4bkF0Wjhm?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUXRYRm1KeTFoT3lTMEo5NWM4a2t4VzhLTzZRN3pKMXRWV3BSYmRFVURycG9UTWpra0M4MnFmbk9SVDlEN0hfVGpQYkIzR00tNENHME02eVJZSWEtR2plbnlCZUk0QTNtbDBlbzVQRGk3UkJZWnhOQ3JMY3BlU3ZqMFlZVWZNclpxWTEyTjY5czMtaUktbm5jQVBEQTdsd0ZRNGJmZkxqeXVLNGRoTGhWSlkwTmpIRUg0VHlxbEpZU3hPZw?oc=5)
+
+---
+
+### [Australia Launches Long-term COPD Study - Respiratory Therapy](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZWRya240b284UWtxZmF4bU15ZkVaVDRHSlZLeGFianVTbWFhV0t1eTJuM3FPT0V5R2h6bDl4MFFsUFhHVDAzVm9uRWZqNUg4bWQ2MUYxMTZ5clFHSzRYZERNRHN6ckZzM3lOSWdDMWY5NEVSMzVQWWl4Y3k1bDktdXhFazhDd21ITXJuaFRnTXdrVzg2YVF2RXNWdmJSR0dwNHVLX1FYS1hOQWFvSHZTaUhuVVR3MExOZlQxWDlKTS1Rdw?oc=5)
+
+2026-12-15
+
+Source: [Respiratory Therapy](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZWRya240b284UWtxZmF4bU15ZkVaVDRHSlZLeGFianVTbWFhV0t1eTJuM3FPT0V5R2h6bDl4MFFsUFhHVDAzVm9uRWZqNUg4bWQ2MUYxMTZ5clFHSzRYZERNRHN6ckZzM3lOSWdDMWY5NEVSMzVQWWl4Y3k1bDktdXhFazhDd21ITXJuaFRnTXdrVzg2YVF2RXNWdmJSR0dwNHVLX1FYS1hOQWFvSHZTaUhuVVR3MExOZlQxWDlKTS1Rdw?oc=5)
+
+---
 
 ### [Asthma-COPD Overlap Driven by Race and Residence](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTUxLODg2clBrSlk0WmVJNWVjSW1tZS1pT3I3dnA4YXYtaXl0dDlDQks0ZW45eURoWk43UnoxTmw4YUE5VlVOSTdXbXh1UjlGQUkxdmZLRnFSOTdySnI0N1h5RXNBcGJZSFdqdjlSQmNPeEUwN2hNeng5ZXBKVzNjRnBLU1JqSzgzaE9tU3JJbjUxNC04MllhY1l5aw?oc=5)
 

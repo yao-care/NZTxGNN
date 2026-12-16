@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Allopurinol. 10 predicted indications."
 permalink: /news/allopurinol/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Allopurinol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Allopurinol?">
-<strong>Allopurinol</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Allopurinol</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,15 +42,55 @@ This page combines the AI-predicted indications for Allopurinol with the latest 
 <p><a href="{{ '/drugs/allopurinol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (11)
 
-### [Immunome, Inc. (IMNM) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NaG14bldiUGhvSFgzZXhBTFJYSEF0QnhSM0pwRzFsWk5KOFVDWVFBejlVYzNydmV4WlVMa19SaVU3aldIalNlcEszUDJyNXdJS3c?oc=5)
+### [IMNM Investors Have Opportunity to Join Immunome, Inc. Fraud Investigation with SBS Law - Business Wire](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWXFKckhaTVZsb3FiQVVGQXhOLTkwcjVfQlFGSkZaUHJoY2gwdEJZVXk4V0w0N05xbTNHVUJfSjdxRW9hYjRUaF9JQmZWanVBeWwyZEs3SG9TdGNUWE5YSDVXdkNTbVlBaU1zYWlzWHZEN2tGdXgySGVma0V6QlNOZWlQcXVSd09HeFdIbUlVNGd5VWcwMVl6YWNrTS1RWU1BUFBjOWRfZ1FrTEtwY3FGaGFpMWFOSzdOUlM4bllmVzNtTU5QYXNBZHRNY243LXNNQUxNNnE2YnU3QlU?oc=5)
 
-2026-12-14 <span class="news-indication-tag">IMNM</span>
+2026-12-15 <span class="news-indication-tag">IMNM</span>
 
 <span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
 
-Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NaG14bldiUGhvSFgzZXhBTFJYSEF0QnhSM0pwRzFsWk5KOFVDWVFBejlVYzNydmV4WlVMa19SaVU3aldIalNlcEszUDJyNXdJS3c?oc=5) · [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jLTVoX2pwR3FUQXEtMjZ0Rzc5S1RrZVVVd1BZYlViVFVLb1FZSGx3bFRhRkhxRVBWSS1pNWJabEtMeWVNc1NIdnViU3RBRkNyR0E?oc=5)
+Source: [Business Wire](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWXFKckhaTVZsb3FiQVVGQXhOLTkwcjVfQlFGSkZaUHJoY2gwdEJZVXk4V0w0N05xbTNHVUJfSjdxRW9hYjRUaF9JQmZWanVBeWwyZEs3SG9TdGNUWE5YSDVXdkNTbVlBaU1zYWlzWHZEN2tGdXgySGVma0V6QlNOZWlQcXVSd09HeFdIbUlVNGd5VWcwMVl6YWNrTS1RWU1BUFBjOWRfZ1FrTEtwY3FGaGFpMWFOSzdOUlM4bllmVzNtTU5QYXNBZHRNY243LXNNQUxNNnE2YnU3QlU?oc=5)
+
+---
+
+### [Immunome, Inc. (IMNM) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jLTVoX2pwR3FUQXEtMjZ0Rzc5S1RrZVVVd1BZYlViVFVLb1FZSGx3bFRhRkhxRVBWSS1pNWJabEtMeWVNc1NIdnViU3RBRkNyR0E?oc=5)
+
+2026-12-15 <span class="news-indication-tag">IMNM</span>
+
+<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
+
+Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jLTVoX2pwR3FUQXEtMjZ0Rzc5S1RrZVVVd1BZYlViVFVLb1FZSGx3bFRhRkhxRVBWSS1pNWJabEtMeWVNc1NIdnViU3RBRkNyR0E?oc=5)
+
+---
+
+### [IMNM,CABA,PFX,TRIN,FFIN,ELUT,HYPD,ZBIO,ALT,BLCO,TSLX,FRST,ENTX,BLIN,GRNT,SSP,PCF,GAIA,SPMC,GEF-B,APCX,IRIX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZFJ2OW95Z0dyX04xRk9SZ3BWVkdESXQzajcwRjRPdGtVdHluOXhDZEJaei1hZlJQYUlRQ3RodmVfT0lHSGk4V3pXcjBkaDdqQVJjbUo1X0VOU1hxVFdpZGlNeWVOVkhLZTdHWWZUZTNDVTZ0VnBZWVFMMFZfNDRrWm9POTR2ZFN3a0VqMERYb0Zxc3N2amlNbGg4MlUteW1Vb2k3Q21JSkFYX0RwbTNOeUxmMnMtMHZTLVdudXdhOFpLVDlyVFV3QUpFZ0JYN0xzWkZXTXFvQ25JWFdFTEZsXw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">IMNM</span>
+
+<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZFJ2OW95Z0dyX04xRk9SZ3BWVkdESXQzajcwRjRPdGtVdHluOXhDZEJaei1hZlJQYUlRQ3RodmVfT0lHSGk4V3pXcjBkaDdqQVJjbUo1X0VOU1hxVFdpZGlNeWVOVkhLZTdHWWZUZTNDVTZ0VnBZWVFMMFZfNDRrWm9POTR2ZFN3a0VqMERYb0Zxc3N2amlNbGg4MlUteW1Vb2k3Q21JSkFYX0RwbTNOeUxmMnMtMHZTLVdudXdhOFpLVDlyVFV3QUpFZ0JYN0xzWkZXTXFvQ25JWFdFTEZsXw?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPU01XNEJVSHc5cXVUaGpka3dXZ25XSnN1RlBCUzJMRVJTRVlwWnZPRDZpN2VRQnZXZVh1RUxtOHlSQWtxY1g1bTJxb2xOcGd2QnMzZlJncVR5SHpNWGRZUDMzelRoU1p1SmVFaXBsMXVjZzJyRVlpN0p5bkNkS3E4U3MwLWNFR3ctVE9OZFVWMU83VFA4TFZIU2JJbGhoZWxHeHJGeFk4SU5WQjJWZTU4T05KYUVMamF4YXU4d0lvcExTSlNqVzNhLWgxal9lR05zVE9PVnp3Ymo1V2ExZXF3SA?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNVdLMXZKUWROOVUtOFVqbkZvOFV2dmFpQmlNYU81TVlISGt2N1J2cWRrSHpzazlJMGFnSFloclRpbUZVeS1mcXFlOVB1V3ZCN1IyY3YxeEh1ZXdfUlZmeVk5UldMd3ZCZFcxTzBVUFBkTVBfMDItX3NBaE9EaWZidEs3UmNGNXR3VW96Z3QzdlhBcFFsdmg2ZVpJWldZQkM3a29qZWhwakdIT2JZTXB4Z2ZoMERtb2tDREpZQjQtZVBmeFI0UG40SUwtTXQyRTVKVkY3ZFBjdGVGUzRCWWx3Zw?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbzhHT0ZGRUxKNmc1NlZiVFp2R0dhb2U1N0Q3dGRNeWtNcHBNWC11N0xhZ09QMkNSRFNnZGltVXU0Vml0MTFxZ3dpQzRzM21rZ3o1X3QyREdCNkE3QUJJdWxrZzhiNkxlZGt1OFUyaW9Ockc0Z0Z6WGh0LXpiZVNKZURidlQ3QzBQSGt6RVlKeE9iZEhOMkdGdTRRZ2szdFk1X3B1cENlc2pjdDc3YWhLZmJhQk1sbldyYUFiVVhFSHhxUkRVdWhNdUhRR3JLaV9FQkt2Vm9abDNyOFhnUlpabQ?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVzJWemVfNTlKNkM2VVpWeEhuU0QxeE5wS252MnVKRS1IRHRiRUs0TVBoQktEZnBvMjBQT2lvckhjcjdrdUcyd2gtaTF4SjljNUhiQk42UnRseW43aEJ0VWpPZDVQSkttZFJSOTBzdUtwRVYzakVEQ1dhd0NobDZuRUVDRDdVTURWSzhtV0tGRlppMTRubzRVXzh0Q0Zlb2hrWkVoZXVnWFNRbkgyYk9zc1Bidm8xYjhiOTd5eURHbkR2UkZpVHRVZF9weWh0WDczQkdZaGh6Z2FETDQ?oc=5)
+
+---
+
+### [Immunome, Inc. Investigation Notice: SueWallSt Notifies Investors of Pending Investigation Into Immunome, Inc. (IMNM) - PR Newswire](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUEhmdi16eG02WEFEUEFhdVJRWEcwcFhsS0NHODA3VjFRUEZqeHJia2hjSHlrenVkS3JueUdXdGstcXBMQk5mdTVBS1o5NXlpdGk3WnJHb1JHOGpzc3ZQUk5VQWtSV2NzVUN4NjdJQXlDZEdWY28yWVhyS18xWTBXOEJ6T29tTUVzbmsxMkFpaWxxNkhXZUZkM2tCSEJiU0NybHpXd1FZWTl3WVI1QmZscUNUSkFNZ2YwYlBZRDgxZVQ4d0dJR0F1MGNtMmFUZWw4dS1vbG9UUmluWG5FM0RjQWE2QkM1ZjR6enMwTG11RzNCT2dIRGQzUk5R?oc=5)
+
+2026-12-15 <span class="news-indication-tag">IMNM</span>
+
+<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUEhmdi16eG02WEFEUEFhdVJRWEcwcFhsS0NHODA3VjFRUEZqeHJia2hjSHlrenVkS3JueUdXdGstcXBMQk5mdTVBS1o5NXlpdGk3WnJHb1JHOGpzc3ZQUk5VQWtSV2NzVUN4NjdJQXlDZEdWY28yWVhyS18xWTBXOEJ6T29tTUVzbmsxMkFpaWxxNkhXZUZkM2tCSEJiU0NybHpXd1FZWTl3WVI1QmZscUNUSkFNZ2YwYlBZRDgxZVQ4d0dJR0F1MGNtMmFUZWw4dS1vbG9UUmluWG5FM0RjQWE2QkM1ZjR6enMwTG11RzNCT2dIRGQzUk5R?oc=5)
+
+---
+
+### [IMNM Price Target Lowered by Stifel to $14 -- Hold Rating Kept](https://news.google.com/rss/articles/CBMingFBVV95cUxNNTdSLUMtUlpUdWFlMGpPb2p6aWFxNHY5Q2NTWDh2ek9HT29LajMwcTc5YzIxdWhKVnhBUndaOGV5MlRFN3lxdmV5TlR0cmVmOFJFYWV2YlNiTGRna3N6UDJMUFpHOWcwOVFMTEZNMm5kOUNKQ3dQaUJKOUEyc3VEd0FuNDVGVDhfQ3gzVkgybm9qOWU2WGFIdjRXcXZIUQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">IMNM</span>
+
+<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
+
+Source: [GuruFocus](https://news.google.com/rss/articles/CBMingFBVV95cUxNNTdSLUMtUlpUdWFlMGpPb2p6aWFxNHY5Q2NTWDh2ek9HT29LajMwcTc5YzIxdWhKVnhBUndaOGV5MlRFN3lxdmV5TlR0cmVmOFJFYWV2YlNiTGRna3N6UDJMUFpHOWcwOVFMTEZNMm5kOUNKQ3dQaUJKOUEyc3VEd0FuNDVGVDhfQ3gzVkgybm9qOWU2WGFIdjRXcXZIUQ?oc=5)
 
 ---
 
