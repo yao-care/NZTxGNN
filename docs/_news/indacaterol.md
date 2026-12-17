@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Indacaterol. 10 predicted indications."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Indacaterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Indacaterol?">
-<strong>Indacaterol</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
+<strong>Indacaterol</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (27)
+
+### [A bee sting caused anaphylactic shock in a 91-year-old man.](https://news.google.com/rss/articles/CBMif0FVX3lxTE1PU05qbWZ4d1VMWjFzLVBDTHJuODVtN1o5WFJ0MVNBcW9hYXR1akk1YnE3RHNwNUJfWko4ckpoZjVOU01xbXRzUmJKTm1Ibnp0c21YaFotU0ZsM29ZVWVhM2VRc0tWd2VwYVM3cG5jdlRIY2RHUkhLbF9vUUJtQUU?oc=5)
+
+2026-12-16 <span class="news-indication-tag">anaphylactic shock</span>
+
+<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE1PU05qbWZ4d1VMWjFzLVBDTHJuODVtN1o5WFJ0MVNBcW9hYXR1akk1YnE3RHNwNUJfWko4ckpoZjVOU01xbXRzUmJKTm1Ibnp0c21YaFotU0ZsM29ZVWVhM2VRc0tWd2VwYVM3cG5jdlRIY2RHUkhLbF9vUUJtQUU?oc=5)
+
+---
 
 ### [Argenx reports positive Phase 3 data for efgartigimod in myositis](https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUxZR2pjbERnSHRfR2FVTTJNcDF4Z2dRWnJhQ1FGMjVYeFZBd3ZLNE9LbjNoRWpuQ05vLVc5TjVUcFBoVG9rdmlpZVJHdEVNb1hwdmNOVk5fRklXMFpUTkt2dmxhV1NadE92ZnE0UllyMjhldlBJNmVVR3FNVjlPNF9GcTFtcTdJVW5Ha29XZlVfaHFjZXFYdWFyUm9QMHFFX0lYeW9tUHd5ek5oVG5OaE1hcThwLWxHR0E?oc=5)
 

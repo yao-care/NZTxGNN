@@ -3,9 +3,9 @@ layout: default
 title: "long COVID (sequela of covid-19) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about long COVID (sequela of covid-19). 9 articles, 1 related drugs."
+description: "Health news about long COVID (sequela of covid-19). 11 articles, 1 related drugs."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # long COVID (sequela of covid-19) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about long COVID (sequela of covid-19)?">
-<strong>long COVID (sequela of covid-19)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<strong>long COVID (sequela of covid-19)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “long COVID” and list
 </ul>
 </div>
 
-## Related News (9)
+## Related News (11)
+
+### [Could Ozempic treat long COVID? NIH launches a new study to test semaglutide for the condition.](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUVJxcGE0ZkxfZTkzUlo0MVd3ZlJ5WkJBYUFsSGdrM3dIUXBtbTY1cTJ0VDEzX1hsVFJieF9rTHJCeTA2Y0dGUmF5LWM1UDZMN2s3UFhISzRkUTA0c1l1amRVUW9IUDdmNklScnZoQ3RvaWdMT2h2ZnMyR2NIQWJJRVJ6bGhwc1k2UmN4ZDdneXdvSjNqNm1DVTlyTmQtYWh3QjN2Zjg3VVRhTjR5ck9qRVpiYzNiMWZzVWZnUGlOSU9acUdNRXlkWHZrYUQzbzdmWjJVOV9QbE1Gdw?oc=5)
+
+2026-12-17
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUVJxcGE0ZkxfZTkzUlo0MVd3ZlJ5WkJBYUFsSGdrM3dIUXBtbTY1cTJ0VDEzX1hsVFJieF9rTHJCeTA2Y0dGUmF5LWM1UDZMN2s3UFhISzRkUTA0c1l1amRVUW9IUDdmNklScnZoQ3RvaWdMT2h2ZnMyR2NIQWJJRVJ6bGhwc1k2UmN4ZDdneXdvSjNqNm1DVTlyTmQtYWh3QjN2Zjg3VVRhTjR5ck9qRVpiYzNiMWZzVWZnUGlOSU9acUdNRXlkWHZrYUQzbzdmWjJVOV9QbE1Gdw?oc=5)
+
+---
+
+### [Severe COVID may awaken dormant viruses, leading to autoimmune disease, long COVID](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5)
+
+2026-12-15
+
+Source: [CIDRAP](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5)
+
+---
 
 ### [Startup raises US$3.7m to investigate long COVID and ME/CFS - Health Tech World](https://news.google.com/rss/articles/CBMimwFBVV95cUxQTzZscndhUEpTaGdGUmg4MHlpYVlLZ2ZQcUlLMXVnSlJoV2J1NkJ5QnB4VHFGVEtvelA0TFd2SG1GYWd5T29rX013QWstWlhON2c0MzZtT0Z5MWd2eDBIdHVoQTFPNlNSMEJoU1hrTkxVMkVyQjM3SjJZOWdfWFRNaGxSV0M5REZUU3ZjNkU2VFNRQ3BFMU1vUGpuRQ?oc=5)
 

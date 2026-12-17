@@ -3,9 +3,9 @@ layout: default
 title: "irritable bowel syndrome News"
 parent: Health News
 nav_exclude: true
-description: "Health news about irritable bowel syndrome. 2 articles, 4 related drugs."
+description: "Health news about irritable bowel syndrome. 3 articles, 4 related drugs."
 permalink: /news/irritable-bowel-syndrome/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-17
 ---
 
 # irritable bowel syndrome News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about irritable bowel syndrome?">
-<strong>irritable bowel syndrome</strong> currently has <strong>2 news articles</strong> and 4 related drugs.
+<strong>irritable bowel syndrome</strong> currently has <strong>3 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “irritable bowel syndro
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [The Irritable Bowel Syndrome (IBS) Treatment Market Is Projected to Experience Significant Growth at a 7.5% CAGR - EIN Presswire](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbGdfejN5ZmpqcW5DVjFJV1drYXRyWWY3VUZyUXZaQ0RraVZDOU5aTUtMQU5yOUdfdGhlUTB1YmRxWXd2V2xQLXdMRDhBY0VyUlhSNUlwTUlocTR1YngtNXlPSXYtQi1MTHBnelpnRk1lQkdUUkptSnlaZEpLVWFKcFRsNVhlSTRUSV8xcXM3UDRFaF9KbzhnaXpxZDhZTGtFYmVSQTd3R0dJcDd5NUlEbmp4VjUyT3Jac1dTR3lDOTlrNDZNaG1TZzB1VVJXMnQtai1WMmY1bTlQS3YzUWNXS0NWaTZrUlZ2RjdTaA?oc=5)
+
+2026-12-17
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbGdfejN5ZmpqcW5DVjFJV1drYXRyWWY3VUZyUXZaQ0RraVZDOU5aTUtMQU5yOUdfdGhlUTB1YmRxWXd2V2xQLXdMRDhBY0VyUlhSNUlwTUlocTR1YngtNXlPSXYtQi1MTHBnelpnRk1lQkdUUkptSnlaZEpLVWFKcFRsNVhlSTRUSV8xcXM3UDRFaF9KbzhnaXpxZDhZTGtFYmVSQTd3R0dJcDd5NUlEbmp4VjUyT3Jac1dTR3lDOTlrNDZNaG1TZzB1VVJXMnQtai1WMmY1bTlQS3YzUWNXS0NWaTZrUlZ2RjdTaA?oc=5)
+
+---
 
 ### [Anxiety Independently Linked to Irritable Bowel Syndrome in Jordanian Clinic Study](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcnVTdkRZb1ZZYUc4ME13SlV2QXBpYmE4bEs1RmxmbVI3UFpUQVZwbFlDNE5tR05oVjl4eEJXVWcyc0JFM3hJcUZ3T183TjJLbzlobnVodkZQS0JFNmExeXI3NkF4RXRjOGlXOVI4OEg4LVdvWHVyanNFbnFMNzFHM2FfRGtWaXpsUjJ5SWxfMGtIQ0J1cnNMR2h4UmFWOV9CQk9ucFh2UEptSFE?oc=5)
 

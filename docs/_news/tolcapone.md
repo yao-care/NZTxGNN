@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tolcapone. 10 predicted indications."
 permalink: /news/tolcapone/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Tolcapone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Tolcapone?">
-<strong>Tolcapone</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Tolcapone</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Tolcapone with the latest he
 <p><a href="{{ '/drugs/tolcapone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [New Brain Models Reveal Clues to Rare Juvenile Parkinsonism, Point to Potential Treatment - Mount Sinai](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVHJ0N0tWVmhlTDA1WVJaNjE0Zk44REpxUENuRXBtRkpmMnZ6bU44cmViUWpIOURMMHlNb3lXZWdUSVhZM0dZa2lPMkhFQVdIM3ZsVm8tRjh5eHNtTlhjQkw3cGhYa01vMEF1WVhTbGRBeXpBc1picTZlTDhxSm1qMkt6elhzdjc2SG53S1ZEQTBKeVk1WGNjRE9PY0RHTUlaRy1HYVliUWFCejNCMENZUE93dk9MQ3hzRjhCM1EtYTV6RnBvNDc2UmwyWHBnTXI0?oc=5)
+
+2026-12-15 <span class="news-indication-tag">juvenile parkinsonism</span>
+
+<span class="news-basis">Link: “juvenile parkinsonism” → predicted indication “paralysis agitans, juvenile, of Hunt” (L5)</span>
+
+Source: [Mount Sinai](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVHJ0N0tWVmhlTDA1WVJaNjE0Zk44REpxUENuRXBtRkpmMnZ6bU44cmViUWpIOURMMHlNb3lXZWdUSVhZM0dZa2lPMkhFQVdIM3ZsVm8tRjh5eHNtTlhjQkw3cGhYa01vMEF1WVhTbGRBeXpBc1picTZlTDhxSm1qMkt6elhzdjc2SG53S1ZEQTBKeVk1WGNjRE9PY0RHTUlaRy1HYVliUWFCejNCMENZUE93dk9MQ3hzRjhCM1EtYTV6RnBvNDc2UmwyWHBnTXI0?oc=5)
+
+---
 
 ### [Sepsis Mimic: Aquaporin-4-Positive Neuromyelitis Optica With Longitudinally Extensive Transverse Myelitis (LETM)](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbmRkYkhKWHdMay1GZXJyTFV5a1V0RWdPMXIxNDdVYlNMT2dxQVpmZUhxR0FlSVEzeWtSeHpSakZ1OENOODlkdzZwM3VDYTZNcWI0SVJSWHhtYU94MDJEWFp4Vmx1MDNROERodWhFRUoxQjB2UmFoVGlzTGdmZnRsYmdQUHIzZzlvRGltZ3VjbVB2SlhpaXNKMEVnSUdaMmtjSG5oUzV4cXNPSmt3eWMtMGdKZkNtaC1PemVFY0F6bEpyeWJmTlhnV1Y0eG9PS0c4Snp1RmdkeHNRd3h1c0hSbXZR?oc=5)
 

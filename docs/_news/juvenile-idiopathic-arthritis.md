@@ -3,9 +3,9 @@ layout: default
 title: "juvenile arthritis (juvenile idiopathic arthritis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about juvenile arthritis (juvenile idiopathic arthritis). 2 articles, 3 related drugs."
+description: "Health news about juvenile arthritis (juvenile idiopathic arthritis). 4 articles, 3 related drugs."
 permalink: /news/juvenile-idiopathic-arthritis/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-17
 ---
 
 # juvenile arthritis (juvenile idiopathic arthritis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about juvenile arthritis (juvenile idiopathic arthritis)?">
-<strong>juvenile arthritis (juvenile idiopathic arthritis)</strong> currently has <strong>2 news articles</strong> and 3 related drugs.
+<strong>juvenile arthritis (juvenile idiopathic arthritis)</strong> currently has <strong>4 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,23 @@ This page brings together the latest health news about “juvenile arthritis” 
 </ul>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [Juvenile Idiopathic Arthritis Diagnostic Market is projected to grow to $6.6 billion by 2030,expanding at a CAGR of 5.6% - EIN Presswire](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQMW5mcGFHVkFrWnFKZVNBRzUwaFFmWnZSLUNjYktta2JRUnB5UXFsczEyM3I1NEtObE9wX2tFY0JXeWRPZVBXU0FjY2xicDRuTkF3QmhNcUJrdDlZOWc5Z204aWMwWjlnMUswTTBnUS03QUtFZ0lFdkc4V3FxYVVfbzRZYUd0UHhHMUlDZTJFbW9yblQ5TUtfUzhVdHJCZzBKdzFRVWRfaXAwTUJ3VnFMQWVQdlhfLW9DbGRjOGhlZEZWYTM5Wm5rRXVFeVNUZTBIVXZfMjdzSUFoVl93MDBDM0dnYTk4SzVOUFI3SGRnSjJ6a01XUTdqYw?oc=5)
+
+2026-12-17
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQMW5mcGFHVkFrWnFKZVNBRzUwaFFmWnZSLUNjYktta2JRUnB5UXFsczEyM3I1NEtObE9wX2tFY0JXeWRPZVBXU0FjY2xicDRuTkF3QmhNcUJrdDlZOWc5Z204aWMwWjlnMUswTTBnUS03QUtFZ0lFdkc4V3FxYVVfbzRZYUd0UHhHMUlDZTJFbW9yblQ5TUtfUzhVdHJCZzBKdzFRVWRfaXAwTUJ3VnFMQWVQdlhfLW9DbGRjOGhlZEZWYTM5Wm5rRXVFeVNUZTBIVXZfMjdzSUFoVl93MDBDM0dnYTk4SzVOUFI3SGRnSjJ6a01XUTdqYw?oc=5)
+
+---
+
+### [Exercise Therapy for Juvenile Arthritis Shows Promising Evidence](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQTI0RkFoZDJRekVZa182c1VLMzNlUXF4dUxrWFd1QnJlY0hQZG9PXzBHelExbkpfV3ZGWlZjdGZ0bl9fbEExTUQ5QU11UEh5eGdFbm53cW1uV0RhOGUwX2lVanpTVFhWR0VOTVpSZV9KLVN5ekM2MFZJdkk0Q19ESm1XMjR2OHVGa0V2UHpTQmJQd2VUSnZxWVpBOEtCWjBaRnNGSF9SRWEzblBOT3Bn?oc=5)
+
+2026-12-14
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQTI0RkFoZDJRekVZa182c1VLMzNlUXF4dUxrWFd1QnJlY0hQZG9PXzBHelExbkpfV3ZGWlZjdGZ0bl9fbEExTUQ5QU11UEh5eGdFbm53cW1uV0RhOGUwX2lVanpTVFhWR0VOTVpSZV9KLVN5ekM2MFZJdkk0Q19ESm1XMjR2OHVGa0V2UHpTQmJQd2VUSnZxWVpBOEtCWjBaRnNGSF9SRWEzblBOT3Bn?oc=5)
+
+---
 
 ### [newsGP - New resources support effort to cut juvenile arthritis delays - Royal Australian College of General Practitioners (RACGP)](https://news.google.com/rss/articles/CBMilwFBVV95cUxPS183WnZmcjFSQ2JBaGdnUWt4cTE5QlMzRXV0SnRQNkU4c0lmMlhndXpJd2JTVWREVjA5cFBSNDBmT25fMThzRjdzMVNkd2VqZEtuSlpvcTR6QkN0bDRFQUFma2EzTlJfdjNZRUZSQy1zREx2ajhtaklZOGU3RUpVNll5T0YyVlpUenpRSmhOZG9Kb0dzaHlB?oc=5)
 

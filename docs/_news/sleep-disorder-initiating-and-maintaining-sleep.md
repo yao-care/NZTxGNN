@@ -3,9 +3,9 @@ layout: default
 title: "insomnia (sleep disorder, initiating and maintaining sleep) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about insomnia (sleep disorder, initiating and maintaining sleep). 12 articles, 1 related drugs."
+description: "Health news about insomnia (sleep disorder, initiating and maintaining sleep). 13 articles, 1 related drugs."
 permalink: /news/sleep-disorder-initiating-and-maintaining-sleep/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-17
 ---
 
 # insomnia (sleep disorder, initiating and maintaining sleep) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about insomnia (sleep disorder, initiating and maintaining sleep)?">
-<strong>insomnia (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<strong>insomnia (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “insomnia” and lists 
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Experiencing itching and insomnia, a teenage boy went to the doctor and was found to be infected with dog and cat roundworms and liver flukes.](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUDFQLURkalZtd25SLUxKUFpaVmp3dnc1NDBHTnRBWUJ4V2U0WWIzc2FseUtQUUxBUkp6a3ZpaUsyTHdpRkRxeGhYVk5xdkxHTXdscThtYmxGYS05MnAyWElBY2xKcDB0LW5uWWhKUUxDRzJkR0s3YUtCRGY2SkxEN05NekNsSjQyQmZMdmJYclRsVFlZOGc1Q1RBejZmMU5PX2V4QUlXUVQwRGVa?oc=5)
+
+2026-12-17
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUDFQLURkalZtd25SLUxKUFpaVmp3dnc1NDBHTnRBWUJ4V2U0WWIzc2FseUtQUUxBUkp6a3ZpaUsyTHdpRkRxeGhYVk5xdkxHTXdscThtYmxGYS05MnAyWElBY2xKcDB0LW5uWWhKUUxDRzJkR0s3YUtCRGY2SkxEN05NekNsSjQyQmZMdmJYclRsVFlZOGc1Q1RBejZmMU5PX2V4QUlXUVQwRGVa?oc=5)
+
+---
 
 ### [Avecho Biotechnology Doses 51 Participants in Final Cohort of Pivotal Phase III Insomnia Trial](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZmhpM1JMc0tqQjI5dlBhaENQeWVxUTZlZWtYSFk4U3h3LVhMYWlMd2E1amM5QUdQbnZJMkdiUTg1bGpOTGN6cXZEU0Y1TW5SemNRdElUSHcxY1FqVy1KUHBlQXVlVngzUDdrWVhab3ZCRnBULXF4YlRUejNxVHdoSndzNTlQN2llMjJWeVppRXZ6S2RGc3BUV2FwSldVaDFlLU55NGc5aG9SSW03MTgzd3J0VnJfZzViQjltOGJ3ajNrVXR1bmF5cDRwLUY4OHZzS2c?oc=5)
 

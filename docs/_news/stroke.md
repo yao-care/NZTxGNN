@@ -3,7 +3,7 @@ layout: default
 title: "stroke News"
 parent: Health News
 nav_exclude: true
-description: "Health news about stroke. 35 articles, 1 related drugs."
+description: "Health news about stroke. 38 articles, 1 related drugs."
 permalink: /news/stroke/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about stroke?">
-<strong>stroke</strong> currently has <strong>35 news articles</strong> and 1 related drugs.
+<strong>stroke</strong> currently has <strong>38 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,37 @@ This page brings together the latest health news about “stroke” and lists th
 </ul>
 </div>
 
-## Related News (35)
+## Related News (38)
+
+### [New stroke guidelines urge faster hospital response for intracerebral hemorrhage](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmt4VFM4TEV5Z193TU5hWjJuR2tBd3lzM2xFblh6SjcxZmZHMWQ5T2JXWUYtSlRwX0ZUdjFVR191VTN3M0RfQ05GV0hRMldMZlI5WmVOdDZHaEpuUFBqVmp6ZXNJQXNVcXVEQk5lc1lGcFZvbFlCeVZLdmxKS0xMRktmUFAzeU4zak5lWXBvTnNpWmw0bkRnU1hSMmpfbTREUlVZS0pPdEtROWRwbk1XZGZIVG54cVZINjZhOVJMZUhsSmpjVE0w?oc=5)
+
+2026-12-17
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmt4VFM4TEV5Z193TU5hWjJuR2tBd3lzM2xFblh6SjcxZmZHMWQ5T2JXWUYtSlRwX0ZUdjFVR191VTN3M0RfQ05GV0hRMldMZlI5WmVOdDZHaEpuUFBqVmp6ZXNJQXNVcXVEQk5lc1lGcFZvbFlCeVZLdmxKS0xMRktmUFAzeU4zak5lWXBvTnNpWmw0bkRnU1hSMmpfbTREUlVZS0pPdEtROWRwbk1XZGZIVG54cVZINjZhOVJMZUhsSmpjVE0w?oc=5)
+
+---
 
 ### [ECU Health expands stroke recovery options with Vivistim® Therapy - ECU Health](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeEtQSThlRVpNN2hmOGotYXYwQWdyTGNsb0NqRm01MHpONkcxNVNNaDlsZW9DRmw4VGxZYjJTMGQzX1kwLXotNnZtVDMzUmFsWWRWaFRaLVUxMWxpV0oyV1o5TmYtQl9MNDEtbUptYlYzVkt3X0xYTTZrMi1keURvU25QU2tFYnJydWFZdTJwR3o1SVk2Y1E?oc=5)
 
 2026-12-17
 
 Source: [ECU Health](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeEtQSThlRVpNN2hmOGotYXYwQWdyTGNsb0NqRm01MHpONkcxNVNNaDlsZW9DRmw4VGxZYjJTMGQzX1kwLXotNnZtVDMzUmFsWWRWaFRaLVUxMWxpV0oyV1o5TmYtQl9MNDEtbUptYlYzVkt3X0xYTTZrMi1keURvU25QU2tFYnJydWFZdTJwR3o1SVk2Y1E?oc=5)
+
+---
+
+### [Stroke Preceded Fatal Hemorrhage in a Thrombosed Basilar Aneurysm](https://news.google.com/rss/articles/CBMilAFBVV95cUxQSkFRcUFHOFZHSnlodUh1b2s3UDE0NkJRX3Nra08wcmpqVXItOFgxQ0xnZTk2bHdObmpjM3dSU2ZSNGdVNEk4NUQzRnVta2NKYjliU081MUFQV3p1c3hJSVFNVWFTdlQ5UmdYY1g2cW9nNUV0MnVzQUtMeFBhcU94X1B1NXRLUWRtVnAtRHVTdzdLWmlk?oc=5)
+
+2026-12-17
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxQSkFRcUFHOFZHSnlodUh1b2s3UDE0NkJRX3Nra08wcmpqVXItOFgxQ0xnZTk2bHdObmpjM3dSU2ZSNGdVNEk4NUQzRnVta2NKYjliU081MUFQV3p1c3hJSVFNVWFTdlQ5UmdYY1g2cW9nNUV0MnVzQUtMeFBhcU94X1B1NXRLUWRtVnAtRHVTdzdLWmlk?oc=5)
+
+---
+
+### [New stroke guideline calls for faster diagnosis, coordinated treatment of bleeding strokes](https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ2NtbjdxS2htSTRCRW85X3JHVFo4VXNZWFd5ZHBEUmtVbzYzMlcwS0l0ZDVUQ0xqRG1HZkFTNjV4bHRSbG9MQTgycU12UFBoR1ZEeHFZc242bE5pQjUwaHhmUWJsWWVCUXdOejFwZkRKbGhtTjF3dHlRQ2VNdlA4VF9UNkJtRzZ4RmxrSWg5OUlHdW9GbXRJdEpKazA1cUZzZms5dXFqNmF0LUIza09YM0dEYnVqX09DQ0dlaXp3?oc=5)
+
+2026-12-17
+
+Source: [www.heart.org](https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ2NtbjdxS2htSTRCRW85X3JHVFo4VXNZWFd5ZHBEUmtVbzYzMlcwS0l0ZDVUQ0xqRG1HZkFTNjV4bHRSbG9MQTgycU12UFBoR1ZEeHFZc242bE5pQjUwaHhmUWJsWWVCUXdOejFwZkRKbGhtTjF3dHlRQ2VNdlA4VF9UNkJtRzZ4RmxrSWg5OUlHdW9GbXRJdEpKazA1cUZzZms5dXFqNmF0LUIza09YM0dEYnVqX09DQ0dlaXp3?oc=5)
 
 ---
 

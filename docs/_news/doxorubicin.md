@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Doxorubicin with the latest 
 
 ## Related News (50)
 
+### [Retrospective Cohort Links Three Tumor Features to Rectal Cancer Diversion](https://news.google.com/rss/articles/CBMioAFBVV95cUxOOVgxeTVadThocUJkcVFUU3JmMnRxU3NYc2lfUGpoY0dvREFQQ2p0bXMxRjExOHpaR0ZvdzVDUU9vSkFIdFJYSndWM2sxQjVMeHRTbmlGS24xOGkwRFo3cF9aYk1QZTlWM25BbEZzczh6RmxBZ1VqS2VOb3ZSU0ZvY3E3ZFJqR3JmNlNrMTBiSkhCWFRfbi1KNmxkVlZidUNF?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxOOVgxeTVadThocUJkcVFUU3JmMnRxU3NYc2lfUGpoY0dvREFQQ2p0bXMxRjExOHpaR0ZvdzVDUU9vSkFIdFJYSndWM2sxQjVMeHRTbmlGS24xOGkwRFo3cF9aYk1QZTlWM25BbEZzczh6RmxBZ1VqS2VOb3ZSU0ZvY3E3ZFJqR3JmNlNrMTBiSkhCWFRfbi1KNmxkVlZidUNF?oc=5)
+
+---
+
+### [AI-Generated Patient “Neighborhoods” Could Guide Treatment for Cancer - Harvard Medical School](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQzAxZURibUVPVkxnd1BXVFBndHNGX250Q2NWVWJRbmllZ3VBazZuQ2s5UEZZWWV3dXliWDdoVmNTRkFzWTY3bEN4Y3ptMXJoTWFKeWpDaDZqMWEwaDVzVGpCdHFkS2NqU0hTbkZ0QmtzWGR0NElQQmEtUDFnX01tZFlrYjZxWExnVEpVMVZEZ2w3RFFkNThJ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [Harvard Medical School](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQzAxZURibUVPVkxnd1BXVFBndHNGX250Q2NWVWJRbmllZ3VBazZuQ2s5UEZZWWV3dXliWDdoVmNTRkFzWTY3bEN4Y3ptMXJoTWFKeWpDaDZqMWEwaDVzVGpCdHFkS2NqU0hTbkZ0QmtzWGR0NElQQmEtUDFnX01tZFlrYjZxWExnVEpVMVZEZ2w3RFFkNThJ?oc=5)
+
+---
+
 ### [New acoustic technology detects cancer and other serious diseases](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNC1saHdhMVJNN21WTVNXWV82UFJza3RLd3lQTVJKRV81NlZOUDljU0ctMnNRNkdVUEd4a1l5X2xVWGl1ZGVicHZfNVRRNXE4YzZSYzFjdXA5emt2Y3Fka25SQW5QYmZVMGFiUkdTcVk0LXo2ZDNGOVVFQm5US3JZS25HUkUwM09Ga21Hczd5UVBlaGE1UHByVzJoM0N0N2xDYVp0TDdQdjk1eXNFbDlCYmZmNA?oc=5)
 
 2026-12-17 <span class="news-indication-tag">cancer</span>
@@ -502,6 +522,16 @@ Source: [cedarnews.net](https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVJ
 
 ---
 
+### [Study links CD44 and iron accumulation to desmoid tumor features](https://news.google.com/rss/articles/CBMikwFBVV95cUxPWjdIbFlTc2lHQjVFQ2FkaE5vNy1ncVdFT2RSd3VnOXNQTmQ2NzF4Q1pOQTFqQU5CblRTa1pTWm0tbFZ5RVBZTUVvUUt0YVA1eE1KdHN1VFIzUkpMUldVWG5UX1VTSDFpRGV1d05pRlBnWDg4azIwUDd3SUl4bTVRY21JX1lTTGwxTHRyY3BTdU5UeHM?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxPWjdIbFlTc2lHQjVFQ2FkaE5vNy1ncVdFT2RSd3VnOXNQTmQ2NzF4Q1pOQTFqQU5CblRTa1pTWm0tbFZ5RVBZTUVvUUt0YVA1eE1KdHN1VFIzUkpMUldVWG5UX1VTSDFpRGV1d05pRlBnWDg4azIwUDd3SUl4bTVRY21JX1lTTGwxTHRyY3BTdU5UeHM?oc=5)
+
+---
+
 ### [KAT6A degrader PRT-13722 demonstrates efficacy in HR+/HER2- breast cancer - BioWorld News](https://news.google.com/rss/articles/CBMisgFBVV95cUxNdW1MQld1bVAwMll3UWpabU5RUE5vZjYteG1kUDdXa2xsVmZGdW9pZnFQd2laQ0piSC00bXItcHBQeWk5OGdaUW14TkhYMjFIODV4NU5yVnh4SzUtOVFWTmJ6VFhwWG1INlFsSERpSmYzNnlBWjFoZjlVb1RlOFFPRzUxUUF5S0Eycm44WG9DbUJjVkRPcFU1TUMzTjM0S21EV0xWeGtRX2hwWWhDSFZIc3FB?oc=5)
 
 2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -509,36 +539,6 @@ Source: [cedarnews.net](https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVJ
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
 
 Source: [BioWorld News](https://news.google.com/rss/articles/CBMisgFBVV95cUxNdW1MQld1bVAwMll3UWpabU5RUE5vZjYteG1kUDdXa2xsVmZGdW9pZnFQd2laQ0piSC00bXItcHBQeWk5OGdaUW14TkhYMjFIODV4NU5yVnh4SzUtOVFWTmJ6VFhwWG1INlFsSERpSmYzNnlBWjFoZjlVb1RlOFFPRzUxUUF5S0Eycm44WG9DbUJjVkRPcFU1TUMzTjM0S21EV0xWeGtRX2hwWWhDSFZIc3FB?oc=5)
-
----
-
-### [What does it mean to be ‘cured’ of a cancer?](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUkhhd0F6RkhxcTZWbE1JcnJfMENlWXlfMDkxNWtXbUg5UWpnN25lLUQ4eG1XMWZTWjFERXJJUXNhSmhFQm1hSl80VFh2RjYwVFNoZE5EeEw3ajJKeWhPSTJsQV9LRlhuM1B6Nzc3NVZ4MURzVjd1dkhMVDJuVUxrcm1ZOHpUQV9rX2Jz?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
-
-Source: [STAT](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUkhhd0F6RkhxcTZWbE1JcnJfMENlWXlfMDkxNWtXbUg5UWpnN25lLUQ4eG1XMWZTWjFERXJJUXNhSmhFQm1hSl80VFh2RjYwVFNoZE5EeEw3ajJKeWhPSTJsQV9LRlhuM1B6Nzc3NVZ4MURzVjd1dkhMVDJuVUxrcm1ZOHpUQV9rX2Jz?oc=5)
-
----
-
-### [Comprehensive review highlights cutting-edge treatments for advanced prostate cancer](https://news.google.com/rss/articles/CBMizAFBVV95cUxNN3ZnLTZTdTlqTzVmRUR0ZGROSDdxeE93YWZQNllvbkh3Q2xhUWZpUVUwZU1UYTdPY3Q1RGlydDBmc3kwTEZoVm5NS3VmeWpLbm9aTDByQjV6TDR3VVAwVTJkVGd1elZwRWJ1MGVndy1KbWxtTmFmYTUyT3dNNWRmbTFUMWx5emV6eWZETDZPTndEb0pyVmt1THBSREpaanZONjFLdVctV2E1NjB2cDh5NnlsUjNPdmYxQjhWa014VVVieF9PXzZDNUxJZFQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMizAFBVV95cUxNN3ZnLTZTdTlqTzVmRUR0ZGROSDdxeE93YWZQNllvbkh3Q2xhUWZpUVUwZU1UYTdPY3Q1RGlydDBmc3kwTEZoVm5NS3VmeWpLbm9aTDByQjV6TDR3VVAwVTJkVGd1elZwRWJ1MGVndy1KbWxtTmFmYTUyT3dNNWRmbTFUMWx5emV6eWZETDZPTndEb0pyVmt1THBSREpaanZONjFLdVctV2E1NjB2cDh5NnlsUjNPdmYxQjhWa014VVVieF9PXzZDNUxJZFQ?oc=5)
-
----
-
-### [Factors associated with receiving early palliative care among patients with metastatic cancer: a retrospective cohort study using routinely collected data from a tertiary hospital in Thailand | Thatayu | Palliative Medicine in Practice - Via Medica Journals](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ2FZVWNkblA1Ni1qbmQ5U2prMDhqRlVWd0wtYWpLcDlsMjV0Ym9Ya3ZFWTFrVjFkRGFpMS1xQW5pTy1KcHYxYzk1Y2JQYS1xX3dpQncxRGMzTzFxNEMxclJtcnRkWmlGbFBvSlJWOGVHTUVFNmJaZXhZMGt0UnN0ZHYwUGczdFoz?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">metastatic cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
-
-Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ2FZVWNkblA1Ni1qbmQ5U2prMDhqRlVWd0wtYWpLcDlsMjV0Ym9Ya3ZFWTFrVjFkRGFpMS1xQW5pTy1KcHYxYzk1Y2JQYS1xX3dpQncxRGMzTzFxNEMxclJtcnRkWmlGbFBvSlJWOGVHTUVFNmJaZXhZMGt0UnN0ZHYwUGczdFoz?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "cholangiocarcinoma (bile duct neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cholangiocarcinoma (bile duct neoplasm). 17 articles, 1 related drugs."
+description: "Health news about cholangiocarcinoma (bile duct neoplasm). 19 articles, 1 related drugs."
 permalink: /news/bile-duct-neoplasm/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # cholangiocarcinoma (bile duct neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about cholangiocarcinoma (bile duct neoplasm)?">
-<strong>cholangiocarcinoma (bile duct neoplasm)</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
+<strong>cholangiocarcinoma (bile duct neoplasm)</strong> currently has <strong>19 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “cholangiocarcinoma” 
 </ul>
 </div>
 
-## Related News (17)
+## Related News (19)
+
+### [Asymptomatic 52-Year-Old Woman Diagnosed With Stage 4 Intrahepatic Cholangiocarcinoma After Health Screening](https://news.google.com/rss/articles/CBMiigFBVV95cUxOb2lWVkt2eXU0elNtUV9GN0YxMi0xQ29jVHFHcW1oYmZtanlydmUwVFNsX2xJWWtBVnZXZ2ZjNG4wUV9iU1diaTlDakdwY3l6SE9SWi1zZEFuWWpfV1phYV9MQVhNWkM3cjhOUnZvTDBjaGFnSDB3b2xybjJ3WDVWZmU3VTZraWt2ZUE?oc=5)
+
+2026-12-15
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOb2lWVkt2eXU0elNtUV9GN0YxMi0xQ29jVHFHcW1oYmZtanlydmUwVFNsX2xJWWtBVnZXZ2ZjNG4wUV9iU1diaTlDakdwY3l6SE9SWi1zZEFuWWpfV1phYV9MQVhNWkM3cjhOUnZvTDBjaGFnSDB3b2xybjJ3WDVWZmU3VTZraWt2ZUE?oc=5)
+
+---
+
+### [Lao Cholangiocarcinoma Screening Found Low Follow-Up and Five Confirmed Cases](https://news.google.com/rss/articles/CBMipAFBVV95cUxNT2FMRDQ2a2FvYkpsS1N0UUt6Y21rR2pyeWJaRFpxNExDSDJoVWVDbHpMYmhKY3VHM29wY3I1elNLTVkxUWliZUNxT0kzQTRSa1ppMG03YzcwYkRTUUdVaWVmTE9sSWNEQXRyM1J3c1JyOXR2QkVNa21OM1lPN2tsLWx2WEVtcXVHLUJZaVVtMGZYR3JiRDZYLU1mTUxyUV9fYUZhcA?oc=5)
+
+2026-12-15
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxNT2FMRDQ2a2FvYkpsS1N0UUt6Y21rR2pyeWJaRFpxNExDSDJoVWVDbHpMYmhKY3VHM29wY3I1elNLTVkxUWliZUNxT0kzQTRSa1ppMG03YzcwYkRTUUdVaWVmTE9sSWNEQXRyM1J3c1JyOXR2QkVNa21OM1lPN2tsLWx2WEVtcXVHLUJZaVVtMGZYR3JiRDZYLU1mTUxyUV9fYUZhcA?oc=5)
+
+---
 
 ### [Immune Suppression Linked to Poorer Cholangiocarcinoma Outcomes](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM0RoMmItZExwVzI4dkw3dmlqUWpqV2J2UUFkMEtLWFEwLTZ1TzhXeGZXTlBFTmxfeXcxekFKQXItbXBoaUttUXZncEpubWl0LXlKZnlSVUFqbEpMb3ZhYTJFaDJXOHotTDFsaU0yb3JUby1ERV8zX0c5NnRVQ0M2WXlVSmxhd1FFdUpkSTkwTklrWV9vWjQxUWZqOWlyU19YT1ZGZTROS2R0TW8?oc=5)
 

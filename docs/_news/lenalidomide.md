@@ -38,6 +38,26 @@ This page combines the AI-predicted indications for Lenalidomide with the latest
 
 ## Related News (50)
 
+### [Retrospective Cohort Links Three Tumor Features to Rectal Cancer Diversion](https://news.google.com/rss/articles/CBMioAFBVV95cUxOOVgxeTVadThocUJkcVFUU3JmMnRxU3NYc2lfUGpoY0dvREFQQ2p0bXMxRjExOHpaR0ZvdzVDUU9vSkFIdFJYSndWM2sxQjVMeHRTbmlGS24xOGkwRFo3cF9aYk1QZTlWM25BbEZzczh6RmxBZ1VqS2VOb3ZSU0ZvY3E3ZFJqR3JmNlNrMTBiSkhCWFRfbi1KNmxkVlZidUNF?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxOOVgxeTVadThocUJkcVFUU3JmMnRxU3NYc2lfUGpoY0dvREFQQ2p0bXMxRjExOHpaR0ZvdzVDUU9vSkFIdFJYSndWM2sxQjVMeHRTbmlGS24xOGkwRFo3cF9aYk1QZTlWM25BbEZzczh6RmxBZ1VqS2VOb3ZSU0ZvY3E3ZFJqR3JmNlNrMTBiSkhCWFRfbi1KNmxkVlZidUNF?oc=5)
+
+---
+
+### [AI-Generated Patient “Neighborhoods” Could Guide Treatment for Cancer - Harvard Medical School](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQzAxZURibUVPVkxnd1BXVFBndHNGX250Q2NWVWJRbmllZ3VBazZuQ2s5UEZZWWV3dXliWDdoVmNTRkFzWTY3bEN4Y3ptMXJoTWFKeWpDaDZqMWEwaDVzVGpCdHFkS2NqU0hTbkZ0QmtzWGR0NElQQmEtUDFnX01tZFlrYjZxWExnVEpVMVZEZ2w3RFFkNThJ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Harvard Medical School](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQzAxZURibUVPVkxnd1BXVFBndHNGX250Q2NWVWJRbmllZ3VBazZuQ2s5UEZZWWV3dXliWDdoVmNTRkFzWTY3bEN4Y3ptMXJoTWFKeWpDaDZqMWEwaDVzVGpCdHFkS2NqU0hTbkZ0QmtzWGR0NElQQmEtUDFnX01tZFlrYjZxWExnVEpVMVZEZ2w3RFFkNThJ?oc=5)
+
+---
+
 ### [New acoustic technology detects cancer and other serious diseases](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNC1saHdhMVJNN21WTVNXWV82UFJza3RLd3lQTVJKRV81NlZOUDljU0ctMnNRNkdVUEd4a1l5X2xVWGl1ZGVicHZfNVRRNXE4YzZSYzFjdXA5emt2Y3Fka25SQW5QYmZVMGFiUkdTcVk0LXo2ZDNGOVVFQm5US3JZS25HUkUwM09Ga21Hczd5UVBlaGE1UHByVzJoM0N0N2xDYVp0TDdQdjk1eXNFbDlCYmZmNA?oc=5)
 
 2026-12-17 <span class="news-indication-tag">cancer</span>
@@ -458,6 +478,16 @@ Source: [cedarnews.net](https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVJ
 
 ---
 
+### [Study links CD44 and iron accumulation to desmoid tumor features](https://news.google.com/rss/articles/CBMikwFBVV95cUxPWjdIbFlTc2lHQjVFQ2FkaE5vNy1ncVdFT2RSd3VnOXNQTmQ2NzF4Q1pOQTFqQU5CblRTa1pTWm0tbFZ5RVBZTUVvUUt0YVA1eE1KdHN1VFIzUkpMUldVWG5UX1VTSDFpRGV1d05pRlBnWDg4azIwUDd3SUl4bTVRY21JX1lTTGwxTHRyY3BTdU5UeHM?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxPWjdIbFlTc2lHQjVFQ2FkaE5vNy1ncVdFT2RSd3VnOXNQTmQ2NzF4Q1pOQTFqQU5CblRTa1pTWm0tbFZ5RVBZTUVvUUt0YVA1eE1KdHN1VFIzUkpMUldVWG5UX1VTSDFpRGV1d05pRlBnWDg4azIwUDd3SUl4bTVRY21JX1lTTGwxTHRyY3BTdU5UeHM?oc=5)
+
+---
+
 ### [KAT6A degrader PRT-13722 demonstrates efficacy in HR+/HER2- breast cancer - BioWorld News](https://news.google.com/rss/articles/CBMisgFBVV95cUxNdW1MQld1bVAwMll3UWpabU5RUE5vZjYteG1kUDdXa2xsVmZGdW9pZnFQd2laQ0piSC00bXItcHBQeWk5OGdaUW14TkhYMjFIODV4NU5yVnh4SzUtOVFWTmJ6VFhwWG1INlFsSERpSmYzNnlBWjFoZjlVb1RlOFFPRzUxUUF5S0Eycm44WG9DbUJjVkRPcFU1TUMzTjM0S21EV0xWeGtRX2hwWWhDSFZIc3FB?oc=5)
 
 2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -505,36 +535,6 @@ Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMiiAFBVV95c
 <span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxQWW5kV1lWOTBoOEZzbTRoZVRyejdyVFFZNUpnNzZPRjdOOXlCRXZxb3UtWXQ2OU1SMnI0Qm5MMGhldmJQeG1LVlhHVXFCM3lTajA2dzUwZmswWk5yNlBwS2VwdDExZmFvTWN6VVdyWWF4VUlVYmJkMXFCVTRIVG83XzVnUGdQR1lDU0hEbw?oc=5)
-
----
-
-### [Measurable residual disease evaluation and outcomes in patients with acute myeloid leukemia undergoing their second allogeneic stem cell transplantation](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BcVBQUlBZdk1UXy1BQnBQWFVVUk5zY3JvT016VGtHOHNMdjE2eFdDUXNaSHpORmxOQVEwcDVjZGFLdVBXSFBEZDkwOGZzY050Y3NqV09qZ09PbDhTc3Rv?oc=5)
-
-2026-12-14 <span class="news-indication-tag">myeloid leukemia</span>
-
-<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BcVBQUlBZdk1UXy1BQnBQWFVVUk5zY3JvT016VGtHOHNMdjE2eFdDUXNaSHpORmxOQVEwcDVjZGFLdVBXSFBEZDkwOGZzY050Y3NqV09qZ09PbDhTc3Rv?oc=5)
-
----
-
-### [AstraZeneca details oral SERD failure from Phase III breast cancer trial - Clinical Trials Arena](https://news.google.com/rss/articles/CBMitAFBVV95cUxNRWZzczRieWVPWXRNS3JkTWJaNF9rMVBXaTdZTlI5eXY5NlZaTVVOT29oaVlVNHJZVUx3aF9rUHotUGpBZ1hqYU5JMzNPR2lKN0RNOVdDamluNHpLSGhGQ0dCM1hqd3kwSVFkUktjYXZraWtRRDg2V1Vfd1hwTVUzVnRPbVc2OEVKYlRZUjRnLWhaYmJvcG9kZk1mSkNlVXVwLTgwTzdCMmhIejZNMXoxcjlLOGo?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMitAFBVV95cUxNRWZzczRieWVPWXRNS3JkTWJaNF9rMVBXaTdZTlI5eXY5NlZaTVVOT29oaVlVNHJZVUx3aF9rUHotUGpBZ1hqYU5JMzNPR2lKN0RNOVdDamluNHpLSGhGQ0dCM1hqd3kwSVFkUktjYXZraWtRRDg2V1Vfd1hwTVUzVnRPbVc2OEVKYlRZUjRnLWhaYmJvcG9kZk1mSkNlVXVwLTgwTzdCMmhIejZNMXoxcjlLOGo?oc=5)
-
----
-
-### [Cancer survivor graduates as a doctor to serve regional community](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMFlfZWhZRndLbTY0ZUpiLXFpWGkwNEVCUkNCejdndzUzd2ZmRkk1QWltNWQ4Z1dfc1ViOVZKaDJRNmRZejBlZFhMSUVDYlV2MVoteGVldlM5ZmZTQkJfNV9RUTM0dHB4NWNFQ0pCMFI0SFRwVlBHQlRyZUxzRzZrVHY4ZUdWR1g4ZGgtSUhEcHZKUWhDQnVzd2pWaDVxaG9ST0VsRUFXckVFN09wUTVFM21Udw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMFlfZWhZRndLbTY0ZUpiLXFpWGkwNEVCUkNCejdndzUzd2ZmRkk1QWltNWQ4Z1dfc1ViOVZKaDJRNmRZejBlZFhMSUVDYlV2MVoteGVldlM5ZmZTQkJfNV9RUTM0dHB4NWNFQ0pCMFI0SFRwVlBHQlRyZUxzRzZrVHY4ZUdWR1g4ZGgtSUhEcHZKUWhDQnVzd2pWaDVxaG9ST0VsRUFXckVFN09wUTVFM21Udw?oc=5)
 
 ---
 

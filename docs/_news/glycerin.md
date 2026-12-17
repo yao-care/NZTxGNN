@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Glycerin with the latest hea
 
 ## Related News (50)
 
+### [The Irritable Bowel Syndrome (IBS) Treatment Market Is Projected to Experience Significant Growth at a 7.5% CAGR - EIN Presswire](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbGdfejN5ZmpqcW5DVjFJV1drYXRyWWY3VUZyUXZaQ0RraVZDOU5aTUtMQU5yOUdfdGhlUTB1YmRxWXd2V2xQLXdMRDhBY0VyUlhSNUlwTUlocTR1YngtNXlPSXYtQi1MTHBnelpnRk1lQkdUUkptSnlaZEpLVWFKcFRsNVhlSTRUSV8xcXM3UDRFaF9KbzhnaXpxZDhZTGtFYmVSQTd3R0dJcDd5NUlEbmp4VjUyT3Jac1dTR3lDOTlrNDZNaG1TZzB1VVJXMnQtai1WMmY1bTlQS3YzUWNXS0NWaTZrUlZ2RjdTaA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">irritable bowel syndrome</span>
+
+<span class="news-basis">Link: “irritable bowel syndrome” → predicted indication “irritable bowel syndrome” (L5)</span>
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbGdfejN5ZmpqcW5DVjFJV1drYXRyWWY3VUZyUXZaQ0RraVZDOU5aTUtMQU5yOUdfdGhlUTB1YmRxWXd2V2xQLXdMRDhBY0VyUlhSNUlwTUlocTR1YngtNXlPSXYtQi1MTHBnelpnRk1lQkdUUkptSnlaZEpLVWFKcFRsNVhlSTRUSV8xcXM3UDRFaF9KbzhnaXpxZDhZTGtFYmVSQTd3R0dJcDd5NUlEbmp4VjUyT3Jac1dTR3lDOTlrNDZNaG1TZzB1VVJXMnQtai1WMmY1bTlQS3YzUWNXS0NWaTZrUlZ2RjdTaA?oc=5)
+
+---
+
 ### [Veradermics gains 14% amid data from rival hair loss drug developer (MANE) - Seeking Alpha](https://news.google.com/rss/articles/CBMipwFBVV95cUxPS3NtZzNGZXQzbTZydmFNMGNkaDBOQUJ3Y3dXOTV4MUxTdkstbUU0c0JmcmJ6aXo5T0l3aEstY205MkN3clYzcFhVSEV3VkxLWElIWmNpcDNnSXZNX0tIdF9UcVhuZjhKQ1NLcmV4amFIZUdTMEtPbTI2N05hMDh1VWlIVnJ5VzRKZ2dwQXA4SlNfYjRKRE1waXduNHhycDFJajE1UUFJWQ?oc=5)
 
 2026-12-15 <span class="news-indication-tag">hair loss</span>
@@ -531,16 +541,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcVAzUm
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [theflaremagazine.co.uk](https://news.google.com/rss/articles/CBMilgFBVV95cUxORnRJVW5LbW9YLWFXbEpmd1Jfd0xacmNPWVpXbURONFJRdnZBYzBZaktJbHBFb0RIRk0yUEtfekd3dHdLaVpQTXpHWEhVbTZaY3c2SVl1SUs5N19HSnFsWFVSSDI1ajBtQVJrT3F2UnpUWElhYVpzVmVUVUwyY1ZSUXZzeE52Vmh5TnJQb21YWVBBRkRZakE?oc=5)
-
----
-
-### [An Artificial Sweetener Could Be the Next Big Breakthrough Against Hair Loss - ZME Science](https://news.google.com/rss/articles/CBMiekFVX3lxTFBCbzh4ZGFDX0FzTUY5T291aGlKRkllR2lrTWlMUFlIQm10RTFMdXhpRG15N3FndElobi1nbGhIcElJVHhSOERWNWllM0dvcmpGTjFzaHJvclNubjRBbnhrUENfQlExTG50LXhJZXZNcFVFMWM2eWI0SE53?oc=5)
-
-2026-12-07 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [ZME Science](https://news.google.com/rss/articles/CBMiekFVX3lxTFBCbzh4ZGFDX0FzTUY5T291aGlKRkllR2lrTWlMUFlIQm10RTFMdXhpRG15N3FndElobi1nbGhIcElJVHhSOERWNWllM0dvcmpGTjFzaHJvclNubjRBbnhrUENfQlExTG50LXhJZXZNcFVFMWM2eWI0SE53?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cyclosporine. 7 predicted indications."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Cyclosporine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclosporine?">
-<strong>Cyclosporine</strong> currently has <strong>19 news articles</strong>, with 7 predicted indications.
+<strong>Cyclosporine</strong> currently has <strong>20 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (20)
+
+### [The Intracranial Aneurysm Market is projected to reach $3.04 billion by 2030, driven by robust industry expansion. - EIN News](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZmhZNDdnWW9tdGQwVkJDcVVNa0ZRaU5IQ3lhZC1qektRLThYc2Uza3h6T0dsWElfbXdFWDF1LVdWX2FNVWdaYnlKMzhwcVZZcUZjTkNjNjJNc3Q0WHQ1V3YtLVpXbWNIWFRiQnRwMTA1aUxSQVJSY09RVEdJaW1MalBIc2hkOEZvSlpxNElJZFBEQ2dlX3RRYlZQNDFGSnVPWUI1T1Z2S1I5SE5zWWZFRGYxMWF0S05YYmo5MkpzYlVfQms2ald0WFo3cVpmM2NVTnFud3BJQjB4ekZ2aTFoT19sZUREYlo4?oc=5)
+
+2026-12-17 <span class="news-indication-tag">intracranial aneurysm</span>
+
+<span class="news-basis">Link: “intracranial aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZmhZNDdnWW9tdGQwVkJDcVVNa0ZRaU5IQ3lhZC1qektRLThYc2Uza3h6T0dsWElfbXdFWDF1LVdWX2FNVWdaYnlKMzhwcVZZcUZjTkNjNjJNc3Q0WHQ1V3YtLVpXbWNIWFRiQnRwMTA1aUxSQVJSY09RVEdJaW1MalBIc2hkOEZvSlpxNElJZFBEQ2dlX3RRYlZQNDFGSnVPWUI1T1Z2S1I5SE5zWWZFRGYxMWF0S05YYmo5MkpzYlVfQms2ald0WFo3cVpmM2NVTnFud3BJQjB4ekZ2aTFoT19sZUREYlo4?oc=5)
+
+---
 
 ### [Cyclosporine Market Analysis Explores Industry Growth Patterns and Potential Opportunities](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZm05d296MUFLbmk2azFpaWZRTUtHQ1VpVE9zdGpIZHg1TU5pN3ltcFVxY2VSRWd0Y1ZfdVlTT0ZmMWRuNkxaN3VJVUViTUVIWXdvcldpS25fNVFWVW45UkFHU2lUeVdub3ZDSUlJNzFXdzZ0YlRWSm9jWU42WUlrODBGanllWnFmd25Hb09NNHhFalE?oc=5)
 
