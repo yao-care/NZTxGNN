@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Metoprolol?">
-<strong>Metoprolol</strong> currently has <strong>33 news articles</strong>, with 6 predicted indications.
+<strong>Metoprolol</strong> currently has <strong>34 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Metoprolol with the latest h
 <p><a href="{{ '/drugs/metoprolol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (34)
+
+### [Pulmonary Hypertension Review Finds Immune Effects Depend on Context](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
+
+---
 
 ### [Alaunos Therapeutics gets UBS Buy rating on big pulmonary hypertension opportunity - Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5)
 
@@ -46,7 +56,7 @@ This page combines the AI-predicted indications for Metoprolol with the latest h
 
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
-Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5) · [Proactive financial news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbEs4bFktNGpxMGFac3E3aHpLVE1seHdteGVzWGVIZGlwd0JOTkF6eDBya0F6aTlqYll1RGtBNWtXSENRVzdteEdXMmtfX25fVjFuWGllRmFvLTRfSFdpQkdVZ295Wk4yVXBoS3ZQSjBqbm8xelRQNHdDYjhXQlV5RlJ2VHhNY09FaVZoSTZjbjRLNm16a0RrTlhvLU9uaGJEdEs4VUxWZE9NUlZNS1ZsbVgyajlHQzRQd1JKWEF1N0l1Z0k0UkFvN05fNzkzZDdlbHhhdmJVTm1pSms3Yms1VkViWl9kTlND?oc=5)
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5)
 
 ---
 

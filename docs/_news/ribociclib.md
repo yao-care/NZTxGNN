@@ -48,6 +48,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxOO
 
 ---
 
+### [Cancer Cells Have a Strange Electrical Weakness Scientists Want To Exploit](https://news.google.com/rss/articles/CBMiogFBVV95cUxNY3hvSmFaTENFMWJaS2FKWlVSSWpyMHpQemRQWmhFck53NWR4azVTZ1BzZmQ5OTdpNVNZUTZqOVNYTmNXZnpEb3RyUk11WVFpdlNaV0hIM2hlbXpMcVJVNXBPQ19IS2wtcHY4WkhWNzlBYUhWVWp1OFJTTVNtalBLWFp6QUhfa3ZUQm1rU1ZoNmkyYWM4ckdicVl3NnlaVXprWmc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [SciTechDaily](https://news.google.com/rss/articles/CBMiogFBVV95cUxNY3hvSmFaTENFMWJaS2FKWlVSSWpyMHpQemRQWmhFck53NWR4azVTZ1BzZmQ5OTdpNVNZUTZqOVNYTmNXZnpEb3RyUk11WVFpdlNaV0hIM2hlbXpMcVJVNXBPQ19IS2wtcHY4WkhWNzlBYUhWVWp1OFJTTVNtalBLWFp6QUhfa3ZUQm1rU1ZoNmkyYWM4ckdicVl3NnlaVXprWmc?oc=5)
+
+---
+
 ### [AI-Generated Patient “Neighborhoods” Could Guide Treatment for Cancer - Harvard Medical School](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQzAxZURibUVPVkxnd1BXVFBndHNGX250Q2NWVWJRbmllZ3VBazZuQ2s5UEZZWWV3dXliWDdoVmNTRkFzWTY3bEN4Y3ptMXJoTWFKeWpDaDZqMWEwaDVzVGpCdHFkS2NqU0hTbkZ0QmtzWGR0NElQQmEtUDFnX01tZFlrYjZxWExnVEpVMVZEZ2w3RFFkNThJ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">cancer</span>
@@ -55,6 +65,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxOO
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
 
 Source: [Harvard Medical School](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQzAxZURibUVPVkxnd1BXVFBndHNGX250Q2NWVWJRbmllZ3VBazZuQ2s5UEZZWWV3dXliWDdoVmNTRkFzWTY3bEN4Y3ptMXJoTWFKeWpDaDZqMWEwaDVzVGpCdHFkS2NqU0hTbkZ0QmtzWGR0NElQQmEtUDFnX01tZFlrYjZxWExnVEpVMVZEZ2w3RFFkNThJ?oc=5)
+
+---
+
+### [Frank Herbert Cause of Death: Dune's Author Was Recovering From Cancer Surgery When a Sudden Embolism Struck](https://news.google.com/rss/articles/CBMizAFBVV95cUxPWi1ybHNHVndHaEkzZGtnUjRDUG52Nm03Zmt4aFpqNjkzdW9EYTBFYTlKNG9pb1cxWFV0YktFcnREczM5b1NZTDV6LXlON29jN28xQnhIci0zU1o2WEdpSEtUUms3Tk94Ukg2ZlZXN2JpanhPS2VHN1NyalotbTQxNHhFOS1tNm9vU09zcC01MS1Ha1NIWVhJVV9hdVc1d0w3RWltUnBKRk1pZUZYQ3M4S21qNldWSWJWYXNZYlhjMlJSNmxObzhRT2ZIX3g?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMizAFBVV95cUxPWi1ybHNHVndHaEkzZGtnUjRDUG52Nm03Zmt4aFpqNjkzdW9EYTBFYTlKNG9pb1cxWFV0YktFcnREczM5b1NZTDV6LXlON29jN28xQnhIci0zU1o2WEdpSEtUUms3Tk94Ukg2ZlZXN2JpanhPS2VHN1NyalotbTQxNHhFOS1tNm9vU09zcC01MS1Ha1NIWVhJVV9hdVc1d0w3RWltUnBKRk1pZUZYQ3M4S21qNldWSWJWYXNZYlhjMlJSNmxObzhRT2ZIX3g?oc=5)
 
 ---
 
@@ -308,6 +328,16 @@ Source: [Oncology News Central](https://news.google.com/rss/articles/CBMi4AFBVV9
 
 ---
 
+### [New blood test could catch a deadly cancer before it’s too late, researchers say](https://news.google.com/rss/articles/CBMifkFVX3lxTE5uYW5pUXlaLTNrcUN3WThob3lhSFFQZHpvNk12TGVZZl9TMzZEbWVKbzJnc1dfck01OUFkZ3N4NVJ3UkJ0Vzgwb0VnRlNVUG9SY1dDZk1QNGZnX3lEb3hZYWlwaUdSNE1mZGRiZm9sRVE5clRBWklhdEZaQkJ4Zw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMifkFVX3lxTE5uYW5pUXlaLTNrcUN3WThob3lhSFFQZHpvNk12TGVZZl9TMzZEbWVKbzJnc1dfck01OUFkZ3N4NVJ3UkJ0Vzgwb0VnRlNVUG9SY1dDZk1QNGZnX3lEb3hZYWlwaUdSNE1mZGRiZm9sRVE5clRBWklhdEZaQkJ4Zw?oc=5)
+
+---
+
 ### [Funding Announced to Study Food is Medicine's Support for Long-Term Health of Cancer Survivors - Tufts Now](https://news.google.com/rss/articles/CBMiswFBVV95cUxQTDIzRmJZOUQ5akwzaDR2aWh0V0FmbU50eWhWWVpjcld1dElFNWFkMVNyLWxmREkySHFPX1JmMGRlZjFYNGZnZlBwSmo0S1lWVUwtU2pVMlY5Y1ZEQndTWTNMaktLT0NwTVUtSjJNbkdCMTdNR3RxLTlETFZHRVphZ0RJUE53cW41Vm4yOXRQbk9TQS1FNGhqTzdTLUtpc0VuQm9oTnQ0ZEpRcUloRHA3cVN0MA?oc=5)
 
 2026-12-15 <span class="news-indication-tag">cancer</span>
@@ -505,36 +535,6 @@ Source: [STAT](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUkhhd0F6Rkhx
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMizAFBVV95cUxNN3ZnLTZTdTlqTzVmRUR0ZGROSDdxeE93YWZQNllvbkh3Q2xhUWZpUVUwZU1UYTdPY3Q1RGlydDBmc3kwTEZoVm5NS3VmeWpLbm9aTDByQjV6TDR3VVAwVTJkVGd1elZwRWJ1MGVndy1KbWxtTmFmYTUyT3dNNWRmbTFUMWx5emV6eWZETDZPTndEb0pyVmt1THBSREpaanZONjFLdVctV2E1NjB2cDh5NnlsUjNPdmYxQjhWa014VVVieF9PXzZDNUxJZFQ?oc=5)
-
----
-
-### [Factors associated with receiving early palliative care among patients with metastatic cancer: a retrospective cohort study using routinely collected data from a tertiary hospital in Thailand | Thatayu | Palliative Medicine in Practice - Via Medica Journals](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ2FZVWNkblA1Ni1qbmQ5U2prMDhqRlVWd0wtYWpLcDlsMjV0Ym9Ya3ZFWTFrVjFkRGFpMS1xQW5pTy1KcHYxYzk1Y2JQYS1xX3dpQncxRGMzTzFxNEMxclJtcnRkWmlGbFBvSlJWOGVHTUVFNmJaZXhZMGt0UnN0ZHYwUGczdFoz?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">metastatic cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ2FZVWNkblA1Ni1qbmQ5U2prMDhqRlVWd0wtYWpLcDlsMjV0Ym9Ya3ZFWTFrVjFkRGFpMS1xQW5pTy1KcHYxYzk1Y2JQYS1xX3dpQncxRGMzTzFxNEMxclJtcnRkWmlGbFBvSlJWOGVHTUVFNmJaZXhZMGt0UnN0ZHYwUGczdFoz?oc=5)
-
----
-
-### [Adding ivosidenib to acute myeloid leukemia treatment markedly improves outcomes - Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxQWW5kV1lWOTBoOEZzbTRoZVRyejdyVFFZNUpnNzZPRjdOOXlCRXZxb3UtWXQ2OU1SMnI0Qm5MMGhldmJQeG1LVlhHVXFCM3lTajA2dzUwZmswWk5yNlBwS2VwdDExZmFvTWN6VVdyWWF4VUlVYmJkMXFCVTRIVG83XzVnUGdQR1lDU0hEbw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">myeloid leukemia</span>
-
-<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxQWW5kV1lWOTBoOEZzbTRoZVRyejdyVFFZNUpnNzZPRjdOOXlCRXZxb3UtWXQ2OU1SMnI0Qm5MMGhldmJQeG1LVlhHVXFCM3lTajA2dzUwZmswWk5yNlBwS2VwdDExZmFvTWN6VVdyWWF4VUlVYmJkMXFCVTRIVG83XzVnUGdQR1lDU0hEbw?oc=5)
-
----
-
-### [Measurable residual disease evaluation and outcomes in patients with acute myeloid leukemia undergoing their second allogeneic stem cell transplantation](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BcVBQUlBZdk1UXy1BQnBQWFVVUk5zY3JvT016VGtHOHNMdjE2eFdDUXNaSHpORmxOQVEwcDVjZGFLdVBXSFBEZDkwOGZzY050Y3NqV09qZ09PbDhTc3Rv?oc=5)
-
-2026-12-14 <span class="news-indication-tag">myeloid leukemia</span>
-
-<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BcVBQUlBZdk1UXy1BQnBQWFVVUk5zY3JvT016VGtHOHNMdjE2eFdDUXNaSHpORmxOQVEwcDVjZGFLdVBXSFBEZDkwOGZzY050Y3NqV09qZ09PbDhTc3Rv?oc=5)
 
 ---
 

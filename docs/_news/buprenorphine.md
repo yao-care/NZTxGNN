@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Buprenorphine. 6 predicted indications."
 permalink: /news/buprenorphine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-17
 ---
 
 # Buprenorphine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Buprenorphine?">
-<strong>Buprenorphine</strong> currently has <strong>8 news articles</strong>, with 6 predicted indications.
+<strong>Buprenorphine</strong> currently has <strong>11 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,37 @@ This page combines the AI-predicted indications for Buprenorphine with the lates
 <p><a href="{{ '/drugs/buprenorphine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (11)
+
+### [On our anniversary, I’m grateful for my partner’s tender care - Porphyria News](https://news.google.com/rss/articles/CBMiggFBVV95cUxPeUExRDJLekNPcjVVenRSNW9yLWlFc2ZWM0l2X1Zvak8tSWdLZ3RhZkd3aFdYSDAxX0tVZktNYi1nOGFQWGNvWjJFMEUtV3dtUUdwdUUzWEJETGl5RWFwS0d4QXNienRteHM5aHZjYUZac0YtM2lJVERMdUYxV1FQOVF3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">porphyria</span>
+
+<span class="news-basis">Link: “porphyria” → predicted indication “acute intermittent porphyria” (L5)</span>
+
+Source: [Porphyria News](https://news.google.com/rss/articles/CBMiggFBVV95cUxPeUExRDJLekNPcjVVenRSNW9yLWlFc2ZWM0l2X1Zvak8tSWdLZ3RhZkd3aFdYSDAxX0tVZktNYi1nOGFQWGNvWjJFMEUtV3dtUUdwdUUzWEJETGl5RWFwS0d4QXNienRteHM5aHZjYUZac0YtM2lJVERMdUYxV1FQOVF3?oc=5)
+
+---
+
+### [Japan Porphyria Treatment Market | Global Market Forecast](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcHpsbGxzRHoxUGNOTFliWnB1bFBqYmRPSHc4RGVzSUZsVVRkaV9rcU5MOEFxNWlxdmlMelZlb21IamxnZXM3eG9zY1JPdnJ3Sl9xcVpDWWVENFVkQUItMUlQdEFrZC12Yzl0MGpad0poTGVLVVlYMktLNFF6QXNydDRvdm55ekpZWWdCaUFpemR5TndtaFE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">porphyria</span>
+
+<span class="news-basis">Link: “porphyria” → predicted indication “acute intermittent porphyria” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcHpsbGxzRHoxUGNOTFliWnB1bFBqYmRPSHc4RGVzSUZsVVRkaV9rcU5MOEFxNWlxdmlMelZlb21IamxnZXM3eG9zY1JPdnJ3Sl9xcVpDWWVENFVkQUItMUlQdEFrZC12Yzl0MGpad0poTGVLVVlYMktLNFF6QXNydDRvdm55ekpZWWdCaUFpemR5TndtaFE?oc=5)
+
+---
+
+### [Urine tests may guide porphyria treatment during pregnancy - Porphyria News](https://news.google.com/rss/articles/CBMihgFBVV95cUxPT1NIajVBTlYwU0RkYTlSS3dBYW1aVlJfekN2ZENKU1dhWWsycjEzQW1pY1FSTnN0VEhXTmo0dmxLYmItMGk0X3BTNkJUUWw3WndrTjFZUG9iSEdGZUhubFBHRTVxb2J2bktsMktNUEQzNzdUbzNJS1Y4X19wN3NVTi0xQzlRQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">porphyria</span>
+
+<span class="news-basis">Link: “porphyria” → predicted indication “acute intermittent porphyria” (L5)</span>
+
+Source: [Porphyria News](https://news.google.com/rss/articles/CBMihgFBVV95cUxPT1NIajVBTlYwU0RkYTlSS3dBYW1aVlJfekN2ZENKU1dhWWsycjEzQW1pY1FSTnN0VEhXTmo0dmxLYmItMGk0X3BTNkJUUWw3WndrTjFZUG9iSEdGZUhubFBHRTVxb2J2bktsMktNUEQzNzdUbzNJS1Y4X19wN3NVTi0xQzlRQQ?oc=5)
+
+---
 
 ### [Is your handwriting shrinking? A neurologist reveals everything behind these movement disorders | Health - Hindustan Times](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdEp2dG9GdXRLVmpGOVphdlRlTnpGNzhXS0xlSVJGa3hKTWFVWUp5TkJ1SXNtOUI2MVpSZ1Y5WlVDdXp5QzRQd1lJczV5dWJnVmNpX09qZFZYRmJJeU5LNEN5VDJocXBDc3NFWUdHZVRLUmtkYUJqNWMwdG15Q2lqbUQ2aVZ3VERmaTlFbXFtNE5UU284eWNyUnE2cGtINEtXMTdhVDVCWFNYS19OMVBiVXFhMDJKNFhGbTVpdUZoa0JSdWxFZnduU2FxbVlrWVBmUGIwWUFwUnJoUTduMVEwZC1waU5zZlAw0gHuAUFVX3lxTE5RWnBBckhSeUNQdGdIN0hMQTI0OEdwNVBYSXFWTDNXN3Q4ZURNT1E3S1N2TlVLMExnRGZqVnlxd2N0czA2dVM3aGpybV9FNV8ta1IyVXdTOGFVOEx1LTJmdk9fVFBvUUQ0enNhMGxtbUpTX29ZemtmQVhOQ2lKZHZnQ20yckhxcS1WbndTUEtqRDl1VmpKa0FZbExXVnYwYU5nNENHc05qYkRlUzBWc0RfWHFSd242R3k3T3BjbG90SDR4bk4xcFNGa2lyeE1zVEsyaWFmczZqb0ttZVNfZnFjNU5ySUdsblR0eWdwd1E?oc=5)
 

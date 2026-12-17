@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 
 ## Related News (50)
 
+### [Cleveland Clinic Study Finds Decline in Daily Steps May Signal Knee Osteoarthritis Months Before Clinical Diagnosis - Cleveland Clinic Newsroom](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSVphemZ0bF9oeUlCdXQxYlMzY2xFRmZLWmlrTkgzZUpiMC1ZdlgxcXYxcFl3ckluYVJ6MV9Ga0FoSXZRckZpNDJPRkJkbHVvblkxam5WRXZtOEcybnY3ZkNqVnZ5NEgwUUlTWDJPc3NGQXpNeFFCVWlqY1JvdmN4MVZKMkJ1cTZfUEVDaDQwOVphUkZ4ZU1aamJyWjJZUVZzN1JTZmNEcFRQTGJlckNhenUzYnBUZ1V4U09HVzNoRWg5bnFsQms4ejM1TmN1LTZPb1lsWEtqd3o0eDFkLUd5QWhDR0RlN0RSdkZzRGNxTl9PUWZGYXc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Cleveland Clinic Newsroom](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSVphemZ0bF9oeUlCdXQxYlMzY2xFRmZLWmlrTkgzZUpiMC1ZdlgxcXYxcFl3ckluYVJ6MV9Ga0FoSXZRckZpNDJPRkJkbHVvblkxam5WRXZtOEcybnY3ZkNqVnZ5NEgwUUlTWDJPc3NGQXpNeFFCVWlqY1JvdmN4MVZKMkJ1cTZfUEVDaDQwOVphUkZ4ZU1aamJyWjJZUVZzN1JTZmNEcFRQTGJlckNhenUzYnBUZ1V4U09HVzNoRWg5bnFsQms4ejM1TmN1LTZPb1lsWEtqd3o0eDFkLUd5QWhDR0RlN0RSdkZzRGNxTl9PUWZGYXc?oc=5)
+
+---
+
 ### [COVID Patients Might Have Doubled Risk Of Rheumatoid Arthritis, Other Rheumatic Diseases - U.S. News & World Report](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaVZ2MWp0d3BXVm9aTnFpUHRTbkllR2dVUkFCeGNIZGhTb1g3aTFzT0pyZ21XMHUyd0l4WWJveE9UeGQxa0pNTm1fRW1Ba0RENGprdGdSWEl1VDNLWXNXMWFnRVZGSzluSkFyVFBFQmJsU1hHZWdORTVHZkNjMU1fREN4RnpHRGZ1UXl0RG9CNkppUVV3aEtmM1dVdkdJTUNyNVNReWRxeDFBNkV0MHNCTFlGaTdqLUNmNjBWVzM0RTRiU0c2Rkowd2hyM05ibjFTQWtTZkc2bXZGOVpJM2Zraw?oc=5)
 
 2026-12-17 <span class="news-indication-tag">rheumatoid arthritis</span>
@@ -542,16 +552,6 @@ Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOU2RxOXZJ
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [SSBCrack](https://news.google.com/rss/articles/CBMikwFBVV95cUxPNUNISHU5UW1XT1AzZHFJa2xER2ttQXlUWlVDQzJhM2hPWWVESDVqNHhMWWtKUjlVQnlpc2NuZ3FaMHIzS2dlbkFuOFNneTNmc0w2X3BzanNEUVMzVFROOFZETjFxSVJ6N204Q0VIM0dwY2I2LTV5ZmhrMTk5MUE1Vnh3aHlXRWpXejJyRkotMmhzSEU?oc=5)
-
----
-
-### [Oilers place Hyman (migraines) on IR; call up Marjala](https://news.google.com/rss/articles/CBMikwFBVV95cUxOMkVUWnBYRk4wLWxBS0ZTVE0xSUJMOTlVajVrMWMxSV9FdnlJc1F3X25OSHZnSnZuckFJUHVwOHVHZmMtV2JSZEtmamJscWtyM3hGckNhaTk2UTV6N0FBMW5yTWdlWXhXSGFjSEVHZFRsRUs3VDJXUkFrLXMtdG16R3lXbUJWT1VrRHBTZ01TWDRPeGs?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [TSN](https://news.google.com/rss/articles/CBMikwFBVV95cUxOMkVUWnBYRk4wLWxBS0ZTVE0xSUJMOTlVajVrMWMxSV9FdnlJc1F3X25OSHZnSnZuckFJUHVwOHVHZmMtV2JSZEtmamJscWtyM3hGckNhaTk2UTV6N0FBMW5yTWdlWXhXSGFjSEVHZFRsRUs3VDJXUkFrLXMtdG16R3lXbUJWT1VrRHBTZ01TWDRPeGs?oc=5)
 
 ---
 

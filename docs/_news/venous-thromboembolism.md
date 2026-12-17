@@ -3,7 +3,7 @@ layout: default
 title: "pulmonary embolism (venous thromboembolism) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pulmonary embolism (venous thromboembolism). 15 articles, 1 related drugs."
+description: "Health news about pulmonary embolism (venous thromboembolism). 16 articles, 1 related drugs."
 permalink: /news/venous-thromboembolism/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about pulmonary embolism (venous thromboembolism)?">
-<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
+<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “pulmonary embolism” 
 </ul>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [85-year-old man has pulmonary embolism at Stamford center, Stamford CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOSzVDOW1jNUdqWUp1dTdleHJRQnZpLXVCR1NqRTFwRi1ybW1tTnJDVndRYi1BZUFsbnM0a19jYlpvM2t2YjZCa2pmOF9Qc011SC1EaW82R3NXWjBpWlRCUkp4YWJnTzR6UXRLUV9WYVItU3o3SFB2Y0oyWTl1UDhMcWNqaHFzNXA4LTBkX3hhZHB6TTN5dHBPa05RZENLRVpYdmlQaVliYzV4TExscXYxZUlNV2loM0NMbzFNckJIbzRSX3NBUEE?oc=5)
+
+2026-12-17
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOSzVDOW1jNUdqWUp1dTdleHJRQnZpLXVCR1NqRTFwRi1ybW1tTnJDVndRYi1BZUFsbnM0a19jYlpvM2t2YjZCa2pmOF9Qc011SC1EaW82R3NXWjBpWlRCUkp4YWJnTzR6UXRLUV9WYVItU3o3SFB2Y0oyWTl1UDhMcWNqaHFzNXA4LTBkX3hhZHB6TTN5dHBPa05RZENLRVpYdmlQaVliYzV4TExscXYxZUlNV2loM0NMbzFNckJIbzRSX3NBUEE?oc=5)
+
+---
 
 ### [Improving the capacity for diagnosing and treating acute pulmonary embolism.](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdkZ2aUdnakJjdElKMS1uVzlFZ2J2akFCdFNad2hPemJPaDNuS2RfQkdfdFVJWVJ6RmJoY0dicFdpbmpUUlBwVEF4SW9ZbThsXy1xcWZ6RGZzT0Q5R3Q0bEh1bzlLTlhqVnpUSndBSlpqdE10bkRWUW90V3VTWm9DdVNIcWxXbUFpS2NCRE5n?oc=5)
 

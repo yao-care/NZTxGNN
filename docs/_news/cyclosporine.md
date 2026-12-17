@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclosporine?">
-<strong>Cyclosporine</strong> currently has <strong>20 news articles</strong>, with 7 predicted indications.
+<strong>Cyclosporine</strong> currently has <strong>21 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [Bilateral Epididymo-Orchitis and Red Urine After Cyclosporine Initiation in Psoriasis: A Case Report With Positive Re-exposure](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRGZYczFoMG1CT1JLdkl5Z3YxMjBnSFMzc2dRUmxlN2NtS0pyLWN3UTFmTUJ5bDB3QkpLbC1fcWgwTERQQnhJbmQ1a2poblUzMlEwUVFfYmdHVDI0Y0JGWUFxU3JFZTBzTV9VWGszUzVUeE1ja0tuS3BMbV9HVkgwdGdfRXFhSGpBVjVham9iREkycUpRMDh2YnRHWHY3Mko3ZS1hSmhLcGNVQndSTmR5b3NDZ1QxbVREZzk5R1FURjdsMUVZNWp4eTVEZFFyNzk0SExIZGs1WTFsaGVlOG5fSFg4bnpPNGlOSXo0MGRmM1dyTk5McWlr?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Cyclosporine</span> <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “cyclosporine” → the news mentions this drug</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRGZYczFoMG1CT1JLdkl5Z3YxMjBnSFMzc2dRUmxlN2NtS0pyLWN3UTFmTUJ5bDB3QkpLbC1fcWgwTERQQnhJbmQ1a2poblUzMlEwUVFfYmdHVDI0Y0JGWUFxU3JFZTBzTV9VWGszUzVUeE1ja0tuS3BMbV9HVkgwdGdfRXFhSGpBVjVham9iREkycUpRMDh2YnRHWHY3Mko3ZS1hSmhLcGNVQndSTmR5b3NDZ1QxbVREZzk5R1FURjdsMUVZNWp4eTVEZFFyNzk0SExIZGs1WTFsaGVlOG5fSFg4bnpPNGlOSXo0MGRmM1dyTk5McWlr?oc=5)
+
+---
 
 ### [The Intracranial Aneurysm Market is projected to reach $3.04 billion by 2030, driven by robust industry expansion. - EIN News](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZmhZNDdnWW9tdGQwVkJDcVVNa0ZRaU5IQ3lhZC1qektRLThYc2Uza3h6T0dsWElfbXdFWDF1LVdWX2FNVWdaYnlKMzhwcVZZcUZjTkNjNjJNc3Q0WHQ1V3YtLVpXbWNIWFRiQnRwMTA1aUxSQVJSY09RVEdJaW1MalBIc2hkOEZvSlpxNElJZFBEQ2dlX3RRYlZQNDFGSnVPWUI1T1Z2S1I5SE5zWWZFRGYxMWF0S05YYmo5MkpzYlVfQms2ald0WFo3cVpmM2NVTnFud3BJQjB4ekZ2aTFoT19sZUREYlo4?oc=5)
 

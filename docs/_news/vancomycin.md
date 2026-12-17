@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Vancomycin?">
-<strong>Vancomycin</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Vancomycin</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,14 @@ This page combines the AI-predicted indications for Vancomycin with the latest h
 <li>hyperamylasemia</li>
 <li>typhoid fever</li>
 <li>blood group incompatibility</li>
-<li>streptococcal pneumonia</li>
+<li class="indication-matched">streptococcal pneumonia<span class="indication-tag">📰 pneumococcal pneumonia</span></li>
 <li>premalignant hematological system disease</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/vancomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
 
 ### [New Zealand Sets 2030 Campylobacter Target as 2025 Salmonellosis Cases Surge](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GRHZ0VG5GbElYenI2NlItZ0xvN25nM2hvRFA1SGFMNGFIU2oxZU9xcndib2ljSHlfVVB5RE04WE1GUC1fTjEtei01VGpEMnFhU0VFSA?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Vancomycin with the latest h
 <span class="news-basis">Link: “salmonellosis” → predicted indication “salmonellosis” (L5)</span>
 
 Source: [PoultryMed](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GRHZ0VG5GbElYenI2NlItZ0xvN25nM2hvRFA1SGFMNGFIU2oxZU9xcndib2ljSHlfVVB5RE04WE1GUC1fTjEtei01VGpEMnFhU0VFSA?oc=5)
+
+---
+
+### [What Health Experts Want You to Know About Pneumococcal Pneumonia - Fulton Neighbor](https://news.google.com/rss/articles/CBMiZkFVX3lxTE44ZThIZjhISVVmbEc2OUQxV2dWREJZbW12QXNQRi1XWGN1amRIaUhXS25HS2tDMDd3aEdtUDZwSHJNaVNRUUVHRWRmZUJ5TTRseVp5dHhHLU56UG9QUS1zY3dwcVZfQQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">pneumococcal pneumonia</span>
+
+<span class="news-basis">Link: “pneumococcal pneumonia” → predicted indication “streptococcal pneumonia” (L5)</span>
+
+Source: [Fulton Neighbor](https://news.google.com/rss/articles/CBMiZkFVX3lxTE44ZThIZjhISVVmbEc2OUQxV2dWREJZbW12QXNQRi1XWGN1amRIaUhXS25HS2tDMDd3aEdtUDZwSHJNaVNRUUVHRWRmZUJ5TTRseVp5dHhHLU56UG9QUS1zY3dwcVZfQQ?oc=5)
 
 ---
 

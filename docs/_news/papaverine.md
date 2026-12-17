@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Papaverine?">
-<strong>Papaverine</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
+<strong>Papaverine</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Papaverine with the latest h
 <p><a href="{{ '/drugs/papaverine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [85-year-old man has pulmonary embolism at Stamford center, Stamford CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOSzVDOW1jNUdqWUp1dTdleHJRQnZpLXVCR1NqRTFwRi1ybW1tTnJDVndRYi1BZUFsbnM0a19jYlpvM2t2YjZCa2pmOF9Qc011SC1EaW82R3NXWjBpWlRCUkp4YWJnTzR6UXRLUV9WYVItU3o3SFB2Y0oyWTl1UDhMcWNqaHFzNXA4LTBkX3hhZHB6TTN5dHBPa05RZENLRVpYdmlQaVliYzV4TExscXYxZUlNV2loM0NMbzFNckJIbzRSX3NBUEE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → predicted indication “venous thromboembolism” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOSzVDOW1jNUdqWUp1dTdleHJRQnZpLXVCR1NqRTFwRi1ybW1tTnJDVndRYi1BZUFsbnM0a19jYlpvM2t2YjZCa2pmOF9Qc011SC1EaW82R3NXWjBpWlRCUkp4YWJnTzR6UXRLUV9WYVItU3o3SFB2Y0oyWTl1UDhMcWNqaHFzNXA4LTBkX3hhZHB6TTN5dHBPa05RZENLRVpYdmlQaVliYzV4TExscXYxZUlNV2loM0NMbzFNckJIbzRSX3NBUEE?oc=5)
+
+---
 
 ### [Improving the capacity for diagnosing and treating acute pulmonary embolism.](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdkZ2aUdnakJjdElKMS1uVzlFZ2J2akFCdFNad2hPemJPaDNuS2RfQkdfdFVJWVJ6RmJoY0dicFdpbmpUUlBwVEF4SW9ZbThsXy1xcWZ6RGZzT0Q5R3Q0bEh1bzlLTlhqVnpUSndBSlpqdE10bkRWUW90V3VTWm9DdVNIcWxXbUFpS2NCRE5n?oc=5)
 

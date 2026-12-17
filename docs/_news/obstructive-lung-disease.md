@@ -3,7 +3,7 @@ layout: default
 title: "chronic obstructive pulmonary disease (obstructive lung disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about chronic obstructive pulmonary disease (obstructive lung disease). 20 articles, 1 related drugs."
+description: "Health news about chronic obstructive pulmonary disease (obstructive lung disease). 21 articles, 1 related drugs."
 permalink: /news/obstructive-lung-disease/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about chronic obstructive pulmonary disease (obstructive lung disease)?">
-<strong>chronic obstructive pulmonary disease (obstructive lung disease)</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
+<strong>chronic obstructive pulmonary disease (obstructive lung disease)</strong> currently has <strong>21 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “chronic obstructive pu
 </ul>
 </div>
 
-## Related News (20)
+## Related News (21)
 
 ### [Anemia Frequency and Six-Month Outcomes in Chronic Obstructive Pulmonary Disease: A Prospective Cohort Study at a Bangladeshi Tertiary Hospital](https://news.google.com/rss/articles/CBMipwJBVV95cUxNQ3ZVWk42b0s4eWQta1lld28zeGtqRWNCc3RlTFR2ZFNodkJKaXJkNlFPQl8wN3FyNXpTVllOaGxsZEV5Rk8tLTlrTzJRUFhDSUVWSDZaNWMwZ2tzb1VhVFgzVHJaa3BCeVJkcUQ3b1hBSG5penc1UUw0eE1EeXZLSkRnVFFfWkxKUlFLSi14OThpZkxjVVAteWxBZzhvSFRORkRjUUtWMDIyQ0lkRjY1aHFiY0ppblFkWWo5SU03WFRLTXZqTGFENENvWGI1dFJHMUJxcFFfZkp1eG5jZmRiSlpzNEotdGZFbHRzS1ZzZnVjN2J1MnQtdnNpM2l2LVRSMzlBQjZ2SU9MZk0xUzNaNndwVGhYUWlpYmRoNGs5RjJyM0lZbnRr?oc=5)
 
@@ -93,6 +93,14 @@ Source: [Respiratory Therapy](https://news.google.com/rss/articles/CBMiwgFBVV95c
 2026-12-15
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTUxLODg2clBrSlk0WmVJNWVjSW1tZS1pT3I3dnA4YXYtaXl0dDlDQks0ZW45eURoWk43UnoxTmw4YUE5VlVOSTdXbXh1UjlGQUkxdmZLRnFSOTdySnI0N1h5RXNBcGJZSFdqdjlSQmNPeEUwN2hNeng5ZXBKVzNjRnBLU1JqSzgzaE9tU3JJbjUxNC04MllhY1l5aw?oc=5)
+
+---
+
+### [Respiratory disease - Asthma, COPD, Pneumonia](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
+
+2026-12-12
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
 
 ---
 

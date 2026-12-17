@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atorvastatin. 4 predicted indications."
 permalink: /news/atorvastatin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Atorvastatin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Atorvastatin?">
-<strong>Atorvastatin</strong> currently has <strong>27 news articles</strong>, with 4 predicted indications.
+<strong>Atorvastatin</strong> currently has <strong>28 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Atorvastatin with the latest
 <p><a href="{{ '/drugs/atorvastatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (28)
 
 ### [Spacecraft aids in search for seas beyond our solar system by spotting Earth's ocean glint](https://news.google.com/rss/articles/CBMidkFVX3lxTFB5czg5amlNZXVBMlJJT2ZLQmplVllvOUhzVVJ4b1lac3hDcjd0MGUwOEpyemRMcnc5STlyMWMtbEY2cHlvMHRwRVFtRUxmZEpCYnlMdzBQT3ZIakxrZnc3NjlXUjdxSXpKLVViY0FTNkx6M3dGZlE?oc=5)
 
@@ -95,6 +95,16 @@ Source: [evo India](https://news.google.com/rss/articles/CBMipgFBVV95cUxQdHRYZi0
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L2)</span>
 
 Source: [KFF](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQlRhRzhWd2xwS09QTzF3ZWRGbW9KbG9EdGVhM3lQbndKMmNkcmVaTjN2Vm9zc1pKa3oxdWhXZm4tM2FwaGVoLXpPUDVVYmFVaUlVUkU5MDY1VlkxVnNMLVdqc09ZOU02M1JpZGtGX25GU2xTM3hqUkJlSi1fSXctOXhSdmlsR0VFaEx5eGtHVkk1WnFZMnQzQ2czRnB1aTNMc0tlU0hXRQ?oc=5)
+
+---
+
+### [History of the AIDS Crisis: A Timeline | Emergence, AZT, World AIDS Day, PrEP, PEPFAR, UNAIDS, HAART, Prevention, & Facts](https://news.google.com/rss/articles/CBMifEFVX3lxTE4yVG9TSGJ2VVJGbmpEd09rSUtaOUQ3eGY1NTM5Y3BKcmgzc2JQcXlET2NSV25MWmprb0hGMjJkcFRiTVlQMDNlaDlpX1p4MER3Vjl0UXJIU0J4MUJBd2VJSW1IRDlXMi1GdGtkUkhjcTk5UXdBYkxTcTJ6QS0?oc=5)
+
+2026-12-15 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L2)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMifEFVX3lxTE4yVG9TSGJ2VVJGbmpEd09rSUtaOUQ3eGY1NTM5Y3BKcmgzc2JQcXlET2NSV25MWmprb0hGMjJkcFRiTVlQMDNlaDlpX1p4MER3Vjl0UXJIU0J4MUJBd2VJSW1IRDlXMi1GdGtkUkhjcTk5UXdBYkxTcTJ6QS0?oc=5)
 
 ---
 

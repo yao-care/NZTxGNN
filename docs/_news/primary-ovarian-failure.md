@@ -3,9 +3,9 @@ layout: default
 title: "early menopause (primary ovarian failure) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about early menopause (primary ovarian failure). 4 articles, 1 related drugs."
+description: "Health news about early menopause (primary ovarian failure). 5 articles, 1 related drugs."
 permalink: /news/primary-ovarian-failure/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # early menopause (primary ovarian failure) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about early menopause (primary ovarian failure)?">
-<strong>early menopause (primary ovarian failure)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<strong>early menopause (primary ovarian failure)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “early menopause” and
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Early Menopause May Leave Its Mark on the Brain, Review Finds](https://news.google.com/rss/articles/CBMidEFVX3lxTE9RTUlaeGdoaFVyWW5feVQybU94VFhVQTV3Y3cyb0ZUZkFMVjNGSlBzMm9RS0ItMUU2MHZIX2RMdEdMaXlSeVdaMmF0OENnTFRwZS1sekFUWlZjbGRHamRBMlZYZ3ROT3dNRnhVMFNsTi0zaWlm?oc=5)
+
+2026-12-16
+
+Source: [NewBeauty](https://news.google.com/rss/articles/CBMidEFVX3lxTE9RTUlaeGdoaFVyWW5feVQybU94VFhVQTV3Y3cyb0ZUZkFMVjNGSlBzMm9RS0ItMUU2MHZIX2RMdEdMaXlSeVdaMmF0OENnTFRwZS1sekFUWlZjbGRHamRBMlZYZ3ROT3dNRnhVMFNsTi0zaWlm?oc=5)
+
+---
 
 ### [Early menopause linked to poorer brain health - Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxPZnRsNy1lelJCdk9ScTlRNElzVE5zVmZqcmZSYzJpZHZXQTU1cWVwTkNpZ3k4SWh3WmtGaUJQa2RpOG1XX1VQakV3V1ZTUWhZcEQ2WWIyZzRQaFc3Z0xuTnF3YzRxbHliZE9ucUlzRkM0TGdOZGlnRWVHdEpEeEpLNFBmWTlwZw?oc=5)
 

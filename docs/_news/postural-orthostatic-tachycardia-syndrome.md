@@ -3,7 +3,7 @@ layout: default
 title: "POTS (postural orthostatic tachycardia syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about POTS (postural orthostatic tachycardia syndrome). 10 articles, 1 related drugs."
+description: "Health news about POTS (postural orthostatic tachycardia syndrome). 11 articles, 1 related drugs."
 permalink: /news/postural-orthostatic-tachycardia-syndrome/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about POTS (postural orthostatic tachycardia syndrome)?">
-<strong>POTS (postural orthostatic tachycardia syndrome)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
+<strong>POTS (postural orthostatic tachycardia syndrome)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “POTS” and lists the 
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
 
 ### [Persian Kitten's Hypnotic Saffron Eyes Look Like Two Pots of Gold](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTE5idXVZcktEa00zUkRIYV9CZjlDXzZoalg5ZzIteVNqWWJGYWFMbWYxdUJ0NFVCSEcweG1mdGRUSlFrN1FOa3BOYUk1U2dfUEg4ZVpSTW5XMVVvYkE5cGNrWmVzRl9oeXdtZ0E1Z1dObF9lZE93STZLR29lZmpvcHJuTFZhTWhW?oc=5)
 
@@ -109,6 +109,14 @@ Source: [iGamingToday.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE5m
 2026-12-13
 
 Source: [umlconnector.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVFduQXZyT1F2ZllmOWNWUjBPT1pJTnFuRWlub0JUdGNuYzBncHZ0eVVPS2p2Z2F6QVVrQkZCT0hQdHdRMTFNbnNXZzlsUXR1WDBla21YMGUzRzlkZF9wcXAwdzktYkpmYTRSNUxrR1FCMzI1VVpwZzJIM3lyd3NobDRlanJmblg0SXowbWwxWV9zYnNpYWp0MTB4dVM?oc=5)
+
+---
+
+### [POTS Abdominal Pain Study Finds No Biochemical Evidence of AHP](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVHFJbmJDZ3VXOUpKVEp6RTZkR3BZSFpwclc4c25RUGZMOG1oQ1VGVVBmRGxKWFBuay1EbnhqN0w5RlJWSTBTNUtKU1IxU1lDQUg5NHZDYTNIcE5hMFJyZXliN1U3MC1OM0R6MXNkSGkxS210bFdMQTBHVUJpbnhvZ2hLMWEwbWVWNURMeXFPYWk?oc=5)
+
+2026-12-12
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVHFJbmJDZ3VXOUpKVEp6RTZkR3BZSFpwclc4c25RUGZMOG1oQ1VGVVBmRGxKWFBuay1EbnhqN0w5RlJWSTBTNUtKU1IxU1lDQUg5NHZDYTNIcE5hMFJyZXliN1U3MC1OM0R6MXNkSGkxS210bFdMQTBHVUJpbnhvZ2hLMWEwbWVWNURMeXFPYWk?oc=5)
 
 ---
 
