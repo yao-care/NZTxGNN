@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Aminophylline. 9 predicted indications."
 permalink: /news/aminophylline/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Aminophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Aminophylline?">
-<strong>Aminophylline</strong> currently has <strong>49 news articles</strong>, with 9 predicted indications.
+<strong>Aminophylline</strong> currently has <strong>50 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ This page combines the AI-predicted indications for Aminophylline with the lates
 <p><a href="{{ '/drugs/aminophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
+
+### [Alaunos Therapeutics gets UBS Buy rating on big pulmonary hypertension opportunity - Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5) · [Proactive financial news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbEs4bFktNGpxMGFac3E3aHpLVE1seHdteGVzWGVIZGlwd0JOTkF6eDBya0F6aTlqYll1RGtBNWtXSENRVzdteEdXMmtfX25fVjFuWGllRmFvLTRfSFdpQkdVZ295Wk4yVXBoS3ZQSjBqbm8xelRQNHdDYjhXQlV5RlJ2VHhNY09FaVZoSTZjbjRLNm16a0RrTlhvLU9uaGJEdEs4VUxWZE9NUlZNS1ZsbVgyajlHQzRQd1JKWEF1N0l1Z0k0UkFvN05fNzkzZDdlbHhhdmJVTm1pSms3Yms1VkViWl9kTlND?oc=5)
+
+---
+
+### [Treprostinil approved for pulmonary hypertension linked to lung disease - Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUxPajVpRDRjMFZtQTVJQ19nOU1BTVpWUzc3MTlCM0kzUXd3dS1BeFdwbEZUZEhLM285ZUhYM3FiQjY0dktvR2djeElDbmRqQTY1U1dXOHJjYWJIaUxoTjl1dnQ0Szhyc2pVT21KOUVYZnhGdDNBTGpQazRBYW42am9UZXNSeUxXTlFZS2RCaDRIZV9QY2NWZWZGRzVfMUpKdw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUxPajVpRDRjMFZtQTVJQ19nOU1BTVpWUzc3MTlCM0kzUXd3dS1BeFdwbEZUZEhLM285ZUhYM3FiQjY0dktvR2djeElDbmRqQTY1U1dXOHJjYWJIaUxoTjl1dnQ0Szhyc2pVT21KOUVYZnhGdDNBTGpQazRBYW42am9UZXNSeUxXTlFZS2RCaDRIZV9QY2NWZWZGRzVfMUpKdw?oc=5)
+
+---
+
+### [CalciMedica appoints Lexicon CEO Mike Exton to its board as it advances pulmonary hypertension drug programs.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1pVU0I2c0RESHFFaXVoX3NXVFJfdkhwMGR2QllQalo4WVQ2UEtaQWY4cWtkb2UtM0lfS0FuSVE1THI2ZVZpczhiSmw5SDNiWDZFYktTNDVCZnhmQlE5VVFScHYwU1o2WkRBdlVTM0Y5aHhDRWo5V2Rjdld2bjk1UzZLZXlzMTJYbV9Z?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Pluang](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1pVU0I2c0RESHFFaXVoX3NXVFJfdkhwMGR2QllQalo4WVQ2UEtaQWY4cWtkb2UtM0lfS0FuSVE1THI2ZVZpczhiSmw5SDNiWDZFYktTNDVCZnhmQlE5VVFScHYwU1o2WkRBdlVTM0Y5aHhDRWo5V2Rjdld2bjk1UzZLZXlzMTJYbV9Z?oc=5)
+
+---
 
 ### [New treatment approved for people with pulmonary hypertension linked to lung disease - Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
 
@@ -80,16 +110,6 @@ Source: [MedCity News](https://news.google.com/rss/articles/CBMizAFBVV95cUxOamNS
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [TradingView](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNSnQwY0lXSE1JY3dJTy11UEVDY2s4b3VCRlRjZFZoZ2trdzFab2xob3YxUEFod2d0ajBpZlRxUXJjNDlvNzFSWTBJZXlKRm1wLU1oM0llalBPemw0UWptdm1YajBMX2hZTlQxMUxsVkNtVE5UaXUtWUZCLTUyOGNETjlKOHpsUThMVXZ5SHdnNzF2ZEZrSUZ2eDRJMkFuR0szRmJSc0JfTXNQSWthZjVhUHBlTFdlc1pmY3ZQcFBwYnBab0szTXZuUkx2SGY0bHBiLWNWaV9wUUpGWjhqQU5Vd2EzTGpDTjR5V1JaNDgzNUxfY0ttSkg5ajl3N1RucjNSb1FCYXA4ZVlsZW8?oc=5)
-
----
-
-### [Short exercise test may help predict pulmonary hypertension progression - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdUlVejR2b3FnUTF4VVBUeXJkdVByakRtcUdNSmZXUnpfMDU3X0dwOUVfcXBpMWY5TFp1XzV2OFB1c0VjaFVOb193LWxMM0xEN3JLSGtoNEc0c1JaSVlOT0hEUS14V3lmWUlENjUwZV9mdFd1RnBzdk0zbDd4SnZheldub0VyQnNOTG1BYnBPOEhIUm5JNVN5eVJJZW9zRHJOd1pXQnRnb3hpbDZXckE?oc=5)
-
-2026-12-14 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
-
-Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdUlVejR2b3FnUTF4VVBUeXJkdVByakRtcUdNSmZXUnpfMDU3X0dwOUVfcXBpMWY5TFp1XzV2OFB1c0VjaFVOb193LWxMM0xEN3JLSGtoNEc0c1JaSVlOT0hEUS14V3lmWUlENjUwZV9mdFd1RnBzdk0zbDd4SnZheldub0VyQnNOTG1BYnBPOEhIUm5JNVN5eVJJZW9zRHJOd1pXQnRnb3hpbDZXckE?oc=5)
 
 ---
 
@@ -150,6 +170,16 @@ Source: [Asianet Newsable](https://news.google.com/rss/articles/CBMi6gFBVV95cUxP
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [ABP Live English](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdklnOFNVLUkwYjdDenI3R1MtNGdXX25aLXJ3NncyMW5YNDlDT3lzdWlzVnE5Sk1KMFA4blJpcjRpVjN0bk9KaWVvZ1ZHMnRpemNHTDc0VHY4a3kzY2VYaHROTnROMHhUbFZPV0NZX3ZMdW4tWVZPem9BODBiSktKU3R6djk1Tzd5VG1lMER4anZBRjZvUzR5Sm5jMHRCakhtMzUxNzVRLXlFdC1yeVEyQnh6bklPWkt0SlVNS9IBvAFBVV95cUxNdklnOFNVLUkwYjdDenI3R1MtNGdXX25aLXJ3NncyMW5YNDlDT3lzdWlzVnE5Sk1KMFA4blJpcjRpVjN0bk9KaWVvZ1ZHMnRpemNHTDc0VHY4a3kzY2VYaHROTnROMHhUbFZPV0NZX3ZMdW4tWVZPem9BODBiSktKU3R6djk1Tzd5VG1lMER4anZBRjZvUzR5Sm5jMHRCakhtMzUxNzVRLXlFdC1yeVEyQnh6bklPWkt0SlVNSw?oc=5)
+
+---
+
+### [Short exercise test may help predict pulmonary hypertension progression - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdUlVejR2b3FnUTF4VVBUeXJkdVByakRtcUdNSmZXUnpfMDU3X0dwOUVfcXBpMWY5TFp1XzV2OFB1c0VjaFVOb193LWxMM0xEN3JLSGtoNEc0c1JaSVlOT0hEUS14V3lmWUlENjUwZV9mdFd1RnBzdk0zbDd4SnZheldub0VyQnNOTG1BYnBPOEhIUm5JNVN5eVJJZW9zRHJOd1pXQnRnb3hpbDZXckE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdUlVejR2b3FnUTF4VVBUeXJkdVByakRtcUdNSmZXUnpfMDU3X0dwOUVfcXBpMWY5TFp1XzV2OFB1c0VjaFVOb193LWxMM0xEN3JLSGtoNEc0c1JaSVlOT0hEUS14V3lmWUlENjUwZV9mdFd1RnBzdk0zbDd4SnZheldub0VyQnNOTG1BYnBPOEhIUm5JNVN5eVJJZW9zRHJOd1pXQnRnb3hpbDZXckE?oc=5)
 
 ---
 
@@ -524,26 +554,6 @@ Source: [kalkine.com](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWkIzM
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Business Wire](https://news.google.com/rss/articles/CBMiggJBVV95cUxPQTFBaFROSVhEZmlva1VFVHRLRThtaG9PS2hoTTFfYTVOMnI2Mk9kTjBKWElQdkxQcUsyM0gtckdFLVR6cXROb01uRXFyT2RTMEthdk1HY2NYYnNJc1FLaTM2Smt0cHMyNDd0c3ZCNmdnN0VfNkZEZHNMWnVVUlkwT3hBQzFiX2c0UHRyXzNlNm1LT2llWGFNV3h6eDZoSEtZejgxdjhVVDFjOGpGS0FiM2FDM1A5WTc5MnZMZ3RHU1RQdlU4U2hFR1Fhd3lScVhkdUc1YVpPYmRnQ1RGVkItT0FhYzVETE9ENTBwUWZWSlVkcnNRNEVwWjRLS0N4d01OT0E?oc=5)
-
----
-
-### [Beyond triptans: Rethinking migraine rescue therapy in patients with vascular disease](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span> <span class="news-indication-tag">vascular disease</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [MDLinx](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5)
-
----
-
-### [Confused About Headache & Its 3 Major Types Explained 🧠 | Migraine Tension & Cluster Headache.Watch](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iRHM1M01uX08zZ0d6amg4WUFGM05oX2JzM2RhT0tJSDhnVmhWcFV6eldnRklkREhuNGI2T0dPUE1COVpYTm1xWHdTLU5pTnlKMkhSeU5sWm9uTno2?oc=5)
-
-2026-11-30 <span class="news-indication-tag">cluster headache</span> <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [YouTube](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iRHM1M01uX08zZ0d6amg4WUFGM05oX2JzM2RhT0tJSDhnVmhWcFV6eldnRklkREhuNGI2T0dPUE1COVpYTm1xWHdTLU5pTnlKMkhSeU5sWm9uTno2?oc=5)
 
 ---
 

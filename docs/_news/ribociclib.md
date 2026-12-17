@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ribociclib. 4 predicted indications."
 permalink: /news/ribociclib/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Ribociclib News
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Ribociclib with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (4)</strong>:<ul>
-<li class="indication-matched">myeloid leukemia<span class="indication-tag">📰 myeloid leukaemia</span></li>
+<li class="indication-matched">myeloid leukemia<span class="indication-tag">📰 myeloid leukemia</span></li>
 <li>thrombocytopenia</li>
 <li>marcothrombocytopenia with mitral valve insufficiency</li>
 <li>hereditary thrombocytopenia with normal platelets</li>
@@ -37,6 +37,46 @@ This page combines the AI-predicted indications for Ribociclib with the latest h
 </div>
 
 ## Related News (50)
+
+### [New acoustic technology detects cancer and other serious diseases](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNC1saHdhMVJNN21WTVNXWV82UFJza3RLd3lQTVJKRV81NlZOUDljU0ctMnNRNkdVUEd4a1l5X2xVWGl1ZGVicHZfNVRRNXE4YzZSYzFjdXA5emt2Y3Fka25SQW5QYmZVMGFiUkdTcVk0LXo2ZDNGOVVFQm5US3JZS25HUkUwM09Ga21Hczd5UVBlaGE1UHByVzJoM0N0N2xDYVp0TDdQdjk1eXNFbDlCYmZmNA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNC1saHdhMVJNN21WTVNXWV82UFJza3RLd3lQTVJKRV81NlZOUDljU0ctMnNRNkdVUEd4a1l5X2xVWGl1ZGVicHZfNVRRNXE4YzZSYzFjdXA5emt2Y3Fka25SQW5QYmZVMGFiUkdTcVk0LXo2ZDNGOVVFQm5US3JZS25HUkUwM09Ga21Hczd5UVBlaGE1UHByVzJoM0N0N2xDYVp0TDdQdjk1eXNFbDlCYmZmNA?oc=5)
+
+---
+
+### [Sevabertinib shows durable responses in advanced HER2-mutant lung cancer](https://news.google.com/rss/articles/CBMivAFBVV95cUxNTklPWkNtZ3VMUU52aW9hTWd5M2l1aWpxdmN5Z1p1eGdsUlFwVzZTUHZlWGdid0JrOEVDX3RmcXlBWkFTSC1EbkozX0xWZzBfM1Y2LTRwYnIyb29CZDQxY3U5X3R2M2hsRmdHRl9QT2NwVms0cHdGUG9LT2h5MnU3UHRqanJsalJxV2tndF9lb2x2N05ZZ2ZNTzEyMnlBdVdDVDh1Sk9iU2UtS0tWVU5YdzQ0UEU0UE43bjBHLQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMivAFBVV95cUxNTklPWkNtZ3VMUU52aW9hTWd5M2l1aWpxdmN5Z1p1eGdsUlFwVzZTUHZlWGdid0JrOEVDX3RmcXlBWkFTSC1EbkozX0xWZzBfM1Y2LTRwYnIyb29CZDQxY3U5X3R2M2hsRmdHRl9QT2NwVms0cHdGUG9LT2h5MnU3UHRqanJsalJxV2tndF9lb2x2N05ZZ2ZNTzEyMnlBdVdDVDh1Sk9iU2UtS0tWVU5YdzQ0UEU0UE43bjBHLQ?oc=5)
+
+---
+
+### [Scientists build cancer-fighting molecule to find and treat tumors - Medical Xpress](https://news.google.com/rss/articles/CBMigwFBVV95cUxPb2M5MHhCMFAzRTRaUlQ4S2tUaWplbVRVVGZ1RmRSSlV6WGNIYTVCS2ZUX05kTGVCbjlmNzNULUVTemo5ankzbVJobTZ4VHlaaW5ScFdHRENJdVZ6WWN2OGZ0UjBSTDJvdzJPN1JwTXVwTzg2VzRlRkZ1VDNaQU9QdkEwOA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigwFBVV95cUxPb2M5MHhCMFAzRTRaUlQ4S2tUaWplbVRVVGZ1RmRSSlV6WGNIYTVCS2ZUX05kTGVCbjlmNzNULUVTemo5ankzbVJobTZ4VHlaaW5ScFdHRENJdVZ6WWN2OGZ0UjBSTDJvdzJPN1JwTXVwTzg2VzRlRkZ1VDNaQU9QdkEwOA?oc=5)
+
+---
+
+### [Q&A: How family support shapes mental health for cancer survivors turned caregivers - Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZU2R2djdmMm0tX2dlVGhNeFVQMDhXUEpMUmFtZ2RiMVg1Y29YbmgxSlZJcE0wT3o1MEFoN21Oc1RRbi0xcmI4OVBCc3RncVY2LUIwVm9fbWo3LTNxUnMtVDJlZmlsZmVjWldtRTFZQUxacmV1bTFZNEYzR1lTT0E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZU2R2djdmMm0tX2dlVGhNeFVQMDhXUEpMUmFtZ2RiMVg1Y29YbmgxSlZJcE0wT3o1MEFoN21Oc1RRbi0xcmI4OVBCc3RncVY2LUIwVm9fbWo3LTNxUnMtVDJlZmlsZmVjWldtRTFZQUxacmV1bTFZNEYzR1lTT0E?oc=5)
+
+---
 
 ### [How dietary fats can shape the immune system's ability to fight cancer - Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxPUlRGcTluWnl5UVFpay1iOEMwMXVRd2FHbFdYelhoeC1FQ1BRUVRlOW0tMDNBdmRQX0ZOemhDbXAtOEFzVFFKNWFHenI2S3drRUdENUd5RHVXallodDFybEI0X3Vyd0RJUzREX3d5NEVYNkhxREVFa25rODg4ZzVPaDhkV1o?oc=5)
 
@@ -495,46 +535,6 @@ Source: [Endpoints News](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcW
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
 
 Source: [Cancer Health](https://news.google.com/rss/articles/CBMilwFBVV95cUxPb2J3bTA4TkdpeFZhVUtJYzNTeHZFcDR0UURBdnJVX2dtX2RWZE9KcVhJVzBQNTRTV01kVEZPeFd2MDFhZ3Zkd05HT3ZXX3BuYkF0blBDRnlPWVhDRzRubFRDLUJYa1p0Zl9lNFM5YWNpaWFGZm9OZ1l2YkdwYmFXR2F1ckxEajFpcC0tdllIMXpOM0NGT2hR?oc=5)
-
----
-
-### [Mum-of-six dies from brain tumour after headaches mistaken for ear infection - The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxPZmlTOE9iOUFtVEJzSTVLVkNXazB0VkE3eVNNcEVVY3NVMmZmRFE3d0cyZzBzUUhaanhvVlREVDIxVzlWeS1JdE13ZlI3R3ZwdDV2c1IyT0ZaZkNuQ1Z5M1JuQjJHeEF6NTVjLS02SThkYUtud09EZ0o3Y1RrWFpXU2NBNUN6dkU?oc=5)
-
-2026-12-14 <span class="news-indication-tag">tumour</span>
-
-<span class="news-basis">Link: “tumour” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxPZmlTOE9iOUFtVEJzSTVLVkNXazB0VkE3eVNNcEVVY3NVMmZmRFE3d0cyZzBzUUhaanhvVlREVDIxVzlWeS1JdE13ZlI3R3ZwdDV2c1IyT0ZaZkNuQ1Z5M1JuQjJHeEF6NTVjLS02SThkYUtud09EZ0o3Y1RrWFpXU2NBNUN6dkU?oc=5)
-
----
-
-### [ASH 2026: Triplet Regimen Yields Strong Remission Rates in Hard-to-Treat Acute Myeloid Leukemia | Newswise](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ0t2R3BOWFo2YnNIZ3RMWS0wT3Byd1FqMzVHM0hocWVzNWZnODNZc1VRVUFEcV94RTl4TFJqaF9aa2dtbFlDYWdhb2pkU3NKX0tYdThHZDVxNDk1TFNXNHMwQzRCcWQyUE1KaWxsZWl3dzBreTdydzJBdk5GZEl2LUZubHVRcVBsc0dpUzV2OHY4aEtlM0xtZmE0cGNDTWMzeFZjX3hxcV9renhKSUV2NlBRWHUwdXp6MEJDOWdoR3hoVk5ZRmRJ0gHHAUFVX3lxTE9DS3ZHcE5YWjZic0hndExZLTBPcHJ3UWozNUczSGhxZXM1Zmc4M1lzVVFVQURxX3hFOXhMUmpoX1prZ21sWUNhZ2FvamRTc0pfS1h1OEdkNXE0OTVMU1c0czBDNEJxZDJQTUppbGxlaXd3MGt5N3J3MkF2TkZkSXYtRm5sdVFxUGxzR2lTNXY4djhoS2UzTG1mYTRwY0NNYzN4VmNfeHFxX2t6eEpJRXY2UFFYdTB1enowQkM5Z2hHeGhWTllGZEk?oc=5)
-
-2026-12-14 <span class="news-indication-tag">myeloid leukemia</span>
-
-<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [Newswise](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ0t2R3BOWFo2YnNIZ3RMWS0wT3Byd1FqMzVHM0hocWVzNWZnODNZc1VRVUFEcV94RTl4TFJqaF9aa2dtbFlDYWdhb2pkU3NKX0tYdThHZDVxNDk1TFNXNHMwQzRCcWQyUE1KaWxsZWl3dzBreTdydzJBdk5GZEl2LUZubHVRcVBsc0dpUzV2OHY4aEtlM0xtZmE0cGNDTWMzeFZjX3hxcV9renhKSUV2NlBRWHUwdXp6MEJDOWdoR3hoVk5ZRmRJ0gHHAUFVX3lxTE9DS3ZHcE5YWjZic0hndExZLTBPcHJ3UWozNUczSGhxZXM1Zmc4M1lzVVFVQURxX3hFOXhMUmpoX1prZ21sWUNhZ2FvamRTc0pfS1h1OEdkNXE0OTVMU1c0czBDNEJxZDJQTUppbGxlaXd3MGt5N3J3MkF2TkZkSXYtRm5sdVFxUGxzR2lTNXY4djhoS2UzTG1mYTRwY0NNYzN4VmNfeHFxX2t6eEpJRXY2UFFYdTB1enowQkM5Z2hHeGhWTllGZEk?oc=5)
-
----
-
-### [Johnson & Johnson reports strong remission rates in relapsed or refractory acute myeloid leukaemia with bleximenib, an investigational menin inhibitor - The Manila Times](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPLUNIN0ZjUHBaUDNTendvQ3NOMGdneldsak5TVEpyOWllWXpYaE5SN2tabmpTeVUxdktUR2xUUXRvNE5HWWlGNllla0lBb0VHWU9JeGhtbWQ4TXNJblVzVV9OT0dpYi1Xa2lCN1c2cWN0QnBKSzF1Nmtfa0FoYnR5aE1qSXAwX0JNTHMwMkhMQ2N1bWE4ZUtkRERkT1NxcDJVSmNwbWpZaU9FSnV0Q3FSQnpUY1h4Skc2OE5ORXlBOE50NDdJTWRobWNMYkJoRWZXaHhuQUo4QWpBQ2tSQ2FHQXZwMU9sXzVBeHZMZTBLT3lPY2UzTm5QU0tIQjA0MVRVZk1NaVFMZjk5N0lRNkdEdnRyd1NWWWxtdGlRa09xM21TNXR4cWpCZTdDbkJ2Q0VIYTZ0Z1JETjVBbEtlWEN0M2FMc9IByAJBVV95cUxOU0tsVVZGdHpfaTdtelhuYnhkZWNwUE9mT3FpYTVhb2J4WEJnVDRBNE1ESHVwenIzajNOdEstT05RXy1KZnp3amVGTVdrT0ptZTdKOEJrUEFsMFE0ajF3LTNGYnBwdVY2cm9lZXBOdHpZY0ZiN3VzWTNhZ0kxQ2YxbkpwUnoxYkY4bjcwMENVbWNuRFlob0pPTGVQVFZoMURNRksyRnJuX0ZkbjUtN0RIbmlKQnVZYWx5UVF6Y21fTE9fMDFoQzFNOU1NZi1UQnNEY1JvbDJGWTluZ1VHZVduSHJRNFNKQUF2Y2V6MWJoejVqbnFKMDdKSWtlN3NrR0RwazFFVG9PRlhkd3A5U29ES0NMeUtScW1aUnJRdUpZbVQ0dVFzbzhBSFNsRk1OSVBGQjZaM1BMMTYxd2VSWEN4YV9BbWdTWFZh?oc=5)
-
-2026-12-14 <span class="news-indication-tag">myeloid leukaemia</span>
-
-<span class="news-basis">Link: “myeloid leukaemia” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPLUNIN0ZjUHBaUDNTendvQ3NOMGdneldsak5TVEpyOWllWXpYaE5SN2tabmpTeVUxdktUR2xUUXRvNE5HWWlGNllla0lBb0VHWU9JeGhtbWQ4TXNJblVzVV9OT0dpYi1Xa2lCN1c2cWN0QnBKSzF1Nmtfa0FoYnR5aE1qSXAwX0JNTHMwMkhMQ2N1bWE4ZUtkRERkT1NxcDJVSmNwbWpZaU9FSnV0Q3FSQnpUY1h4Skc2OE5ORXlBOE50NDdJTWRobWNMYkJoRWZXaHhuQUo4QWpBQ2tSQ2FHQXZwMU9sXzVBeHZMZTBLT3lPY2UzTm5QU0tIQjA0MVRVZk1NaVFMZjk5N0lRNkdEdnRyd1NWWWxtdGlRa09xM21TNXR4cWpCZTdDbkJ2Q0VIYTZ0Z1JETjVBbEtlWEN0M2FMc9IByAJBVV95cUxOU0tsVVZGdHpfaTdtelhuYnhkZWNwUE9mT3FpYTVhb2J4WEJnVDRBNE1ESHVwenIzajNOdEstT05RXy1KZnp3amVGTVdrT0ptZTdKOEJrUEFsMFE0ajF3LTNGYnBwdVY2cm9lZXBOdHpZY0ZiN3VzWTNhZ0kxQ2YxbkpwUnoxYkY4bjcwMENVbWNuRFlob0pPTGVQVFZoMURNRksyRnJuX0ZkbjUtN0RIbmlKQnVZYWx5UVF6Y21fTE9fMDFoQzFNOU1NZi1UQnNEY1JvbDJGWTluZ1VHZVduSHJRNFNKQUF2Y2V6MWJoejVqbnFKMDdKSWtlN3NrR0RwazFFVG9PRlhkd3A5U29ES0NMeUtScW1aUnJRdUpZbVQ0dVFzbzhBSFNsRk1OSVBGQjZaM1BMMTYxd2VSWEN4YV9BbWdTWFZh?oc=5)
-
----
-
-### [Agent Orange Exposure Associated With Higher Odds of Myelodysplastic Syndromes in Vietnam Veterans - Cancer Health](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbUFvcG1aME1FUXFQTlcxcldYMWg3M0gxRFpFMUJzUkVNY05qMEJtWnFPVzlkUjZfeEJVams2bWlCbEZJcW5KRUhXV2ZGMTBRNU9wRV90bWNIbG1FUm9mZk9KYWkxUnBKS3FONGZwSEZremlXZm5tZjhxLUVpelpneDRZd01FODh2WGNvOGZaa1NvWkk5WmRrR2o2ZlFHblh1aUQwWXlIdHJobkhiR0NjRTRuNXVTZnJVQnQzd0hqOU5Jdw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [Cancer Health](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbUFvcG1aME1FUXFQTlcxcldYMWg3M0gxRFpFMUJzUkVNY05qMEJtWnFPVzlkUjZfeEJVams2bWlCbEZJcW5KRUhXV2ZGMTBRNU9wRV90bWNIbG1FUm9mZk9KYWkxUnBKS3FONGZwSEZremlXZm5tZjhxLUVpelpneDRZd01FODh2WGNvOGZaa1NvWkk5WmRrR2o2ZlFHblh1aUQwWXlIdHJobkhiR0NjRTRuNXVTZnJVQnQzd0hqOU5Jdw?oc=5)
 
 ---
 

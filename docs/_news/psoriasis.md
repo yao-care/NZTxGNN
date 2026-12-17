@@ -3,9 +3,9 @@ layout: default
 title: "psoriasis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about psoriasis. 28 articles, 1 related drugs."
+description: "Health news about psoriasis. 36 articles, 1 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # psoriasis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about psoriasis?">
-<strong>psoriasis</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
+<strong>psoriasis</strong> currently has <strong>36 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,71 @@ This page brings together the latest health news about “psoriasis” and lists
 </ul>
 </div>
 
-## Related News (28)
+## Related News (36)
+
+### [Chen Cohen Industries Updates Dermad Psoriasis Therapeutic Cream Labeling on DailyMed](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU3VfRDZFWTN4bFNudjJFZUx1a3VEa0xmbnJqWkVUc19ocGprRFFGTm5VU1J4VG90R05CVlgyajB1bWE5d1RYNjBISy0yZmZ2bmhwczZkdmZLcVYzSVZPMXFVZGFyRWU0XzhHX1RmekVzQ0ZZRlp3aENHMHpaZkhtSzh2aXVkUW9nbXRnQnlJbGVWU0tWOTJIangxZzJTcXAxUGJLNGFwck5WS2xVQWtkbU9rcw?oc=5)
+
+2026-12-17
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU3VfRDZFWTN4bFNudjJFZUx1a3VEa0xmbnJqWkVUc19ocGprRFFGTm5VU1J4VG90R05CVlgyajB1bWE5d1RYNjBISy0yZmZ2bmhwczZkdmZLcVYzSVZPMXFVZGFyRWU0XzhHX1RmekVzQ0ZZRlp3aENHMHpaZkhtSzh2aXVkUW9nbXRnQnlJbGVWU0tWOTJIangxZzJTcXAxUGJLNGFwck5WS2xVQWtkbU9rcw?oc=5)
+
+---
+
+### [Intralesional Methotrexate Effective for Nail Psoriasis: Study Finds - Medical Dialogues](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdVljOWY1UmNrSmgxQnJvbXFJTTFESFNYTFgzT0hVN0MtbTFGZmRNYmtDblJQMkhoeXpFWnk0c2dnMWlPbms0TXU1UUtWZTFGZW53R0RNQS14UlNzNDlIZUhpSlFCdzRiVWhfdEVzbkVUQmJBSkxCTDQ3MXlzWmRBTmk0U1J3dUhMZ200OGlSM1ozZ0gyTUFYdXNZMmRqeDZVQ0ZaT1FSOE5pNFRQeFpIOVRaSWEwZFhhckU4?oc=5)
+
+2026-12-17
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdVljOWY1UmNrSmgxQnJvbXFJTTFESFNYTFgzT0hVN0MtbTFGZmRNYmtDblJQMkhoeXpFWnk0c2dnMWlPbms0TXU1UUtWZTFGZW53R0RNQS14UlNzNDlIZUhpSlFCdzRiVWhfdEVzbkVUQmJBSkxCTDQ3MXlzWmRBTmk0U1J3dUhMZ200OGlSM1ozZ0gyTUFYdXNZMmRqeDZVQ0ZaT1FSOE5pNFRQeFpIOVRaSWEwZFhhckU4?oc=5)
+
+---
+
+### [New treatments offer hope for people living with Psoriasis - New Day NW](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQVlwTEV6ZzBPQ0djb1NoOUxkdVF0X3NqVjdhNlE0NVZhRnRTT1VzTC1NMGo2SU0xTXhzUHlHaW9wNDljaWYtRXRiV3RGeVlJYzZDVmlSd1YyTEdiX3c0bE40QnlrUEt5RDdfWG8tTXk3TF9JbmFJMGx4eTFBUEhscURpQjZFSWI2aUwweHJKaXZfS2lDMGV6NEVRQlhhejAzYnJKN3hXVzZ3ajNzZHhEY1Y1THBtYi1BR1h0WlhBOHB4UEtZbDRubXJLeEU3bGNyX3ZKMFpHajlmd0dJaWNZRm5YVDBXYXc?oc=5)
+
+2026-12-17
+
+Source: [KING5.com](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQVlwTEV6ZzBPQ0djb1NoOUxkdVF0X3NqVjdhNlE0NVZhRnRTT1VzTC1NMGo2SU0xTXhzUHlHaW9wNDljaWYtRXRiV3RGeVlJYzZDVmlSd1YyTEdiX3c0bE40QnlrUEt5RDdfWG8tTXk3TF9JbmFJMGx4eTFBUEhscURpQjZFSWI2aUwweHJKaXZfS2lDMGV6NEVRQlhhejAzYnJKN3hXVzZ3ajNzZHhEY1Y1THBtYi1BR1h0WlhBOHB4UEtZbDRubXJLeEU3bGNyX3ZKMFpHajlmd0dJaWNZRm5YVDBXYXc?oc=5)
+
+---
+
+### [How to Respond Quickly and Constructively to a Psoriasis Flare - Yahoo News Singapore](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNTRhZTRXY2hWOE9lS1VQX1BvU3JCbWVfa3Vjc2JlWWwzOTZKTUtpLVRlMUVsWWdLTXNfcGg2ZldjMTRfX2l6Yml6X0NtcHpHWWVidDl6VXJvRGh5Q1VCY2p4T0tqdWlBNWRMWWpVeWxIaGNsa1RTUkYybTdtV0JFQ3d0a1o5a1pEZ1Ffa2FCb3Q?oc=5)
+
+2026-12-16
+
+Source: [Yahoo News Singapore](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNTRhZTRXY2hWOE9lS1VQX1BvU3JCbWVfa3Vjc2JlWWwzOTZKTUtpLVRlMUVsWWdLTXNfcGg2ZldjMTRfX2l6Yml6X0NtcHpHWWVidDl6VXJvRGh5Q1VCY2p4T0tqdWlBNWRMWWpVeWxIaGNsa1RTUkYybTdtV0JFQ3d0a1o5a1pEZ1Ffa2FCb3Q?oc=5)
+
+---
+
+### [The BioPharm Brief: Yearly Psoriasis Dosing, GA, and B7-H3 - BioPharm International](https://news.google.com/rss/articles/CBMinwFBVV95cUxOaU9aTW1uNmQ2X0cwelI0b1M0Slp2YU9MSDFEdTNISlB2QjRNTXAzc0tuQXdRN3dyUzRrSEIwUExNR1Raai0xRnhRSEZSdWp5eXlPQjUxV1NSNy1RLUo2bnl2UjE4TGtSUzlVREU4Q2dxcDhoS0daRWhhMy0tVUpVbmRjUUx0azVrV3lCVE9SU3I4Z3Z4UHFqbTBSREJBbjg?oc=5)
+
+2026-12-16
+
+Source: [BioPharm International](https://news.google.com/rss/articles/CBMinwFBVV95cUxOaU9aTW1uNmQ2X0cwelI0b1M0Slp2YU9MSDFEdTNISlB2QjRNTXAzc0tuQXdRN3dyUzRrSEIwUExNR1Raai0xRnhRSEZSdWp5eXlPQjUxV1NSNy1RLUo2bnl2UjE4TGtSUzlVREU4Q2dxcDhoS0daRWhhMy0tVUpVbmRjUUx0azVrV3lCVE9SU3I4Z3Z4UHFqbTBSREJBbjg?oc=5)
+
+---
+
+### [Oruka Prices $800 Million Offering on 52-Week ORKA-001 Psoriasis Data - BioPharm International](https://news.google.com/rss/articles/CBMisAFBVV95cUxPekNMdUlscWdKUERJQjQ2SzlGNmFvUXJzZDQ0N0l4QmhmRWJ1b0xYa1FmR1E2MFNjYmdmQ083dFBwN0FLdW9sci1VWlhnRW0wQnBfVWVmamZ4VXpoNHhoR3ZqbVA5enJNdUlaMWZSal9YSHhYVldSZmtlS0NBX2tFNnRNSkJBUmRwWFdwb1M0OTZaRTdiZm53TFpEc0MtQndMcHVHdkowcHdjYmc2VHJRVw?oc=5)
+
+2026-12-16
+
+Source: [BioPharm International](https://news.google.com/rss/articles/CBMisAFBVV95cUxPekNMdUlscWdKUERJQjQ2SzlGNmFvUXJzZDQ0N0l4QmhmRWJ1b0xYa1FmR1E2MFNjYmdmQ083dFBwN0FLdW9sci1VWlhnRW0wQnBfVWVmamZ4VXpoNHhoR3ZqbVA5enJNdUlaMWZSal9YSHhYVldSZmtlS0NBX2tFNnRNSkJBUmRwWFdwb1M0OTZaRTdiZm53TFpEc0MtQndMcHVHdkowcHdjYmc2VHJRVw?oc=5)
+
+---
+
+### [Oruka Therapeutics (NASDAQ:ORKA) in Focus: Shares Gain 15% on Psoriasis Data, Above Offering Price](https://news.google.com/rss/articles/CBMixgFBVV95cUxQRFZlZS1GbjlvYkk1REV0RGx0VklZeUV3dkNJczVHZnlGdUpqcXY5LWxqTXg1dTUxV1lyY3ZfSjR1UFlfbmE0S0NERGthVmptV3J5UUxIakY3UjEwMXM5NFRFVmxzZ1FDLW1PdnYzREc5Ml9yQkxMLVBsYV9VS1VnTGhveV9zdzRiNy1BZ1hla0JVWEpnczRoU2E5WXhUZ1lRX01LMkJTZnFxNk9iUmUtVkFCWDJ2WVRvYWFtVngxLTRHZXVfeVE?oc=5)
+
+2026-12-16
+
+Source: [kalkine.ca](https://news.google.com/rss/articles/CBMixgFBVV95cUxQRFZlZS1GbjlvYkk1REV0RGx0VklZeUV3dkNJczVHZnlGdUpqcXY5LWxqTXg1dTUxV1lyY3ZfSjR1UFlfbmE0S0NERGthVmptV3J5UUxIakY3UjEwMXM5NFRFVmxzZ1FDLW1PdnYzREc5Ml9yQkxMLVBsYV9VS1VnTGhveV9zdzRiNy1BZ1hla0JVWEpnczRoU2E5WXhUZ1lRX01LMkJTZnFxNk9iUmUtVkFCWDJ2WVRvYWFtVngxLTRHZXVfeVE?oc=5)
+
+---
+
+### [Is Oruka Therapeutics (NASDAQ:ORKA) Drifting Higher Ahead of Its December Psoriasis Readout?](https://news.google.com/rss/articles/CBMixgFBVV95cUxPY0dGb0EzRmpHSGZiUDZOQXlQX0g0al9faWNhQnFGamtIUnVaZzd4WXFTYXJ3dGRycDNJOElUVGpMdFlkdXNwQ1hyQlBlckItUC1aTE96OHVkcGE4dE5jNzI5N090c25KdDBYaHlPeTcxX0s5RHBLc3JDN1RXRlV0cWhlQXZQR2N5VWtjODR4M3NNeDdqdnNnaTlkd2V5eFdRdlZhR0t5a25sMmNudHpJWVFyQUFIVFpfMTlGTTQ2UWUyS082bEE?oc=5)
+
+2026-12-16
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMixgFBVV95cUxPY0dGb0EzRmpHSGZiUDZOQXlQX0g0al9faWNhQnFGamtIUnVaZzd4WXFTYXJ3dGRycDNJOElUVGpMdFlkdXNwQ1hyQlBlckItUC1aTE96OHVkcGE4dE5jNzI5N090c25KdDBYaHlPeTcxX0s5RHBLc3JDN1RXRlV0cWhlQXZQR2N5VWtjODR4M3NNeDdqdnNnaTlkd2V5eFdRdlZhR0t5a25sMmNudHpJWVFyQUFIVFpfMTlGTTQ2UWUyS082bEE?oc=5)
+
+---
 
 ### [Psoriasis in 2026: Therapeutic Advances and the Challenges Ahead - Dermatology Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbnFUYzFuejlnRGR6SGQtNU4tWDhtRjJGVEdLSDA2WmMybWxYa1hURDZUWW1VVkRDbS05aXBuNXhFT3ZKdklicnZsb3gtUXZrSDJWXzRwdEp5TXFYal83RTlnS1VoQWZOMVhaODlSYWQ2QkZudG8xaXU3S2kyQ1dUcXFjSkVnd0dNc2pXMlFneVlzSkVPVHp4SHhmYzhHdThpNWpV?oc=5)
 

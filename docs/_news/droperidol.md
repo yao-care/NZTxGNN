@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Droperidol. 10 predicted indications."
 permalink: /news/droperidol/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Droperidol News
@@ -131,6 +131,16 @@ Source: [Royal Australian College of General Practitioners (RACGP)](https://news
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Newswise](https://news.google.com/rss/articles/CBMilgFBVV95cUxQNWVMSmpKU25YYXVBNkZmZjQ3Zl9CTXFHRmYzdENyZmZvOTdBci1GTTlobXpNT01CMGlnYmZrbWg0d0tVLVRmOXpIYkxTb01Tbk9ZZFVzVHIyNDNWdnlMbk5LUjdWM0N5ajIwb0lZRmpqMnp6M1pOcjhLY2c3a0hPcDVjNDhYNDJrYUdpWHdmbUl5Mjgta3fSAZYBQVVfeXFMUDVlTEpqSlNuWGF1QTZGZmY0N2ZfQk1xR0ZmM3RDcmZmbzk3QXItRk05aG16TU9NQjBpZ2Jma21oNHdLVS1UZjl6SGJMU29NU25PWWRVc1RyMjQzVnZ5TG5OS1I3VjNDeWoyMG9JWUZqajJ6ejNaTnI4S2NnN2tIT3A1YzQ4WDQya2FHaVh3Zm1JeTI4LWt3?oc=5)
+
+---
+
+### [Research roundup 2 – December: restless legs, ADHD, TB and tramadol - Pharmacy Magazine](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3RxT1VfakQ4d3J1Ry1qRXl3dy0tckFQdmpfLWlvc2lZMGQtWUJ1ak5la3V4LWhzODlfNU04NXU2RDV3SHJaTEEtVVJQMy1aLVhTU1RNQ0FtZWFNUHlGb2VEY1RCaDlheDlTQ2J5V1BGcDlQcFpQN3Q0VjZOWU8wdkZKY0pDSkI2MHFvWmd1UFNVdVVRMnlEYVRTQTRkN3IzVldSRnlfQU1mcE1Bc0dWWVE1VWQ?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Tramadol</span> <span class="news-indication-tag">restless legs</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Pharmacy Magazine](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3RxT1VfakQ4d3J1Ry1qRXl3dy0tckFQdmpfLWlvc2lZMGQtWUJ1ak5la3V4LWhzODlfNU04NXU2RDV3SHJaTEEtVVJQMy1aLVhTU1RNQ0FtZWFNUHlGb2VEY1RCaDlheDlTQ2J5V1BGcDlQcFpQN3Q0VjZOWU8wdkZKY0pDSkI2MHFvWmd1UFNVdVVRMnlEYVRTQTRkN3IzVldSRnlfQU1mcE1Bc0dWWVE1VWQ?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE50RVV1W
 <span class="news-basis">Link: “trichotillomania” → predicted indication “trichotillomania” (L5)</span>
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWml5MGZEdzU0STZIM2o5dHZfekhmQkxkOENoVTY3Ynp6MGZ6WVlqRmpkYVMzakFEQUpPZUhlSFN5a04tcVRYbzh4d0NsVG9fODZyb284VW03WmY2MjNYU3QtTEhZSXhpQXNuLUZEQjdPSTNRaWkwS2QxWFZRZ2JYdnZjRXowUkRVWW5aN3BCdXkzdlNRXzRBRnduaw?oc=5)
-
----
-
-### [Fifty to 80 per cent of people get colds but a vaccine for the common cold is highly unlikely](https://news.google.com/rss/articles/CBMi6gFBVV95cUxONVRFQzU3bzBucVhsSDRRUkZycENidXN4SVRUak94cEFPcTlXVjZzZmVPamF6V195bGI4QzNSdkJieFdiSjlrM2YxakhTQUpWNnd3dkZTR2sxb3Z3NEotVjVHTXYzU2taYlNjdmRfdDZrcnk2QUxjNDU5aDh6XzJHd2xJeWk3SF9UV3JvNkstaXNmQWpTVkFJNnhSVDJpbTFOVWJZQUUxektXMHVOZkdwYjU0NDNKSVo3bTZuZURsSFMxTU1XMnNDeU5WaE16RE12VUJtdmRmQ3VjM00xZnlCdkF6NFlBU2Rycnc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">common cold</span>
-
-<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
-
-Source: [Castanet](https://news.google.com/rss/articles/CBMi6gFBVV95cUxONVRFQzU3bzBucVhsSDRRUkZycENidXN4SVRUak94cEFPcTlXVjZzZmVPamF6V195bGI4QzNSdkJieFdiSjlrM2YxakhTQUpWNnd3dkZTR2sxb3Z3NEotVjVHTXYzU2taYlNjdmRfdDZrcnk2QUxjNDU5aDh6XzJHd2xJeWk3SF9UV3JvNkstaXNmQWpTVkFJNnhSVDJpbTFOVWJZQUUxektXMHVOZkdwYjU0NDNKSVo3bTZuZURsSFMxTU1XMnNDeU5WaE16RE12VUJtdmRmQ3VjM00xZnlCdkF6NFlBU2Rycnc?oc=5)
 
 ---
 

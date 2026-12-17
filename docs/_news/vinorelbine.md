@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vinorelbine. 8 predicted indications."
 permalink: /news/vinorelbine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Vinorelbine News
@@ -41,6 +41,46 @@ This page combines the AI-predicted indications for Vinorelbine with the latest 
 </div>
 
 ## Related News (50)
+
+### [New acoustic technology detects cancer and other serious diseases](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNC1saHdhMVJNN21WTVNXWV82UFJza3RLd3lQTVJKRV81NlZOUDljU0ctMnNRNkdVUEd4a1l5X2xVWGl1ZGVicHZfNVRRNXE4YzZSYzFjdXA5emt2Y3Fka25SQW5QYmZVMGFiUkdTcVk0LXo2ZDNGOVVFQm5US3JZS25HUkUwM09Ga21Hczd5UVBlaGE1UHByVzJoM0N0N2xDYVp0TDdQdjk1eXNFbDlCYmZmNA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNC1saHdhMVJNN21WTVNXWV82UFJza3RLd3lQTVJKRV81NlZOUDljU0ctMnNRNkdVUEd4a1l5X2xVWGl1ZGVicHZfNVRRNXE4YzZSYzFjdXA5emt2Y3Fka25SQW5QYmZVMGFiUkdTcVk0LXo2ZDNGOVVFQm5US3JZS25HUkUwM09Ga21Hczd5UVBlaGE1UHByVzJoM0N0N2xDYVp0TDdQdjk1eXNFbDlCYmZmNA?oc=5)
+
+---
+
+### [Sevabertinib shows durable responses in advanced HER2-mutant lung cancer](https://news.google.com/rss/articles/CBMivAFBVV95cUxNTklPWkNtZ3VMUU52aW9hTWd5M2l1aWpxdmN5Z1p1eGdsUlFwVzZTUHZlWGdid0JrOEVDX3RmcXlBWkFTSC1EbkozX0xWZzBfM1Y2LTRwYnIyb29CZDQxY3U5X3R2M2hsRmdHRl9QT2NwVms0cHdGUG9LT2h5MnU3UHRqanJsalJxV2tndF9lb2x2N05ZZ2ZNTzEyMnlBdVdDVDh1Sk9iU2UtS0tWVU5YdzQ0UEU0UE43bjBHLQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMivAFBVV95cUxNTklPWkNtZ3VMUU52aW9hTWd5M2l1aWpxdmN5Z1p1eGdsUlFwVzZTUHZlWGdid0JrOEVDX3RmcXlBWkFTSC1EbkozX0xWZzBfM1Y2LTRwYnIyb29CZDQxY3U5X3R2M2hsRmdHRl9QT2NwVms0cHdGUG9LT2h5MnU3UHRqanJsalJxV2tndF9lb2x2N05ZZ2ZNTzEyMnlBdVdDVDh1Sk9iU2UtS0tWVU5YdzQ0UEU0UE43bjBHLQ?oc=5)
+
+---
+
+### [Scientists build cancer-fighting molecule to find and treat tumors - Medical Xpress](https://news.google.com/rss/articles/CBMigwFBVV95cUxPb2M5MHhCMFAzRTRaUlQ4S2tUaWplbVRVVGZ1RmRSSlV6WGNIYTVCS2ZUX05kTGVCbjlmNzNULUVTemo5ankzbVJobTZ4VHlaaW5ScFdHRENJdVZ6WWN2OGZ0UjBSTDJvdzJPN1JwTXVwTzg2VzRlRkZ1VDNaQU9QdkEwOA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigwFBVV95cUxPb2M5MHhCMFAzRTRaUlQ4S2tUaWplbVRVVGZ1RmRSSlV6WGNIYTVCS2ZUX05kTGVCbjlmNzNULUVTemo5ankzbVJobTZ4VHlaaW5ScFdHRENJdVZ6WWN2OGZ0UjBSTDJvdzJPN1JwTXVwTzg2VzRlRkZ1VDNaQU9QdkEwOA?oc=5)
+
+---
+
+### [Q&A: How family support shapes mental health for cancer survivors turned caregivers - Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZU2R2djdmMm0tX2dlVGhNeFVQMDhXUEpMUmFtZ2RiMVg1Y29YbmgxSlZJcE0wT3o1MEFoN21Oc1RRbi0xcmI4OVBCc3RncVY2LUIwVm9fbWo3LTNxUnMtVDJlZmlsZmVjWldtRTFZQUxacmV1bTFZNEYzR1lTT0E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZU2R2djdmMm0tX2dlVGhNeFVQMDhXUEpMUmFtZ2RiMVg1Y29YbmgxSlZJcE0wT3o1MEFoN21Oc1RRbi0xcmI4OVBCc3RncVY2LUIwVm9fbWo3LTNxUnMtVDJlZmlsZmVjWldtRTFZQUxacmV1bTFZNEYzR1lTT0E?oc=5)
+
+---
 
 ### [How dietary fats can shape the immune system's ability to fight cancer - Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxPUlRGcTluWnl5UVFpay1iOEMwMXVRd2FHbFdYelhoeC1FQ1BRUVRlOW0tMDNBdmRQX0ZOemhDbXAtOEFzVFFKNWFHenI2S3drRUdENUd5RHVXallodDFybEI0X3Vyd0RJUzREX3d5NEVYNkhxREVFa25rODg4ZzVPaDhkV1o?oc=5)
 
@@ -499,46 +539,6 @@ Source: [Cancer Health](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSlh
 <span class="news-basis">Link: “oncology” → predicted indication “Ewing sarcoma” (L2)</span>
 
 Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ25LVFA3MkU2UkJpdkpMT2xuaVAwdXJ1c1I5c1lUbGx3RTZ5R0FlNDRoM3U2aHlVejhPUTB1SFg3UFQtZEpET0IwdVhXTnJ0SEJ2OHh5ZnlQUzRpenk0bnBGQy0zMy1MUWRvbjhROFNMaUl5azMxTF9jejRpWTlGNGFTdS1OWFlqUkEteGtmR1VMVDdfWXJmNy14aW1JVDhM?oc=5)
-
----
-
-### [Short-course immunotherapy eliminates residual cancer in multiple myeloma patients](https://news.google.com/rss/articles/CBMiygFBVV95cUxNY1gtSkJOaGxpWFpnVUMybFd5c2ZHWTFhSDdHcTc3Z01OUTNIZWxGSnYyMDk2ajl3RHVMUUFjMHhEVzVZZHB1VE1wX1RlRVlUSVB6cnkycWxfaHRkVGY3RVlsVDJaT095eW12VzZOeHVpaURvaHRheHl5TXd2QnhMcGd5XzdkcXJJcFpDWmNZbUh3Zy16NlpoRnQwajRWaEptd0hwNzZEXzhmTDFEaU9wSUVGWDJMdnoxdGc1S3NJMUZuaDJSSlVzdURB?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">multiple myeloma</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiygFBVV95cUxNY1gtSkJOaGxpWFpnVUMybFd5c2ZHWTFhSDdHcTc3Z01OUTNIZWxGSnYyMDk2ajl3RHVMUUFjMHhEVzVZZHB1VE1wX1RlRVlUSVB6cnkycWxfaHRkVGY3RVlsVDJaT095eW12VzZOeHVpaURvaHRheHl5TXd2QnhMcGd5XzdkcXJJcFpDWmNZbUh3Zy16NlpoRnQwajRWaEptd0hwNzZEXzhmTDFEaU9wSUVGWDJMdnoxdGc1S3NJMUZuaDJSSlVzdURB?oc=5)
-
----
-
-### [ASH 2026 Day 2 Highlights: Key Phase 3 Data in AML and Mantle Cell Lymphoma - Oncology News Central](https://news.google.com/rss/articles/CBMinAFBVV95cUxQWDJCMWpWLWxPMFNHeEN2a29IclliVUNlZE1rM0ZYVkFmR2VNNS1MbV9CQ3Fqb1F1Y2J4RmNzYjdMdDBhWUpSdWp5NUFMd1ZUdTFPWGJCaWwxVXVmVmlTWG0xVE1NbDNqVHc0czVsSFdkNmdob0JXSlhrMWRpWXlHWDJXbC1LUGdjTGFpMXg1b0VXN0VVby1DVk1YNUI?oc=5)
-
-2026-12-13 <span class="news-indication-tag">oncology</span> <span class="news-indication-tag">mantle cell lymphoma</span>
-
-<span class="news-basis">Link: “oncology” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [Oncology News Central](https://news.google.com/rss/articles/CBMinAFBVV95cUxQWDJCMWpWLWxPMFNHeEN2a29IclliVUNlZE1rM0ZYVkFmR2VNNS1MbV9CQ3Fqb1F1Y2J4RmNzYjdMdDBhWUpSdWp5NUFMd1ZUdTFPWGJCaWwxVXVmVmlTWG0xVE1NbDNqVHc0czVsSFdkNmdob0JXSlhrMWRpWXlHWDJXbC1LUGdjTGFpMXg1b0VXN0VVby1DVk1YNUI?oc=5)
-
----
-
-### [Young doctor's cancer journey prompts medical graduate to stay regional - ABC News & Headlines – Australian Broadcasting Corporation](https://news.google.com/rss/articles/CBMioAFBVV95cUxObVhIWm1DTFMyNTRvNldQQmxMMUlKakZLTGhneVN4SUdNdlljWkdyT0FsdmdfbFRjWWRjbXBpejJYa1hyeVBLV0laYl9FUDJ5d0NVWXhSX0ZNVjFLbHZsbGRpbmlZTUhkYWdMMV95TTI2YURPOXlKcFZLd3JfSndhekV1ZDRSMTVjQWREVXZkMS1wMEZuc2prOE5aQXBKQUVQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [ABC News & Headlines – Australian Broadcasting Corporation](https://news.google.com/rss/articles/CBMioAFBVV95cUxObVhIWm1DTFMyNTRvNldQQmxMMUlKakZLTGhneVN4SUdNdlljWkdyT0FsdmdfbFRjWWRjbXBpejJYa1hyeVBLV0laYl9FUDJ5d0NVWXhSX0ZNVjFLbHZsbGRpbmlZTUhkYWdMMV95TTI2YURPOXlKcFZLd3JfSndhekV1ZDRSMTVjQWREVXZkMS1wMEZuc2prOE5aQXBKQUVQ?oc=5)
-
----
-
-### [Solid Pseudopapillary Neoplasm of the Pancreas in an Adolescent Girl: A Case Report](https://news.google.com/rss/articles/CBMivgFBVV95cUxNdk4za0FZVnQ4SG9TdWhoem5wUTY1a04zMHQ0dkpNT19vXzJrLXhLYmNwVkhDcTBRdjlTZ3FJNkEzeEhHU0RsXzhfZ012bzFHY1ZyRk5zMHpVekp1WG5zeDNsVWlITEU0TUoxTEpUMHlHU2dGalpvTDZYOUt1S3B6ZExMMEhoaVUzc2dWMGx1anBBbEp3Z2ZHcEM5VzhiWF9tbUdDM2RHUUtHRXg3MWc3TEFTZlpWclV0eEJGMGRn?oc=5)
-
-2026-12-13 <span class="news-indication-tag">neoplasm</span>
-
-<span class="news-basis">Link: “neoplasm” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMivgFBVV95cUxNdk4za0FZVnQ4SG9TdWhoem5wUTY1a04zMHQ0dkpNT19vXzJrLXhLYmNwVkhDcTBRdjlTZ3FJNkEzeEhHU0RsXzhfZ012bzFHY1ZyRk5zMHpVekp1WG5zeDNsVWlITEU0TUoxTEpUMHlHU2dGalpvTDZYOUt1S3B6ZExMMEhoaVUzc2dWMGx1anBBbEp3Z2ZHcEM5VzhiWF9tbUdDM2RHUUtHRXg3MWc3TEFTZlpWclV0eEJGMGRn?oc=5)
 
 ---
 

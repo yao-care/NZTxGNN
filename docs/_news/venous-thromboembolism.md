@@ -3,9 +3,9 @@ layout: default
 title: "pulmonary embolism (venous thromboembolism) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pulmonary embolism (venous thromboembolism). 11 articles, 1 related drugs."
+description: "Health news about pulmonary embolism (venous thromboembolism). 15 articles, 1 related drugs."
 permalink: /news/venous-thromboembolism/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # pulmonary embolism (venous thromboembolism) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about pulmonary embolism (venous thromboembolism)?">
-<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
+<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ This page brings together the latest health news about “pulmonary embolism” 
 </ul>
 </div>
 
-## Related News (11)
+## Related News (15)
+
+### [Improving the capacity for diagnosing and treating acute pulmonary embolism.](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdkZ2aUdnakJjdElKMS1uVzlFZ2J2akFCdFNad2hPemJPaDNuS2RfQkdfdFVJWVJ6RmJoY0dicFdpbmpUUlBwVEF4SW9ZbThsXy1xcWZ6RGZzT0Q5R3Q0bEh1bzlLTlhqVnpUSndBSlpqdE10bkRWUW90V3VTWm9DdVNIcWxXbUFpS2NCRE5n?oc=5)
+
+2026-12-17
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdkZ2aUdnakJjdElKMS1uVzlFZ2J2akFCdFNad2hPemJPaDNuS2RfQkdfdFVJWVJ6RmJoY0dicFdpbmpUUlBwVEF4SW9ZbThsXy1xcWZ6RGZzT0Q5R3Q0bEh1bzlLTlhqVnpUSndBSlpqdE10bkRWUW90V3VTWm9DdVNIcWxXbUFpS2NCRE5n?oc=5)
+
+---
+
+### [Woman with chest pain and possible pulmonary embolism, Troy NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcnMtc1lrcFcwNVdyU0NSc21MLUxGTEIxWTI4MTN4YWZ5MWNJUENqejdNUm1sTl9oRm9KN0JUSTNrQ0x6Sl9JNGs2SE9QSm96V2NfTlFQSklMdFJyMThNNmFwUTBFZUpQN0FVRTRuSFZmTzRKRGQ1a0xzNDV4d0x0ek9DRmliNnpBQk1lR2o0MU53dFFleDVhRVpPVW1vRXJvUGFReGp5Q29iYU9mUXJ5UnYzcjhldHBta2E4b1dsRGc?oc=5)
+
+2026-12-17
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcnMtc1lrcFcwNVdyU0NSc21MLUxGTEIxWTI4MTN4YWZ5MWNJUENqejdNUm1sTl9oRm9KN0JUSTNrQ0x6Sl9JNGs2SE9QSm96V2NfTlFQSklMdFJyMThNNmFwUTBFZUpQN0FVRTRuSFZmTzRKRGQ1a0xzNDV4d0x0ek9DRmliNnpBQk1lR2o0MU53dFFleDVhRVpPVW1vRXJvUGFReGp5Q29iYU9mUXJ5UnYzcjhldHBta2E4b1dsRGc?oc=5)
+
+---
+
+### [Inquis Medical Completes Enrollment in IDE Study of Next-Generation Powered AVENTUS™ Thrombectomy System for Pulmonary Embolism](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZ2hGZTRlTEFxVFUtajE1V0h3UzhfSGt1alFGWXdObjdaTlphRUNTSEdqVzNrdzhNazhxaFdyNDZodXRjbTBKZ25OWmlzc3J0RzFDWXlIOXZXckdfN3daYkdvbEFkMDc1MTY5Vjk5ZHlFNUpQMGVQZEJDUlRVUjNkNExteE9LTVlvVVE4cEJFLUZFbVBJM1A0ZFRzUktkWW44dU5jSGdpaXdlMTRfRUFzN0JMckd1REhHelpsVEpiV2NlMlk2cHJ6MmZEU1dQOUd6VldWeHk4NEJZMUJpSk9DdTFvOERkcVBJOE1qbUNkbzJlY3d0a0pDa3FR?oc=5)
+
+2026-12-16
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZ2hGZTRlTEFxVFUtajE1V0h3UzhfSGt1alFGWXdObjdaTlphRUNTSEdqVzNrdzhNazhxaFdyNDZodXRjbTBKZ25OWmlzc3J0RzFDWXlIOXZXckdfN3daYkdvbEFkMDc1MTY5Vjk5ZHlFNUpQMGVQZEJDUlRVUjNkNExteE9LTVlvVVE4cEJFLUZFbVBJM1A0ZFRzUktkWW44dU5jSGdpaXdlMTRfRUFzN0JMckd1REhHelpsVEpiV2NlMlk2cHJ6MmZEU1dQOUd6VldWeHk4NEJZMUJpSk9DdTFvOERkcVBJOE1qbUNkbzJlY3d0a0pDa3FR?oc=5)
+
+---
+
+### [UC Davis Health named Comprehensive Care Pulmonary Embolism Center of Excellence - UC Davis Health](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSFd5cTU5NGwwZTFyc3NoSWtUX0hoeG1HMjRRai1QU00tSXVra3FiX1cyWlIyTmlrbE5pZDVKaC1pUUx2SmZGUlI5OFVOQXN1clNIVnl2elhhUFpUNTBpVkNFRUd5RmtjdkFUdDNfWWl0dEdvdm9YdHFuejZiR2lfNFE1ZDBXakVqT0VXMjY5cmVmb0tpUVZvQVZaYThNVUo4c3EtVnZYWmVYSGZzVmxtaWFybzEtbEd5Y0NWUlB6dDZmb3hjcXk3czVBYWR1eUQzQm9MT3lrT1ZmTmFET2pFMU5n?oc=5)
+
+2026-12-16
+
+Source: [UC Davis Health](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSFd5cTU5NGwwZTFyc3NoSWtUX0hoeG1HMjRRai1QU00tSXVra3FiX1cyWlIyTmlrbE5pZDVKaC1pUUx2SmZGUlI5OFVOQXN1clNIVnl2elhhUFpUNTBpVkNFRUd5RmtjdkFUdDNfWWl0dEdvdm9YdHFuejZiR2lfNFE1ZDBXakVqT0VXMjY5cmVmb0tpUVZvQVZaYThNVUo4c3EtVnZYWmVYSGZzVmxtaWFybzEtbEd5Y0NWUlB6dDZmb3hjcXk3czVBYWR1eUQzQm9MT3lrT1ZmTmFET2pFMU5n?oc=5)
+
+---
 
 ### [UC Davis Health named Comprehensive Care Pulmonary Embolism Center of Excellence - UC Davis Health](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQT3VIRTVSOUpMSFlFSERNajBwNXJxcVRFcDZ3QzdYbHBpLTNnNXlEY1ZldnZNaGxlcjRkR0p5RktBX2ZWRDR0R0FvU1VlVXM3eWNWanpPb3o3QkpSZUdGQjRRS0duZzE1dDUxS3FiV1VPazc4TVdQMlk1MXJ0NDFNdkpPSDh0cHA3YlhzTTR0cm1LaHdYcEFHNUhCNjZvbHZyZUhZdUk0YVROVTFZVGNGRWVQTjNvQkZXb29hN0w1Qm9CUTRQOXo3aWxnRDQxWENqbVQ3Vg?oc=5)
 
