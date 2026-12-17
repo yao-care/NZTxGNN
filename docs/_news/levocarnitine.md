@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Levocarnitine?">
-<strong>Levocarnitine</strong> currently has <strong>33 news articles</strong>, with 10 predicted indications.
+<strong>Levocarnitine</strong> currently has <strong>34 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Levocarnitine with the lates
 <p><a href="{{ '/drugs/levocarnitine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (34)
 
 ### [5 tips: Optimizing glucocorticoid use in rheumatoid arthritis - Canadian Healthcare Network](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbE5DeVpVZjE2d3lvTUc5UUlLUUxkZkQ5SDZpVDNFZ0xoYnkwNFBleUdlSjlXVV82Tm9qNmpmcEtFYy1HZlUzcURvaTgzcEJidk1IMTFwd0FLczdGR1AyU0I3YXg4aVlXSFU3RUs2eFVJSjhCX2paVHN2eEw0dEI4ZjNpbks3Zmd2dW92aXFrYnZYS2JURkttTUJ3?oc=5)
 
@@ -81,6 +81,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxNc
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxOeWdhbEdSQkxUMmFQb25aNWNQZ1B3ZGE0U0hnVU12Yy1OR0wxak9yQi1TbWUtZlVkQ3JLdXRrR29aaTFDeGZpeHhJdDFVa1JlNUZDbWszb1JHMGNfR3pyeDBBLTN6Rmc2ZDRaUXZ5S1MydXd4dHoxc2otOVRUQUNGMnpqai04aXBwSEpOa09aZ0V0VzA4bmJZ?oc=5)
+
+---
+
+### [Cow-Calf Corner Mark Johnson: Bovine Congestive Heart Failure in Feedlot Cattle - Oklahoma Farm Report](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNkQ5VUlWV2xZaXhSZzVoQmpGQmdlSDZ3NTA5ZmR0RmRGWVlBRU1yUS1rX2Z1UGtGVFY5T0J3aW83bmRqOEdpRDBZbWpkN2F0TC1aOHpXeDNiQ2gwT0tzME9QanJlLUpJZjBXbG9fVTlKS1dPdWRFekpsamswLTAyQnM5R0VGNzZPZVRLR0d4cHI3VHlzZTZSZGxES1ZTY055ZFR2V2N1cnc5MEh5SXhOZnZnTEpSSDlXUnJ2a0lDcUpkeFJRWVRzNQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">congestive heart failure</span>
+
+<span class="news-basis">Link: “congestive heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [Oklahoma Farm Report](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNkQ5VUlWV2xZaXhSZzVoQmpGQmdlSDZ3NTA5ZmR0RmRGWVlBRU1yUS1rX2Z1UGtGVFY5T0J3aW83bmRqOEdpRDBZbWpkN2F0TC1aOHpXeDNiQ2gwT0tzME9QanJlLUpJZjBXbG9fVTlKS1dPdWRFekpsamswLTAyQnM5R0VGNzZPZVRLR0d4cHI3VHlzZTZSZGxES1ZTY055ZFR2V2N1cnc5MEh5SXhOZnZnTEpSSDlXUnJ2a0lDcUpkeFJRWVRzNQ?oc=5)
 
 ---
 

@@ -158,6 +158,16 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMilgFBVV95cUxPT3lRbTRK
 
 ---
 
+### [Mothers and Infants Face Gaps in Hepatitis C Screening and Care in San Francisco - Cancer Health](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUVdHUnJ0eXhvSDFRd05MNjlxbURrVnhCX1d4eWk3b09oMXkyUE1PZlJabnE2N3luY1p1WWlOUk45T1p0M19DSXd5M1RoU08xckctMVlsbWN1cGNNTHV5amJ6MGV3TVlFMER6cEd3NHJGYnVqbUdxMHRTNFg5MWR4ZDJUeUc4MUVwUHY2WDF2bHhybUo2UHdPNW1TMzUyUTZFVWd4TXFn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [Cancer Health](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUVdHUnJ0eXhvSDFRd05MNjlxbURrVnhCX1d4eWk3b09oMXkyUE1PZlJabnE2N3luY1p1WWlOUk45T1p0M19DSXd5M1RoU08xckctMVlsbWN1cGNNTHV5amJ6MGV3TVlFMER6cEd3NHJGYnVqbUdxMHRTNFg5MWR4ZDJUeUc4MUVwUHY2WDF2bHhybUo2UHdPNW1TMzUyUTZFVWd4TXFn?oc=5)
+
+---
+
 ### [Some Patients with Metastatic HER2-Positive Breast Cancer May Be Able to Stop Treatment - Breast Cancer Research Foundation | BCRF](https://news.google.com/rss/articles/CBMijwFBVV95cUxOOUpZTURWelp6TjhOYndvYUJuWFREMm5QTGgtZHAzUkVfWmUya0lDOUZjaTR6OWg3MEJHYng3RVhncnNvUkpzdjBuWEZqREJaVzFZZEZzQ0NCNGU5R3U3N2VCRVR1cmJ3b2x3UFRGOF82eTVnZS1hMkNVd2Nkb1RQQjlPVk1DRlhJTXJFOXRHRQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -525,16 +535,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMFlf
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
 
 Source: [Endpoints News](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcWlpLThUYy1OdUxrTENDQVhKZXdUZkVtZVRtbmM2a0dUVTY0VDRJTjNhbkNXTEJFQkVSOHRGYXpmMW80a25qS0xzS0dWaWYzTHRtT0VYWHBfQTVKUVpuS2ZoS0MxWUVfdjZmVXJiS3B6UGUtVXhFNk9qMXBVM080dmlzSjJZT2x4QVYwN05ialJ4MXgyY3Y1ay1ucS1qUjk1MDNtbm4xT1FELWRXSk5JVEExaVBNRjZTZ1RHVHg2Ym43UG5NV2JkYWRmU3I1b2NHOWotaA?oc=5)
-
----
-
-### [Some Women Treated for Early HER2 Breast Cancer May Not Need Surgery - Cancer Health](https://news.google.com/rss/articles/CBMilwFBVV95cUxPb2J3bTA4TkdpeFZhVUtJYzNTeHZFcDR0UURBdnJVX2dtX2RWZE9KcVhJVzBQNTRTV01kVEZPeFd2MDFhZ3Zkd05HT3ZXX3BuYkF0blBDRnlPWVhDRzRubFRDLUJYa1p0Zl9lNFM5YWNpaWFGZm9OZ1l2YkdwYmFXR2F1ckxEajFpcC0tdllIMXpOM0NGT2hR?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [Cancer Health](https://news.google.com/rss/articles/CBMilwFBVV95cUxPb2J3bTA4TkdpeFZhVUtJYzNTeHZFcDR0UURBdnJVX2dtX2RWZE9KcVhJVzBQNTRTV01kVEZPeFd2MDFhZ3Zkd05HT3ZXX3BuYkF0blBDRnlPWVhDRzRubFRDLUJYa1p0Zl9lNFM5YWNpaWFGZm9OZ1l2YkdwYmFXR2F1ckxEajFpcC0tdllIMXpOM0NGT2hR?oc=5)
 
 ---
 

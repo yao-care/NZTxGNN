@@ -3,9 +3,9 @@ layout: default
 title: "common cold News"
 parent: Health News
 nav_exclude: true
-description: "Health news about common cold. 6 articles, 2 related drugs."
+description: "Health news about common cold. 7 articles, 2 related drugs."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-17
 ---
 
 # common cold News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about common cold?">
-<strong>common cold</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
+<strong>common cold</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “common cold” and lis
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### ['Chemotherapy Isn't Administered For Common Cold': Allahabad High Court Says NSA Should Be Invoked Only... - Live Law](https://news.google.com/rss/articles/CBMivgFBVV95cUxPdVBxSzY5RGE0ZkpjdjhCT2RVS0xKY0JKNFpwejRqWXV3RnZITFlaNEhqRGN2MG5SeXByaVhaODdfU1ZFYnhYQW0wV21HTXNpUUMzOFlVRWpxNlBoVUg1TGt2aGt4SFZTaUhBOWNZMWpGSF9OYm43cVJjeEhDUDJ0MzgtdW1MZ0N2RWh6UlhJVmtuSHVlNzltX0lEOW9oT1FKQ29aWFlnRGNlRWZlZDFFV2w4dGFxMUd1OXlSVWFB0gHDAUFVX3lxTFBlYm1IWUJieHlWenN2QS1yMWlXcGloWXhUMUpJOTBTejc0WHpfdWFyNDBDbnJ6a2NfR21Ka28zYklXT09VdDhfYUhFZm1CRTlzYkdaWHUtWG9RaHRMRWVqWHVoY1l5eF9yZE9pQnBab3gwVk13aGt1WFR6N0xnVXlmNnNiT2VTODJzTWdWUktqLWdQc1lSckxSZVFYQi01aE15R3p4c3ZWbDFhVENGWm5iYXJNcWdLTlVEbE1zNDBUNTZPZw?oc=5)
+
+2026-12-17
+
+Source: [Live Law](https://news.google.com/rss/articles/CBMivgFBVV95cUxPdVBxSzY5RGE0ZkpjdjhCT2RVS0xKY0JKNFpwejRqWXV3RnZITFlaNEhqRGN2MG5SeXByaVhaODdfU1ZFYnhYQW0wV21HTXNpUUMzOFlVRWpxNlBoVUg1TGt2aGt4SFZTaUhBOWNZMWpGSF9OYm43cVJjeEhDUDJ0MzgtdW1MZ0N2RWh6UlhJVmtuSHVlNzltX0lEOW9oT1FKQ29aWFlnRGNlRWZlZDFFV2w4dGFxMUd1OXlSVWFB0gHDAUFVX3lxTFBlYm1IWUJieHlWenN2QS1yMWlXcGloWXhUMUpJOTBTejc0WHpfdWFyNDBDbnJ6a2NfR21Ka28zYklXT09VdDhfYUhFZm1CRTlzYkdaWHUtWG9RaHRMRWVqWHVoY1l5eF9yZE9pQnBab3gwVk13aGt1WFR6N0xnVXlmNnNiT2VTODJzTWdWUktqLWdQc1lSckxSZVFYQi01aE15R3p4c3ZWbDFhVENGWm5iYXJNcWdLTlVEbE1zNDBUNTZPZw?oc=5)
+
+---
 
 ### [Common Cold: Symptoms, Treatment, and Prevention - Mass General Brigham](https://news.google.com/rss/articles/CBMigAFBVV95cUxOVFZxOF9BZ1ZhNGJoS2IwUTViVURjWmdybW1JV3RQNEJKZVUxUVpQZ08xcThickFaTG0xc1pNU3NqdUJfWWFoT1psVXZCS3R6cEt6ZHlFODY2SFg5MWt4UURhQzRXTTVhWWx3V0cwdGR2MXJJRkVvSlFWSnBmR0VEOQ?oc=5)
 

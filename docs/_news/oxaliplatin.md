@@ -158,6 +158,16 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMilgFBVV95cUxPT3lRbTRK
 
 ---
 
+### [Mothers and Infants Face Gaps in Hepatitis C Screening and Care in San Francisco - Cancer Health](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUVdHUnJ0eXhvSDFRd05MNjlxbURrVnhCX1d4eWk3b09oMXkyUE1PZlJabnE2N3luY1p1WWlOUk45T1p0M19DSXd5M1RoU08xckctMVlsbWN1cGNNTHV5amJ6MGV3TVlFMER6cEd3NHJGYnVqbUdxMHRTNFg5MWR4ZDJUeUc4MUVwUHY2WDF2bHhybUo2UHdPNW1TMzUyUTZFVWd4TXFn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
+
+Source: [Cancer Health](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUVdHUnJ0eXhvSDFRd05MNjlxbURrVnhCX1d4eWk3b09oMXkyUE1PZlJabnE2N3luY1p1WWlOUk45T1p0M19DSXd5M1RoU08xckctMVlsbWN1cGNNTHV5amJ6MGV3TVlFMER6cEd3NHJGYnVqbUdxMHRTNFg5MWR4ZDJUeUc4MUVwUHY2WDF2bHhybUo2UHdPNW1TMzUyUTZFVWd4TXFn?oc=5)
+
+---
+
 ### [Some Patients with Metastatic HER2-Positive Breast Cancer May Be Able to Stop Treatment - Breast Cancer Research Foundation | BCRF](https://news.google.com/rss/articles/CBMijwFBVV95cUxOOUpZTURWelp6TjhOYndvYUJuWFREMm5QTGgtZHAzUkVfWmUya0lDOUZjaTR6OWg3MEJHYng3RVhncnNvUkpzdjBuWEZqREJaVzFZZEZzQ0NCNGU5R3U3N2VCRVR1cmJ3b2x3UFRGOF82eTVnZS1hMkNVd2Nkb1RQQjlPVk1DRlhJTXJFOXRHRQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -525,16 +535,6 @@ Source: [The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxPZmlTOE
 <span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
 
 Source: [Cancer Health](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbUFvcG1aME1FUXFQTlcxcldYMWg3M0gxRFpFMUJzUkVNY05qMEJtWnFPVzlkUjZfeEJVams2bWlCbEZJcW5KRUhXV2ZGMTBRNU9wRV90bWNIbG1FUm9mZk9KYWkxUnBKS3FONGZwSEZremlXZm5tZjhxLUVpelpneDRZd01FODh2WGNvOGZaa1NvWkk5WmRrR2o2ZlFHblh1aUQwWXlIdHJobkhiR0NjRTRuNXVTZnJVQnQzd0hqOU5Jdw?oc=5)
-
----
-
-### [Chemotherapy-Free Treatment Shows Durable Disease Control in Mantle Cell Lymphoma - Cancer Health](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSlhILXQzNTRPS3VaQ3E0TmJxaG1WakxxX2VSWkExc1hEMmU4RlpBdlhwS01JWFdEVExvMUZyM3VBZUFGbFRuMVJsUlZYbmlReU82eUVFSm9jdnUzYVlCZEhDWTZzS3M5UjZaV2tfRTJaUjg4OWQxLU00Vi11ejlQS0k4STBZbzZiM3diUVNvT3pxcF9jbGFiYldNQlhQYWJHR1pxUXN1TlVLTUtHQ0traGlHSUs?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">mantle cell lymphoma</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
-
-Source: [Cancer Health](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSlhILXQzNTRPS3VaQ3E0TmJxaG1WakxxX2VSWkExc1hEMmU4RlpBdlhwS01JWFdEVExvMUZyM3VBZUFGbFRuMVJsUlZYbmlReU82eUVFSm9jdnUzYVlCZEhDWTZzS3M5UjZaV2tfRTJaUjg4OWQxLU00Vi11ejlQS0k4STBZbzZiM3diUVNvT3pxcF9jbGFiYldNQlhQYWJHR1pxUXN1TlVLTUtHQ0traGlHSUs?oc=5)
 
 ---
 

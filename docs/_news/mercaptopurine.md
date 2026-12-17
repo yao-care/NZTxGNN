@@ -182,6 +182,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxNb2JrSk
 
 ---
 
+### [Mothers and Infants Face Gaps in Hepatitis C Screening and Care in San Francisco - Cancer Health](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUVdHUnJ0eXhvSDFRd05MNjlxbURrVnhCX1d4eWk3b09oMXkyUE1PZlJabnE2N3luY1p1WWlOUk45T1p0M19DSXd5M1RoU08xckctMVlsbWN1cGNNTHV5amJ6MGV3TVlFMER6cEd3NHJGYnVqbUdxMHRTNFg5MWR4ZDJUeUc4MUVwUHY2WDF2bHhybUo2UHdPNW1TMzUyUTZFVWd4TXFn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
+
+Source: [Cancer Health](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUVdHUnJ0eXhvSDFRd05MNjlxbURrVnhCX1d4eWk3b09oMXkyUE1PZlJabnE2N3luY1p1WWlOUk45T1p0M19DSXd5M1RoU08xckctMVlsbWN1cGNNTHV5amJ6MGV3TVlFMER6cEd3NHJGYnVqbUdxMHRTNFg5MWR4ZDJUeUc4MUVwUHY2WDF2bHhybUo2UHdPNW1TMzUyUTZFVWd4TXFn?oc=5)
+
+---
+
 ### [Some Patients with Metastatic HER2-Positive Breast Cancer May Be Able to Stop Treatment - Breast Cancer Research Foundation | BCRF](https://news.google.com/rss/articles/CBMijwFBVV95cUxOOUpZTURWelp6TjhOYndvYUJuWFREMm5QTGgtZHAzUkVfWmUya0lDOUZjaTR6OWg3MEJHYng3RVhncnNvUkpzdjBuWEZqREJaVzFZZEZzQ0NCNGU5R3U3N2VCRVR1cmJ3b2x3UFRGOF82eTVnZS1hMkNVd2Nkb1RQQjlPVk1DRlhJTXJFOXRHRQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -529,16 +539,6 @@ Source: [BioWorld News](https://news.google.com/rss/articles/CBMisgFBVV95cUxNdW1
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
 
 Source: [STAT](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUkhhd0F6RkhxcTZWbE1JcnJfMENlWXlfMDkxNWtXbUg5UWpnN25lLUQ4eG1XMWZTWjFERXJJUXNhSmhFQm1hSl80VFh2RjYwVFNoZE5EeEw3ajJKeWhPSTJsQV9LRlhuM1B6Nzc3NVZ4MURzVjd1dkhMVDJuVUxrcm1ZOHpUQV9rX2Jz?oc=5)
-
----
-
-### [Comprehensive review highlights cutting-edge treatments for advanced prostate cancer](https://news.google.com/rss/articles/CBMizAFBVV95cUxNN3ZnLTZTdTlqTzVmRUR0ZGROSDdxeE93YWZQNllvbkh3Q2xhUWZpUVUwZU1UYTdPY3Q1RGlydDBmc3kwTEZoVm5NS3VmeWpLbm9aTDByQjV6TDR3VVAwVTJkVGd1elZwRWJ1MGVndy1KbWxtTmFmYTUyT3dNNWRmbTFUMWx5emV6eWZETDZPTndEb0pyVmt1THBSREpaanZONjFLdVctV2E1NjB2cDh5NnlsUjNPdmYxQjhWa014VVVieF9PXzZDNUxJZFQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMizAFBVV95cUxNN3ZnLTZTdTlqTzVmRUR0ZGROSDdxeE93YWZQNllvbkh3Q2xhUWZpUVUwZU1UYTdPY3Q1RGlydDBmc3kwTEZoVm5NS3VmeWpLbm9aTDByQjV6TDR3VVAwVTJkVGd1elZwRWJ1MGVndy1KbWxtTmFmYTUyT3dNNWRmbTFUMWx5emV6eWZETDZPTndEb0pyVmt1THBSREpaanZONjFLdVctV2E1NjB2cDh5NnlsUjNPdmYxQjhWa014VVVieF9PXzZDNUxJZFQ?oc=5)
 
 ---
 

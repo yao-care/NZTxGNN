@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tyrosine. 10 predicted indications."
 permalink: /news/tyrosine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Tyrosine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Tyrosine?">
-<strong>Tyrosine</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Tyrosine</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Tyrosine with the latest hea
 <p><a href="{{ '/drugs/tyrosine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Persian Kitten's Hypnotic Saffron Eyes Look Like Two Pots of Gold](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTE5idXVZcktEa00zUkRIYV9CZjlDXzZoalg5ZzIteVNqWWJGYWFMbWYxdUJ0NFVCSEcweG1mdGRUSlFrN1FOa3BOYUk1U2dfUEg4ZVpSTW5XMVVvYkE5cGNrWmVzRl9oeXdtZ0E1Z1dObF9lZE93STZLR29lZmpvcHJuTFZhTWhW?oc=5)
+
+2026-12-16 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTE5idXVZcktEa00zUkRIYV9CZjlDXzZoalg5ZzIteVNqWWJGYWFMbWYxdUJ0NFVCSEcweG1mdGRUSlFrN1FOa3BOYUk1U2dfUEg4ZVpSTW5XMVVvYkE5cGNrWmVzRl9oeXdtZ0E1Z1dObF9lZE93STZLR29lZmpvcHJuTFZhTWhW?oc=5)
+
+---
 
 ### [ONLYPLAY launches 3 Crowned Pots X-MAS and 4 Royal Pots X-MAS for the holiday season](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeEVqcDNwM2ZLYy1BbGJIRHZIa0F3UUJWeGNGcGFMVXVXcTZSWjdtZFEwbXVYSERZQzRnTWFicno2dHpBbENxNnpCQWlSM3NpbUZoakNLcWZ0bWVjbXRSSnkyajVwVWZ4a1FsbnB1bXRoNzFETVZ5Y05UVlpEQWVkZ2lRYnZidTF2aXc0LTQ3UmlsVTBIX3E3TnpXeV9ubzdydk80aVBjalZkU0Jydmc3MS03RTllQVNyQS04SW92ZTQ5QmllSHcyR3RLZk1qdW00dGxJS0o1Sl9EMFE?oc=5)
 

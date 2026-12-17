@@ -56,6 +56,14 @@ Source: [American Medical Association | AMA](https://news.google.com/rss/article
 
 ---
 
+### [Cow-Calf Corner Mark Johnson: Bovine Congestive Heart Failure in Feedlot Cattle - Oklahoma Farm Report](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNkQ5VUlWV2xZaXhSZzVoQmpGQmdlSDZ3NTA5ZmR0RmRGWVlBRU1yUS1rX2Z1UGtGVFY5T0J3aW83bmRqOEdpRDBZbWpkN2F0TC1aOHpXeDNiQ2gwT0tzME9QanJlLUpJZjBXbG9fVTlKS1dPdWRFekpsamswLTAyQnM5R0VGNzZPZVRLR0d4cHI3VHlzZTZSZGxES1ZTY055ZFR2V2N1cnc5MEh5SXhOZnZnTEpSSDlXUnJ2a0lDcUpkeFJRWVRzNQ?oc=5)
+
+2026-12-16
+
+Source: [Oklahoma Farm Report](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNkQ5VUlWV2xZaXhSZzVoQmpGQmdlSDZ3NTA5ZmR0RmRGWVlBRU1yUS1rX2Z1UGtGVFY5T0J3aW83bmRqOEdpRDBZbWpkN2F0TC1aOHpXeDNiQ2gwT0tzME9QanJlLUpJZjBXbG9fVTlKS1dPdWRFekpsamswLTAyQnM5R0VGNzZPZVRLR0d4cHI3VHlzZTZSZGxES1ZTY055ZFR2V2N1cnc5MEh5SXhOZnZnTEpSSDlXUnJ2a0lDcUpkeFJRWVRzNQ?oc=5)
+
+---
+
 ### [Vanderbilt Health receives CMS Innovation Center Award to study impact of lifestyle medicine on cardiovascular disease - Vanderbilt Health News](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT0pjclJveHFWQ2lMcUd5OE45VVZFRDdQR292TnFVZVI2bHRKX3FOY093NWgwdmR6bEtVeGQ4S3Nzam5mWkdJYUFrSENybGZHN2hfVVdWcnBFM0o1Y05yUmhDMWhTLTdKTHVyLVJqdExocGJWX29GVFZWMVVpYjFaQVdBRTNsRU1hZ1drYXo3VEZTWWYtc25HQ1ZxejJrSk56YW53SDJFZVcxeWdleHVDSFFvVVBxeFFNZ0c4dzczbmxoVlcteWt2eks5eFZzWHF6cDFkZnNOcWVHYzZZakY1RUFHanlrcTQ?oc=5)
 
 2026-12-15
@@ -189,6 +197,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxOa
 2026-12-12
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQWVZPMTZzQ2lxbVZMR0VnVmZmZEt3QzRudFZPRnRtSUZmc0ZEOVY5VnNoNkF3cEc5YjNXTVRKY3pwRWlJRnd3RkJKMDJmS2hkUjVHZElubXJJUmYxSVFYbXZJN1B3Ty1iYUV4c3BlYXdBM1JOS0YzdVFxeV8wVzJEb2dKMmJXT1JQRGtSX3MzYlhKczlrb2kxXzZoZjRkSk1MT0E?oc=5)
+
+---
+
+### [72-year-old female with heart failure and fluid buildup, Rome GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxPTVRlRmFvRGMwcGRXbEcwU0NDTmhWX0RJRXI0c0hIUUFWUTg5akVBelJwaXVNQWZ6bW4yUFo5RzNmWTNSUk9qS01DLUZ4a3RIYWNnMHNuOFZvbzBwdV9FTUNNenRrOUtvVEM4VFFqVEs5RXZqVVhoOHVSc1pQOVNGaGhuMEcwUDhKM0hjY1R5OE5iSlFKLUxjRVN5YXZPSXoxQXdCYWVua1RDZ1haR0hrS1VkZ0dzQzRLUUVkekFR?oc=5)
+
+2026-12-12
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxPTVRlRmFvRGMwcGRXbEcwU0NDTmhWX0RJRXI0c0hIUUFWUTg5akVBelJwaXVNQWZ6bW4yUFo5RzNmWTNSUk9qS01DLUZ4a3RIYWNnMHNuOFZvbzBwdV9FTUNNenRrOUtvVEM4VFFqVEs5RXZqVVhoOHVSc1pQOVNGaGhuMEcwUDhKM0hjY1R5OE5iSlFKLUxjRVN5YXZPSXoxQXdCYWVua1RDZ1haR0hrS1VkZ0dzQzRLUUVkekFR?oc=5)
 
 ---
 
@@ -413,24 +429,6 @@ Source: [The Manila Times](https://news.google.com/rss/articles/CBMiuANBVV95cUxP
 2026-12-08
 
 Source: [BGNES](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONnd4MVdEbEFlclcwaE8tRG9NX2VsNF9ReGFOOTFWUXduRUFTSWJscTF6LVpUSlFmQ3JxOHY5ekpMcTN0YWpBeXFlbkJDWGg0SnBMclVOSXpwTFJoLXpxV2dFNDFXTjQ4NnRqcld3ZmFPTlloQzQ2US00RDQyWGJiWFlXc01vWC1nckxVQkNMRmdWSTZ5ZkR0bXdMeGl6akl1VUNBaVVQWmtfUTVKaFNnOGZpQXNJUkFa?oc=5)
-
----
-
-### [Council recommends regular health checks to prevent deaths from heart disease - Council, European Union](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOc0tWUC11T2duNTFYb1VWaGZmYVJsNEh3dzV6ZDBBWjYyMGRRRXFLR3RlOEZaZWNFNkxQXzFMeVpCbGVmNmNUNjVJcEpvQmNrckFhQUFoZE40MlFWREEtRE5aU1dOdXRUdE01enFFVWtJTUh3dXFsNVhGc05McE10VHlyWTdCMmhYd1h5ZTkzMVE4RUxVQ1JfYy1Bcl9Oc0tnNmxyckR2TWE2cS1wTWJ2Z1BVbURXMmI5OXJHdW5Qdm5FTzdvamtjd1dBc2s5Y2xCVmZqNVMwSXNBdkl6eVE?oc=5)
-
-2026-12-08
-
-Source: [Council, European Union](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOc0tWUC11T2duNTFYb1VWaGZmYVJsNEh3dzV6ZDBBWjYyMGRRRXFLR3RlOEZaZWNFNkxQXzFMeVpCbGVmNmNUNjVJcEpvQmNrckFhQUFoZE40MlFWREEtRE5aU1dOdXRUdE01enFFVWtJTUh3dXFsNVhGc05McE10VHlyWTdCMmhYd1h5ZTkzMVE4RUxVQ1JfYy1Bcl9Oc0tnNmxyckR2TWE2cS1wTWJ2Z1BVbURXMmI5OXJHdW5Qdm5FTzdvamtjd1dBc2s5Y2xCVmZqNVMwSXNBdkl6eVE?oc=5)
-
----
-
-### [Beach Boys co-founder Mike Love had been fighting heart disease and cancer in the months and years prior to his November 27 death 
-
-Read more below.](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeVhxOTJGQ21STTRYTjl0cVhqY2hYYjlMTE9Od3JHc1JxVFgya19tN2w0MWVtUVBLdkY3NG9HYXRkb29KdExqN29vOXBIQmpub2RpdFNOdGY4ZkpBSVByZV9BRjJuV3VtRmtTc2ZNMXlkeEtmQnVfV1p0cWczQ05LdGRfU0Z6T3k4Z2t6N2dLVGJWZFFLcTVhWWplZTlSYnU5aUV1eHRwb0VDZ0hCRDBpS3ljajYtek5CVUFWUUxhbmM5QldIZlhodnhtY0ZLRTZmcW5vdGZ3?oc=5)
-
-2026-12-08
-
-Source: [Facebook](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeVhxOTJGQ21STTRYTjl0cVhqY2hYYjlMTE9Od3JHc1JxVFgya19tN2w0MWVtUVBLdkY3NG9HYXRkb29KdExqN29vOXBIQmpub2RpdFNOdGY4ZkpBSVByZV9BRjJuV3VtRmtTc2ZNMXlkeEtmQnVfV1p0cWczQ05LdGRfU0Z6T3k4Z2t6N2dLVGJWZFFLcTVhWWplZTlSYnU5aUV1eHRwb0VDZ0hCRDBpS3ljajYtek5CVUFWUUxhbmM5QldIZlhodnhtY0ZLRTZmcW5vdGZ3?oc=5)
 
 ---
 
