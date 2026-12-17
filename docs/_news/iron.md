@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Iron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>15 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>16 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
 
 ### [Iron deficiency affects nearly half of women of reproductive age in the US - New Scientist](https://news.google.com/rss/articles/CBMivAFBVV95cUxNcE9EUFliU2MzRTNBS3lCY3JpRzJvVU15eENfWEJmZEppcHNEVjJPY0JiSVJfbFptYlBBTWVZRUVILVVNRTUweGtFRjc2ZkRWOWttU3M4WFE0M3ZrdzJNWFh3eTBzQUtMclBieEJYQTZzTXZjYldaY3liTVlob3A3TkcwaWc5bzgwNVNfOGt0MElnRHMtWlpPTjR1YzFJUVdfXzZHNHNJTUVXaTVzOXBwemFUU09LQnVWQVhDUQ?oc=5)
 
@@ -66,6 +66,16 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNN2
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
 Source: [China Daily](https://news.google.com/rss/articles/CBMifkFVX3lxTE1UMkRTcUVPY21sQVY2NXg2cWNmNlpBcXFzM2hVSzllRW82UldFdlp2LXQzazdhR0Z1MkFpT3lzd0RmVmtJMVQyRGc5d1h6dVJ6b2NUTjdWenRwdWVXcC1IbW9wYW0ySWducUg0aHZVUmQ3dnliU20zcWc0Umh3QQ?oc=5)
+
+---
+
+### [K-Celeb Jo Hyun Ah’s 17kg Weight Loss: How Protein and Iron Support the Hair Growth Cycle](https://news.google.com/rss/articles/CBMiigFBVV95cUxOTFlUZzJrUzRtb2ZDRUJycVdpWl9mdUozbk9ldUlka2lsQ2xac2gzWEFYVHZSck1qNEp2QjR5c05xYkhSYkdiamJMVkMzeVJid1ptVGtWVE5sQ0ZobTdPc2pVMXZHRjBCY3BPTElvUW1qUkZDWkVSYmhJMlNtRVZzRjRqRTZQWG1TVFE?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOTFlUZzJrUzRtb2ZDRUJycVdpWl9mdUozbk9ldUlka2lsQ2xac2gzWEFYVHZSck1qNEp2QjR5c05xYkhSYkdiamJMVkMzeVJid1ptVGtWVE5sQ0ZobTdPc2pVMXZHRjBCY3BPTElvUW1qUkZDWkVSYmhJMlNtRVZzRjRqRTZQWG1TVFE?oc=5)
 
 ---
 

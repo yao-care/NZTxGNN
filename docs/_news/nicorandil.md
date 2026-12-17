@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nicorandil. 6 predicted indications."
 permalink: /news/nicorandil/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Nicorandil News
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (6)</strong>:<ul>
 <li>benign prostatic hyperplasia (disease)</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 baldness</span></li>
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
@@ -47,6 +47,26 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Termedia](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNcG9zZHMtcmMzUWl4RUpxWmxRcWUzWVhpWDhrNVV4cG56YmxNYXAxVlpOV0MzSWRfQlZuZDNqWWczZWtINDVWWWZjV0s5SEtyNWhmU3Rpem05V1M1ZUljTDUtRFJCN2p2bHNwNTU2YUR6OXdUV013bkUwT1RUbkxFVDU4akxna0hieklScVdDOW5tdS1PcF8zMUJiLXdQY2MwNXhUUDU4ZXRJNE9DY2thV2xDZkNJa29MelV5XzIwM21JQTNUR08tNHlIWmtnd3RnWDlRcHRmTzBrd2pfOGV2dHhhR2NLNnNoal9xTVJXM3U4SjVhdzNvSjJFQURXUQ?oc=5) · [Termedia](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbmJRek13V1djVmJRZlNnZ1NVVGM5cmZuZjdSLV9tSkhGb1V3UkhxM2oxdGw4VWNHWVdCZDM5MWFNTmxpaEFWYzNMU3dNRkVJQ29OZ3pEZHNqcEp5VU1yQWVYMWRwTDM1U2l6Y045NTdrYkwtOGE4NGVCcjZkMGNvb25kazYtSE1aMVN1RXVpSTliek91Q0Y0WVJJZnFWTVZXYm4yRm9qdWR3dkYxXzhVNnMzQW5ZOHliV2ZqeFN0QnhEZVRTSDJYVTBWNG1zUVRTOWFqaWx3dkFJNlpQMkppUmFLX1d3ZUQ2aDZiemt3QlA2eW9tWlZLZFg1dWczUQ?oc=5)
+
+---
+
+### [Veradermics gains 14% amid data from rival hair loss drug developer (MANE) - Seeking Alpha](https://news.google.com/rss/articles/CBMipwFBVV95cUxPS3NtZzNGZXQzbTZydmFNMGNkaDBOQUJ3Y3dXOTV4MUxTdkstbUU0c0JmcmJ6aXo5T0l3aEstY205MkN3clYzcFhVSEV3VkxLWElIWmNpcDNnSXZNX0tIdF9UcVhuZjhKQ1NLcmV4amFIZUdTMEtPbTI2N05hMDh1VWlIVnJ5VzRKZ2dwQXA4SlNfYjRKRE1waXduNHhycDFJajE1UUFJWQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMipwFBVV95cUxPS3NtZzNGZXQzbTZydmFNMGNkaDBOQUJ3Y3dXOTV4MUxTdkstbUU0c0JmcmJ6aXo5T0l3aEstY205MkN3clYzcFhVSEV3VkxLWElIWmNpcDNnSXZNX0tIdF9UcVhuZjhKQ1NLcmV4amFIZUdTMEtPbTI2N05hMDh1VWlIVnJ5VzRKZ2dwQXA4SlNfYjRKRE1waXduNHhycDFJajE1UUFJWQ?oc=5)
+
+---
+
+### [Absci Announces Positive Interim Proof-of-Concept Phase 1/2a Data from the HEADLINE™ Trial of ABS-201 in Pattern Hair Loss - The Manila Times](https://news.google.com/rss/articles/CBMinwJBVV95cUxPOUN2Yl90Yk9OanlIaFdiYnBrcnp0ODNlMHhodDMzeGhKS2taWmpDOHZhdFdjdV95dVhRSGNMTHVWSF92WXM0Z1M3N0g2NmE3cjFzdDV3UHRMN1pqc241Z2tLcFNjM2FsRTlyaXRBYWo5cGxfak9mb1dMZmYyMmpxNGV5MjNoNmgwRklzMVZqVm42d19wNHJKZk9TeUtEcFhNbDAzZDhEMWlVVWRxVUV5aXNiVkxQeFFTODdXeE0tUU84MVQzQlRHdW5DblJBUUdWbjBjemN4TVR4YkpHWS1JdUI3UnJsT2ZWQ2VvTFlBX3pBRU96Y3gxM2ZnTHZFOGhYQmFRSVNvRUp2bTdGMV9Xa3pkeVJka0l0QWtFOGZyc9IBpAJBVV95cUxNT1BpREFkR19aVkhkODcySTNFMFdTd2dyUG9JdGNYX0c2cjN4REtfSzBaQ1l5RHhZcjNoaGdzMnlVd184SndQczkyMUd1enF1bnBGT1Q2SHAtTjMwLWRXcjYxUk9wT0tsVXVJdkZSS19nbnNHZVBnRlhsT3oxczBjT01tRy16Y1BaTW9rNXNXSmlEMDRHT2tiaUlEQjRfclVvV21MRTVjVF8yZ1FMck1GNW1ROWo0Vjd0Wk1RT1ZEWkFzakd6eTRrUzRhNEljMnNrQ0xBLXhzanplb2RPTVJDYUlLcnhjTXIwakFaYkt4dllIbE1xUE43RUgwd1BNUTE2NmE4VzBRTWdCc09ubU9kZloydmRqdGFJQXFmZXZoMXhOU0ty?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMinwJBVV95cUxPOUN2Yl90Yk9OanlIaFdiYnBrcnp0ODNlMHhodDMzeGhKS2taWmpDOHZhdFdjdV95dVhRSGNMTHVWSF92WXM0Z1M3N0g2NmE3cjFzdDV3UHRMN1pqc241Z2tLcFNjM2FsRTlyaXRBYWo5cGxfak9mb1dMZmYyMmpxNGV5MjNoNmgwRklzMVZqVm42d19wNHJKZk9TeUtEcFhNbDAzZDhEMWlVVWRxVUV5aXNiVkxQeFFTODdXeE0tUU84MVQzQlRHdW5DblJBUUdWbjBjemN4TVR4YkpHWS1JdUI3UnJsT2ZWQ2VvTFlBX3pBRU96Y3gxM2ZnTHZFOGhYQmFRSVNvRUp2bTdGMV9Xa3pkeVJka0l0QWtFOGZyc9IBpAJBVV95cUxNT1BpREFkR19aVkhkODcySTNFMFdTd2dyUG9JdGNYX0c2cjN4REtfSzBaQ1l5RHhZcjNoaGdzMnlVd184SndQczkyMUd1enF1bnBGT1Q2SHAtTjMwLWRXcjYxUk9wT0tsVXVJdkZSS19nbnNHZVBnRlhsT3oxczBjT01tRy16Y1BaTW9rNXNXSmlEMDRHT2tiaUlEQjRfclVvV21MRTVjVF8yZ1FMck1GNW1ROWo0Vjd0Wk1RT1ZEWkFzakd6eTRrUzRhNEljMnNrQ0xBLXhzanplb2RPTVJDYUlLcnhjTXIwakFaYkt4dllIbE1xUE43RUgwd1BNUTE2NmE4VzBRTWdCc09ubU9kZloydmRqdGFJQXFmZXZoMXhOU0ty?oc=5)
 
 ---
 
@@ -160,6 +180,16 @@ Source: [Black Hills Pioneer](https://news.google.com/rss/articles/CBMi4gFBVV95c
 
 ---
 
+### [Live Chat: Minoxidil for Hair Loss: Top Doctors Explain Who Needs It, What to Expect and the Side Effects - Times Now](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcC16MkpjMFZlZTFKWHZ5VDBmZm1reU1GWUVqalZWcEZtV19ZYkEwUjFCcU90RGRaQ19FSVFfa2Q4QVlRSFRIYkt4R3ZRZzU2UjVTUm9ndUJOT1NlSUJHb0NxeS1pdnVfeHphdDA2Mzl2X0VadVZJZmx2Ri1mam11QklVR0RHOEpXZnNHblhQWTVBcm9uQS1rck40TWhxTkFPS3A4UzQxYVMwcWtCNGY5aUthOURoWGlZVW5hOHRmaG5sbFFMRVhfSnZXcnBkSEtfU0JZYjk5aXo2dmVncm52QjQ3aE5QRFJXeVF3SQ?oc=5)
+
+2026-12-11 <span class="news-drug-tag">Minoxidil</span> <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Times Now](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcC16MkpjMFZlZTFKWHZ5VDBmZm1reU1GWUVqalZWcEZtV19ZYkEwUjFCcU90RGRaQ19FSVFfa2Q4QVlRSFRIYkt4R3ZRZzU2UjVTUm9ndUJOT1NlSUJHb0NxeS1pdnVfeHphdDA2Mzl2X0VadVZJZmx2Ri1mam11QklVR0RHOEpXZnNHblhQWTVBcm9uQS1rck40TWhxTkFPS3A4UzQxYVMwcWtCNGY5aUthOURoWGlZVW5hOHRmaG5sbFFMRVhfSnZXcnBkSEtfU0JZYjk5aXo2dmVncm52QjQ3aE5QRFJXeVF3SQ?oc=5)
+
+---
+
 ### [Healthcare Barriers Experienced By Diverse Patients With Alopecia Areata | Derm Immuno Today](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSUtqbmxhVlY0ZC12T1BPN2NlSXNwNDMyM1ZXSjhNRG9CbXZwT0NkV2hyUUJvRG8wcVNPLU92LW03VFpzRGVVTTVrRkdoYkZUN2lxZEw0SHBZalp0WFNmN25hbE1RTFE4MmVTQnppc2pBTzhMQzhTQ3NnSFZXVFJKMUhweDk3ZWNhWXlSWkRiMXM1YzJzNm9melJ5d25vMVd6RlZRZUUwa2haQ28?oc=5)
 
 2026-12-11 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
@@ -177,6 +207,16 @@ Source: [DocWireNews](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSUtqb
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWDNVUHRpOXVmNXRybEFLTXJnVEVqNnFrcnM3aHdaQ3RkRzdEaDJJNHI0X09yWVk4MVdjY3YwX0FnODktdGJZLVJzZGVJVW1CRXdDYW1LWEJZZjd6VzBOOTNYRS1icm5xRm1sX0tmdUNwTkdJYlh2NWRaTmx5WkVkMnpRRjVfOWNWVFBzckZiSGxzVTJ5Q0l5MFc3NWtXWjE4TkZ1ajhn?oc=5)
+
+---
+
+### [My hair started thinning in my 20s. I asked an expert how to prevent hair loss in women, plus 13 dermatologist-approved hair loss treatments for women that actually work - Yahoo Lifestyle Canada](https://news.google.com/rss/articles/CBMiswJBVV95cUxNaS1RYU1QV3REaEhuWkRyWndVNXRHMmU4cEZIZVRwLXdLYXhCNWs0akxNQ0kyMGxWdnFmUlJCUHhTUWhDQjNMVHhpMlowUWlqZ1kxU3NTczFwMXduYmRMUmNNRXRETHJmemNPbkEwejJlSmdVekJSdi16TlJrRzdvUjc4Xy00WGUxWnhtckw4dGVYblJMN3FBY3VvWDJtUzhxTVc3ZFZuRklaaVhDLUtBZXhDQ1RuUFQyc3hOV3UwNXVuWGxBUzlmVzU1Sk9vMXRLcVl3cEhWNG1ab3p2Ykk2WHZHaF9GbThRaDkyWG0wT3VZOUFjNnBoaWl3Rm9Qa24tbFc4QWxzVWRuN0tYVUR6Q1JFOXhWR2ZJR0ktd2xHYjdWQnhJb2M2QVlhaUt1X1VnNTg0?oc=5)
+
+2026-12-10 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Yahoo Lifestyle Canada](https://news.google.com/rss/articles/CBMiswJBVV95cUxNaS1RYU1QV3REaEhuWkRyWndVNXRHMmU4cEZIZVRwLXdLYXhCNWs0akxNQ0kyMGxWdnFmUlJCUHhTUWhDQjNMVHhpMlowUWlqZ1kxU3NTczFwMXduYmRMUmNNRXRETHJmemNPbkEwejJlSmdVekJSdi16TlJrRzdvUjc4Xy00WGUxWnhtckw4dGVYblJMN3FBY3VvWDJtUzhxTVc3ZFZuRklaaVhDLUtBZXhDQ1RuUFQyc3hOV3UwNXVuWGxBUzlmVzU1Sk9vMXRLcVl3cEhWNG1ab3p2Ykk2WHZHaF9GbThRaDkyWG0wT3VZOUFjNnBoaWl3Rm9Qa24tbFc4QWxzVWRuN0tYVUR6Q1JFOXhWR2ZJR0ktd2xHYjdWQnhJb2M2QVlhaUt1X1VnNTg0?oc=5)
 
 ---
 
@@ -497,46 +537,6 @@ Source: [Ringside News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeHF
 <span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
 
 Source: [ThePrint](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPci0tS0Q2SW9NREtfSnJBSjhtQ0RPZzRVQWRjVmFWV0pST1VHNDlqY0ktX0FzTl8xUnExNW12dHc0VXpZNW9WWDN2RVVZTkxXRkttX3VqVGdXUERTV1phNmVCby04R01yakpPeG04U2JfTjhMTXZBQTdwYjIwTVpkUXhlUlp5U3l5eThCclVEcjJfWmRHa0hYczV4ZURLa0ROWE8xZFFKVndEWGdHNS1iRjRlOFNFdG1ZNDNv0gHAAUFVX3lxTE1WZlc2ekI2OWh5Qzl0SFhWUlJlaG4xWng2ZkJ1Ulc1OHg1MmJWSDZoWmtKVUt3akcxLWVIOXRfcC04YmtfTW1LTWNaZ1UtZkVoZGl3ZEtlN0dKWlRZLV9oaVRLRWVHbTZISXZPaFFORXlWSHM2MnJHcDdWSmNOc3ozLWdOWWpuYW0yaEtxeVRXNkpmWm96eHZBcE1iZE1ZYU81MUVremdKUGNJb19SUFhGZV9aNDNmWm5LYmdCdFRlZw?oc=5)
-
----
-
-### [Assessing Alopecia Areata Severity in Practice Beyond the SALT Score](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUVFDSUFaMk04M3YzRmViWXdxWHI4UUNWTU9VcWRKdW42MlpGeElQbHdmWWVWYmZYd21hUXNrVnNya2h4cVZUVWRSSWp2cVdpNFF6aDc3VXRMME5lZU8xdUttWWxqaDRNTVV4TTZzQi1YS3VLdUZjNmFDeXJSUmdqOEFYVGI4ODVkcWpvclQ0b2JsZUJpRHhveHRR?oc=5)
-
-2026-12-03 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [AJMC](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUVFDSUFaMk04M3YzRmViWXdxWHI4UUNWTU9VcWRKdW42MlpGeElQbHdmWWVWYmZYd21hUXNrVnNya2h4cVZUVWRSSWp2cVdpNFF6aDc3VXRMME5lZU8xdUttWWxqaDRNTVV4TTZzQi1YS3VLdUZjNmFDeXJSUmdqOEFYVGI4ODVkcWpvclQ0b2JsZUJpRHhveHRR?oc=5)
-
----
-
-### [Why Alopecia Areata Is an Autoimmune Disease, Not a Cosmetic Condition](https://news.google.com/rss/articles/CBMimwFBVV95cUxPR1lUN0xoR2UzdGFlMVFRaVdPWEYxaGNPNG01Vmh6aEw3YVdEVzM5MWlOeDVDdkMxSm42N0prcHgzVTdfN0lsVTVrZDBXZ0ZMel9BRWUyRW8xNXJqellhZjJvRXppUk9yUF85UHN2RFlsSTRadzVnQ3Bod2t5ZWxKTTZGMFZKSGRJRWNTZGc1R0Z3M1N3REtnZC1vdw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [AJMC](https://news.google.com/rss/articles/CBMimwFBVV95cUxPR1lUN0xoR2UzdGFlMVFRaVdPWEYxaGNPNG01Vmh6aEw3YVdEVzM5MWlOeDVDdkMxSm42N0prcHgzVTdfN0lsVTVrZDBXZ0ZMel9BRWUyRW8xNXJqellhZjJvRXppUk9yUF85UHN2RFlsSTRadzVnQ3Bod2t5ZWxKTTZGMFZKSGRJRWNTZGc1R0Z3M1N3REtnZC1vdw?oc=5)
-
----
-
-### [Ritlecitinib for severe alopecia areata: real-world prescribing and treatment outcomes - Hospital Pharmacy Europe](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNejh5RUIyUzU0VHBQaDFHMU9GcEVuMlVWRTM5ek9yYlhWSDM1OHlZUjRnRW5UWHh3bmUyZmpXeXBUeVFmNWRFTjI2N2pWelNoOFotT011RVJnamEtOEhrNzgwNlJJdHphZ2F2M04zT09KQW5JT3VFNTFzYWx0YXEwXzZKTlV1NGJnUFQ3dzNjZjE4NjFrd1h4bEJPNVVwM19kell5amxuaF82QlBWZ3NDTG85TG56VV9rVHZ0alhQd0FpNDJZUmhUS2FpQnBnY2podTlRZm44cVFmdw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Hospital Pharmacy Europe](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNejh5RUIyUzU0VHBQaDFHMU9GcEVuMlVWRTM5ek9yYlhWSDM1OHlZUjRnRW5UWHh3bmUyZmpXeXBUeVFmNWRFTjI2N2pWelNoOFotT011RVJnamEtOEhrNzgwNlJJdHphZ2F2M04zT09KQW5JT3VFNTFzYWx0YXEwXzZKTlV1NGJnUFQ3dzNjZjE4NjFrd1h4bEJPNVVwM19kell5amxuaF82QlBWZ3NDTG85TG56VV9rVHZ0alhQd0FpNDJZUmhUS2FpQnBnY2podTlRZm44cVFmdw?oc=5)
-
----
-
-### [Stevia patch offers new hope for hair loss - Bol News](https://news.google.com/rss/articles/CBMieEFVX3lxTE1GS2M2WURzM29IbGd4YVVZWDN1MGVYNV9PVUd4aFhySTF5YkwyQzlzV29COVpZOHF0OHZSUHlCb3RJVGRId2RZR1ljcXA3c2V0OURYQUc5TFVqN3hpdi1LeWk3VnAtR1Y0VHZlN3NNSUxzdnpVdW1VNw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Bol News](https://news.google.com/rss/articles/CBMieEFVX3lxTE1GS2M2WURzM29IbGd4YVVZWDN1MGVYNV9PVUd4aFhySTF5YkwyQzlzV29COVpZOHF0OHZSUHlCb3RJVGRId2RZR1ljcXA3c2V0OURYQUc5TFVqN3hpdi1LeWk3VnAtR1Y0VHZlN3NNSUxzdnpVdW1VNw?oc=5)
 
 ---
 

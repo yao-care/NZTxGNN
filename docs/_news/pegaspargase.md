@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pegaspargase. 7 predicted indications."
 permalink: /news/pegaspargase/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Pegaspargase News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Pegaspargase?">
-<strong>Pegaspargase</strong> currently has <strong>10 news articles</strong>, with 7 predicted indications.
+<strong>Pegaspargase</strong> currently has <strong>16 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,37 @@ This page combines the AI-predicted indications for Pegaspargase with the latest
 <p><a href="{{ '/drugs/pegaspargase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (16)
+
+### [ASH 2026: Lunsumio proposes new standard of care in second-line follicular lymphoma - Clinical Trials Arena](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTjRhdkNkWjBXWEIwVy1nUE82cFo0c2duZzZ5a2Z1QnFxV2kxUUZCNC01N1d0RmVyNFhjWXFvQ2pUQTItSW83bHBTM3FJVENWU0RUdWdGTnA5VXkwM1RyWmxxaGFyN01rUVNoOG9PZHRSd1lFSjFiZGU2aTNQZmtJWnhKVUxlNUF6WW9tUmtmb2stVzR4STNoLWFKZVppeWtvZFNWeDBHZFgxRGtFU092TWQyZVFrTGU1Y3dWbWpKUUt1ZU5FUWFGNTgtZEF1c0dqNmc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L5)</span>
+
+Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTjRhdkNkWjBXWEIwVy1nUE82cFo0c2duZzZ5a2Z1QnFxV2kxUUZCNC01N1d0RmVyNFhjWXFvQ2pUQTItSW83bHBTM3FJVENWU0RUdWdGTnA5VXkwM1RyWmxxaGFyN01rUVNoOG9PZHRSd1lFSjFiZGU2aTNQZmtJWnhKVUxlNUF6WW9tUmtmb2stVzR4STNoLWFKZVppeWtvZFNWeDBHZFgxRGtFU092TWQyZVFrTGU1Y3dWbWpKUUt1ZU5FUWFGNTgtZEF1c0dqNmc?oc=5)
+
+---
+
+### [ASH 2026: Chemotherapy-Free Regimen Demonstrates Improved Survival in Relapsed or Refractory Follicular Lymphoma - The ASCO Post](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSHpDN2h2QVZQY0pPV2lTbkFZaFFRbUtTYWRMUmVtaEt2OHlwVGRFZjNUQnlzMFRrOXprWHVCTzhmVjRjemtVdHkzYm4wd3d5c21qMGJIb0YwWlhGb2Y3YUl2WmNmd0otTmZhakJGaHBucHh2aldNc2loU2Y2X09reldyNmVEZkt2NWFDY05ybVNyVVBKamplelBsNW5STVhORklIbG11LWxWNHdxUFgyQUhSUERyQi1QSmJzS3VxNlFROE80SU9kWnk0WHFaaHhmVkMyN19od1pxWGhsRnJ4SDJycHA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L5)</span>
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSHpDN2h2QVZQY0pPV2lTbkFZaFFRbUtTYWRMUmVtaEt2OHlwVGRFZjNUQnlzMFRrOXprWHVCTzhmVjRjemtVdHkzYm4wd3d5c21qMGJIb0YwWlhGb2Y3YUl2WmNmd0otTmZhakJGaHBucHh2aldNc2loU2Y2X09reldyNmVEZkt2NWFDY05ybVNyVVBKamplelBsNW5STVhORklIbG11LWxWNHdxUFgyQUhSUERyQi1QSmJzS3VxNlFROE80SU9kWnk0WHFaaHhmVkMyN19od1pxWGhsRnJ4SDJycHA?oc=5)
+
+---
+
+### [Roche’s CD20xCD3 bispecific cuts progression risk by 30% in follicular lymphoma](https://news.google.com/rss/articles/CBMiigFBVV95cUxQblRtVlBKY2NwZmJxNW9BbkFmZEVZM3l4ZVNSM19JZUdYVk4wMlRkMGhiU0VMdFVuRVFZLXJsTy1XSjQ1VWtGOXFrWnI5TnZDR2JXQ05RWWU3aVdjOTdoYjJfTzVXbGtsdG9RcE96ZkZOajNwdlVVU0V1UWpmT0pOTUdlbFFMUVZjb1E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L5)</span>
+
+Source: [AllSci](https://news.google.com/rss/articles/CBMiigFBVV95cUxQblRtVlBKY2NwZmJxNW9BbkFmZEVZM3l4ZVNSM19JZUdYVk4wMlRkMGhiU0VMdFVuRVFZLXJsTy1XSjQ1VWtGOXFrWnI5TnZDR2JXQ05RWWU3aVdjOTdoYjJfTzVXbGtsdG9RcE96ZkZOajNwdlVVU0V1UWpmT0pOTUdlbFFMUVZjb1E?oc=5)
+
+---
 
 ### [The Global Non Hodgkin Lymphoma (NHL) Market is projected to grow at a CAGR of 8.8% throughout the forecast period - EIN Presswire](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVmVSOFQwX3gtNGVCV1NoQXh0b3YwNWNXZWxQU1lEdlNveWo3Q0h1X3ZsWFpIT25HRGU2R0gtNGNwa1F2S21VYXg4UnM3YUFyN25KOHJqbXN2c1pqUzVGaWEtQkM3UHhvVlBOUXBFd2dPalU1cFZJc1RpRkFTck1uNGZwUzNSdnp2S0VFQkhmYWRMLVBIUDlvSnVYOG1Oal9tN3FRLTdlMXMwdHFUamVITUJhTWNJRlJHTmRfTUE4Z3BXX1RkNmV5Z29qeWZIeEVtOEdVUjJQcG1QZFVYZFd1MlhPcGFZa08zekZ2b19Sdw?oc=5)
 
@@ -51,6 +81,26 @@ Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVmV
 
 ---
 
+### [Drivers of the Follicular Lymphoma Treatment Market: Rising](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUjZ4TDlQQXFBSDZmNnU4azNGMmNvbnZRR2E2MzVTcXdkcUxZWDZ2MDBsZEVSS0lHVUMyZVJMOFh0RlNfWjNSSU9UeWQtV29hVVRiOW9ySmUycTg0Q0pNQm1OQnZxRllqWTVSWTRQNHRlR3d6N1ZzQUk1WUM1QjhCY3JhQVM1R09LNE91dUJIdEpUVEhvTUZUX0Fn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUjZ4TDlQQXFBSDZmNnU4azNGMmNvbnZRR2E2MzVTcXdkcUxZWDZ2MDBsZEVSS0lHVUMyZVJMOFh0RlNfWjNSSU9UeWQtV29hVVRiOW9ySmUycTg0Q0pNQm1OQnZxRllqWTVSWTRQNHRlR3d6N1ZzQUk1WUM1QjhCY3JhQVM1R09LNE91dUJIdEpUVEhvTUZUX0Fn?oc=5)
+
+---
+
+### [Roche’s Lunsumio regimen keeps nearly two-thirds of follicular lymphoma patients progression-free at three years - Indian Pharma Post](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPOGV2TkNTM3kwMVo2blp2cGx0ZmV6bS02WC1wdi1yWW1ZNWtDbS1Ka0hDZFhkMGZaRGxLeFhKY2NhbVE3czlnaU9keVhKM241cmlRd1p1RHhuZ2MwMFphVDl4NWowMFd5dmJkdnI0Wl9KMmRjTXBFVDl4dFc1WGpFWm95TUVFbFIwRi1yNDV6WllNVEhpSEN4Y0YxTFR5dEF3RGRtVVhPOE40MVk0VFY3c1J1bUE4bWgxZEo5RTZfbWRMbFRqb0dqX2JPanRSeUxUZURtUjNmWTFsOWNCZ3dGQldjOHdmOUJOVmRJ0gGAAkFVX3lxTE1mVzA3LXo0YWdjNGY1Z0YxVlJ4V3NPNHJkMWZyaEI1ZDFsOUE2Z2trX29PRW5PbWZfbXhZa1RQUGlTWFdZekRTMTRJSHl0THROMmJKZWhVRDZrZWc0UXBKazB2ZmVCT0tfR25hb25vSUJmOWhXRmhpd05yemN0UTEzTHdKT2hVUTBVcFNZUDR4a29mT2szc2s2TEppak15Q2dXSlkyQUhKWEhmVHRnczY0OGpjcUVMVm5xN0V5dmJFTFQ1QjZLMFBxSG5QbElYYkxUTzlrQmg3VzFMNHdXc2M3WXoyS0pXaHd1a0dDaEJvMmItNF9KNngyb3JBTkdCZ2E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L5)</span>
+
+Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPOGV2TkNTM3kwMVo2blp2cGx0ZmV6bS02WC1wdi1yWW1ZNWtDbS1Ka0hDZFhkMGZaRGxLeFhKY2NhbVE3czlnaU9keVhKM241cmlRd1p1RHhuZ2MwMFphVDl4NWowMFd5dmJkdnI0Wl9KMmRjTXBFVDl4dFc1WGpFWm95TUVFbFIwRi1yNDV6WllNVEhpSEN4Y0YxTFR5dEF3RGRtVVhPOE40MVk0VFY3c1J1bUE4bWgxZEo5RTZfbWRMbFRqb0dqX2JPanRSeUxUZURtUjNmWTFsOWNCZ3dGQldjOHdmOUJOVmRJ0gGAAkFVX3lxTE1mVzA3LXo0YWdjNGY1Z0YxVlJ4V3NPNHJkMWZyaEI1ZDFsOUE2Z2trX29PRW5PbWZfbXhZa1RQUGlTWFdZekRTMTRJSHl0THROMmJKZWhVRDZrZWc0UXBKazB2ZmVCT0tfR25hb25vSUJmOWhXRmhpd05yemN0UTEzTHdKT2hVUTBVcFNZUDR4a29mT2szc2s2TEppak15Q2dXSlkyQUhKWEhmVHRnczY0OGpjcUVMVm5xN0V5dmJFTFQ1QjZLMFBxSG5QbElYYkxUTzlrQmg3VzFMNHdXc2M3WXoyS0pXaHd1a0dDaEJvMmItNF9KNngyb3JBTkdCZ2E?oc=5)
+
+---
+
 ### [Hodgkin Lymphoma Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMijwFBVV95cUxNb2JrSk1RRDdzSFVTa21XWDVpamVDZzBFWGJQMDFBbms0RmlCTko1V3BTN3pIS1p5ZUZNOFd2bnN3VjladnV6NE56Q3IxLUJPeS1uYlQtc3RwUWN4VGJ6X2I5d0N1SVV1dTBEcFB3MU92ZkNEanVaWDJQd2NydmFfTWxVQXJQTGIxVVo3TVVobw?oc=5)
 
 2026-12-16 <span class="news-indication-tag">Hodgkin lymphoma</span>
@@ -58,6 +108,16 @@ Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVmV
 <span class="news-basis">Link: “Hodgkin lymphoma” → predicted indication “Hodgkins lymphoma” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxNb2JrSk1RRDdzSFVTa21XWDVpamVDZzBFWGJQMDFBbms0RmlCTko1V3BTN3pIS1p5ZUZNOFd2bnN3VjladnV6NE56Q3IxLUJPeS1uYlQtc3RwUWN4VGJ6X2I5d0N1SVV1dTBEcFB3MU92ZkNEanVaWDJQd2NydmFfTWxVQXJQTGIxVVo3TVVobw?oc=5)
+
+---
+
+### [Mosunetuzumab Plus Lenalidomide Tops Rituximab Combo for PFS in R/R Follicular Lymphoma](https://news.google.com/rss/articles/CBMitwFBVV95cUxQcXJmQlpVMFMwQm9EMkxwRXdmTVBzMVZlaDBwa1libkFNZExUTUw1WnlaMzE5aUxtTlYwbkY0UnhnWHB1bnVhbzFPY2RnbmtZYk5LTWhDU0Vrd3RaeXIwX2dZNkpfdE5fa0tFaHFqb0R0MENiaUN0R1lhY29WUmxKMDNsMW5SMGdrYWVMaExIaWRPbE1WRlZTbVJqUnphYmFPWmY5U1ZPYzJxOU9NdDJ3T3dSY2I4NzQ?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Lenalidomide</span> <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L5)</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMitwFBVV95cUxQcXJmQlpVMFMwQm9EMkxwRXdmTVBzMVZlaDBwa1libkFNZExUTUw1WnlaMzE5aUxtTlYwbkY0UnhnWHB1bnVhbzFPY2RnbmtZYk5LTWhDU0Vrd3RaeXIwX2dZNkpfdE5fa0tFaHFqb0R0MENiaUN0R1lhY29WUmxKMDNsMW5SMGdrYWVMaExIaWRPbE1WRlZTbVJqUnphYmFPWmY5U1ZPYzJxOU9NdDJ3T3dSY2I4NzQ?oc=5)
 
 ---
 

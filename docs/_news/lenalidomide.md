@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lenalidomide. 4 predicted indications."
 permalink: /news/lenalidomide/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Lenalidomide News
@@ -115,6 +115,16 @@ Source: [Hospital Clínic Barcelona](https://news.google.com/rss/articles/CBMi5A
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMilgFBVV95cUxPT3lRbTRKSF9KSkg0ZVNkQ0dCU2VpQ2ZZRkIyM2Ryd1g4bjVXNUV2SHUxU1JFSmlQTFhMQU05VUhVZFp6RE9yNmVHN2FqQm14b1FwbUtXZUp5ak5JQnlNbFUtZGp1eU9UQ3VKdzJ5VE16cXBUakxKZm5KSnNaQ1E4dXJPSG12U3pBWTJTNks2YV85aG41OGc?oc=5)
+
+---
+
+### [Mosunetuzumab Plus Lenalidomide Tops Rituximab Combo for PFS in R/R Follicular Lymphoma](https://news.google.com/rss/articles/CBMitwFBVV95cUxQcXJmQlpVMFMwQm9EMkxwRXdmTVBzMVZlaDBwa1libkFNZExUTUw1WnlaMzE5aUxtTlYwbkY0UnhnWHB1bnVhbzFPY2RnbmtZYk5LTWhDU0Vrd3RaeXIwX2dZNkpfdE5fa0tFaHFqb0R0MENiaUN0R1lhY29WUmxKMDNsMW5SMGdrYWVMaExIaWRPbE1WRlZTbVJqUnphYmFPWmY5U1ZPYzJxOU9NdDJ3T3dSY2I4NzQ?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Lenalidomide</span> <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “lenalidomide” → the news mentions this drug</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMitwFBVV95cUxQcXJmQlpVMFMwQm9EMkxwRXdmTVBzMVZlaDBwa1libkFNZExUTUw1WnlaMzE5aUxtTlYwbkY0UnhnWHB1bnVhbzFPY2RnbmtZYk5LTWhDU0Vrd3RaeXIwX2dZNkpfdE5fa0tFaHFqb0R0MENiaUN0R1lhY29WUmxKMDNsMW5SMGdrYWVMaExIaWRPbE1WRlZTbVJqUnphYmFPWmY5U1ZPYzJxOU9NdDJ3T3dSY2I4NzQ?oc=5)
 
 ---
 
@@ -525,16 +535,6 @@ Source: [Newswise](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ0t2R3BO
 <span class="news-basis">Link: “myeloid leukaemia” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [The Manila Times](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPLUNIN0ZjUHBaUDNTendvQ3NOMGdneldsak5TVEpyOWllWXpYaE5SN2tabmpTeVUxdktUR2xUUXRvNE5HWWlGNllla0lBb0VHWU9JeGhtbWQ4TXNJblVzVV9OT0dpYi1Xa2lCN1c2cWN0QnBKSzF1Nmtfa0FoYnR5aE1qSXAwX0JNTHMwMkhMQ2N1bWE4ZUtkRERkT1NxcDJVSmNwbWpZaU9FSnV0Q3FSQnpUY1h4Skc2OE5ORXlBOE50NDdJTWRobWNMYkJoRWZXaHhuQUo4QWpBQ2tSQ2FHQXZwMU9sXzVBeHZMZTBLT3lPY2UzTm5QU0tIQjA0MVRVZk1NaVFMZjk5N0lRNkdEdnRyd1NWWWxtdGlRa09xM21TNXR4cWpCZTdDbkJ2Q0VIYTZ0Z1JETjVBbEtlWEN0M2FMc9IByAJBVV95cUxOU0tsVVZGdHpfaTdtelhuYnhkZWNwUE9mT3FpYTVhb2J4WEJnVDRBNE1ESHVwenIzajNOdEstT05RXy1KZnp3amVGTVdrT0ptZTdKOEJrUEFsMFE0ajF3LTNGYnBwdVY2cm9lZXBOdHpZY0ZiN3VzWTNhZ0kxQ2YxbkpwUnoxYkY4bjcwMENVbWNuRFlob0pPTGVQVFZoMURNRksyRnJuX0ZkbjUtN0RIbmlKQnVZYWx5UVF6Y21fTE9fMDFoQzFNOU1NZi1UQnNEY1JvbDJGWTluZ1VHZVduSHJRNFNKQUF2Y2V6MWJoejVqbnFKMDdKSWtlN3NrR0RwazFFVG9PRlhkd3A5U29ES0NMeUtScW1aUnJRdUpZbVQ0dVFzbzhBSFNsRk1OSVBGQjZaM1BMMTYxd2VSWEN4YV9BbWdTWFZh?oc=5)
-
----
-
-### [Agent Orange Exposure Associated With Higher Odds of Myelodysplastic Syndromes in Vietnam Veterans - Cancer Health](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbUFvcG1aME1FUXFQTlcxcldYMWg3M0gxRFpFMUJzUkVNY05qMEJtWnFPVzlkUjZfeEJVams2bWlCbEZJcW5KRUhXV2ZGMTBRNU9wRV90bWNIbG1FUm9mZk9KYWkxUnBKS3FONGZwSEZremlXZm5tZjhxLUVpelpneDRZd01FODh2WGNvOGZaa1NvWkk5WmRrR2o2ZlFHblh1aUQwWXlIdHJobkhiR0NjRTRuNXVTZnJVQnQzd0hqOU5Jdw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [Cancer Health](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbUFvcG1aME1FUXFQTlcxcldYMWg3M0gxRFpFMUJzUkVNY05qMEJtWnFPVzlkUjZfeEJVams2bWlCbEZJcW5KRUhXV2ZGMTBRNU9wRV90bWNIbG1FUm9mZk9KYWkxUnBKS3FONGZwSEZremlXZm5tZjhxLUVpelpneDRZd01FODh2WGNvOGZaa1NvWkk5WmRrR2o2ZlFHblh1aUQwWXlIdHJobkhiR0NjRTRuNXVTZnJVQnQzd0hqOU5Jdw?oc=5)
 
 ---
 

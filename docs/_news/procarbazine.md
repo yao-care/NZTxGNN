@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Procarbazine. 5 predicted indications."
 permalink: /news/procarbazine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Procarbazine News
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Procarbazine with the latest
 <ul>
 <li><strong>Evidence level</strong>: L3</li>
 <li><strong>Predicted indications (5)</strong>:<ul>
-<li>follicular lymphoma</li>
+<li class="indication-matched">follicular lymphoma<span class="indication-tag">📰 follicular lymphoma</span></li>
 <li>neuroblastoma</li>
 <li>ganglioneuroblastoma (disease)</li>
 <li>retroperitoneal neoplasm</li>
@@ -46,6 +46,26 @@ This page combines the AI-predicted indications for Procarbazine with the latest
 <span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxPUlRGcTluWnl5UVFpay1iOEMwMXVRd2FHbFdYelhoeC1FQ1BRUVRlOW0tMDNBdmRQX0ZOemhDbXAtOEFzVFFKNWFHenI2S3drRUdENUd5RHVXallodDFybEI0X3Vyd0RJUzREX3d5NEVYNkhxREVFa25rODg4ZzVPaDhkV1o?oc=5)
+
+---
+
+### [ASH 2026: Lunsumio proposes new standard of care in second-line follicular lymphoma - Clinical Trials Arena](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTjRhdkNkWjBXWEIwVy1nUE82cFo0c2duZzZ5a2Z1QnFxV2kxUUZCNC01N1d0RmVyNFhjWXFvQ2pUQTItSW83bHBTM3FJVENWU0RUdWdGTnA5VXkwM1RyWmxxaGFyN01rUVNoOG9PZHRSd1lFSjFiZGU2aTNQZmtJWnhKVUxlNUF6WW9tUmtmb2stVzR4STNoLWFKZVppeWtvZFNWeDBHZFgxRGtFU092TWQyZVFrTGU1Y3dWbWpKUUt1ZU5FUWFGNTgtZEF1c0dqNmc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L3)</span>
+
+Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTjRhdkNkWjBXWEIwVy1nUE82cFo0c2duZzZ5a2Z1QnFxV2kxUUZCNC01N1d0RmVyNFhjWXFvQ2pUQTItSW83bHBTM3FJVENWU0RUdWdGTnA5VXkwM1RyWmxxaGFyN01rUVNoOG9PZHRSd1lFSjFiZGU2aTNQZmtJWnhKVUxlNUF6WW9tUmtmb2stVzR4STNoLWFKZVppeWtvZFNWeDBHZFgxRGtFU092TWQyZVFrTGU1Y3dWbWpKUUt1ZU5FUWFGNTgtZEF1c0dqNmc?oc=5)
+
+---
+
+### [ASH 2026: Chemotherapy-Free Regimen Demonstrates Improved Survival in Relapsed or Refractory Follicular Lymphoma - The ASCO Post](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSHpDN2h2QVZQY0pPV2lTbkFZaFFRbUtTYWRMUmVtaEt2OHlwVGRFZjNUQnlzMFRrOXprWHVCTzhmVjRjemtVdHkzYm4wd3d5c21qMGJIb0YwWlhGb2Y3YUl2WmNmd0otTmZhakJGaHBucHh2aldNc2loU2Y2X09reldyNmVEZkt2NWFDY05ybVNyVVBKamplelBsNW5STVhORklIbG11LWxWNHdxUFgyQUhSUERyQi1QSmJzS3VxNlFROE80SU9kWnk0WHFaaHhmVkMyN19od1pxWGhsRnJ4SDJycHA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L3)</span>
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSHpDN2h2QVZQY0pPV2lTbkFZaFFRbUtTYWRMUmVtaEt2OHlwVGRFZjNUQnlzMFRrOXprWHVCTzhmVjRjemtVdHkzYm4wd3d5c21qMGJIb0YwWlhGb2Y3YUl2WmNmd0otTmZhakJGaHBucHh2aldNc2loU2Y2X09reldyNmVEZkt2NWFDY05ybVNyVVBKamplelBsNW5STVhORklIbG11LWxWNHdxUFgyQUhSUERyQi1QSmJzS3VxNlFROE80SU9kWnk0WHFaaHhmVkMyN19od1pxWGhsRnJ4SDJycHA?oc=5)
 
 ---
 
@@ -89,6 +109,16 @@ Source: [Newsmax](https://news.google.com/rss/articles/CBMioAFBVV95cUxPYVRFem5BR
 
 ---
 
+### [Roche’s CD20xCD3 bispecific cuts progression risk by 30% in follicular lymphoma](https://news.google.com/rss/articles/CBMiigFBVV95cUxQblRtVlBKY2NwZmJxNW9BbkFmZEVZM3l4ZVNSM19JZUdYVk4wMlRkMGhiU0VMdFVuRVFZLXJsTy1XSjQ1VWtGOXFrWnI5TnZDR2JXQ05RWWU3aVdjOTdoYjJfTzVXbGtsdG9RcE96ZkZOajNwdlVVU0V1UWpmT0pOTUdlbFFMUVZjb1E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L3)</span>
+
+Source: [AllSci](https://news.google.com/rss/articles/CBMiigFBVV95cUxQblRtVlBKY2NwZmJxNW9BbkFmZEVZM3l4ZVNSM19JZUdYVk4wMlRkMGhiU0VMdFVuRVFZLXJsTy1XSjQ1VWtGOXFrWnI5TnZDR2JXQ05RWWU3aVdjOTdoYjJfTzVXbGtsdG9RcE96ZkZOajNwdlVVU0V1UWpmT0pOTUdlbFFMUVZjb1E?oc=5)
+
+---
+
 ### [Breast Cancer Research Highlights From ESMO 2026 - Breast Cancer.org](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zVGZnajBhdTBhazk3MmNOcGRQRDIzZHJPZ2VSZXB5Rm14VDJfN0RVYnFpd1QyVFhiLUJKd2lMV24zWl8tSS1WYU9wRE90VGdIN2J6Qmt2Rk5fc1RhaWc3Mnh3UmM?oc=5)
 
 2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -109,6 +139,26 @@ Source: [Hospital Clínic Barcelona](https://news.google.com/rss/articles/CBMi5A
 
 ---
 
+### [Drivers of the Follicular Lymphoma Treatment Market: Rising](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUjZ4TDlQQXFBSDZmNnU4azNGMmNvbnZRR2E2MzVTcXdkcUxZWDZ2MDBsZEVSS0lHVUMyZVJMOFh0RlNfWjNSSU9UeWQtV29hVVRiOW9ySmUycTg0Q0pNQm1OQnZxRllqWTVSWTRQNHRlR3d6N1ZzQUk1WUM1QjhCY3JhQVM1R09LNE91dUJIdEpUVEhvTUZUX0Fn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L3)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUjZ4TDlQQXFBSDZmNnU4azNGMmNvbnZRR2E2MzVTcXdkcUxZWDZ2MDBsZEVSS0lHVUMyZVJMOFh0RlNfWjNSSU9UeWQtV29hVVRiOW9ySmUycTg0Q0pNQm1OQnZxRllqWTVSWTRQNHRlR3d6N1ZzQUk1WUM1QjhCY3JhQVM1R09LNE91dUJIdEpUVEhvTUZUX0Fn?oc=5)
+
+---
+
+### [Roche’s Lunsumio regimen keeps nearly two-thirds of follicular lymphoma patients progression-free at three years - Indian Pharma Post](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPOGV2TkNTM3kwMVo2blp2cGx0ZmV6bS02WC1wdi1yWW1ZNWtDbS1Ka0hDZFhkMGZaRGxLeFhKY2NhbVE3czlnaU9keVhKM241cmlRd1p1RHhuZ2MwMFphVDl4NWowMFd5dmJkdnI0Wl9KMmRjTXBFVDl4dFc1WGpFWm95TUVFbFIwRi1yNDV6WllNVEhpSEN4Y0YxTFR5dEF3RGRtVVhPOE40MVk0VFY3c1J1bUE4bWgxZEo5RTZfbWRMbFRqb0dqX2JPanRSeUxUZURtUjNmWTFsOWNCZ3dGQldjOHdmOUJOVmRJ0gGAAkFVX3lxTE1mVzA3LXo0YWdjNGY1Z0YxVlJ4V3NPNHJkMWZyaEI1ZDFsOUE2Z2trX29PRW5PbWZfbXhZa1RQUGlTWFdZekRTMTRJSHl0THROMmJKZWhVRDZrZWc0UXBKazB2ZmVCT0tfR25hb25vSUJmOWhXRmhpd05yemN0UTEzTHdKT2hVUTBVcFNZUDR4a29mT2szc2s2TEppak15Q2dXSlkyQUhKWEhmVHRnczY0OGpjcUVMVm5xN0V5dmJFTFQ1QjZLMFBxSG5QbElYYkxUTzlrQmg3VzFMNHdXc2M3WXoyS0pXaHd1a0dDaEJvMmItNF9KNngyb3JBTkdCZ2E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L3)</span>
+
+Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPOGV2TkNTM3kwMVo2blp2cGx0ZmV6bS02WC1wdi1yWW1ZNWtDbS1Ka0hDZFhkMGZaRGxLeFhKY2NhbVE3czlnaU9keVhKM241cmlRd1p1RHhuZ2MwMFphVDl4NWowMFd5dmJkdnI0Wl9KMmRjTXBFVDl4dFc1WGpFWm95TUVFbFIwRi1yNDV6WllNVEhpSEN4Y0YxTFR5dEF3RGRtVVhPOE40MVk0VFY3c1J1bUE4bWgxZEo5RTZfbWRMbFRqb0dqX2JPanRSeUxUZURtUjNmWTFsOWNCZ3dGQldjOHdmOUJOVmRJ0gGAAkFVX3lxTE1mVzA3LXo0YWdjNGY1Z0YxVlJ4V3NPNHJkMWZyaEI1ZDFsOUE2Z2trX29PRW5PbWZfbXhZa1RQUGlTWFdZekRTMTRJSHl0THROMmJKZWhVRDZrZWc0UXBKazB2ZmVCT0tfR25hb25vSUJmOWhXRmhpd05yemN0UTEzTHdKT2hVUTBVcFNZUDR4a29mT2szc2s2TEppak15Q2dXSlkyQUhKWEhmVHRnczY0OGpjcUVMVm5xN0V5dmJFTFQ1QjZLMFBxSG5QbElYYkxUTzlrQmg3VzFMNHdXc2M3WXoyS0pXaHd1a0dDaEJvMmItNF9KNngyb3JBTkdCZ2E?oc=5)
+
+---
+
 ### [Can T-DXd Alone Treat Early Breast Cancer?](https://news.google.com/rss/articles/CBMilgFBVV95cUxPT3lRbTRKSF9KSkg0ZVNkQ0dCU2VpQ2ZZRkIyM2Ryd1g4bjVXNUV2SHUxU1JFSmlQTFhMQU05VUhVZFp6RE9yNmVHN2FqQm14b1FwbUtXZUp5ak5JQnlNbFUtZGp1eU9UQ3VKdzJ5VE16cXBUakxKZm5KSnNaQ1E4dXJPSG12U3pBWTJTNks2YV85aG41OGc?oc=5)
 
 2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -116,6 +166,16 @@ Source: [Hospital Clínic Barcelona](https://news.google.com/rss/articles/CBMi5A
 <span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMilgFBVV95cUxPT3lRbTRKSF9KSkg0ZVNkQ0dCU2VpQ2ZZRkIyM2Ryd1g4bjVXNUV2SHUxU1JFSmlQTFhMQU05VUhVZFp6RE9yNmVHN2FqQm14b1FwbUtXZUp5ak5JQnlNbFUtZGp1eU9UQ3VKdzJ5VE16cXBUakxKZm5KSnNaQ1E4dXJPSG12U3pBWTJTNks2YV85aG41OGc?oc=5)
+
+---
+
+### [Mosunetuzumab Plus Lenalidomide Tops Rituximab Combo for PFS in R/R Follicular Lymphoma](https://news.google.com/rss/articles/CBMitwFBVV95cUxQcXJmQlpVMFMwQm9EMkxwRXdmTVBzMVZlaDBwa1libkFNZExUTUw1WnlaMzE5aUxtTlYwbkY0UnhnWHB1bnVhbzFPY2RnbmtZYk5LTWhDU0Vrd3RaeXIwX2dZNkpfdE5fa0tFaHFqb0R0MENiaUN0R1lhY29WUmxKMDNsMW5SMGdrYWVMaExIaWRPbE1WRlZTbVJqUnphYmFPWmY5U1ZPYzJxOU9NdDJ3T3dSY2I4NzQ?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Lenalidomide</span> <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L3)</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMitwFBVV95cUxQcXJmQlpVMFMwQm9EMkxwRXdmTVBzMVZlaDBwa1libkFNZExUTUw1WnlaMzE5aUxtTlYwbkY0UnhnWHB1bnVhbzFPY2RnbmtZYk5LTWhDU0Vrd3RaeXIwX2dZNkpfdE5fa0tFaHFqb0R0MENiaUN0R1lhY29WUmxKMDNsMW5SMGdrYWVMaExIaWRPbE1WRlZTbVJqUnphYmFPWmY5U1ZPYzJxOU9NdDJ3T3dSY2I4NzQ?oc=5)
 
 ---
 
@@ -476,66 +536,6 @@ Source: [The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxPZmlTOE
 <span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
 
 Source: [Cancer Health](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbUFvcG1aME1FUXFQTlcxcldYMWg3M0gxRFpFMUJzUkVNY05qMEJtWnFPVzlkUjZfeEJVams2bWlCbEZJcW5KRUhXV2ZGMTBRNU9wRV90bWNIbG1FUm9mZk9KYWkxUnBKS3FONGZwSEZremlXZm5tZjhxLUVpelpneDRZd01FODh2WGNvOGZaa1NvWkk5WmRrR2o2ZlFHblh1aUQwWXlIdHJobkhiR0NjRTRuNXVTZnJVQnQzd0hqOU5Jdw?oc=5)
-
----
-
-### [Chemotherapy-Free Treatment Shows Durable Disease Control in Mantle Cell Lymphoma - Cancer Health](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSlhILXQzNTRPS3VaQ3E0TmJxaG1WakxxX2VSWkExc1hEMmU4RlpBdlhwS01JWFdEVExvMUZyM3VBZUFGbFRuMVJsUlZYbmlReU82eUVFSm9jdnUzYVlCZEhDWTZzS3M5UjZaV2tfRTJaUjg4OWQxLU00Vi11ejlQS0k4STBZbzZiM3diUVNvT3pxcF9jbGFiYldNQlhQYWJHR1pxUXN1TlVLTUtHQ0traGlHSUs?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">mantle cell lymphoma</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
-
-Source: [Cancer Health](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSlhILXQzNTRPS3VaQ3E0TmJxaG1WakxxX2VSWkExc1hEMmU4RlpBdlhwS01JWFdEVExvMUZyM3VBZUFGbFRuMVJsUlZYbmlReU82eUVFSm9jdnUzYVlCZEhDWTZzS3M5UjZaV2tfRTJaUjg4OWQxLU00Vi11ejlQS0k4STBZbzZiM3diUVNvT3pxcF9jbGFiYldNQlhQYWJHR1pxUXN1TlVLTUtHQ0traGlHSUs?oc=5)
-
----
-
-### [ASH 2026 Plenary Data Back Zanubrutinib in MCL and Ivosidenib in AML - Targeted Oncology](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ25LVFA3MkU2UkJpdkpMT2xuaVAwdXJ1c1I5c1lUbGx3RTZ5R0FlNDRoM3U2aHlVejhPUTB1SFg3UFQtZEpET0IwdVhXTnJ0SEJ2OHh5ZnlQUzRpenk0bnBGQy0zMy1MUWRvbjhROFNMaUl5azMxTF9jejRpWTlGNGFTdS1OWFlqUkEteGtmR1VMVDdfWXJmNy14aW1JVDhM?oc=5)
-
-2026-12-14 <span class="news-indication-tag">oncology</span>
-
-<span class="news-basis">Link: “oncology” → predicted indication “follicular lymphoma” (L3)</span>
-
-Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ25LVFA3MkU2UkJpdkpMT2xuaVAwdXJ1c1I5c1lUbGx3RTZ5R0FlNDRoM3U2aHlVejhPUTB1SFg3UFQtZEpET0IwdVhXTnJ0SEJ2OHh5ZnlQUzRpenk0bnBGQy0zMy1MUWRvbjhROFNMaUl5azMxTF9jejRpWTlGNGFTdS1OWFlqUkEteGtmR1VMVDdfWXJmNy14aW1JVDhM?oc=5)
-
----
-
-### [Short-course immunotherapy eliminates residual cancer in multiple myeloma patients](https://news.google.com/rss/articles/CBMiygFBVV95cUxNY1gtSkJOaGxpWFpnVUMybFd5c2ZHWTFhSDdHcTc3Z01OUTNIZWxGSnYyMDk2ajl3RHVMUUFjMHhEVzVZZHB1VE1wX1RlRVlUSVB6cnkycWxfaHRkVGY3RVlsVDJaT095eW12VzZOeHVpaURvaHRheHl5TXd2QnhMcGd5XzdkcXJJcFpDWmNZbUh3Zy16NlpoRnQwajRWaEptd0hwNzZEXzhmTDFEaU9wSUVGWDJMdnoxdGc1S3NJMUZuaDJSSlVzdURB?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">multiple myeloma</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiygFBVV95cUxNY1gtSkJOaGxpWFpnVUMybFd5c2ZHWTFhSDdHcTc3Z01OUTNIZWxGSnYyMDk2ajl3RHVMUUFjMHhEVzVZZHB1VE1wX1RlRVlUSVB6cnkycWxfaHRkVGY3RVlsVDJaT095eW12VzZOeHVpaURvaHRheHl5TXd2QnhMcGd5XzdkcXJJcFpDWmNZbUh3Zy16NlpoRnQwajRWaEptd0hwNzZEXzhmTDFEaU9wSUVGWDJMdnoxdGc1S3NJMUZuaDJSSlVzdURB?oc=5)
-
----
-
-### [ASH 2026 Day 2 Highlights: Key Phase 3 Data in AML and Mantle Cell Lymphoma - Oncology News Central](https://news.google.com/rss/articles/CBMinAFBVV95cUxQWDJCMWpWLWxPMFNHeEN2a29IclliVUNlZE1rM0ZYVkFmR2VNNS1MbV9CQ3Fqb1F1Y2J4RmNzYjdMdDBhWUpSdWp5NUFMd1ZUdTFPWGJCaWwxVXVmVmlTWG0xVE1NbDNqVHc0czVsSFdkNmdob0JXSlhrMWRpWXlHWDJXbC1LUGdjTGFpMXg1b0VXN0VVby1DVk1YNUI?oc=5)
-
-2026-12-13 <span class="news-indication-tag">oncology</span> <span class="news-indication-tag">mantle cell lymphoma</span>
-
-<span class="news-basis">Link: “oncology” → predicted indication “follicular lymphoma” (L3)</span>
-
-Source: [Oncology News Central](https://news.google.com/rss/articles/CBMinAFBVV95cUxQWDJCMWpWLWxPMFNHeEN2a29IclliVUNlZE1rM0ZYVkFmR2VNNS1MbV9CQ3Fqb1F1Y2J4RmNzYjdMdDBhWUpSdWp5NUFMd1ZUdTFPWGJCaWwxVXVmVmlTWG0xVE1NbDNqVHc0czVsSFdkNmdob0JXSlhrMWRpWXlHWDJXbC1LUGdjTGFpMXg1b0VXN0VVby1DVk1YNUI?oc=5)
-
----
-
-### [Young doctor's cancer journey prompts medical graduate to stay regional - ABC News & Headlines – Australian Broadcasting Corporation](https://news.google.com/rss/articles/CBMioAFBVV95cUxObVhIWm1DTFMyNTRvNldQQmxMMUlKakZLTGhneVN4SUdNdlljWkdyT0FsdmdfbFRjWWRjbXBpejJYa1hyeVBLV0laYl9FUDJ5d0NVWXhSX0ZNVjFLbHZsbGRpbmlZTUhkYWdMMV95TTI2YURPOXlKcFZLd3JfSndhekV1ZDRSMTVjQWREVXZkMS1wMEZuc2prOE5aQXBKQUVQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
-
-Source: [ABC News & Headlines – Australian Broadcasting Corporation](https://news.google.com/rss/articles/CBMioAFBVV95cUxObVhIWm1DTFMyNTRvNldQQmxMMUlKakZLTGhneVN4SUdNdlljWkdyT0FsdmdfbFRjWWRjbXBpejJYa1hyeVBLV0laYl9FUDJ5d0NVWXhSX0ZNVjFLbHZsbGRpbmlZTUhkYWdMMV95TTI2YURPOXlKcFZLd3JfSndhekV1ZDRSMTVjQWREVXZkMS1wMEZuc2prOE5aQXBKQUVQ?oc=5)
-
----
-
-### [Solid Pseudopapillary Neoplasm of the Pancreas in an Adolescent Girl: A Case Report](https://news.google.com/rss/articles/CBMivgFBVV95cUxNdk4za0FZVnQ4SG9TdWhoem5wUTY1a04zMHQ0dkpNT19vXzJrLXhLYmNwVkhDcTBRdjlTZ3FJNkEzeEhHU0RsXzhfZ012bzFHY1ZyRk5zMHpVekp1WG5zeDNsVWlITEU0TUoxTEpUMHlHU2dGalpvTDZYOUt1S3B6ZExMMEhoaVUzc2dWMGx1anBBbEp3Z2ZHcEM5VzhiWF9tbUdDM2RHUUtHRXg3MWc3TEFTZlpWclV0eEJGMGRn?oc=5)
-
-2026-12-13 <span class="news-indication-tag">neoplasm</span>
-
-<span class="news-basis">Link: “neoplasm” → predicted indication “follicular lymphoma” (L3)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMivgFBVV95cUxNdk4za0FZVnQ4SG9TdWhoem5wUTY1a04zMHQ0dkpNT19vXzJrLXhLYmNwVkhDcTBRdjlTZ3FJNkEzeEhHU0RsXzhfZ012bzFHY1ZyRk5zMHpVekp1WG5zeDNsVWlITEU0TUoxTEpUMHlHU2dGalpvTDZYOUt1S3B6ZExMMEhoaVUzc2dWMGx1anBBbEp3Z2ZHcEM5VzhiWF9tbUdDM2RHUUtHRXg3MWc3TEFTZlpWclV0eEJGMGRn?oc=5)
 
 ---
 
