@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ramipril. 9 predicted indications."
 permalink: /news/ramipril/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Ramipril News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Ramipril?">
-<strong>Ramipril</strong> currently has <strong>26 news articles</strong>, with 9 predicted indications.
+<strong>Ramipril</strong> currently has <strong>27 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Ramipril with the latest hea
 <p><a href="{{ '/drugs/ramipril/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (27)
 
 ### [New stroke guidelines urge faster hospital response for intracerebral hemorrhage](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmt4VFM4TEV5Z193TU5hWjJuR2tBd3lzM2xFblh6SjcxZmZHMWQ5T2JXWUYtSlRwX0ZUdjFVR191VTN3M0RfQ05GV0hRMldMZlI5WmVOdDZHaEpuUFBqVmp6ZXNJQXNVcXVEQk5lc1lGcFZvbFlCeVZLdmxKS0xMRktmUFAzeU4zak5lWXBvTnNpWmw0bkRnU1hSMmpfbTREUlVZS0pPdEtROWRwbk1XZGZIVG54cVZINjZhOVJMZUhsSmpjVE0w?oc=5)
 
@@ -60,6 +60,16 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmt4
 <span class="news-basis">Link: “intracerebral hemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [professional.heart.org](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSEd4MTJnX0lCa0RNMVRmRExSd3lNY3lqYTZMS0FXd2c1d1RCTXZhYmwtMjl0Mmp2aEhCY1FLdDhBcFhISmZOYzlrRDRSb1JYdVZwcUxaT3RRam9veGVhbFFJRG1KWmlXUFY4ZVMzZ25weEIyQ0xpZU83anlSTmpfbF9NYWRJNkd4VUF3ZU94YTJVZ0htdGlWWmRFR0syNXdDcWtTdWtVNTNJTkxteTE5bllONUpfaFUzRzNFNg?oc=5)
+
+---
+
+### [Man arrested after assault leaves victim with bleed on the brain](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWTlwZFU2YzdRNjVOMjBmY3hucERBc29DUnJMa210SjVSSExETkxSMzROM2NNbUVyajdHeEFtSzhEN21zZ0JkN0tSdHpHREVjX1NXR0JhVGl2MUJXWTU4Rkl1X0xGWDZUT0tSSE5CdXhpYm03UGJodkFXTENkYjNaZGRVRDdDUk5iY2R5c3VjVQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">bleed on the brain</span>
+
+<span class="news-basis">Link: “bleed on the brain” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [EDP24](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWTlwZFU2YzdRNjVOMjBmY3hucERBc29DUnJMa210SjVSSExETkxSMzROM2NNbUVyajdHeEFtSzhEN21zZ0JkN0tSdHpHREVjX1NXR0JhVGl2MUJXWTU4Rkl1X0xGWDZUT0tSSE5CdXhpYm03UGJodkFXTENkYjNaZGRVRDdDUk5iY2R5c3VjVQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "gum disease (chronic gingivitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about gum disease (chronic gingivitis). 6 articles, 1 related drugs."
+description: "Health news about gum disease (chronic gingivitis). 7 articles, 1 related drugs."
 permalink: /news/chronic-gingivitis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # gum disease (chronic gingivitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about gum disease (chronic gingivitis)?">
-<strong>gum disease (chronic gingivitis)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>gum disease (chronic gingivitis)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “gum disease” and lis
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [How Psoriasis Raises Your Risk of Gum Disease, and What You Can Do About It - Yahoo News Singapore](https://news.google.com/rss/articles/CBMif0FVX3lxTE9tYkprM0xkVm5rTDhHMWt1bXEzTUxDUnJ1bUR6U0FPY2gyR29WUEJBcHV4WjRFSENOTVlUNEJ3V1VCUEhnTjVQcG1nQTZQcnlSNkw3QWV4cV8zaHhpdXVHZ1RTZkF2Mk9LTDk1SlZHZEJIZlU3eHpsVUtmQno2OE0?oc=5)
+
+2026-12-14
+
+Source: [Yahoo News Singapore](https://news.google.com/rss/articles/CBMif0FVX3lxTE9tYkprM0xkVm5rTDhHMWt1bXEzTUxDUnJ1bUR6U0FPY2gyR29WUEJBcHV4WjRFSENOTVlUNEJ3V1VCUEhnTjVQcG1nQTZQcnlSNkw3QWV4cV8zaHhpdXVHZ1RTZkF2Mk9LTDk1SlZHZEJIZlU3eHpsVUtmQno2OE0?oc=5)
+
+---
 
 ### [UK cohort: self-reported gum disease associated with 5.3% higher cardiovascular risk](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbktTaEJ4MFBJaHo3T0FKeHlXYzhXTzB0VUM3WHFhc0hsRWpEdmZ4amdvX2stejhuRUp4TkNmUFlTRlNoTU42R1dQMDRCTHlfd2d2b05nSE1wZ19RR2xwOFphNjFua0o3NmhZQVhuRlBYQllNMTBIanVwdlJrNmwtQmJ6ZWZONDM1NG9fVEhDVzlZcWpPeE54SWxmeFFhMnVoMlJVSTRnV1BGWHc?oc=5)
 

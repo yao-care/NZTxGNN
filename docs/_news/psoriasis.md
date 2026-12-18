@@ -3,9 +3,9 @@ layout: default
 title: "psoriasis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about psoriasis. 41 articles, 1 related drugs."
+description: "Health news about psoriasis. 42 articles, 1 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # psoriasis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about psoriasis?">
-<strong>psoriasis</strong> currently has <strong>41 news articles</strong> and 1 related drugs.
+<strong>psoriasis</strong> currently has <strong>42 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “psoriasis” and lists
 </ul>
 </div>
 
-## Related News (41)
+## Related News (42)
 
 ### [Bilateral Epididymo-Orchitis and Red Urine After Cyclosporine Initiation in Psoriasis: A Case Report With Positive Re-exposure](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRGZYczFoMG1CT1JLdkl5Z3YxMjBnSFMzc2dRUmxlN2NtS0pyLWN3UTFmTUJ5bDB3QkpLbC1fcWgwTERQQnhJbmQ1a2poblUzMlEwUVFfYmdHVDI0Y0JGWUFxU3JFZTBzTV9VWGszUzVUeE1ja0tuS3BMbV9HVkgwdGdfRXFhSGpBVjVham9iREkycUpRMDh2YnRHWHY3Mko3ZS1hSmhLcGNVQndSTmR5b3NDZ1QxbVREZzk5R1FURjdsMUVZNWp4eTVEZFFyNzk0SExIZGs1WTFsaGVlOG5fSFg4bnpPNGlOSXo0MGRmM1dyTk5McWlr?oc=5)
 
@@ -205,6 +205,14 @@ Source: [kalkine.ca](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUU1PWF
 2026-12-15
 
 Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVFBWQ3A5UjlkQzN2TmpPS3JzWXNyT0ZkTHZwLVRxR0U5b2RMX3ZrZUVtWHRKSDFDMXNUQ25wUzNJS3ZmN2o2OVhXU29MQ0ZLWENHWXJMNzI5QkFKOXhRZHRqbWUxcU1ybGE5SDlZZ2ktczhOZnNuTHF5b1FkQWRIYktvR3gxcTFxcXlHRW5JZnprNEJleHRLVTdBZVdzREhXdFdMYl9ITllTNjN4bXZFSmVXTzZzOVJTN3hvUmxScjB0NWpKMnVGa01xa0Q1MU5qNklUS3d5WnFUb1M5TlctTnNtSEJnM3M1RmhkTDhRQkV1TGZLZ3EtOA?oc=5)
+
+---
+
+### [How Psoriasis Raises Your Risk of Gum Disease, and What You Can Do About It - Yahoo News Singapore](https://news.google.com/rss/articles/CBMif0FVX3lxTE9tYkprM0xkVm5rTDhHMWt1bXEzTUxDUnJ1bUR6U0FPY2gyR29WUEJBcHV4WjRFSENOTVlUNEJ3V1VCUEhnTjVQcG1nQTZQcnlSNkw3QWV4cV8zaHhpdXVHZ1RTZkF2Mk9LTDk1SlZHZEJIZlU3eHpsVUtmQno2OE0?oc=5)
+
+2026-12-14
+
+Source: [Yahoo News Singapore](https://news.google.com/rss/articles/CBMif0FVX3lxTE9tYkprM0xkVm5rTDhHMWt1bXEzTUxDUnJ1bUR6U0FPY2gyR29WUEJBcHV4WjRFSENOTVlUNEJ3V1VCUEhnTjVQcG1nQTZQcnlSNkw3QWV4cV8zaHhpdXVHZ1RTZkF2Mk9LTDk1SlZHZEJIZlU3eHpsVUtmQno2OE0?oc=5)
 
 ---
 

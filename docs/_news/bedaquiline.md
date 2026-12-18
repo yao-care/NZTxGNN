@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bedaquiline. 4 predicted indications."
 permalink: /news/bedaquiline/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-18
 ---
 
 # Bedaquiline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Bedaquiline?">
-<strong>Bedaquiline</strong> currently has <strong>4 news articles</strong>, with 4 predicted indications.
+<strong>Bedaquiline</strong> currently has <strong>5 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Bedaquiline with the latest 
 <p><a href="{{ '/drugs/bedaquiline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [HBV and Liver Fluke Coinfection Linked to Higher Liver Cancer Odds](https://news.google.com/rss/articles/CBMilgFBVV95cUxQLXFyQ3pKUFM0VmxScHhzUldlNVdVNTFFOVVOV1BNbjVZeVc5anl1T2NxNGV5cHBaamdnR3drSnBST0doUF9VdVpLcnA2MWZGOExNSGxzSWJVZ2llbXNvcjFTZXZBcF81NkVhQU5vd2U0eUZGUHlBTVR3QnQtYW9VQjRSRGhtZ0tCaWx0ZzRJUHJQS0VoLXc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver fluke</span>
+
+<span class="news-basis">Link: “liver fluke” → predicted indication “fascioliasis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQLXFyQ3pKUFM0VmxScHhzUldlNVdVNTFFOVVOV1BNbjVZeVc5anl1T2NxNGV5cHBaamdnR3drSnBST0doUF9VdVpLcnA2MWZGOExNSGxzSWJVZ2llbXNvcjFTZXZBcF81NkVhQU5vd2U0eUZGUHlBTVR3QnQtYW9VQjRSRGhtZ0tCaWx0ZzRJUHJQS0VoLXc?oc=5)
+
+---
 
 ### [Meng Ziyi Vows to Stop Eating Raw Food after Friend’s Liver Fluke Infection](https://news.google.com/rss/articles/CBMipgFBVV95cUxQUTBDTWUzT1lVOTQxamo2eHc0UlVqb1JtQ2Fia1hFRDRnMjFPWXpQVGUwNEVzREw5U1Y4cmEyTDRnVlFTcGVoZ3RlVTZ2b0pEX3c4ZmVrcmVXUWNQSzlvRHNSaG41anRDYWFWU3VuNWxKVC1iTzBmOWVvaWpzZ19POFI5TEFOQVA4YmRVX1d4Yl9Sem1pakdWb3hfWS1lVFIzUWtfRDNR?oc=5)
 

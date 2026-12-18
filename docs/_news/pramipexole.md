@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Pramipexole with the latest 
 <li>polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis</li>
 <li>congenital disorder of glycosylation with defective fucosylation</li>
 <li>retinal dystrophy with or without extraocular anomalies</li>
-<li class="indication-matched">schizophrenia<span class="indication-tag">📰 schizophrenia</span></li>
+<li class="indication-matched">schizophrenia<span class="indication-tag">📰 schizophrenic</span></li>
 <li>atypical glycine encephalopathy</li>
 </ul></li>
 </ul>
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Pramipexole with the latest 
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
 
 Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWl1S21vVlFLTVRTRmZ0Y0llZy1lTGJfYmJRWEFwS3FzNGZmaG4xcm5LSDZReTI2QVBLUkdCR3ZfTGktTG9YX2o2ZDZzbWVHR3pqcDg1NVBqd1JaZjVieDhZZzhOM2gzdjlveU5WT24xUEVyVDJpYkgyWXVoakRKZWdxb2hnS3FjS21abWxCcDhoZGtwY0R3?oc=5)
+
+---
+
+### [Arayhu Approval Offers New Liquid Atomoxetine Option for ADHD - Neurology Advisor](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYkMwWnJZeTlfWXVRVGN2ajIwNGF3VjREenUwMzk4bElUMDFRamFMS0tFeFZGN3o1NjBsbkwwRW9QN2lKamZHS0pEd3MwVHNLbG4wZGxTUWZ2U1FJYzJWcGFfUy1PRnl3Z1J6RENJV0NFZUI1cmVxTUk2UnhlSW15ZGk5SUtnZG9QMy14UGpERVoyckU?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Atomoxetine</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
+
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYkMwWnJZeTlfWXVRVGN2ajIwNGF3VjREenUwMzk4bElUMDFRamFMS0tFeFZGN3o1NjBsbkwwRW9QN2lKamZHS0pEd3MwVHNLbG4wZGxTUWZ2U1FJYzJWcGFfUy1PRnl3Z1J6RENJV0NFZUI1cmVxTUk2UnhlSW15ZGk5SUtnZG9QMy14UGpERVoyckU?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMm
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVZDY01NNUx4U1l5TTF0TUNLcnVPS0hzN29lbzRJM0dpODJnMHZGVGVBNjNfZURkV185Y3E5UkduYlprekh4UUQ3a1dtb0VobF9qenNhdnU5MEY0VU1seWpJNVJLcXV4VEF3T1dLeTlWSjV0ZFJOWnBpX0hMY3FrcnpTSERPcm1vZldCaFpKU0dpOEdkU1R3Ty1sNkZsQkJTYmR6bQ?oc=5)
-
----
-
-### [New Study Explores Global Lifetime Prevalence of Schizophrenia - Psychology Today](https://news.google.com/rss/articles/CBMiygFBVV95cUxQbTNjNUNJek54bkFvd1dpd3Y3RnMzTW5UNWcyUWlDUWt2SWkyT2FlZ0NidjdjNDRjU0xkWUtCaVAxVTBuemU4VXVSWG9xWGdjc0hIWmNhZTlMcUt3eUZsRzdYSGlON094Uk1JSVFzVl80ZGZrMThjanhTQzZ3NVJ5R19vN19jS1dVdVNTS0IwZElzejBXeW5JZjlpcUdoS2ZrN0YyOHBzQmhoQmE3LUpYbDRTeXJhQzE2ejNmY2xRMXF2dTJsbW9hNHNB?oc=5)
-
-2026-12-07 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [Psychology Today](https://news.google.com/rss/articles/CBMiygFBVV95cUxQbTNjNUNJek54bkFvd1dpd3Y3RnMzTW5UNWcyUWlDUWt2SWkyT2FlZ0NidjdjNDRjU0xkWUtCaVAxVTBuemU4VXVSWG9xWGdjc0hIWmNhZTlMcUt3eUZsRzdYSGlON094Uk1JSVFzVl80ZGZrMThjanhTQzZ3NVJ5R19vN19jS1dVdVNTS0IwZElzejBXeW5JZjlpcUdoS2ZrN0YyOHBzQmhoQmE3LUpYbDRTeXJhQzE2ejNmY2xRMXF2dTJsbW9hNHNB?oc=5)
 
 ---
 

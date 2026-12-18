@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Paroxetine?">
-<strong>Paroxetine</strong> currently has <strong>9 news articles</strong>, with 1 predicted indications.
+<strong>Paroxetine</strong> currently has <strong>10 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Paroxetine with the latest h
 <p><a href="{{ '/drugs/paroxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [NGO warns Belgium's asylum policy causing depression and anxiety disorders - The Brussels Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxQdkNkMTdfT1RDSmUwNzFWd0RIQnZRMFlvbDhFMzJVRWZGUkI4T2I0TFAyajlUdHhzb3RQMlVvbmhMZDBqWm4yZDNrUnJ0SlNWTm1rdldYUWJvZVQ2V016WkI1bEVORS1hbEFwU01KM3JuWFlpT1hGaFB2M1lURVhHX2tUMERrNXY5T3NISnBEdV9tSGpGU05zQms1LTdFeWYtc0hXQUtHVnR2NDhYVXpxZA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">anxiety disorders</span>
+
+<span class="news-basis">Link: “anxiety disorders” → original (approved) indication</span>
+
+Source: [The Brussels Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxQdkNkMTdfT1RDSmUwNzFWd0RIQnZRMFlvbDhFMzJVRWZGUkI4T2I0TFAyajlUdHhzb3RQMlVvbmhMZDBqWm4yZDNrUnJ0SlNWTm1rdldYUWJvZVQ2V016WkI1bEVORS1hbEFwU01KM3JuWFlpT1hGaFB2M1lURVhHX2tUMERrNXY5T3NISnBEdV9tSGpGU05zQms1LTdFeWYtc0hXQUtHVnR2NDhYVXpxZA?oc=5)
+
+---
 
 ### [Gedeon Richter Started Clinical Study of New Treatment Candidate for Social Anxiety Disorder - Via Ritzau](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOM2c2UGFKRFMybjQ4Z2x1UmhLb1AydE5PSHJtZV8wZVVuOUNScjk3ZWpENTNLZW9Za0JSOHRFdnJBbnpFWm5YZkRUZmNIQk1iY25FWkpVM0E5UXJmYTZRLUI4ZDFJSmd5LTI5XzlidlVSNE0yQ0dLVDQxUTlhR09OTm4xcmRHWHBtXzdkRTJhTnVuY1BQdDEzYjBuSzItRk1Kbkw5Tl9YNDE5QWE5X3dHZjBiZU91TDY5TndsLXhDUGFPcVZiNzRsNG05RGRhbXFaUnBPeWdfWmk4MDVPeWNZSHB4dTdKZmMxNzhXbW1OMVhVTTA?oc=5)
 

@@ -3,7 +3,7 @@ layout: default
 title: "blood cancer (hematopoietic and lymphoid system neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 21 articles, 1 related drugs."
+description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 25 articles, 1 related drugs."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
 last_modified_at: 2026-12-18
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (hematopoietic and lymphoid system neoplasm)?">
-<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>21 news articles</strong> and 1 related drugs.
+<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>25 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,45 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (21)
+## Related News (25)
+
+### [Dunoon and Cowal blood cancer fundraisers thank community for continued support - Dunoon Observer and Isle of Bute News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd0lRU1F2Z0I4T0xjR2VPQm45NFRmTnpwT1Vqd0lJZWhyY250M1RtSHY1bDZfdFBjcDZLbGZLYWhkeXE5M2JEUzBXTlFWcWgtNDI1Y2hjVVdVUldiR05oN01ia1c0ajQzNTBvN3E0d0J5UE5NUTdBUEo3UlFUTi1zdDZObmdPNFRpLUgxTG01VDZYZENWWWlSRWFUakh0Qm1DcU51MThKamdDZ3M?oc=5)
+
+2026-12-18
+
+Source: [Dunoon Observer and Isle of Bute News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd0lRU1F2Z0I4T0xjR2VPQm45NFRmTnpwT1Vqd0lJZWhyY250M1RtSHY1bDZfdFBjcDZLbGZLYWhkeXE5M2JEUzBXTlFWcWgtNDI1Y2hjVVdVUldiR05oN01ia1c0ajQzNTBvN3E0d0J5UE5NUTdBUEo3UlFUTi1zdDZObmdPNFRpLUgxTG01VDZYZENWWWlSRWFUakh0Qm1DcU51MThKamdDZ3M?oc=5)
+
+---
 
 ### [Blood cancer can progress rapidly, so why is it often detected late?](https://news.google.com/rss/articles/CBMikgFBVV95cUxQaEdXS0R4dEpaMHNNNDEzY0xab1VEbWkxM1Q4ajFXVmZ6cmlYZlRpazA1SEJXWVdFREQwMFlZXzg3NDhmbEdNY1ZpcUZDTkRTQS1tSGtncm4wcGRfVHdRSkU3QTZxOWFJT2ZydzdNR1E3VjlTVEJsWHRMTHJrU2RqZHBiaUk2WlZ2SXFqaFZNMGVwUQ?oc=5)
 
 2026-12-18
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQaEdXS0R4dEpaMHNNNDEzY0xab1VEbWkxM1Q4ajFXVmZ6cmlYZlRpazA1SEJXWVdFREQwMFlZXzg3NDhmbEdNY1ZpcUZDTkRTQS1tSGtncm4wcGRfVHdRSkU3QTZxOWFJT2ZydzdNR1E3VjlTVEJsWHRMTHJrU2RqZHBiaUk2WlZ2SXFqaFZNMGVwUQ?oc=5)
+
+---
+
+### [Blood Publishes Series of Papers Unifying and Updating Blood Cancer Classifications - The ASCO Post](https://news.google.com/rss/articles/CBMiywFBVV95cUxQUlRfb3VIMDUxTmxheHdZSngycFFpMHFnVWxXMDE1M2dsYXdzRjhTbjZsc3lfYnVhWGhOMjNBWERxQ3pINjd2eGFrUWtObjFQdVhwcDNOQWlYdTBJVVduTWNfTUhTOEd0ejdlRnQyUl9zTzFPekZKWFNRX0tpSlRTNWNCLTFySFJjWXZNUVpoSVJDcldXaTBfeUxRQUo4V0NoaEsxWXRfRDRKNFBwSEZQdU10UFlaS0dSdTh5X2ZXYXRwSnFwcEQzYlh2bw?oc=5)
+
+2026-12-17
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMiywFBVV95cUxQUlRfb3VIMDUxTmxheHdZSngycFFpMHFnVWxXMDE1M2dsYXdzRjhTbjZsc3lfYnVhWGhOMjNBWERxQ3pINjd2eGFrUWtObjFQdVhwcDNOQWlYdTBJVVduTWNfTUhTOEd0ejdlRnQyUl9zTzFPekZKWFNRX0tpSlRTNWNCLTFySFJjWXZNUVpoSVJDcldXaTBfeUxRQUo4V0NoaEsxWXRfRDRKNFBwSEZQdU10UFlaS0dSdTh5X2ZXYXRwSnFwcEQzYlh2bw?oc=5)
+
+---
+
+### [Students Continue to Raise Millions For Blood Cancer Research - Milwaukee Magazine](https://news.google.com/rss/articles/CBMihAFBVV95cUxOanY1a2N4ajI0Umo0RkxxSFVjUXVUSlNDa1B0Xzl2U1puODdpMEVlV05iZk9KX2p0amkyOXVoajVpRVNrNThHMVJ3TWI3c0l5Q0cxTUFhUEkwN2ttUTBncmVuSTdxZDNmVlNZV1JYTjhEbXU4ejJuRWRMVkJsNHFVVUtCWWU?oc=5)
+
+2026-12-17
+
+Source: [Milwaukee Magazine](https://news.google.com/rss/articles/CBMihAFBVV95cUxOanY1a2N4ajI0Umo0RkxxSFVjUXVUSlNDa1B0Xzl2U1puODdpMEVlV05iZk9KX2p0amkyOXVoajVpRVNrNThHMVJ3TWI3c0l5Q0cxTUFhUEkwN2ttUTBncmVuSTdxZDNmVlNZV1JYTjhEbXU4ejJuRWRMVkJsNHFVVUtCWWU?oc=5)
+
+---
+
+### [He Beat a Rare Blood Cancer and Planned to Act Again, Then Sam Neill Died Suddenly at 78 — What His Family Revealed](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUTNvXzR2eml2VGJBRGNuYXNQOWJtTFpTMmFXWUF2WUJ3WUU3YV92Rk5BRDZPTHZoYm1LM2xCY3VRRElvUlJRZWpsV0lJQV9yNmxfMWJUNjlyamg0eGNYTld4VktfdkNZXzgtQkMzajRSMlRjQUctVDBjTUd1QldpaHEwZzBXSHFtcFAzTHRwa2JHSjVPeGtyTlVGdEVjQVl1X3dZYXpRTHpUY2t2V2IxdTFVZUdfWFdWc3BFS0NrMlZlOHRBdVJhblhFWXFaOWtNS2M4aQ?oc=5)
+
+2026-12-17
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUTNvXzR2eml2VGJBRGNuYXNQOWJtTFpTMmFXWUF2WUJ3WUU3YV92Rk5BRDZPTHZoYm1LM2xCY3VRRElvUlJRZWpsV0lJQV9yNmxfMWJUNjlyamg0eGNYTld4VktfdkNZXzgtQkMzajRSMlRjQUctVDBjTUd1QldpaHEwZzBXSHFtcFAzTHRwa2JHSjVPeGtyTlVGdEVjQVl1X3dZYXpRTHpUY2t2V2IxdTFVZUdfWFdWc3BFS0NrMlZlOHRBdVJhblhFWXFaOWtNS2M4aQ?oc=5)
 
 ---
 

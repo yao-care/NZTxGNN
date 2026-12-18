@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sertraline. 7 predicted indications."
 permalink: /news/sertraline/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-18
 ---
 
 # Sertraline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Sertraline?">
-<strong>Sertraline</strong> currently has <strong>2 news articles</strong>, with 7 predicted indications.
+<strong>Sertraline</strong> currently has <strong>3 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Sertraline with the latest h
 <p><a href="{{ '/drugs/sertraline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Doctor issues sertraline warning on 'why it doesn't always work' - The Mirror](https://news.google.com/rss/articles/CBMiigFBVV95cUxNTTAxM09Hd2tUcUpUU19yaXpMd2dOcGQza3ZEUktKdFdCVDJ4ZGlXQ2lqOWxOdTBTb1lPdE1vak9iZy1QMnhnU3ZkQ29oaUlwSTV3ZnB4ZTFzTkhaVWNvcUgwSTZrWGd5S1Q4dkdhZXJPSUY4Tzlob29tVk1sYnFhUWtHaElNdFJST1HSAY8BQVVfeXFMTlk5NXhCYWx5enZ3RlZGV21TZWVBaS1OUW1pTnVCN0E5M3F0TnVHM1lYS291a1FRcVlWS2IzUEtqSWZMZmdJV2pxZmxsYmRMZy1KVWRzeTRpVG5MSXJrVTBHU0JkYWZfUzdVVGo2ZlhxZWkwcVBHMDhscV81YVhkSGRDNFNFenRJcHhzX1ZaUTg?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Sertraline</span>
+
+<span class="news-basis">Link: “sertraline” → the news mentions this drug</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMiigFBVV95cUxNTTAxM09Hd2tUcUpUU19yaXpMd2dOcGQza3ZEUktKdFdCVDJ4ZGlXQ2lqOWxOdTBTb1lPdE1vak9iZy1QMnhnU3ZkQ29oaUlwSTV3ZnB4ZTFzTkhaVWNvcUgwSTZrWGd5S1Q4dkdhZXJPSUY4Tzlob29tVk1sYnFhUWtHaElNdFJST1HSAY8BQVVfeXFMTlk5NXhCYWx5enZ3RlZGV21TZWVBaS1OUW1pTnVCN0E5M3F0TnVHM1lYS291a1FRcVlWS2IzUEtqSWZMZmdJV2pxZmxsYmRMZy1KVWRzeTRpVG5MSXJrVTBHU0JkYWZfUzdVVGo2ZlhxZWkwcVBHMDhscV81YVhkSGRDNFNFenRJcHhzX1ZaUTg?oc=5)
+
+---
 
 ### [Narcissistic Personality Disorder (NPD)| Signs, Diagnosis & Treatment. @NarendraModi](https://news.google.com/rss/articles/CBMiXEFVX3lxTE94eUNkdkxhOVdCaHVJdm9Wc3JhUU1Lc19hSG9yMmgzbDlyYnRGR2VvWEwxVHFqaWFDZjNyVDkxUkJRVFhFRHlKbGVwU0d5ZXZZczNTclJEQVFNc1lu?oc=5)
 
