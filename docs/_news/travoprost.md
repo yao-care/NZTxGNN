@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <li>vascular disease</li>
 <li>angiodysplasia of stomach</li>
 <li>blue toe syndrome</li>
-<li class="indication-matched">idiopathic spontaneous coronary artery dissection<span class="indication-tag">📰 SCAD</span></li>
+<li>idiopathic spontaneous coronary artery dissection</li>
 <li>lymphangiectasis</li>
 <li>hemangioendothelioma</li>
 </ul></li>
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 
 ## Related News (50)
 
+### [UAB leads $11.45 million study to optimize telehealth care for rural adults with diabetes and hypertension - The University of Alabama at Birmingham](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTl9WVWJ2Zzl0YjExZ0ZTX092QVJ5VDZJbHpqMGVjbU5mR2xVUFFlVGhGX19sSjBMeXI1MkFOb1J2eUhtMnllUmxnakxhV1Q1WXZsTUV4R0FUQ3pEZC1xbEZxTi1qdmNKMGpmSWRKOE44Wnk4Tzh2WFR4dXlwZjRfSjhGT2k1aUVyWFE1MWpiUUlwUHVESHVZXzhqWTBQczJtdDE1OV9BT3lFakRoR1hhb2poYUkxbnBfVjRLV3Y5cU9KcVFTR0VORkVja21CRW1wV0RXOWtLV2I0SmFTQ2RBLWppMVc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [The University of Alabama at Birmingham](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTl9WVWJ2Zzl0YjExZ0ZTX092QVJ5VDZJbHpqMGVjbU5mR2xVUFFlVGhGX19sSjBMeXI1MkFOb1J2eUhtMnllUmxnakxhV1Q1WXZsTUV4R0FUQ3pEZC1xbEZxTi1qdmNKMGpmSWRKOE44Wnk4Tzh2WFR4dXlwZjRfSjhGT2k1aUVyWFE1MWpiUUlwUHVESHVZXzhqWTBQczJtdDE1OV9BT3lFakRoR1hhb2poYUkxbnBfVjRLV3Y5cU9KcVFTR0VORkVja21CRW1wV0RXOWtLV2I0SmFTQ2RBLWppMVc?oc=5)
+
+---
+
 ### [Pulmonary Hypertension Review Finds Immune Effects Depend on Context](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
 
 2026-12-17 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
+
+---
+
+### [Pickleball's Growing Popularity Brings Eye Injury Risks, Including Traumatic Glaucoma and Retinal Detachment](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTljVld2OWh0NHBlSG5FVlBXMUFpbFpuVjZXWGdBa2tzYVAwNUtJWHh2aUJ1U2JlMk1ZbUtiSlJEcjJxdjlyMVVzaVVrOFZsUktQYWpwc3M4c2wtcEVxYVhwbUhaZkpqbU1kdDNLU3Byd0xCRi03cEFRQ1BvSlg5MEN2V2lJeW5hSWc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">traumatic glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTljVld2OWh0NHBlSG5FVlBXMUFpbFpuVjZXWGdBa2tzYVAwNUtJWHh2aUJ1U2JlMk1ZbUtiSlJEcjJxdjlyMVVzaVVrOFZsUktQYWpwc3M4c2wtcEVxYVhwbUhaZkpqbU1kdDNLU3Byd0xCRi03cEFRQ1BvSlg5MEN2V2lJeW5hSWc?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9RRlJ
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1lWVJtZ20tYmc3VFhfa29PQ1p6V0hMeFFRMkJfU1RBdzRiTFROTWN2VFlVM2VmQ3lHaUp2OFN6Y3ozdjFqb0t5d3ctVEFHem0xNHVEazg5cElFMzRlZlo2dzIxT3laREZMR3dhU093?oc=5)
-
----
-
-### [Single-Tooth Implant Rehabilitation After Blood Pressure Reassessment in a Patient With Hypertension and Dental Anxiety: A Case Report](https://news.google.com/rss/articles/CBMimwJBVV95cUxOSEJBaHowNVdxYzJvV0QwRmZaZnU5T2k2b3Jhb3dCeEhNWm9MLXdRNzJSaWlKd0NQcGd3eXFVVGF5bGZNZHZPb2dILWllNExaRkxDdDNUY1lsYUVQTVhYdUhNYjU5OTlSc25GSFNNSTNPSGZfRmtCWTBiSzg3TVBXNzhHYldYMm5QWUxRQ3NQNk9HZFk5T3FlSEFTMTdZTFZPSy1aTmJ0cnpoN3pfWG5sbmdYQnRPeVdYU1dEeGxnYWN2S0Jpc1piS2g3dGlvcVRfbzV5RklWVmIyeEJ6dEJEODhIZmtHMWpIa3dxVTJXbGJWel82UnhKWFplM05jNFZ0cDhOOERuUU1IYkEtcFFNQ3FSbGxmRm1hOHk4?oc=5)
-
-2026-12-05 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMimwJBVV95cUxOSEJBaHowNVdxYzJvV0QwRmZaZnU5T2k2b3Jhb3dCeEhNWm9MLXdRNzJSaWlKd0NQcGd3eXFVVGF5bGZNZHZPb2dILWllNExaRkxDdDNUY1lsYUVQTVhYdUhNYjU5OTlSc25GSFNNSTNPSGZfRmtCWTBiSzg3TVBXNzhHYldYMm5QWUxRQ3NQNk9HZFk5T3FlSEFTMTdZTFZPSy1aTmJ0cnpoN3pfWG5sbmdYQnRPeVdYU1dEeGxnYWN2S0Jpc1piS2g3dGlvcVRfbzV5RklWVmIyeEJ6dEJEODhIZmtHMWpIa3dxVTJXbGJWel82UnhKWFplM05jNFZ0cDhOOERuUU1IYkEtcFFNQ3FSbGxmRm1hOHk4?oc=5)
-
----
-
-### [SCAD opens ‘Common Threads’ at Atlanta History Center Dec. 18 - Rough Draft Atlanta](https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWljdGxVbWlybHFKZERrVmwzYm5hN1lZQ2VVM2FoNkl6U1N1NjhaLUJ1SUVDYm9XQ0tqdEo5MkxpOFZzeVZJbXpHTVBVOEl2T1ktTkt6cXBEblFjTXlZTGNLMGNSVTlIZkhpQXhQdHhiTUp6eDk2Z3owNE1hVVROajZxM1ZHbkVNaFlUTVY0YzI4MWh4dl92UUVYRDEyVExhdnc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">SCAD</span>
-
-<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
-
-Source: [Rough Draft Atlanta](https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWljdGxVbWlybHFKZERrVmwzYm5hN1lZQ2VVM2FoNkl6U1N1NjhaLUJ1SUVDYm9XQ0tqdEo5MkxpOFZzeVZJbXpHTVBVOEl2T1ktTkt6cXBEblFjTXlZTGNLMGNSVTlIZkhpQXhQdHhiTUp6eDk2Z3owNE1hVVROajZxM1ZHbkVNaFlUTVY0YzI4MWh4dl92UUVYRDEyVExhdnc?oc=5)
 
 ---
 

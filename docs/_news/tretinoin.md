@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tretinoin. 9 predicted indications."
 permalink: /news/tretinoin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Tretinoin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Tretinoin?">
-<strong>Tretinoin</strong> currently has <strong>18 news articles</strong>, with 9 predicted indications.
+<strong>Tretinoin</strong> currently has <strong>19 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Tretinoin with the latest he
 <p><a href="{{ '/drugs/tretinoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [Study finds decline in daily steps may signal knee osteoarthritis months before clinical diagnosis - Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaXBDNzVOVmZTV25MT2J6NDZ2M1Y3VjIzdy0zUGQ4UFZoa0t3OElFQmI3Z1k1NFFfdjUzN2NIMy1kT0RtY2ppOUg3TFJtelYzcDlHYTdfd0s5clNBOV9NVm03c3B6UGphUnUtUVpmODdqU29MSDhjbzRzLTRZU19tdEE0MUp1c3RfTVRVdA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaXBDNzVOVmZTV25MT2J6NDZ2M1Y3VjIzdy0zUGQ4UFZoa0t3OElFQmI3Z1k1NFFfdjUzN2NIMy1kT0RtY2ppOUg3TFJtelYzcDlHYTdfd0s5clNBOV9NVm03c3B6UGphUnUtUVpmODdqU29MSDhjbzRzLTRZU19tdEE0MUp1c3RfTVRVdA?oc=5)
+
+---
 
 ### [Cleveland Clinic Study Finds Decline in Daily Steps May Signal Knee Osteoarthritis Months Before Clinical Diagnosis - Cleveland Clinic Newsroom](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSVphemZ0bF9oeUlCdXQxYlMzY2xFRmZLWmlrTkgzZUpiMC1ZdlgxcXYxcFl3ckluYVJ6MV9Ga0FoSXZRckZpNDJPRkJkbHVvblkxam5WRXZtOEcybnY3ZkNqVnZ5NEgwUUlTWDJPc3NGQXpNeFFCVWlqY1JvdmN4MVZKMkJ1cTZfUEVDaDQwOVphUkZ4ZU1aamJyWjJZUVZzN1JTZmNEcFRQTGJlckNhenUzYnBUZ1V4U09HVzNoRWg5bnFsQms4ejM1TmN1LTZPb1lsWEtqd3o0eDFkLUd5QWhDR0RlN0RSdkZzRGNxTl9PUWZGYXc?oc=5)
 

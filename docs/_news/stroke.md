@@ -3,7 +3,7 @@ layout: default
 title: "stroke News"
 parent: Health News
 nav_exclude: true
-description: "Health news about stroke. 39 articles, 1 related drugs."
+description: "Health news about stroke. 40 articles, 1 related drugs."
 permalink: /news/stroke/
 last_modified_at: 2026-12-18
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about stroke?">
-<strong>stroke</strong> currently has <strong>39 news articles</strong> and 1 related drugs.
+<strong>stroke</strong> currently has <strong>40 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “stroke” and lists th
 </ul>
 </div>
 
-## Related News (39)
+## Related News (40)
+
+### [Parents give intensive stroke rehabilitation high marks for young children - Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaTIyZ1E3MkFwejdILWszU3hiTVpxUkRjRDBEZDhpUVJUUkV1aFZRVkdNcjdJalZoYzNCWkdtRnFoM0JjdEwwdUlDVlNXX3ZFb25NbDZ5SUYtMUpzdmRETFE0ZUhGdTg4aU1vVWJVekR0RHJsallUV1JHOFE3X0hkT1VQaXZrbXk0?oc=5)
+
+2026-12-18
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaTIyZ1E3MkFwejdILWszU3hiTVpxUkRjRDBEZDhpUVJUUkV1aFZRVkdNcjdJalZoYzNCWkdtRnFoM0JjdEwwdUlDVlNXX3ZFb25NbDZ5SUYtMUpzdmRETFE0ZUhGdTg4aU1vVWJVekR0RHJsallUV1JHOFE3X0hkT1VQaXZrbXk0?oc=5)
+
+---
 
 ### [New stroke guidelines urge faster hospital response for intracerebral hemorrhage](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmt4VFM4TEV5Z193TU5hWjJuR2tBd3lzM2xFblh6SjcxZmZHMWQ5T2JXWUYtSlRwX0ZUdjFVR191VTN3M0RfQ05GV0hRMldMZlI5WmVOdDZHaEpuUFBqVmp6ZXNJQXNVcXVEQk5lc1lGcFZvbFlCeVZLdmxKS0xMRktmUFAzeU4zak5lWXBvTnNpWmw0bkRnU1hSMmpfbTREUlVZS0pPdEtROWRwbk1XZGZIVG54cVZINjZhOVJMZUhsSmpjVE0w?oc=5)
 

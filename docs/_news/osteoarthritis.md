@@ -3,9 +3,9 @@ layout: default
 title: "osteoarthritis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about osteoarthritis. 14 articles, 6 related drugs."
+description: "Health news about osteoarthritis. 15 articles, 6 related drugs."
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # osteoarthritis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about osteoarthritis?">
-<strong>osteoarthritis</strong> currently has <strong>14 news articles</strong> and 6 related drugs.
+<strong>osteoarthritis</strong> currently has <strong>15 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ This page brings together the latest health news about “osteoarthritis” and 
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [Study finds decline in daily steps may signal knee osteoarthritis months before clinical diagnosis - Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaXBDNzVOVmZTV25MT2J6NDZ2M1Y3VjIzdy0zUGQ4UFZoa0t3OElFQmI3Z1k1NFFfdjUzN2NIMy1kT0RtY2ppOUg3TFJtelYzcDlHYTdfd0s5clNBOV9NVm03c3B6UGphUnUtUVpmODdqU29MSDhjbzRzLTRZU19tdEE0MUp1c3RfTVRVdA?oc=5)
+
+2026-12-18
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaXBDNzVOVmZTV25MT2J6NDZ2M1Y3VjIzdy0zUGQ4UFZoa0t3OElFQmI3Z1k1NFFfdjUzN2NIMy1kT0RtY2ppOUg3TFJtelYzcDlHYTdfd0s5clNBOV9NVm03c3B6UGphUnUtUVpmODdqU29MSDhjbzRzLTRZU19tdEE0MUp1c3RfTVRVdA?oc=5)
+
+---
 
 ### [Cleveland Clinic Study Finds Decline in Daily Steps May Signal Knee Osteoarthritis Months Before Clinical Diagnosis - Cleveland Clinic Newsroom](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSVphemZ0bF9oeUlCdXQxYlMzY2xFRmZLWmlrTkgzZUpiMC1ZdlgxcXYxcFl3ckluYVJ6MV9Ga0FoSXZRckZpNDJPRkJkbHVvblkxam5WRXZtOEcybnY3ZkNqVnZ5NEgwUUlTWDJPc3NGQXpNeFFCVWlqY1JvdmN4MVZKMkJ1cTZfUEVDaDQwOVphUkZ4ZU1aamJyWjJZUVZzN1JTZmNEcFRQTGJlckNhenUzYnBUZ1V4U09HVzNoRWg5bnFsQms4ejM1TmN1LTZPb1lsWEtqd3o0eDFkLUd5QWhDR0RlN0RSdkZzRGNxTl9PUWZGYXc?oc=5)
 

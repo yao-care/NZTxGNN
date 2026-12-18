@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Tyrosine?">
-<strong>Tyrosine</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
+<strong>Tyrosine</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ This page combines the AI-predicted indications for Tyrosine with the latest hea
 <li>hyperthyroxinemia</li>
 <li>resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta</li>
 <li>aqueous misdirection</li>
-<li>traumatic glaucoma</li>
+<li class="indication-matched">traumatic glaucoma<span class="indication-tag">📰 traumatic glaucoma</span></li>
 <li class="indication-matched">neovascular glaucoma<span class="indication-tag">📰 neovascular glaucoma</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/tyrosine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Pickleball's Growing Popularity Brings Eye Injury Risks, Including Traumatic Glaucoma and Retinal Detachment](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTljVld2OWh0NHBlSG5FVlBXMUFpbFpuVjZXWGdBa2tzYVAwNUtJWHh2aUJ1U2JlMk1ZbUtiSlJEcjJxdjlyMVVzaVVrOFZsUktQYWpwc3M4c2wtcEVxYVhwbUhaZkpqbU1kdDNLU3Byd0xCRi03cEFRQ1BvSlg5MEN2V2lJeW5hSWc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">traumatic glaucoma</span>
+
+<span class="news-basis">Link: “traumatic glaucoma” → predicted indication “traumatic glaucoma” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTljVld2OWh0NHBlSG5FVlBXMUFpbFpuVjZXWGdBa2tzYVAwNUtJWHh2aUJ1U2JlMk1ZbUtiSlJEcjJxdjlyMVVzaVVrOFZsUktQYWpwc3M4c2wtcEVxYVhwbUhaZkpqbU1kdDNLU3Byd0xCRi03cEFRQ1BvSlg5MEN2V2lJeW5hSWc?oc=5)
+
+---
 
 ### [Persian Kitten's Hypnotic Saffron Eyes Look Like Two Pots of Gold](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTE5idXVZcktEa00zUkRIYV9CZjlDXzZoalg5ZzIteVNqWWJGYWFMbWYxdUJ0NFVCSEcweG1mdGRUSlFrN1FOa3BOYUk1U2dfUEg4ZVpSTW5XMVVvYkE5cGNrWmVzRl9oeXdtZ0E1Z1dObF9lZE93STZLR29lZmpvcHJuTFZhTWhW?oc=5)
 

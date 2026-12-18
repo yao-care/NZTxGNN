@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clofazimine. 3 predicted indications."
 permalink: /news/clofazimine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Clofazimine News
@@ -54,6 +54,16 @@ Source: [New Age BD](https://news.google.com/rss/articles/CBMihwFBVV95cUxQd3dxY3
 <span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
 
 Source: [KFF](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQlRhRzhWd2xwS09QTzF3ZWRGbW9KbG9EdGVhM3lQbndKMmNkcmVaTjN2Vm9zc1pKa3oxdWhXZm4tM2FwaGVoLXpPUDVVYmFVaUlVUkU5MDY1VlkxVnNMLVdqc09ZOU02M1JpZGtGX25GU2xTM3hqUkJlSi1fSXctOXhSdmlsR0VFaEx5eGtHVkk1WnFZMnQzQ2czRnB1aTNMc0tlU0hXRQ?oc=5)
+
+---
+
+### [Malaria](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJWFlXNXpWRlE4elN5c0V2WnpIWE1FMnpGdThZd2R3X2c1OUFTRzkxUV9xeWpTN0d3b01hZVdhTkVET1hRX3ZLbjhoNHU1UFZCcGw2TA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJWFlXNXpWRlE4elN5c0V2WnpIWE1FMnpGdThZd2R3X2c1OUFTRzkxUV9xeWpTN0d3b01hZVdhTkVET1hRX3ZLbjhoNHU1UFZCcGw2TA?oc=5)
 
 ---
 
@@ -524,16 +534,6 @@ Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMipgFBVV9
 <span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMimAFBVV95cUxQQnNSN0swM2E4aWZKb3dRVmtmVHBmM2VQLURzZHo1X1drdmpaRXVXcEQzMlpZYjJTcjJhVC1IUmFxbVpBV3NmbUZ5bU9HRjlMUGRSTXpXTGZqVk5BLVIzRkpjWGMxX2JPN01McjZlM0p6V0VESmdoMTh3b2JVRmJzNTZLLV96Z3JHMEJ1WjItVS1aSDFTZWhZcg?oc=5)
-
----
-
-### [Study proposes five steps against malaria in the Asia-Pacific region — News-Medical](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSUw3YmFMZm5jdjM2UUNRaF9uSUhJTEJIaFdGMGRHRFA0WXlGVi11TGE4S3VTNDFoSk5HQW4xNHp3S0ZFUnZFTkpFMEFILUZwczZWWHJEdVlhSGxZcWEweGxFVTRFVVJnSnpkMTZBNGdEY2EtRk9YeV9OWkRmOFM2azlJeGxSZGlneUhmcVZwckl3bV9lbS1ycUs4c0ZjbFVJNndHR2FGZFZhcGN5Umo4bjQ3NEZKRUdBd2FhT2hWUnFvaTZIdjFBUkJoSllsRUdl?oc=5)
-
-2026-12-03 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
-
-Source: [UA.NEWS](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSUw3YmFMZm5jdjM2UUNRaF9uSUhJTEJIaFdGMGRHRFA0WXlGVi11TGE4S3VTNDFoSk5HQW4xNHp3S0ZFUnZFTkpFMEFILUZwczZWWHJEdVlhSGxZcWEweGxFVTRFVVJnSnpkMTZBNGdEY2EtRk9YeV9OWkRmOFM2azlJeGxSZGlneUhmcVZwckl3bV9lbS1ycUs4c0ZjbFVJNndHR2FGZFZhcGN5Umo4bjQ3NEZKRUdBd2FhT2hWUnFvaTZIdjFBUkJoSllsRUdl?oc=5)
 
 ---
 

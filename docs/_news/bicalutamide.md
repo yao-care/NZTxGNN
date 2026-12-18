@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Bicalutamide with the latest
 
 ## Related News (50)
 
+### [A light-activated nanoparticle pairs gene editing with photodynamic therapy against triple-negative breast cancer](https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zR20ySDlhV2xubzRVN1ZmdXVRbXFGWjFVcVpUMjlLRFBJVzl4c0ZSd0dSY2ZHc0lTWi1saDdxUV9IQmhhRmhveDFxT0FsMWJfamxfaHdvV2xMWDAx?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zR20ySDlhV2xubzRVN1ZmdXVRbXFGWjFVcVpUMjlLRFBJVzl4c0ZSd0dSY2ZHc0lTWi1saDdxUV9IQmhhRmhveDFxT0FsMWJfamxfaHdvV2xMWDAx?oc=5)
+
+---
+
+### [Early-stage, triple-negative breast cancer patients may benefit from personalized therapy based on their tumor’s immune activity | Newswise](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNjRPcGtQcTZDQnhsdDdVUzZrUkNfWi1IV0JxTFdNUTZjVnhva0xXWTl1aHdYYVhyVWlxaGFRLXlXS2xza3J3bmEwdXJZMzZIRFNlRjRWTW51bXZ1TlRXUHkzNmdsTnpqNjdrNkNfSU9YcWM0OG80MXZkT1BWNVVoNC1Ka0kxNk1qQkx0czVIWGZCbE9FblZZNHoyVmQyTU1oOFhMbFFUdE9Tc0JxYlhPVE5CdUViSjhoaTdwTC1JOTN2bDRBVWdsVTZaWjlJYTVqYTlGVllydkNBcG54RGVHamU2LUtqUGVYc3FqVzhuSjBFdzDSAfMBQVVfeXFMUDY0T3BrUHE2Q0J4bHQ3VVM2a1JDX1otSFdCcUxXTVE2Y1Z4b2tMV1k5dWh3WGFYclVpcWhhUS15V0tsc2tyd25hMHVyWTM2SERTZUY0Vk1udW12dU5UV1B5MzZnbE56ajY3azZDX0lPWHFjNDhvNDF2ZE9QVjVVaDQtSmtJMTZNakJMdHM1SFhmQmxPRW5WWTR6MlZkMk1NaDhYTGxRVHRPU3NCcWJYT1ROQnVFYko4aGk3cEwtSTkzdmw0QVVnbFU2Wlo5SWE1amE5RlZZcnZDQXBueERlR2plNi1LalBlWHNxalc4bkowRXcw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNjRPcGtQcTZDQnhsdDdVUzZrUkNfWi1IV0JxTFdNUTZjVnhva0xXWTl1aHdYYVhyVWlxaGFRLXlXS2xza3J3bmEwdXJZMzZIRFNlRjRWTW51bXZ1TlRXUHkzNmdsTnpqNjdrNkNfSU9YcWM0OG80MXZkT1BWNVVoNC1Ka0kxNk1qQkx0czVIWGZCbE9FblZZNHoyVmQyTU1oOFhMbFFUdE9Tc0JxYlhPVE5CdUViSjhoaTdwTC1JOTN2bDRBVWdsVTZaWjlJYTVqYTlGVllydkNBcG54RGVHamU2LUtqUGVYc3FqVzhuSjBFdzDSAfMBQVVfeXFMUDY0T3BrUHE2Q0J4bHQ3VVM2a1JDX1otSFdCcUxXTVE2Y1Z4b2tMV1k5dWh3WGFYclVpcWhhUS15V0tsc2tyd25hMHVyWTM2SERTZUY0Vk1udW12dU5UV1B5MzZnbE56ajY3azZDX0lPWHFjNDhvNDF2ZE9QVjVVaDQtSmtJMTZNakJMdHM1SFhmQmxPRW5WWTR6MlZkMk1NaDhYTGxRVHRPU3NCcWJYT1ROQnVFYko4aGk3cEwtSTkzdmw0QVVnbFU2Wlo5SWE1amE5RlZZcnZDQXBueERlR2plNi1LalBlWHNxalc4bkowRXcw?oc=5)
+
+---
+
 ### [Decoding the mechanism of anti-hormonal resistance: A new treatment direction for advanced breast cancer.](https://news.google.com/rss/articles/CBMingFBVV95cUxQdUNJX0RLb2lWR2xHa0d5ZDBoT1pHckEzUzNUVmpRZzRjeXJzcFJITlJwSDRndnRjQTZLWGdqRnd5bjNlZm1yVDQzWUh3d0h4UXRqdE53OGFYX1ZrS1NUdkgwc1dMTGxzUENtSUkzUzVCcnFRVEd4Z3JMZFQtTDhTWTNnQlFhS0tKc0lBVG1HNHFjOWwwRFMyQkJCTUhPZw?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -521,26 +541,6 @@ Source: [Demócrata](https://news.google.com/rss/articles/CBMivwFBVV95cUxQSmNiR3
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ1EwbG5seXR5WnJfTVAzYWxXa2JxRHBwNERBNXdQbDh3ZmJteEgweUVaREdjT1I0WVRXSERkNjVIa0hHa2JLQnl3aVFKT0poREJoX000eGZmWURNaGpEZWFnY0cyRG14MWN0MXpuNHlEMHRJdTV4cUN5RGdWanZsRkFUaFQ0cWJqZ055TTduZkdJZkswQ2Q5T0dHRjhja2FxNnU5RlY3SUNmeEpwc0cwOWZ1Vk5fNVk?oc=5)
-
----
-
-### [Avenzo broadens Phase I/II ORION-1 breast cancer trial into Europe - Clinical Trials Arena](https://news.google.com/rss/articles/CBMihAFBVV95cUxPZkE3YnE4MEg0ME4yUUZXeHFTbzdfRzljMW8wZTRHM29lM1F0SWtBNWlEYWpjOEptTUNHemd0M1hrdVdMek5ra0J4ZEJWOS1jakpzdkJtYXMyc0F3S0ZMTDBhd1dnYW9VTS1XcjNKR1hkbFc2UVVqTGNZMWprdUFkSm1yT3U?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMihAFBVV95cUxPZkE3YnE4MEg0ME4yUUZXeHFTbzdfRzljMW8wZTRHM29lM1F0SWtBNWlEYWpjOEptTUNHemd0M1hrdVdMek5ra0J4ZEJWOS1jakpzdkJtYXMyc0F3S0ZMTDBhd1dnYW9VTS1XcjNKR1hkbFc2UVVqTGNZMWprdUFkSm1yT3U?oc=5)
-
----
-
-### [Avenzo broadens Phase I/II ORION-1 breast cancer trial into Europe - Clinical Trials Arena](https://news.google.com/rss/articles/CBMihgFBVV95cUxOS0lYTkk3T0k3NGljN09rMzNDdmwyclZsa0hrREtJZmFDc3BUQmJaTWk0N0tkTlgybHdORDgxNGhQd01ZU0xzZS16TkNJSHFJMmFEZW9sSkVFeWVuRElBYUJLQ1lYVVZHRldodGUxUE4tc2FqQ3hhUnphMjl0aHh2UVJYQUk0dw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMihgFBVV95cUxOS0lYTkk3T0k3NGljN09rMzNDdmwyclZsa0hrREtJZmFDc3BUQmJaTWk0N0tkTlgybHdORDgxNGhQd01ZU0xzZS16TkNJSHFJMmFEZW9sSkVFeWVuRElBYUJLQ1lYVVZHRldodGUxUE4tc2FqQ3hhUnphMjl0aHh2UVJYQUk0dw?oc=5)
 
 ---
 

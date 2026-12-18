@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>16 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>17 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (17)
+
+### [Uniphyllin 200mg asthma medicine recalled over potential safety risks - Open Access Government](https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ1FoRWJNSUIyZkJrdWVxbVlkdFd4aWpNX0hFeVhTSDFVaUZBNWttSzNKZkFLWk9GSjNkVVdZRElhVVl4QWVDcTlQMjFrZm9ERV9xbmVtbmVweHV0V2ViQUZGQ3RNWW9SaklWbE51Q2hVeFZOU19JejdUbGxHSm43Vm5qQmJsbTFUQWNsSHFBbUNaN1hvWVNWY0tKSmxEZkVidVoxbTJFRlZwZlgxdHRqWVkzZVc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Open Access Government](https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ1FoRWJNSUIyZkJrdWVxbVlkdFd4aWpNX0hFeVhTSDFVaUZBNWttSzNKZkFLWk9GSjNkVVdZRElhVVl4QWVDcTlQMjFrZm9ERV9xbmVtbmVweHV0V2ViQUZGQ3RNWW9SaklWbE51Q2hVeFZOU19JejdUbGxHSm43Vm5qQmJsbTFUQWNsSHFBbUNaN1hvWVNWY0tKSmxEZkVidVoxbTJFRlZwZlgxdHRqWVkzZVc?oc=5)
+
+---
 
 ### [Asthma and COPD Patients Should Track Pressurized Inhaler Use as Sprays May Continue After Medication Runs Out](https://news.google.com/rss/articles/CBMiigFBVV95cUxOaEZJU19PTXlPLWFXWHRTeEhZOG1YSkhFVWp6cUNhZTRST2UwYXJpckJKNEYyYl9DcEV5YzZad1JHenB6b19yYkgwSXFtTU82LWVqRUdaX2dDRFVRR2hTV3NqT29GUHVzbVBDY1lOWVJrVEEwSU1mbS05dVctSldGM0kwNV96cDNLUHc?oc=5)
 

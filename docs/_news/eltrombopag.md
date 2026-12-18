@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Eltrombopag. 1 predicted indications."
 permalink: /news/eltrombopag/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Eltrombopag News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Eltrombopag?">
-<strong>Eltrombopag</strong> currently has <strong>27 news articles</strong>, with 1 predicted indications.
+<strong>Eltrombopag</strong> currently has <strong>28 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Eltrombopag with the latest 
 <p><a href="{{ '/drugs/eltrombopag/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (28)
+
+### [Eltrombopag Drugs Market Expected to Grow at an 8.6% CAGR Until 2030](https://news.google.com/rss/articles/CBMinwFBVV95cUxQbW5STTdPUTVMRnlBYXZkWUpqSi1pdHFsZHJnZVZjTVZHZk1hTWplQk1zb1VCd3lLWDlUYVpuZVFaUmQ0Q1RtcHJPSV9ZcTYxX29sZjJFNUJjUnkzSEw4MEMtRmFRRkFtSFJMQnQycUkycmtuOEVwbDRjNldkZFY1ZEh5NXJBRU4xMng2ZmNHczU5Y2xaYTl3cmpTU0xiUDQ?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Eltrombopag</span>
+
+<span class="news-basis">Link: “eltrombopag” → the news mentions this drug</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQbW5STTdPUTVMRnlBYXZkWUpqSi1pdHFsZHJnZVZjTVZHZk1hTWplQk1zb1VCd3lLWDlUYVpuZVFaUmQ0Q1RtcHJPSV9ZcTYxX29sZjJFNUJjUnkzSEw4MEMtRmFRRkFtSFJMQnQycUkycmtuOEVwbDRjNldkZFY1ZEh5NXJBRU4xMng2ZmNHczU5Y2xaYTl3cmpTU0xiUDQ?oc=5)
+
+---
 
 ### [Spacecraft aids in search for seas beyond our solar system by spotting Earth's ocean glint](https://news.google.com/rss/articles/CBMidkFVX3lxTFB5czg5amlNZXVBMlJJT2ZLQmplVllvOUhzVVJ4b1lac3hDcjd0MGUwOEpyemRMcnc5STlyMWMtbEY2cHlvMHRwRVFtRUxmZEpCYnlMdzBQT3ZIakxrZnc3NjlXUjdxSXpKLVViY0FTNkx6M3dGZlE?oc=5)
 

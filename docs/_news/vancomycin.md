@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vancomycin. 10 predicted indications."
 permalink: /news/vancomycin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Vancomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Vancomycin?">
-<strong>Vancomycin</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Vancomycin</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Vancomycin with the latest h
 <li>congenital analbuminemia</li>
 <li>polyclonal hyperviscosity syndrome</li>
 <li>hyperamylasemia</li>
-<li>typhoid fever</li>
+<li class="indication-matched">typhoid fever<span class="indication-tag">📰 typhoid</span></li>
 <li>blood group incompatibility</li>
 <li class="indication-matched">streptococcal pneumonia<span class="indication-tag">📰 pneumococcal pneumonia</span></li>
 <li>premalignant hematological system disease</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Vancomycin with the latest h
 <p><a href="{{ '/drugs/vancomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (13)
+
+### [Typhoid vaccine campaign - New Age BD](https://news.google.com/rss/articles/CBMidkFVX3lxTFAyZFJ6MWt4TGRwUWVDSmhERU9obGFwWUZoTTZPS2VKaGgyUVdBT3dleXdhRFhuT2YwMm9JWjBHVUFwQWwxd3FOUTJUMFJoTzdCcWs2MGRuOGxJTjBBTDV0ZW93SFlvZWxseEJQZ3RIX2JTT1Y4TkE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">typhoid</span>
+
+<span class="news-basis">Link: “typhoid” → predicted indication “typhoid fever” (L5)</span>
+
+Source: [New Age BD](https://news.google.com/rss/articles/CBMidkFVX3lxTFAyZFJ6MWt4TGRwUWVDSmhERU9obGFwWUZoTTZPS2VKaGgyUVdBT3dleXdhRFhuT2YwMm9JWjBHVUFwQWwxd3FOUTJUMFJoTzdCcWs2MGRuOGxJTjBBTDV0ZW93SFlvZWxseEJQZ3RIX2JTT1Y4TkE?oc=5)
+
+---
 
 ### [New Zealand Sets 2030 Campylobacter Target as 2025 Salmonellosis Cases Surge](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GRHZ0VG5GbElYenI2NlItZ0xvN25nM2hvRFA1SGFMNGFIU2oxZU9xcndib2ljSHlfVVB5RE04WE1GUC1fTjEtei01VGpEMnFhU0VFSA?oc=5)
 
@@ -54,6 +64,56 @@ Source: [PoultryMed](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GRHZ0VG
 
 ---
 
+### [Free typhoid jabs for Nairobi food handlers: 3 days left to visit City Hall](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUE04OHhEOUNvX2d5bHYzSTE0bmtad2ZlNE1zY19oYzNXaWRGRzN6djhNWVRyelRlUU9nMF8wVjU3Z1Fza3VvRVIwcnA1TjVFSzNxMDVNQjd5RGxFM0lZRUtBWUhYSjFQMnViZzZzNW1XdVJoazVSRmd2SDExMzh0QXVYYlBOWlBLNHVWeWJHd2RKLU1GUmt0LTFTV2VibW1NNlpz?oc=5)
+
+2026-12-16 <span class="news-indication-tag">typhoid</span>
+
+<span class="news-basis">Link: “typhoid” → predicted indication “typhoid fever” (L5)</span>
+
+Source: [chagua.co.ke](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUE04OHhEOUNvX2d5bHYzSTE0bmtad2ZlNE1zY19oYzNXaWRGRzN6djhNWVRyelRlUU9nMF8wVjU3Z1Fza3VvRVIwcnA1TjVFSzNxMDVNQjd5RGxFM0lZRUtBWUhYSjFQMnViZzZzNW1XdVJoazVSRmd2SDExMzh0QXVYYlBOWlBLNHVWeWJHd2RKLU1GUmt0LTFTV2VibW1NNlpz?oc=5)
+
+---
+
+### [Hundreds receive free typhoid vaccines as Nairobi County’s festive season health drive enters second day - TV47 Digital](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLTFqaHpDNTNwUGxzdXpuTjNFVEdRVWFHMGZ5RnJISDl1b19NajJYRzQzc1NQZE9CblVXTWc2cUhnSzZnRHpsdzZOMFh5bEQzbktKYUlVc3dETkhiS2hvOGRIck1DNHlldFZJb3hTaGZEeHZQS2pEcmZnUF92TExHcl91V1piMjdrZUlhXzl6TUtfOTg1RW91V3lJUWwwQ25INTAxNWkxZGNTLWplSTVHTTJSM3NXUTM1akRYeUZoSVVIQWM1M0owdG4yNHU0RmFnMmc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">typhoid</span>
+
+<span class="news-basis">Link: “typhoid” → predicted indication “typhoid fever” (L5)</span>
+
+Source: [TV47 Digital](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLTFqaHpDNTNwUGxzdXpuTjNFVEdRVWFHMGZ5RnJISDl1b19NajJYRzQzc1NQZE9CblVXTWc2cUhnSzZnRHpsdzZOMFh5bEQzbktKYUlVc3dETkhiS2hvOGRIck1DNHlldFZJb3hTaGZEeHZQS2pEcmZnUF92TExHcl91V1piMjdrZUlhXzl6TUtfOTg1RW91V3lJUWwwQ25INTAxNWkxZGNTLWplSTVHTTJSM3NXUTM1akRYeUZoSVVIQWM1M0owdG4yNHU0RmFnMmc?oc=5)
+
+---
+
+### [Bio Farma Strengthens Typhoid Prevention in Bali through Food Safety Education](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdUhILXkxUm16RzZST0Jwdk5vd0xlWkZRMG1xVWgxV0drWEpQbThKWGpQTGd4Ny0wZ3lJLXA0ZkpoOUljdFF2VUlaMzlDMXF0X2E4VW1zREdNX1NZWmhuY2ZING96ZmZVWm04WVlHNnIxWFZIVUtLc3VHbmV6T3EwSUdCWVRqS0h2Y1MyTTVYM240S2FjT1B4U2FTTEp2LU5DWWpKUUdEV0xCT3JBWDlfdTVwTEdGOWZXN0N5eU92TExqM0RoU3BB?oc=5)
+
+2026-12-15 <span class="news-indication-tag">typhoid</span>
+
+<span class="news-basis">Link: “typhoid” → predicted indication “typhoid fever” (L5)</span>
+
+Source: [www.biofarma.co.id](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdUhILXkxUm16RzZST0Jwdk5vd0xlWkZRMG1xVWgxV0drWEpQbThKWGpQTGd4Ny0wZ3lJLXA0ZkpoOUljdFF2VUlaMzlDMXF0X2E4VW1zREdNX1NZWmhuY2ZING96ZmZVWm04WVlHNnIxWFZIVUtLc3VHbmV6T3EwSUdCWVRqS0h2Y1MyTTVYM240S2FjT1B4U2FTTEp2LU5DWWpKUUdEV0xCT3JBWDlfdTVwTEdGOWZXN0N5eU92TExqM0RoU3BB?oc=5)
+
+---
+
+### [This day in history: 3 children were killed in crash on icy road near Spokane. WSC student died of typhoid fever after mishandling lab germs - The Spokesman](https://news.google.com/rss/articles/CBMingFBVV95cUxNVlVfbXF6cmlTME1vLVZIQWFkdHMwSXNlUk9HcnJZLUYwSzI5U0tmQTdmMm9uYzc5ZGhEZWZuQy0tb2JBLS1IYVc5ZjI5RFhYcThad1ZvTnNIem5wc09ZcnIzTWhGdFhXVnJlZVFXM1VfYXYtUVZGZnFNSndzNkxFSGtyY0FCa1FsMXNhcjNEYmJIYW5FV1hoNmxlaDJQZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">typhoid fever</span>
+
+<span class="news-basis">Link: “typhoid fever” → predicted indication “typhoid fever” (L5)</span>
+
+Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95cUxNVlVfbXF6cmlTME1vLVZIQWFkdHMwSXNlUk9HcnJZLUYwSzI5U0tmQTdmMm9uYzc5ZGhEZWZuQy0tb2JBLS1IYVc5ZjI5RFhYcThad1ZvTnNIem5wc09ZcnIzTWhGdFhXVnJlZVFXM1VfYXYtUVZGZnFNSndzNkxFSGtyY0FCa1FsMXNhcjNEYmJIYW5FV1hoNmxlaDJQZw?oc=5)
+
+---
+
+### [Typhoid fever](https://news.google.com/rss/articles/CBMiXEFVX3lxTE91UDhTanFUcU1RbGtNWmFXUUJVdGVPRTJnZnpSc0V3UlRodnp6cmVOYmw4c1lPbFJVY0NYWklmZ2dGeXE1VDlxd2ZreHFlYmlaUUJlSHplOVU1YWVR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">typhoid fever</span>
+
+<span class="news-basis">Link: “typhoid fever” → predicted indication “typhoid fever” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiXEFVX3lxTE91UDhTanFUcU1RbGtNWmFXUUJVdGVPRTJnZnpSc0V3UlRodnp6cmVOYmw4c1lPbFJVY0NYWklmZ2dGeXE1VDlxd2ZreHFlYmlaUUJlSHplOVU1YWVR?oc=5)
+
+---
+
 ### [What Health Experts Want You to Know About Pneumococcal Pneumonia - Fulton Neighbor](https://news.google.com/rss/articles/CBMiZkFVX3lxTE44ZThIZjhISVVmbEc2OUQxV2dWREJZbW12QXNQRi1XWGN1amRIaUhXS25HS2tDMDd3aEdtUDZwSHJNaVNRUUVHRWRmZUJ5TTRseVp5dHhHLU56UG9QUS1zY3dwcVZfQQ?oc=5)
 
 2026-12-13 <span class="news-indication-tag">pneumococcal pneumonia</span>
@@ -61,6 +121,16 @@ Source: [PoultryMed](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GRHZ0VG
 <span class="news-basis">Link: “pneumococcal pneumonia” → predicted indication “streptococcal pneumonia” (L5)</span>
 
 Source: [Fulton Neighbor](https://news.google.com/rss/articles/CBMiZkFVX3lxTE44ZThIZjhISVVmbEc2OUQxV2dWREJZbW12QXNQRi1XWGN1amRIaUhXS25HS2tDMDd3aEdtUDZwSHJNaVNRUUVHRWRmZUJ5TTRseVp5dHhHLU56UG9QUS1zY3dwcVZfQQ?oc=5)
+
+---
+
+### [Nairobi water rationing: Estates at risk as typhoid and cholera fears grow - People Daily](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWTA1NjV0ODk4Y3FJblRzaVJWaXhKYm9xM2RORzlSb3NGUkZObG5jTzExdWVrWXh5WWhIZFg3bVRoRUszSnpsTU9tNFVZWVVvY29QUlVEeUJWcE8zZ2JUZHhVcEQ0dnNvaERGbXFDWnVRbXFlU3JwcDBuV2w3UFlwMzJmUmRCeDVSQ2NhTWctNjVpX2R2X2tUU1RDM1BVVnJGRUhwNHVrTjU0Zw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">typhoid</span>
+
+<span class="news-basis">Link: “typhoid” → predicted indication “typhoid fever” (L5)</span>
+
+Source: [People Daily](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWTA1NjV0ODk4Y3FJblRzaVJWaXhKYm9xM2RORzlSb3NGUkZObG5jTzExdWVrWXh5WWhIZFg3bVRoRUszSnpsTU9tNFVZWVVvY29QUlVEeUJWcE8zZ2JUZHhVcEQ0dnNvaERGbXFDWnVRbXFlU3JwcDBuV2w3UFlwMzJmUmRCeDVSQ2NhTWctNjVpX2R2X2tUU1RDM1BVVnJGRUhwNHVrTjU0Zw?oc=5)
 
 ---
 
