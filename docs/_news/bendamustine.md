@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bendamustine. 10 predicted indications."
 permalink: /news/bendamustine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Bendamustine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Bendamustine with the latest
 </div>
 
 ## Related News (50)
+
+### [Student Olympians, exercise and cancer research — Queen's Health Sciences stories from 2026 - Queen's University](https://news.google.com/rss/articles/CBMixgFBVV95cUxQUnJ1eEd1eUNRRi1GWFZ2N3BraXJfM1ZBalpDeHlGYVBlS1I4aExkN0JZbEg3SnZzLWlBMDhROUMtSWJnNFBfX29sTFAxSVljblFvbXBudzdCWXNFempPWTdNd3ZUZUV0QS1zaVh2Vk12eXhyTFB5QVJJV0dJeVRXT2pqME1adGpMdGJaaDlsQlRwRk1WRzU1RTNWOFVkamI2cl9DQnUxR1RKSnhIZ2N6bUh6WmpvU3k1QV9iaFZwbklWUVJDZ2c?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
+
+Source: [Queen's University](https://news.google.com/rss/articles/CBMixgFBVV95cUxQUnJ1eEd1eUNRRi1GWFZ2N3BraXJfM1ZBalpDeHlGYVBlS1I4aExkN0JZbEg3SnZzLWlBMDhROUMtSWJnNFBfX29sTFAxSVljblFvbXBudzdCWXNFempPWTdNd3ZUZUV0QS1zaVh2Vk12eXhyTFB5QVJJV0dJeVRXT2pqME1adGpMdGJaaDlsQlRwRk1WRzU1RTNWOFVkamI2cl9DQnUxR1RKSnhIZ2N6bUh6WmpvU3k1QV9iaFZwbklWUVJDZ2c?oc=5)
+
+---
 
 ### [Retrospective Cohort Links Three Tumor Features to Rectal Cancer Diversion](https://news.google.com/rss/articles/CBMioAFBVV95cUxOOVgxeTVadThocUJkcVFUU3JmMnRxU3NYc2lfUGpoY0dvREFQQ2p0bXMxRjExOHpaR0ZvdzVDUU9vSkFIdFJYSndWM2sxQjVMeHRTbmlGS24xOGkwRFo3cF9aYk1QZTlWM25BbEZzczh6RmxBZ1VqS2VOb3ZSU0ZvY3E3ZFJqR3JmNlNrMTBiSkhCWFRfbi1KNmxkVlZidUNF?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Penn State Health News](https://news.google.com/rss/articles/CBMiuwFBVV
 <span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
 
 Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMilwFBVV95cUxQcGpFaUdDZzdxc1NueVNrYmNvTDBMWUlNYnEyRWUwS0pkUW9pbDBYX1lWR21uNUtFSVBMZm9hb3pfVl8yMmlHWTdYOFR5bEdFUXg2UWR0VzMteHBhX040UmtQcGdOeVpmNWFyVS13RHVpYVdHZ3R3TThoQVVkaXZrdlIxQXVNSzRhNU5uUkVEOVNESDRGdVE4?oc=5)
-
----
-
-### [Treatment Options for Newly Diagnosed Mantle Cell Lymphoma - Everyday Health](https://news.google.com/rss/articles/CBMid0FVX3lxTE10eXVqZ05RbDBDVDFMVERfUjZqUE5ZUDIxT2hxN09oVV8zNmdGWFFmUGRPNkh3TWVGdGdIU2R3aktQQ2xKcDZfekhuejFTUU1EN2Nkb2d6aVBtWFRtUnloVllsMlhVWTlqbGZoZ2twY1VxS1ZDSHVj?oc=5)
-
-2026-12-14 <span class="news-indication-tag">mantle cell lymphoma</span>
-
-<span class="news-basis">Link: “mantle cell lymphoma” → predicted indication “mantle cell lymphoma” (L1)</span>
-
-Source: [Everyday Health](https://news.google.com/rss/articles/CBMid0FVX3lxTE10eXVqZ05RbDBDVDFMVERfUjZqUE5ZUDIxT2hxN09oVV8zNmdGWFFmUGRPNkh3TWVGdGdIU2R3aktQQ2xKcDZfekhuejFTUU1EN2Nkb2d6aVBtWFRtUnloVllsMlhVWTlqbGZoZ2twY1VxS1ZDSHVj?oc=5)
 
 ---
 

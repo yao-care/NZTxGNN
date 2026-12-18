@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tranylcypromine. 7 predicted indications."
 permalink: /news/tranylcypromine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-18
 ---
 
 # Tranylcypromine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Tranylcypromine?">
-<strong>Tranylcypromine</strong> currently has <strong>7 news articles</strong>, with 7 predicted indications.
+<strong>Tranylcypromine</strong> currently has <strong>8 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Tranylcypromine with the lat
 <p><a href="{{ '/drugs/tranylcypromine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [IN THE MOUTH Review: Quirky, Surreal Portrait Of Agoraphobia](https://news.google.com/rss/articles/CBMingFBVV95cUxNeHJzbVdCT1p0eDZtbU9HWDlwdVQxWUFpeTluMzZUc0NKcnJoT2Y2T2dtcl9fUmFpaVplNmRjenFobWc3X1psNkZEWXRNSkNvazBid2tHLVBzNXdvYXNGeDF3THVFQmJDM0QtR09aQjVMTjBhcGN3dmNTZ3gtVWMtNUhsTENybjJRWHFaN0Q4ZHo5aVJiUF9hT29MV1ZTd9IBowFBVV95cUxPVVFpNURvejdPU3FpSmVwYm10aXZZclZkRlRLS2tKbFhiOFgwNkpOMEF0MWdOam5CU3RqUlFTRVpyMFdKY0p5eHlVM2k4VFJveFVYLTN4MHJkX1ZPbnpQNnVFbDlJRzRZVFdQcnBHMXVYc0xzVkdoOG9Ga0RfQzA2XzRKaFUwRXFIZ2xnaEFxakNySVN4NnowZW5Xb200RHBQLWNR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [ScreenAnarchy](https://news.google.com/rss/articles/CBMingFBVV95cUxNeHJzbVdCT1p0eDZtbU9HWDlwdVQxWUFpeTluMzZUc0NKcnJoT2Y2T2dtcl9fUmFpaVplNmRjenFobWc3X1psNkZEWXRNSkNvazBid2tHLVBzNXdvYXNGeDF3THVFQmJDM0QtR09aQjVMTjBhcGN3dmNTZ3gtVWMtNUhsTENybjJRWHFaN0Q4ZHo5aVJiUF9hT29MV1ZTd9IBowFBVV95cUxPVVFpNURvejdPU3FpSmVwYm10aXZZclZkRlRLS2tKbFhiOFgwNkpOMEF0MWdOam5CU3RqUlFTRVpyMFdKY0p5eHlVM2k4VFJveFVYLTN4MHJkX1ZPbnpQNnVFbDlJRzRZVFdQcnBHMXVYc0xzVkdoOG9Ga0RfQzA2XzRKaFUwRXFIZ2xnaEFxakNySVN4NnowZW5Xb200RHBQLWNR?oc=5)
+
+---
 
 ### [NEUROSIS to support GODSPEED YOU! BLACK EMPEROR at Red Rocks Amphitheater](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbFJhUjRRQUxoX2pLZk42TW1QWlpFWm9COEdEZkZWc3l2SlJSbjF4U1IxOXZQMjVSQ0JjOXRHbDRDLXJfVjNRbFdEOVdzQmRtTDR5ZmdfazVvYjdjZ0VfeDFzbnhUdl9NX3Z4WGpkV0RPbUlhVFYzcUdRbzFnbmplVTVXemtaMk52OXJVR3llNWFsdXhQc3lDeHcxWnVqYWtvQzNiYUJiRFk?oc=5)
 

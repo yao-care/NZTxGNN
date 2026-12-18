@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lenalidomide. 4 predicted indications."
 permalink: /news/lenalidomide/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Lenalidomide News
@@ -37,6 +37,16 @@ This page combines the AI-predicted indications for Lenalidomide with the latest
 </div>
 
 ## Related News (50)
+
+### [Student Olympians, exercise and cancer research — Queen's Health Sciences stories from 2026 - Queen's University](https://news.google.com/rss/articles/CBMixgFBVV95cUxQUnJ1eEd1eUNRRi1GWFZ2N3BraXJfM1ZBalpDeHlGYVBlS1I4aExkN0JZbEg3SnZzLWlBMDhROUMtSWJnNFBfX29sTFAxSVljblFvbXBudzdCWXNFempPWTdNd3ZUZUV0QS1zaVh2Vk12eXhyTFB5QVJJV0dJeVRXT2pqME1adGpMdGJaaDlsQlRwRk1WRzU1RTNWOFVkamI2cl9DQnUxR1RKSnhIZ2N6bUh6WmpvU3k1QV9iaFZwbklWUVJDZ2c?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Queen's University](https://news.google.com/rss/articles/CBMixgFBVV95cUxQUnJ1eEd1eUNRRi1GWFZ2N3BraXJfM1ZBalpDeHlGYVBlS1I4aExkN0JZbEg3SnZzLWlBMDhROUMtSWJnNFBfX29sTFAxSVljblFvbXBudzdCWXNFempPWTdNd3ZUZUV0QS1zaVh2Vk12eXhyTFB5QVJJV0dJeVRXT2pqME1adGpMdGJaaDlsQlRwRk1WRzU1RTNWOFVkamI2cl9DQnUxR1RKSnhIZ2N6bUh6WmpvU3k1QV9iaFZwbklWUVJDZ2c?oc=5)
+
+---
 
 ### [Retrospective Cohort Links Three Tumor Features to Rectal Cancer Diversion](https://news.google.com/rss/articles/CBMioAFBVV95cUxOOVgxeTVadThocUJkcVFUU3JmMnRxU3NYc2lfUGpoY0dvREFQQ2p0bXMxRjExOHpaR0ZvdzVDUU9vSkFIdFJYSndWM2sxQjVMeHRTbmlGS24xOGkwRFo3cF9aYk1QZTlWM25BbEZzczh6RmxBZ1VqS2VOb3ZSU0ZvY3E3ZFJqR3JmNlNrMTBiSkhCWFRfbi1KNmxkVlZidUNF?oc=5)
 
@@ -525,16 +535,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxPW
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [BioWorld News](https://news.google.com/rss/articles/CBMisgFBVV95cUxNdW1MQld1bVAwMll3UWpabU5RUE5vZjYteG1kUDdXa2xsVmZGdW9pZnFQd2laQ0piSC00bXItcHBQeWk5OGdaUW14TkhYMjFIODV4NU5yVnh4SzUtOVFWTmJ6VFhwWG1INlFsSERpSmYzNnlBWjFoZjlVb1RlOFFPRzUxUUF5S0Eycm44WG9DbUJjVkRPcFU1TUMzTjM0S21EV0xWeGtRX2hwWWhDSFZIc3FB?oc=5)
-
----
-
-### [What does it mean to be ‘cured’ of a cancer?](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUkhhd0F6RkhxcTZWbE1JcnJfMENlWXlfMDkxNWtXbUg5UWpnN25lLUQ4eG1XMWZTWjFERXJJUXNhSmhFQm1hSl80VFh2RjYwVFNoZE5EeEw3ajJKeWhPSTJsQV9LRlhuM1B6Nzc3NVZ4MURzVjd1dkhMVDJuVUxrcm1ZOHpUQV9rX2Jz?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [STAT](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUkhhd0F6RkhxcTZWbE1JcnJfMENlWXlfMDkxNWtXbUg5UWpnN25lLUQ4eG1XMWZTWjFERXJJUXNhSmhFQm1hSl80VFh2RjYwVFNoZE5EeEw3ajJKeWhPSTJsQV9LRlhuM1B6Nzc3NVZ4MURzVjd1dkhMVDJuVUxrcm1ZOHpUQV9rX2Jz?oc=5)
 
 ---
 

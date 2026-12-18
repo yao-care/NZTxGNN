@@ -3,9 +3,9 @@ layout: default
 title: "myositis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myositis. 9 articles, 1 related drugs."
+description: "Health news about myositis. 10 articles, 1 related drugs."
 permalink: /news/myositis/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # myositis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about myositis?">
-<strong>myositis</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<strong>myositis</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “myositis” and lists 
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
 
 ### [Argenx reports positive Phase 3 data for efgartigimod in myositis](https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUxZR2pjbERnSHRfR2FVTTJNcDF4Z2dRWnJhQ1FGMjVYeFZBd3ZLNE9LbjNoRWpuQ05vLVc5TjVUcFBoVG9rdmlpZVJHdEVNb1hwdmNOVk5fRklXMFpUTkt2dmxhV1NadE92ZnE0UllyMjhldlBJNmVVR3FNVjlPNF9GcTFtcTdJVW5Ha29XZlVfaHFjZXFYdWFyUm9QMHFFX0lYeW9tUHd5ek5oVG5OaE1hcThwLWxHR0E?oc=5)
 
@@ -45,6 +45,14 @@ Source: [scanx.trade](https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUxZR
 2026-12-14
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMijgJBVV95cUxPOWxod2tpd3FncXJGd2ZBVk05Ym4zRnRPVFkwbUhYMWpiS0QyRG4zcGFvVXdJT3NTWHBWMTdyUVhVR2d0M01Jbk54YWJyc0NLaVNCOHJJLTZtMTEzajN2Z0VBNlFjalF2cERHZGpXSEJ1bE9OTng0OHBISk9DVTFPVmt4UG5UNlB0dlI5QkZTVmxaS3h5WGRzaTJuYzlGbV95SXV6aW9nRElXMG1kUUx1STRaX2dqMGhWWk1XTTE2S1J0Y1Z6YlpWM1NyUmh0aHpxVGk4RVZZMG5wdUl6UWMzSG91VUVOWHpkN0lkRzg2T3JoWGNPOUhIUUI3Q1p6elJRenlQTkFrU0xYTkp3aHc?oc=5)
+
+---
+
+### [Cabaletta Bio Pauses All RESET Trials After Myositis Patient Dies Following CAR-T Infusion - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE8zUGpPcEx0QUpYWXJxVXdiRHRGb2kzampQbEdKUnZsSndVX19jUTB1N1RsdlBBTTJDdVJIMGN2OW80dFJwdHk4VHdabTdCWnl0dWJTOUFHRlZuMVZPbVViSjBUY1hSMkRhTE5KU2N4OURwUGdCckE?oc=5)
+
+2026-12-14
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE8zUGpPcEx0QUpYWXJxVXdiRHRGb2kzampQbEdKUnZsSndVX19jUTB1N1RsdlBBTTJDdVJIMGN2OW80dFJwdHk4VHdabTdCWnl0dWJTOUFHRlZuMVZPbVViSjBUY1hSMkRhTE5KU2N4OURwUGdCckE?oc=5)
 
 ---
 

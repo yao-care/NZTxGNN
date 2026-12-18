@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Travoprost News
@@ -131,6 +131,16 @@ Source: [GOV.UK](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVJQWjNlNH
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ25fVHRqakFVclFMVm9naThwWXpLN0pidklYd2pHWWhEQzlSeEtPNEl6eXFjSzVSVXd4Mmc2TmVmNk5VX2loR1A3R3N6a3BpUlVYcGk0WGY0TDhSenM4OVJKc2JZc1RlYWJsZHlJS250X3VTaks5OWViZkdLSXd6aHlFTkhaSWlhOEdDa2xudFBtUThy?oc=5)
+
+---
+
+### [The Year in Glaucoma: 150 Rapid-fire Tips - Review of Optometry](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdTN1U2xaR0JacGtna2YtT2ZSOGtqOTBqbjl0Nl9sSVQyZE9DSkk4cFp4b2taWHlwczQ2YTB1RXBxcFVwX3Nnc2hCY183NUhuNGhKTndyUmFqUXRRbXE1anlpWU5nNV9xMHpBVXc0MHcxb3M1elRrT0c3cUQ5VlI2eGdBaHE0MFFq?oc=5)
+
+2026-12-15 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdTN1U2xaR0JacGtna2YtT2ZSOGtqOTBqbjl0Nl9sSVQyZE9DSkk4cFp4b2taWHlwczQ2YTB1RXBxcFVwX3Nnc2hCY183NUhuNGhKTndyUmFqUXRRbXE1anlpWU5nNV9xMHpBVXc0MHcxb3M1elRrT0c3cUQ5VlI2eGdBaHE0MFFq?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Rough Draft Atlanta](https://news.google.com/rss/articles/CBMiogFBVV95c
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Modern Ghana](https://news.google.com/rss/articles/CBMilgFBVV95cUxPekI3NEtDanhERE5GWXIweVJwN3V1VDdpNUEzTDlraVdGUzJhWTJ5cDg2UHp6dDFCaUlmRTVLdENVXzUtYUNtRkpwZERKdGdhajhQM3N5ajV2YVZoYVlaN1FpcWFyWEdCRkp2cGJTLVRzQVV6bGxJNFM0UDhKZUdZRy1URTdCQnpkZWJsNzFDbzh6UURZVWfSAZYBQVVfeXFMT3pCNzRLQ2p4RERORllyMHlScDd1dVQ3aTVBM0w5a2lXRlMyYVkyeXA4NlB6enQxQmlJZkU1S3RDVV81LWFDbUZKcGRESnRnYWo4UDNzeWo1dmFWaGFZWjdRaXFhclhHQkZKdnBiUy1Uc0FVemxsSTRTNFA4SmVHWUctVEU3QkJ6ZGVibDcxQ284elFEWVVn?oc=5)
-
----
-
-### [Doctors flag kidney disease hypertension risks after Madan Mitra died of cardiac arrest in sleep - The Week](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTEUtQURUZ19QaGdLMkhYNTZBZ25yM3pXcl9LOGd2LURzZk84ZG5hSGMzYzVsRGZrSUswaWNycGN2eWJmSnFUNW5QZjZpcFgtZnlUS0djU1d0dmQ1NFZjaHYwcjRCRGkxTE9iamU1ZzZpZHNyUllTX2ZLOWdXdjhqVmJHeGtuTVZWUWZ5WWhjT1BPUUhJbjBnXzVySVpkTXo3eGVSZ0w3THgyeFp0UVlJOWdWSU9OejlNaS1Fb1N5WDFiLU03RkpzdEM3LTRtZktkOW1QXzJ2QWlWRjMyd0FyV3cwc25oZHAtelpxaGFB0gHzAUFVX3lxTFBvMkN1TzJYQzlRTkZEY0ZpanRzeHhMRGhoUXUyRXRBdWIwOFg5OGlvdURQbzlxRnNuSW1Qdm5NMm5zTUNKSmQxWlVWUklHay13NGZucVczYnoyb0dXNS1TdWY1VDVveHI3RGNpbVRCSnM2ZUZYWWFBM1c3OWxoLWcwdFp6RDRQUlZxS3BVMzZVWGhLZE5tUUtpdml6ejBLRFFBZFlHaHB3LVVGaENHSnhTTGt6clpGLUVhVVByVXo4VUt0Ry1ySDBSaVhIT29ELTFXbVJtNFVhRjhaeUYxTGNaeTZwaVFiYS1VNmFLYXhvd2paYw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [The Week](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTEUtQURUZ19QaGdLMkhYNTZBZ25yM3pXcl9LOGd2LURzZk84ZG5hSGMzYzVsRGZrSUswaWNycGN2eWJmSnFUNW5QZjZpcFgtZnlUS0djU1d0dmQ1NFZjaHYwcjRCRGkxTE9iamU1ZzZpZHNyUllTX2ZLOWdXdjhqVmJHeGtuTVZWUWZ5WWhjT1BPUUhJbjBnXzVySVpkTXo3eGVSZ0w3THgyeFp0UVlJOWdWSU9OejlNaS1Fb1N5WDFiLU03RkpzdEM3LTRtZktkOW1QXzJ2QWlWRjMyd0FyV3cwc25oZHAtelpxaGFB0gHzAUFVX3lxTFBvMkN1TzJYQzlRTkZEY0ZpanRzeHhMRGhoUXUyRXRBdWIwOFg5OGlvdURQbzlxRnNuSW1Qdm5NMm5zTUNKSmQxWlVWUklHay13NGZucVczYnoyb0dXNS1TdWY1VDVveHI3RGNpbVRCSnM2ZUZYWWFBM1c3OWxoLWcwdFp6RDRQUlZxS3BVMzZVWGhLZE5tUUtpdml6ejBLRFFBZFlHaHB3LVVGaENHSnhTTGt6clpGLUVhVVByVXo4VUt0Ry1ySDBSaVhIT29ELTFXbVJtNFVhRjhaeUYxTGNaeTZwaVFiYS1VNmFLYXhvd2paYw?oc=5)
 
 ---
 

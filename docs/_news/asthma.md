@@ -3,9 +3,9 @@ layout: default
 title: "asthma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about asthma. 13 articles, 1 related drugs."
+description: "Health news about asthma. 14 articles, 1 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # asthma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about asthma?">
-<strong>asthma</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
+<strong>asthma</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “asthma” and lists th
 </ul>
 </div>
 
-## Related News (13)
+## Related News (14)
 
 ### [Asthma and COPD Patients Should Track Pressurized Inhaler Use as Sprays May Continue After Medication Runs Out](https://news.google.com/rss/articles/CBMiigFBVV95cUxOaEZJU19PTXlPLWFXWHRTeEhZOG1YSkhFVWp6cUNhZTRST2UwYXJpckJKNEYyYl9DcEV5YzZad1JHenB6b19yYkgwSXFtTU82LWVqRUdaX2dDRFVRR2hTV3NqT29GUHVzbVBDY1lOWVJrVEEwSU1mbS05dVctSldGM0kwNV96cDNLUHc?oc=5)
 
@@ -45,6 +45,14 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOaEZJ
 2026-12-15
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTUxLODg2clBrSlk0WmVJNWVjSW1tZS1pT3I3dnA4YXYtaXl0dDlDQks0ZW45eURoWk43UnoxTmw4YUE5VlVOSTdXbXh1UjlGQUkxdmZLRnFSOTdySnI0N1h5RXNBcGJZSFdqdjlSQmNPeEUwN2hNeng5ZXBKVzNjRnBLU1JqSzgzaE9tU3JJbjUxNC04MllhY1l5aw?oc=5)
+
+---
+
+### [Study: First days of life may determine child’s risk for asthma, allergies](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnJqbjBzeTVNb20yMVJmdWxfQ0dpXzdZWXVGTVJNU1dYTFlROEFYWGxib0g1NTBnNVdScnRXRlFlU3ZBWV9pWVBCZTlWdVpGV3UyVWVkSW9PM1NsREhyR2VtbUx1dVlJMmdHUm9HV3h6Sm9wYWlVSDk4ZXBOd2ZOZkhBNjJIT1NHNVhUdG14RURNcDNTb3c?oc=5)
+
+2026-12-15
+
+Source: [WPR](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnJqbjBzeTVNb20yMVJmdWxfQ0dpXzdZWXVGTVJNU1dYTFlROEFYWGxib0g1NTBnNVdScnRXRlFlU3ZBWV9pWVBCZTlWdVpGV3UyVWVkSW9PM1NsREhyR2VtbUx1dVlJMmdHUm9HV3h6Sm9wYWlVSDk4ZXBOd2ZOZkhBNjJIT1NHNVhUdG14RURNcDNTb3c?oc=5)
 
 ---
 

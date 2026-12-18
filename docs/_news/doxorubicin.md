@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Doxorubicin. 8 predicted indications."
 permalink: /news/doxorubicin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Doxorubicin News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Doxorubicin with the latest 
 </div>
 
 ## Related News (50)
+
+### [Student Olympians, exercise and cancer research — Queen's Health Sciences stories from 2026 - Queen's University](https://news.google.com/rss/articles/CBMixgFBVV95cUxQUnJ1eEd1eUNRRi1GWFZ2N3BraXJfM1ZBalpDeHlGYVBlS1I4aExkN0JZbEg3SnZzLWlBMDhROUMtSWJnNFBfX29sTFAxSVljblFvbXBudzdCWXNFempPWTdNd3ZUZUV0QS1zaVh2Vk12eXhyTFB5QVJJV0dJeVRXT2pqME1adGpMdGJaaDlsQlRwRk1WRzU1RTNWOFVkamI2cl9DQnUxR1RKSnhIZ2N6bUh6WmpvU3k1QV9iaFZwbklWUVJDZ2c?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [Queen's University](https://news.google.com/rss/articles/CBMixgFBVV95cUxQUnJ1eEd1eUNRRi1GWFZ2N3BraXJfM1ZBalpDeHlGYVBlS1I4aExkN0JZbEg3SnZzLWlBMDhROUMtSWJnNFBfX29sTFAxSVljblFvbXBudzdCWXNFempPWTdNd3ZUZUV0QS1zaVh2Vk12eXhyTFB5QVJJV0dJeVRXT2pqME1adGpMdGJaaDlsQlRwRk1WRzU1RTNWOFVkamI2cl9DQnUxR1RKSnhIZ2N6bUh6WmpvU3k1QV9iaFZwbklWUVJDZ2c?oc=5)
+
+---
 
 ### [Retrospective Cohort Links Three Tumor Features to Rectal Cancer Diversion](https://news.google.com/rss/articles/CBMioAFBVV95cUxOOVgxeTVadThocUJkcVFUU3JmMnRxU3NYc2lfUGpoY0dvREFQQ2p0bXMxRjExOHpaR0ZvdzVDUU9vSkFIdFJYSndWM2sxQjVMeHRTbmlGS24xOGkwRFo3cF9aYk1QZTlWM25BbEZzczh6RmxBZ1VqS2VOb3ZSU0ZvY3E3ZFJqR3JmNlNrMTBiSkhCWFRfbi1KNmxkVlZidUNF?oc=5)
 
@@ -529,16 +539,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaXhLZ0dqeF
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMia0FVX3lxTE4wTVcwLVRWYXExQXF3Y2p0RjQzWGZnNkg0X0dxR2xhWS01aEl0bF84Ty1YTmlsRHN6VHlCcDlyMFJoSlZZOGNOMENPMGpNVmVPNnphS0lYc2RsRXpwbmU5ZllwdjdrN1FManJv?oc=5)
-
----
-
-### [Arvinas Presents First Clinical Data for BCL6 Degrader Zaloblideg Showing Tolerability and Antitumor Activity in Non-Hodgkin Lymphoma - Quiver Quantitative](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZjhFS0VBZGdJM1BPX0oyTHFFTjU3Zko0QWdOMEU0Vk9IMkp0ZWEzRTlpRkxLZjlIMi1jZUVDcFJWY3BqemFaTF9lbjRHUlBJQ2Z4cE01Q0x5anFOZTFrem5WQWYzUjdJd29VcHpsTXhJXy0tVHJLWVFtT1hQemZVdTdULXVqc2JuN21qczNZVmVlUlpqZkhaR1ZLTlNhaFVyV3gxMi13Wk1oVkM5eTBSQkF2bkZFekQzR0tDZ0U3T01pamcwMGRPVHhmMDZEWXhBNC1WRFUzY2tiMU5mb0xRdU5KUzlESFI0NjZ3bjNpOFkzamctYjk2VjlB?oc=5)
-
-2026-12-14 <span class="news-indication-tag">Hodgkin lymphoma</span>
-
-<span class="news-basis">Link: “Hodgkin lymphoma” → original (approved) indication</span>
-
-Source: [Quiver Quantitative](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZjhFS0VBZGdJM1BPX0oyTHFFTjU3Zko0QWdOMEU0Vk9IMkp0ZWEzRTlpRkxLZjlIMi1jZUVDcFJWY3BqemFaTF9lbjRHUlBJQ2Z4cE01Q0x5anFOZTFrem5WQWYzUjdJd29VcHpsTXhJXy0tVHJLWVFtT1hQemZVdTdULXVqc2JuN21qczNZVmVlUlpqZkhaR1ZLTlNhaFVyV3gxMi13Wk1oVkM5eTBSQkF2bkZFekQzR0tDZ0U3T01pamcwMGRPVHhmMDZEWXhBNC1WRFUzY2tiMU5mb0xRdU5KUzlESFI0NjZ3bjNpOFkzamctYjk2VjlB?oc=5)
 
 ---
 

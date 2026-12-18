@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mercaptopurine. 8 predicted indications."
 permalink: /news/mercaptopurine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Mercaptopurine News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Mercaptopurine with the late
 </div>
 
 ## Related News (50)
+
+### [Student Olympians, exercise and cancer research — Queen's Health Sciences stories from 2026 - Queen's University](https://news.google.com/rss/articles/CBMixgFBVV95cUxQUnJ1eEd1eUNRRi1GWFZ2N3BraXJfM1ZBalpDeHlGYVBlS1I4aExkN0JZbEg3SnZzLWlBMDhROUMtSWJnNFBfX29sTFAxSVljblFvbXBudzdCWXNFempPWTdNd3ZUZUV0QS1zaVh2Vk12eXhyTFB5QVJJV0dJeVRXT2pqME1adGpMdGJaaDlsQlRwRk1WRzU1RTNWOFVkamI2cl9DQnUxR1RKSnhIZ2N6bUh6WmpvU3k1QV9iaFZwbklWUVJDZ2c?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
+
+Source: [Queen's University](https://news.google.com/rss/articles/CBMixgFBVV95cUxQUnJ1eEd1eUNRRi1GWFZ2N3BraXJfM1ZBalpDeHlGYVBlS1I4aExkN0JZbEg3SnZzLWlBMDhROUMtSWJnNFBfX29sTFAxSVljblFvbXBudzdCWXNFempPWTdNd3ZUZUV0QS1zaVh2Vk12eXhyTFB5QVJJV0dJeVRXT2pqME1adGpMdGJaaDlsQlRwRk1WRzU1RTNWOFVkamI2cl9DQnUxR1RKSnhIZ2N6bUh6WmpvU3k1QV9iaFZwbklWUVJDZ2c?oc=5)
+
+---
 
 ### [Retrospective Cohort Links Three Tumor Features to Rectal Cancer Diversion](https://news.google.com/rss/articles/CBMioAFBVV95cUxOOVgxeTVadThocUJkcVFUU3JmMnRxU3NYc2lfUGpoY0dvREFQQ2p0bXMxRjExOHpaR0ZvdzVDUU9vSkFIdFJYSndWM2sxQjVMeHRTbmlGS24xOGkwRFo3cF9aYk1QZTlWM25BbEZzczh6RmxBZ1VqS2VOb3ZSU0ZvY3E3ZFJqR3JmNlNrMTBiSkhCWFRfbi1KNmxkVlZidUNF?oc=5)
 
@@ -529,16 +539,6 @@ Source: [BioSpace](https://news.google.com/rss/articles/CBMi9wJBVV95cUxQMTdOa1lP
 <span class="news-basis">Link: “Hodgkin lymphoma” → predicted indication “Hodgkins lymphoma” (L5)</span>
 
 Source: [boerse.de](https://news.google.com/rss/articles/CBMihgNBVV95cUxQNmE2azBxeHp1eTBUT2pwdjdQM3Y0SjdqU3oya2ZmeEZUS2FIQ0NsTS1UVnVDLUxsZ0dYcEd1MDdkd1dCRFJVTGxPa2RUalZmem9EMHBnMXVpcFlxa195Y0NuQUNtWjZUZVZwaXUwWkU3Z1F2Z1ZOSlJCZURhRGw4dDJpYy1YbXBNVEFLVnk3WVE3dTRHTmFCYklCdUg0ODhRM3FTU1BDaG9nQktWSVY3aEhRSzVNMEYtV2c2NEdaRUE2c3A5b1ViWjlqWF93d283QklBZWFobnZwbHVtSHJoR3FnLTItMnM2NW81d2R4ZHRFZHN6YjREb3dhTFVISWdZWWtjVVVQWno3OGdJLXk0cmZrbW9JRWZBcktMRVNxb25wWWRnRHg3M3FsVXJEWXp5SUZEWGhqeFhDeGd5N01ZdS1oaTdMUHdSNkhHRkpEYjdWbmJfTm5MZm9KbVA5ZkM2WWNJYXlWOE5CV21rdmk3WW9KOVd0a0d6a1JLcmM3Y1RSWG1oTlHSAYsDQVVfeXFMT2FRM1NfWjUzOFEzT210em5jUFFSY1hSTXhLTVRnQWpYOVkxLWxFSnFwYlV0eS1ES2ZXSkRzZUxWSWtpaS00dkN5QlM1RjllWnBlZVplaHVLZTFscXNYcV9XeGhNRGNCelRXSjM0NzFIOERRcWF3ZjM4blVINFBicGdtQWxpMXd1OXcwd3czTkhGRmF4WE15b2xzSlgtblFZb2VsQ18teXZEMlBNM3JTSHlnSTdpLUdhVnBBQkpvVjNrWmlsYWZic3RlajZWbkhZcWNEYTJKaFBXRWFhQjhUdHpJUjd2eXkyVmkwcG9laVFFaHk4ZkZGdHhoRXhoR3I4bnIyVkhHSXR3VzBlY2NlbFFxWEd1NHluYXI2VmM1Umt0X0lOZVczc0lxWTlicDlpajJ4dkZ1MVI1dnlRdlg4dzFVSmlmRGVNc3dMajByNFRzUTd0TG1wZDBMWGluTjJ4bExRVnFhQUgzaHBFbHFESXZ5UlBrRl9kRU5MS25jRlV2bXVndTNOS0hqRzA?oc=5)
-
----
-
-### [Spontaneous Tumor Lysis Syndrome in Relapsed Multiple Myeloma: A Rare and Unexpected Complication](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaXhLZ0dqeFp6ZU5fbVducTNfdkFMWmJzelZ4dUQ0UVZ4WjFPVmtBNkJzR0JkOE52eEdiZFJ4UlJWMVlSUkJnZEh2NGJjdzIxdEVBWFZSR21sN0NoRnpLbnNqVmtGbEt3VjVSbTVQXzFnQzdnWXNBX1lBZTVCbWRBUE5Xa2FKbDNZVzlmWDVRR3dPWFd4dTI1WXo0RExLYnI4VUM5M1FBTEdLYnpOM1ktSDN4Nk5KZlZqZlZIMTFTalBwXzdvd3FtWWpnT2QtTnU0ZVJpOUVEeFQ3WmFtMmF5TVBDR0pRZDdWQmc?oc=5)
-
-2026-12-14 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">multiple myeloma</span>
-
-<span class="news-basis">Link: “tumor” → predicted indication “myeloid leukemia” (L3)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaXhLZ0dqeFp6ZU5fbVducTNfdkFMWmJzelZ4dUQ0UVZ4WjFPVmtBNkJzR0JkOE52eEdiZFJ4UlJWMVlSUkJnZEh2NGJjdzIxdEVBWFZSR21sN0NoRnpLbnNqVmtGbEt3VjVSbTVQXzFnQzdnWXNBX1lBZTVCbWRBUE5Xa2FKbDNZVzlmWDVRR3dPWFd4dTI1WXo0RExLYnI4VUM5M1FBTEdLYnpOM1ktSDN4Nk5KZlZqZlZIMTFTalBwXzdvd3FtWWpnT2QtTnU0ZVJpOUVEeFQ3WmFtMmF5TVBDR0pRZDdWQmc?oc=5)
 
 ---
 

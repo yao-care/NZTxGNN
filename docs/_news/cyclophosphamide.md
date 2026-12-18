@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cyclophosphamide. 2 predicted indications."
 permalink: /news/cyclophosphamide/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Cyclophosphamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclophosphamide?">
-<strong>Cyclophosphamide</strong> currently has <strong>3 news articles</strong>, with 2 predicted indications.
+<strong>Cyclophosphamide</strong> currently has <strong>4 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Cyclophosphamide with the la
 <p><a href="{{ '/drugs/cyclophosphamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Rituximab-cyclophosphamide combination speeds disease control in severe lupus](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZk5mYXlmR2xHVk5pSG1tQWJ3TXkxak9LZjRlckFaVGlhUGVDdERBelE1NVc4MDdIZktKbEVDQm9KbHVWNS1rU1RTbUtIT215MlVMUzhQRWRMVER1a29udXQ4dUhfM1hzdzJoMkRxNVpIbF9EWnp0anVRM2lvR3lYWllqY3J3UGFuYTNnYUNCcEVrdDZVRWlXTVZzR1pQdmlzWEFsWU9DM2M0YXYtVE9SdmlmUVJSVGRnMElFbklYdmxYUTQ?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Cyclophosphamide</span>
+
+<span class="news-basis">Link: “cyclophosphamide” → the news mentions this drug</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZk5mYXlmR2xHVk5pSG1tQWJ3TXkxak9LZjRlckFaVGlhUGVDdERBelE1NVc4MDdIZktKbEVDQm9KbHVWNS1rU1RTbUtIT215MlVMUzhQRWRMVER1a29udXQ4dUhfM1hzdzJoMkRxNVpIbF9EWnp0anVRM2lvR3lYWllqY3J3UGFuYTNnYUNCcEVrdDZVRWlXTVZzR1pQdmlzWEFsWU9DM2M0YXYtVE9SdmlmUVJSVGRnMElFbklYdmxYUTQ?oc=5)
+
+---
 
 ### [Moxibustion Linked to Ovarian Changes in Cyclophosphamide-Treated Rats](https://news.google.com/rss/articles/CBMimwFBVV95cUxQWWlwOVhKVWVpRlRDOHBQaFdIcHJWNng0aFBRZThtY1E3bmZybUMzNXFuOFdZRVhuN2FaWlVVcFZ3QzMzeGZrZUJELVY0ZnJyQ0dOTk5KRmVhemRNMXVhanF2VnVrd25SVWktR09iZldsQ29WMktuM0JPV2Q2RDFiMFpDd3JSbWNmM3duUkkzZlhlMGZxMDhVMGx0bw?oc=5)
 

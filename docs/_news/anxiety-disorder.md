@@ -3,9 +3,9 @@ layout: default
 title: "anxiety disorders (anxiety disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anxiety disorders (anxiety disorder). 2 articles, 2 related drugs."
+description: "Health news about anxiety disorders (anxiety disorder). 3 articles, 2 related drugs."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-18
 ---
 
 # anxiety disorders (anxiety disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about anxiety disorders (anxiety disorder)?">
-<strong>anxiety disorders (anxiety disorder)</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+<strong>anxiety disorders (anxiety disorder)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ This page brings together the latest health news about “anxiety disorders” a
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Gedeon Richter Started Clinical Study of New Treatment Candidate for Social Anxiety Disorder - Via Ritzau](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOM2c2UGFKRFMybjQ4Z2x1UmhLb1AydE5PSHJtZV8wZVVuOUNScjk3ZWpENTNLZW9Za0JSOHRFdnJBbnpFWm5YZkRUZmNIQk1iY25FWkpVM0E5UXJmYTZRLUI4ZDFJSmd5LTI5XzlidlVSNE0yQ0dLVDQxUTlhR09OTm4xcmRHWHBtXzdkRTJhTnVuY1BQdDEzYjBuSzItRk1Kbkw5Tl9YNDE5QWE5X3dHZjBiZU91TDY5TndsLXhDUGFPcVZiNzRsNG05RGRhbXFaUnBPeWdfWmk4MDVPeWNZSHB4dTdKZmMxNzhXbW1OMVhVTTA?oc=5)
+
+2026-12-15
+
+Source: [Via Ritzau](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOM2c2UGFKRFMybjQ4Z2x1UmhLb1AydE5PSHJtZV8wZVVuOUNScjk3ZWpENTNLZW9Za0JSOHRFdnJBbnpFWm5YZkRUZmNIQk1iY25FWkpVM0E5UXJmYTZRLUI4ZDFJSmd5LTI5XzlidlVSNE0yQ0dLVDQxUTlhR09OTm4xcmRHWHBtXzdkRTJhTnVuY1BQdDEzYjBuSzItRk1Kbkw5Tl9YNDE5QWE5X3dHZjBiZU91TDY5TndsLXhDUGFPcVZiNzRsNG05RGRhbXFaUnBPeWdfWmk4MDVPeWNZSHB4dTdKZmMxNzhXbW1OMVhVTTA?oc=5)
+
+---
 
 ### [Jung Hyung-don Leaves ‘Please Take Care of My Refrigerator’ Due to Anxiety Disorder... ‘It Was Originally Ahn Jung-hwan’s’](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jcU1EUFNIQzJNUWN3UWpZNmZPTEtTUGp3UDBURTZpek9Fa1lwQXdSYklGbGZXMlFfRThZVW1NNnBkVEdDSWhCd2lPbnFCaUZ2a3BHNGtRY2dnUFJHLXhtTDZsTQ?oc=5)
 

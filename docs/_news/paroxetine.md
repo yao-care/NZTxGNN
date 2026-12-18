@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Paroxetine. 1 predicted indications."
 permalink: /news/paroxetine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-18
 ---
 
 # Paroxetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Paroxetine?">
-<strong>Paroxetine</strong> currently has <strong>8 news articles</strong>, with 1 predicted indications.
+<strong>Paroxetine</strong> currently has <strong>9 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Paroxetine with the latest h
 <p><a href="{{ '/drugs/paroxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Gedeon Richter Started Clinical Study of New Treatment Candidate for Social Anxiety Disorder - Via Ritzau](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOM2c2UGFKRFMybjQ4Z2x1UmhLb1AydE5PSHJtZV8wZVVuOUNScjk3ZWpENTNLZW9Za0JSOHRFdnJBbnpFWm5YZkRUZmNIQk1iY25FWkpVM0E5UXJmYTZRLUI4ZDFJSmd5LTI5XzlidlVSNE0yQ0dLVDQxUTlhR09OTm4xcmRHWHBtXzdkRTJhTnVuY1BQdDEzYjBuSzItRk1Kbkw5Tl9YNDE5QWE5X3dHZjBiZU91TDY5TndsLXhDUGFPcVZiNzRsNG05RGRhbXFaUnBPeWdfWmk4MDVPeWNZSHB4dTdKZmMxNzhXbW1OMVhVTTA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">anxiety disorder</span>
+
+<span class="news-basis">Link: “anxiety disorder” → original (approved) indication</span>
+
+Source: [Via Ritzau](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOM2c2UGFKRFMybjQ4Z2x1UmhLb1AydE5PSHJtZV8wZVVuOUNScjk3ZWpENTNLZW9Za0JSOHRFdnJBbnpFWm5YZkRUZmNIQk1iY25FWkpVM0E5UXJmYTZRLUI4ZDFJSmd5LTI5XzlidlVSNE0yQ0dLVDQxUTlhR09OTm4xcmRHWHBtXzdkRTJhTnVuY1BQdDEzYjBuSzItRk1Kbkw5Tl9YNDE5QWE5X3dHZjBiZU91TDY5TndsLXhDUGFPcVZiNzRsNG05RGRhbXFaUnBPeWdfWmk4MDVPeWNZSHB4dTdKZmMxNzhXbW1OMVhVTTA?oc=5)
+
+---
 
 ### [NEUROSIS to support GODSPEED YOU! BLACK EMPEROR at Red Rocks Amphitheater](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbFJhUjRRQUxoX2pLZk42TW1QWlpFWm9COEdEZkZWc3l2SlJSbjF4U1IxOXZQMjVSQ0JjOXRHbDRDLXJfVjNRbFdEOVdzQmRtTDR5ZmdfazVvYjdjZ0VfeDFzbnhUdl9NX3Z4WGpkV0RPbUlhVFYzcUdRbzFnbmplVTVXemtaMk52OXJVR3llNWFsdXhQc3lDeHcxWnVqYWtvQzNiYUJiRFk?oc=5)
 

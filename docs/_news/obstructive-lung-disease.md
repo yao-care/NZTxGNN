@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "chronic obstructive pulmonary disease (obstructive lung disease) News"
+title: "COPD (obstructive lung disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about chronic obstructive pulmonary disease (obstructive lung disease). 21 articles, 1 related drugs."
+description: "Health news about COPD (obstructive lung disease). 22 articles, 1 related drugs."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
-# chronic obstructive pulmonary disease (obstructive lung disease) News
+# COPD (obstructive lung disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about chronic obstructive pulmonary disease (obstructive lung disease)?">
-<strong>chronic obstructive pulmonary disease (obstructive lung disease)</strong> currently has <strong>21 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about COPD (obstructive lung disease)?">
+<strong>COPD (obstructive lung disease)</strong> currently has <strong>22 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “chronic obstructive pulmonary disease” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “COPD” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “chronic obstructive pu
 </ul>
 </div>
 
-## Related News (21)
+## Related News (22)
+
+### [The Consult: long-term study into COPD, food insecurity and dementia…](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUkVod25yZ0ZSczh2eGx1THp6dlMzNXVwZ1VUYXBFRlVGOWk3OVpFNVhlRDY0dW9FeFZzQ3EzTkxJUmxweXBrVVlacUZRZHUyWDkzR3pmODdsSDU4OVBxRkt4amRDa3l5Si1CMDdtNnpQTk9tZHZQUmpDT1FTSEpNa3ZMaFFMSnlGYW9hTVRsRVJiTS1oUUtuTVhjcks1bVls?oc=5)
+
+2026-12-17
+
+Source: [InSight+](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUkVod25yZ0ZSczh2eGx1THp6dlMzNXVwZ1VUYXBFRlVGOWk3OVpFNVhlRDY0dW9FeFZzQ3EzTkxJUmxweXBrVVlacUZRZHUyWDkzR3pmODdsSDU4OVBxRkt4amRDa3l5Si1CMDdtNnpQTk9tZHZQUmpDT1FTSEpNa3ZMaFFMSnlGYW9hTVRsRVJiTS1oUUtuTVhjcks1bVls?oc=5)
+
+---
 
 ### [Anemia Frequency and Six-Month Outcomes in Chronic Obstructive Pulmonary Disease: A Prospective Cohort Study at a Bangladeshi Tertiary Hospital](https://news.google.com/rss/articles/CBMipwJBVV95cUxNQ3ZVWk42b0s4eWQta1lld28zeGtqRWNCc3RlTFR2ZFNodkJKaXJkNlFPQl8wN3FyNXpTVllOaGxsZEV5Rk8tLTlrTzJRUFhDSUVWSDZaNWMwZ2tzb1VhVFgzVHJaa3BCeVJkcUQ3b1hBSG5penc1UUw0eE1EeXZLSkRnVFFfWkxKUlFLSi14OThpZkxjVVAteWxBZzhvSFRORkRjUUtWMDIyQ0lkRjY1aHFiY0ppblFkWWo5SU03WFRLTXZqTGFENENvWGI1dFJHMUJxcFFfZkp1eG5jZmRiSlpzNEotdGZFbHRzS1ZzZnVjN2J1MnQtdnNpM2l2LVRSMzlBQjZ2SU9MZk0xUzNaNndwVGhYUWlpYmRoNGs5RjJyM0lZbnRr?oc=5)
 
