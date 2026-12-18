@@ -3,9 +3,9 @@ layout: default
 title: "multiple myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about multiple myeloma (plasma cell myeloma). 39 articles, 1 related drugs."
+description: "Health news about multiple myeloma (plasma cell myeloma). 48 articles, 1 related drugs."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # multiple myeloma (plasma cell myeloma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about multiple myeloma (plasma cell myeloma)?">
-<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>39 news articles</strong> and 1 related drugs.
+<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>48 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,71 @@ This page brings together the latest health news about “multiple myeloma” an
 </ul>
 </div>
 
-## Related News (39)
+## Related News (48)
+
+### [Self-assembly of carfilzomib-loaded nanomicelles for Multiple myeloma therapy - Springer Nature Link](https://news.google.com/rss/articles/CBMibEFVX3lxTE12eU1sa1QwS2F4SnpXdVgzUUJ1aFl3Z2F4R0pYVzIwMUVoSkFYaF9ydFRnTmJaeEJiVzMtWVlHd3E0T0pEU2dzaG1oalExOGlXZlNiMjJ3NzlOb3g0QXhzT19aSEFra1k5REQ5eQ?oc=5)
+
+2026-12-18
+
+Source: [Springer Nature Link](https://news.google.com/rss/articles/CBMibEFVX3lxTE12eU1sa1QwS2F4SnpXdVgzUUJ1aFl3Z2F4R0pYVzIwMUVoSkFYaF9ydFRnTmJaeEJiVzMtWVlHd3E0T0pEU2dzaG1oalExOGlXZlNiMjJ3NzlOb3g0QXhzT19aSEFra1k5REQ5eQ?oc=5)
+
+---
+
+### [Arif Kamal: Exploring Elranatamab Monotherapy for Relapsed or Refractory Multiple Myeloma After Anti-CD38 Therapy](https://news.google.com/rss/articles/CBMickFVX3lxTE9QcjlhcEc4aUpGM3M2S3lZVkhDYzdRaHlfVEJDemFQelJtSUI3ZVgzU0U1Tl9yYWZiRnVJMERIbUk1TGJRNUh4TFRIUVFGaV9NeVpWWEJDMVFSOEU2UGs4UElmUFJ1UVFuYk1FcGtVS1FVUQ?oc=5)
+
+2026-12-17
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMickFVX3lxTE9QcjlhcEc4aUpGM3M2S3lZVkhDYzdRaHlfVEJDemFQelJtSUI3ZVgzU0U1Tl9yYWZiRnVJMERIbUk1TGJRNUh4TFRIUVFGaV9NeVpWWEJDMVFSOEU2UGs4UElmUFJ1UVFuYk1FcGtVS1FVUQ?oc=5)
+
+---
+
+### [ASH 2026: Financial Toxicity Tied to Novel Immunotherapies in Patients With Lymphoma and Multiple Myeloma - The ASCO Post](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcl9odzF3TGxmUzF6MGhUMEY2bUdzbDF1dnpXak1tam1lNjUzNGFmdlhPd1dGOWpxZ0J6N29aUVRZLUdFMzQwQW5vZFFiMzNxbWpqZFJyRlNQN210ZVJxOERFRG5JWXBvaDQ5cWNXYmpKaFhOUVZMUjFZODYxRENpMU9GNTRkWlFfMXBQYzRuUEo2RDQ2MFVJVHJaNXZRVXV1Smc3MTNqM195UWpHWVUwTUlCSFc2NnJ5TXI5cXpmeXhSSXYxLU55MktOdUROeXlmQnBUTlM0N1pYdWs?oc=5)
+
+2026-12-17
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcl9odzF3TGxmUzF6MGhUMEY2bUdzbDF1dnpXak1tam1lNjUzNGFmdlhPd1dGOWpxZ0J6N29aUVRZLUdFMzQwQW5vZFFiMzNxbWpqZFJyRlNQN210ZVJxOERFRG5JWXBvaDQ5cWNXYmpKaFhOUVZMUjFZODYxRENpMU9GNTRkWlFfMXBQYzRuUEo2RDQ2MFVJVHJaNXZRVXV1Smc3MTNqM195UWpHWVUwTUlCSFc2NnJ5TXI5cXpmeXhSSXYxLU55MktOdUROeXlmQnBUTlM0N1pYdWs?oc=5)
+
+---
+
+### [How Outpatient CAR-T Cell Therapy Can Be an Option in Multiple Myeloma - Cure Today](https://news.google.com/rss/articles/CBMiowFBVV95cUxPLVV1V252eGhfSFQ3aURPenhSNUFUNFd0Z1A0Q3gxVHVTaVotUDZYXzlXV0JYZnZYRHE3V0pWa0twM0JDVjdWTlBrUTNrZ1k0bE0wUER1d0JDNnV3dHdrcEE2TEU5QXhpdUotQVE1YTBrNTFQTWpuQ1hnTXZsX2V6NTAxR1F2SlluZXJjMS1aRjNmNDM1bjNmNldaaTA3Z01MZ3FB?oc=5)
+
+2026-12-17
+
+Source: [Cure Today](https://news.google.com/rss/articles/CBMiowFBVV95cUxPLVV1V252eGhfSFQ3aURPenhSNUFUNFd0Z1A0Q3gxVHVTaVotUDZYXzlXV0JYZnZYRHE3V0pWa0twM0JDVjdWTlBrUTNrZ1k0bE0wUER1d0JDNnV3dHdrcEE2TEU5QXhpdUotQVE1YTBrNTFQTWpuQ1hnTXZsX2V6NTAxR1F2SlluZXJjMS1aRjNmNDM1bjNmNldaaTA3Z01MZ3FB?oc=5)
+
+---
+
+### [Exploring In Vivo T-Cell Engager Production With mRNA-2808 in Multiple Myeloma](https://news.google.com/rss/articles/CBMiswFBVV95cUxPbHduU2owdGloS3VGX2RsZ0QxT3NISFVrUFdidU1PZ3ZMeksxVHFWWldsWHpIUVdlTHg2NGQwajRsS3pra0J0WXE5R0V0RzZYdDdNR3V0QmdBSk52REtMY0ZSOWE3dFJmZFpPRVNRZ0lHZGRYcjRYN3VUTS0ya1p0X3A0bFQtMXZXODY4NzVRb0h6ZlNqUWNTM3NaT3B3d0phYWlMOTNxM0pIYUhwYUlRaUFUYw?oc=5)
+
+2026-12-17
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiswFBVV95cUxPbHduU2owdGloS3VGX2RsZ0QxT3NISFVrUFdidU1PZ3ZMeksxVHFWWldsWHpIUVdlTHg2NGQwajRsS3pra0J0WXE5R0V0RzZYdDdNR3V0QmdBSk52REtMY0ZSOWE3dFJmZFpPRVNRZ0lHZGRYcjRYN3VUTS0ya1p0X3A0bFQtMXZXODY4NzVRb0h6ZlNqUWNTM3NaT3B3d0phYWlMOTNxM0pIYUhwYUlRaUFUYw?oc=5)
+
+---
+
+### [Anito-cel Linked to High Response Rates in R/R Multiple Myeloma](https://news.google.com/rss/articles/CBMirgFBVV95cUxORWZuSjFaa3I1aEo2Y1RhSjhRRU5KclFmNVVLek1fZGhwdHZMNmt0M25TT0hjUF9wOFhha0NkZ1NTVzJLcndxNW9CMm9QMWpIUTBkVG0wbl9tUXE2aXlvT1NFNEdBeGFZRk1MeEs4X3BnYWdfeHZleTdPdl9BUzJGVTdwcmFzd1ROeWMtUThHSFRqV2s0bXh3aTQ3V0EzWjBndUtweUNsbTQzd29mMVE?oc=5)
+
+2026-12-17
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxORWZuSjFaa3I1aEo2Y1RhSjhRRU5KclFmNVVLek1fZGhwdHZMNmt0M25TT0hjUF9wOFhha0NkZ1NTVzJLcndxNW9CMm9QMWpIUTBkVG0wbl9tUXE2aXlvT1NFNEdBeGFZRk1MeEs4X3BnYWdfeHZleTdPdl9BUzJGVTdwcmFzd1ROeWMtUThHSFRqV2s0bXh3aTQ3V0EzWjBndUtweUNsbTQzd29mMVE?oc=5)
+
+---
+
+### [ASH: Simcere’s Trispecific T-Cell Engager Has Competitive Safety In Multiple Myeloma](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdnhwLXVnb0tEZzkySjVyOE83UmVvNDFIZ3JTOVZRQjhIeDJwdWpQWGlUWTYzTHNOOEJsNk8tX1ZYRE8wdVN3b3ZISUFCeVl1VXRvQVRlX2prN3hKelozSExlMTVCWFltaW1YSXRpbXNEbnZ6cVVrTzdOU2QxbnlOMnNnbFh6QkNNS1RCeHZFT1VXNlBVZVBrZEF0NVh1U2puSHJsRno0dE9uZ2s1LWdTQTg3UnZld3pYa2FwUWVOaTJNekprRldEMWRrRzU2RFZmaUdQcHMyNktzQkQwUXpjTW9CNlRhSWNvRExVdHQxLVBSZ2Fn?oc=5)
+
+2026-12-17
+
+Source: [Scrip](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdnhwLXVnb0tEZzkySjVyOE83UmVvNDFIZ3JTOVZRQjhIeDJwdWpQWGlUWTYzTHNOOEJsNk8tX1ZYRE8wdVN3b3ZISUFCeVl1VXRvQVRlX2prN3hKelozSExlMTVCWFltaW1YSXRpbXNEbnZ6cVVrTzdOU2QxbnlOMnNnbFh6QkNNS1RCeHZFT1VXNlBVZVBrZEF0NVh1U2puSHJsRno0dE9uZ2s1LWdTQTg3UnZld3pYa2FwUWVOaTJNekprRldEMWRrRzU2RFZmaUdQcHMyNktzQkQwUXpjTW9CNlRhSWNvRExVdHQxLVBSZ2Fn?oc=5)
+
+---
+
+### [Elranatamab Bests Once-Standard Therapy in Relapsed or Refractory Multiple Myeloma](https://news.google.com/rss/articles/CBMiowFBVV95cUxPOFNzUFh3eWxqeU0xX2RNelZlcGQ4SnItSGs5SmEwYXB2cU5IOTM2aWFUWVd3WVhFX1NYblFCTFV2dXVNS3VhT2RnU0ZzQzcyVU53ZXY1d0V4cnhRb0UzTU80ZHVrbWdhQjdMc3pRMVpPc1JLMjFfUmU1TS1WTHIxbHhyYW1jM3Q4b1hXQW1uNHdLRmpkNndRR25sOEZSeWhTU0hn?oc=5)
+
+2026-12-17
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxPOFNzUFh3eWxqeU0xX2RNelZlcGQ4SnItSGs5SmEwYXB2cU5IOTM2aWFUWVd3WVhFX1NYblFCTFV2dXVNS3VhT2RnU0ZzQzcyVU53ZXY1d0V4cnhRb0UzTU80ZHVrbWdhQjdMc3pRMVpPc1JLMjFfUmU1TS1WTHIxbHhyYW1jM3Q4b1hXQW1uNHdLRmpkNndRR25sOEZSeWhTU0hn?oc=5)
+
+---
 
 ### [Four-drug combination improves disease control in multiple myeloma trial](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdWhRMk1aR2VCYVhEMndoeTVMbmJXOG16dWhuWm5jTzZXeFZMOUtPYVQ5WWRUSDd0a2xPYzhicVlYNTFXVmFaeWlWcHc5dVhadE5lV2xSY2c5MDNCRzlyTWpZY3hqR3duLUFibVdxZkNka3pock9hVGM5eDBRdld5RGJGZlVHeHRjd1p1VFZpUExBT3pXckhhdG1aYXV4aHVKV3R1ekRKUGVsb2hDZDlVeUtjMm04UkV1WEdDbA?oc=5)
 
@@ -45,6 +109,14 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdWhR
 2026-12-16
 
 Source: [Reuters](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQelVqYkhaWEs0TnhEZ0g3VVRmODg2NnB4QWlUc1padFhEa0Y2aTlPeTBaOVpoLVc3MllZNlIzZ05pZk05eXJMOXRyWllZM0RpM3RZSVJncGRBU1A4YldvUi0yZzFsbVNWbDB4Vm0tUVdvZDJCZlljMjQ1cXl3OUlwTjViRS1xNGhKYzRXT1dKR3U2Vy11YkF0aDZuSnJ2OVVZN1M2UXBLQVZfWkc4RlRBQmQ3UTF1VzdDUktUQnI2cXFNb0ZubE5yUUVpdFZYSHlDN0l1YVRzOXNUY1ZTbldiZndZZw?oc=5)
+
+---
+
+### [Precision medicine reshapes early treatment strategies for smoldering multiple myeloma](https://news.google.com/rss/articles/CBMizwFBVV95cUxPNU9xeXdJTDZHa25XUExEaTlReG9wdkFNRFQ3d2dZUGp3SmtOYmxocktPUUptTUNKOE5mZUtacnRDT3VJR2RtNENKOTVuU1pmTnZQdzhlLVJ3TkR3bDk0Z3l5LUFrNVAySWJYelppcll4cHUtYS1idGs0dlVYbDU4VWlaNENueDN4TnpiZXF5QXBqdFE4OTBYbWVON1FGLUpIRTgxVUlFVnNfRDJlcmlkUDZCRjBTd0NYcG9jdkFSeUhMejZkeHVZZFpueTAtOU0?oc=5)
+
+2026-12-16
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMizwFBVV95cUxPNU9xeXdJTDZHa25XUExEaTlReG9wdkFNRFQ3d2dZUGp3SmtOYmxocktPUUptTUNKOE5mZUtacnRDT3VJR2RtNENKOTVuU1pmTnZQdzhlLVJ3TkR3bDk0Z3l5LUFrNVAySWJYelppcll4cHUtYS1idGs0dlVYbDU4VWlaNENueDN4TnpiZXF5QXBqdFE4OTBYbWVON1FGLUpIRTgxVUlFVnNfRDJlcmlkUDZCRjBTd0NYcG9jdkFSeUhMejZkeHVZZFpueTAtOU0?oc=5)
 
 ---
 

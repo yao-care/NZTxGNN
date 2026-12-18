@@ -154,6 +154,16 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxOYl
 
 ---
 
+### [Clinical outcomes and regional corneal endothelial changes with an integrated vitreous-cavity versus anterior-chamber Ahmed glaucoma valve strategy for PDR-related neovascular glaucoma: a retrospective cohort study](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLTdVYkt3YlY1c1FpbXJtd1piOTdrM3E2XzFhZ3RiTkFDUDg4bktseWEtMzR1Y1B4bmZYdWs2VmkxSmlVdmhqMzBVdG1vVWhfZmtKXzBRaGNSRG1VRVNJSU5yOWJyTDZuSl85dllKQ2VnNjRzQTEwbWVucE9GcDVEOWxacFVwRk02ZWdWWkhHeEtyQUNSM2tKbTdybzdSY0xJY1VBeGhLV0NhTXZqZTc0b2VJX0d0NHZKcHIwRGJkNGVqalFVVFlWelhaY0Z1eFM5TkE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">neovascular glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLTdVYkt3YlY1c1FpbXJtd1piOTdrM3E2XzFhZ3RiTkFDUDg4bktseWEtMzR1Y1B4bmZYdWs2VmkxSmlVdmhqMzBVdG1vVWhfZmtKXzBRaGNSRG1VRVNJSU5yOWJyTDZuSl85dllKQ2VnNjRzQTEwbWVucE9GcDVEOWxacFVwRk02ZWdWWkhHeEtyQUNSM2tKbTdybzdSY0xJY1VBeGhLV0NhTXZqZTc0b2VJX0d0NHZKcHIwRGJkNGVqalFVVFlWelhaY0Z1eFM5TkE?oc=5)
+
+---
+
 ### [Short exercise test may help predict pulmonary hypertension progression - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdUlVejR2b3FnUTF4VVBUeXJkdVByakRtcUdNSmZXUnpfMDU3X0dwOUVfcXBpMWY5TFp1XzV2OFB1c0VjaFVOb193LWxMM0xEN3JLSGtoNEc0c1JaSVlOT0hEUS14V3lmWUlENjUwZV9mdFd1RnBzdk0zbDd4SnZheldub0VyQnNOTG1BYnBPOEhIUm5JNVN5eVJJZW9zRHJOd1pXQnRnb3hpbDZXckE?oc=5)
 
 2026-12-14 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
@@ -531,16 +541,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMimwJBVV95cUxOSEJBaHowNV
 <span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
 
 Source: [Rough Draft Atlanta](https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWljdGxVbWlybHFKZERrVmwzYm5hN1lZQ2VVM2FoNkl6U1N1NjhaLUJ1SUVDYm9XQ0tqdEo5MkxpOFZzeVZJbXpHTVBVOEl2T1ktTkt6cXBEblFjTXlZTGNLMGNSVTlIZkhpQXhQdHhiTUp6eDk2Z3owNE1hVVROajZxM1ZHbkVNaFlUTVY0YzI4MWh4dl92UUVYRDEyVExhdnc?oc=5)
-
----
-
-### [Over 154,000 People Living With Hypertension in Bono Region, Says Cardiologist - Modern Ghana](https://news.google.com/rss/articles/CBMilgFBVV95cUxPekI3NEtDanhERE5GWXIweVJwN3V1VDdpNUEzTDlraVdGUzJhWTJ5cDg2UHp6dDFCaUlmRTVLdENVXzUtYUNtRkpwZERKdGdhajhQM3N5ajV2YVZoYVlaN1FpcWFyWEdCRkp2cGJTLVRzQVV6bGxJNFM0UDhKZUdZRy1URTdCQnpkZWJsNzFDbzh6UURZVWfSAZYBQVVfeXFMT3pCNzRLQ2p4RERORllyMHlScDd1dVQ3aTVBM0w5a2lXRlMyYVkyeXA4NlB6enQxQmlJZkU1S3RDVV81LWFDbUZKcGRESnRnYWo4UDNzeWo1dmFWaGFZWjdRaXFhclhHQkZKdnBiUy1Uc0FVemxsSTRTNFA4SmVHWUctVEU3QkJ6ZGVibDcxQ284elFEWVVn?oc=5)
-
-2026-12-05 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Modern Ghana](https://news.google.com/rss/articles/CBMilgFBVV95cUxPekI3NEtDanhERE5GWXIweVJwN3V1VDdpNUEzTDlraVdGUzJhWTJ5cDg2UHp6dDFCaUlmRTVLdENVXzUtYUNtRkpwZERKdGdhajhQM3N5ajV2YVZoYVlaN1FpcWFyWEdCRkp2cGJTLVRzQVV6bGxJNFM0UDhKZUdZRy1URTdCQnpkZWJsNzFDbzh6UURZVWfSAZYBQVVfeXFMT3pCNzRLQ2p4RERORllyMHlScDd1dVQ3aTVBM0w5a2lXRlMyYVkyeXA4NlB6enQxQmlJZkU1S3RDVV81LWFDbUZKcGRESnRnYWo4UDNzeWo1dmFWaGFZWjdRaXFhclhHQkZKdnBiUy1Uc0FVemxsSTRTNFA4SmVHWUctVEU3QkJ6ZGVibDcxQ284elFEWVVn?oc=5)
 
 ---
 

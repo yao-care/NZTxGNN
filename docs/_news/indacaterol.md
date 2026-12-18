@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 
 ## Related News (35)
 
+### [Argenx reports positive Phase 3 data for efgartigimod in myositis](https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUxZR2pjbERnSHRfR2FVTTJNcDF4Z2dRWnJhQ1FGMjVYeFZBd3ZLNE9LbjNoRWpuQ05vLVc5TjVUcFBoVG9rdmlpZVJHdEVNb1hwdmNOVk5fRklXMFpUTkt2dmxhV1NadE92ZnE0UllyMjhldlBJNmVVR3FNVjlPNF9GcTFtcTdJVW5Ha29XZlVfaHFjZXFYdWFyUm9QMHFFX0lYeW9tUHd5ek5oVG5OaE1hcThwLWxHR0E?oc=5)
+
+2026-12-17 <span class="news-indication-tag">myositis</span>
+
+<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
+
+Source: [scanx.trade](https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUxZR2pjbERnSHRfR2FVTTJNcDF4Z2dRWnJhQ1FGMjVYeFZBd3ZLNE9LbjNoRWpuQ05vLVc5TjVUcFBoVG9rdmlpZVJHdEVNb1hwdmNOVk5fRklXMFpUTkt2dmxhV1NadE92ZnE0UllyMjhldlBJNmVVR3FNVjlPNF9GcTFtcTdJVW5Ha29XZlVfaHFjZXFYdWFyUm9QMHFFX0lYeW9tUHd5ek5oVG5OaE1hcThwLWxHR0E?oc=5)
+
+---
+
 ### [Video: Ex-WWE star Eva Maria hospitalized after 'anaphylactic shock' - Daily Mail](https://news.google.com/rss/articles/CBMivAFBVV95cUxQX2hkY2xkZVg2emdDeVNnSHFxVlhuQllKR2ZCWUJBZ0FmalRKekJfMGg2YkZaTVptUTRKUVR4VWFLN2xxS3ROajkwOVdLbUtPQ0I4TWJPYkExU1pLMzhUUTRKWk5KWVlCWjZFRDBDeXh3ck96RnVkcVdFYXpNVEFXWXM3SUxHYnZsZlNlV05yS3Bhdno4NU41U09FRDhiMjNaXzdlZWpsOXl2WHYyenFneFh4MVhOaDJlQXo5ZQ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">anaphylactic shock</span>
@@ -91,16 +101,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMipAFBVV95cUxOcHNBY09K
 <span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE1PU05qbWZ4d1VMWjFzLVBDTHJuODVtN1o5WFJ0MVNBcW9hYXR1akk1YnE3RHNwNUJfWko4ckpoZjVOU01xbXRzUmJKTm1Ibnp0c21YaFotU0ZsM29ZVWVhM2VRc0tWd2VwYVM3cG5jdlRIY2RHUkhLbF9vUUJtQUU?oc=5)
-
----
-
-### [Argenx reports positive Phase 3 data for efgartigimod in myositis](https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUxZR2pjbERnSHRfR2FVTTJNcDF4Z2dRWnJhQ1FGMjVYeFZBd3ZLNE9LbjNoRWpuQ05vLVc5TjVUcFBoVG9rdmlpZVJHdEVNb1hwdmNOVk5fRklXMFpUTkt2dmxhV1NadE92ZnE0UllyMjhldlBJNmVVR3FNVjlPNF9GcTFtcTdJVW5Ha29XZlVfaHFjZXFYdWFyUm9QMHFFX0lYeW9tUHd5ek5oVG5OaE1hcThwLWxHR0E?oc=5)
-
-2026-12-16 <span class="news-indication-tag">myositis</span>
-
-<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
-
-Source: [scanx.trade](https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUxZR2pjbERnSHRfR2FVTTJNcDF4Z2dRWnJhQ1FGMjVYeFZBd3ZLNE9LbjNoRWpuQ05vLVc5TjVUcFBoVG9rdmlpZVJHdEVNb1hwdmNOVk5fRklXMFpUTkt2dmxhV1NadE92ZnE0UllyMjhldlBJNmVVR3FNVjlPNF9GcTFtcTdJVW5Ha29XZlVfaHFjZXFYdWFyUm9QMHFFX0lYeW9tUHd5ek5oVG5OaE1hcThwLWxHR0E?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Busulfan. 10 predicted indications."
 permalink: /news/busulfan/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Busulfan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Busulfan?">
-<strong>Busulfan</strong> currently has <strong>34 news articles</strong>, with 10 predicted indications.
+<strong>Busulfan</strong> currently has <strong>36 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Busulfan with the latest hea
 <p><a href="{{ '/drugs/busulfan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (36)
+
+### [The Myelodysplastic Syndrome Drugs Market is Projected to Grow at a 9.6% CAGR Through 2030](https://news.google.com/rss/articles/CBMinwFBVV95cUxNcndiN3VDNFJfSDRMTGs5Y191OTBvcm9FVWJ6R1R2VkZ4ZjJfU1A0SERTOVBoSGJvOU83YUZoSllSQVZBT2huam5wUW54ei1vcTZjVmh1STNpWHZCRjQ0WEhmM3k3ZXpFWV9UbEc1eEVvUEdJbFRSekk2bXVMVl9EOWhYWS1sbWhvU0NjWGtMUzJ2YkJhdmlUNXFUNzdJZm8?oc=5)
+
+2026-12-17 <span class="news-indication-tag">myelodysplastic syndrome</span>
+
+<span class="news-basis">Link: “myelodysplastic syndrome” → predicted indication “myelodysplastic syndrome” (L1)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxNcndiN3VDNFJfSDRMTGs5Y191OTBvcm9FVWJ6R1R2VkZ4ZjJfU1A0SERTOVBoSGJvOU83YUZoSllSQVZBT2huam5wUW54ei1vcTZjVmh1STNpWHZCRjQ0WEhmM3k3ZXpFWV9UbEc1eEVvUEdJbFRSekk2bXVMVl9EOWhYWS1sbWhvU0NjWGtMUzJ2YkJhdmlUNXFUNzdJZm8?oc=5)
+
+---
 
 ### [Spacecraft aids in search for seas beyond our solar system by spotting Earth's ocean glint](https://news.google.com/rss/articles/CBMidkFVX3lxTFB5czg5amlNZXVBMlJJT2ZLQmplVllvOUhzVVJ4b1lac3hDcjd0MGUwOEpyemRMcnc5STlyMWMtbEY2cHlvMHRwRVFtRUxmZEpCYnlMdzBQT3ZIakxrZnc3NjlXUjdxSXpKLVViY0FTNkx6M3dGZlE?oc=5)
 
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Busulfan with the latest hea
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Phys.org](https://news.google.com/rss/articles/CBMidkFVX3lxTFB5czg5amlNZXVBMlJJT2ZLQmplVllvOUhzVVJ4b1lac3hDcjd0MGUwOEpyemRMcnc5STlyMWMtbEY2cHlvMHRwRVFtRUxmZEpCYnlMdzBQT3ZIakxrZnc3NjlXUjdxSXpKLVViY0FTNkx6M3dGZlE?oc=5)
+
+---
+
+### [ASH: Odds of Myelodysplastic Syndrome Elevated With Agent Orange Exposure](https://news.google.com/rss/articles/CBMivAFBVV95cUxOMVZnTXRJUzFMUUFRT2dpNHFidUZyTDA1MmtNVjRWOU5vcGR1SzRDRUhUcDlFWmlFU1daVTJudTdxbHd1bENXVEt6UVVPOU5ZYXRNcHRDdjZqWWVWdWlIeHRJRmZvRUVWYk9YYllCVVFGZjZXNG9FQ1pOZGxJZ0ZQancxRjluOUYyVkZIQlJ0RVpueGJfLWM5bXIxcVdOdThFa29KTEJPekhuanp5VVZPb2hrX2pYTE1OVUtCRg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">myelodysplastic syndrome</span>
+
+<span class="news-basis">Link: “myelodysplastic syndrome” → predicted indication “myelodysplastic syndrome” (L1)</span>
+
+Source: [HealthDay](https://news.google.com/rss/articles/CBMivAFBVV95cUxOMVZnTXRJUzFMUUFRT2dpNHFidUZyTDA1MmtNVjRWOU5vcGR1SzRDRUhUcDlFWmlFU1daVTJudTdxbHd1bENXVEt6UVVPOU5ZYXRNcHRDdjZqWWVWdWlIeHRJRmZvRUVWYk9YYllCVVFGZjZXNG9FQ1pOZGxJZ0ZQancxRjluOUYyVkZIQlJ0RVpueGJfLWM5bXIxcVdOdThFa29KTEJPekhuanp5VVZPb2hrX2pYTE1OVUtCRg?oc=5)
 
 ---
 

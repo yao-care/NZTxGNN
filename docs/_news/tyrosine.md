@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tyrosine. 10 predicted indications."
 permalink: /news/tyrosine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Tyrosine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Tyrosine?">
-<strong>Tyrosine</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Tyrosine</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,13 @@ This page combines the AI-predicted indications for Tyrosine with the latest hea
 <li>resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta</li>
 <li>aqueous misdirection</li>
 <li>traumatic glaucoma</li>
-<li>neovascular glaucoma</li>
+<li class="indication-matched">neovascular glaucoma<span class="indication-tag">📰 neovascular glaucoma</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/tyrosine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
 
 ### [Persian Kitten's Hypnotic Saffron Eyes Look Like Two Pots of Gold](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTE5idXVZcktEa00zUkRIYV9CZjlDXzZoalg5ZzIteVNqWWJGYWFMbWYxdUJ0NFVCSEcweG1mdGRUSlFrN1FOa3BOYUk1U2dfUEg4ZVpSTW5XMVVvYkE5cGNrWmVzRl9oeXdtZ0E1Z1dObF9lZE93STZLR29lZmpvcHJuTFZhTWhW?oc=5)
 
@@ -81,6 +81,16 @@ Source: [China Daily](https://news.google.com/rss/articles/CBMifkFVX3lxTE1UMkRTc
 <span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiggFBVV95cUxOMjZfbTM0b2hDTFVYN3hwOW5nU1lUNUtNZVhkVmFxbnhyWjU3bGlsdzJ1NDY4Q2haQUsxbnhGYU1vS2FMbVVlVHpRODRaMFQzUDREWjZ5eEtrQ1ByX2E2blB3Z2s1NDN6NUl2dHREeEtuNHFYbjMzTTcwdGVGYVNBUHJn?oc=5)
+
+---
+
+### [Clinical outcomes and regional corneal endothelial changes with an integrated vitreous-cavity versus anterior-chamber Ahmed glaucoma valve strategy for PDR-related neovascular glaucoma: a retrospective cohort study](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLTdVYkt3YlY1c1FpbXJtd1piOTdrM3E2XzFhZ3RiTkFDUDg4bktseWEtMzR1Y1B4bmZYdWs2VmkxSmlVdmhqMzBVdG1vVWhfZmtKXzBRaGNSRG1VRVNJSU5yOWJyTDZuSl85dllKQ2VnNjRzQTEwbWVucE9GcDVEOWxacFVwRk02ZWdWWkhHeEtyQUNSM2tKbTdybzdSY0xJY1VBeGhLV0NhTXZqZTc0b2VJX0d0NHZKcHIwRGJkNGVqalFVVFlWelhaY0Z1eFM5TkE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">neovascular glaucoma</span>
+
+<span class="news-basis">Link: “neovascular glaucoma” → predicted indication “neovascular glaucoma” (L5)</span>
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLTdVYkt3YlY1c1FpbXJtd1piOTdrM3E2XzFhZ3RiTkFDUDg4bktseWEtMzR1Y1B4bmZYdWs2VmkxSmlVdmhqMzBVdG1vVWhfZmtKXzBRaGNSRG1VRVNJSU5yOWJyTDZuSl85dllKQ2VnNjRzQTEwbWVucE9GcDVEOWxacFVwRk02ZWdWWkhHeEtyQUNSM2tKbTdybzdSY0xJY1VBeGhLV0NhTXZqZTc0b2VJX0d0NHZKcHIwRGJkNGVqalFVVFlWelhaY0Z1eFM5TkE?oc=5)
 
 ---
 
