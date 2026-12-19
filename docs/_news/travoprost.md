@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 
 ## Related News (50)
 
+### [Glaucoma: 94% Of Nigerians With Condition Undiagnosed – Experts - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNU0ta1Z4V1NKeTg3WF9fSFBIQWNaclRiOWlKbzd1WmFZWUJVR0xzVEZqSTRGWHhucEN4RHZSOGtmWENZV0t1ajVONmtKa1lYZDk5SHkyZHhtYVZsVkwwR0YzWUNHWmhQd1p2RzhMOEdhem14MHEwZ0lQZ20yUXFZS0hnT2dncFRYOGc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNU0ta1Z4V1NKeTg3WF9fSFBIQWNaclRiOWlKbzd1WmFZWUJVR0xzVEZqSTRGWHhucEN4RHZSOGtmWENZV0t1ajVONmtKa1lYZDk5SHkyZHhtYVZsVkwwR0YzWUNHWmhQd1p2RzhMOEdhem14MHEwZ0lQZ20yUXFZS0hnT2dncFRYOGc?oc=5)
+
+---
+
+### [SLT Significantly Lowers Diurnal IOP and Peak Spikes in Glaucoma, Suggests Study - Medical Dialogues](https://news.google.com/rss/articles/CBMizgFBVV95cUxQVUNJZU14M24xaXplQUZZbXZDbzdMYVh5VndwR1NNYzR0bkEwM2pGek5SQkg2eV9jTDNLSkNDMVd1TWJFOHFaUE9JRU1GOTQ1dHRXa2MwQlhnMU5pNDZvMVV2T3hZOG5xUzdIbDVsMHFZVHdqSHEtMWdfNzJjV3NNdS1GRjZPNVZTOVNabzhiZmxRLWtHLTlIZExRdEFkV2N3V1FJNmRLMlBFMnpJUXE0c2s2RWNJQWE3UEtmOTlMWDNvSHNkQVN1ZUxuT1JQZ9IB0wFBVV95cUxNa0QxVjdXQldkY1VXN3JvbFVoU3BQUVEzMW9ybWZxLTBVWWQ5YTE0ckF5a2YtRER2dHVEY3YxeW85STZuNm5XWjFBQnAxRUVEZ2VzeFBpNDVFR0ROWGQwRlF0QkNLQkxXUHk2YmpzaV9CRzdEV2J3WWpuM2lMcUVTakVsclBGbGJQbEsxVVdoSWFwSVFFTXpsSzVZakNOWHRYa2hhOVZzZlQ1OTQ1UnpnZEd1TlJsQlAwSllJUXp2RlNqalhYM2E3YWxva21aUEM4cFNJ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMizgFBVV95cUxQVUNJZU14M24xaXplQUZZbXZDbzdMYVh5VndwR1NNYzR0bkEwM2pGek5SQkg2eV9jTDNLSkNDMVd1TWJFOHFaUE9JRU1GOTQ1dHRXa2MwQlhnMU5pNDZvMVV2T3hZOG5xUzdIbDVsMHFZVHdqSHEtMWdfNzJjV3NNdS1GRjZPNVZTOVNabzhiZmxRLWtHLTlIZExRdEFkV2N3V1FJNmRLMlBFMnpJUXE0c2s2RWNJQWE3UEtmOTlMWDNvSHNkQVN1ZUxuT1JQZ9IB0wFBVV95cUxNa0QxVjdXQldkY1VXN3JvbFVoU3BQUVEzMW9ybWZxLTBVWWQ5YTE0ckF5a2YtRER2dHVEY3YxeW85STZuNm5XWjFBQnAxRUVEZ2VzeFBpNDVFR0ROWGQwRlF0QkNLQkxXUHk2YmpzaV9CRzdEV2J3WWpuM2lMcUVTakVsclBGbGJQbEsxVVdoSWFwSVFFTXpsSzVZakNOWHRYa2hhOVZzZlQ1OTQ1UnpnZEd1TlJsQlAwSllJUXp2RlNqalhYM2E3YWxva21aUEM4cFNJ?oc=5)
+
+---
+
 ### [RELM-β Treatment Worsened Hypoxic Pulmonary Hypertension in Mice](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzNNeEFqZFBkNUdEVWpaLXZoZWc2WmdUQzVVUEFpZ05iTTFrNUFET3FaSWhRSmpVV1ZmVXJuVDlGcFBKNkt2akZIU3c2cFpfcDRULXU2bm9BOW1aa296dEMxRlZpQUo4VGZUa2VNWXlGQmM0MEd0VjRMN0dJMkhTbmhXWnFnQ2owY2h0U1pnT1lFVGExbzA5TDBB?oc=5)
 
 2026-12-18 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
@@ -51,6 +71,16 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzNNeEFqZFBkNUdEVWpaLXZoZWc2WmdUQzVVUEFpZ05iTTFrNUFET3FaSWhRSmpVV1ZmVXJuVDlGcFBKNkt2akZIU3c2cFpfcDRULXU2bm9BOW1aa296dEMxRlZpQUo4VGZUa2VNWXlGQmM0MEd0VjRMN0dJMkhTbmhXWnFnQ2owY2h0U1pnT1lFVGExbzA5TDBB?oc=5)
+
+---
+
+### [Preoperative Challenge: Uveitis With Glaucoma - American Academy of Ophthalmology](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWkRKNjAtSG5QZ1R6a0dDVVAtM1ZtTzBWNE5YNU45NVdXeTBLNW5FaEpacGVHQ0Jid0R4blJTaEVjejJiT1N3V3p1MnFkb2FyTnQ5WnI5REtPYTJ5TGVMV1lKRzc0Qk5aYjV1MDF6MWtjLU1zOGRBODNNc05wTi1lVHMwZ1R6cVIwdUZTaWprVlQwZWM?oc=5)
+
+2026-12-18 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [American Academy of Ophthalmology](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWkRKNjAtSG5QZ1R6a0dDVVAtM1ZtTzBWNE5YNU45NVdXeTBLNW5FaEpacGVHQ0Jid0R4blJTaEVjejJiT1N3V3p1MnFkb2FyTnQ5WnI5REtPYTJ5TGVMV1lKRzc0Qk5aYjV1MDF6MWtjLU1zOGRBODNNc05wTi1lVHMwZ1R6cVIwdUZTaWprVlQwZWM?oc=5)
 
 ---
 
@@ -81,6 +111,46 @@ Source: [Nacionale](https://news.google.com/rss/articles/CBMirwFBVV95cUxNYWRJdkx
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [The University of Alabama at Birmingham](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTl9WVWJ2Zzl0YjExZ0ZTX092QVJ5VDZJbHpqMGVjbU5mR2xVUFFlVGhGX19sSjBMeXI1MkFOb1J2eUhtMnllUmxnakxhV1Q1WXZsTUV4R0FUQ3pEZC1xbEZxTi1qdmNKMGpmSWRKOE44Wnk4Tzh2WFR4dXlwZjRfSjhGT2k1aUVyWFE1MWpiUUlwUHVESHVZXzhqWTBQczJtdDE1OV9BT3lFakRoR1hhb2poYUkxbnBfVjRLV3Y5cU9KcVFTR0VORkVja21CRW1wV0RXOWtLV2I0SmFTQ2RBLWppMVc?oc=5)
+
+---
+
+### [How a New Contactless Glaucoma Laser in the UK Treats Eyes in Under a Minute Without Eye Drops](https://news.google.com/rss/articles/CBMicEFVX3lxTE93Wm5GRml0cTlkTEVoLVd0MXNTZF9acFJQMVJuWmRLdW44Mm5EREE2ZFBQdnpmc2NSdWM4TS1oajBWcUNpd205eDZPdElfTGVCLW1rcG5MeHZFdjZUWGkzc1JkOEV3N050aGFESnUxTXg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Engineerine](https://news.google.com/rss/articles/CBMicEFVX3lxTE93Wm5GRml0cTlkTEVoLVd0MXNTZF9acFJQMVJuWmRLdW44Mm5EREE2ZFBQdnpmc2NSdWM4TS1oajBWcUNpd205eDZPdElfTGVCLW1rcG5MeHZFdjZUWGkzc1JkOEV3N050aGFESnUxTXg?oc=5)
+
+---
+
+### [First UK patients given laser procedure that could slash glaucoma treatment time - Yahoo News UK](https://news.google.com/rss/articles/CBMiekFVX3lxTE1GVjFQS3dJdWFuMkl0MUhCYmRXVk9mWklPbnFWWG04Z3NhX1gzY0Y3WVQ3VmtBYzV3OHNrV3pTSUJ3Zy1WenBEQUJsTF9FMTF2R2plQzVsRnY0SkxzTGFQN3FsYlNQUW1OM0N0cTBUZDl2Ukh3X3g5My1B?oc=5)
+
+2026-12-18 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Yahoo News UK](https://news.google.com/rss/articles/CBMiekFVX3lxTE1GVjFQS3dJdWFuMkl0MUhCYmRXVk9mWklPbnFWWG04Z3NhX1gzY0Y3WVQ3VmtBYzV3OHNrV3pTSUJ3Zy1WenBEQUJsTF9FMTF2R2plQzVsRnY0SkxzTGFQN3FsYlNQUW1OM0N0cTBUZDl2Ukh3X3g5My1B?oc=5) · [Southend Echo](https://news.google.com/rss/articles/CBMimAFBVV95cUxPRHNPZmM5c3FZTXRWRzZiQ2tqU1o4XzNfQ3ZBcGFrcmdkdk5TQjYtaVljZm5JUFVpbW1WSndvYXN5SEdWOERUQ0JuanZtQ3JsU19uTm1vQVpERVYxT2JKY2RVWk53R1dvTDBHQldsS0Zab05MVFdjMXlhRUFUalpMZlhxTTVwc3M3M3h6bGEyT0lMdmFDLXgtSA?oc=5)
+
+---
+
+### [Cilastatin attenuates neuronal damage from glaucoma in male and female mice](https://news.google.com/rss/articles/CBMisAFBVV95cUxNcEp1SEU4NU4zY0VyZFVpMkw5clFfdzF6bmFjWjJHbDdTdVcxS0NhM1l6SDdjSjZJV3dYZFVPT0tVcHZMQmxRRVltRmZiY2tfYWJ2NTBqa0xOUkRFZl8zbDhkY1phVUlkVzBUVmZMbEd1UkMycXladFdVZUdRakJXb0lYcGh5UGJsM2s5TjVCdnIwa0JkUVlnaUdSQXNVQUFucjBoYm5UYWVnWFg1VWNKaNIBtgFBVV95cUxOQkVQbFVlU0U4OFZ4Tk1NOXdVSjg4R2c1REpXZTBMQTlIVjNLck5feEk0ZkhMRkdXdG05bVNKNklSemhVS2JiWktaWmRzeTFxSHZaUmdOQ2Jxc08tVlNvbXVBNmhyQ1lsRFdseFdRc0VRVlAzWUNfWlVmb1BrTnFXOGlLQ0NQWmNzdkV4YlB1dmpUMTd1b1ZZa2Nud2hXWGlQQkhtREt2dzNiMUdpNEV3eDMzQjR0UQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMisAFBVV95cUxNcEp1SEU4NU4zY0VyZFVpMkw5clFfdzF6bmFjWjJHbDdTdVcxS0NhM1l6SDdjSjZJV3dYZFVPT0tVcHZMQmxRRVltRmZiY2tfYWJ2NTBqa0xOUkRFZl8zbDhkY1phVUlkVzBUVmZMbEd1UkMycXladFdVZUdRakJXb0lYcGh5UGJsM2s5TjVCdnIwa0JkUVlnaUdSQXNVQUFucjBoYm5UYWVnWFg1VWNKaNIBtgFBVV95cUxOQkVQbFVlU0U4OFZ4Tk1NOXdVSjg4R2c1REpXZTBMQTlIVjNLck5feEk0ZkhMRkdXdG05bVNKNklSemhVS2JiWktaWmRzeTFxSHZaUmdOQ2Jxc08tVlNvbXVBNmhyQ1lsRFdseFdRc0VRVlAzWUNfWlVmb1BrTnFXOGlLQ0NQWmNzdkV4YlB1dmpUMTd1b1ZZa2Nud2hXWGlQQkhtREt2dzNiMUdpNEV3eDMzQjR0UQ?oc=5)
+
+---
+
+### [Cilastatin protects against glaucoma, UCM finding - La Voz de Madrid](https://news.google.com/rss/articles/CBMivwFBVV95cUxQOFNFS01IS2xuTWhocWRvTmdJZnkyelNiQnBwcU1uWjFQZVgxZnJ1VER6TzVCNDAtYVh1TzhWdFREeVVqek8zS1VhZXZId29JNUNVdERnYk5aQ0lDZHRTRUhqc1dzYXdSQ1N0RzlPbDgxS3lwbk9vb3ZEbTJWQjVlb3d6dnNuMVFmZHdGODhFMDdPRzlXWHV0S2FLc2VwaGw1ZklMdURBUTJPMWRmTHJiYUNGY1R0bEU3V2xBRVVSYw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [La Voz de Madrid](https://news.google.com/rss/articles/CBMivwFBVV95cUxQOFNFS01IS2xuTWhocWRvTmdJZnkyelNiQnBwcU1uWjFQZVgxZnJ1VER6TzVCNDAtYVh1TzhWdFREeVVqek8zS1VhZXZId29JNUNVdERnYk5aQ0lDZHRTRUhqc1dzYXdSQ1N0RzlPbDgxS3lwbk9vb3ZEbTJWQjVlb3d6dnNuMVFmZHdGODhFMDdPRzlXWHV0S2FLc2VwaGw1ZklMdURBUTJPMWRmTHJiYUNGY1R0bEU3V2xBRVVSYw?oc=5)
 
 ---
 
@@ -471,76 +541,6 @@ Source: [Eyewire+](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb3E2LTBh
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [IndexBox](https://news.google.com/rss/articles/CBMixgFBVV95cUxQckp0VHhIa19PSUZjVExfY3ZvdC1Kd3FSWVZiZXNqczFYY2hXZ0xtblhUZnB4WlBGQllINS0tOGlNZGwyN2lXQ2xWZGdxVUpjd05IV2xCUEdJaFFxdDV6bFVOSlhrNkhnWTl0VTRIMEdhUzZWcHZMSmRJeXRDRVlzVjNxTVY2VnNuSkRoQUlLdHNELTNKei1ucGhueldjNWpvOWx2UGI0SFVIVWp1c2xOM3V4NHZmVmZ6N0NaOWgxdl9LcUtyelE?oc=5)
-
----
-
-### [Study Links Food Chemicals to Hypertension and Heart Disease](https://news.google.com/rss/articles/CBMiakFVX3lxTE5oTG80dEhEbWc4LVRNQ0xXQnppSUVoNVRWUXdBWm1QSDlvWVF5T293TmtycmRmUVFPTjZROGZxZW5VZ2dYQTJjQnlabEVFa0t0STVVb3N5bVA2VjRMSTgtOWlXTmUzRWdybUE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiakFVX3lxTE5oTG80dEhEbWc4LVRNQ0xXQnppSUVoNVRWUXdBWm1QSDlvWVF5T293TmtycmRmUVFPTjZROGZxZW5VZ2dYQTJjQnlabEVFa0t0STVVb3N5bVA2VjRMSTgtOWlXTmUzRWdybUE?oc=5)
-
----
-
-### [Chronic hypertension and leptomeningeal collateral circulation in acute ischemic stroke](https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRklsWEEyR3BmSUYtdTRuWGgtOHpVaEVoUXpWRlNqYk02RENoeUhpcTR5WUtmSVk4ak1qOXhPdlNPVGJuNEwtZ2RUdUJvMkFoend0VldwaWtj?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRklsWEEyR3BmSUYtdTRuWGgtOHpVaEVoUXpWRlNqYk02RENoeUhpcTR5WUtmSVk4ak1qOXhPdlNPVGJuNEwtZ2RUdUJvMkFoend0VldwaWtj?oc=5)
-
----
-
-### [A double-edged defect: Ventricular septal defect as a cause of severe pulmonary hypertension and a gate for left ventricular ablation | Skrzyńska-Kowalczyk | Polish Heart Journal (Kardiologia Polska) - Via Medica Journals](https://news.google.com/rss/articles/CBMiekFVX3lxTE43b1ZibHVfRlIxSjl2UnBocnJOLWVBd21NS0xfYU96d2dvVk16aDdBb3pUTGQ2OXdlZk1uemdiWnd2NVJVN2w5NjVKaFNVSFliY1ZUSS1FenJraVVNNU5EOVBScHVXMGMxbExGMWtUNXVTMDB3bTM4OWlB?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMiekFVX3lxTE43b1ZibHVfRlIxSjl2UnBocnJOLWVBd21NS0xfYU96d2dvVk16aDdBb3pUTGQ2OXdlZk1uemdiWnd2NVJVN2w5NjVKaFNVSFliY1ZUSS1FenJraVVNNU5EOVBScHVXMGMxbExGMWtUNXVTMDB3bTM4OWlB?oc=5)
-
----
-
-### [Pickleball eye injury linked to glaucoma risk - Insight News](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdHBvelZOTENaZ2t4RlRDRXRObXliSDBONkU5V2tibDZYdkN3NmE0cnN0ZFR1TDJnR1MxTWpYYzhoSkJLQVpxNllYVDB6R3RHcmJlbXVWTEcxeXN4ZmV5YUxKMGRZQ0xoLUtTZ1V1MnpvcW5qSG9fVnNmb2hSWUgyNmRJYw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Insight News](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdHBvelZOTENaZ2t4RlRDRXRObXliSDBONkU5V2tibDZYdkN3NmE0cnN0ZFR1TDJnR1MxTWpYYzhoSkJLQVpxNllYVDB6R3RHcmJlbXVWTEcxeXN4ZmV5YUxKMGRZQ0xoLUtTZ1V1MnpvcW5qSG9fVnNmb2hSWUgyNmRJYw?oc=5)
-
----
-
-### [Genetic Score Improves Glaucoma Risk Prediction](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNjFiYXViZWZxX0FpeVhCSTZaODFUX0FMQ1lETDFfWkJYdUJ1UXpldU5fb3hER1VYc1c5aDhsVzI5VVl0V0NZQnBWRUFGbE5mcmx3YjVIVEVUOTQzNGloM0xRVlF4VmY3TWxyeVk1SWJ4RGM5WTU0MEhaSS1RbHQ1bUo2MTc2THBDYmhRMFBLdXh3OWM?oc=5)
-
-2026-12-07 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNjFiYXViZWZxX0FpeVhCSTZaODFUX0FMQ1lETDFfWkJYdUJ1UXpldU5fb3hER1VYc1c5aDhsVzI5VVl0V0NZQnBWRUFGbE5mcmx3YjVIVEVUOTQzNGloM0xRVlF4VmY3TWxyeVk1SWJ4RGM5WTU0MEhaSS1RbHQ1bUo2MTc2THBDYmhRMFBLdXh3OWM?oc=5)
-
----
-
-### [Genetic test sharpens glaucoma risk prediction - NZ Optics](https://news.google.com/rss/articles/CBMijAFBVV95cUxQbHNyaE1kUlVIQ09KQVl1WEhOX2NJeHk2bUg1WjV6QVFLX3hhNERFUjZYTHVRTkNsMFpTSjhCOXZzcU1lR0owMDkxRmZ2aWpyZ3BXcEx0R1R4V19NWnN6RGlXdjNPZmljaXJBNnFPOGtoZGJsaEJ1RzBqZElnYW1JdVFvRkZWZTJnNW9nMw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [NZ Optics](https://news.google.com/rss/articles/CBMijAFBVV95cUxQbHNyaE1kUlVIQ09KQVl1WEhOX2NJeHk2bUg1WjV6QVFLX3hhNERFUjZYTHVRTkNsMFpTSjhCOXZzcU1lR0owMDkxRmZ2aWpyZ3BXcEx0R1R4V19NWnN6RGlXdjNPZmljaXJBNnFPOGtoZGJsaEJ1RzBqZElnYW1JdVFvRkZWZTJnNW9nMw?oc=5)
-
----
-
-### [Hard domestic water linked to higher glaucoma risk in UK Biobank study - Optometry Times](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZGo5YXBFUTVtX0FKbERIOUZOc0RzVHJUMUtYenR0eW1YSHhaRzlDRFRpLS1pLUVRRmlUX0dNRElRRVNIeVJHSmdXSjNwTWZITGw0RmNlaVFmVHBaWE1ReUdkSWtnUVJnTVhnUEVsU3JOMXRfN0d2bGFYU0VCS3JFNm03eDUwbGlrU0JGZExoRURyM1hfVDNxZG5vZnZjV2JfOGphVVB3MmthQQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Optometry Times](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZGo5YXBFUTVtX0FKbERIOUZOc0RzVHJUMUtYenR0eW1YSHhaRzlDRFRpLS1pLUVRRmlUX0dNRElRRVNIeVJHSmdXSjNwTWZITGw0RmNlaVFmVHBaWE1ReUdkSWtnUVJnTVhnUEVsU3JOMXRfN0d2bGFYU0VCS3JFNm03eDUwbGlrU0JGZExoRURyM1hfVDNxZG5vZnZjV2JfOGphVVB3MmthQQ?oc=5)
 
 ---
 

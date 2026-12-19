@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 
 ## Related News (50)
 
+### [WWE legend John Cena reveals how fans mocking his bald spot pushed him to fight hair loss - The Economic Times](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNVnd2YWQxdFpkUm1GZGdacjhnQjFYN2txdlhoeTJYV1VDNW83a2IwOXZXY05SRE01N2xsdUUzUW1hM1IzVUs2a0FfenNzbHZrVEwxVTkxZTF6aThCUEphSUhHdWRaRWVPeUZYdG1MemdDbzU0eW8wc1dKWXdkLXNNcFlaZ3o1bVVNck5PZUxvRDZ4YUpSRlY5S0U3dmJMNlRJa1NubDltSXhEZEFmZ0MzN2FiMEJnY21zbnYwSG1OcHB1Q2hwTGJnZy0tVmdXRUFVcXc1dGwzZVNRRGpBN1RTbFA1cVZqZWlpcE1qYmR4YXc2d1FZUlNkSEpKc9IBgAJBVV95cUxPV3dRVDBOUEtDYXAtNjJYM0x6X0hucGUtSEUyend2eVAwR0FIZHg5YWY2U0RGd1pJOVEtUE8wT2ItRUpXdFpsdlpqSnh5MWNPM2hmQThXelI0RXAxbGZ0MG81VThIT1A0b3AtYkdUZzE2ckMyUFhRaW5Pc0UtcWNlNWY0OVVES2FjRThBOGtseEpZeERPaHZ3dGpoVWJvRWVuSHZOdTNWU3lUT1Z5QVpIbWczRWhub1Z5allzMHJiNTFudUY0ZFBRNTBLa0FCUmdrNlNucjJRTDZzUVFRSlBXVVl1eXRSdDlZYmpkWGc4TzlOTWRGZjlZdzFVM1RTMDgt?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [The Economic Times](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNVnd2YWQxdFpkUm1GZGdacjhnQjFYN2txdlhoeTJYV1VDNW83a2IwOXZXY05SRE01N2xsdUUzUW1hM1IzVUs2a0FfenNzbHZrVEwxVTkxZTF6aThCUEphSUhHdWRaRWVPeUZYdG1MemdDbzU0eW8wc1dKWXdkLXNNcFlaZ3o1bVVNck5PZUxvRDZ4YUpSRlY5S0U3dmJMNlRJa1NubDltSXhEZEFmZ0MzN2FiMEJnY21zbnYwSG1OcHB1Q2hwTGJnZy0tVmdXRUFVcXc1dGwzZVNRRGpBN1RTbFA1cVZqZWlpcE1qYmR4YXc2d1FZUlNkSEpKc9IBgAJBVV95cUxPV3dRVDBOUEtDYXAtNjJYM0x6X0hucGUtSEUyend2eVAwR0FIZHg5YWY2U0RGd1pJOVEtUE8wT2ItRUpXdFpsdlpqSnh5MWNPM2hmQThXelI0RXAxbGZ0MG81VThIT1A0b3AtYkdUZzE2ckMyUFhRaW5Pc0UtcWNlNWY0OVVES2FjRThBOGtseEpZeERPaHZ3dGpoVWJvRWVuSHZOdTNWU3lUT1Z5QVpIbWczRWhub1Z5allzMHJiNTFudUY0ZFBRNTBLa0FCUmdrNlNucjJRTDZzUVFRSlBXVVl1eXRSdDlZYmpkWGc4TzlOTWRGZjlZdzFVM1RTMDgt?oc=5)
+
+---
+
 ### [How Anthony Carrigan turned alopecia into his greatest strength](https://news.google.com/rss/articles/CBMimgFBVV95cUxNaWwxX1IwaWRkam9XZkJnTHdYSzI4YnlrUzZWNTloMkhoSmZ6dG1wQnJmNmpBakVWZUJ0eG9tLWp3QUY5ZF9jbjRfZ1htX2prenlWNnlaMjNhbXRZbXl1cVVJWDh2WnhNV3pBUk4zZDk3SWEyVlpkS1gydnlDUEFrNUNpUTlPc1pySUs1UmcyVDNWNVVFVW44a0dn?oc=5)
 
 2026-12-19 <span class="news-indication-tag">alopecia</span>
@@ -47,6 +57,26 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMimgFBVV95cUxNaWwxX1IwaWRkam9XZkJnTHdYSzI4YnlrUzZWNTloMkhoSmZ6dG1wQnJmNmpBakVWZUJ0eG9tLWp3QUY5ZF9jbjRfZ1htX2prenlWNnlaMjNhbXRZbXl1cVVJWDh2WnhNV3pBUk4zZDk3SWEyVlpkS1gydnlDUEFrNUNpUTlPc1pySUs1UmcyVDNWNVVFVW44a0dn?oc=5)
+
+---
+
+### [Scalp cooling may help reduce hair loss during chemotherapy | Hindustan Times - Hindustan Times](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVHVaSF9WbW5YQW85cUt2Q1BYdnBOWjBrWEk1YURiNkhsNmdoTnlwRHRMVF9MU1QwY3hPT2t5NHp1bHlJQmJhTl9JQldGT2N6aklOajlxZlNiZDFBYzNHdjZvOFlYbEV2czIxOU1DZnNLT3E1LUlWMmpnQ3ZLWHlydFNBb0t0YUV5Qm5qSGVUMjc5SjJrTnBDSmt5SDVoOHpjbVM2WFViUnp0ekU2cTFrUWNobHA3RnFiUlVj0gHAAUFVX3lxTE44SzZHNFdRWmk5Q1MzajJrR21tZHNteHdIRUZwcGkzWEhGQkJkY3E1bEQwTGNIbzdaRk5PNjN4bFFLYXg1Q1B3VDJNeHRmYlNtVzNjSkxaWW5fSnZlVHpybXc1aU9OTXhkaWZyaTktSXRFUXkxRGNTQnlCX2k3MlNQWXVXMHhJRm1QREVoYWxkYWN3enlhbFRkYm5aVGNwTDl4UGVjNGUtTWFmUlRHanMxVGNWZGE5N2lUQUZRcG9ZOA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVHVaSF9WbW5YQW85cUt2Q1BYdnBOWjBrWEk1YURiNkhsNmdoTnlwRHRMVF9MU1QwY3hPT2t5NHp1bHlJQmJhTl9JQldGT2N6aklOajlxZlNiZDFBYzNHdjZvOFlYbEV2czIxOU1DZnNLT3E1LUlWMmpnQ3ZLWHlydFNBb0t0YUV5Qm5qSGVUMjc5SjJrTnBDSmt5SDVoOHpjbVM2WFViUnp0ekU2cTFrUWNobHA3RnFiUlVj0gHAAUFVX3lxTE44SzZHNFdRWmk5Q1MzajJrR21tZHNteHdIRUZwcGkzWEhGQkJkY3E1bEQwTGNIbzdaRk5PNjN4bFFLYXg1Q1B3VDJNeHRmYlNtVzNjSkxaWW5fSnZlVHpybXc1aU9OTXhkaWZyaTktSXRFUXkxRGNTQnlCX2k3MlNQWXVXMHhJRm1QREVoYWxkYWN3enlhbFRkYm5aVGNwTDl4UGVjNGUtTWFmUlRHanMxVGNWZGE5N2lUQUZRcG9ZOA?oc=5)
+
+---
+
+### [What do dermatologists actually use for hair loss? Here are the 3 shampoos they start their routines with - Vogue Adria](https://news.google.com/rss/articles/CBMiWkFVX3lxTE84ckFOaE1aYUgwUmYtblRfcXlYTUQ0S0h2N21talRfQVdXb3dJVGNUZ0EyYjVOcm1CbmxrVFNldm1RUXBOVkkzeXZFaGpPX3Vuc0k5Z2JMamRwUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Vogue Adria](https://news.google.com/rss/articles/CBMiWkFVX3lxTE84ckFOaE1aYUgwUmYtblRfcXlYTUQ0S0h2N21talRfQVdXb3dJVGNUZ0EyYjVOcm1CbmxrVFNldm1RUXBOVkkzeXZFaGpPX3Vuc0k5Z2JMamRwUQ?oc=5)
 
 ---
 
@@ -507,36 +537,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxOaThNZU
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkTmM4Vkw1dFVtcDItYTc4b29kZkZILTVYNXdubF9YRkx2RTNDVEZTT1p4MHdoZDBnNjBuNGJEMEtSSmhheHpoTWlubw?oc=5)
-
----
-
-### [Apply Now: Improving Clinical Management Processes in Alopecia Areata and Vitiligo (Italy) - fundsforNGOs - Grants and Resources for Sustainability](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWXhFSm1ZRVVIYUJtVTJaZFM4eVExSXlsaFB1VHlRVW9ZMkoydjUzbGxTV0ZpUW83ZGNZOVpRaUpLMnVoMEpySUstTjZRSHRveldURU9qRFY2OHRPNUFEUmx2RXFYbzdocDF2MEhva0hITG5rdHZwa2RVal9YemxQTDJKTkVXRG5QV094Z2lDZXc2T1hTQXRSTmZzSWxNazJtQ2JjdDZUWUJteEo0VXNmZU5rUnZvZFlMNkJvTDR1ZWQ0UTZMd0toTHR30gHPAUFVX3lxTE9hR0tpenRvSnMzUzVPOEVndENUMU1RdU8yekU4cUR5R1B0bTlNTWhpWUVJcmZEQU42dkY2cXNKS2JKMV9XS0diSVpYbzR1b2pxVzNWRmFBU291b3ltSXhXZkZ6b2tPcVIyZWYtUXZvS0NtX1Jmc0JOcExkQkhmRkwxeTlweng1bWVIWkVrd3VjQVltM1VrYmhKRXdZdkZmakZiNFFfWFE3LWZfYnBSbm9sU2JKVTd3dnlWYTFicExtUGhBTzBfZVc1UFpqdkZmTQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [fundsforNGOs - Grants and Resources for Sustainability](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWXhFSm1ZRVVIYUJtVTJaZFM4eVExSXlsaFB1VHlRVW9ZMkoydjUzbGxTV0ZpUW83ZGNZOVpRaUpLMnVoMEpySUstTjZRSHRveldURU9qRFY2OHRPNUFEUmx2RXFYbzdocDF2MEhva0hITG5rdHZwa2RVal9YemxQTDJKTkVXRG5QV094Z2lDZXc2T1hTQXRSTmZzSWxNazJtQ2JjdDZUWUJteEo0VXNmZU5rUnZvZFlMNkJvTDR1ZWQ0UTZMd0toTHR30gHPAUFVX3lxTE9hR0tpenRvSnMzUzVPOEVndENUMU1RdU8yekU4cUR5R1B0bTlNTWhpWUVJcmZEQU42dkY2cXNKS2JKMV9XS0diSVpYbzR1b2pxVzNWRmFBU291b3ltSXhXZkZ6b2tPcVIyZWYtUXZvS0NtX1Jmc0JOcExkQkhmRkwxeTlweng1bWVIWkVrd3VjQVltM1VrYmhKRXdZdkZmakZiNFFfWFE3LWZfYnBSbm9sU2JKVTd3dnlWYTFicExtUGhBTzBfZVc1UFpqdkZmTQ?oc=5)
-
----
-
-### [Alopecia Areata Market to Reach US$8.65 Billion by 2035 as Eli](https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ2xNVWpOZ253SE1NQTZoU3J5M25UQV9zTlVTN0R6UVRPbXF6ZW9uWVNETU5RYWNfVG9KS2dmRDZrNDJ0X3FJWEx6RDJmMjdZcVd6STl5NEVJdXRxTERjZUpiTXRWZWpFRnZITl9pMXNHd1BIaHhjUnI0Zm9oUUcxR1FYRkgwUHRqd0RCOHoxbE4wR2pHR3NfZTdUS3llRDA?oc=5)
-
-2026-12-08 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ2xNVWpOZ253SE1NQTZoU3J5M25UQV9zTlVTN0R6UVRPbXF6ZW9uWVNETU5RYWNfVG9KS2dmRDZrNDJ0X3FJWEx6RDJmMjdZcVd6STl5NEVJdXRxTERjZUpiTXRWZWpFRnZITl9pMXNHd1BIaHhjUnI0Zm9oUUcxR1FYRkgwUHRqd0RCOHoxbE4wR2pHR3NfZTdUS3llRDA?oc=5)
-
----
-
-### [In topline phase 3 results, TG-C did not meet pain or function endpoints for knee osteoarthritis at Month 12 - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNERyMlNveTBxSHJoUHVfYzZTT1ViZTBzWnNFUHBFQkpiOVV5bXEtV1lVaWF5UklNQ0hxQTdsZDhtZHIxZVNvNFNjNkJvRGtUMnhtNFN6UzFtYVhHWUJTeFZaZTF3cmJNb3ZTZkpSdFJWcVZneFFtM3JoODdJc2kwRjVqRWtqTDg1Rk1DbmdYZWp5UHNrQ01DWnpZNVFkUUtzSlMxeXMzeTY2MXRoNmM4X1pWLVlYQlpUeXlCUi10ZnFvWGp2bnhIclNoY1hnc2licVR1Y2hGOA?oc=5)
-
-2026-12-08 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNERyMlNveTBxSHJoUHVfYzZTT1ViZTBzWnNFUHBFQkpiOVV5bXEtV1lVaWF5UklNQ0hxQTdsZDhtZHIxZVNvNFNjNkJvRGtUMnhtNFN6UzFtYVhHWUJTeFZaZTF3cmJNb3ZTZkpSdFJWcVZneFFtM3JoODdJc2kwRjVqRWtqTDg1Rk1DbmdYZWp5UHNrQ01DWnpZNVFkUUtzSlMxeXMzeTY2MXRoNmM4X1pWLVlYQlpUeXlCUi10ZnFvWGp2bnhIclNoY1hnc2licVR1Y2hGOA?oc=5)
 
 ---
 

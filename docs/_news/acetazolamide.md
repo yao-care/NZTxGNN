@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [Gastroduodenal and Jejunal Trichobezoars Presenting With Intestinal Obstruction in a 13-Year-Old Girl](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRGRyVF92OU5Ea3UzREpiaF9yT0NOWVRVS2dWZzNPWGdCa0VoaUM4aWFQeURSQVZSOGtydVJpQmRjZFJZQ2g2NmJFZVhUMnZGOTFIWHZiRi0xUWpKWUt5ZFUzTU9JbWQ3NV9zQjJvUEl4dXh3TGNDcnFiN0xETUl6RVRmSE5uem5IQnpvanRBVmRBVEgtZnJkRzA0OVJvVkJoRzRsUWF1cWVIWTFJWUJ5alZJbnJHRjlnWGxBUnp3QWUtbFJMWnpZd1hCc3U5UDVheW5YRkd3VG94NUF0NjMzWjQ0cUNkUkI5OUZteGZnSDY?oc=5)
+
+2026-12-19 <span class="news-indication-tag">intestinal obstruction</span>
+
+<span class="news-basis">Link: “intestinal obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRGRyVF92OU5Ea3UzREpiaF9yT0NOWVRVS2dWZzNPWGdCa0VoaUM4aWFQeURSQVZSOGtydVJpQmRjZFJZQ2g2NmJFZVhUMnZGOTFIWHZiRi0xUWpKWUt5ZFUzTU9JbWQ3NV9zQjJvUEl4dXh3TGNDcnFiN0xETUl6RVRmSE5uem5IQnpvanRBVmRBVEgtZnJkRzA0OVJvVkJoRzRsUWF1cWVIWTFJWUJ5alZJbnJHRjlnWGxBUnp3QWUtbFJMWnpZd1hCc3U5UDVheW5YRkd3VG94NUF0NjMzWjQ0cUNkUkI5OUZteGZnSDY?oc=5)
+
+---
 
 ### [Eddie Guerrero Cause of Death: The Hotel Morning at 38, His Enlarged Heart and the Damage Sobriety Could Not Undo - The Union Star](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkwxeGt5TURDMG9fczB2OC1HRTJEUG9FU3NLTDBJZURrRXVhZEV4cDkyR1cxNGtZdGgxR2hRdkNfTW5rUmZYR0JBN2VxdFEydUtnWEFlUlA4RHNLRTl1V1QyT3pJSzMzME5vazl0Nmd0bVRiOUpvTV96Yl9XdVFwbmtieVZKaERfOXZydzBYcWNLTzJ4dm5jdXRXTG1DZjR2ZXlsMUxnS0ZiOEdqbDJVZW4wdEpuWC1pY0NyS1ltYkJXcFRTQVEwYV9nM1hPcUtnWGN2dGd4SWg?oc=5)
 

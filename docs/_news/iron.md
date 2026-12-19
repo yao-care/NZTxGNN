@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Iron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>21 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>22 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (22)
+
+### [Heart Failure Iron Deficiency Care Lags After First Dose, Faculty Say - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdkNWdDEyUUxnazA0X1dBd0NxdTViS1A0OGxKVm5oZ1g5Rm04dGd5bVpQSXNuZ3JrdHVtMXg0TGJVem9GUjF0TXFwdkZYbGhRQi1KazZVNXVsM0JaRDhJRDJoelB0bDhoc2ZYbDd3R3VHVm1lbnNnWUc2WVA2NFBGM3BBcWppQXhuU2pWWEwzZzB2TGdmdHdiZFRR?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdkNWdDEyUUxnazA0X1dBd0NxdTViS1A0OGxKVm5oZ1g5Rm04dGd5bVpQSXNuZ3JrdHVtMXg0TGJVem9GUjF0TXFwdkZYbGhRQi1KazZVNXVsM0JaRDhJRDJoelB0bDhoc2ZYbDd3R3VHVm1lbnNnWUc2WVA2NFBGM3BBcWppQXhuU2pWWEwzZzB2TGdmdHdiZFRR?oc=5)
+
+---
 
 ### [Iron Overload Syndrome Market Outlook 2032: Growth Trends,](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0ZZQjFQS1F5VnR1NkxqdWd2b0hFYnBUaHVfd3pkY1lCLUxZemVVMlhPejVka0RxRjA2UGVkb2otMWJWQmNENFM2ZEVsbWFKTHhkX1IxNjhTQ2dQdlZOdlVRV2FpWV9NM2dTN0w2TnFRUDZ0QUt6R3psZXdndklKdnRMZWxpWmk4T20xTjVUOHdMQkk2WEFR?oc=5)
 

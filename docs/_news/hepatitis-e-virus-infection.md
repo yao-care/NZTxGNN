@@ -3,9 +3,9 @@ layout: default
 title: "hepatitis E (hepatitis e virus infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hepatitis E (hepatitis e virus infection). 3 articles, 5 related drugs."
+description: "Health news about hepatitis E (hepatitis e virus infection). 4 articles, 5 related drugs."
 permalink: /news/hepatitis-e-virus-infection/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
 # hepatitis E (hepatitis e virus infection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about hepatitis E (hepatitis e virus infection)?">
-<strong>hepatitis E (hepatitis e virus infection)</strong> currently has <strong>3 news articles</strong> and 5 related drugs.
+<strong>hepatitis E (hepatitis e virus infection)</strong> currently has <strong>4 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ This page brings together the latest health news about “hepatitis E” and lis
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [10 restaurants in Hong Kong’s Chai Wan prosecuted amid rat hepatitis E fears - South China Morning Post](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOW1PemF5M0lkQkZHS084N0d5clFWa192V1dEeGVDN2x4OFJvSU1OSzdfdzk0QnlfcHNkWG9NZnc4X0JGV1ZmcDBGRTI4Y1FWZl85N09zcHNzRGhpOXl1MXdLUHZSaW9DYXplVU1tNnFpMG05SUI5RWlRTzdhd3dTeTdGSnFSeExUSWRTYURScV90ZzNpQk9TaVNWNFJYNERCRV9neHJaT0VhSDJsTlQySGxteElZSUZjdkp6S3ZOdENELXRiQmtNcmFodGtOOFNLOGpyak5nbkhuem_SAdsBQVVfeXFMTzNld1hkWjhpejhfYU81RWZJU3ZfaThvMkR2ZUpWUTM5NERFNUFlTDQtY0k0eWtRUnNNcGhWVXRaeFRjc0FDOExSVm5PaDFCNHdLRndiakdRMjJ3OGJFdVRSZi05TnZyX2lyM0NIVHBuLTVaMUMzZHlIRHNTaTVMY284em43dkZJR1dXWnN4OGFEQnBpejRtMHFXMlc5VHhzXzVWaGVleW1FdDlTNDRtMlIwX1c5d1hrVWk3eEpvRXVTVWFkMUFHMjdVVG1wRFY4X3NxZVRYMDRRM2tr?oc=5)
+
+2026-12-13
+
+Source: [South China Morning Post](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOW1PemF5M0lkQkZHS084N0d5clFWa192V1dEeGVDN2x4OFJvSU1OSzdfdzk0QnlfcHNkWG9NZnc4X0JGV1ZmcDBGRTI4Y1FWZl85N09zcHNzRGhpOXl1MXdLUHZSaW9DYXplVU1tNnFpMG05SUI5RWlRTzdhd3dTeTdGSnFSeExUSWRTYURScV90ZzNpQk9TaVNWNFJYNERCRV9neHJaT0VhSDJsTlQySGxteElZSUZjdkp6S3ZOdENELXRiQmtNcmFodGtOOFNLOGpyak5nbkhuem_SAdsBQVVfeXFMTzNld1hkWjhpejhfYU81RWZJU3ZfaThvMkR2ZUpWUTM5NERFNUFlTDQtY0k0eWtRUnNNcGhWVXRaeFRjc0FDOExSVm5PaDFCNHdLRndiakdRMjJ3OGJFdVRSZi05TnZyX2lyM0NIVHBuLTVaMUMzZHlIRHNTaTVMY284em43dkZJR1dXWnN4OGFEQnBpejRtMHFXMlc5VHhzXzVWaGVleW1FdDlTNDRtMlIwX1c5d1hrVWk3eEpvRXVTVWFkMUFHMjdVVG1wRFY4X3NxZVRYMDRRM2tr?oc=5)
+
+---
 
 ### [Chai Wan woman contracts rat hepatitis E as rodent traces found in four eateries - Dimsum Daily](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbmxuRjJtNDMyX3dYZXBqa3NCZjZvcDdFejNzMEpPaUxhVDJMSkhObl9Cc3pKN3Nab2dJMk9jOEo0eUhYSkViNmprNjdsZ2Q4Y1prWjVQamFxemI3LUJLSWFGcEtTT3g2d2lOUUlVT1J1VVFWQXhnYTFfMkk4WHpCc3piWjRCNzYyRWpJSmpzRERNSnRFcHRiQWFiVGt1QzVSZk9Hc1ZYVlRyUHJQ?oc=5)
 

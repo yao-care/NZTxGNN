@@ -3,9 +3,9 @@ layout: default
 title: "hepatitis A (hepatitis a virus infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hepatitis A (hepatitis a virus infection). 1 articles, 5 related drugs."
+description: "Health news about hepatitis A (hepatitis a virus infection). 2 articles, 5 related drugs."
 permalink: /news/hepatitis-a-virus-infection/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-19
 ---
 
 # hepatitis A (hepatitis a virus infection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about hepatitis A (hepatitis a virus infection)?">
-<strong>hepatitis A (hepatitis a virus infection)</strong> currently has <strong>1 news articles</strong> and 5 related drugs.
+<strong>hepatitis A (hepatitis a virus infection)</strong> currently has <strong>2 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ This page brings together the latest health news about “hepatitis A” and lis
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Health officials warn of possible hepatitis A exposure at Winnipeg's Candace House](https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkJhSEppdzdHR0hRZEx0aFFnYnhsQlp0TldLQ2VaVVAxQXh3Zm80WXdILUZxMU8xRU5KcWZSNmZxUVVnOHBSV2FLVUc2dllCZkRDLWx6U2dkSG55bnlrMlpuMnR2V09WNnN6eFA0NUFWQWZRUDlEeWRuS2VobmYwUENHR2RFUEFSOUE?oc=5)
+
+2026-12-18
+
+Source: [CBC](https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkJhSEppdzdHR0hRZEx0aFFnYnhsQlp0TldLQ2VaVVAxQXh3Zm80WXdILUZxMU8xRU5KcWZSNmZxUVVnOHBSV2FLVUc2dllCZkRDLWx6U2dkSG55bnlrMlpuMnR2V09WNnN6eFA0NUFWQWZRUDlEeWRuS2VobmYwUENHR2RFUEFSOUE?oc=5)
+
+---
 
 ### [Cases of hepatitis A more than double in Poland - TVP World](https://news.google.com/rss/articles/CBMikAFBVV95cUxNeFZBZW5VZHhBNm1rNXJ0NFdfZjFyQWxIRXlQR0JGbFVSVFFTdGFNU0xnZ21fUUd2dEp0TzNyeVRhOW85RS1nZ3lsaUoyTzF6TVJnUVd5VDZiT2Fodk1Zcm9YeG1BeFVFTVYyWUw5c0lFYVlJUW1sWi1LYmx3UGhTQWRxOG92LVNtOG9sd1NUcWQ?oc=5)
 
