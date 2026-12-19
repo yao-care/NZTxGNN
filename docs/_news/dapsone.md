@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dapsone. 1 predicted indications."
 permalink: /news/dapsone/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Dapsone News
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Dapsone with the latest heal
 <span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
 
 Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMizAFBVV95cUxNeVBzVGk1TmdkbnBDbnJkdmlwZjJrR29JN09lTzBCLXp5NWhGY1pvWFRJNlc1ZzhBQVA3enZMMGNaWHVyRE5SSkN0Vjdlby0xcnZCYzVaeHhKaFFielBxYjlrTXpVS0NZak5GRFlpUDVBYVZKUUpLZU1wcmhPUmZSckZGU2JMdDEwVVBUT05wbFRZRldEVWNqMldGN2ZWazdSQmp6dXJoQ0VfdWJ1cFF5TzZRUXdOVlNIVkJ5LWR5Nk80X1YzVTVNRWlwMlQ?oc=5)
+
+---
+
+### [Emerging Nonsteroidal Options for Seborrheic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcF9mNGZnSkZkTGR5U0xVNEhURTQxcUVKR05McnhCcldPajJKVE9IUWhCUXkwLXUzYjhWMVRBSW5yMC1MUjlnM1BZUGwwQkEyLTNSdWlfXy1iS1kwTEgtUmNwNGk4bmhMWEJWQ202clNtTmljV2hPcEZFS0pWQzF1N0NrcGpUcHBDeTVPYkpyRjNULWxEeGtRcQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">seborrheic dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcF9mNGZnSkZkTGR5U0xVNEhURTQxcUVKR05McnhCcldPajJKVE9IUWhCUXkwLXUzYjhWMVRBSW5yMC1MUjlnM1BZUGwwQkEyLTNSdWlfXy1iS1kwTEgtUmNwNGk4bmhMWEJWQ202clNtTmljV2hPcEZFS0pWQzF1N0NrcGpUcHBDeTVPYkpyRjNULWxEeGtRcQ?oc=5)
+
+---
+
+### [Long-Term Control and Real-World Seborrheic Dermatitis Care - Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOUVlKdnJUa3VaTjBrV3VMbjJMTy1JeThfTVpaOTIyTTlUQXl1Y1JrbUFzaU1vMmVnZzh1clNWWmdBUHZQeHZUYkhyM3pXVTBOdERudUx0QUJSUlpNTERNREpMRWpqd3dVSWhZTm1NTFk4aWFsZVdFTERsSXhhd2hsQ3lpcWc4LUp6Y0dNNy1LRUEyamVKbEVaYVZwYWpuUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">seborrheic dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOUVlKdnJUa3VaTjBrV3VMbjJMTy1JeThfTVpaOTIyTTlUQXl1Y1JrbUFzaU1vMmVnZzh1clNWWmdBUHZQeHZUYkhyM3pXVTBOdERudUx0QUJSUlpNTERNREpMRWpqd3dVSWhZTm1NTFk4aWFsZVdFTERsSXhhd2hsQ3lpcWc4LUp6Y0dNNy1LRUEyamVKbEVaYVZwYWpuUQ?oc=5)
 
 ---
 
@@ -512,26 +532,6 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUx
 <span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
 
 Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95cUxPYVZmMU9yNWN0UTJuNE42WV8za1ZWdW1OMTJkODhYbUgwN0ZBLXlaN2I2NU5WU1VpaFRDcXh0YWZCMXJCaWxXOG95eVg1bWtqdkZGbm5yaEtrN2F0OXJKYWtyWDVmbzFLa0xkUWhBMGN0bkVzQnBOdVY4ZXZ1WHhBS25pcHlwbXViT3VMc1luTHhDOGZlNXpzdXdLYm9oUQ?oc=5)
-
----
-
-### [Leprosy has not completely "disappeared" and is easily mistaken for dermatitis.](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWHZyQkF4SzNUcnp1bHlHbTNmYW4wODdkeGxkU2FtN1p3cVJDREpqbFZmSDJxMDRFRWZKU2M4TUMwcUl6cGFIRXRac1V6cDQ2cTBzTEppd0E3djE5X2hidmxFVHpLTzNPUjQ3Skt5U3FmNEJGMUY1OGpEdkR2YmVZMzF6NGZIZ0k?oc=5)
-
-2026-12-03 <span class="news-indication-tag">leprosy</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “leprosy” → original (approved) indication; “dermatitis” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWHZyQkF4SzNUcnp1bHlHbTNmYW4wODdkeGxkU2FtN1p3cVJDREpqbFZmSDJxMDRFRWZKU2M4TUMwcUl6cGFIRXRac1V6cDQ2cTBzTEppd0E3djE5X2hidmxFVHpLTzNPUjQ3Skt5U3FmNEJGMUY1OGpEdkR2YmVZMzF6NGZIZ0k?oc=5)
-
----
-
-### [ASK THE DOCTORS: Seborrheic Dermatitis Is a Mild Form of Eczema - Jackson Progress](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNjgtZTNzSkE5aWVJbFJoOE5IWW5JUTNwdkpiNGFPT0FoNjFWOXFCcm9haWhLeEFXS2VmeHRxdUw2bDlDYVA5VEtjNXlYTVJuaGt1TllGejA4X3Z0NzJ4Ulc2OG5KR1BUdWM5dmJxM2gtaDN5VXprbHMwQllLX1gta1pRbnIzZjZJSHMwZUNBRGVGeGpkeG1DZDNJeGlvT1M1dklLMGl1dFdhZ1NlejZIT3dVb3dQa2NhOVo3T2lzSWpZamUweWhWSjJ4VV9zd3ZtNmlhOExCTHRSZzZCNno3LUxHLU1kN3pjckNoUg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">seborrheic dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
-
-Source: [Jackson Progress-Argus](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNjgtZTNzSkE5aWVJbFJoOE5IWW5JUTNwdkpiNGFPT0FoNjFWOXFCcm9haWhLeEFXS2VmeHRxdUw2bDlDYVA5VEtjNXlYTVJuaGt1TllGejA4X3Z0NzJ4Ulc2OG5KR1BUdWM5dmJxM2gtaDN5VXprbHMwQllLX1gta1pRbnIzZjZJSHMwZUNBRGVGeGpkeG1DZDNJeGlvT1M1dklLMGl1dFdhZ1NlejZIT3dVb3dQa2NhOVo3T2lzSWpZamUweWhWSjJ4VV9zd3ZtNmlhOExCTHRSZzZCNno3LUxHLU1kN3pjckNoUg?oc=5)
 
 ---
 

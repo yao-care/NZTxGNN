@@ -3,9 +3,9 @@ layout: default
 title: "diabetic kidney disease (diabetic nephropathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetic kidney disease (diabetic nephropathy). 7 articles, 3 related drugs."
+description: "Health news about diabetic kidney disease (diabetic nephropathy). 13 articles, 3 related drugs."
 permalink: /news/diabetic-nephropathy/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-19
 ---
 
 # diabetic kidney disease (diabetic nephropathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about diabetic kidney disease (diabetic nephropathy)?">
-<strong>diabetic kidney disease (diabetic nephropathy)</strong> currently has <strong>7 news articles</strong> and 3 related drugs.
+<strong>diabetic kidney disease (diabetic nephropathy)</strong> currently has <strong>13 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,55 @@ This page brings together the latest health news about “diabetic kidney diseas
 </ul>
 </div>
 
-## Related News (7)
+## Related News (13)
+
+### [Finerenone’s Strongest Cardiorenal Evidence Remains in Diabetic Kidney Disease](https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkg2OUM1cnRJMFl3a0VGbmhqR3FEYUdKdEduS1F6Q0RYU1UzS3RIeUVoTXY4Q2ZQMTVPdFlhcW5vbkdORmpIR0lLU1drZHBrVUY4ODRyQjJCbXI2aExxd0Z3a0JxQjlfcEtzMlMtbWVIbEExQ2JxUEI0TTZzWG5sSElOaUtJa2lGXzgwajRra0hGd0hmNU5EUW5JQkVsY1dBSlFRZg?oc=5)
+
+2026-12-17
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkg2OUM1cnRJMFl3a0VGbmhqR3FEYUdKdEduS1F6Q0RYU1UzS3RIeUVoTXY4Q2ZQMTVPdFlhcW5vbkdORmpIR0lLU1drZHBrVUY4ODRyQjJCbXI2aExxd0Z3a0JxQjlfcEtzMlMtbWVIbEExQ2JxUEI0TTZzWG5sSElOaUtJa2lGXzgwajRra0hGd0hmNU5EUW5JQkVsY1dBSlFRZg?oc=5)
+
+---
+
+### [Immune response modulation by podocyte-specific expression of regulated in development and DNA damage 1 in diabetic kidney disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XX2dRUHNTQ1BNWEc3MkJmdVFmXzBGWm5HbXpKeDNLTDhlMFdLS1FWYy1BTWh1aUZHMExYbVBQWEc3NlB5SC1ydW5vUEd4bHNJSmN5eWhzd0R5R1ZUbnRF?oc=5)
+
+2026-12-17
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XX2dRUHNTQ1BNWEc3MkJmdVFmXzBGWm5HbXpKeDNLTDhlMFdLS1FWYy1BTWh1aUZHMExYbVBQWEc3NlB5SC1ydW5vUEd4bHNJSmN5eWhzd0R5R1ZUbnRF?oc=5)
+
+---
+
+### [Impact of Coexisting Diabetic Kidney Disease on Non-diabetic Kidney Disease: Kidney Failure and Mortality Outcomes From Saudi Arabia](https://news.google.com/rss/articles/CBMimAJBVV95cUxNUkZkTEJmSHd0bGVmTDlHMGxzWXdRaHBEWlVSTHdxMGtqaGRlTHJjVlZaVDFOWWlJeVI4d3BhMmhiVmNzV2h4eEtOTmJPRlZ4TFpIaE5UNGZpcEdCMWpoUHhLYjlBZVhJZTR4eHRkRFJ4Qjl5MlozSUlJM00zOWtFTXFGcmZVZV9hYVEzS1ZXdEdhVENjVjZKNjhfU0VGZ29KLTZRY2dKYXZ2NVdoUENlcFFYRXlJMzk5T1hIQjF5NjlsU2NrU2pXYjhrRlF4eXdjWVQwYXBzMEJQUTljbnJRWmdIdWlQWFNHTDNWa19mNzlJaThIcU0tX1NiOXRQaHA4WXB5T01BekNRUG1QV0hnbVBNaU9HMkVN?oc=5)
+
+2026-12-17
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxNUkZkTEJmSHd0bGVmTDlHMGxzWXdRaHBEWlVSTHdxMGtqaGRlTHJjVlZaVDFOWWlJeVI4d3BhMmhiVmNzV2h4eEtOTmJPRlZ4TFpIaE5UNGZpcEdCMWpoUHhLYjlBZVhJZTR4eHRkRFJ4Qjl5MlozSUlJM00zOWtFTXFGcmZVZV9hYVEzS1ZXdEdhVENjVjZKNjhfU0VGZ29KLTZRY2dKYXZ2NVdoUENlcFFYRXlJMzk5T1hIQjF5NjlsU2NrU2pXYjhrRlF4eXdjWVQwYXBzMEJQUTljbnJRWmdIdWlQWFNHTDNWa19mNzlJaThIcU0tX1NiOXRQaHA4WXB5T01BekNRUG1QV0hnbVBNaU9HMkVN?oc=5)
+
+---
+
+### [Inflammation Markers Track Mortality in Diabetic Kidney Disease, but Evidence Is Weak](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdnNhdFU2aGpIR1ZzSzRMaFZSWGRkOExwaG9HQUd2Znc1blFIRWVVSkg5a0g2cGh0ZmNpUXRmMUEzaFR1S0hrNkJLRnpSNmRwWElVWHNmVTY0OWdWa1hESTAtQkNGa2c3eDhuaktWMkZmejA1UmpqcWZ6QUEtbjk1NE1nR2ZiamI0UG15Z3ByUjVqbzhTQ1VXMnBjM1QyekFZOHU1SmU0RHFuYi1WZlE?oc=5)
+
+2026-12-16
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdnNhdFU2aGpIR1ZzSzRMaFZSWGRkOExwaG9HQUd2Znc1blFIRWVVSkg5a0g2cGh0ZmNpUXRmMUEzaFR1S0hrNkJLRnpSNmRwWElVWHNmVTY0OWdWa1hESTAtQkNGa2c3eDhuaktWMkZmejA1UmpqcWZ6QUEtbjk1NE1nR2ZiamI0UG15Z3ByUjVqbzhTQ1VXMnBjM1QyekFZOHU1SmU0RHFuYi1WZlE?oc=5)
+
+---
+
+### [Renin lineage cells show no glomerular recruitment but pancreatic enrichment in experimental diabetic kidney disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wX2hXWmtiVFJQc1FXWTg3LXcwYmtRRjY5S0p0Wm82RUJTWHVDWkdGeEg2a0dQQWhPeW5Cai1SR1pzUllGWlJHWTZSN204R0Z4RGVyekhVeFRJejdjLTBB?oc=5)
+
+2026-12-16
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wX2hXWmtiVFJQc1FXWTg3LXcwYmtRRjY5S0p0Wm82RUJTWHVDWkdGeEg2a0dQQWhPeW5Cai1SR1pzUllGWlJHWTZSN204R0Z4RGVyekhVeFRJejdjLTBB?oc=5)
+
+---
+
+### [A Hypothesis Links Repeated Nutrient Exposure to Diabetic Kidney Disease](https://news.google.com/rss/articles/CBMingFBVV95cUxOazNFYW8wZDJneFBTMFVOVUwwaTc1UzRCVXBwempjRWtzZGJJM1h5WFJLV1lVbGJtZUpDcUtPTUhLdy1IbWo2a1ZleFFsVXJSNUZEWmFpUzVsNEQtS1JjeTEwSWwwOVFCbDd0bF9kVHBCN2o5cWRlNm1YcjUxUHpiUHVYMXMydmpFaDdDN3B5V3R0aFdVRVNlY3JzV0NKQQ?oc=5)
+
+2026-12-16
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOazNFYW8wZDJneFBTMFVOVUwwaTc1UzRCVXBwempjRWtzZGJJM1h5WFJLV1lVbGJtZUpDcUtPTUhLdy1IbWo2a1ZleFFsVXJSNUZEWmFpUzVsNEQtS1JjeTEwSWwwOVFCbDd0bF9kVHBCN2o5cWRlNm1YcjUxUHpiUHVYMXMydmpFaDdDN3B5V3R0aFdVRVNlY3JzV0NKQQ?oc=5)
+
+---
 
 ### [Prolactin Association in Diabetic Kidney Disease Was Strongest Below eGFR 15](https://news.google.com/rss/articles/CBMiowFBVV95cUxQUG5oLW1mRDJwckJVX2hDb3JQZFhLQTdGNVkwZFNzNGZ0SDdYRUVIVWtHQ1kyVTY5bFJhSUtmZ2tJclhrZGRaTHRzRVI1Ui1XVUFqMWFIenVtay05eFRrNGU3dFF3ZkN1MEZwcHNBNkw1R29jY2ZCeVNhSThwdllNTGlKV3JvMDAxTUs4Y3hQblEzVVdNb0ptakFKX3VDVG83YnNF?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "endocarditis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about endocarditis. 6 articles, 1 related drugs."
+description: "Health news about endocarditis. 7 articles, 1 related drugs."
 permalink: /news/endocarditis/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # endocarditis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about endocarditis?">
-<strong>endocarditis</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>endocarditis</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “endocarditis” and li
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Restarting the Clock: Valve Cultures and Antibiotic Duration After Endocarditis Surgery](https://news.google.com/rss/articles/CBMizgFBVV95cUxONEZ2c2hQTDhtZlV5Q3RucWw3T1h3NTRtZGJ3U21lU1dPdC1LQ0l1REd5bThsQXdXaWxuVlVOenZYQnJpclpXZXJaWUxGYkd2bFF0LWxlYUNmVG9uazlJX2hpLVl1ZDhpQS1fWmZUeUp2Ui1wQkNBQ2REWTJNTHJLLWRLczU0M0g1MGhpd2lGdkZpM1hBVjFfX0MwaW9Tc2tnWC1adjM2N2s3N0FKMkdDZ2gxOFNZM0VRa185YlNRNU44cHppTXFQMXU4d2s5UQ?oc=5)
+
+2026-12-18
+
+Source: [IDSA](https://news.google.com/rss/articles/CBMizgFBVV95cUxONEZ2c2hQTDhtZlV5Q3RucWw3T1h3NTRtZGJ3U21lU1dPdC1LQ0l1REd5bThsQXdXaWxuVlVOenZYQnJpclpXZXJaWUxGYkd2bFF0LWxlYUNmVG9uazlJX2hpLVl1ZDhpQS1fWmZUeUp2Ui1wQkNBQ2REWTJNTHJLLWRLczU0M0g1MGhpd2lGdkZpM1hBVjFfX0MwaW9Tc2tnWC1adjM2N2s3N0FKMkdDZ2gxOFNZM0VRa185YlNRNU44cHppTXFQMXU4d2s5UQ?oc=5)
+
+---
 
 ### [Dog survives rare case of tricuspid valve infective endocarditis - American Animal Hospital Association](https://news.google.com/rss/articles/CBMivgFBVV95cUxPLW9lWUd1eDVkek1QcGNNX3pYTzQ0c2JlWjFCY21sSGdtemNSQndTQjFaYmFFdWp1OVNPVVl6VVVmaHQtUjlTS096bmVhRHB6a0oxVkx3OW8tZm5qanpBR1VMV1RRMjM1amZ6dG52cU83VnhvdVgtVEVPbUE0ZTFBaXk2akF3QnNpYjIyeGphbjZQOUoxS25BT3VGaTRIMWNUVlNzc3ZVQkNxNk9YSmZIaTh5UDI0dTVjQXFXdmh3?oc=5)
 

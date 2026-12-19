@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lisinopril. 6 predicted indications."
 permalink: /news/lisinopril/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Lisinopril News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Lisinopril with the latest h
 </div>
 
 ## Related News (50)
+
+### [UToledo Researcher Honored for Contributions to Heart Disease Research - UToledo News](https://news.google.com/rss/articles/CBMitwFBVV95cUxQUmVucGV1aUlRbExsNTVianotc0dmSnU1Vlg2bVc2MHZ5OUlhT2g1dFZqT2JJdkoyZUdibmRHSmFsNnhycDBrZ2tWZ1hmSmNDS3dsWDRXMW1HY2FtR04wS1hhMUZ6bWxYSTJtR0w3VVByNERwNWg4YTdEaE9oTFVoWVhFRWI5Q29heXg1aENzSk9qUm1pOUYxTmdLS1h5bVc3VzBOenV3WW5fT0FReTFTZzlJZDlYSlk?oc=5)
+
+2026-12-17 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [UToledo News](https://news.google.com/rss/articles/CBMitwFBVV95cUxQUmVucGV1aUlRbExsNTVianotc0dmSnU1Vlg2bVc2MHZ5OUlhT2g1dFZqT2JJdkoyZUdibmRHSmFsNnhycDBrZ2tWZ1hmSmNDS3dsWDRXMW1HY2FtR04wS1hhMUZ6bWxYSTJtR0w3VVByNERwNWg4YTdEaE9oTFVoWVhFRWI5Q29heXg1aENzSk9qUm1pOUYxTmdLS1h5bVc3VzBOenV3WW5fT0FReTFTZzlJZDlYSlk?oc=5)
+
+---
 
 ### [Nanotechnology brings lab-grade heart failure testing to smartphones](https://news.google.com/rss/articles/CBMitwFBVV95cUxNNml0ZmdRMGZNbTh5ZHFuNWk4ZjJ6UC1FSExCZFRmRHFaMFN2Q25OTmVPZ19EdGcxd2tQUFowQ1I3Tm5ZMXNwVUNrSnRCUU5DMHZ6eHZTVkhIRmQxMTd6TmNhNTJpTVN2eDdYODV2MUk1UkpvQldNdTloNzUyUGFGcS1MMURMWnlHX1JINFFjaVpqcl85dnVTQllKODQxZXkwNmtJQTdzT0s1ejVNNzBTVjZPX0dxVlU?oc=5)
 
@@ -527,16 +537,6 @@ Source: [Demokratis.co.id](https://news.google.com/rss/articles/CBMieEFVX3lxTE5Q
 <span class="news-basis">Link: “cardiovascular disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
 
 Source: [IndexBox](https://news.google.com/rss/articles/CBMixgFBVV95cUxQckp0VHhIa19PSUZjVExfY3ZvdC1Kd3FSWVZiZXNqczFYY2hXZ0xtblhUZnB4WlBGQllINS0tOGlNZGwyN2lXQ2xWZGdxVUpjd05IV2xCUEdJaFFxdDV6bFVOSlhrNkhnWTl0VTRIMEdhUzZWcHZMSmRJeXRDRVlzVjNxTVY2VnNuSkRoQUlLdHNELTNKei1ucGhueldjNWpvOWx2UGI0SFVIVWp1c2xOM3V4NHZmVmZ6N0NaOWgxdl9LcUtyelE?oc=5)
-
----
-
-### [Study Links Food Chemicals to Hypertension and Heart Disease](https://news.google.com/rss/articles/CBMiakFVX3lxTE5oTG80dEhEbWc4LVRNQ0xXQnppSUVoNVRWUXdBWm1QSDlvWVF5T293TmtycmRmUVFPTjZROGZxZW5VZ2dYQTJjQnlabEVFa0t0STVVb3N5bVA2VjRMSTgtOWlXTmUzRWdybUE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
-
-Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiakFVX3lxTE5oTG80dEhEbWc4LVRNQ0xXQnppSUVoNVRWUXdBWm1QSDlvWVF5T293TmtycmRmUVFPTjZROGZxZW5VZ2dYQTJjQnlabEVFa0t0STVVb3N5bVA2VjRMSTgtOWlXTmUzRWdybUE?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "stroke News"
 parent: Health News
 nav_exclude: true
-description: "Health news about stroke. 41 articles, 1 related drugs."
+description: "Health news about stroke. 42 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # stroke News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about stroke?">
-<strong>stroke</strong> currently has <strong>41 news articles</strong> and 1 related drugs.
+<strong>stroke</strong> currently has <strong>42 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “stroke” and lists th
 </ul>
 </div>
 
-## Related News (41)
+## Related News (42)
 
 ### [Parents give intensive stroke rehabilitation high marks for young children - Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaTIyZ1E3MkFwejdILWszU3hiTVpxUkRjRDBEZDhpUVJUUkV1aFZRVkdNcjdJalZoYzNCWkdtRnFoM0JjdEwwdUlDVlNXX3ZFb25NbDZ5SUYtMUpzdmRETFE0ZUhGdTg4aU1vVWJVekR0RHJsallUV1JHOFE3X0hkT1VQaXZrbXk0?oc=5)
 
@@ -85,6 +85,14 @@ Source: [www.heart.org](https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ2N
 2026-12-16
 
 Source: [UAMS News](https://news.google.com/rss/articles/CBMixAFBVV95cUxNcFBMMVE1VUVHOXdlczdtbFJPMnNEWE1OOUtya2lpU05jZG9mMzNEUTlFMEYyY3hQZXhLME5LWWNjejNXdWlWQ21YblVuYTdhWUEtNUFTU0ZneGhEQTd5RERVdFI2cmNGZXJPZDE1Vl9NdjE4WGNHTVdqU0dRNDNPcm9yYUVzS0thbXV0UmVRLUpnV3ZBUGx6WU1STllobEdwQWdWRE15NFB1VlZ1VC1uSE93RzFIVFh6cTJfdXJ6VXdFQzN3?oc=5)
+
+---
+
+### [Otago dad who had stroke, brain surgeries and paralysis takes on 55km swim - The Press](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNS1phTkl4bFp1Ym84emN2T2FVNWxscmVhSHlpdTB2VXRtdXJJVUJxQXh0ejZCYTlpUmFWU1hpVTdNOU13dDZnMHFLck1aenNyU3BodC1KNFhZcGtjeGl6ekw5Mk01LU1JVEh4akhEaW1faWI0dlRiSXlfRFAyZEs1UE40d3owc2F2NVFLYnY0RmNHYXE4bjVWQW1DSzBzRFpmLTdMbkdBc3YtRllOZVlpOVM4M3k5NVB0c0JON0tLVUJsV1hPR3RydjNDWmxuVWlwQU16NF8zd25fZ2xKX3c?oc=5)
+
+2026-12-16
+
+Source: [The Press](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNS1phTkl4bFp1Ym84emN2T2FVNWxscmVhSHlpdTB2VXRtdXJJVUJxQXh0ejZCYTlpUmFWU1hpVTdNOU13dDZnMHFLck1aenNyU3BodC1KNFhZcGtjeGl6ekw5Mk01LU1JVEh4akhEaW1faWI0dlRiSXlfRFAyZEs1UE40d3owc2F2NVFLYnY0RmNHYXE4bjVWQW1DSzBzRFpmLTdMbkdBc3YtRllOZVlpOVM4M3k5NVB0c0JON0tLVUJsV1hPR3RydjNDWmxuVWlwQU16NF8zd25fZ2xKX3c?oc=5)
 
 ---
 

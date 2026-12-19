@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Venetoclax. 6 predicted indications."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Venetoclax News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Venetoclax?">
-<strong>Venetoclax</strong> currently has <strong>26 news articles</strong>, with 6 predicted indications.
+<strong>Venetoclax</strong> currently has <strong>29 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,37 @@ This page combines the AI-predicted indications for Venetoclax with the latest h
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (29)
+
+### [‘This is not just happening in Ladera’: 6 Ewing sarcoma cases emerge in Riverside County - The Press](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZEpUeFg2b2xUSTZIVThFVThuUlVuZ3RrSmVHUFNySTduQWVFd3V0VEhjWUJENjQxUEVzS3ZKQktndDRLUkNEeU8xM1JrZmVzVy04VVdaSi1aR1dsTXk0WWg4WXUyc1NUemFkd3JMaElKWVdnVkpJSjFZRzJXM2dXU1Z0V2lFMjFkY1FYWGZvRFBYay1EUU40eWVPWHVheGZlWDZCSUw2UmR2RFl0cG1TVGNXX1pmWDVkVWZPUzBqTS1sVWl0dXdlcA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
+
+Source: [The Press-Enterprise](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZEpUeFg2b2xUSTZIVThFVThuUlVuZ3RrSmVHUFNySTduQWVFd3V0VEhjWUJENjQxUEVzS3ZKQktndDRLUkNEeU8xM1JrZmVzVy04VVdaSi1aR1dsTXk0WWg4WXUyc1NUemFkd3JMaElKWVdnVkpJSjFZRzJXM2dXU1Z0V2lFMjFkY1FYWGZvRFBYay1EUU40eWVPWHVheGZlWDZCSUw2UmR2RFl0cG1TVGNXX1pmWDVkVWZPUzBqTS1sVWl0dXdlcA?oc=5)
+
+---
+
+### [State Report Finds Ewing Sarcoma Cases Among Ladera Ranch Youth More Than Seven Times Expected, Cause Unknown](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbGZyMW9rRmxRWFl0bmx0Z2V3aUhMMnJpcHpCcExPR0RZT0Ezd3lSZFFTTjU3MkhUd1NVY2ViejR0VG9FVmllZmQ4bngtc2RnamZaSXFxZVlVNUhMNFhUc2ZHSmI4c3gxTzdjakxaZ1ZmUkFCNWNtNVhxTU9BR01RcTE3eHJkUFJHZzBYRGt3UUxvaVR0XzBjU25zT2RVWXRNTUdudG5aSml0UFY1YmxVX2RlWkJLR0NSb1plYWRsR19ZSGg0azRZTjlrVDExcFlz?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbGZyMW9rRmxRWFl0bmx0Z2V3aUhMMnJpcHpCcExPR0RZT0Ezd3lSZFFTTjU3MkhUd1NVY2ViejR0VG9FVmllZmQ4bngtc2RnamZaSXFxZVlVNUhMNFhUc2ZHSmI4c3gxTzdjakxaZ1ZmUkFCNWNtNVhxTU9BR01RcTE3eHJkUFJHZzBYRGt3UUxvaVR0XzBjU25zT2RVWXRNTUdudG5aSml0UFY1YmxVX2RlWkJLR0NSb1plYWRsR19ZSGg0azRZTjlrVDExcFlz?oc=5)
+
+---
+
+### [Ewing sarcoma cancer cluster confirmed in Ladera Ranch - NBC Los Angeles](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQlFySTVXM01kT2R3cVZLU3lQb182dVRxQUpYVUlBSDF0bWEyWXdWeUhDTnU2Q1ZmYnZkWWdWUzEzeWtQbWExX2NHZmRLTHNObGozbC1RVG92NkgzelRYakRIaHotV3dFQ05JNEJzemlObHBzSVFOcUZnbUh3V1d6bmhLMlM2a0NGNDY5S3B5NVVlTWo0RGVGX0dHUGZBLUJEdk5zMU9BWi1LTnR5c2ZJ0gG3AUFVX3lxTE9VVjN4bmgxTzRyRU40UXgxMTZYU3FUQ1pPME1CMFJlcFJwUWE4WmQyUFZrNHNtcVVvb3VhbGRTSWpEYm5tWkFNX0w4dHFDdjJKWEpfMGktSF9hTnFPRW9DaDNDdm9OM1hWTzJIZjZpUnh3clNpQUw0MHByQnU3WVIyNmk5eW5xRG1sNDlVclRYWllnZDFiTHB2U0gybktEMm03WXNjdERvazR6Ny1oRzcySDVtVXFMOA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
+
+Source: [NBC Los Angeles](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQlFySTVXM01kT2R3cVZLU3lQb182dVRxQUpYVUlBSDF0bWEyWXdWeUhDTnU2Q1ZmYnZkWWdWUzEzeWtQbWExX2NHZmRLTHNObGozbC1RVG92NkgzelRYakRIaHotV3dFQ05JNEJzemlObHBzSVFOcUZnbUh3V1d6bmhLMlM2a0NGNDY5S3B5NVVlTWo0RGVGX0dHUGZBLUJEdk5zMU9BWi1LTnR5c2ZJ0gG3AUFVX3lxTE9VVjN4bmgxTzRyRU40UXgxMTZYU3FUQ1pPME1CMFJlcFJwUWE4WmQyUFZrNHNtcVVvb3VhbGRTSWpEYm5tWkFNX0w4dHFDdjJKWEpfMGktSF9hTnFPRW9DaDNDdm9OM1hWTzJIZjZpUnh3clNpQUw0MHByQnU3WVIyNmk5eW5xRG1sNDlVclRYWllnZDFiTHB2U0gybktEMm03WXNjdERvazR6Ny1oRzcySDVtVXFMOA?oc=5)
+
+---
 
 ### [Growth in the Metastatic Cancer Drugs Market Fueled by Rising Industry Adoption](https://news.google.com/rss/articles/CBMingFBVV95cUxNYy0wMjN0ZFpEMkhGRGxyT0c4OUY3OEplMzdsWGQxakhwT19NakRlX1BVR2hRQmc1TmZfSUJyYVdLUzRQZWNUY1FQYXdXWEhmbkFrN3oyeG9uRElnQktUeDJMNXpCVTF6dHFlN1lFYUhQZUJKek5UNTZJS0xrMjdSY1lxSlRzbmlrNktuU0dRQnR5QWR1SUMwZWswMC1JZw?oc=5)
 
