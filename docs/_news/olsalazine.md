@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Olsalazine with the latest h
 <li class="indication-matched">myelodysplastic syndrome<span class="indication-tag">📰 myelodysplastic syndrome</span></li>
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
 <li>diffuse alopecia areata</li>
 <li>partial deletion of the long arm of chromosome 5</li>
 <li>unclassified myelodysplastic syndrome</li>
@@ -81,6 +81,16 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Vogue Adria](https://news.google.com/rss/articles/CBMiWkFVX3lxTE84ckFOaE1aYUgwUmYtblRfcXlYTUQ0S0h2N21talRfQVdXb3dJVGNUZ0EyYjVOcm1CbmxrVFNldm1RUXBOVkkzeXZFaGpPX3Vuc0k5Z2JMamRwUQ?oc=5)
+
+---
+
+### [Analysis of outcomes in acute myeloid leukemia or myelodysplastic syndrome (IMAGE)](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wX0VOSnVEMUQ5VjY5a3VBSFNCU2F4Um5NN1pMZlNWWVUtX3lvN2d2ZF9FbTN6cHlWaEtFVFFtbnYwbWRnRExyRDlkZk1nV1BNMWN5cHZIVWk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">myelodysplastic syndrome</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myelodysplastic syndrome” → predicted indication “myelodysplastic syndrome” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wX0VOSnVEMUQ5VjY5a3VBSFNCU2F4Um5NN1pMZlNWWVUtX3lvN2d2ZF9FbTN6cHlWaEtFVFFtbnYwbWRnRExyRDlkZk1nV1BNMWN5cHZIVWk?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [EIN News](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVVlNQXA3
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [theflaremagazine.co.uk](https://news.google.com/rss/articles/CBMilgFBVV95cUxORnRJVW5LbW9YLWFXbEpmd1Jfd0xacmNPWVpXbURONFJRdnZBYzBZaktJbHBFb0RIRk0yUEtfekd3dHdLaVpQTXpHWEhVbTZaY3c2SVl1SUs5N19HSnFsWFVSSDI1ajBtQVJrT3F2UnpUWElhYVpzVmVUVUwyY1ZSUXZzeE52Vmh5TnJQb21YWVBBRkRZakE?oc=5)
-
----
-
-### [WWE Star Thea Hail Reveals She Has No Regrets About Shaving Her Head Amid Alopecia Battle - NDTV Sports](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLXpMU2VYUWc1QllET1pia2hmTFhyZGhjNjBKN1Jya3UtaVFyQ3pkWlFIMk9UUTNUS1pwN1dnbjBCdGJHSHI5bEl5VGNSR0ctTzJCVTJuRWJVS1FfOXE0bFU4bjI1UVNMTHBJMl8xMlh3QzRZeXd4QlkySHRkVWtja1dteWlmZ3d1S0xNS3VLTVl3OWswTnVOeHVtSndiZnFiZlRSbDVhb084dW1oY3hHV2xmcm4tSlloZ0NXSUR3YmlMY0dHMlJ5SA?oc=5)
-
-2026-12-07 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [NDTV Sports](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLXpMU2VYUWc1QllET1pia2hmTFhyZGhjNjBKN1Jya3UtaVFyQ3pkWlFIMk9UUTNUS1pwN1dnbjBCdGJHSHI5bEl5VGNSR0ctTzJCVTJuRWJVS1FfOXE0bFU4bjI1UVNMTHBJMl8xMlh3QzRZeXd4QlkySHRkVWtja1dteWlmZ3d1S0xNS3VLTVl3OWswTnVOeHVtSndiZnFiZlRSbDVhb084dW1oY3hHV2xmcm4tSlloZ0NXSUR3YmlMY0dHMlJ5SA?oc=5)
 
 ---
 

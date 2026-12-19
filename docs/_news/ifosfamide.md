@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ifosfamide. 10 predicted indications."
 permalink: /news/ifosfamide/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Ifosfamide News
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Ifosfamide with the latest h
 
 ## Related News (50)
 
+### [Olubukola Ayodele: Stage 4 Is Not a Prognosis – Rethinking Metastatic Breast Cancer](https://news.google.com/rss/articles/CBMidkFVX3lxTE5FY01HZUhyMTlQLWJ1bk1wWVJCai1zTk84SWNFd3U4YnphVm5pdTFKZGtiaGk3U2FkbkI2RllYUHY1b1FDYWxTZ2hLd2R1OFlFeTIwOUlaekFWbFJob1RRNE95N3NfZDJfQXZTeld0cm93b181Qnc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMidkFVX3lxTE5FY01HZUhyMTlQLWJ1bk1wWVJCai1zTk84SWNFd3U4YnphVm5pdTFKZGtiaGk3U2FkbkI2RllYUHY1b1FDYWxTZ2hLd2R1OFlFeTIwOUlaekFWbFJob1RRNE95N3NfZDJfQXZTeld0cm93b181Qnc?oc=5)
+
+---
+
 ### [A light-activated nanoparticle pairs gene editing with photodynamic therapy against triple-negative breast cancer](https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zR20ySDlhV2xubzRVN1ZmdXVRbXFGWjFVcVpUMjlLRFBJVzl4c0ZSd0dSY2ZHc0lTWi1saDdxUV9IQmhhRmhveDFxT0FsMWJfamxfaHdvV2xMWDAx?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -61,6 +71,16 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zR20yS
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Newswise](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNjRPcGtQcTZDQnhsdDdVUzZrUkNfWi1IV0JxTFdNUTZjVnhva0xXWTl1aHdYYVhyVWlxaGFRLXlXS2xza3J3bmEwdXJZMzZIRFNlRjRWTW51bXZ1TlRXUHkzNmdsTnpqNjdrNkNfSU9YcWM0OG80MXZkT1BWNVVoNC1Ka0kxNk1qQkx0czVIWGZCbE9FblZZNHoyVmQyTU1oOFhMbFFUdE9Tc0JxYlhPVE5CdUViSjhoaTdwTC1JOTN2bDRBVWdsVTZaWjlJYTVqYTlGVllydkNBcG54RGVHamU2LUtqUGVYc3FqVzhuSjBFdzDSAfMBQVVfeXFMUDY0T3BrUHE2Q0J4bHQ3VVM2a1JDX1otSFdCcUxXTVE2Y1Z4b2tMV1k5dWh3WGFYclVpcWhhUS15V0tsc2tyd25hMHVyWTM2SERTZUY0Vk1udW12dU5UV1B5MzZnbE56ajY3azZDX0lPWHFjNDhvNDF2ZE9QVjVVaDQtSmtJMTZNakJMdHM1SFhmQmxPRW5WWTR6MlZkMk1NaDhYTGxRVHRPU3NCcWJYT1ROQnVFYko4aGk3cEwtSTkzdmw0QVVnbFU2Wlo5SWE1amE5RlZZcnZDQXBueERlR2plNi1LalBlWHNxalc4bkowRXcw?oc=5)
+
+---
+
+### [Analysis of outcomes in acute myeloid leukemia or myelodysplastic syndrome (IMAGE)](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wX0VOSnVEMUQ5VjY5a3VBSFNCU2F4Um5NN1pMZlNWWVUtX3lvN2d2ZF9FbTN6cHlWaEtFVFFtbnYwbWRnRExyRDlkZk1nV1BNMWN5cHZIVWk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">myelodysplastic syndrome</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myelodysplastic syndrome” → predicted indication “myelodysplastic syndrome” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wX0VOSnVEMUQ5VjY5a3VBSFNCU2F4Um5NN1pMZlNWWVUtX3lvN2d2ZF9FbTN6cHlWaEtFVFFtbnYwbWRnRExyRDlkZk1nV1BNMWN5cHZIVWk?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxNck9
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Oncology News Central](https://news.google.com/rss/articles/CBMivwFBVV95cUxOcGx5UG9Tb2pnWnpwX0JkNmRDTHBMdlY5Zk1sSkNGcVpJX0lBYUhUa00xRzd5em40dkJxeEw4OFFiS3JTdVhTZlZTU3hlSVd6VGFYYmd4QTh4OVQwSTdvczhHdUtDWWgzNnQ5bTNyWjRNWnBzSnFzU3dxLXBCaGVXcTloVlNYSklTZTUzTmlCRFdwUDJsNHhiRjNwbDAyNTRqZ1dBX2VNc1FMX0NkQW9hMXZZTEJsU2Qta25acEVlYw?oc=5)
-
----
-
-### [GLP-1s May Lower Risk of Breast Cancer Recurrence - Sandra Rose](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYWMtSC1hUmR3SEx4SkFrRXZURHg2dld3ZE8tbklBbFF4Q0gxeUtLa05KeHFuRUw4S01IZFB1eHhBb1JDYlkxalp2amJib19uRkp3UnF5SmRsSjNlNGpOWlIyMmJwMGdKM255WlU5aWFaZGhxZ0FPMDlvVlUwRmNGU01vNTdMSXRy?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Sandra Rose](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYWMtSC1hUmR3SEx4SkFrRXZURHg2dld3ZE8tbklBbFF4Q0gxeUtLa05KeHFuRUw4S01IZFB1eHhBb1JDYlkxalp2amJib19uRkp3UnF5SmRsSjNlNGpOWlIyMmJwMGdKM255WlU5aWFaZGhxZ0FPMDlvVlUwRmNGU01vNTdMSXRy?oc=5)
-
----
-
-### [Combination therapy for breast cancer cells in brain fluid increases survival](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSndQbjB1VG1TTFBNR3Jja1VPWGNMSEI0Tk01RFl3Szk1RXB2c1ZFeVRPLURwSUFsbEtSSW53SlJjeHFhRWltUFEtLTh3MGlXNjBQOEFGc2JHWU9ITWw1R3IxVlg1NDFzb1NfdU1WWFp0dnFZY2wtczl4MEQtazV1dTJwc3VRbHMwR0hTTVJUUEMwaDh2UDdHVmp2UVRlVHdPWlRrT19WY25nUQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [WDEZ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSndQbjB1VG1TTFBNR3Jja1VPWGNMSEI0Tk01RFl3Szk1RXB2c1ZFeVRPLURwSUFsbEtSSW53SlJjeHFhRWltUFEtLTh3MGlXNjBQOEFGc2JHWU9ITWw1R3IxVlg1NDFzb1NfdU1WWFp0dnFZY2wtczl4MEQtazV1dTJwc3VRbHMwR0hTTVJUUEMwaDh2UDdHVmp2UVRlVHdPWlRrT19WY25nUQ?oc=5) · [Reuters](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMS1oVkdLNzItUnUxdFlBOWMyeTQ4aXAwZ0hBQ1l4dTA5T3F2NHZfWGk1STFzbkFRSnZtaGJQdV8xY3FGMVR2MHR0bl9RNk80UDR1WWhvVVgtUlJ4cHRPT1JNSHRpNWJTaEVJNUxzc28xSHlVbENnQ1liYkJnQ08tUHVkbDZURVNEZFMwb0VLVV9WUVpSWEZGWjcybzYtU1JfQmV1UmlBQm4wdnBXS3d5RjdoZUVfeTdMamQxeHBuYnNubnBxc3FHWmxtTWp2bnd5b1dudnV1SjAzQQ?oc=5)
 
 ---
 

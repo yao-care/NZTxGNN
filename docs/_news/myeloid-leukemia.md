@@ -3,9 +3,9 @@ layout: default
 title: "myeloid leukaemia (myeloid leukemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myeloid leukaemia (myeloid leukemia). 22 articles, 5 related drugs."
+description: "Health news about myeloid leukaemia (myeloid leukemia). 26 articles, 5 related drugs."
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # myeloid leukaemia (myeloid leukemia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about myeloid leukaemia (myeloid leukemia)?">
-<strong>myeloid leukaemia (myeloid leukemia)</strong> currently has <strong>22 news articles</strong> and 5 related drugs.
+<strong>myeloid leukaemia (myeloid leukemia)</strong> currently has <strong>26 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,39 @@ This page brings together the latest health news about “myeloid leukaemia” a
 </ul>
 </div>
 
-## Related News (22)
+## Related News (26)
+
+### [Ester in 't Groen - Damen։ Reflecting on Challenges and Advances in Acute Myeloid Leukemia Beyond ASH 2026](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMXgtaGxUOWZvSjUxU3FxZFdLaGZnUEpHNTZQVVgtY21RcVA5d01sdW5EeHktaTdvUGxpVTVEc1ExcjhpRVJIcDZZN2h5akpVTzlDY1dmdU43OWFZQ1FmLWxsaGtvSnptUHVkME9NVmk0UWg1eHF2MVEwWWVSX1c0emNSUEdzVjZxb3c?oc=5)
+
+2026-12-19
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMXgtaGxUOWZvSjUxU3FxZFdLaGZnUEpHNTZQVVgtY21RcVA5d01sdW5EeHktaTdvUGxpVTVEc1ExcjhpRVJIcDZZN2h5akpVTzlDY1dmdU43OWFZQ1FmLWxsaGtvSnptUHVkME9NVmk0UWg1eHF2MVEwWWVSX1c0emNSUEdzVjZxb3c?oc=5)
+
+---
+
+### [AI-ECG Model Predicts Early Mortality Risk in Acute Myeloid Leukemia - Targeted Onc](https://news.google.com/rss/articles/CBMikAFBVV95cUxNYWg5YURCVkJ1emZoMTVnOEkzRXhsTlFfMmdPS19hTzN3OV9NMFhUMXZ6QUxPMTlndjhrRTdmbFVmd1JNRFktVnUxdE83QzdxWHMxQzU0LVlRaDBhcGVFQi00RFZsY1k1UXBHMjRVUVJ0c1J4djY2M2dObTQtQWJDcXRXcjl5SE9ZOHhQUTVfblk?oc=5)
+
+2026-12-19
+
+Source: [Targeted Onc](https://news.google.com/rss/articles/CBMikAFBVV95cUxNYWg5YURCVkJ1emZoMTVnOEkzRXhsTlFfMmdPS19hTzN3OV9NMFhUMXZ6QUxPMTlndjhrRTdmbFVmd1JNRFktVnUxdE83QzdxWHMxQzU0LVlRaDBhcGVFQi00RFZsY1k1UXBHMjRVUVJ0c1J4djY2M2dObTQtQWJDcXRXcjl5SE9ZOHhQUTVfblk?oc=5)
+
+---
+
+### [Prognostic factors associated with overall survival among Malaysian adults with chronic myeloid leukaemia treated with tyrosine kinase inhibitors | PLOS One](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYzVMRTF1S01ZOWxSSkZkOVU5Tl8tMDludjEzSmhFN2ZCRGFubDJMc0dCUjJlaDZXUEJoQ1E0bS1LVHlORWszRUtiYWhaMEVHSGsxTnlTN0M2cHFoNk1yUTkxLUUzQmdPTUdNOTVSNVZaTDlwcWZTek9XU0NWYWpXVVdEalBOQy03?oc=5)
+
+2026-12-18
+
+Source: [PLOS](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYzVMRTF1S01ZOWxSSkZkOVU5Tl8tMDludjEzSmhFN2ZCRGFubDJMc0dCUjJlaDZXUEJoQ1E0bS1LVHlORWszRUtiYWhaMEVHSGsxTnlTN0M2cHFoNk1yUTkxLUUzQmdPTUdNOTVSNVZaTDlwcWZTek9XU0NWYWpXVVdEalBOQy03?oc=5)
+
+---
+
+### [Analysis of outcomes in acute myeloid leukemia or myelodysplastic syndrome (IMAGE)](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wX0VOSnVEMUQ5VjY5a3VBSFNCU2F4Um5NN1pMZlNWWVUtX3lvN2d2ZF9FbTN6cHlWaEtFVFFtbnYwbWRnRExyRDlkZk1nV1BNMWN5cHZIVWk?oc=5)
+
+2026-12-18
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wX0VOSnVEMUQ5VjY5a3VBSFNCU2F4Um5NN1pMZlNWWVUtX3lvN2d2ZF9FbTN6cHlWaEtFVFFtbnYwbWRnRExyRDlkZk1nV1BNMWN5cHZIVWk?oc=5)
+
+---
 
 ### [Do Mutation Locations Affect Treatment Decisions for Acute Myeloid Leukemia? - University of Colorado Anschutz](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOGhGU3NydHdoTWt2bXA1dWFKdGI3NlJaZmZDNGtvclNPcVF1czZmTEZEQUVkNldQVjB0aTRCUU8zazZ2cVo3d2RBWlpHM0t1R1pYWlRsWGJCVV9lNnh6R01jMmxGbzdMd3Z3WnRGMm9uMEVnS2oxc19iY210T3JCRDV2eEVIYm9XaTNr0gGbAUFVX3lxTE83MURxM0FfY3VIeU5wU0hvZFNCOUxRQzBFOE1UejBPdUI1YjJoZFVmZDhwNE10eEhQb1d4TTRsRHg0emVSMDMtbWpRdkhEUEFkOG5BRzc0MzhiTW1VU2ZqM0J0STdhRWtYTmlQdU9uUGtzNDgzSDRuVms0ck1iMWU5TDJ3Nm9EajZpb0RfZXBDY1MwRFF3NjdxOVo4?oc=5)
 

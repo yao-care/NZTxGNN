@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Irinotecan. 1 predicted indications."
 permalink: /news/irinotecan/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Irinotecan News
@@ -34,6 +34,16 @@ This page combines the AI-predicted indications for Irinotecan with the latest h
 </div>
 
 ## Related News (50)
+
+### [Olubukola Ayodele: Stage 4 Is Not a Prognosis – Rethinking Metastatic Breast Cancer](https://news.google.com/rss/articles/CBMidkFVX3lxTE5FY01HZUhyMTlQLWJ1bk1wWVJCai1zTk84SWNFd3U4YnphVm5pdTFKZGtiaGk3U2FkbkI2RllYUHY1b1FDYWxTZ2hLd2R1OFlFeTIwOUlaekFWbFJob1RRNE95N3NfZDJfQXZTeld0cm93b181Qnc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMidkFVX3lxTE5FY01HZUhyMTlQLWJ1bk1wWVJCai1zTk84SWNFd3U4YnphVm5pdTFKZGtiaGk3U2FkbkI2RllYUHY1b1FDYWxTZ2hLd2R1OFlFeTIwOUlaekFWbFJob1RRNE95N3NfZDJfQXZTeld0cm93b181Qnc?oc=5)
+
+---
 
 ### [A light-activated nanoparticle pairs gene editing with photodynamic therapy against triple-negative breast cancer](https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zR20ySDlhV2xubzRVN1ZmdXVRbXFGWjFVcVpUMjlLRFBJVzl4c0ZSd0dSY2ZHc0lTWi1saDdxUV9IQmhhRmhveDFxT0FsMWJfamxfaHdvV2xMWDAx?oc=5)
 
@@ -522,16 +532,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRmdVa1
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Antigua News](https://news.google.com/rss/articles/CBMilgFBVV95cUxOOG5nUF9YTWkzR1FCck9sVl8wc3dBeHJoRmd2ZnVldFNOOHR1a0U5dlR2My1yd3g1SXk1RkY3YW5KM3VYSzVEZm5Ed3JGYkhvLXFDVnJEcTZrZWU5eTZLS1dnMW5WQUpNSzIzYllkczBZV21KbWZSdm15Z3cxNVV6SzFQOTYwVHp1RTFmUHZDNmotRVJtSHc?oc=5)
-
----
-
-### [Retrospective Study Finds Frequent Metastasis in Rare Inflammatory Lobular Breast Cancer](https://news.google.com/rss/articles/CBMiswFBVV95cUxPdVpUVHU0NTVpMVBCaC1OQ05jTUNjYXNqTGl0V3pTcEZCbGNTaFBsWlhrOFNMNDFZdERGb1ptQlBuRnBPdGstNFlUb3pNZmh2RWRzSUhtYU45MW9kdVdJYXVkX1d1eFI1YmpaUEdVb3dwUk5mVjczTEhBQlRJbjdMMTFuOFotbFBQeGpjTktQM2pVWl9Ma3YyMTZTOFgza1RhRUZpdFhIV0k1ZkRQeTdwOWxnOA?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxPdVpUVHU0NTVpMVBCaC1OQ05jTUNjYXNqTGl0V3pTcEZCbGNTaFBsWlhrOFNMNDFZdERGb1ptQlBuRnBPdGstNFlUb3pNZmh2RWRzSUhtYU45MW9kdVdJYXVkX1d1eFI1YmpaUEdVb3dwUk5mVjczTEhBQlRJbjdMMTFuOFotbFBQeGpjTktQM2pVWl9Ma3YyMTZTOFgza1RhRUZpdFhIV0k1ZkRQeTdwOWxnOA?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "myositis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myositis. 10 articles, 1 related drugs."
+description: "Health news about myositis. 11 articles, 1 related drugs."
 permalink: /news/myositis/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # myositis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about myositis?">
-<strong>myositis</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
+<strong>myositis</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “myositis” and lists 
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
 
 ### [Argenx reports positive Phase 3 data for efgartigimod in myositis](https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUxZR2pjbERnSHRfR2FVTTJNcDF4Z2dRWnJhQ1FGMjVYeFZBd3ZLNE9LbjNoRWpuQ05vLVc5TjVUcFBoVG9rdmlpZVJHdEVNb1hwdmNOVk5fRklXMFpUTkt2dmxhV1NadE92ZnE0UllyMjhldlBJNmVVR3FNVjlPNF9GcTFtcTdJVW5Ha29XZlVfaHFjZXFYdWFyUm9QMHFFX0lYeW9tUHd5ek5oVG5OaE1hcThwLWxHR0E?oc=5)
 
-2026-12-17
+2026-12-19
 
 Source: [scanx.trade](https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUxZR2pjbERnSHRfR2FVTTJNcDF4Z2dRWnJhQ1FGMjVYeFZBd3ZLNE9LbjNoRWpuQ05vLVc5TjVUcFBoVG9rdmlpZVJHdEVNb1hwdmNOVk5fRklXMFpUTkt2dmxhV1NadE92ZnE0UllyMjhldlBJNmVVR3FNVjlPNF9GcTFtcTdJVW5Ha29XZlVfaHFjZXFYdWFyUm9QMHFFX0lYeW9tUHd5ek5oVG5OaE1hcThwLWxHR0E?oc=5)
+
+---
+
+### [Exagen Inc. (XGN) Exagen Forward: Myositis Solution and Autoimmune Pipeline Development - Slideshow - Seeking Alpha](https://news.google.com/rss/articles/CBMizwFBVV95cUxNN2REUHJNWHNJZFF3cXZwUGdLWDkwZHIwQzBscVFZWngyUkluVXZZQXR0U2dmMDY3bGFucGF4aFljc2RONm5aSXJIeFRsOGJXUFlLWUhnbUdkZExadlh6d2JoVEk5Z0JkQlRTUVBuWE16cDhyY1p5dkRDSlJGeXpsd01aa0hVbWc0ZXF3QVNMcUR5QjhOd0pMR25yZ0xoUXUydS11d2pNLUtYZ2kwRVZvWHprOW9WbDYybDhfS1V4eDhLZzZ4andzS2dIMG5PVlk?oc=5)
+
+2026-12-16
+
+Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMizwFBVV95cUxNN2REUHJNWHNJZFF3cXZwUGdLWDkwZHIwQzBscVFZWngyUkluVXZZQXR0U2dmMDY3bGFucGF4aFljc2RONm5aSXJIeFRsOGJXUFlLWUhnbUdkZExadlh6d2JoVEk5Z0JkQlRTUVBuWE16cDhyY1p5dkRDSlJGeXpsd01aa0hVbWc0ZXF3QVNMcUR5QjhOd0pMR25yZ0xoUXUydS11d2pNLUtYZ2kwRVZvWHprOW9WbDYybDhfS1V4eDhLZzZ4andzS2dIMG5PVlk?oc=5)
 
 ---
 

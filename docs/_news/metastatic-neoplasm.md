@@ -3,9 +3,9 @@ layout: default
 title: "metastatic cancer (metastatic neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about metastatic cancer (metastatic neoplasm). 5 articles, 1 related drugs."
+description: "Health news about metastatic cancer (metastatic neoplasm). 6 articles, 1 related drugs."
 permalink: /news/metastatic-neoplasm/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # metastatic cancer (metastatic neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about metastatic cancer (metastatic neoplasm)?">
-<strong>metastatic cancer (metastatic neoplasm)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>metastatic cancer (metastatic neoplasm)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “metastatic cancer” a
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Metastatic Cancer Treatment Market - SNS Insider](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbk5aZlNNNHYtZzJObk9IWTJwU3RQQ0JYRTFYSnI2cjhHRFNZVm9jbk8tb3dRTExQYzRaVXBHR0hKSm1IaEdWMWNLNmlHRWV1aE8yQ21oOTdxdWVvZFRCcmo2YkhQcW9kUXRvVVdDYUpjWlRhN1pTcXp4WDlXeWxRTGtrR2RCSnR6Qnc?oc=5)
+
+2026-12-18
+
+Source: [SNS Insider](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbk5aZlNNNHYtZzJObk9IWTJwU3RQQ0JYRTFYSnI2cjhHRFNZVm9jbk8tb3dRTExQYzRaVXBHR0hKSm1IaEdWMWNLNmlHRWV1aE8yQ21oOTdxdWVvZFRCcmo2YkhQcW9kUXRvVVdDYUpjWlRhN1pTcXp4WDlXeWxRTGtrR2RCSnR6Qnc?oc=5)
+
+---
 
 ### [Growth in the Metastatic Cancer Drugs Market Fueled by Rising Industry Adoption](https://news.google.com/rss/articles/CBMingFBVV95cUxNYy0wMjN0ZFpEMkhGRGxyT0c4OUY3OEplMzdsWGQxakhwT19NakRlX1BVR2hRQmc1TmZfSUJyYVdLUzRQZWNUY1FQYXdXWEhmbkFrN3oyeG9uRElnQktUeDJMNXpCVTF6dHFlN1lFYUhQZUJKek5UNTZJS0xrMjdSY1lxSlRzbmlrNktuU0dRQnR5QWR1SUMwZWswMC1JZw?oc=5)
 

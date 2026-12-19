@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Venetoclax?">
-<strong>Venetoclax</strong> currently has <strong>29 news articles</strong>, with 6 predicted indications.
+<strong>Venetoclax</strong> currently has <strong>31 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Venetoclax with the latest h
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (31)
 
 ### [‘This is not just happening in Ladera’: 6 Ewing sarcoma cases emerge in Riverside County - The Press](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZEpUeFg2b2xUSTZIVThFVThuUlVuZ3RrSmVHUFNySTduQWVFd3V0VEhjWUJENjQxUEVzS3ZKQktndDRLUkNEeU8xM1JrZmVzVy04VVdaSi1aR1dsTXk0WWg4WXUyc1NUemFkd3JMaElKWVdnVkpJSjFZRzJXM2dXU1Z0V2lFMjFkY1FYWGZvRFBYay1EUU40eWVPWHVheGZlWDZCSUw2UmR2RFl0cG1TVGNXX1pmWDVkVWZPUzBqTS1sVWl0dXdlcA?oc=5)
 
@@ -47,6 +47,16 @@ This page combines the AI-predicted indications for Venetoclax with the latest h
 <span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
 
 Source: [The Press-Enterprise](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZEpUeFg2b2xUSTZIVThFVThuUlVuZ3RrSmVHUFNySTduQWVFd3V0VEhjWUJENjQxUEVzS3ZKQktndDRLUkNEeU8xM1JrZmVzVy04VVdaSi1aR1dsTXk0WWg4WXUyc1NUemFkd3JMaElKWVdnVkpJSjFZRzJXM2dXU1Z0V2lFMjFkY1FYWGZvRFBYay1EUU40eWVPWHVheGZlWDZCSUw2UmR2RFl0cG1TVGNXX1pmWDVkVWZPUzBqTS1sVWl0dXdlcA?oc=5)
+
+---
+
+### [Leukemia cells used stiff YTHDC1 protein clumps to resist experimental drugs; venetoclax extended survival in mice - Medical Daily](https://news.google.com/rss/articles/CBMimgFBVV95cUxOaDUzZEpOcUNzR0lVcTFpY20zcWdOU1JDQ0JaU09QLTZoSzhsRmVLRldhUU5hX0lEaFpja3lMUlBFbkNDX3Q5QWNSYmpSc09IMmNHVEpHYmEzcll6eEp3UEZublpyMkpidUphVktleHNJYTlMQldLdkhKSXh6OW1sMzJkeEdTZTE0Z0hGazBoa0lQVHkzY0hhNTVB?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Venetoclax</span>
+
+<span class="news-basis">Link: “venetoclax” → the news mentions this drug</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMimgFBVV95cUxOaDUzZEpOcUNzR0lVcTFpY20zcWdOU1JDQ0JaU09QLTZoSzhsRmVLRldhUU5hX0lEaFpja3lMUlBFbkNDX3Q5QWNSYmpSc09IMmNHVEpHYmEzcll6eEp3UEZublpyMkpidUphVktleHNJYTlMQldLdkhKSXh6OW1sMzJkeEdTZTE0Z0hGazBoa0lQVHkzY0hhNTVB?oc=5)
 
 ---
 
@@ -67,6 +77,16 @@ Source: [SSBCrack](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbGZyMW9r
 <span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
 
 Source: [NBC Los Angeles](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQlFySTVXM01kT2R3cVZLU3lQb182dVRxQUpYVUlBSDF0bWEyWXdWeUhDTnU2Q1ZmYnZkWWdWUzEzeWtQbWExX2NHZmRLTHNObGozbC1RVG92NkgzelRYakRIaHotV3dFQ05JNEJzemlObHBzSVFOcUZnbUh3V1d6bmhLMlM2a0NGNDY5S3B5NVVlTWo0RGVGX0dHUGZBLUJEdk5zMU9BWi1LTnR5c2ZJ0gG3AUFVX3lxTE9VVjN4bmgxTzRyRU40UXgxMTZYU3FUQ1pPME1CMFJlcFJwUWE4WmQyUFZrNHNtcVVvb3VhbGRTSWpEYm5tWkFNX0w4dHFDdjJKWEpfMGktSF9hTnFPRW9DaDNDdm9OM1hWTzJIZjZpUnh3clNpQUw0MHByQnU3WVIyNmk5eW5xRG1sNDlVclRYWllnZDFiTHB2U0gybktEMm03WXNjdERvazR6Ny1oRzcySDVtVXFMOA?oc=5)
+
+---
+
+### [Metastatic Cancer Treatment Market - SNS Insider](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbk5aZlNNNHYtZzJObk9IWTJwU3RQQ0JYRTFYSnI2cjhHRFNZVm9jbk8tb3dRTExQYzRaVXBHR0hKSm1IaEdWMWNLNmlHRWV1aE8yQ21oOTdxdWVvZFRCcmo2YkhQcW9kUXRvVVdDYUpjWlRhN1pTcXp4WDlXeWxRTGtrR2RCSnR6Qnc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">metastatic cancer</span>
+
+<span class="news-basis">Link: “metastatic cancer” → predicted indication “metastatic neoplasm” (L5)</span>
+
+Source: [SNS Insider](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbk5aZlNNNHYtZzJObk9IWTJwU3RQQ0JYRTFYSnI2cjhHRFNZVm9jbk8tb3dRTExQYzRaVXBHR0hKSm1IaEdWMWNLNmlHRWV1aE8yQ21oOTdxdWVvZFRCcmo2YkhQcW9kUXRvVVdDYUpjWlRhN1pTcXp4WDlXeWxRTGtrR2RCSnR6Qnc?oc=5)
 
 ---
 
