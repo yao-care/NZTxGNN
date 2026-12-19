@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clomipramine. 8 predicted indications."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Clomipramine News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Clomipramine with the latest
 </div>
 
 ## Related News (50)
+
+### ['Severe agoraphobia left me unable to open my front door - now I run my own business’ - Glasgow Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV21EVndVbHJmSU5xMEh6b0N4SjZGVmtLYTZuTUlrV2FFQk5GUmJFSVU0dm5jX1Y3SnluRkNYNHc0bTFFM1lJMzRjaWJjd3gtMDhYMXFLMVppcnpobG5LeHJiM3JiOEI2bmQ0TkNPZHdzbkM5Vk96dmpTa0k1S2pfTlg4TnVuaEV2cHFZcDhUZDQwNmtPcXZR0gGcAUFVX3lxTFBBRVQxVlBQQzhGdkRVMFhiYUlrZ3hHaVE3QWh1eVlMWHZ6LWg0dFc0QnpGUDgwa3dXTTdZLTRlRGE0UGRiVkxBSThQN0FSSF9JTExkc2UxMkpUMjR4TlFrMERBZzJ4dGpDalc1WjU1cjJxZjFQelR5RWhrdHVQY3VoUVFZeDdMWDhic25QTFBkLXo4TzBSUXd3enZYZQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [Glasgow Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV21EVndVbHJmSU5xMEh6b0N4SjZGVmtLYTZuTUlrV2FFQk5GUmJFSVU0dm5jX1Y3SnluRkNYNHc0bTFFM1lJMzRjaWJjd3gtMDhYMXFLMVppcnpobG5LeHJiM3JiOEI2bmQ0TkNPZHdzbkM5Vk96dmpTa0k1S2pfTlg4TnVuaEV2cHFZcDhUZDQwNmtPcXZR0gGcAUFVX3lxTFBBRVQxVlBQQzhGdkRVMFhiYUlrZ3hHaVE3QWh1eVlMWHZ6LWg0dFc0QnpGUDgwa3dXTTdZLTRlRGE0UGRiVkxBSThQN0FSSF9JTExkc2UxMkpUMjR4TlFrMERBZzJ4dGpDalc1WjU1cjJxZjFQelR5RWhrdHVQY3VoUVFZeDdMWDhic25QTFBkLXo4TzBSUXd3enZYZQ?oc=5)
+
+---
 
 ### [NGO warns Belgium's asylum policy causing depression and anxiety disorders - The Brussels Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxQdkNkMTdfT1RDSmUwNzFWd0RIQnZRMFlvbDhFMzJVRWZGUkI4T2I0TFAyajlUdHhzb3RQMlVvbmhMZDBqWm4yZDNrUnJ0SlNWTm1rdldYUWJvZVQ2V016WkI1bEVORS1hbEFwU01KM3JuWFlpT1hGaFB2M1lURVhHX2tUMERrNXY5T3NISnBEdV9tSGpGU05zQms1LTdFeWYtc0hXQUtHVnR2NDhYVXpxZA?oc=5)
 
@@ -529,16 +539,6 @@ Source: [ABC News & Headlines – Australian Broadcasting Corporation](https://n
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [NDTV Sports](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS0hYV2g3VHphQjRqQmZWRlJuaWNsbXdBeTl0U1YzaEl0elZsTXJSMVRNbTlRQXNmdHI3cjllTE1KTUdBVFppNTUtMk1qdk5NUVkwVGNOaUtqU2RHYTlaOTV4bldZbHV1TWJFZ3BjSEdrajZTa2QycTM2dHBVZ05NQ3BuYnRpdi1jN3VqX0hvUklhN0J3NEpwcFhTY1c1NEhjU181aTBiMGFtbWRxTlNYNzBReDVtTWYyTXFJ?oc=5)
-
----
-
-### [How ADHD Treatment Could Reduce The Risk Of Life-Threatening Health Outcomes - Blavity News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTWdQYndtM2NzZmo4MFV5TVdJNWRSTlAwaks3LW1kNmRSNkxJeUp5U3lTN3M4UmZsZTN5enRaUlJYZENWZlFPajFVTTNCaFRrZ01pUnNBbFFaNy1mZHVmSWhkSWcyWThVTm03azB0Vml3M2tUV2JPQW4tVVpLOHFqbTNiWTZudw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Blavity News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTWdQYndtM2NzZmo4MFV5TVdJNWRSTlAwaks3LW1kNmRSNkxJeUp5U3lTN3M4UmZsZTN5enRaUlJYZENWZlFPajFVTTNCaFRrZ01pUnNBbFFaNy1mZHVmSWhkSWcyWThVTm03azB0Vml3M2tUV2JPQW4tVVpLOHFqbTNiWTZudw?oc=5)
 
 ---
 

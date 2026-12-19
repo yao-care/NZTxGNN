@@ -3,9 +3,9 @@ layout: default
 title: "axial spondyloarthritis (ankylosing spondylitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about axial spondyloarthritis (ankylosing spondylitis). 10 articles, 1 related drugs."
+description: "Health news about axial spondyloarthritis (ankylosing spondylitis). 11 articles, 1 related drugs."
 permalink: /news/ankylosing-spondylitis/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # axial spondyloarthritis (ankylosing spondylitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about axial spondyloarthritis (ankylosing spondylitis)?">
-<strong>axial spondyloarthritis (ankylosing spondylitis)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
+<strong>axial spondyloarthritis (ankylosing spondylitis)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “axial spondyloarthriti
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Back Pain That Eases With Movement May Signal Ankylosing Spondylitis - Seoul Economic Daily](https://news.google.com/rss/articles/CBMioAFBVV95cUxPbC1FVV9WSjk4RUZkVS00ZDc1YmVMRlpkOHowUEllYXpxXzFHbUtpNEI2YklWOU5sV2RiekR1WS01bWVqZzRTVXd2d1FuZUMtZGNycTVpdzNRZWFRYXlXczV4VnNjOERSSExkVDFoSHUzMmx3cjh6QUZDNFc5dXl2YzZzcnBlSkplUWZ4Q0tBRmU1ZE1Ka2V6VjRKOEhIX1g3?oc=5)
+
+2026-12-18
+
+Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMioAFBVV95cUxPbC1FVV9WSjk4RUZkVS00ZDc1YmVMRlpkOHowUEllYXpxXzFHbUtpNEI2YklWOU5sV2RiekR1WS01bWVqZzRTVXd2d1FuZUMtZGNycTVpdzNRZWFRYXlXczV4VnNjOERSSExkVDFoSHUzMmx3cjh6QUZDNFc5dXl2YzZzcnBlSkplUWZ4Q0tBRmU1ZE1Ka2V6VjRKOEhIX1g3?oc=5)
+
+---
 
 ### [Axial Spondyloarthritis: Healthy Life Possible with Timely Diagnosis and Treatment - The Cliff News](https://news.google.com/rss/articles/CBMivAFBVV95cUxOb2YzUzh2VDV2SDRZTU01TXhpajVUZFFZQnZIeUlnYUd5OUFVcWhzZ3Q0VXBOOHd6V3g1M0FCbkdTSC1iTlA2ejJfdHU0ZmRKSWoxUnRQb3pOVC0zZllNSmNmSVN6NUJJNmhSdmN6WkFJMFpINmVwb2lISkowSDFEZFVTM3BuSGxxY1pSU25kTE05ZW9rMEZaYVp3a0QtRU9FWW9EZF83aW8tbmRDN19iTzRLQmp5T0t6ajRuUA?oc=5)
 
