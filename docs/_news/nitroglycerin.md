@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nitroglycerin. 4 predicted indications."
 permalink: /news/nitroglycerin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Nitroglycerin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Nitroglycerin?">
-<strong>Nitroglycerin</strong> currently has <strong>13 news articles</strong>, with 4 predicted indications.
+<strong>Nitroglycerin</strong> currently has <strong>16 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,37 @@ This page combines the AI-predicted indications for Nitroglycerin with the lates
 <p><a href="{{ '/drugs/nitroglycerin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (16)
+
+### [RELM-β Treatment Worsened Hypoxic Pulmonary Hypertension in Mice](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzNNeEFqZFBkNUdEVWpaLXZoZWc2WmdUQzVVUEFpZ05iTTFrNUFET3FaSWhRSmpVV1ZmVXJuVDlGcFBKNkt2akZIU3c2cFpfcDRULXU2bm9BOW1aa296dEMxRlZpQUo4VGZUa2VNWXlGQmM0MEd0VjRMN0dJMkhTbmhXWnFnQ2owY2h0U1pnT1lFVGExbzA5TDBB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzNNeEFqZFBkNUdEVWpaLXZoZWc2WmdUQzVVUEFpZ05iTTFrNUFET3FaSWhRSmpVV1ZmVXJuVDlGcFBKNkt2akZIU3c2cFpfcDRULXU2bm9BOW1aa296dEMxRlZpQUo4VGZUa2VNWXlGQmM0MEd0VjRMN0dJMkhTbmhXWnFnQ2owY2h0U1pnT1lFVGExbzA5TDBB?oc=5)
+
+---
+
+### [Chinese ginseng compounds ease PAH signs in lab and mouse studies - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L3)</span>
+
+Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5)
+
+---
+
+### [Qili Qiangxin Capsule alleviates hypoxia-induced pulmonary hypertension and vascular remodeling by inhibiting the HIF-1α/PDK1/PDH-mediated Warburg effect in PASMCs](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uNVUycG9YWDVZVndQbk5zVC1JSkV1cFo1V25KQnlRaXFlTjlCaUtocXZRN19Jd3hvWVYycHZSWUVXd3g2Q3ptZzFCOVdfY2REb3E1bEREN0FzbV9CaEcw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L3)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uNVUycG9YWDVZVndQbk5zVC1JSkV1cFo1V25KQnlRaXFlTjlCaUtocXZRN19Jd3hvWVYycHZSWUVXd3g2Q3ptZzFCOVdfY2REb3E1bEREN0FzbV9CaEcw?oc=5)
+
+---
 
 ### [Pulmonary Hypertension Review Finds Immune Effects Depend on Context](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
 

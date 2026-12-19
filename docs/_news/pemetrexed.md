@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pemetrexed. 3 predicted indications."
 permalink: /news/pemetrexed/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-19
 ---
 
 # Pemetrexed News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Pemetrexed?">
-<strong>Pemetrexed</strong> currently has <strong>1 news articles</strong>, with 3 predicted indications.
+<strong>Pemetrexed</strong> currently has <strong>2 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,14 +28,24 @@ This page combines the AI-predicted indications for Pemetrexed with the latest h
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (3)</strong>:<ul>
 <li>pleural adenomatoid tumor</li>
-<li>pericardium cancer</li>
+<li class="indication-matched">pericardium cancer<span class="indication-tag">📰 pericardial mesothelioma</span></li>
 <li>iminoglycinuria</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/pemetrexed/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Immunotherapy Gives Hope for Pericardial Mesothelioma](https://news.google.com/rss/articles/CBMingFBVV95cUxONTJCeC1pRUU2TnMxdjk2d00tOU12WFdJOHF1REF2VUlldHBGU1V2cThqTmtlNVA2TDJsX1o2VVlEWVBjblM2cVdWVE9sZndTUmRUb2lDV19YTFN5Y2JCNkRrV0NuYTMxZVNVZFhkcHVtMl9jdUp1VEhKSEVZamxobWJzZFo0eVBuY0ZlSGhmaGZoSHpwNU1BRE1BTk5lZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">pericardial mesothelioma</span>
+
+<span class="news-basis">Link: “pericardial mesothelioma” → predicted indication “pericardium cancer” (L5)</span>
+
+Source: [Mesothelioma.net](https://news.google.com/rss/articles/CBMingFBVV95cUxONTJCeC1pRUU2TnMxdjk2d00tOU12WFdJOHF1REF2VUlldHBGU1V2cThqTmtlNVA2TDJsX1o2VVlEWVBjblM2cVdWVE9sZndTUmRUb2lDV19YTFN5Y2JCNkRrV0NuYTMxZVNVZFhkcHVtMl9jdUp1VEhKSEVZamxobWJzZFo0eVBuY0ZlSGhmaGZoSHpwNU1BRE1BTk5lZw?oc=5)
+
+---
 
 ### [Pemetrexed Market Size, Share & Forecast 2036](https://news.google.com/rss/articles/CBMiW0FVX3lxTE82LUNfMno0aXY5TVZSTWw4Nmk0ckd3bWhrSUhlWDZTZjZiaEU3NzJyaW9iWVJfNVU0TW5HMlpZdl9VUzhUc2NjTFQ4MFZnME1pcHFmaHI5UlAyTnM?oc=5)
 

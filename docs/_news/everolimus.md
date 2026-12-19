@@ -382,6 +382,16 @@ Source: [LAist](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUzFwcXVKbXh
 
 ---
 
+### [Even after receiving all the HPV vaccines, regular cervical cancer screenings are still necessary.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQa3lZRVFPd1lteEtKRFpiSXJBZkRySjBrNlpnN1BrNldMZE12dE1kb3cwcEJhY3BscG41R0FzSm1Dbk9QSzN6ZlVobTQwYjhjaUkweDhxYXhlQnBROTJKU0Fmd3JPVVdiZ2l2SWN5UXhRalFkeTBidlNHZXFBMEtNUDZxTGdrenppek9OQ0JlcHROOGs?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQa3lZRVFPd1lteEtKRFpiSXJBZkRySjBrNlpnN1BrNldMZE12dE1kb3cwcEJhY3BscG41R0FzSm1Dbk9QSzN6ZlVobTQwYjhjaUkweDhxYXhlQnBROTJKU0Fmd3JPVVdiZ2l2SWN5UXhRalFkeTBidlNHZXFBMEtNUDZxTGdrenppek9OQ0JlcHROOGs?oc=5)
+
+---
+
 ### [Celebrating Christmas one year after my brain tumour diagnosis - Brain Tumour Research](https://news.google.com/rss/articles/CBMisgFBVV95cUxOakdHc0hPdkJDWEc1MnBxb2tpLTFXa0JmN2cwX3BwSVBXeEhmOFBoZHladUt3anV2UjNHMnc0YWREREEzLS12SXo2OGVUbTdxV3VIU25ud0RoYl95MmRpOGlGdnNRS09UMURQem1ZeFVoazFjLU9nMm9yUk1MeVVHazY4aU1LZWpTcWY1Z09xLWpiT0ZzT0VucmRnMXI3QmptckJHNGVlWHR1eG9USWdnc05R?oc=5)
 
 2026-12-18 <span class="news-indication-tag">tumour</span>
@@ -529,16 +539,6 @@ Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMikAFBVV95
 <span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
 
 Source: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVW9uUnd5ZXZsR2lFTU0xT1VXa0VxZEJKelRYUDl5SkdVY2M1TGZvVEdKaDB5SUtUZW8yXzQ2OGxVNVZBYk9sVVhnT3pwd0tBNUNjWFU4OWMyZWNXTFpqN0ZxYWtpa29qbzFOTG1vSzBrYWZMQk9SejVNOHNlSkJ4QtIBlAFBVV95cUxPTHdMRkdTSWdUaFlFcnhEd1ZNWk8xX1ppZ0pKc0lLSnFHbVBPQkdiY2YwRUt1cDYtaFRFNFFPY1dPbXNLTFBOYmQ0M0FjbEE5SEhCUm84d2ZuVXB6UHNDOE5fTnRsZWRaSlN5MmxLT1gxWUlzdTdRTFNkaE4zX1MxRkZiTGZsSnhzZURSUDM3MXBlNnVH?oc=5)
-
----
-
-### [Student Olympians, exercise and cancer research — Queen's Health Sciences stories from 2026 - Queen's University](https://news.google.com/rss/articles/CBMixgFBVV95cUxQUnJ1eEd1eUNRRi1GWFZ2N3BraXJfM1ZBalpDeHlGYVBlS1I4aExkN0JZbEg3SnZzLWlBMDhROUMtSWJnNFBfX29sTFAxSVljblFvbXBudzdCWXNFempPWTdNd3ZUZUV0QS1zaVh2Vk12eXhyTFB5QVJJV0dJeVRXT2pqME1adGpMdGJaaDlsQlRwRk1WRzU1RTNWOFVkamI2cl9DQnUxR1RKSnhIZ2N6bUh6WmpvU3k1QV9iaFZwbklWUVJDZ2c?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [Queen's University](https://news.google.com/rss/articles/CBMixgFBVV95cUxQUnJ1eEd1eUNRRi1GWFZ2N3BraXJfM1ZBalpDeHlGYVBlS1I4aExkN0JZbEg3SnZzLWlBMDhROUMtSWJnNFBfX29sTFAxSVljblFvbXBudzdCWXNFempPWTdNd3ZUZUV0QS1zaVh2Vk12eXhyTFB5QVJJV0dJeVRXT2pqME1adGpMdGJaaDlsQlRwRk1WRzU1RTNWOFVkamI2cl9DQnUxR1RKSnhIZ2N6bUh6WmpvU3k1QV9iaFZwbklWUVJDZ2c?oc=5)
 
 ---
 

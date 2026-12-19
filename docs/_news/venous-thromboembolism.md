@@ -3,9 +3,9 @@ layout: default
 title: "pulmonary embolism (venous thromboembolism) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pulmonary embolism (venous thromboembolism). 16 articles, 1 related drugs."
+description: "Health news about pulmonary embolism (venous thromboembolism). 18 articles, 1 related drugs."
 permalink: /news/venous-thromboembolism/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # pulmonary embolism (venous thromboembolism) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about pulmonary embolism (venous thromboembolism)?">
-<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
+<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “pulmonary embolism” 
 </ul>
 </div>
 
-## Related News (16)
+## Related News (18)
+
+### [Abrazo facilities establish specialized pulmonary embolism response teams - AZ Big Media](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRF9TcnRKMjI5bjRqV0JURW9CbjFBaFUzdzlCNWlwNjBpV1dJbTRsTDlXQ0xNVmd3Qi1xYl85alFLMHpsU3RtemR2TlFVT1ZCS3B6c25UczJUaUVHTlI3bkNWZU9qYnB1R1NyMVBKSUJmdzBhZmxPcGNrVl9pVVk5Q05UTFNoM2FCUWpiRXVnY2FSaDBXWXhTbmE3VTFJbVA3Wm9fLVRGYmpRVDd0WTg2T2RDcXZFbGxiMHc?oc=5)
+
+2026-12-18
+
+Source: [AZ Big Media](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRF9TcnRKMjI5bjRqV0JURW9CbjFBaFUzdzlCNWlwNjBpV1dJbTRsTDlXQ0xNVmd3Qi1xYl85alFLMHpsU3RtemR2TlFVT1ZCS3B6c25UczJUaUVHTlI3bkNWZU9qYnB1R1NyMVBKSUJmdzBhZmxPcGNrVl9pVVk5Q05UTFNoM2FCUWpiRXVnY2FSaDBXWXhTbmE3VTFJbVA3Wm9fLVRGYmpRVDd0WTg2T2RDcXZFbGxiMHc?oc=5)
+
+---
+
+### [Man treated for pulmonary embolism and shortness of breath, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNT1lGQW15UlJfY28yQ2pqNTFyOHBBekVqVEdsVzU5b3FxblNkU2lwb1JXZXhPRFNub3REU3F5cGpzT0lkZUJVX290WU1KdF9yMVJRU1dKTTNndHZHQlFwMHprTFNoaWV0UDVqLXJCUnUyQ3RYQW1uZzREZGZSVXRYcWhNLUgzeVYweXBHZzYtUWhJTjRieFM0NTViWTR4NzJvV2g1TGZwYkJ0b3ZlV1dFOWZPdEp3N213bDctTENQMUJXNnJEcGhvZTBNUmE4b0U1?oc=5)
+
+2026-12-18
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNT1lGQW15UlJfY28yQ2pqNTFyOHBBekVqVEdsVzU5b3FxblNkU2lwb1JXZXhPRFNub3REU3F5cGpzT0lkZUJVX290WU1KdF9yMVJRU1dKTTNndHZHQlFwMHprTFNoaWV0UDVqLXJCUnUyQ3RYQW1uZzREZGZSVXRYcWhNLUgzeVYweXBHZzYtUWhJTjRieFM0NTViWTR4NzJvV2g1TGZwYkJ0b3ZlV1dFOWZPdEp3N213bDctTENQMUJXNnJEcGhvZTBNUmE4b0U1?oc=5)
+
+---
 
 ### [85-year-old man has pulmonary embolism at Stamford center, Stamford CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOSzVDOW1jNUdqWUp1dTdleHJRQnZpLXVCR1NqRTFwRi1ybW1tTnJDVndRYi1BZUFsbnM0a19jYlpvM2t2YjZCa2pmOF9Qc011SC1EaW82R3NXWjBpWlRCUkp4YWJnTzR6UXRLUV9WYVItU3o3SFB2Y0oyWTl1UDhMcWNqaHFzNXA4LTBkX3hhZHB6TTN5dHBPa05RZENLRVpYdmlQaVliYzV4TExscXYxZUlNV2loM0NMbzFNckJIbzRSX3NBUEE?oc=5)
 

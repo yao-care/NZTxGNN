@@ -3,7 +3,7 @@ layout: default
 title: "stroke News"
 parent: Health News
 nav_exclude: true
-description: "Health news about stroke. 42 articles, 1 related drugs."
+description: "Health news about stroke. 43 articles, 1 related drugs."
 permalink: /news/stroke/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about stroke?">
-<strong>stroke</strong> currently has <strong>42 news articles</strong> and 1 related drugs.
+<strong>stroke</strong> currently has <strong>43 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “stroke” and lists th
 </ul>
 </div>
 
-## Related News (42)
+## Related News (43)
+
+### [Stroke Volume Index Better Tracks Functional Impairment in CHD-PAH](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNXNJMjhyeThjYXIxMnczWi1BNFNuRWlfbzV2ZjJpMEJ0S0tFcEd6T1pSLWFBamJzNWFodkx4MGtYaG9pRGhOclc5SWVtZXhYdEtmSTZLTnM3aVkxemtWUmVCa3U2b0R6NTQ0REx1WGVlNFpCWXNhMUtrNG5ibXRsSUN5NVY5Ny1WSTZUZjhnZjRBbTdDNWc?oc=5)
+
+2026-12-18
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNXNJMjhyeThjYXIxMnczWi1BNFNuRWlfbzV2ZjJpMEJ0S0tFcEd6T1pSLWFBamJzNWFodkx4MGtYaG9pRGhOclc5SWVtZXhYdEtmSTZLTnM3aVkxemtWUmVCa3U2b0R6NTQ0REx1WGVlNFpCWXNhMUtrNG5ibXRsSUN5NVY5Ny1WSTZUZjhnZjRBbTdDNWc?oc=5)
+
+---
 
 ### [Parents give intensive stroke rehabilitation high marks for young children - Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaTIyZ1E3MkFwejdILWszU3hiTVpxUkRjRDBEZDhpUVJUUkV1aFZRVkdNcjdJalZoYzNCWkdtRnFoM0JjdEwwdUlDVlNXX3ZFb25NbDZ5SUYtMUpzdmRETFE0ZUhGdTg4aU1vVWJVekR0RHJsallUV1JHOFE3X0hkT1VQaXZrbXk0?oc=5)
 

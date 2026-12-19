@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Papaverine. 10 predicted indications."
 permalink: /news/papaverine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Papaverine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Papaverine?">
-<strong>Papaverine</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
+<strong>Papaverine</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Papaverine with the latest h
 <p><a href="{{ '/drugs/papaverine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (18)
+
+### [Abrazo facilities establish specialized pulmonary embolism response teams - AZ Big Media](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRF9TcnRKMjI5bjRqV0JURW9CbjFBaFUzdzlCNWlwNjBpV1dJbTRsTDlXQ0xNVmd3Qi1xYl85alFLMHpsU3RtemR2TlFVT1ZCS3B6c25UczJUaUVHTlI3bkNWZU9qYnB1R1NyMVBKSUJmdzBhZmxPcGNrVl9pVVk5Q05UTFNoM2FCUWpiRXVnY2FSaDBXWXhTbmE3VTFJbVA3Wm9fLVRGYmpRVDd0WTg2T2RDcXZFbGxiMHc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → predicted indication “venous thromboembolism” (L5)</span>
+
+Source: [AZ Big Media](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRF9TcnRKMjI5bjRqV0JURW9CbjFBaFUzdzlCNWlwNjBpV1dJbTRsTDlXQ0xNVmd3Qi1xYl85alFLMHpsU3RtemR2TlFVT1ZCS3B6c25UczJUaUVHTlI3bkNWZU9qYnB1R1NyMVBKSUJmdzBhZmxPcGNrVl9pVVk5Q05UTFNoM2FCUWpiRXVnY2FSaDBXWXhTbmE3VTFJbVA3Wm9fLVRGYmpRVDd0WTg2T2RDcXZFbGxiMHc?oc=5)
+
+---
+
+### [Man treated for pulmonary embolism and shortness of breath, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNT1lGQW15UlJfY28yQ2pqNTFyOHBBekVqVEdsVzU5b3FxblNkU2lwb1JXZXhPRFNub3REU3F5cGpzT0lkZUJVX290WU1KdF9yMVJRU1dKTTNndHZHQlFwMHprTFNoaWV0UDVqLXJCUnUyQ3RYQW1uZzREZGZSVXRYcWhNLUgzeVYweXBHZzYtUWhJTjRieFM0NTViWTR4NzJvV2g1TGZwYkJ0b3ZlV1dFOWZPdEp3N213bDctTENQMUJXNnJEcGhvZTBNUmE4b0U1?oc=5)
+
+2026-12-18 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → predicted indication “venous thromboembolism” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNT1lGQW15UlJfY28yQ2pqNTFyOHBBekVqVEdsVzU5b3FxblNkU2lwb1JXZXhPRFNub3REU3F5cGpzT0lkZUJVX290WU1KdF9yMVJRU1dKTTNndHZHQlFwMHprTFNoaWV0UDVqLXJCUnUyQ3RYQW1uZzREZGZSVXRYcWhNLUgzeVYweXBHZzYtUWhJTjRieFM0NTViWTR4NzJvV2g1TGZwYkJ0b3ZlV1dFOWZPdEp3N213bDctTENQMUJXNnJEcGhvZTBNUmE4b0U1?oc=5)
+
+---
 
 ### [85-year-old man has pulmonary embolism at Stamford center, Stamford CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOSzVDOW1jNUdqWUp1dTdleHJRQnZpLXVCR1NqRTFwRi1ybW1tTnJDVndRYi1BZUFsbnM0a19jYlpvM2t2YjZCa2pmOF9Qc011SC1EaW82R3NXWjBpWlRCUkp4YWJnTzR6UXRLUV9WYVItU3o3SFB2Y0oyWTl1UDhMcWNqaHFzNXA4LTBkX3hhZHB6TTN5dHBPa05RZENLRVpYdmlQaVliYzV4TExscXYxZUlNV2loM0NMbzFNckJIbzRSX3NBUEE?oc=5)
 
