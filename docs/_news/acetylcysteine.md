@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetylcysteine. 10 predicted indications."
 permalink: /news/acetylcysteine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-19
 ---
 
 # Acetylcysteine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Acetylcysteine?">
-<strong>Acetylcysteine</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Acetylcysteine</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,97 @@ This page combines the AI-predicted indications for Acetylcysteine with the late
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (13)
+
+### [Watery Eyes, Yet Dry Eyes? The Hidden Eye Health Problem That Gets Worse In Winter - Times Now](https://news.google.com/rss/articles/CBMizwFBVV95cUxPZmZVSDZ6X2hvUERiaVFyMmVrS1pSTm5PdFp3Z3Z1X2RZcFdya1JMYl9OUWdLenJjWVRyUG1aenJvNVY1bVl5bVduOFhNQnRmOU45UTVOSHNNOHFtTzdrUUpmVy1HenJjWl9TQVZhcWVhR3BKZ1l3bDRCa0gxWkNNYkcwa05qeWpNUktxSWFVYnYtUC01VXA3bFJQRUVPQUhLWFBLU3RUQjM2Y3lDVV9tVkxGNXdZQXp6Rjk5dXV1RFYyQjB4ZUpPdEFnUTNKVFXSAdQBQVVfeXFMTS0yd1lJQURFSEZEclktTlF1WU8yVVVLbWNOWHljaGZBbUc0MnBYOU5SMUJqNDZ6cENydHpPck41U3R3VDA0SU83SV9tRmJDNy1lMk9SblAtdVMzenVTMnNlV1NNSUVFSXJwenZpOW5YcTV0Q29jNzVRMGRwNC0tTE8weTRPZm15TS1VVmdvcVJuRU9MUEhYN1JRbHNrRnpTTmNSWFpXY1MyUUl6elJBZmFSS0NodmZyVFRoWEdCMzI3UEJCRkJ5QUlPU09CLURBQWhjNlA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">dry eyes</span>
+
+<span class="news-basis">Link: “dry eyes” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [Times Now](https://news.google.com/rss/articles/CBMizwFBVV95cUxPZmZVSDZ6X2hvUERiaVFyMmVrS1pSTm5PdFp3Z3Z1X2RZcFdya1JMYl9OUWdLenJjWVRyUG1aenJvNVY1bVl5bVduOFhNQnRmOU45UTVOSHNNOHFtTzdrUUpmVy1HenJjWl9TQVZhcWVhR3BKZ1l3bDRCa0gxWkNNYkcwa05qeWpNUktxSWFVYnYtUC01VXA3bFJQRUVPQUhLWFBLU3RUQjM2Y3lDVV9tVkxGNXdZQXp6Rjk5dXV1RFYyQjB4ZUpPdEFnUTNKVFXSAdQBQVVfeXFMTS0yd1lJQURFSEZEclktTlF1WU8yVVVLbWNOWHljaGZBbUc0MnBYOU5SMUJqNDZ6cENydHpPck41U3R3VDA0SU83SV9tRmJDNy1lMk9SblAtdVMzenVTMnNlV1NNSUVFSXJwenZpOW5YcTV0Q29jNzVRMGRwNC0tTE8weTRPZm15TS1VVmdvcVJuRU9MUEhYN1JRbHNrRnpTTmNSWFpXY1MyUUl6elJBZmFSS0NodmZyVFRoWEdCMzI3UEJCRkJ5QUlPU09CLURBQWhjNlA?oc=5)
+
+---
+
+### [Two Blood Indices Were Associated With Aqueous-Deficient Dry Eye](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRk9RV3piUDBUWmtFX0dtSHFfOW10U0NKSUNuMS13MS1CVHBuc2p1bVZIN1N0enBpNnBPQWdzUXhFaW1YYTNKaERKUGd4MW9pSU16X0ZPVW40b2Ixdko3bWkyYTE1d3JPQmhjcWZkeXBHRi1uVDU3MGt2bGFaVVRMdVRKLVFfRUtMQ0hwMmFHNHBXeWc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRk9RV3piUDBUWmtFX0dtSHFfOW10U0NKSUNuMS13MS1CVHBuc2p1bVZIN1N0enBpNnBPQWdzUXhFaW1YYTNKaERKUGd4MW9pSU16X0ZPVW40b2Ixdko3bWkyYTE1d3JPQmhjcWZkeXBHRi1uVDU3MGt2bGFaVVRMdVRKLVFfRUtMQ0hwMmFHNHBXeWc?oc=5)
+
+---
+
+### [Case survey launches amid dry eye food link fear - Vet Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxNZXlWZnVTUUdFWVQwMGZaeUhfYnVqZlJDMFRSdUN1OTU3UTBGMHJXbk9DZzNCdW1pTTVCaTRBQWRUV3pHVWtIUHl0ZDVyLXg2V1lWVVFPYnBwRllhaDFiUEtWc3NVd3dkczNGY1o5SHVKN1pKM184M1JSeUJnVG1fcVNGUWdsSUE5ZkxPREYtUHl1azZHSjZQY3JUQ2pjZDdjdHFJ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [Vet Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxNZXlWZnVTUUdFWVQwMGZaeUhfYnVqZlJDMFRSdUN1OTU3UTBGMHJXbk9DZzNCdW1pTTVCaTRBQWRUV3pHVWtIUHl0ZDVyLXg2V1lWVVFPYnBwRllhaDFiUEtWc3NVd3dkczNGY1o5SHVKN1pKM184M1JSeUJnVG1fcVNGUWdsSUE5ZkxPREYtUHl1azZHSjZQY3JUQ2pjZDdjdHFJ?oc=5)
+
+---
+
+### ['Elsinore' leaves few dry eyes in the house](https://news.google.com/rss/articles/CBMizAFBVV95cUxQZXlPVVpMZUN1eklYbGpnZEMyQmZkQWZFZ09sbk54alBjRm1Wa2xyX2FKdjBpYzJSSnNPRnl4cXlsY1AxUERfUTNvVnVtS1dxTE5sdmNlZHpOVkpfU3pTWktGelU5R3ZfUE5zWVhpR09paHh3ZVNwQlgzM1hHd3JQbEpYZ3F0c1BMOXF1aER5SHMwLXlnRFpoLXZ4a0tCQlMyZ21OQXF3Ui1Jc1JJUUdtQ3B6X0FhZGxUN0JfSU43WmRwODVvZjkxYVRtdFY?oc=5)
+
+2026-12-17 <span class="news-indication-tag">dry eyes</span>
+
+<span class="news-basis">Link: “dry eyes” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [keysnews.com](https://news.google.com/rss/articles/CBMizAFBVV95cUxQZXlPVVpMZUN1eklYbGpnZEMyQmZkQWZFZ09sbk54alBjRm1Wa2xyX2FKdjBpYzJSSnNPRnl4cXlsY1AxUERfUTNvVnVtS1dxTE5sdmNlZHpOVkpfU3pTWktGelU5R3ZfUE5zWVhpR09paHh3ZVNwQlgzM1hHd3JQbEpYZ3F0c1BMOXF1aER5SHMwLXlnRFpoLXZ4a0tCQlMyZ21OQXF3Ui1Jc1JJUUdtQ3B6X0FhZGxUN0JfSU43WmRwODVvZjkxYVRtdFY?oc=5)
+
+---
+
+### [OTC Dry Eye Drops Market Analysis Report Examining Demand Patterns and Competitive Landscape - EIN News](https://news.google.com/rss/articles/CBMizwFBVV95cUxQamZhdXNvWkZ1NDc1WkRyc1AwX3ZiSklKR3pjM3RDaGFKWmxDLVcyR2tOcmxQc0NGTElxQUtqS190Y1ZXU3hFQVphcUEtaXJtZG5XUVFNRVV6OEp5cHROQS1lT1N5cWdZSDBXNTdQTTJWcmpVWFRnS1lBbUhheDdhZ3JZLTlpTTc1ZS1CaG9UV05KNktrUkN6cVN0WUYwQ0J2dm5WMDhWWEFOWEVoU1hkYXRSRllfOUo0RXJyZGNIRVp6MUFmbXM4cFhhbkg3VlU?oc=5)
+
+2026-12-17 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMizwFBVV95cUxQamZhdXNvWkZ1NDc1WkRyc1AwX3ZiSklKR3pjM3RDaGFKWmxDLVcyR2tOcmxQc0NGTElxQUtqS190Y1ZXU3hFQVphcUEtaXJtZG5XUVFNRVV6OEp5cHROQS1lT1N5cWdZSDBXNTdQTTJWcmpVWFRnS1lBbUhheDdhZ3JZLTlpTTc1ZS1CaG9UV05KNktrUkN6cVN0WUYwQ0J2dm5WMDhWWEFOWEVoU1hkYXRSRllfOUo0RXJyZGNIRVp6MUFmbXM4cFhhbkg3VlU?oc=5)
+
+---
+
+### [Reinventing dry eye relief: U of A students win big in Paris - University of Alberta](https://news.google.com/rss/articles/CBMirwFBVV95cUxOQmJmaFVQNEd5Tnh6dV9UN3RlbXhVbnUyTHpGOGNHbVNEdGFYVi1SMGlJZjRfTm9CQ0Z5Y0c1UmVldzJNYU52Vlcyd2h2RGdjdTBqT3pTWlJENWlzQUxXX1k2Zm1zZkxQbGR0SVVxazhxSC0xdXA0YTVKaWszLTZWWS1nNEhSLUlpbkczajktbHg1d1hBWGdybk9GbEtqMVlKMXJIeWVUUWJvQ2pBbWpj?oc=5)
+
+2026-12-16 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [University of Alberta](https://news.google.com/rss/articles/CBMirwFBVV95cUxOQmJmaFVQNEd5Tnh6dV9UN3RlbXhVbnUyTHpGOGNHbVNEdGFYVi1SMGlJZjRfTm9CQ0Z5Y0c1UmVldzJNYU52Vlcyd2h2RGdjdTBqT3pTWlJENWlzQUxXX1k2Zm1zZkxQbGR0SVVxazhxSC0xdXA0YTVKaWszLTZWWS1nNEhSLUlpbkczajktbHg1d1hBWGdybk9GbEtqMVlKMXJIeWVUUWJvQ2pBbWpj?oc=5)
+
+---
+
+### [Ex-IN FLAMES Bassist PETER IWERS On 'Gothenburg Sound' Tribute By Swedish National Philharmonic Orchestra: 'There Was Not A Dry Eye In The Hall'](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPVzQxMnRsNFZTb2NrNzdBbkpTXy05N2sxY0JOMmZMZlRQOVdUNTMwaWF5ak05THk2dTItdHJ0SlRTVkFKVkRNS28yWjJGU2RmQkstREFIeGJjMkRzZkdUdFBjV1ZHTUVsZ1I3VDBNazM2Ulh2SHR6QmlDa3R1czFZRzJPbGhIMTRhRE9uRWxvbG1Gbkt4bXhneHNaNDNPVVRiM1FhSFk5aDFyZExYdzF0QXoydDl5SVQxZzN0R3BNZkZDbzVZSW9Sb3QyZUtxYkphSVZKLWc0bUpycF9PRGJUMGM3dnE0dnduZUY4dnZEVlF1SW00UWR3Tjh5YlFOQQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [BLABBERMOUTH.NET](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPVzQxMnRsNFZTb2NrNzdBbkpTXy05N2sxY0JOMmZMZlRQOVdUNTMwaWF5ak05THk2dTItdHJ0SlRTVkFKVkRNS28yWjJGU2RmQkstREFIeGJjMkRzZkdUdFBjV1ZHTUVsZ1I3VDBNazM2Ulh2SHR6QmlDa3R1czFZRzJPbGhIMTRhRE9uRWxvbG1Gbkt4bXhneHNaNDNPVVRiM1FhSFk5aDFyZExYdzF0QXoydDl5SVQxZzN0R3BNZkZDbzVZSW9Sb3QyZUtxYkphSVZKLWc0bUpycF9PRGJUMGM3dnE0dnduZUY4dnZEVlF1SW00UWR3Tjh5YlFOQQ?oc=5)
+
+---
+
+### [Dry Eye Diagnostic Insights from OSS 2026 - Review of Optometry](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVy1wMTQzWk15ODItTUI4UUFOSzlER2ZhcFNQOXZuUVk0T0dKZTRKbkRpNEVacU05aXBXS3RiU1RCZnZtZm5XbG1KQ0ZGNFNMQ1hZRm9wdnBPajJxZHcyTGJkSHU1bVBjTTVBM0J4bE1uZTBHTFRndWJSdk1TMG1GQTcxRWtMdkRCSnFR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVy1wMTQzWk15ODItTUI4UUFOSzlER2ZhcFNQOXZuUVk0T0dKZTRKbkRpNEVacU05aXBXS3RiU1RCZnZtZm5XbG1KQ0ZGNFNMQ1hZRm9wdnBPajJxZHcyTGJkSHU1bVBjTTVBM0J4bE1uZTBHTFRndWJSdk1TMG1GQTcxRWtMdkRCSnFR?oc=5)
+
+---
+
+### [Dry, Itchy, or Irritated Eyes? You May Have Dry Eye Disease](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOR25BN3VJaUJBV3RTLUZVOHc2ZTlPTGh0VkVhYm5LR3VqSjdiN0hLcnltTjFIWGh6TzBROEozOGhGdnRDajgzczBZMTMzeWNXUnhTbm9JYV9hRkxEc0tuby0tMTBVdXltMHEwNjAzdGVNV21PTFJkV2NoRmxrTGNDQWtSUHBkaDF0bWVlU1B4ZDJLV1cxajUyeUFYa2JKTUxWWjBzd0xNQnRoQkVWaDFPdTBlWEJPYWZra0gtNnliQXNOdDdvOG1UWmhmOUg5ZGZMWE5rcm1qWTdvRlFXdmNXcW9ZdHFjUk5xNVE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [KITV](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOR25BN3VJaUJBV3RTLUZVOHc2ZTlPTGh0VkVhYm5LR3VqSjdiN0hLcnltTjFIWGh6TzBROEozOGhGdnRDajgzczBZMTMzeWNXUnhTbm9JYV9hRkxEc0tuby0tMTBVdXltMHEwNjAzdGVNV21PTFJkV2NoRmxrTGNDQWtSUHBkaDF0bWVlU1B4ZDJLV1cxajUyeUFYa2JKTUxWWjBzd0xNQnRoQkVWaDFPdTBlWEJPYWZra0gtNnliQXNOdDdvOG1UWmhmOUg5ZGZMWE5rcm1qWTdvRlFXdmNXcW9ZdHFjUk5xNVE?oc=5)
+
+---
 
 ### [Review finds blood-derived eye products best supported in severe dry eye](https://news.google.com/rss/articles/CBMingFBVV95cUxOM3lxZHo5ZFM5eGNHWThCMHhmOEI3RW1CdFNjNkFrOE1zaVVCVDRhbFNJMVRCSzhMOUJuNGhydUN0MnFESXo2RW5CMVFXMWxIbHI3RW1mN3gwOV9lSVpuYzU2WlpNVXVHak4tRHZDc3RYWU5IaUtlVklBZ24xTVRtclQ2RVMwMDRNaWNTa1dCaHZTQVoyUXlTSGdwNGJfUQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tetrabenazine. 10 predicted indications."
 permalink: /news/tetrabenazine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-17
 ---
 
 # Tetrabenazine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Tetrabenazine?">
-<strong>Tetrabenazine</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Tetrabenazine</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Tetrabenazine with the lates
 <p><a href="{{ '/drugs/tetrabenazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (4)
+
+### [On our anniversary, I’m grateful for my partner’s tender care - Porphyria News](https://news.google.com/rss/articles/CBMiggFBVV95cUxPeUExRDJLekNPcjVVenRSNW9yLWlFc2ZWM0l2X1Zvak8tSWdLZ3RhZkd3aFdYSDAxX0tVZktNYi1nOGFQWGNvWjJFMEUtV3dtUUdwdUUzWEJETGl5RWFwS0d4QXNienRteHM5aHZjYUZac0YtM2lJVERMdUYxV1FQOVF3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">porphyria</span>
+
+<span class="news-basis">Link: “porphyria” → predicted indication “acute intermittent porphyria” (L5)</span>
+
+Source: [Porphyria News](https://news.google.com/rss/articles/CBMiggFBVV95cUxPeUExRDJLekNPcjVVenRSNW9yLWlFc2ZWM0l2X1Zvak8tSWdLZ3RhZkd3aFdYSDAxX0tVZktNYi1nOGFQWGNvWjJFMEUtV3dtUUdwdUUzWEJETGl5RWFwS0d4QXNienRteHM5aHZjYUZac0YtM2lJVERMdUYxV1FQOVF3?oc=5)
+
+---
+
+### [Japan Porphyria Treatment Market | Global Market Forecast](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcHpsbGxzRHoxUGNOTFliWnB1bFBqYmRPSHc4RGVzSUZsVVRkaV9rcU5MOEFxNWlxdmlMelZlb21IamxnZXM3eG9zY1JPdnJ3Sl9xcVpDWWVENFVkQUItMUlQdEFrZC12Yzl0MGpad0poTGVLVVlYMktLNFF6QXNydDRvdm55ekpZWWdCaUFpemR5TndtaFE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">porphyria</span>
+
+<span class="news-basis">Link: “porphyria” → predicted indication “acute intermittent porphyria” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcHpsbGxzRHoxUGNOTFliWnB1bFBqYmRPSHc4RGVzSUZsVVRkaV9rcU5MOEFxNWlxdmlMelZlb21IamxnZXM3eG9zY1JPdnJ3Sl9xcVpDWWVENFVkQUItMUlQdEFrZC12Yzl0MGpad0poTGVLVVlYMktLNFF6QXNydDRvdm55ekpZWWdCaUFpemR5TndtaFE?oc=5)
+
+---
+
+### [Urine tests may guide porphyria treatment during pregnancy - Porphyria News](https://news.google.com/rss/articles/CBMihgFBVV95cUxPT1NIajVBTlYwU0RkYTlSS3dBYW1aVlJfekN2ZENKU1dhWWsycjEzQW1pY1FSTnN0VEhXTmo0dmxLYmItMGk0X3BTNkJUUWw3WndrTjFZUG9iSEdGZUhubFBHRTVxb2J2bktsMktNUEQzNzdUbzNJS1Y4X19wN3NVTi0xQzlRQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">porphyria</span>
+
+<span class="news-basis">Link: “porphyria” → predicted indication “acute intermittent porphyria” (L5)</span>
+
+Source: [Porphyria News](https://news.google.com/rss/articles/CBMihgFBVV95cUxPT1NIajVBTlYwU0RkYTlSS3dBYW1aVlJfekN2ZENKU1dhWWsycjEzQW1pY1FSTnN0VEhXTmo0dmxLYmItMGk0X3BTNkJUUWw3WndrTjFZUG9iSEdGZUhubFBHRTVxb2J2bktsMktNUEQzNzdUbzNJS1Y4X19wN3NVTi0xQzlRQQ?oc=5)
+
+---
 
 ### [Living donor liver transplant cures teen’s hard-to-treat AIP - Porphyria News](https://news.google.com/rss/articles/CBMikgFBVV95cUxOUjAzQ0tvUkc4M19CeXduMFJQY3lCSWw2X082WHd1UkNLTEV1NldacThEX0xYRF9qN2J0MHpCeTVUb1Fpb0E0ZElkbFpaZnBCNVJyRm94QmoySFV6UTJ1UmtHR3hTS0RuaTJkaTVZSDFzVDRwRXNTRGtkTUIzbE1ZRXJxUmYxRV9NSnM1amVjTG80Zw?oc=5)
 

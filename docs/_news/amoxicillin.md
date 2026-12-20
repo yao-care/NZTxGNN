@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amoxicillin. 8 predicted indications."
 permalink: /news/amoxicillin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-19
 ---
 
 # Amoxicillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Amoxicillin?">
-<strong>Amoxicillin</strong> currently has <strong>2 news articles</strong>, with 8 predicted indications.
+<strong>Amoxicillin</strong> currently has <strong>4 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Amoxicillin with the latest 
 <p><a href="{{ '/drugs/amoxicillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [Hydrophobically modified chitosan nanocarriers for co-delivery of amoxicillin and lansoprazole against Helicobacter pylori](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3NDNtNWZQXzc0ZTRyY0UwY1lITXRSNURybXljN0RKMFVldTlIdHZXRXZGRHRWaHJVMFpzU09vRURvMkI5OUc4R0hlZEUzOVp6cUZ4TU1Pd1dyTVdHS3RN?oc=5)
+
+2026-12-19 <span class="news-drug-tag">Amoxicillin</span> <span class="news-drug-tag">Lansoprazole</span>
+
+<span class="news-basis">Link: “amoxicillin” → the news mentions this drug</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3NDNtNWZQXzc0ZTRyY0UwY1lITXRSNURybXljN0RKMFVldTlIdHZXRXZGRHRWaHJVMFpzU09vRURvMkI5OUc4R0hlZEUzOVp6cUZ4TU1Pd1dyTVdHS3RN?oc=5)
+
+---
+
+### [Is It Time to Screen for Monoclonal Gammopathy of Undetermined Significance? - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVE9WS3hiOTJiWHpWbzhHRUFuX19aY3gxR011RTJQTmc5cnkxNjk3VXBsYkVqRGluWXpldHVhS0w5Q2x3YkRFM0pkalZlcUxNdHRjallPczBpcUdXU0VvWEIzYVhlZ2l2Z1g3VlpLRlpyT1V1ZE5SRFp5X0tLMGJGWGhUWDNGRlpNLXBzcnZUZ1g3RlFuOURjM2laZENxNVp1WFMtOEhtRHE5aUVCVFVSWnhJdUluMWNqa2l0OThQeE5jTzQ1X0gtVndwT01RM2xwa25Zb2x3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">monoclonal gammopathy</span>
+
+<span class="news-basis">Link: “monoclonal gammopathy” → predicted indication “monoclonal gammopathy” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVE9WS3hiOTJiWHpWbzhHRUFuX19aY3gxR011RTJQTmc5cnkxNjk3VXBsYkVqRGluWXpldHVhS0w5Q2x3YkRFM0pkalZlcUxNdHRjallPczBpcUdXU0VvWEIzYVhlZ2l2Z1g3VlpLRlpyT1V1ZE5SRFp5X0tLMGJGWGhUWDNGRlpNLXBzcnZUZ1g3RlFuOURjM2laZENxNVp1WFMtOEhtRHE5aUVCVFVSWnhJdUluMWNqa2l0OThQeE5jTzQ1X0gtVndwT01RM2xwa25Zb2x3?oc=5)
+
+---
 
 ### [Veterans With Agent Orange-Linked MGUS Not at Greater Risk for Subsequent Cancers - U.S. Medicine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd0dLanBPQ096a0ZaOVFiTHJCOE1kejVBeThRZWpHNEJLT1h5N0ZvSGNtZmNXMkk1V0poZUV5c3Yya0kybURHMkRPX0Utb0FkSmlDLVZ3eVZZaFpwOURQWWJ6eTdNMmkwMmFNMnNxY2MzOE5YU0N0cFJ0bnA2d2kwQ0E0X3p6ZVpqOXJTczJEQmJ0ZGFPMmp1WjJ3TUppTk1pS2FXNUNpbTBuSHFLUnFIaVEzUVJqVkNRTXA5RVMtcUJ0SVdKZUo2cFI3RzZFQTd2cWZyekN6aw?oc=5)
 

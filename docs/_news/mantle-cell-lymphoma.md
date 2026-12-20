@@ -3,9 +3,9 @@ layout: default
 title: "mantle cell lymphoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mantle cell lymphoma. 7 articles, 2 related drugs."
+description: "Health news about mantle cell lymphoma. 19 articles, 2 related drugs."
 permalink: /news/mantle-cell-lymphoma/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # mantle cell lymphoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about mantle cell lymphoma?">
-<strong>mantle cell lymphoma</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
+<strong>mantle cell lymphoma</strong> currently has <strong>19 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,21 +30,117 @@ This page brings together the latest health news about “mantle cell lymphoma�
 </ul>
 </div>
 
-## Related News (7)
+## Related News (19)
+
+### [Can You Drink Alcohol With Mantle Cell Lymphoma? - Everyday Health](https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ1ZpZ2pVbVpudDh3b2ZQSWFmd2xVYTNaYjVDdGlJby11bU43QVBNZ1Y0anlMSUt0cml2SF9GYzNGdU91Y0lJQWZwaEY2RTZVUzdNTExtS2c3VEIzeFpUM0lndUZiN0tNTTNRMmJRRllWc2MyZ0hPLVRsSDltVnlVcjRKRjhQRjkwLS0xa1ZsOEU3MmQxVVMxRDJ3?oc=5)
+
+2026-12-17
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ1ZpZ2pVbVpudDh3b2ZQSWFmd2xVYTNaYjVDdGlJby11bU43QVBNZ1Y0anlMSUt0cml2SF9GYzNGdU91Y0lJQWZwaEY2RTZVUzdNTExtS2c3VEIzeFpUM0lndUZiN0tNTTNRMmJRRllWc2MyZ0hPLVRsSDltVnlVcjRKRjhQRjkwLS0xa1ZsOEU3MmQxVVMxRDJ3?oc=5)
+
+---
+
+### [Long-Term CAR T, Chemo-Free Options Reshape Mantle Cell Lymphoma Care - Oncology Nursing News](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ3UtaGk1WXUwRDhGXzB3TE9iWWhOZV9BQWJlQkpKNjY5RzY5bk5vNzJhUDZBajk4aWpJaGJ1QURfLVJiM28zTEhVaURZNXlyTnJTZmF5Z3NWQUI3ODdxWWZiRWNuOGtodWpxc21zbVFfNFR4ajBra21JeWVXRno5T3Jwc2ZKM1VJRHlCVEtaNzR3dFlEVmxnVjBaRWs5SmhodUEyTjRidw?oc=5)
+
+2026-12-17
+
+Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ3UtaGk1WXUwRDhGXzB3TE9iWWhOZV9BQWJlQkpKNjY5RzY5bk5vNzJhUDZBajk4aWpJaGJ1QURfLVJiM28zTEhVaURZNXlyTnJTZmF5Z3NWQUI3ODdxWWZiRWNuOGtodWpxc21zbVFfNFR4ajBra21JeWVXRno5T3Jwc2ZKM1VJRHlCVEtaNzR3dFlEVmxnVjBaRWs5SmhodUEyTjRidw?oc=5)
+
+---
+
+### [The Mantle Cell Lymphoma Therapeutics Market is Projected to Grow to $3.81 Billion by 2030](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRmR2R2JzRmRPZE56N0JaUEZyYm5YMW9PNG1OU0hOMjhjMWJ4ZDFKMnV5VnNyX094UkhOME1IOEhFYUNXTTFROTl5RUJYUzZKUjloN29GUldzSDFFZmdnRFRvTGRnMnFMSmotUFBIZ0Y3SjFGNG9TNTh4TWF0MVpSYUhQTWQzR3Z3V216Z0tBMU5wajk0ZExVMQ?oc=5)
+
+2026-12-17
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRmR2R2JzRmRPZE56N0JaUEZyYm5YMW9PNG1OU0hOMjhjMWJ4ZDFKMnV5VnNyX094UkhOME1IOEhFYUNXTTFROTl5RUJYUzZKUjloN29GUldzSDFFZmdnRFRvTGRnMnFMSmotUFBIZ0Y3SjFGNG9TNTh4TWF0MVpSYUhQTWQzR3Z3V216Z0tBMU5wajk0ZExVMQ?oc=5)
+
+---
+
+### [Zanubrutinib Plus Rituximab Significantly Improves PFS in Older Patients with Untreated Mantle Cell Lymphoma - Oncology News Central](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPLU10WDFjTGNSbFY4X1ZKeXJlNkgtUzVSWXBRNFJnRU1nS0pGXzdvNUNvLWdYejBkYTZGVXRTekVsV3N0VWNiTGNmNnBNaWJudFRHbldLVlY1dzBRS1NobUFvWlNDcjU2UVhUTmlnQktrRUZ1R1BQeVNfSkRabEo4TEZPaFVVUm9xN0RPdG1oTjRURTlWUEJHcElJTGxMenRnb0RlUnVFSUdVaFh6UHlETWtKSGFvRXBpeE1QV0RUZEhISVBZQzRSVGNKMW9SSlNwV2ozcHB2cnNDMkh2UE0weg?oc=5)
+
+2026-12-15
+
+Source: [Oncology News Central](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPLU10WDFjTGNSbFY4X1ZKeXJlNkgtUzVSWXBRNFJnRU1nS0pGXzdvNUNvLWdYejBkYTZGVXRTekVsV3N0VWNiTGNmNnBNaWJudFRHbldLVlY1dzBRS1NobUFvWlNDcjU2UVhUTmlnQktrRUZ1R1BQeVNfSkRabEo4TEZPaFVVUm9xN0RPdG1oTjRURTlWUEJHcElJTGxMenRnb0RlUnVFSUdVaFh6UHlETWtKSGFvRXBpeE1QV0RUZEhISVBZQzRSVGNKMW9SSlNwV2ozcHB2cnNDMkh2UE0weg?oc=5)
+
+---
+
+### [Relapsed/Refractory Mantle Cell Lymphoma Long-Term Survival After Brexucabtagene Autoleucel - The ASCO Post](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcmNFV1Ryem5oWmMyUTN1WGtDVzQ2dTg4c2JhNGh1VzR4djZ5QktnVTRiNWI5cnZGajFfblY3R0RuWmZtdmZ6YVprWjJ2TWU5T1BmY3pZUnZTdXM5NW1seG45TlpKR0d3UFozX3NkQUM2Wi1iZkdZbGVHcDlkVkNIMVdETVhOMk5wWHRJM1Z0RF9vcWtfeUxGTnJNOWl2c3pTV0gwTXBTVVk0VUlubXV2b2dRVTFYN1BVcnRTenZxRHNyN0ZhUHNraGpBak84Z3JnaTF0a2NjVFF4WTlwU0tJNVdlSS0?oc=5)
+
+2026-12-14
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcmNFV1Ryem5oWmMyUTN1WGtDVzQ2dTg4c2JhNGh1VzR4djZ5QktnVTRiNWI5cnZGajFfblY3R0RuWmZtdmZ6YVprWjJ2TWU5T1BmY3pZUnZTdXM5NW1seG45TlpKR0d3UFozX3NkQUM2Wi1iZkdZbGVHcDlkVkNIMVdETVhOMk5wWHRJM1Z0RF9vcWtfeUxGTnJNOWl2c3pTV0gwTXBTVVk0VUlubXV2b2dRVTFYN1BVcnRTenZxRHNyN0ZhUHNraGpBak84Z3JnaTF0a2NjVFF4WTlwU0tJNVdlSS0?oc=5)
+
+---
+
+### [Alex Ehsan: Zanubrutinib Plus Rituximab Improves PFS in Untreated Mantle Cell Lymphoma](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGemRZeHlNeGN6dnZzclJGaFh4Ymd2ZFQ5TWcwQTVMbnVMVDEzbUtLcHRjSmNSSXpDSzBPckVOOE1uUW5OTWJsQ2ktRUltbE9NSmN1NFlOcjBnSWIyaVdXcjZlcGtIMkU?oc=5)
+
+2026-12-14
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGemRZeHlNeGN6dnZzclJGaFh4Ymd2ZFQ5TWcwQTVMbnVMVDEzbUtLcHRjSmNSSXpDSzBPckVOOE1uUW5OTWJsQ2ktRUltbE9NSmN1NFlOcjBnSWIyaVdXcjZlcGtIMkU?oc=5)
+
+---
+
+### [Treatment Options for Newly Diagnosed Mantle Cell Lymphoma - Everyday Health](https://news.google.com/rss/articles/CBMid0FVX3lxTE10eXVqZ05RbDBDVDFMVERfUjZqUE5ZUDIxT2hxN09oVV8zNmdGWFFmUGRPNkh3TWVGdGdIU2R3aktQQ2xKcDZfekhuejFTUU1EN2Nkb2d6aVBtWFRtUnloVllsMlhVWTlqbGZoZ2twY1VxS1ZDSHVj?oc=5)
+
+2026-12-14
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMid0FVX3lxTE10eXVqZ05RbDBDVDFMVERfUjZqUE5ZUDIxT2hxN09oVV8zNmdGWFFmUGRPNkh3TWVGdGdIU2R3aktQQ2xKcDZfekhuejFTUU1EN2Nkb2d6aVBtWFRtUnloVllsMlhVWTlqbGZoZ2twY1VxS1ZDSHVj?oc=5)
+
+---
+
+### [ASH 2026: Chemotherapy-Free Regimen Shows Superiority in First-Line Mantle Cell Lymphoma - The ASCO Post](https://news.google.com/rss/articles/CBMiygFBVV95cUxOTVNhRGQ0U09JSnJkRW1JMHZZZnhWNEozb2xRUjFIMlBuWndCQXY4aDRHelFncXNaZmtIYzlweWpDT2RWd2hEQUx1V09CaTFTSDc3ZGptbFJHNUdDY2lLNXZVM0hEQklLNlFIU1hyb05OUXRsM1FlZXVDVTJwZE5xbC15YW1CcmxMYloxbmpHU1dqMTQzSlI4NFpaQV9scGJobDEtUEhETE5rRzZpb00zS2FEbHdZWXVYRFlVczlGS1gtSW1ROXh2MkxR?oc=5)
+
+2026-12-14
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMiygFBVV95cUxOTVNhRGQ0U09JSnJkRW1JMHZZZnhWNEozb2xRUjFIMlBuWndCQXY4aDRHelFncXNaZmtIYzlweWpDT2RWd2hEQUx1V09CaTFTSDc3ZGptbFJHNUdDY2lLNXZVM0hEQklLNlFIU1hyb05OUXRsM1FlZXVDVTJwZE5xbC15YW1CcmxMYloxbmpHU1dqMTQzSlI4NFpaQV9scGJobDEtUEhETE5rRzZpb00zS2FEbHdZWXVYRFlVczlGS1gtSW1ROXh2MkxR?oc=5)
+
+---
+
+### [Mantle cell lymphoma, with first-line chemotherapy-free treatment—43% reduction in the risk of progression or death - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTno0YlliWWlLdW9TWkFZRm8xUGNCQkNLSVQtZjYzWVEzTWF4SmE3NldNZkxlMXBJTUVwVHNIYXVtMF9hV3FoRnpiT1Jid3hsejU3cWFDTzBpYlNSUURnekx4TEFrUzkyU0xLS0N2SXNRU0o4UTBQVnhzaGwteDViQzhCRzk?oc=5)
+
+2026-12-14
+
+Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTno0YlliWWlLdW9TWkFZRm8xUGNCQkNLSVQtZjYzWVEzTWF4SmE3NldNZkxlMXBJTUVwVHNIYXVtMF9hV3FoRnpiT1Jid3hsejU3cWFDTzBpYlNSUURnekx4TEFrUzkyU0xLS0N2SXNRU0o4UTBQVnhzaGwteDViQzhCRzk?oc=5)
+
+---
+
+### [Chemotherapy-Free Treatment Shows Durable Disease Control in Mantle Cell Lymphoma - Cancer Health](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSlhILXQzNTRPS3VaQ3E0TmJxaG1WakxxX2VSWkExc1hEMmU4RlpBdlhwS01JWFdEVExvMUZyM3VBZUFGbFRuMVJsUlZYbmlReU82eUVFSm9jdnUzYVlCZEhDWTZzS3M5UjZaV2tfRTJaUjg4OWQxLU00Vi11ejlQS0k4STBZbzZiM3diUVNvT3pxcF9jbGFiYldNQlhQYWJHR1pxUXN1TlVLTUtHQ0traGlHSUs?oc=5)
+
+2026-12-14
+
+Source: [Cancer Health](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSlhILXQzNTRPS3VaQ3E0TmJxaG1WakxxX2VSWkExc1hEMmU4RlpBdlhwS01JWFdEVExvMUZyM3VBZUFGbFRuMVJsUlZYbmlReU82eUVFSm9jdnUzYVlCZEhDWTZzS3M5UjZaV2tfRTJaUjg4OWQxLU00Vi11ejlQS0k4STBZbzZiM3diUVNvT3pxcF9jbGFiYldNQlhQYWJHR1pxUXN1TlVLTUtHQ0traGlHSUs?oc=5)
+
+---
+
+### [Zanubrutinib-Rituximab Cuts Mantle Cell Lymphoma Progression Risk by 43% in Phase 3 Trial - Medical Daily](https://news.google.com/rss/articles/CBMijgFBVV95cUxNek5RdW9LOTFZUXNTS0hLWkV6Wk5teUtHSTRIQ05USGNTUmdxb0w4WkxpRU15QVFXQVZlVHBfNkwyb29fLUl3cVhXOUpKRm9vX2dFcDlzbDgzakY0QnZhbkRTQ0ZLWXBGQVdWSng3XzY3emlqQjRXb25sZ01kZTc5QXAtYU5EeXBjMEFLVnhB?oc=5)
+
+2026-12-14
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMijgFBVV95cUxNek5RdW9LOTFZUXNTS0hLWkV6Wk5teUtHSTRIQ05USGNTUmdxb0w4WkxpRU15QVFXQVZlVHBfNkwyb29fLUl3cVhXOUpKRm9vX2dFcDlzbDgzakY0QnZhbkRTQ0ZLWXBGQVdWSng3XzY3emlqQjRXb25sZ01kZTc5QXAtYU5EeXBjMEFLVnhB?oc=5)
+
+---
+
+### [BeOne BRUKINSA Phase 3 MANGROVE Data at ASH Show Unprecedented Progression-Free Survival in Treatment-Naïve Mantle Cell Lymphoma](https://news.google.com/rss/articles/CBMi_AFBVV95cUxObHpJcFhyZmt3bUZwTkkyNGNUWXNYRTNudG5oeW1lRFRhNXRZdmtFNHA0T1RLZk5tM3JnNF9iOUZVSmNERDVOdG5mNkNKRG9NWXNsVzNjZHpnNG9XOE5iM2N0OGR6UU9jNUtxalUzaEFEcDZsa0dFcFgwaFczczBsTFNtM3pkYmFqXzNMbVh4Njg5MFZBTTlYZ29jMGVyQUg0WjNMX0J6Zm1ESWkxdEZhS3hoeHA0YlhnUmRVMDd5SnRUWGNyazJPR0lRd25EVHBmeDB3X1NuU1lvYjhfMmVUMzk2dGd6ZG4wT25JSVZSLWd3Qzh0RDV6OVh5a1U?oc=5)
+
+2026-12-14
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMi_AFBVV95cUxObHpJcFhyZmt3bUZwTkkyNGNUWXNYRTNudG5oeW1lRFRhNXRZdmtFNHA0T1RLZk5tM3JnNF9iOUZVSmNERDVOdG5mNkNKRG9NWXNsVzNjZHpnNG9XOE5iM2N0OGR6UU9jNUtxalUzaEFEcDZsa0dFcFgwaFczczBsTFNtM3pkYmFqXzNMbVh4Njg5MFZBTTlYZ29jMGVyQUg0WjNMX0J6Zm1ESWkxdEZhS3hoeHA0YlhnUmRVMDd5SnRUWGNyazJPR0lRd25EVHBmeDB3X1NuU1lvYjhfMmVUMzk2dGd6ZG4wT25JSVZSLWd3Qzh0RDV6OVh5a1U?oc=5)
+
+---
+
+### [ASH 2026 Day 2 Highlights: Key Phase 3 Data in AML and Mantle Cell Lymphoma - Oncology News Central](https://news.google.com/rss/articles/CBMinAFBVV95cUxQWDJCMWpWLWxPMFNHeEN2a29IclliVUNlZE1rM0ZYVkFmR2VNNS1MbV9CQ3Fqb1F1Y2J4RmNzYjdMdDBhWUpSdWp5NUFMd1ZUdTFPWGJCaWwxVXVmVmlTWG0xVE1NbDNqVHc0czVsSFdkNmdob0JXSlhrMWRpWXlHWDJXbC1LUGdjTGFpMXg1b0VXN0VVby1DVk1YNUI?oc=5)
+
+2026-12-13
+
+Source: [Oncology News Central](https://news.google.com/rss/articles/CBMinAFBVV95cUxQWDJCMWpWLWxPMFNHeEN2a29IclliVUNlZE1rM0ZYVkFmR2VNNS1MbV9CQ3Fqb1F1Y2J4RmNzYjdMdDBhWUpSdWp5NUFMd1ZUdTFPWGJCaWwxVXVmVmlTWG0xVE1NbDNqVHc0czVsSFdkNmdob0JXSlhrMWRpWXlHWDJXbC1LUGdjTGFpMXg1b0VXN0VVby1DVk1YNUI?oc=5)
+
+---
 
 ### [Chemotherapy-free regimen outperforms standard first-line chemotherapy for mantle cell lymphoma - Medical Xpress](https://news.google.com/rss/articles/CBMilAFBVV95cUxPbXk5OGxkQmZsNW9DWHYwVl9USkkxUEJMcHZoNm50Q3lJZTVmSk9kbm9SczJZUmJyaFVUWllUZVoyQUIySlcyblluTW0zRXRoVGlxS3pwUjZwZFNfRk0tVU00TmtmMHpucmlKck8xeVVPZG5CZ1ZwQ2N0akdQY24wNEJsTkFkSmV4TEE4cGRiRmJGYWZP?oc=5)
 
 2026-12-12
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilAFBVV95cUxPbXk5OGxkQmZsNW9DWHYwVl9USkkxUEJMcHZoNm50Q3lJZTVmSk9kbm9SczJZUmJyaFVUWllUZVoyQUIySlcyblluTW0zRXRoVGlxS3pwUjZwZFNfRk0tVU00TmtmMHpucmlKck8xeVVPZG5CZ1ZwQ2N0akdQY24wNEJsTkFkSmV4TEE4cGRiRmJGYWZP?oc=5)
-
----
-
-### [Can You Drink Alcohol With Mantle Cell Lymphoma? - Everyday Health](https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ1ZpZ2pVbVpudDh3b2ZQSWFmd2xVYTNaYjVDdGlJby11bU43QVBNZ1Y0anlMSUt0cml2SF9GYzNGdU91Y0lJQWZwaEY2RTZVUzdNTExtS2c3VEIzeFpUM0lndUZiN0tNTTNRMmJRRllWc2MyZ0hPLVRsSDltVnlVcjRKRjhQRjkwLS0xa1ZsOEU3MmQxVVMxRDJ3?oc=5)
-
-2026-12-10
-
-Source: [Everyday Health](https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ1ZpZ2pVbVpudDh3b2ZQSWFmd2xVYTNaYjVDdGlJby11bU43QVBNZ1Y0anlMSUt0cml2SF9GYzNGdU91Y0lJQWZwaEY2RTZVUzdNTExtS2c3VEIzeFpUM0lndUZiN0tNTTNRMmJRRllWc2MyZ0hPLVRsSDltVnlVcjRKRjhQRjkwLS0xa1ZsOEU3MmQxVVMxRDJ3?oc=5)
 
 ---
 

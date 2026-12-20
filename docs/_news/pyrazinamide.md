@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pyrazinamide. 10 predicted indications."
 permalink: /news/pyrazinamide/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-17
 ---
 
 # Pyrazinamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Pyrazinamide?">
-<strong>Pyrazinamide</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Pyrazinamide</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Pyrazinamide with the latest
 <li>infectious otitis media</li>
 <li>middle ear disease</li>
 <li>otosalpingitis</li>
-<li>chronic otitis media</li>
+<li class="indication-matched">chronic otitis media<span class="indication-tag">📰 chronic otitis media</span></li>
 <li>suppurative otitis media</li>
 <li>non-suppurative otitis media</li>
 <li>middle ear cholesterol granuloma</li>
@@ -42,7 +42,47 @@ This page combines the AI-predicted indications for Pyrazinamide with the latest
 <p><a href="{{ '/drugs/pyrazinamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (10)
+
+### [Bacteriological Profile and Antimicrobial Susceptibility Pattern of Chronic Otitis Media in a Tertiary Care Hospital of Northeast India: A Three-Year Retrospective Study](https://news.google.com/rss/articles/CBMisAJBVV95cUxPWTZZYWtGWldrQlQ5eEpDOVk2T1Y2dERuVnhVMkhra0Y4WU9LNm94dkM4REtDOFgwUXRVSVppUDBJd3hyVXVSX3RadVVlM0FPZm5FMUVQWkpCT0Q2S3FOODJxN3hLZ1lPampSX05uWXZlQXd5Sms1MGplQzhEZXlFRGhUV0d4RlIwQ0otOHh1ZHQwU0ZDVmdHREM3THdDR2g5aGNCY2laZXZWOFd0V2pLRjN3aDBLWHZQTDI2Y1MwRVhMYVRYV0UzMUZIZTZjbFVpTS1lNnBSRkl6UDFLWjVQYUYxcG1ER3hTekd4WU5ld0dGUkdPWXRZZjl0Y0YwM3JYd3dGN0RucG4walV1cW9DS3M2UHYwOWdkWnlfNC15WVF3QVB6OXhQTnBVRkliWllp?oc=5)
+
+2026-12-16 <span class="news-indication-tag">chronic otitis media</span>
+
+<span class="news-basis">Link: “chronic otitis media” → predicted indication “chronic otitis media” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMisAJBVV95cUxPWTZZYWtGWldrQlQ5eEpDOVk2T1Y2dERuVnhVMkhra0Y4WU9LNm94dkM4REtDOFgwUXRVSVppUDBJd3hyVXVSX3RadVVlM0FPZm5FMUVQWkpCT0Q2S3FOODJxN3hLZ1lPampSX05uWXZlQXd5Sms1MGplQzhEZXlFRGhUV0d4RlIwQ0otOHh1ZHQwU0ZDVmdHREM3THdDR2g5aGNCY2laZXZWOFd0V2pLRjN3aDBLWHZQTDI2Y1MwRVhMYVRYV0UzMUZIZTZjbFVpTS1lNnBSRkl6UDFLWjVQYUYxcG1ER3hTekd4WU5ld0dGUkdPWXRZZjl0Y0YwM3JYd3dGN0RucG4walV1cW9DS3M2UHYwOWdkWnlfNC15WVF3QVB6OXhQTnBVRkliWllp?oc=5)
+
+---
+
+### [How Lyme disease evades the immune system—and why it matters - Medical Xpress](https://news.google.com/rss/articles/CBMiekFVX3lxTFBLYXlZNUpfeXVtc0xrSWItNW5mT0FLcUpRZ1YzMUF0WENsNFVONDl4UEd4alpqM29xdUs5SFZ3N1A1RHR2eU51SjBHNXk2YnFLNFVkZGNGaHVsYWlkSHF3c05IQl9ZTkVBaE9EbVpnb3JaZTdUREIyS2dB?oc=5)
+
+2026-12-14 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiekFVX3lxTFBLYXlZNUpfeXVtc0xrSWItNW5mT0FLcUpRZ1YzMUF0WENsNFVONDl4UEd4alpqM29xdUs5SFZ3N1A1RHR2eU51SjBHNXk2YnFLNFVkZGNGaHVsYWlkSHF3c05IQl9ZTkVBaE9EbVpnb3JaZTdUREIyS2dB?oc=5)
+
+---
+
+### [Winter tick bite: Lyme disease risk from deer ticks - The Weather Channel](https://news.google.com/rss/articles/CBMiekFVX3lxTE9fRW16Qjk3UkRtVTRJXzN0a2UzU3pHbGtmR19rZjhiZXJtdEIyVnpOX1BQdkF5RGl6SlluMDhxRTAtTHA4WVAzRUo5Z2tLZzdIZHVESFEzSDZQWmtBX1JFMldMTVJHdVhvWnVZY0l6RGhONHlxTXdTcFJn?oc=5)
+
+2026-12-13 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [The Weather Channel](https://news.google.com/rss/articles/CBMiekFVX3lxTE9fRW16Qjk3UkRtVTRJXzN0a2UzU3pHbGtmR19rZjhiZXJtdEIyVnpOX1BQdkF5RGl6SlluMDhxRTAtTHA4WVAzRUo5Z2tLZzdIZHVESFEzSDZQWmtBX1JFMldMTVJHdVhvWnVZY0l6RGhONHlxTXdTcFJn?oc=5)
+
+---
+
+### [How Lyme disease evades the immune system — and why it matters - Waco Tribune](https://news.google.com/rss/articles/CBMijgFBVV95cUxPcmQ5OTVqQm44eVRTX0g5SXVEa0RZLWxmcjVHVm9zVGRudVU0OUxlRERnTFVJLVhYZ2tlVHhld3pkMWx4MFpva01nV1I2NERPclFBOU5CV1FnZE5QMGRwVXc3enMwYkI0TUQ2RkJ2UGV2d3RMVGEyakItMEJnMFp0YlhzaE44VGluTHVuMVhn?oc=5)
+
+2026-12-11 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [Waco Tribune-Herald](https://news.google.com/rss/articles/CBMijgFBVV95cUxPcmQ5OTVqQm44eVRTX0g5SXVEa0RZLWxmcjVHVm9zVGRudVU0OUxlRERnTFVJLVhYZ2tlVHhld3pkMWx4MFpva01nV1I2NERPclFBOU5CV1FnZE5QMGRwVXc3enMwYkI0TUQ2RkJ2UGV2d3RMVGEyakItMEJnMFp0YlhzaE44VGluTHVuMVhn?oc=5)
+
+---
 
 ### [Suffolk Closeup: Lyme Disease Update - The South Shore Press](https://news.google.com/rss/articles/CBMiigFBVV95cUxPTk85T2w0OXNZUWJBbzNQajNFMDlleTVLNFA2cmpCUXRpN0laVUJCY3Z0QlNLYmQ4T2pENEFRWGtFanlPMjM0allZaE9SQ043dE9Pdi1NbjE5Y2RZVjdlWnBORUp4UHlHNUZrM0lYZEltSDhGZUl6S3MyU0g3WHRqUkdLOV8wU3llQXc?oc=5)
 

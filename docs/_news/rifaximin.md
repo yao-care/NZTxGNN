@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifaximin. 6 predicted indications."
 permalink: /news/rifaximin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-18
 ---
 
 # Rifaximin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Rifaximin?">
-<strong>Rifaximin</strong> currently has <strong>1 news articles</strong>, with 6 predicted indications.
+<strong>Rifaximin</strong> currently has <strong>7 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,67 @@ This page combines the AI-predicted indications for Rifaximin with the latest he
 <p><a href="{{ '/drugs/rifaximin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (7)
+
+### [Thrush's Nest & Crab Apples (2026) by Hilary Irons - For Sale](https://news.google.com/rss/articles/CBMie0FVX3lxTE92VnM4OHZiLUdQZzhueWRRV2F0M05IdnBEYUVJa2gyeVNpX19rVzMzdUsyZjFkcmtkY1liS2tnZU1HbHRzNzhoa0k5cWNGcl9GU0MxQzhDZW9NWkRLUEt2aVhpQmdkOFduUjhjeUZWUDdRbmNjM01MRHlhMA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">thrush</span>
+
+<span class="news-basis">Link: “thrush” → predicted indication “candidiasis” (L5)</span>
+
+Source: [Artsy](https://news.google.com/rss/articles/CBMie0FVX3lxTE92VnM4OHZiLUdQZzhueWRRV2F0M05IdnBEYUVJa2gyeVNpX19rVzMzdUsyZjFkcmtkY1liS2tnZU1HbHRzNzhoa0k5cWNGcl9GU0MxQzhDZW9NWkRLUEt2aVhpQmdkOFduUjhjeUZWUDdRbmNjM01MRHlhMA?oc=5)
+
+---
+
+### [The Loneliest Hermit Thrush in North America](https://news.google.com/rss/articles/CBMid0FVX3lxTE9vVTZxZk1KWWszTnlzdldxQ1RJNTF6ck96bGZyLUdQQUpYMEVOSUsyOWVqcVhEQVpCY2s2NURkX3ZOM2l3RlRhZjlBZFA2VjY3am1YeFp5LXd1Q2dQUFVYLUo0WDcwMExJX3lJTHdWN0JBXzRVN0VV?oc=5)
+
+2026-12-17 <span class="news-indication-tag">thrush</span>
+
+<span class="news-basis">Link: “thrush” → predicted indication “candidiasis” (L5)</span>
+
+Source: [bioGraphic](https://news.google.com/rss/articles/CBMid0FVX3lxTE9vVTZxZk1KWWszTnlzdldxQ1RJNTF6ck96bGZyLUdQQUpYMEVOSUsyOWVqcVhEQVpCY2s2NURkX3ZOM2l3RlRhZjlBZFA2VjY3am1YeFp5LXd1Q2dQUFVYLUo0WDcwMExJX3lJTHdWN0JBXzRVN0VV?oc=5)
+
+---
+
+### [Thrush (2026) by Marvin Perry Mann - For Sale](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zc1VaTmh3TWktVXotdTZOZ3Vuel9Wd3JxZXpzUlcxWGd2dUNPM2dvSUNpZnJweFdRdkNpMDRXNVhkencza3RMME01LThHRXJMN3dnMTB4OWk0NlVXX3FzRS1oMEI?oc=5)
+
+2026-12-17 <span class="news-indication-tag">thrush</span>
+
+<span class="news-basis">Link: “thrush” → predicted indication “candidiasis” (L5)</span>
+
+Source: [Artsy](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zc1VaTmh3TWktVXotdTZOZ3Vuel9Wd3JxZXpzUlcxWGd2dUNPM2dvSUNpZnJweFdRdkNpMDRXNVhkencza3RMME01LThHRXJMN3dnMTB4OWk0NlVXX3FzRS1oMEI?oc=5)
+
+---
+
+### [What 13 Years of Data Reveals About Wood Thrush Habitat - National Park Service (.gov)](https://news.google.com/rss/articles/CBMilwFBVV95cUxQdkt0T0FpNkcyQUVTeThaQjBqSDVpT1BjZFJkSnJHbWdpVHAxQkNZa0JXMm8xakFnVUZ2dUZfLUd1emZzV0tJQjVCSTdyOGRVaV9SSmRsZFphdGpwTTR6TEJXZnVzOXQtREdLUDI2bnh1R3RNaldkS1h2OEgzLV90ald2QnBKYWY4bXBOY2hCYk51QllVZy1n?oc=5)
+
+2026-12-16 <span class="news-indication-tag">thrush</span>
+
+<span class="news-basis">Link: “thrush” → predicted indication “candidiasis” (L5)</span>
+
+Source: [National Park Service (.gov)](https://news.google.com/rss/articles/CBMilwFBVV95cUxQdkt0T0FpNkcyQUVTeThaQjBqSDVpT1BjZFJkSnJHbWdpVHAxQkNZa0JXMm8xakFnVUZ2dUZfLUd1emZzV0tJQjVCSTdyOGRVaV9SSmRsZFphdGpwTTR6TEJXZnVzOXQtREdLUDI2bnh1R3RNaldkS1h2OEgzLV90ald2QnBKYWY4bXBOY2hCYk51QllVZy1n?oc=5)
+
+---
+
+### [wdtn.com for updates 📲💻 #dayton #ohio #news 📷: Jarod Thrush - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMisAFBVV95cUxPWHFLTXVQR0dZaHdlZ01YQTVPaFVOazZzNkxTVkpJeWlVWF9lb1JoVDRaWk93S3pMRzZxVk02ZHZvSXZCNUZlRTViNXg4eElhaVJDZUt1WWo5ZUdUMkg4RnR4OHpwamg0VTM0ZmVXQk14SGYyOFJtYURsaUU0eGFPRmVMODVVZEtXT3dKOHlvbE9NN0FuUWNzWS1Hd0FVb0lKci1SVVQ5TVVsWk83akdiNA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">thrush</span>
+
+<span class="news-basis">Link: “thrush” → predicted indication “candidiasis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMisAFBVV95cUxPWHFLTXVQR0dZaHdlZ01YQTVPaFVOazZzNkxTVkpJeWlVWF9lb1JoVDRaWk93S3pMRzZxVk02ZHZvSXZCNUZlRTViNXg4eElhaVJDZUt1WWo5ZUdUMkg4RnR4OHpwamg0VTM0ZmVXQk14SGYyOFJtYURsaUU0eGFPRmVMODVVZEtXT3dKOHlvbE9NN0FuUWNzWS1Hd0FVb0lKci1SVVQ5TVVsWk83akdiNA?oc=5)
+
+---
+
+### [Multimedia gallery related to Thrush-language](https://news.google.com/rss/articles/CBMid0FVX3lxTE8zZE9CS044Q21KbGlaU2Rkd3hLeFNuaFlCT0FXU2V1TGx6NXRNNGpxeXZTVFdReFc5bXVvRl9FWVJlay13T292bEpHSUQ0a242M1hfZXdDMU1Oc2FjSjNOZVBPcDNTQ2JrYjVVajNiV1k0VFFma2tR?oc=5)
+
+2026-12-14 <span class="news-indication-tag">thrush</span>
+
+<span class="news-basis">Link: “thrush” → predicted indication “candidiasis” (L5)</span>
+
+Source: [Elfenomeno.com](https://news.google.com/rss/articles/CBMid0FVX3lxTE8zZE9CS044Q21KbGlaU2Rkd3hLeFNuaFlCT0FXU2V1TGx6NXRNNGpxeXZTVFdReFc5bXVvRl9FWVJlay13T292bEpHSUQ0a242M1hfZXdDMU1Oc2FjSjNOZVBPcDNTQ2JrYjVVajNiV1k0VFFma2tR?oc=5)
+
+---
 
 ### [Safety and efficacy of amphotericin B cholesteryl sulfate complex in Chinese patients with invasive candidiasis and invasive aspergillosis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yamNrOEZnYXlnYjRId3lPYkdMZDd4VGhGR25UYjhXSUNDYnl6ZGxqMzIzelFSOHNacUdVQUhPaWo2LWZfZ3BydXN6TlVqUzBYMnIzWHJSR3hiQU1MSlZN?oc=5)
 

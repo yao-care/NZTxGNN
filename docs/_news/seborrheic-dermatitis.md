@@ -3,9 +3,9 @@ layout: default
 title: "seborrheic dermatitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about seborrheic dermatitis. 6 articles, 2 related drugs."
+description: "Health news about seborrheic dermatitis. 8 articles, 2 related drugs."
 permalink: /news/seborrheic-dermatitis/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-19
 ---
 
 # seborrheic dermatitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about seborrheic dermatitis?">
-<strong>seborrheic dermatitis</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
+<strong>seborrheic dermatitis</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about â€œseborrheic dermatitisâ
 </ul>
 </div>
 
-## Related News (6)
+## Related News (8)
+
+### [Emerging Nonsteroidal Options for Seborrheic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcF9mNGZnSkZkTGR5U0xVNEhURTQxcUVKR05McnhCcldPajJKVE9IUWhCUXkwLXUzYjhWMVRBSW5yMC1MUjlnM1BZUGwwQkEyLTNSdWlfXy1iS1kwTEgtUmNwNGk4bmhMWEJWQ202clNtTmljV2hPcEZFS0pWQzF1N0NrcGpUcHBDeTVPYkpyRjNULWxEeGtRcQ?oc=5)
+
+2026-12-18
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcF9mNGZnSkZkTGR5U0xVNEhURTQxcUVKR05McnhCcldPajJKVE9IUWhCUXkwLXUzYjhWMVRBSW5yMC1MUjlnM1BZUGwwQkEyLTNSdWlfXy1iS1kwTEgtUmNwNGk4bmhMWEJWQ202clNtTmljV2hPcEZFS0pWQzF1N0NrcGpUcHBDeTVPYkpyRjNULWxEeGtRcQ?oc=5)
+
+---
+
+### [Long-Term Control and Real-World Seborrheic Dermatitis Care - Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOUVlKdnJUa3VaTjBrV3VMbjJMTy1JeThfTVpaOTIyTTlUQXl1Y1JrbUFzaU1vMmVnZzh1clNWWmdBUHZQeHZUYkhyM3pXVTBOdERudUx0QUJSUlpNTERNREpMRWpqd3dVSWhZTm1NTFk4aWFsZVdFTERsSXhhd2hsQ3lpcWc4LUp6Y0dNNy1LRUEyamVKbEVaYVZwYWpuUQ?oc=5)
+
+2026-12-18
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOUVlKdnJUa3VaTjBrV3VMbjJMTy1JeThfTVpaOTIyTTlUQXl1Y1JrbUFzaU1vMmVnZzh1clNWWmdBUHZQeHZUYkhyM3pXVTBOdERudUx0QUJSUlpNTERNREpMRWpqd3dVSWhZTm1NTFk4aWFsZVdFTERsSXhhd2hsQ3lpcWc4LUp6Y0dNNy1LRUEyamVKbEVaYVZwYWpuUQ?oc=5)
+
+---
 
 ### [Why Vehicle Design Matters for Seborrheic Dermatitis Topicals - Dermatology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdzZxSEdlQWRoWlFxVDFVYTZldThITTBvRU1PRHljd1hURFhXU1ZtVjdUVHhjQUdRRVRUZWdrSGNWZHpLVnhiVTEwQkN5RzlxOVYySFMteVZhV1I5ZnJPYlE5VktadTEwZEFTbENDWTRBRzA0OU5fNFh6QllHck5lZjd5RFB2NW1DNUlGR05hWklEWFNHOW11cGUxUXh4S3lw?oc=5)
 

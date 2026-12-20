@@ -3,9 +3,9 @@ layout: default
 title: "chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive). 2 articles, 2 related drugs."
+description: "Health news about chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive). 3 articles, 2 related drugs."
 permalink: /news/chronic-myelogenous-leukemia-bcr-abl1-positive/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-15
 ---
 
 # chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive)?">
-<strong>chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive)</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+<strong>chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “chronic myeloid leukem
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Novel STAMP Inhibitor Shows Meaningful Efficacy in Chronic Myeloid Leukemia](https://news.google.com/rss/articles/CBMirwFBVV95cUxNTTB2Rnc2NmNyOHE2Rjd3bVZBTjZCX1JSaUJpUXFDc2c2Y3NkR3daSGIwUi1ESGQ0Q0h5eFlHZlRraEt6ZWxtclFsWDIteEZGbTVFZW5rdFdHNzNWaU1Za0JFU3ZuQzllR0l0VVZQR0E1Vy1rQU9wVHhRZU1MZFN6UEp0Y2czRV9oQjdBSndhUWM5TUN1M3BENVctVTZCUG9tcnh2ZzFSZkxubWdqQXF3?oc=5)
+
+2026-12-14
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirwFBVV95cUxNTTB2Rnc2NmNyOHE2Rjd3bVZBTjZCX1JSaUJpUXFDc2c2Y3NkR3daSGIwUi1ESGQ0Q0h5eFlHZlRraEt6ZWxtclFsWDIteEZGbTVFZW5rdFdHNzNWaU1Za0JFU3ZuQzllR0l0VVZQR0E1Vy1rQU9wVHhRZU1MZFN6UEp0Y2czRV9oQjdBSndhUWM5TUN1M3BENVctVTZCUG9tcnh2ZzFSZkxubWdqQXF3?oc=5)
+
+---
 
 ### [Why treatment sequencing deserves greater attention in chronic myeloid leukemia](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRGtFOXpsVHpxbFZVdVB5QWZPanpkWk55SkJhcVJLT1lCd3Q0QVByM3VZQll1VTQ2NDJsb3BIU2ZoWXFlbmwybG1wUXR3QThOM3piMkVEQ3c1YzJHUGRZcWNOSGswRlY3a1dxZ1BvSXQ3b3VqcUFUMktMYXB1eU9pQmp2Rk1sNHREZHA4NjNQcWs1UU95b3ZLUGtMX0ItV1ItZVZ5dlNkYw?oc=5)
 

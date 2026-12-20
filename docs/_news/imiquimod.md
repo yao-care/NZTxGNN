@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Imiquimod. 10 predicted indications."
 permalink: /news/imiquimod/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-15
 ---
 
 # Imiquimod News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Imiquimod?">
-<strong>Imiquimod</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Imiquimod</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Imiquimod with the latest he
 <li>odontogenic cyst</li>
 <li>benign neoplasm of tongue</li>
 <li>nasopharyngeal teratoma</li>
-<li>cystic neoplasm</li>
+<li class="indication-matched">cystic neoplasm<span class="indication-tag">📰 cystic neoplasm</span></li>
 <li>inner ear neoplasm</li>
 <li>neoplasm of major salivary gland</li>
 <li>schwannoma of jugular foramen</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Imiquimod with the latest he
 <p><a href="{{ '/drugs/imiquimod/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [A Pancreatic Neuroendocrine Tumor Mimicked a Cystic Neoplasm](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWmpxRG9iYjgxZWZNTWhCc3AwY21ibEp3eldkbGdzVGtfTl9xOHBleGRRWTRnWXhndF9tOXZ2Mmp0bld2NEllWld4MmJiQUJDN20zNlVPelQwU1lWSXE5OWhhN3V6RkFEbUhhX3FhU1JLZGtybmFEdGo0SnpMQzdSekkzZWI4Q2hsbldrZ0lB?oc=5)
+
+2026-12-12 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">cystic neoplasm</span>
+
+<span class="news-basis">Link: “cystic neoplasm” → predicted indication “cystic neoplasm” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWmpxRG9iYjgxZWZNTWhCc3AwY21ibEp3eldkbGdzVGtfTl9xOHBleGRRWTRnWXhndF9tOXZ2Mmp0bld2NEllWld4MmJiQUJDN20zNlVPelQwU1lWSXE5OWhhN3V6RkFEbUhhX3FhU1JLZGtybmFEdGo0SnpMQzdSekkzZWI4Q2hsbldrZ0lB?oc=5)
+
+---
 
 ### [Poppin' Hyun Joon Looks Much Thinner, Credits Wife for Catching Precancerous Growth](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FY2dxVjlzQldzdi03cVVzQ3pyWG5EUFd2aF9FMEFFeHMwNVhyZFNRTWI0SzlwZW1wcmpTVWQtM1h4ZjBndGVZZE1IUGtnekJmVXIxSXd3?oc=5)
 

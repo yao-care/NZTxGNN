@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Epirubicin. 7 predicted indications."
 permalink: /news/epirubicin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-19
 ---
 
 # Epirubicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Epirubicin?">
-<strong>Epirubicin</strong> currently has <strong>11 news articles</strong>, with 7 predicted indications.
+<strong>Epirubicin</strong> currently has <strong>27 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,167 @@ This page combines the AI-predicted indications for Epirubicin with the latest h
 <p><a href="{{ '/drugs/epirubicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (27)
+
+### [Ester in 't Groen - Damen։ Reflecting on Challenges and Advances in Acute Myeloid Leukemia Beyond ASH 2026](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMXgtaGxUOWZvSjUxU3FxZFdLaGZnUEpHNTZQVVgtY21RcVA5d01sdW5EeHktaTdvUGxpVTVEc1ExcjhpRVJIcDZZN2h5akpVTzlDY1dmdU43OWFZQ1FmLWxsaGtvSnptUHVkME9NVmk0UWg1eHF2MVEwWWVSX1c0emNSUEdzVjZxb3c?oc=5)
+
+2026-12-19 <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMXgtaGxUOWZvSjUxU3FxZFdLaGZnUEpHNTZQVVgtY21RcVA5d01sdW5EeHktaTdvUGxpVTVEc1ExcjhpRVJIcDZZN2h5akpVTzlDY1dmdU43OWFZQ1FmLWxsaGtvSnptUHVkME9NVmk0UWg1eHF2MVEwWWVSX1c0emNSUEdzVjZxb3c?oc=5)
+
+---
+
+### [AI-ECG Model Predicts Early Mortality Risk in Acute Myeloid Leukemia - Targeted Onc](https://news.google.com/rss/articles/CBMikAFBVV95cUxNYWg5YURCVkJ1emZoMTVnOEkzRXhsTlFfMmdPS19hTzN3OV9NMFhUMXZ6QUxPMTlndjhrRTdmbFVmd1JNRFktVnUxdE83QzdxWHMxQzU0LVlRaDBhcGVFQi00RFZsY1k1UXBHMjRVUVJ0c1J4djY2M2dObTQtQWJDcXRXcjl5SE9ZOHhQUTVfblk?oc=5)
+
+2026-12-19 <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [Targeted Onc](https://news.google.com/rss/articles/CBMikAFBVV95cUxNYWg5YURCVkJ1emZoMTVnOEkzRXhsTlFfMmdPS19hTzN3OV9NMFhUMXZ6QUxPMTlndjhrRTdmbFVmd1JNRFktVnUxdE83QzdxWHMxQzU0LVlRaDBhcGVFQi00RFZsY1k1UXBHMjRVUVJ0c1J4djY2M2dObTQtQWJDcXRXcjl5SE9ZOHhQUTVfblk?oc=5)
+
+---
+
+### [Prognostic factors associated with overall survival among Malaysian adults with chronic myeloid leukaemia treated with tyrosine kinase inhibitors | PLOS One](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYzVMRTF1S01ZOWxSSkZkOVU5Tl8tMDludjEzSmhFN2ZCRGFubDJMc0dCUjJlaDZXUEJoQ1E0bS1LVHlORWszRUtiYWhaMEVHSGsxTnlTN0M2cHFoNk1yUTkxLUUzQmdPTUdNOTVSNVZaTDlwcWZTek9XU0NWYWpXVVdEalBOQy03?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Tyrosine</span> <span class="news-indication-tag">myeloid leukaemia</span>
+
+<span class="news-basis">Link: “myeloid leukaemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [PLOS](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYzVMRTF1S01ZOWxSSkZkOVU5Tl8tMDludjEzSmhFN2ZCRGFubDJMc0dCUjJlaDZXUEJoQ1E0bS1LVHlORWszRUtiYWhaMEVHSGsxTnlTN0M2cHFoNk1yUTkxLUUzQmdPTUdNOTVSNVZaTDlwcWZTek9XU0NWYWpXVVdEalBOQy03?oc=5)
+
+---
+
+### [Analysis of outcomes in acute myeloid leukemia or myelodysplastic syndrome (IMAGE)](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wX0VOSnVEMUQ5VjY5a3VBSFNCU2F4Um5NN1pMZlNWWVUtX3lvN2d2ZF9FbTN6cHlWaEtFVFFtbnYwbWRnRExyRDlkZk1nV1BNMWN5cHZIVWk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">myelodysplastic syndrome</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wX0VOSnVEMUQ5VjY5a3VBSFNCU2F4Um5NN1pMZlNWWVUtX3lvN2d2ZF9FbTN6cHlWaEtFVFFtbnYwbWRnRExyRDlkZk1nV1BNMWN5cHZIVWk?oc=5)
+
+---
+
+### [Do Mutation Locations Affect Treatment Decisions for Acute Myeloid Leukemia? - University of Colorado Anschutz](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOGhGU3NydHdoTWt2bXA1dWFKdGI3NlJaZmZDNGtvclNPcVF1czZmTEZEQUVkNldQVjB0aTRCUU8zazZ2cVo3d2RBWlpHM0t1R1pYWlRsWGJCVV9lNnh6R01jMmxGbzdMd3Z3WnRGMm9uMEVnS2oxc19iY210T3JCRDV2eEVIYm9XaTNr0gGbAUFVX3lxTE83MURxM0FfY3VIeU5wU0hvZFNCOUxRQzBFOE1UejBPdUI1YjJoZFVmZDhwNE10eEhQb1d4TTRsRHg0emVSMDMtbWpRdkhEUEFkOG5BRzc0MzhiTW1VU2ZqM0J0STdhRWtYTmlQdU9uUGtzNDgzSDRuVms0ck1iMWU5TDJ3Nm9EajZpb0RfZXBDY1MwRFF3NjdxOVo4?oc=5)
+
+2026-12-18 <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [University of Colorado Anschutz](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOGhGU3NydHdoTWt2bXA1dWFKdGI3NlJaZmZDNGtvclNPcVF1czZmTEZEQUVkNldQVjB0aTRCUU8zazZ2cVo3d2RBWlpHM0t1R1pYWlRsWGJCVV9lNnh6R01jMmxGbzdMd3Z3WnRGMm9uMEVnS2oxc19iY210T3JCRDV2eEVIYm9XaTNr0gGbAUFVX3lxTE83MURxM0FfY3VIeU5wU0hvZFNCOUxRQzBFOE1UejBPdUI1YjJoZFVmZDhwNE10eEhQb1d4TTRsRHg0emVSMDMtbWpRdkhEUEFkOG5BRzc0MzhiTW1VU2ZqM0J0STdhRWtYTmlQdU9uUGtzNDgzSDRuVms0ck1iMWU5TDJ3Nm9EajZpb0RfZXBDY1MwRFF3NjdxOVo4?oc=5)
+
+---
+
+### [Acute Myeloid Leukemia (AML) Biomarker Testing Market Growth](https://news.google.com/rss/articles/CBMimgFBVV95cUxQVDk3OFBVVzJaQnM1cm9yWlFYZmVKemZHNDBlLTVIbFlQM1hiT2hFU3YxN3EwN1ZoNE5WcHJ2akNyMWktdUZBNXctN2RhU0Qyc1J4T29nTnVrUDhUUVliUnFnRlAzV19DVks4SVZ6VmtoQU5CS2liTFoyWU1XMXBYMTZfNlBmUWdUbjN6eUw0UnhZWTdxUGFhQWNR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxQVDk3OFBVVzJaQnM1cm9yWlFYZmVKemZHNDBlLTVIbFlQM1hiT2hFU3YxN3EwN1ZoNE5WcHJ2akNyMWktdUZBNXctN2RhU0Qyc1J4T29nTnVrUDhUUVliUnFnRlAzV19DVks4SVZ6VmtoQU5CS2liTFoyWU1XMXBYMTZfNlBmUWdUbjN6eUw0UnhZWTdxUGFhQWNR?oc=5)
+
+---
+
+### [Racura Oncology Receives Final Ethics Approval for Seamless Phase 2b/3 EMILI Trial of RC220 in Relapsed or Refractory Acute Myeloid Leukemia and Selects PSI as Global CRO - The Manila Times](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPcWZ2eEpBS3RlR0xkUlFSV3FmczNSLUwxcFE3T3lWd19PT0o5Vnd5SW9yVFFXMGFTZnBpY2g4ZFlDVEgyMkhTNEc1SWtjMEhEbmdSNlF1VDdhYUtDZUc0d2VBc2REaURRRm01QVZzbmp6Y2k3eHFFTE1LWDJJNjVXY1JuNmJISWJEUi0xNjVuZEF2RXNLeVpzVGF6eTVnWDhVMWJ2M01hb0pIVy1JbThtdU4xWklxUUhNaklQcWdqdkxDdlNqdFlfZ3IydDJEd1dwam05LVg1bVdxdjlNcEUxc0RaZlVQWWdid242bU96YlFmckFTamNwbGt1NERsQnFGdHdRMnd0bVpySnpvZTdyODVfbGlVV1NUcUdCZ3loMFlYZGVuWllkeXBhMGRUMlZ0Snd1WEt5WFBXWHRxNTdKeHBEa290NUljRVVmdTAxVjJvVkVPdHVtamszbWRaUdIB4wJBVV95cUxOS18tdHl3clh0cFVpWVFodG53eVEwdkNGd2lPWW5rSUpReXBwZE1RZnJzLTRLRmZpRC1nWFZzakRqVkV5ekxSM1hMX3FkX3Itdmh4ckxrWWFvMFhLTmdjVDlOX1dfZUpFU1dWUTAxMTJ2bWtzTEtMdUs4b0RCLVBzM1FRWlp5LXdwZlpwMEY0SDMyTV9CM21UTGdSbkljdVk0SWxqd2hQM0FBaGVROG5xeVNSRHJhQ0plSGJ3ZVk2c0RkMWE0T09DLXEtN1BRUjVNYXVFTEllb2FxRzRocXI3ZUZsWk1SdWxCdUVkMVVGcVViTjRYbDNpVjdMb3JZVExvS21oaERUTGxJbzItNWpFWll3aS1xRDlnX001cVpHSjRvVmQyWGgyMlhFbUZDal9INnNHckdwMG9JNWNDRXFXamtUa0NDdG5iaGNWQ3VlbGFibER2OWUyMmt2dG5vbmpFMlNv?oc=5)
+
+2026-12-17 <span class="news-indication-tag">oncology</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPcWZ2eEpBS3RlR0xkUlFSV3FmczNSLUwxcFE3T3lWd19PT0o5Vnd5SW9yVFFXMGFTZnBpY2g4ZFlDVEgyMkhTNEc1SWtjMEhEbmdSNlF1VDdhYUtDZUc0d2VBc2REaURRRm01QVZzbmp6Y2k3eHFFTE1LWDJJNjVXY1JuNmJISWJEUi0xNjVuZEF2RXNLeVpzVGF6eTVnWDhVMWJ2M01hb0pIVy1JbThtdU4xWklxUUhNaklQcWdqdkxDdlNqdFlfZ3IydDJEd1dwam05LVg1bVdxdjlNcEUxc0RaZlVQWWdid242bU96YlFmckFTamNwbGt1NERsQnFGdHdRMnd0bVpySnpvZTdyODVfbGlVV1NUcUdCZ3loMFlYZGVuWllkeXBhMGRUMlZ0Snd1WEt5WFBXWHRxNTdKeHBEa290NUljRVVmdTAxVjJvVkVPdHVtamszbWRaUdIB4wJBVV95cUxOS18tdHl3clh0cFVpWVFodG53eVEwdkNGd2lPWW5rSUpReXBwZE1RZnJzLTRLRmZpRC1nWFZzakRqVkV5ekxSM1hMX3FkX3Itdmh4ckxrWWFvMFhLTmdjVDlOX1dfZUpFU1dWUTAxMTJ2bWtzTEtMdUs4b0RCLVBzM1FRWlp5LXdwZlpwMEY0SDMyTV9CM21UTGdSbkljdVk0SWxqd2hQM0FBaGVROG5xeVNSRHJhQ0plSGJ3ZVk2c0RkMWE0T09DLXEtN1BRUjVNYXVFTEllb2FxRzRocXI3ZUZsWk1SdWxCdUVkMVVGcVViTjRYbDNpVjdMb3JZVExvS21oaERUTGxJbzItNWpFWll3aS1xRDlnX001cVpHSjRvVmQyWGgyMlhFbUZDal9INnNHckdwMG9JNWNDRXFXamtUa0NDdG5iaGNWQ3VlbGFibER2OWUyMmt2dG5vbmpFMlNv?oc=5)
+
+---
+
+### [PHI-101: A Novel FLT3 Inhibitor That Overcomes Resistance in Acute Myeloid Leukemia - Resonance](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1GT0dmNjh3dXdvb3dHbFhPZ1l4WTFOLTZaZEE1aFZnYTRJMGZHUmlDMVEzQjZBT1A4Mzd1OFlXTTFUUzdPZ3V4NXBHbEk2TDZISEF1bTRGYw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1GT0dmNjh3dXdvb3dHbFhPZ1l4WTFOLTZaZEE1aFZnYTRJMGZHUmlDMVEzQjZBT1A4Mzd1OFlXTTFUUzdPZ3V4NXBHbEk2TDZISEF1bTRGYw?oc=5)
+
+---
+
+### [Does Bleximenib Have Best-in-Class Potential in Acute Myeloid Leukemia?](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVE1oMC1xako3Q0Z2eXU5Mi1yOHNCNElRY0VEMnJNSG9KTUt2dExPYVVvSW1xcTg3dS02b29WMFFadmJjT1NKTUIyQ29jeXdMVmxXZXZIcXJhNi1CQ3YzVDVBbV9jM1p4S3RRVjdYVGpWb0VvSWFJeVVTVTMxZmRsR1Qybm9lT2FiTnNYZGhMOTdXZW0xTUVwdnM0RGR4WGxkci1vaU1rQXNTQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVE1oMC1xako3Q0Z2eXU5Mi1yOHNCNElRY0VEMnJNSG9KTUt2dExPYVVvSW1xcTg3dS02b29WMFFadmJjT1NKTUIyQ29jeXdMVmxXZXZIcXJhNi1CQ3YzVDVBbV9jM1p4S3RRVjdYVGpWb0VvSWFJeVVTVTMxZmRsR1Qybm9lT2FiTnNYZGhMOTdXZW0xTUVwdnM0RGR4WGxkci1vaU1rQXNTQQ?oc=5)
+
+---
+
+### [Acute Myeloid Leukemia Highlights at ASH 2026 - Oncology News Central](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRDBCS2xKYUVXRU4tZHVPOTltZ1lUS3BGWTduTkU2T2FKYmpTWDluNzA5ZUlmcTNTUFV0LUt0NUEzWnMzYS13MDdrTFlieFl3UTVlXzFicjVnT2QyTXoxUEY5V1FLbFVRekZ3RDN3ZktwZEQ5aDZMXzVoR2FURkNvc3prbFA4eDZ6?oc=5)
+
+2026-12-16 <span class="news-indication-tag">oncology</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [Oncology News Central](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRDBCS2xKYUVXRU4tZHVPOTltZ1lUS3BGWTduTkU2T2FKYmpTWDluNzA5ZUlmcTNTUFV0LUt0NUEzWnMzYS13MDdrTFlieFl3UTVlXzFicjVnT2QyTXoxUEY5V1FLbFVRekZ3RDN3ZktwZEQ5aDZMXzVoR2FURkNvc3prbFA4eDZ6?oc=5)
+
+---
+
+### [Phase 1 Data for HC-7366, HiberCell's GCN2 Activator, to Be Presented at the 2026 ASH Annual Meeting, Showing Single-Agent Activity in Relapsed/Refractory Acute Myeloid Leukemia, Including Activity in TP53-Mutant and Venetoclax-Refractory Disease - The Manila Times](https://news.google.com/rss/articles/CBMivwNBVV95cUxPY0JqenhUV0ZxOThoQkh0QzByZld5M1dkRmJrSW1idGs4WTVCUHRDeUFjTXg5TmNWZUdDMzNUYjRRMGdMRTZsOHcyN21zR085amFPVkVIdHp0dXM2RGlGcVprai1MNVNocHUySlZCZVFGZUh3ZUxkamxYTzRjZ1ZPcW1PMWUzczQ1cnZnMURDc2lKeWRTZ2lwWTFkRDFvZ3I1RXJJQ2xuOGJtZ2VnbjJNenl2UlhsRlg3OVdSU1U3NkticjNTZS1EQ2E5Qk9OM2JTSWtTaUY0QnNqUkRYdFJINmtlcFFHMXRvSE1YTjMxd1MwOHlIMVp1ZFNPdXhLVG5rRXRaTkVfaTdFTTJncVZRR2JTVUJQamR2RlVDUGZNSEw1QWt4QW1GT2k4RUZ2NU1oTl92dUtVMFBUMUp0UkpHUjdRVFB6RUk5QzFmRnJ0QVR0U2h6aHIwakdodEdxaUl4WEptNFBfRVd4Mjd4dHQ5Q1RreV9mY3NkZUljZWJVZ1hyTWc4TzA1NkZwOHlBQmw5SE9zS2I5TGtiRnE5bXpCeHZYc0xzTUpWcnVzOTg5enozOXo3TjBPZm0wZkRRY03SAcQDQVVfeXFMTnhpZE9LREFxbEtnN3dZOXNqOTVQQVZtVXBxLUdwQUF5N3h4X3YyMHVtbVYwakZ2dWtkNTNJSUNXX2JIbjg3b3hLNlBQUDRkNFgzdFAzUU5sUW0ycUlMbDBTc0hRdEFQTlhmTUcyOXl2M0xCeHhWdlJNS2RnNC1INEpCeUJ3MWZaOFdTTGlVdUdMY01MTDdOVHA4ME05R3dmc19QTU1hWHNBOVNCNnFwdjkzUXptZVFZVFU2Wmg4MTQ3YlpGT0d3U0gyMVcyUkM5bWg0RE9ZdDVHeVFpalQ5MHVRYy1hSjF2azJBVGlHaG1NaW5SRkJkNVliYmMtXzBmYVNvejYzX2QxVmlzRU96OWFZNHBaVEdJZXRfWDVHZHUzX1FLckJCQmVBYm9KS0l3NnlHOU9wUXBuV3VxeW8tZzlKMjY0QnJ0MGFSSE5VVmRPNDlIXzVTSW4tOTNqY08yWW4xUVBfWk5mTjNrRzEzVzNHMlUwM011Y0twQldoMGo3T0w2NTIwTWd1bzlLeEp5TlZhak8zcEVzeldKVUV3UFBsSmYwQ0FFdW1VR1VBOWZvSUNGN2tsa3pqcG5aRXdoVF9sSkM?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Venetoclax</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMivwNBVV95cUxPY0JqenhUV0ZxOThoQkh0QzByZld5M1dkRmJrSW1idGs4WTVCUHRDeUFjTXg5TmNWZUdDMzNUYjRRMGdMRTZsOHcyN21zR085amFPVkVIdHp0dXM2RGlGcVprai1MNVNocHUySlZCZVFGZUh3ZUxkamxYTzRjZ1ZPcW1PMWUzczQ1cnZnMURDc2lKeWRTZ2lwWTFkRDFvZ3I1RXJJQ2xuOGJtZ2VnbjJNenl2UlhsRlg3OVdSU1U3NkticjNTZS1EQ2E5Qk9OM2JTSWtTaUY0QnNqUkRYdFJINmtlcFFHMXRvSE1YTjMxd1MwOHlIMVp1ZFNPdXhLVG5rRXRaTkVfaTdFTTJncVZRR2JTVUJQamR2RlVDUGZNSEw1QWt4QW1GT2k4RUZ2NU1oTl92dUtVMFBUMUp0UkpHUjdRVFB6RUk5QzFmRnJ0QVR0U2h6aHIwakdodEdxaUl4WEptNFBfRVd4Mjd4dHQ5Q1RreV9mY3NkZUljZWJVZ1hyTWc4TzA1NkZwOHlBQmw5SE9zS2I5TGtiRnE5bXpCeHZYc0xzTUpWcnVzOTg5enozOXo3TjBPZm0wZkRRY03SAcQDQVVfeXFMTnhpZE9LREFxbEtnN3dZOXNqOTVQQVZtVXBxLUdwQUF5N3h4X3YyMHVtbVYwakZ2dWtkNTNJSUNXX2JIbjg3b3hLNlBQUDRkNFgzdFAzUU5sUW0ycUlMbDBTc0hRdEFQTlhmTUcyOXl2M0xCeHhWdlJNS2RnNC1INEpCeUJ3MWZaOFdTTGlVdUdMY01MTDdOVHA4ME05R3dmc19QTU1hWHNBOVNCNnFwdjkzUXptZVFZVFU2Wmg4MTQ3YlpGT0d3U0gyMVcyUkM5bWg0RE9ZdDVHeVFpalQ5MHVRYy1hSjF2azJBVGlHaG1NaW5SRkJkNVliYmMtXzBmYVNvejYzX2QxVmlzRU96OWFZNHBaVEdJZXRfWDVHZHUzX1FLckJCQmVBYm9KS0l3NnlHOU9wUXBuV3VxeW8tZzlKMjY0QnJ0MGFSSE5VVmRPNDlIXzVTSW4tOTNqY08yWW4xUVBfWk5mTjNrRzEzVzNHMlUwM011Y0twQldoMGo3T0w2NTIwTWd1bzlLeEp5TlZhak8zcEVzeldKVUV3UFBsSmYwQ0FFdW1VR1VBOWZvSUNGN2tsa3pqcG5aRXdoVF9sSkM?oc=5)
+
+---
+
+### [Novel STAMP Inhibitor Shows Meaningful Efficacy in Chronic Myeloid Leukemia](https://news.google.com/rss/articles/CBMirwFBVV95cUxNTTB2Rnc2NmNyOHE2Rjd3bVZBTjZCX1JSaUJpUXFDc2c2Y3NkR3daSGIwUi1ESGQ0Q0h5eFlHZlRraEt6ZWxtclFsWDIteEZGbTVFZW5rdFdHNzNWaU1Za0JFU3ZuQzllR0l0VVZQR0E1Vy1rQU9wVHhRZU1MZFN6UEp0Y2czRV9oQjdBSndhUWM5TUN1M3BENVctVTZCUG9tcnh2ZzFSZkxubWdqQXF3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">chronic myeloid leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirwFBVV95cUxNTTB2Rnc2NmNyOHE2Rjd3bVZBTjZCX1JSaUJpUXFDc2c2Y3NkR3daSGIwUi1ESGQ0Q0h5eFlHZlRraEt6ZWxtclFsWDIteEZGbTVFZW5rdFdHNzNWaU1Za0JFU3ZuQzllR0l0VVZQR0E1Vy1rQU9wVHhRZU1MZFN6UEp0Y2czRV9oQjdBSndhUWM5TUN1M3BENVctVTZCUG9tcnh2ZzFSZkxubWdqQXF3?oc=5)
+
+---
+
+### [Adding ivosidenib to acute myeloid leukemia treatment markedly improves outcomes - Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxQWW5kV1lWOTBoOEZzbTRoZVRyejdyVFFZNUpnNzZPRjdOOXlCRXZxb3UtWXQ2OU1SMnI0Qm5MMGhldmJQeG1LVlhHVXFCM3lTajA2dzUwZmswWk5yNlBwS2VwdDExZmFvTWN6VVdyWWF4VUlVYmJkMXFCVTRIVG83XzVnUGdQR1lDU0hEbw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxQWW5kV1lWOTBoOEZzbTRoZVRyejdyVFFZNUpnNzZPRjdOOXlCRXZxb3UtWXQ2OU1SMnI0Qm5MMGhldmJQeG1LVlhHVXFCM3lTajA2dzUwZmswWk5yNlBwS2VwdDExZmFvTWN6VVdyWWF4VUlVYmJkMXFCVTRIVG83XzVnUGdQR1lDU0hEbw?oc=5)
+
+---
+
+### [Measurable residual disease evaluation and outcomes in patients with acute myeloid leukemia undergoing their second allogeneic stem cell transplantation](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BcVBQUlBZdk1UXy1BQnBQWFVVUk5zY3JvT016VGtHOHNMdjE2eFdDUXNaSHpORmxOQVEwcDVjZGFLdVBXSFBEZDkwOGZzY050Y3NqV09qZ09PbDhTc3Rv?oc=5)
+
+2026-12-14 <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BcVBQUlBZdk1UXy1BQnBQWFVVUk5zY3JvT016VGtHOHNMdjE2eFdDUXNaSHpORmxOQVEwcDVjZGFLdVBXSFBEZDkwOGZzY050Y3NqV09qZ09PbDhTc3Rv?oc=5)
+
+---
+
+### [ASH 2026: Triplet Regimen Yields Strong Remission Rates in Hard-to-Treat Acute Myeloid Leukemia | Newswise](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ0t2R3BOWFo2YnNIZ3RMWS0wT3Byd1FqMzVHM0hocWVzNWZnODNZc1VRVUFEcV94RTl4TFJqaF9aa2dtbFlDYWdhb2pkU3NKX0tYdThHZDVxNDk1TFNXNHMwQzRCcWQyUE1KaWxsZWl3dzBreTdydzJBdk5GZEl2LUZubHVRcVBsc0dpUzV2OHY4aEtlM0xtZmE0cGNDTWMzeFZjX3hxcV9renhKSUV2NlBRWHUwdXp6MEJDOWdoR3hoVk5ZRmRJ0gHHAUFVX3lxTE9DS3ZHcE5YWjZic0hndExZLTBPcHJ3UWozNUczSGhxZXM1Zmc4M1lzVVFVQURxX3hFOXhMUmpoX1prZ21sWUNhZ2FvamRTc0pfS1h1OEdkNXE0OTVMU1c0czBDNEJxZDJQTUppbGxlaXd3MGt5N3J3MkF2TkZkSXYtRm5sdVFxUGxzR2lTNXY4djhoS2UzTG1mYTRwY0NNYzN4VmNfeHFxX2t6eEpJRXY2UFFYdTB1enowQkM5Z2hHeGhWTllGZEk?oc=5)
+
+2026-12-14 <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ0t2R3BOWFo2YnNIZ3RMWS0wT3Byd1FqMzVHM0hocWVzNWZnODNZc1VRVUFEcV94RTl4TFJqaF9aa2dtbFlDYWdhb2pkU3NKX0tYdThHZDVxNDk1TFNXNHMwQzRCcWQyUE1KaWxsZWl3dzBreTdydzJBdk5GZEl2LUZubHVRcVBsc0dpUzV2OHY4aEtlM0xtZmE0cGNDTWMzeFZjX3hxcV9renhKSUV2NlBRWHUwdXp6MEJDOWdoR3hoVk5ZRmRJ0gHHAUFVX3lxTE9DS3ZHcE5YWjZic0hndExZLTBPcHJ3UWozNUczSGhxZXM1Zmc4M1lzVVFVQURxX3hFOXhMUmpoX1prZ21sWUNhZ2FvamRTc0pfS1h1OEdkNXE0OTVMU1c0czBDNEJxZDJQTUppbGxlaXd3MGt5N3J3MkF2TkZkSXYtRm5sdVFxUGxzR2lTNXY4djhoS2UzTG1mYTRwY0NNYzN4VmNfeHFxX2t6eEpJRXY2UFFYdTB1enowQkM5Z2hHeGhWTllGZEk?oc=5)
+
+---
+
+### [Johnson & Johnson reports strong remission rates in relapsed or refractory acute myeloid leukaemia with bleximenib, an investigational menin inhibitor - The Manila Times](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPLUNIN0ZjUHBaUDNTendvQ3NOMGdneldsak5TVEpyOWllWXpYaE5SN2tabmpTeVUxdktUR2xUUXRvNE5HWWlGNllla0lBb0VHWU9JeGhtbWQ4TXNJblVzVV9OT0dpYi1Xa2lCN1c2cWN0QnBKSzF1Nmtfa0FoYnR5aE1qSXAwX0JNTHMwMkhMQ2N1bWE4ZUtkRERkT1NxcDJVSmNwbWpZaU9FSnV0Q3FSQnpUY1h4Skc2OE5ORXlBOE50NDdJTWRobWNMYkJoRWZXaHhuQUo4QWpBQ2tSQ2FHQXZwMU9sXzVBeHZMZTBLT3lPY2UzTm5QU0tIQjA0MVRVZk1NaVFMZjk5N0lRNkdEdnRyd1NWWWxtdGlRa09xM21TNXR4cWpCZTdDbkJ2Q0VIYTZ0Z1JETjVBbEtlWEN0M2FMc9IByAJBVV95cUxOU0tsVVZGdHpfaTdtelhuYnhkZWNwUE9mT3FpYTVhb2J4WEJnVDRBNE1ESHVwenIzajNOdEstT05RXy1KZnp3amVGTVdrT0ptZTdKOEJrUEFsMFE0ajF3LTNGYnBwdVY2cm9lZXBOdHpZY0ZiN3VzWTNhZ0kxQ2YxbkpwUnoxYkY4bjcwMENVbWNuRFlob0pPTGVQVFZoMURNRksyRnJuX0ZkbjUtN0RIbmlKQnVZYWx5UVF6Y21fTE9fMDFoQzFNOU1NZi1UQnNEY1JvbDJGWTluZ1VHZVduSHJRNFNKQUF2Y2V6MWJoejVqbnFKMDdKSWtlN3NrR0RwazFFVG9PRlhkd3A5U29ES0NMeUtScW1aUnJRdUpZbVQ0dVFzbzhBSFNsRk1OSVBGQjZaM1BMMTYxd2VSWEN4YV9BbWdTWFZh?oc=5)
+
+2026-12-14 <span class="news-indication-tag">myeloid leukaemia</span>
+
+<span class="news-basis">Link: “myeloid leukaemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPLUNIN0ZjUHBaUDNTendvQ3NOMGdneldsak5TVEpyOWllWXpYaE5SN2tabmpTeVUxdktUR2xUUXRvNE5HWWlGNllla0lBb0VHWU9JeGhtbWQ4TXNJblVzVV9OT0dpYi1Xa2lCN1c2cWN0QnBKSzF1Nmtfa0FoYnR5aE1qSXAwX0JNTHMwMkhMQ2N1bWE4ZUtkRERkT1NxcDJVSmNwbWpZaU9FSnV0Q3FSQnpUY1h4Skc2OE5ORXlBOE50NDdJTWRobWNMYkJoRWZXaHhuQUo4QWpBQ2tSQ2FHQXZwMU9sXzVBeHZMZTBLT3lPY2UzTm5QU0tIQjA0MVRVZk1NaVFMZjk5N0lRNkdEdnRyd1NWWWxtdGlRa09xM21TNXR4cWpCZTdDbkJ2Q0VIYTZ0Z1JETjVBbEtlWEN0M2FMc9IByAJBVV95cUxOU0tsVVZGdHpfaTdtelhuYnhkZWNwUE9mT3FpYTVhb2J4WEJnVDRBNE1ESHVwenIzajNOdEstT05RXy1KZnp3amVGTVdrT0ptZTdKOEJrUEFsMFE0ajF3LTNGYnBwdVY2cm9lZXBOdHpZY0ZiN3VzWTNhZ0kxQ2YxbkpwUnoxYkY4bjcwMENVbWNuRFlob0pPTGVQVFZoMURNRksyRnJuX0ZkbjUtN0RIbmlKQnVZYWx5UVF6Y21fTE9fMDFoQzFNOU1NZi1UQnNEY1JvbDJGWTluZ1VHZVduSHJRNFNKQUF2Y2V6MWJoejVqbnFKMDdKSWtlN3NrR0RwazFFVG9PRlhkd3A5U29ES0NMeUtScW1aUnJRdUpZbVQ0dVFzbzhBSFNsRk1OSVBGQjZaM1BMMTYxd2VSWEN4YV9BbWdTWFZh?oc=5)
+
+---
 
 ### [Molecular Partners AG Announces Launch Of Pentrix Bio AG To Advance MP0533 In Acute Myeloid Leukemia With Creadd Ventures](https://news.google.com/rss/articles/CBMi6AFBVV95cUxONGEyTVBrYXFGRk9IY3RLVmNnN0JBQ0Nwci1oeTBZc3BqQXkzSVJXaEFXWnZadlBvWHRTTnRoQlptV0dhTE1ZaXhydW5wLXlZYjU5ekwyWW0tRmVJOWtWajIzVFFyU1pGQTNOR3VMN2dXS1lTd0plaE02N3dXUUNTQlY4TklHUzJkcndGZVhOSE0tRkxXeEFKOGtBLUs2WUxBVm52aDNua1U3UGlEWWQ1aUptenNYQzl5YmNZcHV5dThkTUl3RFdQcVRkWGE0b21FbEZ4TkhCbldJWmwxQ2V5SFdEdTVHTlVn?oc=5)
 

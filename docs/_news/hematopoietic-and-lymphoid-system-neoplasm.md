@@ -3,9 +3,9 @@ layout: default
 title: "blood cancer (hematopoietic and lymphoid system neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 18 articles, 1 related drugs."
+description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 28 articles, 1 related drugs."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
 # blood cancer (hematopoietic and lymphoid system neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (hematopoietic and lymphoid system neoplasm)?">
-<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
+<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,79 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (18)
+## Related News (28)
+
+### [Dunoon and Cowal blood cancer fundraisers thank community for continued support - Dunoon Observer and Isle of Bute News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd0lRU1F2Z0I4T0xjR2VPQm45NFRmTnpwT1Vqd0lJZWhyY250M1RtSHY1bDZfdFBjcDZLbGZLYWhkeXE5M2JEUzBXTlFWcWgtNDI1Y2hjVVdVUldiR05oN01ia1c0ajQzNTBvN3E0d0J5UE5NUTdBUEo3UlFUTi1zdDZObmdPNFRpLUgxTG01VDZYZENWWWlSRWFUakh0Qm1DcU51MThKamdDZ3M?oc=5)
+
+2026-12-18
+
+Source: [Dunoon Observer and Isle of Bute News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd0lRU1F2Z0I4T0xjR2VPQm45NFRmTnpwT1Vqd0lJZWhyY250M1RtSHY1bDZfdFBjcDZLbGZLYWhkeXE5M2JEUzBXTlFWcWgtNDI1Y2hjVVdVUldiR05oN01ia1c0ajQzNTBvN3E0d0J5UE5NUTdBUEo3UlFUTi1zdDZObmdPNFRpLUgxTG01VDZYZENWWWlSRWFUakh0Qm1DcU51MThKamdDZ3M?oc=5)
+
+---
+
+### [Blood cancer can progress rapidly, so why is it often detected late?](https://news.google.com/rss/articles/CBMikgFBVV95cUxQaEdXS0R4dEpaMHNNNDEzY0xab1VEbWkxM1Q4ajFXVmZ6cmlYZlRpazA1SEJXWVdFREQwMFlZXzg3NDhmbEdNY1ZpcUZDTkRTQS1tSGtncm4wcGRfVHdRSkU3QTZxOWFJT2ZydzdNR1E3VjlTVEJsWHRMTHJrU2RqZHBiaUk2WlZ2SXFqaFZNMGVwUQ?oc=5)
+
+2026-12-18
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQaEdXS0R4dEpaMHNNNDEzY0xab1VEbWkxM1Q4ajFXVmZ6cmlYZlRpazA1SEJXWVdFREQwMFlZXzg3NDhmbEdNY1ZpcUZDTkRTQS1tSGtncm4wcGRfVHdRSkU3QTZxOWFJT2ZydzdNR1E3VjlTVEJsWHRMTHJrU2RqZHBiaUk2WlZ2SXFqaFZNMGVwUQ?oc=5)
+
+---
+
+### [Blood Publishes Series of Papers Unifying and Updating Blood Cancer Classifications - The ASCO Post](https://news.google.com/rss/articles/CBMiywFBVV95cUxQUlRfb3VIMDUxTmxheHdZSngycFFpMHFnVWxXMDE1M2dsYXdzRjhTbjZsc3lfYnVhWGhOMjNBWERxQ3pINjd2eGFrUWtObjFQdVhwcDNOQWlYdTBJVVduTWNfTUhTOEd0ejdlRnQyUl9zTzFPekZKWFNRX0tpSlRTNWNCLTFySFJjWXZNUVpoSVJDcldXaTBfeUxRQUo4V0NoaEsxWXRfRDRKNFBwSEZQdU10UFlaS0dSdTh5X2ZXYXRwSnFwcEQzYlh2bw?oc=5)
+
+2026-12-17
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMiywFBVV95cUxQUlRfb3VIMDUxTmxheHdZSngycFFpMHFnVWxXMDE1M2dsYXdzRjhTbjZsc3lfYnVhWGhOMjNBWERxQ3pINjd2eGFrUWtObjFQdVhwcDNOQWlYdTBJVVduTWNfTUhTOEd0ejdlRnQyUl9zTzFPekZKWFNRX0tpSlRTNWNCLTFySFJjWXZNUVpoSVJDcldXaTBfeUxRQUo4V0NoaEsxWXRfRDRKNFBwSEZQdU10UFlaS0dSdTh5X2ZXYXRwSnFwcEQzYlh2bw?oc=5)
+
+---
+
+### [Students Continue to Raise Millions For Blood Cancer Research - Milwaukee Magazine](https://news.google.com/rss/articles/CBMihAFBVV95cUxOanY1a2N4ajI0Umo0RkxxSFVjUXVUSlNDa1B0Xzl2U1puODdpMEVlV05iZk9KX2p0amkyOXVoajVpRVNrNThHMVJ3TWI3c0l5Q0cxTUFhUEkwN2ttUTBncmVuSTdxZDNmVlNZV1JYTjhEbXU4ejJuRWRMVkJsNHFVVUtCWWU?oc=5)
+
+2026-12-17
+
+Source: [Milwaukee Magazine](https://news.google.com/rss/articles/CBMihAFBVV95cUxOanY1a2N4ajI0Umo0RkxxSFVjUXVUSlNDa1B0Xzl2U1puODdpMEVlV05iZk9KX2p0amkyOXVoajVpRVNrNThHMVJ3TWI3c0l5Q0cxTUFhUEkwN2ttUTBncmVuSTdxZDNmVlNZV1JYTjhEbXU4ejJuRWRMVkJsNHFVVUtCWWU?oc=5)
+
+---
+
+### [He Beat a Rare Blood Cancer and Planned to Act Again, Then Sam Neill Died Suddenly at 78 — What His Family Revealed](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUTNvXzR2eml2VGJBRGNuYXNQOWJtTFpTMmFXWUF2WUJ3WUU3YV92Rk5BRDZPTHZoYm1LM2xCY3VRRElvUlJRZWpsV0lJQV9yNmxfMWJUNjlyamg0eGNYTld4VktfdkNZXzgtQkMzajRSMlRjQUctVDBjTUd1QldpaHEwZzBXSHFtcFAzTHRwa2JHSjVPeGtyTlVGdEVjQVl1X3dZYXpRTHpUY2t2V2IxdTFVZUdfWFdWc3BFS0NrMlZlOHRBdVJhblhFWXFaOWtNS2M4aQ?oc=5)
+
+2026-12-17
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUTNvXzR2eml2VGJBRGNuYXNQOWJtTFpTMmFXWUF2WUJ3WUU3YV92Rk5BRDZPTHZoYm1LM2xCY3VRRElvUlJRZWpsV0lJQV9yNmxfMWJUNjlyamg0eGNYTld4VktfdkNZXzgtQkMzajRSMlRjQUctVDBjTUd1QldpaHEwZzBXSHFtcFAzTHRwa2JHSjVPeGtyTlVGdEVjQVl1X3dZYXpRTHpUY2t2V2IxdTFVZUdfWFdWc3BFS0NrMlZlOHRBdVJhblhFWXFaOWtNS2M4aQ?oc=5)
+
+---
+
+### [The UAE’s first homegrown CAR-T therapy targets a life-threatening blood cancer - Fast Company Middle East](https://news.google.com/rss/articles/CBMirwFBVV95cUxNNFhHTUVnTURLSDhoSWlNb1BqcFNKTUtMWTZvRG9hOVozalUwTGl1WXdUdl81VmhXU3JjbFFpcU9WLU9BRFl4clFldFd0LXl6SE1wMHJTNkxaWUpIYW4tUURqSlBPX0hSdDY2VEJGU1dSaU9tRHQ3dVQyX3VVUjFRWUsxMUEwSVV0MWFlU09mWWhha3RQT0pLMFVRa3RjYmNxWHExUGtKVzQ3VFJwZGxz?oc=5)
+
+2026-12-17
+
+Source: [Fast Company Middle East](https://news.google.com/rss/articles/CBMirwFBVV95cUxNNFhHTUVnTURLSDhoSWlNb1BqcFNKTUtMWTZvRG9hOVozalUwTGl1WXdUdl81VmhXU3JjbFFpcU9WLU9BRFl4clFldFd0LXl6SE1wMHJTNkxaWUpIYW4tUURqSlBPX0hSdDY2VEJGU1dSaU9tRHQ3dVQyX3VVUjFRWUsxMUEwSVV0MWFlU09mWWhha3RQT0pLMFVRa3RjYmNxWHExUGtKVzQ3VFJwZGxz?oc=5)
+
+---
+
+### [Thinking bone and joint pain due to development, going to the doctor was diagnosed with blood cancer](https://news.google.com/rss/articles/CBMiswFBVV95cUxNVklpVnRxeUJGV0E2TmpiclVKN002eVFOc0FMdWY3TVJEdUR1QXBtMWF3a0MyOFFUeDgwMDE0Qk90NkhBbGRVRjZhNmxQb2dJY2FRNlFlZDdJbTFtOU5BR0lCMmZsY1E0eGwyS1ZDZHFON2JhQnBEdzFaYng5Yy1oTzZRMlpEZTZKNkRXNy1PelVPbXplelhOdlFzbk8zYmozWnhyeXYyZW9ZdzlnZjVfdC1wUQ?oc=5)
+
+2026-12-16
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxNVklpVnRxeUJGV0E2TmpiclVKN002eVFOc0FMdWY3TVJEdUR1QXBtMWF3a0MyOFFUeDgwMDE0Qk90NkhBbGRVRjZhNmxQb2dJY2FRNlFlZDdJbTFtOU5BR0lCMmZsY1E0eGwyS1ZDZHFON2JhQnBEdzFaYng5Yy1oTzZRMlpEZTZKNkRXNy1PelVPbXplelhOdlFzbk8zYmozWnhyeXYyZW9ZdzlnZjVfdC1wUQ?oc=5)
+
+---
+
+### [LigaChem Biosciences' Blood Cancer Drug Candidate Posts 57% Response Rate in Phase 1 Trial](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ieFgxcTlWbThjcXloWGtXM1ZqY3RGUUVqTmdWODZ6UWJiRUx2UWw2NHBwRThOR3FlUG5IV2tfQ1BVeWRab0Fwa1BiTmhMMHRRZDF4VDZn?oc=5)
+
+2026-12-15
+
+Source: [뉴스1](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ieFgxcTlWbThjcXloWGtXM1ZqY3RGUUVqTmdWODZ6UWJiRUx2UWw2NHBwRThOR3FlUG5IV2tfQ1BVeWRab0Fwa1BiTmhMMHRRZDF4VDZn?oc=5)
+
+---
+
+### [Incyte's Blood Cancer Drug Shows Early Promise as Phase 3 Trial Nears - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSFFlZWlSQmZROGhabm5RWnpIRG9haGI4QmVuZW5OVS1CLTJWVTZ1NzB3NWpSd29xM2NlMDFjUlhEMHhZa18zSlRNeWxCQm5Qd1lIMU5XeG9QaTNXdm9tbkkwUUZBZnpMb05wMWU5RnBJbGZBVlQyeERaanFxNHNhY09DWVZmVzNFV2lPUFMxcW5OWmUxWEdTMzdTSHh3WlYxZ0NSaWd5bHdOa2V5dXZXNW5JdF9LNnZ3QUEtcG5XbE9LckVucmJkR2dn?oc=5)
+
+2026-12-13
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSFFlZWlSQmZROGhabm5RWnpIRG9haGI4QmVuZW5OVS1CLTJWVTZ1NzB3NWpSd29xM2NlMDFjUlhEMHhZa18zSlRNeWxCQm5Qd1lIMU5XeG9QaTNXdm9tbkkwUUZBZnpMb05wMWU5RnBJbGZBVlQyeERaanFxNHNhY09DWVZmVzNFV2lPUFMxcW5OWmUxWEdTMzdTSHh3WlYxZ0NSaWd5bHdOa2V5dXZXNW5JdF9LNnZ3QUEtcG5XbE9LckVucmJkR2dn?oc=5)
+
+---
 
 ### [Glenmark's IGI, AbbVie eye Phase III trials after blood cancer drug success - Business Standard](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaTdESFJadUtoRjJySmVjY0dPZFYxeE05cHdUeE1RdmlLelh6NFBUdDNvdk55ZzBpVUdJLTFUSEQ4Ym9FRkxlREF4LU1CNlc5QVlBeE5zcEU1V2FVOGE0RlVtWERSaTZRUm91WUhZdWdlQ3lHdk5NTU9ocENWMlhxUXM4SXFySDN1blRsNE4tNWhZaWlkNDNaWHFEMmZmWEh5U0JIVFI4Wk0yNzJvaHZnajkxakJZdzhER3B5ODhqbmVlYVRqbGZ5WjlzOUx4UmYwRE1j0gHYAUFVX3lxTE5pMWRidkN6SGhYRm1OQ19tWXFiMldkY3BMQkNORGNRbmplWUh0dUxGVmlHaWk3NEY2SDROYURuNWRGRU53bUJ3Rnk4WFotUmxZWjlyR2ZKby10S21xUTFMNjhMb3BFSnQ4RVBnazBnVVNtUFRxQTRCUmtoT0ZVajFkX25qV1llWjhsenQ2cDZvclN0bjRLOWxCdDhYUTFzWkh0TElVRFJKb2xxTTZSUFBEM1RwRDZJRHZkaXppSG1CTW9UZHVmdWJTNHhib1pGZ3VseUJ1S24zbg?oc=5)
 
@@ -93,6 +165,14 @@ Source: [SRN News](https://news.google.com/rss/articles/CBMilwFBVV95cUxNR2FSYXY0
 2026-12-12
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaDFIZ2Y3X2RodWJ1VkZTU2VQTHZxRVd1R2VMMVZlaV9JRzQtVkFuMi1Dc0dEcndYWFFuRGRwcUFtUXJtN1VpT3hZYzAxZTZVSXRuQkRJSlN6eG4wMGZsM2FFMUt1bFZQUDVKbHZZN0xERTlnczhsQ2FSVGJ5TTZ2Wkl2bXhEcVNhNUhQQmo3SQ?oc=5)
+
+---
+
+### [Elevated cases of blood cancer found near Aliso Canyon - Los Angeles Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMmJCSDREaTJNbkJLRzZmdkNGTFB5ZFdBY1ItU3FvRnFQUUFxeDFfUGFZRTZkaG1lRENqQlFNS1J1R0p5eTdtRExCS2xuZWx2bkJvS3labWc4Y1hGbGxoODlNbzlqSEVoWHJ5dHZxQ1dHVEY0Sk1kcWhvUUY5UTc0ZGdHdFJkYUl6aXdEOWZJS25fV1QwOTF5QVpsS0htNmxuTjRjNzRvc2kxV0U?oc=5)
+
+2026-12-11
+
+Source: [Los Angeles Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMmJCSDREaTJNbkJLRzZmdkNGTFB5ZFdBY1ItU3FvRnFQUUFxeDFfUGFZRTZkaG1lRENqQlFNS1J1R0p5eTdtRExCS2xuZWx2bkJvS3labWc4Y1hGbGxoODlNbzlqSEVoWHJ5dHZxQ1dHVEY0Sk1kcWhvUUY5UTc0ZGdHdFJkYUl6aXdEOWZJS25fV1QwOTF5QVpsS0htNmxuTjRjNzRvc2kxV0U?oc=5)
 
 ---
 

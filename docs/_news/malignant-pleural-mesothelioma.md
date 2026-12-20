@@ -3,9 +3,9 @@ layout: default
 title: "pleural mesothelioma (malignant pleural mesothelioma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pleural mesothelioma (malignant pleural mesothelioma). 4 articles, 1 related drugs."
+description: "Health news about pleural mesothelioma (malignant pleural mesothelioma). 6 articles, 1 related drugs."
 permalink: /news/malignant-pleural-mesothelioma/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-16
 ---
 
 # pleural mesothelioma (malignant pleural mesothelioma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about pleural mesothelioma (malignant pleural mesothelioma)?">
-<strong>pleural mesothelioma (malignant pleural mesothelioma)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<strong>pleural mesothelioma (malignant pleural mesothelioma)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about â€œpleural mesotheliomaâ€
 </ul>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Pleural Mesothelioma Drug Advances to Phase III Trial - Mesothelioma Center](https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ0doM25oRFZNdko0QVVEUnI5cTNxdWpzbDlwWEdBbm5Sc0tDVFdqVzZTV3Y1UGl6ZlM2bk1GSWR5ZnZLODV1SmdhUVJXakZueHU4a1hjRXllQVVpVGZCbV9NSzRxd1hEd1A0Z3d4RjZJMFdTWUo0Wl9BQlgzdGlFZTU3MTFETDBsMURMU09MNlpIcS1sbWhhSWdLbw?oc=5)
+
+2026-12-14
+
+Source: [Mesothelioma Center](https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ0doM25oRFZNdko0QVVEUnI5cTNxdWpzbDlwWEdBbm5Sc0tDVFdqVzZTV3Y1UGl6ZlM2bk1GSWR5ZnZLODV1SmdhUVJXakZueHU4a1hjRXllQVVpVGZCbV9NSzRxd1hEd1A0Z3d4RjZJMFdTWUo0Wl9BQlgzdGlFZTU3MTFETDBsMURMU09MNlpIcS1sbWhhSWdLbw?oc=5)
+
+---
+
+### [Complete Response Without Surgery Reported in Pleural Mesothelioma Patient - Mesothelioma Guide](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQUVTOGVqUTNmOHk5UWZrWFFSNmZLclZiSGdtVVhfeWMtNmhESFBySmJ4VjQtMFJNN29ybGViM0lnSER3OGw1QlRfNGhwTVE5aEZRMDdfbmRRRzl5X3RIdTRCZWhQa0xlVFJwd0F0aDB0NDBlVVFKOXJwd3kzb3l5a1VMMlFYaG9ud0Nr?oc=5)
+
+2026-12-09
+
+Source: [Mesothelioma Guide](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQUVTOGVqUTNmOHk5UWZrWFFSNmZLclZiSGdtVVhfeWMtNmhESFBySmJ4VjQtMFJNN29ybGViM0lnSER3OGw1QlRfNGhwTVE5aEZRMDdfbmRRRzl5X3RIdTRCZWhQa0xlVFJwd0F0aDB0NDBlVVFKOXJwd3kzb3l5a1VMMlFYaG9ud0Nr?oc=5)
+
+---
 
 ### [Duration of First-Line Chemotherapy as a Critical Independent Prognostic Factor in Malignant Pleural Mesothelioma: Insights from a Resource-Challenged Setting](https://news.google.com/rss/articles/CBMitAJBVV95cUxPRzlScmNUNXFnUW1HbVBkd1N0OXZHaDdaQnVpdnl4d3JERHhXb0lMRmVuY1AtSVpWNE5MLWlLbmlESWI2MVVydDZ1WXNLcDVuVVY4clYwTUJCRlB0blNyakxTQ3ZSQmFNWGt6RTFkUXBzcl9XV0QtT1duajB0ZjNuZUFNSjR2REpSZ2RSc2JQSDBJVlFxT1h1bzcxVTF4NU1ERWVvOWdOQXBXZFk3czhpOHlVNmtfdkpIZ2FXTWJidlFVOWRHVXZuOGoyWkxycG5wdUlBeDVrM0VZMTZUNkVWZXFpRjdyLUk0S2QtUU9IR2hfMWs5Uk00cE9nbU1kNVhYQ1pjQ2NqRDVDX21Xbk9lUzE3VktoTHNsWXFHVnYtbHdmb2FyNFkxNUVRNFNGUWZvUkdtRw?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "cardiomyopathy News"
+title: "enlarged heart (cardiomyopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cardiomyopathy. 9 articles, 1 related drugs."
+description: "Health news about enlarged heart (cardiomyopathy). 10 articles, 1 related drugs."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
-# cardiomyopathy News
+# enlarged heart (cardiomyopathy) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about cardiomyopathy?">
-<strong>cardiomyopathy</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about enlarged heart (cardiomyopathy)?">
+<strong>enlarged heart (cardiomyopathy)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “cardiomyopathy” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “enlarged heart” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “cardiomyopathy” and 
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Eddie Guerrero Cause of Death: The Hotel Morning at 38, His Enlarged Heart and the Damage Sobriety Could Not Undo - The Union Star](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkwxeGt5TURDMG9fczB2OC1HRTJEUG9FU3NLTDBJZURrRXVhZEV4cDkyR1cxNGtZdGgxR2hRdkNfTW5rUmZYR0JBN2VxdFEydUtnWEFlUlA4RHNLRTl1V1QyT3pJSzMzME5vazl0Nmd0bVRiOUpvTV96Yl9XdVFwbmtieVZKaERfOXZydzBYcWNLTzJ4dm5jdXRXTG1DZjR2ZXlsMUxnS0ZiOEdqbDJVZW4wdEpuWC1pY0NyS1ltYkJXcFRTQVEwYV9nM1hPcUtnWGN2dGd4SWg?oc=5)
+
+2026-12-18
+
+Source: [The Union Star](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkwxeGt5TURDMG9fczB2OC1HRTJEUG9FU3NLTDBJZURrRXVhZEV4cDkyR1cxNGtZdGgxR2hRdkNfTW5rUmZYR0JBN2VxdFEydUtnWEFlUlA4RHNLRTl1V1QyT3pJSzMzME5vazl0Nmd0bVRiOUpvTV96Yl9XdVFwbmtieVZKaERfOXZydzBYcWNLTzJ4dm5jdXRXTG1DZjR2ZXlsMUxnS0ZiOEdqbDJVZW4wdEpuWC1pY0NyS1ltYkJXcFRTQVEwYV9nM1hPcUtnWGN2dGd4SWg?oc=5)
+
+---
 
 ### [Cardiomyopathy explained: How this heart muscle disease can weaken, thicken or stiffen the heart, the ear - The Times of India](https://news.google.com/rss/articles/CBMilANBVV95cUxNTGJGc2RCV3B3aE5PNHNhdURhM2gwN0wxZGtadlNWXzk5SVZfNWx5UmI1Z1V6TTNzcUFHX1l6MjNfblAzMnpOeVVtQnpYMGxSOFdkSUF6UXZtdkI0bDIyR1l1bUhDaEVQZ1FVVXdKQ0FwNFBFek5pcXBMQkFSaGUwTDFnWjBobjVZNTRsdGM2VXd0TF9fQjdsZ21lV29OeldEeHQ4LU1BVzhaUkFTMjVaMV9JTHluX1FXMUItdU8yMWd0aE9ZZGpuUUdnd2Q1R1NqWDhnOGdOSWJMa3pDWjNsWU1MTVRNbE9nWFBkN1J5SWpTMzNnOUY4Y0h2R2F6ME1ocUZRdHprUDd5eTVWX2RPc1ByQkd3MUF2N2gtM1pXeDZVSzMyRm5BWGdpRG40T2tNVUxDMWdySV9Db3czSW5NN3JlZ3RqMk83UFFod2QzeGliZEtnOGlSampSYlNmUFIyRGdwa2t5eHRhS0JnOXVGSVNBa1AyTU5DX0FacWkwQ1p5V2xwenQxcGJNTWNfTW1EYjNpcdIBmgNBVV95cUxNRmQ5Sm5QNEwyeGJrT0ZyXzZRLWlWd0ZGZzJ0S01ickxPRlBobDBoeURGT2Q1aEdxRXBvSWdtdERmSHhFZ2lvSEN2ZXRnbkYyTWlpUTRKOHJCLWlqNE0zR1dkUGlOelFLbFZ2WUpPcURZaHMzNG1yNWlydzBIUHdMenFDRkhaQzczeHFiODcwWGVjU3ZaQjA2dWVGbW1nTmNwQ2pHY0lSclJlQzY2eHBQNklrQWlGQmtoWndUX0dDVUJPRlBEcGNhOVJTS3ZzVF9DcFlxS1ZfNWxua0VnaTNRN1BTdW4xZEY5bU5qRUlDNTFCRkYtQms3WWNFU0JMeExCZ2dNVmhkeTIyVjdGd2syZm84Wlh3MWkxS2pDc3VuUEVlcndCSDFmcmtsQWNYZDBWV1VodUxlbURtaWxiXzdWN19wYVgzbFp1NzJodWVoTkJRQTBvV2x0bi0wV0gxazlYOWNLbm5CZUxXcVlRakUwNjA1NzhMZVowQVJaTS1kRjNkR2wwcUpaNS1UeEtMOWN1ZFd2UGN5Vld5Zw?oc=5)
 

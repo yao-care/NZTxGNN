@@ -1,16 +1,117 @@
 ---
-layout: id_redirect
-permalink: /news/sirolimus/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Sirolimus News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Sirolimus. 6 predicted indications."
+permalink: /news/sirolimus/
+last_modified_at: 2026-12-14
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/sirolimus/">
-<meta http-equiv="refresh" content="0; url=/drugs/sirolimus/">
-<script>location="/drugs/sirolimus/"</script>
-<a href="/drugs/sirolimus/">/drugs/sirolimus/</a>
-</html>
+
+# Sirolimus News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Sirolimus?">
+<strong>Sirolimus</strong> currently has <strong>3 news articles</strong>, with 6 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Sirolimus with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (6)</strong>:<ul>
+<li class="indication-matched">liposarcoma<span class="indication-tag">📰 liposarcoma</span></li>
+<li>ovarian myxoid liposarcoma</li>
+<li>uterine corpus perivascular epithelioid cell tumor</li>
+<li>benign PEComa</li>
+<li>lung PEComa</li>
+<li>vulva sarcoma</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/sirolimus/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (3)
+
+### [Lifileucel Shows 50% Response Rate in Refractory UPS and Liposarcoma - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">liposarcoma</span>
+
+<span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
+
+---
+
+### [Giant Myxoid Liposarcoma of the Small Bowel Mesentery: Rapid Growth During Surveillance and Early Suspected Recurrence Despite Complete Resection](https://news.google.com/rss/articles/CBMikAJBVV95cUxQaUdoQjl6MDh2VFhONFdSYU15Q2lrSWVlWkk0T3F0S25rOHZlMmJaVHFYbHZzM2toczNRTTBHR205b2Nrd3lLWjFqTE83UjBNcmlnSG9vQmE5UE9ockxQNXh0eUQzMEtPaUVqRTJKR2xnSGRFd2Nqck9CRVNzYUtlZWdSXzFmb2xjbXc5V1MzTlRmc1hYMHpUejJTSGdJMlBXaERlZFRMc0JLMDNjdldTZjFjLVNRaXg2UlJWS3VYTVFjN3RRUjFVTE1uY2cyWURiMDRkeHJaMXZySm1tcGx4bEFMb01Yb1BqX2Vmb1NuMEtlWjJ5YWN1ZTZESGxpUW03MEZjeHdNTS00SW1felpxYw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">liposarcoma</span>
+
+<span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMikAJBVV95cUxQaUdoQjl6MDh2VFhONFdSYU15Q2lrSWVlWkk0T3F0S25rOHZlMmJaVHFYbHZzM2toczNRTTBHR205b2Nrd3lLWjFqTE83UjBNcmlnSG9vQmE5UE9ockxQNXh0eUQzMEtPaUVqRTJKR2xnSGRFd2Nqck9CRVNzYUtlZWdSXzFmb2xjbXc5V1MzTlRmc1hYMHpUejJTSGdJMlBXaERlZFRMc0JLMDNjdldTZjFjLVNRaXg2UlJWS3VYTVFjN3RRUjFVTE1uY2cyWURiMDRkeHJaMXZySm1tcGx4bEFMb01Yb1BqX2Vmb1NuMEtlWjJ5YWN1ZTZESGxpUW03MEZjeHdNTS00SW1felpxYw?oc=5)
+
+---
+
+### [First Patient with Dedifferentiated Liposarcoma (DDLPS) Treated in SARATOGA Registrational Trial of Lifileucel - Yahoo Finance](https://news.google.com/rss/articles/CBMirgFBVV95cUxQVnFadkx0dmJZUk1lc1Q3dW1ybHIxMGtkQ1BkLXBQbDFnUDlIWnlibUJjVXhSUFpvS0h3ZWRhelJvOW1HU0NUQWNOclA4X2dCNjJQbTg1c0tOUzhUV2JyWU9kVmdKSTVucHNVQ21Hcy1BVURRT1M2QzhHS2E2a3VvaU1KOTdyaXdXRzRqa1haRnVTM0tRRHZSTTc2VUdMUzhsNFRMMDN3TF8xTGFqUFE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">liposarcoma</span>
+
+<span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMirgFBVV95cUxQVnFadkx0dmJZUk1lc1Q3dW1ybHIxMGtkQ1BkLXBQbDFnUDlIWnlibUJjVXhSUFpvS0h3ZWRhelJvOW1HU0NUQWNOclA4X2dCNjJQbTg1c0tOUzhUV2JyWU9kVmdKSTVucHNVQ21Hcy1BVURRT1M2QzhHS2E2a3VvaU1KOTdyaXdXRzRqa1haRnVTM0tRRHZSTTc2VUdMUzhsNFRMMDN3TF8xTGFqUFE?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

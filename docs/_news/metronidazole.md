@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Metronidazole. 10 predicted indications."
 permalink: /news/metronidazole/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-17
 ---
 
 # Metronidazole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Metronidazole?">
-<strong>Metronidazole</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Metronidazole</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Metronidazole with the lates
 <p><a href="{{ '/drugs/metronidazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [Elion Therapeutics Reports Positive Phase 2b Results in HIV-associated Cryptococcal Meningitis and Completes Enrollment in Phase 2 Early Antifungal Therapy Clinical Trial - The Manila Times](https://news.google.com/rss/articles/CBMi4gJBVV95cUxPNElfQ1pEZFl0MGlKWjN1MHJOajZ1TnJSakhuNV94ZjB2ZXhWRVlyYld6cUtBMktWWFJQbFV1VUFXNk4wSDRQT0g0SU0xaDBpZnRNUk94V1FkRXU2MkZyaTgzSC12MDVZQmYtOS0tbkVkUEM0TjRDZmdDYW95cGtKbFJyeHQtTHJud2gzb25Zak9NMnJnWFBhLTRReEVxanJkaFZObnJEdFgtM0toLTJ6SVlRY1hJbjJQb0JVcDNvQWQxX3ZORTVqYXc3VWRzVzJXQzRfTEtpVjNNc2I0MW9vc2dDYW45SW5JXzg0a29xU3VWaEZXaUJZTmJyRmllYS1aMFFid29iOFNEYXBzclhDd2ZGOHRIU1I2VEQxazJnVW9kdDNIMzFvbTZSMzhVMzFfUmJjdHRmX3Z4QUtFUl9VNjVfNnUwVzl4bkhzdkN0NnAtWE1pQ2ZlbWpPZk9hWWtreHfSAecCQVVfeXFMT3FDZmlvSU1kZndMQlVjem1wemt0ckxUaHdCNHl4VXFpTFM2eDQ1cjUzX3UtQm5SSWx3amNHLVBmelVWeV9fTDRLRDJ2SkhkcmxyQ29KSnpEcWJWbE4zeFdoTU1Da3MzNE9XNjMyVDZya2JXV2tGdDJoMTUyTXlTeEdSbnhMOFdZWXFKcG81NU8tV3E3bzg3aDAxd0ZmS2xBeTI1ME9uRXZtYWJRMGlNQkc5M2pJd0hzRURhVGpQQkhRT19pVnVVN1dXNzY3TmhwdjRUMjBXRGhWQXhta1E3YnJjNVZLbWRpMktLMGtrU19mV2VrWURodlhmZndwRzFQUEV3TnpYU3Bqeld6WXg2b25GeFBVZlJMMFV2eXZuNllnWmFsNERjWGE1MExrNUIwUEY4VERZamhIdG5uOFBUdzlLX3ktNG0yRlFucFUwWDR2V0JITExpakJCNnMyeTFudDJGYXYtNWs?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cryptococcal meningitis</span>
+
+<span class="news-basis">Link: “cryptococcal meningitis” → predicted indication “Cryptococcal meningitis” (L5)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMi4gJBVV95cUxPNElfQ1pEZFl0MGlKWjN1MHJOajZ1TnJSakhuNV94ZjB2ZXhWRVlyYld6cUtBMktWWFJQbFV1VUFXNk4wSDRQT0g0SU0xaDBpZnRNUk94V1FkRXU2MkZyaTgzSC12MDVZQmYtOS0tbkVkUEM0TjRDZmdDYW95cGtKbFJyeHQtTHJud2gzb25Zak9NMnJnWFBhLTRReEVxanJkaFZObnJEdFgtM0toLTJ6SVlRY1hJbjJQb0JVcDNvQWQxX3ZORTVqYXc3VWRzVzJXQzRfTEtpVjNNc2I0MW9vc2dDYW45SW5JXzg0a29xU3VWaEZXaUJZTmJyRmllYS1aMFFid29iOFNEYXBzclhDd2ZGOHRIU1I2VEQxazJnVW9kdDNIMzFvbTZSMzhVMzFfUmJjdHRmX3Z4QUtFUl9VNjVfNnUwVzl4bkhzdkN0NnAtWE1pQ2ZlbWpPZk9hWWtreHfSAecCQVVfeXFMT3FDZmlvSU1kZndMQlVjem1wemt0ckxUaHdCNHl4VXFpTFM2eDQ1cjUzX3UtQm5SSWx3amNHLVBmelVWeV9fTDRLRDJ2SkhkcmxyQ29KSnpEcWJWbE4zeFdoTU1Da3MzNE9XNjMyVDZya2JXV2tGdDJoMTUyTXlTeEdSbnhMOFdZWXFKcG81NU8tV3E3bzg3aDAxd0ZmS2xBeTI1ME9uRXZtYWJRMGlNQkc5M2pJd0hzRURhVGpQQkhRT19pVnVVN1dXNzY3TmhwdjRUMjBXRGhWQXhta1E3YnJjNVZLbWRpMktLMGtrU19mV2VrWURodlhmZndwRzFQUEV3TnpYU3Bqeld6WXg2b25GeFBVZlJMMFV2eXZuNllnWmFsNERjWGE1MExrNUIwUEY4VERZamhIdG5uOFBUdzlLX3ktNG0yRlFucFUwWDR2V0JITExpakJCNnMyeTFudDJGYXYtNWs?oc=5)
+
+---
+
+### [Improving Treatment Regimens for Cryptococcal Meningitis in Africa - NEJM Clinician](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRHg5SjNwaHdIOU1WU0NDakI3Vm45TnhHTnBwVlZnTU5GWENjYlVYUTdqaThhRnBWeDJaSElzWjhaZUJYMGJpM1NHU21PMk02X3BhNkxUZGd1NkZ3cWxwX0RTU2RsU3lON25kVHduZ2dXWjIzT2tDMU9YWThJV3BiOQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cryptococcal meningitis</span>
+
+<span class="news-basis">Link: “cryptococcal meningitis” → predicted indication “Cryptococcal meningitis” (L5)</span>
+
+Source: [NEJM Clinician](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRHg5SjNwaHdIOU1WU0NDakI3Vm45TnhHTnBwVlZnTU5GWENjYlVYUTdqaThhRnBWeDJaSElzWjhaZUJYMGJpM1NHU21PMk02X3BhNkxUZGd1NkZ3cWxwX0RTU2RsU3lON25kVHduZ2dXWjIzT2tDMU9YWThJV3BiOQ?oc=5)
+
+---
 
 ### [Pneumocystis Pneumonia and Infected Air Leak Complicate ECMO in Dermatomyositis Case](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
 

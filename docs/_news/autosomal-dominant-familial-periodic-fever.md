@@ -3,9 +3,9 @@ layout: default
 title: "TRAPS (autosomal dominant familial periodic fever) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about TRAPS (autosomal dominant familial periodic fever). 10 articles, 1 related drugs."
+description: "Health news about TRAPS (autosomal dominant familial periodic fever). 26 articles, 1 related drugs."
 permalink: /news/autosomal-dominant-familial-periodic-fever/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-20
 ---
 
 # TRAPS (autosomal dominant familial periodic fever) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about TRAPS (autosomal dominant familial periodic fever)?">
-<strong>TRAPS (autosomal dominant familial periodic fever)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
+<strong>TRAPS (autosomal dominant familial periodic fever)</strong> currently has <strong>26 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,135 @@ This page brings together the latest health news about “TRAPS” and lists the
 </ul>
 </div>
 
-## Related News (10)
+## Related News (26)
+
+### [PFL Lyon video: Gocha Shainidze traps Ciaran Clarke, destroys him with elbows - MMA Junkie](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOTNRc2Q3OTJzN2xnRHV4VGQzUmRLMGNzem9tT0plZkdvY0JzTXpPbHBIeGpCUGJEWEVRR2M3cjVscHFkT1hUdjAyOHJXaWNOTng1ZXZxMVRtekZLay1NTW9sZHJfNV9ISUZVYjVIWlZqYjRTQXFNV2FWUUdsYmF0Rzg3NUp3WGpxN29CWFkyWjRJQ3hwUF9fUy1Zbk9ta1lkZEtVWjFudHAxaHRPN0lTRVhpWGMtMk96VUw0?oc=5)
+
+2026-12-20
+
+Source: [MMA Junkie](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOTNRc2Q3OTJzN2xnRHV4VGQzUmRLMGNzem9tT0plZkdvY0JzTXpPbHBIeGpCUGJEWEVRR2M3cjVscHFkT1hUdjAyOHJXaWNOTng1ZXZxMVRtekZLay1NTW9sZHJfNV9ISUZVYjVIWlZqYjRTQXFNV2FWUUdsYmF0Rzg3NUp3WGpxN29CWFkyWjRJQ3hwUF9fUy1Zbk9ta1lkZEtVWjFudHAxaHRPN0lTRVhpWGMtMk96VUw0?oc=5)
+
+---
+
+### [Nasdaq 23-hour trading: thin liquidity traps NZ investors - B2B News](https://news.google.com/rss/articles/CBMijAFBVV95cUxPVkFMQ3dRMHN2QmdmM3hYUzZ3aEFRVkUtSEtHbmdSclRIYjNoTE95UzRRSGc2U1ltZ2syX0UwVS1IXy0zYjZpQ2NIY3UzcEwzeF93Sk5jcGVpU1hUUFJNTXU0dmhpclFkMVNlNkZZSjlMekE2TjhXcFV0NGxZMWFGei13eXFUVnkxNXRmRQ?oc=5)
+
+2026-12-20
+
+Source: [B2B News](https://news.google.com/rss/articles/CBMijAFBVV95cUxPVkFMQ3dRMHN2QmdmM3hYUzZ3aEFRVkUtSEtHbmdSclRIYjNoTE95UzRRSGc2U1ltZ2syX0UwVS1IXy0zYjZpQ2NIY3UzcEwzeF93Sk5jcGVpU1hUUFJNTXU0dmhpclFkMVNlNkZZSjlMekE2TjhXcFV0NGxZMWFGei13eXFUVnkxNXRmRQ?oc=5)
+
+---
+
+### [Camera Traps Reveal Elevation and Activity Differences Among Tibetan Pheasants](https://news.google.com/rss/articles/CBMipgFBVV95cUxOcXpZSGR6WmI5N3doR01HMGZOVlBPRWVweGJfWnI4TWZUbjhMdmt0dElhbS1VaEJDNjNFcGRzTzZrVWN6eGNKSmZ1Mm50dnZkcnktbHdzUE9Dc0hCYTYzN2cyUm9odDJScHRiWXdNSGNsaERISk9lYVg2bS0xNWgzQ2tJXzItRzVzbGlQOWdCcHVZWVU3XzY3VzY1RlJmTkJnbUlLMllB?oc=5)
+
+2026-12-20
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxOcXpZSGR6WmI5N3doR01HMGZOVlBPRWVweGJfWnI4TWZUbjhMdmt0dElhbS1VaEJDNjNFcGRzTzZrVWN6eGNKSmZ1Mm50dnZkcnktbHdzUE9Dc0hCYTYzN2cyUm9odDJScHRiWXdNSGNsaERISk9lYVg2bS0xNWgzQ2tJXzItRzVzbGlQOWdCcHVZWVU3XzY3VzY1RlJmTkJnbUlLMllB?oc=5)
+
+---
+
+### [‘The Other Four Guys’: Dusty May Explains How Dallas Mavericks Can Beat Traps On Cooper Flagg - Dallas Hoops Journal](https://news.google.com/rss/articles/CBMihwFBVV95cUxNUlB1Y1BESjVoQ2YxV1FZZ0FQMFBUNkx3bk5zUlBObWJ1a0VRdzh5UFNTTEFscDhzWEluY1EyX0JodE1jRmNBN1F6dVMydVYxcWpWUmdveUN6VW8wNWxjcGxWcFFqVkNDa2dHQ21Lb2MwcE9XMGxyUFcyZy1HXzVvNFBKdW1LV28?oc=5)
+
+2026-12-20
+
+Source: [Dallas Hoops Journal](https://news.google.com/rss/articles/CBMihwFBVV95cUxNUlB1Y1BESjVoQ2YxV1FZZ0FQMFBUNkx3bk5zUlBObWJ1a0VRdzh5UFNTTEFscDhzWEluY1EyX0JodE1jRmNBN1F6dVMydVYxcWpWUmdveUN6VW8wNWxjcGxWcFFqVkNDa2dHQ21Lb2MwcE9XMGxyUFcyZy1HXzVvNFBKdW1LV28?oc=5)
+
+---
+
+### [Polar bear traps people inside - The Weather Channel](https://news.google.com/rss/articles/CBMimwFBVV95cUxPVjZBa2dLemRsV0NOUFpFV2s4ck5PNllfbmdVWk9wVHYxUW1QMlRLTjR1d0VlOEI3TFJkUDI3QXFXVW02bGZEWHdGZUFrTk5vYjJxN2h3OGlSN0pHNm9mX3FjRi1mUXJJT0FvdXNGYjBmTUd0dmRQdXNkLUdaWldSbGZlREJ6NjJLMUZuYnl5eDAyYVA1cDZsU1BnUQ?oc=5)
+
+2026-12-19
+
+Source: [The Weather Channel](https://news.google.com/rss/articles/CBMimwFBVV95cUxPVjZBa2dLemRsV0NOUFpFV2s4ck5PNllfbmdVWk9wVHYxUW1QMlRLTjR1d0VlOEI3TFJkUDI3QXFXVW02bGZEWHdGZUFrTk5vYjJxN2h3OGlSN0pHNm9mX3FjRi1mUXJJT0FvdXNGYjBmTUd0dmRQdXNkLUdaWldSbGZlREJ6NjJLMUZuYnl5eDAyYVA1cDZsU1BnUQ?oc=5) · [The Weather Channel](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSUwxZ180YjBVMVdScjVWN3NibE5hMHZuRFFfRHQzTG1UOXBETzJSaW1BSlpnaUpSUWxtSlhlVUJuM1pvcWhZNXJ0NEtYNjBPSzhjMDdlbEVDaDUwN1JxejJ3c3JTWmxmQkZ3QmZwdFB3bmhYY1dHcFJkUXk2YzNoUS1ySGU2Z3kxcG1uRDY1bHltVERkQXBzdTcyNlhJa2U5Z0l3OTdCaTFUaW1TVV96TEZOemxRLVlhdS1VZ2RjT3dHT1U?oc=5)
+
+---
+
+### [Anthropic study finds Claude agents fall into human-style coordination traps - Crypto Briefing](https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZTnpRVm96YlhJQzhCZ2E0QU1uY2dHak5GTnJPZFN0cUQxN05UNWhGTzdacW5nVUdkbVU0MTZXWXpaR0pHQnl4SXpSYXhud0g1Yk1HbWV1bUxGTUZlODlNSXY2VHBSODROM0J2dDZaVWQtbDZaSkZ2SHc4SGNKdw?oc=5)
+
+2026-12-19
+
+Source: [Crypto Briefing](https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZTnpRVm96YlhJQzhCZ2E0QU1uY2dHak5GTnJPZFN0cUQxN05UNWhGTzdacW5nVUdkbVU0MTZXWXpaR0pHQnl4SXpSYXhud0g1Yk1HbWV1bUxGTUZlODlNSXY2VHBSODROM0J2dDZaVWQtbDZaSkZ2SHc4SGNKdw?oc=5)
+
+---
+
+### [An Avalanche Traps People on the Side of a Mountain in the Survival Thriller ‘Frostbite,’ Now on VOD - Creepy Catalog](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMUhjSnlQazhUQ2hzb1ZTME9QWnlidDJaREpvWHJ2R0xDRHBaRDBLSVg0ajNHcmdjZDB2QUZLS3RMSGFPa3diUjlObVhialVvNXNZVThQdTRzVHhETFR5WHI0WXVlUkJmY2NWME0xTElJc3M2RDVsZlFjZkNocWJSd05YeTNBNlRTLTM5Q0VaTHBxTmR3cUdjTGVRVUwyM1FjWklFUnRWZC1hNTAtNFF1WWI2VjQ2SzB1TUl5c3BjcDctdw?oc=5)
+
+2026-12-19
+
+Source: [Creepy Catalog](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMUhjSnlQazhUQ2hzb1ZTME9QWnlidDJaREpvWHJ2R0xDRHBaRDBLSVg0ajNHcmdjZDB2QUZLS3RMSGFPa3diUjlObVhialVvNXNZVThQdTRzVHhETFR5WHI0WXVlUkJmY2NWME0xTElJc3M2RDVsZlFjZkNocWJSd05YeTNBNlRTLTM5Q0VaTHBxTmR3cUdjTGVRVUwyM1FjWklFUnRWZC1hNTAtNFF1WWI2VjQ2SzB1TUl5c3BjcDctdw?oc=5)
+
+---
+
+### [Foxconn interview, part 2: Ion traps offer lower cooling barriers as global quantum firms accelerate commercialization](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRTQxTlZ1SHVWQWllQUpxU1VLZHJlSnRuT1Z5eko0TWJ3RlBRZC1yWHp3VTBjc0ZMakdQVHpBaEVuRGQ3emVlSUJMU2dteHBDeXlHOU51VE5SNGRjcVJ1ZGdYRkd6T1pQN1lWRmJhOGF1c3VWekJlRXYzd0tfbWRyLWRlM0JsNlI3cl9HR3NuQmRhQzZxaVpIb2xrbnRiakx6?oc=5)
+
+2026-12-19
+
+Source: [digitimes](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRTQxTlZ1SHVWQWllQUpxU1VLZHJlSnRuT1Z5eko0TWJ3RlBRZC1yWHp3VTBjc0ZMakdQVHpBaEVuRGQ3emVlSUJMU2dteHBDeXlHOU51VE5SNGRjcVJ1ZGdYRkd6T1pQN1lWRmJhOGF1c3VWekJlRXYzd0tfbWRyLWRlM0JsNlI3cl9HR3NuQmRhQzZxaVpIb2xrbnRiakx6?oc=5)
+
+---
+
+### [Retro Arcade Traps Stall AI Hacking Agents In AWS Cloud Environments + Video - Undercode Testing](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1FOUxHY0w3SU5xWVIxTW52Vnd1Y2N3VmYyemtrMVhULUc2WUtYYzhKX3JGU2kyb1NpWVpZ?oc=5)
+
+2026-12-14
+
+Source: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1FOUxHY0w3SU5xWVIxTW52Vnd1Y2N3VmYyemtrMVhULUc2WUtYYzhKX3JGU2kyb1NpWVpZ?oc=5)
+
+---
+
+### [IsDB Institute and LSEG Launch New Report on Overcoming Debt Traps through Islamic Finance - وكالة الأنباء السعودية](https://news.google.com/rss/articles/CBMiSkFVX3lxTE53cjlZSUlUdFhVbzZhQXVUZ2lsUnZ4QldCNDNhV09CNi1QOTJpa2piRXRISUNqRnIyY1p4azJyVGJQNWdRVEFiR2NR?oc=5)
+
+2026-12-14
+
+Source: [وكالة الأنباء السعودية](https://news.google.com/rss/articles/CBMiSkFVX3lxTE53cjlZSUlUdFhVbzZhQXVUZ2lsUnZ4QldCNDNhV09CNi1QOTJpa2piRXRISUNqRnIyY1p4azJyVGJQNWdRVEFiR2NR?oc=5)
+
+---
+
+### [Nicosia sets traps for roaming pack of stray dogs, catches one - Cyprus Mail](https://news.google.com/rss/articles/CBMinAFBVV95cUxQZEx4dlRLVWtvTnZucmg4Z0tESzdpbUNNNEEtMzEwOVAzNFhJbWNVbEtnNzRsVGZQRE8zdC1mYmhGZWcyazVrNWZRTy15NWpWY3h5Qi1NZUY3dllBYnlFampUTGF2Q3pTZHNxcDd6TGQyMUJJYkMyblFsaDlaQWQ1V0FUYThuMzFDVkN1dFB6NnhlSHpuUmJyN3NPOHo?oc=5)
+
+2026-12-14
+
+Source: [Cyprus Mail](https://news.google.com/rss/articles/CBMinAFBVV95cUxQZEx4dlRLVWtvTnZucmg4Z0tESzdpbUNNNEEtMzEwOVAzNFhJbWNVbEtnNzRsVGZQRE8zdC1mYmhGZWcyazVrNWZRTy15NWpWY3h5Qi1NZUY3dllBYnlFampUTGF2Q3pTZHNxcDd6TGQyMUJJYkMyblFsaDlaQWQ1V0FUYThuMzFDVkN1dFB6NnhlSHpuUmJyN3NPOHo?oc=5)
+
+---
+
+### [Coal Mine Blast Traps Dozens, Exposes Human Cost of Infrastructure Boom](https://news.google.com/rss/articles/CBMiywFBVV95cUxOS0xaYjZHZHZydnVkVlVJRVFPenJ5ckhWcHBoSVp4U3BZQVR1d0NQMDFkTGxCRzFyZkdfUkh2dnJfM3gyYXBQYnZ0ZHQxUEdmZVVwQS10Z0ExdWNyUTJYMWlaT2JYVktaTVVxMjB5ZmhlMmhua056UFpmQWg2VUU0ZFVIUW1SM3JETU03aHpGcFNuSnJodlJmbnp4Zzdmd0huT2tJa3RYcEFreF9FdnZwcnN1SjJtRXg5U2ExSWk0UEhSclpXSS1EMEJaNA?oc=5)
+
+2026-12-14
+
+Source: [Bloomberg](https://news.google.com/rss/articles/CBMiywFBVV95cUxOS0xaYjZHZHZydnVkVlVJRVFPenJ5ckhWcHBoSVp4U3BZQVR1d0NQMDFkTGxCRzFyZkdfUkh2dnJfM3gyYXBQYnZ0ZHQxUEdmZVVwQS10Z0ExdWNyUTJYMWlaT2JYVktaTVVxMjB5ZmhlMmhua056UFpmQWg2VUU0ZFVIUW1SM3JETU03aHpGcFNuSnJodlJmbnp4Zzdmd0huT2tJa3RYcEFreF9FdnZwcnN1SjJtRXg5U2ExSWk0UEhSclpXSS1EMEJaNA?oc=5)
+
+---
+
+### [IsDB Institute and LSEG launch new report on overcoming debt traps through Islamic finance - Trend News Agency](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OR1VVTHJ0bW9rZVZmX3JZWHBma05fTmVVb1VES3lwR0paVXJCSzhVVUgwWmI3dGRTNWIyUFlWbm5KRDNfYk9xdGlRalVXc0gz?oc=5)
+
+2026-12-14
+
+Source: [Trend News Agency](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OR1VVTHJ0bW9rZVZmX3JZWHBma05fTmVVb1VES3lwR0paVXJCSzhVVUgwWmI3dGRTNWIyUFlWbm5KRDNfYk9xdGlRalVXc0gz?oc=5)
+
+---
+
+### [India Deploys Air Force And Emergency Teams As Mine Blast Traps 40 Workers - Arise News](https://news.google.com/rss/articles/CBMinAFBVV95cUxORHU2dGxDSEtYdWFPM3B0MHFvd1ViZ0haRnBVRnlWOHIxV3dwMFlCMklORTNRTFAxSVlCLUdGVER4ZndmQjVWQXdKZm9weXJlSkgtejVBTmlpR0dtWTNsTXBsTE5ka2lQUmw1V0QzY1FMUU5jUTBYUUNzeFpJOEdqMmgweDVDN3Y0Q1lJSDhCMXRfZ2tWaENMZTlqUnE?oc=5)
+
+2026-12-14
+
+Source: [Arise News](https://news.google.com/rss/articles/CBMinAFBVV95cUxORHU2dGxDSEtYdWFPM3B0MHFvd1ViZ0haRnBVRnlWOHIxV3dwMFlCMklORTNRTFAxSVlCLUdGVER4ZndmQjVWQXdKZm9weXJlSkgtejVBTmlpR0dtWTNsTXBsTE5ka2lQUmw1V0QzY1FMUU5jUTBYUUNzeFpJOEdqMmgweDVDN3Y0Q1lJSDhCMXRfZ2tWaENMZTlqUnE?oc=5)
+
+---
+
+### [Heavy Smoke Traps Residents in Türkiye's Istanbul Building Fire - Caspian Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMkJUQmE4UjkxQ2hpVS1DV0p2LUw3d2wwSjUza3hGX1RtQjZzemxKQmRUd01ySldfc0xLcHpoR284NGxaVDhQbV9WYmlnVlF3LWV0Q2ZBTW5YZGg4ZmRlRFRvVGRIdU5BTmlIeTZncmxzUmxGZEw4YVd5T0pMY0M4RUlfcHhUbERlc256SVJoYWVzWk5hT0wxWC1TVQ?oc=5)
+
+2026-12-14
+
+Source: [Caspian Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMkJUQmE4UjkxQ2hpVS1DV0p2LUw3d2wwSjUza3hGX1RtQjZzemxKQmRUd01ySldfc0xLcHpoR284NGxaVDhQbV9WYmlnVlF3LWV0Q2ZBTW5YZGg4ZmRlRFRvVGRIdU5BTmlIeTZncmxzUmxGZEw4YVd5T0pMY0M4RUlfcHhUbERlc256SVJoYWVzWk5hT0wxWC1TVQ?oc=5)
+
+---
+
+### [India Coal Mine Explosion Kills Two, Traps Dozens](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTFVocjRCR0QxNmdqSTU2WEt0TEF5SC1uU2xVQ3JCMlZrSW1aTmJDUGNRbTMyZzhyYzRyYlFXZW5zeG9HYjNDdWExdnFOYVB6RjFRMjBNcVR2dURkTWJSMHhCQTNmUjNCLTIwNFlhM3hZaWs0RXc0b19JRE9pMGNvRGxpTlBBRG9uTlltcXp4d2xXTkVOYnJRSUhMaUI4dmd4SXVKN1o0NDHSAagBQVVfeXFMTUxVaHI0QkdEMTZnakk1NlhLdExBeUgtblNsVUNyQjJWa0ltWk5iQ1BjUW0zMmc4cmM0cmJRV2Vuc3hvR2IzQ3VhMXZxTmFQekYxUTIwTXFUdnVEZE1iUjB4QkEzZlIzQi0yMDRZYTN4WWlrNEV3NG9fSURPaTBjb0RsaU5QQURvbk5ZbXF6eHdsV05FTmJyUUlITGlCOHZneEl1SjdaNDQx?oc=5)
+
+2026-12-14
+
+Source: [Tasnim](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTFVocjRCR0QxNmdqSTU2WEt0TEF5SC1uU2xVQ3JCMlZrSW1aTmJDUGNRbTMyZzhyYzRyYlFXZW5zeG9HYjNDdWExdnFOYVB6RjFRMjBNcVR2dURkTWJSMHhCQTNmUjNCLTIwNFlhM3hZaWs0RXc0b19JRE9pMGNvRGxpTlBBRG9uTlltcXp4d2xXTkVOYnJRSUhMaUI4dmd4SXVKN1o0NDHSAagBQVVfeXFMTUxVaHI0QkdEMTZnakk1NlhLdExBeUgtblNsVUNyQjJWa0ltWk5iQ1BjUW0zMmc4cmM0cmJRV2Vuc3hvR2IzQ3VhMXZxTmFQekYxUTIwTXFUdnVEZE1iUjB4QkEzZlIzQi0yMDRZYTN4WWlrNEV3NG9fSURPaTBjb0RsaU5QQURvbk5ZbXF6eHdsV05FTmJyUUlITGlCOHZneEl1SjdaNDQx?oc=5)
+
+---
 
 ### [ACB Traps Mission Bhagiratha Official in Bribe Case - Deccan Chronicle](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSlh0UlNqaEo2dWVQYzdXQjVYRHJvaGJabnEzdWJmVUZvcHcyR09PekRoQ3FxR1EtX1owTzlNX0k2NEItaHJZWXJSS1o3OVZhMkIwMkdsVGVEc1VxUU5vakRJM3ZBRGNnaXVJNTBMN0NWRkQyb3Vsd2dTS3poSjRubzhrc01jYzdxTFR5ZHMwcmE1d2dqRXBBaVB1NjY0RS1qUnM4MnR4cndIOUNGUDRIQUxNbjNOLWJC0gG-AUFVX3lxTE56UnhzMW8xMWVXcHNIUG5UeDNoT1BWb0JqOW42Rkt3R21adXJNMnczS3FWRmFDVVhXaFJxUUZuOHAzajRuclg5d3BhemlNSzhMVGV2WGt6TFZfLTY4U1B4UUdkcFEwcXBMSDItZ01TVzV4UkdndjdPS2pVdThNaWhzT01OQk4wM0tJVlNqMEs0aXpjcVNHcG5NRFlIaW9rVGhzRVJ0SnNxTWk0Z3ZvLUk3WUQzZnQxX1FybUhYMkE?oc=5)
 

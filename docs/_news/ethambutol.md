@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ethambutol. 5 predicted indications."
 permalink: /news/ethambutol/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-19
 ---
 
 # Ethambutol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Ethambutol?">
-<strong>Ethambutol</strong> currently has <strong>17 news articles</strong>, with 5 predicted indications.
+<strong>Ethambutol</strong> currently has <strong>29 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,8 +27,8 @@ This page combines the AI-predicted indications for Ethambutol with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (5)</strong>:<ul>
-<li>epiglottitis</li>
-<li>laryngitis</li>
+<li class="indication-matched">epiglottitis<span class="indication-tag">📰 epiglottitis</span></li>
+<li class="indication-matched">laryngitis<span class="indication-tag">📰 laryngitis</span></li>
 <li class="indication-matched">meningococcal infection<span class="indication-tag">📰 meningococcal disease</span></li>
 <li class="indication-matched">peritonitis<span class="indication-tag">📰 peritonitis</span></li>
 <li>infectious otitis media</li>
@@ -37,7 +37,127 @@ This page combines the AI-predicted indications for Ethambutol with the latest h
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (29)
+
+### [Meningococcal disease is dangerous because its symptoms, such as fever and headache, are easily overlooked.](https://news.google.com/rss/articles/CBMimAFBVV95cUxOYWFabHVNcDQ0cndKR2hPbHNQVmRldl92ZDdPbGdwZTJTbWJkRkVVaHpXUm94QnNYSmRzVWk3UEFaZzNrR3AtVHJXcnFpZGREQTR6Q0lLQllJTnBDMms5enAyMmdGa25hTkhEUThsQW1qZGFYekcxNkFheXZzQTdsZ2ZvOUsxcW1DcnlBSzJCdVVTQW5CUlp6ZQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxOYWFabHVNcDQ0cndKR2hPbHNQVmRldl92ZDdPbGdwZTJTbWJkRkVVaHpXUm94QnNYSmRzVWk3UEFaZzNrR3AtVHJXcnFpZGREQTR6Q0lLQllJTnBDMms5enAyMmdGa25hTkhEUThsQW1qZGFYekcxNkFheXZzQTdsZ2ZvOUsxcW1DcnlBSzJCdVVTQW5CUlp6ZQ?oc=5)
+
+---
+
+### [Proactive prevention and control of the risk of meningococcal disease spread.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPZE9SeW1nNjFlNTBieHNfaDcxZHVNM1hQMmpJNTc3RWVvOXQ3VktBZEEtcktkVFVlaE0yNmhiaGZlUVUzaEJkaDR1SVZCTWxsWFVJajJScVRTVzhjUy0wY2xYNHp6c0R3RzdDWVJyTFhEWHFSTlpIYVhJbmp2VlBua2NOaDVEQUtBNExxOWo0bjA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPZE9SeW1nNjFlNTBieHNfaDcxZHVNM1hQMmpJNTc3RWVvOXQ3VktBZEEtcktkVFVlaE0yNmhiaGZlUVUzaEJkaDR1SVZCTWxsWFVJajJScVRTVzhjUy0wY2xYNHp6c0R3RzdDWVJyTFhEWHFSTlpIYVhJbmp2VlBua2NOaDVEQUtBNExxOWo0bjA?oc=5)
+
+---
+
+### [Losing My Voice: How Laryngitis Mirrors Chronic Pain - Pain News Network](https://news.google.com/rss/articles/CBMipAFBVV95cUxPQjBWd1hCOUI4RlJwQUZ3aEFVXzB1cGpPUEt3SW1HdFhmYy16VVJLRXg3SzMyTGpGRWFPOGN5NjVFWUpNazJQMTVaRE03b3dBemFoVkxBcktjUW82MWlyaHBobGFFSHBabnZQd1B3aVA1ZldXUWdhUG93Y3FyYzNhUl9XMU43eEF1SUh6cnR3cXVuTXZhcHlvS2NiZ3V0NDBZRE1udg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">laryngitis</span>
+
+<span class="news-basis">Link: “laryngitis” → predicted indication “laryngitis” (L5)</span>
+
+Source: [Pain News Network](https://news.google.com/rss/articles/CBMipAFBVV95cUxPQjBWd1hCOUI4RlJwQUZ3aEFVXzB1cGpPUEt3SW1HdFhmYy16VVJLRXg3SzMyTGpGRWFPOGN5NjVFWUpNazJQMTVaRE03b3dBemFoVkxBcktjUW82MWlyaHBobGFFSHBabnZQd1B3aVA1ZldXUWdhUG93Y3FyYzNhUl9XMU43eEF1SUh6cnR3cXVuTXZhcHlvS2NiZ3V0NDBZRE1udg?oc=5)
+
+---
+
+### [Patrice Roy Extends Leave Until January 11 After Laryngitis Damages Vocal Cords](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRmYzQU9ZaS1HSjFiM1owVC10Umk4aUNyTlRGYkdUQUF1RnllS3JiRUtVdVA0bjFWd1RZbVhzaG5vbWhNSlVXZ0pkc3lkMlJpWGJLZ3VqOWplT19rMGM1NWpvRFBZaERmX29zaWR5cXo5YXhRSlVaV2dSV28zSUdtYkNVRlA4LTNSd3ZmQw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">laryngitis</span>
+
+<span class="news-basis">Link: “laryngitis” → predicted indication “laryngitis” (L5)</span>
+
+Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRmYzQU9ZaS1HSjFiM1owVC10Umk4aUNyTlRGYkdUQUF1RnllS3JiRUtVdVA0bjFWd1RZbVhzaG5vbWhNSlVXZ0pkc3lkMlJpWGJLZ3VqOWplT19rMGM1NWpvRFBZaERmX29zaWR5cXo5YXhRSlVaV2dSV28zSUdtYkNVRlA4LTNSd3ZmQw?oc=5)
+
+---
+
+### [Patrice Roy Extends Medical Leave After Laryngitis Diagnosis](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yMkVOOW9hQWN6bjJXSmh4VGM0YVV3WlZfajlfaGY2cEpzUUZyREJSRmdud3RqR3lHZVE0d1dGclhxR3JpNkpOWUlZMmxjQnlkdGhpZUpsblMxV3AtMm9FZkdxQWlGQzg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">laryngitis</span>
+
+<span class="news-basis">Link: “laryngitis” → predicted indication “laryngitis” (L5)</span>
+
+Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yMkVOOW9hQWN6bjJXSmh4VGM0YVV3WlZfajlfaGY2cEpzUUZyREJSRmdud3RqR3lHZVE0d1dGclhxR3JpNkpOWUlZMmxjQnlkdGhpZUpsblMxV3AtMm9FZkdxQWlGQzg?oc=5)
+
+---
+
+### [Proactively protect children from the risk of meningococcal disease.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQa0U2VTEwOHdHdEppeVk0eExseXFiSnJFcXZuOGwtV2hoY1QteGN0LUEtOE0yV1pGUTBkWTd0enBseXBzRVUxdTQ0Z2hjWWsyLUhEVmxVTURHX1FwbS1qb3BIdTZxaHlFRy1pWjdadFhwR2ZwNlFyd0JueW9KZmQ3SjlXOUQ3Zw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxQa0U2VTEwOHdHdEppeVk0eExseXFiSnJFcXZuOGwtV2hoY1QteGN0LUEtOE0yV1pGUTBkWTd0enBseXBzRVUxdTQ0Z2hjWWsyLUhEVmxVTURHX1FwbS1qb3BIdTZxaHlFRy1pWjdadFhwR2ZwNlFyd0JueW9KZmQ3SjlXOUQ3Zw?oc=5)
+
+---
+
+### [Proactive vaccination expands the protective shield against meningococcal disease.](https://news.google.com/rss/articles/CBMijgFBVV95cUxOdzZ2dTQxbGJ4OEFTdHdlRFdTM09TdF9NMW1tM3Y5X0xYY3hITGUtREVHaVh1WGxGZERqSDdRMENualBXcEVpZm0yZHNwNUc2RzNUUXY3c05KSjBXUWhlUURjdEJNTDFhSFRKaHhzcnFrNldWUV9XTUdXei04bE9DSFVpMTNiQ1VwbW5uTU5n?oc=5)
+
+2026-12-15 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxOdzZ2dTQxbGJ4OEFTdHdlRFdTM09TdF9NMW1tM3Y5X0xYY3hITGUtREVHaVh1WGxGZERqSDdRMENualBXcEVpZm0yZHNwNUc2RzNUUXY3c05KSjBXUWhlUURjdEJNTDFhSFRKaHhzcnFrNldWUV9XTUdXei04bE9DSFVpMTNiQ1VwbW5uTU5n?oc=5)
+
+---
+
+### [Take proactive measures to prevent and protect children from meningococcal disease.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQYlFBRVMwazgtRmVFMnNnamE4VWRTemlVSmFRbkJxTzg0YUhzbDBZS3dvZjAxTXlWZklQa29tbDRlWVBBZmdGc19YdUUtV3R5VV9VczgzNWdpaG1pY0JBNks0cVJodnFNUjlSQl9iemo2bENCZnFRdHQ1MUJJanJhQUw5Rm5ReTdIRXFfcHUwSDlwaEU4LWE5R2c5Wk42eTA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQYlFBRVMwazgtRmVFMnNnamE4VWRTemlVSmFRbkJxTzg0YUhzbDBZS3dvZjAxTXlWZklQa29tbDRlWVBBZmdGc19YdUUtV3R5VV9VczgzNWdpaG1pY0JBNks0cVJodnFNUjlSQl9iemo2bENCZnFRdHQ1MUJJanJhQUw5Rm5ReTdIRXFfcHUwSDlwaEU4LWE5R2c5Wk42eTA?oc=5)
+
+---
+
+### [Why do experts warn that 'even one case of meningococcal disease is too many'?](https://news.google.com/rss/articles/CBMimgFBVV95cUxPbDlmUnA5OXkzYUNBeVBVTnNYWFE4dXU2WEM5SEwxT0hnZGo5SHhlLU1DM2VaWDY2VU1qU0FHZ2twQU9TeFcxZC12Y1B0TW9HeVBzUmVab0hVWTVrU1c2d0tUWks0cFRyZWsyRVBweHVIVk9RNGpXQXFDRzktRmd1czA2ZUFHWUdwaUlES29lOGRmVC0yNFZsdm5n?oc=5)
+
+2026-12-15 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPbDlmUnA5OXkzYUNBeVBVTnNYWFE4dXU2WEM5SEwxT0hnZGo5SHhlLU1DM2VaWDY2VU1qU0FHZ2twQU9TeFcxZC12Y1B0TW9HeVBzUmVab0hVWTVrU1c2d0tUWks0cFRyZWsyRVBweHVIVk9RNGpXQXFDRzktRmd1czA2ZUFHWUdwaUlES29lOGRmVC0yNFZsdm5n?oc=5)
+
+---
+
+### [Meningococcal disease: Do not underestimate the risk of contracting this disease at all ages.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUUlpMTRPakwwOUxGbXJHaGtYSXl1bDB5elBnVWlzcDZGT3N2TDRCMmNXNVpEYjRfQ3I4RWxNQkFJS0hMZWdfMGY5VnkyYmU2Qnp2SXJDa0F3Undad21pWU5Kd0ZPWF9qdDBoOXlxY1hNSUpfdjVmWGtvaXdmS2VZdWhaOTdoMjd1bEV3THJyTWM4M2s?oc=5)
+
+2026-12-15 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUUlpMTRPakwwOUxGbXJHaGtYSXl1bDB5elBnVWlzcDZGT3N2TDRCMmNXNVpEYjRfQ3I4RWxNQkFJS0hMZWdfMGY5VnkyYmU2Qnp2SXJDa0F3Undad21pWU5Kd0ZPWF9qdDBoOXlxY1hNSUpfdjVmWGtvaXdmS2VZdWhaOTdoMjd1bEV3THJyTWM4M2s?oc=5)
+
+---
+
+### [Proactive prevention of meningococcal disease helps prevent its spread in the community.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNTlJUXl1dVZxQlp2Rnc4aW93dVd1V3JQMjZPVUYtVmZ4SnU1TjdhTC00ckM4WnhHN0xzMDFOUUVVb0lnUko1SWtXXzVvaC1wdmg3TXVpRnBoaDBlbWhzd1U3SVdsYnNJdUZKTWlraFpjci1JdWxTZDA5azdJSWJCMmo3cWh6RFBHeE1KdXFiQkJKc1dsWUt2WDZtNks?oc=5)
+
+2026-12-13 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNTlJUXl1dVZxQlp2Rnc4aW93dVd1V3JQMjZPVUYtVmZ4SnU1TjdhTC00ckM4WnhHN0xzMDFOUUVVb0lnUko1SWtXXzVvaC1wdmg3TXVpRnBoaDBlbWhzd1U3SVdsYnNJdUZKTWlraFpjci1JdWxTZDA5azdJSWJCMmo3cWh6RFBHeE1KdXFiQkJKc1dsWUt2WDZtNks?oc=5)
+
+---
+
+### [Drooling, tripod position, muffled voice 🚨 Which findings need follow-up now?Most students want to look in the throat first. In suspected epiglottitis, that can trigger complete airway obstruction. Keep the child calm and upright, no tongue blade, get airway help.F - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgNBVV95cUxPd0dyMWdsS1FJTkE0NlJZQzlZZmMzaHVrS2N1WFJEQjRsaGZ3aHk4SkNTTFNtd2Jwc3ZLMXdTUHRUaExWRVFhRFJQUFhKc2hOaXZPX2NKNGZtakwtdXpYRHF0RlJHV21kbDllck1zYzd1ZEN5XzFlTGZodFYxT1d4MFZfVmRRUDB4TWE1dl91ekxIVFdCRzZkU181MG9JVjFycC1wMFJPUmlTajhiRkRSTjlvakJxSEV3M0ZTX2lJOFB6TGwyS0F4RFh5SFA4OHpxNUVSd1lKRUN4QWZRejNTRXlTUHpFVEpHVkN6eTExYVJaQ2QzMDZoMk12eV9EdnU2TGtFQmloXzl5ZTRHTEdGQk0yamZPM3JNeHBGdGI2TTdBTDU2dVFJN0t3RzhoQ3ZBS1RncmFhQlZTY0xmOFk5ZmJZVk80ZTl1dFJNZkk5c2Eyb0NVM2xrelhBc002TllzWHc3MEVQdjh2OUtFYXlxZ0RTR0d2RkdiSXZGdHRscHN2Nk1vcDctYXljYjRpYkJFamVnNWFaZHlCS19ZLVFTOWNGSVpjekdMdktrRXdIT01YQ21lLUt4SzhlZHlzSzUwQUE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">epiglottitis</span>
+
+<span class="news-basis">Link: “epiglottitis” → predicted indication “epiglottitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgNBVV95cUxPd0dyMWdsS1FJTkE0NlJZQzlZZmMzaHVrS2N1WFJEQjRsaGZ3aHk4SkNTTFNtd2Jwc3ZLMXdTUHRUaExWRVFhRFJQUFhKc2hOaXZPX2NKNGZtakwtdXpYRHF0RlJHV21kbDllck1zYzd1ZEN5XzFlTGZodFYxT1d4MFZfVmRRUDB4TWE1dl91ekxIVFdCRzZkU181MG9JVjFycC1wMFJPUmlTajhiRkRSTjlvakJxSEV3M0ZTX2lJOFB6TGwyS0F4RFh5SFA4OHpxNUVSd1lKRUN4QWZRejNTRXlTUHpFVEpHVkN6eTExYVJaQ2QzMDZoMk12eV9EdnU2TGtFQmloXzl5ZTRHTEdGQk0yamZPM3JNeHBGdGI2TTdBTDU2dVFJN0t3RzhoQ3ZBS1RncmFhQlZTY0xmOFk5ZmJZVk80ZTl1dFJNZkk5c2Eyb0NVM2xrelhBc002TllzWHc3MEVQdjh2OUtFYXlxZ0RTR0d2RkdiSXZGdHRscHN2Nk1vcDctYXljYjRpYkJFamVnNWFaZHlCS19ZLVFTOWNGSVpjekdMdktrRXdIT01YQ21lLUt4SzhlZHlzSzUwQUE?oc=5)
+
+---
 
 ### [With over 300 people requiring prophylactic antibiotics to prevent meningococcal disease, what do experts recommend?](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZVVweTNyYk82YzUyWVJnVzVlQWZaZUI0MDhaRUtrMTNPTlpVMG9jMnlNUk1nYkdWdEhlN20yeE9LT2c1YUMxYUpXWGRpU2w4YUhOT25CMGI5NnN0U0Z1VXVURFFmYXpMTHNiV1RDVGE1N0FxZ3AwWU9QbThHTFZJd2xHVThsYXQ3b2ZCaHJ1bmQydnFFMHdyVk1BZTlXZm02MzdSVXpIcHZEc1Y1LWlF?oc=5)
 

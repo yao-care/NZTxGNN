@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Primaquine. 7 predicted indications."
 permalink: /news/primaquine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-18
 ---
 
 # Primaquine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Primaquine?">
-<strong>Primaquine</strong> currently has <strong>1 news articles</strong>, with 7 predicted indications.
+<strong>Primaquine</strong> currently has <strong>2 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Primaquine with the latest h
 <li>furuncular myiasis</li>
 <li>wound myiasis</li>
 <li>creeping myiasis</li>
-<li>toxoplasmosis</li>
+<li class="indication-matched">toxoplasmosis<span class="indication-tag">📰 toxoplasmosis</span></li>
 <li>nocardiosis</li>
 <li class="indication-matched">pneumocystosis<span class="indication-tag">📰 pneumocystis pneumonia</span></li>
 </ul></li>
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Primaquine with the latest h
 <p><a href="{{ '/drugs/primaquine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Cerebral Toxoplasmosis With Molecular Detection of Multiple Bacterial Organisms in a Dual-Organ Transplant Recipient: A Case Report](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNa1QwRE5pMnpjM2lNd2FQb25aVHRUZXpzYi1lMHEzNUlJMEMzRGFHVVA5OU10bHI1OWphbVh3aEtOYkRIVkdTSEZrMWU2RERFc0kwRVlidW5SNUJmNzVHNkZqaUZfZmpiTUxBVUVvVENCamtueVMxZ2hUMllxMERKaWltU2lwdDhhNmRjMHhnVHVQZ1FieUVMM3FkamlpZGFJaXBKNERCbjR1MmFBTFJ6WFNCQnVmZnREdU5NQmFhdmw0MzVTYmFqTmw0ZTVNV3ptMDB4T3N2OXNZWGxOTjNrd0JhQ3h4ZXg1djYwczFQNnFoY1VKNEFGY3lpSzBaQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">toxoplasmosis</span>
+
+<span class="news-basis">Link: “toxoplasmosis” → predicted indication “toxoplasmosis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNa1QwRE5pMnpjM2lNd2FQb25aVHRUZXpzYi1lMHEzNUlJMEMzRGFHVVA5OU10bHI1OWphbVh3aEtOYkRIVkdTSEZrMWU2RERFc0kwRVlidW5SNUJmNzVHNkZqaUZfZmpiTUxBVUVvVENCamtueVMxZ2hUMllxMERKaWltU2lwdDhhNmRjMHhnVHVQZ1FieUVMM3FkamlpZGFJaXBKNERCbjR1MmFBTFJ6WFNCQnVmZnREdU5NQmFhdmw0MzVTYmFqTmw0ZTVNV3ptMDB4T3N2OXNZWGxOTjNrd0JhQ3h4ZXg1djYwczFQNnFoY1VKNEFGY3lpSzBaQQ?oc=5)
+
+---
 
 ### [Pneumocystis Pneumonia and Infected Air Leak Complicate ECMO in Dermatomyositis Case](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
 

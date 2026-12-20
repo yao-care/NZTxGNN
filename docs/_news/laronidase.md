@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Laronidase. 1 predicted indications."
 permalink: /news/laronidase/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-20
 ---
 
 # Laronidase News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Laronidase?">
-<strong>Laronidase</strong> currently has <strong>16 news articles</strong>, with 1 predicted indications.
+<strong>Laronidase</strong> currently has <strong>28 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,127 @@ This page combines the AI-predicted indications for Laronidase with the latest h
 <p><a href="{{ '/drugs/laronidase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (28)
+
+### [John B. Sanfilippo & Son, Inc. (JBSS) Stock Forecasts - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMikwFBVV95cUxOaFNKVm9xR01RdkZqb2xPS0JVWjFMQW1tZExyVjJ4NERHMXJwT3QwT0RVWEpFb3NxQ3lkM3Z2VWVCb3FZZnNWSmZpOWNkOFo4aVQtdHNjTjM0Z0xiX2JPRnZhRk9fRzVUWWFmOHhPYjZQeXVwVThoYmk5Mm1UdHBtQnNMYy1VNllNZXJJUmp3MlhMMWs?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Sanfilippo</span>
+
+<span class="news-basis">Link: “Sanfilippo” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMikwFBVV95cUxOaFNKVm9xR01RdkZqb2xPS0JVWjFMQW1tZExyVjJ4NERHMXJwT3QwT0RVWEpFb3NxQ3lkM3Z2VWVCb3FZZnNWSmZpOWNkOFo4aVQtdHNjTjM0Z0xiX2JPRnZhRk9fRzVUWWFmOHhPYjZQeXVwVThoYmk5Mm1UdHBtQnNMYy1VNllNZXJJUmp3MlhMMWs?oc=5)
+
+---
+
+### [A nasal peptide may restore some neurological functions in Sanfilippo syndrome - Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxOM21XY3ZZYW9ITlBjenpxcE9nSkVmbUdjaVphcUNvN2lTZmt0RlNZamdqSW12c0dyeXhpQk5ULVdRM094VXg1ekNjZjYyNzRzcDA5SGpXX0hvOUhjZU9MQUZERXFjeHI2QVNqYnRyT3VzR0xtSF9rWjFzOXhXalhuSm9BOUg3T1FkeW1lQ3ZSWThkbjV3Wmc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">sanfilippo syndrome</span>
+
+<span class="news-basis">Link: “sanfilippo syndrome” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxOM21XY3ZZYW9ITlBjenpxcE9nSkVmbUdjaVphcUNvN2lTZmt0RlNZamdqSW12c0dyeXhpQk5ULVdRM094VXg1ekNjZjYyNzRzcDA5SGpXX0hvOUhjZU9MQUZERXFjeHI2QVNqYnRyT3VzR0xtSF9rWjFzOXhXalhuSm9BOUg3T1FkeW1lQ3ZSWThkbjV3Wmc?oc=5)
+
+---
+
+### [Spruce Submits BLA for Tralesinidase Alfa in Sanfilippo Type B](https://news.google.com/rss/articles/CBMilAFBVV95cUxONVpJaWZpYk9fa1V3Ynh5R1h2WDBMSnMzTDJxalJRWUUzUDNVTXFZVUZnS0hjb0xKNGNTMXlTVU1wMTYtY3ZPOGdIS3ExWjhvTkh2MWtiLUJzOVlOVVlkclpZSU1KR09XY0xwNlhEWnQyUGhkd2hIYTlSdlY4bUNhOHpMVHlIUzNRUWtpcWdmMUtHQlZf?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Sanfilippo</span>
+
+<span class="news-basis">Link: “Sanfilippo” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [NeurologyLive](https://news.google.com/rss/articles/CBMilAFBVV95cUxONVpJaWZpYk9fa1V3Ynh5R1h2WDBMSnMzTDJxalJRWUUzUDNVTXFZVUZnS0hjb0xKNGNTMXlTVU1wMTYtY3ZPOGdIS3ExWjhvTkh2MWtiLUJzOVlOVVlkclpZSU1KR09XY0xwNlhEWnQyUGhkd2hIYTlSdlY4bUNhOHpMVHlIUzNRUWtpcWdmMUtHQlZf?oc=5)
+
+---
+
+### [BLA submitted for tralesinidase alfa in Sanfilippo syndrome type B - Contemporary Pediatrics](https://news.google.com/rss/articles/CBMirwFBVV95cUxQbWFxcmwxQnJraVZ3UkxwaEE1QkVpY0ZVMmk0WU9RdTJsSVA4VE5ESGM4UWk3UmNYYUxMLUx6YnlGaW91cEt4dGI3bl82UGxvcXpFRUZpZk52WnZnTUJVYlVZN3dxZC1DUmttdnRFSVdCWW9kaEN0dzJXQ3B3dVNhN2pCUG1UV0RSNl9HMXBNYTNQdE9HbXlvcVRkaWFTQjBrSVZYNlRtSGg4THRkNXZv?oc=5)
+
+2026-12-16 <span class="news-indication-tag">sanfilippo syndrome</span>
+
+<span class="news-basis">Link: “sanfilippo syndrome” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [Contemporary Pediatrics](https://news.google.com/rss/articles/CBMirwFBVV95cUxQbWFxcmwxQnJraVZ3UkxwaEE1QkVpY0ZVMmk0WU9RdTJsSVA4VE5ESGM4UWk3UmNYYUxMLUx6YnlGaW91cEt4dGI3bl82UGxvcXpFRUZpZk52WnZnTUJVYlVZN3dxZC1DUmttdnRFSVdCWW9kaEN0dzJXQ3B3dVNhN2pCUG1UV0RSNl9HMXBNYTNQdE9HbXlvcVRkaWFTQjBrSVZYNlRtSGg4THRkNXZv?oc=5)
+
+---
+
+### [Spruce Biosciences files BLA with FDA for Sanfilippo syndrome therapy](https://news.google.com/rss/articles/CBMixwFBVV95cUxPXzNBeUI2YTNHZWxzYWozR0prX2pwWmtGZDZodGhqUjFrRVdyTVQybmo5RTdodWF6LTdYNmlPQzZTNEdYZlVrd0w5aURKSHRub00yenVUX19SbmloTFR3QnV0YzFiMU1WajlTUGNVc0g2V2VPNDFYMzZYWWFHdmQ5NDJsSTJ1MS1YRFdSa19BUnNGcjZFbVAxMVNvNHRtc3BaR2dSMU9MSG41aHo5aExsLTRHT2hYVXphaWxveW1sQUtoTTFfTzJN?oc=5)
+
+2026-12-16 <span class="news-indication-tag">sanfilippo syndrome</span>
+
+<span class="news-basis">Link: “sanfilippo syndrome” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [StreetInsider](https://news.google.com/rss/articles/CBMixwFBVV95cUxPXzNBeUI2YTNHZWxzYWozR0prX2pwWmtGZDZodGhqUjFrRVdyTVQybmo5RTdodWF6LTdYNmlPQzZTNEdYZlVrd0w5aURKSHRub00yenVUX19SbmloTFR3QnV0YzFiMU1WajlTUGNVc0g2V2VPNDFYMzZYWWFHdmQ5NDJsSTJ1MS1YRFdSa19BUnNGcjZFbVAxMVNvNHRtc3BaR2dSMU9MSG41aHo5aExsLTRHT2hYVXphaWxveW1sQUtoTTFfTzJN?oc=5)
+
+---
+
+### [Spruce Biosciences Submits Biologics License Application to U.S. FDA Seeking Accelerated Approval of Tralesinidase Alfa Enzyme Replacement Therapy for Sanfilippo Syndrome Type B - Business Wire](https://news.google.com/rss/articles/CBMi1AJBVV95cUxQV2I3M2lYMHplV1Qxdjd3eTFvemhEOUFpdjRrRFREaGZYUzR1LTlLcnFqMkRGYVZ4S2lYbng0S1I3WXdDSjZYaWlqYzNYR3pZcGd1ZXdMOGxIRk5vUkxlajZoZ01uV2ZTYUdSVGlQNzdmQ3dGVm05WlpVT1dBejFzdGhNUm1sVkpla1ZMX1JTM0xFbFBJd0tyTVp1Sk0yMk1wM2lmWVhna2JIaTRSRm9UeEE3TDJ2QzdNRHNJMjluZUx1ZHdxMlpPMURlVk9Lb1AzNG1LNmZVam4wQnVnZVc3Sm0tZnVMQzBOX1JlTnVuS2VMNDRsQmhONDJ1dE5vVGpXN2Y1TjRSQnVvWFhtSzJIRTB5N0hjSXNHMXY0UWF1eTI1SGZQa0dnaWcxOWVNcE5lY1ZaUTBZLWxGM3VfODhpTjZ1S3RhaGQ3M2NxVkZfUDZ2UmZt?oc=5)
+
+2026-12-16 <span class="news-indication-tag">sanfilippo syndrome</span>
+
+<span class="news-basis">Link: “sanfilippo syndrome” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [Business Wire](https://news.google.com/rss/articles/CBMi1AJBVV95cUxQV2I3M2lYMHplV1Qxdjd3eTFvemhEOUFpdjRrRFREaGZYUzR1LTlLcnFqMkRGYVZ4S2lYbng0S1I3WXdDSjZYaWlqYzNYR3pZcGd1ZXdMOGxIRk5vUkxlajZoZ01uV2ZTYUdSVGlQNzdmQ3dGVm05WlpVT1dBejFzdGhNUm1sVkpla1ZMX1JTM0xFbFBJd0tyTVp1Sk0yMk1wM2lmWVhna2JIaTRSRm9UeEE3TDJ2QzdNRHNJMjluZUx1ZHdxMlpPMURlVk9Lb1AzNG1LNmZVam4wQnVnZVc3Sm0tZnVMQzBOX1JlTnVuS2VMNDRsQmhONDJ1dE5vVGpXN2Y1TjRSQnVvWFhtSzJIRTB5N0hjSXNHMXY0UWF1eTI1SGZQa0dnaWcxOWVNcE5lY1ZaUTBZLWxGM3VfODhpTjZ1S3RhaGQ3M2NxVkZfUDZ2UmZt?oc=5)
+
+---
+
+### [Sanfilippo syndrome: a nasal peptide to restore some neurological functions - Université de Montréal](https://news.google.com/rss/articles/CBMixgFBVV95cUxPV2l6SVhHLUpLVDNaN3NpamdEYWppTjdFZHo3VlIwZWVHX1FMZ1ZkeUNSTHF5azQtTmJ2VDNMOEhXblp0b05FNzRxV1N5dG9hdWlHVFVOV1paRG1TaDE5R0N2Z016TEFRenpRaEJGS3o1SXlRSk42Z0JESkExbWZaZ3I4R0owTlBSMFdjeFRQdS1QRDM5NEZHZmMwOHBLeFMtSjZlM1RaeGtoS2NSZFhYOFFlU3YzOVhibk1IeVh6b3drUkQ3bkE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">sanfilippo syndrome</span>
+
+<span class="news-basis">Link: “sanfilippo syndrome” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [Université de Montréal](https://news.google.com/rss/articles/CBMixgFBVV95cUxPV2l6SVhHLUpLVDNaN3NpamdEYWppTjdFZHo3VlIwZWVHX1FMZ1ZkeUNSTHF5azQtTmJ2VDNMOEhXblp0b05FNzRxV1N5dG9hdWlHVFVOV1paRG1TaDE5R0N2Z016TEFRenpRaEJGS3o1SXlRSk42Z0JESkExbWZaZ3I4R0owTlBSMFdjeFRQdS1QRDM5NEZHZmMwOHBLeFMtSjZlM1RaeGtoS2NSZFhYOFFlU3YzOVhibk1IeVh6b3drUkQ3bkE?oc=5)
+
+---
+
+### ['My daughter's struggle to learn her ABCs was a sign of childhood dementia' - The Mirror](https://news.google.com/rss/articles/CBMilAFBVV95cUxONnJQMG9CZ0tHY0NuVGtDU3g4LWFna0djUFZmTlF5a005SEpySmd6LUFtejZNRDRXZEFEOVgyTUt5RVFZUllETE1QZ1paWldmWXNCN3ZhbmdpYi1FdWJfUDB4RjNrUFl4V0YzcmZ0bXUzcE5ORW9KbTdEWW9jbk02NjN1WFlLWl9lUEtHQ1Nrd3RwZkQ3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">childhood dementia</span>
+
+<span class="news-basis">Link: “childhood dementia” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMilAFBVV95cUxONnJQMG9CZ0tHY0NuVGtDU3g4LWFna0djUFZmTlF5a005SEpySmd6LUFtejZNRDRXZEFEOVgyTUt5RVFZUllETE1QZ1paWldmWXNCN3ZhbmdpYi1FdWJfUDB4RjNrUFl4V0YzcmZ0bXUzcE5ORW9KbTdEWW9jbk02NjN1WFlLWl9lUEtHQ1Nrd3RwZkQ3?oc=5)
+
+---
+
+### [Denali Therapeutics stock clears primary endpoint in Sanfilippo trial](https://news.google.com/rss/articles/CBMizAFBVV95cUxNNGdFd29ibVl6TlFQazRYVE1RVV9rNjBGbi1vNXBtejRDdEs2SDdCbzBWUTNjZzkwUm9yMW1rdG9XNTNvZVl1V2hnUU44anNfT0IwWkxnWWRsN1JWWlJJNmxqM2MzQ3RSY28ycWFLUWRqUjFBeGFFbl96UkJPcnRGOXo1U3ZDc1NKam5ScVd4MlI5R3pmUUROcGhYVkpXNHRHWlpuMHdQeE9CTU5oX1ZOVU5sdDZjSk9Qc1BFZTVRS083NnZYVkJWZnl4bnQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Sanfilippo</span>
+
+<span class="news-basis">Link: “Sanfilippo” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMizAFBVV95cUxNNGdFd29ibVl6TlFQazRYVE1RVV9rNjBGbi1vNXBtejRDdEs2SDdCbzBWUTNjZzkwUm9yMW1rdG9XNTNvZVl1V2hnUU44anNfT0IwWkxnWWRsN1JWWlJJNmxqM2MzQ3RSY28ycWFLUWRqUjFBeGFFbl96UkJPcnRGOXo1U3ZDc1NKam5ScVd4MlI5R3pmUUROcGhYVkpXNHRHWlpuMHdQeE9CTU5oX1ZOVU5sdDZjSk9Qc1BFZTVRS083NnZYVkJWZnl4bnQ?oc=5)
+
+---
+
+### [Growth in the Sanfilippo Syndrome Market Fueled by Rising Industry Adoption](https://news.google.com/rss/articles/CBMimAFBVV95cUxOQjNjWWFsNTNNNFZEVkgyTmQtYllHMmZqOXhNS08tbWtlNFhSRmZSVm5mY1hCUHkzU3JwR2RISFFQLWc4Wkt6Q2pYZGRCVC0xTnZpUWhsZE9YVU9xWllTSmFxekJBWGo5akgtcy13ckNvSi1scTh1eHBYUDBubVRSTzJnWkxUZWg1UHZndWtld3VaNEFSamk4NA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">sanfilippo syndrome</span>
+
+<span class="news-basis">Link: “sanfilippo syndrome” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOQjNjWWFsNTNNNFZEVkgyTmQtYllHMmZqOXhNS08tbWtlNFhSRmZSVm5mY1hCUHkzU3JwR2RISFFQLWc4Wkt6Q2pYZGRCVC0xTnZpUWhsZE9YVU9xWllTSmFxekJBWGo5akgtcy13ckNvSi1scTh1eHBYUDBubVRSTzJnWkxUZWg1UHZndWtld3VaNEFSamk4NA?oc=5)
+
+---
+
+### [New study targets childhood dementia risk - Flinders University](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVzh4MXhYUUwzc1NqclFieG83bzk3SjZBQjllSmEzZTd6RzBJTndQQWVCWThiQ2JmWGpCbzJ4ZUUwbFhaMFdTem1ZWEJDLWR6THQ4YkY5clhXeDI3S2pybEdHWERZVjB4clRTZFVQUEFZdVp4dXZjdDVoV1JWbXYzOWFTV1o1MHZIZWFfVllEZTc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">childhood dementia</span>
+
+<span class="news-basis">Link: “childhood dementia” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [Flinders University](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVzh4MXhYUUwzc1NqclFieG83bzk3SjZBQjllSmEzZTd6RzBJTndQQWVCWThiQ2JmWGpCbzJ4ZUUwbFhaMFdTem1ZWEJDLWR6THQ4YkY5clhXeDI3S2pybEdHWERZVjB4clRTZFVQUEFZdVp4dXZjdDVoV1JWbXYzOWFTV1o1MHZIZWFfVllEZTc?oc=5)
+
+---
+
+### [Zafinofusp Alfa Meets Primary Biomarker End Point in Phase 1/2 Study for Sanfilippo Syndrome Type A](https://news.google.com/rss/articles/CBMixgFBVV95cUxQSDNCZzhpVU1YX0ZBTmgxdnRwdDVGM3hVY3FybGdKV25xVFJkY180MUhWZEZqTnRYUGVldlY1RDJPR1ROUUhBTkI4ZTB4U1dQMS1IeU5HNGdjNU9NRFRvMFVNak5JQWxpNFhhaVNNTVh0RktsX0pDYzZPdElySnE1RE9sYUZ4VWhVR2s5QXoySFA5Z3NkbnpnejM1bDBlZ3d1a0JuYTRTREFvSEFkeGwwOTFudHlDUWktV0U5RGhnbkRINGxZT2c?oc=5)
+
+2026-12-09 <span class="news-indication-tag">sanfilippo syndrome</span>
+
+<span class="news-basis">Link: “sanfilippo syndrome” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [NeurologyLive](https://news.google.com/rss/articles/CBMixgFBVV95cUxQSDNCZzhpVU1YX0ZBTmgxdnRwdDVGM3hVY3FybGdKV25xVFJkY180MUhWZEZqTnRYUGVldlY1RDJPR1ROUUhBTkI4ZTB4U1dQMS1IeU5HNGdjNU9NRFRvMFVNak5JQWxpNFhhaVNNTVh0RktsX0pDYzZPdElySnE1RE9sYUZ4VWhVR2s5QXoySFA5Z3NkbnpnejM1bDBlZ3d1a0JuYTRTREFvSEFkeGwwOTFudHlDUWktV0U5RGhnbkRINGxZT2c?oc=5)
+
+---
 
 ### [Denali Therapeutics (NASDAQ:DNLI) Hits Its Main Goal In A Sanfilippo Study - Kalkine Media](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ3laa2otTktBdG1Nd1hJdHlZcEkxMDZwMUZ6NVNTTGU5Q2Q3cFF1bkpLZ0YtU1FtbDRaSG8tUDhmRG9pLUtEWnBMMlRLaWNaaWZDcFhpd3ZTNjhIVnQ5Uk9vN2x5S21lLW50dk0wWUk0MWh6SnhYbDhEa2lCV09VUmVnWUdfSFlWYlNZempHeF9rUlZOTWU3ajJJdWhucXJJNW9ENDZ2eGJzaUlOdWxuVFpvWk9qRmQ4?oc=5)
 

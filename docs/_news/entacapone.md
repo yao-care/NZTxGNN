@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Entacapone. 10 predicted indications."
 permalink: /news/entacapone/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-18
 ---
 
 # Entacapone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Entacapone?">
-<strong>Entacapone</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Entacapone</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Entacapone with the latest h
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>PLA2G6-associated neurodegeneration</li>
 <li>Rasmussen subacute encephalitis</li>
-<li>myelitis</li>
+<li class="indication-matched">myelitis<span class="indication-tag">📰 myelitis</span></li>
 <li>paralysis agitans, juvenile, of Hunt</li>
 <li>transaldolase deficiency</li>
 <li>lethal infantile mitochondrial myopathy</li>
@@ -42,7 +42,57 @@ This page combines the AI-predicted indications for Entacapone with the latest h
 <p><a href="{{ '/drugs/entacapone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (8)
+
+### [New Brain Models Reveal Clues to Rare Juvenile Parkinsonism, Point to Potential Treatment - Mount Sinai](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVHJ0N0tWVmhlTDA1WVJaNjE0Zk44REpxUENuRXBtRkpmMnZ6bU44cmViUWpIOURMMHlNb3lXZWdUSVhZM0dZa2lPMkhFQVdIM3ZsVm8tRjh5eHNtTlhjQkw3cGhYa01vMEF1WVhTbGRBeXpBc1picTZlTDhxSm1qMkt6elhzdjc2SG53S1ZEQTBKeVk1WGNjRE9PY0RHTUlaRy1HYVliUWFCejNCMENZUE93dk9MQ3hzRjhCM1EtYTV6RnBvNDc2UmwyWHBnTXI0?oc=5)
+
+2026-12-15 <span class="news-indication-tag">juvenile parkinsonism</span>
+
+<span class="news-basis">Link: “juvenile parkinsonism” → predicted indication “paralysis agitans, juvenile, of Hunt” (L5)</span>
+
+Source: [Mount Sinai](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVHJ0N0tWVmhlTDA1WVJaNjE0Zk44REpxUENuRXBtRkpmMnZ6bU44cmViUWpIOURMMHlNb3lXZWdUSVhZM0dZa2lPMkhFQVdIM3ZsVm8tRjh5eHNtTlhjQkw3cGhYa01vMEF1WVhTbGRBeXpBc1picTZlTDhxSm1qMkt6elhzdjc2SG53S1ZEQTBKeVk1WGNjRE9PY0RHTUlaRy1HYVliUWFCejNCMENZUE93dk9MQ3hzRjhCM1EtYTV6RnBvNDc2UmwyWHBnTXI0?oc=5)
+
+---
+
+### [Sepsis Mimic: Aquaporin-4-Positive Neuromyelitis Optica With Longitudinally Extensive Transverse Myelitis (LETM)](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbmRkYkhKWHdMay1GZXJyTFV5a1V0RWdPMXIxNDdVYlNMT2dxQVpmZUhxR0FlSVEzeWtSeHpSakZ1OENOODlkdzZwM3VDYTZNcWI0SVJSWHhtYU94MDJEWFp4Vmx1MDNROERodWhFRUoxQjB2UmFoVGlzTGdmZnRsYmdQUHIzZzlvRGltZ3VjbVB2SlhpaXNKMEVnSUdaMmtjSG5oUzV4cXNPSmt3eWMtMGdKZkNtaC1PemVFY0F6bEpyeWJmTlhnV1Y0eG9PS0c4Snp1RmdkeHNRd3h1c0hSbXZR?oc=5)
+
+2026-12-14 <span class="news-indication-tag">myelitis</span>
+
+<span class="news-basis">Link: “myelitis” → predicted indication “myelitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbmRkYkhKWHdMay1GZXJyTFV5a1V0RWdPMXIxNDdVYlNMT2dxQVpmZUhxR0FlSVEzeWtSeHpSakZ1OENOODlkdzZwM3VDYTZNcWI0SVJSWHhtYU94MDJEWFp4Vmx1MDNROERodWhFRUoxQjB2UmFoVGlzTGdmZnRsYmdQUHIzZzlvRGltZ3VjbVB2SlhpaXNKMEVnSUdaMmtjSG5oUzV4cXNPSmt3eWMtMGdKZkNtaC1PemVFY0F6bEpyeWJmTlhnV1Y0eG9PS0c4Snp1RmdkeHNRd3h1c0hSbXZR?oc=5)
+
+---
+
+### [Sepsis Mimic: Aquaporin-4-Positive Neuromyelitis Optica With Longitudinally Extensive Transverse Myelitis (LETM)](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUS1DcXJHdlNoWFJIR054NWpUM3RSUXBMZXQ3ZTNRQ3V3SmtteUdGWjgzRHdaN1ByWkwtazBlNThkd3BsQnljTWlZdnRNQkFjdTktd2RJVGNTRTBaMFBQV0pVYXBmaVdnSDdIU3EzclNjbk1FektOMjdNazFaOW9uanRhbFowdlhPblZacUpmdDdoenV1dDFkZzJzaUxOMXJOQjB2Q1Ryd2VRR2hfYjVGUkFZZkt1VXd0TWZJRWZIajFGdkd2bVAweUVSOEVsSVUtSks0ZGotaHJQVmo0bzB4UENkQmdpUGJUUTVDZHJ6WGlBT3VJcVR1VWpzTQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">myelitis</span>
+
+<span class="news-basis">Link: “myelitis” → predicted indication “myelitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUS1DcXJHdlNoWFJIR054NWpUM3RSUXBMZXQ3ZTNRQ3V3SmtteUdGWjgzRHdaN1ByWkwtazBlNThkd3BsQnljTWlZdnRNQkFjdTktd2RJVGNTRTBaMFBQV0pVYXBmaVdnSDdIU3EzclNjbk1FektOMjdNazFaOW9uanRhbFowdlhPblZacUpmdDdoenV1dDFkZzJzaUxOMXJOQjB2Q1Ryd2VRR2hfYjVGUkFZZkt1VXd0TWZJRWZIajFGdkd2bVAweUVSOEVsSVUtSks0ZGotaHJQVmo0bzB4UENkQmdpUGJUUTVDZHJ6WGlBT3VJcVR1VWpzTQ?oc=5)
+
+---
+
+### [Why Lewy Body Dementia Is More Difficult to Diagnose in Women - University of Colorado Anschutz](https://news.google.com/rss/articles/CBMitAFBVV95cUxQcWY3NVV6OERnOWhHcGplTXN4TDV0bHlvNWpLdnhndXVsVWkyeUt6dFoxVkIwakdVR21MbG5BSlRKd3hmQ096VXFtVDVVcFFlR05TcTRvOE1vY09sR3FQVE9zeDcteUFxS0EtTTNQNmdfbzhObzIxWWU1b0loTnZqY2VPdUNrUmFRMGdQNTEwcnJTemJZTkpMQlVxcnNlUTBJSFpBTTFrXzl5a2hsbjJ3UkdKd2_SAbQBQVVfeXFMUHFmNzVVejhEZzloR3BqZU1zeEw1dGx5bzVqS3Z4Z3V1bFVpMnlLenRaMVZCMGpHVUdtTGxuQUpUSnd4ZkNPelVxbVQ1VXBRZUdOU3E0bzhNb2NPbEdxUFRPc3g3LXlBcUtBLU0zUDZnX284Tm8yMVllNW9JaE52amNlT3VDa1JhUTBnUDUxMHJyU3piWU5KTEJVcXJzZVEwSUhaQU0xa185eWtobG4yd1JHSndv?oc=5)
+
+2026-12-11 <span class="news-indication-tag">lewy body dementia</span>
+
+<span class="news-basis">Link: “lewy body dementia” → predicted indication “Lewy body dementia” (L5)</span>
+
+Source: [University of Colorado Anschutz](https://news.google.com/rss/articles/CBMitAFBVV95cUxQcWY3NVV6OERnOWhHcGplTXN4TDV0bHlvNWpLdnhndXVsVWkyeUt6dFoxVkIwakdVR21MbG5BSlRKd3hmQ096VXFtVDVVcFFlR05TcTRvOE1vY09sR3FQVE9zeDcteUFxS0EtTTNQNmdfbzhObzIxWWU1b0loTnZqY2VPdUNrUmFRMGdQNTEwcnJTemJZTkpMQlVxcnNlUTBJSFpBTTFrXzl5a2hsbjJ3UkdKd2_SAbQBQVVfeXFMUHFmNzVVejhEZzloR3BqZU1zeEw1dGx5bzVqS3Z4Z3V1bFVpMnlLenRaMVZCMGpHVUdtTGxuQUpUSnd4ZkNPelVxbVQ1VXBRZUdOU3E0bzhNb2NPbEdxUFRPc3g3LXlBcUtBLU0zUDZnX284Tm8yMVllNW9JaE52amNlT3VDa1JhUTBnUDUxMHJyU3piWU5KTEJVcXJzZVEwSUhaQU0xa185eWtobG4yd1JHSndv?oc=5)
+
+---
+
+### [Simultaneous Lung and Central Nervous System Involvement in Aquaporin-4-Positive Neuromyelitis Optica Spectrum Disorder (NMOSD): A Case of Organizing Pneumonia With Optic Neuritis and Myelitis](https://news.google.com/rss/articles/CBMi5gJBVV95cUxNMEJvYzQ3Z0hBWG5tcXpYUEVyMHowTEgwVWpGNWtDc3gwVEdxMi1XZWN5aUZuRDZLNGljOXR5QnR2VVFLNEVYeEhHWXdOSG5XUjdnVU50b180UjRJbDh2V3ZCZVRhZVplV2FHSXpoMGtnemt2Tm53UnJQbTBHNjd2dTBZaEFzaWlMZ0xKSzJRenQ1SjhkUm92MXo1X1BmU2VUdllNQ0JfUjRVREYtVnIweFVtMU5Zcm5oOUhCb0pOSkt4ekJBbUp6TEZPTmpBTlo0R2FEWmlXNUdobEFVV0ZkcjN1RGZQbVkwbXFSVTZZZGNUeE9XRlJpWDE2VTR3dHlRVGZlaU5mUWZnMHZIcGMwZGdENjk5b1hEb2gwMWhoV090WnhONnd1U2RlQmw4aVl6Vk9DYUEtcXFXb0JleGk1dV9uTFlveGljUHI5bFZLXzI4UXAxRDVTX1ZacDRXMEFoM0cwNExn?oc=5)
+
+2026-12-11 <span class="news-indication-tag">myelitis</span>
+
+<span class="news-basis">Link: “myelitis” → predicted indication “myelitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi5gJBVV95cUxNMEJvYzQ3Z0hBWG5tcXpYUEVyMHowTEgwVWpGNWtDc3gwVEdxMi1XZWN5aUZuRDZLNGljOXR5QnR2VVFLNEVYeEhHWXdOSG5XUjdnVU50b180UjRJbDh2V3ZCZVRhZVplV2FHSXpoMGtnemt2Tm53UnJQbTBHNjd2dTBZaEFzaWlMZ0xKSzJRenQ1SjhkUm92MXo1X1BmU2VUdllNQ0JfUjRVREYtVnIweFVtMU5Zcm5oOUhCb0pOSkt4ekJBbUp6TEZPTmpBTlo0R2FEWmlXNUdobEFVV0ZkcjN1RGZQbVkwbXFSVTZZZGNUeE9XRlJpWDE2VTR3dHlRVGZlaU5mUWZnMHZIcGMwZGdENjk5b1hEb2gwMWhoV090WnhONnd1U2RlQmw4aVl6Vk9DYUEtcXFXb0JleGk1dV9uTFlveGljUHI5bFZLXzI4UXAxRDVTX1ZacDRXMEFoM0cwNExn?oc=5)
+
+---
 
 ### [Lewy Body Dementia Treatment Market Drivers: Increasing](https://news.google.com/rss/articles/CBMilAFBVV95cUxQRlNoV2JlQW90YzhvZlBHYTdzZWhlYWlGWGE5ekx0NzlFNTVNXzJmT1QxMGZoMV9jWG9PdDBXYkhiVm1GOVZmY0hnVnVxOFJNY0RueWxoX2VUREg2OHNnd00ycHk4S3FZN2xaalg0UFlVV3FEUFZRLXktSHhLTnpnWVhGNnNhUGI1QmZ3RVRUUTZrRUNy?oc=5)
 

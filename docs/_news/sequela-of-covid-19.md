@@ -3,9 +3,9 @@ layout: default
 title: "long COVID (sequela of covid-19) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about long COVID (sequela of covid-19). 5 articles, 1 related drugs."
+description: "Health news about long COVID (sequela of covid-19). 12 articles, 1 related drugs."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-17
 ---
 
 # long COVID (sequela of covid-19) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about long COVID (sequela of covid-19)?">
-<strong>long COVID (sequela of covid-19)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>long COVID (sequela of covid-19)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,63 @@ This page brings together the latest health news about “long COVID” and list
 </ul>
 </div>
 
-## Related News (5)
+## Related News (12)
+
+### [Could Ozempic treat long COVID? NIH launches a new study to test semaglutide for the condition.](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUVJxcGE0ZkxfZTkzUlo0MVd3ZlJ5WkJBYUFsSGdrM3dIUXBtbTY1cTJ0VDEzX1hsVFJieF9rTHJCeTA2Y0dGUmF5LWM1UDZMN2s3UFhISzRkUTA0c1l1amRVUW9IUDdmNklScnZoQ3RvaWdMT2h2ZnMyR2NIQWJJRVJ6bGhwc1k2UmN4ZDdneXdvSjNqNm1DVTlyTmQtYWh3QjN2Zjg3VVRhTjR5ck9qRVpiYzNiMWZzVWZnUGlOSU9acUdNRXlkWHZrYUQzbzdmWjJVOV9QbE1Gdw?oc=5)
+
+2026-12-17
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUVJxcGE0ZkxfZTkzUlo0MVd3ZlJ5WkJBYUFsSGdrM3dIUXBtbTY1cTJ0VDEzX1hsVFJieF9rTHJCeTA2Y0dGUmF5LWM1UDZMN2s3UFhISzRkUTA0c1l1amRVUW9IUDdmNklScnZoQ3RvaWdMT2h2ZnMyR2NIQWJJRVJ6bGhwc1k2UmN4ZDdneXdvSjNqNm1DVTlyTmQtYWh3QjN2Zjg3VVRhTjR5ck9qRVpiYzNiMWZzVWZnUGlOSU9acUdNRXlkWHZrYUQzbzdmWjJVOV9QbE1Gdw?oc=5)
+
+---
+
+### [Neuromuscular efficiency during sustained submaximal handgrip contraction in women with post-COVID condition](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GQVNKdFZJQTNmRFBUS3pXeVZ2ZXFhQlAyeHFqSGw1b2ZTNGxLQVQxOXJHcU9xR3Q5cElhaDdoR2NpYTJsTll6UHNpRVFvQU9mLUtGZnJFdEZ3MTdkTWRv?oc=5)
+
+2026-12-16
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GQVNKdFZJQTNmRFBUS3pXeVZ2ZXFhQlAyeHFqSGw1b2ZTNGxLQVQxOXJHcU9xR3Q5cElhaDdoR2NpYTJsTll6UHNpRVFvQU9mLUtGZnJFdEZ3MTdkTWRv?oc=5)
+
+---
+
+### [Severe COVID may awaken dormant viruses, leading to autoimmune disease, long COVID](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5)
+
+2026-12-15
+
+Source: [CIDRAP](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5)
+
+---
+
+### [Startup raises US$3.7m to investigate long COVID and ME/CFS - Health Tech World](https://news.google.com/rss/articles/CBMimwFBVV95cUxQTzZscndhUEpTaGdGUmg4MHlpYVlLZ2ZQcUlLMXVnSlJoV2J1NkJ5QnB4VHFGVEtvelA0TFd2SG1GYWd5T29rX013QWstWlhON2c0MzZtT0Z5MWd2eDBIdHVoQTFPNlNSMEJoU1hrTkxVMkVyQjM3SjJZOWdfWFRNaGxSV0M5REZUU3ZjNkU2VFNRQ3BFMU1vUGpuRQ?oc=5)
+
+2026-12-14
+
+Source: [Health Tech World](https://news.google.com/rss/articles/CBMimwFBVV95cUxQTzZscndhUEpTaGdGUmg4MHlpYVlLZ2ZQcUlLMXVnSlJoV2J1NkJ5QnB4VHFGVEtvelA0TFd2SG1GYWd5T29rX013QWstWlhON2c0MzZtT0Z5MWd2eDBIdHVoQTFPNlNSMEJoU1hrTkxVMkVyQjM3SjJZOWdfWFRNaGxSV0M5REZUU3ZjNkU2VFNRQ3BFMU1vUGpuRQ?oc=5)
+
+---
+
+### [Weekly Recap: Wegovy patent and price risks and NIH long COVID trial](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWWlKamtJaHZra1dGcHo4XzdhZWo1c2F3Q1VUbDdxdjllUUFLbFdMSUhmSHk2dHJtdWZBVHlkdGloS1hRSjZJbFZLajJGUHZRLU1Ebmhjd2pMZ1NEN3JZT1RDLTE1cTE5RWsxTGd2U3pfeEVNZVpNbE92MUpSTUVjYTBMSE5IYlZrTGJXaFYyQlhpcElfN0ZWZ3B4aXNLcFFJeUVnTmM5VWxubmk2cXc1Nnd2YkZZQ0ZKWnBwZUZXZXNpeEl5dVM4cw?oc=5)
+
+2026-12-14
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWWlKamtJaHZra1dGcHo4XzdhZWo1c2F3Q1VUbDdxdjllUUFLbFdMSUhmSHk2dHJtdWZBVHlkdGloS1hRSjZJbFZLajJGUHZRLU1Ebmhjd2pMZ1NEN3JZT1RDLTE1cTE5RWsxTGd2U3pfeEVNZVpNbE92MUpSTUVjYTBMSE5IYlZrTGJXaFYyQlhpcElfN0ZWZ3B4aXNLcFFJeUVnTmM5VWxubmk2cXc1Nnd2YkZZQ0ZKWnBwZUZXZXNpeEl5dVM4cw?oc=5)
+
+---
+
+### [BioVie targets 2027 launches of Phase 3 trials for Bezisterim in Parkinson’s disease and long COVID.](https://news.google.com/rss/articles/CBMihwFBVV95cUxQdmppT3VtYlpYLVlHRi1QeGpDUFFJbThnTWo1bFNYNDZmOEpmUXFWYnh5dm1seGxBU0NnQnJiQzNPVC1VaDk1V3VrdUVKTGdCQWFWNHZYbkFvY1dGc0pUOEhCNnRpajBTRkVOenNKZkxvczljV0lBbUg0NURhMWJxTUxvU2ZLekU?oc=5)
+
+2026-12-12
+
+Source: [Pluang](https://news.google.com/rss/articles/CBMihwFBVV95cUxQdmppT3VtYlpYLVlHRi1QeGpDUFFJbThnTWo1bFNYNDZmOEpmUXFWYnh5dm1seGxBU0NnQnJiQzNPVC1VaDk1V3VrdUVKTGdCQWFWNHZYbkFvY1dGc0pUOEhCNnRpajBTRkVOenNKZkxvczljV0lBbUg0NURhMWJxTUxvU2ZLekU?oc=5)
+
+---
+
+### [Can long COVID cause multiple system atrophy? What research shows after Sarah Chihaya's death](https://news.google.com/rss/articles/CBMiogFBVV95cUxQMGNaSkZKNkExSGNJVXF2WmJsWkN6SlEteEhuVmpqakp0QTdETUFmQ28xQmROR21McTBxMEcwTUcxMEJNVVBVSDF2TWEzWVZqZGNpUGI5MmpMRnZ3cEpEZTFlQzdxTG9EZ1NrYWJNN05nVmFqY1hDcFVIcVRvNm1EUWhZMERjSndENFBXWHZyUjJFaEM5aUFUUFhWUTdSa2xuN0E?oc=5)
+
+2026-12-10
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMiogFBVV95cUxQMGNaSkZKNkExSGNJVXF2WmJsWkN6SlEteEhuVmpqakp0QTdETUFmQ28xQmROR21McTBxMEcwTUcxMEJNVVBVSDF2TWEzWVZqZGNpUGI5MmpMRnZ3cEpEZTFlQzdxTG9EZ1NrYWJNN05nVmFqY1hDcFVIcVRvNm1EUWhZMERjSndENFBXWHZyUjJFaEM5aUFUUFhWUTdSa2xuN0E?oc=5)
+
+---
 
 ### [Amatica raises $3.7M to end "treatment roulette" for long COVID patients](https://news.google.com/rss/articles/CBMipgFBVV95cUxOSm9JZUpoLWRPMTRQdWp4NktGN19wa2ZSd0Fhdnp6YUctY3Q3MlFaWjNleWlURjVRY25OQndKWm4wS1hNX1BVTkNfQTFEbHNLYWwwblJzdWl3Yk12ODBCRXZ3MHJKVzgxUV8waDlGVXljand6eVdPT3dyc2U4bFlhdmNldUtlcXVRZmhwM2JZbGNHRHBPcmk1S25SWEhWSnlCUmtpMlZn?oc=5)
 

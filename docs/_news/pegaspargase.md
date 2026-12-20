@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pegaspargase. 7 predicted indications."
 permalink: /news/pegaspargase/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # Pegaspargase News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Pegaspargase?">
-<strong>Pegaspargase</strong> currently has <strong>3 news articles</strong>, with 7 predicted indications.
+<strong>Pegaspargase</strong> currently has <strong>16 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,137 @@ This page combines the AI-predicted indications for Pegaspargase with the latest
 <p><a href="{{ '/drugs/pegaspargase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (16)
+
+### [ASH 2026: Lunsumio proposes new standard of care in second-line follicular lymphoma - Clinical Trials Arena](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTjRhdkNkWjBXWEIwVy1nUE82cFo0c2duZzZ5a2Z1QnFxV2kxUUZCNC01N1d0RmVyNFhjWXFvQ2pUQTItSW83bHBTM3FJVENWU0RUdWdGTnA5VXkwM1RyWmxxaGFyN01rUVNoOG9PZHRSd1lFSjFiZGU2aTNQZmtJWnhKVUxlNUF6WW9tUmtmb2stVzR4STNoLWFKZVppeWtvZFNWeDBHZFgxRGtFU092TWQyZVFrTGU1Y3dWbWpKUUt1ZU5FUWFGNTgtZEF1c0dqNmc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L5)</span>
+
+Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTjRhdkNkWjBXWEIwVy1nUE82cFo0c2duZzZ5a2Z1QnFxV2kxUUZCNC01N1d0RmVyNFhjWXFvQ2pUQTItSW83bHBTM3FJVENWU0RUdWdGTnA5VXkwM1RyWmxxaGFyN01rUVNoOG9PZHRSd1lFSjFiZGU2aTNQZmtJWnhKVUxlNUF6WW9tUmtmb2stVzR4STNoLWFKZVppeWtvZFNWeDBHZFgxRGtFU092TWQyZVFrTGU1Y3dWbWpKUUt1ZU5FUWFGNTgtZEF1c0dqNmc?oc=5)
+
+---
+
+### [ASH 2026: Chemotherapy-Free Regimen Demonstrates Improved Survival in Relapsed or Refractory Follicular Lymphoma - The ASCO Post](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSHpDN2h2QVZQY0pPV2lTbkFZaFFRbUtTYWRMUmVtaEt2OHlwVGRFZjNUQnlzMFRrOXprWHVCTzhmVjRjemtVdHkzYm4wd3d5c21qMGJIb0YwWlhGb2Y3YUl2WmNmd0otTmZhakJGaHBucHh2aldNc2loU2Y2X09reldyNmVEZkt2NWFDY05ybVNyVVBKamplelBsNW5STVhORklIbG11LWxWNHdxUFgyQUhSUERyQi1QSmJzS3VxNlFROE80SU9kWnk0WHFaaHhmVkMyN19od1pxWGhsRnJ4SDJycHA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L5)</span>
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSHpDN2h2QVZQY0pPV2lTbkFZaFFRbUtTYWRMUmVtaEt2OHlwVGRFZjNUQnlzMFRrOXprWHVCTzhmVjRjemtVdHkzYm4wd3d5c21qMGJIb0YwWlhGb2Y3YUl2WmNmd0otTmZhakJGaHBucHh2aldNc2loU2Y2X09reldyNmVEZkt2NWFDY05ybVNyVVBKamplelBsNW5STVhORklIbG11LWxWNHdxUFgyQUhSUERyQi1QSmJzS3VxNlFROE80SU9kWnk0WHFaaHhmVkMyN19od1pxWGhsRnJ4SDJycHA?oc=5)
+
+---
+
+### [Roche’s CD20xCD3 bispecific cuts progression risk by 30% in follicular lymphoma](https://news.google.com/rss/articles/CBMiigFBVV95cUxQblRtVlBKY2NwZmJxNW9BbkFmZEVZM3l4ZVNSM19JZUdYVk4wMlRkMGhiU0VMdFVuRVFZLXJsTy1XSjQ1VWtGOXFrWnI5TnZDR2JXQ05RWWU3aVdjOTdoYjJfTzVXbGtsdG9RcE96ZkZOajNwdlVVU0V1UWpmT0pOTUdlbFFMUVZjb1E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L5)</span>
+
+Source: [AllSci](https://news.google.com/rss/articles/CBMiigFBVV95cUxQblRtVlBKY2NwZmJxNW9BbkFmZEVZM3l4ZVNSM19JZUdYVk4wMlRkMGhiU0VMdFVuRVFZLXJsTy1XSjQ1VWtGOXFrWnI5TnZDR2JXQ05RWWU3aVdjOTdoYjJfTzVXbGtsdG9RcE96ZkZOajNwdlVVU0V1UWpmT0pOTUdlbFFMUVZjb1E?oc=5)
+
+---
+
+### [The Global Non Hodgkin Lymphoma (NHL) Market is projected to grow at a CAGR of 8.8% throughout the forecast period - EIN Presswire](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVmVSOFQwX3gtNGVCV1NoQXh0b3YwNWNXZWxQU1lEdlNveWo3Q0h1X3ZsWFpIT25HRGU2R0gtNGNwa1F2S21VYXg4UnM3YUFyN25KOHJqbXN2c1pqUzVGaWEtQkM3UHhvVlBOUXBFd2dPalU1cFZJc1RpRkFTck1uNGZwUzNSdnp2S0VFQkhmYWRMLVBIUDlvSnVYOG1Oal9tN3FRLTdlMXMwdHFUamVITUJhTWNJRlJHTmRfTUE4Z3BXX1RkNmV5Z29qeWZIeEVtOEdVUjJQcG1QZFVYZFd1MlhPcGFZa08zekZ2b19Sdw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Hodgkin lymphoma</span>
+
+<span class="news-basis">Link: “Hodgkin lymphoma” → predicted indication “Hodgkins lymphoma” (L5)</span>
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVmVSOFQwX3gtNGVCV1NoQXh0b3YwNWNXZWxQU1lEdlNveWo3Q0h1X3ZsWFpIT25HRGU2R0gtNGNwa1F2S21VYXg4UnM3YUFyN25KOHJqbXN2c1pqUzVGaWEtQkM3UHhvVlBOUXBFd2dPalU1cFZJc1RpRkFTck1uNGZwUzNSdnp2S0VFQkhmYWRMLVBIUDlvSnVYOG1Oal9tN3FRLTdlMXMwdHFUamVITUJhTWNJRlJHTmRfTUE4Z3BXX1RkNmV5Z29qeWZIeEVtOEdVUjJQcG1QZFVYZFd1MlhPcGFZa08zekZ2b19Sdw?oc=5)
+
+---
+
+### [Drivers of the Follicular Lymphoma Treatment Market: Rising](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUjZ4TDlQQXFBSDZmNnU4azNGMmNvbnZRR2E2MzVTcXdkcUxZWDZ2MDBsZEVSS0lHVUMyZVJMOFh0RlNfWjNSSU9UeWQtV29hVVRiOW9ySmUycTg0Q0pNQm1OQnZxRllqWTVSWTRQNHRlR3d6N1ZzQUk1WUM1QjhCY3JhQVM1R09LNE91dUJIdEpUVEhvTUZUX0Fn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUjZ4TDlQQXFBSDZmNnU4azNGMmNvbnZRR2E2MzVTcXdkcUxZWDZ2MDBsZEVSS0lHVUMyZVJMOFh0RlNfWjNSSU9UeWQtV29hVVRiOW9ySmUycTg0Q0pNQm1OQnZxRllqWTVSWTRQNHRlR3d6N1ZzQUk1WUM1QjhCY3JhQVM1R09LNE91dUJIdEpUVEhvTUZUX0Fn?oc=5)
+
+---
+
+### [Roche’s Lunsumio regimen keeps nearly two-thirds of follicular lymphoma patients progression-free at three years - Indian Pharma Post](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPOGV2TkNTM3kwMVo2blp2cGx0ZmV6bS02WC1wdi1yWW1ZNWtDbS1Ka0hDZFhkMGZaRGxLeFhKY2NhbVE3czlnaU9keVhKM241cmlRd1p1RHhuZ2MwMFphVDl4NWowMFd5dmJkdnI0Wl9KMmRjTXBFVDl4dFc1WGpFWm95TUVFbFIwRi1yNDV6WllNVEhpSEN4Y0YxTFR5dEF3RGRtVVhPOE40MVk0VFY3c1J1bUE4bWgxZEo5RTZfbWRMbFRqb0dqX2JPanRSeUxUZURtUjNmWTFsOWNCZ3dGQldjOHdmOUJOVmRJ0gGAAkFVX3lxTE1mVzA3LXo0YWdjNGY1Z0YxVlJ4V3NPNHJkMWZyaEI1ZDFsOUE2Z2trX29PRW5PbWZfbXhZa1RQUGlTWFdZekRTMTRJSHl0THROMmJKZWhVRDZrZWc0UXBKazB2ZmVCT0tfR25hb25vSUJmOWhXRmhpd05yemN0UTEzTHdKT2hVUTBVcFNZUDR4a29mT2szc2s2TEppak15Q2dXSlkyQUhKWEhmVHRnczY0OGpjcUVMVm5xN0V5dmJFTFQ1QjZLMFBxSG5QbElYYkxUTzlrQmg3VzFMNHdXc2M3WXoyS0pXaHd1a0dDaEJvMmItNF9KNngyb3JBTkdCZ2E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L5)</span>
+
+Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPOGV2TkNTM3kwMVo2blp2cGx0ZmV6bS02WC1wdi1yWW1ZNWtDbS1Ka0hDZFhkMGZaRGxLeFhKY2NhbVE3czlnaU9keVhKM241cmlRd1p1RHhuZ2MwMFphVDl4NWowMFd5dmJkdnI0Wl9KMmRjTXBFVDl4dFc1WGpFWm95TUVFbFIwRi1yNDV6WllNVEhpSEN4Y0YxTFR5dEF3RGRtVVhPOE40MVk0VFY3c1J1bUE4bWgxZEo5RTZfbWRMbFRqb0dqX2JPanRSeUxUZURtUjNmWTFsOWNCZ3dGQldjOHdmOUJOVmRJ0gGAAkFVX3lxTE1mVzA3LXo0YWdjNGY1Z0YxVlJ4V3NPNHJkMWZyaEI1ZDFsOUE2Z2trX29PRW5PbWZfbXhZa1RQUGlTWFdZekRTMTRJSHl0THROMmJKZWhVRDZrZWc0UXBKazB2ZmVCT0tfR25hb25vSUJmOWhXRmhpd05yemN0UTEzTHdKT2hVUTBVcFNZUDR4a29mT2szc2s2TEppak15Q2dXSlkyQUhKWEhmVHRnczY0OGpjcUVMVm5xN0V5dmJFTFQ1QjZLMFBxSG5QbElYYkxUTzlrQmg3VzFMNHdXc2M3WXoyS0pXaHd1a0dDaEJvMmItNF9KNngyb3JBTkdCZ2E?oc=5)
+
+---
+
+### [Hodgkin Lymphoma Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMijwFBVV95cUxNb2JrSk1RRDdzSFVTa21XWDVpamVDZzBFWGJQMDFBbms0RmlCTko1V3BTN3pIS1p5ZUZNOFd2bnN3VjladnV6NE56Q3IxLUJPeS1uYlQtc3RwUWN4VGJ6X2I5d0N1SVV1dTBEcFB3MU92ZkNEanVaWDJQd2NydmFfTWxVQXJQTGIxVVo3TVVobw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Hodgkin lymphoma</span>
+
+<span class="news-basis">Link: “Hodgkin lymphoma” → predicted indication “Hodgkins lymphoma” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxNb2JrSk1RRDdzSFVTa21XWDVpamVDZzBFWGJQMDFBbms0RmlCTko1V3BTN3pIS1p5ZUZNOFd2bnN3VjladnV6NE56Q3IxLUJPeS1uYlQtc3RwUWN4VGJ6X2I5d0N1SVV1dTBEcFB3MU92ZkNEanVaWDJQd2NydmFfTWxVQXJQTGIxVVo3TVVobw?oc=5)
+
+---
+
+### [Mosunetuzumab Plus Lenalidomide Tops Rituximab Combo for PFS in R/R Follicular Lymphoma](https://news.google.com/rss/articles/CBMitwFBVV95cUxQcXJmQlpVMFMwQm9EMkxwRXdmTVBzMVZlaDBwa1libkFNZExUTUw1WnlaMzE5aUxtTlYwbkY0UnhnWHB1bnVhbzFPY2RnbmtZYk5LTWhDU0Vrd3RaeXIwX2dZNkpfdE5fa0tFaHFqb0R0MENiaUN0R1lhY29WUmxKMDNsMW5SMGdrYWVMaExIaWRPbE1WRlZTbVJqUnphYmFPWmY5U1ZPYzJxOU9NdDJ3T3dSY2I4NzQ?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Lenalidomide</span> <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L5)</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMitwFBVV95cUxQcXJmQlpVMFMwQm9EMkxwRXdmTVBzMVZlaDBwa1libkFNZExUTUw1WnlaMzE5aUxtTlYwbkY0UnhnWHB1bnVhbzFPY2RnbmtZYk5LTWhDU0Vrd3RaeXIwX2dZNkpfdE5fa0tFaHFqb0R0MENiaUN0R1lhY29WUmxKMDNsMW5SMGdrYWVMaExIaWRPbE1WRlZTbVJqUnphYmFPWmY5U1ZPYzJxOU9NdDJ3T3dSY2I4NzQ?oc=5)
+
+---
+
+### [John Leonard: Sarah Rutherford Highlights Indolent B-Cell and Hodgkin Lymphoma Trials at ASH 2026](https://news.google.com/rss/articles/CBMia0FVX3lxTE1jY0ZQeDVMSGVMcno3TWprVlNoN25pbldZVVgyRVhDeWYxMlpQM3BUQUdSb0hGRXpVTXRPb1hLc1VQNlZUeGFXZWFINVdFdU9qQ0l2bFBnQWZINHBjWTBOQnJGajVwOGdxRlgw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Hodgkin lymphoma</span>
+
+<span class="news-basis">Link: “Hodgkin lymphoma” → predicted indication “Hodgkins lymphoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMia0FVX3lxTE1jY0ZQeDVMSGVMcno3TWprVlNoN25pbldZVVgyRVhDeWYxMlpQM3BUQUdSb0hGRXpVTXRPb1hLc1VQNlZUeGFXZWFINVdFdU9qQ0l2bFBnQWZINHBjWTBOQnJGajVwOGdxRlgw?oc=5)
+
+---
+
+### [Atrazine Non-Hodgkin Lymphoma Lawsuit](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VS2ZYLWNqRmI3SmVRYVhKeG1Mb3FXWHQxRmFtbEFfTnp4S29kM3JQNkd5RmttY3JmS0M2QTRNS1RYaU80d0pFekRjeHQ0NmkxcVBQOEVQcjFhRG8?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Hodgkin lymphoma</span>
+
+<span class="news-basis">Link: “Hodgkin lymphoma” → predicted indication “Hodgkins lymphoma” (L5)</span>
+
+Source: [AboutLawsuits.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VS2ZYLWNqRmI3SmVRYVhKeG1Mb3FXWHQxRmFtbEFfTnp4S29kM3JQNkd5RmttY3JmS0M2QTRNS1RYaU80d0pFekRjeHQ0NmkxcVBQOEVQcjFhRG8?oc=5)
+
+---
+
+### [BrECADD vs Nivolumab-AVD in Advanced-Stage Classic Hodgkin Lymphoma: Joint GHSG/SWOG Analysis](https://news.google.com/rss/articles/CBMib0FVX3lxTE5yd0JNb2EtSHJBaVk5N0cxajI1OE04R2lkZ0w1OF9iVFR6Q3VVRjhnckM5QjJ3cE5KclNGRUhkUldzX1FKdWJfZ0JHeF9KMERiVFNkTUVoTWZiVy1NRlNGejNNWVY4WVdfd0preEpmaw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Hodgkin lymphoma</span>
+
+<span class="news-basis">Link: “Hodgkin lymphoma” → predicted indication “Hodgkins lymphoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5yd0JNb2EtSHJBaVk5N0cxajI1OE04R2lkZ0w1OF9iVFR6Q3VVRjhnckM5QjJ3cE5KclNGRUhkUldzX1FKdWJfZ0JHeF9KMERiVFNkTUVoTWZiVy1NRlNGejNNWVY4WVdfd0preEpmaw?oc=5)
+
+---
+
+### [EQS-News: Menarini Group and Ryvu Therapeutics Present Initial Phase II JASPIS-01 Data in Heavily Pretreated Relapsed/Refractory Aggressive B-cell non-Hodgkin Lymphoma at the 2026 American Society of Hematology (ASH) Annual Meeting](https://news.google.com/rss/articles/CBMihgNBVV95cUxQNmE2azBxeHp1eTBUT2pwdjdQM3Y0SjdqU3oya2ZmeEZUS2FIQ0NsTS1UVnVDLUxsZ0dYcEd1MDdkd1dCRFJVTGxPa2RUalZmem9EMHBnMXVpcFlxa195Y0NuQUNtWjZUZVZwaXUwWkU3Z1F2Z1ZOSlJCZURhRGw4dDJpYy1YbXBNVEFLVnk3WVE3dTRHTmFCYklCdUg0ODhRM3FTU1BDaG9nQktWSVY3aEhRSzVNMEYtV2c2NEdaRUE2c3A5b1ViWjlqWF93d283QklBZWFobnZwbHVtSHJoR3FnLTItMnM2NW81d2R4ZHRFZHN6YjREb3dhTFVISWdZWWtjVVVQWno3OGdJLXk0cmZrbW9JRWZBcktMRVNxb25wWWRnRHg3M3FsVXJEWXp5SUZEWGhqeFhDeGd5N01ZdS1oaTdMUHdSNkhHRkpEYjdWbmJfTm5MZm9KbVA5ZkM2WWNJYXlWOE5CV21rdmk3WW9KOVd0a0d6a1JLcmM3Y1RSWG1oTlHSAYsDQVVfeXFMT2FRM1NfWjUzOFEzT210em5jUFFSY1hSTXhLTVRnQWpYOVkxLWxFSnFwYlV0eS1ES2ZXSkRzZUxWSWtpaS00dkN5QlM1RjllWnBlZVplaHVLZTFscXNYcV9XeGhNRGNCelRXSjM0NzFIOERRcWF3ZjM4blVINFBicGdtQWxpMXd1OXcwd3czTkhGRmF4WE15b2xzSlgtblFZb2VsQ18teXZEMlBNM3JTSHlnSTdpLUdhVnBBQkpvVjNrWmlsYWZic3RlajZWbkhZcWNEYTJKaFBXRWFhQjhUdHpJUjd2eXkyVmkwcG9laVFFaHk4ZkZGdHhoRXhoR3I4bnIyVkhHSXR3VzBlY2NlbFFxWEd1NHluYXI2VmM1Umt0X0lOZVczc0lxWTlicDlpajJ4dkZ1MVI1dnlRdlg4dzFVSmlmRGVNc3dMajByNFRzUTd0TG1wZDBMWGluTjJ4bExRVnFhQUgzaHBFbHFESXZ5UlBrRl9kRU5MS25jRlV2bXVndTNOS0hqRzA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Hodgkin lymphoma</span>
+
+<span class="news-basis">Link: “Hodgkin lymphoma” → predicted indication “Hodgkins lymphoma” (L5)</span>
+
+Source: [boerse.de](https://news.google.com/rss/articles/CBMihgNBVV95cUxQNmE2azBxeHp1eTBUT2pwdjdQM3Y0SjdqU3oya2ZmeEZUS2FIQ0NsTS1UVnVDLUxsZ0dYcEd1MDdkd1dCRFJVTGxPa2RUalZmem9EMHBnMXVpcFlxa195Y0NuQUNtWjZUZVZwaXUwWkU3Z1F2Z1ZOSlJCZURhRGw4dDJpYy1YbXBNVEFLVnk3WVE3dTRHTmFCYklCdUg0ODhRM3FTU1BDaG9nQktWSVY3aEhRSzVNMEYtV2c2NEdaRUE2c3A5b1ViWjlqWF93d283QklBZWFobnZwbHVtSHJoR3FnLTItMnM2NW81d2R4ZHRFZHN6YjREb3dhTFVISWdZWWtjVVVQWno3OGdJLXk0cmZrbW9JRWZBcktMRVNxb25wWWRnRHg3M3FsVXJEWXp5SUZEWGhqeFhDeGd5N01ZdS1oaTdMUHdSNkhHRkpEYjdWbmJfTm5MZm9KbVA5ZkM2WWNJYXlWOE5CV21rdmk3WW9KOVd0a0d6a1JLcmM3Y1RSWG1oTlHSAYsDQVVfeXFMT2FRM1NfWjUzOFEzT210em5jUFFSY1hSTXhLTVRnQWpYOVkxLWxFSnFwYlV0eS1ES2ZXSkRzZUxWSWtpaS00dkN5QlM1RjllWnBlZVplaHVLZTFscXNYcV9XeGhNRGNCelRXSjM0NzFIOERRcWF3ZjM4blVINFBicGdtQWxpMXd1OXcwd3czTkhGRmF4WE15b2xzSlgtblFZb2VsQ18teXZEMlBNM3JTSHlnSTdpLUdhVnBBQkpvVjNrWmlsYWZic3RlajZWbkhZcWNEYTJKaFBXRWFhQjhUdHpJUjd2eXkyVmkwcG9laVFFaHk4ZkZGdHhoRXhoR3I4bnIyVkhHSXR3VzBlY2NlbFFxWEd1NHluYXI2VmM1Umt0X0lOZVczc0lxWTlicDlpajJ4dkZ1MVI1dnlRdlg4dzFVSmlmRGVNc3dMajByNFRzUTd0TG1wZDBMWGluTjJ4bExRVnFhQUgzaHBFbHFESXZ5UlBrRl9kRU5MS25jRlV2bXVndTNOS0hqRzA?oc=5)
+
+---
+
+### [Arvinas Presents First Clinical Data for BCL6 Degrader Zaloblideg Showing Tolerability and Antitumor Activity in Non-Hodgkin Lymphoma - Quiver Quantitative](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZjhFS0VBZGdJM1BPX0oyTHFFTjU3Zko0QWdOMEU0Vk9IMkp0ZWEzRTlpRkxLZjlIMi1jZUVDcFJWY3BqemFaTF9lbjRHUlBJQ2Z4cE01Q0x5anFOZTFrem5WQWYzUjdJd29VcHpsTXhJXy0tVHJLWVFtT1hQemZVdTdULXVqc2JuN21qczNZVmVlUlpqZkhaR1ZLTlNhaFVyV3gxMi13Wk1oVkM5eTBSQkF2bkZFekQzR0tDZ0U3T01pamcwMGRPVHhmMDZEWXhBNC1WRFUzY2tiMU5mb0xRdU5KUzlESFI0NjZ3bjNpOFkzamctYjk2VjlB?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Hodgkin lymphoma</span>
+
+<span class="news-basis">Link: “Hodgkin lymphoma” → predicted indication “Hodgkins lymphoma” (L5)</span>
+
+Source: [Quiver Quantitative](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZjhFS0VBZGdJM1BPX0oyTHFFTjU3Zko0QWdOMEU0Vk9IMkp0ZWEzRTlpRkxLZjlIMi1jZUVDcFJWY3BqemFaTF9lbjRHUlBJQ2Z4cE01Q0x5anFOZTFrem5WQWYzUjdJd29VcHpsTXhJXy0tVHJLWVFtT1hQemZVdTdULXVqc2JuN21qczNZVmVlUlpqZkhaR1ZLTlNhaFVyV3gxMi13Wk1oVkM5eTBSQkF2bkZFekQzR0tDZ0U3T01pamcwMGRPVHhmMDZEWXhBNC1WRFUzY2tiMU5mb0xRdU5KUzlESFI0NjZ3bjNpOFkzamctYjk2VjlB?oc=5)
+
+---
 
 ### [Changing Treatment Landscape for Relapsed or Refractory Follicular Lymphoma](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZUQ4UzRIUDFZV0ZUNS01eTU0U1dBUlEwZjNCZzVseVRkeWRDM2NDaGoxYi1lbmZjelpVb056U1prcDNzZmU3dEt2TjJOQkwtdXZhbkFjNS1rNmRnNTJvZ3hzX0piM21mcUdwTWh2MlJabU5XZWgzRHNfVUp5dnpjSUhJWTgtcV9YLWdJaHE4eTdtdVNGbFNZeGJJakplZmdPZF9vb192TQ?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "movement disorders (extrapyramidal and movement disease) News"
+title: "movement disorder (extrapyramidal and movement disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about movement disorders (extrapyramidal and movement disease). 4 articles, 2 related drugs."
+description: "Health news about movement disorder (extrapyramidal and movement disease). 6 articles, 2 related drugs."
 permalink: /news/extrapyramidal-and-movement-disease/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-18
 ---
 
-# movement disorders (extrapyramidal and movement disease) News
+# movement disorder (extrapyramidal and movement disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about movement disorders (extrapyramidal and movement disease)?">
-<strong>movement disorders (extrapyramidal and movement disease)</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about movement disorder (extrapyramidal and movement disease)?">
+<strong>movement disorder (extrapyramidal and movement disease)</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “movement disorders” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “movement disorder” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “movement disorders” 
 </ul>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Clinical Reasoning: A 55-Year-Old Woman With a Hyperkinetic Movement Disorder, External Ophthalmoplegia, and Myopathy - Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5POTZjTlRzUEJmNEdibUNsX1lyenFrdUtTLW1JWjlKclBldHEyS1RjazVUUF9fRklNWUlsclFMcTdCSTZ4YXBSTTBEN254RjNramZXd1V1NjZBcTJENTNWeWRNWWJaQTg4Vnc?oc=5)
+
+2026-12-18
+
+Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5POTZjTlRzUEJmNEdibUNsX1lyenFrdUtTLW1JWjlKclBldHEyS1RjazVUUF9fRklNWUlsclFMcTdCSTZ4YXBSTTBEN254RjNramZXd1V1NjZBcTJENTNWeWRNWWJaQTg4Vnc?oc=5)
+
+---
+
+### [UT Physicians launches one-stop clinic for pediatric movement disorders](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUDU3ZVZ4bHdkeFJoVjUweGtDSVJlaE13RmNCZzVOcFRjNjBKYXYwTWV0M3hKRVRfQ2hTR0ZBZWdnNENKWG1ESUgybHFfUGhoQ192bXpRQmRZMWNUQzZpQWd0dnRyX1k1NG9WYTYxc2dPRW5BV1l1MTBvN1FEN3p4b2NpcEN1LTVNV01rWFNtM2FhUnVxbkMycXBpUEZxVmdaU1AybEZnREpUdklqOTdlUnJhSkVLeHFKTnN3?oc=5)
+
+2026-12-16
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUDU3ZVZ4bHdkeFJoVjUweGtDSVJlaE13RmNCZzVOcFRjNjBKYXYwTWV0M3hKRVRfQ2hTR0ZBZWdnNENKWG1ESUgybHFfUGhoQ192bXpRQmRZMWNUQzZpQWd0dnRyX1k1NG9WYTYxc2dPRW5BV1l1MTBvN1FEN3p4b2NpcEN1LTVNV01rWFNtM2FhUnVxbkMycXBpUEZxVmdaU1AybEZnREpUdklqOTdlUnJhSkVLeHFKTnN3?oc=5)
+
+---
 
 ### [Is your handwriting shrinking? A neurologist reveals everything behind these movement disorders | Health - Hindustan Times](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdEp2dG9GdXRLVmpGOVphdlRlTnpGNzhXS0xlSVJGa3hKTWFVWUp5TkJ1SXNtOUI2MVpSZ1Y5WlVDdXp5QzRQd1lJczV5dWJnVmNpX09qZFZYRmJJeU5LNEN5VDJocXBDc3NFWUdHZVRLUmtkYUJqNWMwdG15Q2lqbUQ2aVZ3VERmaTlFbXFtNE5UU284eWNyUnE2cGtINEtXMTdhVDVCWFNYS19OMVBiVXFhMDJKNFhGbTVpdUZoa0JSdWxFZnduU2FxbVlrWVBmUGIwWUFwUnJoUTduMVEwZC1waU5zZlAw0gHuAUFVX3lxTE5RWnBBckhSeUNQdGdIN0hMQTI0OEdwNVBYSXFWTDNXN3Q4ZURNT1E3S1N2TlVLMExnRGZqVnlxd2N0czA2dVM3aGpybV9FNV8ta1IyVXdTOGFVOEx1LTJmdk9fVFBvUUQ0enNhMGxtbUpTX29ZemtmQVhOQ2lKZHZnQ20yckhxcS1WbndTUEtqRDl1VmpKa0FZbExXVnYwYU5nNENHc05qYkRlUzBWc0RfWHFSd242R3k3T3BjbG90SDR4bk4xcFNGa2lyeE1zVEsyaWFmczZqb0ttZVNfZnFjNU5ySUdsblR0eWdwd1E?oc=5)
 

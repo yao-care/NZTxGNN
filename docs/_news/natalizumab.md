@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Natalizumab. 5 predicted indications."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-20
 ---
 
 # Natalizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Natalizumab?">
-<strong>Natalizumab</strong> currently has <strong>20 news articles</strong>, with 5 predicted indications.
+<strong>Natalizumab</strong> currently has <strong>50 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,357 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (50)
+
+### [Psoriasis Microneedle Systems Remain Short of Autonomous Treatment](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeDhuNVYwVVZjbWhacUN4UnUwVXdWeFk3NjdoMjdOS25nZW9tOVNwdDctWDlXV1F0NDVlTVBPNFR4LXhjMFVjbno5RWhoVkFVOXZOd1NaTGtUaHE4eXhxTzBrZ2VIUlhuckJCOExDYUZtTDF5U3daazgwRDJ6OE5IRnBiOHlxTHoyOHE2SzlYN0hhNnBVbHc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeDhuNVYwVVZjbWhacUN4UnUwVXdWeFk3NjdoMjdOS25nZW9tOVNwdDctWDlXV1F0NDVlTVBPNFR4LXhjMFVjbno5RWhoVkFVOXZOd1NaTGtUaHE4eXhxTzBrZ2VIUlhuckJCOExDYUZtTDF5U3daazgwRDJ6OE5IRnBiOHlxTHoyOHE2SzlYN0hhNnBVbHc?oc=5)
+
+---
+
+### [New treatments offer hope for people living with Psoriasis](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMXNpaENZQ1dncGRUUzBiVVNJTjRDTHRtNWFEak96aFdwTzI5RTV1bjdqU0tDWDZkSjB0d2ZkZ2xBb0F0UVZ3MjFVTXZ3eENTQjE2UjUzSWZBRGtwdExXc3BaVmpYSGIxekFLa3pUaWl0UU9lRkVDLVVGSmlqQXhIQi1BTl9QS1BCUkx3QkhCOWlDQVVVQzgxd2k2TGpTMUZBOWVMRXdRbGtuSDhWTTlDN2JSVmZuY3NWc0h2ZzZuRnhFUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [KING5.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMXNpaENZQ1dncGRUUzBiVVNJTjRDTHRtNWFEak96aFdwTzI5RTV1bjdqU0tDWDZkSjB0d2ZkZ2xBb0F0UVZ3MjFVTXZ3eENTQjE2UjUzSWZBRGtwdExXc3BaVmpYSGIxekFLa3pUaWl0UU9lRkVDLVVGSmlqQXhIQi1BTl9QS1BCUkx3QkhCOWlDQVVVQzgxd2k2TGpTMUZBOWVMRXdRbGtuSDhWTTlDN2JSVmZuY3NWc0h2ZzZuRnhFUQ?oc=5)
+
+---
+
+### [IL-23 Inhibitors Linked to Cardiovascular Risk in Psoriasis](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSUtua1VRNTRZYk16XzRzZVJiSXlHMUphQVdIR0ZoVTUxUDZ0dm9ncFk5RHpSY3BBV0p2MW1faktMdzhPOWQ5R3RxcVg2Q3pNWS02cm5yWWJidHZJdUNaazl2OFhpd0c0NVloWXB3dlRjN2hpWk94NFZ2RzlEbURFbHhnbklOdlNhMGdJZUMxelVUSXFZeTNDX1Y5TWxIVml3NnByaVpyOA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSUtua1VRNTRZYk16XzRzZVJiSXlHMUphQVdIR0ZoVTUxUDZ0dm9ncFk5RHpSY3BBV0p2MW1faktMdzhPOWQ5R3RxcVg2Q3pNWS02cm5yWWJidHZJdUNaazl2OFhpd0c0NVloWXB3dlRjN2hpWk94NFZ2RzlEbURFbHhnbklOdlNhMGdJZUMxelVUSXFZeTNDX1Y5TWxIVml3NnByaVpyOA?oc=5)
+
+---
+
+### [Nail Psoriasis and Onychomycosis: Avoiding Misdiagnosis and Managing Overlap](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUXQ0RDZfWHlCODRPTEtNWlVhaXZzY1Nmb3dCaThrRy1LaXNkOGh2dU9xVWVEdlp3RHpfSDh4NzEwcTlVTTlGVlM3Z1BRdm0xblUtR0R3TTNNQm9xVEJ2NVRWQnVpZWlnZkszRDZ5QnNjZnZRLWZpd0F2SDFLTEFaQ05RWXplaXJ5WnZkNzNSWUU1UkdmMEE1U21OLW5xeXJlNWlsT3dvMWMyYkZ4d3JZZlExTVNRM0J5emxlYUFQQzk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUXQ0RDZfWHlCODRPTEtNWlVhaXZzY1Nmb3dCaThrRy1LaXNkOGh2dU9xVWVEdlp3RHpfSDh4NzEwcTlVTTlGVlM3Z1BRdm0xblUtR0R3TTNNQm9xVEJ2NVRWQnVpZWlnZkszRDZ5QnNjZnZRLWZpd0F2SDFLTEFaQ05RWXplaXJ5WnZkNzNSWUU1UkdmMEE1U21OLW5xeXJlNWlsT3dvMWMyYkZ4d3JZZlExTVNRM0J5emxlYUFQQzk?oc=5)
+
+---
+
+### [EADV Congress 2026 Key Takeaways: Advances in Plaque Psoriasis - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMisAFBVV95cUxNZE96X3d6blR5NFZlRGFzVVg2b3NyUFRCaXZBNVVEX3ZBWW1YQmNfYkNVYVpfT3NmXzBORjJfanFfUVlfakpEZUhsSFg4bmpLX05rMUFSeUVqdDA2ZVY4Tk11SEJLNmJsd1BlbjZwdlpUZ285N2FIbEY5ZmM5NURhWXYxMUxxZXl6T2dPWWhsZ0VGc2xjcV8xVWg5ZUhwOFROTEhCVGhCMUpoeERZT1Rjaw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMisAFBVV95cUxNZE96X3d6blR5NFZlRGFzVVg2b3NyUFRCaXZBNVVEX3ZBWW1YQmNfYkNVYVpfT3NmXzBORjJfanFfUVlfakpEZUhsSFg4bmpLX05rMUFSeUVqdDA2ZVY4Tk11SEJLNmJsd1BlbjZwdlpUZ285N2FIbEY5ZmM5NURhWXYxMUxxZXl6T2dPWWhsZ0VGc2xjcV8xVWg5ZUhwOFROTEhCVGhCMUpoeERZT1Rjaw?oc=5)
+
+---
+
+### [Skin atlas could prove key to curing eczema and psoriasis - Cambridge Independent](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRmdQWFV5Z3FaN0x0eEVtVHhfWVpaOTZBQThaSFY0cUJPb2Q0SjNBWXBvTGk2aVpQUzFOUGtSY1QyTkhWQk9vV2xqaGNvTUNvWXhudnVEZ2lqNkRrckNodXc2MXFsQnBFS25MXzY1Q2dfOXFqS1o4THJPRHdJNC1zOWFkYmJEendTTUpiZEt1RXhIQ3FsY0dONXVEeDVFUW9qUXBrb0hwbC1UWWt0NWRN?oc=5)
+
+2026-12-18 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [Cambridge Independent](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRmdQWFV5Z3FaN0x0eEVtVHhfWVpaOTZBQThaSFY0cUJPb2Q0SjNBWXBvTGk2aVpQUzFOUGtSY1QyTkhWQk9vV2xqaGNvTUNvWXhudnVEZ2lqNkRrckNodXc2MXFsQnBFS25MXzY1Q2dfOXFqS1o4THJPRHdJNC1zOWFkYmJEendTTUpiZEt1RXhIQ3FsY0dONXVEeDVFUW9qUXBrb0hwbC1UWWt0NWRN?oc=5)
+
+---
+
+### [Bilateral Epididymo-Orchitis and Red Urine After Cyclosporine Initiation in Psoriasis: A Case Report With Positive Re-exposure](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRGZYczFoMG1CT1JLdkl5Z3YxMjBnSFMzc2dRUmxlN2NtS0pyLWN3UTFmTUJ5bDB3QkpLbC1fcWgwTERQQnhJbmQ1a2poblUzMlEwUVFfYmdHVDI0Y0JGWUFxU3JFZTBzTV9VWGszUzVUeE1ja0tuS3BMbV9HVkgwdGdfRXFhSGpBVjVham9iREkycUpRMDh2YnRHWHY3Mko3ZS1hSmhLcGNVQndSTmR5b3NDZ1QxbVREZzk5R1FURjdsMUVZNWp4eTVEZFFyNzk0SExIZGs1WTFsaGVlOG5fSFg4bnpPNGlOSXo0MGRmM1dyTk5McWlr?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Cyclosporine</span> <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRGZYczFoMG1CT1JLdkl5Z3YxMjBnSFMzc2dRUmxlN2NtS0pyLWN3UTFmTUJ5bDB3QkpLbC1fcWgwTERQQnhJbmQ1a2poblUzMlEwUVFfYmdHVDI0Y0JGWUFxU3JFZTBzTV9VWGszUzVUeE1ja0tuS3BMbV9HVkgwdGdfRXFhSGpBVjVham9iREkycUpRMDh2YnRHWHY3Mko3ZS1hSmhLcGNVQndSTmR5b3NDZ1QxbVREZzk5R1FURjdsMUVZNWp4eTVEZFFyNzk0SExIZGs1WTFsaGVlOG5fSFg4bnpPNGlOSXo0MGRmM1dyTk5McWlr?oc=5)
+
+---
+
+### [IL-23 Inhibitors Tied to Higher Risk for MACEs in Psoriasis](https://news.google.com/rss/articles/CBMirAFBVV95cUxOMW5JdzIwRUJ5RUs2UUtrMXNHS1lFMElJUHZOVmtPbEl1QnJjRWVUdHhPcFhnX3RWT3FWWGF6U1hzLUJpcU5hYnI1ZlVxejhNYXBuOGU1TUZWOGtyQW5KbWxFSE83TUZWeWQ1aGFKRXpZc2gwdzYyenRyaHRMSlAyZjJjVTZmd3l4M1AtZm9ka09CLXF4bWMwRlZ2WEp5Ul8wWUVXZFV2S1JoeVBf?oc=5)
+
+2026-12-17 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxOMW5JdzIwRUJ5RUs2UUtrMXNHS1lFMElJUHZOVmtPbEl1QnJjRWVUdHhPcFhnX3RWT3FWWGF6U1hzLUJpcU5hYnI1ZlVxejhNYXBuOGU1TUZWOGtyQW5KbWxFSE83TUZWeWQ1aGFKRXpZc2gwdzYyenRyaHRMSlAyZjJjVTZmd3l4M1AtZm9ka09CLXF4bWMwRlZ2WEp5Ul8wWUVXZFV2S1JoeVBf?oc=5)
+
+---
+
+### [Chen Cohen Industries Updates Dermad Psoriasis Therapeutic Cream Labeling on DailyMed](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU3VfRDZFWTN4bFNudjJFZUx1a3VEa0xmbnJqWkVUc19ocGprRFFGTm5VU1J4VG90R05CVlgyajB1bWE5d1RYNjBISy0yZmZ2bmhwczZkdmZLcVYzSVZPMXFVZGFyRWU0XzhHX1RmekVzQ0ZZRlp3aENHMHpaZkhtSzh2aXVkUW9nbXRnQnlJbGVWU0tWOTJIangxZzJTcXAxUGJLNGFwck5WS2xVQWtkbU9rcw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU3VfRDZFWTN4bFNudjJFZUx1a3VEa0xmbnJqWkVUc19ocGprRFFGTm5VU1J4VG90R05CVlgyajB1bWE5d1RYNjBISy0yZmZ2bmhwczZkdmZLcVYzSVZPMXFVZGFyRWU0XzhHX1RmekVzQ0ZZRlp3aENHMHpaZkhtSzh2aXVkUW9nbXRnQnlJbGVWU0tWOTJIangxZzJTcXAxUGJLNGFwck5WS2xVQWtkbU9rcw?oc=5)
+
+---
+
+### [Study Maps 3.7 Million Skin Cells To Uncover Why Eczema And Psoriasis Return](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaHJ3VWo1VVg3N0hPNU1HeEx1TW4wbW13SWVtRWlSYTdSbzZPOTFLQl9NTC1YUHdKeFE1V2tyNTJjaVNBV0N6bkM3U2V4aFZTMmN1T2ZrZGF5MXN0TlFGZnd5Ylg4cjkySFBKbENtaV9VM05yUFpVVEE1bFBfZER3QVgwaTAzSkZ1dGdaMQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaHJ3VWo1VVg3N0hPNU1HeEx1TW4wbW13SWVtRWlSYTdSbzZPOTFLQl9NTC1YUHdKeFE1V2tyNTJjaVNBV0N6bkM3U2V4aFZTMmN1T2ZrZGF5MXN0TlFGZnd5Ylg4cjkySFBKbENtaV9VM05yUFpVVEE1bFBfZER3QVgwaTAzSkZ1dGdaMQ?oc=5)
+
+---
+
+### [5 Steps to Respond Fast When Your Psoriasis Flares Up - Everyday Health](https://news.google.com/rss/articles/CBMijgFBVV95cUxOckFocjJWZUU2WFlsWm9IYklTc01OX1Vva3pwRC12eTdMcmI4amtBbTlzY3FKeElmUlE0b2RSQmw2OHJxZzZ4U1B2Z1pXeEFFb3prTFFZX1FkUjVrQ1Y1NVkweVRoRXZ0TlFwUkVzWUJ1S3BydHVkdUprZkNSNkE3YkFWMm8wZHk5cFliWnB3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMijgFBVV95cUxOckFocjJWZUU2WFlsWm9IYklTc01OX1Vva3pwRC12eTdMcmI4amtBbTlzY3FKeElmUlE0b2RSQmw2OHJxZzZ4U1B2Z1pXeEFFb3prTFFZX1FkUjVrQ1Y1NVkweVRoRXZ0TlFwUkVzWUJ1S3BydHVkdUprZkNSNkE3YkFWMm8wZHk5cFliWnB3?oc=5)
+
+---
+
+### [Intralesional Methotrexate Effective for Nail Psoriasis: Study Finds - Medical Dialogues](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdVljOWY1UmNrSmgxQnJvbXFJTTFESFNYTFgzT0hVN0MtbTFGZmRNYmtDblJQMkhoeXpFWnk0c2dnMWlPbms0TXU1UUtWZTFGZW53R0RNQS14UlNzNDlIZUhpSlFCdzRiVWhfdEVzbkVUQmJBSkxCTDQ3MXlzWmRBTmk0U1J3dUhMZ200OGlSM1ozZ0gyTUFYdXNZMmRqeDZVQ0ZaT1FSOE5pNFRQeFpIOVRaSWEwZFhhckU40gHAAUFVX3lxTFAySGROUnBXUkRLVGpOVHUyb0hTYWZ4RkRUYnVPRjN2bXhzb0VEZ201OUh2MV8yNHFISTdRZkpvNEJQR1V3eXEwUlpFcTJoRDUwSTlRYlpSdWJTUHBHODU0RnZTRmNKdTgzNGtqV0dRVkRhT0poWk96VFkwRkRXRnN3UVl1Y0lBZmQ4YmdRU3diS21WZjQwMkUwaFNsWUxHSnU3VFNna19IV2d4dzlqcDV2NVZIVk9XNU9IcV81bU9zUA?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Methotrexate</span> <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdVljOWY1UmNrSmgxQnJvbXFJTTFESFNYTFgzT0hVN0MtbTFGZmRNYmtDblJQMkhoeXpFWnk0c2dnMWlPbms0TXU1UUtWZTFGZW53R0RNQS14UlNzNDlIZUhpSlFCdzRiVWhfdEVzbkVUQmJBSkxCTDQ3MXlzWmRBTmk0U1J3dUhMZ200OGlSM1ozZ0gyTUFYdXNZMmRqeDZVQ0ZaT1FSOE5pNFRQeFpIOVRaSWEwZFhhckU40gHAAUFVX3lxTFAySGROUnBXUkRLVGpOVHUyb0hTYWZ4RkRUYnVPRjN2bXhzb0VEZ201OUh2MV8yNHFISTdRZkpvNEJQR1V3eXEwUlpFcTJoRDUwSTlRYlpSdWJTUHBHODU0RnZTRmNKdTgzNGtqV0dRVkRhT0poWk96VFkwRkRXRnN3UVl1Y0lBZmQ4YmdRU3diS21WZjQwMkUwaFNsWUxHSnU3VFNna19IV2d4dzlqcDV2NVZIVk9XNU9IcV81bU9zUA?oc=5)
+
+---
+
+### [Intralesional Methotrexate Effective for Nail Psoriasis: Study Finds - Medical Dialogues](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdVljOWY1UmNrSmgxQnJvbXFJTTFESFNYTFgzT0hVN0MtbTFGZmRNYmtDblJQMkhoeXpFWnk0c2dnMWlPbms0TXU1UUtWZTFGZW53R0RNQS14UlNzNDlIZUhpSlFCdzRiVWhfdEVzbkVUQmJBSkxCTDQ3MXlzWmRBTmk0U1J3dUhMZ200OGlSM1ozZ0gyTUFYdXNZMmRqeDZVQ0ZaT1FSOE5pNFRQeFpIOVRaSWEwZFhhckU4?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Methotrexate</span> <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdVljOWY1UmNrSmgxQnJvbXFJTTFESFNYTFgzT0hVN0MtbTFGZmRNYmtDblJQMkhoeXpFWnk0c2dnMWlPbms0TXU1UUtWZTFGZW53R0RNQS14UlNzNDlIZUhpSlFCdzRiVWhfdEVzbkVUQmJBSkxCTDQ3MXlzWmRBTmk0U1J3dUhMZ200OGlSM1ozZ0gyTUFYdXNZMmRqeDZVQ0ZaT1FSOE5pNFRQeFpIOVRaSWEwZFhhckU4?oc=5)
+
+---
+
+### [New treatments offer hope for people living with Psoriasis - New Day NW](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQVlwTEV6ZzBPQ0djb1NoOUxkdVF0X3NqVjdhNlE0NVZhRnRTT1VzTC1NMGo2SU0xTXhzUHlHaW9wNDljaWYtRXRiV3RGeVlJYzZDVmlSd1YyTEdiX3c0bE40QnlrUEt5RDdfWG8tTXk3TF9JbmFJMGx4eTFBUEhscURpQjZFSWI2aUwweHJKaXZfS2lDMGV6NEVRQlhhejAzYnJKN3hXVzZ3ajNzZHhEY1Y1THBtYi1BR1h0WlhBOHB4UEtZbDRubXJLeEU3bGNyX3ZKMFpHajlmd0dJaWNZRm5YVDBXYXc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [KING5.com](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQVlwTEV6ZzBPQ0djb1NoOUxkdVF0X3NqVjdhNlE0NVZhRnRTT1VzTC1NMGo2SU0xTXhzUHlHaW9wNDljaWYtRXRiV3RGeVlJYzZDVmlSd1YyTEdiX3c0bE40QnlrUEt5RDdfWG8tTXk3TF9JbmFJMGx4eTFBUEhscURpQjZFSWI2aUwweHJKaXZfS2lDMGV6NEVRQlhhejAzYnJKN3hXVzZ3ajNzZHhEY1Y1THBtYi1BR1h0WlhBOHB4UEtZbDRubXJLeEU3bGNyX3ZKMFpHajlmd0dJaWNZRm5YVDBXYXc?oc=5)
+
+---
+
+### [How to Respond Quickly and Constructively to a Psoriasis Flare - Yahoo News Singapore](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNTRhZTRXY2hWOE9lS1VQX1BvU3JCbWVfa3Vjc2JlWWwzOTZKTUtpLVRlMUVsWWdLTXNfcGg2ZldjMTRfX2l6Yml6X0NtcHpHWWVidDl6VXJvRGh5Q1VCY2p4T0tqdWlBNWRMWWpVeWxIaGNsa1RTUkYybTdtV0JFQ3d0a1o5a1pEZ1Ffa2FCb3Q?oc=5)
+
+2026-12-16 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [Yahoo News Singapore](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNTRhZTRXY2hWOE9lS1VQX1BvU3JCbWVfa3Vjc2JlWWwzOTZKTUtpLVRlMUVsWWdLTXNfcGg2ZldjMTRfX2l6Yml6X0NtcHpHWWVidDl6VXJvRGh5Q1VCY2p4T0tqdWlBNWRMWWpVeWxIaGNsa1RTUkYybTdtV0JFQ3d0a1o5a1pEZ1Ffa2FCb3Q?oc=5)
+
+---
+
+### [The BioPharm Brief: Yearly Psoriasis Dosing, GA, and B7-H3 - BioPharm International](https://news.google.com/rss/articles/CBMinwFBVV95cUxOaU9aTW1uNmQ2X0cwelI0b1M0Slp2YU9MSDFEdTNISlB2QjRNTXAzc0tuQXdRN3dyUzRrSEIwUExNR1Raai0xRnhRSEZSdWp5eXlPQjUxV1NSNy1RLUo2bnl2UjE4TGtSUzlVREU4Q2dxcDhoS0daRWhhMy0tVUpVbmRjUUx0azVrV3lCVE9SU3I4Z3Z4UHFqbTBSREJBbjg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [BioPharm International](https://news.google.com/rss/articles/CBMinwFBVV95cUxOaU9aTW1uNmQ2X0cwelI0b1M0Slp2YU9MSDFEdTNISlB2QjRNTXAzc0tuQXdRN3dyUzRrSEIwUExNR1Raai0xRnhRSEZSdWp5eXlPQjUxV1NSNy1RLUo2bnl2UjE4TGtSUzlVREU4Q2dxcDhoS0daRWhhMy0tVUpVbmRjUUx0azVrV3lCVE9SU3I4Z3Z4UHFqbTBSREJBbjg?oc=5)
+
+---
+
+### [Oruka Prices $800 Million Offering on 52-Week ORKA-001 Psoriasis Data - BioPharm International](https://news.google.com/rss/articles/CBMisAFBVV95cUxPekNMdUlscWdKUERJQjQ2SzlGNmFvUXJzZDQ0N0l4QmhmRWJ1b0xYa1FmR1E2MFNjYmdmQ083dFBwN0FLdW9sci1VWlhnRW0wQnBfVWVmamZ4VXpoNHhoR3ZqbVA5enJNdUlaMWZSal9YSHhYVldSZmtlS0NBX2tFNnRNSkJBUmRwWFdwb1M0OTZaRTdiZm53TFpEc0MtQndMcHVHdkowcHdjYmc2VHJRVw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [BioPharm International](https://news.google.com/rss/articles/CBMisAFBVV95cUxPekNMdUlscWdKUERJQjQ2SzlGNmFvUXJzZDQ0N0l4QmhmRWJ1b0xYa1FmR1E2MFNjYmdmQ083dFBwN0FLdW9sci1VWlhnRW0wQnBfVWVmamZ4VXpoNHhoR3ZqbVA5enJNdUlaMWZSal9YSHhYVldSZmtlS0NBX2tFNnRNSkJBUmRwWFdwb1M0OTZaRTdiZm53TFpEc0MtQndMcHVHdkowcHdjYmc2VHJRVw?oc=5)
+
+---
+
+### [Oruka Therapeutics (NASDAQ:ORKA) in Focus: Shares Gain 15% on Psoriasis Data, Above Offering Price](https://news.google.com/rss/articles/CBMixgFBVV95cUxQRFZlZS1GbjlvYkk1REV0RGx0VklZeUV3dkNJczVHZnlGdUpqcXY5LWxqTXg1dTUxV1lyY3ZfSjR1UFlfbmE0S0NERGthVmptV3J5UUxIakY3UjEwMXM5NFRFVmxzZ1FDLW1PdnYzREc5Ml9yQkxMLVBsYV9VS1VnTGhveV9zdzRiNy1BZ1hla0JVWEpnczRoU2E5WXhUZ1lRX01LMkJTZnFxNk9iUmUtVkFCWDJ2WVRvYWFtVngxLTRHZXVfeVE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [kalkine.ca](https://news.google.com/rss/articles/CBMixgFBVV95cUxQRFZlZS1GbjlvYkk1REV0RGx0VklZeUV3dkNJczVHZnlGdUpqcXY5LWxqTXg1dTUxV1lyY3ZfSjR1UFlfbmE0S0NERGthVmptV3J5UUxIakY3UjEwMXM5NFRFVmxzZ1FDLW1PdnYzREc5Ml9yQkxMLVBsYV9VS1VnTGhveV9zdzRiNy1BZ1hla0JVWEpnczRoU2E5WXhUZ1lRX01LMkJTZnFxNk9iUmUtVkFCWDJ2WVRvYWFtVngxLTRHZXVfeVE?oc=5)
+
+---
+
+### [Is Oruka Therapeutics (NASDAQ:ORKA) Drifting Higher Ahead of Its December Psoriasis Readout?](https://news.google.com/rss/articles/CBMixgFBVV95cUxPY0dGb0EzRmpHSGZiUDZOQXlQX0g0al9faWNhQnFGamtIUnVaZzd4WXFTYXJ3dGRycDNJOElUVGpMdFlkdXNwQ1hyQlBlckItUC1aTE96OHVkcGE4dE5jNzI5N090c25KdDBYaHlPeTcxX0s5RHBLc3JDN1RXRlV0cWhlQXZQR2N5VWtjODR4M3NNeDdqdnNnaTlkd2V5eFdRdlZhR0t5a25sMmNudHpJWVFyQUFIVFpfMTlGTTQ2UWUyS082bEE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMixgFBVV95cUxPY0dGb0EzRmpHSGZiUDZOQXlQX0g0al9faWNhQnFGamtIUnVaZzd4WXFTYXJ3dGRycDNJOElUVGpMdFlkdXNwQ1hyQlBlckItUC1aTE96OHVkcGE4dE5jNzI5N090c25KdDBYaHlPeTcxX0s5RHBLc3JDN1RXRlV0cWhlQXZQR2N5VWtjODR4M3NNeDdqdnNnaTlkd2V5eFdRdlZhR0t5a25sMmNudHpJWVFyQUFIVFpfMTlGTTQ2UWUyS082bEE?oc=5)
+
+---
+
+### [Oruka shares rally 16.3% after psoriasis data accelerate phase III plans](https://news.google.com/rss/articles/CBMirwFBVV95cUxQWlhGUlAtS1J5cVJGVVR3dTZtcGxjUFZQNzg5eFl3a0dHc2I5RWs4eDNBZktwU191QkJXRnA4VWRLNDM3b3RxUUhyWTNfbVZ5ODRpNDlpS0Y1ZGtKOTVHaUdaWjNFalYxRlRULW5GczlOLWczYXJrbjBBcTkwZnRQZ0xaZEI4TWtFY29VWGFhcXZpdGpzU0h3UlNMR0pJeVlMVzVCcy1mb2dLZ2xMT2tr?oc=5)
+
+2026-12-16 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [JournalArta](https://news.google.com/rss/articles/CBMirwFBVV95cUxQWlhGUlAtS1J5cVJGVVR3dTZtcGxjUFZQNzg5eFl3a0dHc2I5RWs4eDNBZktwU191QkJXRnA4VWRLNDM3b3RxUUhyWTNfbVZ5ODRpNDlpS0Y1ZGtKOTVHaUdaWjNFalYxRlRULW5GczlOLWczYXJrbjBBcTkwZnRQZ0xaZEI4TWtFY29VWGFhcXZpdGpzU0h3UlNMR0pJeVlMVzVCcy1mb2dLZ2xMT2tr?oc=5)
+
+---
+
+### [Psoriasis in 2026: Therapeutic Advances and the Challenges Ahead - Dermatology Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbnFUYzFuejlnRGR6SGQtNU4tWDhtRjJGVEdLSDA2WmMybWxYa1hURDZUWW1VVkRDbS05aXBuNXhFT3ZKdklicnZsb3gtUXZrSDJWXzRwdEp5TXFYal83RTlnS1VoQWZOMVhaODlSYWQ2QkZudG8xaXU3S2kyQ1dUcXFjSkVnd0dNc2pXMlFneVlzSkVPVHp4SHhmYzhHdThpNWpV?oc=5)
+
+2026-12-15 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbnFUYzFuejlnRGR6SGQtNU4tWDhtRjJGVEdLSDA2WmMybWxYa1hURDZUWW1VVkRDbS05aXBuNXhFT3ZKdklicnZsb3gtUXZrSDJWXzRwdEp5TXFYal83RTlnS1VoQWZOMVhaODlSYWQ2QkZudG8xaXU3S2kyQ1dUcXFjSkVnd0dNc2pXMlFneVlzSkVPVHp4SHhmYzhHdThpNWpV?oc=5)
+
+---
+
+### [Small RRMS Cohort Reports No Early Relapses After Natalizumab-to-Cladribine Switch](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcHNNRTZ2QU5qN1VCSHJhRXdTUHFHQ2I3Q1BPbHN0RFA0dmxyYndaWkYwdU1YbGVjRFV2eWowSXlxRm9FTS1iNDZGdVFvSTBJbjk1eXJWNnNlZUZUQWRfSUZLa3hiekJRWG5sb0RJcURjX2Fkanlha0hjQm1mWHY5ekJZb01WYkdBZVpGTjRKcFFrVjI5UG9JX2JfcldPOWtUZG1TSWExa0xucDA?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Cladribine</span> <span class="news-drug-tag">Natalizumab</span> <span class="news-indication-tag">RRMS</span>
+
+<span class="news-basis">Link: “natalizumab” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcHNNRTZ2QU5qN1VCSHJhRXdTUHFHQ2I3Q1BPbHN0RFA0dmxyYndaWkYwdU1YbGVjRFV2eWowSXlxRm9FTS1iNDZGdVFvSTBJbjk1eXJWNnNlZUZUQWRfSUZLa3hiekJRWG5sb0RJcURjX2Fkanlha0hjQm1mWHY5ekJZb01WYkdBZVpGTjRKcFFrVjI5UG9JX2JfcldPOWtUZG1TSWExa0xucDA?oc=5)
+
+---
+
+### [Alumis: A Brutal Selloff Has Left Its Psoriasis Opportunity Undervalued (NASDAQ:ALMS) - Seeking Alpha](https://news.google.com/rss/articles/CBMisAFBVV95cUxNNUhOSnRFcWJWNGtlcldRendEcjg3aUJrYXJPQjlmVXJkcklkdTFIelBpaGNQeTQ4M1JmYnFQRWI2dkU1dlRfdDRFcU5VTmZRS3NXOGNsd3dXMS1rSWdkMnJTQUN6dXVJWkdmZzFyaG5OVGtPWHRhSFR2SVVqNW5xalVPcF82UWY2VW81YzlUZE91SXVHdzBFM1NUYlJHbTJwQWZmS3EzVGpxZ2xwaEF3aw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMisAFBVV95cUxNNUhOSnRFcWJWNGtlcldRendEcjg3aUJrYXJPQjlmVXJkcklkdTFIelBpaGNQeTQ4M1JmYnFQRWI2dkU1dlRfdDRFcU5VTmZRS3NXOGNsd3dXMS1rSWdkMnJTQUN6dXVJWkdmZzFyaG5OVGtPWHRhSFR2SVVqNW5xalVPcF82UWY2VW81YzlUZE91SXVHdzBFM1NUYlJHbTJwQWZmS3EzVGpxZ2xwaEF3aw?oc=5)
+
+---
+
+### [Does What You Eat Affect Psoriasis?](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QMWMzeHlJTXNwMWtOYVlmZHJxMnMzYTFabHlMZ2o5WXdRY3F6bjBfcjFNaDdjVGVKOFNNQVg1ZjEzMTFLRnVLRmpDdmFCam9NcEZKTWhuTQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [Glamour](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QMWMzeHlJTXNwMWtOYVlmZHJxMnMzYTFabHlMZ2o5WXdRY3F6bjBfcjFNaDdjVGVKOFNNQVg1ZjEzMTFLRnVLRmpDdmFCam9NcEZKTWhuTQ?oc=5)
+
+---
+
+### [Caloric Restriction and Keto Diet May Improve Psoriasis, Reports Research - Medical Dialogues](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb3pBeVpUdUhGOXRyazNZRXBCNld3WXJHS3FvLXlJQkQtM1BLQ3lBX1BmcFRMZHA1WWQwOC1Qa3dXZWFjUXBYRzg1YWsxT0VDaUNqN2RnNlBrYzhFeEhzcHI4bTNOdW9nZm8wSkhRTVdkRzlZUmZYY2pKc01ScjdrTGx1U2hyeTRQLWp6MjE5azZDc05fdkgybVloc294TFdZaktyNGRibW9DYmxJa1I0U1BwVXN5cWxqeWFLNGJKUXUtZ9IBxwFBVV95cUxOYVFmckliSWR0TElGd1hsd3NGdVF5aUR6aGhCUWYtMHk5TGFKTnFjM0NiNERHdjBSTWRzWGZIUkdkdElVNVR6cG53bmxjVzRQd2VUblpKZ3BXRHpRVjFZTlZIaXdwY0Izc3JtZlQ2OEdGXzNNVFp5RXlaSTdhRkFqOVVvYzlrdm8wYXUtNU9yQWxMZUphNURTbGhkRGhhZFZlNFMwdWxiMXlObkpDN0M3cXNSZmhpaVdaTW9nUy1xQldXLU1ENVdF?oc=5)
+
+2026-12-15 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb3pBeVpUdUhGOXRyazNZRXBCNld3WXJHS3FvLXlJQkQtM1BLQ3lBX1BmcFRMZHA1WWQwOC1Qa3dXZWFjUXBYRzg1YWsxT0VDaUNqN2RnNlBrYzhFeEhzcHI4bTNOdW9nZm8wSkhRTVdkRzlZUmZYY2pKc01ScjdrTGx1U2hyeTRQLWp6MjE5azZDc05fdkgybVloc294TFdZaktyNGRibW9DYmxJa1I0U1BwVXN5cWxqeWFLNGJKUXUtZ9IBxwFBVV95cUxOYVFmckliSWR0TElGd1hsd3NGdVF5aUR6aGhCUWYtMHk5TGFKTnFjM0NiNERHdjBSTWRzWGZIUkdkdElVNVR6cG53bmxjVzRQd2VUblpKZ3BXRHpRVjFZTlZIaXdwY0Izc3JtZlQ2OEdGXzNNVFp5RXlaSTdhRkFqOVVvYzlrdm8wYXUtNU9yQWxMZUphNURTbGhkRGhhZFZlNFMwdWxiMXlObkpDN0M3cXNSZmhpaVdaTW9nUy1xQldXLU1ENVdF?oc=5)
+
+---
+
+### [Oruka's ORKA-001 holds psoriasis clearance at one year, supporting annual dosing and Phase III start - The Pharma Letter](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSFlDdnE1Yzh2MjJDMmxFUWJMRWR0V0FvWXFKaGpaQ0VabDVPRTZUSnF1WmxFdmVwRTVudkRqa3Q0Zk5BQkl1aS11ZzMzbVlRM0pxM2ZCVUhsazlGNXF0OHdDTXFHb1ZMN0FWdG9zQ0M2UzdfOFBCQjlsTkMyNVNHRklEeDMwQmswdFdQRXhueGFNT3FQejd1VWVKdXh4UEttbDMxcHVQUVRWcDJ1WHU3LWZPOTZ2YjNKMkN5YWdPWm4tSXA1MldDWW9VZEVHQWZwOFNhX1BHcFZzOUE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSFlDdnE1Yzh2MjJDMmxFUWJMRWR0V0FvWXFKaGpaQ0VabDVPRTZUSnF1WmxFdmVwRTVudkRqa3Q0Zk5BQkl1aS11ZzMzbVlRM0pxM2ZCVUhsazlGNXF0OHdDTXFHb1ZMN0FWdG9zQ0M2UzdfOFBCQjlsTkMyNVNHRklEeDMwQmswdFdQRXhueGFNT3FQejd1VWVKdXh4UEttbDMxcHVQUVRWcDJ1WHU3LWZPOTZ2YjNKMkN5YWdPWm4tSXA1MldDWW9VZEVHQWZwOFNhX1BHcFZzOUE?oc=5)
+
+---
+
+### [Oruka Stock Rallies 16% on Positive Psoriasis Data as Phase III Nears](https://news.google.com/rss/articles/CBMimgFBVV95cUxPN2pUM3JBeXF0SjdZRVNBR3NhekVFSGpXWHJGLXAxeWwzVEl4ZV9LVUt0T2xEUFhQWGUzb3ZBQm5yNU9sQ3BmWHVYeEhjUFYyOTItMGt3dzhOUmlQSmxEM2p1WldPRzQ4eVRGQ295UkdTd29KcXVOSjFzV0U3QndKQnVIX1pWMC1teG5NR2lCOVBJcWRMVElfMXdB?oc=5)
+
+2026-12-15 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [Nasdaq](https://news.google.com/rss/articles/CBMimgFBVV95cUxPN2pUM3JBeXF0SjdZRVNBR3NhekVFSGpXWHJGLXAxeWwzVEl4ZV9LVUt0T2xEUFhQWGUzb3ZBQm5yNU9sQ3BmWHVYeEhjUFYyOTItMGt3dzhOUmlQSmxEM2p1WldPRzQ4eVRGQ295UkdTd29KcXVOSjFzV0U3QndKQnVIX1pWMC1teG5NR2lCOVBJcWRMVElfMXdB?oc=5)
+
+---
+
+### [Did Oruka Therapeutics (NASDAQ:ORKA) Earn Its 16.26% Lift From Week 52 Psoriasis Durability Data?](https://news.google.com/rss/articles/CBMiygFBVV95cUxPNkJxUUM3VEc1cnl3NG9nUzF2REtlS0hSb2c0WmNPWTc5OVdjc3RobGdzTmgtZi1sd2kzekRqOXp1U2ZzenltZ1EwR0dvdWpZQXNKMjM4cjhwWWNhN0ppX3VNTEpLSUE3N3VPM2hUQi1FQ2Z6LVFaUVF2ZnY1WGpkRGVmZEd2MExDTUNFWVFVbG5VS09JLWdfTkdlTl9hSVNtTzYzeDJVWEZCbndoVUpfZUgxeGFLUGFFWWU2YXJkRm5GRkNhNy1tbGZn?oc=5)
+
+2026-12-15 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMiygFBVV95cUxPNkJxUUM3VEc1cnl3NG9nUzF2REtlS0hSb2c0WmNPWTc5OVdjc3RobGdzTmgtZi1sd2kzekRqOXp1U2ZzenltZ1EwR0dvdWpZQXNKMjM4cjhwWWNhN0ppX3VNTEpLSUE3N3VPM2hUQi1FQ2Z6LVFaUVF2ZnY1WGpkRGVmZEd2MExDTUNFWVFVbG5VS09JLWdfTkdlTl9hSVNtTzYzeDJVWEZCbndoVUpfZUgxeGFLUGFFWWU2YXJkRm5GRkNhNy1tbGZn?oc=5)
+
+---
+
+### [Is Oruka Therapeutics (NASDAQ:ORKA) Positioned to Hold Monday's 16.26% Gain After Week 52 Psoriasis Results?](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUU1PWFlEeDAxc3c0RmljV3hrb01UUkppSnM2X3pOT28wdnFHRVFqZTJRdk9UVTVxVXc1c2o5RkpIRWhVbDlOeUk4NmdOUTZmaldIc181b0I0SnhTb3hsSDdmSzFVbTZVYzRzLUFPc19YMTV3RFJyOU9yVTFoTmliYVpCZDNKRzk4VmZIY04zQy0zSGY5aU52ajVkanduTFNSWWk2dEk3dGdrLXZxVEZvT3ZtSTNiOUp1Ukt1Z0xnNUhtaWNhdFdyeWhvMlFIbFdFQVE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [kalkine.ca](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUU1PWFlEeDAxc3c0RmljV3hrb01UUkppSnM2X3pOT28wdnFHRVFqZTJRdk9UVTVxVXc1c2o5RkpIRWhVbDlOeUk4NmdOUTZmaldIc181b0I0SnhTb3hsSDdmSzFVbTZVYzRzLUFPc19YMTV3RFJyOU9yVTFoTmliYVpCZDNKRzk4VmZIY04zQy0zSGY5aU52ajVkanduTFNSWWk2dEk3dGdrLXZxVEZvT3ZtSTNiOUp1Ukt1Z0xnNUhtaWNhdFdyeWhvMlFIbFdFQVE?oc=5)
+
+---
+
+### [A soldier was diagnosed with psoriasis affecting over 70% of the skin, but the medical commission twice declared him fit: what the court decided - Судово-юридична газета](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVFBWQ3A5UjlkQzN2TmpPS3JzWXNyT0ZkTHZwLVRxR0U5b2RMX3ZrZUVtWHRKSDFDMXNUQ25wUzNJS3ZmN2o2OVhXU29MQ0ZLWENHWXJMNzI5QkFKOXhRZHRqbWUxcU1ybGE5SDlZZ2ktczhOZnNuTHF5b1FkQWRIYktvR3gxcTFxcXlHRW5JZnprNEJleHRLVTdBZVdzREhXdFdMYl9ITllTNjN4bXZFSmVXTzZzOVJTN3hvUmxScjB0NWpKMnVGa01xa0Q1MU5qNklUS3d5WnFUb1M5TlctTnNtSEJnM3M1RmhkTDhRQkV1TGZLZ3EtOA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVFBWQ3A5UjlkQzN2TmpPS3JzWXNyT0ZkTHZwLVRxR0U5b2RMX3ZrZUVtWHRKSDFDMXNUQ25wUzNJS3ZmN2o2OVhXU29MQ0ZLWENHWXJMNzI5QkFKOXhRZHRqbWUxcU1ybGE5SDlZZ2ktczhOZnNuTHF5b1FkQWRIYktvR3gxcTFxcXlHRW5JZnprNEJleHRLVTdBZVdzREhXdFdMYl9ITllTNjN4bXZFSmVXTzZzOVJTN3hvUmxScjB0NWpKMnVGa01xa0Q1MU5qNklUS3d5WnFUb1M5TlctTnNtSEJnM3M1RmhkTDhRQkV1TGZLZ3EtOA?oc=5)
+
+---
+
+### [Oruka Therapeutics stock soars as drug trial puts it on path to compete in crowded psoriasis space - The Business Journals](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM0ZQdGltZTk2cEdpTTVGTkpRZUh3b2NxNnFZSDBMREpzVmVHR0pYUzZFQjVsWGZZU0JwNDFsVjQtNktBdWZodlliUkF3MUlCNFEtVVlMaTNOTjc2ZkRaN0NIY01TNV9xU2xyLU1IU19ScXlIRGtlZW80UVVJemExMHpPQUI4VDFiRkptZXpDNEFOZ2Q1NktBNllwdmlqTlZ3VGJlQUs3SzE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [The Business Journals](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM0ZQdGltZTk2cEdpTTVGTkpRZUh3b2NxNnFZSDBMREpzVmVHR0pYUzZFQjVsWGZZU0JwNDFsVjQtNktBdWZodlliUkF3MUlCNFEtVVlMaTNOTjc2ZkRaN0NIY01TNV9xU2xyLU1IU19ScXlIRGtlZW80UVVJemExMHpPQUI4VDFiRkptZXpDNEFOZ2Q1NktBNllwdmlqTlZ3VGJlQUs3SzE?oc=5)
+
+---
+
+### [Oruka launches $500M stock offering after strong psoriasis trial data](https://news.google.com/rss/articles/CBMipAFBVV95cUxPd3JTaG93SENWNGhyQ0JpQnNSeWRhR1lnNlRnQ3Z5OVZYSjZ6OGRhXzJnTl9qc1NDY0lzVEtkUWZ2WXB4dVlyUWNmdEZwbEtSSVNqdF9FNk5ZNzhRYTgyWWNGSWYxTWFTOUsyVUthTmI4aEpyamVLYXJlMXlRMHJQT1FoLVlKS1pWUGFLbVVTTjFSdmdYbnpsTkZnTVVlbm5MSkdZYw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [Dealroom](https://news.google.com/rss/articles/CBMipAFBVV95cUxPd3JTaG93SENWNGhyQ0JpQnNSeWRhR1lnNlRnQ3Z5OVZYSjZ6OGRhXzJnTl9qc1NDY0lzVEtkUWZ2WXB4dVlyUWNmdEZwbEtSSVNqdF9FNk5ZNzhRYTgyWWNGSWYxTWFTOUsyVUthTmI4aEpyamVLYXJlMXlRMHJQT1FoLVlKS1pWUGFLbVVTTjFSdmdYbnpsTkZnTVVlbm5MSkdZYw?oc=5)
+
+---
+
+### [Oruka's psoriasis drug heads to Phase III after durability data boost - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmWnNuSy1OTnIxU3JqWHB4UE5pWG5WY0VzOG9GNElBZW43NFFyVVRXRWs5bnBnSWJSeFlNMl9CelZZbDRTckgzdVM0d1dubzVtZmNZ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmWnNuSy1OTnIxU3JqWHB4UE5pWG5WY0VzOG9GNElBZW43NFFyVVRXRWs5bnBnSWJSeFlNMl9CelZZbDRTckgzdVM0d1dubzVtZmNZ?oc=5)
+
+---
+
+### [Hard-to-Treat Psoriasis Sites and Joint Disease by Mechanism - Dermatology Times](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd2lDdjM1Zk4zX0FpUThzb1lpalhfRXB1NlhEZ0I0SThYUzNMNVlpUmN3STNrUjV4cHBPV1lTanV3MXk0ZjhfQkxMUm1xQXZEbHBjSGpYMTd2UG16QjFrTEV0d2hzZkNSQjFJUzFiSXhRU05iX3lVdmpCSXM2dXhIMy1SdFRHYlJxd1ZkVkU0Rm5LVUV1a2ZZVmhTOHJFQnc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd2lDdjM1Zk4zX0FpUThzb1lpalhfRXB1NlhEZ0I0SThYUzNMNVlpUmN3STNrUjV4cHBPV1lTanV3MXk0ZjhfQkxMUm1xQXZEbHBjSGpYMTd2UG16QjFrTEV0d2hzZkNSQjFJUzFiSXhRU05iX3lVdmpCSXM2dXhIMy1SdFRHYlJxd1ZkVkU0Rm5LVUV1a2ZZVmhTOHJFQnc?oc=5)
+
+---
+
+### [How Psoriasis Raises Your Risk of Gum Disease, and What You Can Do About It - Yahoo News Singapore](https://news.google.com/rss/articles/CBMif0FVX3lxTE9tYkprM0xkVm5rTDhHMWt1bXEzTUxDUnJ1bUR6U0FPY2gyR29WUEJBcHV4WjRFSENOTVlUNEJ3V1VCUEhnTjVQcG1nQTZQcnlSNkw3QWV4cV8zaHhpdXVHZ1RTZkF2Mk9LTDk1SlZHZEJIZlU3eHpsVUtmQno2OE0?oc=5)
+
+2026-12-14 <span class="news-indication-tag">gum disease</span> <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [Yahoo News Singapore](https://news.google.com/rss/articles/CBMif0FVX3lxTE9tYkprM0xkVm5rTDhHMWt1bXEzTUxDUnJ1bUR6U0FPY2gyR29WUEJBcHV4WjRFSENOTVlUNEJ3V1VCUEhnTjVQcG1nQTZQcnlSNkw3QWV4cV8zaHhpdXVHZ1RTZkF2Mk9LTDk1SlZHZEJIZlU3eHpsVUtmQno2OE0?oc=5)
+
+---
 
 ### [The Psoriasis Treatment Puzzle: Balancing Efficacy and Reality - Dermatology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxONFZNa0VvemNSdTdBcW10ajBxX1hDRDNDaTFsLUs4MjFGZjhqZ2I0b3NfSENHeUlDdUNva3RYY21jbkhfYVc2aVVJMHZ6MkVXc3JuQmtJS1NfS2JBZHVMTW9pN05ZZHBHc1FMNzItQy1LZXhQT3ZySVE0LWF0ZHhSNDJLSzdnelZVMkpYZXJqQVFseFcwOVBsRng2VU1pZ29v?oc=5)
 
@@ -186,56 +536,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOe
 <span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ0ZBM2kzOWhDcTJZRnJ4UUQ0bGtKeXVReDJNa09VekRVS0xnOGVXcDhQQ2dwRWkyVVlzeTkxaWktSDBWNzBHUEtZZ29tcTVBcWI4NDg0dmZ2Y2p5Tm1TOXZSTkdkZjVJUXNmNTRRb0h2azk0VW1UTlBmTVRiS1JULTNnbl9VYVQ5YXA2ekU1bEEydXRjZmtLbDRtUTJDV3Q2SHd4YWV0VHU0aTQ?oc=5)
-
----
-
-### [Psoriasis Pipeline 2026: Who Is Leading the Race? Top Companies and Emerging Therapies to Watch by DelveInsight](https://news.google.com/rss/articles/CBMingFBVV95cUxQRVZBLW56a2h2RFJlWElDdGRKQnlPSGJZTkFGcm9uWnltaExoOUFFQ1ktS3I2S205V0xpN2JEdnFLX2VtM1NQaWs1aUZkMS1Cc0p3bFM0VnJQR3RYSTRrRmctSDFGWkZ5ck1SMDlqbmVPUGR1d2x1aGQzZU5reGpIQXN1bU5NVmNiUEhHWi1ORVVkcVVTaWF4aTh3NURlZw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxQRVZBLW56a2h2RFJlWElDdGRKQnlPSGJZTkFGcm9uWnltaExoOUFFQ1ktS3I2S205V0xpN2JEdnFLX2VtM1NQaWs1aUZkMS1Cc0p3bFM0VnJQR3RYSTRrRmctSDFGWkZ5ck1SMDlqbmVPUGR1d2x1aGQzZU5reGpIQXN1bU5NVmNiUEhHWi1ORVVkcVVTaWF4aTh3NURlZw?oc=5)
-
----
-
-### [ICOTYDE: Psoriasis Pill Matched STELARA Head-to-Head](https://news.google.com/rss/articles/CBMigwFBVV95cUxQSDJjVHcwM19ZQ0RnVlBqX0ZuM2d4dWJ0M01HQ05rWGtEYXZPVWd5aElpTFluVHZEME5WeE5oZDR0dWlmMEZ6cHNYR2Nkc25VNi1LXzJaUEhsMmdjSjFZWTBfWW1ucWVXMnFUdkExN0Jad29QNi1TLUJsNmFsVFJ5WkNkVQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
-
-Source: [NewBeauty](https://news.google.com/rss/articles/CBMigwFBVV95cUxQSDJjVHcwM19ZQ0RnVlBqX0ZuM2d4dWJ0M01HQ05rWGtEYXZPVWd5aElpTFluVHZEME5WeE5oZDR0dWlmMEZ6cHNYR2Nkc25VNi1LXzJaUEhsMmdjSjFZWTBfWW1ucWVXMnFUdkExN0Jad29QNi1TLUJsNmFsVFJ5WkNkVQ?oc=5)
-
----
-
-### [Technological Advancements Drive Growth in the Chronic Plaque Psoriasis Market](https://news.google.com/rss/articles/CBMingFBVV95cUxOcmt2bnR1M3RGb1lfR2JWWV80R3JhQ2xNS3dONVNOOWxVNFBTblVldjBwNXJWQV96NFVQYzJyWFU3YXNBc040Z0VYZG4xTExNTWJzWkh3aTQ0R0N3YXZYUjVOQUV1cFlUZzBldzBKTUtKMHo2b04tZERVY2VVWkFuZ29KYlpTZE1hWE9NWkdhZkVsQkQ3bEFSbEhBSTV3dw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxOcmt2bnR1M3RGb1lfR2JWWV80R3JhQ2xNS3dONVNOOWxVNFBTblVldjBwNXJWQV96NFVQYzJyWFU3YXNBc040Z0VYZG4xTExNTWJzWkh3aTQ0R0N3YXZYUjVOQUV1cFlUZzBldzBKTUtKMHo2b04tZERVY2VVWkFuZ29KYlpTZE1hWE9NWkdhZkVsQkQ3bEFSbEhBSTV3dw?oc=5)
-
----
-
-### [Where Do Oral Therapies for Psoriasis Fit In? | Derm Immuno Today](https://news.google.com/rss/articles/CBMilgFBVV95cUxQNWhoZEdvb0NMQklzaF9PVUJfMmJnTWxHRFFGZVRLS1psajBTeXpJVEoyVFN4ZzlPcENDbnFHalpHelFOTGo0WE9ZZ1g1b0l5SENFekY5VlljR3BqOXFKZ3k1bWxXS0NqWE82aEczWW5WSi0yNlRyMUdLRDZLSkEyMUJlcEE5bExXSEhxb0IxenM0MV9oQVE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
-
-Source: [DocWireNews](https://news.google.com/rss/articles/CBMilgFBVV95cUxQNWhoZEdvb0NMQklzaF9PVUJfMmJnTWxHRFFGZVRLS1psajBTeXpJVEoyVFN4ZzlPcENDbnFHalpHelFOTGo0WE9ZZ1g1b0l5SENFekY5VlljR3BqOXFKZ3k1bWxXS0NqWE82aEczWW5WSi0yNlRyMUdLRDZLSkEyMUJlcEE5bExXSEhxb0IxenM0MV9oQVE?oc=5)
-
----
-
-### [Bimekizumab Sustains Psoriasis Clearance Over Four Years Across Phase 3 Extensions](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeTA1VXhvalBaY2R5YVVNb2YzQTZzTHJmV2lUenM5TzVFTzZrUHlfbVJZRGljRGRpSTVxdmVDclRVNWE4M2RETFU0REVFWXZ4dkJ4T2xQaDFoZTlTVWI0dGRWdWc0dnBFWVdfbVNpNWpJMkNiYXU2X0tpRldwYkl1Y3hNQ3Y1anRRV1VxNE9Wd1FsdXFYMXdCNlRCMHR0d0ZTN3V0UnYxb2xOVzA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeTA1VXhvalBaY2R5YVVNb2YzQTZzTHJmV2lUenM5TzVFTzZrUHlfbVJZRGljRGRpSTVxdmVDclRVNWE4M2RETFU0REVFWXZ4dkJ4T2xQaDFoZTlTVWI0dGRWdWc0dnBFWVdfbVNpNWpJMkNiYXU2X0tpRldwYkl1Y3hNQ3Y1anRRV1VxNE9Wd1FsdXFYMXdCNlRCMHR0d0ZTN3V0UnYxb2xOVzA?oc=5)
 
 ---
 

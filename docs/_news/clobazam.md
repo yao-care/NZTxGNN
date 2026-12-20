@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clobazam. 10 predicted indications."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-20
 ---
 
 # Clobazam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Clobazam?">
-<strong>Clobazam</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Clobazam</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,147 @@ This page combines the AI-predicted indications for Clobazam with the latest hea
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (17)
+
+### [Nidra™ Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCaGZzSmZTLVZockFrM3hpR1lVa2FtQXl4NlZnUGZjV3c3ejFyd0hsQ0tDSkhmbzBkOENxN3lvaXFpWUh4TU8xY0UtZlgyWHJ3T2xCTF8xdVA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">restless legs syndrome</span>
+
+<span class="news-basis">Link: “restless legs syndrome” → predicted indication “restless legs syndrome” (L5)</span>
+
+Source: [Webull](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCaGZzSmZTLVZockFrM3hpR1lVa2FtQXl4NlZnUGZjV3c3ejFyd0hsQ0tDSkhmbzBkOENxN3lvaXFpWUh4TU8xY0UtZlgyWHJ3T2xCTF8xdVA?oc=5)
+
+---
+
+### [RLStop founder answers common questions about restless legs at night](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkJOaW9NYWQ0dThZZUhYdzZhR25KU2Z2MUdBUEg2emNTSlpPRksyLS1YSWNjQ1ZmU0NkX2hkemxkTk9lNl9qU3VnZmptX0xuQThXVlZiZGhUaTZRSFFmN21HcUhUb2RtWjVXWUNYNlhJQzhVRk9HUVBTTGUzUzFyUDVXRmlPVG9qbXhmRjdvaGlUVGZSWUFfRmhGRQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">restless legs</span>
+
+<span class="news-basis">Link: “restless legs” → predicted indication “restless legs syndrome” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkJOaW9NYWQ0dThZZUhYdzZhR25KU2Z2MUdBUEg2emNTSlpPRksyLS1YSWNjQ1ZmU0NkX2hkemxkTk9lNl9qU3VnZmptX0xuQThXVlZiZGhUaTZRSFFmN21HcUhUb2RtWjVXWUNYNlhJQzhVRk9HUVBTTGUzUzFyUDVXRmlPVG9qbXhmRjdvaGlUVGZSWUFfRmhGRQ?oc=5)
+
+---
+
+### [Why can hot, dry air increase the risk of forest fires in Washington state?](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTFVWLW5qMVZIbHZsUEtZNTdvMzVqRDBHc09WRUgxSGZ2REhLdkloWTZHMno4WXdWZVFRNEZ3eExQV29OY0xzRWJOTEhJcnlqOF9sS1NjWkRRLWNpVFJWaGQ4LWEybnFKcUd1YkhJa0ZWRHJJV1I4a2xfNGJpOHdkczRNSE1YdnVURkdlNl95SXU2S3BDeUZKeUZqa1BFTmN5eXVqUGFiVS1fdw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTFVWLW5qMVZIbHZsUEtZNTdvMzVqRDBHc09WRUgxSGZ2REhLdkloWTZHMno4WXdWZVFRNEZ3eExQV29OY0xzRWJOTEhJcnlqOF9sS1NjWkRRLWNpVFJWaGQ4LWEybnFKcUd1YkhJa0ZWRHJJV1I4a2xfNGJpOHdkczRNSE1YdnVURkdlNl95SXU2S3BDeUZKeUZqa1BFTmN5eXVqUGFiVS1fdw?oc=5)
+
+---
+
+### [Satellite captures Punjab’s farm fires in the late afternoon](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRHAzVHR0SHBjUTZJbkxfZzZsQXcxaDlSaGFBcmNfM01JbkR5VURhb2N0dnpaOTIxRlBCNF9ydGJkZHg5QUZfU0l0bnVoczUxNnF0cE9EZmU0R0poMEp5amk1V09vT01qZERrSzAyTmk1dVc3SWZwdFRqdWtuTFhmMmQycFVacXhNWlctcXBzODBSc1hGU2NYNU9EVVQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Earth.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRHAzVHR0SHBjUTZJbkxfZzZsQXcxaDlSaGFBcmNfM01JbkR5VURhb2N0dnpaOTIxRlBCNF9ydGJkZHg5QUZfU0l0bnVoczUxNnF0cE9EZmU0R0poMEp5amk1V09vT01qZERrSzAyTmk1dVc3SWZwdFRqdWtuTFhmMmQycFVacXhNWlctcXBzODBSc1hGU2NYNU9EVVQ?oc=5)
+
+---
+
+### [Israeli military ‘inadvertently’ fires on UN facility in southern Syria - Al Jazeera](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSWpFM0JKVWJScmRVRGVMaGdNc1hwa014bW1JTHRDVHZCTVFCUjQtTjVmYnhYODY5ZXppeWFKbE9OaGdveUE0cnhXWTI4QmJWR3Z6UjZQVmNYalBNUVBRaFpXZVloOFVocWRLSVBsR3BULW5LaW5NRDdYYUY0Z3pTbDd3NG94eXUxY1hkS2w2SGtxYkh1S2FYU2hKdk1Rb2ZBNzU1MjdDUk40cnRvTWtadnJQbnZmRXU0SXIxWWg1YzXSAcYBQVVfeXFMUHVkQTNrTXZPTTdqWFk3MzMyWVhLM09OaWo1cGVaUkJwWGdhdWJuTkttRG84MHNCMjB5U2Z1REMwaHpuVmRnbUd2VFppSmZmVmZkem84My1nbC1LaDdwVmhuVUF6dDBITkV3eFpVUFFyY0VzTW9UQVE1ZTh4NlAyclU3dDYxb2FsbkxOSmdIZ0NGdzY3SUtDT2NEbU5IZ2Rkc1I1clBVTWJCTUVGdFItRmt2RFlYN1h4U1hpbUdXVXVEN0YwTkVB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Al Jazeera](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSWpFM0JKVWJScmRVRGVMaGdNc1hwa014bW1JTHRDVHZCTVFCUjQtTjVmYnhYODY5ZXppeWFKbE9OaGdveUE0cnhXWTI4QmJWR3Z6UjZQVmNYalBNUVBRaFpXZVloOFVocWRLSVBsR3BULW5LaW5NRDdYYUY0Z3pTbDd3NG94eXUxY1hkS2w2SGtxYkh1S2FYU2hKdk1Rb2ZBNzU1MjdDUk40cnRvTWtadnJQbnZmRXU0SXIxWWg1YzXSAcYBQVVfeXFMUHVkQTNrTXZPTTdqWFk3MzMyWVhLM09OaWo1cGVaUkJwWGdhdWJuTkttRG84MHNCMjB5U2Z1REMwaHpuVmRnbUd2VFppSmZmVmZkem84My1nbC1LaDdwVmhuVUF6dDBITkV3eFpVUFFyY0VzTW9UQVE1ZTh4NlAyclU3dDYxb2FsbkxOSmdIZ0NGdzY3SUtDT2NEbU5IZ2Rkc1I1clBVTWJCTUVGdFItRmt2RFlYN1h4U1hpbUdXVXVEN0YwTkVB?oc=5)
+
+---
+
+### [North Korea fires ballistic missile into sea in third weapons test this week - NBC News](https://news.google.com/rss/articles/CBMitwFBVV95cUxQTDd5MjA1Wnh4WmJ3bTlKamd0QUo2UWNBTl9aWDd4UlFZUFA1ZV8wYVBuRDNCSkItTy1rRkZfajNzdHZnUjNGU3BhdVdjNTdhT2pwSVFZQVNZaEZzV3pPWFNjcTlSVlRVc3N4OGJ3dW43c3NZckNLVTJIejFicm1oT1FJTDlmSlVWUENxUV92djBvTWVxZGdZdm9PdXlhdmtJWGdJcXg1ZjhLd0cyam1QSXVhQWFaZDg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [NBC News](https://news.google.com/rss/articles/CBMitwFBVV95cUxQTDd5MjA1Wnh4WmJ3bTlKamd0QUo2UWNBTl9aWDd4UlFZUFA1ZV8wYVBuRDNCSkItTy1rRkZfajNzdHZnUjNGU3BhdVdjNTdhT2pwSVFZQVNZaEZzV3pPWFNjcTlSVlRVc3N4OGJ3dW43c3NZckNLVTJIejFicm1oT1FJTDlmSlVWUENxUV92djBvTWVxZGdZdm9PdXlhdmtJWGdJcXg1ZjhLd0cyam1QSXVhQWFaZDg?oc=5)
+
+---
+
+### [£100,000 funding boost fires up Scottish heat pump innovation - The Manufacturer](https://news.google.com/rss/articles/CBMiowFBVV95cUxOWEUwN0g4aUk0bUxmRllXc2I3SFZFWGNDcG8yblZtczg4cUJQMlZFQ2RFQWFja0ZfV1NvcGxWQ3J1aXg5aWpWZDI4Z2pxMGoxSDdYSEdobUNkcGtQN0hlZnd3N2lVNzNnRjhDZjhmMzJVTzcxRW5aWHQ0Wk1hOTZMaVZFT2RkeXg5bWF2Mno1TmNWaC1qVjZHOE5RRUo5ZEhoVEww?oc=5)
+
+2026-12-16 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [The Manufacturer](https://news.google.com/rss/articles/CBMiowFBVV95cUxOWEUwN0g4aUk0bUxmRllXc2I3SFZFWGNDcG8yblZtczg4cUJQMlZFQ2RFQWFja0ZfV1NvcGxWQ3J1aXg5aWpWZDI4Z2pxMGoxSDdYSEdobUNkcGtQN0hlZnd3N2lVNzNnRjhDZjhmMzJVTzcxRW5aWHQ0Wk1hOTZMaVZFT2RkeXg5bWF2Mno1TmNWaC1qVjZHOE5RRUo5ZEhoVEww?oc=5)
+
+---
+
+### [North Korea fires at least one ballistic missile: Seoul - TRT World](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JRy1rZzI4Zm9aV3hfTUhBZG9MbTF6SHhkOVc2aGlkV3RJX0FlTnpzNURoRnFhNWhnb21oSnFFVXdBTkg5bG5aUWV3UlA5RlJkSTVoLVRTTDM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [TRT World](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JRy1rZzI4Zm9aV3hfTUhBZG9MbTF6SHhkOVc2aGlkV3RJX0FlTnpzNURoRnFhNWhnb21oSnFFVXdBTkg5bG5aUWV3UlA5RlJkSTVoLVRTTDM?oc=5)
+
+---
+
+### [Global wildfire emissions hit 24-year low despite intense summer fires in Europe - Anadolu Ajansı](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUFo4MGdxQVczb0k1aTVXandGWWFiZWh6Q0xJVm1qYUI1bGxKVGZPTmZrRmt5SVgxcjVCZkRXUGVVVGh1TWs5SldWWWxsV0RiZ1p3ZjRzOXRxYUZsN0luWmlWWVR1STg5Z2xXOVVSQ3BUUUlSRFZVbzVPQWM4NEx3NUdSLUh1OWc2cjE2dlk4aWZjb1p6NjFhYjA5c19Ed1Q0cHJ3OTdnUklBbkRNUzVBd3k1M2cwUjJpeXkzZQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Anadolu Ajansı](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUFo4MGdxQVczb0k1aTVXandGWWFiZWh6Q0xJVm1qYUI1bGxKVGZPTmZrRmt5SVgxcjVCZkRXUGVVVGh1TWs5SldWWWxsV0RiZ1p3ZjRzOXRxYUZsN0luWmlWWVR1STg5Z2xXOVVSQ3BUUUlSRFZVbzVPQWM4NEx3NUdSLUh1OWc2cjE2dlk4aWZjb1p6NjFhYjA5c19Ed1Q0cHJ3OTdnUklBbkRNUzVBd3k1M2cwUjJpeXkzZQ?oc=5)
+
+---
+
+### [North Korea fires unidentified projectile toward Yellow Sea - Anadolu Ajansı](https://news.google.com/rss/articles/CBMiowFBVV95cUxOM1BueWc0NDNHM1hPeUdlVEVHdUo1Ykd5YUNlajRWSnpzYkJyZnNtTGQ3RHFwdGZpVW1nUGZXX0YwaWI2R2JHLXB2SXZmQ3BTQVY3V0tCems4T1F5YlRULWtpbFRYM3oyWm5RODFhNWlNeGthLUczeWZvUzlfS1FKU1ZYRk81OWh2WlUzeTZwMUlqbEhDdVJSdG0yVFE2SWRYSm00?oc=5)
+
+2026-12-16 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Anadolu Ajansı](https://news.google.com/rss/articles/CBMiowFBVV95cUxOM1BueWc0NDNHM1hPeUdlVEVHdUo1Ykd5YUNlajRWSnpzYkJyZnNtTGQ3RHFwdGZpVW1nUGZXX0YwaWI2R2JHLXB2SXZmQ3BTQVY3V0tCems4T1F5YlRULWtpbFRYM3oyWm5RODFhNWlNeGthLUczeWZvUzlfS1FKU1ZYRk81OWh2WlUzeTZwMUlqbEhDdVJSdG0yVFE2SWRYSm00?oc=5)
+
+---
+
+### [Nidra™ Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome - The Missoulian](https://news.google.com/rss/articles/CBMipgFBVV95cUxNR3h2TUY0Q0NrUFhycVhLdV9POThTNmJsVHNGam81S2VNVE81ZnU2SnFYSnhqWF84RjRLMjZzaXFUdWg2VWN3Vm5sbTYzbnhQSmZERjgtM3cxVUFobURjTFhvaV94eFowaHNSTDdoWC13TkdTVS1SOFhOc3k2RFozMFVidEdIQnRPR21kV1dNUUJaRWV4SUNOMFRBWnlpYldWT29UOHR3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">restless legs syndrome</span>
+
+<span class="news-basis">Link: “restless legs syndrome” → predicted indication “restless legs syndrome” (L5)</span>
+
+Source: [The Missoulian](https://news.google.com/rss/articles/CBMipgFBVV95cUxNR3h2TUY0Q0NrUFhycVhLdV9POThTNmJsVHNGam81S2VNVE81ZnU2SnFYSnhqWF84RjRLMjZzaXFUdWg2VWN3Vm5sbTYzbnhQSmZERjgtM3cxVUFobURjTFhvaV94eFowaHNSTDdoWC13TkdTVS1SOFhOc3k2RFozMFVidEdIQnRPR21kV1dNUUJaRWV4SUNOMFRBWnlpYldWT29UOHR3?oc=5) · [PR Newswire](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaTdPSkZDaTF6eTVZazkyQjAzUzVycktJTHdoUV9VNXhJbUxsekM0QTVrdlAxUGNPeWp4QkRWYzFydEV0VHczNDlDYzdlVjVrczV2QTFrMUdmN290R1JnNG5La3NHY1BlWkF6eDNQQkNCelUzQzVvaVM2NmdHZVQyOGtBN1NEOXdJeXpTcmpCYUx5WUhpX0pjTFBmMS10RVdDYlBYeG1wV3daSDdTUHlnZHFSMy13RDRVcmh1U0pHaE1VMW9udzkwRzhkREZ1OVhZZE5OSmwwdnlPQVBhQzJsNg?oc=5)
+
+---
+
+### [Research roundup 2 – December: restless legs, ADHD, TB and tramadol - Pharmacy Magazine](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3RxT1VfakQ4d3J1Ry1qRXl3dy0tckFQdmpfLWlvc2lZMGQtWUJ1ak5la3V4LWhzODlfNU04NXU2RDV3SHJaTEEtVVJQMy1aLVhTU1RNQ0FtZWFNUHlGb2VEY1RCaDlheDlTQ2J5V1BGcDlQcFpQN3Q0VjZOWU8wdkZKY0pDSkI2MHFvWmd1UFNVdVVRMnlEYVRTQTRkN3IzVldSRnlfQU1mcE1Bc0dWWVE1VWQ?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Tramadol</span> <span class="news-indication-tag">restless legs</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “restless legs” → predicted indication “restless legs syndrome” (L5)</span>
+
+Source: [Pharmacy Magazine](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3RxT1VfakQ4d3J1Ry1qRXl3dy0tckFQdmpfLWlvc2lZMGQtWUJ1ak5la3V4LWhzODlfNU04NXU2RDV3SHJaTEEtVVJQMy1aLVhTU1RNQ0FtZWFNUHlGb2VEY1RCaDlheDlTQ2J5V1BGcDlQcFpQN3Q0VjZOWU8wdkZKY0pDSkI2MHFvWmd1UFNVdVVRMnlEYVRTQTRkN3IzVldSRnlfQU1mcE1Bc0dWWVE1VWQ?oc=5)
+
+---
+
+### [RLStop shares customer data: Median age of its restless legs customers who shared a birthday is 71](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWld6a1V4WnhTWV9nZGFXWXZnRC1JZFlXdXowd1dSTjdyY1Bjbnd0NlVZMkxWT0J3QS0zNlFOdFNiaDMyd28xLS1ENWRvWVRtd1hNQUE5NTRrUkZiX1Q3SnlaSWRtM1dvc3o1VFFwYVJlN0szVThZS0tRenhaYmwza3RpOFJiSjlWdWJ1ME1aX3d4ZlFQeHltem9tdw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">restless legs</span>
+
+<span class="news-basis">Link: “restless legs” → predicted indication “restless legs syndrome” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWld6a1V4WnhTWV9nZGFXWXZnRC1JZFlXdXowd1dSTjdyY1Bjbnd0NlVZMkxWT0J3QS0zNlFOdFNiaDMyd28xLS1ENWRvWVRtd1hNQUE5NTRrUkZiX1Q3SnlaSWRtM1dvc3o1VFFwYVJlN0szVThZS0tRenhaYmwza3RpOFJiSjlWdWJ1ME1aX3d4ZlFQeHltem9tdw?oc=5)
+
+---
+
+### [Restless Legs Syndrome Treatment: 5 Things Neurologists Should Know](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdWlCc2oxY0lxMjZ2dGtaN1l4SGJ1LUxuaW1WLW9WT1dOMkNVNzhuTGdnZGd0MUZMRlpNbVhIT3hjNXVUcTJiQURONDhGTW9vOU1wa3pGR1RfMXFGZlMwZEdDRlA0Q2dpZE9oeXZTVTBELTBMU3Q1RlJKQ216T1hvUHFoMjFfTGlUZWljbDNmejJCV21sbXQtaHkyaVJjQUliMDloSTN1MDI2c1JxNThoMjN5WDJlODNHNmZkeWZCSk0yUzhLR0dN?oc=5)
+
+2026-12-14 <span class="news-indication-tag">restless legs syndrome</span>
+
+<span class="news-basis">Link: “restless legs syndrome” → predicted indication “restless legs syndrome” (L5)</span>
+
+Source: [practicalneurology.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdWlCc2oxY0lxMjZ2dGtaN1l4SGJ1LUxuaW1WLW9WT1dOMkNVNzhuTGdnZGd0MUZMRlpNbVhIT3hjNXVUcTJiQURONDhGTW9vOU1wa3pGR1RfMXFGZlMwZEdDRlA0Q2dpZE9oeXZTVTBELTBMU3Q1RlJKQ216T1hvUHFoMjFfTGlUZWljbDNmejJCV21sbXQtaHkyaVJjQUliMDloSTN1MDI2c1JxNThoMjN5WDJlODNHNmZkeWZCSk0yUzhLR0dN?oc=5)
+
+---
 
 ### [NXT Star Thea Hail Fires Back At Claims She Faked Alopecia](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXR2dkl6OEhMZjF6cVd4UmJVazZyNzIxYjNOV3Q1VS1uRW82NUJNT3UxU3NfMUJqa000OGVZSG1QT2VBVWlTZnNPNE9jTlFQZ2ZIZmZtX25TYlEzdjJRbTREWXJySjdUSm5GLXB3NjZwWjREM1pIdk5vRHdqckl2ZQ?oc=5)
 

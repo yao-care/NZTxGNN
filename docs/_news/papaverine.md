@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Papaverine. 10 predicted indications."
 permalink: /news/papaverine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-19
 ---
 
 # Papaverine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Papaverine?">
-<strong>Papaverine</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Papaverine</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,117 @@ This page combines the AI-predicted indications for Papaverine with the latest h
 <p><a href="{{ '/drugs/papaverine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (18)
+
+### [Abrazo facilities establish specialized pulmonary embolism response teams - AZ Big Media](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRF9TcnRKMjI5bjRqV0JURW9CbjFBaFUzdzlCNWlwNjBpV1dJbTRsTDlXQ0xNVmd3Qi1xYl85alFLMHpsU3RtemR2TlFVT1ZCS3B6c25UczJUaUVHTlI3bkNWZU9qYnB1R1NyMVBKSUJmdzBhZmxPcGNrVl9pVVk5Q05UTFNoM2FCUWpiRXVnY2FSaDBXWXhTbmE3VTFJbVA3Wm9fLVRGYmpRVDd0WTg2T2RDcXZFbGxiMHc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → predicted indication “venous thromboembolism” (L5)</span>
+
+Source: [AZ Big Media](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRF9TcnRKMjI5bjRqV0JURW9CbjFBaFUzdzlCNWlwNjBpV1dJbTRsTDlXQ0xNVmd3Qi1xYl85alFLMHpsU3RtemR2TlFVT1ZCS3B6c25UczJUaUVHTlI3bkNWZU9qYnB1R1NyMVBKSUJmdzBhZmxPcGNrVl9pVVk5Q05UTFNoM2FCUWpiRXVnY2FSaDBXWXhTbmE3VTFJbVA3Wm9fLVRGYmpRVDd0WTg2T2RDcXZFbGxiMHc?oc=5)
+
+---
+
+### [Man treated for pulmonary embolism and shortness of breath, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNT1lGQW15UlJfY28yQ2pqNTFyOHBBekVqVEdsVzU5b3FxblNkU2lwb1JXZXhPRFNub3REU3F5cGpzT0lkZUJVX290WU1KdF9yMVJRU1dKTTNndHZHQlFwMHprTFNoaWV0UDVqLXJCUnUyQ3RYQW1uZzREZGZSVXRYcWhNLUgzeVYweXBHZzYtUWhJTjRieFM0NTViWTR4NzJvV2g1TGZwYkJ0b3ZlV1dFOWZPdEp3N213bDctTENQMUJXNnJEcGhvZTBNUmE4b0U1?oc=5)
+
+2026-12-18 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → predicted indication “venous thromboembolism” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNT1lGQW15UlJfY28yQ2pqNTFyOHBBekVqVEdsVzU5b3FxblNkU2lwb1JXZXhPRFNub3REU3F5cGpzT0lkZUJVX290WU1KdF9yMVJRU1dKTTNndHZHQlFwMHprTFNoaWV0UDVqLXJCUnUyQ3RYQW1uZzREZGZSVXRYcWhNLUgzeVYweXBHZzYtUWhJTjRieFM0NTViWTR4NzJvV2g1TGZwYkJ0b3ZlV1dFOWZPdEp3N213bDctTENQMUJXNnJEcGhvZTBNUmE4b0U1?oc=5)
+
+---
+
+### [85-year-old man has pulmonary embolism at Stamford center, Stamford CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOSzVDOW1jNUdqWUp1dTdleHJRQnZpLXVCR1NqRTFwRi1ybW1tTnJDVndRYi1BZUFsbnM0a19jYlpvM2t2YjZCa2pmOF9Qc011SC1EaW82R3NXWjBpWlRCUkp4YWJnTzR6UXRLUV9WYVItU3o3SFB2Y0oyWTl1UDhMcWNqaHFzNXA4LTBkX3hhZHB6TTN5dHBPa05RZENLRVpYdmlQaVliYzV4TExscXYxZUlNV2loM0NMbzFNckJIbzRSX3NBUEE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → predicted indication “venous thromboembolism” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOSzVDOW1jNUdqWUp1dTdleHJRQnZpLXVCR1NqRTFwRi1ybW1tTnJDVndRYi1BZUFsbnM0a19jYlpvM2t2YjZCa2pmOF9Qc011SC1EaW82R3NXWjBpWlRCUkp4YWJnTzR6UXRLUV9WYVItU3o3SFB2Y0oyWTl1UDhMcWNqaHFzNXA4LTBkX3hhZHB6TTN5dHBPa05RZENLRVpYdmlQaVliYzV4TExscXYxZUlNV2loM0NMbzFNckJIbzRSX3NBUEE?oc=5)
+
+---
+
+### [Improving the capacity for diagnosing and treating acute pulmonary embolism.](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdkZ2aUdnakJjdElKMS1uVzlFZ2J2akFCdFNad2hPemJPaDNuS2RfQkdfdFVJWVJ6RmJoY0dicFdpbmpUUlBwVEF4SW9ZbThsXy1xcWZ6RGZzT0Q5R3Q0bEh1bzlLTlhqVnpUSndBSlpqdE10bkRWUW90V3VTWm9DdVNIcWxXbUFpS2NCRE5n?oc=5)
+
+2026-12-17 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → predicted indication “venous thromboembolism” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdkZ2aUdnakJjdElKMS1uVzlFZ2J2akFCdFNad2hPemJPaDNuS2RfQkdfdFVJWVJ6RmJoY0dicFdpbmpUUlBwVEF4SW9ZbThsXy1xcWZ6RGZzT0Q5R3Q0bEh1bzlLTlhqVnpUSndBSlpqdE10bkRWUW90V3VTWm9DdVNIcWxXbUFpS2NCRE5n?oc=5)
+
+---
+
+### [Woman with chest pain and possible pulmonary embolism, Troy NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcnMtc1lrcFcwNVdyU0NSc21MLUxGTEIxWTI4MTN4YWZ5MWNJUENqejdNUm1sTl9oRm9KN0JUSTNrQ0x6Sl9JNGs2SE9QSm96V2NfTlFQSklMdFJyMThNNmFwUTBFZUpQN0FVRTRuSFZmTzRKRGQ1a0xzNDV4d0x0ek9DRmliNnpBQk1lR2o0MU53dFFleDVhRVpPVW1vRXJvUGFReGp5Q29iYU9mUXJ5UnYzcjhldHBta2E4b1dsRGc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → predicted indication “venous thromboembolism” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcnMtc1lrcFcwNVdyU0NSc21MLUxGTEIxWTI4MTN4YWZ5MWNJUENqejdNUm1sTl9oRm9KN0JUSTNrQ0x6Sl9JNGs2SE9QSm96V2NfTlFQSklMdFJyMThNNmFwUTBFZUpQN0FVRTRuSFZmTzRKRGQ1a0xzNDV4d0x0ek9DRmliNnpBQk1lR2o0MU53dFFleDVhRVpPVW1vRXJvUGFReGp5Q29iYU9mUXJ5UnYzcjhldHBta2E4b1dsRGc?oc=5)
+
+---
+
+### [Inquis Medical Completes Enrollment in IDE Study of Next-Generation Powered AVENTUS™ Thrombectomy System for Pulmonary Embolism](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZ2hGZTRlTEFxVFUtajE1V0h3UzhfSGt1alFGWXdObjdaTlphRUNTSEdqVzNrdzhNazhxaFdyNDZodXRjbTBKZ25OWmlzc3J0RzFDWXlIOXZXckdfN3daYkdvbEFkMDc1MTY5Vjk5ZHlFNUpQMGVQZEJDUlRVUjNkNExteE9LTVlvVVE4cEJFLUZFbVBJM1A0ZFRzUktkWW44dU5jSGdpaXdlMTRfRUFzN0JMckd1REhHelpsVEpiV2NlMlk2cHJ6MmZEU1dQOUd6VldWeHk4NEJZMUJpSk9DdTFvOERkcVBJOE1qbUNkbzJlY3d0a0pDa3FR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → predicted indication “venous thromboembolism” (L5)</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZ2hGZTRlTEFxVFUtajE1V0h3UzhfSGt1alFGWXdObjdaTlphRUNTSEdqVzNrdzhNazhxaFdyNDZodXRjbTBKZ25OWmlzc3J0RzFDWXlIOXZXckdfN3daYkdvbEFkMDc1MTY5Vjk5ZHlFNUpQMGVQZEJDUlRVUjNkNExteE9LTVlvVVE4cEJFLUZFbVBJM1A0ZFRzUktkWW44dU5jSGdpaXdlMTRfRUFzN0JMckd1REhHelpsVEpiV2NlMlk2cHJ6MmZEU1dQOUd6VldWeHk4NEJZMUJpSk9DdTFvOERkcVBJOE1qbUNkbzJlY3d0a0pDa3FR?oc=5)
+
+---
+
+### [UC Davis Health named Comprehensive Care Pulmonary Embolism Center of Excellence - UC Davis Health](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSFd5cTU5NGwwZTFyc3NoSWtUX0hoeG1HMjRRai1QU00tSXVra3FiX1cyWlIyTmlrbE5pZDVKaC1pUUx2SmZGUlI5OFVOQXN1clNIVnl2elhhUFpUNTBpVkNFRUd5RmtjdkFUdDNfWWl0dEdvdm9YdHFuejZiR2lfNFE1ZDBXakVqT0VXMjY5cmVmb0tpUVZvQVZaYThNVUo4c3EtVnZYWmVYSGZzVmxtaWFybzEtbEd5Y0NWUlB6dDZmb3hjcXk3czVBYWR1eUQzQm9MT3lrT1ZmTmFET2pFMU5n?oc=5)
+
+2026-12-16 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → predicted indication “venous thromboembolism” (L5)</span>
+
+Source: [UC Davis Health](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSFd5cTU5NGwwZTFyc3NoSWtUX0hoeG1HMjRRai1QU00tSXVra3FiX1cyWlIyTmlrbE5pZDVKaC1pUUx2SmZGUlI5OFVOQXN1clNIVnl2elhhUFpUNTBpVkNFRUd5RmtjdkFUdDNfWWl0dEdvdm9YdHFuejZiR2lfNFE1ZDBXakVqT0VXMjY5cmVmb0tpUVZvQVZaYThNVUo4c3EtVnZYWmVYSGZzVmxtaWFybzEtbEd5Y0NWUlB6dDZmb3hjcXk3czVBYWR1eUQzQm9MT3lrT1ZmTmFET2pFMU5n?oc=5)
+
+---
+
+### [UC Davis Health named Comprehensive Care Pulmonary Embolism Center of Excellence - UC Davis Health](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQT3VIRTVSOUpMSFlFSERNajBwNXJxcVRFcDZ3QzdYbHBpLTNnNXlEY1ZldnZNaGxlcjRkR0p5RktBX2ZWRDR0R0FvU1VlVXM3eWNWanpPb3o3QkpSZUdGQjRRS0duZzE1dDUxS3FiV1VPazc4TVdQMlk1MXJ0NDFNdkpPSDh0cHA3YlhzTTR0cm1LaHdYcEFHNUhCNjZvbHZyZUhZdUk0YVROVTFZVGNGRWVQTjNvQkZXb29hN0w1Qm9CUTRQOXo3aWxnRDQxWENqbVQ3Vg?oc=5)
+
+2026-12-15 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → predicted indication “venous thromboembolism” (L5)</span>
+
+Source: [UC Davis Health](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQT3VIRTVSOUpMSFlFSERNajBwNXJxcVRFcDZ3QzdYbHBpLTNnNXlEY1ZldnZNaGxlcjRkR0p5RktBX2ZWRDR0R0FvU1VlVXM3eWNWanpPb3o3QkpSZUdGQjRRS0duZzE1dDUxS3FiV1VPazc4TVdQMlk1MXJ0NDFNdkpPSDh0cHA3YlhzTTR0cm1LaHdYcEFHNUhCNjZvbHZyZUhZdUk0YVROVTFZVGNGRWVQTjNvQkZXb29hN0w1Qm9CUTRQOXo3aWxnRDQxWENqbVQ3Vg?oc=5)
+
+---
+
+### [Inquis Medical Completes Enrollment in IDE Study of Next-Generation Powered AVENTUS™ Thrombectomy System for Pulmonary Embolism - Business Wire](https://news.google.com/rss/articles/CBMikAJBVV95cUxPYlg3WkVzQl9kbElhM0hYUW4tQlZENWtqOGJJQ3VtU3lpeDZfa1dFbTNZQm5naGFNX2xtQlFoTGJFSnpKLXhMVTE1ZEV0YUhqb0JWQXU4LTlfY3EzemltYjVhLU5pRkNTekJ1aDFsRjRMMVhvTEk5ZjB5djRjbnJyQ0NaQ1d5U2xHNWtTbmd1T1JWR0NyQUN6eUFob0t0M1o2THRNcGNGM2x3dUpWTzgteXRDQTFQV2lPdEx3SlRnNjdyZFBPOTllc1VXYWFuRzNPbnpFVDhVZWpqc1I2S3NCbGpwN3J0cVVWTVF5RFBmY21lT3g2cmREWkdHcEl1WDctYkVzaEhqX3JPdGF0YkVjSQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → predicted indication “venous thromboembolism” (L5)</span>
+
+Source: [Business Wire](https://news.google.com/rss/articles/CBMikAJBVV95cUxPYlg3WkVzQl9kbElhM0hYUW4tQlZENWtqOGJJQ3VtU3lpeDZfa1dFbTNZQm5naGFNX2xtQlFoTGJFSnpKLXhMVTE1ZEV0YUhqb0JWQXU4LTlfY3EzemltYjVhLU5pRkNTekJ1aDFsRjRMMVhvTEk5ZjB5djRjbnJyQ0NaQ1d5U2xHNWtTbmd1T1JWR0NyQUN6eUFob0t0M1o2THRNcGNGM2x3dUpWTzgteXRDQTFQV2lPdEx3SlRnNjdyZFBPOTllc1VXYWFuRzNPbnpFVDhVZWpqc1I2S3NCbGpwN3J0cVVWTVF5RFBmY21lT3g2cmREWkdHcEl1WDctYkVzaEhqX3JPdGF0YkVjSQ?oc=5)
+
+---
+
+### [CT for pulmonary embolism climbs, diagnostic yield falls](https://news.google.com/rss/articles/CBMitwFBVV95cUxPeXhMT2d5alg1RVRBOGJqLUlqQ1JVQTlHTlNtZTB0WG9COWxHMHh3dnBhQnFyd0Q5WWYtak83dHBlOGNEdU5WLTZUMTBRVGV5b2RXUkJxM3Q2M19qaVd4YUNRRjI4eHVnUDhjSGFiOEpJdkxad251aV9VakR6MTY3S2ZZX2Vycl9EdmlkczB0Yl91dXNPNzhBTjlncjVSZ25TOVFfcDloQVdockUteXNORjJFQWVpOWM?oc=5)
+
+2026-12-14 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → predicted indication “venous thromboembolism” (L5)</span>
+
+Source: [AuntMinnie](https://news.google.com/rss/articles/CBMitwFBVV95cUxPeXhMT2d5alg1RVRBOGJqLUlqQ1JVQTlHTlNtZTB0WG9COWxHMHh3dnBhQnFyd0Q5WWYtak83dHBlOGNEdU5WLTZUMTBRVGV5b2RXUkJxM3Q2M19qaVd4YUNRRjI4eHVnUDhjSGFiOEpJdkxad251aV9VakR6MTY3S2ZZX2Vycl9EdmlkczB0Yl91dXNPNzhBTjlncjVSZ25TOVFfcDloQVdockUteXNORjJFQWVpOWM?oc=5)
+
+---
+
+### [From Deep Vein Thrombosis to a Diagnosis of Systemic Lupus Erythematosus Complicated by Probable Myositis and Lupus Pericarditis: A Case Report](https://news.google.com/rss/articles/CBMijgJBVV95cUxPOWxod2tpd3FncXJGd2ZBVk05Ym4zRnRPVFkwbUhYMWpiS0QyRG4zcGFvVXdJT3NTWHBWMTdyUVhVR2d0M01Jbk54YWJyc0NLaVNCOHJJLTZtMTEzajN2Z0VBNlFjalF2cERHZGpXSEJ1bE9OTng0OHBISk9DVTFPVmt4UG5UNlB0dlI5QkZTVmxaS3h5WGRzaTJuYzlGbV95SXV6aW9nRElXMG1kUUx1STRaX2dqMGhWWk1XTTE2S1J0Y1Z6YlpWM1NyUmh0aHpxVGk4RVZZMG5wdUl6UWMzSG91VUVOWHpkN0lkRzg2T3JoWGNPOUhIUUI3Q1p6elJRenlQTkFrU0xYTkp3aHc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">myositis</span> <span class="news-indication-tag">deep vein thrombosis</span>
+
+<span class="news-basis">Link: “deep vein thrombosis” → predicted indication “venous thromboembolism” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMijgJBVV95cUxPOWxod2tpd3FncXJGd2ZBVk05Ym4zRnRPVFkwbUhYMWpiS0QyRG4zcGFvVXdJT3NTWHBWMTdyUVhVR2d0M01Jbk54YWJyc0NLaVNCOHJJLTZtMTEzajN2Z0VBNlFjalF2cERHZGpXSEJ1bE9OTng0OHBISk9DVTFPVmt4UG5UNlB0dlI5QkZTVmxaS3h5WGRzaTJuYzlGbV95SXV6aW9nRElXMG1kUUx1STRaX2dqMGhWWk1XTTE2S1J0Y1Z6YlpWM1NyUmh0aHpxVGk4RVZZMG5wdUl6UWMzSG91VUVOWHpkN0lkRzg2T3JoWGNPOUhIUUI3Q1p6elJRenlQTkFrU0xYTkp3aHc?oc=5)
+
+---
 
 ### [Venous Thromboembolism in Multiple Myeloma Occurs Primarily After Diagnosis, ASH Research Shows - Physicians Weekly](https://news.google.com/rss/articles/CBMizAFBVV95cUxNN3dPMGZiTWpXVGtnOTRtN2w3MzJqTmdhdTAxaWpqekFfVXpHNlh6Zks0cGd6VXl6VmlLTloweHM5NUx3X01nbmFWS0t5STJTUFhIbl9CNlZNRDlVRTdmUkQ2YXNtdHBhdVV3VnZrQXF1MldYeUpEaHRmTzVjZGVueVBmZGFvTkxwQm5feS1UY3ZXQVVnTjlfZ0ttZ2dQSGZhQ0NVZjN6MlR6VEJpcFhPTWpmaEdNNllhQ09FOTE3S0Q2MlpFRlV3NkFqRzc?oc=5)
 

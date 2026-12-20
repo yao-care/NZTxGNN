@@ -3,9 +3,9 @@ layout: default
 title: "lyme disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lyme disease. 6 articles, 1 related drugs."
+description: "Health news about lyme disease. 9 articles, 1 related drugs."
 permalink: /news/lyme-disease/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-15
 ---
 
 # lyme disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about lyme disease?">
-<strong>lyme disease</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>lyme disease</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “lyme disease” and li
 </ul>
 </div>
 
-## Related News (6)
+## Related News (9)
+
+### [How Lyme disease evades the immune system—and why it matters - Medical Xpress](https://news.google.com/rss/articles/CBMiekFVX3lxTFBLYXlZNUpfeXVtc0xrSWItNW5mT0FLcUpRZ1YzMUF0WENsNFVONDl4UEd4alpqM29xdUs5SFZ3N1A1RHR2eU51SjBHNXk2YnFLNFVkZGNGaHVsYWlkSHF3c05IQl9ZTkVBaE9EbVpnb3JaZTdUREIyS2dB?oc=5)
+
+2026-12-14
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiekFVX3lxTFBLYXlZNUpfeXVtc0xrSWItNW5mT0FLcUpRZ1YzMUF0WENsNFVONDl4UEd4alpqM29xdUs5SFZ3N1A1RHR2eU51SjBHNXk2YnFLNFVkZGNGaHVsYWlkSHF3c05IQl9ZTkVBaE9EbVpnb3JaZTdUREIyS2dB?oc=5)
+
+---
+
+### [Winter tick bite: Lyme disease risk from deer ticks - The Weather Channel](https://news.google.com/rss/articles/CBMiekFVX3lxTE9fRW16Qjk3UkRtVTRJXzN0a2UzU3pHbGtmR19rZjhiZXJtdEIyVnpOX1BQdkF5RGl6SlluMDhxRTAtTHA4WVAzRUo5Z2tLZzdIZHVESFEzSDZQWmtBX1JFMldMTVJHdVhvWnVZY0l6RGhONHlxTXdTcFJn?oc=5)
+
+2026-12-13
+
+Source: [The Weather Channel](https://news.google.com/rss/articles/CBMiekFVX3lxTE9fRW16Qjk3UkRtVTRJXzN0a2UzU3pHbGtmR19rZjhiZXJtdEIyVnpOX1BQdkF5RGl6SlluMDhxRTAtTHA4WVAzRUo5Z2tLZzdIZHVESFEzSDZQWmtBX1JFMldMTVJHdVhvWnVZY0l6RGhONHlxTXdTcFJn?oc=5)
+
+---
+
+### [How Lyme disease evades the immune system — and why it matters - Waco Tribune](https://news.google.com/rss/articles/CBMijgFBVV95cUxPcmQ5OTVqQm44eVRTX0g5SXVEa0RZLWxmcjVHVm9zVGRudVU0OUxlRERnTFVJLVhYZ2tlVHhld3pkMWx4MFpva01nV1I2NERPclFBOU5CV1FnZE5QMGRwVXc3enMwYkI0TUQ2RkJ2UGV2d3RMVGEyakItMEJnMFp0YlhzaE44VGluTHVuMVhn?oc=5)
+
+2026-12-11
+
+Source: [Waco Tribune-Herald](https://news.google.com/rss/articles/CBMijgFBVV95cUxPcmQ5OTVqQm44eVRTX0g5SXVEa0RZLWxmcjVHVm9zVGRudVU0OUxlRERnTFVJLVhYZ2tlVHhld3pkMWx4MFpva01nV1I2NERPclFBOU5CV1FnZE5QMGRwVXc3enMwYkI0TUQ2RkJ2UGV2d3RMVGEyakItMEJnMFp0YlhzaE44VGluTHVuMVhn?oc=5)
+
+---
 
 ### [Suffolk Closeup: Lyme Disease Update - The South Shore Press](https://news.google.com/rss/articles/CBMiigFBVV95cUxPTk85T2w0OXNZUWJBbzNQajNFMDlleTVLNFA2cmpCUXRpN0laVUJCY3Z0QlNLYmQ4T2pENEFRWGtFanlPMjM0allZaE9SQ043dE9Pdi1NbjE5Y2RZVjdlWnBORUp4UHlHNUZrM0lYZEltSDhGZUl6S3MyU0g3WHRqUkdLOV8wU3llQXc?oc=5)
 
