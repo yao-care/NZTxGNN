@@ -3,9 +3,9 @@ layout: default
 title: "Sanfilippo (sanfilippo syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Sanfilippo (sanfilippo syndrome). 27 articles, 1 related drugs."
+description: "Health news about Sanfilippo (sanfilippo syndrome). 28 articles, 1 related drugs."
 permalink: /news/sanfilippo-syndrome/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Sanfilippo (sanfilippo syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Sanfilippo (sanfilippo syndrome)?">
-<strong>Sanfilippo (sanfilippo syndrome)</strong> currently has <strong>27 news articles</strong> and 1 related drugs.
+<strong>Sanfilippo (sanfilippo syndrome)</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “Sanfilippo” and list
 </ul>
 </div>
 
-## Related News (27)
+## Related News (28)
+
+### [John B. Sanfilippo & Son, Inc. (JBSS) Stock Forecasts - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMikwFBVV95cUxOaFNKVm9xR01RdkZqb2xPS0JVWjFMQW1tZExyVjJ4NERHMXJwT3QwT0RVWEpFb3NxQ3lkM3Z2VWVCb3FZZnNWSmZpOWNkOFo4aVQtdHNjTjM0Z0xiX2JPRnZhRk9fRzVUWWFmOHhPYjZQeXVwVThoYmk5Mm1UdHBtQnNMYy1VNllNZXJJUmp3MlhMMWs?oc=5)
+
+2026-12-18
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMikwFBVV95cUxOaFNKVm9xR01RdkZqb2xPS0JVWjFMQW1tZExyVjJ4NERHMXJwT3QwT0RVWEpFb3NxQ3lkM3Z2VWVCb3FZZnNWSmZpOWNkOFo4aVQtdHNjTjM0Z0xiX2JPRnZhRk9fRzVUWWFmOHhPYjZQeXVwVThoYmk5Mm1UdHBtQnNMYy1VNllNZXJJUmp3MlhMMWs?oc=5)
+
+---
 
 ### [A nasal peptide may restore some neurological functions in Sanfilippo syndrome - Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxOM21XY3ZZYW9ITlBjenpxcE9nSkVmbUdjaVphcUNvN2lTZmt0RlNZamdqSW12c0dyeXhpQk5ULVdRM094VXg1ekNjZjYyNzRzcDA5SGpXX0hvOUhjZU9MQUZERXFjeHI2QVNqYnRyT3VzR0xtSF9rWjFzOXhXalhuSm9BOUg3T1FkeW1lQ3ZSWThkbjV3Wmc?oc=5)
 
