@@ -3,9 +3,9 @@ layout: default
 title: "respiratory failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about respiratory failure. 6 articles, 1 related drugs."
+description: "Health news about respiratory failure. 7 articles, 1 related drugs."
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-20
 ---
 
 # respiratory failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about respiratory failure?">
-<strong>respiratory failure</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>respiratory failure</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “respiratory failure”
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Warning: RSV virus causes pneumonia and severe respiratory failure: Over 80% of children are susceptible.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOVjFINEV6MEYyOHZtS1lPTEZUT2E5d1NDNDRDb2JueUlicWNFVUc2b3hVdXpxcmdWVDVsMHlycTFSTXNWcXVHUGdfbHJfbGw0cGpyR2Q1YllkQmZLVzBpYVZfX0xTb1FpU3BESWxmLTRfTmF6RGJVZWsyZll1SUJITWxwZkRjWXlKNUh6eFRkcXdGMU1PaVJV?oc=5)
+
+2026-12-19
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOVjFINEV6MEYyOHZtS1lPTEZUT2E5d1NDNDRDb2JueUlicWNFVUc2b3hVdXpxcmdWVDVsMHlycTFSTXNWcXVHUGdfbHJfbGw0cGpyR2Q1YllkQmZLVzBpYVZfX0xTb1FpU3BESWxmLTRfTmF6RGJVZWsyZll1SUJITWxwZkRjWXlKNUh6eFRkcXdGMU1PaVJV?oc=5)
+
+---
 
 ### [Richard's Recovery From Respiratory Failure and Traumatic Brain Injury - Kindred Hospitals](https://news.google.com/rss/articles/CBMirAFBVV95cUxPQS1RZlp4bXp0UFQxOUFzM3NLQlNBUGlWdG1pV0JNUFp1MTRLejhKeWpmX1hrMS1OcE45Q0Y0UzdENTRHeEE1NlRxdUM3ZkJIb0UzaHdnRzRnZ1R3NmltYlNmRHBfY3hTZzlac0h5TTJTSXFrNGhMcFBoYjJYZzJ6M2tkUXVJdU5lRnlpclFNdHVrZ25FTDVtRktGUHNxUmVSdVAwa3dFM19kdEht?oc=5)
 

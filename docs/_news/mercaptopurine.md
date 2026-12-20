@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mercaptopurine. 8 predicted indications."
 permalink: /news/mercaptopurine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Mercaptopurine News
@@ -179,6 +179,16 @@ Source: [Rare Cancer News](https://news.google.com/rss/articles/CBMilgFBVV95cUxP
 <span class="news-basis">Link: “tumor” → predicted indication “myeloid leukemia” (L3)</span>
 
 Source: [Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFA3V2loXzAyaFF6RDJjWlpZTUJsdDdTT1NlOER3T1M1VDU4RkhPWklycVRVaVBrMWVuRm40?oc=5)
+
+---
+
+### [JAK Inhibitors Impair Cancer Cell Clearance in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNUtrcFhqN09FNkEzUFE4X3BuaW4tNFhFSUlmWU9xVjRpSnJScmVjdVRjdVI1YmtWLVVjU2NLYWNVbE1NZ3VPMmhvWHk3TGVaMV9TQzFBX2FqOWNqOFBGY0p5RUVXaXlKZkFyQldISjRUZVpvVVcxb1NEaGhMNlpNWk1BY1RlMFhsR3RkTHRpVXlBNWYzVi0zeHY1LVp4T1JfT1NvR0JobTVoZVRkYzMyQzY0SQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNUtrcFhqN09FNkEzUFE4X3BuaW4tNFhFSUlmWU9xVjRpSnJScmVjdVRjdVI1YmtWLVVjU2NLYWNVbE1NZ3VPMmhvWHk3TGVaMV9TQzFBX2FqOWNqOFBGY0p5RUVXaXlKZkFyQldISjRUZVpvVVcxb1NEaGhMNlpNWk1BY1RlMFhsR3RkTHRpVXlBNWYzVi0zeHY1LVp4T1JfT1NvR0JobTVoZVRkYzMyQzY0SQ?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNWpsM1BW
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
 
 Source: [NBC Los Angeles](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQlFySTVXM01kT2R3cVZLU3lQb182dVRxQUpYVUlBSDF0bWEyWXdWeUhDTnU2Q1ZmYnZkWWdWUzEzeWtQbWExX2NHZmRLTHNObGozbC1RVG92NkgzelRYakRIaHotV3dFQ05JNEJzemlObHBzSVFOcUZnbUh3V1d6bmhLMlM2a0NGNDY5S3B5NVVlTWo0RGVGX0dHUGZBLUJEdk5zMU9BWi1LTnR5c2ZJ0gG3AUFVX3lxTE9VVjN4bmgxTzRyRU40UXgxMTZYU3FUQ1pPME1CMFJlcFJwUWE4WmQyUFZrNHNtcVVvb3VhbGRTSWpEYm5tWkFNX0w4dHFDdjJKWEpfMGktSF9hTnFPRW9DaDNDdm9OM1hWTzJIZjZpUnh3clNpQUw0MHByQnU3WVIyNmk5eW5xRG1sNDlVclRYWllnZDFiTHB2U0gybktEMm03WXNjdERvazR6Ny1oRzcySDVtVXFMOA?oc=5)
-
----
-
-### [Julian McMahon Cause of Death: The Charmed and Nip/Tuck Star Kept His Cancer Private, Then the Medical Examiner Record Spoke - The Union Star](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9TX1JYUFc2VVRZNTNnQ3l3bUIwRG95b2JqS19HdmRNVEVmR2lxYnJGa01MVDRGdy1XYW44dTZJOEZnLURqM005VGdiNXZZc1QzSjJFeHFxOA?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
-
-Source: [The Union Star](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9TX1JYUFc2VVRZNTNnQ3l3bUIwRG95b2JqS19HdmRNVEVmR2lxYnJGa01MVDRGdy1XYW44dTZJOEZnLURqM005VGdiNXZZc1QzSjJFeHFxOA?oc=5)
 
 ---
 

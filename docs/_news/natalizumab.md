@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Natalizumab. 5 predicted indications."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Natalizumab News
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 </div>
 
 ## Related News (50)
+
+### [Psoriasis Microneedle Systems Remain Short of Autonomous Treatment](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeDhuNVYwVVZjbWhacUN4UnUwVXdWeFk3NjdoMjdOS25nZW9tOVNwdDctWDlXV1F0NDVlTVBPNFR4LXhjMFVjbno5RWhoVkFVOXZOd1NaTGtUaHE4eXhxTzBrZ2VIUlhuckJCOExDYUZtTDF5U3daazgwRDJ6OE5IRnBiOHlxTHoyOHE2SzlYN0hhNnBVbHc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeDhuNVYwVVZjbWhacUN4UnUwVXdWeFk3NjdoMjdOS25nZW9tOVNwdDctWDlXV1F0NDVlTVBPNFR4LXhjMFVjbno5RWhoVkFVOXZOd1NaTGtUaHE4eXhxTzBrZ2VIUlhuckJCOExDYUZtTDF5U3daazgwRDJ6OE5IRnBiOHlxTHoyOHE2SzlYN0hhNnBVbHc?oc=5)
+
+---
 
 ### [New treatments offer hope for people living with Psoriasis](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMXNpaENZQ1dncGRUUzBiVVNJTjRDTHRtNWFEak96aFdwTzI5RTV1bjdqU0tDWDZkSjB0d2ZkZ2xBb0F0UVZ3MjFVTXZ3eENTQjE2UjUzSWZBRGtwdExXc3BaVmpYSGIxekFLa3pUaWl0UU9lRkVDLVVGSmlqQXhIQi1BTl9QS1BCUkx3QkhCOWlDQVVVQzgxd2k2TGpTMUZBOWVMRXdRbGtuSDhWTTlDN2JSVmZuY3NWc0h2ZzZuRnhFUQ?oc=5)
 
@@ -526,16 +536,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOe
 <span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ0ZBM2kzOWhDcTJZRnJ4UUQ0bGtKeXVReDJNa09VekRVS0xnOGVXcDhQQ2dwRWkyVVlzeTkxaWktSDBWNzBHUEtZZ29tcTVBcWI4NDg0dmZ2Y2p5Tm1TOXZSTkdkZjVJUXNmNTRRb0h2azk0VW1UTlBmTVRiS1JULTNnbl9VYVQ5YXA2ekU1bEEydXRjZmtLbDRtUTJDV3Q2SHd4YWV0VHU0aTQ?oc=5)
-
----
-
-### [Psoriasis Pipeline 2026: Who Is Leading the Race? Top Companies and Emerging Therapies to Watch by DelveInsight](https://news.google.com/rss/articles/CBMingFBVV95cUxQRVZBLW56a2h2RFJlWElDdGRKQnlPSGJZTkFGcm9uWnltaExoOUFFQ1ktS3I2S205V0xpN2JEdnFLX2VtM1NQaWs1aUZkMS1Cc0p3bFM0VnJQR3RYSTRrRmctSDFGWkZ5ck1SMDlqbmVPUGR1d2x1aGQzZU5reGpIQXN1bU5NVmNiUEhHWi1ORVVkcVVTaWF4aTh3NURlZw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxQRVZBLW56a2h2RFJlWElDdGRKQnlPSGJZTkFGcm9uWnltaExoOUFFQ1ktS3I2S205V0xpN2JEdnFLX2VtM1NQaWs1aUZkMS1Cc0p3bFM0VnJQR3RYSTRrRmctSDFGWkZ5ck1SMDlqbmVPUGR1d2x1aGQzZU5reGpIQXN1bU5NVmNiUEhHWi1ORVVkcVVTaWF4aTh3NURlZw?oc=5)
 
 ---
 

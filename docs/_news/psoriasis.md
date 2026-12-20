@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about psoriasis. 50 articles, 1 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # psoriasis News
@@ -31,6 +31,14 @@ This page brings together the latest health news about “psoriasis” and lists
 </div>
 
 ## Related News (50)
+
+### [Psoriasis Microneedle Systems Remain Short of Autonomous Treatment](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeDhuNVYwVVZjbWhacUN4UnUwVXdWeFk3NjdoMjdOS25nZW9tOVNwdDctWDlXV1F0NDVlTVBPNFR4LXhjMFVjbno5RWhoVkFVOXZOd1NaTGtUaHE4eXhxTzBrZ2VIUlhuckJCOExDYUZtTDF5U3daazgwRDJ6OE5IRnBiOHlxTHoyOHE2SzlYN0hhNnBVbHc?oc=5)
+
+2026-12-19
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeDhuNVYwVVZjbWhacUN4UnUwVXdWeFk3NjdoMjdOS25nZW9tOVNwdDctWDlXV1F0NDVlTVBPNFR4LXhjMFVjbno5RWhoVkFVOXZOd1NaTGtUaHE4eXhxTzBrZ2VIUlhuckJCOExDYUZtTDF5U3daazgwRDJ6OE5IRnBiOHlxTHoyOHE2SzlYN0hhNnBVbHc?oc=5)
+
+---
 
 ### [New treatments offer hope for people living with Psoriasis](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMXNpaENZQ1dncGRUUzBiVVNJTjRDTHRtNWFEak96aFdwTzI5RTV1bjdqU0tDWDZkSjB0d2ZkZ2xBb0F0UVZ3MjFVTXZ3eENTQjE2UjUzSWZBRGtwdExXc3BaVmpYSGIxekFLa3pUaWl0UU9lRkVDLVVGSmlqQXhIQi1BTl9QS1BCUkx3QkhCOWlDQVVVQzgxd2k2TGpTMUZBOWVMRXdRbGtuSDhWTTlDN2JSVmZuY3NWc0h2ZzZuRnhFUQ?oc=5)
 
@@ -421,14 +429,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxQRVZBLW
 2026-12-03
 
 Source: [NewBeauty](https://news.google.com/rss/articles/CBMigwFBVV95cUxQSDJjVHcwM19ZQ0RnVlBqX0ZuM2d4dWJ0M01HQ05rWGtEYXZPVWd5aElpTFluVHZEME5WeE5oZDR0dWlmMEZ6cHNYR2Nkc25VNi1LXzJaUEhsMmdjSjFZWTBfWW1ucWVXMnFUdkExN0Jad29QNi1TLUJsNmFsVFJ5WkNkVQ?oc=5)
-
----
-
-### [Technological Advancements Drive Growth in the Chronic Plaque Psoriasis Market](https://news.google.com/rss/articles/CBMingFBVV95cUxOcmt2bnR1M3RGb1lfR2JWWV80R3JhQ2xNS3dONVNOOWxVNFBTblVldjBwNXJWQV96NFVQYzJyWFU3YXNBc040Z0VYZG4xTExNTWJzWkh3aTQ0R0N3YXZYUjVOQUV1cFlUZzBldzBKTUtKMHo2b04tZERVY2VVWkFuZ29KYlpTZE1hWE9NWkdhZkVsQkQ3bEFSbEhBSTV3dw?oc=5)
-
-2026-12-03
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxOcmt2bnR1M3RGb1lfR2JWWV80R3JhQ2xNS3dONVNOOWxVNFBTblVldjBwNXJWQV96NFVQYzJyWFU3YXNBc040Z0VYZG4xTExNTWJzWkh3aTQ0R0N3YXZYUjVOQUV1cFlUZzBldzBKTUtKMHo2b04tZERVY2VVWkFuZ29KYlpTZE1hWE9NWkdhZkVsQkQ3bEFSbEhBSTV3dw?oc=5)
 
 ---
 
