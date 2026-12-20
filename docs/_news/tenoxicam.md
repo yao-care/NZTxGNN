@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Tenoxicam with the latest he
 
 ## Related News (50)
 
+### [John Cena Reveals His Latest Hair Loss Treatment After Two Hair Transplants](https://news.google.com/rss/articles/CBMioAFBVV95cUxOWWxoWW5Bc0YwMUdYLWRXU1hEQjFsU3VaU0dheldZN2dPRTk2MTBIa0NnOG1wM2d3ancxd3dFU0lSQXJVWlEwYjlIakhNdjlJX1otWjFOaXRqTlZVb3dNcTlmUl9xYWFlU3lxbDVQZ1YwWWRSam5zbVhnb1BBWUdvQWdoZUhPR2JuR0NOQnNyZDdmcU1FNklaTXFxaGZXWmV4?oc=5)
+
+2026-12-20 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMioAFBVV95cUxOWWxoWW5Bc0YwMUdYLWRXU1hEQjFsU3VaU0dheldZN2dPRTk2MTBIa0NnOG1wM2d3ancxd3dFU0lSQXJVWlEwYjlIakhNdjlJX1otWjFOaXRqTlZVb3dNcTlmUl9xYWFlU3lxbDVQZ1YwWWRSam5zbVhnb1BBWUdvQWdoZUhPR2JuR0NOQnNyZDdmcU1FNklaTXFxaGZXWmV4?oc=5)
+
+---
+
+### [124,000+ Reviews! Shoppers 40+ With Hair Loss Say This $10 Rosemary Oil Works ‘Like Magic’](https://news.google.com/rss/articles/CBMilAFBVV95cUxOLTd2MmEzY1hPdS13MEg5aVUzRkY0OV9fUE9KLUN3dWc0UmYyaE1COEJIcktMNEt4eGF3bkp4UXBia1BjZlE2NWRpdlQzRUlvUXpBaUtwZWczNWFlYk1NRjFQajRhNEdxbWhaM1gzZlhabXVOYTJWSzBLVmdHRGVnQ0dQc3NqS3ZWdWFOR1pDWDFxVDh2?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMilAFBVV95cUxOLTd2MmEzY1hPdS13MEg5aVUzRkY0OV9fUE9KLUN3dWc0UmYyaE1COEJIcktMNEt4eGF3bkp4UXBia1BjZlE2NWRpdlQzRUlvUXpBaUtwZWczNWFlYk1NRjFQajRhNEdxbWhaM1gzZlhabXVOYTJWSzBLVmdHRGVnQ0dQc3NqS3ZWdWFOR1pDWDFxVDh2?oc=5)
+
+---
+
 ### [Baseline SALT Score Predicts Response in Pediatric Alopecia Areata - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDFLY1Z6ZUlVSXNyRjhIOFB5N0FiRVRCRk5pNVI1WU4wZWNwdE1EZ0FOdGZSakRHQ1o2RTdjMmxZQkdFWXFDb2NBb0ZQM19Xci1sTHZWVEN3ckFjRGFwUTIyZDllUGtUSTd3ZW5yZldINS1hLVR2bk5ZU2lsUFA1cUY1S0VTUEVrZ3c2czJWVmw5Tm15cTJJ?oc=5)
 
 2026-12-19 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
@@ -519,26 +539,6 @@ Source: [NDTV Sports](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLXpMU
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSl9BNFNhdlRyWU1FT1c4QzVIV1dTLXExZ2VQbGUtNHJ3Rk45ZFNXaUYxYl9fSVNSNEQwM0JtRjg1NTR0TVF1cHUyNmFUb29TZ0R6ZXpnWGpndkhaaHJnUEl5NVlZdzladk5QWUdVY2paSFZRNUlNelQ2czgxcVAyWUU4cURRY1JKQl9DUzFDaVlHcjhhWVY3OG5BUS03RUMwd3ZOM1ZLaE9MV2tnS0gyVFozSmxEUWp0UUt1RHdkSElSeGphQ2g2TkMxM3NRQ2ZBT2lscGUtQ1g4eHl2U0xwRTI3X1FtZ9IB6wFBVV95cUxNNTFGZWswNUNEd1RhbzBINXpwYUtBcWxBM0N4dXg3dG55WFVsa25TTjdpc2NCWkF5RjdDZXhheVF0RkdvWTRmZTRRUmlLN1NwU2RVY3ZsYVVYUmFfT2lwTGV1STVkaENGeXZLRHUzdW5IaHRTOTdlNE1CX3czc1U4a05Qb3ZHUVZ2TkVPRGRqUUh6RWZDNEFqWDJKZFo2cjk5SFIybTNzVkQ2dVhzSnljSDJaVXRhRzFZalM3T2hJaHVpbUQ2MTVacGx2Zk11T2N5MXYzcXdFUUZVSFFDNHJ6MjlfN0hmWVFTeUtn?oc=5)
-
----
-
-### [Are you making your hair loss worse? A dermatologist reveals 6 men's haircare mistakes to avoid](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWEg2MUZZbmZYRjhZUXNDS1JWdHpNNnRNUDJZUkE1amIzR1lNODY3UkdzLURud0xyaE5DTzV5bl9uZ05KbExZYmVHVDNLdnpvbGpVckl4dk1SUTlBTVdtZmFHLTc1eWdpSXc3TS03eHJwcHNvWUNXN3ZhSXZxSUkxQ1YxY2hjVUd5aXRMMEFFWnJsWlJ0T1ZKWDhNdVFGZmtSdGNOOWNGd3FQYldNRXBnY0h5R2t1U05TenlHNkx6Z0V2cGVmVW14QQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [mensfitness.co.uk](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWEg2MUZZbmZYRjhZUXNDS1JWdHpNNnRNUDJZUkE1amIzR1lNODY3UkdzLURud0xyaE5DTzV5bl9uZ05KbExZYmVHVDNLdnpvbGpVckl4dk1SUTlBTVdtZmFHLTc1eWdpSXc3TS03eHJwcHNvWUNXN3ZhSXZxSUkxQ1YxY2hjVUd5aXRMMEFFWnJsWlJ0T1ZKWDhNdVFGZmtSdGNOOWNGd3FQYldNRXBnY0h5R2t1U05TenlHNkx6Z0V2cGVmVW14QQ?oc=5)
-
----
-
-### [WWE Star Reveals How Bullying Affected Her While She Was Dealing With Alopecia And Hair Loss - NDTV Sports](https://news.google.com/rss/articles/CBMizAFBVV95cUxPeWIyb0RNaDU0TGpteFkwVENIdXpuMlY5Ri1hTTRfeW9LMi1kSWNiQ0NSbWY1cTM1VW1wWVVwMW9wT0R2MjJJdGd0QjRGdUo2X3hmT3dERUx3aU1aekZ6OE1wUUZLcURKTVA5S0VTb3B1OWNzbHRXODhDTmZ5bDBIUHJFU25ZeEhiV2NxSW1LZXp1UHQ0bkZlWHFfM1ZyUjljVUZQUkRkMGx2eWlMTUFVWm5BZ3JsMTBVdkI5b2x5dHNqVzhrTWp0TDc5YUU?oc=5)
-
-2026-12-05 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [NDTV Sports](https://news.google.com/rss/articles/CBMizAFBVV95cUxPeWIyb0RNaDU0TGpteFkwVENIdXpuMlY5Ri1hTTRfeW9LMi1kSWNiQ0NSbWY1cTM1VW1wWVVwMW9wT0R2MjJJdGd0QjRGdUo2X3hmT3dERUx3aU1aekZ6OE1wUUZLcURKTVA5S0VTb3B1OWNzbHRXODhDTmZ5bDBIUHJFU25ZeEhiV2NxSW1LZXp1UHQ0bkZlWHFfM1ZyUjljVUZQUkRkMGx2eWlMTUFVWm5BZ3JsMTBVdkI5b2x5dHNqVzhrTWp0TDc5YUU?oc=5)
 
 ---
 

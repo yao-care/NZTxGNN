@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Aminophylline. 9 predicted indications."
 permalink: /news/aminophylline/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Aminophylline News
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Aminophylline with the lates
 <li>Prinzmetal angina</li>
 <li class="indication-matched">pulmonary hypertension<span class="indication-tag">📰 pulmonary hypertension</span></li>
 <li>sciatic neuropathy</li>
-<li>hyperthyroidism</li>
+<li class="indication-matched">hyperthyroidism<span class="indication-tag">📰 hyperthyroidism</span></li>
 <li>kyphoscoliotic heart disease</li>
 </ul></li>
 </ul>
@@ -60,6 +60,16 @@ Source: [Women's Health](https://news.google.com/rss/articles/CBMihgFBVV95cUxPR1
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ01qM0kyTFZzQVZOaUM2Z2IzOGlKaDhhQ3ktOWhORm1fcnR6N3laUnFLMEVsZWNnQmhTMWI3YUxUelFncHJmOGlsem84MjlMQWJHdjZwSXRlTmtDdHgtNm5Tbm1teVBQQ1BiOXVKcVlJNk5KRFdjQVZfdkkxNmtTOGV6R2RYdFh3ZS1hWVRVNGNYVlhEdXJvbHZMTElMU3Jxa2c?oc=5)
+
+---
+
+### [Gareth.T and “Hyperthyroidism Guy” Sing Together; Netizens Wildly Comment: Was He Late?](https://news.google.com/rss/articles/CBMi1AJBVV95cUxOd2wwMmV3S1JLcU84WlQwY1NtMy1QVEZ1RmJYWk0tMmxfUzNQVldGbHhSYjJpZ3Z3OVhRY0FGRF9kR0ItU0VpVGNQeVNaYVdNZTFISnhsaW9jWjQ4Y0szcWdaTUltalFYSGhTNkRpd09SZngtaG0ycm1DaU0zbFFHMThRYUhFMlFfMDdEUkJfSEpzV2VZS25GazBPVUF6S3dQQS1MdlEyUkV0NkZhRUU5VGY5bXQwV01xbllnYUhLM0NtMXowVlJxUldXVU5JTnp3UWszX2ptYmdsZzUtZ01WSlR3dTY1dWVvdjgteFNLQkpMUzI1V3pNU05rd1paMF95OG9NNnBRVThlTnhRRlU5RFQ5WkdEZHNGcWhXUWNVYUxveHZ6TDlMODN0c01Qd1BBS05ZRFJBZnhoSzNtcjYwMFYzdS1MVms4ZW4tWXZ6M2duWGZ6?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hyperthyroidism</span>
+
+<span class="news-basis">Link: “hyperthyroidism” → predicted indication “hyperthyroidism” (L5)</span>
+
+Source: [联合日报](https://news.google.com/rss/articles/CBMi1AJBVV95cUxOd2wwMmV3S1JLcU84WlQwY1NtMy1QVEZ1RmJYWk0tMmxfUzNQVldGbHhSYjJpZ3Z3OVhRY0FGRF9kR0ItU0VpVGNQeVNaYVdNZTFISnhsaW9jWjQ4Y0szcWdaTUltalFYSGhTNkRpd09SZngtaG0ycm1DaU0zbFFHMThRYUhFMlFfMDdEUkJfSEpzV2VZS25GazBPVUF6S3dQQS1MdlEyUkV0NkZhRUU5VGY5bXQwV01xbllnYUhLM0NtMXowVlJxUldXVU5JTnp3UWszX2ptYmdsZzUtZ01WSlR3dTY1dWVvdjgteFNLQkpMUzI1V3pNU05rd1paMF95OG9NNnBRVThlTnhRRlU5RFQ5WkdEZHNGcWhXUWNVYUxveHZ6TDlMODN0c01Qd1BBS05ZRFJBZnhoSzNtcjYwMFYzdS1MVms4ZW4tWXZ6M2duWGZ6?oc=5)
 
 ---
 
@@ -170,6 +180,16 @@ Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMipgFBVV95cUxQYzh
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ0wxWXJPc1dENUdJM0RteTdMQkFCYU9YaGlnMkxLTEkxbkg3aFpKZkVDR1B0MU9qNDBCcnd0MmdwaFdCNk1GWjFfbDBXR0M3clRvaEd1Tm45VTh5V2dWaEZtVjFOTXNHTFBHMW9hcUNrQk5tWnRiU0NFSHg0YWQ1cUIxQk85SHVqalE?oc=5)
+
+---
+
+### [The 'Apathetic' Hyperthyroidism You Might Be Missing(1) - Psychiatric Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxPNDNZMG1tdmUzQW1JSVRueUZDZ1pYa1ZjWlAyQzRrd1V4M0FVMzVpeWpNcEV1cHYyeDVpZlpDeHBJQWtYZmdUUUVoTmx0T3VpR3FoVHNvOVpZaDZMeEQ2NGNkam8wT1V4M2JGekZENGVraHdUaF9zYmRlT1d3UXlXc2tCZ2RnY1ZpbG5OUDc5emdpQ1Bf?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hyperthyroidism</span>
+
+<span class="news-basis">Link: “hyperthyroidism” → predicted indication “hyperthyroidism” (L5)</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxPNDNZMG1tdmUzQW1JSVRueUZDZ1pYa1ZjWlAyQzRrd1V4M0FVMzVpeWpNcEV1cHYyeDVpZlpDeHBJQWtYZmdUUUVoTmx0T3VpR3FoVHNvOVpZaDZMeEQ2NGNkam8wT1V4M2JGekZENGVraHdUaF9zYmRlT1d3UXlXc2tCZ2RnY1ZpbG5OUDc5emdpQ1Bf?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMiekFVX3lxT
 <span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
 
 Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzg0bHJ6TzRMenV0Q3BmVll3YXE3Q0dhcHdZTUVIenhoS21LSURIcm1xUTNDVzFrQUJCZXlUbEJuZURkOWU4Yk81UE92RGtGYW1hRkUxSHRmRDBaNmQ3dEhhbDhvUVBmb3MtUGFJRWFfcnZtT29BejNiYnJPRDFhSVk3d0FfMVBlS3NwLU1jaVBvaXBvREtmVG5KRF85bDRpYVBN?oc=5)
-
----
-
-### [Alicia Wolf Uses Cooking to Raise Migraine Awareness](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeWg1QVRsbERoQ01HT1hwMlBnZTBlNzZ2NEp2NnE2S2MwanRId0ItdjZNUVZZa2VpbExaQkNoOWZFZWtnMWJvZlFZTUdTWEdDSlU5WWIwOUlPZWlLNzZfSTdsay1tR2RIQXhDUUZHY05QWU1kX1NJMXByQmJaQXJKelltNWRnNGtv?oc=5)
-
-2026-12-06 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [WebMD](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeWg1QVRsbERoQ01HT1hwMlBnZTBlNzZ2NEp2NnE2S2MwanRId0ItdjZNUVZZa2VpbExaQkNoOWZFZWtnMWJvZlFZTUdTWEdDSlU5WWIwOUlPZWlLNzZfSTdsay1tR2RIQXhDUUZHY05QWU1kX1NJMXByQmJaQXJKelltNWRnNGtv?oc=5)
-
----
-
-### [Video: What Is Migraine? - MSD Manuals](https://news.google.com/rss/articles/CBMic0FVX3lxTE0wdXZ2eFg5X1BtY19NUVlmdWhaR2FQRUxOb1VDNDJ6Yy0tUXFDbDdBZ1BVUUp1eXBRcmxWWVpmQXU2RVgtRnplSFpCaWNod2Rocmw5YkVScUtta2JkOXZQV0JPWTdPb0tjWkVwU05ocnBIVXc?oc=5)
-
-2026-12-06 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [MSD Manuals](https://news.google.com/rss/articles/CBMic0FVX3lxTE0wdXZ2eFg5X1BtY19NUVlmdWhaR2FQRUxOb1VDNDJ6Yy0tUXFDbDdBZ1BVUUp1eXBRcmxWWVpmQXU2RVgtRnplSFpCaWNod2Rocmw5YkVScUtta2JkOXZQV0JPWTdPb0tjWkVwU05ocnBIVXc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Doxycycline. 10 predicted indications."
 permalink: /news/doxycycline/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Doxycycline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Doxycycline?">
-<strong>Doxycycline</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
+<strong>Doxycycline</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Doxycycline with the latest 
 <p><a href="{{ '/drugs/doxycycline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Doxycycline use for acne tied to 30-fold increase in antibiotic resistance genes in throat](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaDZSOTczajA3bENoYW1TYzZwSDFRaEJnZEFqVEwxcUFqQWxVYl9XZ0xseUtHZHVMYUJscnZ6S3lKcHAyRWI0ZWpTMGNTWGdqOF9wM0x5OUVmc3VZQWN4bzRHUUp0SnpjMGtqeTFoS25ORnRFS1gyX0FwVWtFbUtRTFltMnVlamVDQ29tdUFBNGtYeENpeXo4aEdRTzQxQU5IYUt3cmQxN25TXzE3N1p3ZWw2RGVzV3M4ZXZLSjlQSHU?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Doxycycline</span>
+
+<span class="news-basis">Link: “doxycycline” → the news mentions this drug</span>
+
+Source: [CIDRAP](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaDZSOTczajA3bENoYW1TYzZwSDFRaEJnZEFqVEwxcUFqQWxVYl9XZ0xseUtHZHVMYUJscnZ6S3lKcHAyRWI0ZWpTMGNTWGdqOF9wM0x5OUVmc3VZQWN4bzRHUUp0SnpjMGtqeTFoS25ORnRFS1gyX0FwVWtFbUtRTFltMnVlamVDQ29tdUFBNGtYeENpeXo4aEdRTzQxQU5IYUt3cmQxN25TXzE3N1p3ZWw2RGVzV3M4ZXZLSjlQSHU?oc=5)
+
+---
 
 ### [Analysis of the Atypical Hemolytic Uremic Syndrome Treatment Market Reveals Major Growth Opportunities](https://news.google.com/rss/articles/CBMinAFBVV95cUxNUzZ5dl9VbG81UTRQZ3BQT3U4VThrdmRXR0xSTWdCQl9JNmFkZzY5TjE1bjh6TnZucjdDYUYtVldTcjYzRFI2S2RKM3QydEZ2V0UzMnlJODE4N0Z4Wmh4RkZIU0gzTjBWOGpXTGRNUnRuQ0dtNGVKM1NFN3AxeVhCMWZreFpTaU9vcUxFaFNzREo0YUlCSWQ2ZWIwUjE?oc=5)
 
