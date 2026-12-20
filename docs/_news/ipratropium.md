@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ipratropium. 9 predicted indications."
 permalink: /news/ipratropium/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Ipratropium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Ipratropium?">
-<strong>Ipratropium</strong> currently has <strong>21 news articles</strong>, with 9 predicted indications.
+<strong>Ipratropium</strong> currently has <strong>23 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Ipratropium with the latest 
 <p><a href="{{ '/drugs/ipratropium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (23)
+
+### [Patient having severe allergic reaction at East Holmes Road, Memphis TN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQXzA5UVh5WVByS0hCblF3b3JRQ0dvWGlfLVE3MTFoYldUZU1QcUJ5WFFxMnFrOFVlbVV0bWRYYy1uUThIcWRjZFJoaEplSG9oZFptMlM3MkVFUUZ6bTVUTGMzSjAyUWt0ckdjSmVRSGdwOGFUX1R6LVY0LWVOSlNmbzBGaDFXX0FNWEh4d2N0R3hNcEF6SXVuZ2lYa2wxMUxfeTJBeFdUdmxqUTdJREpMVTdHcFRJbEtHWm5YU3Fid1JtbFc0ZXRV?oc=5)
+
+2026-12-18 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQXzA5UVh5WVByS0hCblF3b3JRQ0dvWGlfLVE3MTFoYldUZU1QcUJ5WFFxMnFrOFVlbVV0bWRYYy1uUThIcWRjZFJoaEplSG9oZFptMlM3MkVFUUZ6bTVUTGMzSjAyUWt0ckdjSmVRSGdwOGFUX1R6LVY0LWVOSlNmbzBGaDFXX0FNWEh4d2N0R3hNcEF6SXVuZ2lYa2wxMUxfeTJBeFdUdmxqUTdJREpMVTdHcFRJbEtHWm5YU3Fid1JtbFc0ZXRV?oc=5)
+
+---
+
+### [Person having severe allergic reaction in Burlington Township, Willingboro NJ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRHBwbVpMN0RfeGhRRnJsUXhZaXp1VEh3NVVfc29NUW1wRVFEcWphMklOUnNoTnU3bmJnb0VSbno5R19QaWVZWUpDRzcwdUtSYlFLMXBiRlRoVWExMHFTb0pndnhlR25LLXowdWZfNDhmVUhLSDEtQmt3bEJjUC1vZ2hMN0t5QTh6RTlBZWd5akQ4OGFxSW9PNHo5UGJ4T0N3Vlc4a2dvQTRqRTFCbzdzM0o4ZkZ2NkE1NkZIb0ZZaDlBSm5PMm5xRmJsZlpXdVJESHR5Zg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRHBwbVpMN0RfeGhRRnJsUXhZaXp1VEh3NVVfc29NUW1wRVFEcWphMklOUnNoTnU3bmJnb0VSbno5R19QaWVZWUpDRzcwdUtSYlFLMXBiRlRoVWExMHFTb0pndnhlR25LLXowdWZfNDhmVUhLSDEtQmt3bEJjUC1vZ2hMN0t5QTh6RTlBZWd5akQ4OGFxSW9PNHo5UGJ4T0N3Vlc4a2dvQTRqRTFCbzdzM0o4ZkZ2NkE1NkZIb0ZZaDlBSm5PMm5xRmJsZlpXdVJESHR5Zg?oc=5)
+
+---
 
 ### [Video: Ex-WWE star Eva Maria hospitalized after 'anaphylactic shock' - Daily Mail](https://news.google.com/rss/articles/CBMivAFBVV95cUxQX2hkY2xkZVg2emdDeVNnSHFxVlhuQllKR2ZCWUJBZ0FmalRKekJfMGg2YkZaTVptUTRKUVR4VWFLN2xxS3ROajkwOVdLbUtPQ0I4TWJPYkExU1pLMzhUUTRKWk5KWVlCWjZFRDBDeXh3ck96RnVkcVdFYXpNVEFXWXM3SUxHYnZsZlNlV05yS3Bhdno4NU41U09FRDhiMjNaXzdlZWpsOXl2WHYyenFneFh4MVhOaDJlQXo5ZQ?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Salbutamol?">
-<strong>Salbutamol</strong> currently has <strong>30 news articles</strong>, with 8 predicted indications.
+<strong>Salbutamol</strong> currently has <strong>32 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (32)
 
 ### [Doctors warn of worrying risks from symptoms resembling the common cold.](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMjBaSFVpVEFzQ0t4N29SU0VxWGdyVUxkdXk0al9fR1B5eDloRjFSVVFRNnQ1dy14aWJadWk0a09GY0t0SXhDVC1zYUJ0T0Rqal9EQU05MmQxYUg2eFNEZk1CTXBXcHBkQVNCWWJMN0diZDRZZ2NuSnVSRjRubWEyS0FfaDhlc2R4TGFENW1rQXVIZlRqanAzVU9xS0ZnLTgzYVhkQ1Bn?oc=5)
 
@@ -49,6 +49,26 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 <span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMjBaSFVpVEFzQ0t4N29SU0VxWGdyVUxkdXk0al9fR1B5eDloRjFSVVFRNnQ1dy14aWJadWk0a09GY0t0SXhDVC1zYUJ0T0Rqal9EQU05MmQxYUg2eFNEZk1CTXBXcHBkQVNCWWJMN0diZDRZZ2NuSnVSRjRubWEyS0FfaDhlc2R4TGFENW1rQXVIZlRqanAzVU9xS0ZnLTgzYVhkQ1Bn?oc=5)
+
+---
+
+### [Patient having severe allergic reaction at East Holmes Road, Memphis TN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQXzA5UVh5WVByS0hCblF3b3JRQ0dvWGlfLVE3MTFoYldUZU1QcUJ5WFFxMnFrOFVlbVV0bWRYYy1uUThIcWRjZFJoaEplSG9oZFptMlM3MkVFUUZ6bTVUTGMzSjAyUWt0ckdjSmVRSGdwOGFUX1R6LVY0LWVOSlNmbzBGaDFXX0FNWEh4d2N0R3hNcEF6SXVuZ2lYa2wxMUxfeTJBeFdUdmxqUTdJREpMVTdHcFRJbEtHWm5YU3Fid1JtbFc0ZXRV?oc=5)
+
+2026-12-18 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQXzA5UVh5WVByS0hCblF3b3JRQ0dvWGlfLVE3MTFoYldUZU1QcUJ5WFFxMnFrOFVlbVV0bWRYYy1uUThIcWRjZFJoaEplSG9oZFptMlM3MkVFUUZ6bTVUTGMzSjAyUWt0ckdjSmVRSGdwOGFUX1R6LVY0LWVOSlNmbzBGaDFXX0FNWEh4d2N0R3hNcEF6SXVuZ2lYa2wxMUxfeTJBeFdUdmxqUTdJREpMVTdHcFRJbEtHWm5YU3Fid1JtbFc0ZXRV?oc=5)
+
+---
+
+### [Person having severe allergic reaction in Burlington Township, Willingboro NJ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRHBwbVpMN0RfeGhRRnJsUXhZaXp1VEh3NVVfc29NUW1wRVFEcWphMklOUnNoTnU3bmJnb0VSbno5R19QaWVZWUpDRzcwdUtSYlFLMXBiRlRoVWExMHFTb0pndnhlR25LLXowdWZfNDhmVUhLSDEtQmt3bEJjUC1vZ2hMN0t5QTh6RTlBZWd5akQ4OGFxSW9PNHo5UGJ4T0N3Vlc4a2dvQTRqRTFCbzdzM0o4ZkZ2NkE1NkZIb0ZZaDlBSm5PMm5xRmJsZlpXdVJESHR5Zg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRHBwbVpMN0RfeGhRRnJsUXhZaXp1VEh3NVVfc29NUW1wRVFEcWphMklOUnNoTnU3bmJnb0VSbno5R19QaWVZWUpDRzcwdUtSYlFLMXBiRlRoVWExMHFTb0pndnhlR25LLXowdWZfNDhmVUhLSDEtQmt3bEJjUC1vZ2hMN0t5QTh6RTlBZWd5akQ4OGFxSW9PNHo5UGJ4T0N3Vlc4a2dvQTRqRTFCbzdzM0o4ZkZ2NkE1NkZIb0ZZaDlBSm5PMm5xRmJsZlpXdVJESHR5Zg?oc=5)
 
 ---
 

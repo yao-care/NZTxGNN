@@ -51,6 +51,26 @@ Source: [Yahoo](https://news.google.com/rss/articles/CBMioAFBVV95cUxOWWxoWW5Bc0Y
 
 ---
 
+### [Warning: RSV virus can cause pneumonia and severe respiratory failure.](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JY0FHZkpCTjNmRVo0Z3RRcXBRYm9oektXU1ZUbDRybGZTV1NycWR0d05IVTRmbUVWcEt1clBaUWtSeFNMeFBRQzc5aXMycXc0dzZ5bkVjQlRPcmZuNEhMdVZKcVpvUTA4UlhBd0ZOR2dzeHNMWnVCTlM1a2EzTDA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JY0FHZkpCTjNmRVo0Z3RRcXBRYm9oektXU1ZUbDRybGZTV1NycWR0d05IVTRmbUVWcEt1clBaUWtSeFNMeFBRQzc5aXMycXc0dzZ5bkVjQlRPcmZuNEhMdVZKcVpvUTA4UlhBd0ZOR2dzeHNMWnVCTlM1a2EzTDA?oc=5)
+
+---
+
+### [Patient with respiratory failure transported from ER to hospital room, Raeford NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTkt2d0RiQTNpZ1E5djJQQ015cFhaRU5ZSDRVZFVaZHcwOG1MNjFuU1VCdEpjX2pSSFprc3BnRGxNZDRTd25oTThJTWMwRUhUNDJzYS0zcXNzcVVnOEx0d1ljaHlYN19WQUVLbTdQSURTTEwzRDlSU3AxMG11cjV0QUEwMUtDRUI0bmZaVUxUM0syODZzUkJuRzd4bXdmWTVKbjBlR3p4RFFNa2dTZHhodFZpV0RHTWRGeU9uZlM5Nmd4TDRvbWZTVm5pMDRGQXNURGtvWk5wN1pyRTA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTkt2d0RiQTNpZ1E5djJQQ015cFhaRU5ZSDRVZFVaZHcwOG1MNjFuU1VCdEpjX2pSSFprc3BnRGxNZDRTd25oTThJTWMwRUhUNDJzYS0zcXNzcVVnOEx0d1ljaHlYN19WQUVLbTdQSURTTEwzRDlSU3AxMG11cjV0QUEwMUtDRUI0bmZaVUxUM0syODZzUkJuRzd4bXdmWTVKbjBlR3p4RFFNa2dTZHhodFZpV0RHTWRGeU9uZlM5Nmd4TDRvbWZTVm5pMDRGQXNURGtvWk5wN1pyRTA?oc=5)
+
+---
+
 ### [Warning: RSV virus causes pneumonia and severe respiratory failure: Over 80% of children are susceptible.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOVjFINEV6MEYyOHZtS1lPTEZUT2E5d1NDNDRDb2JueUlicWNFVUc2b3hVdXpxcmdWVDVsMHlycTFSTXNWcXVHUGdfbHJfbGw0cGpyR2Q1YllkQmZLVzBpYVZfX0xTb1FpU3BESWxmLTRfTmF6RGJVZWsyZll1SUJITWxwZkRjWXlKNUh6eFRkcXdGMU1PaVJV?oc=5)
 
 2026-12-19 <span class="news-indication-tag">respiratory failure</span>
@@ -518,26 +538,6 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMixwJBVV95cU
 <span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
 
 Source: [People.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxQd0xERklHT1YzSHFhUG9ZMkM2RXhLZHp6SUFZZGpzRzVuR0RUcTM5MThGUmV0VHBRZEF3ZjVtYmFtQl95UFdzNjJ3RzM5dWxSV204Mnl1SjRnX3FadXVHYkpsMmN0ZFdhWVhNbnN0VnJ0eU50R1VjaU1TYThOdmRQQ3V5U0hjNGp4OEc5dQ?oc=5)
-
----
-
-### [Apply Now: Improving Clinical Management Processes in Alopecia Areata and Vitiligo (Italy) - fundsforNGOs - Grants and Resources for Sustainability](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWXhFSm1ZRVVIYUJtVTJaZFM4eVExSXlsaFB1VHlRVW9ZMkoydjUzbGxTV0ZpUW83ZGNZOVpRaUpLMnVoMEpySUstTjZRSHRveldURU9qRFY2OHRPNUFEUmx2RXFYbzdocDF2MEhva0hITG5rdHZwa2RVal9YemxQTDJKTkVXRG5QV094Z2lDZXc2T1hTQXRSTmZzSWxNazJtQ2JjdDZUWUJteEo0VXNmZU5rUnZvZFlMNkJvTDR1ZWQ0UTZMd0toTHR30gHPAUFVX3lxTE9hR0tpenRvSnMzUzVPOEVndENUMU1RdU8yekU4cUR5R1B0bTlNTWhpWUVJcmZEQU42dkY2cXNKS2JKMV9XS0diSVpYbzR1b2pxVzNWRmFBU291b3ltSXhXZkZ6b2tPcVIyZWYtUXZvS0NtX1Jmc0JOcExkQkhmRkwxeTlweng1bWVIWkVrd3VjQVltM1VrYmhKRXdZdkZmakZiNFFfWFE3LWZfYnBSbm9sU2JKVTd3dnlWYTFicExtUGhBTzBfZVc1UFpqdkZmTQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [fundsforNGOs - Grants and Resources for Sustainability](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWXhFSm1ZRVVIYUJtVTJaZFM4eVExSXlsaFB1VHlRVW9ZMkoydjUzbGxTV0ZpUW83ZGNZOVpRaUpLMnVoMEpySUstTjZRSHRveldURU9qRFY2OHRPNUFEUmx2RXFYbzdocDF2MEhva0hITG5rdHZwa2RVal9YemxQTDJKTkVXRG5QV094Z2lDZXc2T1hTQXRSTmZzSWxNazJtQ2JjdDZUWUJteEo0VXNmZU5rUnZvZFlMNkJvTDR1ZWQ0UTZMd0toTHR30gHPAUFVX3lxTE9hR0tpenRvSnMzUzVPOEVndENUMU1RdU8yekU4cUR5R1B0bTlNTWhpWUVJcmZEQU42dkY2cXNKS2JKMV9XS0diSVpYbzR1b2pxVzNWRmFBU291b3ltSXhXZkZ6b2tPcVIyZWYtUXZvS0NtX1Jmc0JOcExkQkhmRkwxeTlweng1bWVIWkVrd3VjQVltM1VrYmhKRXdZdkZmakZiNFFfWFE3LWZfYnBSbm9sU2JKVTd3dnlWYTFicExtUGhBTzBfZVc1UFpqdkZmTQ?oc=5)
-
----
-
-### [Alopecia Areata Market to Reach US$8.65 Billion by 2035 as Eli](https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ2xNVWpOZ253SE1NQTZoU3J5M25UQV9zTlVTN0R6UVRPbXF6ZW9uWVNETU5RYWNfVG9KS2dmRDZrNDJ0X3FJWEx6RDJmMjdZcVd6STl5NEVJdXRxTERjZUpiTXRWZWpFRnZITl9pMXNHd1BIaHhjUnI0Zm9oUUcxR1FYRkgwUHRqd0RCOHoxbE4wR2pHR3NfZTdUS3llRDA?oc=5)
-
-2026-12-08 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ2xNVWpOZ253SE1NQTZoU3J5M25UQV9zTlVTN0R6UVRPbXF6ZW9uWVNETU5RYWNfVG9KS2dmRDZrNDJ0X3FJWEx6RDJmMjdZcVd6STl5NEVJdXRxTERjZUpiTXRWZWpFRnZITl9pMXNHd1BIaHhjUnI0Zm9oUUcxR1FYRkgwUHRqd0RCOHoxbE4wR2pHR3NfZTdUS3llRDA?oc=5)
 
 ---
 

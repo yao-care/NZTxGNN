@@ -3,7 +3,7 @@ layout: default
 title: "Sanfilippo (sanfilippo syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Sanfilippo (sanfilippo syndrome). 28 articles, 1 related drugs."
+description: "Health news about Sanfilippo (sanfilippo syndrome). 29 articles, 1 related drugs."
 permalink: /news/sanfilippo-syndrome/
 last_modified_at: 2026-12-20
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Sanfilippo (sanfilippo syndrome)?">
-<strong>Sanfilippo (sanfilippo syndrome)</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
+<strong>Sanfilippo (sanfilippo syndrome)</strong> currently has <strong>29 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “Sanfilippo” and list
 </ul>
 </div>
 
-## Related News (28)
+## Related News (29)
 
 ### [John B. Sanfilippo & Son, Inc. (JBSS) Stock Forecasts - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMikwFBVV95cUxOaFNKVm9xR01RdkZqb2xPS0JVWjFMQW1tZExyVjJ4NERHMXJwT3QwT0RVWEpFb3NxQ3lkM3Z2VWVCb3FZZnNWSmZpOWNkOFo4aVQtdHNjTjM0Z0xiX2JPRnZhRk9fRzVUWWFmOHhPYjZQeXVwVThoYmk5Mm1UdHBtQnNMYy1VNllNZXJJUmp3MlhMMWs?oc=5)
 
@@ -85,6 +85,14 @@ Source: [Business Wire](https://news.google.com/rss/articles/CBMi1AJBVV95cUxQV2I
 2026-12-15
 
 Source: [Université de Montréal](https://news.google.com/rss/articles/CBMixgFBVV95cUxPV2l6SVhHLUpLVDNaN3NpamdEYWppTjdFZHo3VlIwZWVHX1FMZ1ZkeUNSTHF5azQtTmJ2VDNMOEhXblp0b05FNzRxV1N5dG9hdWlHVFVOV1paRG1TaDE5R0N2Z016TEFRenpRaEJGS3o1SXlRSk42Z0JESkExbWZaZ3I4R0owTlBSMFdjeFRQdS1QRDM5NEZHZmMwOHBLeFMtSjZlM1RaeGtoS2NSZFhYOFFlU3YzOVhibk1IeVh6b3drUkQ3bkE?oc=5)
+
+---
+
+### ['My little girl has childhood dementia and the first signs were so easy to miss' - The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWndtSjJiR1owTDdzYWFVYk4xbkk5LTRNRFVwc3NmSGs1MzZGSUFyOVFUdjgxSjFqTmxnbXdFT3JQQ0t6VDRJd0tma0FIQnVHcnRYVzJJeDl1dkEyRmxZV3BVQ0pYMHhtYkNBZVdwVHhUdmsyRUw4OFpJR2RxR2JHVVk4MWVKTk9Dbm9F?oc=5)
+
+2026-12-14
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWndtSjJiR1owTDdzYWFVYk4xbkk5LTRNRFVwc3NmSGs1MzZGSUFyOVFUdjgxSjFqTmxnbXdFT3JQQ0t6VDRJd0tma0FIQnVHcnRYVzJJeDl1dkEyRmxZV3BVQ0pYMHhtYkNBZVdwVHhUdmsyRUw4OFpJR2RxR2JHVVk4MWVKTk9Dbm9F?oc=5)
 
 ---
 

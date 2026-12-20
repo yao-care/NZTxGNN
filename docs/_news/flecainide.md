@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 
 ## Related News (50)
 
+### [With the cold weather bringing the number of hospitalized patients to a standstill, there's a warning of severe flu complications and the looming risk of stroke.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQWkYxakt3bFJQLUlwblNhMUFQaG9lYS1Va29ES2R2MGtkUlBWYzRzUWViOS0tSHF1RGxlWUNCSGFfcUZZLTMzdVVJeGl6bW4yTjAtNkdWb3QweTgtVF9KMFU2XzFiMHBhVjBta2Rnc2VuaTNobml4X2Z0MGlCcktYVEdGSi1YOVpscUFxN0JQNWltN1JoY3ljb1NtY2hiMVFZRTFUQ3NCdzg5dmZGWHc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQWkYxakt3bFJQLUlwblNhMUFQaG9lYS1Va29ES2R2MGtkUlBWYzRzUWViOS0tSHF1RGxlWUNCSGFfcUZZLTMzdVVJeGl6bW4yTjAtNkdWb3QweTgtVF9KMFU2XzFiMHBhVjBta2Rnc2VuaTNobml4X2Z0MGlCcktYVEdGSi1YOVpscUFxN0JQNWltN1JoY3ljb1NtY2hiMVFZRTFUQ3NCdzg5dmZGWHc?oc=5)
+
+---
+
 ### [American Heart Association and American Stroke Association Recognize Nine AHN Hospitals for Excellence in Heart and Stroke Care - PR Newswire](https://news.google.com/rss/articles/CBMikAJBVV95cUxPNFZWSlQ2NTZ6TXV0UjUySVJKWC1iRUVQNG54M1F5UHc1SlhTYW5ncHRNQnlsdHBWRTZ0di15TVZsTnRjTWw5UV9VaVRWQkZFNnFLS09LRFlFWnJLbGp3SFFoaU1OYzZPbktxbUxxTDZDMjdWQy0wdUsyUFJxRHlOdl8waWJyR2FTZ00tWksxdkY5V0hmWUQ2eHQtUU5tRjQ3cUo3YnZuUm1MRnlZVXBvR3A3NkdJNk1HZHh3WUlQRGJ0YUpmN2RDbGdFdUFxTHo4cHBWY0ZMWHlZNXVOQTU2cVg4cFVXRHlXVGlKNzQwYzBXbUtsWjJTSFZ5UVFCVUEyWjNBTXhxV2xtTlZlM1ZaRw?oc=5)
 
 2026-12-18 <span class="news-indication-tag">stroke</span>
@@ -530,16 +540,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcFVybWNG
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [The Hindu](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRHJIdkdWbHZhMVRsclBISlU3dTlXQzVXQWtWXzZYNFdlQzlXUzE2RXBodm9haERPVTZPQUNQelVUdEZYdnBELWxDT0EyWWlQMmxpQlFuUE1MeEdXZnRDT1pfTThxZDZTc09fSXdVQnFTMWRMRVFJVDRIWjhYaEZLbkViVGJhTU9CTGktT2taY1BxVFRNRTB1RTNnaF93WDlKSGpSc0tpdjhFbGFxTHNtNUFodXNFWWprdHJETE8zQWNKSS15a1BfVW05VmxxNC0xNnlZTEh0SXJRSGNKV3fSAd4BQVVfeXFMT0RySHZHVmx2YTFUbHJQSEpVN3U5V0M1V0FrVl82WDRXZUM5V1MxNkVwaHZvYWhET1U2T0FDUHpVVHRGWHZwRC1sQ09BMllpUDJsaUJRblBNTHhHV2Z0Q09aX004cWQ2U3NPX0l3VUJxUzFkTEVRSVQ0SFo4WGhGS25FYlRiYU1PQkxpLU9rWmNQcVRUTUUwdUUzZ2hfd1g5SkhqUnNLaXY4RWxhcUxzbTVBaHVzRVlqa3RyRExPM0FjSkkteWtQX1VtOVZscTQtMTZ5WUxIdElyUUhjSld3?oc=5)
-
----
-
-### [Every minute counts: Tamil Nadu sets 60-minute target for stroke treatment - DT Next](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaGtZWjJaU0k5U1l6SVc0Y0E2cFVYWVVsbzRQN1M4ZnVUaUhnVzdzUDNmaVpUdnM1YlF6YllESUNITTlTOHp1ZTQwWU1fd09JcmtNZHBuLXlaUUZkdEt1U0gyUC05RjJGVW1hUzU4QWdLeFpWS0J2bTN6SXRPMjdfYlVTWW9iVFMxc3RvMno3b3Joa0hmN280RDlFNXlROHQ4QzBZcGNULW5QdFF5aVgw0gG8AUFVX3lxTE9KYmFKNkZUa2VtSGc2dkVaWmd3UFh5eXJPd0RQZTkwZW5Uc2JVUHdldnA5ZUpRelNOZDR4cVk1VGhWbUhEU1dCLW5fTTNfb3MweVhFaDM4WVNJSG9hWGVGOU00a3c4dmk5cVpYaTViNnZ2QklBNVM1Y2F0ZWJsUmxkUnp5MjNCc0ZVVWhQYy10VU15LThUR0hmcV9SWC1RTm01NUxaS0RYNW4yQ2lEdk1SZ0p4X2I3bkRwbVd4?oc=5)
-
-2026-12-04 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [DT Next](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaGtZWjJaU0k5U1l6SVc0Y0E2cFVYWVVsbzRQN1M4ZnVUaUhnVzdzUDNmaVpUdnM1YlF6YllESUNITTlTOHp1ZTQwWU1fd09JcmtNZHBuLXlaUUZkdEt1U0gyUC05RjJGVW1hUzU4QWdLeFpWS0J2bTN6SXRPMjdfYlVTWW9iVFMxc3RvMno3b3Joa0hmN280RDlFNXlROHQ4QzBZcGNULW5QdFF5aVgw0gG8AUFVX3lxTE9KYmFKNkZUa2VtSGc2dkVaWmd3UFh5eXJPd0RQZTkwZW5Uc2JVUHdldnA5ZUpRelNOZDR4cVk1VGhWbUhEU1dCLW5fTTNfb3MweVhFaDM4WVNJSG9hWGVGOU00a3c4dmk5cVpYaTViNnZ2QklBNVM1Y2F0ZWJsUmxkUnp5MjNCc0ZVVWhQYy10VU15LThUR0hmcV9SWC1RTm01NUxaS0RYNW4yQ2lEdk1SZ0p4X2I3bkRwbVd4?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ketamine. 1 predicted indications."
 permalink: /news/ketamine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Ketamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Ketamine?">
-<strong>Ketamine</strong> currently has <strong>2 news articles</strong>, with 1 predicted indications.
+<strong>Ketamine</strong> currently has <strong>3 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Ketamine with the latest hea
 <p><a href="{{ '/drugs/ketamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
 
 ### [Intramuscular ketamine for fatigue and cognitive symptoms in adults with Long COVID in an open-label single-arm pilot study](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VazR5VHplVHg5SjlhOFRLR3laNVFVcjNON3ZRVU9zYW1waUZ2Z2gzY19QWDNvZ0t4azJGR1d1OVpTR0RwOG5NSWo3SXI5WllHaTlrM0g5Qnl5UFI0MUdV?oc=5)
 
@@ -52,6 +52,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VazR5VHplVH
 <span class="news-basis">Link: “ketamine” → the news mentions this drug</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxPWlBVQW42UWdsSGlEZWg3WlIwRkN1b3lTRnRLSndMMDBhZkpmc1ZtbTVPS3dqazJTQzBjSnFGUHk0b094RmNTczdmaktyUjBXNmR4NzJmUWtLdkVGeGpvdUJzaFdyaDVuMzItRmo1R21NTE9mUnBVUWZ2Y0wtdTdWclQ4X2pWdw?oc=5)
+
+---
+
+### [Very low-dose ketamine may rapidly ease suicidal thoughts - UW Medicine | Newsroom](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcUtBR2xsRERBbzl6NFE3d0NZM1RkZDY5MHUtN3VzU3VzNUd5TUdtY1lSZWJPQXJXWm9TeFpNa2ZUUFhlcUdBNllsTEpCeXhPU09PZFhJNDdDV25YelRVYkJnV3RUS0Vxd0tBX1RTMDZ1emZHMmxnMzJnb2REOTUwU3lWZ2ZSLW5rM0s3d29DUVpfUGkyUlp4a0FIaw?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Ketamine</span>
+
+<span class="news-basis">Link: “ketamine” → the news mentions this drug</span>
+
+Source: [UW Medicine | Newsroom](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcUtBR2xsRERBbzl6NFE3d0NZM1RkZDY5MHUtN3VzU3VzNUd5TUdtY1lSZWJPQXJXWm9TeFpNa2ZUUFhlcUdBNllsTEpCeXhPU09PZFhJNDdDV25YelRVYkJnV3RUS0Vxd0tBX1RTMDZ1emZHMmxnMzJnb2REOTUwU3lWZ2ZSLW5rM0s3d29DUVpfUGkyUlp4a0FIaw?oc=5)
 
 ---
 
