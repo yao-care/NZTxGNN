@@ -58,6 +58,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMXgtaGx
 
 ---
 
+### [Omental Tumor Removal Resolved Hypoglycemia in an 83-Year-Old Woman](https://news.google.com/rss/articles/CBMilwFBVV95cUxOUWZJckRIR0RfcFoySlpBMlY3YzZLUElVM0RIQnZScXR5T2JsQ0pZR0xvenNJLVVGV2tpU0RSQkMzODJuX0RJNGNxUkJuT1pER1h2ZEZOQ1VlZXFTSVpWVnRvdXRpTm5RUVpfRV9UdURNakJ4WWRCZ2xyZnM1RE9RZDdpVHdjcTNpRXJsLVhMdGZMeUZwbXRR?oc=5)
+
+2026-12-19 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOUWZJckRIR0RfcFoySlpBMlY3YzZLUElVM0RIQnZScXR5T2JsQ0pZR0xvenNJLVVGV2tpU0RSQkMzODJuX0RJNGNxUkJuT1pER1h2ZEZOQ1VlZXFTSVpWVnRvdXRpTm5RUVpfRV9UdURNakJ4WWRCZ2xyZnM1RE9RZDdpVHdjcTNpRXJsLVhMdGZMeUZwbXRR?oc=5)
+
+---
+
 ### [AI-ECG Model Predicts Early Mortality Risk in Acute Myeloid Leukemia - Targeted Onc](https://news.google.com/rss/articles/CBMikAFBVV95cUxNYWg5YURCVkJ1emZoMTVnOEkzRXhsTlFfMmdPS19hTzN3OV9NMFhUMXZ6QUxPMTlndjhrRTdmbFVmd1JNRFktVnUxdE83QzdxWHMxQzU0LVlRaDBhcGVFQi00RFZsY1k1UXBHMjRVUVJ0c1J4djY2M2dObTQtQWJDcXRXcjl5SE9ZOHhQUTVfblk?oc=5)
 
 2026-12-19 <span class="news-indication-tag">myeloid leukemia</span>
@@ -525,16 +535,6 @@ Source: [STV News](https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ0ZSUHEt
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [SSBCrack](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOM0ZCXzd5a3ZVNTlhTUljdTNFMVZiQnJLVnJaVWNJODlhaTRBZEZBQm80Q1NJRXJYMnRwTFBiSXdaczB1eGNFRGV4ME0zblRIbERHQWVlSGUxb296LVhhNTNxc1EzY0R5cGtycUR4MUtRbDJubERCTk9BY0ZTS1p5ME9HQmp2VXBVWm5naTN3cUFpOGtYa3BvS2xsMF9RZ1hFMWVBeHRfdFE1MFQ2S0VYa3lGNXY3UnZlX2ZKVmlIN0lTVUVTVDk2aA?oc=5)
-
----
-
-### [Cancer cluster](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUzFwcXVKbXhnajRtMHE2bWxINTRiTzg3eElxRFVjVk1jbHpnYVAzN2owWlBwajVfX3VJQzIyZVVzelp1aE9uZDRuTHBwZzM1aHYxQ2lwdGlwTTZjam0zOGw2TVREZGdDaUZ5R2NhaEgzeU11eU9QWEtwR3hGcll2eWVnNGlfZ295SnU1VS12ei1mSWpHY3NR?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [LAist](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUzFwcXVKbXhnajRtMHE2bWxINTRiTzg3eElxRFVjVk1jbHpnYVAzN2owWlBwajVfX3VJQzIyZVVzelp1aE9uZDRuTHBwZzM1aHYxQ2lwdGlwTTZjam0zOGw2TVREZGdDaUZ5R2NhaEgzeU11eU9QWEtwR3hGcll2eWVnNGlfZ295SnU1VS12ei1mSWpHY3NR?oc=5)
 
 ---
 

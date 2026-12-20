@@ -52,6 +52,16 @@ Source: [Pulse Uganda](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTEgz
 
 ---
 
+### [Omental Tumor Removal Resolved Hypoglycemia in an 83-Year-Old Woman](https://news.google.com/rss/articles/CBMilwFBVV95cUxOUWZJckRIR0RfcFoySlpBMlY3YzZLUElVM0RIQnZScXR5T2JsQ0pZR0xvenNJLVVGV2tpU0RSQkMzODJuX0RJNGNxUkJuT1pER1h2ZEZOQ1VlZXFTSVpWVnRvdXRpTm5RUVpfRV9UdURNakJ4WWRCZ2xyZnM1RE9RZDdpVHdjcTNpRXJsLVhMdGZMeUZwbXRR?oc=5)
+
+2026-12-19 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOUWZJckRIR0RfcFoySlpBMlY3YzZLUElVM0RIQnZScXR5T2JsQ0pZR0xvenNJLVVGV2tpU0RSQkMzODJuX0RJNGNxUkJuT1pER1h2ZEZOQ1VlZXFTSVpWVnRvdXRpTm5RUVpfRV9UdURNakJ4WWRCZ2xyZnM1RE9RZDdpVHdjcTNpRXJsLVhMdGZMeUZwbXRR?oc=5)
+
+---
+
 ### [Autologous HSCT Refusal in Multiple Myeloma: Predictors, Trends, and Survival Impact From the National Cancer Database](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQLXo2NE9vZ0t2UlRjNXhseHJ2bm5KekVjLXRjZVdwNWZMV0tlVFVLVWo4OGhDdmdMV0Y4a25IVC1YU2F4S2tNSW42RGZ1c2xTTmdrTVNHdThMMlpYRzUwLW9KSHJjMUk0cmQ2WFBOZTV2V1dwWDk5N2xrZWZjaWFzdXFYU29vQmoySlgtWkQ0ZzliWjFmN2tJclRBR1ZhbVF2UjlnVkphQjFKS0M3X0pjOXNXYm5UaUdjc1BhTUx2QlE4YkNKZHR3ajhmaEhlaUFuTVM4OVRoVXBlZmstbm81d0pwWkw?oc=5)
 
 2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">multiple myeloma</span>
@@ -529,16 +539,6 @@ Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMi0gFBVV95cUxP
 <span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
 
 Source: [The Institute of Cancer Research (ICR)](https://news.google.com/rss/articles/CBMitgFBVV95cUxOdHptck5GT0thS1ZLZnE2U1pldG0tWWJkTEtMQl9LMHU2dHZjYzdmMmNtel93Qmp2STQ4NHFnZWtxSFpHa19HVXh0VGZRNktKWUt6UE5hNkVWdzBWdVRGNVRUa0ZGSGNZWHNvMmZ0eGY0SVljZmEtcmt6c2dFU3FFTF8zVGQ4bG15YmRmLUZIVjV5NVRXUDFySnZ2TkxqLVlZSDRmNDFuZDdTMXNHMTJ1V3NKeGdhdw?oc=5)
-
----
-
-### [GLP-1, Cancer Study Retracted: Is Its Revision Any Better?](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNWpsM1BWZ2M1b2RPQzdodW5Hc1ZWR1pCYzRNODJRUDMyanA0SmVZanY3c1ZEWmV4OUZiUGJhanJRejdjb01PNmhEYXdtVG5Ldm0tM3NoY1ZqdEpud09IMGtZWHJPVlhoX0M3c25yVl8yVmNycElSYmdUaGc4Mm8xWXM3eEdHemdibExxUV9NbXRpeFZpUU9kZjNSMzZqejllcXI4Sw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNWpsM1BWZ2M1b2RPQzdodW5Hc1ZWR1pCYzRNODJRUDMyanA0SmVZanY3c1ZEWmV4OUZiUGJhanJRejdjb01PNmhEYXdtVG5Ldm0tM3NoY1ZqdEpud09IMGtZWHJPVlhoX0M3c25yVl8yVmNycElSYmdUaGc4Mm8xWXM3eEdHemdibExxUV9NbXRpeFZpUU9kZjNSMzZqejllcXI4Sw?oc=5)
 
 ---
 

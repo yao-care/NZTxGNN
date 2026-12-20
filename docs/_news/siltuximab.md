@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Siltuximab?">
-<strong>Siltuximab</strong> currently has <strong>26 news articles</strong>, with 8 predicted indications.
+<strong>Siltuximab</strong> currently has <strong>30 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,47 @@ This page combines the AI-predicted indications for Siltuximab with the latest h
 <p><a href="{{ '/drugs/siltuximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (30)
+
+### [Why Breakout Traders Get Trapped- Liquidity Sweeps & Spoof Traps for KRAKEN:BTCUSD by QuantumMatrixSuite](https://news.google.com/rss/articles/CBMisgFBVV95cUxORGNUNkdQTWFIbTZxOHpJclZGbEhZZnNsUzlIcUk1UTI5YUxZMTJ0NHhwVV9rYzZNSTAtRGhsaEdpbkhPR3QyeklmbzhjRkthMkEyTlVTOUdfamRDWHlOaDNSb0w5OFlRX0E4TnJCUFNGRkNZS3I4dDZSTFVDS2d2UmVCekJoaFYzNENrMXpoVWFESDN5LWtfeWE4YWV0djNsdnhtaDhycXZEbGNFdm5zVlF3?oc=5)
+
+2026-12-20 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMisgFBVV95cUxORGNUNkdQTWFIbTZxOHpJclZGbEhZZnNsUzlIcUk1UTI5YUxZMTJ0NHhwVV9rYzZNSTAtRGhsaEdpbkhPR3QyeklmbzhjRkthMkEyTlVTOUdfamRDWHlOaDNSb0w5OFlRX0E4TnJCUFNGRkNZS3I4dDZSTFVDS2d2UmVCekJoaFYzNENrMXpoVWFESDN5LWtfeWE4YWV0djNsdnhtaDhycXZEbGNFdm5zVlF3?oc=5)
+
+---
+
+### [Camera Traps Help Colombian Farmers Uncover the Amazon’s Hidden Wildlife](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVEtNMS0zUzB5a3Z5RGlUdEZBdVJncGIyMWVpNnp1c0xnZnJ3WHdxVm0tWFdmYnVsN2lod0htWnRENDVpeDh4TXlmbHBRci1mbUdUNHRWUHNnMW16bDRUYU0xamN1YnU0UzNGbXM5ZzlSN25BLTlYUlAyOVhLS1c0M1NnclgtcXduSGgxb3RJRWZIMFpoSEg1bnZ0dzNJUjdDb205c2VlZmt0RE0?oc=5)
+
+2026-12-20 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [ColombiaOne.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVEtNMS0zUzB5a3Z5RGlUdEZBdVJncGIyMWVpNnp1c0xnZnJ3WHdxVm0tWFdmYnVsN2lod0htWnRENDVpeDh4TXlmbHBRci1mbUdUNHRWUHNnMW16bDRUYU0xamN1YnU0UzNGbXM5ZzlSN25BLTlYUlAyOVhLS1c0M1NnclgtcXduSGgxb3RJRWZIMFpoSEg1bnZ0dzNJUjdDb205c2VlZmt0RE0?oc=5)
+
+---
+
+### [Relationship Coach Matthew Hussey and Dating Strategist Benny Hart Name 3 Traps for Divorced Daters, From Love-Bombing to Scammers Who Target Women Over 50 - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgJBVV95cUxPLWQyOTNoUi1WLUFsamphcnFvRHZnRkdRS0JNb2owaDBFYWhibnFlQUlFQlpxRzZ5TUZ0YjVhcWNjdTRWU3ZFUk5MWm9PQUNKWEx0ZDRIdEdfVXBCVEdjQ201MXVlSWlxb3NyZDA1RE9MUUswaWhJQ1UtV0hwbWthYUhxQzJQZ3BRNV9XUFhSaHRKdW5HV0xKVklnSy1Dc29nNDFIZHVPaUdvRWxkLXVud09QMmwzcThwckxERllheVQ2NHhtaGdyenVCTTRhN2VMQURXNU1hSDlYU3ZKRFQ3RlNXWWxJOXRrSnFPbHBjemN6VVY2NVJVZlFxbUIzLXZOTGhKYlBZTjljNGx0TkIwQnozVWt0T3RrQXoyNUFzQVdsRzJ3a2duUGw4WU9mU2pzT25CMHdmRFNfUlFuRnEyaG9DblpWQQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgJBVV95cUxPLWQyOTNoUi1WLUFsamphcnFvRHZnRkdRS0JNb2owaDBFYWhibnFlQUlFQlpxRzZ5TUZ0YjVhcWNjdTRWU3ZFUk5MWm9PQUNKWEx0ZDRIdEdfVXBCVEdjQ201MXVlSWlxb3NyZDA1RE9MUUswaWhJQ1UtV0hwbWthYUhxQzJQZ3BRNV9XUFhSaHRKdW5HV0xKVklnSy1Dc29nNDFIZHVPaUdvRWxkLXVud09QMmwzcThwckxERllheVQ2NHhtaGdyenVCTTRhN2VMQURXNU1hSDlYU3ZKRFQ3RlNXWWxJOXRrSnFPbHBjemN6VVY2NVJVZlFxbUIzLXZOTGhKYlBZTjljNGx0TkIwQnozVWt0T3RrQXoyNUFzQVdsRzJ3a2duUGw4WU9mU2pzT25CMHdmRFNfUlFuRnEyaG9DblpWQQ?oc=5)
+
+---
+
+### [4 Peak Season Los Cabos Traps Catching Tourists Off Guard This Winter - Cabo Sun](https://news.google.com/rss/articles/CBMimAFBVV95cUxQN3FHczZfQlNkZm40MnNTZFd5WnZMNkVGanVBUXJ3RGFwX3phUGFBcXFFVkFWYWRJLU1weEpKSUx0NUg5YURPYk1DczZtbGtYWEwtT2JZclpRdnNWQUhYT1NnTHJVV1F6bHlNckZVeHhPWFpPcmM4UFdYMGtNd2JWMWMyU2pxNXM1VTkwb2YzQkRZRVg2ejMyNw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [Cabo Sun](https://news.google.com/rss/articles/CBMimAFBVV95cUxQN3FHczZfQlNkZm40MnNTZFd5WnZMNkVGanVBUXJ3RGFwX3phUGFBcXFFVkFWYWRJLU1weEpKSUx0NUg5YURPYk1DczZtbGtYWEwtT2JZclpRdnNWQUhYT1NnTHJVV1F6bHlNckZVeHhPWFpPcmM4UFdYMGtNd2JWMWMyU2pxNXM1VTkwb2YzQkRZRVg2ejMyNw?oc=5)
+
+---
 
 ### [PFL Lyon video: Gocha Shainidze traps Ciaran Clarke, destroys him with elbows - MMA Junkie](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOTNRc2Q3OTJzN2xnRHV4VGQzUmRLMGNzem9tT0plZkdvY0JzTXpPbHBIeGpCUGJEWEVRR2M3cjVscHFkT1hUdjAyOHJXaWNOTng1ZXZxMVRtekZLay1NTW9sZHJfNV9ISUZVYjVIWlZqYjRTQXFNV2FWUUdsYmF0Rzg3NUp3WGpxN29CWFkyWjRJQ3hwUF9fUy1Zbk9ta1lkZEtVWjFudHAxaHRPN0lTRVhpWGMtMk96VUw0?oc=5)
 
@@ -88,7 +128,7 @@ Source: [Dallas Hoops Journal](https://news.google.com/rss/articles/CBMihwFBVV95
 
 <span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
 
-Source: [The Weather Channel](https://news.google.com/rss/articles/CBMimwFBVV95cUxPVjZBa2dLemRsV0NOUFpFV2s4ck5PNllfbmdVWk9wVHYxUW1QMlRLTjR1d0VlOEI3TFJkUDI3QXFXVW02bGZEWHdGZUFrTk5vYjJxN2h3OGlSN0pHNm9mX3FjRi1mUXJJT0FvdXNGYjBmTUd0dmRQdXNkLUdaWldSbGZlREJ6NjJLMUZuYnl5eDAyYVA1cDZsU1BnUQ?oc=5) · [The Weather Channel](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSUwxZ180YjBVMVdScjVWN3NibE5hMHZuRFFfRHQzTG1UOXBETzJSaW1BSlpnaUpSUWxtSlhlVUJuM1pvcWhZNXJ0NEtYNjBPSzhjMDdlbEVDaDUwN1JxejJ3c3JTWmxmQkZ3QmZwdFB3bmhYY1dHcFJkUXk2YzNoUS1ySGU2Z3kxcG1uRDY1bHltVERkQXBzdTcyNlhJa2U5Z0l3OTdCaTFUaW1TVV96TEZOemxRLVlhdS1VZ2RjT3dHT1U?oc=5)
+Source: [The Weather Channel](https://news.google.com/rss/articles/CBMimwFBVV95cUxPVjZBa2dLemRsV0NOUFpFV2s4ck5PNllfbmdVWk9wVHYxUW1QMlRLTjR1d0VlOEI3TFJkUDI3QXFXVW02bGZEWHdGZUFrTk5vYjJxN2h3OGlSN0pHNm9mX3FjRi1mUXJJT0FvdXNGYjBmTUd0dmRQdXNkLUdaWldSbGZlREJ6NjJLMUZuYnl5eDAyYVA1cDZsU1BnUQ?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Laronidase?">
-<strong>Laronidase</strong> currently has <strong>29 news articles</strong>, with 1 predicted indications.
+<strong>Laronidase</strong> currently has <strong>30 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Laronidase with the latest h
 <p><a href="{{ '/drugs/laronidase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (30)
 
 ### [John B. Sanfilippo & Son, Inc. (JBSS) Stock Forecasts - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMikwFBVV95cUxOaFNKVm9xR01RdkZqb2xPS0JVWjFMQW1tZExyVjJ4NERHMXJwT3QwT0RVWEpFb3NxQ3lkM3Z2VWVCb3FZZnNWSmZpOWNkOFo4aVQtdHNjTjM0Z0xiX2JPRnZhRk9fRzVUWWFmOHhPYjZQeXVwVThoYmk5Mm1UdHBtQnNMYy1VNllNZXJJUmp3MlhMMWs?oc=5)
 
@@ -92,6 +92,16 @@ Source: [StreetInsider](https://news.google.com/rss/articles/CBMixwFBVV95cUxPXzN
 <span class="news-basis">Link: “sanfilippo syndrome” → predicted indication “Sanfilippo syndrome” (L5)</span>
 
 Source: [Business Wire](https://news.google.com/rss/articles/CBMi1AJBVV95cUxQV2I3M2lYMHplV1Qxdjd3eTFvemhEOUFpdjRrRFREaGZYUzR1LTlLcnFqMkRGYVZ4S2lYbng0S1I3WXdDSjZYaWlqYzNYR3pZcGd1ZXdMOGxIRk5vUkxlajZoZ01uV2ZTYUdSVGlQNzdmQ3dGVm05WlpVT1dBejFzdGhNUm1sVkpla1ZMX1JTM0xFbFBJd0tyTVp1Sk0yMk1wM2lmWVhna2JIaTRSRm9UeEE3TDJ2QzdNRHNJMjluZUx1ZHdxMlpPMURlVk9Lb1AzNG1LNmZVam4wQnVnZVc3Sm0tZnVMQzBOX1JlTnVuS2VMNDRsQmhONDJ1dE5vVGpXN2Y1TjRSQnVvWFhtSzJIRTB5N0hjSXNHMXY0UWF1eTI1SGZQa0dnaWcxOWVNcE5lY1ZaUTBZLWxGM3VfODhpTjZ1S3RhaGQ3M2NxVkZfUDZ2UmZt?oc=5)
+
+---
+
+### [John B. Sanfilippo & Son, Inc. (JBSS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuX1c2UlQ3bzM5T285QzUzOE9JTGNtWmxqekRnY0tQYjhkbFVUY3Rva1ZGZUt5bDR3b1FTRVJsNXdObE9jS0dUbVV3bGxwanAxV0E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Sanfilippo</span>
+
+<span class="news-basis">Link: “Sanfilippo” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuX1c2UlQ3bzM5T285QzUzOE9JTGNtWmxqekRnY0tQYjhkbFVUY3Rva1ZGZUt5bDR3b1FTRVJsNXdObE9jS0dUbVV3bGxwanAxV0E?oc=5)
 
 ---
 

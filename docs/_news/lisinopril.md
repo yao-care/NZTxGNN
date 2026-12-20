@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Lisinopril with the latest h
 
 ## Related News (50)
 
+### [Heart Disease Prevention Starts Earlier: Clarifying New ACC/AHA Guideline - Baptist Health](https://news.google.com/rss/articles/CBMixgFBVV95cUxQTWd4RmJ1cVJnb1ZLXzdKOVdHSW5kWEdWYThmMXFtM1pJQmZsQTNXRWlPSG1ZVEQySUlrUHVwbUc3UXROVjNCRy1mMnZpbnRuV3RFT1QtcFVJWm12d1BMSTVleDl0MlBUWW5peEc3eXN0SUNJNlVUV2pkQ3NlY19hbWg4VTFoQjJBdkEtZFlWWWZBanp5UV9KdEo3UXd2cDd0cWJaNDB6dXZwaDZsUUlkd3ZfenBhRmZ0QjR4aTl2ejA2SjlLYlE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Baptist Health](https://news.google.com/rss/articles/CBMixgFBVV95cUxQTWd4RmJ1cVJnb1ZLXzdKOVdHSW5kWEdWYThmMXFtM1pJQmZsQTNXRWlPSG1ZVEQySUlrUHVwbUc3UXROVjNCRy1mMnZpbnRuV3RFT1QtcFVJWm12d1BMSTVleDl0MlBUWW5peEc3eXN0SUNJNlVUV2pkQ3NlY19hbWg4VTFoQjJBdkEtZFlWWWZBanp5UV9KdEo3UXd2cDd0cWJaNDB6dXZwaDZsUUlkd3ZfenBhRmZ0QjR4aTl2ejA2SjlLYlE?oc=5)
+
+---
+
 ### [Drinking fizzy pop can double heart failure risk, suggests new study - Discover SWNS](https://news.google.com/rss/articles/CBMipAFBVV95cUxQSHJXZXBieHU2eU16Nk9qSi1Nai16NC1taUdjdDloY2VuY0tCWkZVdUp5T1VEZ2dzRG1LU05yZFhFQk44TFZ5c3ZuSnZDMU1HQ29iZFgyb3AxT1p5UjFxMjNXeFNIa1AtSUFBbE1LWGcwSE9SclM3NHFsMFBlQjRUdUx2R1lxQVVJMmpTZV90RkZMVk04VDdTa2F5NlZDcXBITWVWMA?oc=5)
 
 2026-12-20 <span class="news-indication-tag">heart failure</span>
@@ -320,6 +330,16 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZVzB
 
 ---
 
+### [Tectonic Therapeutic: Downgrading To Hold Despite Major Heart Disease Catalyst Due Q1 2027 - Seeking Alpha](https://news.google.com/rss/articles/CBMiugFBVV95cUxOdWVNWTBENF8xcHhjUFdoUnh4N2RxalZ6VkV5TnRvS084LWctNXBqMDZua3RpNlQxVHI0R1dYNTNuamxIaVRHak1OWUQ1dkhLYXVwY0czT0NGSGl5b1V2YkZzY2RZQkw4UEVqd0owU21XazNxZUtYMnpmZlQtdi1UTlNCR3pZU19BZlQ4dVl1c0JRRkFFaERNV2pSTW14dHItbDNLTFJlYXRPTjFmLUEweXc4RkYybUR5NHc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMiugFBVV95cUxOdWVNWTBENF8xcHhjUFdoUnh4N2RxalZ6VkV5TnRvS084LWctNXBqMDZua3RpNlQxVHI0R1dYNTNuamxIaVRHak1OWUQ1dkhLYXVwY0czT0NGSGl5b1V2YkZzY2RZQkw4UEVqd0owU21XazNxZUtYMnpmZlQtdi1UTlNCR3pZU19BZlQ4dVl1c0JRRkFFaERNV2pSTW14dHItbDNLTFJlYXRPTjFmLUEweXc4RkYybUR5NHc?oc=5)
+
+---
+
 ### [Tectonic Therapeutic: Downgrading To Hold Despite Major Heart Disease Catalyst Due Q1 2027 - Seeking Alpha](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUXZxM0RTUEFqUFUxTHFiQmFlYmdJNmZpdW9vMkpCaVNRVHRocmpUT2x5cVNEZGIyTERKck5Ja1l2Rm1rNzlxamhDVHFBOGNycHh6ZXpSY0VWbF9NMldqb09aRGoxUlJJaG8teHk2VmFMQzY0N2xpSFdROGxFcXVhRUxWQnc0cUxyMnFNYklLQkJadGJSQm5mVTVqRnc5RVN6TldLUVlUXzFjVEZYVXRXSTVGZUg0M2gwZTZxSmJPc2V3VmM5dGVGVDhJRl9LSnFJdlZjdzhxMFktODg?oc=5)
 
 2026-12-14 <span class="news-indication-tag">heart disease</span>
@@ -517,26 +537,6 @@ Source: [WVU Medicine](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdWR0
 <span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxOTkZBM0hneVZpSnJmSkxaM2xsSkVRY0FMTGxDS1ltR2ZldWx1MVBFbzdqc2o2QVBuMVAwa1R6Q0YxalBtYnJ0WUdMc18xOWViaXM3d0R3LUhxSVVpZnpmemgtaHJKb0pRaEwtYm9pRTBpZHVreXVIZ2w2QWdDR3FpV1hlOUNqU3BKWVdJaDRZQ3hNbGw2RUdMX29Ba1FUNHRiMnJr?oc=5)
-
----
-
-### [ARNi Linked to Lower Risks in Heart Failure With Acute Kidney Disease](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk1FQ21ySVhxMkpQY194NmgwU0RoZ2lSYkN6Szk3NE5TSGVjblJBWU45RHhpOHdZTnd0NTZ1Y3V3cDA5MFU2NDdNWnMxdUttTWMwQTlLb0NjYWhTU0FSSVk0aWVJeVVPT0JfSEctdGNLQzgxVnNzN3lkRjV2MXYxcmExRUpFSHdZODRpOUFuSUxwNTJmaTVPRlVB?oc=5)
-
-2026-12-12 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk1FQ21ySVhxMkpQY194NmgwU0RoZ2lSYkN6Szk3NE5TSGVjblJBWU45RHhpOHdZTnd0NTZ1Y3V3cDA5MFU2NDdNWnMxdUttTWMwQTlLb0NjYWhTU0FSSVk0aWVJeVVPT0JfSEctdGNLQzgxVnNzN3lkRjV2MXYxcmExRUpFSHdZODRpOUFuSUxwNTJmaTVPRlVB?oc=5)
-
----
-
-### [Ultraprocessed Food Consumption Associated with Risk of Heart Failure, Study Finds | Newswise](https://news.google.com/rss/articles/CBMitgFBVV95cUxNV2RuWFdJa0YtSzBSeUJ0UTE1N1U2NW5WYTlLTHVreThTNENBRjNZLVpwc1JJRE9iX2gzS1R5SU1XVC1aeXVhZzhnS1czT2pLNFdLMy1KaGJhbjdMRy1OYTdyNFJfc3dtcnlCS1pXcFVIY3R0cEV5ckNpSGlVekltdVEyaEE4X0NONjU3Y3F1b3UzZXVOa3phbkRocVBuUjBxamtUY2pqZ1VvMWY3cVF4YTJHLUR0QdIBtgFBVV95cUxNV2RuWFdJa0YtSzBSeUJ0UTE1N1U2NW5WYTlLTHVreThTNENBRjNZLVpwc1JJRE9iX2gzS1R5SU1XVC1aeXVhZzhnS1czT2pLNFdLMy1KaGJhbjdMRy1OYTdyNFJfc3dtcnlCS1pXcFVIY3R0cEV5ckNpSGlVekltdVEyaEE4X0NONjU3Y3F1b3UzZXVOa3phbkRocVBuUjBxamtUY2pqZ1VvMWY3cVF4YTJHLUR0QQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
-
-Source: [Newswise](https://news.google.com/rss/articles/CBMitgFBVV95cUxNV2RuWFdJa0YtSzBSeUJ0UTE1N1U2NW5WYTlLTHVreThTNENBRjNZLVpwc1JJRE9iX2gzS1R5SU1XVC1aeXVhZzhnS1czT2pLNFdLMy1KaGJhbjdMRy1OYTdyNFJfc3dtcnlCS1pXcFVIY3R0cEV5ckNpSGlVekltdVEyaEE4X0NONjU3Y3F1b3UzZXVOa3phbkRocVBuUjBxamtUY2pqZ1VvMWY3cVF4YTJHLUR0QdIBtgFBVV95cUxNV2RuWFdJa0YtSzBSeUJ0UTE1N1U2NW5WYTlLTHVreThTNENBRjNZLVpwc1JJRE9iX2gzS1R5SU1XVC1aeXVhZzhnS1czT2pLNFdLMy1KaGJhbjdMRy1OYTdyNFJfc3dtcnlCS1pXcFVIY3R0cEV5ckNpSGlVekltdVEyaEE4X0NONjU3Y3F1b3UzZXVOa3phbkRocVBuUjBxamtUY2pqZ1VvMWY3cVF4YTJHLUR0QQ?oc=5)
 
 ---
 
