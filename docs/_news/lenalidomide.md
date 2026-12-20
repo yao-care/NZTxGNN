@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Lenalidomide with the latest
 
 ## Related News (50)
 
+### [Isaiah Rwanyekiro seeks Shs130 million from well-wishers for colon cancer treatment - Pulse Uganda](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTEgzekNjcHVqaDRZUTA3d2VOX3J4UXdoZzR1ckJCbUxZUnV6aWtWcXZFNTNsWEhLUl9ERnFnbVhZTHJmR25Wb2NmOXJnSWVlc3JSOTg5REJpSHNqMjRDS09ZUWpWX3RsaEF6WEFMZ09Bc1dPV0dlblRvVmRIaDRIOEc5MklHSi1rRGx6Z3ZVUkhISjUtWkt6a281b0JNSE1Senc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Pulse Uganda](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTEgzekNjcHVqaDRZUTA3d2VOX3J4UXdoZzR1ckJCbUxZUnV6aWtWcXZFNTNsWEhLUl9ERnFnbVhZTHJmR25Wb2NmOXJnSWVlc3JSOTg5REJpSHNqMjRDS09ZUWpWX3RsaEF6WEFMZ09Bc1dPV0dlblRvVmRIaDRIOEc5MklHSi1rRGx6Z3ZVUkhISjUtWkt6a281b0JNSE1Senc?oc=5)
+
+---
+
 ### [Ester in 't Groen - Damen։ Reflecting on Challenges and Advances in Acute Myeloid Leukemia Beyond ASH 2026](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMXgtaGxUOWZvSjUxU3FxZFdLaGZnUEpHNTZQVVgtY21RcVA5d01sdW5EeHktaTdvUGxpVTVEc1ExcjhpRVJIcDZZN2h5akpVTzlDY1dmdU43OWFZQ1FmLWxsaGtvSnptUHVkME9NVmk0UWg1eHF2MVEwWWVSX1c0emNSUEdzVjZxb3c?oc=5)
 
 2026-12-19 <span class="news-indication-tag">myeloid leukemia</span>
@@ -105,6 +115,16 @@ Source: [The Indian Express](https://news.google.com/rss/articles/CBMizwFBVV95cU
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [The Guardian](https://news.google.com/rss/articles/CBMigAFBVV95cUxOT2RGLXRMS09sVDdVb2NjSGU0el84UTZtM252bFVqM1lrcUFWbmlESVE3R1FYSDBJLVFNV184MlZPUWxxcUhCNXc2RzZUR1dUQ0NzTWV4dnJjWEJtc2hlbTU2Y3RaYUxZZVFnWDBjUmVZMVBHZVZZNWJJM2RYYTJvWA?oc=5)
+
+---
+
+### [Rare Ileal Medullary Carcinoma Reported in a 70-Year-Old Man](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZUdBTTdjRVRyYXU2UDRPMTA3b0RXbFRndkN6SVdmM1pPaU40cWtKaGd3ZmVPVUFadXJfZTVGWmpWcWRpVC1iODgwLXh4bS02VWJtWDZaOGpmOUxOM0pnV3Q1YnVBU29sQlJRVHo4QTJBVVBQdGVkeFJFWDk2MnliTFFUc3Bod1RwOElyR1ln?oc=5)
+
+2026-12-18 <span class="news-indication-tag">carcinoma</span>
+
+<span class="news-basis">Link: “carcinoma” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZUdBTTdjRVRyYXU2UDRPMTA3b0RXbFRndkN6SVdmM1pPaU40cWtKaGd3ZmVPVUFadXJfZTVGWmpWcWRpVC1iODgwLXh4bS02VWJtWDZaOGpmOUxOM0pnV3Q1YnVBU29sQlJRVHo4QTJBVVBQdGVkeFJFWDk2MnliTFFUc3Bod1RwOElyR1ln?oc=5)
 
 ---
 
@@ -515,26 +535,6 @@ Source: [SSBCrack](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOM0ZCXzd5
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [LAist](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUzFwcXVKbXhnajRtMHE2bWxINTRiTzg3eElxRFVjVk1jbHpnYVAzN2owWlBwajVfX3VJQzIyZVVzelp1aE9uZDRuTHBwZzM1aHYxQ2lwdGlwTTZjam0zOGw2TVREZGdDaUZ5R2NhaEgzeU11eU9QWEtwR3hGcll2eWVnNGlfZ295SnU1VS12ei1mSWpHY3NR?oc=5)
-
----
-
-### [Even after receiving all the HPV vaccines, regular cervical cancer screenings are still necessary.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQa3lZRVFPd1lteEtKRFpiSXJBZkRySjBrNlpnN1BrNldMZE12dE1kb3cwcEJhY3BscG41R0FzSm1Dbk9QSzN6ZlVobTQwYjhjaUkweDhxYXhlQnBROTJKU0Fmd3JPVVdiZ2l2SWN5UXhRalFkeTBidlNHZXFBMEtNUDZxTGdrenppek9OQ0JlcHROOGs?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQa3lZRVFPd1lteEtKRFpiSXJBZkRySjBrNlpnN1BrNldMZE12dE1kb3cwcEJhY3BscG41R0FzSm1Dbk9QSzN6ZlVobTQwYjhjaUkweDhxYXhlQnBROTJKU0Fmd3JPVVdiZ2l2SWN5UXhRalFkeTBidlNHZXFBMEtNUDZxTGdrenppek9OQ0JlcHROOGs?oc=5)
-
----
-
-### [Celebrating Christmas one year after my brain tumour diagnosis - Brain Tumour Research](https://news.google.com/rss/articles/CBMisgFBVV95cUxOakdHc0hPdkJDWEc1MnBxb2tpLTFXa0JmN2cwX3BwSVBXeEhmOFBoZHladUt3anV2UjNHMnc0YWREREEzLS12SXo2OGVUbTdxV3VIU25ud0RoYl95MmRpOGlGdnNRS09UMURQem1ZeFVoazFjLU9nMm9yUk1MeVVHazY4aU1LZWpTcWY1Z09xLWpiT0ZzT0VucmRnMXI3QmptckJHNGVlWHR1eG9USWdnc05R?oc=5)
-
-2026-12-18 <span class="news-indication-tag">tumour</span>
-
-<span class="news-basis">Link: “tumour” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [Brain Tumour Research](https://news.google.com/rss/articles/CBMisgFBVV95cUxOakdHc0hPdkJDWEc1MnBxb2tpLTFXa0JmN2cwX3BwSVBXeEhmOFBoZHladUt3anV2UjNHMnc0YWREREEzLS12SXo2OGVUbTdxV3VIU25ud0RoYl95MmRpOGlGdnNRS09UMURQem1ZeFVoazFjLU9nMm9yUk1MeVVHazY4aU1LZWpTcWY1Z09xLWpiT0ZzT0VucmRnMXI3QmptckJHNGVlWHR1eG9USWdnc05R?oc=5)
 
 ---
 

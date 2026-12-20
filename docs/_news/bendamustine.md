@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Bendamustine with the latest
 
 ## Related News (50)
 
+### [Isaiah Rwanyekiro seeks Shs130 million from well-wishers for colon cancer treatment - Pulse Uganda](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTEgzekNjcHVqaDRZUTA3d2VOX3J4UXdoZzR1ckJCbUxZUnV6aWtWcXZFNTNsWEhLUl9ERnFnbVhZTHJmR25Wb2NmOXJnSWVlc3JSOTg5REJpSHNqMjRDS09ZUWpWX3RsaEF6WEFMZ09Bc1dPV0dlblRvVmRIaDRIOEc5MklHSi1rRGx6Z3ZVUkhISjUtWkt6a281b0JNSE1Senc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
+
+Source: [Pulse Uganda](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTEgzekNjcHVqaDRZUTA3d2VOX3J4UXdoZzR1ckJCbUxZUnV6aWtWcXZFNTNsWEhLUl9ERnFnbVhZTHJmR25Wb2NmOXJnSWVlc3JSOTg5REJpSHNqMjRDS09ZUWpWX3RsaEF6WEFMZ09Bc1dPV0dlblRvVmRIaDRIOEc5MklHSi1rRGx6Z3ZVUkhISjUtWkt6a281b0JNSE1Senc?oc=5)
+
+---
+
 ### [Autologous HSCT Refusal in Multiple Myeloma: Predictors, Trends, and Survival Impact From the National Cancer Database](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQLXo2NE9vZ0t2UlRjNXhseHJ2bm5KekVjLXRjZVdwNWZMV0tlVFVLVWo4OGhDdmdMV0Y4a25IVC1YU2F4S2tNSW42RGZ1c2xTTmdrTVNHdThMMlpYRzUwLW9KSHJjMUk0cmQ2WFBOZTV2V1dwWDk5N2xrZWZjaWFzdXFYU29vQmoySlgtWkQ0ZzliWjFmN2tJclRBR1ZhbVF2UjlnVkphQjFKS0M3X0pjOXNXYm5UaUdjc1BhTUx2QlE4YkNKZHR3ajhmaEhlaUFuTVM4OVRoVXBlZmstbm81d0pwWkw?oc=5)
 
 2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">multiple myeloma</span>
@@ -91,6 +101,16 @@ Source: [The Indian Express](https://news.google.com/rss/articles/CBMizwFBVV95cU
 <span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
 
 Source: [The Guardian](https://news.google.com/rss/articles/CBMigAFBVV95cUxOT2RGLXRMS09sVDdVb2NjSGU0el84UTZtM252bFVqM1lrcUFWbmlESVE3R1FYSDBJLVFNV184MlZPUWxxcUhCNXc2RzZUR1dUQ0NzTWV4dnJjWEJtc2hlbTU2Y3RaYUxZZVFnWDBjUmVZMVBHZVZZNWJJM2RYYTJvWA?oc=5)
+
+---
+
+### [Rare Ileal Medullary Carcinoma Reported in a 70-Year-Old Man](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZUdBTTdjRVRyYXU2UDRPMTA3b0RXbFRndkN6SVdmM1pPaU40cWtKaGd3ZmVPVUFadXJfZTVGWmpWcWRpVC1iODgwLXh4bS02VWJtWDZaOGpmOUxOM0pnV3Q1YnVBU29sQlJRVHo4QTJBVVBQdGVkeFJFWDk2MnliTFFUc3Bod1RwOElyR1ln?oc=5)
+
+2026-12-18 <span class="news-indication-tag">carcinoma</span>
+
+<span class="news-basis">Link: “carcinoma” → predicted indication “mantle cell lymphoma” (L1)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZUdBTTdjRVRyYXU2UDRPMTA3b0RXbFRndkN6SVdmM1pPaU40cWtKaGd3ZmVPVUFadXJfZTVGWmpWcWRpVC1iODgwLXh4bS02VWJtWDZaOGpmOUxOM0pnV3Q1YnVBU29sQlJRVHo4QTJBVVBQdGVkeFJFWDk2MnliTFFUc3Bod1RwOElyR1ln?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [The Institute of Cancer Research (ICR)](https://news.google.com/rss/art
 <span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNWpsM1BWZ2M1b2RPQzdodW5Hc1ZWR1pCYzRNODJRUDMyanA0SmVZanY3c1ZEWmV4OUZiUGJhanJRejdjb01PNmhEYXdtVG5Ldm0tM3NoY1ZqdEpud09IMGtZWHJPVlhoX0M3c25yVl8yVmNycElSYmdUaGc4Mm8xWXM3eEdHemdibExxUV9NbXRpeFZpUU9kZjNSMzZqejllcXI4Sw?oc=5)
-
----
-
-### [Can I Still Have a Baby After Breast Cancer? A San Antonio Expert on Fertility, Treatment and Timing](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPS3J4Z3V0eFlROW4zOVpwUkFkSmY4YmtzNlFETUZqTTY3OVpwR1Q4RTQ4TWhBYWcyUzAwMm40LVNVWW1iZHJzM0dyQnowQjIwVWJwVDBlSEMteU16bTR1dzNaVDBmNFBGMHRZNVJockwwbGpvSlJic09IZWtyRWtQLV84b3poZWV3M3RsSUhjeHV6Tm0tYVNFRnRvR0VxS1FOTlR1dkFrcnQyUG9UUUh1MVBzb2Vkc3ZjUDNRRnZ5dUlrSEdtUVFlV3ZsNVRzLXlmc0E?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
-
-Source: [SurvivorNet](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPS3J4Z3V0eFlROW4zOVpwUkFkSmY4YmtzNlFETUZqTTY3OVpwR1Q4RTQ4TWhBYWcyUzAwMm40LVNVWW1iZHJzM0dyQnowQjIwVWJwVDBlSEMteU16bTR1dzNaVDBmNFBGMHRZNVJockwwbGpvSlJic09IZWtyRWtQLV84b3poZWV3M3RsSUhjeHV6Tm0tYVNFRnRvR0VxS1FOTlR1dkFrcnQyUG9UUUh1MVBzb2Vkc3ZjUDNRRnZ5dUlrSEdtUVFlV3ZsNVRzLXlmc0E?oc=5)
-
----
-
-### [Ewing sarcoma cancer cluster confirmed in Ladera Ranch - NBC Los Angeles](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQlFySTVXM01kT2R3cVZLU3lQb182dVRxQUpYVUlBSDF0bWEyWXdWeUhDTnU2Q1ZmYnZkWWdWUzEzeWtQbWExX2NHZmRLTHNObGozbC1RVG92NkgzelRYakRIaHotV3dFQ05JNEJzemlObHBzSVFOcUZnbUh3V1d6bmhLMlM2a0NGNDY5S3B5NVVlTWo0RGVGX0dHUGZBLUJEdk5zMU9BWi1LTnR5c2ZJ0gG3AUFVX3lxTE9VVjN4bmgxTzRyRU40UXgxMTZYU3FUQ1pPME1CMFJlcFJwUWE4WmQyUFZrNHNtcVVvb3VhbGRTSWpEYm5tWkFNX0w4dHFDdjJKWEpfMGktSF9hTnFPRW9DaDNDdm9OM1hWTzJIZjZpUnh3clNpQUw0MHByQnU3WVIyNmk5eW5xRG1sNDlVclRYWllnZDFiTHB2U0gybktEMm03WXNjdERvazR6Ny1oRzcySDVtVXFMOA?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ewing sarcoma</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
-
-Source: [NBC Los Angeles](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQlFySTVXM01kT2R3cVZLU3lQb182dVRxQUpYVUlBSDF0bWEyWXdWeUhDTnU2Q1ZmYnZkWWdWUzEzeWtQbWExX2NHZmRLTHNObGozbC1RVG92NkgzelRYakRIaHotV3dFQ05JNEJzemlObHBzSVFOcUZnbUh3V1d6bmhLMlM2a0NGNDY5S3B5NVVlTWo0RGVGX0dHUGZBLUJEdk5zMU9BWi1LTnR5c2ZJ0gG3AUFVX3lxTE9VVjN4bmgxTzRyRU40UXgxMTZYU3FUQ1pPME1CMFJlcFJwUWE4WmQyUFZrNHNtcVVvb3VhbGRTSWpEYm5tWkFNX0w4dHFDdjJKWEpfMGktSF9hTnFPRW9DaDNDdm9OM1hWTzJIZjZpUnh3clNpQUw0MHByQnU3WVIyNmk5eW5xRG1sNDlVclRYWllnZDFiTHB2U0gybktEMm03WXNjdERvazR6Ny1oRzcySDVtVXFMOA?oc=5)
 
 ---
 

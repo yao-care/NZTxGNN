@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tretinoin. 9 predicted indications."
 permalink: /news/tretinoin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Tretinoin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Tretinoin?">
-<strong>Tretinoin</strong> currently has <strong>19 news articles</strong>, with 9 predicted indications.
+<strong>Tretinoin</strong> currently has <strong>20 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Tretinoin with the latest he
 <p><a href="{{ '/drugs/tretinoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (20)
 
 ### [Study finds decline in daily steps may signal knee osteoarthritis months before clinical diagnosis - Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaXBDNzVOVmZTV25MT2J6NDZ2M1Y3VjIzdy0zUGQ4UFZoa0t3OElFQmI3Z1k1NFFfdjUzN2NIMy1kT0RtY2ppOUg3TFJtelYzcDlHYTdfd0s5clNBOV9NVm03c3B6UGphUnUtUVpmODdqU29MSDhjbzRzLTRZU19tdEE0MUp1c3RfTVRVdA?oc=5)
 
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Tretinoin with the latest he
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaXBDNzVOVmZTV25MT2J6NDZ2M1Y3VjIzdy0zUGQ4UFZoa0t3OElFQmI3Z1k1NFFfdjUzN2NIMy1kT0RtY2ppOUg3TFJtelYzcDlHYTdfd0s5clNBOV9NVm03c3B6UGphUnUtUVpmODdqU29MSDhjbzRzLTRZU19tdEE0MUp1c3RfTVRVdA?oc=5)
+
+---
+
+### [AbbVie secures EU approval for RINVOQ in juvenile arthritis patients](https://news.google.com/rss/articles/CBMiugFBVV95cUxQWVJ2QmhYR2Z0bXBpYkxMTWpTdzJKTDBZNTVIRFlEMzBCQUE4ZFBTcHJnZ19BOGtpbXpWY1duLWVNTkJmZzZWYVRKYklCX1BncF95QmNiWDJYTmx0bTlPWmhJdmZ5TEJjVlU3RE1IS19XQ1ZGdlhoY2F6MW9MSHFSZmdlcTE0SVQ1bDRxemxYZ1VaLXpiMEtaMUVJRDdvX1pVZTA5SWx1elJxOUpBY1BDNzNFNXVfV1RaZnc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">juvenile arthritis</span>
+
+<span class="news-basis">Link: “juvenile arthritis” → predicted indication “juvenile idiopathic arthritis” (L5)</span>
+
+Source: [scanx.trade](https://news.google.com/rss/articles/CBMiugFBVV95cUxQWVJ2QmhYR2Z0bXBpYkxMTWpTdzJKTDBZNTVIRFlEMzBCQUE4ZFBTcHJnZ19BOGtpbXpWY1duLWVNTkJmZzZWYVRKYklCX1BncF95QmNiWDJYTmx0bTlPWmhJdmZ5TEJjVlU3RE1IS19XQ1ZGdlhoY2F6MW9MSHFSZmdlcTE0SVQ1bDRxemxYZ1VaLXpiMEtaMUVJRDdvX1pVZTA5SWx1elJxOUpBY1BDNzNFNXVfV1RaZnc?oc=5)
 
 ---
 

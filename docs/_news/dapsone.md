@@ -35,6 +35,16 @@ This page combines the AI-predicted indications for Dapsone with the latest heal
 
 ## Related News (50)
 
+### [Diet Supply Row: HC Stays 1-Day Contempt Jail Term Of Odisha Leprosy Home Superintendent - Odisha Bytes](https://news.google.com/rss/articles/CBMisgFBVV95cUxNeWJRNWxZc2ZwTDhvcmdFaDd1ZjBCclNrQWwzSnhDcVNTVVktREVYYW1aejM5M2ZYb19NUWVCQWxLekhzS2dVLU92c0xTZUVhd1kwNXFEY1Z3ckNsdVJvWEJITks3alBFbDRXaDIzUkNoS05QTnJiUlNINTRKT3FEVWVQX2pUdWl1VnlNRlpoY0xZcGFhM25VeDVVRUdkdXoyYWJaYXZpLWVQVm0zMXNDWl9B0gG3AUFVX3lxTFB5RjlsMTNhNnpMNVFNLU9wVk5pbFg4V1NqMkJpVnk4b1R4RlJZcDNqWWtHX2FXRkpINlU2N1ZVNVFTbWQ1VlRZTGpwUW9yaURFUWxjbURKVXQzUjFBaWFseEp3T01sLW9fMlFrLUo5MjNFS1dnSlVfSTFYWGdkLWxlczJsOUtkTWFwbXhjeDMtaW9XMW1WTHdSdGdrRXpXV0cybUVvMDZBOTBCZE4taDREUkxxNm10MA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → original (approved) indication</span>
+
+Source: [Odisha Bytes](https://news.google.com/rss/articles/CBMisgFBVV95cUxNeWJRNWxZc2ZwTDhvcmdFaDd1ZjBCclNrQWwzSnhDcVNTVVktREVYYW1aejM5M2ZYb19NUWVCQWxLekhzS2dVLU92c0xTZUVhd1kwNXFEY1Z3ckNsdVJvWEJITks3alBFbDRXaDIzUkNoS05QTnJiUlNINTRKT3FEVWVQX2pUdWl1VnlNRlpoY0xZcGFhM25VeDVVRUdkdXoyYWJaYXZpLWVQVm0zMXNDWl9B0gG3AUFVX3lxTFB5RjlsMTNhNnpMNVFNLU9wVk5pbFg4V1NqMkJpVnk4b1R4RlJZcDNqWWtHX2FXRkpINlU2N1ZVNVFTbWQ1VlRZTGpwUW9yaURFUWxjbURKVXQzUjFBaWFseEp3T01sLW9fMlFrLUo5MjNFS1dnSlVfSTFYWGdkLWxlczJsOUtkTWFwbXhjeDMtaW9XMW1WTHdSdGdrRXpXV0cybUVvMDZBOTBCZE4taDREUkxxNm10MA?oc=5)
+
+---
+
 ### [Atopic Dermatitis in Children Under Three Years of Age and Its Association With Mode of Delivery: A Retrospective Study From the United Arab Emirates](https://news.google.com/rss/articles/CBMirwJBVV95cUxOeFNSaGhSZEFVcTEyM2F4dmZnaTlrTHRsNUZ4YUI2bndnSy1OSERRdlUyWG9aYlR1X0ozTS12QjlQeFZnY3lEVDdVZkVTTXNFVHJ4N21WMlZPbXo5d29pcV8wampyQmZDNXB0VEtWa1N5ZkZzS3FsSFk2d3J1OW1TNnZBVGhnRDF3UzJwU0QwRWhZYXRicVMtbmhtN283Vy1yTnhRQll5MkpfbVRya291WjB5N1RjZkd0eVZUdUk1dFYyOUZTVnNISTdjLW56eTAtN3ItVzliMDZVbUJEWWhZQldsRXJQOTBZS1VZbDlGNEFnR19vc04tcjE2Nmx2NHFRZ2RYbkpfdExnTGdicUp3a1VKMzlldkluR2NVS2xFNGtSbEdxakNxMHZjRWI4WDQ?oc=5)
 
 2026-12-20 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
@@ -42,6 +52,46 @@ This page combines the AI-predicted indications for Dapsone with the latest heal
 <span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMirwJBVV95cUxOeFNSaGhSZEFVcTEyM2F4dmZnaTlrTHRsNUZ4YUI2bndnSy1OSERRdlUyWG9aYlR1X0ozTS12QjlQeFZnY3lEVDdVZkVTTXNFVHJ4N21WMlZPbXo5d29pcV8wampyQmZDNXB0VEtWa1N5ZkZzS3FsSFk2d3J1OW1TNnZBVGhnRDF3UzJwU0QwRWhZYXRicVMtbmhtN283Vy1yTnhRQll5MkpfbVRya291WjB5N1RjZkd0eVZUdUk1dFYyOUZTVnNISTdjLW56eTAtN3ItVzliMDZVbUJEWWhZQldsRXJQOTBZS1VZbDlGNEFnR19vc04tcjE2Nmx2NHFRZ2RYbkpfdExnTGdicUp3a1VKMzlldkluR2NVS2xFNGtSbEdxakNxMHZjRWI4WDQ?oc=5)
+
+---
+
+### [Orissa HC stays 1-day jail term for Leprosy home superintendent - The New Indian Express](https://news.google.com/rss/articles/CBMivwFBVV95cUxONDlMMnJweXBGYXltMmI5UkVMc1ZjTGFKTHQ0Ym1nclI1T3R0dDMzRTlqLUQ5WnhzR0pnb290d3NxTnlrdzlqU2c3ZlFaOFNoR1dUX292WS1oY2xDUUVuMTVYNUV4V1FjODduaS1fdXM3b3JtY3JXU19BWkpIVlRzOUhxTF9kQUhZSGE0N0tBZDUyZll6T211WVVvWG1QU2N4cF9RZ0VpRDJSbEVaMXV0dFg4cnBOVVlwM3ZGMW54a9IBzAFBVV95cUxPQWlEckJwbkNkWGYwMldIZWUteWdId2E3N1BseFIwRkVrYThGdlVjbV9rbUZIbllyVXVlbHE3d19JZ2pSeW40aUtFdjFGUGFleWFGa1VnWmVUUFpDRml1dVdIUnQtZzVUVkEyU3I4ZXJ6RnVwNFdpQzF4d19Fak01MlBKTWRSSW5mSUZzcDlCallXeWF4ZmNpaEpHTWVfMDRLdjhOUFFpaVdyTGxiYmFJbmh6NEd4a0tGd2VKbVF4Qk9HSzYzYXFZLS1NQ1M?oc=5)
+
+2026-12-20 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → original (approved) indication</span>
+
+Source: [The New Indian Express](https://news.google.com/rss/articles/CBMivwFBVV95cUxONDlMMnJweXBGYXltMmI5UkVMc1ZjTGFKTHQ0Ym1nclI1T3R0dDMzRTlqLUQ5WnhzR0pnb290d3NxTnlrdzlqU2c3ZlFaOFNoR1dUX292WS1oY2xDUUVuMTVYNUV4V1FjODduaS1fdXM3b3JtY3JXU19BWkpIVlRzOUhxTF9kQUhZSGE0N0tBZDUyZll6T211WVVvWG1QU2N4cF9RZ0VpRDJSbEVaMXV0dFg4cnBOVVlwM3ZGMW54a9IBzAFBVV95cUxPQWlEckJwbkNkWGYwMldIZWUteWdId2E3N1BseFIwRkVrYThGdlVjbV9rbUZIbllyVXVlbHE3d19JZ2pSeW40aUtFdjFGUGFleWFGa1VnWmVUUFpDRml1dVdIUnQtZzVUVkEyU3I4ZXJ6RnVwNFdpQzF4d19Fak01MlBKTWRSSW5mSUZzcDlCallXeWF4ZmNpaEpHTWVfMDRLdjhOUFFpaVdyTGxiYmFJbmh6NEd4a0tGd2VKbVF4Qk9HSzYzYXFZLS1NQ1M?oc=5)
+
+---
+
+### [Tanzanian Interviews Link Leprosy Distress to Gendered Roles and Support](https://news.google.com/rss/articles/CBMingFBVV95cUxQcDVwTV9GTVpLZ0hkc213UVhQbzJBVEF3TE1LeXEtczRKUHRxTU1hWGt0d1VPQkxZMTlYWGFzbDVKM0J0akdrT2pLLVAyRWczQWoxVEIza0tfczJpV1lnTEpqZy1lOUhianZBQ19LWjJ5YV9UYi1YUmJfaXpJOG1HNjNJT01tb1dzRjR6eExSLWVuc2RXRll2WnhsUFZkUQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQcDVwTV9GTVpLZ0hkc213UVhQbzJBVEF3TE1LeXEtczRKUHRxTU1hWGt0d1VPQkxZMTlYWGFzbDVKM0J0akdrT2pLLVAyRWczQWoxVEIza0tfczJpV1lnTEpqZy1lOUhianZBQ19LWjJ5YV9UYi1YUmJfaXpJOG1HNjNJT01tb1dzRjR6eExSLWVuc2RXRll2WnhsUFZkUQ?oc=5)
+
+---
+
+### [Nkanchina leprosy survivors face poverty, rejection - Graphic Online](https://news.google.com/rss/articles/CBMisAFBVV95cUxNUHJDOVBUV2xJWFlabVBTWHdxemktTjZ3LW5Da19vQi0tYWlkVWhEWWVYeGplcjAtcHFtRkZ1R2F6ZmFibHBZckFPZGpNeF9OYTNnOGtvR2V5QjZ3T29JU2s2QTZvM3EwdVBSeEc1TzU5X3I4d0sxYTEtcURQY3ZVbE9yemZ3UktUOUFfQXVTX2dDcDVsN0w4N0NyMXZHeHpVVnlQMzg2SGxnS2N2UHAzOQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → original (approved) indication</span>
+
+Source: [Graphic Online](https://news.google.com/rss/articles/CBMisAFBVV95cUxNUHJDOVBUV2xJWFlabVBTWHdxemktTjZ3LW5Da19vQi0tYWlkVWhEWWVYeGplcjAtcHFtRkZ1R2F6ZmFibHBZckFPZGpNeF9OYTNnOGtvR2V5QjZ3T29JU2s2QTZvM3EwdVBSeEc1TzU5X3I4d0sxYTEtcURQY3ZVbE9yemZ3UktUOUFfQXVTX2dDcDVsN0w4N0NyMXZHeHpVVnlQMzg2SGxnS2N2UHAzOQ?oc=5)
+
+---
+
+### [Florida Leprosy Cases Surge: Brevard County Leads Amid Declining Vaccination Rates](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFE2X2NGUWxJN3lyNW1wemozM0dfLXEzS2NqbjF5cXZiejBSQl9PTmxLcmNjd3RGN2F4RlNQaUwzUWxZcmZqdERHT3pfajAyY3NBRGxNUURHZEdyUGE4Y3NxX2dLTWpSeUg5aDBROWZFcHlFdGZnYzhIMFE4TVQ5UkJERHFoUTNPcW5raUdjTlZWekxqczFqeXRST25qSGg0VWE1VEhJTnhHMi1jelhINDEzWC1ITzQtUWdYY3ZkeWpPaHM1dVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → original (approved) indication</span>
+
+Source: [Medium](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFE2X2NGUWxJN3lyNW1wemozM0dfLXEzS2NqbjF5cXZiejBSQl9PTmxLcmNjd3RGN2F4RlNQaUwzUWxZcmZqdERHT3pfajAyY3NBRGxNUURHZEdyUGE4Y3NxX2dLTWpSeUg5aDBROWZFcHlFdGZnYzhIMFE4TVQ5UkJERHFoUTNPcW5raUdjTlZWekxqczFqeXRST25qSGg0VWE1VEhJTnhHMi1jelhINDEzWC1ITzQtUWdYY3ZkeWpPaHM1dVE?oc=5)
 
 ---
 
@@ -482,56 +532,6 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimgFBVV95cUx
 <span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
 
 Source: [Dermatology Times](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ2ZYNUtfVHRGNHJlQmpNUmF1Q0hoeFlsdUJaaE1va2RsdU1lTTVLbThZMTNGcTJ0T25PWFVMT2RyY2dOcmpQR0hHckdNSWtkNVd5bHAxUlMxdV9FTGJtcmRPT3lhelBNSEl0U053SVpqSy1Sd2doU244N0hqNGI5QnoyM2J1c3ZkdzUyZm54M0RGRTVTNmxuZkR0cm1wQXQ5WTU4QlF3?oc=5)
-
----
-
-### [Differential Diagnosis and Beard Disease in Seborrheic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNjJ6LUF6NTl0QTN4dTNBYjFrNXdPUnltejZXNEhfVmh3UHcxOVpiT0tDWXFRb1cyLXMzSW1lcDBtTkZCNUNReU9PS05oRTk0am5ONFZpbzdKUU0xRkdwdjN2OWRLVmxrZ19KNFEtbGFkckI4bjhmb1FUNGtOTXE4WEJuVEJ3WFJkOEhITldjTVd1TUN4M1BYUnZ1dmZLSEU?oc=5)
-
-2026-12-04 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">seborrheic dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNjJ6LUF6NTl0QTN4dTNBYjFrNXdPUnltejZXNEhfVmh3UHcxOVpiT0tDWXFRb1cyLXMzSW1lcDBtTkZCNUNReU9PS05oRTk0am5ONFZpbzdKUU0xRkdwdjN2OWRLVmxrZ19KNFEtbGFkckI4bjhmb1FUNGtOTXE4WEJuVEJ3WFJkOEhITldjTVd1TUN4M1BYUnZ1dmZLSEU?oc=5)
-
----
-
-### [Expert Consensus: Managing Pediatric Atopic Dermatitis in Primary Care - Patient Care Online](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYUV4eGhPT3ROVExPbjF5OW1rM1hTWDNvVDg4VWdMTm51THQ1VTdab194c0trb2NPRzN0RGJNcy1JbWZvbzEyenROZ2ZoWVV0bnBDOXhMallKQXRkSDR3R1N5bkZfeWJCdlYzc1J3enVua0VPajFwOHc4N1h5N2h0bzZVSk5rMUNZWTEyaWViOG5hd3lfcXFHNjJJYVBlblNVVHl4WVVvZVBCVG1L?oc=5)
-
-2026-12-03 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
-
-Source: [Patient Care Online](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYUV4eGhPT3ROVExPbjF5OW1rM1hTWDNvVDg4VWdMTm51THQ1VTdab194c0trb2NPRzN0RGJNcy1JbWZvbzEyenROZ2ZoWVV0bnBDOXhMallKQXRkSDR3R1N5bkZfeWJCdlYzc1J3enVua0VPajFwOHc4N1h5N2h0bzZVSk5rMUNZWTEyaWViOG5hd3lfcXFHNjJJYVBlblNVVHl4WVVvZVBCVG1L?oc=5)
-
----
-
-### [Amlitelimab Improves Skin Clearance in New Phase 3 Atopic Dermatitis Data - Dermatology Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxOMzcyLXlReFJqaVZ2UHhkRmU5U1RwQzY1X1pRT2FwSU1qMDZUek9BNXBUelN5b0Q4LThaYjNhRThORXJodFJGWTBFOXQyUkszaVVwV0VHSGdNVWpSS3B2OXlOUGxRX2tCZHdoSF9vQjNEbEpxWTA1SUt2OWZBQVloTk1FQ0xwNlA0dWctQWFob2dQdXlzQmdILWJfa0ljdDNKS3AyZWVsRHdpUTUw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxOMzcyLXlReFJqaVZ2UHhkRmU5U1RwQzY1X1pRT2FwSU1qMDZUek9BNXBUelN5b0Q4LThaYjNhRThORXJodFJGWTBFOXQyUkszaVVwV0VHSGdNVWpSS3B2OXlOUGxRX2tCZHdoSF9vQjNEbEpxWTA1SUt2OWZBQVloTk1FQ0xwNlA0dWctQWFob2dQdXlzQmdILWJfa0ljdDNKS3AyZWVsRHdpUTUw?oc=5)
-
----
-
-### [Mistaking it for common dermatitis, the man contracted leprosy for two years.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQWxfNUxXcjMybTFlRUhrdHMwMzF1TlR1dENkQzlQSktuMFFPenpicW9NSlREcEptX3RMME5hWU9yTXB0SER1b09uZ0JBMUxCdkdlaTRCWEVFYm9mSXZVSE1YMzlVX3ctUFAzRUItZ1dnQlhUdWl6eVgzTGVmaEZvRHVYYkpQcXNWbWlZX0lFZGRMXzcwVl9n?oc=5)
-
-2026-12-03 <span class="news-indication-tag">leprosy</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “leprosy” → original (approved) indication; “dermatitis” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQWxfNUxXcjMybTFlRUhrdHMwMzF1TlR1dENkQzlQSktuMFFPenpicW9NSlREcEptX3RMME5hWU9yTXB0SER1b09uZ0JBMUxCdkdlaTRCWEVFYm9mSXZVSE1YMzlVX3ctUFAzRUItZ1dnQlhUdWl6eVgzTGVmaEZvRHVYYkpQcXNWbWlZX0lFZGRMXzcwVl9n?oc=5)
-
----
-
-### [Q&A: What JNJ-7528's Phase 2b Data Mean for Atopic Dermatitis Care - Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOZGpzLWNzaHhrVFNMYVAzbmw0dFVVTjkxMXJkYkY3emtraWZLa2plN0p0WFZ0QXJVYm1NVWJLSWdJWXkxdkkyYUpkcHlaM2dpQ2ZsZWMxSWdhRGNpWW9PR0E2RTIzbmNGTmVVXzhfazRQZnNyaXgxWHBZTTF0UUd1YkQ4ckZXSFUyY2tHb3BKV2JNMmJKTWJHU1ZXMjBTdw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOZGpzLWNzaHhrVFNMYVAzbmw0dFVVTjkxMXJkYkY3emtraWZLa2plN0p0WFZ0QXJVYm1NVWJLSWdJWXkxdkkyYUpkcHlaM2dpQ2ZsZWMxSWdhRGNpWW9PR0E2RTIzbmNGTmVVXzhfazRQZnNyaXgxWHBZTTF0UUd1YkQ4ckZXSFUyY2tHb3BKV2JNMmJKTWJHU1ZXMjBTdw?oc=5)
 
 ---
 

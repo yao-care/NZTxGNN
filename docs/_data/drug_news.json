@@ -3,7 +3,7 @@
     {
       "url": "/news/acetazolamide/",
       "title": "Acetazolamide News",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/cardiomyopathy/",
@@ -13,7 +13,7 @@
     {
       "url": "/news/intestinal-obstruction/",
       "title": "bowel obstruction (intestinal obstruction) News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/glycogen-storage-disease-due-to-acid-maltase-deficiency-late-onset/",
@@ -52,12 +52,12 @@
     {
       "url": "/news/acyclovir/",
       "title": "Acyclovir News",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "long COVID (sequela of covid-19) News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/common-wart/",
@@ -180,12 +180,12 @@
     {
       "url": "/news/amlodipine/",
       "title": "Amlodipine News",
-      "count": 28
+      "count": 30
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "bleed on the brain (intracerebral hemorrhage) News",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/mri-defined-brain-infarct/",
@@ -282,17 +282,17 @@
     {
       "url": "/news/aprepitant/",
       "title": "Aprepitant News",
-      "count": 32
+      "count": 37
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "leprosy News",
+      "count": 20
     },
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
       "count": 16
-    },
-    {
-      "url": "/news/leprosy/",
-      "title": "leprosy News",
-      "count": 15
     },
     {
       "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
@@ -400,7 +400,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -470,7 +470,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -552,14 +552,14 @@
       "count": 50
     },
     {
+      "url": "/news/leprosy/",
+      "title": "leprosy News",
+      "count": 20
+    },
+    {
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
       "count": 16
-    },
-    {
-      "url": "/news/leprosy/",
-      "title": "leprosy News",
-      "count": 15
     },
     {
       "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
@@ -1186,12 +1186,12 @@
     {
       "url": "/news/cyclosporine/",
       "title": "Cyclosporine News",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/brain-aneurysm/",
       "title": "intracranial aneurysm (brain aneurysm) News",
-      "count": 19
+      "count": 21
     }
   ],
   "/drugs/cytarabine/": [
@@ -1202,7 +1202,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -1249,7 +1249,7 @@
     {
       "url": "/news/leprosy/",
       "title": "leprosy News",
-      "count": 15
+      "count": 20
     },
     {
       "url": "/news/pneumocystosis/",
@@ -1265,17 +1265,17 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
-    },
-    {
-      "url": "/news/ewing-sarcoma/",
-      "title": "ewing sarcoma News",
-      "count": 3
     },
     {
       "url": "/news/liposarcoma/",
       "title": "liposarcoma News",
+      "count": 3
+    },
+    {
+      "url": "/news/ewing-sarcoma/",
+      "title": "ewing sarcoma News",
       "count": 3
     }
   ],
@@ -1358,7 +1358,7 @@
     {
       "url": "/news/sleep-disorder-initiating-and-maintaining-sleep/",
       "title": "insomnia (sleep disorder, initiating and maintaining sleep) News",
-      "count": 14
+      "count": 19
     }
   ],
   "/drugs/diazoxide/": [
@@ -1382,12 +1382,12 @@
     {
       "url": "/news/diclofenac/",
       "title": "Diclofenac News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/juvenile-idiopathic-arthritis/",
       "title": "juvenile arthritis (juvenile idiopathic arthritis) News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/dihydrocodeine/": [
@@ -1415,7 +1415,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -1488,7 +1488,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -1700,7 +1700,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -1792,12 +1792,12 @@
     {
       "url": "/news/flucloxacillin/",
       "title": "Flucloxacillin News",
-      "count": 32
+      "count": 37
     },
     {
       "url": "/news/leprosy/",
       "title": "leprosy News",
-      "count": 15
+      "count": 20
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2190,7 +2190,7 @@
     {
       "url": "/news/iron/",
       "title": "Iron News",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/vitamin-deficiency-disorder/",
@@ -2292,13 +2292,13 @@
       "count": 50
     },
     {
-      "url": "/news/bile-duct-neoplasm/",
-      "title": "bile duct cancer (bile duct neoplasm) News",
-      "count": 26
+      "url": "/news/nephrolithiasis/",
+      "title": "kidney stones (nephrolithiasis) News",
+      "count": 31
     },
     {
-      "url": "/news/nephrolithiasis/",
-      "title": "kidney stone (nephrolithiasis) News",
+      "url": "/news/bile-duct-neoplasm/",
+      "title": "bile duct cancer (bile duct neoplasm) News",
       "count": 26
     },
     {
@@ -2390,7 +2390,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -2407,7 +2407,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -2480,7 +2480,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     }
   ],
@@ -2516,7 +2516,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -2584,7 +2584,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -3064,7 +3064,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -3175,7 +3175,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -3533,7 +3533,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -3648,12 +3648,12 @@
     {
       "url": "/news/ramipril/",
       "title": "Ramipril News",
-      "count": 27
+      "count": 29
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "bleed on the brain (intracerebral hemorrhage) News",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/cerebral-artery-occlusion/",
@@ -3708,7 +3708,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -3736,7 +3736,7 @@
     {
       "url": "/news/leprosy/",
       "title": "leprosy News",
-      "count": 15
+      "count": 20
     },
     {
       "url": "/news/endocarditis/",
@@ -3882,17 +3882,17 @@
     {
       "url": "/news/roxithromycin/",
       "title": "Roxithromycin News",
-      "count": 32
+      "count": 37
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "leprosy News",
+      "count": 20
     },
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
       "count": 16
-    },
-    {
-      "url": "/news/leprosy/",
-      "title": "leprosy News",
-      "count": 15
     },
     {
       "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
@@ -4131,7 +4131,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -4214,7 +4214,7 @@
     {
       "url": "/news/tezacaftor/",
       "title": "Tezacaftor News",
-      "count": 42
+      "count": 47
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -4224,19 +4224,19 @@
     {
       "url": "/news/leprosy/",
       "title": "leprosy News",
-      "count": 15
+      "count": 20
     }
   ],
   "/drugs/theophylline/": [
     {
       "url": "/news/theophylline/",
       "title": "Theophylline News",
-      "count": 19
+      "count": 22
     },
     {
       "url": "/news/asthma/",
       "title": "asthma News",
-      "count": 17
+      "count": 20
     },
     {
       "url": "/news/pharyngitis/",
@@ -4323,12 +4323,12 @@
     {
       "url": "/news/tramadol/",
       "title": "Tramadol News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/juvenile-idiopathic-arthritis/",
       "title": "juvenile arthritis (juvenile idiopathic arthritis) News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/trametinib/": [
@@ -4403,7 +4403,7 @@
     {
       "url": "/news/tretinoin/",
       "title": "Tretinoin News",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/osteoarthritis/",
@@ -4413,7 +4413,7 @@
     {
       "url": "/news/juvenile-idiopathic-arthritis/",
       "title": "juvenile arthritis (juvenile idiopathic arthritis) News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/tropicamide/": [
@@ -4594,7 +4594,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
