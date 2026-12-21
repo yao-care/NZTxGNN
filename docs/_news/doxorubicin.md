@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Doxorubicin with the latest 
 
 ## Related News (50)
 
+### [Genetic risk factors explain racial disparities in prostate cancer rates and deaths](https://news.google.com/rss/articles/CBMiywFBVV95cUxNNWpKaXg4OXJPLUlpOWdpNWx3MlMyM1FSQW9Sa0J1eTVFLW44MjJibzkwX05YenZEaWFrYWtYM2ZtUTFLZEV6ajFKWEplaUZGdGU4UWRieVBTa3pXeWM3THdmcF8wUS1CdDRnOGJrSnpyMk5DVDNrOW90cTJNZVlxQXpRZmlvNTRaWE1xUkVwUWxXT3ZRWnpvMDlja2JTMzZNSnVuNXMya0pBREZ2WUVuSWp0enp4Znp6R3F6ZkhkMjZ3TlBLVHVNTWNPbw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiywFBVV95cUxNNWpKaXg4OXJPLUlpOWdpNWx3MlMyM1FSQW9Sa0J1eTVFLW44MjJibzkwX05YenZEaWFrYWtYM2ZtUTFLZEV6ajFKWEplaUZGdGU4UWRieVBTa3pXeWM3THdmcF8wUS1CdDRnOGJrSnpyMk5DVDNrOW90cTJNZVlxQXpRZmlvNTRaWE1xUkVwUWxXT3ZRWnpvMDlja2JTMzZNSnVuNXMya0pBREZ2WUVuSWp0enp4Znp6R3F6ZkhkMjZ3TlBLVHVNTWNPbw?oc=5)
+
+---
+
 ### [Top 5 Most-Read Evidence-Based Oncology™ Articles of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiigFBVV95cUxQQW9LalQwMVNZMmJnR0RhWUY4OFF6Sk5MelZ2S2pMYXZKb1ozb2VDdkJEejVpZ0JROVVXUnR1X196Wk5UVTR5dmtZY1N4azBxODV2ZTNuT09TMUxnSDhMcXNiZkQzU2lUSHg4QjZDaHpMaDdtLUtkekducFZsZXZ3c2NjdE1PMHFPa0E?oc=5)
 
 2026-12-21 <span class="news-indication-tag">oncology</span>
@@ -529,16 +539,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1mVXBWS2Z
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQLXFyQ3pKUFM0VmxScHhzUldlNVdVNTFFOVVOV1BNbjVZeVc5anl1T2NxNGV5cHBaamdnR3drSnBST0doUF9VdVpLcnA2MWZGOExNSGxzSWJVZ2llbXNvcjFTZXZBcF81NkVhQU5vd2U0eUZGUHlBTVR3QnQtYW9VQjRSRGhtZ0tCaWx0ZzRJUHJQS0VoLXc?oc=5)
-
----
-
-### [State Report Finds Ewing Sarcoma Cases Among Ladera Ranch Youth More Than Seven Times Expected, Cause Unknown](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbGZyMW9rRmxRWFl0bmx0Z2V3aUhMMnJpcHpCcExPR0RZT0Ezd3lSZFFTTjU3MkhUd1NVY2ViejR0VG9FVmllZmQ4bngtc2RnamZaSXFxZVlVNUhMNFhUc2ZHSmI4c3gxTzdjakxaZ1ZmUkFCNWNtNVhxTU9BR01RcTE3eHJkUFJHZzBYRGt3UUxvaVR0XzBjU25zT2RVWXRNTUdudG5aSml0UFY1YmxVX2RlWkJLR0NSb1plYWRsR19ZSGg0azRZTjlrVDExcFlz?oc=5)
-
-2026-12-18 <span class="news-indication-tag">ewing sarcoma</span>
-
-<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L1)</span>
-
-Source: [SSBCrack](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbGZyMW9rRmxRWFl0bmx0Z2V3aUhMMnJpcHpCcExPR0RZT0Ezd3lSZFFTTjU3MkhUd1NVY2ViejR0VG9FVmllZmQ4bngtc2RnamZaSXFxZVlVNUhMNFhUc2ZHSmI4c3gxTzdjakxaZ1ZmUkFCNWNtNVhxTU9BR01RcTE3eHJkUFJHZzBYRGt3UUxvaVR0XzBjU25zT2RVWXRNTUdudG5aSml0UFY1YmxVX2RlWkJLR0NSb1plYWRsR19ZSGg0azRZTjlrVDExcFlz?oc=5)
 
 ---
 

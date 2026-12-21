@@ -69,6 +69,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMirwFBVV95cUxPM3V5RWxMdm
 
 ---
 
+### [Neonatal-Onset Erythrodermic Psoriasis: A Case Report](https://news.google.com/rss/articles/CBMilgFBVV95cUxOYTZPaWdHQzBEczIzM0dEU1FqVl9QQlRwNExRMTJwSnFoTkFwT0xVMmhCU0d1QUdUQ0Y1YlRkelBoWjB0M2F6c3I5a3JNZ1dXNW1FcDBNQTNrTUwwSTBCSFh1M0ZXSEl4cXAzd0FnUEtjZFJVRVphX05Md2g1NV9DNWZ5UzZyRTRFeHpGTXE5UlJ1TFhQTXc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMilgFBVV95cUxOYTZPaWdHQzBEczIzM0dEU1FqVl9QQlRwNExRMTJwSnFoTkFwT0xVMmhCU0d1QUdUQ0Y1YlRkelBoWjB0M2F6c3I5a3JNZ1dXNW1FcDBNQTNrTUwwSTBCSFh1M0ZXSEl4cXAzd0FnUEtjZFJVRVphX05Md2g1NV9DNWZ5UzZyRTRFeHpGTXE5UlJ1TFhQTXc?oc=5)
+
+---
+
 ### [Is it dry skin or psoriasis? How to tell the difference](https://news.google.com/rss/articles/CBMihAFBVV95cUxPWDRQbmZrbEVoRWhFMGdpWlJoSkxqRGNsX3VsaEtzNER6aFgySEdiMk91UmF0dl9yYlRYd2Nlc0N1Z19BNnlaa0N0dWg4ZlozS05OZmpvRHZidVplS0Via2E3aFg5ZXJyTy1lb2F3ZTdfLUs1RmxmUlBtWnlsOG1wQjNENlU?oc=5)
 
 2026-12-20 <span class="news-indication-tag">psoriasis</span>
@@ -526,16 +536,6 @@ Source: [Global News](https://news.google.com/rss/articles/CBMifkFVX3lxTE1NRDV0c
 <span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
 
 Source: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMisAFBVV95cUxNMVZldXktQkJWWkg1RThRRU5XdlVGTXViQ2g2aXduWF9yR1FoWHREOWJkVlNMLWxaY3NCM0J4R3ZUWkJnTVNsa1B2c3pwTk4yQ3VSWmlYd1M0LXlzcERRQ0tjbnlqdFFqRnIxRDZKR0UwY3JlWkZzTGsyZFUtYUZiVHNfMy1SdjY2eEJtalREZ213OVVoR3I4VVF4ejE2ZFNqcEpvT0JWQjdJQndCTEtSOQ?oc=5)
-
----
-
-### [Health Canada Approves PrZORYVE® Cream 0.3% for Children Down to 2 Years of Age Living with Plaque Psoriasis - PR Newswire Canada](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPV05Ua19sQnl5cTNoZkJFYTJuSVVOLXBqSjZQUHpmMWpkTWJ1ZHJTWmhQbzFOUS1aczVSclYxUmprcDNDSk11azJwM29GOU1fSGNsLUxIRzZ0blc3RWVOOXZIRFVMNm9aNnk1RlAzZnFCQWtPeUxmSWxEOUtITXZjRWYxb2tfRENFbElkUVViZlotZXQ5RzA5aGNoM0RVMEhQYUg2cDE5bVM0M1ozdlJ5NW5wQm02bzdyOHl6Y0tPZ1I1MExpRk9UakxxRkduNkp2dFY0RnNkYjI0ZzYtcHJ0a1dYclVwS3dhdkJYUUtCQXkzTzQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
-
-Source: [PR Newswire Canada](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPV05Ua19sQnl5cTNoZkJFYTJuSVVOLXBqSjZQUHpmMWpkTWJ1ZHJTWmhQbzFOUS1aczVSclYxUmprcDNDSk11azJwM29GOU1fSGNsLUxIRzZ0blc3RWVOOXZIRFVMNm9aNnk1RlAzZnFCQWtPeUxmSWxEOUtITXZjRWYxb2tfRENFbElkUVViZlotZXQ5RzA5aGNoM0RVMEhQYUg2cDE5bVM0M1ozdlJ5NW5wQm02bzdyOHl6Y0tPZ1I1MExpRk9UakxxRkduNkp2dFY0RnNkYjI0ZzYtcHJ0a1dYclVwS3dhdkJYUUtCQXkzTzQ?oc=5)
 
 ---
 

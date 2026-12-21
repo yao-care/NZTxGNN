@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Budesonide?">
-<strong>Budesonide</strong> currently has <strong>36 news articles</strong>, with 10 predicted indications.
+<strong>Budesonide</strong> currently has <strong>41 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 <p><a href="{{ '/drugs/budesonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (41)
+
+### [Anxiety-Related Complaints in Adolescents With Atopic Dermatitis During the COVID-19 Pandemic: A Descriptive Cross-Sectional Report](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzckMxRjcwNTBYSE9DOVZEMTBxNVhxNkF5WFhrTDhzOXRBN05weUVIUXBLS0lUemc2MDlScEt4Qmk5MTczVzlzUk5Hb1pLZWVCbWxSYWJfSE0xTTVEMUN3R2FVR0tKZXdJemQ4UUtKcHdJb1dlcmFSdDZoZkhCQTdCelFlNTFNX1ROYUNrdTlNR1d4S3JLVWtvT0tnWVRMaVgzX2d6RjBVcnhPUHU0NWQwREFLS19qSHF5MFp1Qy1JYVQzRzk2cEJ3VTgzaFhWSGNHZTYyelhVQi1YM2lxM0pDbXlUcUFOODNVbHJHMkU2U0ZOeUFGSk9IUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzckMxRjcwNTBYSE9DOVZEMTBxNVhxNkF5WFhrTDhzOXRBN05weUVIUXBLS0lUemc2MDlScEt4Qmk5MTczVzlzUk5Hb1pLZWVCbWxSYWJfSE0xTTVEMUN3R2FVR0tKZXdJemQ4UUtKcHdJb1dlcmFSdDZoZkhCQTdCelFlNTFNX1ROYUNrdTlNR1d4S3JLVWtvT0tnWVRMaVgzX2d6RjBVcnhPUHU0NWQwREFLS19qSHF5MFp1Qy1JYVQzRzk2cEJ3VTgzaFhWSGNHZTYyelhVQi1YM2lxM0pDbXlUcUFOODNVbHJHMkU2U0ZOeUFGSk9IUQ?oc=5)
+
+---
+
+### [Individualizing Atopic Dermatitis Treatment Across Age Groups - Dermatology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcktSRFVzLUR1RmZEbWIzSUdwOTh6Yk9OWkQ4TmJFNEpyVDlONEcxM2tNNDdBcUJFQTJKaG5SeGR5SHN5SWJWUHphbHNEVHpJMVZJeGZnS0lxbklJVUZpZXRuajE1NnZDVnFPSzViWVI3UHktU3JZeXY5MzZfdWxoQWFac2lxV3locU1FY3lvWE9vTXhJdDFIaDBlYkFYSGJ0?oc=5)
+
+2026-12-21 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcktSRFVzLUR1RmZEbWIzSUdwOTh6Yk9OWkQ4TmJFNEpyVDlONEcxM2tNNDdBcUJFQTJKaG5SeGR5SHN5SWJWUHphbHNEVHpJMVZJeGZnS0lxbklJVUZpZXRuajE1NnZDVnFPSzViWVI3UHktU3JZeXY5MzZfdWxoQWFac2lxV3locU1FY3lvWE9vTXhJdDFIaDBlYkFYSGJ0?oc=5)
+
+---
 
 ### [JAK Inhibitor Acne in Atopic Dermatitis: Diego Ruiz Dasilva, MD](https://news.google.com/rss/articles/CBMilAFBVV95cUxNY3lsNzhjWGdiSVNjM2xnc0J1ZjByOGJlVG9iS2s1SlEzYWFBUDZ2SnZLTkdlZXpPNFU2d2Z4TjRIZGhRTjdWZHNnd1VsbG5iTzItNHJlZHFBd3BscFBodDR5V2tFdzhDalpzMWZrNmJlSU00MlU5ZVRQZERqUnBsSmp4QU9KeVhNT2xhTE5obW8zcXdU?oc=5)
 
@@ -54,6 +74,16 @@ Source: [HCPLive](https://news.google.com/rss/articles/CBMilAFBVV95cUxNY3lsNzhjW
 
 ---
 
+### [Long-Term JAK Inhibitor Selection in Moderate-to-Severe Atopic Dermatitis](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPelQwd2N3d0lNTDA5NUt0UVRtYngxQzVleVItRnM3SEhpQ252b2E3OFc4d04yZ19TVnZ0UXRPa2dMQ19MRUtUeGN6akg5VkZkQ0VpbnFLXzRsUDZfQkRsMll0YUZCUlVXdDFrWGx6blBnZmhPdUw1TjdzN0dZZHl6U29KTFhSR1h1VnpuYnUwejVKcm5NOGNydlpTWHE5bkYxeEdoZW0yWGZkdw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPelQwd2N3d0lNTDA5NUt0UVRtYngxQzVleVItRnM3SEhpQ252b2E3OFc4d04yZ19TVnZ0UXRPa2dMQ19MRUtUeGN6akg5VkZkQ0VpbnFLXzRsUDZfQkRsMll0YUZCUlVXdDFrWGx6blBnZmhPdUw1TjdzN0dZZHl6U29KTFhSR1h1VnpuYnUwejVKcm5NOGNydlpTWHE5bkYxeEdoZW0yWGZkdw?oc=5)
+
+---
+
 ### [Johnson & Johnson announces positive top-line results for atopic dermatitis](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWG8ybmc3eGtlM0FYUnM5YjBzbjBlSUdrSXZXa3JkdEYwdEU0QnVOYUxMR0lFX1Y1djdrT1Q2Mk13S2ZfX0dKdTNZNlhPckVNNXpjUkpySFFZZktPb0poQ2lkaERCV1hmVWRJUUhrZTJtRW9Gbk5kZnUzZjVXblZMUkRVcFV4OGNQdWhsLVdKb0I0ZXd6U0FiSUdfQVZEbWVTMnhlVjQ3STc?oc=5)
 
 2026-12-21 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
@@ -61,6 +91,16 @@ Source: [HCPLive](https://news.google.com/rss/articles/CBMilAFBVV95cUxNY3lsNzhjW
 <span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
 
 Source: [PMLiVE](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWG8ybmc3eGtlM0FYUnM5YjBzbjBlSUdrSXZXa3JkdEYwdEU0QnVOYUxMR0lFX1Y1djdrT1Q2Mk13S2ZfX0dKdTNZNlhPckVNNXpjUkpySFFZZktPb0poQ2lkaERCV1hmVWRJUUhrZTJtRW9Gbk5kZnUzZjVXblZMUkRVcFV4OGNQdWhsLVdKb0I0ZXd6U0FiSUdfQVZEbWVTMnhlVjQ3STc?oc=5)
+
+---
+
+### [Children With Allergic Rhinitis Had Higher Atopic Dermatitis Prevalence](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">rhinitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
 
 ---
 
@@ -191,6 +231,16 @@ Source: [HealthDay](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPelg5b3h
 <span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxNeFhQdXpLamJLWEkzNGdqSmZBY2o5aHlfUlIycUYwVGJfVV9JbEoyMEo5aFVzTzBJR1NTZG1kbk1JbDcyZ0hDUDJ3YWpIZFg3eU1jTDVWc3dqSktKNTFYT3FYamxyRWw0WUFRV2d0WnhELXFIVVlJZG8xbkZtUjQ3SU5kQTVSTk9hNXdBYktvOWlJaHlz?oc=5)
+
+---
+
+### [The association between total IgE and treatment efficacy in atopic dermatitis: a systematic review.](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOU2V1VHQwelQxc1BmRnpTeXctMTVTLVRQYnItdkU0M3VnQkIwSkE5M1hwVzJWdkRhWU16T2QyeDdrSlVzYkY4aXc1OVNoaE9lQmZrWFlNTkRGOVNqQTA4Y1F1T2Vnc3lTZHRYb0tGQTZXR3IyOG9TdUVFRVYtVW1CRXU2RThPTUFRSW1XZVRTN3pfTkJPTGdnclR5WVo0Q2RiZjRnSWc1eGsxTkZEUHo2UndCQ04zS1RMS1o2SEFIM2FoTkR4bHI0TERBdDlKOFl1UmlOZHhWTloxdWplZHdxS3NNNHo2aUpySWlHTlNsUFd1bjg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Vademecum](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOU2V1VHQwelQxc1BmRnpTeXctMTVTLVRQYnItdkU0M3VnQkIwSkE5M1hwVzJWdkRhWU16T2QyeDdrSlVzYkY4aXc1OVNoaE9lQmZrWFlNTkRGOVNqQTA4Y1F1T2Vnc3lTZHRYb0tGQTZXR3IyOG9TdUVFRVYtVW1CRXU2RThPTUFRSW1XZVRTN3pfTkJPTGdnclR5WVo0Q2RiZjRnSWc1eGsxTkZEUHo2UndCQ04zS1RMS1o2SEFIM2FoTkR4bHI0TERBdDlKOFl1UmlOZHhWTloxdWplZHdxS3NNNHo2aUpySWlHTlNsUFd1bjg?oc=5)
 
 ---
 

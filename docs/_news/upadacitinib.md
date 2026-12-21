@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Upadacitinib. 2 predicted indications."
 permalink: /news/upadacitinib/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Upadacitinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Upadacitinib?">
-<strong>Upadacitinib</strong> currently has <strong>3 news articles</strong>, with 2 predicted indications.
+<strong>Upadacitinib</strong> currently has <strong>4 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Upadacitinib with the latest
 <p><a href="{{ '/drugs/upadacitinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Upadacitinib vs Abrocitinib Acne Findings: Diego Ruiz Dasilva, MD](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdTVMcExQQWVld1E5RWtCczExRVNjYzZ6UHNfUUFEUmROSERCaFliV2MzWDM0WHBzUWtDSDZkQUxyVFhmbHZrNEFmdkZKOGpJVlZoSGRFOWNEcV9SaW5mdmJHU0VlUm9EMzVnamNTakw2dlFJSUxBRnVRcHFiUlFyYWZuZ0x4Xzd6Vjdzdk1hT3UyRGxzTFZ3?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Upadacitinib</span>
+
+<span class="news-basis">Link: “upadacitinib” → the news mentions this drug</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdTVMcExQQWVld1E5RWtCczExRVNjYzZ6UHNfUUFEUmROSERCaFliV2MzWDM0WHBzUWtDSDZkQUxyVFhmbHZrNEFmdkZKOGpJVlZoSGRFOWNEcV9SaW5mdmJHU0VlUm9EMzVnamNTakw2dlFJSUxBRnVRcHFiUlFyYWZuZ0x4Xzd6Vjdzdk1hT3UyRGxzTFZ3?oc=5)
+
+---
 
 ### [AbbVie's Upadacitinib Succeeds at Week 16 in Phase 3 Study of Patients with Moderate to Severe Hidradenitis Suppurativa Where Limited Treatment Options Exist - Investing News Network](https://news.google.com/rss/articles/CBMikgJBVV95cUxOZF90eG1OTGZRTV8zNzVpVHJsUmlGM3VsUkFtdWhuRWNjRGdKY1g3LUVwbWNhTWtHSlZHOGZOdlNVVXZ0RlZ5eVgxR1lKVUhwRTlpcnZ3LTVSLVJCTlNnTkFHWkJOZzUwOFdlZnpQU0tMd181NHlBT1pLQnZrT0NybFROdHB3b1M4bmtZNDZSYlRYd1Rmd3prM3ptdFZSbzZhRGMxTUtLX0EtUU9TTExkU2ptbE92YmxhLTZ3eFloenpta3R6LVVvYXk2T3hUZ2dxSGFuMXhubVRyQkhmSWtBdDFLNTk3X05aVTAwV3JUbFVpN3FwT0dYZ3VxQk11OHRYeU9Tc0pVV2lPZ3VBd2EzU1ln?oc=5)
 

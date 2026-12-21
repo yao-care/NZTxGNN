@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Prochlorperazine with the la
 
 ## Related News (50)
 
+### [Researchers Develop Experimental mRNA Therapy for Schizophrenia - Mount Sinai](https://news.google.com/rss/articles/CBMirwFBVV95cUxPWTN5TzZhdWlKWjZ2bEs3SzBZejJ0QXFfcW53cFFyRE1VRldhVDZGWFRWWjgydFhIdWc0NGNvWVdDVE5oSFRmZ3BmZnpVcGRVMXZOOU9uMk93aFJ3NE9CUVljeXgtX3FHWHFmeXh5bW92LTJVVV8zaHpzcHIyRDdkUDhreDM1ekhnWVprNjF6MndKZ3NnN3ZyMmY4R21KNHdTcDNkRDJGRkhKcDgySklN?oc=5)
+
+2026-12-21 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Mount Sinai](https://news.google.com/rss/articles/CBMirwFBVV95cUxPWTN5TzZhdWlKWjZ2bEs3SzBZejJ0QXFfcW53cFFyRE1VRldhVDZGWFRWWjgydFhIdWc0NGNvWVdDVE5oSFRmZ3BmZnpVcGRVMXZOOU9uMk93aFJ3NE9CUVljeXgtX3FHWHFmeXh5bW92LTJVVV8zaHpzcHIyRDdkUDhreDM1ekhnWVprNjF6MndKZ3NnN3ZyMmY4R21KNHdTcDNkRDJGRkhKcDgySklN?oc=5)
+
+---
+
 ### [Early Keto Diet Trials Show Improved Weight and Blood Sugar Markers in Schizophrenia and Bipolar Disorder](https://news.google.com/rss/articles/CBMiigFBVV95cUxNeWdBM2JZbmswTlI1NW9DR1Bod3djb0YtVDNWM1BlZmF4ZnRzQ1I4VEExNzkzajRFWWc5eURSOHFzVmMyTG11MzJHV2NLbHVHLWtWeE9yUUlBSFZlMENJWm5vU29wRjNKRHZVX1dTR3BEU3NYVmxjVUxmN3VuanZhNWJJRDBoZTU1TEE?oc=5)
 
 2026-12-21 <span class="news-indication-tag">schizophrenia</span> <span class="news-indication-tag">bipolar disorder</span>
@@ -531,16 +541,6 @@ Source: [The Sun](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUmpfZHpvY
 <span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
 
 Source: [NewsGhana](https://news.google.com/rss/articles/CBMimAFBVV95cUxQa2Nsc2R3MTlBQWRyQlVfcUdTdEFqTkdlUFpsYzRsdFBIM01RQ1dyOWJNU0pIa2V6cWQyUDkzMTJSVXZoblBTeGctbVF1SEU3WjJNb3RtQzd0MGo2RjRaSS1kV0N0N0doRHpiM3VrMXQxVURZX3hiNUFFLUR4dnB2TDFJN19CZGJBOHNOYk52ZkJTVzVVZWVjUQ?oc=5)
-
----
-
-### [🇺🇸🏳️‍⚧️ UNHINGED exchange goes from debating the "existence" of trans kids to Trump saying he might've dated his own daughter. "ARE WE SCHIZOPHRENIC???" wtf bro 😂 Source: @realjamesowen on IG / Writer: Mhedi](https://news.google.com/rss/articles/CBMibEFVX3lxTE03YWc0UGRTU3MyWWhIOXRlc2EyeFNxYzV1U1V3a1lBck5qTGt6ZG91b1c1RmVza19wMENTeXEyM1NaQkhlOFZITXlabkYwSTVORUlfX2xTYUtRU2d0SW9sS251WHhxc2hFMWJTXw?oc=5)
-
-2026-11-29 <span class="news-indication-tag">schizophrenic</span>
-
-<span class="news-basis">Link: “schizophrenic” → original (approved) indication</span>
-
-Source: [X](https://news.google.com/rss/articles/CBMibEFVX3lxTE03YWc0UGRTU3MyWWhIOXRlc2EyeFNxYzV1U1V3a1lBck5qTGt6ZG91b1c1RmVza19wMENTeXEyM1NaQkhlOFZITXlabkYwSTVORUlfX2xTYUtRU2d0SW9sS251WHhxc2hFMWJTXw?oc=5)
 
 ---
 

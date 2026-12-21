@@ -30,12 +30,12 @@
     {
       "url": "/news/acetylcysteine/",
       "title": "Acetylcysteine News",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/dry-eye-syndrome/",
-      "title": "dry eyes (dry eye syndrome) News",
-      "count": 11
+      "title": "dry eye (dry eye syndrome) News",
+      "count": 13
     },
     {
       "url": "/news/pharyngitis/",
@@ -275,12 +275,12 @@
     {
       "url": "/news/apomorphine/",
       "title": "Apomorphine News",
-      "count": 48
+      "count": 49
     },
     {
       "url": "/news/schizophrenia/",
       "title": "schizophrenic (schizophrenia) News",
-      "count": 47
+      "count": 48
     }
   ],
   "/drugs/aprepitant/": [
@@ -508,12 +508,12 @@
     {
       "url": "/news/benralizumab/",
       "title": "Benralizumab News",
-      "count": 47
+      "count": 50
     },
     {
       "url": "/news/dermatitis/",
       "title": "dermatitis News",
-      "count": 47
+      "count": 50
     }
   ],
   "/drugs/benzatropine/": [
@@ -622,12 +622,12 @@
     {
       "url": "/news/budesonide/",
       "title": "Budesonide News",
-      "count": 36
+      "count": 41
     },
     {
       "url": "/news/atopic-eczema/",
       "title": "atopic dermatitis (atopic eczema) News",
-      "count": 33
+      "count": 38
     },
     {
       "url": "/news/fibroepithelial-polyp/",
@@ -1249,7 +1249,7 @@
     {
       "url": "/news/dermatitis/",
       "title": "dermatitis News",
-      "count": 47
+      "count": 50
     },
     {
       "url": "/news/leprosy/",
@@ -1322,24 +1322,24 @@
     {
       "url": "/news/denosumab/",
       "title": "Denosumab News",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "diabetic eye disease (diabetic retinopathy) News",
-      "count": 9
+      "count": 11
     }
   ],
   "/drugs/desogestrel/": [
     {
       "url": "/news/desogestrel/",
       "title": "Desogestrel News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/primary-ovarian-failure/",
       "title": "early menopause (primary ovarian failure) News",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/dexamethasone/": [
@@ -1511,7 +1511,7 @@
     {
       "url": "/news/doxycycline/",
       "title": "Doxycycline News",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/chronic-gingivitis/",
@@ -1527,6 +1527,11 @@
       "url": "/news/infection-related-hemolytic-uremic-syndrome/",
       "title": "hemolytic uremic syndrome (infection-related hemolytic uremic syndrome) News",
       "count": 2
+    },
+    {
+      "url": "/news/otitis-externa/",
+      "title": "swimmer's ear (otitis externa) News",
+      "count": 1
     }
   ],
   "/drugs/droperidol/": [
@@ -1749,12 +1754,12 @@
     {
       "url": "/news/fexofenadine/",
       "title": "Fexofenadine News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/rhinitis/",
       "title": "rhinitis News",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/filgrastim/": [
@@ -1836,7 +1841,7 @@
     {
       "url": "/news/fluorometholone/",
       "title": "Fluorometholone News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/chagas-cardiomyopathy/",
@@ -1847,6 +1852,11 @@
       "url": "/news/infection-related-hemolytic-uremic-syndrome/",
       "title": "hemolytic uremic syndrome (infection-related hemolytic uremic syndrome) News",
       "count": 2
+    },
+    {
+      "url": "/news/otitis-externa/",
+      "title": "swimmer's ear (otitis externa) News",
+      "count": 1
     }
   ],
   "/drugs/fluoxetine/": [
@@ -2004,13 +2014,13 @@
       "count": 50
     },
     {
-      "url": "/news/alopecia/",
-      "title": "hair loss (alopecia) News",
+      "url": "/news/migraine-disorder/",
+      "title": "migraine (migraine disorder) News",
       "count": 50
     },
     {
-      "url": "/news/migraine-disorder/",
-      "title": "migraine (migraine disorder) News",
+      "url": "/news/alopecia/",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
@@ -2730,12 +2740,12 @@
     {
       "url": "/news/montelukast/",
       "title": "Montelukast News",
-      "count": 34
+      "count": 39
     },
     {
       "url": "/news/atopic-eczema/",
       "title": "atopic dermatitis (atopic eczema) News",
-      "count": 33
+      "count": 38
     },
     {
       "url": "/news/bronchitis/",
@@ -3036,12 +3046,12 @@
     {
       "url": "/news/dermatitis/",
       "title": "dermatitis News",
-      "count": 47
+      "count": 50
     },
     {
       "url": "/news/atopic-eczema/",
       "title": "atopic dermatitis (atopic eczema) News",
-      "count": 33
+      "count": 38
     },
     {
       "url": "/news/bronchitis/",
@@ -3060,12 +3070,12 @@
     {
       "url": "/news/orphenadrine/",
       "title": "Orphenadrine News",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/schizophrenia/",
       "title": "schizophrenic (schizophrenia) News",
-      "count": 47
+      "count": 48
     }
   ],
   "/drugs/oxaliplatin/": [
@@ -3217,12 +3227,12 @@
     {
       "url": "/news/pegfilgrastim/",
       "title": "Pegfilgrastim News",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "diabetic eye disease (diabetic retinopathy) News",
-      "count": 9
+      "count": 11
     }
   ],
   "/drugs/pembrolizumab/": [
@@ -3277,12 +3287,12 @@
     {
       "url": "/news/dermatitis/",
       "title": "dermatitis News",
-      "count": 47
+      "count": 50
     },
     {
       "url": "/news/dry-eye-syndrome/",
-      "title": "dry eyes (dry eye syndrome) News",
-      "count": 11
+      "title": "dry eye (dry eye syndrome) News",
+      "count": 13
     }
   ],
   "/drugs/phenoxybenzamine/": [
@@ -3403,7 +3413,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "schizophrenic (schizophrenia) News",
-      "count": 47
+      "count": 48
     }
   ],
   "/drugs/pravastatin/": [
@@ -3468,12 +3478,12 @@
     {
       "url": "/news/atopic-eczema/",
       "title": "atopic dermatitis (atopic eczema) News",
-      "count": 33
+      "count": 38
     },
     {
       "url": "/news/rhinitis/",
       "title": "rhinitis News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
@@ -3568,7 +3578,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "schizophrenic (schizophrenia) News",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
@@ -3870,7 +3880,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "schizophrenic (schizophrenia) News",
-      "count": 47
+      "count": 48
     }
   ],
   "/drugs/rosuvastatin/": [
@@ -3972,12 +3982,12 @@
     {
       "url": "/news/salmeterol/",
       "title": "Salmeterol News",
-      "count": 33
+      "count": 38
     },
     {
       "url": "/news/atopic-eczema/",
       "title": "atopic dermatitis (atopic eczema) News",
-      "count": 33
+      "count": 38
     }
   ],
   "/drugs/sennosides/": [
@@ -4265,7 +4275,7 @@
     {
       "url": "/news/tobramycin/",
       "title": "Tobramycin News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/chagas-cardiomyopathy/",
@@ -4276,6 +4286,11 @@
       "url": "/news/infection-related-hemolytic-uremic-syndrome/",
       "title": "hemolytic uremic syndrome (infection-related hemolytic uremic syndrome) News",
       "count": 2
+    },
+    {
+      "url": "/news/otitis-externa/",
+      "title": "swimmer's ear (otitis externa) News",
+      "count": 1
     }
   ],
   "/drugs/tocilizumab/": [
@@ -4471,19 +4486,19 @@
     {
       "url": "/news/upadacitinib/",
       "title": "Upadacitinib News",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/ustekinumab/": [
     {
       "url": "/news/ustekinumab/",
       "title": "Ustekinumab News",
-      "count": 48
+      "count": 50
     },
     {
       "url": "/news/dermatitis/",
       "title": "dermatitis News",
-      "count": 47
+      "count": 50
     }
   ],
   "/drugs/valine/": [
