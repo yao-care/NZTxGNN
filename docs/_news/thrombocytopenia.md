@@ -3,9 +3,9 @@ layout: default
 title: "low platelet count (thrombocytopenia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about low platelet count (thrombocytopenia). 6 articles, 1 related drugs."
+description: "Health news about low platelet count (thrombocytopenia). 7 articles, 1 related drugs."
 permalink: /news/thrombocytopenia/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # low platelet count (thrombocytopenia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about low platelet count (thrombocytopenia)?">
-<strong>low platelet count (thrombocytopenia)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>low platelet count (thrombocytopenia)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “low platelet count” 
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Novartis’ ianalumab misses the primary endpoint in the phase 3 VAYHIT1 trial for first-line immune thrombocytopenia - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcUlEeUFNNUZPU1NIaTd1czdHWFFuWGlHeWh5RHJnaW5TU2xaaUN3TEUwamNjRnBTQTBOWGhnTGF3UDI1aWZxLVYzVG1jcWNfR3UtTHRSUmVZQkRUZWZqdmZaRm1YMUg4VHM4R1FXRHZveDF3X2VPVDNxLXptbFNCWEVjMkVBaURreHFZMWFRTHBnVUZRWGJxYTFpdW9WWGNFbUNGR0RjbjVSVDhEM1NvdVNzejJROWRzX2tvc2xCVGFtUlJnekRrdWJCYU40NVZuXzd1YW9MUGo2aW9LckV4bg?oc=5)
+
+2026-12-21
+
+Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcUlEeUFNNUZPU1NIaTd1czdHWFFuWGlHeWh5RHJnaW5TU2xaaUN3TEUwamNjRnBTQTBOWGhnTGF3UDI1aWZxLVYzVG1jcWNfR3UtTHRSUmVZQkRUZWZqdmZaRm1YMUg4VHM4R1FXRHZveDF3X2VPVDNxLXptbFNCWEVjMkVBaURreHFZMWFRTHBnVUZRWGJxYTFpdW9WWGNFbUNGR0RjbjVSVDhEM1NvdVNzejJROWRzX2tvc2xCVGFtUlJnekRrdWJCYU40NVZuXzd1YW9MUGo2aW9LckV4bg?oc=5)
+
+---
 
 ### [Heparin-Induced Thrombocytopenia Market Size, Epidemiology,](https://news.google.com/rss/articles/CBMimAFBVV95cUxQRXRuX3NMRF9RQkpvSm1IT1dla2JINVJCRml2bHJ3enA3VnAtUUxEUEdRTWRmdXNtZWtENnBSVXVKUXhCdnFBNFNjSldaRDVXUjZDMUhYUEppMlZuYm9odWFiNkZaNDhCLVpSSDV3MDFfcmxFa3lxV0VqSDZVS21SRjlDVGpLX1p0RE45RktpbW5Sa19LNkN2cQ?oc=5)
 

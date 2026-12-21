@@ -3,9 +3,9 @@ layout: default
 title: "bleed on the brain (intracerebral hemorrhage) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bleed on the brain (intracerebral hemorrhage). 27 articles, 2 related drugs."
+description: "Health news about bleed on the brain (intracerebral hemorrhage). 28 articles, 2 related drugs."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # bleed on the brain (intracerebral hemorrhage) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about bleed on the brain (intracerebral hemorrhage)?">
-<strong>bleed on the brain (intracerebral hemorrhage)</strong> currently has <strong>27 news articles</strong> and 2 related drugs.
+<strong>bleed on the brain (intracerebral hemorrhage)</strong> currently has <strong>28 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “bleed on the brain” 
 </ul>
 </div>
 
-## Related News (27)
+## Related News (28)
 
 ### [Updated AHA guideline offers recommendations for treating adults with intracerebral hemorrhage - McKnight's Long-Term Care News](https://news.google.com/rss/articles/CBMixAFBVV95cUxNQi1URXdTR2NVaU5wQjVTbmpmM1drQ0doTS1DUnRkRGozc29yYzhMb3QwWVgzWS14US1lZ2pGSWhxV0EzcmRaOHplSm9RMW5uNEh1Vkd5ZkFtNFdFbnNTLThHZGV3M3kyeVRfV2w4RnhwQWV1LTAwemhUYk9lVGF5SWdHaXd3OS1URlc3YnNEenFFWlRyNUY4ekkxSW5VNF9YNmEtLXBqOGFVWVlHLWMxbk13aGowUUpzbFdoTFFNZzVPVWF4?oc=5)
 
@@ -62,6 +62,14 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmt4
 2026-12-17
 
 Source: [professional.heart.org](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSEd4MTJnX0lCa0RNMVRmRExSd3lNY3lqYTZMS0FXd2c1d1RCTXZhYmwtMjl0Mmp2aEhCY1FLdDhBcFhISmZOYzlrRDRSb1JYdVZwcUxaT3RRam9veGVhbFFJRG1KWmlXUFY4ZVMzZ25weEIyQ0xpZU83anlSTmpfbF9NYWRJNkd4VUF3ZU94YTJVZ0htdGlWWmRFR0syNXdDcWtTdWtVNTNJTkxteTE5bllONUpfaFUzRzNFNg?oc=5)
+
+---
+
+### [Man arrested after assault leaves victim with bleed on the brain - Great Yarmouth Mercury](https://news.google.com/rss/articles/CBMiowFBVV95cUxOZm9uOENTckJYY3RibGN4bFRuWGtJRmtuNnNaZFY4ekZUT010Z3ItSkFhaEZ3dWRQUlI5c1BYMkprbmliNWhCOE9fTnd3bHB3eFlRS3lRd1lId0dWLVhHVVNLQ2VuZnF0STFPYUpTajgtbEttcm96VlFLbWtoV1p1bWRBNlItSUNSXzdNZzdUclNWeHVwblNIamd3d2ZOdUtueUNr?oc=5)
+
+2026-12-15
+
+Source: [Great Yarmouth Mercury](https://news.google.com/rss/articles/CBMiowFBVV95cUxOZm9uOENTckJYY3RibGN4bFRuWGtJRmtuNnNaZFY4ekZUT010Z3ItSkFhaEZ3dWRQUlI5c1BYMkprbmliNWhCOE9fTnd3bHB3eFlRS3lRd1lId0dWLVhHVVNLQ2VuZnF0STFPYUpTajgtbEttcm96VlFLbWtoV1p1bWRBNlItSUNSXzdNZzdUclNWeHVwblNIamd3d2ZOdUtueUNr?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Melphalan. 6 predicted indications."
 permalink: /news/melphalan/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Melphalan News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Melphalan with the latest he
 </div>
 
 ## Related News (50)
+
+### [Navigating breast cancer while pregnant: Fighting for two - Michigan Medicine](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVVYtS0tpVjdSY29xc2NFeTdyakdlS1duWHA1R3lmVHp6azhTWDZTY0lLQVp5SzJhV21yYUlKOFhKR1dIQmMyNjlXWVVSVy1nQlRWaktXZXR1cDNHN3NaNnRCMC1ZTExtZEFVVXpZdkpsUjZmOVVFTXJDbFhvYkpjbWE5X1JOV1BlckRtSlVHYnRaUUc3bUYzbjhNMnQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Michigan Medicine](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVVYtS0tpVjdSY29xc2NFeTdyakdlS1duWHA1R3lmVHp6azhTWDZTY0lLQVp5SzJhV21yYUlKOFhKR1dIQmMyNjlXWVVSVy1nQlRWaktXZXR1cDNHN3NaNnRCMC1ZTExtZEFVVXpZdkpsUjZmOVVFTXJDbFhvYkpjbWE5X1JOV1BlckRtSlVHYnRaUUc3bUYzbjhNMnQ?oc=5)
+
+---
 
 ### [Olubukola Ayodele: Stage 4 Is Not a Prognosis – Rethinking Metastatic Breast Cancer](https://news.google.com/rss/articles/CBMidkFVX3lxTE5FY01HZUhyMTlQLWJ1bk1wWVJCai1zTk84SWNFd3U4YnphVm5pdTFKZGtiaGk3U2FkbkI2RllYUHY1b1FDYWxTZ2hLd2R1OFlFeTIwOUlaekFWbFJob1RRNE95N3NfZDJfQXZTeld0cm93b181Qnc?oc=5)
 
@@ -527,16 +537,6 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc1d
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMidEFVX3lxTE5MajV2eU1UcDgyMkI0amhsN2ZDcmZrbldhY0VNYkx1ZjVXT0l5OTM5R2prQ3lQeXNGNWtFRGFhNThaY0pkT0JIaTdSdzlEc1h1b1EtOVFkX2poRDlvOERNVHpRN2V3RnhhYlBHNlg1WFViUUQ0?oc=5)
-
----
-
-### [New MSK tool separated metastatic breast cancer patients by progression risk—but it cannot yet guide treatment - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxNck9nUzdhN3BJVFNLdjJaVjVwSWlsYXhSanBPSXlWSFFrazlYNWF4Nks4aldsa19SMUZrdFFwdHh3eUx4OURyVXE4R3NDbGhLakNZcHNTTUhwdzMtZXZsZFM2YWpfdG43c1hJUEU4aGxMd0NmV2w0dnp6T2l4SjY0LThsNExGZ0FMcHlFcUlrWFd2Zw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxNck9nUzdhN3BJVFNLdjJaVjVwSWlsYXhSanBPSXlWSFFrazlYNWF4Nks4aldsa19SMUZrdFFwdHh3eUx4OURyVXE4R3NDbGhLakNZcHNTTUhwdzMtZXZsZFM2YWpfdG43c1hJUEU4aGxMd0NmV2w0dnp6T2l4SjY0LThsNExGZ0FMcHlFcUlrWFd2Zw?oc=5)
 
 ---
 

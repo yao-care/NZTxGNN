@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prochlorperazine. 10 predicted indications."
 permalink: /news/prochlorperazine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Prochlorperazine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Prochlorperazine with the la
 </div>
 
 ## Related News (50)
+
+### [Early Keto Diet Trials Show Improved Weight and Blood Sugar Markers in Schizophrenia and Bipolar Disorder](https://news.google.com/rss/articles/CBMiigFBVV95cUxNeWdBM2JZbmswTlI1NW9DR1Bod3djb0YtVDNWM1BlZmF4ZnRzQ1I4VEExNzkzajRFWWc5eURSOHFzVmMyTG11MzJHV2NLbHVHLWtWeE9yUUlBSFZlMENJWm5vU29wRjNKRHZVX1dTR3BEU3NYVmxjVUxmN3VuanZhNWJJRDBoZTU1TEE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">schizophrenia</span> <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNeWdBM2JZbmswTlI1NW9DR1Bod3djb0YtVDNWM1BlZmF4ZnRzQ1I4VEExNzkzajRFWWc5eURSOHFzVmMyTG11MzJHV2NLbHVHLWtWeE9yUUlBSFZlMENJWm5vU29wRjNKRHZVX1dTR3BEU3NYVmxjVUxmN3VuanZhNWJJRDBoZTU1TEE?oc=5)
+
+---
 
 ### [Schizophrenia Biomarker Project Testing Agent to Enhance Cognition - Psychiatry Online](https://news.google.com/rss/articles/CBMib0FVX3lxTE9McDl0cXJ5LWVIMDFHM2ZZZEx3bzd6RnhYOFUtWFc3QXdBVy1TQmVjcnpEd2ZmSWxsbFlyZkdUUjV3MW9kTktrcmtYcGY4WUw3V3V4WHc2UEtIeE1oajFnQ1pPRkpQeU9OcUd0TzN1Zw?oc=5)
 
@@ -531,16 +541,6 @@ Source: [NewsGhana](https://news.google.com/rss/articles/CBMimAFBVV95cUxQa2Nsc2R
 <span class="news-basis">Link: “schizophrenic” → original (approved) indication</span>
 
 Source: [X](https://news.google.com/rss/articles/CBMibEFVX3lxTE03YWc0UGRTU3MyWWhIOXRlc2EyeFNxYzV1U1V3a1lBck5qTGt6ZG91b1c1RmVza19wMENTeXEyM1NaQkhlOFZITXlabkYwSTVORUlfX2xTYUtRU2d0SW9sS251WHhxc2hFMWJTXw?oc=5)
-
----
-
-### [Schizophrenic man found guilty of 14 attempted murders in stabbing attack on high-speed train - New York Post](https://news.google.com/rss/articles/CBMitwFBVV95cUxPaER6c25Jd2UwTThFVm1XVzY0MFRwSjVDQl94YXAxN1NIOXlNYS1CTkd3S3hzLTJGSlpMQTRSMktvR0xaZlpsejdXdU1nR2ctbkJWUEZSUjBSdWdjekVkdngyVHpPb1NyOEZuRzgwc2Z6TFVfNWtURm4wX01KOGtmV0VfZWVhdV84dzRFZExIMXdQMDZSSnZwVU1pOWRUTmpoOVczcWFPVXFYa0tSWnJNQ0JCX0kyR28?oc=5)
-
-2026-11-29 <span class="news-indication-tag">schizophrenic</span>
-
-<span class="news-basis">Link: “schizophrenic” → original (approved) indication</span>
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMitwFBVV95cUxPaER6c25Jd2UwTThFVm1XVzY0MFRwSjVDQl94YXAxN1NIOXlNYS1CTkd3S3hzLTJGSlpMQTRSMktvR0xaZlpsejdXdU1nR2ctbkJWUEZSUjBSdWdjekVkdngyVHpPb1NyOEZuRzgwc2Z6TFVfNWtURm4wX01KOGtmV0VfZWVhdV84dzRFZExIMXdQMDZSSnZwVU1pOWRUTmpoOVczcWFPVXFYa0tSWnJNQ0JCX0kyR28?oc=5)
 
 ---
 

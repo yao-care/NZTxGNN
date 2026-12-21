@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Epinephrine?">
-<strong>Epinephrine</strong> currently has <strong>23 news articles</strong>, with 3 predicted indications.
+<strong>Epinephrine</strong> currently has <strong>24 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Epinephrine with the latest 
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [Food Triggers Most Infant and Toddler Anaphylaxis Cases, Usually Requiring One Epinephrine Dose: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbmd6UFhFdTNlOW41WnJ1Z2kyZzdXNVRYT2F4YUNPMEdkM0FKSHAxNmFOR3NzQ3owRlZyQ2JJR3d1dUxMU3VTUTRZVXA0YVBsLWdrY1NkMGlVUzkyZUhfNXhSVkFXY3IxN3R0SThiNVk3cHZkRVFfc0w4Z3h3ZGlza1BUcXBFMkwxcGtrTmVrTHgzWkJrVFBpelZqTlR1anllYmFUR3hWZzBMMFJ6SlVfczFpcEt6bURZb095bllRN2ZmVGJDRUpHS1RpLXN2VjJnTkZhWldoLVJxR29TQjMwSGtQdGFKMnNIVlJWWVhNUUV3dC1SSlE?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Epinephrine</span> <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “epinephrine” → the news mentions this drug</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbmd6UFhFdTNlOW41WnJ1Z2kyZzdXNVRYT2F4YUNPMEdkM0FKSHAxNmFOR3NzQ3owRlZyQ2JJR3d1dUxMU3VTUTRZVXA0YVBsLWdrY1NkMGlVUzkyZUhfNXhSVkFXY3IxN3R0SThiNVk3cHZkRVFfc0w4Z3h3ZGlza1BUcXBFMkwxcGtrTmVrTHgzWkJrVFBpelZqTlR1anllYmFUR3hWZzBMMFJ6SlVfczFpcEt6bURZb095bllRN2ZmVGJDRUpHS1RpLXN2VjJnTkZhWldoLVJxR29TQjMwSGtQdGFKMnNIVlJWWVhNUUV3dC1SSlE?oc=5)
+
+---
 
 ### [The Consult: long-term study into COPD, food insecurity and dementia…](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUkVod25yZ0ZSczh2eGx1THp6dlMzNXVwZ1VUYXBFRlVGOWk3OVpFNVhlRDY0dW9FeFZzQ3EzTkxJUmxweXBrVVlacUZRZHUyWDkzR3pmODdsSDU4OVBxRkt4amRDa3l5Si1CMDdtNnpQTk9tZHZQUmpDT1FTSEpNa3ZMaFFMSnlGYW9hTVRsRVJiTS1oUUtuTVhjcks1bVls?oc=5)
 

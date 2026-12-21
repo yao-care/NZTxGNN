@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 
 ## Related News (50)
 
+### [The Early Signs of Glaucoma May be Hard to Notice](https://news.google.com/rss/articles/CBMikgFBVV95cUxOdTU0Qk1FSUZ3Z21vMHZ4Wml6ZnJhazFMaUt4aGdwU3pzLXNBN3NkX1cxUkgzVGd1LWlyb0RYdUl2SXg4ckpFXy1nbVViaklOUzFSTFFVQkRaVmFnckRyd2owSjhEOGFJazFIbndHOURYY3BFMVp6UFROeFJsdEdVclZReDU5anphWWFLZkIwM0FpQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [NewYork-Presbyterian](https://news.google.com/rss/articles/CBMikgFBVV95cUxOdTU0Qk1FSUZ3Z21vMHZ4Wml6ZnJhazFMaUt4aGdwU3pzLXNBN3NkX1cxUkgzVGd1LWlyb0RYdUl2SXg4ckpFXy1nbVViaklOUzFSTFFVQkRaVmFnckRyd2owSjhEOGFJazFIbndHOURYY3BFMVp6UFROeFJsdEdVclZReDU5anphWWFLZkIwM0FpQQ?oc=5)
+
+---
+
 ### [Local trial seeks patients whose high blood pressure persists despite medication - Texas Public Radio | TPR](https://news.google.com/rss/articles/CBMiywFBVV95cUxOR2pORi1hLVUtckZCSFZiLVJPaHN2cFJwTWFKdVE0XzdwdDRRLVhTbjVoUTU2cmtRdjJNdmJvNzRWNVBoVXdQNFZrbk5nYmtfOUk2OWI4eUhzR1BsV0VNaFctWndVT2FvRjIyMlAzNEZWeEE1VXZ0NFFVMF9IUUUtc0g0TVYxZ054dGRSVUxjR2Y4QVgteUVCbnVSQk1JY00xWWZMY2hycVk2ZXZ1Rk12aDN3Q09HelZUbHNBLW9HeFBoTnZkWjdzdnhIVQ?oc=5)
 
 2026-12-21 <span class="news-indication-tag">high blood pressure</span>
@@ -531,16 +541,6 @@ Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95
 <span class="news-basis">Link: “glaucoma” → original (approved) indication; “open-angle glaucoma” → original (approved) indication</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOMGhqcGxOenRFcUV1R2NSQ2lPaXhqdzNGS1RPNGlnRWJJcUt4Mkp6TVM4TTNrM2JBNGYxRGxVd3NzUkxxMU1ER2pBLXl2X2FRYkx3NVJjRXZUNHF1MVdyeU0yY3Z0THBibzRDdHB2YVZIWFhQUVBOSWFDcUNkUk9zR1NpS2hsWVl3QUxCd21OeGdFSDNJNmw4RA?oc=5)
-
----
-
-### [Long COVID Linked to Incident Hypertension in Nonhospitalized Adults - Infectious Disease Advisor](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUzVpazFmNGF3cnZNRGpMZ0NwSm11dDU5b1FqWUxzc3pfOHltUGxLcE5Gb0sxaW9DZGFJdC1XcWhYX0ZkQ3JNOFhHZTRBMUdFV21rd09QOXY5MHhRODZLQkZZekFnMXRoUi1oMEtyRnNsWndBLVJMWjM2RmR3VDk4RnJNNl9lYTRoaV9WVXVucm1VVkYwa25NWkNZeDJFWUFocE1Tc3RKSHo1Rm8?oc=5)
-
-2026-12-09 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Infectious Disease Advisor](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUzVpazFmNGF3cnZNRGpMZ0NwSm11dDU5b1FqWUxzc3pfOHltUGxLcE5Gb0sxaW9DZGFJdC1XcWhYX0ZkQ3JNOFhHZTRBMUdFV21rd09QOXY5MHhRODZLQkZZekFnMXRoUi1oMEtyRnNsWndBLVJMWjM2RmR3VDk4RnJNNl9lYTRoaV9WVXVucm1VVkYwa25NWkNZeDJFWUFocE1Tc3RKSHo1Rm8?oc=5)
 
 ---
 

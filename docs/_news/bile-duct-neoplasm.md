@@ -3,9 +3,9 @@ layout: default
 title: "bile duct cancer (bile duct neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bile duct cancer (bile duct neoplasm). 26 articles, 1 related drugs."
+description: "Health news about bile duct cancer (bile duct neoplasm). 28 articles, 1 related drugs."
 permalink: /news/bile-duct-neoplasm/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # bile duct cancer (bile duct neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about bile duct cancer (bile duct neoplasm)?">
-<strong>bile duct cancer (bile duct neoplasm)</strong> currently has <strong>26 news articles</strong> and 1 related drugs.
+<strong>bile duct cancer (bile duct neoplasm)</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,9 +30,25 @@ This page brings together the latest health news about “bile duct cancer” an
 </ul>
 </div>
 
-## Related News (26)
+## Related News (28)
 
-### [Yale identifies drivers of three bile duct cancer subtypes](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNTBYUVRMWEx0NDBzSi03NV9aQzFLTkc1ZDIxREpkZ25qXzN0WEU1elNFYTdlc29ZbFV3amNkSkdHTzh3Tjh6SXJnWERDbnhpUTBVbG16MzJnZEJLWEhhU0p5ck5fZ3ZZSi04ZWRva2dQT3FSVTFERVJqVzM1TVk3T01ibnRqR21MQVljYjRKa1dRUmt1VnBWMnVVZmUtSnp2WHhfd05Idl9zSE92TVk2N1AxR1hWYlJnelNn?oc=5)
+### [ABL Bio to receive $6 million after bile duct cancer drug trial](https://news.google.com/rss/articles/CBMigAFBVV95cUxOcjNUMmR5ZDRsQ1M2V0FUNTlzc2VQUFp1MkFkYzN1SVZJX3FlYXpLMnowVngtUzRmSV9NUjRmeVZldnBUYjVQOXV4NEtJUTdTdDd1S2d4TjVTeG0ydl9sclJJXzlaalZxcHJsX2d0bnk2UFRSQ19zSXhiVThqUzd5NNIBlAFBVV95cUxNTkJGdjNHclBINE41RDZiR0wyQWpZMl9GX01ob3ZIREpTY0huWVZIYkc4ZmN5bDJyN1JZX0Jac19VSUtKVVZxZFNPeDlLOFRnQ3ZkU1Y5LTIzeTh3aG1nbS1xdUNiMzJleTBPQUdrQmt5Q2YxM3h0NXRTRXh1Vjg0VTlRdmpHY2dWLVBzMjJwUjRVQi1y?oc=5)
+
+2026-12-21
+
+Source: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxOcjNUMmR5ZDRsQ1M2V0FUNTlzc2VQUFp1MkFkYzN1SVZJX3FlYXpLMnowVngtUzRmSV9NUjRmeVZldnBUYjVQOXV4NEtJUTdTdDd1S2d4TjVTeG0ydl9sclJJXzlaalZxcHJsX2d0bnk2UFRSQ19zSXhiVThqUzd5NNIBlAFBVV95cUxNTkJGdjNHclBINE41RDZiR0wyQWpZMl9GX01ob3ZIREpTY0huWVZIYkc4ZmN5bDJyN1JZX0Jac19VSUtKVVZxZFNPeDlLOFRnQ3ZkU1Y5LTIzeTh3aG1nbS1xdUNiMzJleTBPQUdrQmt5Q2YxM3h0NXRTRXh1Vjg0VTlRdmpHY2dWLVBzMjJwUjRVQi1y?oc=5)
+
+---
+
+### [Yale study finds alcohol- and aristolochic acid-linked DNA patterns vary by bile duct cancer location - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPb0FCSGlSRUc2ZkdvT0xEUzdGSEtlZTR0NV84VkdELVpwd2M4cUlPR3lYeXB3SlNJSjFXcFpaUHRBdlNjN2FORVpraTBaenVTbmdiMWVBeGNZcUU5bVFiZ2xnMnJhMWlXeWotbzM2MUw1Z214WHJScHVfZFJFZjZ2b1BkbzBocGh2UUNtQzRmOHhsUQ?oc=5)
+
+2026-12-20
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPb0FCSGlSRUc2ZkdvT0xEUzdGSEtlZTR0NV84VkdELVpwd2M4cUlPR3lYeXB3SlNJSjFXcFpaUHRBdlNjN2FORVpraTBaenVTbmdiMWVBeGNZcUU5bVFiZ2xnMnJhMWlXeWotbzM2MUw1Z214WHJScHVfZFJFZjZ2b1BkbzBocGh2UUNtQzRmOHhsUQ?oc=5)
+
+---
+
+### [Yale researchers identify drivers of three bile duct cancer subtypes — News-Medical](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNTBYUVRMWEx0NDBzSi03NV9aQzFLTkc1ZDIxREpkZ25qXzN0WEU1elNFYTdlc29ZbFV3amNkSkdHTzh3Tjh6SXJnWERDbnhpUTBVbG16MzJnZEJLWEhhU0p5ck5fZ3ZZSi04ZWRva2dQT3FSVTFERVJqVzM1TVk3T01ibnRqR21MQVljYjRKa1dRUmt1VnBWMnVVZmUtSnp2WHhfd05Idl9zSE92TVk2N1AxR1hWYlJnelNn?oc=5)
 
 2026-12-18
 
