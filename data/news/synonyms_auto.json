@@ -1,7 +1,19 @@
 {
   "description": "新聞比對用的預測適應症在地同義詞，由 scripts/build_news_synonyms.py 產生（頁面中文名＋claude CLI，過程式檢查）；人工維護的在 synonyms.json。",
-  "generated": "2026-12-02",
+  "generated": "2026-12-21",
   "synonyms": {
+    "acne": {
+      "terms": [
+        "pimples",
+        "zits",
+        "acne vulgaris"
+      ],
+      "sources": {
+        "pimples": "llm",
+        "zits": "llm",
+        "acne vulgaris": "llm"
+      }
+    },
     "acne keloid": {
       "terms": [
         "acne keloidalis nuchae"
@@ -42,6 +54,18 @@
       ],
       "sources": {
         "acute cor pulmonale": "llm"
+      }
+    },
+    "adrenocortical insufficiency": {
+      "terms": [
+        "adrenal insufficiency",
+        "Addison's disease",
+        "adrenal crisis"
+      ],
+      "sources": {
+        "adrenal insufficiency": "llm",
+        "Addison's disease": "llm",
+        "adrenal crisis": "llm"
       }
     },
     "adult polyglucosan body disease": {
@@ -664,6 +688,14 @@
         "electrical status epilepticus during sleep": "llm"
       }
     },
+    "crohn's colitis": {
+      "terms": [
+        "Crohn's disease of the colon"
+      ],
+      "sources": {
+        "Crohn's disease of the colon": "llm"
+      }
+    },
     "cystic teratoma": {
       "terms": [
         "dermoid cyst"
@@ -686,6 +718,18 @@
       ],
       "sources": {
         "DFSP": "llm"
+      }
+    },
+    "dermoid cyst of ovary": {
+      "terms": [
+        "ovarian dermoid cyst",
+        "ovarian dermoid",
+        "ovarian teratoma"
+      ],
+      "sources": {
+        "ovarian dermoid cyst": "llm",
+        "ovarian dermoid": "llm",
+        "ovarian teratoma": "llm"
       }
     },
     "diabetic nephropathy": {
@@ -854,6 +898,20 @@
         "pancreatic insufficiency": "llm"
       }
     },
+    "exostosis": {
+      "terms": [
+        "bone spur",
+        "bone spurs",
+        "surfer's ear",
+        "osteochondroma"
+      ],
+      "sources": {
+        "bone spur": "llm",
+        "bone spurs": "llm",
+        "surfer's ear": "llm",
+        "osteochondroma": "llm"
+      }
+    },
     "extrapyramidal and movement disease": {
       "terms": [
         "movement disorder",
@@ -862,6 +920,18 @@
       "sources": {
         "movement disorder": "llm",
         "movement disorders": "llm"
+      }
+    },
+    "eye disease": {
+      "terms": [
+        "eye condition",
+        "eye conditions",
+        "eye disorder"
+      ],
+      "sources": {
+        "eye condition": "llm",
+        "eye conditions": "llm",
+        "eye disorder": "llm"
       }
     },
     "faciodigitogenital syndrome": {
@@ -2044,6 +2114,24 @@
         "prolonged erection": "llm"
       }
     },
+    "primary cutaneous b-cell lymphoma": {
+      "terms": [
+        "cutaneous B-cell lymphoma",
+        "B-cell skin lymphoma"
+      ],
+      "sources": {
+        "cutaneous B-cell lymphoma": "llm",
+        "B-cell skin lymphoma": "llm"
+      }
+    },
+    "primary cutaneous t-cell lymphoma": {
+      "terms": [
+        "T-cell skin lymphoma"
+      ],
+      "sources": {
+        "T-cell skin lymphoma": "llm"
+      }
+    },
     "primary orthostatic tremor": {
       "terms": [
         "orthostatic tremor"
@@ -2326,6 +2414,14 @@
         "post-COVID condition": "llm",
         "long-haul COVID": "llm",
         "long haulers": "llm"
+      }
+    },
+    "sezary syndrome": {
+      "terms": [
+        "Sézary syndrome"
+      ],
+      "sources": {
+        "Sézary syndrome": "llm"
       }
     },
     "sinoatrial block": {
@@ -2756,6 +2852,9 @@
     "conjunctivitis": {
       "pink eye": "同一個詞指到 3 個預測病名（['acute contagious conjunctivitis', 'acute hemorrhagic conjunctivitis', 'conjunctivitis']）"
     },
+    "crohn's colitis": {
+      "Crohn's colitis": "跟英文標準名相同（已是比對鍵）"
+    },
     "cryptococcal meningitis": {
       "cryptococcal meningitis": "跟英文標準名相同（已是比對鍵）"
     },
@@ -2785,6 +2884,9 @@
     },
     "exocrine pancreatic insufficiency": {
       "EPI": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "eye disease": {
+      "eye disease": "跟英文標準名相同（已是比對鍵）"
     },
     "feline acquired immunodeficiency syndrome": {
       "FIV": "長度不在 4～60 字或超過 6 個詞"
@@ -2933,6 +3035,9 @@
       "narcissistic personality disorder": "跟英文標準名相同（已是比對鍵）",
       "NPD": "長度不在 4～60 字或超過 6 個詞"
     },
+    "nephrotic syndrome": {
+      "nephrotic syndrome": "跟英文標準名相同（已是比對鍵）"
+    },
     "non-suppurative otitis media": {
       "glue ear": "同一個詞指到 2 個預測病名（['chronic otitis media', 'non-suppurative otitis media']）"
     },
@@ -2962,6 +3067,14 @@
     },
     "pneumocystosis": {
       "PCP": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "primary cutaneous t-cell lymphoma": {
+      "cutaneous T-cell lymphoma": "同一個詞指到 2 個預測病名（['primary cutaneous t-cell lymphoma', 'primary cutaneous t-cell non-hodgkin lymphoma']）",
+      "CTCL": "同一個詞指到 2 個預測病名（['primary cutaneous t-cell lymphoma', 'primary cutaneous t-cell non-hodgkin lymphoma']）"
+    },
+    "primary cutaneous t-cell non-hodgkin lymphoma": {
+      "cutaneous T-cell lymphoma": "同一個詞指到 2 個預測病名（['primary cutaneous t-cell lymphoma', 'primary cutaneous t-cell non-hodgkin lymphoma']）",
+      "CTCL": "同一個詞指到 2 個預測病名（['primary cutaneous t-cell lymphoma', 'primary cutaneous t-cell non-hodgkin lymphoma']）"
     },
     "pulmonary arterial hypertension": {
       "pulmonary arterial hypertension": "跟英文標準名相同（已是比對鍵）",
@@ -3000,6 +3113,9 @@
     },
     "seborrheic dermatitis": {
       "dandruff": "同一個詞指到 2 個預測病名（['pityriasis simplex', 'seborrheic dermatitis']）"
+    },
+    "sezary syndrome": {
+      "Sezary syndrome": "跟英文標準名相同（已是比對鍵）"
     },
     "simian immunodeficiency virus infection": {
       "SIV": "長度不在 4～60 字或超過 6 個詞"
@@ -3860,6 +3976,18 @@
     "x-linked intellectual disability-ataxia-apraxia syndrome": "2026-12-02",
     "x-linked intellectual disability-cerebellar hypoplasia syndrome": "2026-12-02",
     "xanthogranulomatous pyelonephritis": "2026-12-02",
-    "zinc, elevated plasma": "2026-12-02"
+    "zinc, elevated plasma": "2026-12-02",
+    "acne": "2026-12-21",
+    "adrenocortical insufficiency": "2026-12-21",
+    "crohn's colitis": "2026-12-21",
+    "dermoid cyst of ovary": "2026-12-21",
+    "exostosis": "2026-12-21",
+    "eye disease": "2026-12-21",
+    "granulomatous slack skin disease": "2026-12-21",
+    "nephrotic syndrome": "2026-12-21",
+    "primary cutaneous b-cell lymphoma": "2026-12-21",
+    "primary cutaneous t-cell lymphoma": "2026-12-21",
+    "primary cutaneous t-cell non-hodgkin lymphoma": "2026-12-21",
+    "sezary syndrome": "2026-12-21"
   }
 }

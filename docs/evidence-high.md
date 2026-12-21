@@ -3,7 +3,7 @@ layout: default
 title: High Evidence (L1-L2)
 nav_order: 21
 permalink: /evidence-high/
-description: "34 medicines at evidence level L1–L2 on this site (New Zealand), e.g. Acetylcysteine, Bendamustine, Bupropion, with the main predicted new indication, local Pharmac Schedule listings and review-log entries for each."
+description: "38 medicines at evidence level L1–L2 on this site (New Zealand), e.g. Acetylcysteine, Bendamustine, Bendamustine Hydrochloride, with the main predicted new indication, local Pharmac Schedule listings and review-log entries for each."
 ---
 
 # High Evidence (L1-L2)

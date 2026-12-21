@@ -1,0 +1,9 @@
+{
+  "_note": "證據包的 DL 預測對到別的藥或已有同 DrugBank ID 的公開頁，check_dl_coverage 不檢查（每筆附理由）",
+  "exclusions": {
+    "betamethasone_dipropionate": "同一 DrugBank ID（DB00443）在本批已開 betamethasone_valerate 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "cyclizine_hydrochloride": "同一 DrugBank ID（DB01176）在本批已開 cyclizine_lactate 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "metoprolol_succinate": "同一 DrugBank ID（DB00264）在本批已開 metoprolol_tartrate 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "pilocarpine_hydrochloride": "同一 DrugBank ID（DB01085）在本批已開 pilocarpine_nitrate 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21"
+  }
+}

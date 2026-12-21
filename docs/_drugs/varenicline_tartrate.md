@@ -1,0 +1,126 @@
+---
+layout: default
+title: Varenicline Tartrate
+parent: Model Prediction Only (L5)
+nav_order: 557
+evidence_level: L5
+indication_count: 10
+drugbank_id: DB01273
+monitor_inn: "Varenicline"
+predicted_indications: ["migraine disorder", "migraine with brainstem aura", "congenital hypotrichosis milia", "hypotrichosis simplex of the scalp", "diffuse alopecia areata", "alopecia", "open-angle glaucoma", "primary hereditary glaucoma", "headache disorder", "pulmonary hypertension"]
+last_modified_at: 2026-12-22
+description: "Varenicline Tartrate: predicted new indication Migraine disorder (evidence level L5). In New Zealand: 2 Pharmac Schedule items"
+---
+
+# Varenicline Tartrate
+{: .fs-9 }
+
+Evidence Level: **L5** | Predicted Indications: **10** 
+{: .fs-6 .fw-300 }
+
+---
+
+## Table of Contents
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## Pharmacist Assessment Report
+
+</div>
+
+## Varenicline Tartrate: Migraine disorder
+{: .text-alpha }
+
+## One-Sentence Summary
+
+Varenicline tartrate is a nicotinic acetylcholine receptor partial agonist that is marketed in New Zealand as tablets.
+The TxGNN model predicts it may be relevant to **migraine disorder**, but the data compiled for this report contain **no clinical trials** and **1 publication**, which is a case report of cardiac arrest with varenicline (a safety report, not evidence of benefit in migraine).
+
+## Quick Overview
+
+| Item | Content |
+|------|------|
+| Original Indication | Not recorded in the local data |
+| Predicted New Indication | Migraine disorder |
+| TxGNN Prediction Score | 0.9992 |
+| Evidence Level | L5 |
+| New Zealand Market Status | Listed on the Pharmac Pharmaceutical Schedule (2 Community Medicines items) – Medsafe licence status is not included in this data |
+| Number of Pharmac Schedule Items | 2 |
+| Number of Authorizations | 2 |
+| Recommended Decision | Hold |
+
+## Why is This Prediction Reasonable?
+
+According to the Mechanism of Action section of the US FDA-approved prescribing information for varenicline tartrate: "Varenicline binds with high affinity and selectivity at α4β2 neuronal nicotinic acetylcholine receptors. The efficacy of CHANTIX in smoking cessation is believed to be the result of varenicline's activity at α4β2 sub-type of the nicotinic receptor where its binding produces agonist activity, while simultaneously preventing nicotine binding to these receptors." ([DailyMed: Chantix (varenicline tartrate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f0ff4f27-5185-4881-a749-c6b7a0ca5696), label version 2026-01-23; accessed 2026-12-21.) Based on known pharmacology, varenicline is a partial agonist at alpha4beta2 and a full agonist at alpha7 nicotinic acetylcholine receptors.
+
+Nicotinic cholinergic signalling has a plausible but speculative role in trigeminovascular pain modulation and cortical excitability, which is the only mechanistic bridge to migraine. The high TxGNN score reflects a network-based prediction only. No direct clinical or mechanistic evidence in migraine was supplied.
+
+The score should be read as a model ranking, not as a measure of how likely the drug is to work. The prediction therefore remains a hypothesis to be tested.
+
+## Clinical Trial Evidence
+
+Currently no related clinical trials registered.
+
+## Literature Evidence
+
+| PMID | Year | Type | Journal | Key Findings |
+|------|-----|------|------|---------|
+| [19585710](https://pubmed.ncbi.nlm.nih.gov/19585710/) | 2009 | Case report | Therapie | Case report of cardiac arrest associated with varenicline; no abstract available. It is a safety signal and does not address migraine treatment. |
+
+No publication in the compiled data studies varenicline as a treatment for migraine.
+
+## New Zealand Market Information
+
+<!-- licenses:begin -->
+
+| Pharmacode | Brand | Chemical | Presentation | Fully subsidised |
+|------|------|------|------|------|
+| 2719932 | Pharmacor Varenicline | Varenicline tartrate | Tab 0.5 mg x 11 and 1 mg x 42 | Yes |
+| 2719940 | Pharmacor Varenicline | Varenicline tartrate | Tab 1 mg | Yes |
+
+Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). These are not Medsafe licences, and Medsafe licence status is not included in this data.
+
+<!-- licenses:end -->
+
+## Safety Considerations
+
+Please refer to the package insert for safety information. The only literature item linked to this prediction is a case report of cardiac arrest with varenicline, which should be taken into account in any future risk assessment.
+
+## Conclusion and Next Steps
+
+**Decision: Hold**
+
+**Rationale:**
+The prediction rests on a model score alone. No trial or publication in the compiled data studies varenicline in migraine, and the single linked publication is a safety case report.
+
+**To proceed, the following is needed:**
+- Medsafe package insert warnings and contraindications (currently a blocking gap for safety screening)
+- Detailed mechanism-of-action data, for example from DrugBank
+- Preclinical or clinical studies that directly examine nicotinic receptor modulation in migraine
+- A review of the cardiac safety signal and other neuropsychiatric and adverse-event data before any new-indication study
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-21 | "Detailed mechanism-of-action data were not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Chantix (varenicline tartrate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f0ff4f27-5185-4881-a749-c6b7a0ca5696) |
+
+<!-- review:end log -->
+
+## Disclaimer
+
+This content is for research purposes only and does not constitute medical advice.
+Clinical validation is required before any clinical application.
+
+---
+
