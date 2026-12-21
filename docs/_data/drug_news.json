@@ -112,12 +112,17 @@
     {
       "url": "/news/allopurinol/",
       "title": "Allopurinol News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/immune-mediated-necrotizing-myopathy/",
       "title": "IMNM (immune-mediated necrotizing myopathy) News",
       "count": 10
+    },
+    {
+      "url": "/news/disorder-of-phenylalanine-metabolism/",
+      "title": "phenylketonuria (disorder of phenylalanine metabolism) News",
+      "count": 1
     }
   ],
   "/drugs/amantadine/": [
@@ -1657,7 +1662,7 @@
     {
       "url": "/news/ethambutol/",
       "title": "Ethambutol News",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/meningococcal-infection/",
@@ -1670,13 +1675,13 @@
       "count": 3
     },
     {
-      "url": "/news/epiglottitis/",
-      "title": "epiglottitis News",
-      "count": 1
-    },
-    {
       "url": "/news/peritonitis/",
       "title": "peritonitis News",
+      "count": 2
+    },
+    {
+      "url": "/news/epiglottitis/",
+      "title": "epiglottitis News",
       "count": 1
     }
   ],
@@ -1848,16 +1853,16 @@
     {
       "url": "/news/fluoxetine/",
       "title": "Fluoxetine News",
-      "count": 11
+      "count": 15
+    },
+    {
+      "url": "/news/phobic-disorder/",
+      "title": "phobias (phobic disorder) News",
+      "count": 9
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
       "title": "manic episode (manic bipolar affective disorder) News",
-      "count": 5
-    },
-    {
-      "url": "/news/phobic-disorder/",
-      "title": "phobia (phobic disorder) News",
       "count": 5
     },
     {
@@ -3142,12 +3147,12 @@
     {
       "url": "/news/paromomycin/",
       "title": "Paromomycin News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/peritonitis/",
       "title": "peritonitis News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/paroxetine/": [
@@ -4505,17 +4510,22 @@
     {
       "url": "/news/vancomycin/",
       "title": "Vancomycin News",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/typhoid-fever/",
       "title": "typhoid (typhoid fever) News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/salmonellosis/",
       "title": "salmonella poisoning (salmonellosis) News",
       "count": 3
+    },
+    {
+      "url": "/news/paratyphoid-fever/",
+      "title": "paratyphoid fever News",
+      "count": 1
     },
     {
       "url": "/news/streptococcal-pneumonia/",

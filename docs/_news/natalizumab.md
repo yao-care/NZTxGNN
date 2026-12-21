@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 
 ## Related News (50)
 
+### [Coultreon Biopharma Receives CTIS Approval to Expand Phase 2 Psoriasis Trial of COL-5671 to Europe - The Manila Times](https://news.google.com/rss/articles/CBMiggJBVV95cUxOcUNGcWx4VzdpZmp4Qm05V0NmVEdlcUZoRmY4RW9zWGN0MmwzVVRILWFPemhFQ2tUd1RGeVpFZFpPc0RBVEF3QThZRHNrRGM2UFFqa1pYZFRpQjBSd0R1MFpKTUVVdkRKQ3ZlOHNjMG9RRC1FakdmMVBOa0N4M2Q1X1lURXBZVmMyZ3VtMFFPNWVBdjNEMWVkX3VQVVVLTW9VVmJXT21TS2IxNDVyWE0xdHFUc3picjNVM3BpeFZXaDh5TEphdUxhX0VvTHprN3U2ckxWVGs0dVI2SzhYT3M2R0dWUU1jWGlOdzRHR0UwU3NDeEwzQTNwMUY1UC13bmppOXfSAYcCQVVfeXFMTThVMzdaNUl0VTJfSXVxT2ZSN2xndVpiYzF5a0tQYWxhUTZLMmtPZm1NU1Zhcm53Y25HMEtqZjRFb0tmdGJiUHZDQU5sTDB5cEg5cjdUdHlnY0ZlMm5VQ0lNbDZQMFpOWVpCVzhJUXAxdUxTZWxwaDh2TjlLUkJlRUpTMnB6WGJQMFh5cjJOYlFDdE91SmVPYVFSd3hDajBDRnYyRkNTeEV1VkdfMHUxZW51ZW90clJaVWZkemw0OGZpdlF5ellpbGVuRWh3czBTTVBNX2JIYjZsRnYwbmRGVUFBbkQ2VjZMaUx3RXdPUnFqN1p2QVpYVWZoS0dlN056OTdleVNqSzA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMiggJBVV95cUxOcUNGcWx4VzdpZmp4Qm05V0NmVEdlcUZoRmY4RW9zWGN0MmwzVVRILWFPemhFQ2tUd1RGeVpFZFpPc0RBVEF3QThZRHNrRGM2UFFqa1pYZFRpQjBSd0R1MFpKTUVVdkRKQ3ZlOHNjMG9RRC1FakdmMVBOa0N4M2Q1X1lURXBZVmMyZ3VtMFFPNWVBdjNEMWVkX3VQVVVLTW9VVmJXT21TS2IxNDVyWE0xdHFUc3picjNVM3BpeFZXaDh5TEphdUxhX0VvTHprN3U2ckxWVGs0dVI2SzhYT3M2R0dWUU1jWGlOdzRHR0UwU3NDeEwzQTNwMUY1UC13bmppOXfSAYcCQVVfeXFMTThVMzdaNUl0VTJfSXVxT2ZSN2xndVpiYzF5a0tQYWxhUTZLMmtPZm1NU1Zhcm53Y25HMEtqZjRFb0tmdGJiUHZDQU5sTDB5cEg5cjdUdHlnY0ZlMm5VQ0lNbDZQMFpOWVpCVzhJUXAxdUxTZWxwaDh2TjlLUkJlRUpTMnB6WGJQMFh5cjJOYlFDdE91SmVPYVFSd3hDajBDRnYyRkNTeEV1VkdfMHUxZW51ZW90clJaVWZkemw0OGZpdlF5ellpbGVuRWh3czBTTVBNX2JIYjZsRnYwbmRGVUFBbkQ2VjZMaUx3RXdPUnFqN1p2QVpYVWZoS0dlN056OTdleVNqSzA?oc=5)
+
+---
+
 ### [Neonatal-Onset Erythrodermic Psoriasis: A Case Report](https://news.google.com/rss/articles/CBMirwFBVV95cUxPM3V5RWxMdmJ0SDFKdDVnd3FtbWxnM01mNkg1eDRxcjBxVnh1a1RZUDU0UFg5a0V0ZlRYMWJzTWh2c3dhQUtMUEpZMGNqNWtmMUhsQXBoaVZmb3VfNmNBOTQtZTRkbk9iOGVfVjlVRFE4RkVQZll1bXB5dVd4MkI0Zko5S2dHaXdCZ1N1UmpCZjluTWZCdV9GMDYxQ0pUUWZ2a3UweEFqRlV6bkpXdzVj?oc=5)
 
 2026-12-20 <span class="news-indication-tag">psoriasis</span>
@@ -46,6 +56,16 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMirwFBVV95cUxPM3V5RWxMdmJ0SDFKdDVnd3FtbWxnM01mNkg1eDRxcjBxVnh1a1RZUDU0UFg5a0V0ZlRYMWJzTWh2c3dhQUtMUEpZMGNqNWtmMUhsQXBoaVZmb3VfNmNBOTQtZTRkbk9iOGVfVjlVRFE4RkVQZll1bXB5dVd4MkI0Zko5S2dHaXdCZ1N1UmpCZjluTWZCdV9GMDYxQ0pUUWZ2a3UweEFqRlV6bkpXdzVj?oc=5)
+
+---
+
+### [Is it dry skin or psoriasis? How to tell the difference](https://news.google.com/rss/articles/CBMihAFBVV95cUxPWDRQbmZrbEVoRWhFMGdpWlJoSkxqRGNsX3VsaEtzNER6aFgySEdiMk91UmF0dl9yYlRYd2Nlc0N1Z19BNnlaa0N0dWg4ZlozS05OZmpvRHZidVplS0Via2E3aFg5ZXJyTy1lb2F3ZTdfLUs1RmxmUlBtWnlsOG1wQjNENlU?oc=5)
+
+2026-12-20 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxPWDRQbmZrbEVoRWhFMGdpWlJoSkxqRGNsX3VsaEtzNER6aFgySEdiMk91UmF0dl9yYlRYd2Nlc0N1Z19BNnlaa0N0dWg4ZlozS05OZmpvRHZidVplS0Via2E3aFg5ZXJyTy1lb2F3ZTdfLUs1RmxmUlBtWnlsOG1wQjNENlU?oc=5)
 
 ---
 
@@ -516,26 +536,6 @@ Source: [PR Newswire Canada](https://news.google.com/rss/articles/CBMi8wFBVV95cU
 <span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
 
 Source: [NDTV](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRjBIX3VEV3I3djFfdEEwRWhsVWpOUlBvRGJtTDVDSnRyREVLNm9TN0NwSURCeE4wUDhmQXZFb1ZkTDZxQXA1MEdDZVd1NGZfblctOUEtaWxuTnZwY29XZnV3OHFBejdsMzNJR1g4QmxfVTFLdlJwdm5Ya3FuS21Hd09ZbXU4OUJBU3l1WXNDOXdvOE9zM1N0WEFvRFNrMXg3T09NUVI0MUlyLWJIYTZITDZfV045a2lzYVJMNUZsZlo2ODE2S0V6aE9tWmE3c2hVblY0?oc=5)
-
----
-
-### [Why Is Alumis (NASDAQ:ALMS) Penny Stock Down 7% as the Envudeucitinib Psoriasis NDA Filing Nears?](https://news.google.com/rss/articles/CBMixgFBVV95cUxQUGRfTWVma3J0eENIOThRX2luSnFZcF81YWkwTWVBSUEyNG9pZGRPOUtKTGtGd1E3bnhaNFVBd2hYSkxXc0MzaWxPSjBVclBwMktzeXBxMU9GRkU5cjFZTExDVjMtM01TTkhFWjZ4SF9QX28wdXdZbFpES3VWeHowOXdrcmJtMkpoZmtYNVZtYlFnRExsLXdWWUdIbV96NlVKYUc0TjJMVmpOQV9HVW5nMnZpLWE2R2N4djNrUVJ4a1dTVFJkOXc?oc=5)
-
-2026-12-04 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
-
-Source: [kalkine.ca](https://news.google.com/rss/articles/CBMixgFBVV95cUxQUGRfTWVma3J0eENIOThRX2luSnFZcF81YWkwTWVBSUEyNG9pZGRPOUtKTGtGd1E3bnhaNFVBd2hYSkxXc0MzaWxPSjBVclBwMktzeXBxMU9GRkU5cjFZTExDVjMtM01TTkhFWjZ4SF9QX28wdXdZbFpES3VWeHowOXdrcmJtMkpoZmtYNVZtYlFnRExsLXdWWUdIbV96NlVKYUc0TjJMVmpOQV9HVW5nMnZpLWE2R2N4djNrUVJ4a1dTVFJkOXc?oc=5)
-
----
-
-### [Exploratory Study Links REV3L Variant to 12-Month Guselkumab Response in Psoriasis](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeXdTcDBMdldHZTJzNk5HLWRJTG5KWWxhX29ZRWk2YTZ5YkJkelFmdDVjLWgwckFuTDBJS2UwQ2o0VnJnRi1hVE5CR3d4XzRxTldJR0I0b0JwVV9xZ1QxOV90ZC1BbGljVU9uNjYwYlI4cWczVTFWcEdVZWJxNXR4S1loSG9jZ3lRMXdLMjl3c0gyUWExamhJQTViSG5ybmFmN1JMSVFVWUtUUEU?oc=5)
-
-2026-12-04 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeXdTcDBMdldHZTJzNk5HLWRJTG5KWWxhX29ZRWk2YTZ5YkJkelFmdDVjLWgwckFuTDBJS2UwQ2o0VnJnRi1hVE5CR3d4XzRxTldJR0I0b0JwVV9xZ1QxOV90ZC1BbGljVU9uNjYwYlI4cWczVTFWcEdVZWJxNXR4S1loSG9jZ3lRMXdLMjl3c0gyUWExamhJQTViSG5ybmFmN1JMSVFVWUtUUEU?oc=5)
 
 ---
 
