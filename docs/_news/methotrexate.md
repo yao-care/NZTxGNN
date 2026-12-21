@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Methotrexate. 7 predicted indications."
 permalink: /news/methotrexate/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Methotrexate News
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Methotrexate with the latest
 </div>
 
 ## Related News (50)
+
+### [UNSW researchers awarded $3.3 million for cancer and surgical research - UNSW Sydney](https://news.google.com/rss/articles/CBMitgFBVV95cUxOWVdHZnBYY2tQNWF6QWk2d25LSm5KZ3pJUTI0ZV9FdUVudkRwcERYN0dWMmNnakhObnVsZXZtYlI2ZW12VTVvVVBYWE50ZFZLemVIYXlncmxoMmxNclZDa0Nrelp6bEJGRFgycFdDMFdRZHlFSy1sVE5MUjdRaXdnbWRVQldMcGZ1ZHQ3Y2FJWUdncnlrY0JyX3VlNlZSNnFJaUo5NmR2cXhOQmZ0Y3RKZ3ZEZTI4Zw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L2)</span>
+
+Source: [UNSW Sydney](https://news.google.com/rss/articles/CBMitgFBVV95cUxOWVdHZnBYY2tQNWF6QWk2d25LSm5KZ3pJUTI0ZV9FdUVudkRwcERYN0dWMmNnakhObnVsZXZtYlI2ZW12VTVvVVBYWE50ZFZLemVIYXlncmxoMmxNclZDa0Nrelp6bEJGRFgycFdDMFdRZHlFSy1sVE5MUjdRaXdnbWRVQldMcGZ1ZHQ3Y2FJWUdncnlrY0JyX3VlNlZSNnFJaUo5NmR2cXhOQmZ0Y3RKZ3ZEZTI4Zw?oc=5)
+
+---
 
 ### [Isaiah Rwanyekiro seeks Shs130 million from well-wishers for colon cancer treatment - Pulse Uganda](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTEgzekNjcHVqaDRZUTA3d2VOX3J4UXdoZzR1ckJCbUxZUnV6aWtWcXZFNTNsWEhLUl9ERnFnbVhZTHJmR25Wb2NmOXJnSWVlc3JSOTg5REJpSHNqMjRDS09ZUWpWX3RsaEF6WEFMZ09Bc1dPV0dlblRvVmRIaDRIOEc5MklHSi1rRGx6Z3ZVUkhISjUtWkt6a281b0JNSE1Senc?oc=5)
 
@@ -528,16 +538,6 @@ Source: [Brain Tumour Research](https://news.google.com/rss/articles/CBMisgFBVV9
 <span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L2)</span>
 
 Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPb2dZMnR0amNBWmNUTEFDY0UyWXU5b19lR0lKQUNrUElEOEpWVWY0ZnhLRld4dVZVNHQ2d0JJNVJ1ZWhoMmVlN1VJVk9fMmdlNjl6bU04N0gzeHdvQ0VIYXkxaWx2aUdUYUs0QkdiSE9GMjJMUmZWYWZicXVWRERQUTVkdGtTZDVMNVZNay1oRUw1a0ZFLVdZRzYyVzI3RTcyME12TUFmTERDZE4ybjd3TkoxU0JmdU1zVkpPSnI4dU9maWZHZHBxcExvQmhvYkppaVE?oc=5)
-
----
-
-### [New immune-boosting drug shows promise when paired with radiotherapy - The Institute of Cancer Research (ICR)](https://news.google.com/rss/articles/CBMitgFBVV95cUxOdHptck5GT0thS1ZLZnE2U1pldG0tWWJkTEtMQl9LMHU2dHZjYzdmMmNtel93Qmp2STQ4NHFnZWtxSFpHa19HVXh0VGZRNktKWUt6UE5hNkVWdzBWdVRGNVRUa0ZGSGNZWHNvMmZ0eGY0SVljZmEtcmt6c2dFU3FFTF8zVGQ4bG15YmRmLUZIVjV5NVRXUDFySnZ2TkxqLVlZSDRmNDFuZDdTMXNHMTJ1V3NKeGdhdw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L2)</span>
-
-Source: [The Institute of Cancer Research (ICR)](https://news.google.com/rss/articles/CBMitgFBVV95cUxOdHptck5GT0thS1ZLZnE2U1pldG0tWWJkTEtMQl9LMHU2dHZjYzdmMmNtel93Qmp2STQ4NHFnZWtxSFpHa19HVXh0VGZRNktKWUt6UE5hNkVWdzBWdVRGNVRUa0ZGSGNZWHNvMmZ0eGY0SVljZmEtcmt6c2dFU3FFTF8zVGQ4bG15YmRmLUZIVjV5NVRXUDFySnZ2TkxqLVlZSDRmNDFuZDdTMXNHMTJ1V3NKeGdhdw?oc=5)
 
 ---
 

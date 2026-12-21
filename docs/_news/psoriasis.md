@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about psoriasis. 50 articles, 1 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # psoriasis News
@@ -31,6 +31,14 @@ This page brings together the latest health news about “psoriasis” and lists
 </div>
 
 ## Related News (50)
+
+### [Neonatal-Onset Erythrodermic Psoriasis: A Case Report](https://news.google.com/rss/articles/CBMirwFBVV95cUxPM3V5RWxMdmJ0SDFKdDVnd3FtbWxnM01mNkg1eDRxcjBxVnh1a1RZUDU0UFg5a0V0ZlRYMWJzTWh2c3dhQUtMUEpZMGNqNWtmMUhsQXBoaVZmb3VfNmNBOTQtZTRkbk9iOGVfVjlVRFE4RkVQZll1bXB5dVd4MkI0Zko5S2dHaXdCZ1N1UmpCZjluTWZCdV9GMDYxQ0pUUWZ2a3UweEFqRlV6bkpXdzVj?oc=5)
+
+2026-12-20
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMirwFBVV95cUxPM3V5RWxMdmJ0SDFKdDVnd3FtbWxnM01mNkg1eDRxcjBxVnh1a1RZUDU0UFg5a0V0ZlRYMWJzTWh2c3dhQUtMUEpZMGNqNWtmMUhsQXBoaVZmb3VfNmNBOTQtZTRkbk9iOGVfVjlVRFE4RkVQZll1bXB5dVd4MkI0Zko5S2dHaXdCZ1N1UmpCZjluTWZCdV9GMDYxQ0pUUWZ2a3UweEFqRlV6bkpXdzVj?oc=5)
+
+---
 
 ### [Psoriasis Microneedle Systems Remain Short of Autonomous Treatment](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeDhuNVYwVVZjbWhacUN4UnUwVXdWeFk3NjdoMjdOS25nZW9tOVNwdDctWDlXV1F0NDVlTVBPNFR4LXhjMFVjbno5RWhoVkFVOXZOd1NaTGtUaHE4eXhxTzBrZ2VIUlhuckJCOExDYUZtTDF5U3daazgwRDJ6OE5IRnBiOHlxTHoyOHE2SzlYN0hhNnBVbHc?oc=5)
 
@@ -421,14 +429,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ
 2026-12-03
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxQRVZBLW56a2h2RFJlWElDdGRKQnlPSGJZTkFGcm9uWnltaExoOUFFQ1ktS3I2S205V0xpN2JEdnFLX2VtM1NQaWs1aUZkMS1Cc0p3bFM0VnJQR3RYSTRrRmctSDFGWkZ5ck1SMDlqbmVPUGR1d2x1aGQzZU5reGpIQXN1bU5NVmNiUEhHWi1ORVVkcVVTaWF4aTh3NURlZw?oc=5)
-
----
-
-### [ICOTYDE: Psoriasis Pill Matched STELARA Head-to-Head](https://news.google.com/rss/articles/CBMigwFBVV95cUxQSDJjVHcwM19ZQ0RnVlBqX0ZuM2d4dWJ0M01HQ05rWGtEYXZPVWd5aElpTFluVHZEME5WeE5oZDR0dWlmMEZ6cHNYR2Nkc25VNi1LXzJaUEhsMmdjSjFZWTBfWW1ucWVXMnFUdkExN0Jad29QNi1TLUJsNmFsVFJ5WkNkVQ?oc=5)
-
-2026-12-03
-
-Source: [NewBeauty](https://news.google.com/rss/articles/CBMigwFBVV95cUxQSDJjVHcwM19ZQ0RnVlBqX0ZuM2d4dWJ0M01HQ05rWGtEYXZPVWd5aElpTFluVHZEME5WeE5oZDR0dWlmMEZ6cHNYR2Nkc25VNi1LXzJaUEhsMmdjSjFZWTBfWW1ucWVXMnFUdkExN0Jad29QNi1TLUJsNmFsVFJ5WkNkVQ?oc=5)
 
 ---
 

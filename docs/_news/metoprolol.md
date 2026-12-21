@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Metoprolol. 6 predicted indications."
 permalink: /news/metoprolol/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Metoprolol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Metoprolol?">
-<strong>Metoprolol</strong> currently has <strong>41 news articles</strong>, with 6 predicted indications.
+<strong>Metoprolol</strong> currently has <strong>42 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Metoprolol with the latest h
 <p><a href="{{ '/drugs/metoprolol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (42)
+
+### [Local trial seeks patients whose high blood pressure persists despite medication - Texas Public Radio | TPR](https://news.google.com/rss/articles/CBMiywFBVV95cUxOR2pORi1hLVUtckZCSFZiLVJPaHN2cFJwTWFKdVE0XzdwdDRRLVhTbjVoUTU2cmtRdjJNdmJvNzRWNVBoVXdQNFZrbk5nYmtfOUk2OWI4eUhzR1BsV0VNaFctWndVT2FvRjIyMlAzNEZWeEE1VXZ0NFFVMF9IUUUtc0g0TVYxZ054dGRSVUxjR2Y4QVgteUVCbnVSQk1JY00xWWZMY2hycVk2ZXZ1Rk12aDN3Q09HelZUbHNBLW9HeFBoTnZkWjdzdnhIVQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [Texas Public Radio | TPR](https://news.google.com/rss/articles/CBMiywFBVV95cUxOR2pORi1hLVUtckZCSFZiLVJPaHN2cFJwTWFKdVE0XzdwdDRRLVhTbjVoUTU2cmtRdjJNdmJvNzRWNVBoVXdQNFZrbk5nYmtfOUk2OWI4eUhzR1BsV0VNaFctWndVT2FvRjIyMlAzNEZWeEE1VXZ0NFFVMF9IUUUtc0g0TVYxZ054dGRSVUxjR2Y4QVgteUVCbnVSQk1JY00xWWZMY2hycVk2ZXZ1Rk12aDN3Q09HelZUbHNBLW9HeFBoTnZkWjdzdnhIVQ?oc=5)
+
+---
 
 ### [Alembic Pharma gets USFDA nod for hypertension tablet Riociguat - ET Manufacturing](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOck5Fa1dzVlU5aC1wT3ZXRU9GQ3ZuSXhEcFBvWWFPT1huZFhKUkNCRlJ2SUk2NC1GaHItaFloQmZEOGpxdkJMYlVpc0tFYzJkcl81OTRKQjI4V3pZYUhIQkktd3pybDdIQmE5NVQyOTJhUHhaZ2RDdUZrZVZpeDdrbm5DNW9ZMDhDejBtblpsUHJ3Z196VVI5czZTdVA4d0pTNzVGNU1JdjBqY0dKZjV3YU9uV1AwcUZjT1RhZjAtLVVZbmJtZjJaWVVQTDJGemFmSGNoN0dRbnBJc1XSAeABQVVfeXFMT2pZemZveHM5OXNaV1Zub2ZuR1VqRE9yNDVCRHZPSjY0QWdsc2xZd0E3TVMyQURSOFFQaU5zdkFHQWRMWXpqXzVDcFBseFdubk10NHh0S2pWMDRWUExfN09qS3pxaVFtZEdBZUZrWkx0UHY2VGdrTGpZdWUwNWlFTDBnRTdSVDlidEVnUjVBdkZOWGtpYUxGTGtXbzJXb0RCV190ZGkzTFJLS0VRNUhaTDRNUGxLaFFuVTJyOGhVWDlxNjZuTUpGdHg3TG8yUWZWc1ZVS3lOWEpEejdiMUR1OW4?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "congestive heart failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about congestive heart failure. 2 articles, 2 related drugs."
+description: "Health news about congestive heart failure. 4 articles, 2 related drugs."
 permalink: /news/congestive-heart-failure/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # congestive heart failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about congestive heart failure?">
-<strong>congestive heart failure</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+<strong>congestive heart failure</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “congestive heart failu
 </ul>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [Person with congestive heart failure and chest pain, Mashpee MA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNEdEUUN5Q3JmbEtXXzJIMTF0X3pIS3FidlRJZ1BJZVpKVTZ1RVE5RmxQeXlwMHdYU2owZUtncm1XMjF3eDhtWV9ua3lpLUc0TVZIWGlBemQxcGNtamtUSXdEcmF2REJoS0VXRkg4T1FxcVA3Z0ZDR252YTh2elU3MVpad2F1VDVFTkR3eFE1TFl1TUVMS2RiLXJRWUQ0U0s5eGNjTDhUTTZac0hycXNGang2SkZHSldTLVAwM0U2ck9TQQ?oc=5)
+
+2026-12-18
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNEdEUUN5Q3JmbEtXXzJIMTF0X3pIS3FidlRJZ1BJZVpKVTZ1RVE5RmxQeXlwMHdYU2owZUtncm1XMjF3eDhtWV9ua3lpLUc0TVZIWGlBemQxcGNtamtUSXdEcmF2REJoS0VXRkg4T1FxcVA3Z0ZDR252YTh2elU3MVpad2F1VDVFTkR3eFE1TFl1TUVMS2RiLXJRWUQ0U0s5eGNjTDhUTTZac0hycXNGang2SkZHSldTLVAwM0U2ck9TQQ?oc=5)
+
+---
+
+### [63-year-old woman with congestive heart failure at Mellon Rd, Williamstown NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNelNQdjBkZWl2VlJDYzlVSUFRZGZTVUhrNEJDZTd3NWtfMmJTWGJBelpNZjQ5dkdCbE92OVZqbGRjUC04Z2dEWkF3amVkMVY3U3hQSGdpTkZmZ01YQkI4QUZTLWZuV2xValNkaDJXVUdtLW1JUDVldVFac3BudzZpVnVyM0tVLXRqN2VZYXNWS3BfNXRYM200SDZMekUwVkZLRHA1WDMtTmxqeTRJUjFmc3BWQ2pVc2NkV0ZoNTl3WmlVTnBlam8zWEwxYzFPNWtrNmdwcA?oc=5)
+
+2026-12-16
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNelNQdjBkZWl2VlJDYzlVSUFRZGZTVUhrNEJDZTd3NWtfMmJTWGJBelpNZjQ5dkdCbE92OVZqbGRjUC04Z2dEWkF3amVkMVY3U3hQSGdpTkZmZ01YQkI4QUZTLWZuV2xValNkaDJXVUdtLW1JUDVldVFac3BudzZpVnVyM0tVLXRqN2VZYXNWS3BfNXRYM200SDZMekUwVkZLRHA1WDMtTmxqeTRJUjFmc3BWQ2pVc2NkV0ZoNTl3WmlVTnBlam8zWEwxYzFPNWtrNmdwcA?oc=5)
+
+---
 
 ### [Cow-Calf Corner Mark Johnson: Bovine Congestive Heart Failure in Feedlot Cattle - Oklahoma Farm Report](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNkQ5VUlWV2xZaXhSZzVoQmpGQmdlSDZ3NTA5ZmR0RmRGWVlBRU1yUS1rX2Z1UGtGVFY5T0J3aW83bmRqOEdpRDBZbWpkN2F0TC1aOHpXeDNiQ2gwT0tzME9QanJlLUpJZjBXbG9fVTlKS1dPdWRFekpsamswLTAyQnM5R0VGNzZPZVRLR0d4cHI3VHlzZTZSZGxES1ZTY055ZFR2V2N1cnc5MEh5SXhOZnZnTEpSSDlXUnJ2a0lDcUpkeFJRWVRzNQ?oc=5)
 

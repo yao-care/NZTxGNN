@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lenalidomide. 4 predicted indications."
 permalink: /news/lenalidomide/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Lenalidomide News
@@ -37,6 +37,16 @@ This page combines the AI-predicted indications for Lenalidomide with the latest
 </div>
 
 ## Related News (50)
+
+### [UNSW researchers awarded $3.3 million for cancer and surgical research - UNSW Sydney](https://news.google.com/rss/articles/CBMitgFBVV95cUxOWVdHZnBYY2tQNWF6QWk2d25LSm5KZ3pJUTI0ZV9FdUVudkRwcERYN0dWMmNnakhObnVsZXZtYlI2ZW12VTVvVVBYWE50ZFZLemVIYXlncmxoMmxNclZDa0Nrelp6bEJGRFgycFdDMFdRZHlFSy1sVE5MUjdRaXdnbWRVQldMcGZ1ZHQ3Y2FJWUdncnlrY0JyX3VlNlZSNnFJaUo5NmR2cXhOQmZ0Y3RKZ3ZEZTI4Zw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [UNSW Sydney](https://news.google.com/rss/articles/CBMitgFBVV95cUxOWVdHZnBYY2tQNWF6QWk2d25LSm5KZ3pJUTI0ZV9FdUVudkRwcERYN0dWMmNnakhObnVsZXZtYlI2ZW12VTVvVVBYWE50ZFZLemVIYXlncmxoMmxNclZDa0Nrelp6bEJGRFgycFdDMFdRZHlFSy1sVE5MUjdRaXdnbWRVQldMcGZ1ZHQ3Y2FJWUdncnlrY0JyX3VlNlZSNnFJaUo5NmR2cXhOQmZ0Y3RKZ3ZEZTI4Zw?oc=5)
+
+---
 
 ### [Isaiah Rwanyekiro seeks Shs130 million from well-wishers for colon cancer treatment - Pulse Uganda](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTEgzekNjcHVqaDRZUTA3d2VOX3J4UXdoZzR1ckJCbUxZUnV6aWtWcXZFNTNsWEhLUl9ERnFnbVhZTHJmR25Wb2NmOXJnSWVlc3JSOTg5REJpSHNqMjRDS09ZUWpWX3RsaEF6WEFMZ09Bc1dPV0dlblRvVmRIaDRIOEc5MklHSi1rRGx6Z3ZVUkhISjUtWkt6a281b0JNSE1Senc?oc=5)
 
@@ -525,16 +535,6 @@ Source: [Dunoon Observer and Isle of Bute News](https://news.google.com/rss/arti
 <span class="news-basis">Link: “tumour” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [STV News](https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ0ZSUHEtYm90VUdJUVFKZkdjTlVmeXdKU1lVTEFFenhaWU5wb1k1UEYyRWJDZzY4bDQ5R2dKSTdCV1Z3a052Qk1IVXZ2Qmg2bzA5WkU1aUk5amgycEVlLWl0eTl3aXhxOG1CUEF1Sk1SeDd4aGFIc3ppUEUycEhsTVBpWm5HSTFvOHM5YkhTWGdLN1Jpb0gzdFFCRTI4a2VnV1E?oc=5)
-
----
-
-### [California Report Finds Ladera Ranch Children Had 7.5 Times Expected Rate of Rare Cancer, Cause Unknown](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOM0ZCXzd5a3ZVNTlhTUljdTNFMVZiQnJLVnJaVWNJODlhaTRBZEZBQm80Q1NJRXJYMnRwTFBiSXdaczB1eGNFRGV4ME0zblRIbERHQWVlSGUxb296LVhhNTNxc1EzY0R5cGtycUR4MUtRbDJubERCTk9BY0ZTS1p5ME9HQmp2VXBVWm5naTN3cUFpOGtYa3BvS2xsMF9RZ1hFMWVBeHRfdFE1MFQ2S0VYa3lGNXY3UnZlX2ZKVmlIN0lTVUVTVDk2aA?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [SSBCrack](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOM0ZCXzd5a3ZVNTlhTUljdTNFMVZiQnJLVnJaVWNJODlhaTRBZEZBQm80Q1NJRXJYMnRwTFBiSXdaczB1eGNFRGV4ME0zblRIbERHQWVlSGUxb296LVhhNTNxc1EzY0R5cGtycUR4MUtRbDJubERCTk9BY0ZTS1p5ME9HQmp2VXBVWm5naTN3cUFpOGtYa3BvS2xsMF9RZ1hFMWVBeHRfdFE1MFQ2S0VYa3lGNXY3UnZlX2ZKVmlIN0lTVUVTVDk2aA?oc=5)
 
 ---
 

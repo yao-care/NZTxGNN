@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Droperidol. 10 predicted indications."
 permalink: /news/droperidol/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Droperidol News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Droperidol with the latest h
 </div>
 
 ## Related News (50)
+
+### [Can getting caught in the rain give you a cold? | Common cold - The Guardian](https://news.google.com/rss/articles/CBMifEFVX3lxTFB1VFpHbGdWSE9tTFZKSV9pTmR3TWVUNFlIalZlZm5UclZGeUdBUmlxQnN6M3VtYXB1UjlUdWlXOFFRNzRLRHZQYnhFWmkxTnJkUHhRYUdQU2ZpdHVOR1QxcmRoOVgyZHRlZzY0dGNRWHlZTXlwWjYtWXZINm8?oc=5)
+
+2026-12-20 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMifEFVX3lxTFB1VFpHbGdWSE9tTFZKSV9pTmR3TWVUNFlIalZlZm5UclZGeUdBUmlxQnN6M3VtYXB1UjlUdWlXOFFRNzRLRHZQYnhFWmkxTnJkUHhRYUdQU2ZpdHVOR1QxcmRoOVgyZHRlZzY0dGNRWHlZTXlwWjYtWXZINm8?oc=5)
+
+---
+
+### [‘Chemotherapy not administered for common cold’: Allahabad High Court says NSA should be invoked only in the rarest of rare cases - Deccan Herald](https://news.google.com/rss/articles/CBMikAJBVV95cUxPaWFNWGZRN2VaLVVwMDFBUzc3VWkzVmJYV3VaOHNDOGhzWUo4ZVN2VWhRejZnSk1lYzhBVGVhWEtfTm12UFYyUW9BREtiOVNLeFZ2YlJ2c0Y2NjZXXzB5VEg4c25VZ0VZcmFBUHRKek1yUDFYYVo2aFpCVjVCQjhfYWFXcHJiTkI1eVNrTmdoUGNqR3FpMW5uaHQ0SEoweVpNbDJEalFBZ3NGdWlra2hUOE5UamFiWEFneTQ5YzhEaXdhNEpmQlhEMGp5dmpWZjV3REFrTTJCSTRxNEtKR0NIWWpFMjZlRnVVSW0ySHpXNklfUzVUZTZBMFUtUXZyU0N5SjNkVlphSzBNa1lXTGlqVQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [Deccan Herald](https://news.google.com/rss/articles/CBMikAJBVV95cUxPaWFNWGZRN2VaLVVwMDFBUzc3VWkzVmJYV3VaOHNDOGhzWUo4ZVN2VWhRejZnSk1lYzhBVGVhWEtfTm12UFYyUW9BREtiOVNLeFZ2YlJ2c0Y2NjZXXzB5VEg4c25VZ0VZcmFBUHRKek1yUDFYYVo2aFpCVjVCQjhfYWFXcHJiTkI1eVNrTmdoUGNqR3FpMW5uaHQ0SEoweVpNbDJEalFBZ3NGdWlra2hUOE5UamFiWEFneTQ5YzhEaXdhNEpmQlhEMGp5dmpWZjV3REFrTTJCSTRxNEtKR0NIWWpFMjZlRnVVSW0ySHpXNklfUzVUZTZBMFUtUXZyU0N5SjNkVlphSzBNa1lXTGlqVQ?oc=5)
+
+---
 
 ### [Doctors warn of worrying risks from symptoms resembling the common cold.](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMjBaSFVpVEFzQ0t4N29SU0VxWGdyVUxkdXk0al9fR1B5eDloRjFSVVFRNnQ1dy14aWJadWk0a09GY0t0SXhDVC1zYUJ0T0Rqal9EQU05MmQxYUg2eFNEZk1CTXBXcHBkQVNCWWJMN0diZDRZZ2NuSnVSRjRubWEyS0FfaDhlc2R4TGFENW1rQXVIZlRqanAzVU9xS0ZnLTgzYVhkQ1Bn?oc=5)
 
@@ -521,26 +541,6 @@ Source: [HuffPost UK](https://news.google.com/rss/articles/CBMilgFBVV95cUxPbkxYT
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [The National Tribune](https://news.google.com/rss/articles/CBMihwFBVV95cUxORDdlc1JDYV9NVFpkcmFONFJ0Rzh6ZkNyS0tfSzhGanluY2hRSkRmZGFZT2labVNXRkU4clNrdXNhV0VHcU4tNnl5SkVqaWFJTm9fcmFjTm11Snk5X292Vm9hd3NrNDQ5RlREMzFGY0s1Nl9QRC00Q2xzUDFCLV9zN0N4Q2RDR3c?oc=5)
-
----
-
-### [Prescription trends point to overlooked ADHD - The University of Western Australia](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMmxSUDZQa215VGM2N1lSZVR3V0RrYkVVV0NkaURHVk4wX1h1MWlkY014SlV6UEhBLU1kZUJHVTB4N25Eek82clZMYWU0Sm5CNUdTS1Y5empjMnFDVVpYYjZXa010UTRfWlRQMHpZckIzbi1wRFNxTzJCdUdGakJQR3dGelZicmJnLTkzbmNjTU50VGI1dUVLa2d3?oc=5)
-
-2026-12-07 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [The University of Western Australia](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMmxSUDZQa215VGM2N1lSZVR3V0RrYkVVV0NkaURHVk4wX1h1MWlkY014SlV6UEhBLU1kZUJHVTB4N25Eek82clZMYWU0Sm5CNUdTS1Y5empjMnFDVVpYYjZXa010UTRfWlRQMHpZckIzbi1wRFNxTzJCdUdGakJQR3dGelZicmJnLTkzbmNjTU50VGI1dUVLa2d3?oc=5)
-
----
-
-### [EXCLUSIVE: Jules Robinson and Cam Merchant reveal their son's ADHD and autism diagnosis - The Australian Women's Weekly](https://news.google.com/rss/articles/CBMicEFVX3lxTE5jU2FCcVp0ZDEtd1M1RGowTEJOWk13ZERYMjdoUUN0SGZnc0VWZFIyOWdNNkpSUG43dXlRQVVzOFFtaFA3Z2FVeUJjdVU4bC1FeXN6OTR2VlZoT1RWYnpaT0J1TFVHVVJpbEFOTEI5MXc?oc=5)
-
-2026-12-06 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [The Australian Women's Weekly](https://news.google.com/rss/articles/CBMicEFVX3lxTE5jU2FCcVp0ZDEtd1M1RGowTEJOWk13ZERYMjdoUUN0SGZnc0VWZFIyOWdNNkpSUG43dXlRQVVzOFFtaFA3Z2FVeUJjdVU4bC1FeXN6OTR2VlZoT1RWYnpaT0J1TFVHVVJpbEFOTEI5MXc?oc=5)
 
 ---
 

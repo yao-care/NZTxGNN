@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dapsone. 1 predicted indications."
 permalink: /news/dapsone/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Dapsone News
@@ -55,6 +55,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMirwJBVV95cUxOeFNSaGhSZE
 
 ---
 
+### [Atopic Dermatitis in Children Under Three Years of Age and Its Association With Mode of Delivery: A Retrospective Study From the United Arab Emirates](https://news.google.com/rss/articles/CBMilgJBVV95cUxOYTQ3X01PN1Z2WGd4bURpNmdDN0lHV0h1aFd2bFVGbUpvdlBCTC1jakVkVmxzTURMWVpNM2pPdFRBWGJKVmJlbWRycmhINWNZRFBDemVIWjFpd3J0ZWktX1JsWGhabXdCMndSUnRkLVJLbWdidF8xSmgyWWg1ZFk2YXhfUlljOEtVQnlrTDVtbkU3cG50SGNwR1lkTjVoNW1EeF9CWURjUGZ2cTViTUpqNkpDVHVTQk5lZUI5WTRXelhvZWpQX2MySEVwbUFKV2NLWjFybmJ1TkktM3EzcmNfX0tFNklVbV9NcDVRajQ0Zm9aWjFqNjJhaWtNSi1SV2s4YmJWX05QRmo3ZHc0NE9zZHNQY29xZw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMilgJBVV95cUxOYTQ3X01PN1Z2WGd4bURpNmdDN0lHV0h1aFd2bFVGbUpvdlBCTC1jakVkVmxzTURMWVpNM2pPdFRBWGJKVmJlbWRycmhINWNZRFBDemVIWjFpd3J0ZWktX1JsWGhabXdCMndSUnRkLVJLbWdidF8xSmgyWWg1ZFk2YXhfUlljOEtVQnlrTDVtbkU3cG50SGNwR1lkTjVoNW1EeF9CWURjUGZ2cTViTUpqNkpDVHVTQk5lZUI5WTRXelhvZWpQX2MySEVwbUFKV2NLWjFybmJ1TkktM3EzcmNfX0tFNklVbV9NcDVRajQ0Zm9aWjFqNjJhaWtNSi1SV2s4YmJWX05QRmo3ZHc0NE9zZHNQY29xZw?oc=5)
+
+---
+
 ### [Orissa HC stays 1-day jail term for Leprosy home superintendent - The New Indian Express](https://news.google.com/rss/articles/CBMivwFBVV95cUxONDlMMnJweXBGYXltMmI5UkVMc1ZjTGFKTHQ0Ym1nclI1T3R0dDMzRTlqLUQ5WnhzR0pnb290d3NxTnlrdzlqU2c3ZlFaOFNoR1dUX292WS1oY2xDUUVuMTVYNUV4V1FjODduaS1fdXM3b3JtY3JXU19BWkpIVlRzOUhxTF9kQUhZSGE0N0tBZDUyZll6T211WVVvWG1QU2N4cF9RZ0VpRDJSbEVaMXV0dFg4cnBOVVlwM3ZGMW54a9IBzAFBVV95cUxPQWlEckJwbkNkWGYwMldIZWUteWdId2E3N1BseFIwRkVrYThGdlVjbV9rbUZIbllyVXVlbHE3d19JZ2pSeW40aUtFdjFGUGFleWFGa1VnWmVUUFpDRml1dVdIUnQtZzVUVkEyU3I4ZXJ6RnVwNFdpQzF4d19Fak01MlBKTWRSSW5mSUZzcDlCallXeWF4ZmNpaEpHTWVfMDRLdjhOUFFpaVdyTGxiYmFJbmh6NEd4a0tGd2VKbVF4Qk9HSzYzYXFZLS1NQ1M?oc=5)
 
 2026-12-20 <span class="news-indication-tag">leprosy</span>
@@ -62,6 +72,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMirwJBVV95cUxOeFNSaGhSZE
 <span class="news-basis">Link: “leprosy” → original (approved) indication</span>
 
 Source: [The New Indian Express](https://news.google.com/rss/articles/CBMivwFBVV95cUxONDlMMnJweXBGYXltMmI5UkVMc1ZjTGFKTHQ0Ym1nclI1T3R0dDMzRTlqLUQ5WnhzR0pnb290d3NxTnlrdzlqU2c3ZlFaOFNoR1dUX292WS1oY2xDUUVuMTVYNUV4V1FjODduaS1fdXM3b3JtY3JXU19BWkpIVlRzOUhxTF9kQUhZSGE0N0tBZDUyZll6T211WVVvWG1QU2N4cF9RZ0VpRDJSbEVaMXV0dFg4cnBOVVlwM3ZGMW54a9IBzAFBVV95cUxPQWlEckJwbkNkWGYwMldIZWUteWdId2E3N1BseFIwRkVrYThGdlVjbV9rbUZIbllyVXVlbHE3d19JZ2pSeW40aUtFdjFGUGFleWFGa1VnWmVUUFpDRml1dVdIUnQtZzVUVkEyU3I4ZXJ6RnVwNFdpQzF4d19Fak01MlBKTWRSSW5mSUZzcDlCallXeWF4ZmNpaEpHTWVfMDRLdjhOUFFpaVdyTGxiYmFJbmh6NEd4a0tGd2VKbVF4Qk9HSzYzYXFZLS1NQ1M?oc=5)
+
+---
+
+### [Managing severe atopic dermatitis with culturally informed approach - New Zealand Doctor](https://news.google.com/rss/articles/CBMitwFBVV95cUxQRjNlMnU0a2ZsOUhPUnVFMm54U1hoV2hIYWV1d1hZcEZzdzVsZHpwRTZHc0JtVUpZZ2gyaWJUSDJCOXdtVm5Hc2J6WDZJdEhEM205SElfMFdyX3c5aXZST2RZUzVsRW1VRTBvNjRJay1uU2g0N2Vfb3FTLW81bUF3VHNpUUxuazRvRHprNTBsNHAzVGwzWmNHSnZKS1p6aXBnYnhPUWtKemJSNzdBYU85eTlNWm9TOU0?oc=5)
+
+2026-12-20 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
+
+Source: [New Zealand Doctor](https://news.google.com/rss/articles/CBMitwFBVV95cUxQRjNlMnU0a2ZsOUhPUnVFMm54U1hoV2hIYWV1d1hZcEZzdzVsZHpwRTZHc0JtVUpZZ2gyaWJUSDJCOXdtVm5Hc2J6WDZJdEhEM205SElfMFdyX3c5aXZST2RZUzVsRW1VRTBvNjRJay1uU2g0N2Vfb3FTLW81bUF3VHNpUUxuazRvRHprNTBsNHAzVGwzWmNHSnZKS1p6aXBnYnhPUWtKemJSNzdBYU85eTlNWm9TOU0?oc=5)
 
 ---
 
@@ -82,6 +102,26 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQc
 <span class="news-basis">Link: “leprosy” → original (approved) indication</span>
 
 Source: [Graphic Online](https://news.google.com/rss/articles/CBMisAFBVV95cUxNUHJDOVBUV2xJWFlabVBTWHdxemktTjZ3LW5Da19vQi0tYWlkVWhEWWVYeGplcjAtcHFtRkZ1R2F6ZmFibHBZckFPZGpNeF9OYTNnOGtvR2V5QjZ3T29JU2s2QTZvM3EwdVBSeEc1TzU5X3I4d0sxYTEtcURQY3ZVbE9yemZ3UktUOUFfQXVTX2dDcDVsN0w4N0NyMXZHeHpVVnlQMzg2SGxnS2N2UHAzOQ?oc=5)
+
+---
+
+### [Higher Hyaluronan Tracks With Dermatitis and Shorter Survival in Female Mice](https://news.google.com/rss/articles/CBMiowFBVV95cUxQaU5MU0NvVElabmx6TTMzWmdLNmQzUDVBNkNJZTUwb3RlVG1qT2xvSXhwYmFGbHNkbTRXX2xWNXN2bWtycFJlQ2Uwa05DUEVzYVowcVZFck5DQk4zZU9uSG5HSE9QdVNUYmFzSWpLRW9TaGwyQ0U3TzVBV1JkbHV0YXdCM2Vuc2NUR2E0TlVMMmpRcy1Ma1duU0c5VndDa3BOdHJz?oc=5)
+
+2026-12-19 <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxQaU5MU0NvVElabmx6TTMzWmdLNmQzUDVBNkNJZTUwb3RlVG1qT2xvSXhwYmFGbHNkbTRXX2xWNXN2bWtycFJlQ2Uwa05DUEVzYVowcVZFck5DQk4zZU9uSG5HSE9QdVNUYmFzSWpLRW9TaGwyQ0U3TzVBV1JkbHV0YXdCM2Vuc2NUR2E0TlVMMmpRcy1Ma1duU0c5VndDa3BOdHJz?oc=5)
+
+---
+
+### [Nodular dermatitis: quarantine in the Dzerzhinsky-Taseevsky district - Говорит НеМосква](https://news.google.com/rss/articles/CBMifkFVX3lxTFBNQXdBUUU4WUVEWWFxN1l0cGEtUmowSk1JRnVtUGJYY21fYzdwc1JXbFlfSFg3dXhwUDRoVURSN3Zhb19rQnBHQU5TZ1FmcVpwZWZ5VF93ekZILXVQbTBWeGI4NDBwLVBFWW1rVjNCM04tR0J3Z0puWFRta1duZw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
+
+Source: [Говорит НеМосква](https://news.google.com/rss/articles/CBMifkFVX3lxTFBNQXdBUUU4WUVEWWFxN1l0cGEtUmowSk1JRnVtUGJYY21fYzdwc1JXbFlfSFg3dXhwUDRoVURSN3Zhb19rQnBHQU5TZ1FmcVpwZWZ5VF93ekZILXVQbTBWeGI4NDBwLVBFWW1rVjNCM04tR0J3Z0puWFRta1duZw?oc=5)
 
 ---
 
@@ -492,46 +532,6 @@ Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMiqgFBVV95cUx
 <span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
 
 Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxPVGxfSkdscGZ3V2tlSjI4aWV1T09jdjZhd1JXemowd1kwYnZkRXFVOHUxblVzRDJxbmw3YmNKNHpsRWRJZ1lWSmszVWQ4R1RlcFJseEw3TEExQno2aHVNUnBQQkNsMjl1dGQxWlpOdmNiWGhTUmQwMFJhZ0tQc0MwUTdpZ2dJOE15eUhWUGlGTWRvRlFVNV9YQ1pn?oc=5)
-
----
-
-### [Dupilumab Effective and Safe for Pediatric Atopic Dermatitis: JAMA - Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUxOenhGNmhhNjRUZG4tOHRENUI1dlZ2NzRCeTRnRTk5VkFKeDI0eVltM3BPdE5WUU9RNHlUVEF2VTJrX0RVMUdMaGVWWWYwaTU5Q1dZM2ZNV3lyZ0F2SDVKVXFxYXhXWV8wWjFGWTAxajEwN3lfa0cyR0prcmRCUjZwSkRxTENyM2FJQUdJSlN3R0ExQnVUZkJla0lJV2pVanNLZExqY2ZFSkFQQW9pNGhjckM5Tmx4Y0VzaWc0Yl9PdXVJb3BkN2ZV0gHMAUFVX3lxTFBCUDV3QzVLRzhiR3NDYXhZSkRScGJWNXptZ01USkxZZ0ZoWEFCdzdRSzdwRENJb1k4MVE2Y1lOSTJTVFFVTzFQNTNkRTNfNUdPRzVxRlE3STVvbHhBRkhHd1pSTkdyc0x5SlI3cFRTZGNibFVzZm85SzZTRVJUak1MaVRkRkZOeXhCSkVTWGVaODJMNGwxbnVZMkk5QU9wdGZMRFRyTm45YUJuc1E3Y2d0cXBtUzdORmZmMGEtZDhhMzZpRmFZSy1aZV85Sw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUxOenhGNmhhNjRUZG4tOHRENUI1dlZ2NzRCeTRnRTk5VkFKeDI0eVltM3BPdE5WUU9RNHlUVEF2VTJrX0RVMUdMaGVWWWYwaTU5Q1dZM2ZNV3lyZ0F2SDVKVXFxYXhXWV8wWjFGWTAxajEwN3lfa0cyR0prcmRCUjZwSkRxTENyM2FJQUdJSlN3R0ExQnVUZkJla0lJV2pVanNLZExqY2ZFSkFQQW9pNGhjckM5Tmx4Y0VzaWc0Yl9PdXVJb3BkN2ZV0gHMAUFVX3lxTFBCUDV3QzVLRzhiR3NDYXhZSkRScGJWNXptZ01USkxZZ0ZoWEFCdzdRSzdwRENJb1k4MVE2Y1lOSTJTVFFVTzFQNTNkRTNfNUdPRzVxRlE3STVvbHhBRkhHd1pSTkdyc0x5SlI3cFRTZGNibFVzZm85SzZTRVJUak1MaVRkRkZOeXhCSkVTWGVaODJMNGwxbnVZMkk5QU9wdGZMRFRyTm45YUJuc1E3Y2d0cXBtUzdORmZmMGEtZDhhMzZpRmFZSy1aZV85Sw?oc=5)
-
----
-
-### [Why Vehicle Design Matters for Seborrheic Dermatitis Topicals - Dermatology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdzZxSEdlQWRoWlFxVDFVYTZldThITTBvRU1PRHljd1hURFhXU1ZtVjdUVHhjQUdRRVRUZWdrSGNWZHpLVnhiVTEwQkN5RzlxOVYySFMteVZhV1I5ZnJPYlE5VktadTEwZEFTbENDWTRBRzA0OU5fNFh6QllHck5lZjd5RFB2NW1DNUlGR05hWklEWFNHOW11cGUxUXh4S3lw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">seborrheic dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdzZxSEdlQWRoWlFxVDFVYTZldThITTBvRU1PRHljd1hURFhXU1ZtVjdUVHhjQUdRRVRUZWdrSGNWZHpLVnhiVTEwQkN5RzlxOVYySFMteVZhV1I5ZnJPYlE5VktadTEwZEFTbENDWTRBRzA0OU5fNFh6QllHck5lZjd5RFB2NW1DNUlGR05hWklEWFNHOW11cGUxUXh4S3lw?oc=5)
-
----
-
-### [Why Vehicle Design Matters for Seborrheic Dermatitis Topicals - Dermatology Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxQd3pobWhaUWJtVWZIbWZDTTlqWmtRRlJVS2pHZlZUQWZwSEdocGpucVY4NUhGME44YkJrQk5tS1hWNVUzRFlRZ1N3RnJRMzRJTkdfV0dxcUlvYVFaOC1GczUxVnFDT2tDVzFmbGcwN2llZ085eHBlN3lWOEhVODVjLWtkWmEzLVYtLUdMa29KTS1ienU1Y2tvOHJ3?oc=5)
-
-2026-12-04 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">seborrheic dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxQd3pobWhaUWJtVWZIbWZDTTlqWmtRRlJVS2pHZlZUQWZwSEdocGpucVY4NUhGME44YkJrQk5tS1hWNVUzRFlRZ1N3RnJRMzRJTkdfV0dxcUlvYVFaOC1GczUxVnFDT2tDVzFmbGcwN2llZ085eHBlN3lWOEhVODVjLWtkWmEzLVYtLUdMa29KTS1ienU1Y2tvOHJ3?oc=5)
-
----
-
-### [Differential Diagnosis and Beard Disease in Seborrheic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ2ZYNUtfVHRGNHJlQmpNUmF1Q0hoeFlsdUJaaE1va2RsdU1lTTVLbThZMTNGcTJ0T25PWFVMT2RyY2dOcmpQR0hHckdNSWtkNVd5bHAxUlMxdV9FTGJtcmRPT3lhelBNSEl0U053SVpqSy1Sd2doU244N0hqNGI5QnoyM2J1c3ZkdzUyZm54M0RGRTVTNmxuZkR0cm1wQXQ5WTU4QlF3?oc=5)
-
-2026-12-04 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">seborrheic dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ2ZYNUtfVHRGNHJlQmpNUmF1Q0hoeFlsdUJaaE1va2RsdU1lTTVLbThZMTNGcTJ0T25PWFVMT2RyY2dOcmpQR0hHckdNSWtkNVd5bHAxUlMxdV9FTGJtcmRPT3lhelBNSEl0U053SVpqSy1Sd2doU244N0hqNGI5QnoyM2J1c3ZkdzUyZm54M0RGRTVTNmxuZkR0cm1wQXQ5WTU4QlF3?oc=5)
 
 ---
 

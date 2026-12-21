@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Travoprost News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 </div>
 
 ## Related News (50)
+
+### [Local trial seeks patients whose high blood pressure persists despite medication - Texas Public Radio | TPR](https://news.google.com/rss/articles/CBMiywFBVV95cUxOR2pORi1hLVUtckZCSFZiLVJPaHN2cFJwTWFKdVE0XzdwdDRRLVhTbjVoUTU2cmtRdjJNdmJvNzRWNVBoVXdQNFZrbk5nYmtfOUk2OWI4eUhzR1BsV0VNaFctWndVT2FvRjIyMlAzNEZWeEE1VXZ0NFFVMF9IUUUtc0g0TVYxZ054dGRSVUxjR2Y4QVgteUVCbnVSQk1JY00xWWZMY2hycVk2ZXZ1Rk12aDN3Q09HelZUbHNBLW9HeFBoTnZkWjdzdnhIVQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [Texas Public Radio | TPR](https://news.google.com/rss/articles/CBMiywFBVV95cUxOR2pORi1hLVUtckZCSFZiLVJPaHN2cFJwTWFKdVE0XzdwdDRRLVhTbjVoUTU2cmtRdjJNdmJvNzRWNVBoVXdQNFZrbk5nYmtfOUk2OWI4eUhzR1BsV0VNaFctWndVT2FvRjIyMlAzNEZWeEE1VXZ0NFFVMF9IUUUtc0g0TVYxZ054dGRSVUxjR2Y4QVgteUVCbnVSQk1JY00xWWZMY2hycVk2ZXZ1Rk12aDN3Q09HelZUbHNBLW9HeFBoTnZkWjdzdnhIVQ?oc=5)
+
+---
 
 ### [MKA Welcomes Tony Award Winner Leslie Odom Jr. and SCAD President Paula Wallace - Montclair Local News](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZUt2R1oxaWdQc01GcngzblNiajZ5aThkMUxvcmtPdWVnalI4bE9TdVF6TDVFYjZHUXZ2UFdPcTQ4elVLaDJQQmpCRVdja0JYOEZUMGcxdldBQ09vT2N4Z1J0eGpYY011dGtNUXNLMlFfN1dLUXVLRXoxLVI5eEh6OHQxNlpxcXVXbV9zTG1MLTRFM085RFRoUzRadWpiZm03dy14ZXZRUzYzb0ZrUGNQblBVRVQ5Zw?oc=5)
 
@@ -531,16 +541,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOMGhqcG
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Infectious Disease Advisor](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUzVpazFmNGF3cnZNRGpMZ0NwSm11dDU5b1FqWUxzc3pfOHltUGxLcE5Gb0sxaW9DZGFJdC1XcWhYX0ZkQ3JNOFhHZTRBMUdFV21rd09QOXY5MHhRODZLQkZZekFnMXRoUi1oMEtyRnNsWndBLVJMWjM2RmR3VDk4RnJNNl9lYTRoaV9WVXVucm1VVkYwa25NWkNZeDJFWUFocE1Tc3RKSHo1Rm8?oc=5)
-
----
-
-### [Glaucoma Device Study’s 24-Month Results Rest on Only 19 of 29 Patients, Letter Warns](https://news.google.com/rss/articles/CBMirAFBVV95cUxOZWN4ZVdjWHEtN1BFc1dEQklPZW1rMnhhQWtNcUNmTERRdzNsaEQxOEQyWVQtRU1KVzNUYmdDRmdBU3pzS1YzWEZWNzRuRlBEMXd1a04wa0JrVmVSMl9jNERVRkJNNXloSmFwMldscmEzUmIxQzVEVHRzQkxLQzk0WkUteXR3MVhuUEpPY09YblNrdnpOT0FuY3RzVmJ1QVExZVJMcWdmcmhtNllR?oc=5)
-
-2026-12-08 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxOZWN4ZVdjWHEtN1BFc1dEQklPZW1rMnhhQWtNcUNmTERRdzNsaEQxOEQyWVQtRU1KVzNUYmdDRmdBU3pzS1YzWEZWNzRuRlBEMXd1a04wa0JrVmVSMl9jNERVRkJNNXloSmFwMldscmEzUmIxQzVEVHRzQkxLQzk0WkUteXR3MVhuUEpPY09YblNrdnpOT0FuY3RzVmJ1QVExZVJMcWdmcmhtNllR?oc=5)
 
 ---
 

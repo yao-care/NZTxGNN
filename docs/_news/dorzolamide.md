@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dorzolamide. 7 predicted indications."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Dorzolamide News
@@ -151,6 +151,16 @@ Source: [ZME Science](https://news.google.com/rss/articles/CBMiekFVX3lxTFBCbzh4Z
 
 ---
 
+### [Person with congestive heart failure and chest pain, Mashpee MA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNEdEUUN5Q3JmbEtXXzJIMTF0X3pIS3FidlRJZ1BJZVpKVTZ1RVE5RmxQeXlwMHdYU2owZUtncm1XMjF3eDhtWV9ua3lpLUc0TVZIWGlBemQxcGNtamtUSXdEcmF2REJoS0VXRkg4T1FxcVA3Z0ZDR252YTh2elU3MVpad2F1VDVFTkR3eFE1TFl1TUVMS2RiLXJRWUQ0U0s5eGNjTDhUTTZac0hycXNGang2SkZHSldTLVAwM0U2ck9TQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">congestive heart failure</span>
+
+<span class="news-basis">Link: “congestive heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNEdEUUN5Q3JmbEtXXzJIMTF0X3pIS3FidlRJZ1BJZVpKVTZ1RVE5RmxQeXlwMHdYU2owZUtncm1XMjF3eDhtWV9ua3lpLUc0TVZIWGlBemQxcGNtamtUSXdEcmF2REJoS0VXRkg4T1FxcVA3Z0ZDR252YTh2elU3MVpad2F1VDVFTkR3eFE1TFl1TUVMS2RiLXJRWUQ0U0s5eGNjTDhUTTZac0hycXNGang2SkZHSldTLVAwM0U2ck9TQQ?oc=5)
+
+---
+
 ### [Can Microbiome Treatment Help Alopecia?](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYTVxWC1QSjhGLXlnckJjRFMtMzYzYmFlakMzSDFNZjNsWGhBS2pNV2E5NjM3TEVFRm9tNjFLamxMNHhBd1o3TG0wQnF0Z2lyOEZGUnZUMjlGX3VnWnpvYmlkUGFxZi16OVJMMTduMHlXaFItcWQwMjJMNFhmc1M4cVlnYkwyRlBaZEkxRjc2bzZFUQ?oc=5)
 
 2026-12-18 <span class="news-indication-tag">alopecia</span>
@@ -198,6 +208,16 @@ Source: [The American Journal of Managed Care](https://news.google.com/rss/artic
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DMWVmNko1YkVPZjhaTHV2N3lYOG9oUkJuY0ZXbFFMZ1djeFlENmdsam9mcE5WSW94MWctTVpKSzJjWE0wSXY3YXNLUUZJT085RF9nbEJ3?oc=5)
+
+---
+
+### [63-year-old woman with congestive heart failure at Mellon Rd, Williamstown NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNelNQdjBkZWl2VlJDYzlVSUFRZGZTVUhrNEJDZTd3NWtfMmJTWGJBelpNZjQ5dkdCbE92OVZqbGRjUC04Z2dEWkF3amVkMVY3U3hQSGdpTkZmZ01YQkI4QUZTLWZuV2xValNkaDJXVUdtLW1JUDVldVFac3BudzZpVnVyM0tVLXRqN2VZYXNWS3BfNXRYM200SDZMekUwVkZLRHA1WDMtTmxqeTRJUjFmc3BWQ2pVc2NkV0ZoNTl3WmlVTnBlam8zWEwxYzFPNWtrNmdwcA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">congestive heart failure</span>
+
+<span class="news-basis">Link: “congestive heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNelNQdjBkZWl2VlJDYzlVSUFRZGZTVUhrNEJDZTd3NWtfMmJTWGJBelpNZjQ5dkdCbE92OVZqbGRjUC04Z2dEWkF3amVkMVY3U3hQSGdpTkZmZ01YQkI4QUZTLWZuV2xValNkaDJXVUdtLW1JUDVldVFac3BudzZpVnVyM0tVLXRqN2VZYXNWS3BfNXRYM200SDZMekUwVkZLRHA1WDMtTmxqeTRJUjFmc3BWQ2pVc2NkV0ZoNTl3WmlVTnBlam8zWEwxYzFPNWtrNmdwcA?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMihgJBVV95cUxOU
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMm84aDU2UTZhbmhhVTF5cGVTY0NXWFFVYmZpS3kxWlllaHBlczluUjdpTlpPTWpJU0RrVnp3Yjd5Y1FKLVNaQ2VZMG45a0NIN0dmYWZ0ZGIwbkVQLUZwdW9URlJ2b0JtUGlLOGtUV1pHVkxvQTFqekFSaVpnUG1OX0N5QnVfdHRUaDlwMWk2ZzVfZXB2OVFqQWNidkVkYUdtNThnQllIY1hSR0lPV0NaalROTQ?oc=5)
-
----
-
-### [Bruno Mars' father Peter Hernandez's cause of death revealed: Official record lists respiratory failure, - The Times of India](https://news.google.com/rss/articles/CBMixwJBVV95cUxPSlV6VHJUdldVTkJGRkZPLWdpdjZRRThZbXlYQThSeEItME5ZMm8xVXNOYzVSc0RkeGh5aDFmWWJDYWp2UXpWd3hsSVprWkhhTjEtWG5ZWUprcnV1SmJDZU9OTW1IeV83dS1OQVM5NVlGOVU3dV9CVDBUTk9fUjdtLXduNl9XWDRCV2dpWmw5ZXo5VFVrUlFpdkRsYkxPUXZsRElXc245YVQyX3dlVlNlaFhEYnM4YURfQXVhYjdLczJOMEtFdW5vN05WNWNTWXpvMGdPekJVYWxQaGNVWFpiQVltU1hJaXQ2M2x0U1o4bTk5WEcyaExIWlYzZVY0a2FKVmp4MHJFa09aUjBwdzc3YWxhTWRJeUg1WVY5Qkl3cTExaGRreGg1UzBRbGxDWDJMTEI5RFkzTTkzSmM4Wkx0aXNNRlBPNFXSAcwCQVVfeXFMT1BYZkk2Yk1JX29IZW5qWmZtS1ZVRlBvVVNnSG5HQlBwNVNzc05XNi1LRGo2djZ1bGdfTXBtZGlXN01DamhEdkZNQkVYU1RFWDBwRVlUS3hZbHNtMF92MzM2N2Uyc3dlUTdYX3FnYU5IclowTkx0bDJmeVlTSXBFZDZSSEZKaU94MnpERUNrR294YzNJNS1JRDB5UGFrMGt5X3BFYjduVFMtal9jYzVIRm9haXh6bVZQVUZBRXdUYXRZNVp1V1BGOVQ0MTAyOEtXM2dGaVhTdDlNOUdsYjdqQ0VQclh4b3NEX0xDNnNYTkFBYjRhQ0txRDREYnl0dlR5U3dvRmVFOUxKVnVHYnNzQVp1ejlZb1hhQmFBWU5CTTdXaDRhX2dKSUpkdThURy12Sks1eXE0SmQ5M1AwWXpLY1dHdmlsMzVHOGxTZ1E?oc=5)
-
-2026-12-09 <span class="news-indication-tag">respiratory failure</span>
-
-<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMixwJBVV95cUxPSlV6VHJUdldVTkJGRkZPLWdpdjZRRThZbXlYQThSeEItME5ZMm8xVXNOYzVSc0RkeGh5aDFmWWJDYWp2UXpWd3hsSVprWkhhTjEtWG5ZWUprcnV1SmJDZU9OTW1IeV83dS1OQVM5NVlGOVU3dV9CVDBUTk9fUjdtLXduNl9XWDRCV2dpWmw5ZXo5VFVrUlFpdkRsYkxPUXZsRElXc245YVQyX3dlVlNlaFhEYnM4YURfQXVhYjdLczJOMEtFdW5vN05WNWNTWXpvMGdPekJVYWxQaGNVWFpiQVltU1hJaXQ2M2x0U1o4bTk5WEcyaExIWlYzZVY0a2FKVmp4MHJFa09aUjBwdzc3YWxhTWRJeUg1WVY5Qkl3cTExaGRreGg1UzBRbGxDWDJMTEI5RFkzTTkzSmM4Wkx0aXNNRlBPNFXSAcwCQVVfeXFMT1BYZkk2Yk1JX29IZW5qWmZtS1ZVRlBvVVNnSG5HQlBwNVNzc05XNi1LRGo2djZ1bGdfTXBtZGlXN01DamhEdkZNQkVYU1RFWDBwRVlUS3hZbHNtMF92MzM2N2Uyc3dlUTdYX3FnYU5IclowTkx0bDJmeVlTSXBFZDZSSEZKaU94MnpERUNrR294YzNJNS1JRDB5UGFrMGt5X3BFYjduVFMtal9jYzVIRm9haXh6bVZQVUZBRXdUYXRZNVp1V1BGOVQ0MTAyOEtXM2dGaVhTdDlNOUdsYjdqQ0VQclh4b3NEX0xDNnNYTkFBYjRhQ0txRDREYnl0dlR5U3dvRmVFOUxKVnVHYnNzQVp1ejlZb1hhQmFBWU5CTTdXaDRhX2dKSUpkdThURy12Sks1eXE0SmQ5M1AwWXpLY1dHdmlsMzVHOGxTZ1E?oc=5)
-
----
-
-### [Bruno Mars’ Father Peter Hernandez Cause of Death Revealed as Respiratory Failure, Stroke and Cancer](https://news.google.com/rss/articles/CBMijAFBVV95cUxQd0xERklHT1YzSHFhUG9ZMkM2RXhLZHp6SUFZZGpzRzVuR0RUcTM5MThGUmV0VHBRZEF3ZjVtYmFtQl95UFdzNjJ3RzM5dWxSV204Mnl1SjRnX3FadXVHYkpsMmN0ZFdhWVhNbnN0VnJ0eU50R1VjaU1TYThOdmRQQ3V5U0hjNGp4OEc5dQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">respiratory failure</span>
-
-<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
-
-Source: [People.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxQd0xERklHT1YzSHFhUG9ZMkM2RXhLZHp6SUFZZGpzRzVuR0RUcTM5MThGUmV0VHBRZEF3ZjVtYmFtQl95UFdzNjJ3RzM5dWxSV204Mnl1SjRnX3FadXVHYkpsMmN0ZFdhWVhNbnN0VnJ0eU50R1VjaU1TYThOdmRQQ3V5U0hjNGp4OEc5dQ?oc=5)
 
 ---
 
