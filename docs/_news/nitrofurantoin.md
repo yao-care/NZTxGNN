@@ -294,6 +294,16 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBfRW4
 
 ---
 
+### [CHMP recommends approval of Dr. Falk Pharma’s norucholic acid (Yorlivi®) in primary sclerosing cholangitis - The Manila Times](https://news.google.com/rss/articles/CBMihgJBVV95cUxNcFlkR0l1NV9RUVozaXJtV0RvREFpYk1tcDZYM1laQllmXzBIalFkd093bHpEWmxUREhLZ2VNTXhVR1R2Y2pSVkV0WWhHX3Q4TFlEZGNpVlh6VUVkby1feGRNTE52cDV0S1ZYVW9rbGRycHVvQU5pSXZoSFlWeGpsdDNSUU80YXpMMFloVENlZnNIa0ktMXBnSXVTZmZ0amZpWUZqejJSMU0zbnlmV2MzcUpHR1k5YXlpeF92S0VSX295a2VBMTVaXzI2Z1FsbnlNX3VsVnZ0UzFDREtJa1RPVFlScW15Z2kyVXJBZjJRa19aWjdxSWdvUDA2T1dzcFZDalM1X3dn0gGLAkFVX3lxTFBZR1hya01ENy16dThiM29Ud3NLdk1kQmMyeGN1dGhkR1RibzdTQXFVYjlycFVWeklqUkNRYjJVS3RkY2xfLTBZaXdxcndUcExoMTJabjJ2dDBBWXFfS1RjNGNvSHBQcFQzVi15blpoZ3ZBdnR5UXA4MUxtUkduWTFuX0V4MnZlTmNVYVM4UkI3RllLam1uenpMckktYThrdDRDRENmem8teGlmYV9vdTFJTXVWeC1ZaDJEQXhzcVoxeHBqanhvTDBHdDdmREt1VldrTjZtdExMTHRkaGVNSnQxbWNhbTZGTzdHNkZlbFhMSkpqR0JsaE5UaHc5eWhXb1ZkVmNfU1QtMEZnNA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">sclerosing cholangitis</span>
+
+<span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMihgJBVV95cUxNcFlkR0l1NV9RUVozaXJtV0RvREFpYk1tcDZYM1laQllmXzBIalFkd093bHpEWmxUREhLZ2VNTXhVR1R2Y2pSVkV0WWhHX3Q4TFlEZGNpVlh6VUVkby1feGRNTE52cDV0S1ZYVW9rbGRycHVvQU5pSXZoSFlWeGpsdDNSUU80YXpMMFloVENlZnNIa0ktMXBnSXVTZmZ0amZpWUZqejJSMU0zbnlmV2MzcUpHR1k5YXlpeF92S0VSX295a2VBMTVaXzI2Z1FsbnlNX3VsVnZ0UzFDREtJa1RPVFlScW15Z2kyVXJBZjJRa19aWjdxSWdvUDA2T1dzcFZDalM1X3dn0gGLAkFVX3lxTFBZR1hya01ENy16dThiM29Ud3NLdk1kQmMyeGN1dGhkR1RibzdTQXFVYjlycFVWeklqUkNRYjJVS3RkY2xfLTBZaXdxcndUcExoMTJabjJ2dDBBWXFfS1RjNGNvSHBQcFQzVi15blpoZ3ZBdnR5UXA4MUxtUkduWTFuX0V4MnZlTmNVYVM4UkI3RllLam1uenpMckktYThrdDRDRENmem8teGlmYV9vdTFJTXVWeC1ZaDJEQXhzcVoxeHBqanhvTDBHdDdmREt1VldrTjZtdExMTHRkaGVNSnQxbWNhbTZGTzdHNkZlbFhMSkpqR0JsaE5UaHc5eWhXb1ZkVmNfU1QtMEZnNA?oc=5)
+
+---
+
 ### [Prolactin Association in Diabetic Kidney Disease Was Strongest Below eGFR 15](https://news.google.com/rss/articles/CBMiowFBVV95cUxQUG5oLW1mRDJwckJVX2hDb3JQZFhLQTdGNVkwZFNzNGZ0SDdYRUVIVWtHQ1kyVTY5bFJhSUtmZ2tJclhrZGRaTHRzRVI1Ui1XVUFqMWFIenVtay05eFRrNGU3dFF3ZkN1MEZwcHNBNkw1R29jY2ZCeVNhSThwdllNTGlKV3JvMDAxTUs4Y3hQblEzVVdNb0ptakFKX3VDVG83YnNF?oc=5)
 
 2026-12-14 <span class="news-indication-tag">diabetic kidney disease</span>
@@ -531,16 +541,6 @@ Source: [John A. Burns School of Medicine](https://news.google.com/rss/articles/
 <span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQRUxOem9IUWFtckNDZHZ5MTVKa29GbUdsZHJTa3kyY016RkVGRlUxem1xQTRLLXJ0cVkxTFBSUVdEUEM0ZWxQUTM5VktyQ1RraEtlZS1CZmRrYUxqN0NMOWt1T3RRZjlLa0xyRmswTjBIWW5YTVBGMG1DVHM1TTVqXzhkZVcxSXd5Tm9pWVVKVkZ3R19sV25TRTA0ZDI?oc=5)
-
----
-
-### [Gilead and Eisai update on Jyseleca development in rheumatoid arthritis - The Pharma Letter](https://news.google.com/rss/articles/CBMitgFBVV95cUxPejVWeHYxMEVkRXRhZUFHVWZUektOYkxnejBxOTNreGktN1dnTnlpemdQaU9ocUx1eVAtcjZBSXg0U1lERXVIQmlQSFlYU0ZxNHE0TWk4djJ1OFJTakFTSjJVazhtRVVNb1A3dGtDOUs0NUhYTTdPWHNrMF9kMjBjU0lOa01TajEwNXA3Qmdxb0RuUUFaRUk2TXRVQnJ2QXdRekFzb0lUeFVzUnZmb1RyVENUODVMQQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMitgFBVV95cUxPejVWeHYxMEVkRXRhZUFHVWZUektOYkxnejBxOTNreGktN1dnTnlpemdQaU9ocUx1eVAtcjZBSXg0U1lERXVIQmlQSFlYU0ZxNHE0TWk4djJ1OFJTakFTSjJVazhtRVVNb1A3dGtDOUs0NUhYTTdPWHNrMF9kMjBjU0lOa01TajEwNXA3Qmdxb0RuUUFaRUk2TXRVQnJ2QXdRekFzb0lUeFVzUnZmb1RyVENUODVMQQ?oc=5)
 
 ---
 

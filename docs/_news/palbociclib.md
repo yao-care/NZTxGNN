@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Palbociclib?">
-<strong>Palbociclib</strong> currently has <strong>14 news articles</strong>, with 4 predicted indications.
+<strong>Palbociclib</strong> currently has <strong>16 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Palbociclib with the latest 
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (4)</strong>:<ul>
-<li>hyperthyroidism</li>
+<li class="indication-matched">hyperthyroidism<span class="indication-tag">📰 hyperthyroidism</span></li>
 <li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
 <li>thrombotic disease</li>
 <li>resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta</li>
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Palbociclib with the latest 
 <p><a href="{{ '/drugs/palbociclib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (16)
 
 ### [A tiny implant could change how doctors treat rheumatoid arthritis - ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUlJ2NEx4TnVKQWlxTTNZMndXRlB5aVBxZWtQZVZ0MmU5bjktOWVhRlBWVHBGNGV0M2dnTUlaSndycWZMeUZCbjZOblp6LVl2SHFOSlZNNkNCNEVpV0M3RTAyQXVuVU9fNHlaUlhkWFdyLXFvUkZhSEVsZUdlUVR4QVo0VWRxQmVvcnJfS2xxcjJCcjBtMzJFVUlubUVSR3JKbFhqdmZVVGRjNmJEbUwxNXJGNmFHcVE?oc=5)
 
@@ -45,6 +45,16 @@ This page combines the AI-predicted indications for Palbociclib with the latest 
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUlJ2NEx4TnVKQWlxTTNZMndXRlB5aVBxZWtQZVZ0MmU5bjktOWVhRlBWVHBGNGV0M2dnTUlaSndycWZMeUZCbjZOblp6LVl2SHFOSlZNNkNCNEVpV0M3RTAyQXVuVU9fNHlaUlhkWFdyLXFvUkZhSEVsZUdlUVR4QVo0VWRxQmVvcnJfS2xxcjJCcjBtMzJFVUlubUVSR3JKbFhqdmZVVGRjNmJEbUwxNXJGNmFHcVE?oc=5)
+
+---
+
+### [Gareth.T and “Hyperthyroidism Guy” Sing Together; Netizens Wildly Comment: Was He Late?](https://news.google.com/rss/articles/CBMi1AJBVV95cUxOd2wwMmV3S1JLcU84WlQwY1NtMy1QVEZ1RmJYWk0tMmxfUzNQVldGbHhSYjJpZ3Z3OVhRY0FGRF9kR0ItU0VpVGNQeVNaYVdNZTFISnhsaW9jWjQ4Y0szcWdaTUltalFYSGhTNkRpd09SZngtaG0ycm1DaU0zbFFHMThRYUhFMlFfMDdEUkJfSEpzV2VZS25GazBPVUF6S3dQQS1MdlEyUkV0NkZhRUU5VGY5bXQwV01xbllnYUhLM0NtMXowVlJxUldXVU5JTnp3UWszX2ptYmdsZzUtZ01WSlR3dTY1dWVvdjgteFNLQkpMUzI1V3pNU05rd1paMF95OG9NNnBRVThlTnhRRlU5RFQ5WkdEZHNGcWhXUWNVYUxveHZ6TDlMODN0c01Qd1BBS05ZRFJBZnhoSzNtcjYwMFYzdS1MVms4ZW4tWXZ6M2duWGZ6?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hyperthyroidism</span>
+
+<span class="news-basis">Link: “hyperthyroidism” → predicted indication “hyperthyroidism” (L5)</span>
+
+Source: [联合日报](https://news.google.com/rss/articles/CBMi1AJBVV95cUxOd2wwMmV3S1JLcU84WlQwY1NtMy1QVEZ1RmJYWk0tMmxfUzNQVldGbHhSYjJpZ3Z3OVhRY0FGRF9kR0ItU0VpVGNQeVNaYVdNZTFISnhsaW9jWjQ4Y0szcWdaTUltalFYSGhTNkRpd09SZngtaG0ycm1DaU0zbFFHMThRYUhFMlFfMDdEUkJfSEpzV2VZS25GazBPVUF6S3dQQS1MdlEyUkV0NkZhRUU5VGY5bXQwV01xbllnYUhLM0NtMXowVlJxUldXVU5JTnp3UWszX2ptYmdsZzUtZ01WSlR3dTY1dWVvdjgteFNLQkpMUzI1V3pNU05rd1paMF95OG9NNnBRVThlTnhRRlU5RFQ5WkdEZHNGcWhXUWNVYUxveHZ6TDlMODN0c01Qd1BBS05ZRFJBZnhoSzNtcjYwMFYzdS1MVms4ZW4tWXZ6M2duWGZ6?oc=5)
 
 ---
 
@@ -75,6 +85,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPR
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNUtrcFhqN09FNkEzUFE4X3BuaW4tNFhFSUlmWU9xVjRpSnJScmVjdVRjdVI1YmtWLVVjU2NLYWNVbE1NZ3VPMmhvWHk3TGVaMV9TQzFBX2FqOWNqOFBGY0p5RUVXaXlKZkFyQldISjRUZVpvVVcxb1NEaGhMNlpNWk1BY1RlMFhsR3RkTHRpVXlBNWYzVi0zeHY1LVp4T1JfT1NvR0JobTVoZVRkYzMyQzY0SQ?oc=5)
+
+---
+
+### [The 'Apathetic' Hyperthyroidism You Might Be Missing(1) - Psychiatric Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxPNDNZMG1tdmUzQW1JSVRueUZDZ1pYa1ZjWlAyQzRrd1V4M0FVMzVpeWpNcEV1cHYyeDVpZlpDeHBJQWtYZmdUUUVoTmx0T3VpR3FoVHNvOVpZaDZMeEQ2NGNkam8wT1V4M2JGekZENGVraHdUaF9zYmRlT1d3UXlXc2tCZ2RnY1ZpbG5OUDc5emdpQ1Bf?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hyperthyroidism</span>
+
+<span class="news-basis">Link: “hyperthyroidism” → predicted indication “hyperthyroidism” (L5)</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxPNDNZMG1tdmUzQW1JSVRueUZDZ1pYa1ZjWlAyQzRrd1V4M0FVMzVpeWpNcEV1cHYyeDVpZlpDeHBJQWtYZmdUUUVoTmx0T3VpR3FoVHNvOVpZaDZMeEQ2NGNkam8wT1V4M2JGekZENGVraHdUaF9zYmRlT1d3UXlXc2tCZ2RnY1ZpbG5OUDc5emdpQ1Bf?oc=5)
 
 ---
 

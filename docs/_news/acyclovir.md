@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Acyclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (23)
+
+### [Tiny blood vessels may hold a clue to why long COVID lingers](https://news.google.com/rss/articles/CBMilgFBVV95cUxPanJPZmExWTlFOW5TbnMyOFAyV1VXOHo5NWQ1YUlHRmZxWlNHY0ZPVGxKZVc2cHhiRVdOdzhrSzRJd3o0WldwRko1cXF0LV84NExweURPdU1tWVI1TTFTbGFtTVRET0lkRFNfODVhUndjVFZUQ2dvU0xXLUdqZFEzbVV0akx2V3p3ZmJlT2JjaDZvWE5jUmc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Earth.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxPanJPZmExWTlFOW5TbnMyOFAyV1VXOHo5NWQ1YUlHRmZxWlNHY0ZPVGxKZVc2cHhiRVdOdzhrSzRJd3o0WldwRko1cXF0LV84NExweURPdU1tWVI1TTFTbGFtTVRET0lkRFNfODVhUndjVFZUQ2dvU0xXLUdqZFEzbVV0akx2V3p3ZmJlT2JjaDZvWE5jUmc?oc=5)
+
+---
 
 ### [Could Ozempic treat long COVID? NIH launches a new study to test semaglutide for the condition.](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUVJxcGE0ZkxfZTkzUlo0MVd3ZlJ5WkJBYUFsSGdrM3dIUXBtbTY1cTJ0VDEzX1hsVFJieF9rTHJCeTA2Y0dGUmF5LWM1UDZMN2s3UFhISzRkUTA0c1l1amRVUW9IUDdmNklScnZoQ3RvaWdMT2h2ZnMyR2NIQWJJRVJ6bGhwc1k2UmN4ZDdneXdvSjNqNm1DVTlyTmQtYWh3QjN2Zjg3VVRhTjR5ck9qRVpiYzNiMWZzVWZnUGlOSU9acUdNRXlkWHZrYUQzbzdmWjJVOV9QbE1Gdw?oc=5)
 

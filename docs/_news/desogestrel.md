@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Desogestrel. 10 predicted indications."
 permalink: /news/desogestrel/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Desogestrel News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Desogestrel?">
-<strong>Desogestrel</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Desogestrel</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,11 +42,21 @@ This page combines the AI-predicted indications for Desogestrel with the latest 
 <p><a href="{{ '/drugs/desogestrel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Spike in early menopause worries Ugandan medics](https://news.google.com/rss/articles/CBMipwFBVV95cUxOUGZVWURqOU5LSVdKWjFRaC1USXFrZ2tLV3liRFB0ci11bjNCLWN6UFUwNDBBcjRtS0R5UzRfV0hjTE9nOHptU0YybC1qVThCdG5VSE5qaHNtaUFkT3hYd3lRZWFTdmJmYXNyMzlKTDFQV1pvUEF6elA1ZHNabHdyeDk3V1g5NkZuMDFuV2RhRHFSQXJqWXY4U1hkOHNGQkdZbEJtb2lhTQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">early menopause</span>
+
+<span class="news-basis">Link: “early menopause” → predicted indication “primary ovarian failure” (L5)</span>
+
+Source: [NewVision.co.ug](https://news.google.com/rss/articles/CBMipwFBVV95cUxOUGZVWURqOU5LSVdKWjFRaC1USXFrZ2tLV3liRFB0ci11bjNCLWN6UFUwNDBBcjRtS0R5UzRfV0hjTE9nOHptU0YybC1qVThCdG5VSE5qaHNtaUFkT3hYd3lRZWFTdmJmYXNyMzlKTDFQV1pvUEF6elA1ZHNabHdyeDk3V1g5NkZuMDFuV2RhRHFSQXJqWXY4U1hkOHNGQkdZbEJtb2lhTQ?oc=5)
+
+---
 
 ### [Corrie's Catherine Tyldesley Announces Pregnancy After Fearing Early Menopause](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTUU2UGRjRG1vel8zRGlfaTg1Q1BQS0l0eEdUWkVLMnVITWV1ejdQOUIxRVR2aE5pM0dGYlllZFp1anpqclZKOFpVVWZ0ZkRIUHQ0MnRGZ1NSMTRXZ0lPUWVWMHRmVEhvdUt3UGg2VXBiLXdjU3VXMDVCYjdtbGNtZ0dFX3BEVHV4Qkdj?oc=5)
 
-2026-12-17 <span class="news-indication-tag">early menopause</span>
+2026-12-18 <span class="news-indication-tag">early menopause</span>
 
 <span class="news-basis">Link: “early menopause” → predicted indication “primary ovarian failure” (L5)</span>
 

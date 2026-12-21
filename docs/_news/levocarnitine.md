@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Levocarnitine. 10 predicted indications."
 permalink: /news/levocarnitine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Levocarnitine News
@@ -101,6 +101,16 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNUtrcFhqN09FN
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
 
 Source: [NBC 5 Dallas-Fort Worth](https://news.google.com/rss/articles/CBMie0FVX3lxTFBETG1XcTl0TjhHanVuQk5WY1NMQm90WmR6cjhlYm1DcHZVeXlTdDVFZDZKeFd3MmRCVk1Xc29mdG5jN0U2ZEZ1b28yR20tYmpyQi1JeUJOd3J0SWtnU2E5Q1dLQUJ1ZmdxRTdkbHB1dVA1eDlUWXo0UHFFb9IBgwFBVV95cUxNQXZBTVVERUFHb21waVBhMkdFaExPNEs2bUE4OUhrOEQzaHM2ZUJvdmhvRXFWTVI2OFd5d3hwZnphRzctRVZfLTdFTDR6emV0T1ZmZnd4WEliVVluVjV1NkIxaHNiT1dOa2NGUUNUZDRyWnlkZ2FISU1qdkZ6Q05TR0puOA?oc=5)
+
+---
+
+### [Person with congestive heart failure and chest pain, Mashpee MA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNEdEUUN5Q3JmbEtXXzJIMTF0X3pIS3FidlRJZ1BJZVpKVTZ1RVE5RmxQeXlwMHdYU2owZUtncm1XMjF3eDhtWV9ua3lpLUc0TVZIWGlBemQxcGNtamtUSXdEcmF2REJoS0VXRkg4T1FxcVA3Z0ZDR252YTh2elU3MVpad2F1VDVFTkR3eFE1TFl1TUVMS2RiLXJRWUQ0U0s5eGNjTDhUTTZac0hycXNGang2SkZHSldTLVAwM0U2ck9TQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">congestive heart failure</span>
+
+<span class="news-basis">Link: “congestive heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNEdEUUN5Q3JmbEtXXzJIMTF0X3pIS3FidlRJZ1BJZVpKVTZ1RVE5RmxQeXlwMHdYU2owZUtncm1XMjF3eDhtWV9ua3lpLUc0TVZIWGlBemQxcGNtamtUSXdEcmF2REJoS0VXRkg4T1FxcVA3Z0ZDR252YTh2elU3MVpad2F1VDVFTkR3eFE1TFl1TUVMS2RiLXJRWUQ0U0s5eGNjTDhUTTZac0hycXNGang2SkZHSldTLVAwM0U2ck9TQQ?oc=5)
 
 ---
 
@@ -204,6 +214,16 @@ Source: [Canadian Healthcare Network](https://news.google.com/rss/articles/CBMim
 
 ---
 
+### [63-year-old woman with congestive heart failure at Mellon Rd, Williamstown NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNelNQdjBkZWl2VlJDYzlVSUFRZGZTVUhrNEJDZTd3NWtfMmJTWGJBelpNZjQ5dkdCbE92OVZqbGRjUC04Z2dEWkF3amVkMVY3U3hQSGdpTkZmZ01YQkI4QUZTLWZuV2xValNkaDJXVUdtLW1JUDVldVFac3BudzZpVnVyM0tVLXRqN2VZYXNWS3BfNXRYM200SDZMekUwVkZLRHA1WDMtTmxqeTRJUjFmc3BWQ2pVc2NkV0ZoNTl3WmlVTnBlam8zWEwxYzFPNWtrNmdwcA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">congestive heart failure</span>
+
+<span class="news-basis">Link: “congestive heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNelNQdjBkZWl2VlJDYzlVSUFRZGZTVUhrNEJDZTd3NWtfMmJTWGJBelpNZjQ5dkdCbE92OVZqbGRjUC04Z2dEWkF3amVkMVY3U3hQSGdpTkZmZ01YQkI4QUZTLWZuV2xValNkaDJXVUdtLW1JUDVldVFac3BudzZpVnVyM0tVLXRqN2VZYXNWS3BfNXRYM200SDZMekUwVkZLRHA1WDMtTmxqeTRJUjFmc3BWQ2pVc2NkV0ZoNTl3WmlVTnBlam8zWEwxYzFPNWtrNmdwcA?oc=5)
+
+---
+
 ### [Early Detection of Rheumatoid Arthritis Years Before Symptoms Using Artificial Intelligence](https://news.google.com/rss/articles/CBMisAFBVV95cUxPZk9NaVRzR2R5STB3T1J1Ykw5M2ZtY0F6bU5FVXRYbVpsaHlmbnRpbE85bDZ6UE5nT3FIYlhsYi16aXVRb0d5azIwUjJHZGNJd3hFX0cxbnlUNTNhUm5scUtHb2s4VmNvV0w2endzM1NFaU9fYnluaHQ5eW95SldJRWxCd1AwOFlDRVU2cER4cG1YajFJWG9LS1Y3ZjQ2aFdLaUYzRS1GSWpmeGM4dHpzatIBtgFBVV95cUxOaUNfZVZsSkFJNndJZTB3ZjZTZ2d1U0JMbGFwOWtIczVRQ1NwQUgzWnNnTlFUcTgwUXhNUEkyVGs1ODhBeEkydTVaWGt2OU9ER2dLM05LRUZfU3BuaV9FLWw0dV9EUFdYdEhtRm1Sd2FXcGpMUzdZYl9tMlNWQ0V2bzZHZm44TGlDbEduOE1fODY3SFVyXzRKSDlLaUpDRS1pQm84UTV0bXMtcVVCR19GaVozNUNWQQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">rheumatoid arthritis</span>
@@ -301,6 +321,16 @@ Source: [Benzinga](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVktZXzBQ
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBfRW4tU2l1TmYzc3lwM0lURGdwTFlVVllxQlA2YVp3SEJBci1kY3l3YU9Bb19zTUpvSEJiY1Q3YzM0MXVJX2g2QW1YVHZIQUVsc2tXR1d3SjI2Q09qWHNNbzhEeHByajRCSFdCTEEwOA?oc=5)
+
+---
+
+### [CHMP recommends approval of Dr. Falk Pharma’s norucholic acid (Yorlivi®) in primary sclerosing cholangitis - The Manila Times](https://news.google.com/rss/articles/CBMihgJBVV95cUxNcFlkR0l1NV9RUVozaXJtV0RvREFpYk1tcDZYM1laQllmXzBIalFkd093bHpEWmxUREhLZ2VNTXhVR1R2Y2pSVkV0WWhHX3Q4TFlEZGNpVlh6VUVkby1feGRNTE52cDV0S1ZYVW9rbGRycHVvQU5pSXZoSFlWeGpsdDNSUU80YXpMMFloVENlZnNIa0ktMXBnSXVTZmZ0amZpWUZqejJSMU0zbnlmV2MzcUpHR1k5YXlpeF92S0VSX295a2VBMTVaXzI2Z1FsbnlNX3VsVnZ0UzFDREtJa1RPVFlScW15Z2kyVXJBZjJRa19aWjdxSWdvUDA2T1dzcFZDalM1X3dn0gGLAkFVX3lxTFBZR1hya01ENy16dThiM29Ud3NLdk1kQmMyeGN1dGhkR1RibzdTQXFVYjlycFVWeklqUkNRYjJVS3RkY2xfLTBZaXdxcndUcExoMTJabjJ2dDBBWXFfS1RjNGNvSHBQcFQzVi15blpoZ3ZBdnR5UXA4MUxtUkduWTFuX0V4MnZlTmNVYVM4UkI3RllLam1uenpMckktYThrdDRDRENmem8teGlmYV9vdTFJTXVWeC1ZaDJEQXhzcVoxeHBqanhvTDBHdDdmREt1VldrTjZtdExMTHRkaGVNSnQxbWNhbTZGTzdHNkZlbFhMSkpqR0JsaE5UaHc5eWhXb1ZkVmNfU1QtMEZnNA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">sclerosing cholangitis</span>
+
+<span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMihgJBVV95cUxNcFlkR0l1NV9RUVozaXJtV0RvREFpYk1tcDZYM1laQllmXzBIalFkd093bHpEWmxUREhLZ2VNTXhVR1R2Y2pSVkV0WWhHX3Q4TFlEZGNpVlh6VUVkby1feGRNTE52cDV0S1ZYVW9rbGRycHVvQU5pSXZoSFlWeGpsdDNSUU80YXpMMFloVENlZnNIa0ktMXBnSXVTZmZ0amZpWUZqejJSMU0zbnlmV2MzcUpHR1k5YXlpeF92S0VSX295a2VBMTVaXzI2Z1FsbnlNX3VsVnZ0UzFDREtJa1RPVFlScW15Z2kyVXJBZjJRa19aWjdxSWdvUDA2T1dzcFZDalM1X3dn0gGLAkFVX3lxTFBZR1hya01ENy16dThiM29Ud3NLdk1kQmMyeGN1dGhkR1RibzdTQXFVYjlycFVWeklqUkNRYjJVS3RkY2xfLTBZaXdxcndUcExoMTJabjJ2dDBBWXFfS1RjNGNvSHBQcFQzVi15blpoZ3ZBdnR5UXA4MUxtUkduWTFuX0V4MnZlTmNVYVM4UkI3RllLam1uenpMckktYThrdDRDRENmem8teGlmYV9vdTFJTXVWeC1ZaDJEQXhzcVoxeHBqanhvTDBHdDdmREt1VldrTjZtdExMTHRkaGVNSnQxbWNhbTZGTzdHNkZlbFhMSkpqR0JsaE5UaHc5eWhXb1ZkVmNfU1QtMEZnNA?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxQYndrc3ZlbnBnOTYwanZFNXVpUWZaNFR0aHM0TG9nRElHa0VjbkhDbGVXV2M1NU9hSnNRRHRDdlVXTmQ4S0dZZHlRU0VvdC1mRTFMdHpZVW1ncWVTanEyVGZrOTZKUjlwWlpRY1pkdHhMTkJWbkdFZDJZS1FxbEdiS05rUWdsdnVUT3padmFCMGFVWkpB?oc=5)
-
----
-
-### [Gout research leads to uncovering of Hawaiʻi’s health disparities - John A. Burns School of Medicine](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdGktMm9VNWs2aE5zemVpNlFQUTl4Y1hKWEs2bHpPN2ozY0lFNVR5X1RjS0F3dXFKWnpmRnFkN2dSVjVaTHRtUkRYT0YtSGVqaUkweFQ0UWJsOWZkNUNuSnBIajFjeEtzaW5ObmVMMVlkcEctZVlabXM3MlJxMWJVQ2RFQQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [John A. Burns School of Medicine](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdGktMm9VNWs2aE5zemVpNlFQUTl4Y1hKWEs2bHpPN2ozY0lFNVR5X1RjS0F3dXFKWnpmRnFkN2dSVjVaTHRtUkRYT0YtSGVqaUkweFQ0UWJsOWZkNUNuSnBIajFjeEtzaW5ObmVMMVlkcEctZVlabXM3MlJxMWJVQ2RFQQ?oc=5)
-
----
-
-### [Primary Sclerosing Cholangitis (PSC) Market to Reach US$987.26](https://news.google.com/rss/articles/CBMinAFBVV95cUxQRUxOem9IUWFtckNDZHZ5MTVKa29GbUdsZHJTa3kyY016RkVGRlUxem1xQTRLLXJ0cVkxTFBSUVdEUEM0ZWxQUTM5VktyQ1RraEtlZS1CZmRrYUxqN0NMOWt1T3RRZjlLa0xyRmswTjBIWW5YTVBGMG1DVHM1TTVqXzhkZVcxSXd5Tm9pWVVKVkZ3R19sV25TRTA0ZDI?oc=5)
-
-2026-12-04 <span class="news-indication-tag">sclerosing cholangitis</span>
-
-<span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQRUxOem9IUWFtckNDZHZ5MTVKa29GbUdsZHJTa3kyY016RkVGRlUxem1xQTRLLXJ0cVkxTFBSUVdEUEM0ZWxQUTM5VktyQ1RraEtlZS1CZmRrYUxqN0NMOWt1T3RRZjlLa0xyRmswTjBIWW5YTVBGMG1DVHM1TTVqXzhkZVcxSXd5Tm9pWVVKVkZ3R19sV25TRTA0ZDI?oc=5)
-
----
-
-### [Gilead and Eisai update on Jyseleca development in rheumatoid arthritis - The Pharma Letter](https://news.google.com/rss/articles/CBMitgFBVV95cUxPejVWeHYxMEVkRXRhZUFHVWZUektOYkxnejBxOTNreGktN1dnTnlpemdQaU9ocUx1eVAtcjZBSXg0U1lERXVIQmlQSFlYU0ZxNHE0TWk4djJ1OFJTakFTSjJVazhtRVVNb1A3dGtDOUs0NUhYTTdPWHNrMF9kMjBjU0lOa01TajEwNXA3Qmdxb0RuUUFaRUk2TXRVQnJ2QXdRekFzb0lUeFVzUnZmb1RyVENUODVMQQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMitgFBVV95cUxPejVWeHYxMEVkRXRhZUFHVWZUektOYkxnejBxOTNreGktN1dnTnlpemdQaU9ocUx1eVAtcjZBSXg0U1lERXVIQmlQSFlYU0ZxNHE0TWk4djJ1OFJTakFTSjJVazhtRVVNb1A3dGtDOUs0NUhYTTdPWHNrMF9kMjBjU0lOa01TajEwNXA3Qmdxb0RuUUFaRUk2TXRVQnJ2QXdRekFzb0lUeFVzUnZmb1RyVENUODVMQQ?oc=5)
 
 ---
 

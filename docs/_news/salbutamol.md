@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Salbutamol. 8 predicted indications."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Salbutamol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Salbutamol?">
-<strong>Salbutamol</strong> currently has <strong>30 news articles</strong>, with 8 predicted indications.
+<strong>Salbutamol</strong> currently has <strong>39 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,67 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (39)
+
+### [Food Triggers Most Infant and Toddler Anaphylaxis Cases, Usually Requiring One Epinephrine Dose: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbmd6UFhFdTNlOW41WnJ1Z2kyZzdXNVRYT2F4YUNPMEdkM0FKSHAxNmFOR3NzQ3owRlZyQ2JJR3d1dUxMU3VTUTRZVXA0YVBsLWdrY1NkMGlVUzkyZUhfNXhSVkFXY3IxN3R0SThiNVk3cHZkRVFfc0w4Z3h3ZGlza1BUcXBFMkwxcGtrTmVrTHgzWkJrVFBpelZqTlR1anllYmFUR3hWZzBMMFJ6SlVfczFpcEt6bURZb095bllRN2ZmVGJDRUpHS1RpLXN2VjJnTkZhWldoLVJxR29TQjMwSGtQdGFKMnNIVlJWWVhNUUV3dC1SSlE?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Epinephrine</span> <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbmd6UFhFdTNlOW41WnJ1Z2kyZzdXNVRYT2F4YUNPMEdkM0FKSHAxNmFOR3NzQ3owRlZyQ2JJR3d1dUxMU3VTUTRZVXA0YVBsLWdrY1NkMGlVUzkyZUhfNXhSVkFXY3IxN3R0SThiNVk3cHZkRVFfc0w4Z3h3ZGlza1BUcXBFMkwxcGtrTmVrTHgzWkJrVFBpelZqTlR1anllYmFUR3hWZzBMMFJ6SlVfczFpcEt6bURZb095bllRN2ZmVGJDRUpHS1RpLXN2VjJnTkZhWldoLVJxR29TQjMwSGtQdGFKMnNIVlJWWVhNUUV3dC1SSlE?oc=5)
+
+---
+
+### [For depression — to the family doctor, just like with a common cold: the Rada wants to simplify access to antidepressants - Судово-юридична газета](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVk1DcjNWa1psTnNhbGpXVnRDSkE1TjJROEcxME1zTldrNjI1eXlQZUxPOHhpRkRaYUhYSEtZLU1pTldfTTM5MlNQXzBCYTJhc1Q4WldVX090d2Ixa0pWVWVDd1JpUVJiM2xOYjdVbE00RXRMd2Q5QVlmc2oxNzVZZjhnMzl0aUV5TG1ySml1XzdzMVZMRjd0aFlXUThKSUcyUXFlSXN5TWtMRFFuazV5V2ZLTUdpdGRLa0dxWE5pT0ZWRFhlQWlEX183TlpBUWhTUm1WRWxLcHpRTzI2cHljQ1M1TllSQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVk1DcjNWa1psTnNhbGpXVnRDSkE1TjJROEcxME1zTldrNjI1eXlQZUxPOHhpRkRaYUhYSEtZLU1pTldfTTM5MlNQXzBCYTJhc1Q4WldVX090d2Ixa0pWVWVDd1JpUVJiM2xOYjdVbE00RXRMd2Q5QVlmc2oxNzVZZjhnMzl0aUV5TG1ySml1XzdzMVZMRjd0aFlXUThKSUcyUXFlSXN5TWtMRFFuazV5V2ZLTUdpdGRLa0dxWE5pT0ZWRFhlQWlEX183TlpBUWhTUm1WRWxLcHpRTzI2cHljQ1M1TllSQQ?oc=5)
+
+---
+
+### [Person suffering anaphylaxis at W 40th St and 8th Ave, New York NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxQNEwxOWVyU1JsLXhuS2c4aE4zbTllbHBvZUpKcDV2OGc5SjdPeGZOUWNTbzNLNm0ySnhvUE9xbzBiVzJBc2hYYWJCYkRLQkVrQlYzQ2xQUV91UFE4TnFwdm1laWt1VDhOaFUzZHY3NFhRM3p5YmZmdHdXUjB1LWpCUEpkQ2xlVXMteTdsaGI1NmhJclF4THlhZXBHMkdzNURraVJBNERyQ3c3dThYeU8xOTk2Mzg5Zll1V0lrZ2hLUnAwRUwtZ0RYdWZBTQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxQNEwxOWVyU1JsLXhuS2c4aE4zbTllbHBvZUpKcDV2OGc5SjdPeGZOUWNTbzNLNm0ySnhvUE9xbzBiVzJBc2hYYWJCYkRLQkVrQlYzQ2xQUV91UFE4TnFwdm1laWt1VDhOaFUzZHY3NFhRM3p5YmZmdHdXUjB1LWpCUEpkQ2xlVXMteTdsaGI1NmhJclF4THlhZXBHMkdzNURraVJBNERyQ3c3dThYeU8xOTk2Mzg5Zll1V0lrZ2hLUnAwRUwtZ0RYdWZBTQ?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxNelNVNURBZmZGYU9oQWR2WkczMU1VVFhGSFhKWXprY25HaHc1NWhLSFhxTzl0dEd5Nzh6SXdvQ0tDMzhkd3NicF9WQzlrdllMeG1aandJUmJsc1lpak40dUxxcHlaX1lTbmFpWU1mbGJlTkppSGRnLS04RmozTkw1d0hGVE9qYWJIWnBITDNoQ2FJSmd1QVkxT3plUmk1UFJMbEpyNG5Id2Iwemlkdlgzc0VjOFh3N1NOSEVmckZRNWEtY2l0bWhN?oc=5)
+
+---
+
+### [Can getting caught in the rain give you a cold? | Common cold - The Guardian](https://news.google.com/rss/articles/CBMifEFVX3lxTFB1VFpHbGdWSE9tTFZKSV9pTmR3TWVUNFlIalZlZm5UclZGeUdBUmlxQnN6M3VtYXB1UjlUdWlXOFFRNzRLRHZQYnhFWmkxTnJkUHhRYUdQU2ZpdHVOR1QxcmRoOVgyZHRlZzY0dGNRWHlZTXlwWjYtWXZINm8?oc=5)
+
+2026-12-20 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMifEFVX3lxTFB1VFpHbGdWSE9tTFZKSV9pTmR3TWVUNFlIalZlZm5UclZGeUdBUmlxQnN6M3VtYXB1UjlUdWlXOFFRNzRLRHZQYnhFWmkxTnJkUHhRYUdQU2ZpdHVOR1QxcmRoOVgyZHRlZzY0dGNRWHlZTXlwWjYtWXZINm8?oc=5)
+
+---
+
+### [‘Chemotherapy not administered for common cold’: Allahabad High Court says NSA should be invoked only in the rarest of rare cases - Deccan Herald](https://news.google.com/rss/articles/CBMikAJBVV95cUxPaWFNWGZRN2VaLVVwMDFBUzc3VWkzVmJYV3VaOHNDOGhzWUo4ZVN2VWhRejZnSk1lYzhBVGVhWEtfTm12UFYyUW9BREtiOVNLeFZ2YlJ2c0Y2NjZXXzB5VEg4c25VZ0VZcmFBUHRKek1yUDFYYVo2aFpCVjVCQjhfYWFXcHJiTkI1eVNrTmdoUGNqR3FpMW5uaHQ0SEoweVpNbDJEalFBZ3NGdWlra2hUOE5UamFiWEFneTQ5YzhEaXdhNEpmQlhEMGp5dmpWZjV3REFrTTJCSTRxNEtKR0NIWWpFMjZlRnVVSW0ySHpXNklfUzVUZTZBMFUtUXZyU0N5SjNkVlphSzBNa1lXTGlqVQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [Deccan Herald](https://news.google.com/rss/articles/CBMikAJBVV95cUxPaWFNWGZRN2VaLVVwMDFBUzc3VWkzVmJYV3VaOHNDOGhzWUo4ZVN2VWhRejZnSk1lYzhBVGVhWEtfTm12UFYyUW9BREtiOVNLeFZ2YlJ2c0Y2NjZXXzB5VEg4c25VZ0VZcmFBUHRKek1yUDFYYVo2aFpCVjVCQjhfYWFXcHJiTkI1eVNrTmdoUGNqR3FpMW5uaHQ0SEoweVpNbDJEalFBZ3NGdWlra2hUOE5UamFiWEFneTQ5YzhEaXdhNEpmQlhEMGp5dmpWZjV3REFrTTJCSTRxNEtKR0NIWWpFMjZlRnVVSW0ySHpXNklfUzVUZTZBMFUtUXZyU0N5SjNkVlphSzBNa1lXTGlqVQ?oc=5)
+
+---
+
+### [87-year-old woman with altered mental status and anaphylaxis, Woodcliff Lake NJ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdHg2YUN4eG1xa2FJbndoQXdIWmhlU0FTaXBjUnZyTWZPRktrRGpmTUpwNVdsem9OVnVHU200VHQxY01rcUVCeVRKSXd0NW1waHZlS0V1VWVjZHVNdEJrQWhQb1d0V3JoZWtsMVZYeXEyaFVyNWZWejhsbmxhbmtoYS12ZHJYT2VCOTJsSGRzQ3BaUXItcVR5a08tdHhtVnV5WmxZT3dyQ1Jzbjl1N0lSemp5ZmdLRlRWcXYzc25LWTZUQVhENnVrSG43MXlYMVJNb1E?oc=5)
+
+2026-12-19 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdHg2YUN4eG1xa2FJbndoQXdIWmhlU0FTaXBjUnZyTWZPRktrRGpmTUpwNVdsem9OVnVHU200VHQxY01rcUVCeVRKSXd0NW1waHZlS0V1VWVjZHVNdEJrQWhQb1d0V3JoZWtsMVZYeXEyaFVyNWZWejhsbmxhbmtoYS12ZHJYT2VCOTJsSGRzQ3BaUXItcVR5a08tdHhtVnV5WmxZT3dyQ1Jzbjl1N0lSemp5ZmdLRlRWcXYzc25LWTZUQVhENnVrSG43MXlYMVJNb1E?oc=5)
+
+---
 
 ### [Doctors warn of worrying risks from symptoms resembling the common cold.](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMjBaSFVpVEFzQ0t4N29SU0VxWGdyVUxkdXk0al9fR1B5eDloRjFSVVFRNnQ1dy14aWJadWk0a09GY0t0SXhDVC1zYUJ0T0Rqal9EQU05MmQxYUg2eFNEZk1CTXBXcHBkQVNCWWJMN0diZDRZZ2NuSnVSRjRubWEyS0FfaDhlc2R4TGFENW1rQXVIZlRqanAzVU9xS0ZnLTgzYVhkQ1Bn?oc=5)
 
@@ -49,6 +109,36 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 <span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMjBaSFVpVEFzQ0t4N29SU0VxWGdyVUxkdXk0al9fR1B5eDloRjFSVVFRNnQ1dy14aWJadWk0a09GY0t0SXhDVC1zYUJ0T0Rqal9EQU05MmQxYUg2eFNEZk1CTXBXcHBkQVNCWWJMN0diZDRZZ2NuSnVSRjRubWEyS0FfaDhlc2R4TGFENW1rQXVIZlRqanAzVU9xS0ZnLTgzYVhkQ1Bn?oc=5)
+
+---
+
+### [Don't underestimate itching after taking medication; the risk of anaphylactic shock is life-threatening.](https://news.google.com/rss/articles/CBMioAFBVV95cUxNSWNmY3JtdUxVcUUycTQ0NlVoN0hvNHpZWlBieDRpNDFHbnhHejJ6dncxeDRCWFpOby1GdTlnTmpzdjhEaGRwT3lFVnBiMUNPaUhtaWF1ZFYyZm9qOURDeWk5QmRYcHQ5STJEejBTTlpVNHN5RnVIekVGTTRQNE5Gd1drcDJaN20ya2hHdlhsZi1NM2sxTFQ0YTdKSG9GeTFB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">anaphylactic shock</span>
+
+<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNSWNmY3JtdUxVcUUycTQ0NlVoN0hvNHpZWlBieDRpNDFHbnhHejJ6dncxeDRCWFpOby1GdTlnTmpzdjhEaGRwT3lFVnBiMUNPaUhtaWF1ZFYyZm9qOURDeWk5QmRYcHQ5STJEejBTTlpVNHN5RnVIekVGTTRQNE5Gd1drcDJaN20ya2hHdlhsZi1NM2sxTFQ0YTdKSG9GeTFB?oc=5)
+
+---
+
+### [Patient having severe allergic reaction at East Holmes Road, Memphis TN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQXzA5UVh5WVByS0hCblF3b3JRQ0dvWGlfLVE3MTFoYldUZU1QcUJ5WFFxMnFrOFVlbVV0bWRYYy1uUThIcWRjZFJoaEplSG9oZFptMlM3MkVFUUZ6bTVUTGMzSjAyUWt0ckdjSmVRSGdwOGFUX1R6LVY0LWVOSlNmbzBGaDFXX0FNWEh4d2N0R3hNcEF6SXVuZ2lYa2wxMUxfeTJBeFdUdmxqUTdJREpMVTdHcFRJbEtHWm5YU3Fid1JtbFc0ZXRV?oc=5)
+
+2026-12-18 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQXzA5UVh5WVByS0hCblF3b3JRQ0dvWGlfLVE3MTFoYldUZU1QcUJ5WFFxMnFrOFVlbVV0bWRYYy1uUThIcWRjZFJoaEplSG9oZFptMlM3MkVFUUZ6bTVUTGMzSjAyUWt0ckdjSmVRSGdwOGFUX1R6LVY0LWVOSlNmbzBGaDFXX0FNWEh4d2N0R3hNcEF6SXVuZ2lYa2wxMUxfeTJBeFdUdmxqUTdJREpMVTdHcFRJbEtHWm5YU3Fid1JtbFc0ZXRV?oc=5)
+
+---
+
+### [Person having severe allergic reaction in Burlington Township, Willingboro NJ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRHBwbVpMN0RfeGhRRnJsUXhZaXp1VEh3NVVfc29NUW1wRVFEcWphMklOUnNoTnU3bmJnb0VSbno5R19QaWVZWUpDRzcwdUtSYlFLMXBiRlRoVWExMHFTb0pndnhlR25LLXowdWZfNDhmVUhLSDEtQmt3bEJjUC1vZ2hMN0t5QTh6RTlBZWd5akQ4OGFxSW9PNHo5UGJ4T0N3Vlc4a2dvQTRqRTFCbzdzM0o4ZkZ2NkE1NkZIb0ZZaDlBSm5PMm5xRmJsZlpXdVJESHR5Zg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRHBwbVpMN0RfeGhRRnJsUXhZaXp1VEh3NVVfc29NUW1wRVFEcWphMklOUnNoTnU3bmJnb0VSbno5R19QaWVZWUpDRzcwdUtSYlFLMXBiRlRoVWExMHFTb0pndnhlR25LLXowdWZfNDhmVUhLSDEtQmt3bEJjUC1vZ2hMN0t5QTh6RTlBZWd5akQ4OGFxSW9PNHo5UGJ4T0N3Vlc4a2dvQTRqRTFCbzdzM0o4ZkZ2NkE1NkZIb0ZZaDlBSm5PMm5xRmJsZlpXdVJESHR5Zg?oc=5)
 
 ---
 

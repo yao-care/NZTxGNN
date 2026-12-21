@@ -19,7 +19,7 @@ Drug repurposing predictions for medicines on the New Zealand Pharmac Community 
 
 | Item | Count |
 |------|------|
-| **Drug Reports** | 461 |
+| **Drug Reports** | 550 |
 | **Total Predictions** | 2,551,121 |
 | **Unique Drugs** | 542 |
 | **Unique Indications** | 17,041 |

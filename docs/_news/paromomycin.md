@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Paromomycin. 8 predicted indications."
 permalink: /news/paromomycin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-21
 ---
 
 # Paromomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Paromomycin?">
-<strong>Paromomycin</strong> currently has <strong>1 news articles</strong>, with 8 predicted indications.
+<strong>Paromomycin</strong> currently has <strong>2 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Paromomycin with the latest 
 <p><a href="{{ '/drugs/paromomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Full text: Pre-discharge liver acoustic radiation force impulse elastography and 90-day recurrence of spontaneous bacterial peritonitis in cirrhosis, Minjia Zhu - Clinical and Experimental Hepatology 1/2026](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQb1FROHgyLVRFM2xRSXdMeWlVcVVzMktMTDl1UFJiZ0YwcjBrMG81Q1MxZ083UXV4Q3RBcnBYNlQwaXpFQmRfdGQ5d1k1Q2RTYVNTMHNPOVk5UDJQQlVTSFFYano1WUFSQk5vREwyOVpWbTRkMzAyVmVneFRYMDY2Q09KMHFnbmx6ZkJneUROV2Robnd3eWlFd3ZFbnp1QzRSbnR0M256Z0lqd0ZEdFhtYVc2Mk5XWDFWYU5EaG9FSExxWjAtSzBhWWdfWWtwZE1jWk10ODFVUWV4d2x2SXVpLUdBZXFkNHVNZHJLVXNlbzNKemREd0VSUGVfM2pjUHZnNnFyUHhWaDdoYjQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">peritonitis</span>
+
+<span class="news-basis">Link: “peritonitis” → predicted indication “peritonitis” (L5)</span>
+
+Source: [Termedia](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQb1FROHgyLVRFM2xRSXdMeWlVcVVzMktMTDl1UFJiZ0YwcjBrMG81Q1MxZ083UXV4Q3RBcnBYNlQwaXpFQmRfdGQ5d1k1Q2RTYVNTMHNPOVk5UDJQQlVTSFFYano1WUFSQk5vREwyOVpWbTRkMzAyVmVneFRYMDY2Q09KMHFnbmx6ZkJneUROV2Robnd3eWlFd3ZFbnp1QzRSbnR0M256Z0lqd0ZEdFhtYVc2Mk5XWDFWYU5EaG9FSExxWjAtSzBhWWdfWWtwZE1jWk10ODFVUWV4d2x2SXVpLUdBZXFkNHVNZHJLVXNlbzNKemREd0VSUGVfM2pjUHZnNnFyUHhWaDdoYjQ?oc=5)
+
+---
 
 ### [Multidrug-Resistant Organisms in Cirrhotic Peritonitis: Prevalence, Risk Factors, and Outcomes](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcXVmSWdYMkhmbS0zeVRBN3QxbGpoWFhnWHdYRGM0MVdzeUFTa0x6MVppT3VqSkdnVTN1bnF5WUwyUkdnZWlYMzNTQ2FvSDRPdkJWUWplaU1EOE13UFFhaEFvaVJJR1MwWmdYV2xaVlJjb0RsOVdBOEtUQVNBVGxHajc3SW1MVzlDQUtOOUxvRnpKa19vSzExTG5CSDNmelBETDRqc25ULWtGTGlkU212bmxLenEwVGYyWkFFWjZiWDFURUVreW9xV2ZpR2I2T2ttLThzRzRBM2ltQlVfRV95eUxKdlZaUnNtMTBkSk5uTjdyZnZCZ1NZTkdkMA?oc=5)
 

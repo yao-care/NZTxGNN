@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Epinephrine. 3 predicted indications."
 permalink: /news/epinephrine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Epinephrine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Epinephrine?">
-<strong>Epinephrine</strong> currently has <strong>22 news articles</strong>, with 3 predicted indications.
+<strong>Epinephrine</strong> currently has <strong>24 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Epinephrine with the latest 
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (24)
+
+### [Food Triggers Most Infant and Toddler Anaphylaxis Cases, Usually Requiring One Epinephrine Dose: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbmd6UFhFdTNlOW41WnJ1Z2kyZzdXNVRYT2F4YUNPMEdkM0FKSHAxNmFOR3NzQ3owRlZyQ2JJR3d1dUxMU3VTUTRZVXA0YVBsLWdrY1NkMGlVUzkyZUhfNXhSVkFXY3IxN3R0SThiNVk3cHZkRVFfc0w4Z3h3ZGlza1BUcXBFMkwxcGtrTmVrTHgzWkJrVFBpelZqTlR1anllYmFUR3hWZzBMMFJ6SlVfczFpcEt6bURZb095bllRN2ZmVGJDRUpHS1RpLXN2VjJnTkZhWldoLVJxR29TQjMwSGtQdGFKMnNIVlJWWVhNUUV3dC1SSlE?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Epinephrine</span> <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “epinephrine” → the news mentions this drug</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbmd6UFhFdTNlOW41WnJ1Z2kyZzdXNVRYT2F4YUNPMEdkM0FKSHAxNmFOR3NzQ3owRlZyQ2JJR3d1dUxMU3VTUTRZVXA0YVBsLWdrY1NkMGlVUzkyZUhfNXhSVkFXY3IxN3R0SThiNVk3cHZkRVFfc0w4Z3h3ZGlza1BUcXBFMkwxcGtrTmVrTHgzWkJrVFBpelZqTlR1anllYmFUR3hWZzBMMFJ6SlVfczFpcEt6bURZb095bllRN2ZmVGJDRUpHS1RpLXN2VjJnTkZhWldoLVJxR29TQjMwSGtQdGFKMnNIVlJWWVhNUUV3dC1SSlE?oc=5)
+
+---
 
 ### [The Consult: long-term study into COPD, food insecurity and dementia…](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUkVod25yZ0ZSczh2eGx1THp6dlMzNXVwZ1VUYXBFRlVGOWk3OVpFNVhlRDY0dW9FeFZzQ3EzTkxJUmxweXBrVVlacUZRZHUyWDkzR3pmODdsSDU4OVBxRkt4amRDa3l5Si1CMDdtNnpQTk9tZHZQUmpDT1FTSEpNa3ZMaFFMSnlGYW9hTVRsRVJiTS1oUUtuTVhjcks1bVls?oc=5)
 
@@ -54,6 +64,16 @@ Source: [InSight+](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUkVod25y
 <span class="news-basis">Link: “chronic obstructive pulmonary disease” → predicted indication “obstructive lung disease” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMipwJBVV95cUxNQ3ZVWk42b0s4eWQta1lld28zeGtqRWNCc3RlTFR2ZFNodkJKaXJkNlFPQl8wN3FyNXpTVllOaGxsZEV5Rk8tLTlrTzJRUFhDSUVWSDZaNWMwZ2tzb1VhVFgzVHJaa3BCeVJkcUQ3b1hBSG5penc1UUw0eE1EeXZLSkRnVFFfWkxKUlFLSi14OThpZkxjVVAteWxBZzhvSFRORkRjUUtWMDIyQ0lkRjY1aHFiY0ppblFkWWo5SU03WFRLTXZqTGFENENvWGI1dFJHMUJxcFFfZkp1eG5jZmRiSlpzNEotdGZFbHRzS1ZzZnVjN2J1MnQtdnNpM2l2LVRSMzlBQjZ2SU9MZk0xUzNaNndwVGhYUWlpYmRoNGs5RjJyM0lZbnRr?oc=5)
+
+---
+
+### [65-year-old female with COPD and heart failure breathes hard, Streator IL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
+
+2026-12-17 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
 
 ---
 

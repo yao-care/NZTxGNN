@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Risperidone. 4 predicted indications."
 permalink: /news/risperidone/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-20
 ---
 
 # Risperidone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Risperidone?">
-<strong>Risperidone</strong> currently has <strong>3 news articles</strong>, with 4 predicted indications.
+<strong>Risperidone</strong> currently has <strong>4 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Risperidone with the latest 
 <p><a href="{{ '/drugs/risperidone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [From Regression to Revelation: SHANK3-related Phelan-McDermid Syndrome Presenting as Lennox-Gastaut Syndrome (P3-8.008) - Neurology® Journals](https://news.google.com/rss/articles/CBMib0FVX3lxTFBFTW5BVkFHWE9jVEZPdHdOSkJlb2VVb05UMXRpOEl1YUlfd094ZkVRaDU4QVlLWjRjR1d5WUV1NmZnVk5na2x4eUlHdnNjN3gtUnlycy1rR0RSWjdWTlhRNG5yLVpLWFJ3Tmd2Vkxvbw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">phelan-mcdermid syndrome</span>
+
+<span class="news-basis">Link: “phelan-mcdermid syndrome” → predicted indication “Phelan-McDermid syndrome” (L5)</span>
+
+Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMib0FVX3lxTFBFTW5BVkFHWE9jVEZPdHdOSkJlb2VVb05UMXRpOEl1YUlfd094ZkVRaDU4QVlLWjRjR1d5WUV1NmZnVk5na2x4eUlHdnNjN3gtUnlycy1rR0RSWjdWTlhRNG5yLVpLWFJ3Tmd2Vkxvbw?oc=5)
+
+---
 
 ### [Phelan-McDermid Syndrome: What Parents Should Know About Regression](https://news.google.com/rss/articles/CBMinAFBVV95cUxQemhMMm9DdzdvUEJkY0oxUEYzLVdyX29hODB3TWhPZTlxejNaU1ZwSFNvU0xQUG1GNlpFOUVWcDktb0FKaGlROUczZzJBMk9KRjJuUFViNmUyTThTOFJvSUViT0dnTUdXSUZNSzNFR1RBZHhnUTB2LWFodVBzejNJXzRCYXhuZ2RUWkJ1MFlJTXdZd2UxRGFCcEJyODc?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluoxetine. 8 predicted indications."
 permalink: /news/fluoxetine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Fluoxetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Fluoxetine?">
-<strong>Fluoxetine</strong> currently has <strong>11 news articles</strong>, with 8 predicted indications.
+<strong>Fluoxetine</strong> currently has <strong>15 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Fluoxetine with the latest h
 <p><a href="{{ '/drugs/fluoxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (15)
+
+### [Elvira’s TOP 5 Dark and Twisted Phobias #elvirastwistedcircus #elviramarquez #phobias #darkandtwisted #horrorqueen - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMigwJBVV95cUxOWmcyQVpZaTFKVzhyTVVzWW04T2Z5bzdKS2ZCV1NoYXVfNl8yWXN1d01zV2wzYXg5bDAwaE5mNXRUa2oxQVZQcmZCd21lcmN0enBzb2FzMGZVVUU1WENjVll5YW5GSC1QaUN1V1dscTBlZmpqbDRtaUhLWlpubFZrRDNKak1JVmg2WTRpNkJPbGhIWWRnNjFfVi1TYnJGYUoyZFZtX19lcVNvRkxpMmsweEcyV2Q4ZmU4UFFBUmVHUWZGdnNrY0oxTEdIZzhxMnJpWEdIbnB4M1VIWHNDTE5fOW0yRE01Y2VRMk5ucWlGbkhBVlVxd1ZDclgtT3JKWXdMTVJN?oc=5)
+
+2026-12-17 <span class="news-indication-tag">phobias</span>
+
+<span class="news-basis">Link: “phobias” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMigwJBVV95cUxOWmcyQVpZaTFKVzhyTVVzWW04T2Z5bzdKS2ZCV1NoYXVfNl8yWXN1d01zV2wzYXg5bDAwaE5mNXRUa2oxQVZQcmZCd21lcmN0enBzb2FzMGZVVUU1WENjVll5YW5GSC1QaUN1V1dscTBlZmpqbDRtaUhLWlpubFZrRDNKak1JVmg2WTRpNkJPbGhIWWRnNjFfVi1TYnJGYUoyZFZtX19lcVNvRkxpMmsweEcyV2Q4ZmU4UFFBUmVHUWZGdnNrY0oxTEdIZzhxMnJpWEdIbnB4M1VIWHNDTE5fOW0yRE01Y2VRMk5ucWlGbkhBVlVxd1ZDclgtT3JKWXdMTVJN?oc=5)
+
+---
+
+### [Autistic Kids With Specific Phobias May Have 3 Brain Differences - HuffPost UK](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHlXN0VwR3Z5bzh4X0ZDS0xCNVpGZGEtSy1zdHNIWDBvTlBDTG9MVHlINDlMd1hNdmdfVkNqemptVGhOUWl2WmNPdXBjQjNGb2NEYmJFekdHSXd6VFlNVjhMamczekkwOFJ0VGRJQzM4OXg5djNNWG5LN2MzajB2aWNNZDN4STBqODQ4R29tWHMtU2tHSjdieGttWDQ1RHp0QUtQekJTUjA3VXFza2lqby1TcHNDQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">phobias</span>
+
+<span class="news-basis">Link: “phobias” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [HuffPost UK](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHlXN0VwR3Z5bzh4X0ZDS0xCNVpGZGEtSy1zdHNIWDBvTlBDTG9MVHlINDlMd1hNdmdfVkNqemptVGhOUWl2WmNPdXBjQjNGb2NEYmJFekdHSXd6VFlNVjhMamczekkwOFJ0VGRJQzM4OXg5djNNWG5LN2MzajB2aWNNZDN4STBqODQ4R29tWHMtU2tHSjdieGttWDQ1RHp0QUtQekJTUjA3VXFza2lqby1TcHNDQQ?oc=5)
+
+---
 
 ### [Manic episode with substance use in Minneapolis, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMVhrOGl1dW5pY1U0SUZKbk90NGFkUXRDMkdieXdwQnlyeUR5REl4N0ZuNlM1V2Z0NVBjOEJuazF3U0FDNXdES1NyQVpNaDJKbDZtaEVWTVpVbC1aS1FFdVU4a1EySWVzYkxseGdueFdzYkpEV2N3S0pPMWpldFRZYlZ5TGgxMDI1eTFBWmF6QXpvZzQwSXItRzhfQ3VlaTNPTEZXemJrcGJZczFTSUQ3ZEhNaTNyalBRakRRbnY3RWFSZw?oc=5)
 
@@ -49,6 +69,26 @@ This page combines the AI-predicted indications for Fluoxetine with the latest h
 <span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMVhrOGl1dW5pY1U0SUZKbk90NGFkUXRDMkdieXdwQnlyeUR5REl4N0ZuNlM1V2Z0NVBjOEJuazF3U0FDNXdES1NyQVpNaDJKbDZtaEVWTVpVbC1aS1FFdVU4a1EySWVzYkxseGdueFdzYkpEV2N3S0pPMWpldFRZYlZ5TGgxMDI1eTFBWmF6QXpvZzQwSXItRzhfQ3VlaTNPTEZXemJrcGJZczFTSUQ3ZEhNaTNyalBRakRRbnY3RWFSZw?oc=5)
+
+---
+
+### [Brain differences may predict specific phobias in autistic children](https://news.google.com/rss/articles/CBMitgFBVV95cUxNWFZFWVNvMndyMFZWVXNvSm1fMmV5WXZUVnVxeHptZWkwOFdjMmNBQWFISVNkWDB1V2JyX3U0VmVEbHZRdkhDek10dlpVU3NnOEZQVlBIUVdMWHlxOG9HNG5BYUZ3V2JGOF9Ua2l6SFdzbUtKTEk1R3d0cnRMRDVJWTVCT0VMMjRERUwwVjJEQXNiLXN4YWJoTWJxa3B5Q3BKbXJDOFBEcmVMX2tOTzNSM21HQ0Nadw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">phobias</span>
+
+<span class="news-basis">Link: “phobias” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMitgFBVV95cUxNWFZFWVNvMndyMFZWVXNvSm1fMmV5WXZUVnVxeHptZWkwOFdjMmNBQWFISVNkWDB1V2JyX3U0VmVEbHZRdkhDek10dlpVU3NnOEZQVlBIUVdMWHlxOG9HNG5BYUZ3V2JGOF9Ua2l6SFdzbUtKTEk1R3d0cnRMRDVJWTVCT0VMMjRERUwwVjJEQXNiLXN4YWJoTWJxa3B5Q3BKbXJDOFBEcmVMX2tOTzNSM21HQ0Nadw?oc=5)
+
+---
+
+### [On losing two phobias ...](https://news.google.com/rss/articles/CBMid0FVX3lxTE9rMXJaTFFaQjUyR21sSXMybEtGTmF3SnN6emh3LWtBVEhNMXNQa2lORHhCbHgxNjFRdEUxdkhwNDJNWHcwWUEzUWZSYXQydDZORmdfTzNXQXlPTzlkcWp6QS0tMGxPZjlqUkdrdGFNa1VOUl9xY05z?oc=5)
+
+2026-12-15 <span class="news-indication-tag">phobias</span>
+
+<span class="news-basis">Link: “phobias” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [JNS](https://news.google.com/rss/articles/CBMid0FVX3lxTE9rMXJaTFFaQjUyR21sSXMybEtGTmF3SnN6emh3LWtBVEhNMXNQa2lORHhCbHgxNjFRdEUxdkhwNDJNWHcwWUEzUWZSYXQydDZORmdfTzNXQXlPTzlkcWp6QS0tMGxPZjlqUkdrdGFNa1VOUl9xY05z?oc=5)
 
 ---
 

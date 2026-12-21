@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Laronidase?">
-<strong>Laronidase</strong> currently has <strong>28 news articles</strong>, with 1 predicted indications.
+<strong>Laronidase</strong> currently has <strong>30 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Laronidase with the latest h
 <p><a href="{{ '/drugs/laronidase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (30)
 
 ### [John B. Sanfilippo & Son, Inc. (JBSS) Stock Forecasts - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMikwFBVV95cUxOaFNKVm9xR01RdkZqb2xPS0JVWjFMQW1tZExyVjJ4NERHMXJwT3QwT0RVWEpFb3NxQ3lkM3Z2VWVCb3FZZnNWSmZpOWNkOFo4aVQtdHNjTjM0Z0xiX2JPRnZhRk9fRzVUWWFmOHhPYjZQeXVwVThoYmk5Mm1UdHBtQnNMYy1VNllNZXJJUmp3MlhMMWs?oc=5)
 
@@ -95,6 +95,16 @@ Source: [Business Wire](https://news.google.com/rss/articles/CBMi1AJBVV95cUxQV2I
 
 ---
 
+### [John B. Sanfilippo & Son, Inc. (JBSS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuX1c2UlQ3bzM5T285QzUzOE9JTGNtWmxqekRnY0tQYjhkbFVUY3Rva1ZGZUt5bDR3b1FTRVJsNXdObE9jS0dUbVV3bGxwanAxV0E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Sanfilippo</span>
+
+<span class="news-basis">Link: “Sanfilippo” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuX1c2UlQ3bzM5T285QzUzOE9JTGNtWmxqekRnY0tQYjhkbFVUY3Rva1ZGZUt5bDR3b1FTRVJsNXdObE9jS0dUbVV3bGxwanAxV0E?oc=5)
+
+---
+
 ### [Sanfilippo syndrome: a nasal peptide to restore some neurological functions - Université de Montréal](https://news.google.com/rss/articles/CBMixgFBVV95cUxPV2l6SVhHLUpLVDNaN3NpamdEYWppTjdFZHo3VlIwZWVHX1FMZ1ZkeUNSTHF5azQtTmJ2VDNMOEhXblp0b05FNzRxV1N5dG9hdWlHVFVOV1paRG1TaDE5R0N2Z016TEFRenpRaEJGS3o1SXlRSk42Z0JESkExbWZaZ3I4R0owTlBSMFdjeFRQdS1QRDM5NEZHZmMwOHBLeFMtSjZlM1RaeGtoS2NSZFhYOFFlU3YzOVhibk1IeVh6b3drUkQ3bkE?oc=5)
 
 2026-12-15 <span class="news-indication-tag">sanfilippo syndrome</span>
@@ -102,6 +112,16 @@ Source: [Business Wire](https://news.google.com/rss/articles/CBMi1AJBVV95cUxQV2I
 <span class="news-basis">Link: “sanfilippo syndrome” → predicted indication “Sanfilippo syndrome” (L5)</span>
 
 Source: [Université de Montréal](https://news.google.com/rss/articles/CBMixgFBVV95cUxPV2l6SVhHLUpLVDNaN3NpamdEYWppTjdFZHo3VlIwZWVHX1FMZ1ZkeUNSTHF5azQtTmJ2VDNMOEhXblp0b05FNzRxV1N5dG9hdWlHVFVOV1paRG1TaDE5R0N2Z016TEFRenpRaEJGS3o1SXlRSk42Z0JESkExbWZaZ3I4R0owTlBSMFdjeFRQdS1QRDM5NEZHZmMwOHBLeFMtSjZlM1RaeGtoS2NSZFhYOFFlU3YzOVhibk1IeVh6b3drUkQ3bkE?oc=5)
+
+---
+
+### ['My little girl has childhood dementia and the first signs were so easy to miss' - The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWndtSjJiR1owTDdzYWFVYk4xbkk5LTRNRFVwc3NmSGs1MzZGSUFyOVFUdjgxSjFqTmxnbXdFT3JQQ0t6VDRJd0tma0FIQnVHcnRYVzJJeDl1dkEyRmxZV3BVQ0pYMHhtYkNBZVdwVHhUdmsyRUw4OFpJR2RxR2JHVVk4MWVKTk9Dbm9F?oc=5)
+
+2026-12-14 <span class="news-indication-tag">childhood dementia</span>
+
+<span class="news-basis">Link: “childhood dementia” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWndtSjJiR1owTDdzYWFVYk4xbkk5LTRNRFVwc3NmSGs1MzZGSUFyOVFUdjgxSjFqTmxnbXdFT3JQQ0t6VDRJd0tma0FIQnVHcnRYVzJJeDl1dkEyRmxZV3BVQ0pYMHhtYkNBZVdwVHhUdmsyRUw4OFpJR2RxR2JHVVk4MWVKTk9Dbm9F?oc=5)
 
 ---
 

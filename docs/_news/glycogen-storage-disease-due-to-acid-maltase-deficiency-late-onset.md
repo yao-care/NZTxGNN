@@ -3,9 +3,9 @@ layout: default
 title: "Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset). 3 articles, 2 related drugs."
+description: "Health news about Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset). 6 articles, 2 related drugs."
 permalink: /news/glycogen-storage-disease-due-to-acid-maltase-deficiency-late-onset/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-20
 ---
 
 # Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset)?">
-<strong>Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
+<strong>Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset)</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “Pompe disease” and l
 </ul>
 </div>
 
-## Related News (3)
+## Related News (6)
+
+### [Chronic pain is present in more than 8 out of 10 patients with late-onset Pompe disease - Institut Myologie](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbFIwZDJNQkNhejJKWjBNcURoaV9QWjlSVVpwcndONnNXajVJSmdLZzFPeXJRY3pVZHBnenliT2xSVjRVWXJ4YnpJTncwRVRoY0t2MjVxcU82emFUVUxDMDBfWVpTZTNxUmhCVmtlTEZOaURzRDZDQnRSam5tdjY5ZEFLQWFBc1J2OVgxbzFsRkl1VUVoZnEwT1RONTA4VWVNd0VLTThXWHJSNS1taHVDblFrU2ZEN2lTOVhZZG00dU9IRVowaXFHbnVYSzdHZlBvOC0yRGp4b01FYkE?oc=5)
+
+2026-12-15
+
+Source: [Institut Myologie](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbFIwZDJNQkNhejJKWjBNcURoaV9QWjlSVVpwcndONnNXajVJSmdLZzFPeXJRY3pVZHBnenliT2xSVjRVWXJ4YnpJTncwRVRoY0t2MjVxcU82emFUVUxDMDBfWVpTZTNxUmhCVmtlTEZOaURzRDZDQnRSam5tdjY5ZEFLQWFBc1J2OVgxbzFsRkl1VUVoZnEwT1RONTA4VWVNd0VLTThXWHJSNS1taHVDblFrU2ZEN2lTOVhZZG00dU9IRVowaXFHbnVYSzdHZlBvOC0yRGp4b01FYkE?oc=5)
+
+---
+
+### [FDA Expands Pombiliti Plus Opfolda Approval to Adolescents 12 Years and Older With Late-Onset Pompe Disease](https://news.google.com/rss/articles/CBMiygFBVV95cUxPM1M2Um9Hdm9pWHFWTEtQZkdvTWdmejAwOTFWNWtLa3plakxreldKVDJiRUlqYkhNOTM2cW9McndUNDF5OTBsWXdtVXY5dmFHS2N4Ykw3WUE3eGlvQmJibXVud2s2MVRCSURmSkNLMlpWQjF1TW5Hak55RmtvWENrNEoxTFVQWk04QW93VE5nS0p3N1JEMWxyNGlEWlRLM0Q3WTB0SGpoalJpSy1FOU8wSlViNWtZdWFIR2lIVXdEYzJqa0lRZEtjZ29R?oc=5)
+
+2026-12-15
+
+Source: [NeurologyLive](https://news.google.com/rss/articles/CBMiygFBVV95cUxPM1M2Um9Hdm9pWHFWTEtQZkdvTWdmejAwOTFWNWtLa3plakxreldKVDJiRUlqYkhNOTM2cW9McndUNDF5OTBsWXdtVXY5dmFHS2N4Ykw3WUE3eGlvQmJibXVud2s2MVRCSURmSkNLMlpWQjF1TW5Hak55RmtvWENrNEoxTFVQWk04QW93VE5nS0p3N1JEMWxyNGlEWlRLM0Q3WTB0SGpoalJpSy1FOU8wSlViNWtZdWFIR2lIVXdEYzJqa0lRZEtjZ29R?oc=5)
+
+---
+
+### [US FDA clears BioMarin’s Pompe disease therapy for adolescents](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZUxRUGNWdHJtWUdKcGttc2x4TWVxQklsRUxGVkdUTUEzNlFmRUw2Uzc4UzA0bURuUTRodmlIWENOdUZUNm5CdjVkVTdlbUktZTN2SDFiWFRfbzlFM3RCRms2aHE0MzBTWnFKcDNyM0ZwVDJLQU5IdjJWTDdxTlJMOUlhaVBSRE50SEE?oc=5)
+
+2026-12-14
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZUxRUGNWdHJtWUdKcGttc2x4TWVxQklsRUxGVkdUTUEzNlFmRUw2Uzc4UzA0bURuUTRodmlIWENOdUZUNm5CdjVkVTdlbUktZTN2SDFiWFRfbzlFM3RCRms2aHE0MzBTWnFKcDNyM0ZwVDJLQU5IdjJWTDdxTlJMOUlhaVBSRE50SEE?oc=5)
+
+---
 
 ### [US FDA clears BioMarin’s Pompe disease therapy for adolescents - Pharmaceutical Technology](https://news.google.com/rss/articles/CBMimwFBVV95cUxOcEtSZFdNalhEazlJS3RmdGJZSGkyMjY3Z3BVeGowemxEVlRrRG5Ea2c0dEpjRXg2alBiOVpzbjg4R1lwVy1OeDVZOFJkMTFKM1ZVWVNLRFhaVlB3ZEZQUXZQYy1tc1FOWlBGWWtUVVFSTlY5WlVsak8xUlZCMXlOVmZQNThfQmxTdFZpMnZVeThaelNmRFUxS0w5WQ?oc=5)
 

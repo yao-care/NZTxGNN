@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Iron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>22 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>25 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (25)
+
+### [Ferroportin Inhibition for MDS Iron Overload Treatment - Specialty Pharmacy Continuum](https://news.google.com/rss/articles/CBMiygFBVV95cUxPTExEVS0tR2NaakFBSWRwMW90YjJfTHpvT1NmUnBhck1iMFZTQjk4US1GNEVTb0pxUlZ5OW5JNnFBYmVBNTNRU1NoNWZNQVNhaHNnbURUNDdJa2UyUkpBT3JVTWIyekdYVjhTSmR1UEk3YzNvSzBJWEpsMEFMRTJxTklPMW8xN2stYW9qOHpmR0s0OVRXMWczRVVKUnk4RUxHTHhvZ0lnWlRrNWVwUlVzRER5MnZPTnNOSUd1cnN5bFd2d1ZUQlZQM2Rn?oc=5)
+
+2026-12-20 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Specialty Pharmacy Continuum](https://news.google.com/rss/articles/CBMiygFBVV95cUxPTExEVS0tR2NaakFBSWRwMW90YjJfTHpvT1NmUnBhck1iMFZTQjk4US1GNEVTb0pxUlZ5OW5JNnFBYmVBNTNRU1NoNWZNQVNhaHNnbURUNDdJa2UyUkpBT3JVTWIyekdYVjhTSmR1UEk3YzNvSzBJWEpsMEFMRTJxTklPMW8xN2stYW9qOHpmR0s0OVRXMWczRVVKUnk4RUxHTHhvZ0lnWlRrNWVwUlVzRER5MnZPTnNOSUd1cnN5bFd2d1ZUQlZQM2Rn?oc=5)
+
+---
+
+### [From Screening to Treatment: Unmet Needs in Iron Deficiency Management in Heart Failure](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbGpWdGQ4V0RYM0xfSDA3NXY0OFRDdEJSQTJkbDJVaHlNNEJNOGRRN1lSMzk3cW1tRC1vWENLOHpCcTdodmk0SXdYQnhIUmJna0tVMnEtbFh4MzJUU2FTd2lWbzhRc0hySHdHZU4xYkp5NDE2V3NIQWM0WWtXQVRZd0tVU1ZPdUh4cFpqZHNHU29WX2pkVDdyVTBIT2FMeV9HSmlxRmhZWHpZelhXZnRheU9SQmlqcUZPblROS1Z5a0VaZlk?oc=5)
+
+2026-12-19 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbGpWdGQ4V0RYM0xfSDA3NXY0OFRDdEJSQTJkbDJVaHlNNEJNOGRRN1lSMzk3cW1tRC1vWENLOHpCcTdodmk0SXdYQnhIUmJna0tVMnEtbFh4MzJUU2FTd2lWbzhRc0hySHdHZU4xYkp5NDE2V3NIQWM0WWtXQVRZd0tVU1ZPdUh4cFpqZHNHU29WX2pkVDdyVTBIT2FMeV9HSmlxRmhZWHpZelhXZnRheU9SQmlqcUZPblROS1Z5a0VaZlk?oc=5)
+
+---
 
 ### [Heart Failure Iron Deficiency Care Lags After First Dose, Faculty Say - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdkNWdDEyUUxnazA0X1dBd0NxdTViS1A0OGxKVm5oZ1g5Rm04dGd5bVpQSXNuZ3JrdHVtMXg0TGJVem9GUjF0TXFwdkZYbGhRQi1KazZVNXVsM0JaRDhJRDJoelB0bDhoc2ZYbDd3R3VHVm1lbnNnWUc2WVA2NFBGM3BBcWppQXhuU2pWWEwzZzB2TGdmdHdiZFRR?oc=5)
 
@@ -56,6 +76,16 @@ Source: [The American Journal of Managed Care](https://news.google.com/rss/artic
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0ZZQjFQS1F5VnR1NkxqdWd2b0hFYnBUaHVfd3pkY1lCLUxZemVVMlhPejVka0RxRjA2UGVkb2otMWJWQmNENFM2ZEVsbWFKTHhkX1IxNjhTQ2dQdlZOdlVRV2FpWV9NM2dTN0w2TnFRUDZ0QUt6R3psZXdndklKdnRMZWxpWmk4T20xTjVUOHdMQkk2WEFR?oc=5)
+
+---
+
+### [Revenue of the Iron Deficiency Injectable Market Expected to Surpass $25.69 Billion by 2030 Driven by Increasing Demand - EIN News](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdkprelpzTTdtZEp6TTI1YUp1ZUtZN3RGX0VuV3FTTHBLZkZSN0F2dkxIcUJ3S3Rja0ZreE0zaUZjeUgtTndiS0dlTTJIRDJIMlpTcWs2UkVMUTlsY1l0QUY3VU1NU0RTOXJZT0lxMkp6eXJ3NkpmQmJHRjlQTkFOOFZ6QVRad1F0emk0WWxsa0VJSXc0MENxUE00MTdQTzROVVpOQmhxN2ZZMjBHNnV4Y3Byc2x6YllOVUJTclJWSWVGZmUydWV4dFdKRldsM0Rndy1kck9BU2dyZHF6c2E1R3JaYXBTQjlMQTZKYXB0Rl80UQ?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdkprelpzTTdtZEp6TTI1YUp1ZUtZN3RGX0VuV3FTTHBLZkZSN0F2dkxIcUJ3S3Rja0ZreE0zaUZjeUgtTndiS0dlTTJIRDJIMlpTcWs2UkVMUTlsY1l0QUY3VU1NU0RTOXJZT0lxMkp6eXJ3NkpmQmJHRjlQTkFOOFZ6QVRad1F0emk0WWxsa0VJSXc0MENxUE00MTdQTzROVVpOQmhxN2ZZMjBHNnV4Y3Byc2x6YllOVUJTclJWSWVGZmUydWV4dFdKRldsM0Rndy1kck9BU2dyZHF6c2E1R3JaYXBTQjlMQTZKYXB0Rl80UQ?oc=5)
 
 ---
 

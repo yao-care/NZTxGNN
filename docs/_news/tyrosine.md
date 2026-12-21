@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tyrosine. 10 predicted indications."
 permalink: /news/tyrosine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Tyrosine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Tyrosine?">
-<strong>Tyrosine</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
+<strong>Tyrosine</strong> currently has <strong>25 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Tyrosine with the latest hea
 <li>cauda equina syndrome</li>
 <li>obsolete neurogenic bladder (disease)</li>
 <li>angle-closure glaucoma</li>
-<li>hyperthyroidism</li>
+<li class="indication-matched">hyperthyroidism<span class="indication-tag">📰 hyperthyroidism</span></li>
 <li class="indication-matched">postural orthostatic tachycardia syndrome<span class="indication-tag">📰 POTS</span></li>
 <li>hyperthyroxinemia</li>
 <li>resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta</li>
@@ -42,7 +42,107 @@ This page combines the AI-predicted indications for Tyrosine with the latest hea
 <p><a href="{{ '/drugs/tyrosine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (25)
+
+### [Valsalva Responses Point to a POTS Subgroup With Greater Neurovascular Transduction](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRmlUcWM3YnB3M2hxbGpyX2xvTDd2STZvN05mQ0ZQZ0JsaTdZdkIyZFpGR2h2eklCUnJDd2NsTkYzNXgyNXF4SjhxWEZBSFgyN0RTUmZCa00yOURFaF9ZaWdjcEZIeG5qRU5zNURiWk5PRlBsdnV6R092b0hxNTZRNjROVmoyTVVoRndGRWhPbUNVUmJ0TE5NNHc4UEg2SmtzcGRMemFJWmswOEl3?oc=5)
+
+2026-12-20 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRmlUcWM3YnB3M2hxbGpyX2xvTDd2STZvN05mQ0ZQZ0JsaTdZdkIyZFpGR2h2eklCUnJDd2NsTkYzNXgyNXF4SjhxWEZBSFgyN0RTUmZCa00yOURFaF9ZaWdjcEZIeG5qRU5zNURiWk5PRlBsdnV6R092b0hxNTZRNjROVmoyTVVoRndGRWhPbUNVUmJ0TE5NNHc4UEg2SmtzcGRMemFJWmswOEl3?oc=5)
+
+---
+
+### [Concacaf Champions Cup draw pots confirmed: Here's who Cavalry, Ottawa, Forge could draw - Canadian Premier League Official Site | CPL](https://news.google.com/rss/articles/CBMitwFBVV95cUxQVnNPZ0ExYVJpeWF2Wk9SNFRPRW5yTUVoazF0Rjh6ZXQ0eVVLTk9lT1NFMXY1R2VMdTByWUNnSnYydDdmeHZoWk9Td09rUjdHU2pJN1FuaTJseEZTYkFWTWdFRVRpeXJKMmJVWEtCaEVyOW01cHBQSUg4Z3ppZkVXRGZrY056bVE5MV9KY3YzSjI0OExlenhoNlppNVlZc0pDUFVYWGlmd0ZLUjNIQ1k3MnE5Qi1xclk?oc=5)
+
+2026-12-20 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Canadian Premier League Official Site | CPL](https://news.google.com/rss/articles/CBMitwFBVV95cUxQVnNPZ0ExYVJpeWF2Wk9SNFRPRW5yTUVoazF0Rjh6ZXQ0eVVLTk9lT1NFMXY1R2VMdTByWUNnSnYydDdmeHZoWk9Td09rUjdHU2pJN1FuaTJseEZTYkFWTWdFRVRpeXJKMmJVWEtCaEVyOW01cHBQSUg4Z3ppZkVXRGZrY056bVE5MV9KY3YzSjI0OExlenhoNlppNVlZc0pDUFVYWGlmd0ZLUjNIQ1k3MnE5Qi1xclk?oc=5)
+
+---
+
+### [Official Draw Pots Announced for 2027 Concacaf Champions Cup - Concacaf | Official Website](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUC1udmwyQk16b05CLTVOTVJWXzNRUWp3alRDemQ4ay01Qy01RmIwSFFkUWtTWWxnbmwxNXdTWURhSjhISmp1ZmlqQzR1TS1ZRThlekpXTFM3cEx1QkxMV29BUjRndHlEeWd3UUllU3VYYnJ1MFRCSDhXWUg3Q3FGR1huYmpPTnJwV1UwMXJyQkpGWjV1VEZLWU51WlZQRktfY3BLMEhKajhqRjBuUTlRLXNJaWtibE80?oc=5)
+
+2026-12-20 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Concacaf | Official Website](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUC1udmwyQk16b05CLTVOTVJWXzNRUWp3alRDemQ4ay01Qy01RmIwSFFkUWtTWWxnbmwxNXdTWURhSjhISmp1ZmlqQzR1TS1ZRThlekpXTFM3cEx1QkxMV29BUjRndHlEeWd3UUllU3VYYnJ1MFRCSDhXWUg3Q3FGR1huYmpPTnJwV1UwMXJyQkpGWjV1VEZLWU51WlZQRktfY3BLMEhKajhqRjBuUTlRLXNJaWtibE80?oc=5)
+
+---
+
+### [Rohit Sharma Creates History, Becomes First Player In The World To Achieve Huge Feat After Securing POTS Award - Times Now](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQMC1Pam5TWWZyblVpNi04V2cxaUN0QkxoTlZSRWxkSV9kVVBjX05vNVBLOERjNkdFZ0xmWkZDLVFnZFRpNXBseXNnamhiSHJXRDBXQTI2RlZtUl9pU2xXc0xEemJaTVZFR1JqcWtOMFRwNlRzd3JYNklTa2lTdklsZmQ0cm05bTNacWtkWVFiYXUzZXdLU2ZIY1RBQnFSMkhsUUhfaFRCRXBEQy1FdGdOTzJOYTA3T095UGEya0l3dEhSQ0pXZ3ZxM2xRTTNaTGRzcFZuMEN2R1R1UHpVbGktNjhrTnpfYlJBcHFVQXBYYnNOLXBGdTlYNWNIVWpiZ9IBgwJBVV95cUxPX2plR05XZ21wYjAyNHVPeXVIdVJqcnRmMW40TjluSnZQcmtmaTlmdkRrclFvMVRubVcyX1JhR2lBVjJsT0EwSUR5di1oTnZlN0VzQkxBdXk3eEVtOV8yZk9KMVA3dGtzWk9YOEZMSEFMRnYtUW93dkdjMVlYbFpxVGVIMVI2ZzBDcWdmMWlmUWNaNF9WcUFCTjBJalFKV2ZNSzduajJtaU5HYVJabklkTFBHbkl4aHV4NmhIOTNYLWc3ZDQzWHdBXzdVWk5ZeDRoY1hDRUMyLTl1N1FKdXRDLWZEUnlBcDhCNW5nTWlvVnZvMjVzUldTVy02aXhRNXdZWVVN?oc=5)
+
+2026-12-20 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Times Now](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQMC1Pam5TWWZyblVpNi04V2cxaUN0QkxoTlZSRWxkSV9kVVBjX05vNVBLOERjNkdFZ0xmWkZDLVFnZFRpNXBseXNnamhiSHJXRDBXQTI2RlZtUl9pU2xXc0xEemJaTVZFR1JqcWtOMFRwNlRzd3JYNklTa2lTdklsZmQ0cm05bTNacWtkWVFiYXUzZXdLU2ZIY1RBQnFSMkhsUUhfaFRCRXBEQy1FdGdOTzJOYTA3T095UGEya0l3dEhSQ0pXZ3ZxM2xRTTNaTGRzcFZuMEN2R1R1UHpVbGktNjhrTnpfYlJBcHFVQXBYYnNOLXBGdTlYNWNIVWpiZ9IBgwJBVV95cUxPX2plR05XZ21wYjAyNHVPeXVIdVJqcnRmMW40TjluSnZQcmtmaTlmdkRrclFvMVRubVcyX1JhR2lBVjJsT0EwSUR5di1oTnZlN0VzQkxBdXk3eEVtOV8yZk9KMVA3dGtzWk9YOEZMSEFMRnYtUW93dkdjMVlYbFpxVGVIMVI2ZzBDcWdmMWlmUWNaNF9WcUFCTjBJalFKV2ZNSzduajJtaU5HYVJabklkTFBHbkl4aHV4NmhIOTNYLWc3ZDQzWHdBXzdVWk5ZeDRoY1hDRUMyLTl1N1FKdXRDLWZEUnlBcDhCNW5nTWlvVnZvMjVzUldTVy02aXhRNXdZWVVN?oc=5)
+
+---
+
+### [Jets' Morgan Barron: Pots goal in Saturday's win - CBS Sports](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbl9oVDlSWU5nZzB1LVZTWDA4Ri03Wm0wWUVYWmh4OGEtZEVHcnowVWxxVS03bXRmRVg2NWd2Nzh4VDdzRzJRak1NQ3Q2ZC1oMGdZLUhqZVlIeHBReEhhX18tOVMtbjBxUFRSRHFYZ2dhV1JqQ3RtalBGUm1FYlJuS1ZpMk5yelNKcWF2bXBXa0lLQjY1N0NZ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [CBS Sports](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbl9oVDlSWU5nZzB1LVZTWDA4Ri03Wm0wWUVYWmh4OGEtZEVHcnowVWxxVS03bXRmRVg2NWd2Nzh4VDdzRzJRak1NQ3Q2ZC1oMGdZLUhqZVlIeHBReEhhX18tOVMtbjBxUFRSRHFYZ2dhV1JqQ3RtalBGUm1FYlJuS1ZpMk5yelNKcWF2bXBXa0lLQjY1N0NZ?oc=5)
+
+---
+
+### [Blue Jackets' Damon Severson: Pots goal Saturday - CBS Sports](https://news.google.com/rss/articles/CBMimAFBVV95cUxOWldTOWpjSXV2TFM2Y29Qckd6eHFwVklCN193MDc3cVctcTZJRl8wVWJ0WVVhTDdidzJEM1pSRHpKa01yb2lXZElCbGgwckdKZkdmUXRyMDlUS0Q5dllIMWxmWjFlWFlnMnZNNE1jN1NodVlWb0NuNFZ3Z3hPVlNqbmppTDl0Z2dUaThhWFZoVWJhWEtpTHBNZg?oc=5)
+
+2026-12-20 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [CBS Sports](https://news.google.com/rss/articles/CBMimAFBVV95cUxOWldTOWpjSXV2TFM2Y29Qckd6eHFwVklCN193MDc3cVctcTZJRl8wVWJ0WVVhTDdidzJEM1pSRHpKa01yb2lXZElCbGgwckdKZkdmUXRyMDlUS0Q5dllIMWxmWjFlWFlnMnZNNE1jN1NodVlWb0NuNFZ3Z3hPVlNqbmppTDl0Z2dUaThhWFZoVWJhWEtpTHBNZg?oc=5)
+
+---
+
+### [Damon Severson News: Pots goal Saturday](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTnliUEgtWjdMLTJkaXR4OEJ6TnZQSzNZM2h4ZkFFMTJyTkRrQzBSVWJFOGZJUTZoWW1MRTNoc2UxWVZYNmhMdUJ2M2tDY3A3NFppWno5ZFdKTkxSMTRJNGNPM1NVeWJ0bXdGZndWclY4ei1MU3NtYlFLbnVYd1Rmc1FNZlFJc05HR1RyN2RQYnc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [RotoWire](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTnliUEgtWjdMLTJkaXR4OEJ6TnZQSzNZM2h4ZkFFMTJyTkRrQzBSVWJFOGZJUTZoWW1MRTNoc2UxWVZYNmhMdUJ2M2tDY3A3NFppWno5ZFdKTkxSMTRJNGNPM1NVeWJ0bXdGZndWclY4ei1MU3NtYlFLbnVYd1Rmc1FNZlFJc05HR1RyN2RQYnc?oc=5)
+
+---
+
+### [Predators' Aiden Fink: Pots pair in AHL shootout loss - CBS Sports](https://news.google.com/rss/articles/CBMinwFBVV95cUxQT2ctVG5Xa2lXbjUwSkUzZDVGVUl2c29YaVFOZ2ZSUUxreVNiYktiN0xnQ3ZINUdDZjllblczZXc0YWhraTQwdjh2R2V2SUhWT1JOYW9oS05ObUxnMGZrQklVMEhfVVJOQ3VTRUZVUk9HWENzd2xKTkoydk13LXNQc0xDa0tFTHFaQ29XcnVCdE1oOVhxeWtiSl9nUU5UOTg?oc=5)
+
+2026-12-20 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [CBS Sports](https://news.google.com/rss/articles/CBMinwFBVV95cUxQT2ctVG5Xa2lXbjUwSkUzZDVGVUl2c29YaVFOZ2ZSUUxreVNiYktiN0xnQ3ZINUdDZjllblczZXc0YWhraTQwdjh2R2V2SUhWT1JOYW9oS05ObUxnMGZrQklVMEhfVVJOQ3VTRUZVUk9HWENzd2xKTkoydk13LXNQc0xDa0tFTHFaQ29XcnVCdE1oOVhxeWtiSl9nUU5UOTg?oc=5)
+
+---
+
+### [Aiden Fink News: Pots pair in AHL shootout loss](https://news.google.com/rss/articles/CBMimwFBVV95cUxPSHJXUTFnNVoxR084ZzN1VnNXMThIS3RkbkoyUE9tTi1Dd2w2VFJOSzlFeTNkODJYeVNUQ3BfYnJCNkZBQTM0dERIYVM3VEpmeGFyaU05NlBSQU9RWGlqRHpfMDZLU24tV3paQ2hNczZ5ZHl5VkFJT0NRNGg3Z25EMmc2UmstcTlpdmlkQklnS090SERzVUFJSTY1Zw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [RotoWire](https://news.google.com/rss/articles/CBMimwFBVV95cUxPSHJXUTFnNVoxR084ZzN1VnNXMThIS3RkbkoyUE9tTi1Dd2w2VFJOSzlFeTNkODJYeVNUQ3BfYnJCNkZBQTM0dERIYVM3VEpmeGFyaU05NlBSQU9RWGlqRHpfMDZLU24tV3paQ2hNczZ5ZHl5VkFJT0NRNGg3Z25EMmc2UmstcTlpdmlkQklnS090SERzVUFJSTY1Zw?oc=5)
+
+---
+
+### [Gareth.T and “Hyperthyroidism Guy” Sing Together; Netizens Wildly Comment: Was He Late?](https://news.google.com/rss/articles/CBMi1AJBVV95cUxOd2wwMmV3S1JLcU84WlQwY1NtMy1QVEZ1RmJYWk0tMmxfUzNQVldGbHhSYjJpZ3Z3OVhRY0FGRF9kR0ItU0VpVGNQeVNaYVdNZTFISnhsaW9jWjQ4Y0szcWdaTUltalFYSGhTNkRpd09SZngtaG0ycm1DaU0zbFFHMThRYUhFMlFfMDdEUkJfSEpzV2VZS25GazBPVUF6S3dQQS1MdlEyUkV0NkZhRUU5VGY5bXQwV01xbllnYUhLM0NtMXowVlJxUldXVU5JTnp3UWszX2ptYmdsZzUtZ01WSlR3dTY1dWVvdjgteFNLQkpMUzI1V3pNU05rd1paMF95OG9NNnBRVThlTnhRRlU5RFQ5WkdEZHNGcWhXUWNVYUxveHZ6TDlMODN0c01Qd1BBS05ZRFJBZnhoSzNtcjYwMFYzdS1MVms4ZW4tWXZ6M2duWGZ6?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hyperthyroidism</span>
+
+<span class="news-basis">Link: “hyperthyroidism” → predicted indication “hyperthyroidism” (L5)</span>
+
+Source: [联合日报](https://news.google.com/rss/articles/CBMi1AJBVV95cUxOd2wwMmV3S1JLcU84WlQwY1NtMy1QVEZ1RmJYWk0tMmxfUzNQVldGbHhSYjJpZ3Z3OVhRY0FGRF9kR0ItU0VpVGNQeVNaYVdNZTFISnhsaW9jWjQ4Y0szcWdaTUltalFYSGhTNkRpd09SZngtaG0ycm1DaU0zbFFHMThRYUhFMlFfMDdEUkJfSEpzV2VZS25GazBPVUF6S3dQQS1MdlEyUkV0NkZhRUU5VGY5bXQwV01xbllnYUhLM0NtMXowVlJxUldXVU5JTnp3UWszX2ptYmdsZzUtZ01WSlR3dTY1dWVvdjgteFNLQkpMUzI1V3pNU05rd1paMF95OG9NNnBRVThlTnhRRlU5RFQ5WkdEZHNGcWhXUWNVYUxveHZ6TDlMODN0c01Qd1BBS05ZRFJBZnhoSzNtcjYwMFYzdS1MVms4ZW4tWXZ6M2duWGZ6?oc=5)
+
+---
 
 ### [Prognostic factors associated with overall survival among Malaysian adults with chronic myeloid leukaemia treated with tyrosine kinase inhibitors | PLOS One](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYzVMRTF1S01ZOWxSSkZkOVU5Tl8tMDludjEzSmhFN2ZCRGFubDJMc0dCUjJlaDZXUEJoQ1E0bS1LVHlORWszRUtiYWhaMEVHSGsxTnlTN0M2cHFoNk1yUTkxLUUzQmdPTUdNOTVSNVZaTDlwcWZTek9XU0NWYWpXVVdEalBOQy03?oc=5)
 
@@ -51,6 +151,16 @@ This page combines the AI-predicted indications for Tyrosine with the latest hea
 <span class="news-basis">Link: “tyrosine” → the news mentions this drug</span>
 
 Source: [PLOS](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYzVMRTF1S01ZOWxSSkZkOVU5Tl8tMDludjEzSmhFN2ZCRGFubDJMc0dCUjJlaDZXUEJoQ1E0bS1LVHlORWszRUtiYWhaMEVHSGsxTnlTN0M2cHFoNk1yUTkxLUUzQmdPTUdNOTVSNVZaTDlwcWZTek9XU0NWYWpXVVdEalBOQy03?oc=5)
+
+---
+
+### [The 'Apathetic' Hyperthyroidism You Might Be Missing(1) - Psychiatric Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxPNDNZMG1tdmUzQW1JSVRueUZDZ1pYa1ZjWlAyQzRrd1V4M0FVMzVpeWpNcEV1cHYyeDVpZlpDeHBJQWtYZmdUUUVoTmx0T3VpR3FoVHNvOVpZaDZMeEQ2NGNkam8wT1V4M2JGekZENGVraHdUaF9zYmRlT1d3UXlXc2tCZ2RnY1ZpbG5OUDc5emdpQ1Bf?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hyperthyroidism</span>
+
+<span class="news-basis">Link: “hyperthyroidism” → predicted indication “hyperthyroidism” (L5)</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxPNDNZMG1tdmUzQW1JSVRueUZDZ1pYa1ZjWlAyQzRrd1V4M0FVMzVpeWpNcEV1cHYyeDVpZlpDeHBJQWtYZmdUUUVoTmx0T3VpR3FoVHNvOVpZaDZMeEQ2NGNkam8wT1V4M2JGekZENGVraHdUaF9zYmRlT1d3UXlXc2tCZ2RnY1ZpbG5OUDc5emdpQ1Bf?oc=5)
 
 ---
 

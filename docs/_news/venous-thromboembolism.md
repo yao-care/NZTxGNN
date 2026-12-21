@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "pulmonary embolism (venous thromboembolism) News"
+title: "deep vein thrombosis (venous thromboembolism) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pulmonary embolism (venous thromboembolism). 18 articles, 1 related drugs."
+description: "Health news about deep vein thrombosis (venous thromboembolism). 19 articles, 1 related drugs."
 permalink: /news/venous-thromboembolism/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
-# pulmonary embolism (venous thromboembolism) News
+# deep vein thrombosis (venous thromboembolism) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about pulmonary embolism (venous thromboembolism)?">
-<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about deep vein thrombosis (venous thromboembolism)?">
+<strong>deep vein thrombosis (venous thromboembolism)</strong> currently has <strong>19 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “pulmonary embolism” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “deep vein thrombosis” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “pulmonary embolism” 
 </ul>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [Deep Vein Thrombosis Market Outlook 2032: Growth Trends,](https://news.google.com/rss/articles/CBMilAFBVV95cUxOS2o2ekFmckltY2w5bGd6U1M0aVF3LS1mQlRBRVd2dWhqYnNZVmRzS0w0WU5pVFFVNlhuZjlVdk1fZEZNcDF0Ylo5M3BKZEU1b2phdldza1dDWk44SzU3Y0xGd3FrT0RnVkRUMmtGeUp4bjh6aHY1RWtvdDM0X1dIRUZIT3VyMkRoc19TeDM1QndOeDI0?oc=5)
+
+2026-12-18
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxOS2o2ekFmckltY2w5bGd6U1M0aVF3LS1mQlRBRVd2dWhqYnNZVmRzS0w0WU5pVFFVNlhuZjlVdk1fZEZNcDF0Ylo5M3BKZEU1b2phdldza1dDWk44SzU3Y0xGd3FrT0RnVkRUMmtGeUp4bjh6aHY1RWtvdDM0X1dIRUZIT3VyMkRoc19TeDM1QndOeDI0?oc=5)
+
+---
 
 ### [Abrazo facilities establish specialized pulmonary embolism response teams - AZ Big Media](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRF9TcnRKMjI5bjRqV0JURW9CbjFBaFUzdzlCNWlwNjBpV1dJbTRsTDlXQ0xNVmd3Qi1xYl85alFLMHpsU3RtemR2TlFVT1ZCS3B6c25UczJUaUVHTlI3bkNWZU9qYnB1R1NyMVBKSUJmdzBhZmxPcGNrVl9pVVk5Q05UTFNoM2FCUWpiRXVnY2FSaDBXWXhTbmE3VTFJbVA3Wm9fLVRGYmpRVDd0WTg2T2RDcXZFbGxiMHc?oc=5)
 

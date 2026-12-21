@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cyclosporine. 7 predicted indications."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Cyclosporine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclosporine?">
-<strong>Cyclosporine</strong> currently has <strong>21 news articles</strong>, with 7 predicted indications.
+<strong>Cyclosporine</strong> currently has <strong>23 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (23)
+
+### [Segmentation Choices Alter Intracranial Aneurysm Model Geometry](https://news.google.com/rss/articles/CBMikgFBVV95cUxOa1NJb1pCcE5vVEhFd1ZQYWNleVdSMkMtQ3ZhRXZ6WnV2RmhqMFBoNzQ2Z1B0ZHcxeHRtUlNBR1pmczZqOEZLc1liMXlPemR1bWFySURTRy1JV25DX29rbGx0Mlk5MG02QmRhbXlIOURXbk9wZmVVMG8tNkRqYmlLU2MzTHB0elNxMVRnLWpPaU5Pdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">intracranial aneurysm</span>
+
+<span class="news-basis">Link: “intracranial aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxOa1NJb1pCcE5vVEhFd1ZQYWNleVdSMkMtQ3ZhRXZ6WnV2RmhqMFBoNzQ2Z1B0ZHcxeHRtUlNBR1pmczZqOEZLc1liMXlPemR1bWFySURTRy1JV25DX29rbGx0Mlk5MG02QmRhbXlIOURXbk9wZmVVMG8tNkRqYmlLU2MzTHB0elNxMVRnLWpPaU5Pdw?oc=5)
+
+---
 
 ### [Bilateral Epididymo-Orchitis and Red Urine After Cyclosporine Initiation in Psoriasis: A Case Report With Positive Re-exposure](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRGZYczFoMG1CT1JLdkl5Z3YxMjBnSFMzc2dRUmxlN2NtS0pyLWN3UTFmTUJ5bDB3QkpLbC1fcWgwTERQQnhJbmQ1a2poblUzMlEwUVFfYmdHVDI0Y0JGWUFxU3JFZTBzTV9VWGszUzVUeE1ja0tuS3BMbV9HVkgwdGdfRXFhSGpBVjVham9iREkycUpRMDh2YnRHWHY3Mko3ZS1hSmhLcGNVQndSTmR5b3NDZ1QxbVREZzk5R1FURjdsMUVZNWp4eTVEZFFyNzk0SExIZGs1WTFsaGVlOG5fSFg4bnpPNGlOSXo0MGRmM1dyTk5McWlr?oc=5)
 
@@ -48,6 +58,16 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 <span class="news-basis">Link: “cyclosporine” → the news mentions this drug</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRGZYczFoMG1CT1JLdkl5Z3YxMjBnSFMzc2dRUmxlN2NtS0pyLWN3UTFmTUJ5bDB3QkpLbC1fcWgwTERQQnhJbmQ1a2poblUzMlEwUVFfYmdHVDI0Y0JGWUFxU3JFZTBzTV9VWGszUzVUeE1ja0tuS3BMbV9HVkgwdGdfRXFhSGpBVjVham9iREkycUpRMDh2YnRHWHY3Mko3ZS1hSmhLcGNVQndSTmR5b3NDZ1QxbVREZzk5R1FURjdsMUVZNWp4eTVEZFFyNzk0SExIZGs1WTFsaGVlOG5fSFg4bnpPNGlOSXo0MGRmM1dyTk5McWlr?oc=5)
+
+---
+
+### [The Intracranial Aneurysm Market is projected to reach $3.04 billion by 2030, driven by robust industry expansion. - EIN Presswire](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSXYza3ZDTlJNTDVaMHJQbkJQQV9QQi1jX3g4dzNjbFg3LWZKVmJOdTVGVVVQOUlfWWFKTmE4aHFLRGQ1QXF0eWxaSzVDR3l6MkpTV0tkZm5ENHdCWC12LV9tY3NzX2paYTFJenlKUWFLM1AxeG1HeGNvUUJraWpvU2VENGlVTWpwN1dVbnI4dmR5MUV5RXdVVmxmN1hpV28tcFlNTXFHTTZEWkV1X1g4S2w1Q3pwT1J1Sk9Ganc2VEV0cUpuRlB1V19HSHo4WE5BMzNPc2ZBeU5hQi1KTzJTMnZXVDJUdlpnNm5hYmJzZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">intracranial aneurysm</span>
+
+<span class="news-basis">Link: “intracranial aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSXYza3ZDTlJNTDVaMHJQbkJQQV9QQi1jX3g4dzNjbFg3LWZKVmJOdTVGVVVQOUlfWWFKTmE4aHFLRGQ1QXF0eWxaSzVDR3l6MkpTV0tkZm5ENHdCWC12LV9tY3NzX2paYTFJenlKUWFLM1AxeG1HeGNvUUJraWpvU2VENGlVTWpwN1dVbnI4dmR5MUV5RXdVVmxmN1hpV28tcFlNTXFHTTZEWkV1X1g4S2w1Q3pwT1J1Sk9Ganc2VEV0cUpuRlB1V19HSHo4WE5BMzNPc2ZBeU5hQi1KTzJTMnZXVDJUdlpnNm5hYmJzZw?oc=5)
 
 ---
 
