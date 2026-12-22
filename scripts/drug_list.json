@@ -1,6 +1,6 @@
 {
   "total": 537,
-  "generated_at": "2026-12-22T05:13:34.754410",
+  "generated_at": "2026-12-22T18:39:03.792099",
   "drugs": [
     {
       "name": "Abacavir",
@@ -5295,7 +5295,7 @@
     {
       "name": "Methadone Hydrochloride",
       "file": "methadone_hydrochloride.md",
-      "evidence_level": "L5",
+      "evidence_level": "L4",
       "indication_count": 7,
       "predicted_indication": "",
       "inn": "Methadone",
