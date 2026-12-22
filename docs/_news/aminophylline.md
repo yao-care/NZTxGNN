@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Aminophylline. 9 predicted indications."
 permalink: /news/aminophylline/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Aminophylline News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Aminophylline with the lates
 </div>
 
 ## Related News (50)
+
+### [Heart Strain Improved After Vasospastic Angina Treatment in Pilot Study](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">vasospastic angina</span>
+
+<span class="news-basis">Link: “vasospastic angina” → predicted indication “Prinzmetal angina” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
+
+---
 
 ### [If You Suffer From Menstrual Migraine, a “New” Treatment May Help - Women's Health](https://news.google.com/rss/articles/CBMihgFBVV95cUxPR1I3MkIxd2haU04taExIX0hjU09VTW4ydUtJb3d2ZnBYekplWkJpdW5JSlhIUkFrTjFKSHhXaG9idGVuSW9ONlFvVUtyQjg5d1BablREMUg0Y3lvT3dQNVZlTEhZRjlpQUllZFpTU1Roa0hpYzBidkdsalQyVnZPY3VZVHFCZw?oc=5)
 
@@ -530,16 +540,6 @@ Source: [TrialSite News](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdn
 <span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
 
 Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMiekFVX3lxTE43b1ZibHVfRlIxSjl2UnBocnJOLWVBd21NS0xfYU96d2dvVk16aDdBb3pUTGQ2OXdlZk1uemdiWnd2NVJVN2w5NjVKaFNVSFliY1ZUSS1FenJraVVNNU5EOVBScHVXMGMxbExGMWtUNXVTMDB3bTM4OWlB?oc=5)
-
----
-
-### [Participants sought for Phase 2 trial of experimental oral PAH treatment - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzg0bHJ6TzRMenV0Q3BmVll3YXE3Q0dhcHdZTUVIenhoS21LSURIcm1xUTNDVzFrQUJCZXlUbEJuZURkOWU4Yk81UE92RGtGYW1hRkUxSHRmRDBaNmQ3dEhhbDhvUVBmb3MtUGFJRWFfcnZtT29BejNiYnJPRDFhSVk3d0FfMVBlS3NwLU1jaVBvaXBvREtmVG5KRF85bDRpYVBN?oc=5)
-
-2026-12-07 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
-
-Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzg0bHJ6TzRMenV0Q3BmVll3YXE3Q0dhcHdZTUVIenhoS21LSURIcm1xUTNDVzFrQUJCZXlUbEJuZURkOWU4Yk81UE92RGtGYW1hRkUxSHRmRDBaNmQ3dEhhbDhvUVBmb3MtUGFJRWFfcnZtT29BejNiYnJPRDFhSVk3d0FfMVBlS3NwLU1jaVBvaXBvREtmVG5KRF85bDRpYVBN?oc=5)
 
 ---
 

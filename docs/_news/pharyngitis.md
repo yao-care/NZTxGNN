@@ -3,9 +3,9 @@ layout: default
 title: "pharyngitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pharyngitis. 1 articles, 5 related drugs."
+description: "Health news about pharyngitis. 1 articles, 6 related drugs."
 permalink: /news/pharyngitis/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-22
 ---
 
 # pharyngitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about pharyngitis?">
-<strong>pharyngitis</strong> currently has <strong>1 news articles</strong> and 5 related drugs.
+<strong>pharyngitis</strong> currently has <strong>1 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">

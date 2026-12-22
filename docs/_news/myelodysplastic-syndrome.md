@@ -3,9 +3,9 @@ layout: default
 title: "myelodysplastic syndrome News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myelodysplastic syndrome. 9 articles, 4 related drugs."
+description: "Health news about myelodysplastic syndrome. 9 articles, 5 related drugs."
 permalink: /news/myelodysplastic-syndrome/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # myelodysplastic syndrome News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about myelodysplastic syndrome?">
-<strong>myelodysplastic syndrome</strong> currently has <strong>9 news articles</strong> and 4 related drugs.
+<strong>myelodysplastic syndrome</strong> currently has <strong>9 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">

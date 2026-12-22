@@ -3,9 +3,9 @@ layout: default
 title: "monkey fever (kyasanur forest disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about monkey fever (kyasanur forest disease). 7 articles, 4 related drugs."
+description: "Health news about monkey fever (kyasanur forest disease). 9 articles, 4 related drugs."
 permalink: /news/kyasanur-forest-disease/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # monkey fever (kyasanur forest disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about monkey fever (kyasanur forest disease)?">
-<strong>monkey fever (kyasanur forest disease)</strong> currently has <strong>7 news articles</strong> and 4 related drugs.
+<strong>monkey fever (kyasanur forest disease)</strong> currently has <strong>9 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,23 @@ This page brings together the latest health news about “monkey fever” and li
 </ul>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [Kyasanur Forest Disease cases rise to 10 in Shimoga](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYjljYjdZLXp6Z25KMldhcmJBOUZIanAxYXlpeC1iUzk1NldyOVhSalhTSEREeE85cDdjUzdwbHBmRFhlcG1vcFN0YVpyQi1WUlR0WkNPX2g4TjYxUVVhVnhkeG5NdTE3d1dzd2RCT1JiRlZCTGg1bmpXT3dtaDdfTzMwQTcxU1ZlaV9iQTVCMFczWjJ6blltaWVTWl8teHdXcGVGUFlHcXRSQmJaUlJ4dWF3TTd4WjdRMlhvenNxYjVIbmpYcjJQNlVZWWUzbjE0VW5ZRktWZ1cxYkRHM3c?oc=5)
+
+2026-12-21
+
+Source: [Dailyhunt](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYjljYjdZLXp6Z25KMldhcmJBOUZIanAxYXlpeC1iUzk1NldyOVhSalhTSEREeE85cDdjUzdwbHBmRFhlcG1vcFN0YVpyQi1WUlR0WkNPX2g4TjYxUVVhVnhkeG5NdTE3d1dzd2RCT1JiRlZCTGg1bmpXT3dtaDdfTzMwQTcxU1ZlaV9iQTVCMFczWjJ6blltaWVTWl8teHdXcGVGUFlHcXRSQmJaUlJ4dWF3TTd4WjdRMlhvenNxYjVIbmpYcjJQNlVZWWUzbjE0VW5ZRktWZ1cxYkRHM3c?oc=5)
+
+---
+
+### [Monkey fever cases rise to 10 in Shivamogga - The Times of India](https://news.google.com/rss/articles/CBMivgFBVV95cUxQNHlTN1pHWnBabVQzNTJGYkZ5emJvbVRoQWRMajRDcW9rbkZoRU1xd2lZb0FtVlREYTlwR3o2Tjd1d3N5TWpHMUJoVDZXakV6SWZpbjM3aDBDc1VLdXc4TkxKeHVLUnY4QU5CMVZqeUNnVDIweU5TRUh1VmRpMm5PazZqRHNLaXFDM3prMDF0bFA3NHNVMXBrSW85bloyZXU4aWUzcGktNE9QeXk1WU5venlmcExIcVBkQVpWY0FB0gG-AUFVX3lxTFA0eVM3WkdacFptVDM1MkZiRnl6Ym9tVGhBZExqNENxb2tuRmhFTXF3aVlvQW1WVERhOXBHejZON3V3c3lNakcxQmhUNldqRXpJZmluMzdoMENzVUt1dzhOTEp4dUtSdjhBTkIxVmp5Q2dUMjB5TlNFSHVWZGkybk9rNmpEc0tpcUMzemswMXRsUDc0c1UxcGtJbzluWjJldThpZTNwaS00T1B5eTVZTm96eWZwTEhxUGRBWlZjQUE?oc=5)
+
+2026-12-20
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMivgFBVV95cUxQNHlTN1pHWnBabVQzNTJGYkZ5emJvbVRoQWRMajRDcW9rbkZoRU1xd2lZb0FtVlREYTlwR3o2Tjd1d3N5TWpHMUJoVDZXakV6SWZpbjM3aDBDc1VLdXc4TkxKeHVLUnY4QU5CMVZqeUNnVDIweU5TRUh1VmRpMm5PazZqRHNLaXFDM3prMDF0bFA3NHNVMXBrSW85bloyZXU4aWUzcGktNE9QeXk1WU5venlmcExIcVBkQVpWY0FB0gG-AUFVX3lxTFA0eVM3WkdacFptVDM1MkZiRnl6Ym9tVGhBZExqNENxb2tuRmhFTXF3aVlvQW1WVERhOXBHejZON3V3c3lNakcxQmhUNldqRXpJZmluMzdoMENzVUt1dzhOTEp4dUtSdjhBTkIxVmp5Q2dUMjB5TlNFSHVWZGkybk9rNmpEc0tpcUMzemswMXRsUDc0c1UxcGtJbzluWjJldThpZTNwaS00T1B5eTVZTm96eWZwTEhxUGRBWlZjQUE?oc=5)
+
+---
 
 ### [Sagara Monkey Fever Response Targets Five Villages - Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTFBlWDFOdWZ0UER1NkZpSEZyY1ZvMVFzYS02akFXTHp2THlJLWlwSkdQNVZkMEh6QkpEMVZ4WHZDTlU2Mkd5Q0hwNlRBM2E1djVIMUxOR2U0djlySVRPUDAwVEVBeFp2UlpuVXJnOGtZd3Qxcnh6UmZGMGV3?oc=5)
 

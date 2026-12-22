@@ -3,12 +3,12 @@
     {
       "url": "/news/acetazolamide/",
       "title": "Acetazolamide News",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/cardiomyopathy/",
       "title": "enlarged heart (cardiomyopathy) News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/intestinal-obstruction/",
@@ -52,17 +52,17 @@
     {
       "url": "/news/acyclovir/",
       "title": "Acyclovir News",
-      "count": 23
-    },
-    {
-      "url": "/news/sequela-of-covid-19/",
-      "title": "long COVID (sequela of covid-19) News",
-      "count": 13
+      "count": 31
     },
     {
       "url": "/news/common-wart/",
-      "title": "warts (common wart) News",
-      "count": 10
+      "title": "wart (common wart) News",
+      "count": 17
+    },
+    {
+      "url": "/news/sequela-of-covid-19/",
+      "title": "long haulers (sequela of covid-19) News",
+      "count": 14
     }
   ],
   "/drugs/adalimumab/": [
@@ -157,6 +157,11 @@
       "url": "/news/hyperthyroidism/",
       "title": "hyperthyroidism News",
       "count": 2
+    },
+    {
+      "url": "/news/prinzmetal-angina/",
+      "title": "vasospastic angina (prinzmetal angina) News",
+      "count": 1
     }
   ],
   "/drugs/amiodarone/": [
@@ -326,12 +331,12 @@
     {
       "url": "/news/atenolol/",
       "title": "Atenolol News",
-      "count": 39
+      "count": 42
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 39
+      "count": 42
     }
   ],
   "/drugs/atezolizumab/": [
@@ -644,12 +649,12 @@
     {
       "url": "/news/buprenorphine/",
       "title": "Buprenorphine News",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/lingual-facial-buccal-dyskinesia/",
       "title": "tardive dyskinesia (lingual-facial-buccal dyskinesia) News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/extrapyramidal-and-movement-disease/",
@@ -729,7 +734,12 @@
     {
       "url": "/news/calcipotriol/",
       "title": "Calcipotriol News",
-      "count": 2
+      "count": 3
+    },
+    {
+      "url": "/news/vulvovaginitis/",
+      "title": "vaginitis (vulvovaginitis) News",
+      "count": 1
     },
     {
       "url": "/news/vulvar-neoplasm/",
@@ -936,12 +946,12 @@
     {
       "url": "/news/clobazam/",
       "title": "Clobazam News",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/febrile-infection-related-epilepsy-syndrome/",
       "title": "FIRES (febrile infection-related epilepsy syndrome) News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -1257,6 +1267,11 @@
       "count": 20
     },
     {
+      "url": "/news/acne/",
+      "title": "zits (acne) News",
+      "count": 7
+    },
+    {
       "url": "/news/pneumocystosis/",
       "title": "pneumocystis pneumonia (pneumocystosis) News",
       "count": 1
@@ -1395,6 +1410,18 @@
       "count": 5
     }
   ],
+  "/drugs/digoxin/": [
+    {
+      "url": "/news/digoxin/",
+      "title": "Digoxin News",
+      "count": 1
+    },
+    {
+      "url": "/news/prinzmetal-angina/",
+      "title": "vasospastic angina (prinzmetal angina) News",
+      "count": 1
+    }
+  ],
   "/drugs/dihydrocodeine/": [
     {
       "url": "/news/dihydrocodeine/",
@@ -1433,12 +1460,12 @@
     {
       "url": "/news/donepezil/",
       "title": "Donepezil News",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/lingual-facial-buccal-dyskinesia/",
       "title": "tardive dyskinesia (lingual-facial-buccal dyskinesia) News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/extrapyramidal-and-movement-disease/",
@@ -1778,7 +1805,7 @@
     {
       "url": "/news/finasteride/",
       "title": "Finasteride News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
@@ -1802,7 +1829,7 @@
     {
       "url": "/news/flucloxacillin/",
       "title": "Flucloxacillin News",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/leprosy/",
@@ -1818,13 +1845,18 @@
       "url": "/news/conjunctivitis/",
       "title": "conjunctivitis News",
       "count": 3
+    },
+    {
+      "url": "/news/prinzmetal-angina/",
+      "title": "vasospastic angina (prinzmetal angina) News",
+      "count": 1
     }
   ],
   "/drugs/fluorescein/": [
     {
       "url": "/news/fluorescein/",
       "title": "Fluorescein News",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1835,6 +1867,11 @@
       "url": "/news/hyperthyroidism/",
       "title": "hyperthyroidism News",
       "count": 2
+    },
+    {
+      "url": "/news/prinzmetal-angina/",
+      "title": "vasospastic angina (prinzmetal angina) News",
+      "count": 1
     }
   ],
   "/drugs/fluorometholone/": [
@@ -1903,6 +1940,11 @@
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
       "count": 50
+    },
+    {
+      "url": "/news/prinzmetal-angina/",
+      "title": "vasospastic angina (prinzmetal angina) News",
+      "count": 1
     }
   ],
   "/drugs/fosfomycin/": [
@@ -1984,7 +2026,7 @@
     {
       "url": "/news/glecaprevir/",
       "title": "Glecaprevir News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -1994,7 +2036,7 @@
     {
       "url": "/news/kyasanur-forest-disease/",
       "title": "monkey fever (kyasanur forest disease) News",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/hepatitis-e-virus-infection/",
@@ -2014,13 +2056,13 @@
       "count": 50
     },
     {
-      "url": "/news/migraine-disorder/",
-      "title": "migraine (migraine disorder) News",
+      "url": "/news/alopecia/",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
-      "url": "/news/alopecia/",
-      "title": "hair loss (alopecia) News",
+      "url": "/news/migraine-disorder/",
+      "title": "migraine (migraine disorder) News",
       "count": 50
     },
     {
@@ -2086,12 +2128,12 @@
     {
       "url": "/news/iloprost/",
       "title": "Iloprost News",
-      "count": 39
+      "count": 42
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 39
+      "count": 42
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -2205,12 +2247,12 @@
     {
       "url": "/news/iron/",
       "title": "Iron News",
-      "count": 25
+      "count": 29
     },
     {
       "url": "/news/vitamin-deficiency-disorder/",
       "title": "vitamin deficiency (vitamin deficiency disorder) News",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/isoniazid/": [
@@ -2248,12 +2290,17 @@
     {
       "url": "/news/ivermectin/",
       "title": "Ivermectin News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/anogenital-human-papillomavirus-infection/",
       "title": "genital warts (anogenital human papillomavirus infection) News",
       "count": 2
+    },
+    {
+      "url": "/news/vulvovaginitis/",
+      "title": "vaginitis (vulvovaginitis) News",
+      "count": 1
     },
     {
       "url": "/news/candidiasis-invasive/",
@@ -2309,7 +2356,7 @@
     {
       "url": "/news/nephrolithiasis/",
       "title": "kidney stones (nephrolithiasis) News",
-      "count": 31
+      "count": 34
     },
     {
       "url": "/news/bile-duct-neoplasm/",
@@ -2369,7 +2416,7 @@
     {
       "url": "/news/ledipasvir/",
       "title": "Ledipasvir News",
-      "count": 42
+      "count": 44
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -2379,7 +2426,7 @@
     {
       "url": "/news/kyasanur-forest-disease/",
       "title": "monkey fever (kyasanur forest disease) News",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/hepatitis-e-virus-infection/",
@@ -2511,6 +2558,18 @@
       "count": 3
     }
   ],
+  "/drugs/losartan/": [
+    {
+      "url": "/news/losartan/",
+      "title": "Losartan News",
+      "count": 1
+    },
+    {
+      "url": "/news/prinzmetal-angina/",
+      "title": "vasospastic angina (prinzmetal angina) News",
+      "count": 1
+    }
+  ],
   "/drugs/mebendazole/": [
     {
       "url": "/news/mebendazole/",
@@ -2619,12 +2678,12 @@
     {
       "url": "/news/metoprolol/",
       "title": "Metoprolol News",
-      "count": 42
+      "count": 45
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 39
+      "count": 42
     },
     {
       "url": "/news/trichotillomania/",
@@ -2680,7 +2739,7 @@
     {
       "url": "/news/hypotensive-disorder/",
       "title": "low blood pressure (hypotensive disorder) News",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/minoxidil/": [
@@ -3152,12 +3211,12 @@
     {
       "url": "/news/papaverine/",
       "title": "Papaverine News",
-      "count": 19
+      "count": 21
     },
     {
       "url": "/news/venous-thromboembolism/",
-      "title": "deep vein thrombosis (venous thromboembolism) News",
-      "count": 19
+      "title": "pulmonary embolism (venous thromboembolism) News",
+      "count": 21
     }
   ],
   "/drugs/paromomycin/": [
@@ -3352,7 +3411,7 @@
     {
       "url": "/news/pibrentasvir/",
       "title": "Pibrentasvir News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -3362,7 +3421,7 @@
     {
       "url": "/news/kyasanur-forest-disease/",
       "title": "monkey fever (kyasanur forest disease) News",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/hepatitis-e-virus-infection/",
@@ -3612,7 +3671,7 @@
     {
       "url": "/news/propafenone/",
       "title": "Propafenone News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
@@ -3625,6 +3684,11 @@
       "count": 2
     },
     {
+      "url": "/news/prinzmetal-angina/",
+      "title": "vasospastic angina (prinzmetal angina) News",
+      "count": 1
+    },
+    {
       "url": "/news/arrhythmogenic-right-ventricular-cardiomyopathy/",
       "title": "arrhythmogenic right ventricular cardiomyopathy News",
       "count": 1
@@ -3634,12 +3698,12 @@
     {
       "url": "/news/pyrazinamide/",
       "title": "Pyrazinamide News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/lyme-disease/",
       "title": "lyme disease News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/chronic-otitis-media/",
@@ -3670,12 +3734,17 @@
     {
       "url": "/news/ramipril/",
       "title": "Ramipril News",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "bleed on the brain (intracerebral hemorrhage) News",
       "count": 28
+    },
+    {
+      "url": "/news/prinzmetal-angina/",
+      "title": "vasospastic angina (prinzmetal angina) News",
+      "count": 1
     },
     {
       "url": "/news/cerebral-artery-occlusion/",
@@ -3741,7 +3810,7 @@
     {
       "url": "/news/thrombocytopenia/",
       "title": "low platelet count (thrombocytopenia) News",
-      "count": 7
+      "count": 9
     }
   ],
   "/drugs/rifabutin/": [
@@ -3934,6 +4003,18 @@
       "count": 3
     }
   ],
+  "/drugs/saccharin/": [
+    {
+      "url": "/news/saccharin/",
+      "title": "Saccharin News",
+      "count": 3
+    },
+    {
+      "url": "/news/ventricular-tachycardia/",
+      "title": "ventricular tachycardia News",
+      "count": 3
+    }
+  ],
   "/drugs/sacubitril/": [
     {
       "url": "/news/sacubitril/",
@@ -4069,7 +4150,7 @@
     {
       "url": "/news/sofosbuvir/",
       "title": "Sofosbuvir News",
-      "count": 42
+      "count": 44
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -4079,7 +4160,7 @@
     {
       "url": "/news/kyasanur-forest-disease/",
       "title": "monkey fever (kyasanur forest disease) News",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/hepatitis-e-virus-infection/",
@@ -4401,14 +4482,19 @@
       "count": 50
     },
     {
+      "url": "/news/hypertension/",
+      "title": "high blood pressure (hypertension) News",
+      "count": 42
+    },
+    {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
       "count": 39
     },
     {
-      "url": "/news/hypertension/",
-      "title": "high blood pressure (hypertension) News",
-      "count": 39
+      "url": "/news/vascular-disease/",
+      "title": "vascular disease News",
+      "count": 4
     },
     {
       "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
@@ -4418,11 +4504,6 @@
     {
       "url": "/news/open-angle-glaucoma/",
       "title": "open-angle glaucoma News",
-      "count": 3
-    },
-    {
-      "url": "/news/vascular-disease/",
-      "title": "vascular disease News",
       "count": 3
     }
   ],
@@ -4525,6 +4606,18 @@
     {
       "url": "/news/neovascular-glaucoma/",
       "title": "neovascular glaucoma News",
+      "count": 1
+    }
+  ],
+  "/drugs/valsartan/": [
+    {
+      "url": "/news/valsartan/",
+      "title": "Valsartan News",
+      "count": 1
+    },
+    {
+      "url": "/news/prinzmetal-angina/",
+      "title": "vasospastic angina (prinzmetal angina) News",
       "count": 1
     }
   ],

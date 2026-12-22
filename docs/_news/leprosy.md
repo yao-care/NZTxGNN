@@ -3,9 +3,9 @@ layout: default
 title: "leprosy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about leprosy. 20 articles, 7 related drugs."
+description: "Health news about leprosy. 20 articles, 8 related drugs."
 permalink: /news/leprosy/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # leprosy News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about leprosy?">
-<strong>leprosy</strong> currently has <strong>20 news articles</strong> and 7 related drugs.
+<strong>leprosy</strong> currently has <strong>20 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">

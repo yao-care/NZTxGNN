@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dapsone. 1 predicted indications."
 permalink: /news/dapsone/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Dapsone News
@@ -55,11 +55,21 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUx
 
 ---
 
+### [Upadacitinib vs Abrocitinib Acne Findings: Diego Ruiz Dasilva, MD](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdTVMcExQQWVld1E5RWtCczExRVNjYzZ6UHNfUUFEUmROSERCaFliV2MzWDM0WHBzUWtDSDZkQUxyVFhmbHZrNEFmdkZKOGpJVlZoSGRFOWNEcV9SaW5mdmJHU0VlUm9EMzVnamNTakw2dlFJSUxBRnVRcHFiUlFyYWZuZ0x4Xzd6Vjdzdk1hT3UyRGxzTFZ3?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Upadacitinib</span> <span class="news-indication-tag">acne</span>
+
+<span class="news-basis">Link: “acne” → original (approved) indication</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdTVMcExQQWVld1E5RWtCczExRVNjYzZ6UHNfUUFEUmROSERCaFliV2MzWDM0WHBzUWtDSDZkQUxyVFhmbHZrNEFmdkZKOGpJVlZoSGRFOWNEcV9SaW5mdmJHU0VlUm9EMzVnamNTakw2dlFJSUxBRnVRcHFiUlFyYWZuZ0x4Xzd6Vjdzdk1hT3UyRGxzTFZ3?oc=5)
+
+---
+
 ### [JAK Inhibitor Acne in Atopic Dermatitis: Diego Ruiz Dasilva, MD](https://news.google.com/rss/articles/CBMilAFBVV95cUxNY3lsNzhjWGdiSVNjM2xnc0J1ZjByOGJlVG9iS2s1SlEzYWFBUDZ2SnZLTkdlZXpPNFU2d2Z4TjRIZGhRTjdWZHNnd1VsbG5iTzItNHJlZHFBd3BscFBodDR5V2tFdzhDalpzMWZrNmJlSU00MlU5ZVRQZERqUnBsSmp4QU9KeVhNT2xhTE5obW8zcXdU?oc=5)
 
-2026-12-21 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+2026-12-21 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">acne</span>
 
-<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
+<span class="news-basis">Link: “dermatitis” → original (approved) indication; “acne” → original (approved) indication</span>
 
 Source: [HCPLive](https://news.google.com/rss/articles/CBMilAFBVV95cUxNY3lsNzhjWGdiSVNjM2xnc0J1ZjByOGJlVG9iS2s1SlEzYWFBUDZ2SnZLTkdlZXpPNFU2d2Z4TjRIZGhRTjdWZHNnd1VsbG5iTzItNHJlZHFBd3BscFBodDR5V2tFdzhDalpzMWZrNmJlSU00MlU5ZVRQZERqUnBsSmp4QU9KeVhNT2xhTE5obW8zcXdU?oc=5)
 
@@ -225,6 +235,16 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUx
 
 ---
 
+### [Doxycycline use for acne tied to 30-fold increase in antibiotic resistance genes in throat](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaDZSOTczajA3bENoYW1TYzZwSDFRaEJnZEFqVEwxcUFqQWxVYl9XZ0xseUtHZHVMYUJscnZ6S3lKcHAyRWI0ZWpTMGNTWGdqOF9wM0x5OUVmc3VZQWN4bzRHUUp0SnpjMGtqeTFoS25ORnRFS1gyX0FwVWtFbUtRTFltMnVlamVDQ29tdUFBNGtYeENpeXo4aEdRTzQxQU5IYUt3cmQxN25TXzE3N1p3ZWw2RGVzV3M4ZXZLSjlQSHU?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Doxycycline</span> <span class="news-indication-tag">acne</span>
+
+<span class="news-basis">Link: “acne” → original (approved) indication</span>
+
+Source: [CIDRAP](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaDZSOTczajA3bENoYW1TYzZwSDFRaEJnZEFqVEwxcUFqQWxVYl9XZ0xseUtHZHVMYUJscnZ6S3lKcHAyRWI0ZWpTMGNTWGdqOF9wM0x5OUVmc3VZQWN4bzRHUUp0SnpjMGtqeTFoS25ORnRFS1gyX0FwVWtFbUtRTFltMnVlamVDQ29tdUFBNGtYeENpeXo4aEdRTzQxQU5IYUt3cmQxN25TXzE3N1p3ZWw2RGVzV3M4ZXZLSjlQSHU?oc=5)
+
+---
+
 ### [Chewable Oclacitinib Linked to Easier Dosing in Dogs With Dermatitis](https://news.google.com/rss/articles/CBMimAFBVV95cUxOOXE4d1ZnaTZKdXdxTHhZS1JkM3RUVGhuWHMzdmZyN1VOU1ZPdVI0NmlGWlZNMjR3OUw4Z0E4cVVwbmgtVXcwa0VtQk5HX2VYcWZfSkMtMUxKZEpKanR2M1FRaVNIWDBCWFh4RHBlSDlELWMyZ2tWZGtjQU0xa09RWEZUbWFmak5sbzBDeVpCbDNqSVlDbnVfWA?oc=5)
 
 2026-12-18 <span class="news-indication-tag">dermatitis</span>
@@ -325,6 +345,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ0t1Tz
 
 ---
 
+### [Hero Cosmetics Mighty Patch Mini Invisible+ Acne Pimple Patches, 30 Ct | X-Small 10mm, Daytime Hydrocolloid Acne Patches, for Covering Zits & Blemishes, Blends Into Skin, Korean Skincare - Whole Foods Market](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcFA4akY5LTJFaW93TWF6S2FnamlpZDZvVXNWa1RJanppMlRxb05GM2FmRUhWb0NjTmVqdkVsNnZFN0ZCMlJVTF9lZmtiTjlJTGtNRnVfM1U1NF9yR1FBeGw5QnJKNEI3TWl6bDI5cHhtT01CVVhoZlNVMEpKUGkzWmpCSGQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">acne</span>
+
+<span class="news-basis">Link: “acne” → original (approved) indication</span>
+
+Source: [Whole Foods Market](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcFA4akY5LTJFaW93TWF6S2FnamlpZDZvVXNWa1RJanppMlRxb05GM2FmRUhWb0NjTmVqdkVsNnZFN0ZCMlJVTF9lZmtiTjlJTGtNRnVfM1U1NF9yR1FBeGw5QnJKNEI3TWl6bDI5cHhtT01CVVhoZlNVMEpKUGkzWmpCSGQ?oc=5)
+
+---
+
 ### [Prisons service unveils 10-year, leprosy, lung health policy - Kenya News Agency](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMmkzcUQ5QVVpdXFLVzA3UThiRWxuTVIwSWtOZER5N0NUVmV0RzBHb0tUNGFDVi1NSHA1MzR2YTRPT3FISG12YUlBNzJaVmg0dEF2c1NHTzVka25NSHI0d0t3ZFNlX01XVHAtRVhEaWpzWXNfcWhKNFJod0dwQk82a3JNY0E1NWM1ZTJVUXgtRWU?oc=5)
 
 2026-12-17 <span class="news-indication-tag">leprosy</span>
@@ -332,6 +362,26 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ0t1Tz
 <span class="news-basis">Link: “leprosy” → original (approved) indication</span>
 
 Source: [Kenya News Agency](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMmkzcUQ5QVVpdXFLVzA3UThiRWxuTVIwSWtOZER5N0NUVmV0RzBHb0tUNGFDVi1NSHA1MzR2YTRPT3FISG12YUlBNzJaVmg0dEF2c1NHTzVka25NSHI0d0t3ZFNlX01XVHAtRVhEaWpzWXNfcWhKNFJod0dwQk82a3JNY0E1NWM1ZTJVUXgtRWU?oc=5)
+
+---
+
+### [Mighty Patch™ Invisible+ Patch – The Barely-There Daytime Hydrocolloid Acne Pimple Patch for Covering Zits and Blemishes, Tapered Edges Designed to Blend Into Skin (72ct) (Pack of 2) - Whole Foods Market](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaWRLd25GZG1MWEdsTnRzcXExdXl6UHd5U25HVDdrdzg0b20zQlBsQndjY2FtXzR1S1NxOUNmZ2tUbFBuX2lIbW5XOU1LSm0wRkpkbmg3emNLMEU2SE1ybnJjRWthcWtja29DckpVV05DWEZVdkhHNkI2VnpkZGVFMV9uS2Y?oc=5)
+
+2026-12-17 <span class="news-indication-tag">acne</span>
+
+<span class="news-basis">Link: “acne” → original (approved) indication</span>
+
+Source: [Whole Foods Market](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaWRLd25GZG1MWEdsTnRzcXExdXl6UHd5U25HVDdrdzg0b20zQlBsQndjY2FtXzR1S1NxOUNmZ2tUbFBuX2lIbW5XOU1LSm0wRkpkbmg3emNLMEU2SE1ybnJjRWthcWtja29DckpVV05DWEZVdkhHNkI2VnpkZGVFMV9uS2Y?oc=5)
+
+---
+
+### [Sable Lager takes centre stage as Delta backs ZITS Games - Newsday - NewsDay Zimbabwe](https://news.google.com/rss/articles/CBMikgFBVV95cUxQRTFFaktYdTdfYUF4a0JmelN4allqZ2d5czQzTHpwNWd0NnM2QV9wSTNtWi1mcEx4bW53Sll3V093Y3FxbnJlMGR4QlBaMWgxN0lsNW1YdWdJa3hPS2NoYW56MUdWdHBsaUhOYjJ6dTEzRnZYeFdXVmNLMk5EcTNKZVpCcU8zVlo3UE9Dc3V6U0pWZw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">zits</span>
+
+<span class="news-basis">Link: “zits” → original (approved) indication</span>
+
+Source: [NewsDay Zimbabwe](https://news.google.com/rss/articles/CBMikgFBVV95cUxQRTFFaktYdTdfYUF4a0JmelN4allqZ2d5czQzTHpwNWd0NnM2QV9wSTNtWi1mcEx4bW53Sll3V093Y3FxbnJlMGR4QlBaMWgxN0lsNW1YdWdJa3hPS2NoYW56MUdWdHBsaUhOYjJ6dTEzRnZYeFdXVmNLMk5EcTNKZVpCcU8zVlo3UE9Dc3V6U0pWZw?oc=5)
 
 ---
 
@@ -415,6 +465,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQM
 
 ---
 
+### [Social Media Portrayal of Isotretinoin in Acne-Related Content: A Cross-Sectional Content Analysis](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR0RKOWR5a3BFR0drRi1kNFp3dzRFNC1IRDJyeXlicnlPZTN5YVRUR3FDdlpwOXI3TmRuS3AzY09HaUlJeVJXSHljNm1nb0NOVksycDFYZWlITWxLVF9Tc09sUFhlMXRwY09nWHJPY2ttbUJNWkQtbVVuMEQtZktOdlIyb3RIUTZza1VpdUNnc29ncDR4QVdvU1d4b0VnOUdINVlVV3lpMWRhQ0pxWjRCZllYcVlNZVBiUkpiWFlmS0xhSjZzZmNIQ1oxYUFRdDJ4X0E?oc=5)
+
+2026-12-13 <span class="news-drug-tag">Isotretinoin</span> <span class="news-indication-tag">acne</span>
+
+<span class="news-basis">Link: “acne” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR0RKOWR5a3BFR0drRi1kNFp3dzRFNC1IRDJyeXlicnlPZTN5YVRUR3FDdlpwOXI3TmRuS3AzY09HaUlJeVJXSHljNm1nb0NOVksycDFYZWlITWxLVF9Tc09sUFhlMXRwY09nWHJPY2ttbUJNWkQtbVVuMEQtZktOdlIyb3RIUTZza1VpdUNnc29ncDR4QVdvU1d4b0VnOUdINVlVV3lpMWRhQ0pxWjRCZllYcVlNZVBiUkpiWFlmS0xhSjZzZmNIQ1oxYUFRdDJ4X0E?oc=5)
+
+---
+
 ### [Is It Okay to Use Self-Tanners if You Have Atopic Dermatitis? - Yahoo Health](https://news.google.com/rss/articles/CBMiswFBVV95cUxQd1lINnFaU2d4VER3cU5zYVZLT2JYUkk2bC1FUU5xUFRFQlFEd20wVkVvajJXaWVBVzlFNmw1OHZoTE54MkJXbkFEVnREVkdrTUpLNWsxcHJiRl85RThjRTlxVnlIeE1Ld1JoMUp2blFCSm5jRnU2MkR3LVVXN29Vem55Uk96WkFJVEtla0dzNlRucjRNSTJ0NVN2bi0xc29ZSU1tNDgwQW5VOGkzNmNsOGpWQQ?oc=5)
 
 2026-12-11 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
@@ -472,66 +532,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQRHlmZk
 <span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
 
 Source: [DocWireNews](https://news.google.com/rss/articles/CBMisgFBVV95cUxPQnZ3MWJ6MC1BdmZnWG1GRlliYnk1WV9fWmFualFoM2N5WS13Q000bFE4b3pvQkpuNmJpNVJjWkgtRTBlSmdaZ2s0SDVrdlhuUjN1b29WR3d5OXVBa2xzMzhGbWphRWF1X013Z25ibDN4WjBjNkZUYUc0X0dwYnoweWwzWjUwRlQybTJIRy1EZFJGOW1fODROdzJsV3g2SXB5QklNZ1B5b3oyVEZqaFZBbVV3?oc=5)
-
----
-
-### [Delhi leprosy reporting made compulsory as searches expand - Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTE10cDVYekNZYlFZZjdtU2JnM0MzbXI1V0dxdWNIM2ItZEY5WkxqTHNXejNObDJhUHlXODFWUThZVWhwVjlKR1lEU3JINE1ZOHctLXRGZG5rX3lHaWVUaTA1UDE5cVZGdUlBU1lzRWQyUlJMTURNc0twR0VR?oc=5)
-
-2026-12-09 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → original (approved) indication</span>
-
-Source: [Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTE10cDVYekNZYlFZZjdtU2JnM0MzbXI1V0dxdWNIM2ItZEY5WkxqTHNXejNObDJhUHlXODFWUThZVWhwVjlKR1lEU3JINE1ZOHctLXRGZG5rX3lHaWVUaTA1UDE5cVZGdUlBU1lzRWQyUlJMTURNc0twR0VR?oc=5)
-
----
-
-### [Govt makes reporting of leprosy cases mandatory](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMGkwaHk5dzNVQXA0alZiTm5taWtLazZYRGtDNXFxYnFfN0FFZTl0M3JMcnhocjhIRlY5S3JHRWt1c2F0aXdYQnNERHRod1p1QnlwbDUwazRYYUhWNjJfMGZMN0JaV201VXBzTkRNR0NmWGxfTlNPblJLOGVNU1FFdGs4MUxrU0FDN2JuYmVoXzk3OUd50gGaAUFVX3lxTE5wdFpObml4TTcwMmFoaGFWMmptU3FLRzRsd1o2SDJ4S2d0bHNSaDUxRGFiVkx0U1NIcUpBSXgtd2xjMmQ4SGlqTy10Mnp0amsyVFhGZVZmd0o5T2dnb0JySUJscEVMTmpBSThPT3JhdmRHSVVheTVoX3BJd0xTRWRGekFJVVdOdUVwN3JFNDAwSllKel9YSHlzQXc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → original (approved) indication</span>
-
-Source: [MillenniumPost](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMGkwaHk5dzNVQXA0alZiTm5taWtLazZYRGtDNXFxYnFfN0FFZTl0M3JMcnhocjhIRlY5S3JHRWt1c2F0aXdYQnNERHRod1p1QnlwbDUwazRYYUhWNjJfMGZMN0JaV201VXBzTkRNR0NmWGxfTlNPblJLOGVNU1FFdGs4MUxrU0FDN2JuYmVoXzk3OUd50gGaAUFVX3lxTE5wdFpObml4TTcwMmFoaGFWMmptU3FLRzRsd1o2SDJ4S2d0bHNSaDUxRGFiVkx0U1NIcUpBSXgtd2xjMmQ4SGlqTy10Mnp0amsyVFhGZVZmd0o5T2dnb0JySUJscEVMTmpBSThPT3JhdmRHSVVheTVoX3BJd0xTRWRGekFJVVdOdUVwN3JFNDAwSllKel9YSHlzQXc?oc=5)
-
----
-
-### [Delhi govt launches leprosy survey, makes reporting of cases compulsory](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSFQ4SUZGNTdYalptVDdKRHNRa3VSRFI5NTlUaVR6ektMSlVxUy15V1REY212NDk2NTRjWUlYLWZ4Uy1tMkFhcXU2eFdCN1JLX29aRTJzR3BXLS0xQU1jdnJiQUVRTDROT29udGdvQk05bEQzSEZReXpnQUN0ak14cDJPUDVlWXRic1dkdG1raWE4aDhj?oc=5)
-
-2026-12-09 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → original (approved) indication</span>
-
-Source: [tennews.in](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSFQ4SUZGNTdYalptVDdKRHNRa3VSRFI5NTlUaVR6ektMSlVxUy15V1REY212NDk2NTRjWUlYLWZ4Uy1tMkFhcXU2eFdCN1JLX29aRTJzR3BXLS0xQU1jdnJiQUVRTDROT29udGdvQk05bEQzSEZReXpnQUN0ak14cDJPUDVlWXRic1dkdG1raWE4aDhj?oc=5)
-
----
-
-### [Patients seek aid reforms as state rolls out leprosy detection drive - The Times of India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTHEtbHpZS3dUYUx2Z2RfbGFpbGs5eG9VM0czcm1hYXBLM3BUbUlJS0lzTlpwaGpUQlZISWZZUkRWd1F1ODluWDJBTllSOWlTZjdHaEtLWGRTRWtiUWRCZUhORkMzaUstb3hwZ3FTZFFzbFJjVHdYYWxrYkV1cXA4NHZhM2hVS0VmU2RTN3V2aFJKaWIzcVlFcTFoSG1JSVNlZkczWXUzRWpmRTRLRlVwaXI2S3ZBQ1hKVks5V3BxNXQxNEhFakpmZzZpd2hzWTd0azZpa0t1R2dqQdIB3wFBVV95cUxNNUFRaHpWelI3WkFTZFlyNl9DSE5Ua1VDdThXSVFkeFhFUnVfUWlvd2FqRWVwY2syY1R1WmE0YjRzR3hpcTM5OEZKekdDSmVYWmtBRllJWHpQX0FrQzE2dWRBNmpSWUhRcUpKQUZiajIyR2c2QnkwYWxncEdDeDA5Yy1QdGtyb2NHaHJ3ZzVXcG44QjlMWWtXMHp0NTRxTkJmZTg2dnBVa2hPS3V4TTg1OWpGNFFrazdFNkJxMTdodnlNWnZIRzFSc2NSeHVHcnVUZjA3TEpnZUpmRHZfTkJR?oc=5)
-
-2026-12-09 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → original (approved) indication</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTHEtbHpZS3dUYUx2Z2RfbGFpbGs5eG9VM0czcm1hYXBLM3BUbUlJS0lzTlpwaGpUQlZISWZZUkRWd1F1ODluWDJBTllSOWlTZjdHaEtLWGRTRWtiUWRCZUhORkMzaUstb3hwZ3FTZFFzbFJjVHdYYWxrYkV1cXA4NHZhM2hVS0VmU2RTN3V2aFJKaWIzcVlFcTFoSG1JSVNlZkczWXUzRWpmRTRLRlVwaXI2S3ZBQ1hKVks5V3BxNXQxNEhFakpmZzZpd2hzWTd0azZpa0t1R2dqQdIB3wFBVV95cUxNNUFRaHpWelI3WkFTZFlyNl9DSE5Ua1VDdThXSVFkeFhFUnVfUWlvd2FqRWVwY2syY1R1WmE0YjRzR3hpcTM5OEZKekdDSmVYWmtBRllJWHpQX0FrQzE2dWRBNmpSWUhRcUpKQUZiajIyR2c2QnkwYWxncEdDeDA5Yy1QdGtyb2NHaHJ3ZzVXcG44QjlMWWtXMHp0NTRxTkJmZTg2dnBVa2hPS3V4TTg1OWpGNFFrazdFNkJxMTdodnlNWnZIRzFSc2NSeHVHcnVUZjA3TEpnZUpmRHZfTkJR?oc=5)
-
----
-
-### [Delhi makes leprosy reporting mandatory, steps up search for new cases - India Today](https://news.google.com/rss/articles/CBMixAFBVV95cUxPWnlYbUZNZzFHS1hheUlBOFRzWTEyZzlGbmxtNU1OaXBOclRYbWJnZ3o1LUtqVXA3LTd2eDdnbGtfWVpaM0s1NU5yNnlKWE9qbElUTHdYSlBxMlQ5SlNJUDQyUWdEN3ZOQmhNaHRTVmxpWS0tSFVIV29PSnprdmJWa1JyS0N6STlpcS1CQmt3Y2E5S3djYnpaWVYxdTg4U1NScHZlLVVCZnEyaVVGSHV4Sk5KWUFBdzN4dWw2eGlmZUdZM08x?oc=5)
-
-2026-12-09 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → original (approved) indication</span>
-
-Source: [India Today](https://news.google.com/rss/articles/CBMixAFBVV95cUxPWnlYbUZNZzFHS1hheUlBOFRzWTEyZzlGbmxtNU1OaXBOclRYbWJnZ3o1LUtqVXA3LTd2eDdnbGtfWVpaM0s1NU5yNnlKWE9qbElUTHdYSlBxMlQ5SlNJUDQyUWdEN3ZOQmhNaHRTVmxpWS0tSFVIV29PSnprdmJWa1JyS0N6STlpcS1CQmt3Y2E5S3djYnpaWVYxdTg4U1NScHZlLVVCZnEyaVVGSHV4Sk5KWUFBdzN4dWw2eGlmZUdZM08x?oc=5)
-
----
-
-### [Delhi makes leprosy reporting mandatory - The Statesman](https://news.google.com/rss/articles/CBMingFBVV95cUxOaXd3cDNpdEItcC02QUFuQl9BVzhiUFkzbmtBOXA4Sk12VHY5Q21fTTRRSmZuN20yQjlYM0pBVVZxVElGM2xQWVZHYkNPMlVsRTJIdnVTTWFyUWF2RWJyTDNMVHY4d2E0VFBMQVZRaHd5RWZ2Znh0a1ZyRUdjRl9HQTNXanQ5OTZuVDJjR0tIRFQzTTFkVVlMczZ0MVpTZ9IBowFBVV95cUxOZ0hhRkdMVDI5TUFsNlZRWWVBaUEwMy00aEdfRlFfXzJqWXpxTkVrYXM1LVR2aE9IM0RtRUp1RjlnZzc5QmxFOFk5LXVQUmVZQ0tOWUhWX3ZFMXBmbkhTYmZicWhRelJnaTczcjRZVVNMZzFHY1RjcXQ3VE9LZHp1NFdlVms2SEQtTXdSNUtFT1VhdzdGOE5mRXdIbC1Ub3EzMTI4?oc=5)
-
-2026-12-09 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → original (approved) indication</span>
-
-Source: [The Statesman](https://news.google.com/rss/articles/CBMingFBVV95cUxOaXd3cDNpdEItcC02QUFuQl9BVzhiUFkzbmtBOXA4Sk12VHY5Q21fTTRRSmZuN20yQjlYM0pBVVZxVElGM2xQWVZHYkNPMlVsRTJIdnVTTWFyUWF2RWJyTDNMVHY4d2E0VFBMQVZRaHd5RWZ2Znh0a1ZyRUdjRl9HQTNXanQ5OTZuVDJjR0tIRFQzTTFkVVlMczZ0MVpTZ9IBowFBVV95cUxOZ0hhRkdMVDI5TUFsNlZRWWVBaUEwMy00aEdfRlFfXzJqWXpxTkVrYXM1LVR2aE9IM0RtRUp1RjlnZzc5QmxFOFk5LXVQUmVZQ0tOWUhWX3ZFMXBmbkhTYmZicWhRelJnaTczcjRZVVNMZzFHY1RjcXQ3VE9LZHp1NFdlVms2SEQtTXdSNUtFT1VhdzdGOE5mRXdIbC1Ub3EzMTI4?oc=5)
 
 ---
 

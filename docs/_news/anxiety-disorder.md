@@ -3,9 +3,9 @@ layout: default
 title: "anxiety disorders (anxiety disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anxiety disorders (anxiety disorder). 4 articles, 2 related drugs."
+description: "Health news about anxiety disorders (anxiety disorder). 4 articles, 3 related drugs."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # anxiety disorders (anxiety disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about anxiety disorders (anxiety disorder)?">
-<strong>anxiety disorders (anxiety disorder)</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
+<strong>anxiety disorders (anxiety disorder)</strong> currently has <strong>4 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">

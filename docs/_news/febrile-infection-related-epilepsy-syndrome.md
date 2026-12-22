@@ -3,9 +3,9 @@ layout: default
 title: "FIRES (febrile infection-related epilepsy syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about FIRES (febrile infection-related epilepsy syndrome). 9 articles, 1 related drugs."
+description: "Health news about FIRES (febrile infection-related epilepsy syndrome). 10 articles, 1 related drugs."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
 # FIRES (febrile infection-related epilepsy syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “FIRES” and lists the
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [NYC hospital fires doctor after dozens of pregnant patients were prescribed drugs without consent - Los Angeles Times](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeWZpNUkyQjZEeWdocE5xNnVuQWJFcVZQMnhmZmIzT1FsdUFIeENXVTIteDhCQkVHc2JzUmg1S0dOUnhSTC01RU84NERkc1YyUzd5dk82YktfX202M0s1MGRpdnRjQnJUUWFyZ1ZXdXhYdmY5Qm82VW5FdENwU2VwSGdXQm1TMjEwOGlzYUJuNXJMWktFdGdweEdVTGhqRDhldlZON0tqUXFsbllETWszeEJTc2lSeksyckhJYUViTHBDZWpDcEFEaFBTdk5KMVJ1NnZENWhzTEVuMmxXWXY4TnhVckRXZw?oc=5)
+
+2026-12-21
+
+Source: [Los Angeles Times](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeWZpNUkyQjZEeWdocE5xNnVuQWJFcVZQMnhmZmIzT1FsdUFIeENXVTIteDhCQkVHc2JzUmg1S0dOUnhSTC01RU84NERkc1YyUzd5dk82YktfX202M0s1MGRpdnRjQnJUUWFyZ1ZXdXhYdmY5Qm82VW5FdENwU2VwSGdXQm1TMjEwOGlzYUJuNXJMWktFdGdweEdVTGhqRDhldlZON0tqUXFsbllETWszeEJTc2lSeksyckhJYUViTHBDZWpDcEFEaFBTdk5KMVJ1NnZENWhzTEVuMmxXWXY4TnhVckRXZw?oc=5)
+
+---
 
 ### [Why can hot, dry air increase the risk of forest fires in Washington state?](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTFVWLW5qMVZIbHZsUEtZNTdvMzVqRDBHc09WRUgxSGZ2REhLdkloWTZHMno4WXdWZVFRNEZ3eExQV29OY0xzRWJOTEhJcnlqOF9sS1NjWkRRLWNpVFJWaGQ4LWEybnFKcUd1YkhJa0ZWRHJJV1I4a2xfNGJpOHdkczRNSE1YdnVURkdlNl95SXU2S3BDeUZKeUZqa1BFTmN5eXVqUGFiVS1fdw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Midodrine. 10 predicted indications."
 permalink: /news/midodrine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Midodrine News
@@ -71,6 +71,16 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3M1
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Magzter](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdVFaaHdLS1JQQVo5WGlETjZDTDBqSlVuZHZ0blJLX1A0SVZia3BMUExmOEJyaVZkTE4wOWpJMzBkMnlVZ3NwOUhrYzNON0tXbEZWdTNmcjVMaDVEWVhaUjd5VzNiN0dUelJBTXJZSkFrZVZFYmdHSjYtVUhUY25xUXRPUXZ6cW1SSmQ0cEs4UXdxcGg2M05WZmlMVHdHVUNVZHdxaw?oc=5)
+
+---
+
+### [Male patient with dehydration and low blood pressure en route, West Palm Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcVdXOGlkN3Y4OFNLeUVLZzFZaXlORjdVZ2UzM2o0blBoZUNkWE9iWHM4OHc1Rl80TXhHN0t4NTR0NG1IWkpaOGk0Zkd4NnRGTnc2WkJ5ODVqaVdLUzd5ZEpnWVJFUmZ2TnF5bUQ3TDBxRzk3QTdFREp1bzFBWFNyTmh2ZnRmOXBMcWdCdnlxUW4xNTJfTzEyUTIzb2s5aldtWVpxcFVnLTVYSm9QczkwRFlTX3QzSjl5S1kxak1XTDViamVBQVJaNktTMVhQRjNuaXViWjlORkZVQQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “low blood pressure” → predicted indication “hypotensive disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcVdXOGlkN3Y4OFNLeUVLZzFZaXlORjdVZ2UzM2o0blBoZUNkWE9iWHM4OHc1Rl80TXhHN0t4NTR0NG1IWkpaOGk0Zkd4NnRGTnc2WkJ5ODVqaVdLUzd5ZEpnWVJFUmZ2TnF5bUQ3TDBxRzk3QTdFREp1bzFBWFNyTmh2ZnRmOXBMcWdCdnlxUW4xNTJfTzEyUTIzb2s5aldtWVpxcFVnLTVYSm9QczkwRFlTX3QzSjl5S1kxak1XTDViamVBQVJaNktTMVhQRjNuaXViWjlORkZVQQ?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Drug Topics](https://news.google.com/rss/articles/CBMihgFBVV95cUxOanR0N
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMmVlWm8yODFDeXNIS3Z0UnZmNTJlMFUzUlhKaXlPcVV1TFZyWktwOFJTRkgwTHFTTFcxbDREQVpmLWlMcU5xRWxEcjNnWUlIazUzOE5xNldPQ3lzV3owNmlWbWZLSGs4U25yRnRIWVUxbkJ3a09SZlVCQXZTQ0ZCb055d1FyRUNoc01IUWQ4WW4zeGs?oc=5)
-
----
-
-### [Only ADHD Symptoms Consistently Predict Mind Wandering in Non-Clinical Sample](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVZDY01NNUx4U1l5TTF0TUNLcnVPS0hzN29lbzRJM0dpODJnMHZGVGVBNjNfZURkV185Y3E5UkduYlprekh4UUQ3a1dtb0VobF9qenNhdnU5MEY0VU1seWpJNVJLcXV4VEF3T1dLeTlWSjV0ZFJOWnBpX0hMY3FrcnpTSERPcm1vZldCaFpKU0dpOEdkU1R3Ty1sNkZsQkJTYmR6bQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVZDY01NNUx4U1l5TTF0TUNLcnVPS0hzN29lbzRJM0dpODJnMHZGVGVBNjNfZURkV185Y3E5UkduYlprekh4UUQ3a1dtb0VobF9qenNhdnU5MEY0VU1seWpJNVJLcXV4VEF3T1dLeTlWSjV0ZFJOWnBpX0hMY3FrcnpTSERPcm1vZldCaFpKU0dpOEdkU1R3Ty1sNkZsQkJTYmR6bQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "common cold News"
 parent: Health News
 nav_exclude: true
-description: "Health news about common cold. 11 articles, 2 related drugs."
+description: "Health news about common cold. 11 articles, 3 related drugs."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # common cold News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about common cold?">
-<strong>common cold</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
+<strong>common cold</strong> currently has <strong>11 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">

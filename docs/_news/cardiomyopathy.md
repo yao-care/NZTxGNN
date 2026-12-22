@@ -3,9 +3,9 @@ layout: default
 title: "enlarged heart (cardiomyopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about enlarged heart (cardiomyopathy). 10 articles, 1 related drugs."
+description: "Health news about enlarged heart (cardiomyopathy). 11 articles, 1 related drugs."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # enlarged heart (cardiomyopathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about enlarged heart (cardiomyopathy)?">
-<strong>enlarged heart (cardiomyopathy)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
+<strong>enlarged heart (cardiomyopathy)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “enlarged heart” and 
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Left-Dominant Arrhythmogenic Cardiomyopathy Revealed by MINOCA: - JACC Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5LNjBKSXdMRG9VVjFSRXRKY3k4Tm4wS3dMMVU3WmhKU0QwcUMzRTREYjZKYXhadTVqbGJsSWNjTGVoTGlmS3NWdHFPWkpEVVZTVk5EcXB1dXg3YVdYQ1BEZUdkRlVhWDIxalE?oc=5)
+
+2026-12-21
+
+Source: [JACC Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5LNjBKSXdMRG9VVjFSRXRKY3k4Tm4wS3dMMVU3WmhKU0QwcUMzRTREYjZKYXhadTVqbGJsSWNjTGVoTGlmS3NWdHFPWkpEVVZTVk5EcXB1dXg3YVdYQ1BEZUdkRlVhWDIxalE?oc=5)
+
+---
 
 ### [Eddie Guerrero Cause of Death: The Hotel Morning at 38, His Enlarged Heart and the Damage Sobriety Could Not Undo - The Union Star](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkwxeGt5TURDMG9fczB2OC1HRTJEUG9FU3NLTDBJZURrRXVhZEV4cDkyR1cxNGtZdGgxR2hRdkNfTW5rUmZYR0JBN2VxdFEydUtnWEFlUlA4RHNLRTl1V1QyT3pJSzMzME5vazl0Nmd0bVRiOUpvTV96Yl9XdVFwbmtieVZKaERfOXZydzBYcWNLTzJ4dm5jdXRXTG1DZjR2ZXlsMUxnS0ZiOEdqbDJVZW4wdEpuWC1pY0NyS1ltYkJXcFRTQVEwYV9nM1hPcUtnWGN2dGd4SWg?oc=5)
 

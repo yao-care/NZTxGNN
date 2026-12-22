@@ -3,9 +3,9 @@ layout: default
 title: "low platelet count (thrombocytopenia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about low platelet count (thrombocytopenia). 7 articles, 1 related drugs."
+description: "Health news about low platelet count (thrombocytopenia). 9 articles, 1 related drugs."
 permalink: /news/thrombocytopenia/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # low platelet count (thrombocytopenia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about low platelet count (thrombocytopenia)?">
-<strong>low platelet count (thrombocytopenia)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
+<strong>low platelet count (thrombocytopenia)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “low platelet count” 
 </ul>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [Preterm Infant’s Severe Thrombocytopenia Complicated by Brain Hemorrhage](https://news.google.com/rss/articles/CBMinAFBVV95cUxNWVVHc2ltMFduMVVOOEYyeXJMeFgtblFaRjlKWkx5RDJackdiMnF1YWliM3hPMEZmSE84VWRLejl0SmFTVEg2SzlpWnFTQWNfck9WYl9tdEt0ODR2X25DTFVDbFpUTHJZd2pUQWt5aGZzSjJXMTRlc1dfeVNTV1AzMnh2WWVhYkRad19YSFREWjRMS3JyeTFJUE95aEo?oc=5)
+
+2026-12-22
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxNWVVHc2ltMFduMVVOOEYyeXJMeFgtblFaRjlKWkx5RDJackdiMnF1YWliM3hPMEZmSE84VWRLejl0SmFTVEg2SzlpWnFTQWNfck9WYl9tdEt0ODR2X25DTFVDbFpUTHJZd2pUQWt5aGZzSjJXMTRlc1dfeVNTV1AzMnh2WWVhYkRad19YSFREWjRMS3JyeTFJUE95aEo?oc=5)
+
+---
+
+### [Novartis closes out 2026 with another late-stage failure in immune thrombocytopenia](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYnlUSExKd3JMc0NwT1lNOWhUcG5ldWM3cWh5SmVScUhCUk10UXU4TkJMcGwxeHNoUnJxVkNyV24zQUx0YVNnQlMzSUxCc3FRMGc3SXlMSWc4UFBwalQwNHNCN2xsQmY3NkpvanNCMjFjNWJsMndESkcxSGJ5WUNPc0VQdExvbjBNUXNrdEpKWWpZdjJtbTB2RjktOTlGSnhhZ2pVc2UwbFB2Z1FaLUV3NzZKaXBnQlRHNmtmZFdrS1JUSHc?oc=5)
+
+2026-12-21
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYnlUSExKd3JMc0NwT1lNOWhUcG5ldWM3cWh5SmVScUhCUk10UXU4TkJMcGwxeHNoUnJxVkNyV24zQUx0YVNnQlMzSUxCc3FRMGc3SXlMSWc4UFBwalQwNHNCN2xsQmY3NkpvanNCMjFjNWJsMndESkcxSGJ5WUNPc0VQdExvbjBNUXNrdEpKWWpZdjJtbTB2RjktOTlGSnhhZ2pVc2UwbFB2Z1FaLUV3NzZKaXBnQlRHNmtmZFdrS1JUSHc?oc=5)
+
+---
 
 ### [Novartis’ ianalumab misses the primary endpoint in the phase 3 VAYHIT1 trial for first-line immune thrombocytopenia - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcUlEeUFNNUZPU1NIaTd1czdHWFFuWGlHeWh5RHJnaW5TU2xaaUN3TEUwamNjRnBTQTBOWGhnTGF3UDI1aWZxLVYzVG1jcWNfR3UtTHRSUmVZQkRUZWZqdmZaRm1YMUg4VHM4R1FXRHZveDF3X2VPVDNxLXptbFNCWEVjMkVBaURreHFZMWFRTHBnVUZRWGJxYTFpdW9WWGNFbUNGR0RjbjVSVDhEM1NvdVNzejJROWRzX2tvc2xCVGFtUlJnekRrdWJCYU40NVZuXzd1YW9MUGo2aW9LckV4bg?oc=5)
 

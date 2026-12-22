@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Papaverine. 10 predicted indications."
 permalink: /news/papaverine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Papaverine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Papaverine?">
-<strong>Papaverine</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
+<strong>Papaverine</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Papaverine with the latest h
 <p><a href="{{ '/drugs/papaverine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (21)
+
+### [Bilateral Pulmonary Embolism in a Patient With Acute Brucellosis: A Diagnostic Challenge in the Emergency Department](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZlZ5bHUtUHZSRmRvU3lINHQ4OWpOS2JUM01KdkhINVFUOVJ2TjFDMGZ0aDJSaVZiZ3NOcVpSWnRCUmx3Um54MDlUU3hDMTA1eTlKMElQOHdvS0FnMnlFMXIzMG1MRFRhdW5nS2xiaWYyODZmXzRBZExBQVhsUHp6bGYyXzgzSl9yR0FXYUVOdnpxSldSVmNHMndndEhpVmNsclhUX2MwaFo2SjFTbTMxQ0lXbVNjVHlySktQUnBpeVlSbFNFVGRFdGotVGdZaE0zYVJFS1B3MG80eTJOZGczaDJ1eGplU0N5WGc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → predicted indication “venous thromboembolism” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZlZ5bHUtUHZSRmRvU3lINHQ4OWpOS2JUM01KdkhINVFUOVJ2TjFDMGZ0aDJSaVZiZ3NOcVpSWnRCUmx3Um54MDlUU3hDMTA1eTlKMElQOHdvS0FnMnlFMXIzMG1MRFRhdW5nS2xiaWYyODZmXzRBZExBQVhsUHp6bGYyXzgzSl9yR0FXYUVOdnpxSldSVmNHMndndEhpVmNsclhUX2MwaFo2SjFTbTMxQ0lXbVNjVHlySktQUnBpeVlSbFNFVGRFdGotVGdZaE0zYVJFS1B3MG80eTJOZGczaDJ1eGplU0N5WGc?oc=5)
+
+---
+
+### [Recurrent Early Coronary Stent Thrombosis With Venous Thromboembolism and Cardiogenic Shock in a Patient With Suspected Antiphospholipid Syndrome](https://news.google.com/rss/articles/CBMikgJBVV95cUxQWkhPV0doYnlkaWNhQW82WE9NaVpIUS1SNmthOWw2ZXQ2SW5oVXZTVEFCeXhPNU9nVE9qTmR3WlBqQnB0RDlnY0NJeXNjTXB3ZWtlV244UWdYTG9sQ2RFeEpMbFlmSHRzaFBncUl1M1hNYVFKYV9hOW5HQXFPa1dXYzBBeTFwQjR5S1dYYzNIRWFhY1RGV0VXLVNoLWp0dFhfZ0FyTXJKdEd3dmxyVlR6Tlo3SjFuenAwb0J4YzZ2dGhRZ0VyQzFEUGpYazJ3UlJpVkFXaHBuUHRwNXFJa3VoQ1lXT2dYdmt3bkNnUDNRZm9sdFVTZFlabHItNi1zVEZvR2FWcllpeUd2MU96QXd3MjZ3?oc=5)
+
+2026-12-21 <span class="news-indication-tag">venous thromboembolism</span>
+
+<span class="news-basis">Link: “venous thromboembolism” → predicted indication “venous thromboembolism” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMikgJBVV95cUxQWkhPV0doYnlkaWNhQW82WE9NaVpIUS1SNmthOWw2ZXQ2SW5oVXZTVEFCeXhPNU9nVE9qTmR3WlBqQnB0RDlnY0NJeXNjTXB3ZWtlV244UWdYTG9sQ2RFeEpMbFlmSHRzaFBncUl1M1hNYVFKYV9hOW5HQXFPa1dXYzBBeTFwQjR5S1dYYzNIRWFhY1RGV0VXLVNoLWp0dFhfZ0FyTXJKdEd3dmxyVlR6Tlo3SjFuenAwb0J4YzZ2dGhRZ0VyQzFEUGpYazJ3UlJpVkFXaHBuUHRwNXFJa3VoQ1lXT2dYdmt3bkNnUDNRZm9sdFVTZFlabHItNi1zVEZvR2FWcllpeUd2MU96QXd3MjZ3?oc=5)
+
+---
 
 ### [Deep Vein Thrombosis Market Outlook 2032: Growth Trends,](https://news.google.com/rss/articles/CBMilAFBVV95cUxOS2o2ekFmckltY2w5bGd6U1M0aVF3LS1mQlRBRVd2dWhqYnNZVmRzS0w0WU5pVFFVNlhuZjlVdk1fZEZNcDF0Ylo5M3BKZEU1b2phdldza1dDWk44SzU3Y0xGd3FrT0RnVkRUMmtGeUp4bjh6aHY1RWtvdDM0X1dIRUZIT3VyMkRoc19TeDM1QndOeDI0?oc=5)
 
