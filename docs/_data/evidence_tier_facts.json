@@ -1123,11 +1123,11 @@
   }
  },
  "low": {
-  "count": 439,
+  "count": 438,
   "by_level": {
-   "L5": 439
+   "L5": 438
   },
-  "with_current": 438,
+  "with_current": 437,
   "none_current": 0,
   "without_data": 1,
   "with_reviews": 416,
@@ -3034,17 +3034,6 @@
     "r": 2,
     "rs": "Removed: \"Only the Telfast 60 mg licence is currently valid\"",
     "x": 0
-   },
-   {
-    "t": "Fexofenadine Hydrochloride",
-    "u": "/drugs/fexofenadine-hydrochloride/",
-    "l": "L5",
-    "i": "rosacea conjunctivitis",
-    "lt": 3,
-    "lv": 3,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Flupentixol",

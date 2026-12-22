@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21",
-  "total_count": 550,
+  "generated": "2026-12-22",
+  "total_count": 549,
   "source": "NZTxGNN",
   "drugs": [
     {
@@ -2094,16 +2094,6 @@
       "url": "/drugs/fexofenadine/"
     },
     {
-      "slug": "fexofenadine-hydrochloride",
-      "name": "Fexofenadine Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 1,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/fexofenadine-hydrochloride/"
-    },
-    {
       "slug": "filgrastim",
       "name": "Filgrastim",
       "evidence_level": "L5",
@@ -3146,7 +3136,7 @@
     {
       "slug": "methadone-hydrochloride",
       "name": "Methadone Hydrochloride",
-      "evidence_level": "L5",
+      "evidence_level": "L4",
       "indication_count": 7,
       "original_indication": "",
       "predicted_indication": "",

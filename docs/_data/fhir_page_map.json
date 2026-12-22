@@ -1,5 +1,5 @@
 {
-  "_note": "FHIR MedicationKnowledge（DrugBank ID）→ 本站藥物頁的對照，只收本站沒有該 ID 的轉址頁或 front matter drugbank_id、靠其他站的 dbXXXXX 轉址頁／drugbank_id 指到同一網址 slug 才對到的資源（sources＝提供依據的站）。由母目錄 .claude/sync_fhir_levels.py 產生，scripts/check_seo_docs.py 用它檢查 FHIR 等級＝藥物頁頁首。",
+  "_note": "FHIR MedicationKnowledge（DrugBank ID）→ 本站藥物頁的對照，只收本站沒有該 ID 的轉址頁或 front matter drugbank_id、靠其他站的 dbXXXXX 轉址頁／drugbank_id 指到同一網址 slug 才對到的資源（sources＝提供依據的站），以及靠本站 front matter drugbank_id／去分隔符號同名／鹽類寫法才對到的資源（how＝對法）。由母目錄 .claude/sync_fhir_levels.py 產生，scripts/check_seo_docs.py 用它檢查 FHIR 等級＝藥物頁頁首。",
   "map": {
     "db00019": {
       "page": "pegfilgrastim",
@@ -12,13 +12,18 @@
         "SgTxGNN"
       ]
     },
+    "db00040": {
+      "page": "glucagon_hydrochloride",
+      "how": "drugbank_id"
+    },
     "db00120": {
       "page": "phenylalanine",
       "sources": [
         "BrTxGNN",
+        "COTxGNN",
         "CaTxGNN",
         "HkTxGNN",
-        "MyTxGNN",
+        "SgTxGNN",
         "UkTxGNN",
         "ZaTxGNN"
       ]
@@ -33,10 +38,10 @@
         "CaTxGNN",
         "DETxGNN",
         "FITxGNN",
+        "FRTxGNN",
         "HkTxGNN",
-        "KrTxGNN",
-        "MyTxGNN",
         "NOTxGNN",
+        "SgTxGNN",
         "UkTxGNN",
         "ZaTxGNN"
       ]
@@ -46,10 +51,10 @@
       "sources": [
         "BrTxGNN",
         "CHTxGNN",
+        "COTxGNN",
         "CaTxGNN",
         "HkTxGNN",
-        "KrTxGNN",
-        "MyTxGNN",
+        "SgTxGNN",
         "UkTxGNN",
         "ZaTxGNN"
       ]
@@ -58,29 +63,38 @@
       "page": "tyrosine",
       "sources": [
         "BrTxGNN",
+        "COTxGNN",
         "CaTxGNN",
+        "FRTxGNN",
         "HkTxGNN",
-        "MyTxGNN",
+        "SgTxGNN",
         "UkTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db00152": {
+      "page": "thiamine_hydrochloride",
+      "how": "drugbank_id"
     },
     "db00156": {
       "page": "threonine",
       "sources": [
         "BrTxGNN",
+        "COTxGNN",
         "CaTxGNN",
         "HkTxGNN",
-        "MyTxGNN",
+        "SgTxGNN",
         "ZaTxGNN"
       ]
     },
     "db00161": {
       "page": "valine",
       "sources": [
+        "COTxGNN",
         "CaTxGNN",
+        "FRTxGNN",
         "HkTxGNN",
-        "MyTxGNN",
+        "SgTxGNN",
         "ZaTxGNN"
       ]
     },
@@ -90,9 +104,10 @@
         "BrTxGNN",
         "COTxGNN",
         "CaTxGNN",
+        "FRTxGNN",
         "HkTxGNN",
         "KrTxGNN",
-        "MyTxGNN",
+        "SgTxGNN",
         "ZaTxGNN"
       ]
     },
@@ -136,6 +151,14 @@
         "SgTxGNN",
         "UkTxGNN"
       ]
+    },
+    "db00276": {
+      "page": "amsacrine",
+      "how": "drugbank_id"
+    },
+    "db00280": {
+      "page": "disopyramide_phosphate",
+      "how": "drugbank_id"
     },
     "db00290": {
       "page": "bleomycin",
@@ -184,6 +207,10 @@
         "UsTxGNN"
       ]
     },
+    "db00333": {
+      "page": "methadone_hydrochloride",
+      "how": "drugbank_id"
+    },
     "db00363": {
       "page": "clozapine",
       "sources": [
@@ -200,6 +227,10 @@
         "UkTxGNN"
       ]
     },
+    "db00379": {
+      "page": "mexiletine_hydrochloride",
+      "how": "drugbank_id"
+    },
     "db00450": {
       "page": "droperidol",
       "sources": [
@@ -214,6 +245,7 @@
         "AuTxGNN",
         "CaTxGNN",
         "HkTxGNN",
+        "SgTxGNN",
         "ZaTxGNN"
       ]
     },
@@ -236,6 +268,7 @@
         "CaTxGNN",
         "HkTxGNN",
         "SATxGNN",
+        "SgTxGNN",
         "UkTxGNN",
         "ZaTxGNN"
       ]
@@ -286,8 +319,8 @@
         "ESTxGNN",
         "FITxGNN",
         "HkTxGNN",
-        "KrTxGNN",
         "NOTxGNN",
+        "SATxGNN",
         "SgTxGNN",
         "ZaTxGNN"
       ]
@@ -330,7 +363,6 @@
         "HkTxGNN",
         "ITTxGNN",
         "JpTxGNN",
-        "KrTxGNN",
         "MyTxGNN",
         "NOTxGNN",
         "SATxGNN",
@@ -352,6 +384,10 @@
         "UsTxGNN"
       ]
     },
+    "db00687": {
+      "page": "fludrocortisone_acetate",
+      "how": "drugbank_id"
+    },
     "db00688": {
       "page": "mycophenolate_mofetil",
       "sources": [
@@ -370,8 +406,8 @@
         "CHTxGNN",
         "CaTxGNN",
         "HkTxGNN",
-        "KrTxGNN",
-        "MyTxGNN"
+        "MyTxGNN",
+        "SATxGNN"
       ]
     },
     "db00698": {
@@ -416,7 +452,6 @@
         "FITxGNN",
         "HkTxGNN",
         "InTxGNN",
-        "MyTxGNN",
         "NOTxGNN",
         "SgTxGNN",
         "UkTxGNN",
@@ -467,6 +502,7 @@
       "page": "mefenamic_acid",
       "sources": [
         "AuTxGNN",
+        "CHTxGNN",
         "CaTxGNN",
         "HkTxGNN",
         "SgTxGNN",
@@ -483,10 +519,10 @@
         "CaTxGNN",
         "DETxGNN",
         "DkTxGNN",
+        "EuTxGNN",
         "FITxGNN",
         "HkTxGNN",
         "ITTxGNN",
-        "KrTxGNN",
         "MyTxGNN",
         "NOTxGNN",
         "NlTxGNN",
@@ -563,6 +599,7 @@
         "CaTxGNN",
         "DETxGNN",
         "ESTxGNN",
+        "EuTxGNN",
         "FITxGNN",
         "HkTxGNN",
         "ITTxGNN",
@@ -626,6 +663,7 @@
         "ESTxGNN",
         "FITxGNN",
         "NOTxGNN",
+        "SgTxGNN",
         "ZaTxGNN"
       ]
     },
@@ -731,6 +769,14 @@
         "ZaTxGNN"
       ]
     },
+    "db01073": {
+      "page": "fludarabine_phosphate",
+      "how": "drugbank_id"
+    },
+    "db01074": {
+      "page": "perhexiline_maleate",
+      "how": "drugbank_id"
+    },
     "db01112": {
       "page": "cefuroxime",
       "sources": [
@@ -789,8 +835,6 @@
         "CaTxGNN",
         "ESTxGNN",
         "HkTxGNN",
-        "KrTxGNN",
-        "MyTxGNN",
         "SgTxGNN",
         "UkTxGNN",
         "ZaTxGNN"
@@ -843,7 +887,6 @@
         "COTxGNN",
         "CaTxGNN",
         "HkTxGNN",
-        "KrTxGNN",
         "MyTxGNN",
         "SgTxGNN",
         "UkTxGNN",
@@ -876,6 +919,14 @@
         "CaTxGNN"
       ]
     },
+    "db01253": {
+      "page": "ergometrine_maleate",
+      "how": "drugbank_id"
+    },
+    "db01273": {
+      "page": "varenicline_tartrate",
+      "how": "drugbank_id"
+    },
     "db01601": {
       "page": "lopinavir",
       "sources": [
@@ -906,8 +957,6 @@
         "CaTxGNN",
         "DkTxGNN",
         "HkTxGNN",
-        "KrTxGNN",
-        "MyTxGNN",
         "NlTxGNN",
         "SgTxGNN",
         "UkTxGNN",
@@ -959,13 +1008,17 @@
         "CHTxGNN",
         "CaTxGNN",
         "DETxGNN",
+        "EuTxGNN",
         "FITxGNN",
         "HkTxGNN",
         "KrTxGNN",
-        "MyTxGNN",
         "NOTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db05259": {
+      "page": "glatiramer_acetate",
+      "how": "drugbank_id"
     },
     "db06218": {
       "page": "lacosamide",
@@ -995,6 +1048,10 @@
         "UkTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db06711": {
+      "page": "naphazoline_hydrochloride",
+      "how": "drugbank_id"
     },
     "db08906": {
       "page": "fluticasone_furoate",
@@ -1049,8 +1106,6 @@
         "CHTxGNN",
         "ESTxGNN",
         "HkTxGNN",
-        "KrTxGNN",
-        "MyTxGNN",
         "SgTxGNN",
         "UkTxGNN"
       ]
@@ -1094,6 +1149,10 @@
         "ZaTxGNN"
       ]
     },
+    "db09084": {
+      "page": "benzydamine_hydrochloride",
+      "how": "drugbank_id"
+    },
     "db09154": {
       "page": "sodium_citrate",
       "sources": [
@@ -1101,7 +1160,7 @@
         "CaTxGNN",
         "HkTxGNN",
         "InTxGNN",
-        "MyTxGNN",
+        "SgTxGNN",
         "ZaTxGNN"
       ]
     },
@@ -1203,6 +1262,22 @@
         "NOTxGNN",
         "UsTxGNN"
       ]
+    },
+    "db12293": {
+      "page": "nefopam_hydrochloride",
+      "how": "drugbank_id"
+    },
+    "db12418": {
+      "page": "saccharin",
+      "how": "drugbank_id"
+    },
+    "db13158": {
+      "page": "clobetasone_butyrate",
+      "how": "drugbank_id"
+    },
+    "db13867": {
+      "page": "fluticasone",
+      "how": "drugbank_id"
     },
     "db13878": {
       "page": "pibrentasvir",

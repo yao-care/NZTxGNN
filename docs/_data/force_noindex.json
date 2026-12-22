@@ -1,0 +1,6 @@
+{
+  "_note": "一律 noindex＋sitemap: false 的藥物頁（scripts/sync_notes_to_docs.py 產頁時套用，跟 keep_indexed.json 相反；checker N1 也認這份）。每頁附依據，用戶核准才加。",
+  "pages": {
+    "fexofenadine_hydrochloride": "2026-12-22：藥師報告產生時被安全分類器中止，重試 3 次（12-19、12-22 ×2）都只回中止訊息、沒有可發布的報告；依「不完整草稿不得當成品發布」下架（noindex），之後重產成功再放回。"
+  }
+}

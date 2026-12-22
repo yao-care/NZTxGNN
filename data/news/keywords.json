@@ -1,6 +1,6 @@
 {
   "generated": "2026-03-29",
-  "drug_count": 550,
+  "drug_count": 549,
   "drugs": [
     {
       "slug": "abacavir",
@@ -2300,17 +2300,6 @@
         "local": []
       },
       "url": "/drugs/fexofenadine/"
-    },
-    {
-      "slug": "fexofenadine-hydrochloride",
-      "name": "Fexofenadine Hydrochloride",
-      "keywords": {
-        "en": [
-          "fexofenadine hydrochloride"
-        ],
-        "local": []
-      },
-      "url": "/drugs/fexofenadine-hydrochloride/"
     },
     {
       "slug": "filgrastim",
@@ -26022,7 +26011,6 @@
         "cyclizine",
         "cyclizine-lactate",
         "fexofenadine",
-        "fexofenadine-hydrochloride",
         "levocabastine",
         "olopatadine",
         "prilocaine",
@@ -26055,12 +26043,6 @@
           }
         ],
         "fexofenadine": [
-          {
-            "name": "rosacea conjunctivitis",
-            "level": "L5"
-          }
-        ],
-        "fexofenadine-hydrochloride": [
           {
             "name": "rosacea conjunctivitis",
             "level": "L5"
