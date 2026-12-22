@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Venetoclax. 6 predicted indications."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Venetoclax News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Venetoclax?">
-<strong>Venetoclax</strong> currently has <strong>31 news articles</strong>, with 6 predicted indications.
+<strong>Venetoclax</strong> currently has <strong>33 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ This page combines the AI-predicted indications for Venetoclax with the latest h
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (33)
+
+### [Ewing sarcoma: Information and resources for families - CHOC - Children's Health Hub](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZGZLN0JYZVFBMGlOSnhzQTA4Ym1ESGFsV0Etc1JHaEs5TTFBeVRoZEVURnBHaVMwMDZoUTYzX2FjWF9YY0JGTDZsbTlxc2h6MkcyeFJQQUJJdmExQURHaW13RkkzOU84Y0htaC12SUhkd2ZmTGxYZUtNRkRNY0dCazZ0Yw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
+
+Source: [CHOC - Children's Health Hub](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZGZLN0JYZVFBMGlOSnhzQTA4Ym1ESGFsV0Etc1JHaEs5TTFBeVRoZEVURnBHaVMwMDZoUTYzX2FjWF9YY0JGTDZsbTlxc2h6MkcyeFJQQUJJdmExQURHaW13RkkzOU84Y0htaC12SUhkd2ZmTGxYZUtNRkRNY0dCazZ0Yw?oc=5)
+
+---
+
+### [California confirms Ewing sarcoma cancer cluster among children and teens in Ladera Ranch - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxNb1Y0c3dMaEdXbnMxOWJnS1NhTEpNdjNTcHVNeGNuTFo3SjZhMUlNd0JJUHZVUlJsM1FiTzJOa0pMTDFtUVd6cjhSR2ttdVVNY2dyVjhDM2U0NTRwSEdlRHpxZ2NqUmxHazFmb1VJS3VxTU92TDcwUkhFUTVNM2FaOE9EbkpmazhjZnJDZGVRUTdiMUNXN2RHNlNUVGpnMlpxWEZscExXQUZUbXM0VUQ0SW1wczdxZTBuSllvRUM4UndmeTAwVTVNclVSUGNMR28?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxNb1Y0c3dMaEdXbnMxOWJnS1NhTEpNdjNTcHVNeGNuTFo3SjZhMUlNd0JJUHZVUlJsM1FiTzJOa0pMTDFtUVd6cjhSR2ttdVVNY2dyVjhDM2U0NTRwSEdlRHpxZ2NqUmxHazFmb1VJS3VxTU92TDcwUkhFUTVNM2FaOE9EbkpmazhjZnJDZGVRUTdiMUNXN2RHNlNUVGpnMlpxWEZscExXQUZUbXM0VUQ0SW1wczdxZTBuSllvRUM4UndmeTAwVTVNclVSUGNMR28?oc=5)
+
+---
 
 ### [‘This is not just happening in Ladera’: 6 Ewing sarcoma cases emerge in Riverside County - The Press](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZEpUeFg2b2xUSTZIVThFVThuUlVuZ3RrSmVHUFNySTduQWVFd3V0VEhjWUJENjQxUEVzS3ZKQktndDRLUkNEeU8xM1JrZmVzVy04VVdaSi1aR1dsTXk0WWg4WXUyc1NUemFkd3JMaElKWVdnVkpJSjFZRzJXM2dXU1Z0V2lFMjFkY1FYWGZvRFBYay1EUU40eWVPWHVheGZlWDZCSUw2UmR2RFl0cG1TVGNXX1pmWDVkVWZPUzBqTS1sVWl0dXdlcA?oc=5)
 

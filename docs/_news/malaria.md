@@ -96,6 +96,14 @@ Source: [Independent Newspaper Nigeria](https://news.google.com/rss/articles/CBM
 
 ---
 
+### [Malaria drug resistance in Ghana: The silent threat we must confront before our medicines fail](https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3dOZ1V5blgxMS1iTUszdjhxYmVyaXowVmlRSHBlXzc2T1NoNG1WTDF6bFdUckxNUThhcWl6dTRpX2xmWjBnWUthb0x4MHYxdHMyblBKX1Q0R3ZkR0VKcmtRTm16WWViQVRyWjhzVGpvNUpCVFphYVVtQmtXTzNGWEQxTzZKaWNwb2xPcGhuV01vbzN2b21TLTRzRHVzS2lNdzdvZjZEMXdvSHBQdDBqemljZG5PbHFMMndqdlRPOA?oc=5)
+
+2026-12-20
+
+Source: [MyJoyOnline](https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3dOZ1V5blgxMS1iTUszdjhxYmVyaXowVmlRSHBlXzc2T1NoNG1WTDF6bFdUckxNUThhcWl6dTRpX2xmWjBnWUthb0x4MHYxdHMyblBKX1Q0R3ZkR0VKcmtRTm16WWViQVRyWjhzVGpvNUpCVFphYVVtQmtXTzNGWEQxTzZKaWNwb2xPcGhuV01vbzN2b21TLTRzRHVzS2lNdzdvZjZEMXdvSHBQdDBqemljZG5PbHFMMndqdlRPOA?oc=5)
+
+---
+
 ### [Bhutan certified malaria-free by WHO - New Age BD](https://news.google.com/rss/articles/CBMihwFBVV95cUxQd3dxY3BwODN3dS01RDFqWjNlUjB4aUVZRWIzM2xwdFltOXE1Z3pWUmwwbjNubVV0N2t4bl9xQW9CTGl1QTlJdzVmWHlpWmhSWHFaSE1jMHh2cGFpcEh6RkY1MVIyeGx6NWZVSmpHU2FaRm5kU18tREM0YnhIZktfNmNNNkJkSVk?oc=5)
 
 2026-12-16
@@ -421,14 +429,6 @@ Source: [وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1
 2026-12-05
 
 Source: [The Eastleigh Voice](https://news.google.com/rss/articles/CBMipAFBVV95cUxOejFJQjQ3cFB4NGRUcUc3bjRWVjc5RjFXZkFwalhHZThuTEZVWV9jU2pKbDh0SXNuaW5wVy1ZOTRJM3pjbjVJckUxa1pqOUxBRXY1RkRFcGlxZ2o5U3F2NHhEZEFrRTZ5U1R0Zl9DRmhaQkRNX1lodUZac1JrOHM0ZHJRdHNRUUFCTThYUkJxU1lMRWdvdU9uSERfdUpjNzNZeW5PWA?oc=5)
-
----
-
-### [Extreme weather could undo decades of progress against malaria](https://news.google.com/rss/articles/CBMimAFBVV95cUxPa2w1ZFFGVVVJZ1BaZzJFVmU2ek1oc0tGMFEzWVZGNnZoUGdRc3IwZWNvZmdhSGNPcXNPWnZEQmx1bEhVSHVQanZSdzJKVWdadVJ1TzBKSlc1V1NVOHhPdlpwUFl0b0RpM21xRE1IQThHQ2YxUVdadzlaVHVPTjFOWGJrLTlTbkhNZjh6WjhqS1NXMzNla0RKcQ?oc=5)
-
-2026-12-05
-
-Source: [Earth.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPa2w1ZFFGVVVJZ1BaZzJFVmU2ek1oc0tGMFEzWVZGNnZoUGdRc3IwZWNvZmdhSGNPcXNPWnZEQmx1bEhVSHVQanZSdzJKVWdadVJ1TzBKSlc1V1NVOHhPdlpwUFl0b0RpM21xRE1IQThHQ2YxUVdadzlaVHVPTjFOWGJrLTlTbkhNZjh6WjhqS1NXMzNla0RKcQ?oc=5)
 
 ---
 

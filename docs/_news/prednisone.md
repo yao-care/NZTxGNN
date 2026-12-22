@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prednisone. 9 predicted indications."
 permalink: /news/prednisone/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Prednisone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Prednisone?">
-<strong>Prednisone</strong> currently has <strong>13 news articles</strong>, with 9 predicted indications.
+<strong>Prednisone</strong> currently has <strong>14 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Prednisone with the latest h
 <p><a href="{{ '/drugs/prednisone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [Whole-Patient Care in Alopecia Areata: Wigs, Mental Health, Advocacy - HCP Live](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWTF4OEZjdU05Ykw3RnlWS0VabC1KSGpCU1hUWTNEcV9lWlJQenVrMW05ZVl4Z3JucDdCNmJjOEswb3E3UWtvRGM3alByemF4QUwzUWtVeGM3cXBKb3lsUnUwXzdyeU5SOGpqVUIwOS12NDJ1c2JoTnUzbFlqMXNSUWhYRmMxWFRuNDhoQlExU0NJcUZmTG0xUm1R?oc=5)
+
+2026-12-22 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L3)</span>
+
+Source: [HCP Live](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWTF4OEZjdU05Ykw3RnlWS0VabC1KSGpCU1hUWTNEcV9lWlJQenVrMW05ZVl4Z3JucDdCNmJjOEswb3E3UWtvRGM3alByemF4QUwzUWtVeGM3cXBKb3lsUnUwXzdyeU5SOGpqVUIwOS12NDJ1c2JoTnUzbFlqMXNSUWhYRmMxWFRuNDhoQlExU0NJcUZmTG0xUm1R?oc=5)
+
+---
 
 ### [Baseline SALT Score Predicts Response in Pediatric Alopecia Areata - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDFLY1Z6ZUlVSXNyRjhIOFB5N0FiRVRCRk5pNVI1WU4wZWNwdE1EZ0FOdGZSakRHQ1o2RTdjMmxZQkdFWXFDb2NBb0ZQM19Xci1sTHZWVEN3ckFjRGFwUTIyZDllUGtUSTd3ZW5yZldINS1hLVR2bk5ZU2lsUFA1cUY1S0VTUEVrZ3c2czJWVmw5Tm15cTJJ?oc=5)
 

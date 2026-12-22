@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "long haulers (sequela of covid-19) News"
+title: "long COVID (sequela of covid-19) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about long haulers (sequela of covid-19). 14 articles, 1 related drugs."
+description: "Health news about long COVID (sequela of covid-19). 15 articles, 1 related drugs."
 permalink: /news/sequela-of-covid-19/
 last_modified_at: 2026-12-22
 ---
 
-# long haulers (sequela of covid-19) News
+# long COVID (sequela of covid-19) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about long haulers (sequela of covid-19)?">
-<strong>long haulers (sequela of covid-19)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about long COVID (sequela of covid-19)?">
+<strong>long COVID (sequela of covid-19)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “long haulers” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “long COVID” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “long haulers” and li
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [Telehealth program reduces mental health symptoms of long COVID - Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcmZzZ2tpT1dTMXZ6WDJRZllLcE5ySFNXaHhlckEtTjhDM1dRbWtORm8yeUQ3c0xKZU1uSTJFOFpQalhybExVenpUeE8yNFh4LVFsbHA0bDlEOHZfRW1PVjJVVlRpemRPMGZ1N1hUXzU0RGVUb1FDYnhpaTl1dUxPcG1yRVFCTUlyeS1F?oc=5)
+
+2026-12-22
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcmZzZ2tpT1dTMXZ6WDJRZllLcE5ySFNXaHhlckEtTjhDM1dRbWtORm8yeUQ3c0xKZU1uSTJFOFpQalhybExVenpUeE8yNFh4LVFsbHA0bDlEOHZfRW1PVjJVVlRpemRPMGZ1N1hUXzU0RGVUb1FDYnhpaTl1dUxPcG1yRVFCTUlyeS1F?oc=5)
+
+---
 
 ### [Long haulers: Devin Booker, Larry Fitzgerald, Shane Doan, Diana Taurasi represent Mount Rushmore of Arizona sports loyalty - Havasu News](https://news.google.com/rss/articles/CBMiqwJBVV95cUxQMjZoYlRzcHRadzkxUTlVV2xZeFJRYTNwdGVsYm80aDJoRWhLbmpOY1d3NVdIYnNZOE0takFUMndnZnc0ZlZvVkI5bVh4S2N5TFRNTldoLVU1QUhfRlZKVEpmdVVFOTQwenIzbGVNSXJPaHpUZ0c2SGhkVkFiVmRnTE1NdlQ3UmMyYUpSXzRYNWdRM04yUVlDR1hzWXFRQS02dzlvczZycEdiQ1I0MWstOEpTdUxERXk3RW1rYlNDWVBHcEYyQjhHNzJ2T2FURWY2WDFIMjA1bUx1MkFGNXZjV1Q2UUM0OWFRMHRKNERwTVRCVEN4MkJYTzBtZmxwSTBhamw5UVpySDJZbDcxY0VoUGxUZTYtMWxSX05yRnJoRlc4d1ZmcmdQT1hlbw?oc=5)
 

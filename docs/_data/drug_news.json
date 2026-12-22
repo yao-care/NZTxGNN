@@ -52,7 +52,7 @@
     {
       "url": "/news/acyclovir/",
       "title": "Acyclovir News",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/common-wart/",
@@ -61,8 +61,8 @@
     },
     {
       "url": "/news/sequela-of-covid-19/",
-      "title": "long haulers (sequela of covid-19) News",
-      "count": 14
+      "title": "long COVID (sequela of covid-19) News",
+      "count": 15
     }
   ],
   "/drugs/adalimumab/": [
@@ -705,12 +705,12 @@
     {
       "url": "/news/cabergoline/",
       "title": "Cabergoline News",
-      "count": 39
+      "count": 41
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 39
+      "count": 41
     }
   ],
   "/drugs/caffeine/": [
@@ -1289,13 +1289,13 @@
       "count": 50
     },
     {
-      "url": "/news/liposarcoma/",
-      "title": "liposarcoma News",
-      "count": 3
-    },
-    {
       "url": "/news/ewing-sarcoma/",
       "title": "ewing sarcoma News",
+      "count": 5
+    },
+    {
+      "url": "/news/liposarcoma/",
+      "title": "liposarcoma News",
       "count": 3
     }
   ],
@@ -1453,7 +1453,7 @@
     {
       "url": "/news/ewing-sarcoma/",
       "title": "ewing sarcoma News",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/donepezil/": [
@@ -1531,7 +1531,7 @@
     {
       "url": "/news/ewing-sarcoma/",
       "title": "ewing sarcoma News",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/doxycycline/": [
@@ -1721,12 +1721,12 @@
     {
       "url": "/news/etoposide/",
       "title": "Etoposide News",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/ewing-sarcoma/",
       "title": "ewing sarcoma News",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/everolimus/": [
@@ -2087,12 +2087,12 @@
     {
       "url": "/news/hydrocortisone/",
       "title": "Hydrocortisone News",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "alopecia areata News",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/icatibant/": [
@@ -3491,24 +3491,24 @@
     {
       "url": "/news/prednisolone/",
       "title": "Prednisolone News",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "alopecia areata News",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/prednisone/": [
     {
       "url": "/news/prednisone/",
       "title": "Prednisone News",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "alopecia areata News",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/pregabalin/": [
@@ -3927,12 +3927,12 @@
     {
       "url": "/news/rivastigmine/",
       "title": "Rivastigmine News",
-      "count": 39
+      "count": 41
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 39
+      "count": 41
     }
   ],
   "/drugs/ropinirole/": [
@@ -4489,7 +4489,7 @@
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 39
+      "count": 41
     },
     {
       "url": "/news/vascular-disease/",
@@ -4652,7 +4652,7 @@
     {
       "url": "/news/venetoclax/",
       "title": "Venetoclax News",
-      "count": 31
+      "count": 33
     },
     {
       "url": "/news/follicular-lymphoma/",
@@ -4672,7 +4672,7 @@
     {
       "url": "/news/ewing-sarcoma/",
       "title": "ewing sarcoma News",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
@@ -4725,7 +4725,7 @@
     {
       "url": "/news/ewing-sarcoma/",
       "title": "ewing sarcoma News",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/warfarin/": [
