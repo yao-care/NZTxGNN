@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ribociclib. 4 predicted indications."
 permalink: /news/ribociclib/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Ribociclib News
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Ribociclib with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (4)</strong>:<ul>
-<li class="indication-matched">myeloid leukemia<span class="indication-tag">📰 myeloid leukemia</span></li>
+<li class="indication-matched">myeloid leukemia<span class="indication-tag">📰 myeloid leukaemia</span></li>
 <li class="indication-matched">thrombocytopenia<span class="indication-tag">📰 thrombocytopenia</span></li>
 <li>marcothrombocytopenia with mitral valve insufficiency</li>
 <li>hereditary thrombocytopenia with normal platelets</li>
@@ -38,6 +38,26 @@ This page combines the AI-predicted indications for Ribociclib with the latest h
 
 ## Related News (50)
 
+### [Preterm Infant’s Severe Thrombocytopenia Complicated by Brain Hemorrhage](https://news.google.com/rss/articles/CBMinAFBVV95cUxNWVVHc2ltMFduMVVOOEYyeXJMeFgtblFaRjlKWkx5RDJackdiMnF1YWliM3hPMEZmSE84VWRLejl0SmFTVEg2SzlpWnFTQWNfck9WYl9tdEt0ODR2X25DTFVDbFpUTHJZd2pUQWt5aGZzSjJXMTRlc1dfeVNTV1AzMnh2WWVhYkRad19YSFREWjRMS3JyeTFJUE95aEo?oc=5)
+
+2026-12-22 <span class="news-indication-tag">thrombocytopenia</span>
+
+<span class="news-basis">Link: “thrombocytopenia” → predicted indication “thrombocytopenia” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxNWVVHc2ltMFduMVVOOEYyeXJMeFgtblFaRjlKWkx5RDJackdiMnF1YWliM3hPMEZmSE84VWRLejl0SmFTVEg2SzlpWnFTQWNfck9WYl9tdEt0ODR2X25DTFVDbFpUTHJZd2pUQWt5aGZzSjJXMTRlc1dfeVNTV1AzMnh2WWVhYkRad19YSFREWjRMS3JyeTFJUE95aEo?oc=5)
+
+---
+
+### [Reducing Uncertainty for Patients with a Rare Brain Tumor Disease - Yale School of Medicine](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZjhnZ3RpcEctYy1SdE1IdXNKZGM2d0t4UmJpT1ZEQm9BenkwN2JuZGhzYUJwb0duOEdmbEk5SEx5S05KM1Z3dW5qRl9rUkVoMnVaV05BSHVhMXBlVi1EVXEwN0FkdW9BOGYzWEUyQ2VEQkNuRmdYUEp1OHpxLVV4Mk8wdVNtRGhlWThBaFRB?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [Yale School of Medicine](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZjhnZ3RpcEctYy1SdE1IdXNKZGM2d0t4UmJpT1ZEQm9BenkwN2JuZGhzYUJwb0duOEdmbEk5SEx5S05KM1Z3dW5qRl9rUkVoMnVaV05BSHVhMXBlVi1EVXEwN0FkdW9BOGYzWEUyQ2VEQkNuRmdYUEp1OHpxLVV4Mk8wdVNtRGhlWThBaFRB?oc=5)
+
+---
+
 ### [Genetic risk factors explain racial disparities in prostate cancer rates and deaths](https://news.google.com/rss/articles/CBMiywFBVV95cUxNNWpKaXg4OXJPLUlpOWdpNWx3MlMyM1FSQW9Sa0J1eTVFLW44MjJibzkwX05YenZEaWFrYWtYM2ZtUTFLZEV6ajFKWEplaUZGdGU4UWRieVBTa3pXeWM3THdmcF8wUS1CdDRnOGJrSnpyMk5DVDNrOW90cTJNZVlxQXpRZmlvNTRaWE1xUkVwUWxXT3ZRWnpvMDlja2JTMzZNSnVuNXMya0pBREZ2WUVuSWp0enp4Znp6R3F6ZkhkMjZ3TlBLVHVNTWNPbw?oc=5)
 
 2026-12-21 <span class="news-indication-tag">cancer</span>
@@ -45,6 +65,16 @@ This page combines the AI-predicted indications for Ribociclib with the latest h
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiywFBVV95cUxNNWpKaXg4OXJPLUlpOWdpNWx3MlMyM1FSQW9Sa0J1eTVFLW44MjJibzkwX05YenZEaWFrYWtYM2ZtUTFLZEV6ajFKWEplaUZGdGU4UWRieVBTa3pXeWM3THdmcF8wUS1CdDRnOGJrSnpyMk5DVDNrOW90cTJNZVlxQXpRZmlvNTRaWE1xUkVwUWxXT3ZRWnpvMDlja2JTMzZNSnVuNXMya0pBREZ2WUVuSWp0enp4Znp6R3F6ZkhkMjZ3TlBLVHVNTWNPbw?oc=5)
+
+---
+
+### [Novartis closes out 2026 with another late-stage failure in immune thrombocytopenia](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYnlUSExKd3JMc0NwT1lNOWhUcG5ldWM3cWh5SmVScUhCUk10UXU4TkJMcGwxeHNoUnJxVkNyV24zQUx0YVNnQlMzSUxCc3FRMGc3SXlMSWc4UFBwalQwNHNCN2xsQmY3NkpvanNCMjFjNWJsMndESkcxSGJ5WUNPc0VQdExvbjBNUXNrdEpKWWpZdjJtbTB2RjktOTlGSnhhZ2pVc2UwbFB2Z1FaLUV3NzZKaXBnQlRHNmtmZFdrS1JUSHc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">thrombocytopenia</span>
+
+<span class="news-basis">Link: “thrombocytopenia” → predicted indication “thrombocytopenia” (L4)</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYnlUSExKd3JMc0NwT1lNOWhUcG5ldWM3cWh5SmVScUhCUk10UXU4TkJMcGwxeHNoUnJxVkNyV24zQUx0YVNnQlMzSUxCc3FRMGc3SXlMSWc4UFBwalQwNHNCN2xsQmY3NkpvanNCMjFjNWJsMndESkcxSGJ5WUNPc0VQdExvbjBNUXNrdEpKWWpZdjJtbTB2RjktOTlGSnhhZ2pVc2UwbFB2Z1FaLUV3NzZKaXBnQlRHNmtmZFdrS1JUSHc?oc=5)
 
 ---
 
@@ -108,6 +138,26 @@ Source: [Michigan Medicine](https://news.google.com/rss/articles/CBMinAFBVV95cUx
 
 ---
 
+### [Yun Do-hyeon's Life Attitude Shifts After Cancer Battle](https://news.google.com/rss/articles/CBMijgFBVV95cUxQcXl0ODJXSUpTSVpiTko1cmdYLXNQRnFjaFhTemI4V0lOZVpJSTJNdEJfZmZnTXNvRHJWSklyQ3F0TVY3UmxBbkNEelRnUWphRGkyVF9KaFRhS211Q0lPZEFqd0FmdkQzclM1bUFJNmRHeW1zODVsNndMSlZEX2hJWmw0TFhpclV1UTBRTERn?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxQcXl0ODJXSUpTSVpiTko1cmdYLXNQRnFjaFhTemI4V0lOZVpJSTJNdEJfZmZnTXNvRHJWSklyQ3F0TVY3UmxBbkNEelRnUWphRGkyVF9KaFRhS211Q0lPZEFqd0FmdkQzclM1bUFJNmRHeW1zODVsNndMSlZEX2hJWmw0TFhpclV1UTBRTERn?oc=5)
+
+---
+
+### [Yoon Do-hyun Says Cancer Changed His Outlook in 31st Year With YB](https://news.google.com/rss/articles/CBMigwFBVV95cUxQX2FkckFSN0FWZ1JQc3JpYU5qZmpIbHlNc21zdnZuTThIaXIweldCLUJHcG5Wak5QTHFDQjhrRmFDY1UxOFJ2aDhJMFhPRGdqYng0SDJ2X0p6ejZJMXpVdERSYThSd0RBN0M5TXNFNzhtNnR1SEpFTmZTX2JmZ2U4ZW9ZSQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxQX2FkckFSN0FWZ1JQc3JpYU5qZmpIbHlNc21zdnZuTThIaXIweldCLUJHcG5Wak5QTHFDQjhrRmFDY1UxOFJ2aDhJMFhPRGdqYng0SDJ2X0p6ejZJMXpVdERSYThSd0RBN0M5TXNFNzhtNnR1SEpFTmZTX2JmZ2U4ZW9ZSQ?oc=5)
+
+---
+
 ### [UNSW researchers awarded $3.3 million for cancer and surgical research - UNSW Sydney](https://news.google.com/rss/articles/CBMitgFBVV95cUxOWVdHZnBYY2tQNWF6QWk2d25LSm5KZ3pJUTI0ZV9FdUVudkRwcERYN0dWMmNnakhObnVsZXZtYlI2ZW12VTVvVVBYWE50ZFZLemVIYXlncmxoMmxNclZDa0Nrelp6bEJGRFgycFdDMFdRZHlFSy1sVE5MUjdRaXdnbWRVQldMcGZ1ZHQ3Y2FJWUdncnlrY0JyX3VlNlZSNnFJaUo5NmR2cXhOQmZ0Y3RKZ3ZEZTI4Zw?oc=5)
 
 2026-12-21 <span class="news-indication-tag">cancer</span>
@@ -145,6 +195,16 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPb0F
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
 
 Source: [Science, Public Health Policy & the Law](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOc2ROanhnX2Vtc2hERHJiTUxaSlpEVEVERXJPd19Wd3oxS1pwWGF4UEh0anZjOE9xelR1TUVnM1RaS2ZxWTJSM2V1LTdZX3J4LVpMQ3VSenhPN3l4eGxtNVNBNkhmckk1QzJiWlFKM002MUplZ01naEdVaEtmVmlueDE2NW4zejRzWUM0STVTWngwcTk0bDNuZmxnbV84WG9LemRnclpzN0NiWEs2OWlTM2ZHTE0xajdBWkg1ejRBaGVtcXEtM2w4bXh0RmdBWWktbEotOFBBc0RwdEN3bnlfdFNBUQ?oc=5)
+
+---
+
+### [Beloved Vocalist Opens Up On His Changed Attitude After Surviving Cancer](https://news.google.com/rss/articles/CBMikAFBVV95cUxQY292OU92X19EcDBmamJsRXBJR3lUY2ZDOEhpVTRkSTdJRW5QTFhWNkNfczJIVDBhazcyam02U1hrRi1ubWhobC15RkFFQlZRbTRIYWJiQnJoWkotX1J4TmpybndmeXdGOUZaejhpSE9JVEp6MHJhSGRQeFF3S21XZG9sQWJRY0FZbk1pcXI2MGU?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [Koreaboo](https://news.google.com/rss/articles/CBMikAFBVV95cUxQY292OU92X19EcDBmamJsRXBJR3lUY2ZDOEhpVTRkSTdJRW5QTFhWNkNfczJIVDBhazcyam02U1hrRi1ubWhobC15RkFFQlZRbTRIYWJiQnJoWkotX1J4TmpybndmeXdGOUZaejhpSE9JVEp6MHJhSGRQeFF3S21XZG9sQWJRY0FZbk1pcXI2MGU?oc=5)
 
 ---
 
@@ -475,66 +535,6 @@ Source: [Oncology News Central](https://news.google.com/rss/articles/CBMitgFBVV9
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
 
 Source: [Newswise](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNjRPcGtQcTZDQnhsdDdVUzZrUkNfWi1IV0JxTFdNUTZjVnhva0xXWTl1aHdYYVhyVWlxaGFRLXlXS2xza3J3bmEwdXJZMzZIRFNlRjRWTW51bXZ1TlRXUHkzNmdsTnpqNjdrNkNfSU9YcWM0OG80MXZkT1BWNVVoNC1Ka0kxNk1qQkx0czVIWGZCbE9FblZZNHoyVmQyTU1oOFhMbFFUdE9Tc0JxYlhPVE5CdUViSjhoaTdwTC1JOTN2bDRBVWdsVTZaWjlJYTVqYTlGVllydkNBcG54RGVHamU2LUtqUGVYc3FqVzhuSjBFdzDSAfMBQVVfeXFMUDY0T3BrUHE2Q0J4bHQ3VVM2a1JDX1otSFdCcUxXTVE2Y1Z4b2tMV1k5dWh3WGFYclVpcWhhUS15V0tsc2tyd25hMHVyWTM2SERTZUY0Vk1udW12dU5UV1B5MzZnbE56ajY3azZDX0lPWHFjNDhvNDF2ZE9QVjVVaDQtSmtJMTZNakJMdHM1SFhmQmxPRW5WWTR6MlZkMk1NaDhYTGxRVHRPU3NCcWJYT1ROQnVFYko4aGk3cEwtSTkzdmw0QVVnbFU2Wlo5SWE1amE5RlZZcnZDQXBueERlR2plNi1LalBlWHNxalc4bkowRXcw?oc=5)
-
----
-
-### [Madonna’s Ex Daniel Rossi Dead at 55, Months After Revealing Tumor](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PaGtqRk5wMzQ2ZlMwaU83eVpkTWVDb1hvdGhnQklDc1BWQWRqLXNFRk5FN1E0TnlybENCU24zSVBDNmZKeWJ1ZnFjVUFySDJrdUZhbFViWGFuNEFISHc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Link: “tumor” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [TMZ](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PaGtqRk5wMzQ2ZlMwaU83eVpkTWVDb1hvdGhnQklDc1BWQWRqLXNFRk5FN1E0TnlybENCU24zSVBDNmZKeWJ1ZnFjVUFySDJrdUZhbFViWGFuNEFISHc?oc=5)
-
----
-
-### [Contraception and brain tumour risk: what women need to know after new UK guidance - Around Prague](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRVVoZEktTkNPY2tYWlhiWDhPZkxGLV80U25XaTl1M2xlMS1SdnlzaUlERGpURTJVaThTaXRQdDc1MlJjTjVHdXYzRklCVTZDb1hYUDdhZW5YSHc2M0VQNG1UVjBoWm52TTZGUXZRUmM1WlZiMEtQb0RINDRaUUpyclhGNlpubUJTZk1TeUZwZUNVemZWREJERDFjZVNlU0x2cTRTV2VYRjN5QW8?oc=5)
-
-2026-12-18 <span class="news-indication-tag">tumour</span>
-
-<span class="news-basis">Link: “tumour” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [Around Prague](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRVVoZEktTkNPY2tYWlhiWDhPZkxGLV80U25XaTl1M2xlMS1SdnlzaUlERGpURTJVaThTaXRQdDc1MlJjTjVHdXYzRklCVTZDb1hYUDdhZW5YSHc2M0VQNG1UVjBoWm52TTZGUXZRUmM1WlZiMEtQb0RINDRaUUpyclhGNlpubUJTZk1TeUZwZUNVemZWREJERDFjZVNlU0x2cTRTV2VYRjN5QW8?oc=5)
-
----
-
-### [Do not stop taking contraception over brain tumour concerns, experts urge - The Independent](https://news.google.com/rss/articles/CBMiogFBVV95cUxNbkJ1MlpWUWxWcWY5SE94VmhoOXZFOVphY21INDEtelpQR0xUcEsxZ1dxQkgySDBwQ1JMN1FyNHRsWVFxWTJzVFA1bGpCS09jZG05SnpZTFNVaG1BZ3lRS1F6LXRCOVA3Zy15eFBIc0FTSW9qNC1JMERTVVVpYU9MZHlaeFNja0lxWDhSUFk3X0Y3djREMFFhbmFtcmRKclR2b1E?oc=5)
-
-2026-12-18 <span class="news-indication-tag">tumour</span>
-
-<span class="news-basis">Link: “tumour” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [The Independent](https://news.google.com/rss/articles/CBMiogFBVV95cUxNbkJ1MlpWUWxWcWY5SE94VmhoOXZFOVphY21INDEtelpQR0xUcEsxZ1dxQkgySDBwQ1JMN1FyNHRsWVFxWTJzVFA1bGpCS09jZG05SnpZTFNVaG1BZ3lRS1F6LXRCOVA3Zy15eFBIc0FTSW9qNC1JMERTVVVpYU9MZHlaeFNja0lxWDhSUFk3X0Y3djREMFFhbmFtcmRKclR2b1E?oc=5)
-
----
-
-### [Analysis of outcomes in acute myeloid leukemia or myelodysplastic syndrome (IMAGE)](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wX0VOSnVEMUQ5VjY5a3VBSFNCU2F4Um5NN1pMZlNWWVUtX3lvN2d2ZF9FbTN6cHlWaEtFVFFtbnYwbWRnRExyRDlkZk1nV1BNMWN5cHZIVWk?oc=5)
-
-2026-12-18 <span class="news-indication-tag">myelodysplastic syndrome</span> <span class="news-indication-tag">myeloid leukemia</span>
-
-<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wX0VOSnVEMUQ5VjY5a3VBSFNCU2F4Um5NN1pMZlNWWVUtX3lvN2d2ZF9FbTN6cHlWaEtFVFFtbnYwbWRnRExyRDlkZk1nV1BNMWN5cHZIVWk?oc=5)
-
----
-
-### [Male Breast Cancer: Leone on Endocrine Therapy and the ETHAN Trial - Targeted Onc](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSDdEYzFSbmdseF9rdTlIRW1kRGRnNENhU1Z5dVhwLVJDYXM3WUFzQkVaS3dIWGVZRzlURkVuMWdGN3N2aGVWeDFwSFJqUkNoY19KRnhYWG80YXFpb25jaktWTTVBZEl4MGJiRkFiU2RBT2lveXp0R3dfa1RrcDZmT0Q1TUxqVm9o?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [Targeted Onc](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSDdEYzFSbmdseF9rdTlIRW1kRGRnNENhU1Z5dVhwLVJDYXM3WUFzQkVaS3dIWGVZRzlURkVuMWdGN3N2aGVWeDFwSFJqUkNoY19KRnhYWG80YXFpb25jaktWTTVBZEl4MGJiRkFiU2RBT2lveXp0R3dfa1RrcDZmT0Q1TUxqVm9o?oc=5)
-
----
-
-### [Christmas heartbreak as Genadendal boy dies after lifelong cancer battle](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbjF2RkVjQjlpRWt6Y2s0a1F1dkpWRmdtdTUxYmpOd1UxODdxRVo4blc5SDA3N3VnMi1jaHlST3dneGc2N1BGNTRDMEYxYWdtTlRCZHBNSHg0a0RiMTNINzN0MHk0b3l2clFKZWphMTRLNlZtTU1Ka0lWNHRGRzJKZ0psYlhreFI1YkFWa0huU09QOVlXYk51aWRtbEN3Z2tpdktCbmRDaE5SYUMwOV84cDQyYW5Yc211?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [IOL](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbjF2RkVjQjlpRWt6Y2s0a1F1dkpWRmdtdTUxYmpOd1UxODdxRVo4blc5SDA3N3VnMi1jaHlST3dneGc2N1BGNTRDMEYxYWdtTlRCZHBNSHg0a0RiMTNINzN0MHk0b3l2clFKZWphMTRLNlZtTU1Ka0lWNHRGRzJKZ0psYlhreFI1YkFWa0huU09QOVlXYk51aWRtbEN3Z2tpdktCbmRDaE5SYUMwOV84cDQyYW5Yc211?oc=5)
 
 ---
 

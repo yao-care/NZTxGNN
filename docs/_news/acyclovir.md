@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Acyclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [Long haulers: Devin Booker, Larry Fitzgerald, Shane Doan, Diana Taurasi represent Mount Rushmore of Arizona sports loyalty - Havasu News](https://news.google.com/rss/articles/CBMiqwJBVV95cUxQMjZoYlRzcHRadzkxUTlVV2xZeFJRYTNwdGVsYm80aDJoRWhLbmpOY1d3NVdIYnNZOE0takFUMndnZnc0ZlZvVkI5bVh4S2N5TFRNTldoLVU1QUhfRlZKVEpmdVVFOTQwenIzbGVNSXJPaHpUZ0c2SGhkVkFiVmRnTE1NdlQ3UmMyYUpSXzRYNWdRM04yUVlDR1hzWXFRQS02dzlvczZycEdiQ1I0MWstOEpTdUxERXk3RW1rYlNDWVBHcEYyQjhHNzJ2T2FURWY2WDFIMjA1bUx1MkFGNXZjV1Q2UUM0OWFRMHRKNERwTVRCVEN4MkJYTzBtZmxwSTBhamw5UVpySDJZbDcxY0VoUGxUZTYtMWxSX05yRnJoRlc4d1ZmcmdQT1hlbw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">long haulers</span>
+
+<span class="news-basis">Link: “long haulers” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Havasu News](https://news.google.com/rss/articles/CBMiqwJBVV95cUxQMjZoYlRzcHRadzkxUTlVV2xZeFJRYTNwdGVsYm80aDJoRWhLbmpOY1d3NVdIYnNZOE0takFUMndnZnc0ZlZvVkI5bVh4S2N5TFRNTldoLVU1QUhfRlZKVEpmdVVFOTQwenIzbGVNSXJPaHpUZ0c2SGhkVkFiVmRnTE1NdlQ3UmMyYUpSXzRYNWdRM04yUVlDR1hzWXFRQS02dzlvczZycEdiQ1I0MWstOEpTdUxERXk3RW1rYlNDWVBHcEYyQjhHNzJ2T2FURWY2WDFIMjA1bUx1MkFGNXZjV1Q2UUM0OWFRMHRKNERwTVRCVEN4MkJYTzBtZmxwSTBhamw5UVpySDJZbDcxY0VoUGxUZTYtMWxSX05yRnJoRlc4d1ZmcmdQT1hlbw?oc=5)
+
+---
 
 ### [Tiny blood vessels may hold a clue to why long COVID lingers](https://news.google.com/rss/articles/CBMilgFBVV95cUxPanJPZmExWTlFOW5TbnMyOFAyV1VXOHo5NWQ1YUlHRmZxWlNHY0ZPVGxKZVc2cHhiRVdOdzhrSzRJd3o0WldwRko1cXF0LV84NExweURPdU1tWVI1TTFTbGFtTVRET0lkRFNfODVhUndjVFZUQ2dvU0xXLUdqZFEzbVV0akx2V3p3ZmJlT2JjaDZvWE5jUmc?oc=5)
 

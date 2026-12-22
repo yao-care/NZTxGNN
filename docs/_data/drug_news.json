@@ -52,12 +52,12 @@
     {
       "url": "/news/acyclovir/",
       "title": "Acyclovir News",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/sequela-of-covid-19/",
-      "title": "long COVID (sequela of covid-19) News",
-      "count": 13
+      "title": "long haulers (sequela of covid-19) News",
+      "count": 14
     },
     {
       "url": "/news/common-wart/",
@@ -326,12 +326,12 @@
     {
       "url": "/news/atenolol/",
       "title": "Atenolol News",
-      "count": 39
+      "count": 42
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 39
+      "count": 42
     }
   ],
   "/drugs/atezolizumab/": [
@@ -405,7 +405,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -475,7 +475,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -936,12 +936,12 @@
     {
       "url": "/news/clobazam/",
       "title": "Clobazam News",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/febrile-infection-related-epilepsy-syndrome/",
       "title": "FIRES (febrile infection-related epilepsy syndrome) News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -1207,7 +1207,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -1257,6 +1257,11 @@
       "count": 20
     },
     {
+      "url": "/news/acne/",
+      "title": "acne News",
+      "count": 4
+    },
+    {
       "url": "/news/pneumocystosis/",
       "title": "pneumocystis pneumonia (pneumocystosis) News",
       "count": 1
@@ -1270,7 +1275,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -1420,7 +1425,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -1493,7 +1498,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -1710,7 +1715,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -1778,7 +1783,7 @@
     {
       "url": "/news/finasteride/",
       "title": "Finasteride News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
@@ -1984,7 +1989,7 @@
     {
       "url": "/news/glecaprevir/",
       "title": "Glecaprevir News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -1994,7 +1999,7 @@
     {
       "url": "/news/kyasanur-forest-disease/",
       "title": "monkey fever (kyasanur forest disease) News",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/hepatitis-e-virus-infection/",
@@ -2014,13 +2019,13 @@
       "count": 50
     },
     {
-      "url": "/news/migraine-disorder/",
-      "title": "migraine (migraine disorder) News",
+      "url": "/news/alopecia/",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
-      "url": "/news/alopecia/",
-      "title": "hair loss (alopecia) News",
+      "url": "/news/migraine-disorder/",
+      "title": "migraine (migraine disorder) News",
       "count": 50
     },
     {
@@ -2086,12 +2091,12 @@
     {
       "url": "/news/iloprost/",
       "title": "Iloprost News",
-      "count": 39
+      "count": 42
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 39
+      "count": 42
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -2205,7 +2210,7 @@
     {
       "url": "/news/iron/",
       "title": "Iron News",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/vitamin-deficiency-disorder/",
@@ -2309,7 +2314,7 @@
     {
       "url": "/news/nephrolithiasis/",
       "title": "kidney stones (nephrolithiasis) News",
-      "count": 31
+      "count": 34
     },
     {
       "url": "/news/bile-duct-neoplasm/",
@@ -2369,7 +2374,7 @@
     {
       "url": "/news/ledipasvir/",
       "title": "Ledipasvir News",
-      "count": 42
+      "count": 44
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -2379,7 +2384,7 @@
     {
       "url": "/news/kyasanur-forest-disease/",
       "title": "monkey fever (kyasanur forest disease) News",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/hepatitis-e-virus-infection/",
@@ -2405,7 +2410,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -2422,7 +2427,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -2495,7 +2500,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     }
   ],
@@ -2538,7 +2543,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -2606,7 +2611,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -2619,12 +2624,12 @@
     {
       "url": "/news/metoprolol/",
       "title": "Metoprolol News",
-      "count": 42
+      "count": 45
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 39
+      "count": 42
     },
     {
       "url": "/news/trichotillomania/",
@@ -2680,7 +2685,7 @@
     {
       "url": "/news/hypotensive-disorder/",
       "title": "low blood pressure (hypotensive disorder) News",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/minoxidil/": [
@@ -3086,7 +3091,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -3197,7 +3202,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -3352,7 +3357,7 @@
     {
       "url": "/news/pibrentasvir/",
       "title": "Pibrentasvir News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -3362,7 +3367,7 @@
     {
       "url": "/news/kyasanur-forest-disease/",
       "title": "monkey fever (kyasanur forest disease) News",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/hepatitis-e-virus-infection/",
@@ -3555,7 +3560,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -3634,12 +3639,12 @@
     {
       "url": "/news/pyrazinamide/",
       "title": "Pyrazinamide News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/lyme-disease/",
       "title": "lyme disease News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/chronic-otitis-media/",
@@ -3730,7 +3735,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -3741,7 +3746,7 @@
     {
       "url": "/news/thrombocytopenia/",
       "title": "low platelet count (thrombocytopenia) News",
-      "count": 7
+      "count": 9
     }
   ],
   "/drugs/rifabutin/": [
@@ -4069,7 +4074,7 @@
     {
       "url": "/news/sofosbuvir/",
       "title": "Sofosbuvir News",
-      "count": 42
+      "count": 44
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -4079,7 +4084,7 @@
     {
       "url": "/news/kyasanur-forest-disease/",
       "title": "monkey fever (kyasanur forest disease) News",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/hepatitis-e-virus-infection/",
@@ -4153,7 +4158,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -4401,13 +4406,13 @@
       "count": 50
     },
     {
-      "url": "/news/glaucoma/",
-      "title": "glaucoma News",
-      "count": 39
-    },
-    {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
+      "count": 42
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "glaucoma News",
       "count": 39
     },
     {
@@ -4626,7 +4631,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {

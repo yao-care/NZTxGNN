@@ -3,9 +3,9 @@ layout: default
 title: "follicular lymphoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about follicular lymphoma. 8 articles, 4 related drugs."
+description: "Health news about follicular lymphoma. 8 articles, 5 related drugs."
 permalink: /news/follicular-lymphoma/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # follicular lymphoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about follicular lymphoma?">
-<strong>follicular lymphoma</strong> currently has <strong>8 news articles</strong> and 4 related drugs.
+<strong>follicular lymphoma</strong> currently has <strong>8 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">

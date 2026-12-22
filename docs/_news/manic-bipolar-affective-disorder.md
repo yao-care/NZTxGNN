@@ -3,9 +3,9 @@ layout: default
 title: "manic episode (manic bipolar affective disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about manic episode (manic bipolar affective disorder). 5 articles, 11 related drugs."
+description: "Health news about manic episode (manic bipolar affective disorder). 5 articles, 16 related drugs."
 permalink: /news/manic-bipolar-affective-disorder/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # manic episode (manic bipolar affective disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about manic episode (manic bipolar affective disorder)?">
-<strong>manic episode (manic bipolar affective disorder)</strong> currently has <strong>5 news articles</strong> and 11 related drugs.
+<strong>manic episode (manic bipolar affective disorder)</strong> currently has <strong>5 news articles</strong> and 16 related drugs.
 </p>
 
 <div class="key-takeaway">

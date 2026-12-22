@@ -3,9 +3,9 @@ layout: default
 title: "methemoglobinemia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about methemoglobinemia. 2 articles, 2 related drugs."
+description: "Health news about methemoglobinemia. 2 articles, 3 related drugs."
 permalink: /news/methemoglobinemia/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-22
 ---
 
 # methemoglobinemia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about methemoglobinemia?">
-<strong>methemoglobinemia</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+<strong>methemoglobinemia</strong> currently has <strong>2 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">

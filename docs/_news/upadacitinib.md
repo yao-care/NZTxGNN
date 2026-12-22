@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Upadacitinib. 2 predicted indications."
 permalink: /news/upadacitinib/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Upadacitinib News
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Upadacitinib with the latest
 
 ### [Upadacitinib vs Abrocitinib Acne Findings: Diego Ruiz Dasilva, MD](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdTVMcExQQWVld1E5RWtCczExRVNjYzZ6UHNfUUFEUmROSERCaFliV2MzWDM0WHBzUWtDSDZkQUxyVFhmbHZrNEFmdkZKOGpJVlZoSGRFOWNEcV9SaW5mdmJHU0VlUm9EMzVnamNTakw2dlFJSUxBRnVRcHFiUlFyYWZuZ0x4Xzd6Vjdzdk1hT3UyRGxzTFZ3?oc=5)
 
-2026-12-21 <span class="news-drug-tag">Upadacitinib</span>
+2026-12-21 <span class="news-drug-tag">Upadacitinib</span> <span class="news-indication-tag">acne</span>
 
 <span class="news-basis">Link: “upadacitinib” → the news mentions this drug</span>
 

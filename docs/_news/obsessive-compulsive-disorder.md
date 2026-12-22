@@ -3,9 +3,9 @@ layout: default
 title: "obsessive-compulsive disorder News"
 parent: Health News
 nav_exclude: true
-description: "Health news about obsessive-compulsive disorder. 1 articles, 3 related drugs."
+description: "Health news about obsessive-compulsive disorder. 1 articles, 5 related drugs."
 permalink: /news/obsessive-compulsive-disorder/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-22
 ---
 
 # obsessive-compulsive disorder News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about obsessive-compulsive disorder?">
-<strong>obsessive-compulsive disorder</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
+<strong>obsessive-compulsive disorder</strong> currently has <strong>1 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">

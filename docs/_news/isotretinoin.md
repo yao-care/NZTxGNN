@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Isotretinoin. 1 predicted indications."
 permalink: /news/isotretinoin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-22
 ---
 
 # Isotretinoin News
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Isotretinoin with the latest
 
 ### [Social Media Portrayal of Isotretinoin in Acne-Related Content: A Cross-Sectional Content Analysis](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR0RKOWR5a3BFR0drRi1kNFp3dzRFNC1IRDJyeXlicnlPZTN5YVRUR3FDdlpwOXI3TmRuS3AzY09HaUlJeVJXSHljNm1nb0NOVksycDFYZWlITWxLVF9Tc09sUFhlMXRwY09nWHJPY2ttbUJNWkQtbVVuMEQtZktOdlIyb3RIUTZza1VpdUNnc29ncDR4QVdvU1d4b0VnOUdINVlVV3lpMWRhQ0pxWjRCZllYcVlNZVBiUkpiWFlmS0xhSjZzZmNIQ1oxYUFRdDJ4X0E?oc=5)
 
-2026-12-13 <span class="news-drug-tag">Isotretinoin</span>
+2026-12-13 <span class="news-drug-tag">Isotretinoin</span> <span class="news-indication-tag">acne</span>
 
 <span class="news-basis">Link: “isotretinoin” → the news mentions this drug</span>
 

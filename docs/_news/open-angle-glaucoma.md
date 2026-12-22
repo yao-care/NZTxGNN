@@ -3,9 +3,9 @@ layout: default
 title: "open-angle glaucoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about open-angle glaucoma. 3 articles, 4 related drugs."
+description: "Health news about open-angle glaucoma. 3 articles, 8 related drugs."
 permalink: /news/open-angle-glaucoma/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-22
 ---
 
 # open-angle glaucoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about open-angle glaucoma?">
-<strong>open-angle glaucoma</strong> currently has <strong>3 news articles</strong> and 4 related drugs.
+<strong>open-angle glaucoma</strong> currently has <strong>3 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">

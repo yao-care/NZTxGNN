@@ -3,9 +3,9 @@ layout: default
 title: "kidney stones (nephrolithiasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about kidney stones (nephrolithiasis). 31 articles, 1 related drugs."
+description: "Health news about kidney stones (nephrolithiasis). 34 articles, 1 related drugs."
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # kidney stones (nephrolithiasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about kidney stones (nephrolithiasis)?">
-<strong>kidney stones (nephrolithiasis)</strong> currently has <strong>31 news articles</strong> and 1 related drugs.
+<strong>kidney stones (nephrolithiasis)</strong> currently has <strong>34 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,37 @@ This page brings together the latest health news about “kidney stones” and l
 </ul>
 </div>
 
-## Related News (31)
+## Related News (34)
 
-### [A Christmas tree made of 3,000 kidney stones | Top 5 interesting stories - Bhaskar English](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWnpnNFZMLU9OVDAxR24xMHZDNGNZN3pSVjR3eWYzcXNrekY3SjVaa2psdDdlbGZSRDhJcGZIUHprQjVkX1BmaFBMSjlPcG1kT0lEbWZUTWtueWZ4ZGY1NGh6R1NjdzVYTmtvM0Q2VXlnTExoeWVYbEJ4ekFud0J5ZWxOVHptWjJMTTg3Ukk2NjNXaHRCYndYSlBKcHM4M2dTZjFaZUtldUEzc2F5MkZDQUFzdFlwQ2s0YVRkT1Q5SEJEeWM?oc=5)
+### [Possible kidney stones call on Connecticut Ave in Stamford, Stamford CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeDI1eVBWWEdOVGJ4NjZ1dUNTRkR6TVRSZG1MV2wwX1YyNVljcHhvVEFQZnJTRWsxOW54MlN3MnV3UFBQN3JRTFlVWm1mQ0psZXBrMnVscm5wR3JoNGItQzQzWWtaSmpjU0N4NE1zUXZrZWZ1QVJqLWhtaWFIWlNyb2VpMmpUMko1SEg3b3hiWGlUYTJhaG5ZSVhOaFRwUkN5RWNzUnhlRVBVNF9RWklONXphX0hDWGNSQU5OTWM3Z2dQSjg?oc=5)
+
+2026-12-20
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeDI1eVBWWEdOVGJ4NjZ1dUNTRkR6TVRSZG1MV2wwX1YyNVljcHhvVEFQZnJTRWsxOW54MlN3MnV3UFBQN3JRTFlVWm1mQ0psZXBrMnVscm5wR3JoNGItQzQzWWtaSmpjU0N4NE1zUXZrZWZ1QVJqLWhtaWFIWlNyb2VpMmpUMko1SEg3b3hiWGlUYTJhaG5ZSVhOaFRwUkN5RWNzUnhlRVBVNF9RWklONXphX0hDWGNSQU5OTWM3Z2dQSjg?oc=5)
+
+---
+
+### [Person with possible kidney stones and lower back pain, Stamford CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT0xHOEF6VGo2cTZWTjB0RU1yMVd4MmplQjJsRF9lMHpObTlyLU1Yc2xpUzV5LWpqUGFCallfbEMxdU0wc0stWmJUWXphZUtkNnMtLWRublJoU0ZTVUlTQ2t3ZTNrbWpQNVdGMkRQbVh0aURXcGE0MF8tM21rMzRySFM2amN5MU9RMVVlQ0RDLU0zY01PWS15NDRvSjBqbUZQR0gwbWUwbTBKbHljbURuZW05ODFqUmhiaDIwRXY5ZWdwdw?oc=5)
+
+2026-12-20
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT0xHOEF6VGo2cTZWTjB0RU1yMVd4MmplQjJsRF9lMHpObTlyLU1Yc2xpUzV5LWpqUGFCallfbEMxdU0wc0stWmJUWXphZUtkNnMtLWRublJoU0ZTVUlTQ2t3ZTNrbWpQNVdGMkRQbVh0aURXcGE0MF8tM21rMzRySFM2amN5MU9RMVVlQ0RDLU0zY01PWS15NDRvSjBqbUZQR0gwbWUwbTBKbHljbURuZW05ODFqUmhiaDIwRXY5ZWdwdw?oc=5)
+
+---
+
+### [Doc Talk | Drinking Less Water In Winter? Heres How It Can Increase Your Kidney Stone Risk - ABP Live English](https://news.google.com/rss/articles/CBMixwFBVV95cUxOSXVLOEh1TkRvaDd2bHkzOFZFc1pYQ0ctMlIwV1J3WGN2LVk2b2dtVVUxZ2pzQXpCbW5xQmtQSDRFcDdPaVd1RkRHTTFkbC1FWG1KZUdNVy1VS1dRR1U3ZkxBQnZkdWZUS20zek9fUi1CZ1Z2aWRIal9QMkxpX25zWDFPZFc5Uzh0Tk9EMEpjcHM1a0FFMThvV2ZQWmFpM2RVaTZTTDZ2SmhnNHBaNG9TdXg2VERNTjhDRlFxOHBkWjVBN3BKUDlz0gHMAUFVX3lxTE85eVNlTVhGa3RSMHFfdkNGSmVpMzh3X2dCbUdJM3VDU2lBLWI5UEp5VkQ3LVByVjZYSGlKSHRVWGhNUThrenRvN0h5ZWV1eGVHS0ZaVEtud2ZzY0lDYUNLZ3pTNDdoZm9DRHN2RFR3OURsYlA0a3NtQWM0aEh3Wm85b0hiUHlhT2k1bU5VMUJaTWJxZU9rTnZQdWpTQUcwTHM0U3A2Y3hzYk02U0ZnSExnZ0JHOWpsMTNCeE1ZUVJKd1RrRk5hMjhBRHhRVw?oc=5)
+
+2026-12-20
+
+Source: [ABP Live English](https://news.google.com/rss/articles/CBMixwFBVV95cUxOSXVLOEh1TkRvaDd2bHkzOFZFc1pYQ0ctMlIwV1J3WGN2LVk2b2dtVVUxZ2pzQXpCbW5xQmtQSDRFcDdPaVd1RkRHTTFkbC1FWG1KZUdNVy1VS1dRR1U3ZkxBQnZkdWZUS20zek9fUi1CZ1Z2aWRIal9QMkxpX25zWDFPZFc5Uzh0Tk9EMEpjcHM1a0FFMThvV2ZQWmFpM2RVaTZTTDZ2SmhnNHBaNG9TdXg2VERNTjhDRlFxOHBkWjVBN3BKUDlz0gHMAUFVX3lxTE85eVNlTVhGa3RSMHFfdkNGSmVpMzh3X2dCbUdJM3VDU2lBLWI5UEp5VkQ3LVByVjZYSGlKSHRVWGhNUThrenRvN0h5ZWV1eGVHS0ZaVEtud2ZzY0lDYUNLZ3pTNDdoZm9DRHN2RFR3OURsYlA0a3NtQWM0aEh3Wm85b0hiUHlhT2k1bU5VMUJaTWJxZU9rTnZQdWpTQUcwTHM0U3A2Y3hzYk02U0ZnSExnZ0JHOWpsMTNCeE1ZUVJKd1RrRk5hMjhBRHhRVw?oc=5)
+
+---
+
+### [Christmas tree made using 3,000 kidney stones | Top 5 interesting stories - Bhaskar English](https://news.google.com/rss/articles/CBMitAFBVV95cUxNRHc3VFdZNW5QeElnTWYtLWpOc21XYnI5TGtnZkRJYVNNVkdTNjRaMTZubG55b0g4TmhuWWRjZGFEcFRSa19vaVlkWmN0STFPaUR6Nl90dC1KcmFLWExJX0FkRnB3SHg2cGYtclBPVFJacGcwLXAwNlFzd1FqeXRQTmJFYWczTzZ3THFBM0F4YkwycUhtOVA2YjdLcnZoOTROdFBvM1JwWHNudlFyZXZ3Z3llbHM?oc=5)
 
 2026-12-19
 
-Source: [Bhaskar English](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWnpnNFZMLU9OVDAxR24xMHZDNGNZN3pSVjR3eWYzcXNrekY3SjVaa2psdDdlbGZSRDhJcGZIUHprQjVkX1BmaFBMSjlPcG1kT0lEbWZUTWtueWZ4ZGY1NGh6R1NjdzVYTmtvM0Q2VXlnTExoeWVYbEJ4ekFud0J5ZWxOVHptWjJMTTg3Ukk2NjNXaHRCYndYSlBKcHM4M2dTZjFaZUtldUEzc2F5MkZDQUFzdFlwQ2s0YVRkT1Q5SEJEeWM?oc=5) · [Bhaskar English](https://news.google.com/rss/articles/CBMitAFBVV95cUxNRHc3VFdZNW5QeElnTWYtLWpOc21XYnI5TGtnZkRJYVNNVkdTNjRaMTZubG55b0g4TmhuWWRjZGFEcFRSa19vaVlkWmN0STFPaUR6Nl90dC1KcmFLWExJX0FkRnB3SHg2cGYtclBPVFJacGcwLXAwNlFzd1FqeXRQTmJFYWczTzZ3THFBM0F4YkwycUhtOVA2YjdLcnZoOTROdFBvM1JwWHNudlFyZXZ3Z3llbHM?oc=5)
+Source: [Bhaskar English](https://news.google.com/rss/articles/CBMitAFBVV95cUxNRHc3VFdZNW5QeElnTWYtLWpOc21XYnI5TGtnZkRJYVNNVkdTNjRaMTZubG55b0g4TmhuWWRjZGFEcFRSa19vaVlkWmN0STFPaUR6Nl90dC1KcmFLWExJX0FkRnB3SHg2cGYtclBPVFJacGcwLXAwNlFzd1FqeXRQTmJFYWczTzZ3THFBM0F4YkwycUhtOVA2YjdLcnZoOTROdFBvM1JwWHNudlFyZXZ3Z3llbHM?oc=5) · [Bhaskar English](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWnpnNFZMLU9OVDAxR24xMHZDNGNZN3pSVjR3eWYzcXNrekY3SjVaa2psdDdlbGZSRDhJcGZIUHprQjVkX1BmaFBMSjlPcG1kT0lEbWZUTWtueWZ4ZGY1NGh6R1NjdzVYTmtvM0Q2VXlnTExoeWVYbEJ4ekFud0J5ZWxOVHptWjJMTTg3Ukk2NjNXaHRCYndYSlBKcHM4M2dTZjFaZUtldUEzc2F5MkZDQUFzdFlwQ2s0YVRkT1Q5SEJEeWM?oc=5)
 
 ---
 

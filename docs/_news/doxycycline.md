@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Doxycycline. 10 predicted indications."
 permalink: /news/doxycycline/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Doxycycline News
@@ -46,7 +46,7 @@ This page combines the AI-predicted indications for Doxycycline with the latest 
 
 ### [Doxycycline use for acne tied to 30-fold increase in antibiotic resistance genes in throat](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaDZSOTczajA3bENoYW1TYzZwSDFRaEJnZEFqVEwxcUFqQWxVYl9XZ0xseUtHZHVMYUJscnZ6S3lKcHAyRWI0ZWpTMGNTWGdqOF9wM0x5OUVmc3VZQWN4bzRHUUp0SnpjMGtqeTFoS25ORnRFS1gyX0FwVWtFbUtRTFltMnVlamVDQ29tdUFBNGtYeENpeXo4aEdRTzQxQU5IYUt3cmQxN25TXzE3N1p3ZWw2RGVzV3M4ZXZLSjlQSHU?oc=5)
 
-2026-12-18 <span class="news-drug-tag">Doxycycline</span>
+2026-12-18 <span class="news-drug-tag">Doxycycline</span> <span class="news-indication-tag">acne</span>
 
 <span class="news-basis">Link: “doxycycline” → the news mentions this drug</span>
 

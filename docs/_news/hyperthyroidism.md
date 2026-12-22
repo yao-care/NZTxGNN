@@ -3,9 +3,9 @@ layout: default
 title: "hyperthyroidism News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hyperthyroidism. 2 articles, 6 related drugs."
+description: "Health news about hyperthyroidism. 2 articles, 7 related drugs."
 permalink: /news/hyperthyroidism/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # hyperthyroidism News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about hyperthyroidism?">
-<strong>hyperthyroidism</strong> currently has <strong>2 news articles</strong> and 6 related drugs.
+<strong>hyperthyroidism</strong> currently has <strong>2 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
