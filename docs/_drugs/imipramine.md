@@ -3,6 +3,7 @@ layout: default
 title: Imipramine
 parent: Moderate Evidence (L3-L4)
 nav_order: 232
+drugbank_id: DB00458
 evidence_level: L3
 indication_count: 7
 last_modified_at: 2026-11-24

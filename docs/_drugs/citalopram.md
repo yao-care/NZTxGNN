@@ -3,6 +3,7 @@ layout: default
 title: Citalopram
 parent: High Evidence (L1-L2)
 nav_order: 100
+drugbank_id: DB00215
 evidence_level: L2
 indication_count: 5
 monitor_inn: "Citalopram"

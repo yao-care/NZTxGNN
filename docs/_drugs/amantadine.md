@@ -3,6 +3,7 @@ layout: default
 title: Amantadine
 parent: Model Prediction Only (L5)
 nav_order: 30
+drugbank_id: DB00915
 evidence_level: L5
 indication_count: 4
 monitor_inn: "Amantadine"

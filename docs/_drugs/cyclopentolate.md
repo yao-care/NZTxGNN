@@ -3,6 +3,7 @@ layout: default
 title: Cyclopentolate
 parent: Model Prediction Only (L5)
 nav_order: 123
+drugbank_id: DB00979
 evidence_level: L5
 indication_count: 3
 monitor_inn: "Cyclopentolate"

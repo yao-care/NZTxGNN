@@ -3,7 +3,7 @@ layout: default
 title: Moderate Evidence (L3-L4)
 nav_order: 22
 permalink: /evidence-medium/
-description: "60 medicines at evidence level L3–L4 on this site (New Zealand), e.g. Brentuximab Vedotin, Calcipotriol, Citalopram Hydrobromide, with the main predicted new indication, local Pharmac Schedule listings and review-log entries for each."
+description: "52 medicines at evidence level L3–L4 on this site (New Zealand), e.g. Brentuximab Vedotin, Calcipotriol, Clonazepam, with the main predicted new indication, local Pharmac Schedule listings and review-log entries for each."
 ---
 
 # Moderate Evidence (L3-L4)

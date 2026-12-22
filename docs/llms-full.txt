@@ -14,17 +14,17 @@ Evidence levels range from L1 (stronger clinical evidence) to L5 (model predicti
 ## Site data
 
 - Drug dataset: Pharmac Community Pharmaceutical Schedule (CPSReporting.xlsx, "Community Medicines" sheet; a funding schedule, not a Medsafe licence register) — https://schedule.pharmac.govt.nz/latest/CPSReporting.xlsx
-- Evidence levels of the 549 drug reports: L1 11 · L2 27 · L3 23 · L4 37 · L5 438 · N/A 13 (N/A = Known Uses Only (No New Predictions))
+- Evidence levels of the 478 drug reports: L1 9 · L2 26 · L3 19 · L4 33 · L5 379 · N/A 12 (N/A = Known Uses Only (No New Predictions))
 <!-- site-data:end -->
 
 ## Main content
 
 - `/` Drug Repurposing Predictions — AI-powered drug repurposing predictions for New Zealand. Evidence-based analysis of approved medicines for potential new therapeutic indications.
 - `/drugs/` All Drugs — All drug validation reports and evidence level statistics in NZTxGNN.
-- `/evidence-high/` High Evidence (L1-L2) — 38 medicines at evidence level L1–L2 on this site (New Zealand), e.g. Acetylcysteine, Bendamustine, Bendamustine Hydrochloride, with the main predicted new indication, local Pharmac Schedule listings and review-log entries for each.
+- `/evidence-high/` High Evidence (L1-L2) — 35 medicines at evidence level L1–L2 on this site (New Zealand), e.g. Acetylcysteine, Bendamustine, Bupropion, with the main predicted new indication, local Pharmac Schedule listings and review-log entries for each.
 - `/clinical-trial-evidence/` New Zealand Drugs with Trial Evidence for a New Use — New Zealand medicines (Pharmac Schedule) whose TxGNN-predicted new indication has clinical-trial evidence (L1-L2): indication, level, registered trials.
-- `/evidence-medium/` Moderate Evidence (L3-L4) — 60 medicines at evidence level L3–L4 on this site (New Zealand), e.g. Brentuximab Vedotin, Calcipotriol, Citalopram Hydrobromide, with the main predicted new indication, local Pharmac Schedule listings and review-log entries for each.
-- `/evidence-low/` Model Prediction Only (L5) — 438 medicines at evidence level L5 on this site (New Zealand), e.g. Olanzapine, Methylphenidate, Methylphenidate Hydrochloride, with the main predicted new indication, local Pharmac Schedule listings and review-log entries for each.
+- `/evidence-medium/` Moderate Evidence (L3-L4) — 52 medicines at evidence level L3–L4 on this site (New Zealand), e.g. Brentuximab Vedotin, Calcipotriol, Clonazepam, with the main predicted new indication, local Pharmac Schedule listings and review-log entries for each.
+- `/evidence-low/` Model Prediction Only (L5) — 379 medicines at evidence level L5 on this site (New Zealand), e.g. Olanzapine, Methylphenidate, Candesartan Cilexetil, with the main predicted new indication, local Pharmac Schedule listings and review-log entries for each.
 - `/methodology/` Methodology — How NZTxGNN produces and validates predictions: TxGNN deep learning prediction, evidence collection, L1-L5 grading, and decision recommendations.
 - `/guide/` User Guide — NZTxGNN user guide: how to look up drugs, read evidence levels and interpret recommendations.
 - `/sources/` Data Sources — Data sources behind NZTxGNN: the Pharmac Community Pharmaceutical Schedule, TxGNN, ClinicalTrials.gov, PubMed and DrugBank.

@@ -3,6 +3,7 @@ layout: default
 title: Flecainide
 parent: Moderate Evidence (L3-L4)
 nav_order: 202
+drugbank_id: DB01195
 evidence_level: L3
 indication_count: 9
 last_modified_at: 2026-11-24

@@ -3,6 +3,7 @@ layout: default
 title: Procarbazine
 parent: Moderate Evidence (L3-L4)
 nav_order: 385
+drugbank_id: DB01168
 evidence_level: L3
 indication_count: 5
 last_modified_at: 2026-11-24

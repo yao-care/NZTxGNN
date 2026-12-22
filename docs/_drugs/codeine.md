@@ -3,6 +3,7 @@ layout: default
 title: Codeine
 parent: Model Prediction Only (L5)
 nav_order: 116
+drugbank_id: DB00318
 evidence_level: L5
 indication_count: 3
 monitor_inn: "Codeine"

@@ -3,6 +3,7 @@ layout: default
 title: Procyclidine
 parent: Model Prediction Only (L5)
 nav_order: 387
+drugbank_id: DB00387
 evidence_level: L5
 indication_count: 10
 last_modified_at: 2026-11-24

@@ -3,6 +3,7 @@ layout: default
 title: Tamsulosin
 parent: Model Prediction Only (L5)
 nav_order: 438
+drugbank_id: DB00706
 evidence_level: L5
 indication_count: 10
 last_modified_at: 2026-11-24

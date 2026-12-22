@@ -3,6 +3,7 @@ layout: default
 title: Pilocarpine
 parent: Known Uses Only (No New Predictions)
 nav_order: 366
+drugbank_id: DB01085
 evidence_level: N/A
 indication_count: 0
 last_modified_at: 2026-11-12

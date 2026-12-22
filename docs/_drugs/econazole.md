@@ -3,6 +3,7 @@ layout: default
 title: Econazole
 parent: Model Prediction Only (L5)
 nav_order: 171
+drugbank_id: DB01127
 evidence_level: L5
 indication_count: 2
 monitor_inn: "Econazole"

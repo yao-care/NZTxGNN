@@ -3,6 +3,7 @@ layout: default
 title: Amiodarone
 parent: Model Prediction Only (L5)
 nav_order: 34
+drugbank_id: DB01118
 evidence_level: L5
 indication_count: 9
 last_modified_at: 2026-11-20

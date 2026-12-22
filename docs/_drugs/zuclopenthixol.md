@@ -3,6 +3,7 @@ layout: default
 title: Zuclopenthixol
 parent: Model Prediction Only (L5)
 nav_order: 487
+drugbank_id: DB01624
 evidence_level: L5
 indication_count: 9
 last_modified_at: 2026-11-24

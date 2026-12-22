@@ -3,6 +3,7 @@ layout: default
 title: Desmopressin
 parent: Model Prediction Only (L5)
 nav_order: 141
+drugbank_id: DB00035
 evidence_level: L5
 indication_count: 6
 monitor_inn: "DESMOPRESSIN"

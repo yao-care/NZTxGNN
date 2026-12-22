@@ -3,6 +3,7 @@ layout: default
 title: Fluoxetine
 parent: Model Prediction Only (L5)
 nav_order: 208
+drugbank_id: DB00472
 evidence_level: L5
 indication_count: 8
 monitor_inn: "Fluoxetine"

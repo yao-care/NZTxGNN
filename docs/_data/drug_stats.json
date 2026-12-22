@@ -1,12 +1,12 @@
 {
   "generated": "2026-12-22",
-  "total_drugs": 549,
+  "total_drugs": 478,
   "level_counts": {
-    "L1": 11,
-    "L2": 27,
-    "L3": 23,
-    "L4": 37,
-    "L5": 438
+    "L1": 9,
+    "L2": 26,
+    "L3": 19,
+    "L4": 33,
+    "L5": 379
   },
   "all_drugs": [
     {
@@ -124,12 +124,6 @@
       "indication_count": 4
     },
     {
-      "name": "Amantadine Hydrochloride",
-      "slug": "amantadine_hydrochloride",
-      "level": "L5",
-      "indication_count": 4
-    },
-    {
       "name": "Ambrisentan",
       "slug": "ambrisentan",
       "level": "L5",
@@ -138,12 +132,6 @@
     {
       "name": "Amiloride",
       "slug": "amiloride",
-      "level": "L5",
-      "indication_count": 5
-    },
-    {
-      "name": "Amiloride Hydrochloride",
-      "slug": "amiloride_hydrochloride",
       "level": "L5",
       "indication_count": 5
     },
@@ -157,12 +145,6 @@
       "name": "Amiodarone",
       "slug": "amiodarone",
       "level": "L5",
-      "indication_count": 9
-    },
-    {
-      "name": "Amiodarone Hydrochloride",
-      "slug": "amiodarone_hydrochloride",
-      "level": "L4",
       "indication_count": 9
     },
     {
@@ -196,12 +178,6 @@
       "indication_count": 2
     },
     {
-      "name": "Anagrelide Hydrochloride",
-      "slug": "anagrelide_hydrochloride",
-      "level": "L5",
-      "indication_count": 2
-    },
-    {
       "name": "Anastrozole",
       "slug": "anastrozole",
       "level": "L5",
@@ -210,12 +186,6 @@
     {
       "name": "Apomorphine",
       "slug": "apomorphine",
-      "level": "L5",
-      "indication_count": 10
-    },
-    {
-      "name": "Apomorphine Hydrochloride",
-      "slug": "apomorphine_hydrochloride",
       "level": "L5",
       "indication_count": 10
     },
@@ -328,12 +298,6 @@
       "indication_count": 10
     },
     {
-      "name": "Bendamustine Hydrochloride",
-      "slug": "bendamustine_hydrochloride",
-      "level": "L1",
-      "indication_count": 10
-    },
-    {
       "name": "Benralizumab",
       "slug": "benralizumab",
       "level": "L5",
@@ -342,12 +306,6 @@
     {
       "name": "Benzatropine",
       "slug": "benzatropine",
-      "level": "L5",
-      "indication_count": 2
-    },
-    {
-      "name": "Benzatropine Mesylate",
-      "slug": "benzatropine_mesylate",
       "level": "L5",
       "indication_count": 2
     },
@@ -366,12 +324,6 @@
     {
       "name": "Betamethasone",
       "slug": "betamethasone",
-      "level": "L4",
-      "indication_count": 7
-    },
-    {
-      "name": "Betamethasone Valerate",
-      "slug": "betamethasone_valerate",
       "level": "L4",
       "indication_count": 7
     },
@@ -396,12 +348,6 @@
     {
       "name": "Bisoprolol",
       "slug": "bisoprolol",
-      "level": "L5",
-      "indication_count": 4
-    },
-    {
-      "name": "Bisoprolol Fumarate",
-      "slug": "bisoprolol_fumarate",
       "level": "L5",
       "indication_count": 4
     },
@@ -454,12 +400,6 @@
       "indication_count": 10
     },
     {
-      "name": "Bupropion Hydrochloride",
-      "slug": "bupropion_hydrochloride",
-      "level": "L2",
-      "indication_count": 10
-    },
-    {
       "name": "Busulfan",
       "slug": "busulfan",
       "level": "L1",
@@ -474,12 +414,6 @@
     {
       "name": "Caffeine",
       "slug": "caffeine",
-      "level": "L5",
-      "indication_count": 8
-    },
-    {
-      "name": "Caffeine Citrate",
-      "slug": "caffeine_citrate",
       "level": "L5",
       "indication_count": 8
     },
@@ -568,12 +502,6 @@
       "indication_count": 3
     },
     {
-      "name": "Cetirizine Hydrochloride",
-      "slug": "cetirizine_hydrochloride",
-      "level": "L5",
-      "indication_count": 3
-    },
-    {
       "name": "Cetuximab",
       "slug": "cetuximab",
       "level": "L5",
@@ -594,12 +522,6 @@
     {
       "name": "Chlorpromazine",
       "slug": "chlorpromazine",
-      "level": "L5",
-      "indication_count": 9
-    },
-    {
-      "name": "Chlorpromazine Hydrochloride",
-      "slug": "chlorpromazine_hydrochloride",
       "level": "L5",
       "indication_count": 9
     },
@@ -625,12 +547,6 @@
       "name": "Citalopram",
       "slug": "citalopram",
       "level": "L2",
-      "indication_count": 5
-    },
-    {
-      "name": "Citalopram Hydrobromide",
-      "slug": "citalopram_hydrobromide",
-      "level": "L3",
       "indication_count": 5
     },
     {
@@ -688,21 +604,9 @@
       "indication_count": 9
     },
     {
-      "name": "Clomifene Citrate",
-      "slug": "clomifene_citrate",
-      "level": "L5",
-      "indication_count": 9
-    },
-    {
       "name": "Clomipramine",
       "slug": "clomipramine",
       "level": "L1",
-      "indication_count": 8
-    },
-    {
-      "name": "Clomipramine Hydrochloride",
-      "slug": "clomipramine_hydrochloride",
-      "level": "L3",
       "indication_count": 8
     },
     {
@@ -714,12 +618,6 @@
     {
       "name": "Clonidine",
       "slug": "clonidine",
-      "level": "L5",
-      "indication_count": 10
-    },
-    {
-      "name": "Clonidine Hydrochloride",
-      "slug": "clonidine_hydrochloride",
       "level": "L5",
       "indication_count": 10
     },
@@ -748,12 +646,6 @@
       "indication_count": 3
     },
     {
-      "name": "Codeine Phosphate",
-      "slug": "codeine_phosphate",
-      "level": "L5",
-      "indication_count": 3
-    },
-    {
       "name": "Colchicine",
       "slug": "colchicine",
       "level": "L5",
@@ -772,20 +664,8 @@
       "indication_count": 7
     },
     {
-      "name": "Cyclizine Lactate",
-      "slug": "cyclizine_lactate",
-      "level": "L5",
-      "indication_count": 7
-    },
-    {
       "name": "Cyclopentolate",
       "slug": "cyclopentolate",
-      "level": "L5",
-      "indication_count": 3
-    },
-    {
-      "name": "Cyclopentolate Hydrochloride",
-      "slug": "cyclopentolate_hydrochloride",
       "level": "L5",
       "indication_count": 3
     },
@@ -880,12 +760,6 @@
       "indication_count": 6
     },
     {
-      "name": "Desmopressin Acetate",
-      "slug": "desmopressin_acetate",
-      "level": "L5",
-      "indication_count": 6
-    },
-    {
       "name": "Desogestrel",
       "slug": "desogestrel",
       "level": "L5",
@@ -894,12 +768,6 @@
     {
       "name": "Dexamethasone",
       "slug": "dexamethasone",
-      "level": "L5",
-      "indication_count": 9
-    },
-    {
-      "name": "Dexamethasone Phosphate",
-      "slug": "dexamethasone_phosphate",
       "level": "L5",
       "indication_count": 9
     },
@@ -922,12 +790,6 @@
       "indication_count": 10
     },
     {
-      "name": "Diclofenac Sodium",
-      "slug": "diclofenac_sodium",
-      "level": "L5",
-      "indication_count": 10
-    },
-    {
       "name": "Digoxin",
       "slug": "digoxin",
       "level": "L5",
@@ -936,12 +798,6 @@
     {
       "name": "Dihydrocodeine",
       "slug": "dihydrocodeine",
-      "level": "L5",
-      "indication_count": 8
-    },
-    {
-      "name": "Dihydrocodeine Tartrate",
-      "slug": "dihydrocodeine_tartrate",
       "level": "L5",
       "indication_count": 8
     },
@@ -976,12 +832,6 @@
       "indication_count": 2
     },
     {
-      "name": "Docusate Sodium",
-      "slug": "docusate_sodium",
-      "level": "L5",
-      "indication_count": 2
-    },
-    {
       "name": "Dolutegravir",
       "slug": "dolutegravir",
       "level": "L5",
@@ -1000,12 +850,6 @@
       "indication_count": 8
     },
     {
-      "name": "Donepezil Hydrochloride",
-      "slug": "donepezil_hydrochloride",
-      "level": "L5",
-      "indication_count": 8
-    },
-    {
       "name": "Dorzolamide",
       "slug": "dorzolamide",
       "level": "L5",
@@ -1020,12 +864,6 @@
     {
       "name": "Doxorubicin",
       "slug": "doxorubicin",
-      "level": "L1",
-      "indication_count": 8
-    },
-    {
-      "name": "Doxorubicin Hydrochloride",
-      "slug": "doxorubicin_hydrochloride",
       "level": "L1",
       "indication_count": 8
     },
@@ -1050,12 +888,6 @@
     {
       "name": "Econazole",
       "slug": "econazole",
-      "level": "L5",
-      "indication_count": 2
-    },
-    {
-      "name": "Econazole Nitrate",
-      "slug": "econazole_nitrate",
       "level": "L5",
       "indication_count": 2
     },
@@ -1096,12 +928,6 @@
       "indication_count": 1
     },
     {
-      "name": "Enoxaparin Sodium",
-      "slug": "enoxaparin_sodium",
-      "level": "L5",
-      "indication_count": 1
-    },
-    {
       "name": "Entacapone",
       "slug": "entacapone",
       "level": "L5",
@@ -1122,12 +948,6 @@
     {
       "name": "Epirubicin",
       "slug": "epirubicin",
-      "level": "L5",
-      "indication_count": 7
-    },
-    {
-      "name": "Epirubicin Hydrochloride",
-      "slug": "epirubicin_hydrochloride",
       "level": "L5",
       "indication_count": 7
     },
@@ -1162,12 +982,6 @@
       "indication_count": 5
     },
     {
-      "name": "Ethambutol Hydrochloride",
-      "slug": "ethambutol_hydrochloride",
-      "level": "L5",
-      "indication_count": 5
-    },
-    {
       "name": "Ethinylestradiol",
       "slug": "ethinylestradiol",
       "level": "L5",
@@ -1182,12 +996,6 @@
     {
       "name": "Etoposide",
       "slug": "etoposide",
-      "level": "L5",
-      "indication_count": 10
-    },
-    {
-      "name": "Etoposide Phosphate",
-      "slug": "etoposide_phosphate",
       "level": "L5",
       "indication_count": 10
     },
@@ -1282,12 +1090,6 @@
       "indication_count": 9
     },
     {
-      "name": "Flecainide Acetate",
-      "slug": "flecainide_acetate",
-      "level": "L5",
-      "indication_count": 9
-    },
-    {
       "name": "Flucloxacillin",
       "slug": "flucloxacillin",
       "level": "L5",
@@ -1330,20 +1132,8 @@
       "indication_count": 10
     },
     {
-      "name": "Fluorouracil Sodium",
-      "slug": "fluorouracil_sodium",
-      "level": "L5",
-      "indication_count": 10
-    },
-    {
       "name": "Fluoxetine",
       "slug": "fluoxetine",
-      "level": "L5",
-      "indication_count": 8
-    },
-    {
-      "name": "Fluoxetine Hydrochloride",
-      "slug": "fluoxetine_hydrochloride",
       "level": "L5",
       "indication_count": 8
     },
@@ -1408,12 +1198,6 @@
       "indication_count": 8
     },
     {
-      "name": "Gemcitabine Hydrochloride",
-      "slug": "gemcitabine_hydrochloride",
-      "level": "L5",
-      "indication_count": 8
-    },
-    {
       "name": "Glatiramer Acetate",
       "slug": "glatiramer_acetate",
       "level": "L5",
@@ -1452,12 +1236,6 @@
     {
       "name": "Heparin",
       "slug": "heparin",
-      "level": "L5",
-      "indication_count": 2
-    },
-    {
-      "name": "Heparin Sodium",
-      "slug": "heparin_sodium",
       "level": "L5",
       "indication_count": 2
     },
@@ -1516,12 +1294,6 @@
       "indication_count": 7
     },
     {
-      "name": "Imipramine Hydrochloride",
-      "slug": "imipramine_hydrochloride",
-      "level": "L4",
-      "indication_count": 7
-    },
-    {
       "name": "Imiquimod",
       "slug": "imiquimod",
       "level": "L5",
@@ -1576,20 +1348,8 @@
       "indication_count": 9
     },
     {
-      "name": "Ipratropium Bromide",
-      "slug": "ipratropium_bromide",
-      "level": "L5",
-      "indication_count": 9
-    },
-    {
       "name": "Irinotecan",
       "slug": "irinotecan",
-      "level": "L5",
-      "indication_count": 1
-    },
-    {
-      "name": "Irinotecan Hydrochloride",
-      "slug": "irinotecan_hydrochloride",
       "level": "L5",
       "indication_count": 1
     },
@@ -1798,12 +1558,6 @@
       "indication_count": 10
     },
     {
-      "name": "Loperamide Hydrochloride",
-      "slug": "loperamide_hydrochloride",
-      "level": "L5",
-      "indication_count": 10
-    },
-    {
       "name": "Lopinavir",
       "slug": "lopinavir",
       "level": "L4",
@@ -1818,12 +1572,6 @@
     {
       "name": "Losartan",
       "slug": "losartan",
-      "level": "L4",
-      "indication_count": 7
-    },
-    {
-      "name": "Losartan Potassium",
-      "slug": "losartan_potassium",
       "level": "L4",
       "indication_count": 7
     },
@@ -1882,12 +1630,6 @@
       "indication_count": 5
     },
     {
-      "name": "Metformin Hydrochloride",
-      "slug": "metformin_hydrochloride",
-      "level": "L5",
-      "indication_count": 5
-    },
-    {
       "name": "Methadone Hydrochloride",
       "slug": "methadone_hydrochloride",
       "level": "L4",
@@ -1918,32 +1660,14 @@
       "indication_count": 4
     },
     {
-      "name": "Methylphenidate Hydrochloride",
-      "slug": "methylphenidate_hydrochloride",
-      "level": "L5",
-      "indication_count": 4
-    },
-    {
       "name": "Methylprednisolone",
       "slug": "methylprednisolone",
       "level": "L5",
       "indication_count": 8
     },
     {
-      "name": "Methylprednisolone Acetate",
-      "slug": "methylprednisolone_acetate",
-      "level": "L5",
-      "indication_count": 8
-    },
-    {
       "name": "Metoclopramide",
       "slug": "metoclopramide",
-      "level": "L5",
-      "indication_count": 2
-    },
-    {
-      "name": "Metoclopramide Hydrochloride",
-      "slug": "metoclopramide_hydrochloride",
       "level": "L5",
       "indication_count": 2
     },
@@ -1956,12 +1680,6 @@
     {
       "name": "Metoprolol",
       "slug": "metoprolol",
-      "level": "L5",
-      "indication_count": 6
-    },
-    {
-      "name": "Metoprolol Tartrate",
-      "slug": "metoprolol_tartrate",
       "level": "L5",
       "indication_count": 6
     },
@@ -1990,12 +1708,6 @@
       "indication_count": 1
     },
     {
-      "name": "Miconazole Nitrate",
-      "slug": "miconazole_nitrate",
-      "level": "L5",
-      "indication_count": 1
-    },
-    {
       "name": "Midazolam",
       "slug": "midazolam",
       "level": "L3",
@@ -2010,12 +1722,6 @@
     {
       "name": "Minocycline",
       "slug": "minocycline",
-      "level": "L5",
-      "indication_count": 2
-    },
-    {
-      "name": "Minocycline Hydrochloride",
-      "slug": "minocycline_hydrochloride",
       "level": "L5",
       "indication_count": 2
     },
@@ -2070,12 +1776,6 @@
     {
       "name": "Morphine",
       "slug": "morphine",
-      "level": "L5",
-      "indication_count": 10
-    },
-    {
-      "name": "Morphine Hydrochloride",
-      "slug": "morphine_hydrochloride",
       "level": "L5",
       "indication_count": 10
     },
@@ -2200,12 +1900,6 @@
       "indication_count": 2
     },
     {
-      "name": "Nortriptyline Hydrochloride",
-      "slug": "nortriptyline_hydrochloride",
-      "level": "L3",
-      "indication_count": 2
-    },
-    {
       "name": "Nystatin",
       "slug": "nystatin",
       "level": "L5",
@@ -2278,12 +1972,6 @@
       "indication_count": 7
     },
     {
-      "name": "Orphenadrine Citrate",
-      "slug": "orphenadrine_citrate",
-      "level": "L5",
-      "indication_count": 7
-    },
-    {
       "name": "Oxaliplatin",
       "slug": "oxaliplatin",
       "level": "L2",
@@ -2329,12 +2017,6 @@
       "name": "Papaverine",
       "slug": "papaverine",
       "level": "L4",
-      "indication_count": 10
-    },
-    {
-      "name": "Papaverine Hydrochloride",
-      "slug": "papaverine_hydrochloride",
-      "level": "L3",
       "indication_count": 10
     },
     {
@@ -2416,12 +2098,6 @@
       "indication_count": 2
     },
     {
-      "name": "Phenoxybenzamine Hydrochloride",
-      "slug": "phenoxybenzamine_hydrochloride",
-      "level": "L5",
-      "indication_count": 2
-    },
-    {
       "name": "Phenoxymethylpenicillin",
       "slug": "phenoxymethylpenicillin",
       "level": "L5",
@@ -2440,12 +2116,6 @@
       "indication_count": 3
     },
     {
-      "name": "Phenytoin Sodium",
-      "slug": "phenytoin_sodium",
-      "level": "L5",
-      "indication_count": 3
-    },
-    {
       "name": "Pibrentasvir",
       "slug": "pibrentasvir",
       "level": "L5",
@@ -2454,12 +2124,6 @@
     {
       "name": "Pilocarpine",
       "slug": "pilocarpine",
-      "level": "N/A",
-      "indication_count": 0
-    },
-    {
-      "name": "Pilocarpine Nitrate",
-      "slug": "pilocarpine_nitrate",
       "level": "N/A",
       "indication_count": 0
     },
@@ -2515,12 +2179,6 @@
       "name": "Pramipexole",
       "slug": "pramipexole",
       "level": "L4",
-      "indication_count": 10
-    },
-    {
-      "name": "Pramipexole Hydrochloride",
-      "slug": "pramipexole_hydrochloride",
-      "level": "L5",
       "indication_count": 10
     },
     {
@@ -2590,12 +2248,6 @@
       "indication_count": 5
     },
     {
-      "name": "Procarbazine Hydrochloride",
-      "slug": "procarbazine_hydrochloride",
-      "level": "L5",
-      "indication_count": 5
-    },
-    {
       "name": "Prochlorperazine",
       "slug": "prochlorperazine",
       "level": "L5",
@@ -2608,12 +2260,6 @@
       "indication_count": 10
     },
     {
-      "name": "Procyclidine Hydrochloride",
-      "slug": "procyclidine_hydrochloride",
-      "level": "L5",
-      "indication_count": 10
-    },
-    {
       "name": "Progesterone",
       "slug": "progesterone",
       "level": "L4",
@@ -2622,12 +2268,6 @@
     {
       "name": "Propafenone",
       "slug": "propafenone",
-      "level": "L5",
-      "indication_count": 6
-    },
-    {
-      "name": "Propafenone Hydrochloride",
-      "slug": "propafenone_hydrochloride",
       "level": "L5",
       "indication_count": 6
     },
@@ -2662,12 +2302,6 @@
       "indication_count": 4
     },
     {
-      "name": "Pyridostigmine Bromide",
-      "slug": "pyridostigmine_bromide",
-      "level": "L5",
-      "indication_count": 4
-    },
-    {
       "name": "Quetiapine",
       "slug": "quetiapine",
       "level": "L5",
@@ -2682,12 +2316,6 @@
     {
       "name": "Raltegravir",
       "slug": "raltegravir",
-      "level": "L5",
-      "indication_count": 3
-    },
-    {
-      "name": "Raltegravir Potassium",
-      "slug": "raltegravir_potassium",
       "level": "L5",
       "indication_count": 3
     },
@@ -2779,12 +2407,6 @@
       "name": "Ropinirole",
       "slug": "ropinirole",
       "level": "L3",
-      "indication_count": 10
-    },
-    {
-      "name": "Ropinirole Hydrochloride",
-      "slug": "ropinirole_hydrochloride",
-      "level": "L5",
       "indication_count": 10
     },
     {
@@ -2902,12 +2524,6 @@
       "indication_count": 2
     },
     {
-      "name": "Sulfadiazine Sodium",
-      "slug": "sulfadiazine_sodium",
-      "level": "L5",
-      "indication_count": 2
-    },
-    {
       "name": "Sulfasalazine",
       "slug": "sulfasalazine",
       "level": "L5",
@@ -2944,20 +2560,8 @@
       "indication_count": 3
     },
     {
-      "name": "Tamoxifen Citrate",
-      "slug": "tamoxifen_citrate",
-      "level": "L5",
-      "indication_count": 3
-    },
-    {
       "name": "Tamsulosin",
       "slug": "tamsulosin",
-      "level": "L5",
-      "indication_count": 10
-    },
-    {
-      "name": "Tamsulosin Hydrochloride",
-      "slug": "tamsulosin_hydrochloride",
       "level": "L5",
       "indication_count": 10
     },
@@ -3052,12 +2656,6 @@
       "indication_count": 4
     },
     {
-      "name": "Tiotropium Bromide",
-      "slug": "tiotropium_bromide",
-      "level": "L5",
-      "indication_count": 4
-    },
-    {
       "name": "Tobramycin",
       "slug": "tobramycin",
       "level": "L4",
@@ -3090,12 +2688,6 @@
     {
       "name": "Tramadol",
       "slug": "tramadol",
-      "level": "L5",
-      "indication_count": 9
-    },
-    {
-      "name": "Tramadol Hydrochloride",
-      "slug": "tramadol_hydrochloride",
       "level": "L5",
       "indication_count": 9
     },
@@ -3232,12 +2824,6 @@
       "indication_count": 6
     },
     {
-      "name": "Verapamil Hydrochloride",
-      "slug": "verapamil_hydrochloride",
-      "level": "L5",
-      "indication_count": 6
-    },
-    {
       "name": "Vilanterol",
       "slug": "vilanterol",
       "level": "L5",
@@ -3274,12 +2860,6 @@
       "indication_count": 7
     },
     {
-      "name": "Warfarin Sodium",
-      "slug": "warfarin_sodium",
-      "level": "L5",
-      "indication_count": 7
-    },
-    {
       "name": "Zidovudine",
       "slug": "zidovudine",
       "level": "L5",
@@ -3294,12 +2874,6 @@
     {
       "name": "Zuclopenthixol",
       "slug": "zuclopenthixol",
-      "level": "L5",
-      "indication_count": 9
-    },
-    {
-      "name": "Zuclopenthixol Hydrochloride",
-      "slug": "zuclopenthixol_hydrochloride",
       "level": "L5",
       "indication_count": 9
     }

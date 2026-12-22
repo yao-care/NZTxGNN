@@ -3,6 +3,7 @@ layout: default
 title: Amiloride
 parent: Model Prediction Only (L5)
 nav_order: 32
+drugbank_id: DB00594
 evidence_level: L5
 indication_count: 5
 monitor_inn: "Amiloride"

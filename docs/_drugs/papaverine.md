@@ -3,6 +3,7 @@ layout: default
 title: Papaverine
 parent: Moderate Evidence (L3-L4)
 nav_order: 349
+drugbank_id: DB01113
 evidence_level: L4
 indication_count: 10
 last_modified_at: 2026-11-24

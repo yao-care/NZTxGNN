@@ -3,6 +3,7 @@ layout: default
 title: Benzatropine
 parent: Model Prediction Only (L5)
 nav_order: 61
+drugbank_id: DB00245
 evidence_level: L5
 indication_count: 2
 monitor_inn: "Benzatropine"
