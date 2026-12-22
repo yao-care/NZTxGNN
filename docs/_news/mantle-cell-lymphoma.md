@@ -3,7 +3,7 @@ layout: default
 title: "mantle cell lymphoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mantle cell lymphoma. 20 articles, 3 related drugs."
+description: "Health news about mantle cell lymphoma. 21 articles, 2 related drugs."
 permalink: /news/mantle-cell-lymphoma/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about mantle cell lymphoma?">
-<strong>mantle cell lymphoma</strong> currently has <strong>20 news articles</strong> and 3 related drugs.
+<strong>mantle cell lymphoma</strong> currently has <strong>21 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about â€œmantle cell lymphomaâ€
 </ul>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [Nirav N. Shah, MD, on Relapsed/Refractory Mantle Cell Lymphoma: Tandem CD20/CD19-Directed CAR T-Cell Therapy - The ASCO Post](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRHNiZXg5Z0lrc1ZDSzc1ZzdDaEZWYjRDSElpbUloeHRGYy1QUlYwLVVWSzdMekRHbmFmY1BLdVVkem1LUnZrMzFCZGhXYzBjNDdkMGo4UFQ5REM1ZmxUZlFBd2xqd0VWa1R5NVhhRmhrMFNUbHlSckt1eHRlaE44eTNySzZMU2VqME8yT3ppcjJ0Ukw0S1NmRlJiRURVNFU5SDZCMkE0ZEN1UVRHSDduRHJCc1AyeWVfdUc5bDVRWDBSQ21UWUtCRElmcW9nb09wdUk2QTQtbHN6LVU?oc=5)
+
+2026-12-22
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRHNiZXg5Z0lrc1ZDSzc1ZzdDaEZWYjRDSElpbUloeHRGYy1QUlYwLVVWSzdMekRHbmFmY1BLdVVkem1LUnZrMzFCZGhXYzBjNDdkMGo4UFQ5REM1ZmxUZlFBd2xqd0VWa1R5NVhhRmhrMFNUbHlSckt1eHRlaE44eTNySzZMU2VqME8yT3ppcjJ0Ukw0S1NmRlJiRURVNFU5SDZCMkE0ZEN1UVRHSDduRHJCc1AyeWVfdUc5bDVRWDBSQ21UWUtCRElmcW9nb09wdUk2QTQtbHN6LVU?oc=5)
+
+---
 
 ### [Acalabrutinib and Rituximab in Older Patients With Mantle Cell Lymphoma - The ASCO Post](https://news.google.com/rss/articles/CBMiywFBVV95cUxPbk5XaVJ0bVhLWTQyWVRjWTYxQTlZRFlTRW9wLThEcVhvSnFseUdTVlFBdFZBSHlfaWpIX2lHVEJNV1BrTW51VXl6MnBDV0ZEZ0N1c1hyWVdycEMtb0d4NDB6YWszV3E3NEowcWlZSTdXZzdKbFdiUGx1UFpWVV9kMDRmLXc3dmNoVkVya0p4LUU4aW56M1pYeHFBMU5VdGVpT0YtZ2FiTFYyM21MS2Q0ZFgybFhpTFpLSFRMYW5scDNwMmgzLWN0X0pOZw?oc=5)
 

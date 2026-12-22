@@ -3,7 +3,7 @@ layout: default
 title: "Hodgkin lymphoma (hodgkins lymphoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Hodgkin lymphoma (hodgkins lymphoma). 8 articles, 10 related drugs."
+description: "Health news about Hodgkin lymphoma (hodgkins lymphoma). 8 articles, 9 related drugs."
 permalink: /news/hodgkins-lymphoma/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Hodgkin lymphoma (hodgkins lymphoma)?">
-<strong>Hodgkin lymphoma (hodgkins lymphoma)</strong> currently has <strong>8 news articles</strong> and 10 related drugs.
+<strong>Hodgkin lymphoma (hodgkins lymphoma)</strong> currently has <strong>8 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">

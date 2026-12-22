@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>29 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>30 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (30)
+
+### [You Might Be Iron Deficient and Not Know It - Time Magazine](https://news.google.com/rss/articles/CBMie0FVX3lxTE1HTGlyWk0waVhrRU1yWVIyZTRpRWFSVnMtbmUyb1ZPT0hvaklTZnl2Z0pwbHVVeEVjQnVrUTlmdElNNFZKczNaVGhBOW1pbHBLTks3Z1dZcFdkMjlRVUxqRjVjdTBrOXE5MndEN3R0SVc3WWlBSTd5ZnVhdw?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Time Magazine](https://news.google.com/rss/articles/CBMie0FVX3lxTE1HTGlyWk0waVhrRU1yWVIyZTRpRWFSVnMtbmUyb1ZPT0hvaklTZnl2Z0pwbHVVeEVjQnVrUTlmdElNNFZKczNaVGhBOW1pbHBLTks3Z1dZcFdkMjlRVUxqRjVjdTBrOXE5MndEN3R0SVc3WWlBSTd5ZnVhdw?oc=5)
+
+---
 
 ### [Iron Supplementation Did Not Improve Cognitive Outcomes in Malaria-Endemic Setting, suggests study - Medical Dialogues](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZ0J5akdjcUgxeU00czRsYURoRTViNnFuREFuZVFKeE9Ka2dDS1QxSG1FZG4xM25fNFRlYzRKTFl2aEUyX0JxMFA3djNNRkltdjhpcFRhTU14TldDQ3dsdGVuc3ZJcHJQUVplYkdJYWhVQlNUU1BsUEwwOU1EdjlNTnRhbzJWZEUzNy1oMGZmb1ltRTR5Wkt0QmliSkt0WXljUUhaLVA2R051YUM3aVdiZUtuQVZJSURqUFBDaDJTNTRFR0Z4bnAyemYtY1R1SzRPN0lNZEpnU0ZoX2VuVF9R0gHkAUFVX3lxTE84S1JJbkJsT3BZTnk3Z1ZKU3FIejJDbWxYcWROUHVJSDdfNXFZcVpOeDlWa2lIaG5jM2UwUFpRMlV1YmVQVm9yaGh3WnlidjE0emNpMTBaSDcyMjlyNWxoUnBUUmxndE5ybV9tQ2tBMldGODFlYjdtbndDRzhrZGs5ZjNpRXNZMkx1WEt2bUNueEhxRjlCS25icXZDcEZwWmEwOFM5aktVdlRfRzN3Y1Z6T2Z3b2VZdVlNb3RiU1FlczlTaGFpZmdxdHFjcW5GczJKUm00VldDM1JrWUFwZ3Rrb045Tw?oc=5)
 

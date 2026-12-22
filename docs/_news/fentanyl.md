@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fentanyl. 2 predicted indications."
 permalink: /news/fentanyl/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Fentanyl News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Fentanyl?">
-<strong>Fentanyl</strong> currently has <strong>7 news articles</strong>, with 2 predicted indications.
+<strong>Fentanyl</strong> currently has <strong>8 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Fentanyl with the latest hea
 <p><a href="{{ '/drugs/fentanyl/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Paramedics allowed to supply fentanyl under updated controlled drug authority - Open Access Government](https://news.google.com/rss/articles/CBMivwFBVV95cUxORUp6RnJfSWU1TWRxSl85SExNNGxqZTR5cjRGYUF6YzBrWnNXMFJqMFBZTnNTMmxmZ0Z3Smdobk10eXpfS2wyN092SHl5NTJ1QXh5eW9TZE5fWmk3NnFqd1NNT2VZdi1lcVdDdTRYTlpidTd2YnN0bWlxcWhvQnNEeVo1blF5LVU2U0dXYy0wSDhwYktKcERYQm0wZXRMenZNZXFPMlFQTGl2cEx6SWs0UHE2WHFzRW00LU5Bc1RtQQ?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Fentanyl</span>
+
+<span class="news-basis">Link: “fentanyl” → the news mentions this drug</span>
+
+Source: [Open Access Government](https://news.google.com/rss/articles/CBMivwFBVV95cUxORUp6RnJfSWU1TWRxSl85SExNNGxqZTR5cjRGYUF6YzBrWnNXMFJqMFBZTnNTMmxmZ0Z3Smdobk10eXpfS2wyN092SHl5NTJ1QXh5eW9TZE5fWmk3NnFqd1NNT2VZdi1lcVdDdTRYTlpidTd2YnN0bWlxcWhvQnNEeVo1blF5LVU2U0dXYy0wSDhwYktKcERYQm0wZXRMenZNZXFPMlFQTGl2cEx6SWs0UHE2WHFzRW00LU5Bc1RtQQ?oc=5)
+
+---
 
 ### [Scottish Tourette's Syndrome campaigner John Davidson to 'share untold stories' at 2027 event - Daily Record](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSjNqWGk5U1VYb18zMUtCQS02bFJpOTVVN3pJengxVnJwTzQzb3VnMkxhWXRUcDBwNkJnclBUZVBOeXdaemlpQnNDTDgxcDJ1cVpMOTFkY1g2ci1PSm1KTWhEckZoaFhOYzVWa3FLajBaSi1fWEFEVmxNS1lxLTFfQUVMcWJMdkh2emJWR2J2N0RmbGZacjFlX0RxcDdNTEllalpr0gGoAUFVX3lxTFBYeUhvMVA5dmlVLUdWWWRmY1ZIMFVrc1ZTUW9jNkNlYUcycVQxVTdGcWNKTFRVSEN5M21yNG5DMGFjbFlhRDh4eDhVaFc2MW9wb1BjTThKZFpfT25PNm1lV1E4TXp4ODg2Mno0XzFweHlyNnQtRi1kZEVYVy1RcTMxOU1hMnFSdDNRblF3R3RYTU85elkzVVhhSUhzd0FoOFozRHVfQUlUXw?oc=5)
 

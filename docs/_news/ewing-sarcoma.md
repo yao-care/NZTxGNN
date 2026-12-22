@@ -3,7 +3,7 @@ layout: default
 title: "ewing sarcoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ewing sarcoma. 5 articles, 9 related drugs."
+description: "Health news about ewing sarcoma. 6 articles, 7 related drugs."
 permalink: /news/ewing-sarcoma/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about ewing sarcoma?">
-<strong>ewing sarcoma</strong> currently has <strong>5 news articles</strong> and 9 related drugs.
+<strong>ewing sarcoma</strong> currently has <strong>6 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ This page brings together the latest health news about “ewing sarcoma” and l
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Why California Health Officials Confirmed a Rare Ewing Sarcoma Cancer Cluster Among Children in Ladera Ranch](https://news.google.com/rss/articles/CBMifkFVX3lxTE9zTENrOWczeU9mbVNlRlJFeHBpRDFRcW1HYXRBSldkMUxWLS1NcllNTXJzRnFobTVBOFp5eHk4UG5UTk0xdVBiRDVZZnpDcWxpaE9PcktwaVFCcTJUQ094R1phSmdBSXR2bFk3NkpnS21IemVaZ2MzUkhlV3o3UQ?oc=5)
+
+2026-12-22
+
+Source: [Engineerine](https://news.google.com/rss/articles/CBMifkFVX3lxTE9zTENrOWczeU9mbVNlRlJFeHBpRDFRcW1HYXRBSldkMUxWLS1NcllNTXJzRnFobTVBOFp5eHk4UG5UTk0xdVBiRDVZZnpDcWxpaE9PcktwaVFCcTJUQ094R1phSmdBSXR2bFk3NkpnS21IemVaZ2MzUkhlV3o3UQ?oc=5)
+
+---
 
 ### [Ewing sarcoma: Information and resources for families - CHOC - Children's Health Hub](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZGZLN0JYZVFBMGlOSnhzQTA4Ym1ESGFsV0Etc1JHaEs5TTFBeVRoZEVURnBHaVMwMDZoUTYzX2FjWF9YY0JGTDZsbTlxc2h6MkcyeFJQQUJJdmExQURHaW13RkkzOU84Y0htaC12SUhkd2ZmTGxYZUtNRkRNY0dCazZ0Yw?oc=5)
 

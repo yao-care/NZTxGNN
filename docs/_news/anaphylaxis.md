@@ -3,7 +3,7 @@ layout: default
 title: "anaphylactic shock (anaphylaxis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anaphylactic shock (anaphylaxis). 26 articles, 4 related drugs."
+description: "Health news about anaphylactic shock (anaphylaxis). 26 articles, 3 related drugs."
 permalink: /news/anaphylaxis/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about anaphylactic shock (anaphylaxis)?">
-<strong>anaphylactic shock (anaphylaxis)</strong> currently has <strong>26 news articles</strong> and 4 related drugs.
+<strong>anaphylactic shock (anaphylaxis)</strong> currently has <strong>26 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">

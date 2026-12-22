@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Apomorphine. 10 predicted indications."
 permalink: /news/apomorphine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Apomorphine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Apomorphine?">
-<strong>Apomorphine</strong> currently has <strong>49 news articles</strong>, with 10 predicted indications.
+<strong>Apomorphine</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Apomorphine with the latest 
 <p><a href="{{ '/drugs/apomorphine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
+
+### [Experimental mRNA therapy targets genetic cause of schizophrenia](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGVwbldFb3NlR3ZVWkNURkJmNERHRm1zNmxqRVNscXczZ3ZZblpDLXJQNUU1WnJoRHpaVFJBc1hZaEN6Y0ZTU2RvbURkMnZiVmRnbWc1YWF2T0lndEQzdk4xQjljbVh6RXZYU2RHai1IdEhmdDVqU1BuUDdCNHBPckNNWHN4S2lCdzc5MjY5em5aR2M3cGZDbWxmVV9JSG9GLUlqRkJrc0otVGdFWHJXdzdB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGVwbldFb3NlR3ZVWkNURkJmNERHRm1zNmxqRVNscXczZ3ZZblpDLXJQNUU1WnJoRHpaVFJBc1hZaEN6Y0ZTU2RvbURkMnZiVmRnbWc1YWF2T0lndEQzdk4xQjljbVh6RXZYU2RHai1IdEhmdDVqU1BuUDdCNHBPckNNWHN4S2lCdzc5MjY5em5aR2M3cGZDbWxmVV9JSG9GLUlqRkJrc0otVGdFWHJXdzdB?oc=5)
+
+---
 
 ### [Researchers Develop Experimental mRNA Therapy for Schizophrenia - Mount Sinai](https://news.google.com/rss/articles/CBMirwFBVV95cUxPWTN5TzZhdWlKWjZ2bEs3SzBZejJ0QXFfcW53cFFyRE1VRldhVDZGWFRWWjgydFhIdWc0NGNvWVdDVE5oSFRmZ3BmZnpVcGRVMXZOOU9uMk93aFJ3NE9CUVljeXgtX3FHWHFmeXh5bW92LTJVVV8zaHpzcHIyRDdkUDhreDM1ekhnWVprNjF6MndKZ3NnN3ZyMmY4R21KNHdTcDNkRDJGRkhKcDgySklN?oc=5)
 

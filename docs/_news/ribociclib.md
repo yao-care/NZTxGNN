@@ -38,6 +38,46 @@ This page combines the AI-predicted indications for Ribociclib with the latest h
 
 ## Related News (50)
 
+### [Rare bone cancer cluster confirmed in wealthy town, leaving state officials baffled - Fox News](https://news.google.com/rss/articles/CBMirwFBVV95cUxNV3RLNjFmbnA5U3hTNFpGOTZtTnVWX0hiYmhGZTU5Z2RMV0JIT1NIU2xFMldzdVkwMDZncnJEM21qVHZGemNKRnR6VVZ0LUFtenlFcW95WTJfLWQ2SGRYbVFNUGU3S0FCZTJmOWVqZE9lX2I0eGNxYXhtTnBkRHh0alpXNDVuWnpCVklpcXJHNnlKMno0NS0zZ1VrT3ZBWEd6UE0xY2FOVUl6SllXYkhj0gG0AUFVX3lxTFBicTVBb3RDblpoWXFkaHhLelc1N1BXYURDWlRJX3c2WUI0RlNERTViRDI2NXI3V3owNnRhNHlNMi1ESHY2MVRiWFVoZ1NEd0hvZVJyVlBRNElHSFFQLUF1ajJXa0tZN3VsSXpMV0FXT01JNTMxdm51QUJVWlUyMmlrN1dHMmsxdktqbGplZUN4d3NaSFZsODIxYTVndFFKUWxiNkdfaVN0VzdoaUZmdV90Ukpzag?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMirwFBVV95cUxNV3RLNjFmbnA5U3hTNFpGOTZtTnVWX0hiYmhGZTU5Z2RMV0JIT1NIU2xFMldzdVkwMDZncnJEM21qVHZGemNKRnR6VVZ0LUFtenlFcW95WTJfLWQ2SGRYbVFNUGU3S0FCZTJmOWVqZE9lX2I0eGNxYXhtTnBkRHh0alpXNDVuWnpCVklpcXJHNnlKMno0NS0zZ1VrT3ZBWEd6UE0xY2FOVUl6SllXYkhj0gG0AUFVX3lxTFBicTVBb3RDblpoWXFkaHhLelc1N1BXYURDWlRJX3c2WUI0RlNERTViRDI2NXI3V3owNnRhNHlNMi1ESHY2MVRiWFVoZ1NEd0hvZVJyVlBRNElHSFFQLUF1ajJXa0tZN3VsSXpMV0FXT01JNTMxdm51QUJVWlUyMmlrN1dHMmsxdktqbGplZUN4d3NaSFZsODIxYTVndFFKUWxiNkdfaVN0VzdoaUZmdV90Ukpzag?oc=5)
+
+---
+
+### [Minority women with cancer family history face higher levels of biological stress](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaEF0S2JaUzFzSjZraDZyNmZMbzFfQzhYRTNmRDJBVE11YW9Ob1RUVmNHRzVCU2w3ZnNwM3hqRllFOW1haUJXUDhSbEE3WFhRczdCb0RfX3QxNjJaTGJ2ckZHZjI1NkFZTFJDcTE5QjctVEFvTDFhRHFvVW9WalF4ZGpoYmxSanpSLXVYQS15REI3UDJkYTVtWDFlOXg4cEpjLTY1c01wNGNTcjZnbjJOeW5OTWhKdDUtQ2MwRFpnTXRZLUVrbDFnTg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaEF0S2JaUzFzSjZraDZyNmZMbzFfQzhYRTNmRDJBVE11YW9Ob1RUVmNHRzVCU2w3ZnNwM3hqRllFOW1haUJXUDhSbEE3WFhRczdCb0RfX3QxNjJaTGJ2ckZHZjI1NkFZTFJDcTE5QjctVEFvTDFhRHFvVW9WalF4ZGpoYmxSanpSLXVYQS15REI3UDJkYTVtWDFlOXg4cEpjLTY1c01wNGNTcjZnbjJOeW5OTWhKdDUtQ2MwRFpnTXRZLUVrbDFnTg?oc=5)
+
+---
+
+### [Cal DOGE Director Jenny Rae Le Roux Exposes New Child Cancer Cluster in California - California Globe](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ290RElXRHc0QTI0MlJ5cXNtTEo1eDVkN01scUdKMWlkTHR0WWViaFItWHFFRmFYUVpraEhfaVlvdGVhRHNGOF8tQWlwZXJjMG5PZ01YOFpTTlBRa2pEaEVEWjJjRXBnN2M2S2k3R1B6MVJ2bzJ0ZGx1MlZWQnZsU3FvWXZTUGR5anNkYjRIaXBieURpMFJuaGhSVmR2SHZta0FJc2V1NWM0eGo1aDBrY0c0Q2M?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [California Globe](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ290RElXRHc0QTI0MlJ5cXNtTEo1eDVkN01scUdKMWlkTHR0WWViaFItWHFFRmFYUVpraEhfaVlvdGVhRHNGOF8tQWlwZXJjMG5PZ01YOFpTTlBRa2pEaEVEWjJjRXBnN2M2S2k3R1B6MVJ2bzJ0ZGx1MlZWQnZsU3FvWXZTUGR5anNkYjRIaXBieURpMFJuaGhSVmR2SHZta0FJc2V1NWM0eGo1aDBrY0c0Q2M?oc=5)
+
+---
+
+### [CA parents make emotional plea for solution to rare cancer cluster affecting children](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRjdsaFRvWnJXdU02dTZTcmhuSGl6Z2hTdUJiOGdwaGxIcVhHRHZUOTMzM3NBaXlTU2dVbVlpRGswMFljYlJLU0k4UmJGZ3Q1bVBxa2RXU2dNclZOMVJnVC1GN29YMXZscVdNZjlHdXpYSFplTlBkeE44R3lBVXFmc0dnTzJNQnN6ZmExV0JrSlljVFNrdWItY9IBngFBVV95cUxPNUwteC1pR1F2VW00dnRNTWVlZE1fTzhoWm1pNW1uNUdoblZpNkh2MXg5b2w2b0NUcWhac253MzFlTWZ1Sm5jZHlVZDRLc0JpUEUtTk5pQmNyTFRRc21aZXFlT01NSUszcG1NTTBEQVJKYW51UnAwRkEzRjE5b2g4QmdkX25vWm1md01MV2ROTDJQWkthNi1qcW8weEpPdw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [NewsNation](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRjdsaFRvWnJXdU02dTZTcmhuSGl6Z2hTdUJiOGdwaGxIcVhHRHZUOTMzM3NBaXlTU2dVbVlpRGswMFljYlJLU0k4UmJGZ3Q1bVBxa2RXU2dNclZOMVJnVC1GN29YMXZscVdNZjlHdXpYSFplTlBkeE44R3lBVXFmc0dnTzJNQnN6ZmExV0JrSlljVFNrdWItY9IBngFBVV95cUxPNUwteC1pR1F2VW00dnRNTWVlZE1fTzhoWm1pNW1uNUdoblZpNkh2MXg5b2w2b0NUcWhac253MzFlTWZ1Sm5jZHlVZDRLc0JpUEUtTk5pQmNyTFRRc21aZXFlT01NSUszcG1NTTBEQVJKYW51UnAwRkEzRjE5b2g4QmdkX25vWm1md01MV2ROTDJQWkthNi1qcW8weEpPdw?oc=5)
+
+---
+
 ### [Baptist Health Announces New Leader for Baptist Health Cancer Care - Baptist Health](https://news.google.com/rss/articles/CBMitgFBVV95cUxQQWxBRlJPRG0yem9Ia3ZIaVh2NlM1MFJYOFFweWtuelNHbFJvT2JnMVJyRU5zeDN5T1MtaDA1M0R2NGhNcUluRUotcmY2N0h1WTl1eE1lZVRQWS11eFNhcUgxNzI4b3U2QVY2ZnRjNi1lczdSNnNZcU1neTVRRHRiLXU4TndyQ0Q4ZF9SMDU1eVNPZEdIMWRTRUlsMlRRYjN6S2JMSUFVMTNFZXZ5amtrVzlqVE9kUQ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cancer</span>
@@ -45,6 +85,16 @@ This page combines the AI-predicted indications for Ribociclib with the latest h
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
 
 Source: [Baptist Health](https://news.google.com/rss/articles/CBMitgFBVV95cUxQQWxBRlJPRG0yem9Ia3ZIaVh2NlM1MFJYOFFweWtuelNHbFJvT2JnMVJyRU5zeDN5T1MtaDA1M0R2NGhNcUluRUotcmY2N0h1WTl1eE1lZVRQWS11eFNhcUgxNzI4b3U2QVY2ZnRjNi1lczdSNnNZcU1neTVRRHRiLXU4TndyQ0Q4ZF9SMDU1eVNPZEdIMWRTRUlsMlRRYjN6S2JMSUFVMTNFZXZ5amtrVzlqVE9kUQ?oc=5)
+
+---
+
+### [Why California Health Officials Confirmed a Rare Ewing Sarcoma Cancer Cluster Among Children in Ladera Ranch](https://news.google.com/rss/articles/CBMifkFVX3lxTE9zTENrOWczeU9mbVNlRlJFeHBpRDFRcW1HYXRBSldkMUxWLS1NcllNTXJzRnFobTVBOFp5eHk4UG5UTk0xdVBiRDVZZnpDcWxpaE9PcktwaVFCcTJUQ094R1phSmdBSXR2bFk3NkpnS21IemVaZ2MzUkhlV3o3UQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [Engineerine](https://news.google.com/rss/articles/CBMifkFVX3lxTE9zTENrOWczeU9mbVNlRlJFeHBpRDFRcW1HYXRBSldkMUxWLS1NcllNTXJzRnFobTVBOFp5eHk4UG5UTk0xdVBiRDVZZnpDcWxpaE9PcktwaVFCcTJUQ094R1phSmdBSXR2bFk3NkpnS21IemVaZ2MzUkhlV3o3UQ?oc=5)
 
 ---
 
@@ -65,16 +115,6 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE93NHZ
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
 
 Source: [STAT](https://news.google.com/rss/articles/CBMipAFBVV95cUxNa3QzbzZzUkc5T0p2WUdrVTU2a2N5TWVuUDlPai1QdHZBQ0JLTUJOVjNaUkVxR3RuaGQwSjV4YkV2V2xILVozTWV6YW83ZFBhZWRLRmp4d01FM1RwR3VCdGVkUzFlbUQ4YXl6ejZxTUNZempjYnFFcFRXM2U4Q3p3N1M0OEVyajMybS1DdGtjdjRHNF90alU3SkFEbkxicTFsNU5SUQ?oc=5)
-
----
-
-### [CA parents make emotional plea for solution to rare cancer cluster affecting children](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRjdsaFRvWnJXdU02dTZTcmhuSGl6Z2hTdUJiOGdwaGxIcVhHRHZUOTMzM3NBaXlTU2dVbVlpRGswMFljYlJLU0k4UmJGZ3Q1bVBxa2RXU2dNclZOMVJnVC1GN29YMXZscVdNZjlHdXpYSFplTlBkeE44R3lBVXFmc0dnTzJNQnN6ZmExV0JrSlljVFNrdWItY9IBngFBVV95cUxPNUwteC1pR1F2VW00dnRNTWVlZE1fTzhoWm1pNW1uNUdoblZpNkh2MXg5b2w2b0NUcWhac253MzFlTWZ1Sm5jZHlVZDRLc0JpUEUtTk5pQmNyTFRRc21aZXFlT01NSUszcG1NTTBEQVJKYW51UnAwRkEzRjE5b2g4QmdkX25vWm1md01MV2ROTDJQWkthNi1qcW8weEpPdw?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [NewsNation](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRjdsaFRvWnJXdU02dTZTcmhuSGl6Z2hTdUJiOGdwaGxIcVhHRHZUOTMzM3NBaXlTU2dVbVlpRGswMFljYlJLU0k4UmJGZ3Q1bVBxa2RXU2dNclZOMVJnVC1GN29YMXZscVdNZjlHdXpYSFplTlBkeE44R3lBVXFmc0dnTzJNQnN6ZmExV0JrSlljVFNrdWItY9IBngFBVV95cUxPNUwteC1pR1F2VW00dnRNTWVlZE1fTzhoWm1pNW1uNUdoblZpNkh2MXg5b2w2b0NUcWhac253MzFlTWZ1Sm5jZHlVZDRLc0JpUEUtTk5pQmNyTFRRc21aZXFlT01NSUszcG1NTTBEQVJKYW51UnAwRkEzRjE5b2g4QmdkX25vWm1md01MV2ROTDJQWkthNi1qcW8weEpPdw?oc=5)
 
 ---
 
@@ -495,46 +535,6 @@ Source: [CancerNetwork](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQLXo
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
 
 Source: [The Irish Sun](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdC1ZeXJNaUkyY0tSa1FmOU9nWE9MN0pyMndkT3ZkUkdyZHY4ODZ2UmJqcE1lZlY4Y3NTQzhiZG9EZnM4N2k2M0JrOFdVdElNVFFVUHVibXZuYmdFY1k2MWxsN3VrWW1RTVVDWUs3WndSSHVmMFlEUXdRYkxKSmFlZTE1UnZodU9M?oc=5) · [The Irish Sun](https://news.google.com/rss/articles/CBMihwFBVV95cUxOVERZVmpOcmsxTVE5cjBrR3Vjd1N1dzlGemVCQXpnVFNxVXRoQlk3emNGZUhxZW4yYkxiLTc0a1AyMVNCQWNCLWhXWl96eV9LMXd6V1NpN2RWTl80VGlHMUdHX1NOemUzQ1VXbHpPaVNxdzNjSE5uTllZS2p6R1ZUZXo3R2I1bWs?oc=5)
-
----
-
-### [Olubukola Ayodele: Stage 4 Is Not a Prognosis – Rethinking Metastatic Breast Cancer](https://news.google.com/rss/articles/CBMidkFVX3lxTE5FY01HZUhyMTlQLWJ1bk1wWVJCai1zTk84SWNFd3U4YnphVm5pdTFKZGtiaGk3U2FkbkI2RllYUHY1b1FDYWxTZ2hLd2R1OFlFeTIwOUlaekFWbFJob1RRNE95N3NfZDJfQXZTeld0cm93b181Qnc?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMidkFVX3lxTE5FY01HZUhyMTlQLWJ1bk1wWVJCai1zTk84SWNFd3U4YnphVm5pdTFKZGtiaGk3U2FkbkI2RllYUHY1b1FDYWxTZ2hLd2R1OFlFeTIwOUlaekFWbFJob1RRNE95N3NfZDJfQXZTeld0cm93b181Qnc?oc=5)
-
----
-
-### [Lung cancer in non-smokers, heart disease, dementia: What air pollution may be doing to your body - The Indian Express](https://news.google.com/rss/articles/CBMizwFBVV95cUxObEp2VEVSRk52Z05FcGdlTTVWU2hpd3BmOUhRQ05LT2JSLVFDRTZ1WjBBbFRpSC1DOHB3OFE1RjY1YjN4STBXeUo3d1JObVYydF92MXFfVWtVSmJocWZBQTY1Mm02Z0JLX2hhNFhIQjVRUWljQkRJQlVCZmJHWEl1R2xGSnYtZ3BrUlMtVXI1R0kwMUNDSGJEUWNRNDhJTG9sWkZYWDFmSGRpYnVnaHViaGxsWkhtcGQtYTdMaVo1ZXdGcS1LY09SWkVkcjYteDjSAdYBQVVfeXFMTjQ3NFJDWmJSb1h2amNudWFuZjBCZ3BfR1Vsb3p0TFkzOGVtZVZ6RUdkeE1fWmZJaVdPdlZHRHlHcnMyZEtRUDdtY2Z0X3VXS2ZhVHZXN2wwZVJZT3NtNDdoSkM0YVpPOUZpSFFRbTctQ1B6NUZnc3NwcTdSQ1RaVC05MldUd2RlR290aHZNZ1pFZVd0TTFCLVNPdUh3S09HQnZHa01nV1Azby1FTnVaOTZZMWxTZFloWTBOU0w0OG15WWpEWE5tZG9CcU5yeEZYMkduS3pwQQ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [The Indian Express](https://news.google.com/rss/articles/CBMizwFBVV95cUxObEp2VEVSRk52Z05FcGdlTTVWU2hpd3BmOUhRQ05LT2JSLVFDRTZ1WjBBbFRpSC1DOHB3OFE1RjY1YjN4STBXeUo3d1JObVYydF92MXFfVWtVSmJocWZBQTY1Mm02Z0JLX2hhNFhIQjVRUWljQkRJQlVCZmJHWEl1R2xGSnYtZ3BrUlMtVXI1R0kwMUNDSGJEUWNRNDhJTG9sWkZYWDFmSGRpYnVnaHViaGxsWkhtcGQtYTdMaVo1ZXdGcS1LY09SWkVkcjYteDjSAdYBQVVfeXFMTjQ3NFJDWmJSb1h2amNudWFuZjBCZ3BfR1Vsb3p0TFkzOGVtZVZ6RUdkeE1fWmZJaVdPdlZHRHlHcnMyZEtRUDdtY2Z0X3VXS2ZhVHZXN2wwZVJZT3NtNDdoSkM0YVpPOUZpSFFRbTctQ1B6NUZnc3NwcTdSQ1RaVC05MldUd2RlR290aHZNZ1pFZVd0TTFCLVNPdUh3S09HQnZHa01nV1Azby1FTnVaOTZZMWxTZFloWTBOU0w0OG15WWpEWE5tZG9CcU5yeEZYMkduS3pwQQ?oc=5)
-
----
-
-### [California finds cluster of rare childhood bone cancer in Orange county community - The Guardian](https://news.google.com/rss/articles/CBMigAFBVV95cUxOT2RGLXRMS09sVDdVb2NjSGU0el84UTZtM252bFVqM1lrcUFWbmlESVE3R1FYSDBJLVFNV184MlZPUWxxcUhCNXc2RzZUR1dUQ0NzTWV4dnJjWEJtc2hlbTU2Y3RaYUxZZVFnWDBjUmVZMVBHZVZZNWJJM2RYYTJvWA?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [The Guardian](https://news.google.com/rss/articles/CBMigAFBVV95cUxOT2RGLXRMS09sVDdVb2NjSGU0el84UTZtM252bFVqM1lrcUFWbmlESVE3R1FYSDBJLVFNV184MlZPUWxxcUhCNXc2RzZUR1dUQ0NzTWV4dnJjWEJtc2hlbTU2Y3RaYUxZZVFnWDBjUmVZMVBHZVZZNWJJM2RYYTJvWA?oc=5)
-
----
-
-### [Rare Ileal Medullary Carcinoma Reported in a 70-Year-Old Man](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZUdBTTdjRVRyYXU2UDRPMTA3b0RXbFRndkN6SVdmM1pPaU40cWtKaGd3ZmVPVUFadXJfZTVGWmpWcWRpVC1iODgwLXh4bS02VWJtWDZaOGpmOUxOM0pnV3Q1YnVBU29sQlJRVHo4QTJBVVBQdGVkeFJFWDk2MnliTFFUc3Bod1RwOElyR1ln?oc=5)
-
-2026-12-18 <span class="news-indication-tag">carcinoma</span>
-
-<span class="news-basis">Link: “carcinoma” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZUdBTTdjRVRyYXU2UDRPMTA3b0RXbFRndkN6SVdmM1pPaU40cWtKaGd3ZmVPVUFadXJfZTVGWmpWcWRpVC1iODgwLXh4bS02VWJtWDZaOGpmOUxOM0pnV3Q1YnVBU29sQlJRVHo4QTJBVVBQdGVkeFJFWDk2MnliTFFUc3Bod1RwOElyR1ln?oc=5)
 
 ---
 

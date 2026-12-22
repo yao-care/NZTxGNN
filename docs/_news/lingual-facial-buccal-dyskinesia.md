@@ -3,7 +3,7 @@ layout: default
 title: "tardive dyskinesia (lingual-facial-buccal dyskinesia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about tardive dyskinesia (lingual-facial-buccal dyskinesia). 8 articles, 3 related drugs."
+description: "Health news about tardive dyskinesia (lingual-facial-buccal dyskinesia). 8 articles, 2 related drugs."
 permalink: /news/lingual-facial-buccal-dyskinesia/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about tardive dyskinesia (lingual-facial-buccal dyskinesia)?">
-<strong>tardive dyskinesia (lingual-facial-buccal dyskinesia)</strong> currently has <strong>8 news articles</strong> and 3 related drugs.
+<strong>tardive dyskinesia (lingual-facial-buccal dyskinesia)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">

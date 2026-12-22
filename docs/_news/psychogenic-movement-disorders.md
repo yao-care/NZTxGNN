@@ -3,7 +3,7 @@ layout: default
 title: "functional neurological disorder (psychogenic movement disorders) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about functional neurological disorder (psychogenic movement disorders). 3 articles, 2 related drugs."
+description: "Health news about functional neurological disorder (psychogenic movement disorders). 3 articles, 1 related drugs."
 permalink: /news/psychogenic-movement-disorders/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about functional neurological disorder (psychogenic movement disorders)?">
-<strong>functional neurological disorder (psychogenic movement disorders)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
+<strong>functional neurological disorder (psychogenic movement disorders)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">

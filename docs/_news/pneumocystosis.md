@@ -3,7 +3,7 @@ layout: default
 title: "pneumocystis pneumonia (pneumocystosis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pneumocystis pneumonia (pneumocystosis). 1 articles, 9 related drugs."
+description: "Health news about pneumocystis pneumonia (pneumocystosis). 1 articles, 8 related drugs."
 permalink: /news/pneumocystosis/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about pneumocystis pneumonia (pneumocystosis)?">
-<strong>pneumocystis pneumonia (pneumocystosis)</strong> currently has <strong>1 news articles</strong> and 9 related drugs.
+<strong>pneumocystis pneumonia (pneumocystosis)</strong> currently has <strong>1 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">

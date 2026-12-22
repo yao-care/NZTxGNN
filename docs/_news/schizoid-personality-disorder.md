@@ -3,7 +3,7 @@ layout: default
 title: "schizoid personality disorder News"
 parent: Health News
 nav_exclude: true
-description: "Health news about schizoid personality disorder. 1 articles, 7 related drugs."
+description: "Health news about schizoid personality disorder. 1 articles, 4 related drugs."
 permalink: /news/schizoid-personality-disorder/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about schizoid personality disorder?">
-<strong>schizoid personality disorder</strong> currently has <strong>1 news articles</strong> and 7 related drugs.
+<strong>schizoid personality disorder</strong> currently has <strong>1 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">

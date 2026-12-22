@@ -3,7 +3,7 @@ layout: default
 title: "juvenile arthritis (juvenile idiopathic arthritis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about juvenile arthritis (juvenile idiopathic arthritis). 5 articles, 5 related drugs."
+description: "Health news about juvenile arthritis (juvenile idiopathic arthritis). 5 articles, 3 related drugs."
 permalink: /news/juvenile-idiopathic-arthritis/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about juvenile arthritis (juvenile idiopathic arthritis)?">
-<strong>juvenile arthritis (juvenile idiopathic arthritis)</strong> currently has <strong>5 news articles</strong> and 5 related drugs.
+<strong>juvenile arthritis (juvenile idiopathic arthritis)</strong> currently has <strong>5 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
