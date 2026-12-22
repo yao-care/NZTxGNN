@@ -5,7 +5,7 @@
   "version": "1.0.0",
   "name": "NZTxGNNFHIRServer",
   "title": "NZTxGNN FHIR Server - New Zealand Drug Repurposing",
-  "description": "FHIR R4 server for New Zealand TxGNN drug repurposing predictions. Contains 475 drugs and 2720 predicted indications.",
+  "description": "FHIR R4 server for New Zealand TxGNN drug repurposing predictions. Contains 475 drugs and 2719 predicted indications.",
   "status": "active",
   "date": "2026-12-23",
   "publisher": "TxGNN Project",
@@ -47,7 +47,7 @@
         },
         {
           "url": "ClinicalUseDefinition",
-          "valueInteger": 2720
+          "valueInteger": 2719
         },
         {
           "url": "countedAt",

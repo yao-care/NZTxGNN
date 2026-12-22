@@ -1,12 +1,12 @@
 {
   "generated": "2026-12-22",
-  "total_drugs": 478,
+  "total_drugs": 477,
   "level_counts": {
     "L1": 9,
     "L2": 26,
     "L3": 19,
     "L4": 33,
-    "L5": 379
+    "L5": 378
   },
   "all_drugs": [
     {
@@ -1052,12 +1052,6 @@
       "slug": "ferrous_fumarate",
       "level": "L5",
       "indication_count": 1
-    },
-    {
-      "name": "Ferrous Sulfate",
-      "slug": "ferrous_sulfate",
-      "level": "L5",
-      "indication_count": 4
     },
     {
       "name": "Ferrous Sulfate Anhydrous",

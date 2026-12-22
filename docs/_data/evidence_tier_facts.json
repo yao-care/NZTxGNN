@@ -1002,11 +1002,11 @@
   }
  },
  "low": {
-  "count": 379,
+  "count": 378,
   "by_level": {
-   "L5": 379
+   "L5": 378
   },
-  "with_current": 378,
+  "with_current": 377,
   "none_current": 0,
   "without_data": 1,
   "with_reviews": 366,
@@ -4464,17 +4464,6 @@
     "r": 2,
     "rs": "Removed: \"The only New Zealand licence is cancelled\"",
     "x": 0
-   },
-   {
-    "t": "Ferrous Sulfate",
-    "u": "/drugs/ferrous-sulfate/",
-    "l": "L5",
-    "i": "vitamin B12- and folate-independent constitutional megaloblastic anemia",
-    "lt": 1,
-    "lv": 1,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Ferrous Sulfate Anhydrous",

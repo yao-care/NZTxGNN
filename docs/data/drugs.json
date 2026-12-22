@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-22",
-  "total_count": 478,
+  "total_count": 477,
   "source": "NZTxGNN",
   "drugs": [
     {
@@ -1742,16 +1742,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/ferrous-fumarate/"
-    },
-    {
-      "slug": "ferrous-sulfate",
-      "name": "Ferrous Sulfate",
-      "evidence_level": "L5",
-      "indication_count": 4,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/ferrous-sulfate/"
     },
     {
       "slug": "ferrous-sulfate-anhydrous",
