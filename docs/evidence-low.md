@@ -3,7 +3,7 @@ layout: default
 title: Model Prediction Only (L5)
 nav_order: 23
 permalink: /evidence-low/
-description: "440 medicines at evidence level L5 on this site (New Zealand), e.g. Olanzapine, Methylphenidate, Methylphenidate Hydrochloride, with the main predicted new indication, local Pharmac Schedule listings and review-log entries for each."
+description: "439 medicines at evidence level L5 on this site (New Zealand), e.g. Olanzapine, Methylphenidate, Methylphenidate Hydrochloride, with the main predicted new indication, local Pharmac Schedule listings and review-log entries for each."
 ---
 
 # Model Prediction Only (L5)

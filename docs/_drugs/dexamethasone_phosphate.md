@@ -8,7 +8,7 @@ indication_count: 9
 drugbank_id: DB01234
 monitor_inn: "Dexamethasone"
 predicted_indications: ["alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "alopecia antibody deficiency", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions", "alopecia universalis onychodystrophy vitiligo", "prolapse of lacrimal gland"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Dexamethasone Phosphate: predicted new indication Alopecia mucinosa (evidence level L5). In New Zealand: 11 Pharmac Schedule items"
 ---
 
@@ -39,55 +39,35 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 ## One-Sentence Summary
 
-Dexamethasone Phosphate is a synthetic glucocorticoid with well-established anti-inflammatory and immunosuppressive properties in clinical use globally.
-However, **no TxGNN predictions were generated** for this compound in the current evidence pack — the `predicted_indications` array is empty.
-As a result, this report cannot perform a drug repurposing analysis, and a **Hold** decision is issued pending data remediation.
-
----
+Dexamethasone phosphate is a glucocorticoid medicine that is currently marketed in New Zealand in eye, oral and injectable forms.
+The TxGNN model predicts it may be useful for **alopecia mucinosa**, but the data compiled for this report contain **no clinical trials and no publications** for this disease, so the prediction rests on the model alone.
 
 ## Quick Overview
 
 | Item | Content |
-|------|---------|
+|------|------|
 | Original Indication | Not recorded in the local data |
-| New Zealand Market Status | Listed on the Pharmac Pharmaceutical Schedule (11 Community Medicines items) – Medsafe licence status is not included in this data |
-| Number of Pharmac Schedule Items | 11 |
 | Predicted New Indication | Alopecia mucinosa |
 | TxGNN Prediction Score | 0.9999 |
-| Evidence Level | — (no predictions to evaluate) |
-| Taiwan Market Status | ✗ Not Marketed |
+| Evidence Level | L5 |
+| New Zealand Market Status | Listed on the Pharmac Pharmaceutical Schedule (11 Community Medicines items) – Medsafe licence status is not included in this data |
+| Number of Pharmac Schedule Items | 11 |
 | Number of Authorizations | 11 |
-| Recommended Decision | **Hold** |
-
----
+| Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
 
-> This section cannot be completed. No predicted indications were returned by the TxGNN model for Dexamethasone Phosphate.
->
-According to the Mechanism of Action section of the US FDA-approved prescribing information for dexamethasone phosphate: "Dexamethasone, a corticosteroid, has been shown to suppress inflammation by inhibiting multiple inflammatory cytokines resulting in decreased edema, fibrin deposition, capillary leakage and migration of inflammatory cells." ([DailyMed: Ozurdex (dexamethasone) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4b204f44-6e8a-4d17-803c-268f0b04679f), label version 2026-03-11; accessed 2026-12-21.) Without both a target indication and an MOA, mechanistic bridging analysis is not possible.
->
-> Once TxGNN predictions are generated and DrugBank MOA data is retrieved, this section can be populated.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for dexamethasone phosphate: "Dexamethasone, a corticosteroid, has been shown to suppress inflammation by inhibiting multiple inflammatory cytokines resulting in decreased edema, fibrin deposition, capillary leakage and migration of inflammatory cells." ([DailyMed: Ozurdex (dexamethasone) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4b204f44-6e8a-4d17-803c-268f0b04679f), label version 2026-03-11; accessed 2026-12-22.) Dexamethasone is a glucocorticoid, a class known for anti-inflammatory and immunosuppressive effects.
 
----
+Alopecia mucinosa involves inflammation around hair follicles. A plausible rationale is that a glucocorticoid could dampen this inflammatory infiltrate. This reasoning is inferred from general knowledge and is not supported by any study in the data compiled for this report. The model's score alone is not evidence of benefit.
 
 ## Clinical Trial Evidence
 
-Currently no predicted indication to anchor clinical trial evidence. Please re-run the evidence pipeline after TxGNN predictions are available.
-
----
+Currently no related clinical trials registered.
 
 ## Literature Evidence
 
-Currently no predicted indication to anchor literature evidence. Please re-run the evidence pipeline after TxGNN predictions are available.
-
----
-
-## Taiwan Market Information
-
-> Note: The TFDA query returned `result_count: 0`. This may indicate the drug is registered under a different INN variant or brand name. Cross-checking against "Dexamethasone Sodium Phosphate" or formulation-specific entries is recommended.
-
----
+Currently no related literature available for alopecia mucinosa.
 
 ## New Zealand Market Information
 
@@ -111,27 +91,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+Eleven licences are recorded in total (8 single-ingredient and 3 combination products), and all are valid. Only the first five are shown here.
+
 ## Safety Considerations
 
-> Please refer to the package insert for safety information.
-> All safety fields (key warnings, contraindications, drug interactions) returned no data in this evidence pack. The TFDA package insert query returned `result_count: 1` — manual extraction from that document is required (see DG001 remediation below).
-
----
+Please refer to the package insert for safety information. No interaction records were found in the data compiled for this report.
 
 ## Conclusion and Next Steps
 
 **Decision: Hold**
 
 **Rationale:**
-The evidence pack contains no TxGNN predictions and no original indication data, making it impossible to perform a drug repurposing assessment. The two blocking data gaps must be resolved before this candidate can advance.
+The prediction has a very high model score but no supporting trials or publications for alopecia mucinosa, so the evidence level is L5. Recommending further work is premature without direct evidence.
 
 **To proceed, the following is needed:**
-
-1. **[Blocking — DG001]** Download and parse the TFDA package insert PDF to extract approved indication text, key warnings, and contraindications.
-2. **[High — DG002]** Query DrugBank API for Dexamethasone Phosphate (or its parent compound Dexamethasone, DB01234) to retrieve MOA, pharmacodynamics, and drug categories.
-3. Consider querying under "dexamethasone" (parent compound) rather than the phosphate ester form.
-4. **[Advisory]** Verify TFDA query logic: the zero-result TFDA search may reflect an INN mismatch. Re-query with "dexamethasone" or "地塞米松" to check for existing licenses.
-5. Once predictions are available, re-run the full evidence collection pipeline (clinical trials + PubMed literature) against the top-ranked predicted indication.
+- A literature and trial search focused directly on alopecia mucinosa and corticosteroid treatment
+- Mechanism of action data for dexamethasone phosphate
+- Package insert warnings and contraindications from Medsafe
+- A review of suitable routes of administration (for example topical or intralesional) against the forms available in New Zealand
 
 <!-- review:begin log -->
 
@@ -142,6 +119,7 @@ Below is the review log for this page. A statement that mechanism-of-action data
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-21 | "> Additionally, detailed mechanism of action data is not available in the current evidence pack (DG002: High severity data gap)" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ozurdex (dexamethasone) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4b204f44-6e8a-4d17-803c-268f0b04679f) |
+| 2026-12-22 | "Detailed mechanism of action data is not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ozurdex (dexamethasone) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4b204f44-6e8a-4d17-803c-268f0b04679f) |
 
 <!-- review:end log -->
 

@@ -441,15 +441,15 @@
   }
  },
  "medium": {
-  "count": 59,
+  "count": 60,
   "by_level": {
    "L3": 23,
-   "L4": 36
+   "L4": 37
   },
-  "with_current": 59,
+  "with_current": 60,
   "none_current": 0,
   "without_data": 0,
-  "with_reviews": 58,
+  "with_reviews": 59,
   "rows": [
    {
     "t": "Brentuximab Vedotin",
@@ -903,6 +903,17 @@
     "x": null
    },
    {
+    "t": "Methadone Hydrochloride",
+    "u": "/drugs/methadone-hydrochloride/",
+    "l": "L4",
+    "i": "Tourette syndrome",
+    "lt": 5,
+    "lv": 5,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "x": null
+   },
+   {
     "t": "Miconazole",
     "u": "/drugs/miconazole/",
     "l": "L4",
@@ -1112,14 +1123,14 @@
   }
  },
  "low": {
-  "count": 440,
+  "count": 439,
   "by_level": {
-   "L5": 440
+   "L5": 439
   },
-  "with_current": 439,
+  "with_current": 438,
   "none_current": 0,
   "without_data": 1,
-  "with_reviews": 417,
+  "with_reviews": 416,
   "rows": [
    {
     "t": "Olanzapine",
@@ -2198,17 +2209,6 @@
     "r": 3,
     "rs": "Removed: \"Regulatory pathway clarification, noting that the drug is marketed in New Zealand with 5 valid…",
     "x": 0
-   },
-   {
-    "t": "Methadone Hydrochloride",
-    "u": "/drugs/methadone-hydrochloride/",
-    "l": "L5",
-    "i": "Tourette syndrome",
-    "lt": 5,
-    "lv": 5,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
-    "x": null
    },
    {
     "t": "Mitomycin",

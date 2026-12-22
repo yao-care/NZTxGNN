@@ -8,7 +8,7 @@ indication_count: 8
 drugbank_id: DB01551
 monitor_inn: "Dihydrocodeine"
 predicted_indications: ["nasal cavity disease", "allergic urticaria", "papillary conjunctivitis", "faucial diphtheria", "cervical disc degenerative disorder", "headache disorder", "cold urticaria", "trigeminal autonomic cephalalgia"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Dihydrocodeine Tartrate: predicted new indication Nasal cavity disease (evidence level L5). In New Zealand: 1 Pharmac Schedule item"
 ---
 
@@ -39,48 +39,35 @@ Evidence Level: **L5** | Predicted Indications: **8**
 
 ## One-Sentence Summary
 
-Dihydrocodeine Tartrate is an opioid-class analgesic and antitussive agent whose regulatory and pharmacological data could not be fully retrieved in this analysis cycle.
-Without predicted indications, clinical trial linkage, or confirmed mechanism-of-action data, this candidate cannot proceed past the intake stage.
-
----
+Dihydrocodeine tartrate is an opioid medicine that acts on mu-opioid receptors and is used for pain and cough suppression.
+The TxGNN model predicts it may be effective for **nasal cavity disease**, but the data compiled for this report contain **no clinical trials and no publications** on this disease, so the prediction rests on the model alone.
 
 ## Quick Overview
 
 | Item | Content |
-|------|---------|
+|------|------|
 | Original Indication | Not recorded in the local data |
 | Predicted New Indication | Nasal cavity disease |
 | TxGNN Prediction Score | 0.9999 |
-| Evidence Level | L5 (model prediction only — and none present) |
+| Evidence Level | L5 |
 | New Zealand Market Status | Listed on the Pharmac Pharmaceutical Schedule (1 Community Medicines items) – Medsafe licence status is not included in this data |
 | Number of Pharmac Schedule Items | 1 |
 | Number of Authorizations | 1 |
-| Recommended Decision | **Hold** |
-
----
+| Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
 
-ChEMBL (EMBL-EBI) records the mechanism of action of dihydrocodeine tartrate as: Mu opioid receptor agonist ([ChEMBL CHEMBL2062266 (dihydrocodeine bitartrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2062266), CC BY-SA 3.0; accessed 2026-12-21.)
-Based on general pharmacological knowledge, Dihydrocodeine Tartrate is a semi-synthetic opioid derived from codeine. It binds to µ-opioid receptors in the central nervous system to produce analgesic and antitussive effects, and is typically indicated for moderate-to-severe pain and non-productive cough.
+ChEMBL (EMBL-EBI) records the mechanism of action of dihydrocodeine tartrate as: Mu opioid receptor agonist ([ChEMBL CHEMBL2062266 (dihydrocodeine bitartrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2062266), CC BY-SA 3.0; accessed 2026-12-22.) Dihydrocodeine is generally known as an opioid agonist at the mu-receptor with cough-suppressing and pain-relieving effects.
 
-However, because `original_moa` is flagged as a data gap (DG002) and `original_indications` was not populated in this submission, this evaluation cannot formally verify the mechanistic basis for any proposed repurposing direction.
-
-This is a critical issue requiring upstream investigation before proceeding.
-
----
+If there is any link to nasal cavity disease, it would be symptomatic, for example suppressing cough or upper-airway symptoms, rather than treating the underlying disease. This link is not supported by any study in the data compiled for this report. The high score of 0.9999 is a computational prediction only and should not be read as evidence of benefit. The relationship between the existing use and the predicted disease has not yet been assessed.
 
 ## Clinical Trial Evidence
 
-Currently no related clinical trials registered under this Evidence Pack's predicted indications (no indications returned by TxGNN).
-
----
+Currently no related clinical trials registered.
 
 ## Literature Evidence
 
-Currently no related literature available within this Evidence Pack (no indications returned by TxGNN to anchor a literature search).
-
----
+Currently no related literature available.
 
 ## New Zealand Market Information
 
@@ -94,31 +81,25 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
-This drug is **not marketed in New Zealand**.
-
----
-
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
 
-> **Note:** Both `key_warnings` and `contraindications` were returned as data gaps (DG001). The DDI query returned no interactions. As Dihydrocodeine Tartrate is an opioid, standard opioid-class warnings (respiratory depression, dependence liability, CNS depression interactions) should be assumed until formal package insert data is retrieved.
-
----
+Note that other predictions in the model output raise general opioid concerns (for example histamine release, dependence, and medication-overuse headache). These are general class considerations and not findings specific to nasal cavity disease.
 
 ## Conclusion and Next Steps
 
 **Decision: Hold**
 
 **Rationale:**
-There is no evidence base on which to conduct a repurposing evaluation at this time.
+The prediction has no supporting trials or publications, so it stays at evidence level L5. Any benefit would at most be symptomatic, and opioids carry risks such as dependence, tolerance and respiratory depression.
 
 **To proceed, the following is needed:**
-
-- **DG001 (Blocking):** Retrieve TFDA package insert PDF and extract warnings and contraindications — this is a prerequisite for safety screening
-- **DG002 (High):** Query DrugBank API to confirm mechanism of action and pharmacological class
-- **Regulatory baseline:** Confirm whether any international regulatory bodies (EMA, FDA, PMDA) hold approvals that can serve as a proxy indication profile
-- **DrugBank ID resolution:** The `drugbank_id` field is null — this must be resolved to enable DDI lookups and pharmacological class assignment
+- Package insert warnings and contraindications from Medsafe
+- Mechanism of action data (for example from DrugBank)
+- Published or registered studies that directly examine dihydrocodeine in nasal cavity disease
+- Assessment of whether any plausible symptomatic benefit outweighs opioid-related risks
+- Review of route and formulation compatibility (the only listed product is a long-acting 60 mg tablet)
 
 <!-- review:begin log -->
 
@@ -129,6 +110,7 @@ Below is the review log for this page. A statement that mechanism-of-action data
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-21 | "Currently, detailed mechanism of action data is not available for this Evidence Pack" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL2062266 (dihydrocodeine bitartrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2062266) |
+| 2026-12-22 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL2062266 (dihydrocodeine bitartrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2062266) |
 
 <!-- review:end log -->
 

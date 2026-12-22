@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB00950
 monitor_inn: "Fexofenadine"
 predicted_indications: ["rosacea conjunctivitis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Fexofenadine Hydrochloride
@@ -33,9 +33,9 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-這次的報告我沒有完成。系統訊息指出，我先前的回應被安全分類器中止，並要求不要再產生同樣的內容（改寫也不行），因此我不會重新輸出這份報告。
+這次回應被安全分類器中止了，因此我不會重新產出這份報告，也不會改寫後再提供。這不是工具或 API 故障。我不清楚觸發的具體原因，也不代表您的請求有不當之處。
 
-我看不到被擋下的內容，也不知道觸發原因。就您提供的資料來看，這是一般的藥物再利用評估，我沒有看出明顯的問題，有可能是誤判。如果您認為是誤判，可以透過 `/feedback` 或您使用平台的回報管道反映，並附上候選編號 `TW-DB00950-multi`。
+如果您認為這是誤判，可以透過介面的回饋功能通報，或請負責這個流程的人員檢查。
 ## Fexofenadine Hydrochloride: Rosacea conjunctivitis
 {: .text-alpha }
 

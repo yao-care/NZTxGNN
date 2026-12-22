@@ -231,6 +231,11 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
+    "benzydamine_hydrochloride": {
+      "tail": "In New Zealand: 1 Pharmac Schedule item",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
+    },
     "betamethasone": {
       "tail": "In New Zealand: 14 Pharmac Schedule items",
       "original": "Approved use: Not recorded in the local data",
@@ -385,6 +390,11 @@
       "tail": "In New Zealand: 3 Pharmac Schedule items",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
+    },
+    "cetirizine_hydrochloride": {
+      "tail": "In New Zealand: 3 Pharmac Schedule items",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
     },
     "cetuximab": {
       "tail": "In New Zealand: 3 Pharmac Schedule items",
@@ -544,7 +554,7 @@
     "cyclizine_lactate": {
       "tail": "In New Zealand: 3 Pharmac Schedule items",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-21"
+      "date": "2026-12-22"
     },
     "cyclopentolate": {
       "tail": "In New Zealand: 2 Pharmac Schedule items",
@@ -554,7 +564,7 @@
     "cyclopentolate_hydrochloride": {
       "tail": "In New Zealand: 2 Pharmac Schedule items",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-21"
+      "date": "2026-12-22"
     },
     "cyclophosphamide": {
       "tail": "In New Zealand: 6 Pharmac Schedule items",
@@ -614,7 +624,7 @@
     "desmopressin_acetate": {
       "tail": "In New Zealand: 5 Pharmac Schedule items",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-21"
+      "date": "2026-12-22"
     },
     "dexamethasone": {
       "tail": "In New Zealand: 11 Pharmac Schedule items",
@@ -624,7 +634,7 @@
     "dexamethasone_phosphate": {
       "tail": "In New Zealand: 11 Pharmac Schedule items",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-21"
+      "date": "2026-12-22"
     },
     "diazepam": {
       "tail": "In New Zealand: 4 Pharmac Schedule items",
@@ -639,7 +649,7 @@
     "diclofenac_sodium": {
       "tail": "In New Zealand: 11 Pharmac Schedule items",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-21"
+      "date": "2026-12-22"
     },
     "digoxin": {
       "tail": "In New Zealand: 4 Pharmac Schedule items",
@@ -654,7 +664,7 @@
     "dihydrocodeine_tartrate": {
       "tail": "In New Zealand: 1 Pharmac Schedule item",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-21"
+      "date": "2026-12-22"
     },
     "dipyridamole": {
       "tail": "In New Zealand: 1 Pharmac Schedule item",
@@ -720,6 +730,11 @@
       "tail": "In New Zealand: 3 Pharmac Schedule items",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
+    },
+    "econazole_nitrate": {
+      "tail": "In New Zealand: 2 Pharmac Schedule items",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
     },
     "efavirenz": {
       "tail": "In New Zealand: 4 Pharmac Schedule items",
@@ -805,6 +820,11 @@
       "tail": "In New Zealand: 2 Pharmac Schedule items",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
+    },
+    "ethambutol_hydrochloride": {
+      "tail": "In New Zealand: 2 Pharmac Schedule items",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
     },
     "ethinylestradiol": {
       "tail": "In New Zealand: 7 Pharmac Schedule items",
@@ -1344,7 +1364,7 @@
     "methadone_hydrochloride": {
       "tail": "In New Zealand: 5 Pharmac Schedule items",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-21"
+      "date": "2026-12-22"
     },
     "methenamine": {
       "tail": "In New Zealand: 2 Pharmac Schedule items",
@@ -1430,6 +1450,11 @@
       "tail": "In New Zealand: 2 Pharmac Schedule items",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
+    },
+    "minocycline_hydrochloride": {
+      "tail": "In New Zealand: 2 Pharmac Schedule items",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
     },
     "minoxidil": {
       "tail": "In New Zealand: 2 Pharmac Schedule items",
@@ -6584,6 +6609,90 @@
       "date": "2026-12-21",
       "from": "\"Zuclopenthixol Hydrochloride: predicted new indication Retinal dystrophy with or without extraocular anomalies (evidence level L5). Approved use: Not recorded in the local data\"",
       "to": "\"Zuclopenthixol Hydrochloride: predicted new indication Retinal dystrophy with or without extraocular anomalies (evidence level L5). In New Zealand: 2 Pharmac Schedule items\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/benzydamine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Benzydamine Hydrochloride: predicted new indication Benign prostatic hyperplasia (disease) (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Benzydamine Hydrochloride: predicted new indication Benign prostatic hyperplasia (disease) (evidence level L5). In New Zealand: 1 Pharmac Schedule item\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cetirizine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Cetirizine Hydrochloride: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cetirizine Hydrochloride: predicted new indication Nasal cavity disease (evidence level L5). In New Zealand: 3 Pharmac Schedule items\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cyclizine_lactate.md",
+      "date": "2026-12-22",
+      "from": "\"Cyclizine Lactate: predicted new indication Allergic urticaria (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cyclizine Lactate: predicted new indication Allergic urticaria (evidence level L5). In New Zealand: 3 Pharmac Schedule items\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cyclopentolate_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Cyclopentolate Hydrochloride: predicted new indication Cauda equina syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cyclopentolate Hydrochloride: predicted new indication Cauda equina syndrome (evidence level L5). In New Zealand: 2 Pharmac Schedule items\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/desmopressin_acetate.md",
+      "date": "2026-12-22",
+      "from": "\"Desmopressin Acetate: predicted new indication Congenital prothrombin deficiency (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Desmopressin Acetate: predicted new indication Congenital prothrombin deficiency (evidence level L5). In New Zealand: 5 Pharmac Schedule items\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/dexamethasone_phosphate.md",
+      "date": "2026-12-22",
+      "from": "\"Dexamethasone Phosphate: predicted new indication Alopecia mucinosa (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Dexamethasone Phosphate: predicted new indication Alopecia mucinosa (evidence level L5). In New Zealand: 11 Pharmac Schedule items\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/diclofenac_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Diclofenac Sodium: predicted new indication Hypotrichosis simplex of the scalp (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Diclofenac Sodium: predicted new indication Hypotrichosis simplex of the scalp (evidence level L5). In New Zealand: 11 Pharmac Schedule items\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/dihydrocodeine_tartrate.md",
+      "date": "2026-12-22",
+      "from": "\"Dihydrocodeine Tartrate: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Dihydrocodeine Tartrate: predicted new indication Nasal cavity disease (evidence level L5). In New Zealand: 1 Pharmac Schedule item\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/econazole_nitrate.md",
+      "date": "2026-12-22",
+      "from": "\"Econazole Nitrate: predicted new indication Ectothrix infectious disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Econazole Nitrate: predicted new indication Ectothrix infectious disease (evidence level L5). In New Zealand: 2 Pharmac Schedule items\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ethambutol_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Ethambutol Hydrochloride: predicted new indication Epiglottitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ethambutol Hydrochloride: predicted new indication Epiglottitis (evidence level L5). In New Zealand: 2 Pharmac Schedule items\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/methadone_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Methadone Hydrochloride: predicted new indication Tourette syndrome (evidence level L4). Approved use: Not recorded in the local data\"",
+      "to": "\"Methadone Hydrochloride: predicted new indication Tourette syndrome (evidence level L4). In New Zealand: 5 Pharmac Schedule items\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/minocycline_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Minocycline Hydrochloride: predicted new indication Punctate epithelial keratoconjunctivitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Minocycline Hydrochloride: predicted new indication Punctate epithelial keratoconjunctivitis (evidence level L5). In New Zealand: 2 Pharmac Schedule items\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]
