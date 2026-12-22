@@ -121,7 +121,6 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "The TFDA package insert query reported 1 result but content was not parsed into the evidence pack — remediation is required before any safet" | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "**[Blocking — DG001]** Retrieve and parse the TFDA/Medsafe package insert PDF to extract warnings, contraindications, and approved indicatio" | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-12-21 | "Detailed mechanism of action data is also not available in the current pack (DrugBank ID was not resolved, and MOA is marked as a data gap)" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200497 (cyclizine lactate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200497) |
-| 2026-12-22 | "Detailed mechanism-of-action data for cyclizine lactate are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200497 (cyclizine lactate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200497) |
 
 <!-- review:end log -->
 
