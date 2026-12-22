@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <li>arterial thoracic outlet syndrome</li>
 <li>venous thoracic outlet syndrome</li>
 <li>neurogenic thoracic outlet syndrome</li>
-<li>vascular disease</li>
+<li class="indication-matched">vascular disease<span class="indication-tag">📰 vascular disease</span></li>
 <li>angiodysplasia of stomach</li>
 <li>blue toe syndrome</li>
 <li class="indication-matched">idiopathic spontaneous coronary artery dissection<span class="indication-tag">📰 SCAD</span></li>
@@ -81,6 +81,16 @@ Source: [Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxPZl93ajlDc
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [NewYork-Presbyterian](https://news.google.com/rss/articles/CBMikgFBVV95cUxOdTU0Qk1FSUZ3Z21vMHZ4Wml6ZnJhazFMaUt4aGdwU3pzLXNBN3NkX1cxUkgzVGd1LWlyb0RYdUl2SXg4ckpFXy1nbVViaklOUzFSTFFVQkRaVmFnckRyd2owSjhEOGFJazFIbndHOURYY3BFMVp6UFROeFJsdEdVclZReDU5anphWWFLZkIwM0FpQQ?oc=5)
+
+---
+
+### [Clinical and neurocognitive outcomes in patients with supra-arch vascular disease following transcatheter aortic valve replacement](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnR1I4NWVZM3dtWkswSi1fdWFJT0MxTFZrSTJsc1FzZmEwN0cyUm1BNnEySEpkYnZaNmNrbXY0aEotREpua0tjR1dkNjBYWVdqMUZZY0pUc25CbXFnSG1V?oc=5)
+
+2026-12-21 <span class="news-indication-tag">vascular disease</span>
+
+<span class="news-basis">Link: “vascular disease” → predicted indication “vascular disease” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnR1I4NWVZM3dtWkswSi1fdWFJT0MxTFZrSTJsc1FzZmEwN0cyUm1BNnEySEpkYnZaNmNrbXY0aEotREpua0tjR1dkNjBYWVdqMUZZY0pUc25CbXFnSG1V?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [StreetInsider](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNFd
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
-
----
-
-### [ViaLase reports 5-year data on incision-free FLIGHT procedure for open-angle glaucoma - Ophthalmology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTNDclZJMUxqUkxWSjczRndiOVBOci1kazUwb29BUGJpUmlnTFA5TVBjSFN2N1F3cTZoM0xyN3FmWWZKVTRYREdneVA4bVRxSGt1TmNVc3ZsSHgwUG9CdjB1VUl1ak4zbFM2UTAyQTlLMGN0QkRYLXBJTXYwamhULTVDUVhKTjFFcF9pLUFmbXBnWUh2TzhBeTVmeDI2ejhSUkI0eURSaEc2Z2t5QjQ4Mk9fVm9EOFlzZ211QURkbUN2WE0?oc=5)
-
-2026-12-09 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">open-angle glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication; “open-angle glaucoma” → original (approved) indication</span>
-
-Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTNDclZJMUxqUkxWSjczRndiOVBOci1kazUwb29BUGJpUmlnTFA5TVBjSFN2N1F3cTZoM0xyN3FmWWZKVTRYREdneVA4bVRxSGt1TmNVc3ZsSHgwUG9CdjB1VUl1ak4zbFM2UTAyQTlLMGN0QkRYLXBJTXYwamhULTVDUVhKTjFFcF9pLUFmbXBnWUh2TzhBeTVmeDI2ejhSUkI0eURSaEc2Z2t5QjQ4Mk9fVm9EOFlzZ211QURkbUN2WE0?oc=5)
 
 ---
 

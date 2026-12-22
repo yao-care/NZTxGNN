@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetazolamide. 10 predicted indications."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Acetazolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>25 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (26)
+
+### [Left-Dominant Arrhythmogenic Cardiomyopathy Revealed by MINOCA: - JACC Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5LNjBKSXdMRG9VVjFSRXRKY3k4Tm4wS3dMMVU3WmhKU0QwcUMzRTREYjZKYXhadTVqbGJsSWNjTGVoTGlmS3NWdHFPWkpEVVZTVk5EcXB1dXg3YVdYQ1BEZUdkRlVhWDIxalE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [JACC Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5LNjBKSXdMRG9VVjFSRXRKY3k4Tm4wS3dMMVU3WmhKU0QwcUMzRTREYjZKYXhadTVqbGJsSWNjTGVoTGlmS3NWdHFPWkpEVVZTVk5EcXB1dXg3YVdYQ1BEZUdkRlVhWDIxalE?oc=5)
+
+---
 
 ### [Gastroduodenal and Jejunal Trichobezoars Presenting With Intestinal Obstruction in a 13-Year-Old Girl](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRGRyVF92OU5Ea3UzREpiaF9yT0NOWVRVS2dWZzNPWGdCa0VoaUM4aWFQeURSQVZSOGtydVJpQmRjZFJZQ2g2NmJFZVhUMnZGOTFIWHZiRi0xUWpKWUt5ZFUzTU9JbWQ3NV9zQjJvUEl4dXh3TGNDcnFiN0xETUl6RVRmSE5uem5IQnpvanRBVmRBVEgtZnJkRzA0OVJvVkJoRzRsUWF1cWVIWTFJWUJ5alZJbnJHRjlnWGxBUnp3QWUtbFJMWnpZd1hCc3U5UDVheW5YRkd3VG94NUF0NjMzWjQ0cUNkUkI5OUZteGZnSDY?oc=5)
 

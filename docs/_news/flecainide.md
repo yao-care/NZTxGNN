@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flecainide. 9 predicted indications."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Flecainide News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 
 ## Related News (50)
 
+### [With temperatures plummeting, doctors warn of 5 principles to protect cardiovascular health and prevent stroke.](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdTRwd2pYdjZVbFpqd21fem8tak9FZnIyenB5UE9vRWxPMXNZWGhDTHVLaGUwOG8xSzFZWmRUMFh1VUUyeWNZbHZwd0R3cl91WG1CRDBvQl90dFhmTkFKVnQzWWtZcnNWT2ZUZE5NczhuVDB0SUVkT0puYzdsZ2duUk9YUjN4RjZzcFNiMERBenp6Rmt1eV84eVBPejh5MjIzeW9iSw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdTRwd2pYdjZVbFpqd21fem8tak9FZnIyenB5UE9vRWxPMXNZWGhDTHVLaGUwOG8xSzFZWmRUMFh1VUUyeWNZbHZwd0R3cl91WG1CRDBvQl90dFhmTkFKVnQzWWtZcnNWT2ZUZE5NczhuVDB0SUVkT0puYzdsZ2duUk9YUjN4RjZzcFNiMERBenp6Rmt1eV84eVBPejh5MjIzeW9iSw?oc=5)
+
+---
+
 ### [With the cold weather bringing the number of hospitalized patients to a standstill, there's a warning of severe flu complications and the looming risk of stroke.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQWkYxakt3bFJQLUlwblNhMUFQaG9lYS1Va29ES2R2MGtkUlBWYzRzUWViOS0tSHF1RGxlWUNCSGFfcUZZLTMzdVVJeGl6bW4yTjAtNkdWb3QweTgtVF9KMFU2XzFiMHBhVjBta2Rnc2VuaTNobml4X2Z0MGlCcktYVEdGSi1YOVpscUFxN0JQNWltN1JoY3ljb1NtY2hiMVFZRTFUQ3NCdzg5dmZGWHc?oc=5)
 
 2026-12-20 <span class="news-indication-tag">stroke</span>
@@ -60,6 +70,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQWkYxak
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [PR Newswire](https://news.google.com/rss/articles/CBMikAJBVV95cUxPNFZWSlQ2NTZ6TXV0UjUySVJKWC1iRUVQNG54M1F5UHc1SlhTYW5ncHRNQnlsdHBWRTZ0di15TVZsTnRjTWw5UV9VaVRWQkZFNnFLS09LRFlFWnJLbGp3SFFoaU1OYzZPbktxbUxxTDZDMjdWQy0wdUsyUFJxRHlOdl8waWJyR2FTZ00tWksxdkY5V0hmWUQ2eHQtUU5tRjQ3cUo3YnZuUm1MRnlZVXBvR3A3NkdJNk1HZHh3WUlQRGJ0YUpmN2RDbGdFdUFxTHo4cHBWY0ZMWHlZNXVOQTU2cVg4cFVXRHlXVGlKNzQwYzBXbUtsWjJTSFZ5UVFCVUEyWjNBTXhxV2xtTlZlM1ZaRw?oc=5)
+
+---
+
+### [One-Day Heart Monitoring Found Atrial Fibrillation in 1.4% After Stroke](https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjVjMm9wN1VIeXdaLU9XekZfLW9EY3hDOHlPWFNFMGJZTHZueGgxWTViTXZfWWRwRnlIdW4yOW9TZVo0V0NBQnZXOFBOeGE0ZVRYTzY5enVkRFpCRjRIclVXbW1TSHlRTzRmVm5rMC1nWFRfRDREUjhOaHFnM2Z1SGwzNHBoc0tKdEpucVVlV0VIbDhlMHYzWS1vRQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjVjMm9wN1VIeXdaLU9XekZfLW9EY3hDOHlPWFNFMGJZTHZueGgxWTViTXZfWWRwRnlIdW4yOW9TZVo0V0NBQnZXOFBOeGE0ZVRYTzY5enVkRFpCRjRIclVXbW1TSHlRTzRmVm5rMC1nWFRfRDREUjhOaHFnM2Z1SGwzNHBoc0tKdEpucVVlV0VIbDhlMHYzWS1vRQ?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiqgJBVV95cUxPazAyYUlrbl
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Labroots](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdWNzV1F6RHVBeE9Gb3VNVnFUdUs3T3pISzk4aGZXSlRUdVdTTmxMX3BvaTdRaFlmSm1rRFNUWEN4SXBCVHY5clRZdERjRkVPMnpzSjlzd2QxMUxFbTlLWnM2MDlNOE9ibHRxaEpYSDZUa3JDbkRINFNiQlphZlY5NFN5YklERDBCWXJ1OVNyVWFtRHNsOWd4dWZuUk1KNlBabHlGOFJTNC12SEtTbmJ1Q1ZRRVBsalVsa3AtRHZ1TU94VlBmay1xUnZPZjhUWlBL?oc=5)
-
----
-
-### [US Stroke Cases Could Nearly Double by 2050. Who’ll Be Most Affected?](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcFVybWNGNG81LWRBRmIwcUFBR0U4TkFEVEx0MUo1SGdsZVVTOUY3UlJkck1sOTMxM3lOX1BRM0pfUVJhYW9Cdy1vdnRLUFVvRHFYSEFuanpQRzdnSGJyc0t6V2xMSDNIUjBWcTdhbm9PaHBuOFVpWVRoaWR3SGRibTR4UEtMUnBYb01VVHRPTjFhdGc1dXptX0c4MW9OcDdOXzJwNGV4MA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcFVybWNGNG81LWRBRmIwcUFBR0U4TkFEVEx0MUo1SGdsZVVTOUY3UlJkck1sOTMxM3lOX1BRM0pfUVJhYW9Cdy1vdnRLUFVvRHFYSEFuanpQRzdnSGJyc0t6V2xMSDNIUjBWcTdhbm9PaHBuOFVpWVRoaWR3SGRibTR4UEtMUnBYb01VVHRPTjFhdGc1dXptX0c4MW9OcDdOXzJwNGV4MA?oc=5)
-
----
-
-### [Hubballi gets Karnataka’s first govt-run stroke care unit at KMCRI - The Hindu](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRHJIdkdWbHZhMVRsclBISlU3dTlXQzVXQWtWXzZYNFdlQzlXUzE2RXBodm9haERPVTZPQUNQelVUdEZYdnBELWxDT0EyWWlQMmxpQlFuUE1MeEdXZnRDT1pfTThxZDZTc09fSXdVQnFTMWRMRVFJVDRIWjhYaEZLbkViVGJhTU9CTGktT2taY1BxVFRNRTB1RTNnaF93WDlKSGpSc0tpdjhFbGFxTHNtNUFodXNFWWprdHJETE8zQWNKSS15a1BfVW05VmxxNC0xNnlZTEh0SXJRSGNKV3fSAd4BQVVfeXFMT0RySHZHVmx2YTFUbHJQSEpVN3U5V0M1V0FrVl82WDRXZUM5V1MxNkVwaHZvYWhET1U2T0FDUHpVVHRGWHZwRC1sQ09BMllpUDJsaUJRblBNTHhHV2Z0Q09aX004cWQ2U3NPX0l3VUJxUzFkTEVRSVQ0SFo4WGhGS25FYlRiYU1PQkxpLU9rWmNQcVRUTUUwdUUzZ2hfd1g5SkhqUnNLaXY4RWxhcUxzbTVBaHVzRVlqa3RyRExPM0FjSkkteWtQX1VtOVZscTQtMTZ5WUxIdElyUUhjSld3?oc=5)
-
-2026-12-04 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [The Hindu](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRHJIdkdWbHZhMVRsclBISlU3dTlXQzVXQWtWXzZYNFdlQzlXUzE2RXBodm9haERPVTZPQUNQelVUdEZYdnBELWxDT0EyWWlQMmxpQlFuUE1MeEdXZnRDT1pfTThxZDZTc09fSXdVQnFTMWRMRVFJVDRIWjhYaEZLbkViVGJhTU9CTGktT2taY1BxVFRNRTB1RTNnaF93WDlKSGpSc0tpdjhFbGFxTHNtNUFodXNFWWprdHJETE8zQWNKSS15a1BfVW05VmxxNC0xNnlZTEh0SXJRSGNKV3fSAd4BQVVfeXFMT0RySHZHVmx2YTFUbHJQSEpVN3U5V0M1V0FrVl82WDRXZUM5V1MxNkVwaHZvYWhET1U2T0FDUHpVVHRGWHZwRC1sQ09BMllpUDJsaUJRblBNTHhHV2Z0Q09aX004cWQ2U3NPX0l3VUJxUzFkTEVRSVQ0SFo4WGhGS25FYlRiYU1PQkxpLU9rWmNQcVRUTUUwdUUzZ2hfd1g5SkhqUnNLaXY4RWxhcUxzbTVBaHVzRVlqa3RyRExPM0FjSkkteWtQX1VtOVZscTQtMTZ5WUxIdElyUUhjSld3?oc=5)
 
 ---
 

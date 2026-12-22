@@ -345,6 +345,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ0t1Tz
 
 ---
 
+### [Hero Cosmetics Mighty Patch Mini Invisible+ Acne Pimple Patches, 30 Ct | X-Small 10mm, Daytime Hydrocolloid Acne Patches, for Covering Zits & Blemishes, Blends Into Skin, Korean Skincare - Whole Foods Market](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcFA4akY5LTJFaW93TWF6S2FnamlpZDZvVXNWa1RJanppMlRxb05GM2FmRUhWb0NjTmVqdkVsNnZFN0ZCMlJVTF9lZmtiTjlJTGtNRnVfM1U1NF9yR1FBeGw5QnJKNEI3TWl6bDI5cHhtT01CVVhoZlNVMEpKUGkzWmpCSGQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">acne</span>
+
+<span class="news-basis">Link: “acne” → original (approved) indication</span>
+
+Source: [Whole Foods Market](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcFA4akY5LTJFaW93TWF6S2FnamlpZDZvVXNWa1RJanppMlRxb05GM2FmRUhWb0NjTmVqdkVsNnZFN0ZCMlJVTF9lZmtiTjlJTGtNRnVfM1U1NF9yR1FBeGw5QnJKNEI3TWl6bDI5cHhtT01CVVhoZlNVMEpKUGkzWmpCSGQ?oc=5)
+
+---
+
 ### [Prisons service unveils 10-year, leprosy, lung health policy - Kenya News Agency](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMmkzcUQ5QVVpdXFLVzA3UThiRWxuTVIwSWtOZER5N0NUVmV0RzBHb0tUNGFDVi1NSHA1MzR2YTRPT3FISG12YUlBNzJaVmg0dEF2c1NHTzVka25NSHI0d0t3ZFNlX01XVHAtRVhEaWpzWXNfcWhKNFJod0dwQk82a3JNY0E1NWM1ZTJVUXgtRWU?oc=5)
 
 2026-12-17 <span class="news-indication-tag">leprosy</span>
@@ -352,6 +362,26 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ0t1Tz
 <span class="news-basis">Link: “leprosy” → original (approved) indication</span>
 
 Source: [Kenya News Agency](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMmkzcUQ5QVVpdXFLVzA3UThiRWxuTVIwSWtOZER5N0NUVmV0RzBHb0tUNGFDVi1NSHA1MzR2YTRPT3FISG12YUlBNzJaVmg0dEF2c1NHTzVka25NSHI0d0t3ZFNlX01XVHAtRVhEaWpzWXNfcWhKNFJod0dwQk82a3JNY0E1NWM1ZTJVUXgtRWU?oc=5)
+
+---
+
+### [Mighty Patch™ Invisible+ Patch – The Barely-There Daytime Hydrocolloid Acne Pimple Patch for Covering Zits and Blemishes, Tapered Edges Designed to Blend Into Skin (72ct) (Pack of 2) - Whole Foods Market](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaWRLd25GZG1MWEdsTnRzcXExdXl6UHd5U25HVDdrdzg0b20zQlBsQndjY2FtXzR1S1NxOUNmZ2tUbFBuX2lIbW5XOU1LSm0wRkpkbmg3emNLMEU2SE1ybnJjRWthcWtja29DckpVV05DWEZVdkhHNkI2VnpkZGVFMV9uS2Y?oc=5)
+
+2026-12-17 <span class="news-indication-tag">acne</span>
+
+<span class="news-basis">Link: “acne” → original (approved) indication</span>
+
+Source: [Whole Foods Market](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaWRLd25GZG1MWEdsTnRzcXExdXl6UHd5U25HVDdrdzg0b20zQlBsQndjY2FtXzR1S1NxOUNmZ2tUbFBuX2lIbW5XOU1LSm0wRkpkbmg3emNLMEU2SE1ybnJjRWthcWtja29DckpVV05DWEZVdkhHNkI2VnpkZGVFMV9uS2Y?oc=5)
+
+---
+
+### [Sable Lager takes centre stage as Delta backs ZITS Games - Newsday - NewsDay Zimbabwe](https://news.google.com/rss/articles/CBMikgFBVV95cUxQRTFFaktYdTdfYUF4a0JmelN4allqZ2d5czQzTHpwNWd0NnM2QV9wSTNtWi1mcEx4bW53Sll3V093Y3FxbnJlMGR4QlBaMWgxN0lsNW1YdWdJa3hPS2NoYW56MUdWdHBsaUhOYjJ6dTEzRnZYeFdXVmNLMk5EcTNKZVpCcU8zVlo3UE9Dc3V6U0pWZw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">zits</span>
+
+<span class="news-basis">Link: “zits” → original (approved) indication</span>
+
+Source: [NewsDay Zimbabwe](https://news.google.com/rss/articles/CBMikgFBVV95cUxQRTFFaktYdTdfYUF4a0JmelN4allqZ2d5czQzTHpwNWd0NnM2QV9wSTNtWi1mcEx4bW53Sll3V093Y3FxbnJlMGR4QlBaMWgxN0lsNW1YdWdJa3hPS2NoYW56MUdWdHBsaUhOYjJ6dTEzRnZYeFdXVmNLMk5EcTNKZVpCcU8zVlo3UE9Dc3V6U0pWZw?oc=5)
 
 ---
 
@@ -502,36 +532,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQRHlmZk
 <span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
 
 Source: [DocWireNews](https://news.google.com/rss/articles/CBMisgFBVV95cUxPQnZ3MWJ6MC1BdmZnWG1GRlliYnk1WV9fWmFualFoM2N5WS13Q000bFE4b3pvQkpuNmJpNVJjWkgtRTBlSmdaZ2s0SDVrdlhuUjN1b29WR3d5OXVBa2xzMzhGbWphRWF1X013Z25ibDN4WjBjNkZUYUc0X0dwYnoweWwzWjUwRlQybTJIRy1EZFJGOW1fODROdzJsV3g2SXB5QklNZ1B5b3oyVEZqaFZBbVV3?oc=5)
-
----
-
-### [Delhi leprosy reporting made compulsory as searches expand - Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTE10cDVYekNZYlFZZjdtU2JnM0MzbXI1V0dxdWNIM2ItZEY5WkxqTHNXejNObDJhUHlXODFWUThZVWhwVjlKR1lEU3JINE1ZOHctLXRGZG5rX3lHaWVUaTA1UDE5cVZGdUlBU1lzRWQyUlJMTURNc0twR0VR?oc=5)
-
-2026-12-09 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → original (approved) indication</span>
-
-Source: [Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTE10cDVYekNZYlFZZjdtU2JnM0MzbXI1V0dxdWNIM2ItZEY5WkxqTHNXejNObDJhUHlXODFWUThZVWhwVjlKR1lEU3JINE1ZOHctLXRGZG5rX3lHaWVUaTA1UDE5cVZGdUlBU1lzRWQyUlJMTURNc0twR0VR?oc=5)
-
----
-
-### [Govt makes reporting of leprosy cases mandatory](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMGkwaHk5dzNVQXA0alZiTm5taWtLazZYRGtDNXFxYnFfN0FFZTl0M3JMcnhocjhIRlY5S3JHRWt1c2F0aXdYQnNERHRod1p1QnlwbDUwazRYYUhWNjJfMGZMN0JaV201VXBzTkRNR0NmWGxfTlNPblJLOGVNU1FFdGs4MUxrU0FDN2JuYmVoXzk3OUd50gGaAUFVX3lxTE5wdFpObml4TTcwMmFoaGFWMmptU3FLRzRsd1o2SDJ4S2d0bHNSaDUxRGFiVkx0U1NIcUpBSXgtd2xjMmQ4SGlqTy10Mnp0amsyVFhGZVZmd0o5T2dnb0JySUJscEVMTmpBSThPT3JhdmRHSVVheTVoX3BJd0xTRWRGekFJVVdOdUVwN3JFNDAwSllKel9YSHlzQXc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → original (approved) indication</span>
-
-Source: [MillenniumPost](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMGkwaHk5dzNVQXA0alZiTm5taWtLazZYRGtDNXFxYnFfN0FFZTl0M3JMcnhocjhIRlY5S3JHRWt1c2F0aXdYQnNERHRod1p1QnlwbDUwazRYYUhWNjJfMGZMN0JaV201VXBzTkRNR0NmWGxfTlNPblJLOGVNU1FFdGs4MUxrU0FDN2JuYmVoXzk3OUd50gGaAUFVX3lxTE5wdFpObml4TTcwMmFoaGFWMmptU3FLRzRsd1o2SDJ4S2d0bHNSaDUxRGFiVkx0U1NIcUpBSXgtd2xjMmQ4SGlqTy10Mnp0amsyVFhGZVZmd0o5T2dnb0JySUJscEVMTmpBSThPT3JhdmRHSVVheTVoX3BJd0xTRWRGekFJVVdOdUVwN3JFNDAwSllKel9YSHlzQXc?oc=5)
-
----
-
-### [Delhi govt launches leprosy survey, makes reporting of cases compulsory](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSFQ4SUZGNTdYalptVDdKRHNRa3VSRFI5NTlUaVR6ektMSlVxUy15V1REY212NDk2NTRjWUlYLWZ4Uy1tMkFhcXU2eFdCN1JLX29aRTJzR3BXLS0xQU1jdnJiQUVRTDROT29udGdvQk05bEQzSEZReXpnQUN0ak14cDJPUDVlWXRic1dkdG1raWE4aDhj?oc=5)
-
-2026-12-09 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → original (approved) indication</span>
-
-Source: [tennews.in](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSFQ4SUZGNTdYalptVDdKRHNRa3VSRFI5NTlUaVR6ektMSlVxUy15V1REY212NDk2NTRjWUlYLWZ4Uy1tMkFhcXU2eFdCN1JLX29aRTJzR3BXLS0xQU1jdnJiQUVRTDROT29udGdvQk05bEQzSEZReXpnQUN0ak14cDJPUDVlWXRic1dkdG1raWE4aDhj?oc=5)
 
 ---
 

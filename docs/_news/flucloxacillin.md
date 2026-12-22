@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flucloxacillin. 10 predicted indications."
 permalink: /news/flucloxacillin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Flucloxacillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Flucloxacillin?">
-<strong>Flucloxacillin</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
+<strong>Flucloxacillin</strong> currently has <strong>38 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Flucloxacillin with the late
 <p><a href="{{ '/drugs/flucloxacillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (38)
+
+### [Heart Strain Improved After Vasospastic Angina Treatment in Pilot Study](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">vasospastic angina</span>
+
+<span class="news-basis">Link: “vasospastic angina” → predicted indication “Prinzmetal angina” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
+
+---
 
 ### [Diet Supply Row: HC Stays 1-Day Contempt Jail Term Of Odisha Leprosy Home Superintendent - Odisha Bytes](https://news.google.com/rss/articles/CBMisgFBVV95cUxNeWJRNWxZc2ZwTDhvcmdFaDd1ZjBCclNrQWwzSnhDcVNTVVktREVYYW1aejM5M2ZYb19NUWVCQWxLekhzS2dVLU92c0xTZUVhd1kwNXFEY1Z3ckNsdVJvWEJITks3alBFbDRXaDIzUkNoS05QTnJiUlNINTRKT3FEVWVQX2pUdWl1VnlNRlpoY0xZcGFhM25VeDVVRUdkdXoyYWJaYXZpLWVQVm0zMXNDWl9B0gG3AUFVX3lxTFB5RjlsMTNhNnpMNVFNLU9wVk5pbFg4V1NqMkJpVnk4b1R4RlJZcDNqWWtHX2FXRkpINlU2N1ZVNVFTbWQ1VlRZTGpwUW9yaURFUWxjbURKVXQzUjFBaWFseEp3T01sLW9fMlFrLUo5MjNFS1dnSlVfSTFYWGdkLWxlczJsOUtkTWFwbXhjeDMtaW9XMW1WTHdSdGdrRXpXV0cybUVvMDZBOTBCZE4taDREUkxxNm10MA?oc=5)
 

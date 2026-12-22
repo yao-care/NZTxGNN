@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lisinopril. 6 predicted indications."
 permalink: /news/lisinopril/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Lisinopril News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Lisinopril with the latest h
 </div>
 
 ## Related News (50)
+
+### [Vitamin D Deficiency Linked to Poor Sleep in Hospitalized Heart Failure Patients](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWHZmUHBwZVRUTlNDcHRvWmltM1YwOWFzSnprVGVqVkN2RWdiREp4ZGNrU3NlM1R0NGJxQ0xjMUdxODR2U2tqejdsMlZLcXM2UnNjSUwyR1U4ajFWR2xQSTM2THY1Mlc2ckt6czlxbVhnZlh2V2VxVEI1c3VKS2k5M0hsdkxvLTdYazhLa1pmRFVjLUhoNXl1YUdIMEVOUXNTN0lQenBRdG0?oc=5)
+
+2026-12-22 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWHZmUHBwZVRUTlNDcHRvWmltM1YwOWFzSnprVGVqVkN2RWdiREp4ZGNrU3NlM1R0NGJxQ0xjMUdxODR2U2tqejdsMlZLcXM2UnNjSUwyR1U4ajFWR2xQSTM2THY1Mlc2ckt6czlxbVhnZlh2V2VxVEI1c3VKS2k5M0hsdkxvLTdYazhLa1pmRFVjLUhoNXl1YUdIMEVOUXNTN0lQenBRdG0?oc=5)
+
+---
 
 ### [Epidemiological Profile of Heart Failure at the Hassan II Regional Hospital Center in Agadir](https://news.google.com/rss/articles/CBMiywFBVV95cUxORG1zcXlsTUxBYnNlSmZJUVg1SE82eW5VQ0F3UHBWUUZYV2RKY0tmdmIwV0htNERqUG5JRmVjc3RXMXgyTXlTOV9oaEJwSmx6ODRSTmJtalF4SFFKeFlmUEdpUXcyMmhTdmtsS1AzOWF5RU4xWF9pQ1J4RDl1VFViMlFvaWF5UG1jUWJTSkFiZTBfSGdFcDNoNFNCWEJYRlNtT1BrbVdVWjdscEFDT1NBNWFOQU9QczlEZ0xycVkyVFktbzcwMHVoZWc4Zw?oc=5)
 
@@ -320,6 +330,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
+### [Heart disease risk factors also promote cognitive decline in people with HIV](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb0FTMG9YVFpXNHlFYkc5YTZpWnU4UzZWZlpLTm9ZeFFmUlFvRXUxMGJjZU5rQmUxQnZpNWV1RG5MOEJGa3BKeEt4Qy0wWEtPeFZKR2tJOFpNTXJwZTRmOUJBN1U0aEUxZ0xUQkpoMm84cE8wbTF3OGxVeVM0OWlfTThHVEVJYWVaSThtR0xXNXJLM2JfTnVmWnBScUlTbDlUcUdwYw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Aidsmap](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb0FTMG9YVFpXNHlFYkc5YTZpWnU4UzZWZlpLTm9ZeFFmUlFvRXUxMGJjZU5rQmUxQnZpNWV1RG5MOEJGa3BKeEt4Qy0wWEtPeFZKR2tJOFpNTXJwZTRmOUJBN1U0aEUxZ0xUQkpoMm84cE8wbTF3OGxVeVM0OWlfTThHVEVJYWVaSThtR0xXNXJLM2JfTnVmWnBScUlTbDlUcUdwYw?oc=5)
+
+---
+
 ### [Nanotechnology brings lab-grade heart failure testing to smartphones](https://news.google.com/rss/articles/CBMitwFBVV95cUxNNml0ZmdRMGZNbTh5ZHFuNWk4ZjJ6UC1FSExCZFRmRHFaMFN2Q25OTmVPZ19EdGcxd2tQUFowQ1I3Tm5ZMXNwVUNrSnRCUU5DMHZ6eHZTVkhIRmQxMTd6TmNhNTJpTVN2eDdYODV2MUk1UkpvQldNdTloNzUyUGFGcS1MMURMWnlHX1JINFFjaVpqcl85dnVTQllKODQxZXkwNmtJQTdzT0s1ejVNNzBTVjZPX0dxVlU?oc=5)
 
 2026-12-16 <span class="news-indication-tag">heart failure</span>
@@ -517,26 +537,6 @@ Source: [The Telegraph](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYmx
 <span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPcnhUMmNYb1R2UTJ1VTdsYTd3SWdlOENveFBFM0lMa0VTREVqYVFCdWN3MnVmSGE0NklSRWFTczNHdHYxSjJkdFlPUXQwXzVKTmxkbmhhbGRDSk5HaU1jYzhXTEhoZms2dlNlcDdGLWF2RkNsczlFQjB0VFF5TS1PdXNNb1RtMGp5eFYtUGdLeVFYM0xUYWc?oc=5)
-
----
-
-### [Discharge Teaching Quality Tracks Readiness in Chinese Heart Failure Patients](https://news.google.com/rss/articles/CBMipAFBVV95cUxOZE9RU1lIZ3JzQmFJTlNjSWdEWkhvbG90WnZSNHB5VGNUbW9zaEtWQ1lmVFB5aXBIelE0UVhDVEh4X0txVnk0ZXNqbkY3eDNNdzRUQ01teU14dkhYbDRURkxFcFE3MXJKdzZmY1RObHRERUhQSTN1SzVNSmNBSmFfX3dCLXVXb1BmOFlkMGRqOFdCVmlMRHYxNUNwVVFQWnZGTlhVeQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxOZE9RU1lIZ3JzQmFJTlNjSWdEWkhvbG90WnZSNHB5VGNUbW9zaEtWQ1lmVFB5aXBIelE0UVhDVEh4X0txVnk0ZXNqbkY3eDNNdzRUQ01teU14dkhYbDRURkxFcFE3MXJKdzZmY1RObHRERUhQSTN1SzVNSmNBSmFfX3dCLXVXb1BmOFlkMGRqOFdCVmlMRHYxNUNwVVFQWnZGTlhVeQ?oc=5)
-
----
-
-### [Vitamin D Levels Track Cognitive Scores in Heart Failure Study](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaWM3cnBHV1RKekZqbnhzM242Y2hsakJ2YVRGLUtESHgySklvbnJONWhpa1dPQ3BXcWVGNkwyUzBUamxobVQxTV9BR3NBc1NOQzJYQUpjMlhKLUYyS1FkOUFBRjdJTVRNZU92eTFBcjlyYXN5VktrbTQzcXB0U0FOT2ZfemxXZ05YckpHYkNLdzc?oc=5)
-
-2026-12-12 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaWM3cnBHV1RKekZqbnhzM242Y2hsakJ2YVRGLUtESHgySklvbnJONWhpa1dPQ3BXcWVGNkwyUzBUamxobVQxTV9BR3NBc1NOQzJYQUpjMlhKLUYyS1FkOUFBRjdJTVRNZU92eTFBcjlyYXN5VktrbTQzcXB0U0FOT2ZfemxXZ05YckpHYkNLdzc?oc=5)
 
 ---
 

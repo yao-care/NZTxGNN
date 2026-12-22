@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "deep vein thrombosis (venous thromboembolism) News"
+title: "pulmonary embolism (venous thromboembolism) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about deep vein thrombosis (venous thromboembolism). 19 articles, 2 related drugs."
+description: "Health news about pulmonary embolism (venous thromboembolism). 21 articles, 2 related drugs."
 permalink: /news/venous-thromboembolism/
 last_modified_at: 2026-12-22
 ---
 
-# deep vein thrombosis (venous thromboembolism) News
+# pulmonary embolism (venous thromboembolism) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about deep vein thrombosis (venous thromboembolism)?">
-<strong>deep vein thrombosis (venous thromboembolism)</strong> currently has <strong>19 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about pulmonary embolism (venous thromboembolism)?">
+<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>21 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “deep vein thrombosis” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “pulmonary embolism” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “deep vein thrombosis�
 </ul>
 </div>
 
-## Related News (19)
+## Related News (21)
+
+### [Bilateral Pulmonary Embolism in a Patient With Acute Brucellosis: A Diagnostic Challenge in the Emergency Department](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZlZ5bHUtUHZSRmRvU3lINHQ4OWpOS2JUM01KdkhINVFUOVJ2TjFDMGZ0aDJSaVZiZ3NOcVpSWnRCUmx3Um54MDlUU3hDMTA1eTlKMElQOHdvS0FnMnlFMXIzMG1MRFRhdW5nS2xiaWYyODZmXzRBZExBQVhsUHp6bGYyXzgzSl9yR0FXYUVOdnpxSldSVmNHMndndEhpVmNsclhUX2MwaFo2SjFTbTMxQ0lXbVNjVHlySktQUnBpeVlSbFNFVGRFdGotVGdZaE0zYVJFS1B3MG80eTJOZGczaDJ1eGplU0N5WGc?oc=5)
+
+2026-12-22
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZlZ5bHUtUHZSRmRvU3lINHQ4OWpOS2JUM01KdkhINVFUOVJ2TjFDMGZ0aDJSaVZiZ3NOcVpSWnRCUmx3Um54MDlUU3hDMTA1eTlKMElQOHdvS0FnMnlFMXIzMG1MRFRhdW5nS2xiaWYyODZmXzRBZExBQVhsUHp6bGYyXzgzSl9yR0FXYUVOdnpxSldSVmNHMndndEhpVmNsclhUX2MwaFo2SjFTbTMxQ0lXbVNjVHlySktQUnBpeVlSbFNFVGRFdGotVGdZaE0zYVJFS1B3MG80eTJOZGczaDJ1eGplU0N5WGc?oc=5)
+
+---
+
+### [Recurrent Early Coronary Stent Thrombosis With Venous Thromboembolism and Cardiogenic Shock in a Patient With Suspected Antiphospholipid Syndrome](https://news.google.com/rss/articles/CBMikgJBVV95cUxQWkhPV0doYnlkaWNhQW82WE9NaVpIUS1SNmthOWw2ZXQ2SW5oVXZTVEFCeXhPNU9nVE9qTmR3WlBqQnB0RDlnY0NJeXNjTXB3ZWtlV244UWdYTG9sQ2RFeEpMbFlmSHRzaFBncUl1M1hNYVFKYV9hOW5HQXFPa1dXYzBBeTFwQjR5S1dYYzNIRWFhY1RGV0VXLVNoLWp0dFhfZ0FyTXJKdEd3dmxyVlR6Tlo3SjFuenAwb0J4YzZ2dGhRZ0VyQzFEUGpYazJ3UlJpVkFXaHBuUHRwNXFJa3VoQ1lXT2dYdmt3bkNnUDNRZm9sdFVTZFlabHItNi1zVEZvR2FWcllpeUd2MU96QXd3MjZ3?oc=5)
+
+2026-12-21
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMikgJBVV95cUxQWkhPV0doYnlkaWNhQW82WE9NaVpIUS1SNmthOWw2ZXQ2SW5oVXZTVEFCeXhPNU9nVE9qTmR3WlBqQnB0RDlnY0NJeXNjTXB3ZWtlV244UWdYTG9sQ2RFeEpMbFlmSHRzaFBncUl1M1hNYVFKYV9hOW5HQXFPa1dXYzBBeTFwQjR5S1dYYzNIRWFhY1RGV0VXLVNoLWp0dFhfZ0FyTXJKdEd3dmxyVlR6Tlo3SjFuenAwb0J4YzZ2dGhRZ0VyQzFEUGpYazJ3UlJpVkFXaHBuUHRwNXFJa3VoQ1lXT2dYdmt3bkNnUDNRZm9sdFVTZFlabHItNi1zVEZvR2FWcllpeUd2MU96QXd3MjZ3?oc=5)
+
+---
 
 ### [Deep Vein Thrombosis Market Outlook 2032: Growth Trends,](https://news.google.com/rss/articles/CBMilAFBVV95cUxOS2o2ekFmckltY2w5bGd6U1M0aVF3LS1mQlRBRVd2dWhqYnNZVmRzS0w0WU5pVFFVNlhuZjlVdk1fZEZNcDF0Ylo5M3BKZEU1b2phdldza1dDWk44SzU3Y0xGd3FrT0RnVkRUMmtGeUp4bjh6aHY1RWtvdDM0X1dIRUZIT3VyMkRoc19TeDM1QndOeDI0?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>26 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>29 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (29)
 
 ### [Iron Supplementation Did Not Improve Cognitive Outcomes in Malaria-Endemic Setting, suggests study - Medical Dialogues](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZ0J5akdjcUgxeU00czRsYURoRTViNnFuREFuZVFKeE9Ka2dDS1QxSG1FZG4xM25fNFRlYzRKTFl2aEUyX0JxMFA3djNNRkltdjhpcFRhTU14TldDQ3dsdGVuc3ZJcHJQUVplYkdJYWhVQlNUU1BsUEwwOU1EdjlNTnRhbzJWZEUzNy1oMGZmb1ltRTR5Wkt0QmliSkt0WXljUUhaLVA2R051YUM3aVdiZUtuQVZJSURqUFBDaDJTNTRFR0Z4bnAyemYtY1R1SzRPN0lNZEpnU0ZoX2VuVF9R0gHkAUFVX3lxTE84S1JJbkJsT3BZTnk3Z1ZKU3FIejJDbWxYcWROUHVJSDdfNXFZcVpOeDlWa2lIaG5jM2UwUFpRMlV1YmVQVm9yaGh3WnlidjE0emNpMTBaSDcyMjlyNWxoUnBUUmxndE5ybV9tQ2tBMldGODFlYjdtbndDRzhrZGs5ZjNpRXNZMkx1WEt2bUNueEhxRjlCS25icXZDcEZwWmEwOFM5aktVdlRfRzN3Y1Z6T2Z3b2VZdVlNb3RiU1FlczlTaGFpZmdxdHFjcW5GczJKUm00VldDM1JrWUFwZ3Rrb045Tw?oc=5)
 
@@ -79,6 +79,16 @@ Source: [The American Journal of Managed Care](https://news.google.com/rss/artic
 
 ---
 
+### [Man, 69, taking fat jab dies with brain damage after vitamin deficiency - The Mirror](https://news.google.com/rss/articles/CBMidkFVX3lxTE5UU2pkbHFvNjd4Y3pHX0tSNDJleXdNMW5IQU1oR3ZOVk5CVUt3YVZpaXdpbEQ0QmlTSUIzVDVISnp1S2h6Ry1RZ2EwY2JSWTRzeXB3aExLRTF3TG16Q1FqOURVc1Z2S0hCQW9JUmhVN19XeHVNWnfSAXtBVV95cUxQY2s2eThlQWV5WjdQTHVjTmstTXZlUGFxam5tTkJ4WU1jdmdwekZmdDJJVkZveDUyTGpvZEd1TDdscU55cWFxZk1BSTNOVkttdG1HeVJvaGFhbG5ZWmU2SE9TUGpnOWlMeHZpeVZjVDJyX0d5aEI5VHZOdEE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">vitamin deficiency</span>
+
+<span class="news-basis">Link: “vitamin deficiency” → predicted indication “vitamin deficiency disorder” (L5)</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMidkFVX3lxTE5UU2pkbHFvNjd4Y3pHX0tSNDJleXdNMW5IQU1oR3ZOVk5CVUt3YVZpaXdpbEQ0QmlTSUIzVDVISnp1S2h6Ry1RZ2EwY2JSWTRzeXB3aExLRTF3TG16Q1FqOURVc1Z2S0hCQW9JUmhVN19XeHVNWnfSAXtBVV95cUxQY2s2eThlQWV5WjdQTHVjTmstTXZlUGFxam5tTkJ4WU1jdmdwekZmdDJJVkZveDUyTGpvZEd1TDdscU55cWFxZk1BSTNOVkttdG1HeVJvaGFhbG5ZWmU2SE9TUGpnOWlMeHZpeVZjVDJyX0d5aEI5VHZOdEE?oc=5)
+
+---
+
 ### [Iron Overload Syndrome Market Outlook 2032: Growth Trends,](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0ZZQjFQS1F5VnR1NkxqdWd2b0hFYnBUaHVfd3pkY1lCLUxZemVVMlhPejVka0RxRjA2UGVkb2otMWJWQmNENFM2ZEVsbWFKTHhkX1IxNjhTQ2dQdlZOdlVRV2FpWV9NM2dTN0w2TnFRUDZ0QUt6R3psZXdndklKdnRMZWxpWmk4T20xTjVUOHdMQkk2WEFR?oc=5)
 
 2026-12-17 <span class="news-drug-tag">Iron</span>
@@ -116,6 +126,26 @@ Source: [EIN News](https://news.google.com/rss/articles/CBMiygFBVV95cUxOS01kOXdn
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxNTXlQTkFGdzI1d0dXaFZjcFBua3JaY3JiYVltV2o3cVZBdTlZTjBSek1QWThoOXFGM0JKaDhHQXlKZDNIN1I0cG9nanhISVRrN3JuTXV2MTJ2OXRnanJ4M0FqY3l2MEltMEUzQ2dqWlNRM0dGUkRiTUpESzItendQZVZXRFhYN0RTYmlJcXBzXzNqWlppQ3F6bi1uc1pDdw?oc=5)
+
+---
+
+### [Fat jab warning after man, 69, dies with BRAIN damage triggered by vitamin deficiency - The Sun](https://news.google.com/rss/articles/CBMiggFBVV95cUxOLThlbWU3R2hWczNxR1RCYmNkR0dKaElCRlVCdTU5S0RzOS1fYnBya3JyQzU3RjRnOERpVEEyVnJmOVRlMWhxaXgyU2hIYWlCaXhiakJFaGszLVZWTUJwY1JyQ1pLZEFvd19uRjVzLXNTTGFXUVg2aXFsNURuRG9LRTFR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">vitamin deficiency</span>
+
+<span class="news-basis">Link: “vitamin deficiency” → predicted indication “vitamin deficiency disorder” (L5)</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMiggFBVV95cUxOLThlbWU3R2hWczNxR1RCYmNkR0dKaElCRlVCdTU5S0RzOS1fYnBya3JyQzU3RjRnOERpVEEyVnJmOVRlMWhxaXgyU2hIYWlCaXhiakJFaGszLVZWTUJwY1JyQ1pLZEFvd19uRjVzLXNTTGFXUVg2aXFsNURuRG9LRTFR?oc=5)
+
+---
+
+### [The One Vitamin Deficiency That May Increase Your Risk of Uterine Fibroids - Verywell Health](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMnZLMFQweE9XdlJJLWZnYmNndHJtN2NWbGFxQTN5V1BMcC00S2RtektLcHNqM2V0TnloLVRYaDZBOE9PNkFPOUc0Wl9hcTM3SWJpdDgybG43VmloVXhobEJ3dUw0VW5GWHRzYnJRZWJxTmV2TFpGZkhBMjZsMnlaM29Tb1hra29BOEE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">vitamin deficiency</span>
+
+<span class="news-basis">Link: “vitamin deficiency” → predicted indication “vitamin deficiency disorder” (L5)</span>
+
+Source: [Verywell Health](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMnZLMFQweE9XdlJJLWZnYmNndHJtN2NWbGFxQTN5V1BMcC00S2RtektLcHNqM2V0TnloLVRYaDZBOE9PNkFPOUc0Wl9hcTM3SWJpdDgybG43VmloVXhobEJ3dUw0VW5GWHRzYnJRZWJxTmV2TFpGZkhBMjZsMnlaM29Tb1hra29BOEE?oc=5)
 
 ---
 
