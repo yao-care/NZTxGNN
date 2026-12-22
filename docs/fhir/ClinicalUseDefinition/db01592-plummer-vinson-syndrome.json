@@ -1,6 +1,6 @@
 {
   "resourceType": "ClinicalUseDefinition",
-  "id": "db01592-esophageal-disease",
+  "id": "db01592-plummer-vinson-syndrome",
   "type": "indication",
   "subject": [
     {
@@ -10,7 +10,7 @@
   "indication": {
     "diseaseSymptomProcedure": {
       "concept": {
-        "text": "esophageal disease"
+        "text": "Plummer-Vinson syndrome"
       }
     }
   },
@@ -21,7 +21,7 @@
     },
     {
       "url": "https://nztxgnn.yao.care/fhir/StructureDefinition/txgnn-score",
-      "valueDecimal": 0.9942
+      "valueDecimal": 0.9977
     }
   ]
 }
