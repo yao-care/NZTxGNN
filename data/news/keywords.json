@@ -1,6 +1,6 @@
 {
   "generated": "2026-03-29",
-  "drug_count": 478,
+  "drug_count": 477,
   "drugs": [
     {
       "slug": "abacavir",
@@ -1915,17 +1915,6 @@
         "local": []
       },
       "url": "/drugs/ferrous-fumarate/"
-    },
-    {
-      "slug": "ferrous-sulfate",
-      "name": "Ferrous Sulfate",
-      "keywords": {
-        "en": [
-          "ferrous sulfate"
-        ],
-        "local": []
-      },
-      "url": "/drugs/ferrous-sulfate/"
     },
     {
       "slug": "ferrous-sulfate-anhydrous",
@@ -16476,7 +16465,6 @@
       "related_drugs": [
         "ascorbic-acid",
         "ferrous-fumarate",
-        "ferrous-sulfate",
         "ferrous-sulfate-anhydrous",
         "iron",
         "teriparatide"
@@ -16489,12 +16477,6 @@
           }
         ],
         "ferrous-fumarate": [
-          {
-            "name": "non-syndromic esophageal malformation",
-            "level": "L5"
-          }
-        ],
-        "ferrous-sulfate": [
           {
             "name": "non-syndromic esophageal malformation",
             "level": "L5"
@@ -16615,7 +16597,6 @@
       },
       "related_drugs": [
         "ascorbic-acid",
-        "ferrous-sulfate",
         "ferrous-sulfate-anhydrous",
         "folic-acid",
         "iron",
@@ -16623,12 +16604,6 @@
       ],
       "related_basis": {
         "ascorbic-acid": [
-          {
-            "name": "biotin metabolic disease",
-            "level": "L5"
-          }
-        ],
-        "ferrous-sulfate": [
           {
             "name": "biotin metabolic disease",
             "level": "L5"
@@ -27588,17 +27563,10 @@
         "Paterson-Kelly syndrome"
       ],
       "related_drugs": [
-        "docusate",
-        "ferrous-sulfate"
+        "docusate"
       ],
       "related_basis": {
         "docusate": [
-          {
-            "name": "Plummer-Vinson syndrome",
-            "level": "L5"
-          }
-        ],
-        "ferrous-sulfate": [
           {
             "name": "Plummer-Vinson syndrome",
             "level": "L5"
@@ -27617,7 +27585,6 @@
       },
       "related_drugs": [
         "docusate",
-        "ferrous-sulfate",
         "ferrous-sulfate-anhydrous",
         "iron"
       ],
@@ -27625,12 +27592,6 @@
         "docusate": [
           {
             "name": "vitamin B12- and folate-independent constitutional megaloblastic anemia",
-            "level": "L5"
-          }
-        ],
-        "ferrous-sulfate": [
-          {
-            "name": "Vitamin B12- and folate-independent constitutional megaloblastic anemia",
             "level": "L5"
           }
         ],
