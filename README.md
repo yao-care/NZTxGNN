@@ -24,18 +24,18 @@ Drug repurposing predictions for medicines on the New Zealand Pharmac Community 
 | **Unique Drugs** | 542 |
 | **Unique Indications** | 17,041 |
 | **DDI Data** | 160,235 |
-| **FHIR Resources** | 461 MK / 2,627 CUD |
+| **FHIR Resources** | 475 MK / 2,719 CUD |
 
 ### Evidence Level Distribution
 
 | Evidence Level | Report Count | Description |
 |---------|-------|------|
-| **L1** | 9 | Multiple Phase 3 RCTs |
-| **L2** | 25 | Single RCT or multiple Phase 2 |
-| **L3** | 18 | Observational studies |
-| **L4** | 32 | Preclinical / mechanistic studies |
-| **L5** | 365 | Computational prediction only |
-| **N/A** | 12 | Known uses only (no new prediction) |
+| **L1** | 11 | Multiple Phase 3 RCTs |
+| **L2** | 27 | Single RCT or multiple Phase 2 |
+| **L3** | 23 | Observational studies |
+| **L4** | 36 | Preclinical / mechanistic studies |
+| **L5** | 440 | Computational prediction only |
+| **N/A** | 13 | Known uses only (no new prediction) |
 
 ### By Source
 
