@@ -78,6 +78,16 @@ Source: [NewsNation](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRjdsaF
 
 ---
 
+### [Liver Cancer Deaths Could Rise at Least 55% by 2040 Without Stronger Prevention and Early Detection Policies](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSzI4anR0Sl90THdoOXhVWXV5ekt1R2p3X2NWaFdNZmQyLTJndGl0VUhlOG02M3NIcFVqS0huRU9Eb0RVc3gyV1F5M2JmZFB3amxpWFV5ZUUtRDVwV1VKRlJuMmlSS1d5VkdSR080TFpUUzFLU09jNnFYMTJoSGVsZ1pocE1uMmJFenc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSzI4anR0Sl90THdoOXhVWXV5ekt1R2p3X2NWaFdNZmQyLTJndGl0VUhlOG02M3NIcFVqS0huRU9Eb0RVc3gyV1F5M2JmZFB3amxpWFV5ZUUtRDVwV1VKRlJuMmlSS1d5VkdSR080TFpUUzFLU09jNnFYMTJoSGVsZ1pocE1uMmJFenc?oc=5)
+
+---
+
 ### [ESD Was Feasible in One Patient, but Cancer Recurrence Followed](https://news.google.com/rss/articles/CBMikAFBVV95cUxQYS1SZWNhbk5nWTU3cFhYWmF4aFZ1NE40WFBKWXE4Rkh2OE5icVlCbzFXSWtnV1NCZmZLcnFYTVBqWkJFUi1pWll4RGxfYkFLWmdXbXpBaU02M0JaMVZuU21KZ3NTc3pYc3NicnBYaFVGTHlYcTB6ZGFmekxJbXR2YXNhNzFMMnR4R2Q5UFFmOE0?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cancer</span>
@@ -525,16 +535,6 @@ Source: [The Guardian](https://news.google.com/rss/articles/CBMigAFBVV95cUxOT2RG
 <span class="news-basis">Link: “carcinoma” → predicted indication “myeloid leukemia” (L4)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZUdBTTdjRVRyYXU2UDRPMTA3b0RXbFRndkN6SVdmM1pPaU40cWtKaGd3ZmVPVUFadXJfZTVGWmpWcWRpVC1iODgwLXh4bS02VWJtWDZaOGpmOUxOM0pnV3Q1YnVBU29sQlJRVHo4QTJBVVBQdGVkeFJFWDk2MnliTFFUc3Bod1RwOElyR1ln?oc=5)
-
----
-
-### [Historic $50 million gift will fund building a new cancer research center - University of Rochester](https://news.google.com/rss/articles/CBMipAFBVV95cUxQTXpwd0Z5ZE9FNW1LQlN2Z0NkN0tyWXFMY0NwVW95ZjBlOHFOeXk4eW9YSEowYXFrakFTUF84Z1lQZHQ4MWt5d2plQ1pRN0dfTEZlZHlxbEwxN1h4N1VUNmJlZ2tZNnh4TU15X3VOSXNkOUhDOTJ5bzctcThLU1piM1ZYVHd1TXRFR3FGbjAtTVFFQW9ybHpFUThXU2tTMzRscGZHcQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [University of Rochester](https://news.google.com/rss/articles/CBMipAFBVV95cUxQTXpwd0Z5ZE9FNW1LQlN2Z0NkN0tyWXFMY0NwVW95ZjBlOHFOeXk4eW9YSEowYXFrakFTUF84Z1lQZHQ4MWt5d2plQ1pRN0dfTEZlZHlxbEwxN1h4N1VUNmJlZ2tZNnh4TU15X3VOSXNkOUhDOTJ5bzctcThLU1piM1ZYVHd1TXRFR3FGbjAtTVFFQW9ybHpFUThXU2tTMzRscGZHcQ?oc=5)
 
 ---
 

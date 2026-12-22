@@ -37,6 +37,16 @@ This page combines the AI-predicted indications for Fluticasone with the latest 
 
 ## Related News (50)
 
+### [Headache Care in 2026: Progress and Perspective | Migraine Navigator](https://news.google.com/rss/articles/CBMigwFBVV95cUxOMTJIVFQxZ1h2VmdndUw1cm5Rd2FyNmFienl3OXo5aEdkVkl5ajlRZ3FkakJaTmtLTG9walRRUU5UUXN4YWlpbDBieUNJR0t0VkwyZ3ZpeGg4NXJ5TGFVUHhjdlFQSVZfaWEzRFlUeURxaGNSaU5oOU51YllnZmhja3Rpbw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMigwFBVV95cUxOMTJIVFQxZ1h2VmdndUw1cm5Rd2FyNmFienl3OXo5aEdkVkl5ajlRZ3FkakJaTmtLTG9walRRUU5UUXN4YWlpbDBieUNJR0t0VkwyZ3ZpeGg4NXJ5TGFVUHhjdlFQSVZfaWEzRFlUeURxaGNSaU5oOU51YllnZmhja3Rpbw?oc=5)
+
+---
+
 ### [Heart Strain Improved After Vasospastic Angina Treatment in Pilot Study](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
 
 2026-12-21 <span class="news-indication-tag">vasospastic angina</span>
@@ -538,16 +548,6 @@ Source: [Northeast Today](https://news.google.com/rss/articles/CBMixgFBVV95cUxOR
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [MDLinx](https://news.google.com/rss/articles/CBMivgFBVV95cUxNLTRBb3UxN1NoMFRKLWF4YnhaTmcwZFhMSTZLWDRlRjNUc09Tckh4Q0w5eWhZRks5TG4xMUw2S1dYN0hlZ3lza0lwY3cyV1VzQk11ZTlIOVN5a1ZwZHFPNmpLQzM1eTdxeEJBQzdWTDI5MFdWRWlPTUJtVGoyYVZZckxNUDJ3QmMzYWFKTjh0YjQyQXFnWjRjVTRYNVlVdTdBNUNaSmpnblVyY2xTa1ZaRmE2VmZ4aVZLMGV5REFR?oc=5)
-
----
-
-### [It’s more than just pain: A closer look at the prodrome, aura, and postdrome phases in migraine](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaS1PYklzSDhKVlVIZzlEaEFLWmRtMXJnZmdzUGNjNjFqTElOTkJrdTB0emJkY0hVNzIwbWVkdzJia245elRFS1BnSW9aYVg4UXNZenQtTjZSWXF5cGRYbS1LV0t3RXI1NS1iQXp0Q2hQb29OMUtfN0FLSFZTQm5qMjk5dC1tVHhIal9HYWVGS01aMlRuQ09qcHNmQVFENl9UUG84WHh4bTJpMVg1dmsydGI2QjNBc2d0enlFUWY1MU04THZmRXU5ZXlvalBETUIzWTJvcHd2aENVdEsxS2Z3?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [MDLinx](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaS1PYklzSDhKVlVIZzlEaEFLWmRtMXJnZmdzUGNjNjFqTElOTkJrdTB0emJkY0hVNzIwbWVkdzJia245elRFS1BnSW9aYVg4UXNZenQtTjZSWXF5cGRYbS1LV0t3RXI1NS1iQXp0Q2hQb29OMUtfN0FLSFZTQm5qMjk5dC1tVHhIal9HYWVGS01aMlRuQ09qcHNmQVFENl9UUG84WHh4bTJpMVg1dmsydGI2QjNBc2d0enlFUWY1MU04THZmRXU5ZXlvalBETUIzWTJvcHd2aENVdEsxS2Z3?oc=5)
 
 ---
 

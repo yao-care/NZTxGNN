@@ -3,9 +3,9 @@ layout: default
 title: "COPD (obstructive lung disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about COPD (obstructive lung disease). 23 articles, 1 related drugs."
+description: "Health news about COPD (obstructive lung disease). 24 articles, 1 related drugs."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # COPD (obstructive lung disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about COPD (obstructive lung disease)?">
-<strong>COPD (obstructive lung disease)</strong> currently has <strong>23 news articles</strong> and 1 related drugs.
+<strong>COPD (obstructive lung disease)</strong> currently has <strong>24 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “COPD” and lists the 
 </ul>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [Integrated Clinic Finds Hidden Heart Disease in Selected COPD Patients](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdXpGa1ltaTR5TWpMSjRWa3QxbmtTOFNNQUVMSGhIT2MxYmZEZ3hPRERwbHYtT2pjVkVXNXJJUTJJSF84czRaMkRTWHhzQ1ZxamFFbFdQdHpuVlBLZ2dMeG5mQWE5S3FPZlAxSnZJYjN2Um9yZTk0S3lxdk4zZENKTDRFc3JMU0dGYS1rY2ZuTDVid29sMjJGSEFBZw?oc=5)
+
+2026-12-22
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdXpGa1ltaTR5TWpMSjRWa3QxbmtTOFNNQUVMSGhIT2MxYmZEZ3hPRERwbHYtT2pjVkVXNXJJUTJJSF84czRaMkRTWHhzQ1ZxamFFbFdQdHpuVlBLZ2dMeG5mQWE5S3FPZlAxSnZJYjN2Um9yZTk0S3lxdk4zZENKTDRFc3JMU0dGYS1rY2ZuTDVid29sMjJGSEFBZw?oc=5)
+
+---
 
 ### [The Consult: long-term study into COPD, food insecurity and dementia…](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUkVod25yZ0ZSczh2eGx1THp6dlMzNXVwZ1VUYXBFRlVGOWk3OVpFNVhlRDY0dW9FeFZzQ3EzTkxJUmxweXBrVVlacUZRZHUyWDkzR3pmODdsSDU4OVBxRkt4amRDa3l5Si1CMDdtNnpQTk9tZHZQUmpDT1FTSEpNa3ZMaFFMSnlGYW9hTVRsRVJiTS1oUUtuTVhjcks1bVls?oc=5)
 

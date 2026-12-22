@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 
 ## Related News (50)
 
+### [Headache Care in 2026: Progress and Perspective | Migraine Navigator](https://news.google.com/rss/articles/CBMigwFBVV95cUxOMTJIVFQxZ1h2VmdndUw1cm5Rd2FyNmFienl3OXo5aEdkVkl5ajlRZ3FkakJaTmtLTG9walRRUU5UUXN4YWlpbDBieUNJR0t0VkwyZ3ZpeGg4NXJ5TGFVUHhjdlFQSVZfaWEzRFlUeURxaGNSaU5oOU51YllnZmhja3Rpbw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMigwFBVV95cUxOMTJIVFQxZ1h2VmdndUw1cm5Rd2FyNmFienl3OXo5aEdkVkl5ajlRZ3FkakJaTmtLTG9walRRUU5UUXN4YWlpbDBieUNJR0t0VkwyZ3ZpeGg4NXJ5TGFVUHhjdlFQSVZfaWEzRFlUeURxaGNSaU5oOU51YllnZmhja3Rpbw?oc=5)
+
+---
+
 ### [Anxiety-Related Complaints in Adolescents With Atopic Dermatitis During the COVID-19 Pandemic: A Descriptive Cross-Sectional Report](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzckMxRjcwNTBYSE9DOVZEMTBxNVhxNkF5WFhrTDhzOXRBN05weUVIUXBLS0lUemc2MDlScEt4Qmk5MTczVzlzUk5Hb1pLZWVCbWxSYWJfSE0xTTVEMUN3R2FVR0tKZXdJemQ4UUtKcHdJb1dlcmFSdDZoZkhCQTdCelFlNTFNX1ROYUNrdTlNR1d4S3JLVWtvT0tnWVRMaVgzX2d6RjBVcnhPUHU0NWQwREFLS19qSHF5MFp1Qy1JYVQzRzk2cEJ3VTgzaFhWSGNHZTYyelhVQi1YM2lxM0pDbXlUcUFOODNVbHJHMkU2U0ZOeUFGSk9IUQ?oc=5)
 
 2026-12-21 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
@@ -531,16 +541,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
 
 Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiswFBVV95cUxQd1lINnFaU2d4VER3cU5zYVZLT2JYUkk2bC1FUU5xUFRFQlFEd20wVkVvajJXaWVBVzlFNmw1OHZoTE54MkJXbkFEVnREVkdrTUpLNWsxcHJiRl85RThjRTlxVnlIeE1Ld1JoMUp2blFCSm5jRnU2MkR3LVVXN29Vem55Uk96WkFJVEtla0dzNlRucjRNSTJ0NVN2bi0xc29ZSU1tNDgwQW5VOGkzNmNsOGpWQQ?oc=5)
-
----
-
-### [North Immunology’s NOR-101 enters clinic for atopic dermatitis - BioWorld News](https://news.google.com/rss/articles/CBMipAFBVV95cUxNVE41VjVHcWVXSFRkSDVOTE0yYVhNdlFpVWZHNDFvbk5ULWQxYmtkaUtZeXdjekVydncyTmprY0RaTW1qUDMwdVZMV1FlRFQ4SjZuXzd1THBqNU5rYzVQallGQWVuN1BycHF1YkdvZ0pVOEptQmxNR0tPQnJ2MlFkQ1BmT0hLTWFGTGZnZWVueUJaUk1uOGpiaDJVcHJ0a3lmTGVjeA?oc=5)
-
-2026-12-11 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
-
-Source: [BioWorld News](https://news.google.com/rss/articles/CBMipAFBVV95cUxNVE41VjVHcWVXSFRkSDVOTE0yYVhNdlFpVWZHNDFvbk5ULWQxYmtkaUtZeXdjekVydncyTmprY0RaTW1qUDMwdVZMV1FlRFQ4SjZuXzd1THBqNU5rYzVQallGQWVuN1BycHF1YkdvZ0pVOEptQmxNR0tPQnJ2MlFkQ1BmT0hLTWFGTGZnZWVueUJaUk1uOGpiaDJVcHJ0a3lmTGVjeA?oc=5)
 
 ---
 

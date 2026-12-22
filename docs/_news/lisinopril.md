@@ -40,6 +40,46 @@ This page combines the AI-predicted indications for Lisinopril with the latest h
 
 ## Related News (50)
 
+### [Integrated Clinic Finds Hidden Heart Disease in Selected COPD Patients](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdXpGa1ltaTR5TWpMSjRWa3QxbmtTOFNNQUVMSGhIT2MxYmZEZ3hPRERwbHYtT2pjVkVXNXJJUTJJSF84czRaMkRTWHhzQ1ZxamFFbFdQdHpuVlBLZ2dMeG5mQWE5S3FPZlAxSnZJYjN2Um9yZTk0S3lxdk4zZENKTDRFc3JMU0dGYS1rY2ZuTDVid29sMjJGSEFBZw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdXpGa1ltaTR5TWpMSjRWa3QxbmtTOFNNQUVMSGhIT2MxYmZEZ3hPRERwbHYtT2pjVkVXNXJJUTJJSF84czRaMkRTWHhzQ1ZxamFFbFdQdHpuVlBLZ2dMeG5mQWE5S3FPZlAxSnZJYjN2Um9yZTk0S3lxdk4zZENKTDRFc3JMU0dGYS1rY2ZuTDVid29sMjJGSEFBZw?oc=5)
+
+---
+
+### [Diabetes and Heart Disease: Why LDL Beats A1C for Your Heart - YouTube](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBySkZRa3FWVHhWakQ5VUtiWXVzbEplM01RSnNVRUx6VGhWX3hOZjE5QW1GTE5IRW9QWGpN?oc=5)
+
+2026-12-22 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBySkZRa3FWVHhWakQ5VUtiWXVzbEplM01RSnNVRUx6VGhWX3hOZjE5QW1GTE5IRW9QWGpN?oc=5)
+
+---
+
+### [Food Contaminants May Be Linked to Heart Disease and Diabetes - Food & Wine](https://news.google.com/rss/articles/CBMimgFBVV95cUxObHV3UXl0eXY5ZDRQUHhLbjVoWW45R2ZkOFVqdENUYllDbk45dl9uUmxjOXdRa1RTajJ1UnJQd1VuSUFzbk5mb2NOYlZaeENnWE9GOGlqM2xCc1NTLXVDT0hxTjlicFFZS2dvOTBzazBqR0MtdkFNaFNlMGp4aklJa0U4dkZWbVFNTENXQVlXSnF2OVQ4cUIyalFB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Food & Wine](https://news.google.com/rss/articles/CBMimgFBVV95cUxObHV3UXl0eXY5ZDRQUHhLbjVoWW45R2ZkOFVqdENUYllDbk45dl9uUmxjOXdRa1RTajJ1UnJQd1VuSUFzbk5mb2NOYlZaeENnWE9GOGlqM2xCc1NTLXVDT0hxTjlicFFZS2dvOTBzazBqR0MtdkFNaFNlMGp4aklJa0U4dkZWbVFNTENXQVlXSnF2OVQ4cUIyalFB?oc=5)
+
+---
+
+### [NHS Must Act Earlier on Obesity to Prevent Heart Disease](https://news.google.com/rss/articles/CBMicEFVX3lxTE90TjNqV1ZCRm54eHFVU3JaY09EUXRna2djdTdBQWljb1loOW1WNGh5NVFOUlllX1hSOU9GcElrQ0pvaktkZDF0OFcyQk80U09yNzNlZC14WjB4Z1Z3WHhNVzNfNFJ1U3lZdVcxQXluTWw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [https://politicsuk.com/](https://news.google.com/rss/articles/CBMicEFVX3lxTE90TjNqV1ZCRm54eHFVU3JaY09EUXRna2djdTdBQWljb1loOW1WNGh5NVFOUlllX1hSOU9GcElrQ0pvaktkZDF0OFcyQk80U09yNzNlZC14WjB4Z1Z3WHhNVzNfNFJ1U3lZdVcxQXluTWw?oc=5)
+
+---
+
 ### [Vitamin D Deficiency Linked to Poor Sleep in Hospitalized Heart Failure Patients](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWHZmUHBwZVRUTlNDcHRvWmltM1YwOWFzSnprVGVqVkN2RWdiREp4ZGNrU3NlM1R0NGJxQ0xjMUdxODR2U2tqejdsMlZLcXM2UnNjSUwyR1U4ajFWR2xQSTM2THY1Mlc2ckt6czlxbVhnZlh2V2VxVEI1c3VKS2k5M0hsdkxvLTdYazhLa1pmRFVjLUhoNXl1YUdIMEVOUXNTN0lQenBRdG0?oc=5)
 
 2026-12-22 <span class="news-indication-tag">heart failure</span>
@@ -497,46 +537,6 @@ Source: [MindBodyGreen](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMFB
 <span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
 
 Source: [Healthline](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTnFKc3lDSnJOb2Z0S2NVdmE5MkVsQldjbXc3eEpPZmMtcmZUblpCWWwwQVlTNmhaNTJUS3lOdmg1eHRhZnhJbklXUmpSUm9CeURpUkE1MU5OZFBxYTY1b2luYWJLM3Jjc2RaOVB1TVRwTHpiUDM2d2xFYzVoYjE3bjdJZXVjVEx6RjNoVjQzeFByWTRF?oc=5)
-
----
-
-### [High ultraprocessed food intake doubles the risk of a certain type of heart failure](https://news.google.com/rss/articles/CBMiywFBVV95cUxNa0pIcGp1RzJ3TVFyWVB0WVAycENnT01LTC1OZjNuQ2FIYkdua3FfdlVSNlJHWGtOcjNZZ1g2TFFpSTBYaUIxWjhURktSVzNZSTNSU19ZMTdfbUtkc2Z5WlRRR01nNFJNV2dXcm9SN0tvUmFqN2o2WDhaV2xmbjBYZU5HTTI2dFE0b0FSQkdXRWwyMmgwQ1hCTEw3OGFXZ1JGczYzQm81TFhUemtvaDhNTS03SEFwSk9sN1hIRy11NTFVcVVzUnRZU09Saw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiywFBVV95cUxNa0pIcGp1RzJ3TVFyWVB0WVAycENnT01LTC1OZjNuQ2FIYkdua3FfdlVSNlJHWGtOcjNZZ1g2TFFpSTBYaUIxWjhURktSVzNZSTNSU19ZMTdfbUtkc2Z5WlRRR01nNFJNV2dXcm9SN0tvUmFqN2o2WDhaV2xmbjBYZU5HTTI2dFE0b0FSQkdXRWwyMmgwQ1hCTEw3OGFXZ1JGczYzQm81TFhUemtvaDhNTS03SEFwSk9sN1hIRy11NTFVcVVzUnRZU09Saw?oc=5)
-
----
-
-### [Phosphate-to-Albumin Ratio Linked to Short-Term Mortality in ICU Heart Failure](https://news.google.com/rss/articles/CBMipgFBVV95cUxNTWw3RFl5TjdRRVY5T042bnFDeDVuR28yTUdFQ0tRTmV2eHJLbVRuV25uZUZlTzdRd1drOHFJWFoxLTlyYkxYRW1iU1c0TC1tZUtqc3JEZzRzYk8yZWEtN2pwcTFRcVZuWHQyeXJRWVJrS2k4VjBtbmVudU11V2x4YnY0S2hhMVE3OFpKRjk1M3hNandXM3FucTZISFNOcU4tNVF3SnNB?oc=5)
-
-2026-12-12 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxNTWw3RFl5TjdRRVY5T042bnFDeDVuR28yTUdFQ0tRTmV2eHJLbVRuV25uZUZlTzdRd1drOHFJWFoxLTlyYkxYRW1iU1c0TC1tZUtqc3JEZzRzYk8yZWEtN2pwcTFRcVZuWHQyeXJRWVJrS2k4VjBtbmVudU11V2x4YnY0S2hhMVE3OFpKRjk1M3hNandXM3FucTZISFNOcU4tNVF3SnNB?oc=5)
-
----
-
-### [Midlife sleep drug could almost double risk of heart failure - The Telegraph](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYmxBWnNpYzNMeTE2ODVaMTBTV3hLV0pGazBzWXlNcWVOeVE3enBLWDJfNl9qYjF4VzloNUFrLTMzV0w1ZDZLakpMb0NQbGkyLTZZemR2TzdSMU42YmNLZ213eW9hZUlXSDhUOE1jWlc4RWQ1R2pWcmwzQTFMN0NoR2I0QnV0cUpqeXhSY0N2VWVlalRubW55b0lScG0?oc=5)
-
-2026-12-12 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
-
-Source: [The Telegraph](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYmxBWnNpYzNMeTE2ODVaMTBTV3hLV0pGazBzWXlNcWVOeVE3enBLWDJfNl9qYjF4VzloNUFrLTMzV0w1ZDZLakpMb0NQbGkyLTZZemR2TzdSMU42YmNLZ213eW9hZUlXSDhUOE1jWlc4RWQ1R2pWcmwzQTFMN0NoR2I0QnV0cUpqeXhSY0N2VWVlalRubW55b0lScG0?oc=5)
-
----
-
-### [Admission ePVS Added Little Risk Prediction in Acute Heart Failure](https://news.google.com/rss/articles/CBMilgFBVV95cUxPcnhUMmNYb1R2UTJ1VTdsYTd3SWdlOENveFBFM0lMa0VTREVqYVFCdWN3MnVmSGE0NklSRWFTczNHdHYxSjJkdFlPUXQwXzVKTmxkbmhhbGRDSk5HaU1jYzhXTEhoZms2dlNlcDdGLWF2RkNsczlFQjB0VFF5TS1PdXNNb1RtMGp5eFYtUGdLeVFYM0xUYWc?oc=5)
-
-2026-12-12 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPcnhUMmNYb1R2UTJ1VTdsYTd3SWdlOENveFBFM0lMa0VTREVqYVFCdWN3MnVmSGE0NklSRWFTczNHdHYxSjJkdFlPUXQwXzVKTmxkbmhhbGRDSk5HaU1jYzhXTEhoZms2dlNlcDdGLWF2RkNsczlFQjB0VFF5TS1PdXNNb1RtMGp5eFYtUGdLeVFYM0xUYWc?oc=5)
 
 ---
 

@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Bendamustine with the latest
 <ul>
 <li><strong>Evidence level</strong>: L1</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
-<li>mantle cell lymphoma</li>
+<li class="indication-matched">mantle cell lymphoma<span class="indication-tag">📰 mantle cell lymphoma</span></li>
 <li>chronic myelogenous leukemia, BCR-ABL1 positive</li>
 <li>Hodgkins lymphoma</li>
 <li>small intestinal Burkitt lymphoma</li>
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Bendamustine with the latest
 </div>
 
 ## Related News (50)
+
+### [Acalabrutinib and Rituximab in Older Patients With Mantle Cell Lymphoma - The ASCO Post](https://news.google.com/rss/articles/CBMiywFBVV95cUxPbk5XaVJ0bVhLWTQyWVRjWTYxQTlZRFlTRW9wLThEcVhvSnFseUdTVlFBdFZBSHlfaWpIX2lHVEJNV1BrTW51VXl6MnBDV0ZEZ0N1c1hyWVdycEMtb0d4NDB6YWszV3E3NEowcWlZSTdXZzdKbFdiUGx1UFpWVV9kMDRmLXc3dmNoVkVya0p4LUU4aW56M1pYeHFBMU5VdGVpT0YtZ2FiTFYyM21MS2Q0ZFgybFhpTFpLSFRMYW5scDNwMmgzLWN0X0pOZw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “mantle cell lymphoma” → predicted indication “mantle cell lymphoma” (L1)</span>
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMiywFBVV95cUxPbk5XaVJ0bVhLWTQyWVRjWTYxQTlZRFlTRW9wLThEcVhvSnFseUdTVlFBdFZBSHlfaWpIX2lHVEJNV1BrTW51VXl6MnBDV0ZEZ0N1c1hyWVdycEMtb0d4NDB6YWszV3E3NEowcWlZSTdXZzdKbFdiUGx1UFpWVV9kMDRmLXc3dmNoVkVya0p4LUU4aW56M1pYeHFBMU5VdGVpT0YtZ2FiTFYyM21MS2Q0ZFgybFhpTFpLSFRMYW5scDNwMmgzLWN0X0pOZw?oc=5)
+
+---
 
 ### [Baptist Health Announces New Leader for Baptist Health Cancer Care - Baptist Health](https://news.google.com/rss/articles/CBMitgFBVV95cUxQQWxBRlJPRG0yem9Ia3ZIaVh2NlM1MFJYOFFweWtuelNHbFJvT2JnMVJyRU5zeDN5T1MtaDA1M0R2NGhNcUluRUotcmY2N0h1WTl1eE1lZVRQWS11eFNhcUgxNzI4b3U2QVY2ZnRjNi1lczdSNnNZcU1neTVRRHRiLXU4TndyQ0Q4ZF9SMDU1eVNPZEdIMWRTRUlsMlRRYjN6S2JMSUFVMTNFZXZ5amtrVzlqVE9kUQ?oc=5)
 
@@ -81,6 +91,16 @@ Source: [STAT](https://news.google.com/rss/articles/CBMipAFBVV95cUxNa3QzbzZzUkc5
 <span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
 
 Source: [NewsNation](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRjdsaFRvWnJXdU02dTZTcmhuSGl6Z2hTdUJiOGdwaGxIcVhHRHZUOTMzM3NBaXlTU2dVbVlpRGswMFljYlJLU0k4UmJGZ3Q1bVBxa2RXU2dNclZOMVJnVC1GN29YMXZscVdNZjlHdXpYSFplTlBkeE44R3lBVXFmc0dnTzJNQnN6ZmExV0JrSlljVFNrdWItY9IBngFBVV95cUxPNUwteC1pR1F2VW00dnRNTWVlZE1fTzhoWm1pNW1uNUdoblZpNkh2MXg5b2w2b0NUcWhac253MzFlTWZ1Sm5jZHlVZDRLc0JpUEUtTk5pQmNyTFRRc21aZXFlT01NSUszcG1NTTBEQVJKYW51UnAwRkEzRjE5b2g4QmdkX25vWm1md01MV2ROTDJQWkthNi1qcW8weEpPdw?oc=5)
+
+---
+
+### [Liver Cancer Deaths Could Rise at Least 55% by 2040 Without Stronger Prevention and Early Detection Policies](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSzI4anR0Sl90THdoOXhVWXV5ekt1R2p3X2NWaFdNZmQyLTJndGl0VUhlOG02M3NIcFVqS0huRU9Eb0RVc3gyV1F5M2JmZFB3amxpWFV5ZUUtRDVwV1VKRlJuMmlSS1d5VkdSR080TFpUUzFLU09jNnFYMTJoSGVsZ1pocE1uMmJFenc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSzI4anR0Sl90THdoOXhVWXV5ekt1R2p3X2NWaFdNZmQyLTJndGl0VUhlOG02M3NIcFVqS0huRU9Eb0RVc3gyV1F5M2JmZFB3amxpWFV5ZUUtRDVwV1VKRlJuMmlSS1d5VkdSR080TFpUUzFLU09jNnFYMTJoSGVsZ1pocE1uMmJFenc?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [Bol News](https://news.google.com/rss/articles/CBMifkFVX3lxTE1JNEJlV1BH
 <span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
 
 Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNTBYUVRMWEx0NDBzSi03NV9aQzFLTkc1ZDIxREpkZ25qXzN0WEU1elNFYTdlc29ZbFV3amNkSkdHTzh3Tjh6SXJnWERDbnhpUTBVbG16MzJnZEJLWEhhU0p5ck5fZ3ZZSi04ZWRva2dQT3FSVTFERVJqVzM1TVk3T01ibnRqR21MQVljYjRKa1dRUmt1VnBWMnVVZmUtSnp2WHhfd05Idl9zSE92TVk2N1AxR1hWYlJnelNn?oc=5)
-
----
-
-### [Madonna’s Ex-Boyfriend Daniel Rossi Dies at 55, Weeks After Undergoing Surgery for Spinal Tumor](https://news.google.com/rss/articles/CBMixAFBVV95cUxPNE85RF9yMGk0dkdtdWxhYVRvZzU2ZkdmUHR1cFhrUjItZFVVX3A4a0hkaUZNb3RQQ0tLRXlsTXE5YW41TjRSQ25ZbENoNnVhWUNJM1RjaklfeTBobFRTWjQ2OERCa3drOTNkUkZGV1haT19icVU0alZSR2ZvczF2dVk5bnJYU2VQaDJYWWZCWnJMQlhvYXB3akIwSnN3bm5tUG5aeWVLMkZscDZKU3B0OTN4QjJZMzRzNXltdVhmeE5tTGhx?oc=5)
-
-2026-12-18 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Link: “tumor” → predicted indication “mantle cell lymphoma” (L1)</span>
-
-Source: [VICE](https://news.google.com/rss/articles/CBMixAFBVV95cUxPNE85RF9yMGk0dkdtdWxhYVRvZzU2ZkdmUHR1cFhrUjItZFVVX3A4a0hkaUZNb3RQQ0tLRXlsTXE5YW41TjRSQ25ZbENoNnVhWUNJM1RjaklfeTBobFRTWjQ2OERCa3drOTNkUkZGV1haT19icVU0alZSR2ZvczF2dVk5bnJYU2VQaDJYWWZCWnJMQlhvYXB3akIwSnN3bm5tUG5aeWVLMkZscDZKU3B0OTN4QjJZMzRzNXltdVhmeE5tTGhx?oc=5)
-
----
-
-### [FDA approves first blood test to screen for multiple types of cancer - Rare Cancer News](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZWota3Q0eWpaSzFqWjlVXzVvY3FkeXB3d3lBX3Q3RExZS0dfX1JlQi1mYjFtcU9LNnh5emJzeWRoRlRnLXgtc1Vnd3hiTGd3QUJERktBYlBKT2NHT2xiSkZJQmZkbTh6ejV5VGEyZXFBdE5BSnRpVWVQVkpRRVZ3T2hMcDVQR1hoWFFYU2poY2p5QWVnZmc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
-
-Source: [Rare Cancer News](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZWota3Q0eWpaSzFqWjlVXzVvY3FkeXB3d3lBX3Q3RExZS0dfX1JlQi1mYjFtcU9LNnh5emJzeWRoRlRnLXgtc1Vnd3hiTGd3QUJERktBYlBKT2NHT2xiSkZJQmZkbTh6ejV5VGEyZXFBdE5BSnRpVWVQVkpRRVZ3T2hMcDVQR1hoWFFYU2poY2p5QWVnZmc?oc=5)
 
 ---
 

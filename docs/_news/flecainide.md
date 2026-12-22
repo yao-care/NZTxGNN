@@ -53,6 +53,32 @@ Source: [UC Davis Health](https://news.google.com/rss/articles/CBMizAFBVV95cUxNV
 
 ---
 
+### [Megan Burgess' life changed overnight after she began to feel sick in school. The 14-year-old had been sat in class at Rainhill High on October 13 when she began to feel nauseous.
+
+Teachers called Megan's mum, Emma Burgess, to come and collect her daughter and take her home, telling her the schoolgirl had had a 'funny turn'. But when the 42-year-old arrived at the school she found her daughter's legs were quite wobbly and she had to help her to the car.
+
+Things failed to improve when Megan got home, with her headache continuing to worsen so her concerned mum decided to take her to A&E. She continued: "I said, 'Go for a wee while I get the bags together.' And I turned my back as I was picking things up and when I turned back around she was on the living room floor." 
+
+Megan was taken to Whiston Hospital and underwent various tests, with doctors initially struggling to work out what was causing her symptoms. However, after ruling out a stroke and a number of other conditions, Megan was d](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOGl5OGJIR3lWZlFoWjZSTGpOdzFWLUFzRFA1VnA4YnA5VVd2NVNiRFgtRmxRYjRXcExGSFVkcmJIaGxUVV9ENE90SEhOVFYxZzJaaUJCRUszLVVTVkhtdTVFZjNYWThZUE9USVZ1dEZQZ2tqUWRVSGxEN29PY254ZkVIeDhmeTh2LUlxR2xWRjdGSWswa1M4aV93SWFZX3lOWWZfSTJwVjFySk81aURMNnQ0Um5Nd3Z2cHlNdTNPaXN6OFdoMXV2R2tTYXdlenJnUTFXaUt1N2t3amoxNWFOMw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOGl5OGJIR3lWZlFoWjZSTGpOdzFWLUFzRFA1VnA4YnA5VVd2NVNiRFgtRmxRYjRXcExGSFVkcmJIaGxUVV9ENE90SEhOVFYxZzJaaUJCRUszLVVTVkhtdTVFZjNYWThZUE9USVZ1dEZQZ2tqUWRVSGxEN29PY254ZkVIeDhmeTh2LUlxR2xWRjdGSWswa1M4aV93SWFZX3lOWWZfSTJwVjFySk81aURMNnQ0Um5Nd3Z2cHlNdTNPaXN6OFdoMXV2R2tTYXdlenJnUTFXaUt1N2t3amoxNWFOMw?oc=5)
+
+---
+
+### [From Golden Globes Week to New Delhi: Singaporean Stroke Survivor Terence Ang’s Global Showcases and Aphasia Exhibition - Knoxville News Sentinel](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTU9WSXRGTDk0QWk1ZC1NQVVuYl9GZXgzQl9GWk9PYnhzR2xqcHpQcE54OUVEbkxaQWRDdXdIb2cwMzdUX1ZLSko1eGMwenA0VXBMdGFaZVhOZ0s3VWg3SmRLV1VDWDI0R1BVUzRnemRadFpDTUIydTI0UzhHNUZnM3lnWDJnU1hQZnFqU1pTV1NrQTBXQl8tR1lwZVpuNlJZSk8wek8wY0ZmN2JWZ0hhT3ljSUV6VTFva3BPQU5YWHJJVkg5SmNBOEJOaWg1Umw2MDktc0lPc1RmMlI4QTRDNVllSHlsbWV1NTRCRWstdEJlbVJNLVNYZnBCYTMzc2M?oc=5)
+
+2026-12-21 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Knoxville News Sentinel](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTU9WSXRGTDk0QWk1ZC1NQVVuYl9GZXgzQl9GWk9PYnhzR2xqcHpQcE54OUVEbkxaQWRDdXdIb2cwMzdUX1ZLSko1eGMwenA0VXBMdGFaZVhOZ0s3VWg3SmRLV1VDWDI0R1BVUzRnemRadFpDTUIydTI0UzhHNUZnM3lnWDJnU1hQZnFqU1pTV1NrQTBXQl8tR1lwZVpuNlJZSk8wek8wY0ZmN2JWZ0hhT3ljSUV6VTFva3BPQU5YWHJJVkg5SmNBOEJOaWg1Umw2MDktc0lPc1RmMlI4QTRDNVllSHlsbWV1NTRCRWstdEJlbVJNLVNYZnBCYTMzc2M?oc=5) · [PRLog](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNaVlGZ0diOGRBX1dNZ1NyejV2R29VSHRoUDRIZzFnZ18xZkdYNGpDMHV0Rks4OWNQUUJmc1laMlRIYmRTWlZYemUwUXZCZW9ESTJkXzEwMTJNTkJYTVotRm50Y3V5QS1MRVc4WFpzODVqQ2JOa1o2VjM0R2tIRGJadlZySG5TZG9HeFhJV1pROHhoZ3RGWnhCWjhPaHJCQTRkZ1hmb1VWWWdUNGd3YWZ0WFFOelVha3FPWTZsTXBHcmFZc0cxTkx6a0dOSEkwRm9QVnhJZHBJV0xzUlpmTDJJd3FwMWNaOGRXYU4xUWFRdGxPdkFnMUdJQVlB?oc=5)
+
+---
+
 ### [With temperatures plummeting, doctors warn of 5 principles to protect cardiovascular health and prevent stroke.](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdTRwd2pYdjZVbFpqd21fem8tak9FZnIyenB5UE9vRWxPMXNZWGhDTHVLaGUwOG8xSzFZWmRUMFh1VUUyeWNZbHZwd0R3cl91WG1CRDBvQl90dFhmTkFKVnQzWWtZcnNWT2ZUZE5NczhuVDB0SUVkT0puYzdsZ2duUk9YUjN4RjZzcFNiMERBenp6Rmt1eV84eVBPejh5MjIzeW9iSw?oc=5)
 
 2026-12-20 <span class="news-indication-tag">stroke</span>
@@ -270,6 +296,16 @@ Source: [The News Mill](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUU9
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Kalinga TV](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSDg2c0stSTVOLWVLcjVzM1RKMlZZVGVUb2NPOXlPVUl2TGdleTA1Z3JqMFgwNVh2ZU1GekVhWUYzNUhEeEdCNzBGNS1XU1EyWC15UXpIM05EZUZXeURWNmZEZHFsMWg1b2VkM0xLLS1EQ09aTGlnZ09pRktiS0FTLVVvN21zdmp2eHoyUEZqUFBlZkNLRmcxRg?oc=5)
+
+---
+
+### [India records over 12 lakh new stroke cases annually; doctors warn of heightened risk during winter](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOUEzVlU3QjhlLUZSNHNXX2gwdkNCRlBrTXNMRlNoSHVmSGw4SjMyVWwtTG5ST3FZdXJkWW1Hbm9qdHVXeWNHU190N1dhN00waTlPcTBYNlN5ejRueHpaTjFIc3JsZjJLcEtzVW5kVm1kS1kweHJ3aEQwbUMzRzgzTWF1Yy1BMWIyb2dFWklTTVA2QnFpbjEyNG5Xc3pjNUctbHdRQURlam5fckFJaUFFV2FRM1VuOENZWWxGeGdwRzVEcy1aSFo0VnpUTEY0bkxEQTVhVjVPODh0dw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [https://www.indiagazette.com/](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOUEzVlU3QjhlLUZSNHNXX2gwdkNCRlBrTXNMRlNoSHVmSGw4SjMyVWwtTG5ST3FZdXJkWW1Hbm9qdHVXeWNHU190N1dhN00waTlPcTBYNlN5ejRueHpaTjFIc3JsZjJLcEtzVW5kVm1kS1kweHJ3aEQwbUMzRzgzTWF1Yy1BMWIyb2dFWklTTVA2QnFpbjEyNG5Xc3pjNUctbHdRQURlam5fckFJaUFFV2FRM1VuOENZWWxGeGdwRzVEcy1aSFo0VnpUTEY0bkxEQTVhVjVPODh0dw?oc=5)
 
 ---
 
@@ -510,36 +546,6 @@ Source: [NeuroNews International](https://news.google.com/rss/articles/CBMi7AFBV
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxPM1hSNFFDYTVwUFljSmZtTUljRlQ3WUNZVHBhUmozQ2o0TlYtQWljVXhubnVqcmtwZTg5ZmJWV3BBdjVZMlEtbVp3N2ZRcjJ3eDEyZ0I1TDRRRWx3a0lJY0x3WVJYNVVuS1c5RUVMSzlRQmJ4dm1EQm00VUF3TVlGOWg5MFVRTjJRemxtVm9fMF9RQQ?oc=5)
-
----
-
-### [Perspective Proposes Continuum Framework Linking Small Vessel Disease and Acute Stroke](https://news.google.com/rss/articles/CBMisAFBVV95cUxPajUtU28wYk1vdlk4YnBZZTdDclVad1dGTkh6TkFKRHNYaGhCTTl2TTNkaDl2NGN2ckVGUUVBcS1LZWtlMUoybEF4M0ZHX01lZmZIYXJud2dzcmI1cEhXWmZwbXBSTGZzc1NWcVNCcWs4a0lmNGkxZVlRdWp1TTdQaUlhaUctTGJVZkttSXRlWk9GbTZGdnRCWTdXeDE4RUlwaGJWbzlWQ2ZoWUt5VFhCZA?oc=5)
-
-2026-12-06 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxPajUtU28wYk1vdlk4YnBZZTdDclVad1dGTkh6TkFKRHNYaGhCTTl2TTNkaDl2NGN2ckVGUUVBcS1LZWtlMUoybEF4M0ZHX01lZmZIYXJud2dzcmI1cEhXWmZwbXBSTGZzc1NWcVNCcWs4a0lmNGkxZVlRdWp1TTdQaUlhaUctTGJVZkttSXRlWk9GbTZGdnRCWTdXeDE4RUlwaGJWbzlWQ2ZoWUt5VFhCZA?oc=5)
-
----
-
-### [When someone has a stroke, the minutes before ambulance arrives matter most: Call for help and do not give food, water or aspirin | Health - Hindustan Times](https://news.google.com/rss/articles/CBMioAJBVV95cUxQUzBMSm96ZGZHV3VKd0h1c1JkMlEwTE1mZ2RFVC1fNVFkT2tzOG5HY1AwcVhkdUN6Y1phUVdWV3FzTEN4YUVHWWlDbV9tXzZuUWUyd1ZJbkxuLWtQZUF3TnEtdlRYWDR3TVVwQTZsMjlIU29RTEZTSVpxVGRELVBmRE1Sb05yUUtGZE8ybk9JWlB4UVFLNEkwSXNYdklQZEJBTTUxN0ZzSWFLLXVnalBXUWxIdWtRa2gwdzF0bmthUllkYUFrbTZEakZEQkZaNEhBcGpzWE9nRUJidlJfQnl0alBaREpaakVCUTlQeXcwZHo4TE13REdyaWRvUjAyQ2lJTXpvNVhHdlQ1eXNBU3RjSGpwdjFJSDU2YVhLM29ZdEjSAaYCQVVfeXFMTk9HamJLUUhEWVJ5NmhCNXJ4dXRhQUJZWUxkTER4MHRrTGtCWlhaQ3pfbU1LdS1wcE9Za0MxOEc5SDFCcThrRmhPWlZzOE9xWks0UDJWRi1TX3ZkRnBUQ3lOSlZQYzY3MzUyTVVFekRTYWtTdi1xdzhQYVJVOGt1Z2dZSWtQVjlBSXhIWVJxV2JYMkk3UWV5c08tWWdOakxocVNnWXFCVmZUZFlZOGRKdUt3V19WdmhNd0d2c2IyWGc4elJsWkk2SUE4N19RQnFNS2FCdUhpdWNGazZuVHpmR0RsS2VoY1F1blZocHBBU0RCNnJPbkRiWnJHeGhnZXZMcEg0MGx6SjBHbWNVMUtOZmJGZFFMNmVObFRLOExxMFdnUDBGSWRB?oc=5)
-
-2026-12-06 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Hindustan Times](https://news.google.com/rss/articles/CBMioAJBVV95cUxQUzBMSm96ZGZHV3VKd0h1c1JkMlEwTE1mZ2RFVC1fNVFkT2tzOG5HY1AwcVhkdUN6Y1phUVdWV3FzTEN4YUVHWWlDbV9tXzZuUWUyd1ZJbkxuLWtQZUF3TnEtdlRYWDR3TVVwQTZsMjlIU29RTEZTSVpxVGRELVBmRE1Sb05yUUtGZE8ybk9JWlB4UVFLNEkwSXNYdklQZEJBTTUxN0ZzSWFLLXVnalBXUWxIdWtRa2gwdzF0bmthUllkYUFrbTZEakZEQkZaNEhBcGpzWE9nRUJidlJfQnl0alBaREpaakVCUTlQeXcwZHo4TE13REdyaWRvUjAyQ2lJTXpvNVhHdlQ1eXNBU3RjSGpwdjFJSDU2YVhLM29ZdEjSAaYCQVVfeXFMTk9HamJLUUhEWVJ5NmhCNXJ4dXRhQUJZWUxkTER4MHRrTGtCWlhaQ3pfbU1LdS1wcE9Za0MxOEc5SDFCcThrRmhPWlZzOE9xWks0UDJWRi1TX3ZkRnBUQ3lOSlZQYzY3MzUyTVVFekRTYWtTdi1xdzhQYVJVOGt1Z2dZSWtQVjlBSXhIWVJxV2JYMkk3UWV5c08tWWdOakxocVNnWXFCVmZUZFlZOGRKdUt3V19WdmhNd0d2c2IyWGc4elJsWkk2SUE4N19RQnFNS2FCdUhpdWNGazZuVHpmR0RsS2VoY1F1blZocHBBU0RCNnJPbkRiWnJHeGhnZXZMcEg0MGx6SjBHbWNVMUtOZmJGZFFMNmVObFRLOExxMFdnUDBGSWRB?oc=5)
-
----
-
-### [Effect of Bilateral Upper Extremity Training and Rhythmic Auditory Cueing on Motor Function and Functional Performance in Stroke Rehabilitation: A Systematic Review](https://news.google.com/rss/articles/CBMiqgJBVV95cUxPazAyYUlrblpvVWI5NkVYVE5aR0VWSG1sZnREVXhXT1VhY1BhbWdEUXZ3TDMzVnJvUEZ0SEhYSnFSYVpkQjU3bXF2a0F3SUEwU3NlUGNlWHhIM3JibWx0LU84c21kcnIwcllET3ZuaGFZY1J5c3l6cVJOWnJ0U1lvUzUxM1ppc0ZiTjkwRDZVdFdHdG9haXRZNkNXNV9RSXk4Vm81a1dzbXA2LUpRcHlGRGp6cUZTTnVUSW5EcWFhRGJGSFVFNkY2ZHc3RDJvaHYxWjJLR2pvbW12a0NQT1NFYllNOGtrWENDTWhjVkQ3Wmxzc1kwdnZaUzlISDF2eGM4dWJoZ21DS0lwWUp4X0lJY0pOT283QUV5TUVlaWptTEdSUVljd05Bbld3?oc=5)
-
-2026-12-06 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiqgJBVV95cUxPazAyYUlrblpvVWI5NkVYVE5aR0VWSG1sZnREVXhXT1VhY1BhbWdEUXZ3TDMzVnJvUEZ0SEhYSnFSYVpkQjU3bXF2a0F3SUEwU3NlUGNlWHhIM3JibWx0LU84c21kcnIwcllET3ZuaGFZY1J5c3l6cVJOWnJ0U1lvUzUxM1ppc0ZiTjkwRDZVdFdHdG9haXRZNkNXNV9RSXk4Vm81a1dzbXA2LUpRcHlGRGp6cUZTTnVUSW5EcWFhRGJGSFVFNkY2ZHc3RDJvaHYxWjJLR2pvbW12a0NQT1NFYllNOGtrWENDTWhjVkQ3Wmxzc1kwdnZaUzlISDF2eGM4dWJoZ21DS0lwWUp4X0lJY0pOT283QUV5TUVlaWptTEdSUVljd05Bbld3?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Sofosbuvir?">
-<strong>Sofosbuvir</strong> currently has <strong>44 news articles</strong>, with 8 predicted indications.
+<strong>Sofosbuvir</strong> currently has <strong>45 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Sofosbuvir with the latest h
 <p><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (45)
 
 ### [Kyasanur Forest Disease cases rise to 10 in Shimoga](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYjljYjdZLXp6Z25KMldhcmJBOUZIanAxYXlpeC1iUzk1NldyOVhSalhTSEREeE85cDdjUzdwbHBmRFhlcG1vcFN0YVpyQi1WUlR0WkNPX2g4TjYxUVVhVnhkeG5NdTE3d1dzd2RCT1JiRlZCTGg1bmpXT3dtaDdfTzMwQTcxU1ZlaV9iQTVCMFczWjJ6blltaWVTWl8teHdXcGVGUFlHcXRSQmJaUlJ4dWF3TTd4WjdRMlhvenNxYjVIbmpYcjJQNlVZWWUzbjE0VW5ZRktWZ1cxYkRHM3c?oc=5)
 
@@ -59,6 +59,16 @@ Source: [Dailyhunt](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYjljYjd
 <span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMivgFBVV95cUxQNHlTN1pHWnBabVQzNTJGYkZ5emJvbVRoQWRMajRDcW9rbkZoRU1xd2lZb0FtVlREYTlwR3o2Tjd1d3N5TWpHMUJoVDZXakV6SWZpbjM3aDBDc1VLdXc4TkxKeHVLUnY4QU5CMVZqeUNnVDIweU5TRUh1VmRpMm5PazZqRHNLaXFDM3prMDF0bFA3NHNVMXBrSW85bloyZXU4aWUzcGktNE9QeXk1WU5venlmcExIcVBkQVpWY0FB0gG-AUFVX3lxTFA0eVM3WkdacFptVDM1MkZiRnl6Ym9tVGhBZExqNENxb2tuRmhFTXF3aVlvQW1WVERhOXBHejZON3V3c3lNakcxQmhUNldqRXpJZmluMzdoMENzVUt1dzhOTEp4dUtSdjhBTkIxVmp5Q2dUMjB5TlNFSHVWZGkybk9rNmpEc0tpcUMzemswMXRsUDc0c1UxcGtJbzluWjJldThpZTNwaS00T1B5eTVZTm96eWZwTEhxUGRBWlZjQUE?oc=5)
+
+---
+
+### [Possible hepatitis A exposure reported at downtown Winnipeg facility - Winnipeg Sun](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcXZJdEpSMFZNUDdZOXJEVGtOeWNyQjg4NHd6Ykdhd05FV2xTSjh3QUJjN2VORFQzcmpzOThWNDBBbWliTlRFNGJhelRfdFlHUEJHV052UlVFTkFQRVFtbHlXTVc4UE1wcHJnUDF5M3RtTGktbUFBLVJWNktmUnFxOERjSmRzTkRwZGdBVE56YURPaFR4TDJ1ZktCcEtrZk1MemdKNU9zZGJHeF85MGZ1ZGw2NDN4U3RIcHNRT0g3MEZkZHRxUUVSVzc4djBMUU5DazZlYzN5dHQ3c0Jub00tRk0xTHBudw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">hepatitis A</span>
+
+<span class="news-basis">Link: “hepatitis A” → predicted indication “hepatitis A virus infection” (L5)</span>
+
+Source: [Winnipeg Sun](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcXZJdEpSMFZNUDdZOXJEVGtOeWNyQjg4NHd6Ykdhd05FV2xTSjh3QUJjN2VORFQzcmpzOThWNDBBbWliTlRFNGJhelRfdFlHUEJHV052UlVFTkFQRVFtbHlXTVc4UE1wcHJnUDF5M3RtTGktbUFBLVJWNktmUnFxOERjSmRzTkRwZGdBVE56YURPaFR4TDJ1ZktCcEtrZk1MemdKNU9zZGJHeF85MGZ1ZGw2NDN4U3RIcHNRT0g3MEZkZHRxUUVSVzc4djBMUU5DazZlYzN5dHQ3c0Jub00tRk0xTHBudw?oc=5)
 
 ---
 

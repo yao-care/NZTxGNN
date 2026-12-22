@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clopidogrel. 7 predicted indications."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Clopidogrel News
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 </div>
 
 ## Related News (50)
+
+### [Headache Care in 2026: Progress and Perspective | Migraine Navigator](https://news.google.com/rss/articles/CBMigwFBVV95cUxOMTJIVFQxZ1h2VmdndUw1cm5Rd2FyNmFienl3OXo5aEdkVkl5ajlRZ3FkakJaTmtLTG9walRRUU5UUXN4YWlpbDBieUNJR0t0VkwyZ3ZpeGg4NXJ5TGFVUHhjdlFQSVZfaWEzRFlUeURxaGNSaU5oOU51YllnZmhja3Rpbw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMigwFBVV95cUxOMTJIVFQxZ1h2VmdndUw1cm5Rd2FyNmFienl3OXo5aEdkVkl5ajlRZ3FkakJaTmtLTG9walRRUU5UUXN4YWlpbDBieUNJR0t0VkwyZ3ZpeGg4NXJ5TGFVUHhjdlFQSVZfaWEzRFlUeURxaGNSaU5oOU51YllnZmhja3Rpbw?oc=5)
+
+---
 
 ### [If You Suffer From Menstrual Migraine, a “New” Treatment May Help - Women's Health](https://news.google.com/rss/articles/CBMihgFBVV95cUxPR1I3MkIxd2haU04taExIX0hjU09VTW4ydUtJb3d2ZnBYekplWkJpdW5JSlhIUkFrTjFKSHhXaG9idGVuSW9ONlFvVUtyQjg5d1BablREMUg0Y3lvT3dQNVZlTEhZRjlpQUllZFpTU1Roa0hpYzBidkdsalQyVnZPY3VZVHFCZw?oc=5)
 
@@ -528,16 +538,6 @@ Source: [WKRC](https://news.google.com/rss/articles/CBMi7AJBVV95cUxNSzdLMmQtcFVR
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Reporteri.net](https://news.google.com/rss/articles/CBMickFVX3lxTE5oMTlKa2R3YUtibDVrUjgwWU9JWFhhNGI0cnl1ZThvMTdNSVBVYklWdHY5VV9XVF9fczdOTzN1Tkdoeld6NGd3dnI1SmN1R0tLNGRaNHBvV0dWNWQyaWhUVnl6YTI2bEQ3MWxzTXVNX2lyQQ?oc=5)
-
----
-
-### [Decline of chaperone-mediated autophagy with aging contributes to the pathogenesis of osteoarthritis](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBQUtZS3lyeVpzeVFpRy1IRUxRWFZfelhGa0tfNEgySHhqZHZPNExvb25tVl9PTGxPNGdSLTBvLW16VS1iWjQ0UmpQWE9SWjZUek1sTjlqMGkxOGJVc01J?oc=5)
-
-2026-12-09 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBQUtZS3lyeVpzeVFpRy1IRUxRWFZfelhGa0tfNEgySHhqZHZPNExvb25tVl9PTGxPNGdSLTBvLW16VS1iWjQ0UmpQWE9SWjZUek1sTjlqMGkxOGJVc01J?oc=5)
 
 ---
 

@@ -80,6 +80,16 @@ Source: [NewsNation](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRjdsaF
 
 ---
 
+### [Liver Cancer Deaths Could Rise at Least 55% by 2040 Without Stronger Prevention and Early Detection Policies](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSzI4anR0Sl90THdoOXhVWXV5ekt1R2p3X2NWaFdNZmQyLTJndGl0VUhlOG02M3NIcFVqS0huRU9Eb0RVc3gyV1F5M2JmZFB3amxpWFV5ZUUtRDVwV1VKRlJuMmlSS1d5VkdSR080TFpUUzFLU09jNnFYMTJoSGVsZ1pocE1uMmJFenc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSzI4anR0Sl90THdoOXhVWXV5ekt1R2p3X2NWaFdNZmQyLTJndGl0VUhlOG02M3NIcFVqS0huRU9Eb0RVc3gyV1F5M2JmZFB3amxpWFV5ZUUtRDVwV1VKRlJuMmlSS1d5VkdSR080TFpUUzFLU09jNnFYMTJoSGVsZ1pocE1uMmJFenc?oc=5)
+
+---
+
 ### [ESD Was Feasible in One Patient, but Cancer Recurrence Followed](https://news.google.com/rss/articles/CBMikAFBVV95cUxQYS1SZWNhbk5nWTU3cFhYWmF4aFZ1NE40WFBKWXE4Rkh2OE5icVlCbzFXSWtnV1NCZmZLcnFYTVBqWkJFUi1pWll4RGxfYkFLWmdXbXpBaU02M0JaMVZuU21KZ3NTc3pYc3NicnBYaFVGTHlYcTB6ZGFmekxJbXR2YXNhNzFMMnR4R2Q5UFFmOE0?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cancer</span>
@@ -527,16 +537,6 @@ Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNTBYUVRMW
 <span class="news-basis">Link: “tumor” → predicted indication “liposarcoma” (L2)</span>
 
 Source: [VICE](https://news.google.com/rss/articles/CBMixAFBVV95cUxPNE85RF9yMGk0dkdtdWxhYVRvZzU2ZkdmUHR1cFhrUjItZFVVX3A4a0hkaUZNb3RQQ0tLRXlsTXE5YW41TjRSQ25ZbENoNnVhWUNJM1RjaklfeTBobFRTWjQ2OERCa3drOTNkUkZGV1haT19icVU0alZSR2ZvczF2dVk5bnJYU2VQaDJYWWZCWnJMQlhvYXB3akIwSnN3bm5tUG5aeWVLMkZscDZKU3B0OTN4QjJZMzRzNXltdVhmeE5tTGhx?oc=5)
-
----
-
-### [FDA approves first blood test to screen for multiple types of cancer - Rare Cancer News](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZWota3Q0eWpaSzFqWjlVXzVvY3FkeXB3d3lBX3Q3RExZS0dfX1JlQi1mYjFtcU9LNnh5emJzeWRoRlRnLXgtc1Vnd3hiTGd3QUJERktBYlBKT2NHT2xiSkZJQmZkbTh6ejV5VGEyZXFBdE5BSnRpVWVQVkpRRVZ3T2hMcDVQR1hoWFFYU2poY2p5QWVnZmc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [Rare Cancer News](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZWota3Q0eWpaSzFqWjlVXzVvY3FkeXB3d3lBX3Q3RExZS0dfX1JlQi1mYjFtcU9LNnh5emJzeWRoRlRnLXgtc1Vnd3hiTGd3QUJERktBYlBKT2NHT2xiSkZJQmZkbTh6ejV5VGEyZXFBdE5BSnRpVWVQVkpRRVZ3T2hMcDVQR1hoWFFYU2poY2p5QWVnZmc?oc=5)
 
 ---
 

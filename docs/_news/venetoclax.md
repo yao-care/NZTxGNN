@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Venetoclax?">
-<strong>Venetoclax</strong> currently has <strong>33 news articles</strong>, with 6 predicted indications.
+<strong>Venetoclax</strong> currently has <strong>37 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Venetoclax with the latest h
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (37)
 
 ### [Ewing sarcoma: Information and resources for families - CHOC - Children's Health Hub](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZGZLN0JYZVFBMGlOSnhzQTA4Ym1ESGFsV0Etc1JHaEs5TTFBeVRoZEVURnBHaVMwMDZoUTYzX2FjWF9YY0JGTDZsbTlxc2h6MkcyeFJQQUJJdmExQURHaW13RkkzOU84Y0htaC12SUhkd2ZmTGxYZUtNRkRNY0dCazZ0Yw?oc=5)
 
@@ -57,6 +57,26 @@ Source: [CHOC - Children's Health Hub](https://news.google.com/rss/articles/CBMi
 <span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxNb1Y0c3dMaEdXbnMxOWJnS1NhTEpNdjNTcHVNeGNuTFo3SjZhMUlNd0JJUHZVUlJsM1FiTzJOa0pMTDFtUVd6cjhSR2ttdVVNY2dyVjhDM2U0NTRwSEdlRHpxZ2NqUmxHazFmb1VJS3VxTU92TDcwUkhFUTVNM2FaOE9EbkpmazhjZnJDZGVRUTdiMUNXN2RHNlNUVGpnMlpxWEZscExXQUZUbXM0VUQ0SW1wczdxZTBuSllvRUM4UndmeTAwVTVNclVSUGNMR28?oc=5)
+
+---
+
+### [Follicular Lymphoma Pipeline Report 2026: Discover Novel Drug](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcHBfLUZoTml3UGlwVUkzcmNWUmdDS1oweU9JTG5pZUwzWHBjWjRsWldhU3dWdHhuWWx4bS00ZFJDRTdLbE50ci05OXVSTHJXLVpiUmVaZ042bmNQSGhYTFgtbnR3aXRLT294LUdzY1BYZjJiNFZPRjRaMnpYdzRJcXFZLXFSZ2d6bXZjYXRua2YwSmdHMWdnTmNhRFM?oc=5)
+
+2026-12-21 <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcHBfLUZoTml3UGlwVUkzcmNWUmdDS1oweU9JTG5pZUwzWHBjWjRsWldhU3dWdHhuWWx4bS00ZFJDRTdLbE50ci05OXVSTHJXLVpiUmVaZ042bmNQSGhYTFgtbnR3aXRLT294LUdzY1BYZjJiNFZPRjRaMnpYdzRJcXFZLXFSZ2d6bXZjYXRua2YwSmdHMWdnTmNhRFM?oc=5)
+
+---
+
+### [High-Risk Features That Prompt Early CAR T-Cell Referral in Follicular Lymphoma](https://news.google.com/rss/articles/CBMirAFBVV95cUxObUhVLUc4STF0YmtxTWVsellBNWliUTNCdTRDNGtGNlpOT3pNWXc2VTkzd3hyMDNnZHZLcFJWS3pPeGdXSDkwaDlVbnFSLTVqQmhCUzB4eFdUc3dELXUwaGFfQUpuMGxZSkJtUlpZa0ZXQl83UUxsOE5MMGRadEpGRDlsLUROTF9SenVvUHprSElrSjh6d0xzNTBPbmREZ3pEVGtjSzdoOWpkYUI4?oc=5)
+
+2026-12-19 <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L5)</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMirAFBVV95cUxObUhVLUc4STF0YmtxTWVsellBNWliUTNCdTRDNGtGNlpOT3pNWXc2VTkzd3hyMDNnZHZLcFJWS3pPeGdXSDkwaDlVbnFSLTVqQmhCUzB4eFdUc3dELXUwaGFfQUpuMGxZSkJtUlpZa0ZXQl83UUxsOE5MMGRadEpGRDlsLUROTF9SenVvUHprSElrSjh6d0xzNTBPbmREZ3pEVGtjSzdoOWpkYUI4?oc=5)
 
 ---
 
@@ -90,6 +110,16 @@ Source: [SSBCrack](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbGZyMW9r
 
 ---
 
+### [Mosunetuzumab-Lenalidomide Boosts Follicular Lymphoma PFS](https://news.google.com/rss/articles/CBMipgFBVV95cUxObG1mclpjbXgyLTBKNXBOWTFVMHdUMkRrQ2lwbjZKbUlOSG9kRDhpN25MQnBqRXBqODRlOGlEcXFRaW9OVUNXOF9Ld2dZM3BCRm9fYUo1d1ZjRVp4dGRzd05XZ1lLQ2loUVM2Ykk2cjJLVE1rYk9ZWDd6dFZPX2hEdmJSYXNhYnBoeTNkVUMyakt1a3hIcHNrNVpMeHdhWmxOb1hvdl9n?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Lenalidomide</span> <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxObG1mclpjbXgyLTBKNXBOWTFVMHdUMkRrQ2lwbjZKbUlOSG9kRDhpN25MQnBqRXBqODRlOGlEcXFRaW9OVUNXOF9Ld2dZM3BCRm9fYUo1d1ZjRVp4dGRzd05XZ1lLQ2loUVM2Ykk2cjJLVE1rYk9ZWDd6dFZPX2hEdmJSYXNhYnBoeTNkVUMyakt1a3hIcHNrNVpMeHdhWmxOb1hvdl9n?oc=5)
+
+---
+
 ### [Ewing sarcoma cancer cluster confirmed in Ladera Ranch - NBC Los Angeles](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQlFySTVXM01kT2R3cVZLU3lQb182dVRxQUpYVUlBSDF0bWEyWXdWeUhDTnU2Q1ZmYnZkWWdWUzEzeWtQbWExX2NHZmRLTHNObGozbC1RVG92NkgzelRYakRIaHotV3dFQ05JNEJzemlObHBzSVFOcUZnbUh3V1d6bmhLMlM2a0NGNDY5S3B5NVVlTWo0RGVGX0dHUGZBLUJEdk5zMU9BWi1LTnR5c2ZJ0gG3AUFVX3lxTE9VVjN4bmgxTzRyRU40UXgxMTZYU3FUQ1pPME1CMFJlcFJwUWE4WmQyUFZrNHNtcVVvb3VhbGRTSWpEYm5tWkFNX0w4dHFDdjJKWEpfMGktSF9hTnFPRW9DaDNDdm9OM1hWTzJIZjZpUnh3clNpQUw0MHByQnU3WVIyNmk5eW5xRG1sNDlVclRYWllnZDFiTHB2U0gybktEMm03WXNjdERvazR6Ny1oRzcySDVtVXFMOA?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ewing sarcoma</span>
@@ -107,6 +137,16 @@ Source: [NBC Los Angeles](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ
 <span class="news-basis">Link: “metastatic cancer” → predicted indication “metastatic neoplasm” (L5)</span>
 
 Source: [SNS Insider](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbk5aZlNNNHYtZzJObk9IWTJwU3RQQ0JYRTFYSnI2cjhHRFNZVm9jbk8tb3dRTExQYzRaVXBHR0hKSm1IaEdWMWNLNmlHRWV1aE8yQ21oOTdxdWVvZFRCcmo2YkhQcW9kUXRvVVdDYUpjWlRhN1pTcXp4WDlXeWxRTGtrR2RCSnR6Qnc?oc=5)
+
+---
+
+### [Mosunetuzumab Plus Polatuzumab Vedotin Demonstrates Durable Frontline Activity in High Tumor Burden Follicular Lymphoma - HMP Global Learning Network](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYWQwMl9uR3JqUVJOYkNyanYtdXhFUC1SM1lDZHRqa3NzT3p0eHNhZkdVTC1fay1jZmJDaGltdnZKOGdHd01lNTVxN1ktYWYwSHZsRlVTZGxuSEdDdEJOaWlPQVloY1BNamxDSzRWSVNMZDJHU2xMWkJ0TlJDS0U3eHlIXzA1enFVNG5qb1hRSEZma1RsbW1LeVlEMlB4UHdjT1BLb0pfd0UycFh4TWxGcThZSmZKd1UyRGh2Yl82czlOTXhUMllZVF9GZm1iU3RkUmlTY054OA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L5)</span>
+
+Source: [HMP Global Learning Network](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYWQwMl9uR3JqUVJOYkNyanYtdXhFUC1SM1lDZHRqa3NzT3p0eHNhZkdVTC1fay1jZmJDaGltdnZKOGdHd01lNTVxN1ktYWYwSHZsRlVTZGxuSEdDdEJOaWlPQVloY1BNamxDSzRWSVNMZDJHU2xMWkJ0TlJDS0U3eHlIXzA1enFVNG5qb1hRSEZma1RsbW1LeVlEMlB4UHdjT1BLb0pfd0UycFh4TWxGcThZSmZKd1UyRGh2Yl82czlOTXhUMllZVF9GZm1iU3RkUmlTY054OA?oc=5)
 
 ---
 

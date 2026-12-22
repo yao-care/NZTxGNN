@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "movement disorder (extrapyramidal and movement disease) News"
+title: "movement disorders (extrapyramidal and movement disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about movement disorder (extrapyramidal and movement disease). 6 articles, 3 related drugs."
+description: "Health news about movement disorders (extrapyramidal and movement disease). 7 articles, 3 related drugs."
 permalink: /news/extrapyramidal-and-movement-disease/
 last_modified_at: 2026-12-22
 ---
 
-# movement disorder (extrapyramidal and movement disease) News
+# movement disorders (extrapyramidal and movement disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about movement disorder (extrapyramidal and movement disease)?">
-<strong>movement disorder (extrapyramidal and movement disease)</strong> currently has <strong>6 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about movement disorders (extrapyramidal and movement disease)?">
+<strong>movement disorders (extrapyramidal and movement disease)</strong> currently has <strong>7 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “movement disorder” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “movement disorders” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “movement disorder” a
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [TMS Research in Functional Movement Disorders Has Shifted Toward Treatment](https://news.google.com/rss/articles/CBMioAFBVV95cUxOb09rRHVwT0sxMkZhUlctcVI4ZGJSQ2hJZUJEUHc2UERJXy15MUVOOEFWSjdIcjNNc0dQRWh3cnhUSXF2YnJ3QnhyalFPRlpiNFJKS05sank3OWF5bG92cnJOVE9peHNsYm1NSzBXOU51bTN5bkZIczVQNFR0YmViUHcwTy1iTGlkd2ppYkhUYVZiZkpBV1VyMlJnMUg3V09Q?oc=5)
+
+2026-12-22
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxOb09rRHVwT0sxMkZhUlctcVI4ZGJSQ2hJZUJEUHc2UERJXy15MUVOOEFWSjdIcjNNc0dQRWh3cnhUSXF2YnJ3QnhyalFPRlpiNFJKS05sank3OWF5bG92cnJOVE9peHNsYm1NSzBXOU51bTN5bkZIczVQNFR0YmViUHcwTy1iTGlkd2ppYkhUYVZiZkpBV1VyMlJnMUg3V09Q?oc=5)
+
+---
 
 ### [Clinical Reasoning: A 55-Year-Old Woman With a Hyperkinetic Movement Disorder, External Ophthalmoplegia, and Myopathy - Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5POTZjTlRzUEJmNEdibUNsX1lyenFrdUtTLW1JWjlKclBldHEyS1RjazVUUF9fRklNWUlsclFMcTdCSTZ4YXBSTTBEN254RjNramZXd1V1NjZBcTJENTNWeWRNWWJaQTg4Vnc?oc=5)
 
