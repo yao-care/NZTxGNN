@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nitrofurantoin. 10 predicted indications."
 permalink: /news/nitrofurantoin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Nitrofurantoin News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Nitrofurantoin with the late
 </div>
 
 ## Related News (50)
+
+### [Childhood adversity linked to rheumatoid arthritis in later life among 44,000 Canadians - Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRVBZV0dMNXZOcm12SkRUUFJETEFfT2dmRjFHMTgzWkpILXByYVVHMUxkT2xzbmRISzdFRHAxTExQUzFhMGRwbVJ5T3QxMzcxeVlrcC1VYnlhU09xa0NxM0pyeC1LbS1DSG1xdUlwb2taLU14ajV0MXlDSVlzQ1NhWEVPdE96QzdVTVhVT00tOHkxRE1VZ2c?oc=5)
+
+2026-12-23 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRVBZV0dMNXZOcm12SkRUUFJETEFfT2dmRjFHMTgzWkpILXByYVVHMUxkT2xzbmRISzdFRHAxTExQUzFhMGRwbVJ5T3QxMzcxeVlrcC1VYnlhU09xa0NxM0pyeC1LbS1DSG1xdUlwb2taLU14ajV0MXlDSVlzQ1NhWEVPdE96QzdVTVhVT00tOHkxRE1VZ2c?oc=5)
+
+---
 
 ### [Middle Ear Tophaceous Gout With Ossicular Chain Involvement: A Case Report](https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3FWeDhNdldtc01wYk85MnZZRmk1MmRsUjk2TEpFV0J2QXFaeTNZclhkN1VKRWFtNEdQd2FJNVlkbVZZT3U1N1U3VU11a3lqLUYtZ18yYjd4MTBaMUFmMTVlb09WaVI1TzBsSnZaTnNaSjFra1U5bDdvT1hfNUMxVWU3aFNIU005c3VMYlpraWpNVmh2dGFCcVlsSURIdVhxNVlHaUdBRHZvUldLMXZJNS1B?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxQYndrc3
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
 
 Source: [John A. Burns School of Medicine](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdGktMm9VNWs2aE5zemVpNlFQUTl4Y1hKWEs2bHpPN2ozY0lFNVR5X1RjS0F3dXFKWnpmRnFkN2dSVjVaTHRtUkRYT0YtSGVqaUkweFQ0UWJsOWZkNUNuSnBIajFjeEtzaW5ObmVMMVlkcEctZVlabXM3MlJxMWJVQ2RFQQ?oc=5)
-
----
-
-### [Primary Sclerosing Cholangitis (PSC) Market to Reach US$987.26](https://news.google.com/rss/articles/CBMinAFBVV95cUxQRUxOem9IUWFtckNDZHZ5MTVKa29GbUdsZHJTa3kyY016RkVGRlUxem1xQTRLLXJ0cVkxTFBSUVdEUEM0ZWxQUTM5VktyQ1RraEtlZS1CZmRrYUxqN0NMOWt1T3RRZjlLa0xyRmswTjBIWW5YTVBGMG1DVHM1TTVqXzhkZVcxSXd5Tm9pWVVKVkZ3R19sV25TRTA0ZDI?oc=5)
-
-2026-12-04 <span class="news-indication-tag">sclerosing cholangitis</span>
-
-<span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQRUxOem9IUWFtckNDZHZ5MTVKa29GbUdsZHJTa3kyY016RkVGRlUxem1xQTRLLXJ0cVkxTFBSUVdEUEM0ZWxQUTM5VktyQ1RraEtlZS1CZmRrYUxqN0NMOWt1T3RRZjlLa0xyRmswTjBIWW5YTVBGMG1DVHM1TTVqXzhkZVcxSXd5Tm9pWVVKVkZ3R19sV25TRTA0ZDI?oc=5)
 
 ---
 

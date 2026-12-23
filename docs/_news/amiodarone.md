@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amiodarone. 9 predicted indications."
 permalink: /news/amiodarone/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Amiodarone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Amiodarone?">
-<strong>Amiodarone</strong> currently has <strong>37 news articles</strong>, with 9 predicted indications.
+<strong>Amiodarone</strong> currently has <strong>38 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Amiodarone with the latest h
 <p><a href="{{ '/drugs/amiodarone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (38)
+
+### [Childhood adversity linked to rheumatoid arthritis in later life among 44,000 Canadians - Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRVBZV0dMNXZOcm12SkRUUFJETEFfT2dmRjFHMTgzWkpILXByYVVHMUxkT2xzbmRISzdFRHAxTExQUzFhMGRwbVJ5T3QxMzcxeVlrcC1VYnlhU09xa0NxM0pyeC1LbS1DSG1xdUlwb2taLU14ajV0MXlDSVlzQ1NhWEVPdE96QzdVTVhVT00tOHkxRE1VZ2c?oc=5)
+
+2026-12-23 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRVBZV0dMNXZOcm12SkRUUFJETEFfT2dmRjFHMTgzWkpILXByYVVHMUxkT2xzbmRISzdFRHAxTExQUzFhMGRwbVJ5T3QxMzcxeVlrcC1VYnlhU09xa0NxM0pyeC1LbS1DSG1xdUlwb2taLU14ajV0MXlDSVlzQ1NhWEVPdE96QzdVTVhVT00tOHkxRE1VZ2c?oc=5)
+
+---
 
 ### [Middle Ear Tophaceous Gout With Ossicular Chain Involvement: A Case Report](https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3FWeDhNdldtc01wYk85MnZZRmk1MmRsUjk2TEpFV0J2QXFaeTNZclhkN1VKRWFtNEdQd2FJNVlkbVZZT3U1N1U3VU11a3lqLUYtZ18yYjd4MTBaMUFmMTVlb09WaVI1TzBsSnZaTnNaSjFra1U5bDdvT1hfNUMxVWU3aFNIU005c3VMYlpraWpNVmh2dGFCcVlsSURIdVhxNVlHaUdBRHZvUldLMXZJNS1B?oc=5)
 

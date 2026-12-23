@@ -3,9 +3,9 @@ layout: default
 title: "long COVID (sequela of covid-19) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about long COVID (sequela of covid-19). 15 articles, 1 related drugs."
+description: "Health news about long COVID (sequela of covid-19). 17 articles, 1 related drugs."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # long COVID (sequela of covid-19) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about long COVID (sequela of covid-19)?">
-<strong>long COVID (sequela of covid-19)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
+<strong>long COVID (sequela of covid-19)</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “long COVID” and list
 </ul>
 </div>
 
-## Related News (15)
+## Related News (17)
+
+### [NIH launches first large clinical trial for possible long COVID treatment](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdk50dDhKNVpSUTI3bXhsZ2xkc05pWmVxaGhfNzdocmxuRkNUUWRIdGpJREctSFp2NWhOdV92NHh6Yzh2X1NFdHFLTlJnYzR4SnV0YThmdXhoQjdHckZJa1VBdDNyOWU5VTkta2diQ0VPSnREcXoyS25SRGlHcXRJSVFwbzlYNjgzRTlBNFJxbWh6Q0ZnVlZNTGV3bm85NGl6VzY0ekZZMndLT2VMWnpORHVPVE1xdU9yZGJaODI4M3pfUDA?oc=5)
+
+2026-12-23
+
+Source: [Audacy](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdk50dDhKNVpSUTI3bXhsZ2xkc05pWmVxaGhfNzdocmxuRkNUUWRIdGpJREctSFp2NWhOdV92NHh6Yzh2X1NFdHFLTlJnYzR4SnV0YThmdXhoQjdHckZJa1VBdDNyOWU5VTkta2diQ0VPSnREcXoyS25SRGlHcXRJSVFwbzlYNjgzRTlBNFJxbWh6Q0ZnVlZNTGV3bm85NGl6VzY0ekZZMndLT2VMWnpORHVPVE1xdU9yZGJaODI4M3pfUDA?oc=5)
+
+---
+
+### [NIH launches major trial to test whether low-dose naltrexone can ease long COVID fatigue in children and young adults - Medical Daily](https://news.google.com/rss/articles/CBMilAFBVV95cUxQU3FtMUFyQTEwTjVwM2lmSGZ2RlRJNXJPVWlYbTBiNjljc0ZidjI5TndGaFpZZkZyQWZHUjBEVUUtVEZIc2s3U0dva281aDVybEJCWGhpQXZqeVFfdUNhVW5MXzdENnM2TlNtaU1Na3RDaTBHT0JjRTUtU2s3TENCcFctYzBWcEZneFZvUEloSFREejFE?oc=5)
+
+2026-12-23
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMilAFBVV95cUxQU3FtMUFyQTEwTjVwM2lmSGZ2RlRJNXJPVWlYbTBiNjljc0ZidjI5TndGaFpZZkZyQWZHUjBEVUUtVEZIc2s3U0dva281aDVybEJCWGhpQXZqeVFfdUNhVW5MXzdENnM2TlNtaU1Na3RDaTBHT0JjRTUtU2s3TENCcFctYzBWcEZneFZvUEloSFREejFE?oc=5)
+
+---
 
 ### [Telehealth program reduces mental health symptoms of long COVID - Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcmZzZ2tpT1dTMXZ6WDJRZllLcE5ySFNXaHhlckEtTjhDM1dRbWtORm8yeUQ3c0xKZU1uSTJFOFpQalhybExVenpUeE8yNFh4LVFsbHA0bDlEOHZfRW1PVjJVVlRpemRPMGZ1N1hUXzU0RGVUb1FDYnhpaTl1dUxPcG1yRVFCTUlyeS1F?oc=5)
 

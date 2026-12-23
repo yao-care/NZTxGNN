@@ -44,6 +44,36 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 
 ## Related News (50)
 
+### [Study reveals how estrogen supports blood vessel growth in pulmonary hypertension - Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxQRFRtb2ZhSzhkYzkxUUNMS09ubWRvTjJ4U2hqUjBvRWRzZTZsdTFidkRGQ2J0MEZ0WmlGQWNXS0E1Q2d4ZzN5VHk4LUg1SEEwd1hTT1lCOVZMUV91TVBsbHRFUkhBSzFUeUgtUGczTDM4T0JHT08ydzh4NFBjSTFtTDJ2R2NZeTg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxQRFRtb2ZhSzhkYzkxUUNMS09ubWRvTjJ4U2hqUjBvRWRzZTZsdTFidkRGQ2J0MEZ0WmlGQWNXS0E1Q2d4ZzN5VHk4LUg1SEEwd1hTT1lCOVZMUV91TVBsbHRFUkhBSzFUeUgtUGczTDM4T0JHT08ydzh4NFBjSTFtTDJ2R2NZeTg?oc=5)
+
+---
+
+### [Lohypto Approved for Stubborn High Blood Pressure, but Patients Will Need Regular Potassium and Sodium Tests - Medical Daily](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSTlFQzlJaEs3UVJFMDZvZDBidGRibXI2ZW1iTnA1X3Q1MWRwNmpmX0J2U3NYWXBpbkJDQjN0d1dtV1lKbFZZVTZUcUQxaXdEc0tRZUFCQUtLOG9MbFdRc3dWcDFpOWgza2VTbVBmeE9CZnpWWE9EYXBENjU4a1dSdGx3enpDa0liWU5vRHpnX0dlQkU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSTlFQzlJaEs3UVJFMDZvZDBidGRibXI2ZW1iTnA1X3Q1MWRwNmpmX0J2U3NYWXBpbkJDQjN0d1dtV1lKbFZZVTZUcUQxaXdEc0tRZUFCQUtLOG9MbFdRc3dWcDFpOWgza2VTbVBmeE9CZnpWWE9EYXBENjU4a1dSdGx3enpDa0liWU5vRHpnX0dlQkU?oc=5)
+
+---
+
+### [Hypertension: The silent killer we must not ignore - Qatar Tribune](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdXVWNzdjZFcyenJDWmdSZWZGZDRDcmNKdUltWUNUTFhFVjZENmdZZDUzc2U3ZWNfRUh5YnFnd3g2eWQ1RjhIdzd1ZmZIZzJ5ZjR1VmNWUGZ6S0ZlNVg2ZmVaanJobmltbXlZNVM0eFZ1OG00Mk1PelZPaWlsa19uSXg4eTQ4M0VxQlNmTi1ZVjlVclBZTURrWV9UNTRPRTJRMDJrUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Qatar Tribune](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdXVWNzdjZFcyenJDWmdSZWZGZDRDcmNKdUltWUNUTFhFVjZENmdZZDUzc2U3ZWNfRUh5YnFnd3g2eWQ1RjhIdzd1ZmZIZzJ5ZjR1VmNWUGZ6S0ZlNVg2ZmVaanJobmltbXlZNVM0eFZ1OG00Mk1PelZPaWlsa19uSXg4eTQ4M0VxQlNmTi1ZVjlVclBZTURrWV9UNTRPRTJRMDJrUQ?oc=5)
+
+---
+
 ### [A woman from the coastal region shares tips on choosing fresh scad fish amidst price controversy.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNjNFTGRqNXlnSURwUURwTnppUF9TYU9NbEtEVnFEWGg1aEdWZ1Z1LTVwY01ON2QzaTNTZHBVYUpvdHF2MF9Pd0prdFNGdnpHOUtRUnpOYUFydlQ5Rk95LUtNdlJhMzV6Z2pWRnh6VzlnN2VlMXpYczVtWlI1aTdLNThzd3lOVFUwZ1dZWkZ0cmxfSUlUV2JGVmh2NThxcFk?oc=5)
 
 2026-12-23 <span class="news-indication-tag">SCAD</span>
@@ -511,36 +541,6 @@ Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMip
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMixAFBVV95cUxNWlBNRTRrWDNWbnhicjJjV1Y2bXJQdzBkX3p3b2tTS3NaSlRxWTRkd2EwQTFWQ2VvYmlZa24xdGZBT1pYYUJHZmhhU3VTaFlpV29UUlY5Z1JYaDBHZlFDN25xSFUxT0h4aWlabFJfODF4VDBQMXplVVkxZWRqNEVoYU5ablJCMTRTMzNkcUVoUFN0MUhqV0RBUDVCRG5Odnc0Z3VsaVc3cXdGVHhtR2k4cU1wUjFNdGR6VjVVdG45b3NmN1dH?oc=5)
-
----
-
-### [Glaucoma Surgery Devices Market in Australia: Size, Trends and Forecast to 2035](https://news.google.com/rss/articles/CBMitgFBVV95cUxNNEVLYTBTdGhIUFpmWEgzZmdlUW9FR2Z3RjdaWjF3TkxCbWlxSDVmVWs3VUVnMDJha0VqQmgxeW82Q3hpSEg3ellzV0pScXlHUkNGM2JzMzdfTk9RVWtEVlpZTUwyVUk0Y2hjaExwM015ZHA2OVNlSnJXMU5TM0l0RW9UTHNLdE85S1NXVDZqazd3cGxRTm9OcWxfbDgtYmdscGN0TGMwMkR3Sy1POTJ3NDg1MDQzUQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [IndexBox](https://news.google.com/rss/articles/CBMitgFBVV95cUxNNEVLYTBTdGhIUFpmWEgzZmdlUW9FR2Z3RjdaWjF3TkxCbWlxSDVmVWs3VUVnMDJha0VqQmgxeW82Q3hpSEg3ellzV0pScXlHUkNGM2JzMzdfTk9RVWtEVlpZTUwyVUk0Y2hjaExwM015ZHA2OVNlSnJXMU5TM0l0RW9UTHNLdE85S1NXVDZqazd3cGxRTm9OcWxfbDgtYmdscGN0TGMwMkR3Sy1POTJ3NDg1MDQzUQ?oc=5)
-
----
-
-### [Integrating Nurse-Led Hypertension Care Into Routine HIV Care Improved Blood Pressure Among People With HIV - NYU Langone Health](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZFdEamJTblBTSEZMQmNPOERMOWlXUUJpbmJlZU9nZFpfU1A5aVFfUTlMVWJtbUxPaTZKSGVJaXh3SEkxcFViMWlSOG5GY2lwV1hCTzZXX1d5NmZ0eFFYMThQLTlxM3AzdV9rMmE4S1dEcGZKUGFOVW1KbmNKbUFMU3gwQ0ZmTUpTdlluVmkyd0ZBZVpPbmEyakFuZEV2S09COFdGTUxfa3NrUm5CN2FWTE9acm1HYk9GMV9iRUgxQjRpVmM?oc=5)
-
-2026-12-11 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [NYU Langone Health](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZFdEamJTblBTSEZMQmNPOERMOWlXUUJpbmJlZU9nZFpfU1A5aVFfUTlMVWJtbUxPaTZKSGVJaXh3SEkxcFViMWlSOG5GY2lwV1hCTzZXX1d5NmZ0eFFYMThQLTlxM3AzdV9rMmE4S1dEcGZKUGFOVW1KbmNKbUFMU3gwQ0ZmTUpTdlluVmkyd0ZBZVpPbmEyakFuZEV2S09COFdGTUxfa3NrUm5CN2FWTE9acm1HYk9GMV9iRUgxQjRpVmM?oc=5)
-
----
-
-### [Chinese Medical Journal article review explores tailored hemodynamic criteria for severe pulmonary hypertension in chronic lung disease](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mTmRTYjY3LTZnVC1xYnlLM2tWakpabncxS3k1ZEpISllPRWEwSkhLSlJoYi1nXzRSaXZQQUdydjl4UzFtRDFTYmtVa2lRQ29yRXhickFSZGQxX1pF?oc=5)
-
-2026-12-11 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mTmRTYjY3LTZnVC1xYnlLM2tWakpabncxS3k1ZEpISllPRWEwSkhLSlJoYi1nXzRSaXZQQUdydjl4UzFtRDFTYmtVa2lRQ29yRXhickFSZGQxX1pF?oc=5)
 
 ---
 

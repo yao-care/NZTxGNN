@@ -3,9 +3,9 @@ layout: default
 title: "bipolar (bipolar disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bipolar (bipolar disorder). 20 articles, 1 related drugs."
+description: "Health news about bipolar (bipolar disorder). 21 articles, 1 related drugs."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # bipolar (bipolar disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about bipolar (bipolar disorder)?">
-<strong>bipolar (bipolar disorder)</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
+<strong>bipolar (bipolar disorder)</strong> currently has <strong>21 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “bipolar” and lists t
 </ul>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [Bipolar Depression Clinical Trial Pipeline Analysis: 8+ Key](https://news.google.com/rss/articles/CBMimAFBVV95cUxPclZBaERqVDdTWDJMMGo0V2NDWE1NTC1LZ0lvSHMyYkJkR0tBZVdaUkVjUjBfaHZfektJeTVXaDVLZXJsYkExT1RfMmhURWxEUEs0NXozQjY1MjNUc01oeHlhbC1ud3lzeHVCQXBoOTJnRUVYMVQ4RlRlS2ZYSVJ2M1VxWko0cFprWEE5Vm5xZEZzOXpHOWRGNA?oc=5)
+
+2026-12-22
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPclZBaERqVDdTWDJMMGo0V2NDWE1NTC1LZ0lvSHMyYkJkR0tBZVdaUkVjUjBfaHZfektJeTVXaDVLZXJsYkExT1RfMmhURWxEUEs0NXozQjY1MjNUc01oeHlhbC1ud3lzeHVCQXBoOTJnRUVYMVQ4RlRlS2ZYSVJ2M1VxWko0cFprWEE5Vm5xZEZzOXpHOWRGNA?oc=5)
+
+---
 
 ### [Train GPs to spot signs of bipolar to speed up diagnoses, experts urge - The Guardian](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVkZtN3BMSm1IZ3pBRGpyckFtRGktZFZsd1NuLTV6cFlBd3U1UFFhSWcwb2xQckVfbjlWU2Jpck9QU2JPd05kSnRCcEpwU3phOUZrOGlDcW9fbnMydkJJQ2ZQUmg4OFBfWlBKREZaZjcxbXQ5M3JtMXEyT3FieVhvUlk0TDBkT0xxbWZyUGFR?oc=5)
 

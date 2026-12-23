@@ -3,9 +3,9 @@ layout: default
 title: "malt lymphoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about malt lymphoma. 1 articles, 1 related drugs."
+description: "Health news about malt lymphoma. 2 articles, 1 related drugs."
 permalink: /news/malt-lymphoma/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # malt lymphoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about malt lymphoma?">
-<strong>malt lymphoma</strong> currently has <strong>1 news articles</strong> and 1 related drugs.
+<strong>malt lymphoma</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “malt lymphoma” and l
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Eight-Patient Review Shows Pulmonary MALT Lymphoma Can Mimic Cancer](https://news.google.com/rss/articles/CBMilwFBVV95cUxQal91LTZSYVBnS2YzM0Z0QlFvMWdFV0Jka3VyMkpETThBRVF5Y3o1YzlDUnhZTmJPUVprR0ZnUmsxQkJmNmVKOW81NkxqVU1YZDlacnBQQ2c0VHBVSGl3eFJBS0FUaElwOFR6a3dZSWZaWVFMMHBfS005SXRabC01eFBoX0pwS3VPZVhBNmlnRG1tYTdKRW9z?oc=5)
+
+2026-12-23
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQal91LTZSYVBnS2YzM0Z0QlFvMWdFV0Jka3VyMkpETThBRVF5Y3o1YzlDUnhZTmJPUVprR0ZnUmsxQkJmNmVKOW81NkxqVU1YZDlacnBQQ2c0VHBVSGl3eFJBS0FUaElwOFR6a3dZSWZaWVFMMHBfS005SXRabC01eFBoX0pwS3VPZVhBNmlnRG1tYTdKRW9z?oc=5)
+
+---
 
 ### [Yannick Buccella: Clarifying the Role of H. pylori Treatment in Gastric MALT Lymphoma Regression](https://news.google.com/rss/articles/CBMidEFVX3lxTE9RVHR1dUtnZVU5UDIxeEJuZ1Q0aVk5ajhSU1dEdVNTdmRmeXllMUxDUnp0Wk12Y1ZBRG5WZjVxVU5JQnV4UEpacEFGOFV2dmUxYU5RYXFNUVhlelRGZmJHWlE0SlZBZmlEV0RITE41dGE3bnJK?oc=5)
 

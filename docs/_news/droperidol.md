@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Droperidol. 10 predicted indications."
 permalink: /news/droperidol/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Droperidol News
@@ -111,6 +111,26 @@ Source: [The Guardian](https://news.google.com/rss/articles/CBMifEFVX3lxTFB1VFpH
 <span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
 
 Source: [Deccan Herald](https://news.google.com/rss/articles/CBMikAJBVV95cUxPaWFNWGZRN2VaLVVwMDFBUzc3VWkzVmJYV3VaOHNDOGhzWUo4ZVN2VWhRejZnSk1lYzhBVGVhWEtfTm12UFYyUW9BREtiOVNLeFZ2YlJ2c0Y2NjZXXzB5VEg4c25VZ0VZcmFBUHRKek1yUDFYYVo2aFpCVjVCQjhfYWFXcHJiTkI1eVNrTmdoUGNqR3FpMW5uaHQ0SEoweVpNbDJEalFBZ3NGdWlra2hUOE5UamFiWEFneTQ5YzhEaXdhNEpmQlhEMGp5dmpWZjV3REFrTTJCSTRxNEtKR0NIWWpFMjZlRnVVSW0ySHpXNklfUzVUZTZBMFUtUXZyU0N5SjNkVlphSzBNa1lXTGlqVQ?oc=5)
+
+---
+
+### [Female driver with dog having manic episode on highway, Newington CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeURTbkZ0S0xNd3lrZWc2dmQxY0Q3Ql8tbnVRUzJRc0RsTUxOWFNtWEdQejUxWktTX2JrWjR1Skpwd0hhVHdZVTBnNF82VHlWVWQzNkU2VkdQT1hWY1ZCbEV0ZFRrTDNaZkNzdFVubmN6SUs3NkppOHFHeGhaYzh3ZnlvZEdXQmpsSjZJajhHMEM2S0ZoREtyV3htaC15LXJSMzJYYWEyYTVucVh0b0hmdmFXQUo5UkVJVDE4ZzlyVzZQdw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeURTbkZ0S0xNd3lrZWc2dmQxY0Q3Ql8tbnVRUzJRc0RsTUxOWFNtWEdQejUxWktTX2JrWjR1Skpwd0hhVHdZVTBnNF82VHlWVWQzNkU2VkdQT1hWY1ZCbEV0ZFRrTDNaZkNzdFVubmN6SUs3NkppOHFHeGhaYzh3ZnlvZEdXQmpsSjZJajhHMEM2S0ZoREtyV3htaC15LXJSMzJYYWEyYTVucVh0b0hmdmFXQUo5UkVJVDE4ZzlyVzZQdw?oc=5)
+
+---
+
+### [Person having a manic episode with suicidal thoughts, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNWUwMC1fbENOaWZQTFhGN2RuY3BoYTRkV19XSmhqUVJEbWdoVEVpR1FzVTZSME9NMkEwaVBkUWRybmtkR2RVNjlvMThVOGRjZGNhcFp4Z25VVTgyd2JVY3BxMEhRQzVKLW9PcGFaODZ6U2RBVmhXc0JlRU5HZjY4c0I3bUdlNFpsdjZCNWRjYlF2cGtKdnBjSmQ3MHNJZVBGX3ZsMjQ5am1DQktBQWJTNjczM2R4amlKWGMydHpNV1Y4bDg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNWUwMC1fbENOaWZQTFhGN2RuY3BoYTRkV19XSmhqUVJEbWdoVEVpR1FzVTZSME9NMkEwaVBkUWRybmtkR2RVNjlvMThVOGRjZGNhcFp4Z25VVTgyd2JVY3BxMEhRQzVKLW9PcGFaODZ6U2RBVmhXc0JlRU5HZjY4c0I3bUdlNFpsdjZCNWRjYlF2cGtKdnBjSmQ3MHNJZVBGX3ZsMjQ5am1DQktBQWJTNjczM2R4amlKWGMydHpNV1Y4bDg?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [Yahoo](https://news.google.com/rss/articles/CBMimwFBVV95cUxOLWEzelhVaVN
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMixAFBVV95cUxNTDZ3SWJXay1FZG9nX2hvc1lVN2hJZWJWVlFTNWhtZXdFbC0waGdPUU53T19CNHRWWENsSUlBUmVOT0ljaTI4eWhYdGNQZE1wZ2tGU2sweloxS2N0bndKYmZrMkxDNi03NTFRQi0yTnRueXFuYUtraFJtNF9MMVVzQ0lJSmZKNUhBV1JvS1BoR0FLMWJYTkdtX0NqclcyeXVvRVliS05rSWZHMEp5RjdFTTBQQ3M2d1cxSjE2Yl9WZms1d0pD?oc=5)
-
----
-
-### [EEG spectral decoupling alters ADHD findings; individual classification stays weak](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdXQwb1NLUjlHZzhNcXVGaDFRakZ0Sl9pTndfZjN1NTlfbDNjV2hxY0xRR1BmRUhRU1hRdVVtTDY2YmZtR2lWdHd3dy1OLTVHdWdxYWthbWc2MjZRZzRwVS1ac0RLR096amFPYTJaTWhiQ3IzS1lLcTlSY0VuU1dQbExrU2lldTZ4U3pIc2FSa2VnMlRCUG9mM1B3R01faWg1cGMyX1dfclhXQQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdXQwb1NLUjlHZzhNcXVGaDFRakZ0Sl9pTndfZjN1NTlfbDNjV2hxY0xRR1BmRUhRU1hRdVVtTDY2YmZtR2lWdHd3dy1OLTVHdWdxYWthbWc2MjZRZzRwVS1ac0RLR096amFPYTJaTWhiQ3IzS1lLcTlSY0VuU1dQbExrU2lldTZ4U3pIc2FSa2VnMlRCUG9mM1B3R01faWg1cGMyX1dfclhXQQ?oc=5)
-
----
-
-### [FDA Approves Atomoxetine Oral Solution for ADHD - Drug Topics](https://news.google.com/rss/articles/CBMihgFBVV95cUxOanR0NXZIbk1XX2ZhdEdiWHVMY2tpbk93R2dQS2p4Q3J1TjlMOUU1d1M2UWlKaUQxNG9pelJ1d1Vsc0t0cVdPbkp2dndxVlV2VllnSnZuWHpCeWRZVGtkZEhuV1RVbm1xQ1FjS1dGajZlTEFOYm4xUGZqbFJFcVlTR0ZlVVZ3UQ?oc=5)
-
-2026-12-08 <span class="news-drug-tag">Atomoxetine</span> <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Drug Topics](https://news.google.com/rss/articles/CBMihgFBVV95cUxOanR0NXZIbk1XX2ZhdEdiWHVMY2tpbk93R2dQS2p4Q3J1TjlMOUU1d1M2UWlKaUQxNG9pelJ1d1Vsc0t0cVdPbkp2dndxVlV2VllnSnZuWHpCeWRZVGtkZEhuV1RVbm1xQ1FjS1dGajZlTEFOYm4xUGZqbFJFcVlTR0ZlVVZ3UQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "meningococcal disease (meningococcal infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about meningococcal disease (meningococcal infection). 24 articles, 1 related drugs."
+description: "Health news about meningococcal disease (meningococcal infection). 26 articles, 1 related drugs."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # meningococcal disease (meningococcal infection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about meningococcal disease (meningococcal infection)?">
-<strong>meningococcal disease (meningococcal infection)</strong> currently has <strong>24 news articles</strong> and 1 related drugs.
+<strong>meningococcal disease (meningococcal infection)</strong> currently has <strong>26 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “meningococcal disease�
 </ul>
 </div>
 
-## Related News (24)
+## Related News (26)
+
+### [Vaccinations, Tafuri: "Teens Are at Risk from Meningococcal Disease—It's Essential to Get Them Vaccinated" - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxOLUZCRFpTZmd0dV9uS1hTdHZtS282eDktc1FWdURZeGV2T1B3eWRkVms4SVNwbl8yMnpaS0ZHUlA4dmtZZHp2TGpXNVRGcVhLeUQzVk5TYUk1TGtFZWtfanZKZGZrdURnZWUtelduMlE0TlNvZWxSX1N3NXpDX0Z4UUU2Nl8?oc=5)
+
+2026-12-23
+
+Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxOLUZCRFpTZmd0dV9uS1hTdHZtS282eDktc1FWdURZeGV2T1B3eWRkVms4SVNwbl8yMnpaS0ZHUlA4dmtZZHp2TGpXNVRGcVhLeUQzVk5TYUk1TGtFZWtfanZKZGZrdURnZWUtelduMlE0TlNvZWxSX1N3NXpDX0Z4UUU2Nl8?oc=5)
+
+---
 
 ### [Meningococcal disease is dangerous because its symptoms, such as fever and headache, are easily overlooked.](https://news.google.com/rss/articles/CBMimAFBVV95cUxOYWFabHVNcDQ0cndKR2hPbHNQVmRldl92ZDdPbGdwZTJTbWJkRkVVaHpXUm94QnNYSmRzVWk3UEFaZzNrR3AtVHJXcnFpZGREQTR6Q0lLQllJTnBDMms5enAyMmdGa25hTkhEUThsQW1qZGFYekcxNkFheXZzQTdsZ2ZvOUsxcW1DcnlBSzJCdVVTQW5CUlp6ZQ?oc=5)
 
@@ -45,6 +53,14 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxOYWFabH
 2026-12-18
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPZE9SeW1nNjFlNTBieHNfaDcxZHVNM1hQMmpJNTc3RWVvOXQ3VktBZEEtcktkVFVlaE0yNmhiaGZlUVUzaEJkaDR1SVZCTWxsWFVJajJScVRTVzhjUy0wY2xYNHp6c0R3RzdDWVJyTFhEWHFSTlpIYVhJbmp2VlBua2NOaDVEQUtBNExxOWo0bjA?oc=5)
+
+---
+
+### [MENINGOCOCCAL INFECTION: EXPERTS WARN OF RISK OF SPREAD, RECOMMEND PROACTIVE PREVENTION MEASURES](https://news.google.com/rss/articles/CBMipgFBVV95cUxNYjFKX0tzeVk0MmRySmZMVFRZMnJ3aTBQS3JkNnJMQTJaa1QwdDVndzNCbEp3U3pWNFZmN1JlcU93bVlnNTJ4TkJjVXlXRUJvVlZmU0F0UWdkcjNBYVJ2RG0zVmp4ZTFMRGZuQS0wUnVXN2FXUTg1bld4YmRIdUN0VWdfM01WbEFnUEFmRld2Q21oT3pYS0tVbHFaM2t6Q1JQSWdCUmdB?oc=5)
+
+2026-12-17
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxNYjFKX0tzeVk0MmRySmZMVFRZMnJ3aTBQS3JkNnJMQTJaa1QwdDVndzNCbEp3U3pWNFZmN1JlcU93bVlnNTJ4TkJjVXlXRUJvVlZmU0F0UWdkcjNBYVJ2RG0zVmp4ZTFMRGZuQS0wUnVXN2FXUTg1bld4YmRIdUN0VWdfM01WbEFnUEFmRld2Q21oT3pYS0tVbHFaM2t6Q1JQSWdCUmdB?oc=5)
 
 ---
 

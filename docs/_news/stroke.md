@@ -32,6 +32,14 @@ This page brings together the latest health news about “stroke” and lists th
 
 ## Related News (50)
 
+### [I thought I'd had an allergic reaction to an éclair - but common daily medication had triggered a stroke at 21](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWEg3VmJoUFFVRW02QzZVTzdTc3ZhRVdGYjJKMnFzbEFNY1JfbF8tcUZJUWFvU2M5R3oyLVJZdDlWel9NbEsxczM4Z0FJbW15VWg3aFctc3IxOUk1dHQxcmVjWDVrZG5NU2FuUnBXSGJ4dkQyUkJxTXNyaDZxdWdRcVBnRTBFZjV4?oc=5)
+
+2026-12-23
+
+Source: [www.the-sun.com](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWEg3VmJoUFFVRW02QzZVTzdTc3ZhRVdGYjJKMnFzbEFNY1JfbF8tcUZJUWFvU2M5R3oyLVJZdDlWel9NbEsxczM4Z0FJbW15VWg3aFctc3IxOUk1dHQxcmVjWDVrZG5NU2FuUnBXSGJ4dkQyUkJxTXNyaDZxdWdRcVBnRTBFZjV4?oc=5)
+
+---
+
 ### [High-sensitivity C-reactive protein and ischemic stroke in young migraine patients: a case-control study](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfVkw0R1d5Q3VrQW9CdExFeFlJcFBGMkQzT0VYaWhkT2pjb3V6VDFya3FHODRHODRWUElZd1l5alpBaXJEQ2lqTEdiWFo2MVZoaG5KY0VRdUVqQ2tsLVgw?oc=5)
 
 2026-12-22
@@ -427,14 +435,6 @@ Source: [Newswise](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdWM3Qi1J
 2026-12-07
 
 Source: [NeuroNews International](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdlFHV1l4OFNxOUpxaWJKY2hwLXpEN3VnZlZ4Z1h5OUxJaUZEeks0dXduc1VORms5TFJVMmVwbVNwclN1dkItb2F2eVRyVHJ2bzBJYmpzSFpQOVpYSzZmbVVid3ZLRVZ4T3VycGZXS2VBdWhPb0tlMnRaZEhNLUZuRklKeXFEdDluZkp1LXdscEJXWFV2ZHMtOVJGTkFTemVLcF9IYzlGMkJndUdic2QxTUJteFVFYmdxbXpoS3BLZ2VDMmF6T0ZQRjduWmhqTWhtSmpzbTh2MVhqdTJERDlHVnRtaXpmUlpCWjc3Qg?oc=5)
-
----
-
-### [South London 30-year study finds widening ethnic gaps in stroke](https://news.google.com/rss/articles/CBMikgFBVV95cUxPM1hSNFFDYTVwUFljSmZtTUljRlQ3WUNZVHBhUmozQ2o0TlYtQWljVXhubnVqcmtwZTg5ZmJWV3BBdjVZMlEtbVp3N2ZRcjJ3eDEyZ0I1TDRRRWx3a0lJY0x3WVJYNVVuS1c5RUVMSzlRQmJ4dm1EQm00VUF3TVlGOWg5MFVRTjJRemxtVm9fMF9RQQ?oc=5)
-
-2026-12-06
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxPM1hSNFFDYTVwUFljSmZtTUljRlQ3WUNZVHBhUmozQ2o0TlYtQWljVXhubnVqcmtwZTg5ZmJWV3BBdjVZMlEtbVp3N2ZRcjJ3eDEyZ0I1TDRRRWx3a0lJY0x3WVJYNVVuS1c5RUVMSzlRQmJ4dm1EQm00VUF3TVlGOWg5MFVRTjJRemxtVm9fMF9RQQ?oc=5)
 
 ---
 

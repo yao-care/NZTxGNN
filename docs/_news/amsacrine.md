@@ -109,6 +109,16 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdHFyeEFWN
 
 ---
 
+### [FDA Grants Accelerated Approval to Anitocabtagene Autoleucel for Relapsed or Refractory Multiple Myeloma - The ASCO Post](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQlVPbFBLZjF2d3BoM0NZVHJtZ1R1MzVxNEJ4ekpJcXBiU1VQZWVXY2YxYl84NUdQcGtUd05mdm1QV3lKNU1Cb2lWVmZFdnVTbHRHZnVkM2cyRHBvTjNXUzBDTlFRM0F3R2V5YUZ6Mk85MmI5eWs0UTQ5TUJWS245cTZmUVk0aFI2TE5zY1JGeVZodzFpYTVQZE52LXhnUjBxb2dzUHpJZmtwbDI5SjRDMVRUNXZ0WkNLMFFPU0t5WEIybWRVNTV2b0pEWlltbGZpV09yUmFtd1pnbDE3ZVBHWHBrTWh1R2c?oc=5)
+
+2026-12-22 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQlVPbFBLZjF2d3BoM0NZVHJtZ1R1MzVxNEJ4ekpJcXBiU1VQZWVXY2YxYl84NUdQcGtUd05mdm1QV3lKNU1Cb2lWVmZFdnVTbHRHZnVkM2cyRHBvTjNXUzBDTlFRM0F3R2V5YUZ6Mk85MmI5eWs0UTQ5TUJWS245cTZmUVk0aFI2TE5zY1JGeVZodzFpYTVQZE52LXhnUjBxb2dzUHpJZmtwbDI5SjRDMVRUNXZ0WkNLMFFPU0t5WEIybWRVNTV2b0pEWlltbGZpV09yUmFtd1pnbDE3ZVBHWHBrTWh1R2c?oc=5)
+
+---
+
 ### [Gilead’s Zenddmya Becomes Latest CAR T Option for Multiple Myeloma Patients](https://news.google.com/rss/articles/CBMisgFBVV95cUxPM0djNjBYRzVpbXliN1F5ZkNsMlJXdGJiM09uNWtrY1EyX2JLcDcyRDRrbk5FaHRkTDF5eDVpejlBdWlIOWZMV18tN0lxbVNTaFhEMDdINW5NVUEwaUFYMEFmTFM4RzRpa0dWNTFxREJZandGa0xwdm9JWDI1bGRnWEtUSnFIUDdQdGotMVB1d1RIWEhsSi1fdWFUVm1NbGhtNXczdEJfRVYwalphdDBpM2Vn?oc=5)
 
 2026-12-22 <span class="news-indication-tag">multiple myeloma</span>
@@ -526,16 +536,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTFBacmVlWjd
 <span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
 
 Source: [TradingView](https://news.google.com/rss/articles/CBMi5AJBVV95cUxOUjUzblp0Ykw1S01ONGFwRFhpcjFvN1lWOGZGUjZTYlhiZUp3LTRQQk9tYnpsV2xvaVJlQUJpNE92TnFiaGNOcW1kTVM5ZTRyZFJtZUFGTWp1MS00THFqZ1lmRjhWdW5XNFNvVnl1YXdLOXBtdWtDRzZNajlybWNVVkVCdjdvWHI2RUdiRWFjNVJ6Ylk2OVBFbkRqVEg5bTRCSWdHdEZZX0N0dWswajBhaEJXUXk1RGdRVmFEbXlfMlFkX2tqbzhuY1dfcXVnSnN2Sjd4VVFTb3E1dkpXTDJJSnRPcVpvX2pMREdKa2YyV3dqLTNPZkNvT2h4b0VSc3I2eHdhZm1haHJqQ19EUHFDNU91djYyam90QzZDc2pmb1EtQXpUaS1wR0dQN1hsWU5xRkZ2cWRJd20zRTRLbXZnQ28xWFlBX3QwbExIZWYxUjN1U3FxSzRiS2V0MU82a20yT2pGNw?oc=5)
-
----
-
-### [FDA Approves Talquetamab-tgvs Combination for Earlier-Line Relapsed or Refractory Multiple Myeloma - Pharmacy Times](https://news.google.com/rss/articles/CBMizgFBVV95cUxQd2Nuci1LVEpuNERSLXRYYU5zemJUdU0tdjczWUNVMDZzREVEZldQOVdjNXZZZXdpbHBURWVUTmpYVU42aE41MFMxUjNvX04tWExmWWxMeEMtOHl3clpuNEs5TEtqQjJZa0h0S29oUEVib3FIZjN3RkFQMW1aUlF5WEpVRkhEV3Q3NzhpSzItX0tXVW1zNFJVTHM3TDFKYVNYUGpGRmljUlVzN2xGU3dVTk9FOUxKdXlfM2N0MGtYTzZPTGltb1dfX29ud2tPZw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">multiple myeloma</span>
-
-<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
-
-Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMizgFBVV95cUxQd2Nuci1LVEpuNERSLXRYYU5zemJUdU0tdjczWUNVMDZzREVEZldQOVdjNXZZZXdpbHBURWVUTmpYVU42aE41MFMxUjNvX04tWExmWWxMeEMtOHl3clpuNEs5TEtqQjJZa0h0S29oUEVib3FIZjN3RkFQMW1aUlF5WEpVRkhEV3Q3NzhpSzItX0tXVW1zNFJVTHM3TDFKYVNYUGpGRmljUlVzN2xGU3dVTk9FOUxKdXlfM2N0MGtYTzZPTGltb1dfX29ud2tPZw?oc=5)
 
 ---
 

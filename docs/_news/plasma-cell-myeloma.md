@@ -88,6 +88,14 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdHFyeEFWN
 
 ---
 
+### [FDA Grants Accelerated Approval to Anitocabtagene Autoleucel for Relapsed or Refractory Multiple Myeloma - The ASCO Post](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQlVPbFBLZjF2d3BoM0NZVHJtZ1R1MzVxNEJ4ekpJcXBiU1VQZWVXY2YxYl84NUdQcGtUd05mdm1QV3lKNU1Cb2lWVmZFdnVTbHRHZnVkM2cyRHBvTjNXUzBDTlFRM0F3R2V5YUZ6Mk85MmI5eWs0UTQ5TUJWS245cTZmUVk0aFI2TE5zY1JGeVZodzFpYTVQZE52LXhnUjBxb2dzUHpJZmtwbDI5SjRDMVRUNXZ0WkNLMFFPU0t5WEIybWRVNTV2b0pEWlltbGZpV09yUmFtd1pnbDE3ZVBHWHBrTWh1R2c?oc=5)
+
+2026-12-22
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQlVPbFBLZjF2d3BoM0NZVHJtZ1R1MzVxNEJ4ekpJcXBiU1VQZWVXY2YxYl84NUdQcGtUd05mdm1QV3lKNU1Cb2lWVmZFdnVTbHRHZnVkM2cyRHBvTjNXUzBDTlFRM0F3R2V5YUZ6Mk85MmI5eWs0UTQ5TUJWS245cTZmUVk0aFI2TE5zY1JGeVZodzFpYTVQZE52LXhnUjBxb2dzUHpJZmtwbDI5SjRDMVRUNXZ0WkNLMFFPU0t5WEIybWRVNTV2b0pEWlltbGZpV09yUmFtd1pnbDE3ZVBHWHBrTWh1R2c?oc=5)
+
+---
+
 ### [Gilead’s Zenddmya Becomes Latest CAR T Option for Multiple Myeloma Patients](https://news.google.com/rss/articles/CBMisgFBVV95cUxPM0djNjBYRzVpbXliN1F5ZkNsMlJXdGJiM09uNWtrY1EyX2JLcDcyRDRrbk5FaHRkTDF5eDVpejlBdWlIOWZMV18tN0lxbVNTaFhEMDdINW5NVUEwaUFYMEFmTFM4RzRpa0dWNTFxREJZandGa0xwdm9JWDI1bGRnWEtUSnFIUDdQdGotMVB1d1RIWEhsSi1fdWFUVm1NbGhtNXczdEJfRVYwalphdDBpM2Vn?oc=5)
 
 2026-12-22
@@ -421,14 +429,6 @@ Source: [Fierce Pharma](https://news.google.com/rss/articles/CBMivgFBVV95cUxPOEt
 2026-12-09
 
 Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMizAFBVV95cUxNN3dPMGZiTWpXVGtnOTRtN2w3MzJqTmdhdTAxaWpqekFfVXpHNlh6Zks0cGd6VXl6VmlLTloweHM5NUx3X01nbmFWS0t5STJTUFhIbl9CNlZNRDlVRTdmUkQ2YXNtdHBhdVV3VnZrQXF1MldYeUpEaHRmTzVjZGVueVBmZGFvTkxwQm5feS1UY3ZXQVVnTjlfZ0ttZ2dQSGZhQ0NVZjN6MlR6VEJpcFhPTWpmaEdNNllhQ09FOTE3S0Q2MlpFRlV3NkFqRzc?oc=5)
-
----
-
-### [Multiple myeloma survivor: TCR NK therapy changed my life - UT MD Anderson](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSUY1c3pXckh4OHdtUTJPQ08xZGlRSnVzazlUTDBKOWhlbFdQQ3RUZkZVOW9SUG1ZeXAwMFhOeEszMWRIcXV5aUpad3ktS0xDdVo3THRVbDlxOWpTWDk3MlFMY2RQWXZoUDBfUDdtV0FaLUFBOUpiZU9hcHlRNUQxSHVGaUlWWFkwNi1QQy1OTDhQanU3aGdUWVBSRU83UzI3TkZnMU14T3Nndkw5NTR1RnZoNlE?oc=5)
-
-2026-12-07
-
-Source: [UT MD Anderson](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSUY1c3pXckh4OHdtUTJPQ08xZGlRSnVzazlUTDBKOWhlbFdQQ3RUZkZVOW9SUG1ZeXAwMFhOeEszMWRIcXV5aUpad3ktS0xDdVo3THRVbDlxOWpTWDk3MlFMY2RQWXZoUDBfUDdtV0FaLUFBOUpiZU9hcHlRNUQxSHVGaUlWWFkwNi1QQy1OTDhQanU3aGdUWVBSRU83UzI3TkZnMU14T3Nndkw5NTR1RnZoNlE?oc=5)
 
 ---
 

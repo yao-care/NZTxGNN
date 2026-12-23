@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Acyclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>34 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (34)
+
+### [NIH launches first large clinical trial for possible long COVID treatment](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdk50dDhKNVpSUTI3bXhsZ2xkc05pWmVxaGhfNzdocmxuRkNUUWRIdGpJREctSFp2NWhOdV92NHh6Yzh2X1NFdHFLTlJnYzR4SnV0YThmdXhoQjdHckZJa1VBdDNyOWU5VTkta2diQ0VPSnREcXoyS25SRGlHcXRJSVFwbzlYNjgzRTlBNFJxbWh6Q0ZnVlZNTGV3bm85NGl6VzY0ekZZMndLT2VMWnpORHVPVE1xdU9yZGJaODI4M3pfUDA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Audacy](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdk50dDhKNVpSUTI3bXhsZ2xkc05pWmVxaGhfNzdocmxuRkNUUWRIdGpJREctSFp2NWhOdV92NHh6Yzh2X1NFdHFLTlJnYzR4SnV0YThmdXhoQjdHckZJa1VBdDNyOWU5VTkta2diQ0VPSnREcXoyS25SRGlHcXRJSVFwbzlYNjgzRTlBNFJxbWh6Q0ZnVlZNTGV3bm85NGl6VzY0ekZZMndLT2VMWnpORHVPVE1xdU9yZGJaODI4M3pfUDA?oc=5)
+
+---
+
+### [NIH launches major trial to test whether low-dose naltrexone can ease long COVID fatigue in children and young adults - Medical Daily](https://news.google.com/rss/articles/CBMilAFBVV95cUxQU3FtMUFyQTEwTjVwM2lmSGZ2RlRJNXJPVWlYbTBiNjljc0ZidjI5TndGaFpZZkZyQWZHUjBEVUUtVEZIc2s3U0dva281aDVybEJCWGhpQXZqeVFfdUNhVW5MXzdENnM2TlNtaU1Na3RDaTBHT0JjRTUtU2s3TENCcFctYzBWcEZneFZvUEloSFREejFE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMilAFBVV95cUxQU3FtMUFyQTEwTjVwM2lmSGZ2RlRJNXJPVWlYbTBiNjljc0ZidjI5TndGaFpZZkZyQWZHUjBEVUUtVEZIc2s3U0dva281aDVybEJCWGhpQXZqeVFfdUNhVW5MXzdENnM2TlNtaU1Na3RDaTBHT0JjRTUtU2s3TENCcFctYzBWcEZneFZvUEloSFREejFE?oc=5)
+
+---
 
 ### [Telehealth program reduces mental health symptoms of long COVID - Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcmZzZ2tpT1dTMXZ6WDJRZllLcE5ySFNXaHhlckEtTjhDM1dRbWtORm8yeUQ3c0xKZU1uSTJFOFpQalhybExVenpUeE8yNFh4LVFsbHA0bDlEOHZfRW1PVjJVVlRpemRPMGZ1N1hUXzU0RGVUb1FDYnhpaTl1dUxPcG1yRVFCTUlyeS1F?oc=5)
 

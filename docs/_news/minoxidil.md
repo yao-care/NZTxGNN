@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Minoxidil. 10 predicted indications."
 permalink: /news/minoxidil/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Minoxidil News
@@ -46,7 +46,7 @@ This page combines the AI-predicted indications for Minoxidil with the latest he
 
 ### [7 Best Minoxidil for Men and Women](https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yOGlNYnQ2REhGMmotQnJaSlEtb3BZamdYTVZUUzB0TDBFYV9CSVdfZ3RYdFN5bmRnS3NObGFjMUFyRWgzUUJmNkR4OVlqMS1PbWNOeVZjMWg5UzR4?oc=5)
 
-2026-12-21 <span class="news-drug-tag">Minoxidil</span>
+2026-12-23 <span class="news-drug-tag">Minoxidil</span>
 
 <span class="news-basis">Link: “minoxidil” → the news mentions this drug</span>
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about malaria. 50 articles, 1 related drugs."
 permalink: /news/malaria/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # malaria News
@@ -31,6 +31,70 @@ This page brings together the latest health news about “malaria” and lists t
 </div>
 
 ## Related News (50)
+
+### [Sumit Mukherjee gets $752,000 grant to investigate malaria parasite invasion - The American Bazaar](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZWRxVGE0RHpCTWtSaHphWExMdUJEQ2xtWHR2czBDRFhwQTZSWi11VU52emhkTXpibWllQ0JVZmt2QWxBQjV5NW12OHdBZHB4dC1vU0JWQmxVYWZJX2szaFZlXzdmNFd0UXlFTDdoTkRVeUlPeDRULTM4NkNLOWlXNjEyYklSSlBiTTFka0RnMjh0VXhiSWVzM243TnktdERXS2Vla0ZKWHpHNkVkRllyN1VFSC1QaF9qQ2JN?oc=5)
+
+2026-12-23
+
+Source: [The American Bazaar](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZWRxVGE0RHpCTWtSaHphWExMdUJEQ2xtWHR2czBDRFhwQTZSWi11VU52emhkTXpibWllQ0JVZmt2QWxBQjV5NW12OHdBZHB4dC1vU0JWQmxVYWZJX2szaFZlXzdmNFd0UXlFTDdoTkRVeUlPeDRULTM4NkNLOWlXNjEyYklSSlBiTTFka0RnMjh0VXhiSWVzM243TnktdERXS2Vla0ZKWHpHNkVkRllyN1VFSC1QaF9qQ2JN?oc=5)
+
+---
+
+### [From a childhood malaria survivor to a pharmacist: Dr Hassan fights back tears over Yirol hospital’s deteriorating conditions - Eye Radio](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNenRZSll0S09FMlp4bm5IWTV2ZmF0T1h5QndhMHJtRzRTaDUweXZZdlNWWjZZay1SZ1FGSzBSdTJwV3NPTUwtcVJoOWpHX0dzMlFhMWJVU0ZKSFV2QXFrc0JmVTJJUUY2cnFWMjktZzJmNEZROTEweUFaOUJNLUpYRkRONVJZZmpNZVp6cVZ4cmpNanhQRGtFWkpEcTVRNGpqaGJELUFzMWRXeG1OcHdpeXc3UThCUDBxb0RYMjI3azd0aURDUy1yZ1V0ZHZIclpEYzByQjB5ZWh6bmFoM0HSAeMBQVVfeXFMT3FvNm5IRXZJX1NXSmhMdEpLa20zRTNJYmRNWEozaWg2eG9WVUlVVWI0RlJEamRlRjlOSjJ5cVpTLXptS2w4TDhjRUYxR3NwZ1hjN0NzdmlwMlFzM2Z2UGJ5bnZ2WWhCTnktWGRNUU9XN3FDWjJPcjdEUmUxNGdTT1hlZDNBUUE4UGJ1aW84eU41NjllYzFqNjRpVTAyWXRuRzhMbXVFUnktemFRLTZLNFVIdEFSdjFRa1E0RFNrYVZBYVZ6c3Q4TVk3U1FGWVdfdHFBM3YwUzNCeWpyX0doVmpWcmc?oc=5)
+
+2026-12-23
+
+Source: [Eye Radio](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNenRZSll0S09FMlp4bm5IWTV2ZmF0T1h5QndhMHJtRzRTaDUweXZZdlNWWjZZay1SZ1FGSzBSdTJwV3NPTUwtcVJoOWpHX0dzMlFhMWJVU0ZKSFV2QXFrc0JmVTJJUUY2cnFWMjktZzJmNEZROTEweUFaOUJNLUpYRkRONVJZZmpNZVp6cVZ4cmpNanhQRGtFWkpEcTVRNGpqaGJELUFzMWRXeG1OcHdpeXc3UThCUDBxb0RYMjI3azd0aURDUy1yZ1V0ZHZIclpEYzByQjB5ZWh6bmFoM0HSAeMBQVVfeXFMT3FvNm5IRXZJX1NXSmhMdEpLa20zRTNJYmRNWEozaWg2eG9WVUlVVWI0RlJEamRlRjlOSjJ5cVpTLXptS2w4TDhjRUYxR3NwZ1hjN0NzdmlwMlFzM2Z2UGJ5bnZ2WWhCTnktWGRNUU9XN3FDWjJPcjdEUmUxNGdTT1hlZDNBUUE4UGJ1aW84eU41NjllYzFqNjRpVTAyWXRuRzhMbXVFUnktemFRLTZLNFVIdEFSdjFRa1E0RFNrYVZBYVZ6c3Q4TVk3U1FGWVdfdHFBM3YwUzNCeWpyX0doVmpWcmc?oc=5)
+
+---
+
+### [LASG Records Gains Against Malaria Atttack - Independent Newspaper Nigeria](https://news.google.com/rss/articles/CBMidEFVX3lxTE5OTENIbURuUVI3ZWtBaUk3c3JJV2YxLXNkckFEX3BTOVU0QnVLOVctTHVfd3VfNjE5eFFiQ1JualpJcnFrWVZuRDhPTnc2bGlyeGRTLUJfejBPeGlBZjJRb1AtUHBkZi0xUHFNaGdKdERyQUdU?oc=5)
+
+2026-12-23
+
+Source: [Independent Newspaper Nigeria](https://news.google.com/rss/articles/CBMidEFVX3lxTE5OTENIbURuUVI3ZWtBaUk3c3JJV2YxLXNkckFEX3BTOVU0QnVLOVctTHVfd3VfNjE5eFFiQ1JualpJcnFrWVZuRDhPTnc2bGlyeGRTLUJfejBPeGlBZjJRb1AtUHBkZi0xUHFNaGdKdERyQUdU?oc=5)
+
+---
+
+### [Second Egyptian medical team arrives in Sudan to combat Malaria - Egyptian Gazette](https://news.google.com/rss/articles/CBMioAFBVV95cUxNZFFqMEozMzQ5OXQyMWJibTJSMUo3NzdacjltVUYtRHRKYlJRc1FLay1Tb3BXaHBwdlZlME5pakx6WVEtaEk3c1hpMHVmd2NFakNnNzV3QXhHLXFZR1Y4clA1UWdwbDN3djRCVHVZWXRpMnFYYlVWbERXeFFnSENkWEk4d0xSWFJ5Y08wR3UzWV9NQmRSQmdlbVk1MU5nWENM?oc=5)
+
+2026-12-23
+
+Source: [Egyptian Gazette](https://news.google.com/rss/articles/CBMioAFBVV95cUxNZFFqMEozMzQ5OXQyMWJibTJSMUo3NzdacjltVUYtRHRKYlJRc1FLay1Tb3BXaHBwdlZlME5pakx6WVEtaEk3c1hpMHVmd2NFakNnNzV3QXhHLXFZR1Y4clA1UWdwbDN3djRCVHVZWXRpMnFYYlVWbERXeFFnSENkWEk4d0xSWFJ5Y08wR3UzWV9NQmRSQmdlbVk1MU5nWENM?oc=5)
+
+---
+
+### [Malaria’s Next Weapons: The First New Drug Class in 25 Years and Gene-Drive Mosquitoes - Technology Org](https://news.google.com/rss/articles/CBMimwFBVV95cUxPVU1GeXNvQndnU295WThIR29jNmMwVmt1aXQ5VE14cjd0a0RyZUpWVW12VThfRU1RNUozZDJrdTF1Z1VLd19KZzRyWjFFQ2xzajk0MngxbE9KYmJkb0JzRzd2NWdxR2ZFbmxtQjRMZXlwZW1uR19NTnZrV0UyaGJTWVk3c1NsNnp4U29wa3hEYlVJRmRjVXdVRXczWQ?oc=5)
+
+2026-12-23
+
+Source: [Technology Org](https://news.google.com/rss/articles/CBMimwFBVV95cUxPVU1GeXNvQndnU295WThIR29jNmMwVmt1aXQ5VE14cjd0a0RyZUpWVW12VThfRU1RNUozZDJrdTF1Z1VLd19KZzRyWjFFQ2xzajk0MngxbE9KYmJkb0JzRzd2NWdxR2ZFbmxtQjRMZXlwZW1uR19NTnZrV0UyaGJTWVk3c1NsNnp4U29wa3hEYlVJRmRjVXdVRXczWQ?oc=5)
+
+---
+
+### [Sabah malaria workers see outdoor spraying as contextually suited](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaVkxcW5HemZNTDdhNWtrTmlyZmFIZ3J3T2ZYV2NnVGZ1TzJ2NGRnYXBFeThxazk0YllaYkNKQmEtakNteS0taDdSNUxyb1NJNmlJRmtlMjZRYzFjTFJTTE02SHVRZE5VUm50bDVrSll4WXJCZzFhTHVmTUlvbUNDR3pLNE1RTnRLM2N6dHdrTjY2UVpP?oc=5)
+
+2026-12-23
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaVkxcW5HemZNTDdhNWtrTmlyZmFIZ3J3T2ZYV2NnVGZ1TzJ2NGRnYXBFeThxazk0YllaYkNKQmEtakNteS0taDdSNUxyb1NJNmlJRmtlMjZRYzFjTFJTTE02SHVRZE5VUm50bDVrSll4WXJCZzFhTHVmTUlvbUNDR3pLNE1RTnRLM2N6dHdrTjY2UVpP?oc=5)
+
+---
+
+### [Malaria is evolving and Africa’s response must evolve with it - Uganda Observer](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVVZOS2huZV9YdjVubWJRS01JaURCRGM1V2dLbjNfZEFfdWpqSjZjU2RYOFBuM0ZydE9iQTRDdXY0aTNKelJoR0pvRVYyVktpeWFUb3pnTjZoYmhXMHRhQ1J6WmF0N3phQWIxaGtlSHBQeEVySzgwU1NaZ3dqSHJSdEs2TmhOQ1N3cXRrVHpfUzZRbHpjTVE?oc=5)
+
+2026-12-23
+
+Source: [Uganda Observer](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVVZOS2huZV9YdjVubWJRS01JaURCRGM1V2dLbjNfZEFfdWpqSjZjU2RYOFBuM0ZydE9iQTRDdXY0aTNKelJoR0pvRVYyVktpeWFUb3pnTjZoYmhXMHRhQ1J6WmF0N3phQWIxaGtlSHBQeEVySzgwU1NaZ3dqSHJSdEs2TmhOQ1N3cXRrVHpfUzZRbHpjTVE?oc=5)
+
+---
+
+### [How World Bank Project Strengthened Lagos Healthcare, Malaria Control - Independent Newspaper Nigeria](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWHM5MHRaak92X0JmR1BMWUZLWjViZ0M3V24yTUplYWVKQVltYmFjdTYzdTRHS0tzOUNnaFJrVy0yNE4zYVl0ejM3Y0Vjekdtd2FUUHlmY3I5dUZDRFZQNjdyRThkY1JwdHRicjR6MmExd0RUVkJsQnFOY3MtUWYyQ3BteXE1bGxGb3FTS0cwSS1yY1hqdzBn?oc=5)
+
+2026-12-23
+
+Source: [Independent Newspaper Nigeria](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWHM5MHRaak92X0JmR1BMWUZLWjViZ0M3V24yTUplYWVKQVltYmFjdTYzdTRHS0tzOUNnaFJrVy0yNE4zYVl0ejM3Y0Vjekdtd2FUUHlmY3I5dUZDRFZQNjdyRThkY1JwdHRicjR6MmExd0RUVkJsQnFOY3MtUWYyQ3BteXE1bGxGb3FTS0cwSS1yY1hqdzBn?oc=5)
+
+---
 
 ### [Malaria kills 50 in Tonj - Eye Radio](https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zZjNRTkI4QjRjRGZvV0stX0VtN3J6TDFyYnZLSjVVcVVsdFRib2NXWkc1RW5PWW9rRTdySXoxT28tNjc5Nl83MGRGVUxPajd5LWtCY25n0gFbQVVfeXFMTlN2TXRMbmUySVlTNFA5M2JTWmJnYnhPRzI3UDNwdUVnZlhndGx1N2JCY1NLTlhCSDhTQ1FCTDVtODFrOXkxNUFkS1plZzBKYWtHTjFzMmlubjUxYw?oc=5)
 
@@ -365,70 +429,6 @@ Source: [Telegraph and Argus](https://news.google.com/rss/articles/CBMimgFBVV95c
 2026-12-07
 
 Source: [Voxtrendy](https://news.google.com/rss/articles/CBMie0FVX3lxTFB1OFNfRGw1djhKNG1ZMmNmOEZtOHM0RHJjdFh0VU44QktMSWdiNnpTMXh2ajhaWDdQVGFtcEtQX3ZVYXl2RzdwVjBTZHJsTHNPZUxvcjJFcFZsS2NyS1BIYWFYSVI4SjJiSDBBNkNZLVpuTmJRM2V4TFZOYw?oc=5)
-
----
-
-### [For 74,000 years, malaria shaped where early humans could live in Africa. A study in Science Advances mapped how their settlements shifted around it - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMilwJBVV95cUxNUW1LMmIyXzhzMmpMeE9QYUoxNGV3c1dTQThrOXA4aEpWSDdUbm5Ma1FrOXNISHBXU1RpdmN4SGY1MEEwdlJ5bFJDa1RTTkhBeWM2NFBJRk5UZWlJdmJDWjUwc3p2cWhMejlIVXBPTEV6S2F2SW9VR1hpa3J2OGZCTDkxZURkbkZkZ1ZpRjFvaThVQXdaUVBsQWNid01aVUYyckNGVUUzb25wckJkcTQ0Wnd0OFVqSDU2OVRLU1VPbTFfOFJOb3dIVHQ2LVhfWWUzMDdYMnkzbGRkYl9oVVBWS1BmcGs3RGtGeTAwc2JGQnhZNjhaSnRwazd4cXlXc2VtVWxLT2h6bUpIWlpwT2dybmNsNUZyeVU?oc=5)
-
-2026-12-06
-
-Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMilwJBVV95cUxNUW1LMmIyXzhzMmpMeE9QYUoxNGV3c1dTQThrOXA4aEpWSDdUbm5Ma1FrOXNISHBXU1RpdmN4SGY1MEEwdlJ5bFJDa1RTTkhBeWM2NFBJRk5UZWlJdmJDWjUwc3p2cWhMejlIVXBPTEV6S2F2SW9VR1hpa3J2OGZCTDkxZURkbkZkZ1ZpRjFvaThVQXdaUVBsQWNid01aVUYyckNGVUUzb25wckJkcTQ0Wnd0OFVqSDU2OVRLU1VPbTFfOFJOb3dIVHQ2LVhfWWUzMDdYMnkzbGRkYl9oVVBWS1BmcGs3RGtGeTAwc2JGQnhZNjhaSnRwazd4cXlXc2VtVWxLT2h6bUpIWlpwT2dybmNsNUZyeVU?oc=5)
-
----
-
-### [Six employees at Frankfurt airport infected with malaria, one dies - Bota Sot](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeGZsU0hQRUw3SEZNWTJuSEpCcTFnVV81eVRjWHhCRmdPRjBJWVpMX1JkLTdYSDhncmVkWUJYSmFKRktvZ0QwQmlvekJ4OTF5WVVrY1NwajlKN194OFBnS0h3WHpTVDkwNjRjZ29XVTFQUUxhTzVxQ0VpYnVWSU5UNDRWZ1RnSm9kLXFYNXN0dVBqY2I5Y19XU0MzS1lobDMxRjhWYnI0aFc1OXBfSU0tUGI5V0hhY1BqNlJRYkg4Z3ljWmhIU3p4TGxUMS1QN3NsRTExa05QRHJ0dw?oc=5)
-
-2026-12-06
-
-Source: [Bota Sot](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeGZsU0hQRUw3SEZNWTJuSEpCcTFnVV81eVRjWHhCRmdPRjBJWVpMX1JkLTdYSDhncmVkWUJYSmFKRktvZ0QwQmlvekJ4OTF5WVVrY1NwajlKN194OFBnS0h3WHpTVDkwNjRjZ29XVTFQUUxhTzVxQ0VpYnVWSU5UNDRWZ1RnSm9kLXFYNXN0dVBqY2I5Y19XU0MzS1lobDMxRjhWYnI0aFc1OXBfSU0tUGI5V0hhY1BqNlJRYkg4Z3ljWmhIU3p4TGxUMS1QN3NsRTExa05QRHJ0dw?oc=5)
-
----
-
-### [Malaria antibody protects infants but weakens R21 vaccine response](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUDVMVWsyOHF3alRvTUpWTGxaS3pDaTZ2Rmc3Wkl5Q3lTUW92NW5VZnZsOUxiX3NmMG0wNkZrQi1HRTBjRUgxZDNuVUVhbWtYblRDMlRkNXVUMjB0VWxrSGFaay1uemRmZURqU1IyNXdvRkxZb05TUDR6b09yUE1hVnNVOFlIYXppOFF1SDRyRFE3Slh6Q1ZjSmpHc2wxc1lyRVMwZ0xqQjI0N1hLa3lFeEU1X0xLOGpJUllaaWZscnBOU2FxZGFCaTdldm5ZM3Nl?oc=5)
-
-2026-12-06
-
-Source: [GhanaWeb](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUDVMVWsyOHF3alRvTUpWTGxaS3pDaTZ2Rmc3Wkl5Q3lTUW92NW5VZnZsOUxiX3NmMG0wNkZrQi1HRTBjRUgxZDNuVUVhbWtYblRDMlRkNXVUMjB0VWxrSGFaay1uemRmZURqU1IyNXdvRkxZb05TUDR6b09yUE1hVnNVOFlIYXppOFF1SDRyRFE3Slh6Q1ZjSmpHc2wxc1lyRVMwZ0xqQjI0N1hLa3lFeEU1X0xLOGpJUllaaWZscnBOU2FxZGFCaTdldm5ZM3Nl?oc=5)
-
----
-
-### [NIGHTTIME HEALTH THREAT: Households urged to step up night protection vs mosquitos causing malaria filariasis - Panay News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ01tNkRudy1RMDMyU1NkVEo1ZVpqckgxaW9oNG9MeVJwVVVFUWZKNE1WS0gtWHVIc0lhZV9ybFVtUU9TeHI1UVhWZ1JOT3MybHZzWER6cFZRRHBqSVNzendtdVkwdTdSWnFueGIxLVpyOEI5N3M0emUxcS1ZNjlFdTNTSDlWQnd0UERUYkY2aEpqenlRMEstRjNPU29YQUxtc1NwMkNWRm5qZ2NNZm40b01weUNldTcxbElmcDIweTFuS29XdWozbTZ0bU9rYnlk?oc=5)
-
-2026-12-06
-
-Source: [Panay News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ01tNkRudy1RMDMyU1NkVEo1ZVpqckgxaW9oNG9MeVJwVVVFUWZKNE1WS0gtWHVIc0lhZV9ybFVtUU9TeHI1UVhWZ1JOT3MybHZzWER6cFZRRHBqSVNzendtdVkwdTdSWnFueGIxLVpyOEI5N3M0emUxcS1ZNjlFdTNTSDlWQnd0UERUYkY2aEpqenlRMEstRjNPU29YQUxtc1NwMkNWRm5qZ2NNZm40b01weUNldTcxbElmcDIweTFuS29XdWozbTZ0bU9rYnlk?oc=5)
-
----
-
-### [Alarm in Frankfurt, two dead from malaria, suspected infected mosquitoes were transported via flights from Germany - Bota Sot](https://news.google.com/rss/articles/CBMiiwJBVV95cUxONFZYM2xuNm1DWlpfS0pDc1NVZGxyQmJMdm1VdmZhZE1FbUo1R2wxM0Q4THFLaWVZNG51RVlNTVdWajRFRVFNU05pVjRTNmZ0bGpwMWFyNWlfY0FrWFE5UllfdjhCYVI1MnBFbXI2N1g4WXZCaWwzUWJOV1oxNWZEMnp3cGZvbFhZSWpsNUM2VWo3MFhkakNQalBUUkZ3MXdOM3BMcjFsTnJ3VlV3a3Y5dzktcGhkSElrUWM5a1VqMHFuQVVNMVRrTDdsTEtLVjZ0VHBWVjdrN1h3bUhDbFdvV053YW5XY1Fjdy00eGltbU1aYWFjQ1Yta1VBcXRpbzEwVk5zM2xGQlhXWVE?oc=5)
-
-2026-12-06
-
-Source: [Bota Sot](https://news.google.com/rss/articles/CBMiiwJBVV95cUxONFZYM2xuNm1DWlpfS0pDc1NVZGxyQmJMdm1VdmZhZE1FbUo1R2wxM0Q4THFLaWVZNG51RVlNTVdWajRFRVFNU05pVjRTNmZ0bGpwMWFyNWlfY0FrWFE5UllfdjhCYVI1MnBFbXI2N1g4WXZCaWwzUWJOV1oxNWZEMnp3cGZvbFhZSWpsNUM2VWo3MFhkakNQalBUUkZ3MXdOM3BMcjFsTnJ3VlV3a3Y5dzktcGhkSElrUWM5a1VqMHFuQVVNMVRrTDdsTEtLVjZ0VHBWVjdrN1h3bUhDbFdvV053YW5XY1Fjdy00eGltbU1aYWFjQ1Yta1VBcXRpbzEwVk5zM2xGQlhXWVE?oc=5)
-
----
-
-### [Do not be subjective with fevers after a trip to a malaria-prone area](https://news.google.com/rss/articles/CBMiswFBVV95cUxNendJNFNXdUNUNXZIWllGUE9jVEpaRFhaYk5vd2M5a1RaeVdWSXJFSnNyM0p5RlBkcmdLejdSdEFEeHBFbVQ2X2ttUXdzZ2Nnd0sxLW5oOG8xQkJhNHROODNyRDFlNm1Ua0o2Z2VNd200YzIzUm5Fb3VvUWQwLVlFQ3lFdkJVZ2VIM2dhSlNNUzczbGlaNGpaNi13TVA2end4VWZHeU9OUjNDR0pWWUR0cElIcw?oc=5)
-
-2026-12-06
-
-Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxNendJNFNXdUNUNXZIWllGUE9jVEpaRFhaYk5vd2M5a1RaeVdWSXJFSnNyM0p5RlBkcmdLejdSdEFEeHBFbVQ2X2ttUXdzZ2Nnd0sxLW5oOG8xQkJhNHROODNyRDFlNm1Ua0o2Z2VNd200YzIzUm5Fb3VvUWQwLVlFQ3lFdkJVZ2VIM2dhSlNNUzczbGlaNGpaNi13TVA2end4VWZHeU9OUjNDR0pWWUR0cElIcw?oc=5)
-
----
-
-### [Launch of Early Screening and Detection Initiative for Tuberculosis and Malaria in Ibb - وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lY3g0aUl4UzZGaHNwbjhaUmoxLWNZU2JueFQ1dnM2Q1AtM2lQZWVGRDJBYW8tOGhHYUk2US1ELUltQWc0M05za3lZYS1BRXM?oc=5)
-
-2026-12-05
-
-Source: [وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lY3g0aUl4UzZGaHNwbjhaUmoxLWNZU2JueFQ1dnM2Q1AtM2lQZWVGRDJBYW8tOGhHYUk2US1ELUltQWc0M05za3lZYS1BRXM?oc=5)
-
----
-
-### [𝐄𝐚𝐬𝐭𝐥𝐞𝐢𝐠𝐡 𝐕𝐨𝐢𝐜𝐞 𝐚𝐭 𝐍𝐢𝐧𝐞 - Busia County records 62 per cent drop in malaria prevalence - The Eastleigh Voice](https://news.google.com/rss/articles/CBMipAFBVV95cUxOejFJQjQ3cFB4NGRUcUc3bjRWVjc5RjFXZkFwalhHZThuTEZVWV9jU2pKbDh0SXNuaW5wVy1ZOTRJM3pjbjVJckUxa1pqOUxBRXY1RkRFcGlxZ2o5U3F2NHhEZEFrRTZ5U1R0Zl9DRmhaQkRNX1lodUZac1JrOHM0ZHJRdHNRUUFCTThYUkJxU1lMRWdvdU9uSERfdUpjNzNZeW5PWA?oc=5)
-
-2026-12-05
-
-Source: [The Eastleigh Voice](https://news.google.com/rss/articles/CBMipAFBVV95cUxOejFJQjQ3cFB4NGRUcUc3bjRWVjc5RjFXZkFwalhHZThuTEZVWV9jU2pKbDh0SXNuaW5wVy1ZOTRJM3pjbjVJckUxa1pqOUxBRXY1RkRFcGlxZ2o5U3F2NHhEZEFrRTZ5U1R0Zl9DRmhaQkRNX1lodUZac1JrOHM0ZHJRdHNRUUFCTThYUkJxU1lMRWdvdU9uSERfdUpjNzNZeW5PWA?oc=5)
 
 ---
 
