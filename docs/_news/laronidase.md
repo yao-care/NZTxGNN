@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Laronidase. 1 predicted indications."
 permalink: /news/laronidase/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Laronidase News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Laronidase?">
-<strong>Laronidase</strong> currently has <strong>30 news articles</strong>, with 1 predicted indications.
+<strong>Laronidase</strong> currently has <strong>33 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,37 @@ This page combines the AI-predicted indications for Laronidase with the latest h
 <p><a href="{{ '/drugs/laronidase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (33)
+
+### [Villena's 20th San Silvestre Christmas race to raise funds for Sanfilippo syndrome - Euro Weekly News](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNXRhNEdENXNDcHlRWnRoZHZfYURVeDlDX08wMzA1WkpmUjhEdG1UeVNibXZHcm9rR1dwMXI2eWZ0aG1zUFpaY3RGZVFCb1V5R1VtZ1hVemFDaFNJRzNMMGtiTFdBdEl3X1JJNVdBVnJYNFIxYTJKZzk5ZzRWb1VKZ25TVElQazFJbUlEU0Q4S0RmWlJlcmliNFJ2TUhqd285QW13dHkzSzRzZ29rN2xTZEtZWFh6ZmtzMExaWU55RU9WTEhuS1hJNnppbDF1XzZXZGYxMW5ORjFfendtdGxhaXFlQ24?oc=5)
+
+2026-12-23 <span class="news-indication-tag">sanfilippo syndrome</span>
+
+<span class="news-basis">Link: “sanfilippo syndrome” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [Euro Weekly News](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNXRhNEdENXNDcHlRWnRoZHZfYURVeDlDX08wMzA1WkpmUjhEdG1UeVNibXZHcm9rR1dwMXI2eWZ0aG1zUFpaY3RGZVFCb1V5R1VtZ1hVemFDaFNJRzNMMGtiTFdBdEl3X1JJNVdBVnJYNFIxYTJKZzk5ZzRWb1VKZ25TVElQazFJbUlEU0Q4S0RmWlJlcmliNFJ2TUhqd285QW13dHkzSzRzZ29rN2xTZEtZWFh6ZmtzMExaWU55RU9WTEhuS1hJNnppbDF1XzZXZGYxMW5ORjFfendtdGxhaXFlQ24?oc=5)
+
+---
+
+### [FDA asked to OK first Sanfilippo type B treatment for use in US - Sanfilippo Syndrome News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQktUQ0pOeEw0dXFoNGk0U1JoejJGbFJObE9MUXVUcUxLczB3azJ5ZHpPeENtNGtkT1NYa0F2bUItU2ZaRG9YalItenp6TWJuYzJkUVpQeVVjNEtLSFZkY1RyMUpWNkNBTjZ0QnBidVFuY0ZIcGRYTUpDN3N4aXliOWIwdVpDZlJ4MG11T2VmTGVoU3pJX2dUNHU5SUl5eTljQU8yVTViQnZBZw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">sanfilippo syndrome</span>
+
+<span class="news-basis">Link: “sanfilippo syndrome” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [Sanfilippo Syndrome News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQktUQ0pOeEw0dXFoNGk0U1JoejJGbFJObE9MUXVUcUxLczB3azJ5ZHpPeENtNGtkT1NYa0F2bUItU2ZaRG9YalItenp6TWJuYzJkUVpQeVVjNEtLSFZkY1RyMUpWNkNBTjZ0QnBidVFuY0ZIcGRYTUpDN3N4aXliOWIwdVpDZlJ4MG11T2VmTGVoU3pJX2dUNHU5SUl5eTljQU8yVTViQnZBZw?oc=5)
+
+---
+
+### [John B. Sanfilippo & Son, Inc. Market Cap – SWB:JO1](https://news.google.com/rss/articles/CBMidEFVX3lxTFB1aXo0cThKU0hPRnRLQkJ0aU9KTzNoTG8yYVRtQ0ZncVd0d0x1RnZlb2FkN2dObDdyNDJmTm1GUm9rcWdReXpUQU85cFNpYzFMWUJFNGdqSVpZRUVodDI1QmtxSl9WUkRlNmxyNHlHbl9TcFpX?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Sanfilippo</span>
+
+<span class="news-basis">Link: “Sanfilippo” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMidEFVX3lxTFB1aXo0cThKU0hPRnRLQkJ0aU9KTzNoTG8yYVRtQ0ZncVd0d0x1RnZlb2FkN2dObDdyNDJmTm1GUm9rcWdReXpUQU85cFNpYzFMWUJFNGdqSVpZRUVodDI1QmtxSl9WUkRlNmxyNHlHbl9TcFpX?oc=5)
+
+---
 
 ### [John B. Sanfilippo & Son, Inc. (JBSS) Stock Forecasts - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMikwFBVV95cUxOaFNKVm9xR01RdkZqb2xPS0JVWjFMQW1tZExyVjJ4NERHMXJwT3QwT0RVWEpFb3NxQ3lkM3Z2VWVCb3FZZnNWSmZpOWNkOFo4aVQtdHNjTjM0Z0xiX2JPRnZhRk9fRzVUWWFmOHhPYjZQeXVwVThoYmk5Mm1UdHBtQnNMYy1VNllNZXJJUmp3MlhMMWs?oc=5)
 

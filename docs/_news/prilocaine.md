@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>papillary conjunctivitis</li>
-<li class="indication-matched">manic bipolar affective disorder<span class="indication-tag">📰 manic episode</span></li>
+<li>manic bipolar affective disorder</li>
 <li>bronchitis</li>
 <li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
 <li class="indication-matched">neuralgia<span class="indication-tag">📰 neuralgia</span></li>
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Adults With Atopic Dermatitis Had More Positive Patch Reactions in Study](https://news.google.com/rss/articles/CBMingFBVV95cUxOLVlxNWwzLUl6dnduX1JrNUtIV3NaZ0g2ekZzWjRQU3AxblFyY3UxUDhXRVl2dXlwVlJGNzBQbURPaFpCd2VRTXhwWXU2bWV2Y0F1VENJejh5YTVLOEJTUGZZQ2xlemRRSTBQS2NCMzZWdGhwcUlXZzRSckFuelFwVHZCb0JGTHRYTDU0YWxrdjVUc0xYdWxEbnI0dFF1dw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOLVlxNWwzLUl6dnduX1JrNUtIV3NaZ0g2ekZzWjRQU3AxblFyY3UxUDhXRVl2dXlwVlJGNzBQbURPaFpCd2VRTXhwWXU2bWV2Y0F1VENJejh5YTVLOEJTUGZZQ2xlemRRSTBQS2NCMzZWdGhwcUlXZzRSckFuelFwVHZCb0JGTHRYTDU0YWxrdjVUc0xYdWxEbnI0dFF1dw?oc=5)
+
+---
 
 ### [Health & Wellness: Motion is Lotion: When nerve pain brought life to a halt, surgery got things moving again - Up and Coming Weekly](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZFVjUTFwd25aQng5YU5ycFBqSzhxY1g3RFQ2cDNOV2tkeUpzeUd0Mnh6d2s3WG9Lck05X19ydHRzeUNSUmFFTF93UEZMZC1GWW9fUFM2WEFLczZJT3h0TVIwc0NlaEpJcTB5V0JHVG9oendabWpvcGVBMFRuRTE0VHh4cG14TzZHX1pORjd3VFdHVTRUZVN5bm11aWJ2OVJFa2VueFdRTEo1eXg5ei01R3AwV3Nxa0JlekQ5T2h5V3YtX3JRYkpDR2NjWEZyUTBwZlc5Rzl3cnlEczRtT1NoZVNQRDhuS2dzTGZodTUtSG8weFE?oc=5)
 
@@ -531,16 +541,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxNeFhQdX
 <span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
 
 Source: [Vademecum](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOU2V1VHQwelQxc1BmRnpTeXctMTVTLVRQYnItdkU0M3VnQkIwSkE5M1hwVzJWdkRhWU16T2QyeDdrSlVzYkY4aXc1OVNoaE9lQmZrWFlNTkRGOVNqQTA4Y1F1T2Vnc3lTZHRYb0tGQTZXR3IyOG9TdUVFRVYtVW1CRXU2RThPTUFRSW1XZVRTN3pfTkJPTGdnclR5WVo0Q2RiZjRnSWc1eGsxTkZEUHo2UndCQ04zS1RMS1o2SEFIM2FoTkR4bHI0TERBdDlKOFl1UmlOZHhWTloxdWplZHdxS3NNNHo2aUpySWlHTlNsUFd1bjg?oc=5)
-
----
-
-### [Manic episode with substance use in Minneapolis, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMVhrOGl1dW5pY1U0SUZKbk90NGFkUXRDMkdieXdwQnlyeUR5REl4N0ZuNlM1V2Z0NVBjOEJuazF3U0FDNXdES1NyQVpNaDJKbDZtaEVWTVpVbC1aS1FFdVU4a1EySWVzYkxseGdueFdzYkpEV2N3S0pPMWpldFRZYlZ5TGgxMDI1eTFBWmF6QXpvZzQwSXItRzhfQ3VlaTNPTEZXemJrcGJZczFTSUQ3ZEhNaTNyalBRakRRbnY3RWFSZw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">manic episode</span>
-
-<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMVhrOGl1dW5pY1U0SUZKbk90NGFkUXRDMkdieXdwQnlyeUR5REl4N0ZuNlM1V2Z0NVBjOEJuazF3U0FDNXdES1NyQVpNaDJKbDZtaEVWTVpVbC1aS1FFdVU4a1EySWVzYkxseGdueFdzYkpEV2N3S0pPMWpldFRZYlZ5TGgxMDI1eTFBWmF6QXpvZzQwSXItRzhfQ3VlaTNPTEZXemJrcGJZczFTSUQ3ZEhNaTNyalBRakRRbnY3RWFSZw?oc=5)
 
 ---
 

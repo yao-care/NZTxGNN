@@ -88,6 +88,14 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdHFyeEFWN
 
 ---
 
+### [Gilead’s Zenddmya Becomes Latest CAR T Option for Multiple Myeloma Patients](https://news.google.com/rss/articles/CBMisgFBVV95cUxPM0djNjBYRzVpbXliN1F5ZkNsMlJXdGJiM09uNWtrY1EyX2JLcDcyRDRrbk5FaHRkTDF5eDVpejlBdWlIOWZMV18tN0lxbVNTaFhEMDdINW5NVUEwaUFYMEFmTFM4RzRpa0dWNTFxREJZandGa0xwdm9JWDI1bGRnWEtUSnFIUDdQdGotMVB1d1RIWEhsSi1fdWFUVm1NbGhtNXczdEJfRVYwalphdDBpM2Vn?oc=5)
+
+2026-12-22
+
+Source: [GenomeWeb](https://news.google.com/rss/articles/CBMisgFBVV95cUxPM0djNjBYRzVpbXliN1F5ZkNsMlJXdGJiM09uNWtrY1EyX2JLcDcyRDRrbk5FaHRkTDF5eDVpejlBdWlIOWZMV18tN0lxbVNTaFhEMDdINW5NVUEwaUFYMEFmTFM4RzRpa0dWNTFxREJZandGa0xwdm9JWDI1bGRnWEtUSnFIUDdQdGotMVB1d1RIWEhsSi1fdWFUVm1NbGhtNXczdEJfRVYwalphdDBpM2Vn?oc=5)
+
+---
+
 ### [Targeting a better future for underserved multiple myeloma patients](https://news.google.com/rss/articles/CBMiiwFBVV95cUxONThKeUV1S21aMk9ZYnh1WG5HSTJITUFsVVVScVVBbXoxWXp6eXB3elZZU0FiZUd6NDk0cW4weXdPVkxEV0VwcGFLRXp4dElUTWMzQkctZmFSTkpSSEtFY20yQWlkc09LTDRqU2s0aTJlU2czOW9uQkkxYlV2T1V5RjJTUlEwZThRd3ow?oc=5)
 
 2026-12-19
@@ -421,14 +429,6 @@ Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMizAFBVV95cUx
 2026-12-07
 
 Source: [UT MD Anderson](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSUY1c3pXckh4OHdtUTJPQ08xZGlRSnVzazlUTDBKOWhlbFdQQ3RUZkZVOW9SUG1ZeXAwMFhOeEszMWRIcXV5aUpad3ktS0xDdVo3THRVbDlxOWpTWDk3MlFMY2RQWXZoUDBfUDdtV0FaLUFBOUpiZU9hcHlRNUQxSHVGaUlWWFkwNi1QQy1OTDhQanU3aGdUWVBSRU83UzI3TkZnMU14T3Nndkw5NTR1RnZoNlE?oc=5)
-
----
-
-### [The evidence reshaping multiple myeloma care ahead of ASH 2026 - Fierce Pharma](https://news.google.com/rss/articles/CBMihgFBVV95cUxQOTdpaHpIMEV5X2VaLVdkcWFUWnk5QVVsRkt3a1pQa2tmc0tHbFRoVVp5YUJfU1JURmJzb21YUTQ1a3JONkFERXV2bEhKbWg1bHhxdkN4aXhnWGhUU1E0dEg0di00Zm4xdUVuT2dPMTczRFpNc2xDazlaWXRVWUxmbkdQWWU4QQ?oc=5)
-
-2026-12-07
-
-Source: [Fierce Pharma](https://news.google.com/rss/articles/CBMihgFBVV95cUxQOTdpaHpIMEV5X2VaLVdkcWFUWnk5QVVsRkt3a1pQa2tmc0tHbFRoVVp5YUJfU1JURmJzb21YUTQ1a3JONkFERXV2bEhKbWg1bHhxdkN4aXhnWGhUU1E0dEg0di00Zm4xdUVuT2dPMTczRFpNc2xDazlaWXRVWUxmbkdQWWU4QQ?oc=5)
 
 ---
 

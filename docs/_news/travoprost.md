@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 
 ## Related News (50)
 
+### [A woman from the coastal region shares tips on choosing fresh scad fish amidst price controversy.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNjNFTGRqNXlnSURwUURwTnppUF9TYU9NbEtEVnFEWGg1aEdWZ1Z1LTVwY01ON2QzaTNTZHBVYUpvdHF2MF9Pd0prdFNGdnpHOUtRUnpOYUFydlQ5Rk95LUtNdlJhMzV6Z2pWRnh6VzlnN2VlMXpYczVtWlI1aTdLNThzd3lOVFUwZ1dZWkZ0cmxfSUlUV2JGVmh2NThxcFk?oc=5)
+
+2026-12-23 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNjNFTGRqNXlnSURwUURwTnppUF9TYU9NbEtEVnFEWGg1aEdWZ1Z1LTVwY01ON2QzaTNTZHBVYUpvdHF2MF9Pd0prdFNGdnpHOUtRUnpOYUFydlQ5Rk95LUtNdlJhMzV6Z2pWRnh6VzlnN2VlMXpYczVtWlI1aTdLNThzd3lOVFUwZ1dZWkZ0cmxfSUlUV2JGVmh2NThxcFk?oc=5)
+
+---
+
+### [‘Common Threads’ connects Atlanta History Center’s archives with SCAD student designers - ARTS ATL](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTWhuTVVoek5lUzBuSUZDLUlUZVFWWXkyTDFCR0VTNHVXdXA4aU1oTGc5cWJZTmIyV3hvZUg1NkU0NUdmQldCbW84MGw1UTZxNG5yeUt2OFVuWHM5TGhsdTZJLTBRVy0zOGo1M3BFZHZ3RkZhbGVBb2k4SmJEb19SNXc5RXBGaDFOT0F0Sjk0M2pweFoyOFZtR2ZPaTA3UGhzRzBLQXptVWdGR2N1dUE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [ARTS ATL](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTWhuTVVoek5lUzBuSUZDLUlUZVFWWXkyTDFCR0VTNHVXdXA4aU1oTGc5cWJZTmIyV3hvZUg1NkU0NUdmQldCbW84MGw1UTZxNG5yeUt2OFVuWHM5TGhsdTZJLTBRVy0zOGo1M3BFZHZ3RkZhbGVBb2k4SmJEb19SNXc5RXBGaDFOT0F0Sjk0M2pweFoyOFZtR2ZPaTA3UGhzRzBLQXptVWdGR2N1dUE?oc=5)
+
+---
+
 ### [FDA Approves Mineralys Hypertension Drug, Rival to a New AstraZeneca Pill - MedCity News](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTjMwS1BscDBXa0xKSWh0ek1fcncyUk01Szladkt5Y3FYZWVjTDdrWWQ2ZzhZME1nM2NDSkhVRnZadHEwTWJtNWNFVTNsajhKRi1lS1JFQUYyZXIyT2ota09aSy1aWmx0WkZlRThZZzI0T0YycFJOazlmYlZTbkRWd3NpclVnQmpJbFhxRW5aZzZUYkFndktaWmxobmJlMXg4ajRnbnd3ZklCWldxSVJfcGhSeXhpTjFfeTJOcUpTdXo0UDNxNzBVRm0zczZxZlhVRExlRg?oc=5)
 
 2026-12-21 <span class="news-indication-tag">hypertension</span>
@@ -61,6 +81,16 @@ Source: [MedCity News](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTjMw
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMilAFBVV95cUxQMmhVX2pqMk1SODkwZ3FxeGRpcjhDZFpWeGZlSVIzUGZzMndNZTBwamljZlNTUlRIVnZPaXJZUlMteXA5V1NhN2Vkc3RGM3lFT0JCMXBwRENpV1h0X1ZBTjI4RkgtZnQ0OFFXQnpJS3FBX2MxcGdnMFRuS0kwaWJPcmcxU1BQMjJXTXYwdlNrZlR2OFZG?oc=5)
+
+---
+
+### [A new exhibit at the Atlanta History Center pairs SCAD student designs with historical fashion - Atlanta Magazine](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWWRGa3E4WGJZUE9BcTZhbmdnaGJKNzg2Y2hSRnUxQnNYR0tiQWh5Zm52STJfb2phUjJBamt2ZERBREI5Z1lJbEhLNTRTaFJUTWV3SFQ2Tl85ZVBoVXg1RDdfSEdpRmowSWxSeTQ2Uk02OEdaWHk3U1RsSm1ZUjlzNzdZOC05U29zWDE4NGZvVVZOOW1mQ29jeDZ3aURZd0E1NEFqYk1yejgySGVYQ2lJeG9KR3JoWUVzVllXUGxwWTFRNXMyNGJyLXNjZ1ZyN1Zi?oc=5)
+
+2026-12-21 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [Atlanta Magazine](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWWRGa3E4WGJZUE9BcTZhbmdnaGJKNzg2Y2hSRnUxQnNYR0tiQWh5Zm52STJfb2phUjJBamt2ZERBREI5Z1lJbEhLNTRTaFJUTWV3SFQ2Tl85ZVBoVXg1RDdfSEdpRmowSWxSeTQ2Uk02OEdaWHk3U1RsSm1ZUjlzNzdZOC05U29zWDE4NGZvVVZOOW1mQ29jeDZ3aURZd0E1NEFqYk1yejgySGVYQ2lJeG9KR3JoWUVzVllXUGxwWTFRNXMyNGJyLXNjZ1ZyN1Zi?oc=5)
 
 ---
 
@@ -111,6 +141,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnR1I4NWVZM3
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [Texas Public Radio | TPR](https://news.google.com/rss/articles/CBMiywFBVV95cUxOR2pORi1hLVUtckZCSFZiLVJPaHN2cFJwTWFKdVE0XzdwdDRRLVhTbjVoUTU2cmtRdjJNdmJvNzRWNVBoVXdQNFZrbk5nYmtfOUk2OWI4eUhzR1BsV0VNaFctWndVT2FvRjIyMlAzNEZWeEE1VXZ0NFFVMF9IUUUtc0g0TVYxZ054dGRSVUxjR2Y4QVgteUVCbnVSQk1JY00xWWZMY2hycVk2ZXZ1Rk12aDN3Q09HelZUbHNBLW9HeFBoTnZkWjdzdnhIVQ?oc=5)
+
+---
+
+### [MKA Welcomes Tony Award Winner Leslie Odom Jr. and SCAD President Paula Wallace - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYm5MUGFMSnhacFp4cm5SRzQ4cEhjX2tDUm9MRlhvbTdHWTVMZFp1SG5OMmhjMS1CZFN6eU5zaDV5RTRxTEVmSThXcFRaanZQanZTekJ6SGVDejVfQnpqYzVSVko2M2tWV1JpbFRUTUJRT3llem44X0NRR3h4bUdPaFNxM1IwNko1Y211ZGJ3MGhhRWREUktHV0hfdjBiaU5fT3ZrRnlwMzdmYkZuX0k0MUFYYW1JNTBXTHktRTVIc0trWVdDMy0zQnJuTEdGbm1ROTRoT2NjOXc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYm5MUGFMSnhacFp4cm5SRzQ4cEhjX2tDUm9MRlhvbTdHWTVMZFp1SG5OMmhjMS1CZFN6eU5zaDV5RTRxTEVmSThXcFRaanZQanZTekJ6SGVDejVfQnpqYzVSVko2M2tWV1JpbFRUTUJRT3llem44X0NRR3h4bUdPaFNxM1IwNko1Y211ZGJ3MGhhRWREUktHV0hfdjBiaU5fT3ZrRnlwMzdmYkZuX0k0MUFYYW1JNTBXTHktRTVIc0trWVdDMy0zQnJuTEdGbm1ROTRoT2NjOXc?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Source: [NYU Langone Health](https://news.google.com/rss/articles/CBMiwwFBVV95cU
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mTmRTYjY3LTZnVC1xYnlLM2tWakpabncxS3k1ZEpISllPRWEwSkhLSlJoYi1nXzRSaXZQQUdydjl4UzFtRDFTYmtVa2lRQ29yRXhickFSZGQxX1pF?oc=5)
-
----
-
-### [The Pulmonary Hypertension Foundation expands the funding of PASION-HP and EMPATHY](https://news.google.com/rss/articles/CBMivwFBVV95cUxQSmNiR3NpMWlTTDlEUVhNNGlBRXNIY3kxVGhUU0NET1p5Y0Ntcm8zSmtzeFY1VFJDVUp2WE5MS1ZKN28yTG80ekNzeDNOXzJLbjgzLUdfNFhXZXktWERfWDhQaGFLN0hQWjQtZlpRX1ZmUDFfRTJDVm51allVTXdSdmVpSXlFbkJzT09MNlFBXzlvSkRyLWdKU3EyVVF5aTVvWEwzeGxDTk45bGdfMDRHYkY0Nk5fZ1ZxUWRvTWJnVdIBvwFBVV95cUxQSmNiR3NpMWlTTDlEUVhNNGlBRXNIY3kxVGhUU0NET1p5Y0Ntcm8zSmtzeFY1VFJDVUp2WE5MS1ZKN28yTG80ekNzeDNOXzJLbjgzLUdfNFhXZXktWERfWDhQaGFLN0hQWjQtZlpRX1ZmUDFfRTJDVm51allVTXdSdmVpSXlFbkJzT09MNlFBXzlvSkRyLWdKU3EyVVF5aTVvWEwzeGxDTk45bGdfMDRHYkY0Nk5fZ1ZxUWRvTWJnVQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Demócrata](https://news.google.com/rss/articles/CBMivwFBVV95cUxQSmNiR3NpMWlTTDlEUVhNNGlBRXNIY3kxVGhUU0NET1p5Y0Ntcm8zSmtzeFY1VFJDVUp2WE5MS1ZKN28yTG80ekNzeDNOXzJLbjgzLUdfNFhXZXktWERfWDhQaGFLN0hQWjQtZlpRX1ZmUDFfRTJDVm51allVTXdSdmVpSXlFbkJzT09MNlFBXzlvSkRyLWdKU3EyVVF5aTVvWEwzeGxDTk45bGdfMDRHYkY0Nk5fZ1ZxUWRvTWJnVdIBvwFBVV95cUxQSmNiR3NpMWlTTDlEUVhNNGlBRXNIY3kxVGhUU0NET1p5Y0Ntcm8zSmtzeFY1VFJDVUp2WE5MS1ZKN28yTG80ekNzeDNOXzJLbjgzLUdfNFhXZXktWERfWDhQaGFLN0hQWjQtZlpRX1ZmUDFfRTJDVm51allVTXdSdmVpSXlFbkJzT09MNlFBXzlvSkRyLWdKU3EyVVF5aTVvWEwzeGxDTk45bGdfMDRHYkY0Nk5fZ1ZxUWRvTWJnVQ?oc=5)
-
----
-
-### [New hope for babies suffering from glaucoma - Hyderabad Mail](https://news.google.com/rss/articles/CBMikwFBVV95cUxOYl9jbFg0Rl9zZEI2RWw1YXRNRUFlaVlJYk9SZ1ZTUXpVRl8wdUdpVEhsdkJPQ01DcExDdEprOGo0NEREQ05LbnVuUWM0dzF5SWo0WUxPTmk3bjYxRm9paXFtSS1NSUxlZkpkM0FsdEo3eTlQN2FOMW9hV29COExLdmwzMXdnMktGRFNWTjdwRndCMzA?oc=5)
-
-2026-12-11 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Hyderabad Mail](https://news.google.com/rss/articles/CBMikwFBVV95cUxOYl9jbFg0Rl9zZEI2RWw1YXRNRUFlaVlJYk9SZ1ZTUXpVRl8wdUdpVEhsdkJPQ01DcExDdEprOGo0NEREQ05LbnVuUWM0dzF5SWo0WUxPTmk3bjYxRm9paXFtSS1NSUxlZkpkM0FsdEo3eTlQN2FOMW9hV29COExLdmwzMXdnMktGRFNWTjdwRndCMzA?oc=5)
-
----
-
-### [Growth in the Smart Contact Lenses Market Fueled by Expected Increase in Glaucoma Cases](https://news.google.com/rss/articles/CBMinAFBVV95cUxQMEcwOVMycEpuZVI3dVlnWHhSd04xR2NqclJ1bGVyUVpoMUdIZUNRbC15MmpMNDdaX0tJWnZ2dFVEVnhjbXVBQlYwSldJNHByMGNIdG5Uc25xSFBfajRFNnBRNmg3VEgwaV93dDV3eTAxaXFwZEVlQW5nX3FWVzhpaHdIZlJkXzZTd09ZMlVaN3ZsNmJCV08tU2w0aEw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQMEcwOVMycEpuZVI3dVlnWHhSd04xR2NqclJ1bGVyUVpoMUdIZUNRbC15MmpMNDdaX0tJWnZ2dFVEVnhjbXVBQlYwSldJNHByMGNIdG5Uc25xSFBfajRFNnBRNmg3VEgwaV93dDV3eTAxaXFwZEVlQW5nX3FWVzhpaHdIZlJkXzZTd09ZMlVaN3ZsNmJCV08tU2w0aEw?oc=5)
-
----
-
-### [Glaukos' iDose TR Glaucoma Implant Gains Medicare Coverage From Five of Seven Contractors](https://news.google.com/rss/articles/CBMilgFBVV95cUxOTUlNSW1FOWIzSC0tTThUMW5FQTNLNUdwQzZvdzFzYWZOWUI1ejlXaGlwMkcyM0dnV2pHeVBtamFQM0I3TVFrYzhLR1VyVjFCNUZEbzNNV3JpLTZLZzhSdVZyRFlOeHphZWd3cDNBeVFqV0lJT3Jqa1B4UEVyZjRadVFWNVA0UVBkS1JoLVc5OG05eUFodEE?oc=5)
-
-2026-12-10 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMilgFBVV95cUxOTUlNSW1FOWIzSC0tTThUMW5FQTNLNUdwQzZvdzFzYWZOWUI1ejlXaGlwMkcyM0dnV2pHeVBtamFQM0I3TVFrYzhLR1VyVjFCNUZEbzNNV3JpLTZLZzhSdVZyRFlOeHphZWd3cDNBeVFqV0lJT3Jqa1B4UEVyZjRadVFWNVA0UVBkS1JoLVc5OG05eUFodEE?oc=5)
 
 ---
 
