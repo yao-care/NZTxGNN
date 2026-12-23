@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Moxifloxacin?">
-<strong>Moxifloxacin</strong> currently has <strong>32 news articles</strong>, with 9 predicted indications.
+<strong>Moxifloxacin</strong> currently has <strong>33 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Moxifloxacin with the latest
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (33)
 
 ### [MGUS on Your Blood Test: 3 Questions to Ask Your Doctor](https://news.google.com/rss/articles/CBMiQkFVX3lxTE04Z3g5eUM1elFySnNvYkdaS3lrVS1idTY3N2hpMGx3a1dQSE16SzJRdExfbUtuOGRrV2poVEYwTFNVUQ?oc=5)
 
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Moxifloxacin with the latest
 <span class="news-basis">Link: “MGUS” → predicted indication “monoclonal gammopathy” (L5)</span>
 
 Source: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE04Z3g5eUM1elFySnNvYkdaS3lrVS1idTY3N2hpMGx3a1dQSE16SzJRdExfbUtuOGRrV2poVEYwTFNVUQ?oc=5)
+
+---
+
+### [‘I had three baths on Christmas Day to relieve the pain for my bad back – it turned out to be incurable blood cancer’ - Ireland Live News](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbGxJOEREaEpVY1B1WmxMMldzX2hDRk5yVWx1NThhN1dMbkhibFFDMW9US295OFN0RkRnQjRTNzBtNW9nemF4eTVocGlXck9LVlpZakVYemNiUW5wdkZZZnh4UXpGaGlMUHlkbzZlVUNfX05JbVNTLTV2VFd0Sk9aZG84RldYWmp0LXg2dkFMVnF2SHg0aWFfaC12S0VIMU9oZ19UUDMxbDJ1MF9zT1RaVTAwLUp0TVlfQ0dpQm0tZzNfMDVoakFkY2NBSk5YcUdoS3Nxck9jbzVvNldNcXRTMXNfUzNrZG1FMzlseUEwZWF6Zk5XdU9r?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [Ireland Live News](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbGxJOEREaEpVY1B1WmxMMldzX2hDRk5yVWx1NThhN1dMbkhibFFDMW9US295OFN0RkRnQjRTNzBtNW9nemF4eTVocGlXck9LVlpZakVYemNiUW5wdkZZZnh4UXpGaGlMUHlkbzZlVUNfX05JbVNTLTV2VFd0Sk9aZG84RldYWmp0LXg2dkFMVnF2SHg0aWFfaC12S0VIMU9oZ19UUDMxbDJ1MF9zT1RaVTAwLUp0TVlfQ0dpQm0tZzNfMDVoakFkY2NBSk5YcUdoS3Nxck9jbzVvNldNcXRTMXNfUzNrZG1FMzlseUEwZWF6Zk5XdU9r?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "blood cancer (hematopoietic and lymphoid system neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 28 articles, 1 related drugs."
+description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 29 articles, 1 related drugs."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # blood cancer (hematopoietic and lymphoid system neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (hematopoietic and lymphoid system neoplasm)?">
-<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
+<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>29 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (28)
+## Related News (29)
+
+### [‘I had three baths on Christmas Day to relieve the pain for my bad back – it turned out to be incurable blood cancer’ - Ireland Live News](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbGxJOEREaEpVY1B1WmxMMldzX2hDRk5yVWx1NThhN1dMbkhibFFDMW9US295OFN0RkRnQjRTNzBtNW9nemF4eTVocGlXck9LVlpZakVYemNiUW5wdkZZZnh4UXpGaGlMUHlkbzZlVUNfX05JbVNTLTV2VFd0Sk9aZG84RldYWmp0LXg2dkFMVnF2SHg0aWFfaC12S0VIMU9oZ19UUDMxbDJ1MF9zT1RaVTAwLUp0TVlfQ0dpQm0tZzNfMDVoakFkY2NBSk5YcUdoS3Nxck9jbzVvNldNcXRTMXNfUzNrZG1FMzlseUEwZWF6Zk5XdU9r?oc=5)
+
+2026-12-22
+
+Source: [Ireland Live News](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbGxJOEREaEpVY1B1WmxMMldzX2hDRk5yVWx1NThhN1dMbkhibFFDMW9US295OFN0RkRnQjRTNzBtNW9nemF4eTVocGlXck9LVlpZakVYemNiUW5wdkZZZnh4UXpGaGlMUHlkbzZlVUNfX05JbVNTLTV2VFd0Sk9aZG84RldYWmp0LXg2dkFMVnF2SHg0aWFfaC12S0VIMU9oZ19UUDMxbDJ1MF9zT1RaVTAwLUp0TVlfQ0dpQm0tZzNfMDVoakFkY2NBSk5YcUdoS3Nxck9jbzVvNldNcXRTMXNfUzNrZG1FMzlseUEwZWF6Zk5XdU9r?oc=5)
+
+---
 
 ### [Dunoon and Cowal blood cancer fundraisers thank community for continued support - Dunoon Observer and Isle of Bute News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd0lRU1F2Z0I4T0xjR2VPQm45NFRmTnpwT1Vqd0lJZWhyY250M1RtSHY1bDZfdFBjcDZLbGZLYWhkeXE5M2JEUzBXTlFWcWgtNDI1Y2hjVVdVUldiR05oN01ia1c0ajQzNTBvN3E0d0J5UE5NUTdBUEo3UlFUTi1zdDZObmdPNFRpLUgxTG01VDZYZENWWWlSRWFUakh0Qm1DcU51MThKamdDZ3M?oc=5)
 

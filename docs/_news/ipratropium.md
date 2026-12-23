@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Ipratropium?">
-<strong>Ipratropium</strong> currently has <strong>28 news articles</strong>, with 9 predicted indications.
+<strong>Ipratropium</strong> currently has <strong>31 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,15 +41,25 @@ This page combines the AI-predicted indications for Ipratropium with the latest 
 <p><a href="{{ '/drugs/ipratropium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (31)
 
-### [Tennessee Woman Calls Out CVS Pharmacist for Eating Peanut Butter M&M’s Before She Suffered an Alleged Severe Allergic Reaction: ‘You’re Going to Be Fine’ - The Nerd Stash](https://news.google.com/rss/articles/CBMihAJBVV95cUxPbFhTM2YtTm4weFNNTEhWNWFnTVo3MDBFdjFwcjhUOVpOWmVpWGx4NHNMRmhPWUdGNF8xSWJSSXVmTDYycXFFLXg0c1BaVUZYdDZnUGh4eHZVNXVEVGgzU0RXTTlBUlp0cXp2eTZMU1U4dXZPT0NNYV9Sb3dGRTg5Ul9PWU0zUTRyY2NOdTE4VUdYc3ZudnZMZS11M1Qzbm9IYlgxSWJQYUhDQVRYYThSZFdQZ0hIbWxRVF9wM2hPZG1uaFJNYy1PSEhpS2QzR21weXVtOFZOZndaSGprcHlna1hXN3l0Z3ZCUHVtWUF1bEtCUVF3MnZYbThCczlmd2hxVENTVw?oc=5)
+### [Tennessee Woman Calls Out CVS Pharmacist for Eating Peanut Butter M&M’s Before She Suffered an Alleged Severe Allergic Reaction: ‘You’re Going to Be Fine’ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiogJBVV95cUxOYllvWThwRVpnX1p4cFdMMlhLbl9kZkpOR2lNU19aWm0zeVFldEN5Mm1JbWNDQk5kV0tDRFhuVEI0SDMySGJ1eDVqeldmS3VPdGVxYUN5M0VoMTAzV04wUlhBSUR6a25tZXZ6SE5qbVo5a0ROdnpSbS1ZQzhLYnFDNW00RWhma2l3VU4xUVhLcnBfNVV5VC1xTHBzN2ZlQWtaUTV4TzB2eHJQN09oR2dLVjZJeFdtak1PZFNnS0h3SVNTZFNKT3ZHR0VWS3FGYjVKRy1rdUxLQjRSU2NXR2RvZHVqVk5DMF9iSkxZZHNpUVhwN1pUX19TdlpVaHNZVkhfVmFqRXJsOEJoY0FNWnFMQzNJbHNLSVR1RDdLUDh3RGVsQQ?oc=5)
 
 2026-12-23 <span class="news-indication-tag">severe allergic reaction</span>
 
 <span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L5)</span>
 
-Source: [The Nerd Stash](https://news.google.com/rss/articles/CBMihAJBVV95cUxPbFhTM2YtTm4weFNNTEhWNWFnTVo3MDBFdjFwcjhUOVpOWmVpWGx4NHNMRmhPWUdGNF8xSWJSSXVmTDYycXFFLXg0c1BaVUZYdDZnUGh4eHZVNXVEVGgzU0RXTTlBUlp0cXp2eTZMU1U4dXZPT0NNYV9Sb3dGRTg5Ul9PWU0zUTRyY2NOdTE4VUdYc3ZudnZMZS11M1Qzbm9IYlgxSWJQYUhDQVRYYThSZFdQZ0hIbWxRVF9wM2hPZG1uaFJNYy1PSEhpS2QzR21weXVtOFZOZndaSGprcHlna1hXN3l0Z3ZCUHVtWUF1bEtCUVF3MnZYbThCczlmd2hxVENTVw?oc=5)
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiogJBVV95cUxOYllvWThwRVpnX1p4cFdMMlhLbl9kZkpOR2lNU19aWm0zeVFldEN5Mm1JbWNDQk5kV0tDRFhuVEI0SDMySGJ1eDVqeldmS3VPdGVxYUN5M0VoMTAzV04wUlhBSUR6a25tZXZ6SE5qbVo5a0ROdnpSbS1ZQzhLYnFDNW00RWhma2l3VU4xUVhLcnBfNVV5VC1xTHBzN2ZlQWtaUTV4TzB2eHJQN09oR2dLVjZJeFdtak1PZFNnS0h3SVNTZFNKT3ZHR0VWS3FGYjVKRy1rdUxLQjRSU2NXR2RvZHVqVk5DMF9iSkxZZHNpUVhwN1pUX19TdlpVaHNZVkhfVmFqRXJsOEJoY0FNWnFMQzNJbHNLSVR1RDdLUDh3RGVsQQ?oc=5) · [The Nerd Stash](https://news.google.com/rss/articles/CBMihAJBVV95cUxPbFhTM2YtTm4weFNNTEhWNWFnTVo3MDBFdjFwcjhUOVpOWmVpWGx4NHNMRmhPWUdGNF8xSWJSSXVmTDYycXFFLXg0c1BaVUZYdDZnUGh4eHZVNXVEVGgzU0RXTTlBUlp0cXp2eTZMU1U4dXZPT0NNYV9Sb3dGRTg5Ul9PWU0zUTRyY2NOdTE4VUdYc3ZudnZMZS11M1Qzbm9IYlgxSWJQYUhDQVRYYThSZFdQZ0hIbWxRVF9wM2hPZG1uaFJNYy1PSEhpS2QzR21weXVtOFZOZndaSGprcHlna1hXN3l0Z3ZCUHVtWUF1bEtCUVF3MnZYbThCczlmd2hxVENTVw?oc=5)
+
+---
+
+### [Woman suffers severe allergic reaction near Lakeside Drive, Macon MO - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSWhYODFFSTNoUHIwMGFVeTY1ZUx6RFRYRlJ0NkZ3dk9kWU91dDdIWXpGZkJlWmRrTFRFamNpa1FYYnZITTU2cjlwaFJ1cTFhOEh3WWV3bF9oaW1BaFQ2Z01pM3Q0djZnX214Q1YxblF6bzFpR3JpMUVYaHduRUJQR1NKQkhJdkk3eVJvd0Z1dVVETk1KUmhJQVBfQmwzaU5sWVZKcnUybUVVNDNUS2tCZ2lMeHA5Sy1CcGgwT3dES0lhUDQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSWhYODFFSTNoUHIwMGFVeTY1ZUx6RFRYRlJ0NkZ3dk9kWU91dDdIWXpGZkJlWmRrTFRFamNpa1FYYnZITTU2cjlwaFJ1cTFhOEh3WWV3bF9oaW1BaFQ2Z01pM3Q0djZnX214Q1YxblF6bzFpR3JpMUVYaHduRUJQR1NKQkhJdkk3eVJvd0Z1dVVETk1KUmhJQVBfQmwzaU5sWVZKcnUybUVVNDNUS2tCZ2lMeHA5Sy1CcGgwT3dES0lhUDQ?oc=5)
 
 ---
 
@@ -60,6 +70,26 @@ Source: [The Nerd Stash](https://news.google.com/rss/articles/CBMihAJBVV95cUxPbF
 <span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbmd6UFhFdTNlOW41WnJ1Z2kyZzdXNVRYT2F4YUNPMEdkM0FKSHAxNmFOR3NzQ3owRlZyQ2JJR3d1dUxMU3VTUTRZVXA0YVBsLWdrY1NkMGlVUzkyZUhfNXhSVkFXY3IxN3R0SThiNVk3cHZkRVFfc0w4Z3h3ZGlza1BUcXBFMkwxcGtrTmVrTHgzWkJrVFBpelZqTlR1anllYmFUR3hWZzBMMFJ6SlVfczFpcEt6bURZb095bllRN2ZmVGJDRUpHS1RpLXN2VjJnTkZhWldoLVJxR29TQjMwSGtQdGFKMnNIVlJWWVhNUUV3dC1SSlE?oc=5)
+
+---
+
+### [Person has severe allergic reaction in Cupertino, Cupertino CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLUJUTnRmaFUzQ3l3SGloWkQzZHMtMjZPYTJVd2lzbDRDeXAweGFubGh6Y1pHWDl6OEVhWkxCSkZvckFpcGhVOGc1S05JRzE2MmhLeEYycUFiV1JDcFVKQzlFVk5xX2N0R1o4a0lzLTBSZkMzLU8xcm9hZ3pTRjFsbGpuLUdZc3NMTFlmMkVtVVJMUVVDcEVBd3Fzc2hwcng2WHBvWnAwb0sxYml4YVJLVm5vWk1yRG00TUFaeU00RmFwTGNzZ2RnNzNpNndzVWl6LTBJ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLUJUTnRmaFUzQ3l3SGloWkQzZHMtMjZPYTJVd2lzbDRDeXAweGFubGh6Y1pHWDl6OEVhWkxCSkZvckFpcGhVOGc1S05JRzE2MmhLeEYycUFiV1JDcFVKQzlFVk5xX2N0R1o4a0lzLTBSZkMzLU8xcm9hZ3pTRjFsbGpuLUdZc3NMTFlmMkVtVVJMUVVDcEVBd3Fzc2hwcng2WHBvWnAwb0sxYml4YVJLVm5vWk1yRG00TUFaeU00RmFwTGNzZ2RnNzNpNndzVWl6LTBJ?oc=5)
+
+---
+
+### [Person has severe allergic reaction at Groton apartment, Groton CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQTRUWWFwNWQzdjZLMTQ5Z0NvYlhIS21qMHVZQlJ3QmdIX09BbU9fUE1pUkhjSGdzUzdHOXJuY252NmpwbjlodnlFZkxhQ29adkdOQklOMzB1SHByUTBDWkJtNlNqbGFtTjNnMVd1MDJaN2RTcERIODJ3dC11TU5mTWJadEtidXhIVEZfUWlWODdQeFZmQUlfeC03SjAzRTVlbkFGRnBaR3VKb0lWdGN6WW1SZXJsa3UyS1FEclltVzU?oc=5)
+
+2026-12-20 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQTRUWWFwNWQzdjZLMTQ5Z0NvYlhIS21qMHVZQlJ3QmdIX09BbU9fUE1pUkhjSGdzUzdHOXJuY252NmpwbjlodnlFZkxhQ29adkdOQklOMzB1SHByUTBDWkJtNlNqbGFtTjNnMVd1MDJaN2RTcERIODJ3dC11TU5mTWJadEtidXhIVEZfUWlWODdQeFZmQUlfeC03SjAzRTVlbkFGRnBaR3VKb0lWdGN6WW1SZXJsa3UyS1FEclltVzU?oc=5)
 
 ---
 

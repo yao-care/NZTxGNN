@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Phenytoin?">
-<strong>Phenytoin</strong> currently has <strong>6 news articles</strong>, with 3 predicted indications.
+<strong>Phenytoin</strong> currently has <strong>7 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Phenytoin with the latest he
 <p><a href="{{ '/drugs/phenytoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
 
 ### [TachoSil-Assisted Vascular Transposition in Microvascular Decompression for Trigeminal Neuralgia Associated With Vertebrobasilar Dolichoectasia: A Retrospective Case Series](https://news.google.com/rss/articles/CBMitAJBVV95cUxNYVdGdGItdTZMcUFmSDFoblVnLXhSaVZfckl1TkNnZ2hyS084cG44UExwbVljNXhSa0JtT1pidkw4dE5tZi1kSm51SWgwSjhqei15NlRra1h6cVM5MFhXQ2kzdVZLUHRfS1gzNmhNUi16aHdiZTdmaGdVaFJMZExsYVRxVmZPWFVnYndwbHF5ODFfN1BLdDNGY0kyRE8zSE1xUnZWZjFBdGxadzlodjctd2J0Wm9LTGpobENLeUpGUkFUMGMzR3NDVnVBSEZlM216MGtwMVVuaEotVTBYOE9fZjFxallpcGh0enNrMDFJcGdqaGJkbTBGSURfQi1CUXRtSDlsLU16VjZsbG9qUW1WY1NiMDdocUY5TWdQZFF4UVlKaWFkOWFSNnJqTGRiUkg5c3dRMA?oc=5)
 
@@ -77,13 +77,23 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
-### [Valley woman finds relief from 'suicide disease' after years of debilitating facial pain](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZTdCVkc3WUc1VVdWOHJieUtEcU9xSTZiSlVSaG5FbE5sdXk0YndrVU13WDJrVDg0QjRRWWp4WF9MZVhSYVUwRlhoMGJfU2x5RTFuVUgyU29ZaFQ1SHB4dUJ5a2d2d2dBZU52Q0M5RTI3elFON25aazV0LWhfQkJnYndZZUFjZ2V5SDRlTGhUdTQtNjRsZlJoSlJGZVhORUNBSENHeHJGZFlQZjNxamt3TmxSQlFvVEoyYW9qdzBsQi0yNGxSVjFwUC1INUhmR0ZteUpWU19PTmtzeUZHYTRuT0toZVg1VW5ZWHdiZE9kemhyalNnYUZIelpQN3ROZw?oc=5)
+### [Accepting the ‘Suicide Disease’ with love and hope - Santa Clarita Valley Signal](https://news.google.com/rss/articles/CBMihgFBVV95cUxQMUxfRWczRUpYaDEwVkMxWWhmQW1ONnRkUjh6a0RRelB0YXdpTUNDQVhoTGlTWXIzUmp5QjktSWFBOU5FODZJU09BSVZMbXpZN2JvTnFxVElFWmZZUk81SldORmhVSEFVMGNRYWNoSll4LVB6LUJjakJfZXZWaUNaM005X1l5QQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">suicide disease</span>
+
+<span class="news-basis">Link: “suicide disease” → predicted indication “trigeminal neuralgia” (L5)</span>
+
+Source: [Santa Clarita Valley Signal](https://news.google.com/rss/articles/CBMihgFBVV95cUxQMUxfRWczRUpYaDEwVkMxWWhmQW1ONnRkUjh6a0RRelB0YXdpTUNDQVhoTGlTWXIzUmp5QjktSWFBOU5FODZJU09BSVZMbXpZN2JvTnFxVElFWmZZUk81SldORmhVSEFVMGNRYWNoSll4LVB6LUJjakJfZXZWaUNaM005X1l5QQ?oc=5)
+
+---
+
+### [Valley woman finds relief from 'suicide disease' after years of debilitating facial pain](https://news.google.com/rss/articles/CBMiigFBVV95cUxORFBOd2lpNG15a2MzdXFvT3EtbWhTbE9CdzUyMWh4Y0NkeDJsdGJuUjRYMVFvQVF4cEMyTHdNYk9mTEJCcWg3ZnpPV0IxR0MzVzc0R3VaWlBkWFRTeUNaM19oUnpDT1hVMTRjazRWODJaYzB1bHd1R2ctQWZuQVpzVWs3RV90aHJHRVE?oc=5)
 
 2026-12-18 <span class="news-indication-tag">suicide disease</span>
 
 <span class="news-basis">Link: “suicide disease” → predicted indication “trigeminal neuralgia” (L5)</span>
 
-Source: [12News](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZTdCVkc3WUc1VVdWOHJieUtEcU9xSTZiSlVSaG5FbE5sdXk0YndrVU13WDJrVDg0QjRRWWp4WF9MZVhSYVUwRlhoMGJfU2x5RTFuVUgyU29ZaFQ1SHB4dUJ5a2d2d2dBZU52Q0M5RTI3elFON25aazV0LWhfQkJnYndZZUFjZ2V5SDRlTGhUdTQtNjRsZlJoSlJGZVhORUNBSENHeHJGZFlQZjNxamt3TmxSQlFvVEoyYW9qdzBsQi0yNGxSVjFwUC1INUhmR0ZteUpWU19PTmtzeUZHYTRuT0toZVg1VW5ZWHdiZE9kemhyalNnYUZIelpQN3ROZw?oc=5)
+Source: [Yahoo](https://news.google.com/rss/articles/CBMiigFBVV95cUxORFBOd2lpNG15a2MzdXFvT3EtbWhTbE9CdzUyMWh4Y0NkeDJsdGJuUjRYMVFvQVF4cEMyTHdNYk9mTEJCcWg3ZnpPV0IxR0MzVzc0R3VaWlBkWFRTeUNaM19oUnpDT1hVMTRjazRWODJaYzB1bHd1R2ctQWZuQVpzVWs3RV90aHJHRVE?oc=5) · [12News](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZTdCVkc3WUc1VVdWOHJieUtEcU9xSTZiSlVSaG5FbE5sdXk0YndrVU13WDJrVDg0QjRRWWp4WF9MZVhSYVUwRlhoMGJfU2x5RTFuVUgyU29ZaFQ1SHB4dUJ5a2d2d2dBZU52Q0M5RTI3elFON25aazV0LWhfQkJnYndZZUFjZ2V5SDRlTGhUdTQtNjRsZlJoSlJGZVhORUNBSENHeHJGZFlQZjNxamt3TmxSQlFvVEoyYW9qdzBsQi0yNGxSVjFwUC1INUhmR0ZteUpWU19PTmtzeUZHYTRuT0toZVg1VW5ZWHdiZE9kemhyalNnYUZIelpQN3ROZw?oc=5)
 
 ---
 

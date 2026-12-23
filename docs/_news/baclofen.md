@@ -36,6 +36,16 @@ This page combines the AI-predicted indications for Baclofen with the latest hea
 
 ## Related News (50)
 
+### [Alcohol and tobacco addiction taking hold among schoolchildren](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3VBSnVSaXRTdGdLcHZYZnlkUFRmbmNkYWQtNFdzeHNtdC0yWEVoaVlOYm8wTldQam82bHJwLUhfc1UzZE9FT1RnbmExcHlLbVIxeU1rYThqS0NmMVZTOGE1c0hnRVdMRENSYzBNeGozRWlUT0RnM1NUWE5VRGxTNU1LVWJoUXlkRHM4YWEzT1F0azljU2RmLVFNRUlkeWFnRnZ0Z2hlQTN1Xzl4TWJtMHM5S0o1bU5U?oc=5)
+
+2026-12-23 <span class="news-indication-tag">tobacco addiction</span>
+
+<span class="news-basis">Link: “tobacco addiction” → predicted indication “nicotine dependence” (L5)</span>
+
+Source: [myRepublica](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3VBSnVSaXRTdGdLcHZYZnlkUFRmbmNkYWQtNFdzeHNtdC0yWEVoaVlOYm8wTldQam82bHJwLUhfc1UzZE9FT1RnbmExcHlLbVIxeU1rYThqS0NmMVZTOGE1c0hnRVdMRENSYzBNeGozRWlUT0RnM1NUWE5VRGxTNU1LVWJoUXlkRHM4YWEzT1F0azljU2RmLVFNRUlkeWFnRnZ0Z2hlQTN1Xzl4TWJtMHM5S0o1bU5U?oc=5)
+
+---
+
 ### [Sweden cuts daily smoking to 4.6%, but nicotine addiction persists](https://news.google.com/rss/articles/CBMinAFBVV95cUxOT0plbE9pNHA1Tno1QTZXTWRHTXlodlMwMzRQa0VJWXc5VWwwc0MzLTNZYkNYY1BTbnpJME9qcFp2bDNJWkdJZnYyVXdaRTF2dE93TDRRWnRUVGtwdDhleGNSNnVIZnh0eXEwOFBXQmY0SmpUdnR1ZFdUNVZZNVVQaTNOeXpJa2xnSzVSUkJGRC03RGpmWEFZOVJMa3Y?oc=5)
 
 2026-12-21 <span class="news-indication-tag">nicotine addiction</span>
@@ -523,16 +533,6 @@ Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMm
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVZDY01NNUx4U1l5TTF0TUNLcnVPS0hzN29lbzRJM0dpODJnMHZGVGVBNjNfZURkV185Y3E5UkduYlprekh4UUQ3a1dtb0VobF9qenNhdnU5MEY0VU1seWpJNVJLcXV4VEF3T1dLeTlWSjV0ZFJOWnBpX0hMY3FrcnpTSERPcm1vZldCaFpKU0dpOEdkU1R3Ty1sNkZsQkJTYmR6bQ?oc=5)
-
----
-
-### [The Most Definitive and Unnecessarily Extensive Exposé of Robert Pattinson’s Nicotine Addiction - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVjY4VHZaaENYd1FYRFM5enJCTEtCUWpuSGNjUmQ2NU9YN3d2dGd1Q29FY1hpZVM4RXFhZi02NlduOG5MSDgteDJjbXptMmJpRWtGYWxBak96WENHckZld21DMVBScmg1WUU4Y3lvcHBtRTFLTGRwd1J5bURFRE5ERlZ4Ny1iT0JCTmtTN1k4RHVGR3BoTU01a1ptMUVwc004Qy1OcnVDQllrdVBSLWpwalVWQ2Zpc0xwUzZEQWtrY3lCOG9MV1NjT1c3cVBYOUFlaFNIczg5ZWxVbFptaWtVT2ZjVDJLY1pDZC1zNzVNUFU5UQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">nicotine addiction</span>
-
-<span class="news-basis">Link: “nicotine addiction” → predicted indication “nicotine dependence” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVjY4VHZaaENYd1FYRFM5enJCTEtCUWpuSGNjUmQ2NU9YN3d2dGd1Q29FY1hpZVM4RXFhZi02NlduOG5MSDgteDJjbXptMmJpRWtGYWxBak96WENHckZld21DMVBScmg1WUU4Y3lvcHBtRTFLTGRwd1J5bURFRE5ERlZ4Ny1iT0JCTmtTN1k4RHVGR3BoTU01a1ptMUVwc004Qy1OcnVDQllrdVBSLWpwalVWQ2Zpc0xwUzZEQWtrY3lCOG9MV1NjT1c3cVBYOUFlaFNIczg5ZWxVbFptaWtVT2ZjVDJLY1pDZC1zNzVNUFU5UQ?oc=5)
 
 ---
 

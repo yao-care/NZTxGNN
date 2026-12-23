@@ -27,11 +27,11 @@ This page combines the AI-predicted indications for Pregabalin with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (6)</strong>:<ul>
-<li>tendinitis</li>
+<li class="indication-matched">tendinitis<span class="indication-tag">📰 tendinitis</span></li>
 <li>myositis fibrosa</li>
 <li>idiopathic granulomatous myositis</li>
 <li>inclusion body myositis</li>
-<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
+<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
 <li>migraine with brainstem aura</li>
 </ul></li>
 </ul>
@@ -130,6 +130,18 @@ Source: [DocWireNews](https://news.google.com/rss/articles/CBMigwFBVV95cUxOMTJIV
 
 ---
 
+### [Michigan State basketball's Coen Carr scored 11 of his 17 points against Gonzags in the second half, a sign the senior's knee tendinitis is healing. See link below ⬇️
+
+📸 Griffin C. Hooper, Getty Images](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYUxfY3Z2WUtkTF9aVEZzNmkxdExLa1ZuV2lZckl6TEVoN3Z2d3lFRlZfaGM5cnJCQnd5VXE1VEpiSkVPQVVMWjNvNWc0ZFQzbUtrRGR2MS1VZ1lmcnZKZDBYOWNhZFhrM29mMl9ScFFtLUl0dUhBOFM0SUg0NWw2SXljbVRtck9aYVg3OG9zcmtMbTg4aENVNnFHLWpYVlZxMDZmTGkzR3hCMG1faFlzZGRQM01uNXVYMG84TUFKVXBTcmdBZTE0VHl6aWZaQ1VDT1BJZE5XdXNLUTdPeWNJNQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">tendinitis</span>
+
+<span class="news-basis">Link: “tendinitis” → predicted indication “tendinitis” (L5)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYUxfY3Z2WUtkTF9aVEZzNmkxdExLa1ZuV2lZckl6TEVoN3Z2d3lFRlZfaGM5cnJCQnd5VXE1VEpiSkVPQVVMWjNvNWc0ZFQzbUtrRGR2MS1VZ1lmcnZKZDBYOWNhZFhrM29mMl9ScFFtLUl0dUhBOFM0SUg0NWw2SXljbVRtck9aYVg3OG9zcmtMbTg4aENVNnFHLWpYVlZxMDZmTGkzR3hCMG1faFlzZGRQM01uNXVYMG84TUFKVXBTcmdBZTE0VHl6aWZaQ1VDT1BJZE5XdXNLUTdPeWNJNQ?oc=5)
+
+---
+
 ### [Do cooling eye masks provide migraine relief? Here's what experts say - Philstar Life](https://news.google.com/rss/articles/CBMilgFBVV95cUxOc3pzZEJlY1lEdjJkM0J1M3JISDhxYWY1d0ZiX3ZsM1hobHdFRmktREp0UnB0VHVzQmp3aW1oUDF0V3NhLXJPUmRZQ2xvcktLbHdwMEp5V0RRclRUS1ZQTEZzLS01U1ZORWI0cUhJc3FzRm02NnQ3WFZ6Um80b3hpdlB0SFl3ODhKTmJpWllTTFoyYnRKaVHSAZ8BQVVfeXFMTVluQkZYRXdfcWY1aFVNSTN6R2ExUGZwenlUMFhIdEZMd1psREJtQk5FLUdScURKdklyTXZDaE5FZmszTjdtdUZFUkFwQkp0bDZOZHF4MWpSSVE3WGpNMU5WLXo2cktjelpHdUJKUnh3LWwzWkVLbGxxS1JTM2E3VzhVYXNMZlJGZHBRTVpHbU4wRHNrcExtZ0o4dmRfbWRj?oc=5)
 
 2026-12-22 <span class="news-indication-tag">migraine</span>
@@ -147,6 +159,16 @@ Source: [Philstar Life](https://news.google.com/rss/articles/CBMilgFBVV95cUxOc3p
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNei1ER09hQjJzQ2t6TW9lMl95b3NKcEdmMEZYT2Z1TFlpc2JHaW5ON3BxUlkxLU5kNTZDWkxqTXRjTzFucTB5a2hCU2NMY3lPRUxUbDMtMHJfX1A2clBhY1kwMFl4NHdjUjVLekloeHptMFQ3SGJ1SU1yZ002MUJFNUlSclluVEJiMTJLdmY0WkdxU0h1Sk1Ya1JPLU9NQVRLV29tTkM3Z2NJWHB0SHRqR1ZEVGIyUXNXeXFDcElIenJvcGxwTDBDUHk1TzFuX2ZSVFVJ?oc=5)
+
+---
+
+### [Mike Evans Dealing With Bilateral Achilles Tendinitis and Why Protecting Him Is the Ultimate Priority for the 49ers - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMijAJBVV95cUxObW1ENEl1dk9iZVU0WWZvbjB5WGpaN0s5UWRuMDk4S0pPaWVRUGFyQzNzSWQ0WHBab3d4d1c2b1dYUjNIZDBYb0JDSkJ4ejdiTG1MTk9xT0NwNzR5ME9TOUM3bEl4cmktUE1Zd1Z2UUNjMlUtMFNiSHQzRFZITUhmOF8wbGRWNzd1azR6SW16eXY3U3I0MW1MaW1pWVNiTDh2eURKSnNON21KT0ZkVTg3N003Z0RCV3BnZjZ2bVlobWU1bkZGUm9sckNWTTgxUnZxSV83NUZVaEFGeDhKMWJCTmtDUF81UExOWnpvMHpMS1BJZVJiZWF0X1RSU011NjZXdVlodE5ORHdOOUly?oc=5)
+
+2026-12-22 <span class="news-indication-tag">tendinitis</span>
+
+<span class="news-basis">Link: “tendinitis” → predicted indication “tendinitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMijAJBVV95cUxObW1ENEl1dk9iZVU0WWZvbjB5WGpaN0s5UWRuMDk4S0pPaWVRUGFyQzNzSWQ0WHBab3d4d1c2b1dYUjNIZDBYb0JDSkJ4ejdiTG1MTk9xT0NwNzR5ME9TOUM3bEl4cmktUE1Zd1Z2UUNjMlUtMFNiSHQzRFZITUhmOF8wbGRWNzd1azR6SW16eXY3U3I0MW1MaW1pWVNiTDh2eURKSnNON21KT0ZkVTg3N003Z0RCV3BnZjZ2bVlobWU1bkZGUm9sckNWTTgxUnZxSV83NUZVaEFGeDhKMWJCTmtDUF81UExOWnpvMHpMS1BJZVJiZWF0X1RSU011NjZXdVlodE5ORHdOOUly?oc=5)
 
 ---
 
@@ -517,26 +539,6 @@ Source: [MSD Manuals](https://news.google.com/rss/articles/CBMic0FVX3lxTE0wdXZ2e
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxNMkVWa1kxdmwzNGpBV3Z2Q281TGZGZ1NMdDhqb0Jpb0xxUzVMQU92VGMxRHFkQ2Y4NVE0SmVERnVfeWNXTnlFTjBzN2pQWXFNVmxlZTFSRk1MVlpYU0pFZjJLcU8tY2pqTnVCQUQxYTRhaXZaUElmeFJHUTA3SGhrdnhxLVprU0tEdnE2Y2NqOXFKRnk3Qi1LTnd1SUJxX0E5VnkyNnZ3?oc=5)
-
----
-
-### [Finding Balance Between Your Social Life and Self-Care With Migraine](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOVVTbF9wS2NLckZiaS1DLVhCdENOQklDTFk2SHB5QjBQWnVqak1OTDRyQjdpdElVcWlrU3NoRE42aE1MVFpFNnc5eGlEQ3hrWWpYZDBBNlVla3VHR25iazNPUVVKeEJ3OGVuT1NSeGNXanJLaEZ5UW5ySTRYemRYOWtyVGdIa2lMUThJ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [WebMD](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOVVTbF9wS2NLckZiaS1DLVhCdENOQklDTFk2SHB5QjBQWnVqak1OTDRyQjdpdElVcWlrU3NoRE42aE1MVFpFNnc5eGlEQ3hrWWpYZDBBNlVla3VHR25iazNPUVVKeEJ3OGVuT1NSeGNXanJLaEZ5UW5ySTRYemRYOWtyVGdIa2lMUThJ?oc=5)
-
----
-
-### [Not all puzzle games have to be mind-bending migraines, some can just be straightforward fun like Woodo - PC Gamer](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbzM1SmRNU3VSTklPWXMzeGJQNk1xamxaTFM2X1BrVmxZNGdkUGNxWGctZE56OUxkZEhxd1FUN1phUHBGNEtKV3hlNU5zREdla21tLUxmZm10TjZFWE9UWUk2TVR0TjBYeHRwZmFGbzR5eEF0cjFtenBxb0NxakI4ZzFGdHNLR0tQSFFJeGdodVpDYUZvN0thdElxQVNzdHJnSjBsQThTelQwd1k5UUVhdHFEU015VmZ4amhJOVJMdmFHdUxKZW9yS2Y1NlNnQXU2alFvR1ZIdw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [PC Gamer](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbzM1SmRNU3VSTklPWXMzeGJQNk1xamxaTFM2X1BrVmxZNGdkUGNxWGctZE56OUxkZEhxd1FUN1phUHBGNEtKV3hlNU5zREdla21tLUxmZm10TjZFWE9UWUk2TVR0TjBYeHRwZmFGbzR5eEF0cjFtenBxb0NxakI4ZzFGdHNLR0tQSFFJeGdodVpDYUZvN0thdElxQVNzdHJnSjBsQThTelQwd1k5UUVhdHFEU015VmZ4amhJOVJMdmFHdUxKZW9yS2Y1NlNnQXU2alFvR1ZIdw?oc=5)
 
 ---
 

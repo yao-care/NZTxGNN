@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifabutin. 10 predicted indications."
 permalink: /news/rifabutin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Rifabutin News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Rifabutin with the latest he
 </div>
 
 ## Related News (50)
+
+### [Oral Vancomycin Therapy in Adults With Primary Sclerosing Cholangitis: A Single-Center Experience](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ2FuRW1RMVJmbGphTEtLa2g5MnVkRU1VOW9BYmhOem0yTERqR1lIOWlKZE4tOVV0UXdHcUczOEc5VDdRdkVXeGRwaFoySkVwVWNpZFlHMFFXYXpsMVhGWmR2c29mTEhYXzFFMFR3WE5memx1Y09jWHFlWFdIcWJLRXItbnlkaXBoVzl3ZDJVX210YVpLR0k2UzBSUkg1OXZsQUQ1ekQxbHlkbktWNzllZS00M09iUklQU3Eyc3lRaG1Ta2tlUW5LRkhpUWRucE15?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Vancomycin</span> <span class="news-indication-tag">sclerosing cholangitis</span>
+
+<span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ2FuRW1RMVJmbGphTEtLa2g5MnVkRU1VOW9BYmhOem0yTERqR1lIOWlKZE4tOVV0UXdHcUczOEc5VDdRdkVXeGRwaFoySkVwVWNpZFlHMFFXYXpsMVhGWmR2c29mTEhYXzFFMFR3WE5memx1Y09jWHFlWFdIcWJLRXItbnlkaXBoVzl3ZDJVX210YVpLR0k2UzBSUkg1OXZsQUQ1ekQxbHlkbktWNzllZS00M09iUklQU3Eyc3lRaG1Ta2tlUW5LRkhpUWRucE15?oc=5)
+
+---
 
 ### [Diet Supply Row: HC Stays 1-Day Contempt Jail Term Of Odisha Leprosy Home Superintendent - Odisha Bytes](https://news.google.com/rss/articles/CBMisgFBVV95cUxNeWJRNWxZc2ZwTDhvcmdFaDd1ZjBCclNrQWwzSnhDcVNTVVktREVYYW1aejM5M2ZYb19NUWVCQWxLekhzS2dVLU92c0xTZUVhd1kwNXFEY1Z3ckNsdVJvWEJITks3alBFbDRXaDIzUkNoS05QTnJiUlNINTRKT3FEVWVQX2pUdWl1VnlNRlpoY0xZcGFhM25VeDVVRUdkdXoyYWJaYXZpLWVQVm0zMXNDWl9B0gG3AUFVX3lxTFB5RjlsMTNhNnpMNVFNLU9wVk5pbFg4V1NqMkJpVnk4b1R4RlJZcDNqWWtHX2FXRkpINlU2N1ZVNVFTbWQ1VlRZTGpwUW9yaURFUWxjbURKVXQzUjFBaWFseEp3T01sLW9fMlFrLUo5MjNFS1dnSlVfSTFYWGdkLWxlczJsOUtkTWFwbXhjeDMtaW9XMW1WTHdSdGdrRXpXV0cybUVvMDZBOTBCZE4taDREUkxxNm10MA?oc=5)
 
@@ -531,16 +541,6 @@ Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [University of Hawaiʻi at Mānoa](https://news.google.com/rss/articles/CBMihAFBVV95cUxNTGlZWmlaTmdROUZObTFKbERzMEpTU0hFcW1NYnV1RVl4NmF2R0l2RVdkUlprbGxRSWtBVWxoaGh3RVV5aWVKRk1OWVNwdWpiQUw2bzF3YTYtbFVmMVdpUTRoY1NFTVlrY251R2MxbTlqMllEYlVwaWpmb0N0cFRwVTF5eVk?oc=5)
-
----
-
-### [Witness to an epidemic: Dr. James Curran looks back on the AIDS crisis](https://news.google.com/rss/articles/CBMilAFBVV95cUxONFVlRGtWOUhzdkc0NDFOYWlTZGpfVHo3cU1FelJPR3U3S2NEV3dXVTBrNW92Z0g4U2oyZmdxbXRSQ2tOVjBLTGJXVTFZVkxiQkhoTzU1Z21zYlY4S0VodFYtT0tINmNGdnJRaEQtYjZOY3hJVVl3ZzczSGpqWVJOLXBDaHppSWpLVk1qNTFtUUxvS0tq?oc=5)
-
-2026-12-05 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [WABE](https://news.google.com/rss/articles/CBMilAFBVV95cUxONFVlRGtWOUhzdkc0NDFOYWlTZGpfVHo3cU1FelJPR3U3S2NEV3dXVTBrNW92Z0g4U2oyZmdxbXRSQ2tOVjBLTGJXVTFZVkxiQkhoTzU1Z21zYlY4S0VodFYtT0tINmNGdnJRaEQtYjZOY3hJVVl3ZzczSGpqWVJOLXBDaHppSWpLVk1qNTFtUUxvS0tq?oc=5)
 
 ---
 

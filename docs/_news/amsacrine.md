@@ -129,6 +129,26 @@ Source: [GenomeWeb](https://news.google.com/rss/articles/CBMisgFBVV95cUxPM0djNjB
 
 ---
 
+### [Elranatamab Improves Progression-Free Survival in Multiple Myeloma](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNXZDU0ZZOWVKQ1BwYmgtRUZGUUhKWWZ2NnAtekQ2dEI1MXUxdmwtSm0yOVoycGl0a0E4dzFUQnY0MWthTVFCdFhZSjEySHk4MVRKSHQyQmVvN3FwZFUwelB0N0MzQWg3TjlTSG5EMkJzbmRJTHNIcXF3MUtvYlVnOUd3OWNfNWhvZ3hSR1hWQkFvcElSRUhhSUpfODQ0ZHE0REIyTkVhREw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNXZDU0ZZOWVKQ1BwYmgtRUZGUUhKWWZ2NnAtekQ2dEI1MXUxdmwtSm0yOVoycGl0a0E4dzFUQnY0MWthTVFCdFhZSjEySHk4MVRKSHQyQmVvN3FwZFUwelB0N0MzQWg3TjlTSG5EMkJzbmRJTHNIcXF3MUtvYlVnOUd3OWNfNWhvZ3hSR1hWQkFvcElSRUhhSUpfODQ0ZHE0REIyTkVhREw?oc=5)
+
+---
+
+### [ASH 2026 Multiple Myeloma Highlights: Bispecifics, CAR T, and Early Intervention](https://news.google.com/rss/articles/CBMingFBVV95cUxQVlRHT1Fib0lnTmJNWXgtaGE3NUtjUDJwNmQxaWdzSGlCaWN1WXVaa3A3bE5vVV9tajRwQXpkUDZpcm1NaERfSUJqT1NSY2FSZkZtMEhrRWdNQ3g4QjQ5cGxaOEVfeVJhMmRrclhoWDlkRk1sR3hNem53a2ZfMGh5RnZEdFJFeVRNZ2M3czNCdDlQYXNWa2dfV3FmUEhtUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMingFBVV95cUxQVlRHT1Fib0lnTmJNWXgtaGE3NUtjUDJwNmQxaWdzSGlCaWN1WXVaa3A3bE5vVV9tajRwQXpkUDZpcm1NaERfSUJqT1NSY2FSZkZtMEhrRWdNQ3g4QjQ5cGxaOEVfeVJhMmRrclhoWDlkRk1sR3hNem53a2ZfMGh5RnZEdFJFeVRNZ2M3czNCdDlQYXNWa2dfV3FmUEhtUQ?oc=5) · [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmlDdl9EeHdtWVZ1bVFmc044dEhGN3VHcm5oYWFqMFFIOXQteEdoVHJxMU9XZ0dqRHFDNk9JZkg2b2tYdmZsdTl1MmY0UDR6SV9WdnlSNkpUUkJPMXhiQ3FLdUc1M0ZPQkFCeXZxNEx1dHotOTFqeU1PYkRJVmYwcVpTZS16eWtRNzc1cXhSOUpXNVhBNFNlOUNORWx2Y2hPcWdWSW1VVXM?oc=5)
+
+---
+
 ### [Targeting a better future for underserved multiple myeloma patients](https://news.google.com/rss/articles/CBMiiwFBVV95cUxONThKeUV1S21aMk9ZYnh1WG5HSTJITUFsVVVScVVBbXoxWXp6eXB3elZZU0FiZUd6NDk0cW4weXdPVkxEV0VwcGFLRXp4dElUTWMzQkctZmFSTkpSSEtFY20yQWlkc09LTDRqU2s0aTJlU2czOW9uQkkxYlV2T1V5RjJTUlEwZThRd3ow?oc=5)
 
 2026-12-19 <span class="news-indication-tag">multiple myeloma</span>
@@ -206,6 +226,16 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeGRPemc4a
 <span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcXQ3RTE1R3VUVFdWRE4wUERPYThBXzRZd2xCTHVWTm40dkdzQVBHeFlQeFRRbzFHQjVwQm9YaFhndk53MEVJdHdFUm4yUzkzZEt6c1FiQUNUcS1NcEhTMXZnWVQ1N3RuUGRHcWVGSVdROVJpQ0Q1VUxCQmJyeGhmN0ZzZjIwWjhRYWxRM3dVeUJPYUhZNXVPd2FDbUZDTGdCNDBkRjd6dTFEWkpxNm5YMnBZUVZtSzVrcGdRY19wUm96NllRZ0d4TA?oc=5)
+
+---
+
+### [Multiple Myeloma: Improved Prognosis With the Latest Treatments - Memorial Sloan Kettering Cancer Center](https://news.google.com/rss/articles/CBMihwFBVV95cUxQdG9MbGhQYlhFZ1Q1VGhtUE5Sc2YyaEtZREJ2YzdIWG4yS2pHcEN4M1kta1FUd2lPTUhCeUVueUZrM083YXNvQ0w3ZFN5bU1OQ3JOM19JbWlfMndEa0lhNERhNXhjTHk0LXB2WFJKSHpQUEV3MjJLM2xfWG5CMlNBTTBYUUlJNVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
+
+Source: [Memorial Sloan Kettering Cancer Center](https://news.google.com/rss/articles/CBMihwFBVV95cUxQdG9MbGhQYlhFZ1Q1VGhtUE5Sc2YyaEtZREJ2YzdIWG4yS2pHcEN4M1kta1FUd2lPTUhCeUVueUZrM083YXNvQ0w3ZFN5bU1OQ3JOM19JbWlfMndEa0lhNERhNXhjTHk0LXB2WFJKSHpQUEV3MjJLM2xfWG5CMlNBTTBYUUlJNVE?oc=5)
 
 ---
 
@@ -289,7 +319,7 @@ Source: [Scrip](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdnhwLXVnb0t
 
 ---
 
-### [Elranatamab Bests Once-Standard Therapy in Relapsed or Refractory Multiple Myeloma](https://news.google.com/rss/articles/CBMiowFBVV95cUxPOFNzUFh3eWxqeU0xX2RNelZlcGQ4SnItSGs5SmEwYXB2cU5IOTM2aWFUWVd3WVhFX1NYblFCTFV2dXVNS3VhT2RnU0ZzQzcyVU53ZXY1d0V4cnhRb0UzTU80ZHVrbWdhQjdMc3pRMVpPc1JLMjFfUmU1TS1WTHIxbHhyYW1jM3Q4b1hXQW1uNHdLRmpkNndRR25sOEZSeWhTU0hn?oc=5)
+### [Elranatamab Bests Once-Standard Therapy in Multiple Myeloma](https://news.google.com/rss/articles/CBMiowFBVV95cUxPOFNzUFh3eWxqeU0xX2RNelZlcGQ4SnItSGs5SmEwYXB2cU5IOTM2aWFUWVd3WVhFX1NYblFCTFV2dXVNS3VhT2RnU0ZzQzcyVU53ZXY1d0V4cnhRb0UzTU80ZHVrbWdhQjdMc3pRMVpPc1JLMjFfUmU1TS1WTHIxbHhyYW1jM3Q4b1hXQW1uNHdLRmpkNndRR25sOEZSeWhTU0hn?oc=5)
 
 2026-12-17 <span class="news-indication-tag">multiple myeloma</span>
 
@@ -506,36 +536,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYW
 <span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
 
 Source: [mtairynews.com](https://news.google.com/rss/articles/CBMivgJBVV95cUxQVU5BbHctUkg0UkktY2l3LW5ZUE5mcENGVjRJV0xtb2VOUWszUHpTZ291QjlGbUkxQXE3bXhDMzR2WG1kaS0zNE1nRG5STUV5dklDYlRXU1R0c2xBSGotU1JxMVpmTVlZc0V0Y1BsOW1TclAzOFFZWmZIblBKZ3dFN3ViZVZnbmI3TURKMExWNDJJMTZXYXhrMTBaSWZWaHRIMWV0S3libFE0b2Z1Q2V5eUxvN011NENHM1VKdkJiUGZtb0ttNHJZWnBORklxTWtFaTZIa3k2T1BhMlMzREFRcThIOHVRQ1NYVGQtUTUxcFZsaE1hNkk5cjRNSkszWXdiM1huZ3NBN2NIWHp3RmlEeVA5MWIxRmNzeHNPcXhmbHRtZjFCRW5HSEpfR0FMNUoyOEN1V2l5djQ5bWU2WGc?oc=5)
-
----
-
-### [DVRd Improves PFS in Transplant-Ineligible Multiple Myeloma - Physicians Weekly](https://news.google.com/rss/articles/CBMingFBVV95cUxOcHpzbVgxVEt2dFJDVndEUVdxaEp5MHEyWDVPZEZGNVp0dmdnVnRUcmx4V2NaY3hheFh6NEx3MmZnNVdHUVVKVGs4czdBN2VaSkpwbmFtMHhSR05MWEFNZVVzOGVrVjZrQ3pZV3RteXFyY2tLYTV0V0dSaHRpM2lxWUlRS21BZWxubXR6QmxhVFhua3FMXzNwcFJ0cEQtdw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">multiple myeloma</span>
-
-<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
-
-Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMingFBVV95cUxOcHpzbVgxVEt2dFJDVndEUVdxaEp5MHEyWDVPZEZGNVp0dmdnVnRUcmx4V2NaY3hheFh6NEx3MmZnNVdHUVVKVGs4czdBN2VaSkpwbmFtMHhSR05MWEFNZVVzOGVrVjZrQ3pZV3RteXFyY2tLYTV0V0dSaHRpM2lxWUlRS21BZWxubXR6QmxhVFhua3FMXzNwcFJ0cEQtdw?oc=5)
-
----
-
-### [FDA Approves Teclistamab Monotherapy for R/R Multiple Myeloma at First Relapse Based on MajesTEC-9](https://news.google.com/rss/articles/CBMicEFVX3lxTFBacmVlWjdHWE5BaUQzeGxlYVh4Ry1lU1p1SkE1bThkaGt3NEJiemxNRXpZNzN2Y21QaDhBR2FaS2FrbTVxZENjbFNULTV3UG15MS1qejBnSkpfUW1iQXJOemxtOU5UclNqWG1HcGhNMFY?oc=5)
-
-2026-12-10 <span class="news-indication-tag">multiple myeloma</span>
-
-<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTFBacmVlWjdHWE5BaUQzeGxlYVh4Ry1lU1p1SkE1bThkaGt3NEJiemxNRXpZNzN2Y21QaDhBR2FaS2FrbTVxZENjbFNULTV3UG15MS1qejBnSkpfUW1iQXJOemxtOU5UclNqWG1HcGhNMFY?oc=5)
-
----
-
-### [Johnson & Johnson Receives FDA Approval For Talvey Plus Darzalex Faspro, The First And Only Gprc5d-Targeted Regimen, As Early As Second-Line Relapsed Or Refractory Multiple Myeloma](https://news.google.com/rss/articles/CBMi5AJBVV95cUxOUjUzblp0Ykw1S01ONGFwRFhpcjFvN1lWOGZGUjZTYlhiZUp3LTRQQk9tYnpsV2xvaVJlQUJpNE92TnFiaGNOcW1kTVM5ZTRyZFJtZUFGTWp1MS00THFqZ1lmRjhWdW5XNFNvVnl1YXdLOXBtdWtDRzZNajlybWNVVkVCdjdvWHI2RUdiRWFjNVJ6Ylk2OVBFbkRqVEg5bTRCSWdHdEZZX0N0dWswajBhaEJXUXk1RGdRVmFEbXlfMlFkX2tqbzhuY1dfcXVnSnN2Sjd4VVFTb3E1dkpXTDJJSnRPcVpvX2pMREdKa2YyV3dqLTNPZkNvT2h4b0VSc3I2eHdhZm1haHJqQ19EUHFDNU91djYyam90QzZDc2pmb1EtQXpUaS1wR0dQN1hsWU5xRkZ2cWRJd20zRTRLbXZnQ28xWFlBX3QwbExIZWYxUjN1U3FxSzRiS2V0MU82a20yT2pGNw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">multiple myeloma</span>
-
-<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMi5AJBVV95cUxOUjUzblp0Ykw1S01ONGFwRFhpcjFvN1lWOGZGUjZTYlhiZUp3LTRQQk9tYnpsV2xvaVJlQUJpNE92TnFiaGNOcW1kTVM5ZTRyZFJtZUFGTWp1MS00THFqZ1lmRjhWdW5XNFNvVnl1YXdLOXBtdWtDRzZNajlybWNVVkVCdjdvWHI2RUdiRWFjNVJ6Ylk2OVBFbkRqVEg5bTRCSWdHdEZZX0N0dWswajBhaEJXUXk1RGdRVmFEbXlfMlFkX2tqbzhuY1dfcXVnSnN2Sjd4VVFTb3E1dkpXTDJJSnRPcVpvX2pMREdKa2YyV3dqLTNPZkNvT2h4b0VSc3I2eHdhZm1haHJqQ19EUHFDNU91djYyam90QzZDc2pmb1EtQXpUaS1wR0dQN1hsWU5xRkZ2cWRJd20zRTRLbXZnQ28xWFlBX3QwbExIZWYxUjN1U3FxSzRiS2V0MU82a20yT2pGNw?oc=5)
 
 ---
 
