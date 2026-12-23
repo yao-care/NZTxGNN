@@ -3,9 +3,9 @@ layout: default
 title: "myelitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myelitis. 3 articles, 5 related drugs."
+description: "Health news about myelitis. 4 articles, 5 related drugs."
 permalink: /news/myelitis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # myelitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about myelitis?">
-<strong>myelitis</strong> currently has <strong>3 news articles</strong> and 5 related drugs.
+<strong>myelitis</strong> currently has <strong>4 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ This page brings together the latest health news about “myelitis” and lists 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [How did transverse myelitis affect Yinka Shonibare’s life and career?](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRnBSSHFMbTFTeXB6OWtxYnY3UEoxOUIxbzBzNjZmS3o0cS1GUTlZOU91TzcwUUpwS2R0SEJ4V0p1NllJdWVfZ1RSNDhVV3puMmI4VnRmNFk5R3dmMUF2Rnp4aU1QcG8wcWt1cjhOZ0w5dXFVUzhBQmtZYUJNdVlHZzZBS0RGQUF0eUJPaXFyQmpwdWRYc3FWSDVlZ0hBRXg5NVZOaVlJQQ?oc=5)
+
+2026-12-18
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRnBSSHFMbTFTeXB6OWtxYnY3UEoxOUIxbzBzNjZmS3o0cS1GUTlZOU91TzcwUUpwS2R0SEJ4V0p1NllJdWVfZ1RSNDhVV3puMmI4VnRmNFk5R3dmMUF2Rnp4aU1QcG8wcWt1cjhOZ0w5dXFVUzhBQmtZYUJNdVlHZzZBS0RGQUF0eUJPaXFyQmpwdWRYc3FWSDVlZ0hBRXg5NVZOaVlJQQ?oc=5)
+
+---
 
 ### [Sepsis Mimic: Aquaporin-4-Positive Neuromyelitis Optica With Longitudinally Extensive Transverse Myelitis (LETM)](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbmRkYkhKWHdMay1GZXJyTFV5a1V0RWdPMXIxNDdVYlNMT2dxQVpmZUhxR0FlSVEzeWtSeHpSakZ1OENOODlkdzZwM3VDYTZNcWI0SVJSWHhtYU94MDJEWFp4Vmx1MDNROERodWhFRUoxQjB2UmFoVGlzTGdmZnRsYmdQUHIzZzlvRGltZ3VjbVB2SlhpaXNKMEVnSUdaMmtjSG5oUzV4cXNPSmt3eWMtMGdKZkNtaC1PemVFY0F6bEpyeWJmTlhnV1Y0eG9PS0c4Snp1RmdkeHNRd3h1c0hSbXZR?oc=5)
 

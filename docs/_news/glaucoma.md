@@ -3,9 +3,9 @@ layout: default
 title: "glaucoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about glaucoma. 41 articles, 3 related drugs."
+description: "Health news about glaucoma. 42 articles, 3 related drugs."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # glaucoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about glaucoma?">
-<strong>glaucoma</strong> currently has <strong>41 news articles</strong> and 3 related drugs.
+<strong>glaucoma</strong> currently has <strong>42 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page brings together the latest health news about “glaucoma” and lists 
 </ul>
 </div>
 
-## Related News (41)
+## Related News (42)
 
 ### [The Early Signs of Glaucoma May be Hard to Notice](https://news.google.com/rss/articles/CBMikgFBVV95cUxOdTU0Qk1FSUZ3Z21vMHZ4Wml6ZnJhazFMaUt4aGdwU3pzLXNBN3NkX1cxUkgzVGd1LWlyb0RYdUl2SXg4ckpFXy1nbVViaklOUzFSTFFVQkRaVmFnckRyd2owSjhEOGFJazFIbndHOURYY3BFMVp6UFROeFJsdEdVclZReDU5anphWWFLZkIwM0FpQQ?oc=5)
 
@@ -134,6 +134,14 @@ Source: [La Voz de Madrid](https://news.google.com/rss/articles/CBMivwFBVV95cUxQ
 2026-12-17
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTljVld2OWh0NHBlSG5FVlBXMUFpbFpuVjZXWGdBa2tzYVAwNUtJWHh2aUJ1U2JlMk1ZbUtiSlJEcjJxdjlyMVVzaVVrOFZsUktQYWpwc3M4c2wtcEVxYVhwbUhaZkpqbU1kdDNLU3Byd0xCRi03cEFRQ1BvSlg5MEN2V2lJeW5hSWc?oc=5)
+
+---
+
+### [Showing patients their glaucoma progression over time - Optometry Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTmszV1RNeVJlQWc3bGtySkt6UWEwQnBPeUdzdzFKbWZmd3V0REZmZEx3SmtzNU44VW16Y3dWMDVNMm1oZFctQTVFamlKY1h4djJneGFiVWJMMFhWclhJMzhlZU1qSnpVbzI1NURpNzU4RGxmcXkzTmZTQno5akN4eHpEb2p4U1AxbWFKVTJR?oc=5)
+
+2026-12-16
+
+Source: [Optometry Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTmszV1RNeVJlQWc3bGtySkt6UWEwQnBPeUdzdzFKbWZmd3V0REZmZEx3SmtzNU44VW16Y3dWMDVNMm1oZFctQTVFamlKY1h4djJneGFiVWJMMFhWclhJMzhlZU1qSnpVbzI1NURpNzU4RGxmcXkzTmZTQno5akN4eHpEb2p4U1AxbWFKVTJR?oc=5)
 
 ---
 

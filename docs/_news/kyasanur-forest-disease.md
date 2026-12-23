@@ -3,9 +3,9 @@ layout: default
 title: "monkey fever (kyasanur forest disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about monkey fever (kyasanur forest disease). 9 articles, 4 related drugs."
+description: "Health news about monkey fever (kyasanur forest disease). 10 articles, 4 related drugs."
 permalink: /news/kyasanur-forest-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # monkey fever (kyasanur forest disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about monkey fever (kyasanur forest disease)?">
-<strong>monkey fever (kyasanur forest disease)</strong> currently has <strong>9 news articles</strong> and 4 related drugs.
+<strong>monkey fever (kyasanur forest disease)</strong> currently has <strong>10 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,13 +33,21 @@ This page brings together the latest health news about “monkey fever” and li
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
 
 ### [Kyasanur Forest Disease cases rise to 10 in Shimoga](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYjljYjdZLXp6Z25KMldhcmJBOUZIanAxYXlpeC1iUzk1NldyOVhSalhTSEREeE85cDdjUzdwbHBmRFhlcG1vcFN0YVpyQi1WUlR0WkNPX2g4TjYxUVVhVnhkeG5NdTE3d1dzd2RCT1JiRlZCTGg1bmpXT3dtaDdfTzMwQTcxU1ZlaV9iQTVCMFczWjJ6blltaWVTWl8teHdXcGVGUFlHcXRSQmJaUlJ4dWF3TTd4WjdRMlhvenNxYjVIbmpYcjJQNlVZWWUzbjE0VW5ZRktWZ1cxYkRHM3c?oc=5)
 
 2026-12-21
 
 Source: [Dailyhunt](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYjljYjdZLXp6Z25KMldhcmJBOUZIanAxYXlpeC1iUzk1NldyOVhSalhTSEREeE85cDdjUzdwbHBmRFhlcG1vcFN0YVpyQi1WUlR0WkNPX2g4TjYxUVVhVnhkeG5NdTE3d1dzd2RCT1JiRlZCTGg1bmpXT3dtaDdfTzMwQTcxU1ZlaV9iQTVCMFczWjJ6blltaWVTWl8teHdXcGVGUFlHcXRSQmJaUlJ4dWF3TTd4WjdRMlhvenNxYjVIbmpYcjJQNlVZWWUzbjE0VW5ZRktWZ1cxYkRHM3c?oc=5)
+
+---
+
+### [Monkey fever cases rise to 10 in Shivamogga - The Times of India](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZkJtNGdiS2Zzd21jamJ2S2JzQXdtSHVtYTQyT083aWV4UTRWaWh6Zmg3eEt5bXFYREJ1dTZ1dEZ3Mzd4bTkzOFBJV2pUbURrUmVoUTBKc21lNHN6TlBld0trQ2hKbUVqdjFIX043Z2pSOTNnWERnS0ZOYWZMekJjdG41X2VObW5CRjlseFZ0QVl6dXYySjJmczdhaGJmNWlfR0NwbDFfY3RzUnJxVzdDQUNXUGYyOU9a0gG-AUFVX3lxTFA0eVM3WkdacFptVDM1MkZiRnl6Ym9tVGhBZExqNENxb2tuRmhFTXF3aVlvQW1WVERhOXBHejZON3V3c3lNakcxQmhUNldqRXpJZmluMzdoMENzVUt1dzhOTEp4dUtSdjhBTkIxVmp5Q2dUMjB5TlNFSHVWZGkybk9rNmpEc0tpcUMzemswMXRsUDc0c1UxcGtJbzluWjJldThpZTNwaS00T1B5eTVZTm96eWZwTEhxUGRBWlZjQUE?oc=5)
+
+2026-12-20
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZkJtNGdiS2Zzd21jamJ2S2JzQXdtSHVtYTQyT083aWV4UTRWaWh6Zmg3eEt5bXFYREJ1dTZ1dEZ3Mzd4bTkzOFBJV2pUbURrUmVoUTBKc21lNHN6TlBld0trQ2hKbUVqdjFIX043Z2pSOTNnWERnS0ZOYWZMekJjdG41X2VObW5CRjlseFZ0QVl6dXYySjJmczdhaGJmNWlfR0NwbDFfY3RzUnJxVzdDQUNXUGYyOU9a0gG-AUFVX3lxTFA0eVM3WkdacFptVDM1MkZiRnl6Ym9tVGhBZExqNENxb2tuRmhFTXF3aVlvQW1WVERhOXBHejZON3V3c3lNakcxQmhUNldqRXpJZmluMzdoMENzVUt1dzhOTEp4dUtSdjhBTkIxVmp5Q2dUMjB5TlNFSHVWZGkybk9rNmpEc0tpcUMzemswMXRsUDc0c1UxcGtJbzluWjJldThpZTNwaS00T1B5eTVZTm96eWZwTEhxUGRBWlZjQUE?oc=5)
 
 ---
 

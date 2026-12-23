@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pibrentasvir. 10 predicted indications."
 permalink: /news/pibrentasvir/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Pibrentasvir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Pibrentasvir?">
-<strong>Pibrentasvir</strong> currently has <strong>43 news articles</strong>, with 10 predicted indications.
+<strong>Pibrentasvir</strong> currently has <strong>44 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Pibrentasvir with the latest
 <p><a href="{{ '/drugs/pibrentasvir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (43)
+## Related News (44)
 
 ### [Kyasanur Forest Disease cases rise to 10 in Shimoga](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYjljYjdZLXp6Z25KMldhcmJBOUZIanAxYXlpeC1iUzk1NldyOVhSalhTSEREeE85cDdjUzdwbHBmRFhlcG1vcFN0YVpyQi1WUlR0WkNPX2g4TjYxUVVhVnhkeG5NdTE3d1dzd2RCT1JiRlZCTGg1bmpXT3dtaDdfTzMwQTcxU1ZlaV9iQTVCMFczWjJ6blltaWVTWl8teHdXcGVGUFlHcXRSQmJaUlJ4dWF3TTd4WjdRMlhvenNxYjVIbmpYcjJQNlVZWWUzbjE0VW5ZRktWZ1cxYkRHM3c?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Pibrentasvir with the latest
 <span class="news-basis">Link: “kyasanur forest disease” → predicted indication “Kyasanur forest disease” (L5)</span>
 
 Source: [Dailyhunt](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYjljYjdZLXp6Z25KMldhcmJBOUZIanAxYXlpeC1iUzk1NldyOVhSalhTSEREeE85cDdjUzdwbHBmRFhlcG1vcFN0YVpyQi1WUlR0WkNPX2g4TjYxUVVhVnhkeG5NdTE3d1dzd2RCT1JiRlZCTGg1bmpXT3dtaDdfTzMwQTcxU1ZlaV9iQTVCMFczWjJ6blltaWVTWl8teHdXcGVGUFlHcXRSQmJaUlJ4dWF3TTd4WjdRMlhvenNxYjVIbmpYcjJQNlVZWWUzbjE0VW5ZRktWZ1cxYkRHM3c?oc=5)
+
+---
+
+### [Monkey fever cases rise to 10 in Shivamogga - The Times of India](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZkJtNGdiS2Zzd21jamJ2S2JzQXdtSHVtYTQyT083aWV4UTRWaWh6Zmg3eEt5bXFYREJ1dTZ1dEZ3Mzd4bTkzOFBJV2pUbURrUmVoUTBKc21lNHN6TlBld0trQ2hKbUVqdjFIX043Z2pSOTNnWERnS0ZOYWZMekJjdG41X2VObW5CRjlseFZ0QVl6dXYySjJmczdhaGJmNWlfR0NwbDFfY3RzUnJxVzdDQUNXUGYyOU9a0gG-AUFVX3lxTFA0eVM3WkdacFptVDM1MkZiRnl6Ym9tVGhBZExqNENxb2tuRmhFTXF3aVlvQW1WVERhOXBHejZON3V3c3lNakcxQmhUNldqRXpJZmluMzdoMENzVUt1dzhOTEp4dUtSdjhBTkIxVmp5Q2dUMjB5TlNFSHVWZGkybk9rNmpEc0tpcUMzemswMXRsUDc0c1UxcGtJbzluWjJldThpZTNwaS00T1B5eTVZTm96eWZwTEhxUGRBWlZjQUE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">monkey fever</span>
+
+<span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZkJtNGdiS2Zzd21jamJ2S2JzQXdtSHVtYTQyT083aWV4UTRWaWh6Zmg3eEt5bXFYREJ1dTZ1dEZ3Mzd4bTkzOFBJV2pUbURrUmVoUTBKc21lNHN6TlBld0trQ2hKbUVqdjFIX043Z2pSOTNnWERnS0ZOYWZMekJjdG41X2VObW5CRjlseFZ0QVl6dXYySjJmczdhaGJmNWlfR0NwbDFfY3RzUnJxVzdDQUNXUGYyOU9a0gG-AUFVX3lxTFA0eVM3WkdacFptVDM1MkZiRnl6Ym9tVGhBZExqNENxb2tuRmhFTXF3aVlvQW1WVERhOXBHejZON3V3c3lNakcxQmhUNldqRXpJZmluMzdoMENzVUt1dzhOTEp4dUtSdjhBTkIxVmp5Q2dUMjB5TlNFSHVWZGkybk9rNmpEc0tpcUMzemswMXRsUDc0c1UxcGtJbzluWjJldThpZTNwaS00T1B5eTVZTm96eWZwTEhxUGRBWlZjQUE?oc=5)
 
 ---
 

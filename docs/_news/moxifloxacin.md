@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Moxifloxacin. 9 predicted indications."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Moxifloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Moxifloxacin?">
-<strong>Moxifloxacin</strong> currently has <strong>31 news articles</strong>, with 9 predicted indications.
+<strong>Moxifloxacin</strong> currently has <strong>32 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Moxifloxacin with the latest
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (32)
+
+### [MGUS on Your Blood Test: 3 Questions to Ask Your Doctor](https://news.google.com/rss/articles/CBMiQkFVX3lxTE04Z3g5eUM1elFySnNvYkdaS3lrVS1idTY3N2hpMGx3a1dQSE16SzJRdExfbUtuOGRrV2poVEYwTFNVUQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">MGUS</span>
+
+<span class="news-basis">Link: “MGUS” → predicted indication “monoclonal gammopathy” (L5)</span>
+
+Source: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE04Z3g5eUM1elFySnNvYkdaS3lrVS1idTY3N2hpMGx3a1dQSE16SzJRdExfbUtuOGRrV2poVEYwTFNVUQ?oc=5)
+
+---
 
 ### [Dunoon and Cowal blood cancer fundraisers thank community for continued support - Dunoon Observer and Isle of Bute News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd0lRU1F2Z0I4T0xjR2VPQm45NFRmTnpwT1Vqd0lJZWhyY250M1RtSHY1bDZfdFBjcDZLbGZLYWhkeXE5M2JEUzBXTlFWcWgtNDI1Y2hjVVdVUldiR05oN01ia1c0ajQzNTBvN3E0d0J5UE5NUTdBUEo3UlFUTi1zdDZObmdPNFRpLUgxTG01VDZYZENWWWlSRWFUakh0Qm1DcU51MThKamdDZ3M?oc=5)
 

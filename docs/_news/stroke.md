@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about stroke. 50 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # stroke News
@@ -31,6 +31,14 @@ This page brings together the latest health news about “stroke” and lists th
 </div>
 
 ## Related News (50)
+
+### [High-sensitivity C-reactive protein and ischemic stroke in young migraine patients: a case-control study](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfVkw0R1d5Q3VrQW9CdExFeFlJcFBGMkQzT0VYaWhkT2pjb3V6VDFya3FHODRHODRWUElZd1l5alpBaXJEQ2lqTEdiWFo2MVZoaG5KY0VRdUVqQ2tsLVgw?oc=5)
+
+2026-12-22
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfVkw0R1d5Q3VrQW9CdExFeFlJcFBGMkQzT0VYaWhkT2pjb3V6VDFya3FHODRHODRWUElZd1l5alpBaXJEQ2lqTEdiWFo2MVZoaG5KY0VRdUVqQ2tsLVgw?oc=5)
+
+---
 
 ### [102-year-old stroke survivor makes remarkable recovery after thrombectomy - UC Davis Health](https://news.google.com/rss/articles/CBMizAFBVV95cUxNVmNNNktWNkZLMW1NeTZzRUtZRTdsd1VVRXpqSjk1bzNZWTd3dXd3S3JHVlhHV3hJa3dSSUhPcXczWDJaVkx4X0VpcWM5OXFfX1VOQnFxTDBTZkVfMDhoV29BcExWNGFIc0hvMDBKaFZTZkhEOFNRM29ndFpsSUhqZ3BxSzhlMTJNb09PZTJOejhGR3FPUlJ5UVA1V0lDUXdSMEplMFIzYm1xVjN0RWMyOFRQNVFfMFBPWlJSWGFlSVg3bUJ0LW5NZmNBQmU?oc=5)
 
@@ -427,14 +435,6 @@ Source: [NeuroNews International](https://news.google.com/rss/articles/CBMi7AFBV
 2026-12-06
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxPM1hSNFFDYTVwUFljSmZtTUljRlQ3WUNZVHBhUmozQ2o0TlYtQWljVXhubnVqcmtwZTg5ZmJWV3BBdjVZMlEtbVp3N2ZRcjJ3eDEyZ0I1TDRRRWx3a0lJY0x3WVJYNVVuS1c5RUVMSzlRQmJ4dm1EQm00VUF3TVlGOWg5MFVRTjJRemxtVm9fMF9RQQ?oc=5)
-
----
-
-### [Perspective Proposes Continuum Framework Linking Small Vessel Disease and Acute Stroke](https://news.google.com/rss/articles/CBMisAFBVV95cUxPajUtU28wYk1vdlk4YnBZZTdDclVad1dGTkh6TkFKRHNYaGhCTTl2TTNkaDl2NGN2ckVGUUVBcS1LZWtlMUoybEF4M0ZHX01lZmZIYXJud2dzcmI1cEhXWmZwbXBSTGZzc1NWcVNCcWs4a0lmNGkxZVlRdWp1TTdQaUlhaUctTGJVZkttSXRlWk9GbTZGdnRCWTdXeDE4RUlwaGJWbzlWQ2ZoWUt5VFhCZA?oc=5)
-
-2026-12-06
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxPajUtU28wYk1vdlk4YnBZZTdDclVad1dGTkh6TkFKRHNYaGhCTTl2TTNkaDl2NGN2ckVGUUVBcS1LZWtlMUoybEF4M0ZHX01lZmZIYXJud2dzcmI1cEhXWmZwbXBSTGZzc1NWcVNCcWs4a0lmNGkxZVlRdWp1TTdQaUlhaUctTGJVZkttSXRlWk9GbTZGdnRCWTdXeDE4RUlwaGJWbzlWQ2ZoWUt5VFhCZA?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sertraline. 7 predicted indications."
 permalink: /news/sertraline/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-23
 ---
 
 # Sertraline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Sertraline?">
-<strong>Sertraline</strong> currently has <strong>3 news articles</strong>, with 7 predicted indications.
+<strong>Sertraline</strong> currently has <strong>5 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ This page combines the AI-predicted indications for Sertraline with the latest h
 <p><a href="{{ '/drugs/sertraline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [Nick Cannon's Narcissistic Personality Disorder Comments May Change How You See His New Series](https://news.google.com/rss/articles/CBMixgFBVV95cUxPMmdndndzTkNHcjU0VFFRLS0zWHREM2xEYkh3dEtUZU4zeThSSVJ3bk5MMWt6Y1BmVVlNUlA4TUVnWkFpM3JOZVFaMFRBTDJ5RzhTU2M4VUVSOGFHZWxndERXYjhLUGFGeDRWeG5sVUszdWs0ME5rWEV0WmZITUZYWmxaOXB1azdsdE82R1lMcFlFWmU0ZERKZ2ttdjJSM3JKOVYycWVWdmdSRGZJMHNCQ1hjMXFGbmJTTkVJYzVsUzVEdEhvN3c?oc=5)
+
+2026-12-21 <span class="news-indication-tag">narcissistic personality disorder</span>
+
+<span class="news-basis">Link: “narcissistic personality disorder” → predicted indication “narcissistic personality disorder” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMixgFBVV95cUxPMmdndndzTkNHcjU0VFFRLS0zWHREM2xEYkh3dEtUZU4zeThSSVJ3bk5MMWt6Y1BmVVlNUlA4TUVnWkFpM3JOZVFaMFRBTDJ5RzhTU2M4VUVSOGFHZWxndERXYjhLUGFGeDRWeG5sVUszdWs0ME5rWEV0WmZITUZYWmxaOXB1azdsdE82R1lMcFlFWmU0ZERKZ2ttdjJSM3JKOVYycWVWdmdSRGZJMHNCQ1hjMXFGbmJTTkVJYzVsUzVEdEhvN3c?oc=5)
+
+---
+
+### [‘I need help’: Everything Nick Cannon has said about his narcissistic personality disorder - The Tab](https://news.google.com/rss/articles/CBMizAFBVV95cUxNcnZFZFdwd2xGc3hMVWd2aVp5ZVlRY1llNGFhNzdoMWxHb3IwbUh6eWhZOVo1bmhsN0xGWnpXaG1IY00wSXZ1REhZSTAwSkF3X3Z0MVRWQzBGNk84MEFmdnpYZmJzTHpUM2hielNIYUg2LW55ZmdjanFlY21vZFZnNEpMZDdxMHFSYWNIWTdnMUR1REJyYTY5czZvNkZoX2xvSnNSVjRoQ2ZPWnlRTGlVcTN5eGJ3VHZ5bnVON1BqMlB4X3JoSjNuVW9EQWM?oc=5)
+
+2026-12-21 <span class="news-indication-tag">narcissistic personality disorder</span>
+
+<span class="news-basis">Link: “narcissistic personality disorder” → predicted indication “narcissistic personality disorder” (L5)</span>
+
+Source: [The Tab](https://news.google.com/rss/articles/CBMizAFBVV95cUxNcnZFZFdwd2xGc3hMVWd2aVp5ZVlRY1llNGFhNzdoMWxHb3IwbUh6eWhZOVo1bmhsN0xGWnpXaG1IY00wSXZ1REhZSTAwSkF3X3Z0MVRWQzBGNk84MEFmdnpYZmJzTHpUM2hielNIYUg2LW55ZmdjanFlY21vZFZnNEpMZDdxMHFSYWNIWTdnMUR1REJyYTY5czZvNkZoX2xvSnNSVjRoQ2ZPWnlRTGlVcTN5eGJ3VHZ5bnVON1BqMlB4X3JoSjNuVW9EQWM?oc=5)
+
+---
 
 ### [Doctor issues sertraline warning on 'why it doesn't always work' - The Mirror](https://news.google.com/rss/articles/CBMiigFBVV95cUxNTTAxM09Hd2tUcUpUU19yaXpMd2dOcGQza3ZEUktKdFdCVDJ4ZGlXQ2lqOWxOdTBTb1lPdE1vak9iZy1QMnhnU3ZkQ29oaUlwSTV3ZnB4ZTFzTkhaVWNvcUgwSTZrWGd5S1Q4dkdhZXJPSUY4Tzlob29tVk1sYnFhUWtHaElNdFJST1HSAY8BQVVfeXFMTlk5NXhCYWx5enZ3RlZGV21TZWVBaS1OUW1pTnVCN0E5M3F0TnVHM1lYS291a1FRcVlWS2IzUEtqSWZMZmdJV2pxZmxsYmRMZy1KVWRzeTRpVG5MSXJrVTBHU0JkYWZfUzdVVGo2ZlhxZWkwcVBHMDhscV81YVhkSGRDNFNFenRJcHhzX1ZaUTg?oc=5)
 

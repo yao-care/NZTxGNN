@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Paroxetine. 1 predicted indications."
 permalink: /news/paroxetine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-23
 ---
 
 # Paroxetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Paroxetine?">
-<strong>Paroxetine</strong> currently has <strong>10 news articles</strong>, with 1 predicted indications.
+<strong>Paroxetine</strong> currently has <strong>19 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,87 @@ This page combines the AI-predicted indications for Paroxetine with the latest h
 <p><a href="{{ '/drugs/paroxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (19)
+
+### [Best Music of 2026, Part 2: Madonna, Neurosis, Noah Kahan, Brian Bromberg - Local Spins](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNEpidklKamFHUThtUU1JSXRta1RQZ1VfV3RaSjNTblAzRHVOOXVzdnRzUHNHYzJrbDRLbS1lV0x1Rl9NMGIzTHNUR3lQLUJRS2lOalNVRmIwLWpKZkE4eFRKbmZpMUZfNkU2X0lQbFdseXlTZXh0MGd3elQzSVZmeGd0bHRSWnBZYkRhS2YyaVZxMkZDczYwd1B5WG1LM2gzcFJqRENPbw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
+
+Source: [Local Spins](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNEpidklKamFHUThtUU1JSXRta1RQZ1VfV3RaSjNTblAzRHVOOXVzdnRzUHNHYzJrbDRLbS1lV0x1Rl9NMGIzTHNUR3lQLUJRS2lOalNVRmIwLWpKZkE4eFRKbmZpMUZfNkU2X0lQbFdseXlTZXh0MGd3elQzSVZmeGd0bHRSWnBZYkRhS2YyaVZxMkZDczYwd1B5WG1LM2gzcFJqRENPbw?oc=5)
+
+---
+
+### [Fashion Neurosis (@fashionneurosis)](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fQzIxUlBlLWtxY2xuX20tQWlMWWV1aGVaYlFmU1BRQktQUUF2LU9wbHdIQWVCUENOZnpzWFdjZ0dSeXhoajcwd3R1cUs0MFJyanJSWVFuQUhmSURQZzVpTkU4N20?oc=5)
+
+2026-12-22 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
+
+Source: [Substack](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fQzIxUlBlLWtxY2xuX20tQWlMWWV1aGVaYlFmU1BRQktQUUF2LU9wbHdIQWVCUENOZnpzWFdjZ0dSeXhoajcwd3R1cUs0MFJyanJSWVFuQUhmSURQZzVpTkU4N20?oc=5)
+
+---
+
+### [Reunited post-metal stars Neurosis are already “itching” to make new music: “I have maybe 20 or 30 different riff ideas”](https://news.google.com/rss/articles/CBMihwFBVV95cUxNM1B4VVdidzJsOGJzYy1NRHpaSUUzSlVFZXJoT2wtUWJYdnF3bHZpXzFuSTlab0pBbmRqcDI4MnpWS1gzWFEwR2RldFB6M3VmRDNjVUZnbGR3MXlkM2NZRlBOdlJRQXJHdnJ0eWttcE9UMEluY1RMLUVBMDRTZzhwaDMtMUo4SWc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
+
+Source: [Louder](https://news.google.com/rss/articles/CBMihwFBVV95cUxNM1B4VVdidzJsOGJzYy1NRHpaSUUzSlVFZXJoT2wtUWJYdnF3bHZpXzFuSTlab0pBbmRqcDI4MnpWS1gzWFEwR2RldFB6M3VmRDNjVUZnbGR3MXlkM2NZRlBOdlJRQXJHdnJ0eWttcE9UMEluY1RMLUVBMDRTZzhwaDMtMUo4SWc?oc=5)
+
+---
+
+### [Neurosis Are Already Planning Their Next Album After 2026 Comeback - The Mosh Network](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zRmxacjg1aWl6RTFjVUt0ekJlUTFvdXdzbHBfQjBxNmZQU2ZhazZpTHZGa0pZOVRncmt4RDgya1otZXFVNnZSNWh2UExrSkxBc2RLMGhNNW5HS0FFRDliU0E3MDVsWVU?oc=5)
+
+2026-12-20 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
+
+Source: [The Mosh Network](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zRmxacjg1aWl6RTFjVUt0ekJlUTFvdXdzbHBfQjBxNmZQU2ZhazZpTHZGa0pZOVRncmt4RDgya1otZXFVNnZSNWh2UExrSkxBc2RLMGhNNW5HS0FFRDliU0E3MDVsWVU?oc=5)
+
+---
+
+### [Neurosis already looking towards their next album following 2026 comeback](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRjdXYV9rWklLTVFVMVlZNmtFRHZTTHg4S3U0ZjFRZXF4Y1I0bUNZbGpiR2RKRzlENUtnbzlpaXBNY0ZhRVIxeTBOVDZMTld6ZWtwbS1ram16dENFS0IzQjlGbkt3Wk5iWGVuOXRMbTJlWTZPWXB4VXI2ZlVYdlJpTVBwV2J2SElaUjF3Sk1KR2VJZEdXbzFvd2k4WHk?oc=5)
+
+2026-12-19 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
+
+Source: [Chaoszine](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRjdXYV9rWklLTVFVMVlZNmtFRHZTTHg4S3U0ZjFRZXF4Y1I0bUNZbGpiR2RKRzlENUtnbzlpaXBNY0ZhRVIxeTBOVDZMTld6ZWtwbS1ram16dENFS0IzQjlGbkt3Wk5iWGVuOXRMbTJlWTZPWXB4VXI2ZlVYdlJpTVBwV2J2SElaUjF3Sk1KR2VJZEdXbzFvd2k4WHk?oc=5)
+
+---
+
+### [How Neurosis returned from the darkest period of their career to make 2026’s greatest comeback album](https://news.google.com/rss/articles/CBMi1gJBVV95cUxObFNHMnNSN1pCbVEyQ0lJTHlLazB5b29XREpaR1JWVFB1MklrdFhDaUI0Q3lMNHZScUxqZ3lmWXR4Y0czWUUwb0w0aXBySXA3YlhKYlNOYldyMXIyRDd4RU9TdVJ4Nm5fTGRLVGRONXZCM3J3Y084bS1NMmNmQkFDdmNIOWtTVUMzTHdPSUdOdjZWTU5HbXNydmNPb3ZrQlk2bmNDY2NqMlVSMDZFbHE4M202N2tJY1Jnemg2Q2g5aEZQU0Y0QUlPSlozTmZIRWlNczIyRXJhS3JENnFTd1BJYU9EOVBMZ2FMU0Y5Mlk0cGNITm4ybTl1UDhtY0RYVVB6b1NEQnp6STBhaExVN29CaWJkUE55aHNpZUFkeTJLQkdSTmNJaUtwSHRkVXJ2SUdwN3lwQWtNUzJqMnkzb202LUdYaVJscE5sN08wRExIclltS0lNUGc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
+
+Source: [Louder](https://news.google.com/rss/articles/CBMi1gJBVV95cUxObFNHMnNSN1pCbVEyQ0lJTHlLazB5b29XREpaR1JWVFB1MklrdFhDaUI0Q3lMNHZScUxqZ3lmWXR4Y0czWUUwb0w0aXBySXA3YlhKYlNOYldyMXIyRDd4RU9TdVJ4Nm5fTGRLVGRONXZCM3J3Y084bS1NMmNmQkFDdmNIOWtTVUMzTHdPSUdOdjZWTU5HbXNydmNPb3ZrQlk2bmNDY2NqMlVSMDZFbHE4M202N2tJY1Jnemg2Q2g5aEZQU0Y0QUlPSlozTmZIRWlNczIyRXJhS3JENnFTd1BJYU9EOVBMZ2FMU0Y5Mlk0cGNITm4ybTl1UDhtY0RYVVB6b1NEQnp6STBhaExVN29CaWJkUE55aHNpZUFkeTJLQkdSTmNJaUtwSHRkVXJ2SUdwN3lwQWtNUzJqMnkzb202LUdYaVJscE5sN08wRExIclltS0lNUGc?oc=5)
+
+---
+
+### [NEUROSIS feel inspired to continue writing new material](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZDBJMzlfYUF3blc5WUVhNTlKejZiMmgwanQ5cXVoWGFxQlhZdmZicm12R2duRVZZRGhoQ0VnYWJVeGRiVmY3c01WRGpzbGs2STNiaDFYS3EyeGhNYnhaanJxQ1lqZ1dzU3c3bzRNY3c1UlhvdXpKVlVjOXZhb2gyUFdhZGd6T20yWGV5c0NLQXRzdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
+
+Source: [Lambgoat](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZDBJMzlfYUF3blc5WUVhNTlKejZiMmgwanQ5cXVoWGFxQlhZdmZicm12R2duRVZZRGhoQ0VnYWJVeGRiVmY3c01WRGpzbGs2STNiaDFYS3EyeGhNYnhaanJxQ1lqZ1dzU3c3bzRNY3c1UlhvdXpKVlVjOXZhb2gyUFdhZGd6T20yWGV5c0NLQXRzdw?oc=5)
+
+---
+
+### [Neurosis Are "Itching" To Make More New Music: "We're Super Inspired"](https://news.google.com/rss/articles/CBMipgFBVV95cUxNVkV3QWNzR2Q0SGhyUkpNRWhCbG1wRExyLWRyUnBMVHl2Tnh4MVhIUzdKRlRMUnM1a3RtTlcxTFlWa3VKVUhOXzF3QlRrLXRWVUt1WjFmanNLSUI4TDFxZmhpM1NJM21wWWNvT3lKTml0VGlybFBWOHpnOXRMVllLc1QzME82MUwwVmI3X3RBTU5oOUYycXRyTHg0QVVTdUdtTUg2bDhR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
+
+Source: [Theprp.com](https://news.google.com/rss/articles/CBMipgFBVV95cUxNVkV3QWNzR2Q0SGhyUkpNRWhCbG1wRExyLWRyUnBMVHl2Tnh4MVhIUzdKRlRMUnM1a3RtTlcxTFlWa3VKVUhOXzF3QlRrLXRWVUt1WjFmanNLSUI4TDFxZmhpM1NJM21wWWNvT3lKTml0VGlybFBWOHpnOXRMVllLc1QzME82MUwwVmI3X3RBTU5oOUYycXRyTHg0QVVTdUdtTUg2bDhR?oc=5)
+
+---
 
 ### [NGO warns Belgium's asylum policy causing depression and anxiety disorders - The Brussels Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxQdkNkMTdfT1RDSmUwNzFWd0RIQnZRMFlvbDhFMzJVRWZGUkI4T2I0TFAyajlUdHhzb3RQMlVvbmhMZDBqWm4yZDNrUnJ0SlNWTm1rdldYUWJvZVQ2V016WkI1bEVORS1hbEFwU01KM3JuWFlpT1hGaFB2M1lURVhHX2tUMERrNXY5T3NISnBEdV9tSGpGU05zQms1LTdFeWYtc0hXQUtHVnR2NDhYVXpxZA?oc=5)
 
@@ -42,6 +122,16 @@ This page combines the AI-predicted indications for Paroxetine with the latest h
 <span class="news-basis">Link: “anxiety disorders” → original (approved) indication</span>
 
 Source: [The Brussels Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxQdkNkMTdfT1RDSmUwNzFWd0RIQnZRMFlvbDhFMzJVRWZGUkI4T2I0TFAyajlUdHhzb3RQMlVvbmhMZDBqWm4yZDNrUnJ0SlNWTm1rdldYUWJvZVQ2V016WkI1bEVORS1hbEFwU01KM3JuWFlpT1hGaFB2M1lURVhHX2tUMERrNXY5T3NISnBEdV9tSGpGU05zQms1LTdFeWYtc0hXQUtHVnR2NDhYVXpxZA?oc=5)
+
+---
+
+### [How Neurosis Made the Year’s Heaviest Album and Reclaimed Their Legacy - Rolling Stone](https://news.google.com/rss/articles/CBMivAFBVV95cUxOcXBDekhiazFwTU1RekRRdWxNSlJEZUNOSTVyVFZjLWc4TnU1MU4tX2lTYTFYTlRseXJQSWc3dUJxSW1JcDZKaTlRWWRZS2JObzJIVXFkLWt3UUpGYTNhdEJidko4VG1DUWJPaFFiNkVIRTRzajlXcmgxbE5oeHRxaDM3REIzSDBCa3JIUjVxNVlPYUlYQnFnY1A5ZXlVR0t1WjUtT28wclFobEUtdDNYWGpvMnJRSkZMNXJJMQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
+
+Source: [Rolling Stone](https://news.google.com/rss/articles/CBMivAFBVV95cUxOcXBDekhiazFwTU1RekRRdWxNSlJEZUNOSTVyVFZjLWc4TnU1MU4tX2lTYTFYTlRseXJQSWc3dUJxSW1JcDZKaTlRWWRZS2JObzJIVXFkLWt3UUpGYTNhdEJidko4VG1DUWJPaFFiNkVIRTRzajlXcmgxbE5oeHRxaDM3REIzSDBCa3JIUjVxNVlPYUlYQnFnY1A5ZXlVR0t1WjUtT28wclFobEUtdDNYWGpvMnJRSkZMNXJJMQ?oc=5)
 
 ---
 
