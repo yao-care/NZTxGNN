@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>24 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>26 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (26)
+
+### [Colon-to-lung migration of IgA plasma cells drives a mucosal immune trade-off in allergic asthma](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oU3lfaWF0LV9iLTZQY0FidkdfN0otV1Z1Vll0MndZNlFlMDd0eFpnc21Zbk0wT3FvRmdpaFJFVmJ3cmNNMUF1cklSY3hLdGpmZ2plY0JtNjdnMmtWdGxz?oc=5)
+
+2026-12-21 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">allergic asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oU3lfaWF0LV9iLTZQY0FidkdfN0otV1Z1Vll0MndZNlFlMDd0eFpnc21Zbk0wT3FvRmdpaFJFVmJ3cmNNMUF1cklSY3hLdGpmZ2plY0JtNjdnMmtWdGxz?oc=5)
+
+---
 
 ### [Pediatric Asthma Reports Show Disproportionate Allergy Signals for Omalizumab](https://news.google.com/rss/articles/CBMipAFBVV95cUxPbTdSWG53QmtUTk5rTy01SmpaOTJTcTZab0xPX2JvM1pXc3dHaVFTMnRCQ3FEajg0OHpDWnRuTkRpVktyOTBtZEwyLXJ6SG9JckRfZmtnOWZXUHlNQURCdW9MMkF0d3gyVDZNZ3BEcnRKNEdKZkZpSm1DMjZsblBOb1NTM3ZWMDN1cF81ckYyRWlTMnpLMklaNzc4YjJFQ0dYVVhiTA?oc=5)
 
@@ -57,6 +67,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxPb
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV2Z1Mnk0WUtnYjZjOXA5YnpUNmdzbjlsQWFDOEh6WVVjWXRUMXdlbGRReVdSVmp3THZlSm1oQVlKZjB4U3puV0h6Xzk4blNOeFVzbjRuU2lxcmliVUgwYXNEMENuNWp6QkhOSDRNOVhFaDFQX24xcXVUdGVXakNtWmg0Y09jakM2YWdB?oc=5)
+
+---
+
+### [Season-specific associations of air pollution temperature and pollen with asthma emergency department visits in New York City](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aNlBON0FGcjcxZmVYSFoxNkJJdFpTekNjSkJwTGpORTdhbkN1bmZCTjRNcVRvaDlNU0QxOTd0N1ZKMExGeHdQM1FuOWRrTGpSWGd3Unc3aHdOWG5UdzVR?oc=5)
+
+2026-12-19 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aNlBON0FGcjcxZmVYSFoxNkJJdFpTekNjSkJwTGpORTdhbkN1bmZCTjRNcVRvaDlNU0QxOTd0N1ZKMExGeHdQM1FuOWRrTGpSWGd3Unc3aHdOWG5UdzVR?oc=5)
 
 ---
 

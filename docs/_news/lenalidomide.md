@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lenalidomide. 4 predicted indications."
 permalink: /news/lenalidomide/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Lenalidomide News
@@ -155,6 +155,16 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMimgFBVV95cUxOSWs5WS1ZO
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [International Business Times UK](https://news.google.com/rss/articles/CBMiggFBVV95cUxPNjI5bnZkMjEtYXNFSG9INkFZeXdzb2ZxUm5WZjgtMkVyblhsMWRMTDVHZnJ5aDZmcGRGMFdvcjVZQWF3UjVJVFA3Zy1TVXlZQnhYWWozUk93Nm5wRVdFdXdVaERGT1BGR0w0eEZWaXVVbDZtaTVaMFptbDBMSUV2SGRB?oc=5)
+
+---
+
+### [Gilead’s CAR T-cell therapy Zenddmya secures FDA approval in blood cancer - Pharmaceutical Technology](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzgxR1ZtU0dWWW5kbDBmS2FxaTI5N2tXZ01DdmhFMUsyMk5UMjBZRVBFUE5UWndjV2VBbGdjMTB1UW80b2pVSmY3b3JaT1dCTlNqMmkybEx3aWk3SUZBN1piY0JVV0ZWb0FxalBHOGlkRmNqMDNSbHh2aFlCa01ud2VtWQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Pharmaceutical Technology](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzgxR1ZtU0dWWW5kbDBmS2FxaTI5N2tXZ01DdmhFMUsyMk5UMjBZRVBFUE5UWndjV2VBbGdjMTB1UW80b2pVSmY3b3JaT1dCTlNqMmkybEx3aWk3SUZBN1piY0JVV0ZWb0FxalBHOGlkRmNqMDNSbHh2aFlCa01ud2VtWQ?oc=5)
 
 ---
 
@@ -525,16 +535,6 @@ Source: [Ireland Live News](https://news.google.com/rss/articles/CBMi9wFBVV95cUx
 <span class="news-basis">Link: “oncology” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMimgJBVV95cUxNNHAwMzJNRFY4S0JEcF9wbld5UkdQdFVsSU9ETUZsMTk1TE11SXFSLWZoNlNySnV3eXA0OUJHU3lGOGlnLXktSEx6WDBXLWlrWEU2cHhCejFPYWlqNFIwYUdZZDBVSlVLVHlrY3p3QVZDZEJnWE54MWhGVjlQcHF6MUY4TXBwWjliRHJUTkkxQUxzSU1reGQxWnQxQ19VM3Q0NndaQjNTc2VfNlA2SkRibGtNeW1iMUI5Y1hOTzVYaUN2MmFLVXJ4dkhKWkgtWGtuYjJ2M2hYb2owb3B2OEVtYnl1VldPOGZJZ0pzSXpXNG5xZFhCQmp3a0cwa3NWTEZoRlRiQ0VSSWp3THkybEt6eVpieFR4Vk9mU0E?oc=5)
-
----
-
-### [PREVENT equations underestimate cardiovascular risk in women with breast cancer](https://news.google.com/rss/articles/CBMixgFBVV95cUxQQnRSemxsREF1V3RJeWJXa0dtMW13cS1MWWlwRFVwMmF1UURkV0N2OUpYRGJEem5zOHA3Y3ZFcnRxUUtkRUZxN0NwdDV3OHp5MlI0VWJYdHFzcEJqQ0c4akZVWGJGT3prd0RnT1hITGdXaldqNUlhaEJiOVRpcEY2c3RlSlM0MVNhTkNVRFNkdVMzYkxBT0IyYXN5VG5hOW91Q19SWHJGaURtVFRleV9QUHVibFF2ODNwTEQ4V1pQbXB3MFRISEE?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxQQnRSemxsREF1V3RJeWJXa0dtMW13cS1MWWlwRFVwMmF1UURkV0N2OUpYRGJEem5zOHA3Y3ZFcnRxUUtkRUZxN0NwdDV3OHp5MlI0VWJYdHFzcEJqQ0c4akZVWGJGT3prd0RnT1hITGdXaldqNUlhaEJiOVRpcEY2c3RlSlM0MVNhTkNVRFNkdVMzYkxBT0IyYXN5VG5hOW91Q19SWHJGaURtVFRleV9QUHVibFF2ODNwTEQ4V1pQbXB3MFRISEE?oc=5)
 
 ---
 

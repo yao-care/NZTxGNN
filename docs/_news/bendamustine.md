@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bendamustine. 10 predicted indications."
 permalink: /news/bendamustine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Bendamustine News
@@ -161,6 +161,16 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMimgFBVV95cUxOSWs5WS1ZO
 <span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
 
 Source: [International Business Times UK](https://news.google.com/rss/articles/CBMiggFBVV95cUxPNjI5bnZkMjEtYXNFSG9INkFZeXdzb2ZxUm5WZjgtMkVyblhsMWRMTDVHZnJ5aDZmcGRGMFdvcjVZQWF3UjVJVFA3Zy1TVXlZQnhYWWozUk93Nm5wRVdFdXdVaERGT1BGR0w0eEZWaXVVbDZtaTVaMFptbDBMSUV2SGRB?oc=5)
+
+---
+
+### [Gilead’s CAR T-cell therapy Zenddmya secures FDA approval in blood cancer - Pharmaceutical Technology](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzgxR1ZtU0dWWW5kbDBmS2FxaTI5N2tXZ01DdmhFMUsyMk5UMjBZRVBFUE5UWndjV2VBbGdjMTB1UW80b2pVSmY3b3JaT1dCTlNqMmkybEx3aWk3SUZBN1piY0JVV0ZWb0FxalBHOGlkRmNqMDNSbHh2aFlCa01ud2VtWQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
+
+Source: [Pharmaceutical Technology](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzgxR1ZtU0dWWW5kbDBmS2FxaTI5N2tXZ01DdmhFMUsyMk5UMjBZRVBFUE5UWndjV2VBbGdjMTB1UW80b2pVSmY3b3JaT1dCTlNqMmkybEx3aWk3SUZBN1piY0JVV0ZWb0FxalBHOGlkRmNqMDNSbHh2aFlCa01ud2VtWQ?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxQY
 <span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWEZKbkQzSDBLMGVzRDF6X1h1ZHBRcTV0X0tyUDZ1OHhIX1FIRVlkQ1dSdFJPZURpbkVGcVc5QWhvWGwzY1VOa1dkeTcxT3FMZG1Ua2hhVkFucHRYU0FLQjJxYkhNdHhyNVMwX0NzaGpmWl9YSUlFRUdwVjJtTlM5dmp3NTIwTnVfZ2FaTkRNcGF3MlJlQkNaR1ZSQjZwSmsyUU5kWkZrcTZSMWlCcGQzdndjS25mOGN2OHFXM0ZnRHR6QzdjRWl1al9RcHQyajlZYTNBT2hwdjBaVWJlSmR0MlFoRW8?oc=5)
-
----
-
-### [Chronic Myeloid Leukemia Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdkJ5Z2N6VUUwV25vOWtkZ3dtU3dhMTQ0WVFVYXdoTnFTc1lhQjZwRlhaY1hyNjl0ZndFanhFLVdIdHZkbVBUSmI2OFJXSmE0ZjViTnFvRXB2WkpDRm9tY2N0SlpDQlNZdkR6b1dkMGVseFRrcXg4QTBqOGZEUGdtakhMT3dSY2tOT25ZQW1aS3o5R2V4NDlDc2xR?oc=5)
-
-2026-12-22 <span class="news-indication-tag">chronic myeloid leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
-
-<span class="news-basis">Link: “chronic myeloid leukemia” → predicted indication “chronic myelogenous leukemia, BCR-ABL1 positive” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdkJ5Z2N6VUUwV25vOWtkZ3dtU3dhMTQ0WVFVYXdoTnFTc1lhQjZwRlhaY1hyNjl0ZndFanhFLVdIdHZkbVBUSmI2OFJXSmE0ZjViTnFvRXB2WkpDRm9tY2N0SlpDQlNZdkR6b1dkMGVseFRrcXg4QTBqOGZEUGdtakhMT3dSY2tOT25ZQW1aS3o5R2V4NDlDc2xR?oc=5)
 
 ---
 

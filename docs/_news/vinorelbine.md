@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vinorelbine. 8 predicted indications."
 permalink: /news/vinorelbine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Vinorelbine News
@@ -159,6 +159,16 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMimgFBVV95cUxOSWs5WS1ZO
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
 
 Source: [International Business Times UK](https://news.google.com/rss/articles/CBMiggFBVV95cUxPNjI5bnZkMjEtYXNFSG9INkFZeXdzb2ZxUm5WZjgtMkVyblhsMWRMTDVHZnJ5aDZmcGRGMFdvcjVZQWF3UjVJVFA3Zy1TVXlZQnhYWWozUk93Nm5wRVdFdXdVaERGT1BGR0w0eEZWaXVVbDZtaTVaMFptbDBMSUV2SGRB?oc=5)
+
+---
+
+### [Gilead’s CAR T-cell therapy Zenddmya secures FDA approval in blood cancer - Pharmaceutical Technology](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzgxR1ZtU0dWWW5kbDBmS2FxaTI5N2tXZ01DdmhFMUsyMk5UMjBZRVBFUE5UWndjV2VBbGdjMTB1UW80b2pVSmY3b3JaT1dCTlNqMmkybEx3aWk3SUZBN1piY0JVV0ZWb0FxalBHOGlkRmNqMDNSbHh2aFlCa01ud2VtWQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Pharmaceutical Technology](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzgxR1ZtU0dWWW5kbDBmS2FxaTI5N2tXZ01DdmhFMUsyMk5UMjBZRVBFUE5UWndjV2VBbGdjMTB1UW80b2pVSmY3b3JaT1dCTlNqMmkybEx3aWk3SUZBN1piY0JVV0ZWb0FxalBHOGlkRmNqMDNSbHh2aFlCa01ud2VtWQ?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxQQnRS
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
 
 Source: [Digg](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGMnZqRnJTS2dlZHBvZEtVcno5TnZyX3I0N0ZMYUlBengyd1BoeFpRZVFSSndHWmpTdDVKMG03alhaUHBUb1F5MkcwWHZjWmh1?oc=5)
-
----
-
-### [Riverside County Families Seek Answers After Six Young People Diagnosed With Rare Cancer](https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ0ZXaVJDRFAySEZNQ1ZybXZvVDlzODFibFRBWlJqMUxPbElWT0o5eFZQVGRzUm8wOEYyXzVWeDcwSXlpb181N3RHdU82RG80dkhTeVl6NHhFcUotZFdNWTRZNlF2dGh4XzI2RmFfenhWMWJ5UEdjb1JnUkNYSHNjX2lqQ1RhRXBEVFhyOVF6c2d3VVg5cTZJdGpHd2EzaURCbHNKT3E4NUpTRXVoVGw1ekE1bkkwZw?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [SSBCrack](https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ0ZXaVJDRFAySEZNQ1ZybXZvVDlzODFibFRBWlJqMUxPbElWT0o5eFZQVGRzUm8wOEYyXzVWeDcwSXlpb181N3RHdU82RG80dkhTeVl6NHhFcUotZFdNWTRZNlF2dGh4XzI2RmFfenhWMWJ5UEdjb1JnUkNYSHNjX2lqQ1RhRXBEVFhyOVF6c2d3VVg5cTZJdGpHd2EzaURCbHNKT3E4NUpTRXVoVGw1ekE1bkkwZw?oc=5)
 
 ---
 

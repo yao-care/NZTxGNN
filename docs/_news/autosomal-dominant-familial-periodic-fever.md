@@ -3,9 +3,9 @@ layout: default
 title: "TRAPS (autosomal dominant familial periodic fever) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about TRAPS (autosomal dominant familial periodic fever). 39 articles, 1 related drugs."
+description: "Health news about TRAPS (autosomal dominant familial periodic fever). 48 articles, 1 related drugs."
 permalink: /news/autosomal-dominant-familial-periodic-fever/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # TRAPS (autosomal dominant familial periodic fever) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about TRAPS (autosomal dominant familial periodic fever)?">
-<strong>TRAPS (autosomal dominant familial periodic fever)</strong> currently has <strong>39 news articles</strong> and 1 related drugs.
+<strong>TRAPS (autosomal dominant familial periodic fever)</strong> currently has <strong>48 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,79 @@ This page brings together the latest health news about “TRAPS” and lists the
 </ul>
 </div>
 
-## Related News (39)
+## Related News (48)
+
+### [Path of Exile 2's 1.0.1 Patch Notes buff Traps, Swords, Daggers](https://news.google.com/rss/articles/CBMikwFBVV95cUxQNFlxd2VUTXJ3U2FjZGZVNklfUnR3QnM5b1FkTWpaalRDMmJWU0VQUkpwNlhoZzhHeFpYZGdzRHBtNUxCVzNQOWhKaHdDWlExNjNmUm9nMFZqRGg0aUxsVlFUQUxUV1VSTWZTSGF3cEpEOWNaSmI4MmhkZ3VCSnROUHFGYVQ0b1JHcS1mMWx2NnZ4VjQ?oc=5)
+
+2026-12-23
+
+Source: [Maxroll](https://news.google.com/rss/articles/CBMikwFBVV95cUxQNFlxd2VUTXJ3U2FjZGZVNklfUnR3QnM5b1FkTWpaalRDMmJWU0VQUkpwNlhoZzhHeFpYZGdzRHBtNUxCVzNQOWhKaHdDWlExNjNmUm9nMFZqRGg0aUxsVlFUQUxUV1VSTWZTSGF3cEpEOWNaSmI4MmhkZ3VCSnROUHFGYVQ0b1JHcS1mMWx2NnZ4VjQ?oc=5)
+
+---
+
+### [Neal Milner: How To Avoid Honey Traps – And Jensen Huang Missteps - Honolulu Civil Beat](https://news.google.com/rss/articles/CBMingFBVV95cUxNN0NXUzlnTVVoZG1sNVNRRFl2VGxueVVnTWZza09EMDVTUU5LZ3ZYcllEdElSSkstVWNyMkt1SlFTNFRJU1ZnX19pQkFFU3lPWGlzOVVxTUlmeUV0RGRRTk5CbjZDbFFIUnM1bzB6V0YzS3BWUmp2MmVUanN2Q0pMNVhRY0pXaUx4TExhOVhmM2VPZHBQcTVGQ2lCTDZ3QQ?oc=5)
+
+2026-12-23
+
+Source: [Honolulu Civil Beat](https://news.google.com/rss/articles/CBMingFBVV95cUxNN0NXUzlnTVVoZG1sNVNRRFl2VGxueVVnTWZza09EMDVTUU5LZ3ZYcllEdElSSkstVWNyMkt1SlFTNFRJU1ZnX19pQkFFU3lPWGlzOVVxTUlmeUV0RGRRTk5CbjZDbFFIUnM1bzB6V0YzS3BWUmp2MmVUanN2Q0pMNVhRY0pXaUx4TExhOVhmM2VPZHBQcTVGQ2lCTDZ3QQ?oc=5)
+
+---
+
+### [Snow traps cars, semitrucks along Iowa highway - Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtMTRzc3NJWTQ0bGRBdnFYVDU5VDBVem0wbFU3ano3VnJXaGdzbzdTeWtINTlKZjdYb0pLYXU2Rm5vazhsQW9lM0FPN211ZUwwRUhvSW5kLTNCVU52VTlJ0gFcQVVfeXFMTkdCWEpUYWg1eWtPTGQxdUpGa2FOQjRZMjQyYlpmaHZKajVKNUJIc0p0Uzk4dS04RmFEMjZFT25SU0haVHRiamxlYkZ3OGl3ZXYzbHZxSUJhVWpnY0w?oc=5)
+
+2026-12-23
+
+Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtMTRzc3NJWTQ0bGRBdnFYVDU5VDBVem0wbFU3ano3VnJXaGdzbzdTeWtINTlKZjdYb0pLYXU2Rm5vazhsQW9lM0FPN211ZUwwRUhvSW5kLTNCVU52VTlJ0gFcQVVfeXFMTkdCWEpUYWg1eWtPTGQxdUpGa2FOQjRZMjQyYlpmaHZKajVKNUJIc0p0Uzk4dS04RmFEMjZFT25SU0haVHRiamxlYkZ3OGl3ZXYzbHZxSUJhVWpnY0w?oc=5) · [CNN](https://news.google.com/rss/articles/CBMimwFBVV95cUxPU1hjclA2X2dac3YzS3FjU002YnlDZl9tSTU2d1Y5cnI0NGhaaTBGN3RSRU9BMUU5em9ZWE0yamNSYkczamE3XzU1REhqSzdSSm9RX1Q2TDJ5V3pEcEZKRWJqY0dkNU5ZWnJoMFJWcHZmcXdRWGZ5SngwWGxuSjVuNVotOWZjN0poSThlX1VzN2xVXzlOQnp0blZSMA?oc=5)
+
+---
+
+### [When the old traps failed, forest guards thought outside the cage - Deccan Herald](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYWIwNTEzSnozOUhPVDY4TFotR0wzMTE4WVJsZ0YzSWdycG1UTEtPTnVwZmVuWS12ejcyVWJMUGNkUWVlc0ZqOWlFQXdOaU15b2hORlB4M1dwVmlhU3BscGhQUEdtS1NSZ2RVZXZqcG54SkdEdC05ODFmWVVzVUQ0VS00ZWM5emJTUHdfRmZkUkNCN09rQkdha1gzUFpibldXN0JtU19CLXdNQVJOSGVDM3VBWlBkZWs5?oc=5)
+
+2026-12-23
+
+Source: [Deccan Herald](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYWIwNTEzSnozOUhPVDY4TFotR0wzMTE4WVJsZ0YzSWdycG1UTEtPTnVwZmVuWS12ejcyVWJMUGNkUWVlc0ZqOWlFQXdOaU15b2hORlB4M1dwVmlhU3BscGhQUEdtS1NSZ2RVZXZqcG54SkdEdC05ODFmWVVzVUQ0VS00ZWM5emJTUHdfRmZkUkNCN09rQkdha1gzUFpibldXN0JtU19CLXdNQVJOSGVDM3VBWlBkZWs5?oc=5)
+
+---
+
+### [Flooding traps Bolivian miners and Paraguay declares disaster amid powerful El Niño - The Irish Times](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcmZnSkxEaW9JLXVzeUdUVzl6aHJNQlBONDBSVWN4RmxDUm16VDNUZmJRSURFVHNVWWwyUzNMdGh0Ti1tRlpRd0pfS0U5dVF4SmR5Q05jd1RvMXRMbWRPNTVvNkw1aHRuSElRUEVVUHd1ZnJJREpkd3dMR2tMeGhjN2NaYXc2LXlfNjA4YUNpY3A0V2lxT1NwMzRUbFJ3UW14WUtnVXhyS0t0Vl9UX2VLT0Nnem85MTh1QW5DV1p3dlJhcUp4WldBbUNDaXdzM1IzdGNF?oc=5)
+
+2026-12-23
+
+Source: [The Irish Times](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcmZnSkxEaW9JLXVzeUdUVzl6aHJNQlBONDBSVWN4RmxDUm16VDNUZmJRSURFVHNVWWwyUzNMdGh0Ti1tRlpRd0pfS0U5dVF4SmR5Q05jd1RvMXRMbWRPNTVvNkw1aHRuSElRUEVVUHd1ZnJJREpkd3dMR2tMeGhjN2NaYXc2LXlfNjA4YUNpY3A0V2lxT1NwMzRUbFJ3UW14WUtnVXhyS0t0Vl9UX2VLT0Nnem85MTh1QW5DV1p3dlJhcUp4WldBbUNDaXdzM1IzdGNF?oc=5)
+
+---
+
+### [Lawmakers Look to Lay TRAPS for Payment Scammers](https://news.google.com/rss/articles/CBMirAFBVV95cUxQek1HR1VCSENDbkZ2UG9kQ093UDlZeUxUSEV2aTk0OVFWQVhYT1gxbEN5U0pNZ1ZoeWNmZk1GdEJPc3k4SzZoWnM1XzNUcWtPd1M5U1VISFlnTlFDa0lCODJzOE1fUVR6UGV3UFdMdEhzeEFiZ0oyaUlOaUM1ZUFuZXNvaWNRZ3NNTGkxRFd5THMtdkFubi1Db3ptLUR2T0lMR0xXckZMOENFQ3hr?oc=5)
+
+2026-12-23
+
+Source: [PYMNTS.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxQek1HR1VCSENDbkZ2UG9kQ093UDlZeUxUSEV2aTk0OVFWQVhYT1gxbEN5U0pNZ1ZoeWNmZk1GdEJPc3k4SzZoWnM1XzNUcWtPd1M5U1VISFlnTlFDa0lCODJzOE1fUVR6UGV3UFdMdEhzeEFiZ0oyaUlOaUM1ZUFuZXNvaWNRZ3NNTGkxRFd5THMtdkFubi1Db3ptLUR2T0lMR0xXckZMOENFQ3hr?oc=5)
+
+---
+
+### [What Are Dark Patterns? Hidden App Fees And Subscription Traps Draw Parliament Scrutiny](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZHNJN0gzd2tjRWV0dVBVbkVBdk9aNUswajUybmFBcUViOEtSWHU4Z3dRd0tpQXppWFZVRm5NdzM1UHN4OHk0RWZ5NHZjMEhtam5JMjd4Y3lod05VZDI1alZycjBkWXpuT19PY2VuQ2ZhVE1pcDVkNzhfbS1lTldUNHhBblVUT3k1QzZKVWZlZzJUdFVvSk1WbnhXUXFUNldmSi1RWUk4cm9QYVM5c1gzQ3BGOHJ4RUo0RmVEMHhyNmo3dG83VV8xa0V6LU84TF9LZDYzRVpLNkhpNmphX0FPOC1QNWtKQ1hzdDVyQkd4VGhUcm56a3fSAf4BQVVfeXFMTlA2VHh6QlA2NFh2VzFYQVJYelBFXy11ZFU4cjFjbjBUdk10aUdLcHNDU19ZQWUtdzh1NTdtc1U1Q2RHaXRuaGpzUV8xM0FMS1RCNnJTMDk2OHlTMkZIeWEzb0ZUb2hZb3lIa2NyemQxYlFETmVpZV9ReXFtc0RwNG9GdkVRaGsyUElndGZvNTFEYl8zS2VhYUpMckFzN2JzWmtOSFNIWjhPdnN0M1RaWWh4MVJxYXhEcEZabTItVFV4eXY2U3BOX0YzVThSNVVWY3VxYlhYcWJPZVpjaFVOU2hsOFBoWWNUeGtlSEdMT0dwUEhEamJ6NnFMXzd4VWc?oc=5)
+
+2026-12-23
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZHNJN0gzd2tjRWV0dVBVbkVBdk9aNUswajUybmFBcUViOEtSWHU4Z3dRd0tpQXppWFZVRm5NdzM1UHN4OHk0RWZ5NHZjMEhtam5JMjd4Y3lod05VZDI1alZycjBkWXpuT19PY2VuQ2ZhVE1pcDVkNzhfbS1lTldUNHhBblVUT3k1QzZKVWZlZzJUdFVvSk1WbnhXUXFUNldmSi1RWUk4cm9QYVM5c1gzQ3BGOHJ4RUo0RmVEMHhyNmo3dG83VV8xa0V6LU84TF9LZDYzRVpLNkhpNmphX0FPOC1QNWtKQ1hzdDVyQkd4VGhUcm56a3fSAf4BQVVfeXFMTlA2VHh6QlA2NFh2VzFYQVJYelBFXy11ZFU4cjFjbjBUdk10aUdLcHNDU19ZQWUtdzh1NTdtc1U1Q2RHaXRuaGpzUV8xM0FMS1RCNnJTMDk2OHlTMkZIeWEzb0ZUb2hZb3lIa2NyemQxYlFETmVpZV9ReXFtc0RwNG9GdkVRaGsyUElndGZvNTFEYl8zS2VhYUpMckFzN2JzWmtOSFNIWjhPdnN0M1RaWWh4MVJxYXhEcEZabTItVFV4eXY2U3BOX0YzVThSNVVWY3VxYlhYcWJPZVpjaFVOU2hsOFBoWWNUeGtlSEdMT0dwUEhEamJ6NnFMXzd4VWc?oc=5)
+
+---
+
+### [Gold mine flood traps 34 miners in Bolivia after heavy rains](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRldoRkQwZ0t1OTBNLU5oRXZnWUdpOU5ieHdabmd5ZWIwYkVZMWJjR2Z4YWx2YkNrZWxOWXNpdDlzbVVpMS1Va01kTzRhVUhQVHNWMWtxc1AxVUdFbXM2SUU5M0s0LUdDUnhlbVh6MVlJWUh6RGo0UDlKVzJScnBLVVFNd1MxQlBT?oc=5)
+
+2026-12-23
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRldoRkQwZ0t1OTBNLU5oRXZnWUdpOU5ieHdabmd5ZWIwYkVZMWJjR2Z4YWx2YkNrZWxOWXNpdDlzbVVpMS1Va01kTzRhVUhQVHNWMWtxc1AxVUdFbXM2SUU5M0s0LUdDUnhlbVh6MVlJWUh6RGo0UDlKVzJScnBLVVFNd1MxQlBT?oc=5)
+
+---
+
+### [Model Predicts 'magic' Wavelengths Between 790–850nm For Ytterbium Atom Traps - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMijAFBVV95cUxPNkg3MXJGZ2ljXzVZdnRpVmhjdzBuLU5NQVYzMDByQzZVS3RJOEI2SmM1eU94MUc0czhscDIzUlBRVkFQY1MteWNnc1dVM3RRT0RXUTZjenRyLTZuaElWbUt2V3J4QmR2emFnWHNJb0RoclFFUDk0RXpkVGl3QlNSeXRlQ1VJdWsxWXluMw?oc=5)
+
+2026-12-23
+
+Source: [Quantum Zeitgeist](https://news.google.com/rss/articles/CBMijAFBVV95cUxPNkg3MXJGZ2ljXzVZdnRpVmhjdzBuLU5NQVYzMDByQzZVS3RJOEI2SmM1eU94MUc0czhscDIzUlBRVkFQY1MteWNnc1dVM3RRT0RXUTZjenRyLTZuaElWbUt2V3J4QmR2emFnWHNJb0RoclFFUDk0RXpkVGl3QlNSeXRlQ1VJdWsxWXluMw?oc=5)
+
+---
 
 ### [Beware of bargain traps and fake online stores - blue News](https://news.google.com/rss/articles/CBMikgFBVV95cUxOV2QwSzdsRm9ReU9qd1hjaHZPc0lTdFZlMTc5LUtuc2NUQTdjQWxPVm0ybDlxRFhjdVpKalRBN3R2aWg3SHlmNkg3eUFuT3VOc1BjdlNodGM4SDJZSTZ4QWUtTUNpdmpBcXJiQmRmU29xVVFCTmNfSFdRUHg2d3U5dmlFejNjYVQ3RUpEZFNJNXgtZw?oc=5)
 
