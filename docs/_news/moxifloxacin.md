@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Moxifloxacin. 9 predicted indications."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # Moxifloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Moxifloxacin?">
-<strong>Moxifloxacin</strong> currently has <strong>31 news articles</strong>, with 9 predicted indications.
+<strong>Moxifloxacin</strong> currently has <strong>34 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ This page combines the AI-predicted indications for Moxifloxacin with the latest
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (34)
+
+### [Gilead’s CAR T-cell therapy Zenddmya secures FDA approval in blood cancer - Pharmaceutical Technology](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzgxR1ZtU0dWWW5kbDBmS2FxaTI5N2tXZ01DdmhFMUsyMk5UMjBZRVBFUE5UWndjV2VBbGdjMTB1UW80b2pVSmY3b3JaT1dCTlNqMmkybEx3aWk3SUZBN1piY0JVV0ZWb0FxalBHOGlkRmNqMDNSbHh2aFlCa01ud2VtWQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [Pharmaceutical Technology](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzgxR1ZtU0dWWW5kbDBmS2FxaTI5N2tXZ01DdmhFMUsyMk5UMjBZRVBFUE5UWndjV2VBbGdjMTB1UW80b2pVSmY3b3JaT1dCTlNqMmkybEx3aWk3SUZBN1piY0JVV0ZWb0FxalBHOGlkRmNqMDNSbHh2aFlCa01ud2VtWQ?oc=5)
+
+---
+
+### [MGUS on Your Blood Test: 3 Questions to Ask Your Doctor](https://news.google.com/rss/articles/CBMiQkFVX3lxTE04Z3g5eUM1elFySnNvYkdaS3lrVS1idTY3N2hpMGx3a1dQSE16SzJRdExfbUtuOGRrV2poVEYwTFNVUQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">MGUS</span>
+
+<span class="news-basis">Link: “MGUS” → predicted indication “monoclonal gammopathy” (L5)</span>
+
+Source: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE04Z3g5eUM1elFySnNvYkdaS3lrVS1idTY3N2hpMGx3a1dQSE16SzJRdExfbUtuOGRrV2poVEYwTFNVUQ?oc=5)
+
+---
+
+### [‘I had three baths on Christmas Day to relieve the pain for my bad back – it turned out to be incurable blood cancer’ - Ireland Live News](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbGxJOEREaEpVY1B1WmxMMldzX2hDRk5yVWx1NThhN1dMbkhibFFDMW9US295OFN0RkRnQjRTNzBtNW9nemF4eTVocGlXck9LVlpZakVYemNiUW5wdkZZZnh4UXpGaGlMUHlkbzZlVUNfX05JbVNTLTV2VFd0Sk9aZG84RldYWmp0LXg2dkFMVnF2SHg0aWFfaC12S0VIMU9oZ19UUDMxbDJ1MF9zT1RaVTAwLUp0TVlfQ0dpQm0tZzNfMDVoakFkY2NBSk5YcUdoS3Nxck9jbzVvNldNcXRTMXNfUzNrZG1FMzlseUEwZWF6Zk5XdU9r?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [Ireland Live News](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbGxJOEREaEpVY1B1WmxMMldzX2hDRk5yVWx1NThhN1dMbkhibFFDMW9US295OFN0RkRnQjRTNzBtNW9nemF4eTVocGlXck9LVlpZakVYemNiUW5wdkZZZnh4UXpGaGlMUHlkbzZlVUNfX05JbVNTLTV2VFd0Sk9aZG84RldYWmp0LXg2dkFMVnF2SHg0aWFfaC12S0VIMU9oZ19UUDMxbDJ1MF9zT1RaVTAwLUp0TVlfQ0dpQm0tZzNfMDVoakFkY2NBSk5YcUdoS3Nxck9jbzVvNldNcXRTMXNfUzNrZG1FMzlseUEwZWF6Zk5XdU9r?oc=5)
+
+---
 
 ### [Dunoon and Cowal blood cancer fundraisers thank community for continued support - Dunoon Observer and Isle of Bute News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd0lRU1F2Z0I4T0xjR2VPQm45NFRmTnpwT1Vqd0lJZWhyY250M1RtSHY1bDZfdFBjcDZLbGZLYWhkeXE5M2JEUzBXTlFWcWgtNDI1Y2hjVVdVUldiR05oN01ia1c0ajQzNTBvN3E0d0J5UE5NUTdBUEo3UlFUTi1zdDZObmdPNFRpLUgxTG01VDZYZENWWWlSRWFUakh0Qm1DcU51MThKamdDZ3M?oc=5)
 

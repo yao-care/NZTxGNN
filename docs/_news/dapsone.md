@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dapsone. 1 predicted indications."
 permalink: /news/dapsone/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Dapsone News
@@ -34,6 +34,36 @@ This page combines the AI-predicted indications for Dapsone with the latest heal
 </div>
 
 ## Related News (50)
+
+### [Adults With Atopic Dermatitis Had More Positive Patch Reactions in Study](https://news.google.com/rss/articles/CBMingFBVV95cUxOLVlxNWwzLUl6dnduX1JrNUtIV3NaZ0g2ekZzWjRQU3AxblFyY3UxUDhXRVl2dXlwVlJGNzBQbURPaFpCd2VRTXhwWXU2bWV2Y0F1VENJejh5YTVLOEJTUGZZQ2xlemRRSTBQS2NCMzZWdGhwcUlXZzRSckFuelFwVHZCb0JGTHRYTDU0YWxrdjVUc0xYdWxEbnI0dFF1dw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOLVlxNWwzLUl6dnduX1JrNUtIV3NaZ0g2ekZzWjRQU3AxblFyY3UxUDhXRVl2dXlwVlJGNzBQbURPaFpCd2VRTXhwWXU2bWV2Y0F1VENJejh5YTVLOEJTUGZZQ2xlemRRSTBQS2NCMzZWdGhwcUlXZzRSckFuelFwVHZCb0JGTHRYTDU0YWxrdjVUc0xYdWxEbnI0dFF1dw?oc=5)
+
+---
+
+### [Review Links Workplace Dermatitis to Barrier Damage and Sensitization](https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ1UzUEFwOU5GYmt6TFlfOEI2QnlDUHY1Sl9QT2JNLXNpWFFHNHRaNU5acFZoQzVCR2VWdF9KWFJOcENWUW0yTTFDZTY2UzNiaUo2eUc1bG43elMwZEFLN2tWTnBKUTgyYjVXY3dwU3VBTl9oNFBEZFI1aE8zWEtHSjdXWTZFUUZzT3dJZTlQLWhveXlKS1BEZU53?oc=5)
+
+2026-12-23 <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ1UzUEFwOU5GYmt6TFlfOEI2QnlDUHY1Sl9QT2JNLXNpWFFHNHRaNU5acFZoQzVCR2VWdF9KWFJOcENWUW0yTTFDZTY2UzNiaUo2eUc1bG43elMwZEFLN2tWTnBKUTgyYjVXY3dwU3VBTl9oNFBEZFI1aE8zWEtHSjdXWTZFUUZzT3dJZTlQLWhveXlKS1BEZU53?oc=5)
+
+---
+
+### [Dapsone-Induced Methemoglobinemia: A Case Report](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWUxqdDVlaUpYT1gyQ3RYY2VnM29aZklHdW9PdUpYbVBwSHZCc1B5YnVuUmZlTHZTRHVLRmpKUnpmTzAwakIxdW96VkxmdEwyVjJFaTBEcUZhckxsXzdxM3ZtM1E4TXF3aDF1ODdENE52WkRUbGNObnZmclNtMzYwU3FaVkx2ZWRESUNsLTlBaw?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Dapsone</span> <span class="news-indication-tag">methemoglobinemia</span>
+
+<span class="news-basis">Link: “dapsone” → the news mentions this drug</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWUxqdDVlaUpYT1gyQ3RYY2VnM29aZklHdW9PdUpYbVBwSHZCc1B5YnVuUmZlTHZTRHVLRmpKUnpmTzAwakIxdW96VkxmdEwyVjJFaTBEcUZhckxsXzdxM3ZtM1E4TXF3aDF1ODdENE52WkRUbGNObnZmclNtMzYwU3FaVkx2ZWRESUNsLTlBaw?oc=5)
+
+---
 
 ### [Anxiety-Related Complaints in Adolescents With Atopic Dermatitis During the COVID-19 Pandemic: A Descriptive Cross-Sectional Report](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzckMxRjcwNTBYSE9DOVZEMTBxNVhxNkF5WFhrTDhzOXRBN05weUVIUXBLS0lUemc2MDlScEt4Qmk5MTczVzlzUk5Hb1pLZWVCbWxSYWJfSE0xTTVEMUN3R2FVR0tKZXdJemQ4UUtKcHdJb1dlcmFSdDZoZkhCQTdCelFlNTFNX1ROYUNrdTlNR1d4S3JLVWtvT0tnWVRMaVgzX2d6RjBVcnhPUHU0NWQwREFLS19qSHF5MFp1Qy1JYVQzRzk2cEJ3VTgzaFhWSGNHZTYyelhVQi1YM2lxM0pDbXlUcUFOODNVbHJHMkU2U0ZOeUFGSk9IUQ?oc=5)
 
@@ -295,6 +325,16 @@ Source: [The Manila Times](https://news.google.com/rss/articles/CBMi1AJBVV95cUxO
 
 ---
 
+### [Egle Therapeutics Doses First Patient in Phase 1b Study of EGL-003 in Atopic Dermatitis and Announces Approximately €20 Million Financing from Existing Investors - Yahoo Finance UK](https://news.google.com/rss/articles/CBMijwFBVV95cUxNRzJ3cTZyLWxpYkRzeWpGbU5HV2JtM3QtbU8yLVN5STN3MkVBci02WGY2ek1FTG41WVV1V2FNV1VQbE1TcTdWTkNZdHRIOW40Z1hsX1NJRVN4QVBTMkNPeVhYaV9RYXotQnQ2T3g4bG0yOHFDdWpqdFg2VzNkaFlWbjdzLUQwbFJOeUdhdGpZTQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
+
+Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMijwFBVV95cUxNRzJ3cTZyLWxpYkRzeWpGbU5HV2JtM3QtbU8yLVN5STN3MkVBci02WGY2ek1FTG41WVV1V2FNV1VQbE1TcTdWTkNZdHRIOW40Z1hsX1NJRVN4QVBTMkNPeVhYaV9RYXotQnQ2T3g4bG0yOHFDdWpqdFg2VzNkaFlWbjdzLUQwbFJOeUdhdGpZTQ?oc=5)
+
+---
+
 ### [Egle Therapeutics Doses First Patient in Phase 1b Study of EGL-003 in Atopic Dermatitis and Announces Approximately €20 Million Financing from Existing Investors - Yahoo Finance](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdC1GdUY4RGxZZXZCSjlXWi1HcnF2VFJsY2JpSjk3Ry1leDYzMzY1XzQ5cDh0WElLbEd6c01qSmVhZy1lSlkzWFZiXzBIekw2MEQ2WjlHY1ZaNnRaQXZSQjBPaFFSeWZrcU5IX1FUQ3VwRzduVGdZRUpiZjZTVERMY0dNZ2hDR2hWWFJFOUJGOW5DUXcwLXRWNUFsNy1wc28?oc=5)
 
 2026-12-17 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
@@ -492,46 +532,6 @@ Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiswFBVV95cUxQd1lI
 <span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
 
 Source: [BioWorld News](https://news.google.com/rss/articles/CBMipAFBVV95cUxNVE41VjVHcWVXSFRkSDVOTE0yYVhNdlFpVWZHNDFvbk5ULWQxYmtkaUtZeXdjekVydncyTmprY0RaTW1qUDMwdVZMV1FlRFQ4SjZuXzd1THBqNU5rYzVQallGQWVuN1BycHF1YkdvZ0pVOEptQmxNR0tPQnJ2MlFkQ1BmT0hLTWFGTGZnZWVueUJaUk1uOGpiaDJVcHJ0a3lmTGVjeA?oc=5)
-
----
-
-### [Child Still Itching Despite Medication... Consider ‘This Condition’ Instead of Atopic Dermatitis](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb2hwRjlhN1JWWld0NzloMm50TklycE0tRXBsTGFQbFc0aWNaUGhjZnRPLWVwbUhBSk5EMU9CZ1BzZmN2RFFkYzlTcw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
-
-Source: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb2hwRjlhN1JWWld0NzloMm50TklycE0tRXBsTGFQbFc0aWNaUGhjZnRPLWVwbUhBSk5EMU9CZ1BzZmN2RFFkYzlTcw?oc=5)
-
----
-
-### [Atopic Dermatitis Market to Reach US$33.86 Billion by 2033 as](https://news.google.com/rss/articles/CBMingFBVV95cUxOOHBnVlk2MWFPSldxUVpaT016OTBxLWhNTEVOdGU1MDB4ZzMtdmN5cWJJanB1REVwNkJQUDNRUkZkRmMtMDZ0RXpnMHZEaFhBdHBxbFR5NXozR0s1U0JSbEtWSmg1TWZGNFl5dnBNR0JGNjJOWTBrdjNENHpLdnBoMFFjTGZZMFB3QW5GeWdVaVMwNDIxUk9xbXVISkVGdw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxOOHBnVlk2MWFPSldxUVpaT016OTBxLWhNTEVOdGU1MDB4ZzMtdmN5cWJJanB1REVwNkJQUDNRUkZkRmMtMDZ0RXpnMHZEaFhBdHBxbFR5NXozR0s1U0JSbEtWSmg1TWZGNFl5dnBNR0JGNjJOWTBrdjNENHpLdnBoMFFjTGZZMFB3QW5GeWdVaVMwNDIxUk9xbXVISkVGdw?oc=5)
-
----
-
-### [Accessing solutions to support the management of atopic dermatitis in children.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQRHlmZkszM243Z3N5dEZmS1Z6UnJyamZWWmhXZUxOOF9Hc1NuZTNRbWZURmFpeHBEVXZURzFudFVyMFhsZkx2SGQyRktSc29NRC1IR2NzVWxIZ2lwWnVBWEdQMmM5bXoyeHhDTGZDN0NoYXdPeFh2dlplSFhYNDNkZjExV2RVNDBzZ0lhT3Z1ZWFxVUE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQRHlmZkszM243Z3N5dEZmS1Z6UnJyamZWWmhXZUxOOF9Hc1NuZTNRbWZURmFpeHBEVXZURzFudFVyMFhsZkx2SGQyRktSc29NRC1IR2NzVWxIZ2lwWnVBWEdQMmM5bXoyeHhDTGZDN0NoYXdPeFh2dlplSFhYNDNkZjExV2RVNDBzZ0lhT3Z1ZWFxVUE?oc=5)
-
----
-
-### [Refractory Adult Atopic Dermatitis: Diagnostic Workup Guidelines | Derm Immuno Today](https://news.google.com/rss/articles/CBMisgFBVV95cUxPQnZ3MWJ6MC1BdmZnWG1GRlliYnk1WV9fWmFualFoM2N5WS13Q000bFE4b3pvQkpuNmJpNVJjWkgtRTBlSmdaZ2s0SDVrdlhuUjN1b29WR3d5OXVBa2xzMzhGbWphRWF1X013Z25ibDN4WjBjNkZUYUc0X0dwYnoweWwzWjUwRlQybTJIRy1EZFJGOW1fODROdzJsV3g2SXB5QklNZ1B5b3oyVEZqaFZBbVV3?oc=5)
-
-2026-12-11 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
-
-Source: [DocWireNews](https://news.google.com/rss/articles/CBMisgFBVV95cUxPQnZ3MWJ6MC1BdmZnWG1GRlliYnk1WV9fWmFualFoM2N5WS13Q000bFE4b3pvQkpuNmJpNVJjWkgtRTBlSmdaZ2s0SDVrdlhuUjN1b29WR3d5OXVBa2xzMzhGbWphRWF1X013Z25ibDN4WjBjNkZUYUc0X0dwYnoweWwzWjUwRlQybTJIRy1EZFJGOW1fODROdzJsV3g2SXB5QklNZ1B5b3oyVEZqaFZBbVV3?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Venetoclax. 6 predicted indications."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Venetoclax News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Venetoclax?">
-<strong>Venetoclax</strong> currently has <strong>38 news articles</strong>, with 6 predicted indications.
+<strong>Venetoclax</strong> currently has <strong>44 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ This page combines the AI-predicted indications for Venetoclax with the latest h
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (44)
+
+### [Yucai Wang, MD, PhD, on Previously Untreated Mantle Cell Lymphoma: Pirtobrutinib, Venetoclax, and Rituximab - The ASCO Post](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVXpHSWpGR3VwVWhaUWlHU0pTak9rbmQtT2Rlei1oYWFteTdrUmdaUURXVG1tajY5d01UT0lvNEdtM1VEcE93SnBNVDlyX0FFUGdvVVZZUjRfMzg5SXREQlRYS0pWR0dxRTZRV1hVNTJCUl9pZ0ZmSC1CWVgwaXM3b3UtRkNkVE9SeGFzMl9oSGZCTjYyWEhvMldoSndSQ0RPbHY4c0JaYTFVWEtneUZnZktmZ1M3cXdCckI4bkRVaW55OGtzRVBmcThPbEl6WmZNUG5hYlNVUQ?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Venetoclax</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “venetoclax” → the news mentions this drug</span>
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVXpHSWpGR3VwVWhaUWlHU0pTak9rbmQtT2Rlei1oYWFteTdrUmdaUURXVG1tajY5d01UT0lvNEdtM1VEcE93SnBNVDlyX0FFUGdvVVZZUjRfMzg5SXREQlRYS0pWR0dxRTZRV1hVNTJCUl9pZ0ZmSC1CWVgwaXM3b3UtRkNkVE9SeGFzMl9oSGZCTjYyWEhvMldoSndSQ0RPbHY4c0JaYTFVWEtneUZnZktmZ1M3cXdCckI4bkRVaW55OGtzRVBmcThPbEl6WmZNUG5hYlNVUQ?oc=5)
+
+---
+
+### [TAG Triplet: Tagraxofusp, Venetoclax and Azacitidine in Blastic Plasmacytoid Dendritic Cell Neoplasm](https://news.google.com/rss/articles/CBMitgFBVV95cUxNdjI2NXdSbEYxWFA2ZzdWa3N1Q0d0dlliWEhNMVNRMVRGenZFRzhLNndFd1R5ZFhIZlJEcnJ0cS03MlZ2Y05PNW91N0N2ZEJ4SW5BbHpyc21EYS1SN09lNWdxc2E1TlE2empvVnlmUm9EVldDZDlhLTJ3cTNzYy00MFI4bmllNWlLcU95bk5FM2dVNXpZcS1wckFENVlJZ045eXlyd0VfY3FtbjhuWklrM2JQdDA4Zw?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Venetoclax</span> <span class="news-indication-tag">neoplasm</span>
+
+<span class="news-basis">Link: “venetoclax” → the news mentions this drug</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMitgFBVV95cUxNdjI2NXdSbEYxWFA2ZzdWa3N1Q0d0dlliWEhNMVNRMVRGenZFRzhLNndFd1R5ZFhIZlJEcnJ0cS03MlZ2Y05PNW91N0N2ZEJ4SW5BbHpyc21EYS1SN09lNWdxc2E1TlE2empvVnlmUm9EVldDZDlhLTJ3cTNzYy00MFI4bmllNWlLcU95bk5FM2dVNXpZcS1wckFENVlJZ045eXlyd0VfY3FtbjhuWklrM2JQdDA4Zw?oc=5)
+
+---
 
 ### [Why California Health Officials Confirmed a Rare Ewing Sarcoma Cancer Cluster Among Children in Ladera Ranch](https://news.google.com/rss/articles/CBMifkFVX3lxTE9zTENrOWczeU9mbVNlRlJFeHBpRDFRcW1HYXRBSldkMUxWLS1NcllNTXJzRnFobTVBOFp5eHk4UG5UTk0xdVBiRDVZZnpDcWxpaE9PcktwaVFCcTJUQ094R1phSmdBSXR2bFk3NkpnS21IemVaZ2MzUkhlV3o3UQ?oc=5)
 
@@ -50,6 +70,26 @@ Source: [Engineerine](https://news.google.com/rss/articles/CBMifkFVX3lxTE9zTENrO
 
 ---
 
+### [Longitudinal transcriptomic signatures associated with nilotinib treatment reveal pathway-level changes linked to cardiovascular toxicity in chronic myeloid leukemia](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0bFZoYzVBX3N0UmZNX294aGl5ZERJU09EM1NYTE02bkFNN2VJYzktaUdPWkx2Z0RQaHNOWlVVcV9pMjQ2WEF1QkRTaFZqanpDdzJfYjNEdHpUWVJSalRr?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Nilotinib</span> <span class="news-indication-tag">chronic myeloid leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “chronic myeloid leukemia” → predicted indication “chronic myelogenous leukemia, BCR-ABL1 positive” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0bFZoYzVBX3N0UmZNX294aGl5ZERJU09EM1NYTE02bkFNN2VJYzktaUdPWkx2Z0RQaHNOWlVVcV9pMjQ2WEF1QkRTaFZqanpDdzJfYjNEdHpUWVJSalRr?oc=5)
+
+---
+
+### [Chronic Myeloid Leukemia: Fewer Treatment Interruptions with Asciminib - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxOS2ROOXBoOV80dWtVYVZxdmUtTnlhQXBsTnlpUUstSktCTm80Wml0V0M5QV9kc3MzdWZWd0p5SzNFMXB2bngzVjJGdFd0WldFMURrS1VjSEpFTElGMG1UNnljY3ZMX0t0UWlsMU9FbjExT1cwLWl5UlN6NlptVU0tM25sTHA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">chronic myeloid leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “chronic myeloid leukemia” → predicted indication “chronic myelogenous leukemia, BCR-ABL1 positive” (L5)</span>
+
+Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxOS2ROOXBoOV80dWtVYVZxdmUtTnlhQXBsTnlpUUstSktCTm80Wml0V0M5QV9kc3MzdWZWd0p5SzNFMXB2bngzVjJGdFd0WldFMURrS1VjSEpFTElGMG1UNnljY3ZMX0t0UWlsMU9FbjExT1cwLWl5UlN6NlptVU0tM25sTHA?oc=5)
+
+---
+
 ### [Ewing sarcoma: Information and resources for families - CHOC - Children's Health Hub](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZGZLN0JYZVFBMGlOSnhzQTA4Ym1ESGFsV0Etc1JHaEs5TTFBeVRoZEVURnBHaVMwMDZoUTYzX2FjWF9YY0JGTDZsbTlxc2h6MkcyeFJQQUJJdmExQURHaW13RkkzOU84Y0htaC12SUhkd2ZmTGxYZUtNRkRNY0dCazZ0Yw?oc=5)
 
 2026-12-22 <span class="news-indication-tag">ewing sarcoma</span>
@@ -57,6 +97,16 @@ Source: [Engineerine](https://news.google.com/rss/articles/CBMifkFVX3lxTE9zTENrO
 <span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
 
 Source: [CHOC - Children's Health Hub](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZGZLN0JYZVFBMGlOSnhzQTA4Ym1ESGFsV0Etc1JHaEs5TTFBeVRoZEVURnBHaVMwMDZoUTYzX2FjWF9YY0JGTDZsbTlxc2h6MkcyeFJQQUJJdmExQURHaW13RkkzOU84Y0htaC12SUhkd2ZmTGxYZUtNRkRNY0dCazZ0Yw?oc=5)
+
+---
+
+### [Chronic Myeloid Leukemia Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdkJ5Z2N6VUUwV25vOWtkZ3dtU3dhMTQ0WVFVYXdoTnFTc1lhQjZwRlhaY1hyNjl0ZndFanhFLVdIdHZkbVBUSmI2OFJXSmE0ZjViTnFvRXB2WkpDRm9tY2N0SlpDQlNZdkR6b1dkMGVseFRrcXg4QTBqOGZEUGdtakhMT3dSY2tOT25ZQW1aS3o5R2V4NDlDc2xR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">chronic myeloid leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “chronic myeloid leukemia” → predicted indication “chronic myelogenous leukemia, BCR-ABL1 positive” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdkJ5Z2N6VUUwV25vOWtkZ3dtU3dhMTQ0WVFVYXdoTnFTc1lhQjZwRlhaY1hyNjl0ZndFanhFLVdIdHZkbVBUSmI2OFJXSmE0ZjViTnFvRXB2WkpDRm9tY2N0SlpDQlNZdkR6b1dkMGVseFRrcXg4QTBqOGZEUGdtakhMT3dSY2tOT25ZQW1aS3o5R2V4NDlDc2xR?oc=5)
 
 ---
 
@@ -77,6 +127,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcHBfLUZoTml3UGlwVUkzcmNWUmdDS1oweU9JTG5pZUwzWHBjWjRsWldhU3dWdHhuWWx4bS00ZFJDRTdLbE50ci05OXVSTHJXLVpiUmVaZ042bmNQSGhYTFgtbnR3aXRLT294LUdzY1BYZjJiNFZPRjRaMnpYdzRJcXFZLXFSZ2d6bXZjYXRua2YwSmdHMWdnTmNhRFM?oc=5)
+
+---
+
+### [Saratoga Springs Mother Morgan Scheib Battles Metastatic Cancer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMkJWaFBYRXdIVmxCamhMbnlZck9WM3FVODJHM2dXckE4SzFRYndIT280Vk5iSTBXTU1rdVVMYUNZM05rMlNTYW9UcWpGU2M3bWplNFNOMDRpM0hfa0hGWW5JRWNrNWJNZk1wS1pmOVI1NEhfNGl2NG9LMlA4MlUxdmFnX0hKdFlqNk94VE44NTBCNS1VNW5mZzdUamxkNnU2YmZadjVIUU9tcFU?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">metastatic cancer</span>
+
+<span class="news-basis">Link: “metastatic cancer” → predicted indication “metastatic neoplasm” (L5)</span>
+
+Source: [Hoodline](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMkJWaFBYRXdIVmxCamhMbnlZck9WM3FVODJHM2dXckE4SzFRYndIT280Vk5iSTBXTU1rdVVMYUNZM05rMlNTYW9UcWpGU2M3bWplNFNOMDRpM0hfa0hGWW5JRWNrNWJNZk1wS1pmOVI1NEhfNGl2NG9LMlA4MlUxdmFnX0hKdFlqNk94VE44NTBCNS1VNW5mZzdUamxkNnU2YmZadjVIUU9tcFU?oc=5)
 
 ---
 

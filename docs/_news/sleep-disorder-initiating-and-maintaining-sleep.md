@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "insomnia (sleep disorder, initiating and maintaining sleep) News"
+title: "sleeplessness (sleep disorder, initiating and maintaining sleep) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about insomnia (sleep disorder, initiating and maintaining sleep). 19 articles, 1 related drugs."
+description: "Health news about sleeplessness (sleep disorder, initiating and maintaining sleep). 21 articles, 1 related drugs."
 permalink: /news/sleep-disorder-initiating-and-maintaining-sleep/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
-# insomnia (sleep disorder, initiating and maintaining sleep) News
+# sleeplessness (sleep disorder, initiating and maintaining sleep) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about insomnia (sleep disorder, initiating and maintaining sleep)?">
-<strong>insomnia (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>19 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about sleeplessness (sleep disorder, initiating and maintaining sleep)?">
+<strong>sleeplessness (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>21 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “insomnia” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “sleeplessness” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “insomnia” and lists 
 </ul>
 </div>
 
-## Related News (19)
+## Related News (21)
+
+### [Fighter Jon Jones in pain to sleeplessness, UFC reappearance dream shaken](https://news.google.com/rss/articles/CBMirwFBVV95cUxOY1dhVFZBa3hjUnVnRWR6a1QzdnRlcmZBcU1MMFF3TnhOdnZkSjRJRUREZFZBTndna3JvMldjOVJ4VkRBa2wtVkRYZzdMS1hLSDBhNUd1T1dSTzhCNC00cGdneTVRLUVrNWtEMnNFeC1vZnhfYlVwYTFKZHN3OVY3NUdkQXR4dU1XVVVpME41eGd1cmM4UlBGQjg0dWJvVGQ5eVhRWERNRTQyWVRZREVj?oc=5)
+
+2026-12-22
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxOY1dhVFZBa3hjUnVnRWR6a1QzdnRlcmZBcU1MMFF3TnhOdnZkSjRJRUREZFZBTndna3JvMldjOVJ4VkRBa2wtVkRYZzdMS1hLSDBhNUd1T1dSTzhCNC00cGdneTVRLUVrNWtEMnNFeC1vZnhfYlVwYTFKZHN3OVY3NUdkQXR4dU1XVVVpME41eGd1cmM4UlBGQjg0dWJvVGQ5eVhRWERNRTQyWVRZREVj?oc=5)
+
+---
 
 ### [6 Sleep & Hormone Links Explaining Insomnia In PCOS](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQjF2RnF2UjB2bGFNeUs0azl4OUJaT3lUY2d4Y3laR3J3QTJCZDhNX0JIY2R6cEplbUFvM2tmQmR6VkMtTnp1c1JlQ1FPSkZrR0RuRHB1VHpUMWtGbmQzdTNXNXZ0WUo5OXhmT05HNFM0ME9TRDRPVmQ4QnBtVDh4TzBnNXJpWEVZenY3bjFaVy1mMTB6WnYtSm5WUU1tVTNEdEdHSGpTR1lsajNfUDNLbUtNb1A2WmQt0gG4AUFVX3lxTE9CMXZGcXZSMHZsYU15SzRrOXg5QlpPeVRjZ3hjeVpHcndBMkJkOE1fQkhjZHpwSmVtQW8za2ZCZHpWQy1OenVzUmVDUU9KRmtHRG5EcHVUelQxa0ZuZDN1M1c1dnRZSjk5eGZPTkc0UzQwT1NENE9WZDhCcG1UOHhPMGc1cmlYRVl6djduMVpXLWYxMHpadi1KblZRTW1VM0R0R0dIalNHWWxqM19QM0ttS01vUDZaZC0?oc=5)
 
@@ -69,6 +77,14 @@ Source: [Doctors.net.uk](https://news.google.com/rss/articles/CBMirwFBVV95cUxQOW
 2026-12-18
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wejZSdE02d01JWnJCbWJrVUtUR2VRa2FOa2R5YW5tOFpKeU8xeFR5enNxbDFWVFVhbHpHMGNWTVFGSy10cGxyX3Y1dHJZZzZfZnhjNE8tRkdBNUlzR04tNXpWbw?oc=5)
+
+---
+
+### [Asthma drug linked to sleeplessness and nightmares in children - The Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSmlEU2YxY1B0dk90eVRXVGtjLXMzZjF6LUJ2UVA1R0c0SUltbEttdlRSTHhyOTNLZlRSdnZISFBhZk1DZ28wa2x2OENiNHhCN3k4R0FQWGlIRkNndUNESVFkMDhWcS14MFJpd05BSHVXUzRfR2VoTURmQ29vbFh4OXdvb19Zam05cjUzcEZwTkstNmxFVHR6QUYyZ3loZTVocW1PWHF6d2steEZiQWc?oc=5)
+
+2026-12-17
+
+Source: [The Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSmlEU2YxY1B0dk90eVRXVGtjLXMzZjF6LUJ2UVA1R0c0SUltbEttdlRSTHhyOTNLZlRSdnZISFBhZk1DZ28wa2x2OENiNHhCN3k4R0FQWGlIRkNndUNESVFkMDhWcS14MFJpd05BSHVXUzRfR2VoTURmQ29vbFh4OXdvb19Zam05cjUzcEZwTkstNmxFVHR6QUYyZ3loZTVocW1PWHF6d2steEZiQWc?oc=5)
 
 ---
 

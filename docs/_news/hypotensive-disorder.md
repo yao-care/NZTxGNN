@@ -3,9 +3,9 @@ layout: default
 title: "low blood pressure (hypotensive disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about low blood pressure (hypotensive disorder). 12 articles, 1 related drugs."
+description: "Health news about low blood pressure (hypotensive disorder). 14 articles, 1 related drugs."
 permalink: /news/hypotensive-disorder/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # low blood pressure (hypotensive disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about low blood pressure (hypotensive disorder)?">
-<strong>low blood pressure (hypotensive disorder)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<strong>low blood pressure (hypotensive disorder)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “low blood pressure” 
 </ul>
 </div>
 
-## Related News (12)
+## Related News (14)
+
+### [Elderly woman with low blood pressure on I-880, Union City CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxPY0dETTFjaTBsN2o4Z2xjZkJWTHJzQkt1Nm5wcDlnUFdjSnpMWVNpenEteDVxaVRIZE03Y3dBdFVwLW1JWWpuSUVDcGNqbXNydmR5NERBa3ZXTjhRVEptOTBzOGVHeDctZ2h3Nmp3S0ppNW5oWWRSa0l4RmNpNFpGb01pSUZMNGlhRERwdk5qdWRpM2o0ejhRdnVJNWhQY3hQSUNRQzAwRU9Wa1BITk9LMEhwNFBZYzlkbnc?oc=5)
+
+2026-12-23
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxPY0dETTFjaTBsN2o4Z2xjZkJWTHJzQkt1Nm5wcDlnUFdjSnpMWVNpenEteDVxaVRIZE03Y3dBdFVwLW1JWWpuSUVDcGNqbXNydmR5NERBa3ZXTjhRVEptOTBzOGVHeDctZ2h3Nmp3S0ppNW5oWWRSa0l4RmNpNFpGb01pSUZMNGlhRERwdk5qdWRpM2o0ejhRdnVJNWhQY3hQSUNRQzAwRU9Wa1BITk9LMEhwNFBZYzlkbnc?oc=5)
+
+---
+
+### [52-year-old woman with low blood pressure at clinic, Prospect CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxNRUlHUndSRHRqTW9uU3dEeDljRHEwejI3UFRhemtnSnpTTjBRTkVnUG1SQlJISnVSMUVRSzhjVjAzZklMUzJ6dkJlS29EaWw1LTBTZ2lzR2pRWUtrSXZNXy1QVk50cUN6OGZvQzVack8wX1l5ME9MY3BZNHZmckRrMTJtY2ZJamVyQXE2bk1paW53cFVmc1JHUjdzUEtBcENHc3NIZ3hZdWlCNHBKVV9iUnNlUlprUFZJMjdhRWVB?oc=5)
+
+2026-12-22
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxNRUlHUndSRHRqTW9uU3dEeDljRHEwejI3UFRhemtnSnpTTjBRTkVnUG1SQlJISnVSMUVRSzhjVjAzZklMUzJ6dkJlS29EaWw1LTBTZ2lzR2pRWUtrSXZNXy1QVk50cUN6OGZvQzVack8wX1l5ME9MY3BZNHZmckRrMTJtY2ZJamVyQXE2bk1paW53cFVmc1JHUjdzUEtBcENHc3NIZ3hZdWlCNHBKVV9iUnNlUlprUFZJMjdhRWVB?oc=5)
+
+---
 
 ### [Male patient with dehydration and low blood pressure en route, West Palm Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcVdXOGlkN3Y4OFNLeUVLZzFZaXlORjdVZ2UzM2o0blBoZUNkWE9iWHM4OHc1Rl80TXhHN0t4NTR0NG1IWkpaOGk0Zkd4NnRGTnc2WkJ5ODVqaVdLUzd5ZEpnWVJFUmZ2TnF5bUQ3TDBxRzk3QTdFREp1bzFBWFNyTmh2ZnRmOXBMcWdCdnlxUW4xNTJfTzEyUTIzb2s5aldtWVpxcFVnLTVYSm9QczkwRFlTX3QzSjl5S1kxak1XTDViamVBQVJaNktTMVhQRjNuaXViWjlORkZVQQ?oc=5)
 

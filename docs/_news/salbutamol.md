@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Salbutamol. 8 predicted indications."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Salbutamol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Salbutamol?">
-<strong>Salbutamol</strong> currently has <strong>39 news articles</strong>, with 8 predicted indications.
+<strong>Salbutamol</strong> currently has <strong>44 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (44)
+
+### [Tennessee Woman Calls Out CVS Pharmacist for Eating Peanut Butter M&M’s Before She Suffered an Alleged Severe Allergic Reaction: ‘You’re Going to Be Fine’ - The Nerd Stash](https://news.google.com/rss/articles/CBMihAJBVV95cUxPbFhTM2YtTm4weFNNTEhWNWFnTVo3MDBFdjFwcjhUOVpOWmVpWGx4NHNMRmhPWUdGNF8xSWJSSXVmTDYycXFFLXg0c1BaVUZYdDZnUGh4eHZVNXVEVGgzU0RXTTlBUlp0cXp2eTZMU1U4dXZPT0NNYV9Sb3dGRTg5Ul9PWU0zUTRyY2NOdTE4VUdYc3ZudnZMZS11M1Qzbm9IYlgxSWJQYUhDQVRYYThSZFdQZ0hIbWxRVF9wM2hPZG1uaFJNYy1PSEhpS2QzR21weXVtOFZOZndaSGprcHlna1hXN3l0Z3ZCUHVtWUF1bEtCUVF3MnZYbThCczlmd2hxVENTVw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [The Nerd Stash](https://news.google.com/rss/articles/CBMihAJBVV95cUxPbFhTM2YtTm4weFNNTEhWNWFnTVo3MDBFdjFwcjhUOVpOWmVpWGx4NHNMRmhPWUdGNF8xSWJSSXVmTDYycXFFLXg0c1BaVUZYdDZnUGh4eHZVNXVEVGgzU0RXTTlBUlp0cXp2eTZMU1U4dXZPT0NNYV9Sb3dGRTg5Ul9PWU0zUTRyY2NOdTE4VUdYc3ZudnZMZS11M1Qzbm9IYlgxSWJQYUhDQVRYYThSZFdQZ0hIbWxRVF9wM2hPZG1uaFJNYy1PSEhpS2QzR21weXVtOFZOZndaSGprcHlna1hXN3l0Z3ZCUHVtWUF1bEtCUVF3MnZYbThCczlmd2hxVENTVw?oc=5)
+
+---
+
+### [AEPNAA seeks for more communities to approve school measures against anaphylaxis in 2027](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaV91OXhYU2t5aWxrZnJmSXVxY0taclRydVVtSk0waHdwdEJid21OWlJ4T011MVVub3lBc3FVU0dKZjNPd0dqcDI3cmtHX2k5OTdKRUtGU0QtOUpNREhFLXdjNDlyVFFwYUdWVXMzUFhTVWhRbExiRWJMLUJ5QTM5Ml9ka2Y1MDNhNUpaaldoNlo3eUcyd2h5X2dGTDJBM1E1TTE4ZUVwdnlDVW9PTlRKUHUxMjUyczBmaTVWdW5vSTg4Z9IBxwFBVV95cUxQbjI1Vk1vWlBPSzdQOUV0elJWdTZ6T05uWVhyMVdCb0llRHEwRGgyRWhJTlF3b2JHV3dwdVhJaEt6LUpCX1k3ejE0MTViUERaMjFNaDlVbDZ3cjlfdkZGNzlLRDZmOWp6V1ZYNFprY0pBbWFURC15VWJodW92cjFCYjdabElUMF9YYTM3ampaLVREWTU3UTZsUmRGNDRQaVkxemdkcVdTbVRNcjVKLWtBdC01cVZMSGVOSi1hMUhCYUFwTi1RbTV3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaV91OXhYU2t5aWxrZnJmSXVxY0taclRydVVtSk0waHdwdEJid21OWlJ4T011MVVub3lBc3FVU0dKZjNPd0dqcDI3cmtHX2k5OTdKRUtGU0QtOUpNREhFLXdjNDlyVFFwYUdWVXMzUFhTVWhRbExiRWJMLUJ5QTM5Ml9ka2Y1MDNhNUpaaldoNlo3eUcyd2h5X2dGTDJBM1E1TTE4ZUVwdnlDVW9PTlRKUHUxMjUyczBmaTVWdW5vSTg4Z9IBxwFBVV95cUxQbjI1Vk1vWlBPSzdQOUV0elJWdTZ6T05uWVhyMVdCb0llRHEwRGgyRWhJTlF3b2JHV3dwdVhJaEt6LUpCX1k3ejE0MTViUERaMjFNaDlVbDZ3cjlfdkZGNzlLRDZmOWp6V1ZYNFprY0pBbWFURC15VWJodW92cjFCYjdabElUMF9YYTM3ampaLVREWTU3UTZsUmRGNDRQaVkxemdkcVdTbVRNcjVKLWtBdC01cVZMSGVOSi1hMUhCYUFwTi1RbTV3?oc=5)
+
+---
+
+### [Woman suffers severe allergic reaction near Lakeside Drive, Macon MO - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSWhYODFFSTNoUHIwMGFVeTY1ZUx6RFRYRlJ0NkZ3dk9kWU91dDdIWXpGZkJlWmRrTFRFamNpa1FYYnZITTU2cjlwaFJ1cTFhOEh3WWV3bF9oaW1BaFQ2Z01pM3Q0djZnX214Q1YxblF6bzFpR3JpMUVYaHduRUJQR1NKQkhJdkk3eVJvd0Z1dVVETk1KUmhJQVBfQmwzaU5sWVZKcnUybUVVNDNUS2tCZ2lMeHA5Sy1CcGgwT3dES0lhUDQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSWhYODFFSTNoUHIwMGFVeTY1ZUx6RFRYRlJ0NkZ3dk9kWU91dDdIWXpGZkJlWmRrTFRFamNpa1FYYnZITTU2cjlwaFJ1cTFhOEh3WWV3bF9oaW1BaFQ2Z01pM3Q0djZnX214Q1YxblF6bzFpR3JpMUVYaHduRUJQR1NKQkhJdkk3eVJvd0Z1dVVETk1KUmhJQVBfQmwzaU5sWVZKcnUybUVVNDNUS2tCZ2lMeHA5Sy1CcGgwT3dES0lhUDQ?oc=5)
+
+---
 
 ### [Food Triggers Most Infant and Toddler Anaphylaxis Cases, Usually Requiring One Epinephrine Dose: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbmd6UFhFdTNlOW41WnJ1Z2kyZzdXNVRYT2F4YUNPMEdkM0FKSHAxNmFOR3NzQ3owRlZyQ2JJR3d1dUxMU3VTUTRZVXA0YVBsLWdrY1NkMGlVUzkyZUhfNXhSVkFXY3IxN3R0SThiNVk3cHZkRVFfc0w4Z3h3ZGlza1BUcXBFMkwxcGtrTmVrTHgzWkJrVFBpelZqTlR1anllYmFUR3hWZzBMMFJ6SlVfczFpcEt6bURZb095bllRN2ZmVGJDRUpHS1RpLXN2VjJnTkZhWldoLVJxR29TQjMwSGtQdGFKMnNIVlJWWVhNUUV3dC1SSlE?oc=5)
 
@@ -52,6 +82,16 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi9gFBVV95cUx
 
 ---
 
+### [Person has severe allergic reaction in Cupertino, Cupertino CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLUJUTnRmaFUzQ3l3SGloWkQzZHMtMjZPYTJVd2lzbDRDeXAweGFubGh6Y1pHWDl6OEVhWkxCSkZvckFpcGhVOGc1S05JRzE2MmhLeEYycUFiV1JDcFVKQzlFVk5xX2N0R1o4a0lzLTBSZkMzLU8xcm9hZ3pTRjFsbGpuLUdZc3NMTFlmMkVtVVJMUVVDcEVBd3Fzc2hwcng2WHBvWnAwb0sxYml4YVJLVm5vWk1yRG00TUFaeU00RmFwTGNzZ2RnNzNpNndzVWl6LTBJ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLUJUTnRmaFUzQ3l3SGloWkQzZHMtMjZPYTJVd2lzbDRDeXAweGFubGh6Y1pHWDl6OEVhWkxCSkZvckFpcGhVOGc1S05JRzE2MmhLeEYycUFiV1JDcFVKQzlFVk5xX2N0R1o4a0lzLTBSZkMzLU8xcm9hZ3pTRjFsbGpuLUdZc3NMTFlmMkVtVVJMUVVDcEVBd3Fzc2hwcng2WHBvWnAwb0sxYml4YVJLVm5vWk1yRG00TUFaeU00RmFwTGNzZ2RnNzNpNndzVWl6LTBJ?oc=5)
+
+---
+
 ### [For depression — to the family doctor, just like with a common cold: the Rada wants to simplify access to antidepressants - Судово-юридична газета](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVk1DcjNWa1psTnNhbGpXVnRDSkE1TjJROEcxME1zTldrNjI1eXlQZUxPOHhpRkRaYUhYSEtZLU1pTldfTTM5MlNQXzBCYTJhc1Q4WldVX090d2Ixa0pWVWVDd1JpUVJiM2xOYjdVbE00RXRMd2Q5QVlmc2oxNzVZZjhnMzl0aUV5TG1ySml1XzdzMVZMRjd0aFlXUThKSUcyUXFlSXN5TWtMRFFuazV5V2ZLTUdpdGRLa0dxWE5pT0ZWRFhlQWlEX183TlpBUWhTUm1WRWxLcHpRTzI2cHljQ1M1TllSQQ?oc=5)
 
 2026-12-21 <span class="news-indication-tag">common cold</span>
@@ -59,6 +99,16 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi9gFBVV95cUx
 <span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
 
 Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVk1DcjNWa1psTnNhbGpXVnRDSkE1TjJROEcxME1zTldrNjI1eXlQZUxPOHhpRkRaYUhYSEtZLU1pTldfTTM5MlNQXzBCYTJhc1Q4WldVX090d2Ixa0pWVWVDd1JpUVJiM2xOYjdVbE00RXRMd2Q5QVlmc2oxNzVZZjhnMzl0aUV5TG1ySml1XzdzMVZMRjd0aFlXUThKSUcyUXFlSXN5TWtMRFFuazV5V2ZLTUdpdGRLa0dxWE5pT0ZWRFhlQWlEX183TlpBUWhTUm1WRWxLcHpRTzI2cHljQ1M1TllSQQ?oc=5)
+
+---
+
+### [Person has severe allergic reaction at Groton apartment, Groton CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQTRUWWFwNWQzdjZLMTQ5Z0NvYlhIS21qMHVZQlJ3QmdIX09BbU9fUE1pUkhjSGdzUzdHOXJuY252NmpwbjlodnlFZkxhQ29adkdOQklOMzB1SHByUTBDWkJtNlNqbGFtTjNnMVd1MDJaN2RTcERIODJ3dC11TU5mTWJadEtidXhIVEZfUWlWODdQeFZmQUlfeC03SjAzRTVlbkFGRnBaR3VKb0lWdGN6WW1SZXJsa3UyS1FEclltVzU?oc=5)
+
+2026-12-20 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQTRUWWFwNWQzdjZLMTQ5Z0NvYlhIS21qMHVZQlJ3QmdIX09BbU9fUE1pUkhjSGdzUzdHOXJuY252NmpwbjlodnlFZkxhQ29adkdOQklOMzB1SHByUTBDWkJtNlNqbGFtTjNnMVd1MDJaN2RTcERIODJ3dC11TU5mTWJadEtidXhIVEZfUWlWODdQeFZmQUlfeC03SjAzRTVlbkFGRnBaR3VKb0lWdGN6WW1SZXJsa3UyS1FEclltVzU?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dexamethasone. 9 predicted indications."
 permalink: /news/dexamethasone/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-23
 ---
 
 # Dexamethasone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Dexamethasone?">
-<strong>Dexamethasone</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
+<strong>Dexamethasone</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Dexamethasone with the lates
 <p><a href="{{ '/drugs/dexamethasone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Lymphocyte-Guided Dexamethasone Is Associated With Low Parkinsonism Incidence After Cilta-Cel in R/R Myeloma](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVzRfcjZWcEUxWjN2WV94VTQ5NURQTmg4QVFFYVhBR3NZQ2d5M09FRERDQUcybDhHNzJ2V2o4V1NlbTRqVlpCbU1veDREQ0N5X3R5eXJBQmNoYko1czEzU2YtQXoySW5TeTl1dGZMWWRBRXFSUkJpUUtGY1V4VmtMVzYyX053akRBV1JKdml4bF9GdXJ6OWo3dEJnZDdqNTN2alNfYmZubmc0TXNZUWo3MkdZeGIwYnRvTUpKQjNR?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Dexamethasone</span>
+
+<span class="news-basis">Link: “dexamethasone” → the news mentions this drug</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVzRfcjZWcEUxWjN2WV94VTQ5NURQTmg4QVFFYVhBR3NZQ2d5M09FRERDQUcybDhHNzJ2V2o4V1NlbTRqVlpCbU1veDREQ0N5X3R5eXJBQmNoYko1czEzU2YtQXoySW5TeTl1dGZMWWRBRXFSUkJpUUtGY1V4VmtMVzYyX053akRBV1JKdml4bF9GdXJ6OWo3dEJnZDdqNTN2alNfYmZubmc0TXNZUWo3MkdZeGIwYnRvTUpKQjNR?oc=5)
+
+---
 
 ### [Iberdomide Plus Daratumumab and Dexamethasone in Relapsed or Refractory Multiple Myeloma: Research Recap - Oncology News Central](https://news.google.com/rss/articles/CBMirgFBVV95cUxOXzhHcVd5U3pfM0taMW5OdzdyY21oMEgzeEV6NElsWjkxUVhTaG16TFBrTDgxRUs3c1dtQmM4WkRtSmlLSnpFUTgtcGJ0ZHE0S0dYdHp3R21udTJrRlpSTzBmU1dBWDlaUjF3Y3FDUG1HZE5wUllISElBQldhVGJhSVpGeVdRV3MxWGhBY0ZWNkVzTV9RanhhdUlRNGNhWHVpUWdySzBpX0l6V1E3MFE?oc=5)
 

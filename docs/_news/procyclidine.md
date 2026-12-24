@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Procyclidine. 10 predicted indications."
 permalink: /news/procyclidine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Procyclidine News
@@ -91,6 +91,16 @@ Source: [Health and Me](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWDJ
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Contemporary Pediatrics](https://news.google.com/rss/articles/CBMivAFBVV95cUxNSGJnb2JJYkJRTDk3YlZHY3ZsWkJYbUs4QkpmSXB5eHBDR2dIRmV6blAzUnNyeFZ3ektEZko1azF1dTdlU0RiWEU4amlpeDV2ZVd6cUxuMjVUTFJWdG5PcThwcEJRcnFtNmZqRkVRX3lzR0thVWREZlZ6ODA2RWc4YWNGUGFQYno4VW4waW1ydUtaRkJ3c19zRnhGdW55UWNUM2dTSXprTTMwMUJhMzhERk9qN1RLUnJPdm9hWg?oc=5)
+
+---
+
+### [How did transverse myelitis affect Yinka Shonibare’s life and career?](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRnBSSHFMbTFTeXB6OWtxYnY3UEoxOUIxbzBzNjZmS3o0cS1GUTlZOU91TzcwUUpwS2R0SEJ4V0p1NllJdWVfZ1RSNDhVV3puMmI4VnRmNFk5R3dmMUF2Rnp4aU1QcG8wcWt1cjhOZ0w5dXFVUzhBQmtZYUJNdVlHZzZBS0RGQUF0eUJPaXFyQmpwdWRYc3FWSDVlZ0hBRXg5NVZOaVlJQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">myelitis</span>
+
+<span class="news-basis">Link: “myelitis” → predicted indication “myelitis” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRnBSSHFMbTFTeXB6OWtxYnY3UEoxOUIxbzBzNjZmS3o0cS1GUTlZOU91TzcwUUpwS2R0SEJ4V0p1NllJdWVfZ1RSNDhVV3puMmI4VnRmNFk5R3dmMUF2Rnp4aU1QcG8wcWt1cjhOZ0w5dXFVUzhBQmtZYUJNdVlHZzZBS0RGQUF0eUJPaXFyQmpwdWRYc3FWSDVlZ0hBRXg5NVZOaVlJQQ?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Amateur Photographer](https://news.google.com/rss/articles/CBMi7gFBVV95
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Men's Fitness](https://news.google.com/rss/articles/CBMilwFBVV95cUxNWllMSFZ4bEtoZHZEeVdHUjFkM0xEcExNckdSTU5YYjItaXRMTnRxeTdTU19vZ3YtUE9WSjZzMldRY1dQVmpfdHpBTVJaLUQ1YTBEMGc2NVBaX1FEVGlfdHRqbzhHSmNYaW5Wcnp2ZGtuRmZ0QVN4UU1DT3UxcTBkTkM5LW5IVGJmV1hXQ21mZ2xIdUl6REhz?oc=5)
-
----
-
-### [Researchers Propose Integrative Three-Domain EEG Biomarker Hypothesis for ADHD Assessment](https://news.google.com/rss/articles/CBMitAFBVV95cUxQQkVRbGNJcmZZS243d3JfWks1cnd3V2F2QU00bGVBOWtZUUtwanREZ1N2OWxaQ2djeVBKclpMbWh5TmtCVlVwdWptQjFmZTJiRUt1cERER1ptRGI1ejdWMlE1TGdOcUExMy1aZnNLZUxrVFh3eDVHRnlPaG1lSC04bC1Zc25qWlZRbTluUGFKU3lyMVVmcUNabG1yaUNfOUxtTGZua2tLaDRsS0hyem9hb29MSEQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitAFBVV95cUxQQkVRbGNJcmZZS243d3JfWks1cnd3V2F2QU00bGVBOWtZUUtwanREZ1N2OWxaQ2djeVBKclpMbWh5TmtCVlVwdWptQjFmZTJiRUt1cERER1ptRGI1ejdWMlE1TGdOcUExMy1aZnNLZUxrVFh3eDVHRnlPaG1lSC04bC1Zc25qWlZRbTluUGFKU3lyMVVmcUNabG1yaUNfOUxtTGZua2tLaDRsS0hyem9hb29MSEQ?oc=5)
 
 ---
 

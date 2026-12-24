@@ -3,9 +3,9 @@ layout: default
 title: "lyme disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lyme disease. 10 articles, 1 related drugs."
+description: "Health news about lyme disease. 11 articles, 1 related drugs."
 permalink: /news/lyme-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # lyme disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about lyme disease?">
-<strong>lyme disease</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
+<strong>lyme disease</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “lyme disease” and li
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [mRNA Influenza Vaccines, Lyme Disease, and the 2027 Vaccine Outlook - Patient Care Online](https://news.google.com/rss/articles/CBMipwFBVV95cUxPeS1uUTAzcVhpVU9kVUphbkRfMEVmMmhLYzNoazNjazQxaWkxSkZVMDROS0NGZ0VubE1GdkNBUkItaldHcnhEWk85cUlBdDNJNWk2OURsWGNlMHFCYXU5akM4UUQzSllUSC1BUnRrNlFJYk9JdVZLZWdEZ1p6ZldBQnJMcERXWlZMeUUxUE5GeWVEc0gzWC1zYlF2VXZQTHR1aW5EdG4zcw?oc=5)
+
+2026-12-23
+
+Source: [Patient Care Online](https://news.google.com/rss/articles/CBMipwFBVV95cUxPeS1uUTAzcVhpVU9kVUphbkRfMEVmMmhLYzNoazNjazQxaWkxSkZVMDROS0NGZ0VubE1GdkNBUkItaldHcnhEWk85cUlBdDNJNWk2OURsWGNlMHFCYXU5akM4UUQzSllUSC1BUnRrNlFJYk9JdVZLZWdEZ1p6ZldBQnJMcERXWlZMeUUxUE5GeWVEc0gzWC1zYlF2VXZQTHR1aW5EdG4zcw?oc=5)
+
+---
 
 ### [Zoetis Announces USDA Conditional Approval of First and Only Lyme Disease Vaccine for Horses](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLTYtM1RJNHJiUXBnU2tGbTNRUFRZY21PdzhsdjNZYnFNNVNnbUw3Q3F1clFYWDIyQ2x0R2pmNjRkNl9EVDlPMFhBN3B6RE5UT2lHZ2JIdXlyb05STjkxeno0TmpXSGxFTjhDZmpOVXN3VXRtVEd0aU5VR0ZqM3c0aUNxN1NxVjFqWmtxQ2Z3SlpNRVdSb3VHcW9lT01OSmFMWUFJZzVrbkIzWFFzazNIeW9BbnFwSzJOX2E2Vkt3N2VWWEE?oc=5)
 

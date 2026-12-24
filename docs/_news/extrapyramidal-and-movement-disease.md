@@ -3,9 +3,9 @@ layout: default
 title: "movement disorders (extrapyramidal and movement disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about movement disorders (extrapyramidal and movement disease). 7 articles, 2 related drugs."
+description: "Health news about movement disorders (extrapyramidal and movement disease). 9 articles, 2 related drugs."
 permalink: /news/extrapyramidal-and-movement-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # movement disorders (extrapyramidal and movement disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about movement disorders (extrapyramidal and movement disease)?">
-<strong>movement disorders (extrapyramidal and movement disease)</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
+<strong>movement disorders (extrapyramidal and movement disease)</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,29 @@ This page brings together the latest health news about “movement disorders” 
 </ul>
 </div>
 
-## Related News (7)
+## Related News (9)
 
 ### [TMS Research in Functional Movement Disorders Has Shifted Toward Treatment](https://news.google.com/rss/articles/CBMioAFBVV95cUxOb09rRHVwT0sxMkZhUlctcVI4ZGJSQ2hJZUJEUHc2UERJXy15MUVOOEFWSjdIcjNNc0dQRWh3cnhUSXF2YnJ3QnhyalFPRlpiNFJKS05sank3OWF5bG92cnJOVE9peHNsYm1NSzBXOU51bTN5bkZIczVQNFR0YmViUHcwTy1iTGlkd2ppYkhUYVZiZkpBV1VyMlJnMUg3V09Q?oc=5)
 
 2026-12-22
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxOb09rRHVwT0sxMkZhUlctcVI4ZGJSQ2hJZUJEUHc2UERJXy15MUVOOEFWSjdIcjNNc0dQRWh3cnhUSXF2YnJ3QnhyalFPRlpiNFJKS05sank3OWF5bG92cnJOVE9peHNsYm1NSzBXOU51bTN5bkZIczVQNFR0YmViUHcwTy1iTGlkd2ppYkhUYVZiZkpBV1VyMlJnMUg3V09Q?oc=5)
+
+---
+
+### [Optimizing Treatment Options with Single-Day Movement Disorder Evaluations at Hackensack University Medical Center - Hackensack Meridian Health](https://news.google.com/rss/articles/CBMimAFBVV95cUxQSUZYZWxvQ0RRWmJCUnY4UFhaQWU1eUNkcllodnVQYnRZQkJIM1pEMEprY2Q4bjZlLTM2dTJLU0VDWHdvYlJzNzhkWEdWWEtFNGY5YUFLcXVhUW4zRVB0ZlA0bzd6OFVLT2pvaHFZSzZiZm1wc25mdWFCa2poSXJXUFNwdlRDVHFTUktUaDRYUHVXMmR4QjJpNA?oc=5)
+
+2026-12-22
+
+Source: [Hackensack Meridian Health](https://news.google.com/rss/articles/CBMimAFBVV95cUxQSUZYZWxvQ0RRWmJCUnY4UFhaQWU1eUNkcllodnVQYnRZQkJIM1pEMEprY2Q4bjZlLTM2dTJLU0VDWHdvYlJzNzhkWEdWWEtFNGY5YUFLcXVhUW4zRVB0ZlA0bzd6OFVLT2pvaHFZSzZiZm1wc25mdWFCa2poSXJXUFNwdlRDVHFTUktUaDRYUHVXMmR4QjJpNA?oc=5)
+
+---
+
+### [Advancing the Future of Parkinson's Research and Care Through The Michael J. Fox Foundation's Edmond J. Safra Fellowship in Movement Disorders - PR Newswire](https://news.google.com/rss/articles/CBMinwJBVV95cUxQQ252aWV6R3RHeU9KbllTQmxXaFJ2d3VGeVVUaTRUSURpRnFyYks4WFZ6TzdQSWwzekNXRHlRRjYyYWZFZDhQeDgxa1RPTW9jTjVfV2dWT1llV2tYUVFUZGlnLTBmdk5rNDRUX2tZb0ZzYXRHdHZ4M2FMZDI5UC1ITWFLVzNJWXZLWmMyYzU1cmwzZkt2bU9BcUtuMXVib09VWjdLdDJ2U0NUeXpSc1ZndFFoSjZ1eF9kenBRRE1vc1pjTHI0TEo0TXdVQ1JJTXpvY0lmdDFnZzRvMmU0Qm9VV2JVR0ktcjZNbzNEdHJpZklfNzh6Mk4xTHlQLXZ3TFBRdGlITUpQanVZZENsTnJoMU5JWFl5WHU1dVBvTnZUQQ?oc=5)
+
+2026-12-21
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMinwJBVV95cUxQQ252aWV6R3RHeU9KbllTQmxXaFJ2d3VGeVVUaTRUSURpRnFyYks4WFZ6TzdQSWwzekNXRHlRRjYyYWZFZDhQeDgxa1RPTW9jTjVfV2dWT1llV2tYUVFUZGlnLTBmdk5rNDRUX2tZb0ZzYXRHdHZ4M2FMZDI5UC1ITWFLVzNJWXZLWmMyYzU1cmwzZkt2bU9BcUtuMXVib09VWjdLdDJ2U0NUeXpSc1ZndFFoSjZ1eF9kenBRRE1vc1pjTHI0TEo0TXdVQ1JJTXpvY0lmdDFnZzRvMmU0Qm9VV2JVR0ktcjZNbzNEdHJpZklfNzh6Mk4xTHlQLXZ3TFBRdGlITUpQanVZZENsTnJoMU5JWFl5WHU1dVBvTnZUQQ?oc=5)
 
 ---
 

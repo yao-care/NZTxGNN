@@ -3,9 +3,9 @@ layout: default
 title: "MGUS (monoclonal gammopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about MGUS (monoclonal gammopathy). 3 articles, 6 related drugs."
+description: "Health news about MGUS (monoclonal gammopathy). 4 articles, 6 related drugs."
 permalink: /news/monoclonal-gammopathy/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-23
 ---
 
 # MGUS (monoclonal gammopathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about MGUS (monoclonal gammopathy)?">
-<strong>MGUS (monoclonal gammopathy)</strong> currently has <strong>3 news articles</strong> and 6 related drugs.
+<strong>MGUS (monoclonal gammopathy)</strong> currently has <strong>4 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ This page brings together the latest health news about “MGUS” and lists the 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [MGUS on Your Blood Test: 3 Questions to Ask Your Doctor](https://news.google.com/rss/articles/CBMiQkFVX3lxTE04Z3g5eUM1elFySnNvYkdaS3lrVS1idTY3N2hpMGx3a1dQSE16SzJRdExfbUtuOGRrV2poVEYwTFNVUQ?oc=5)
+
+2026-12-22
+
+Source: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE04Z3g5eUM1elFySnNvYkdaS3lrVS1idTY3N2hpMGx3a1dQSE16SzJRdExfbUtuOGRrV2poVEYwTFNVUQ?oc=5)
+
+---
 
 ### [Is It Time to Screen for Monoclonal Gammopathy of Undetermined Significance? - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVE9WS3hiOTJiWHpWbzhHRUFuX19aY3gxR011RTJQTmc5cnkxNjk3VXBsYkVqRGluWXpldHVhS0w5Q2x3YkRFM0pkalZlcUxNdHRjallPczBpcUdXU0VvWEIzYVhlZ2l2Z1g3VlpLRlpyT1V1ZE5SRFp5X0tLMGJGWGhUWDNGRlpNLXBzcnZUZ1g3RlFuOURjM2laZENxNVp1WFMtOEhtRHE5aUVCVFVSWnhJdUluMWNqa2l0OThQeE5jTzQ1X0gtVndwT01RM2xwa25Zb2x3?oc=5)
 
