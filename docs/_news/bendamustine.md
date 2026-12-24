@@ -36,13 +36,83 @@ This page combines the AI-predicted indications for Bendamustine with the latest
 <li>breast mucosa-associated lymphoid tissue lymphoma</li>
 <li>tonsillar lymphoma</li>
 <li>MALT lymphoma</li>
-<li>relapsing-remitting multiple sclerosis</li>
+<li class="indication-matched">relapsing-remitting multiple sclerosis<span class="indication-tag">📰 RRMS</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/bendamustine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [A Chinese inventor wants to treat cancer with an industrial bleach. The FDA greenlit a clinical trial.](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPU1NKMlZKOGlKc0JEcGhmX2lGM3dTaDkwcEVpaFc2dEhCUURWUWhFY21abFVmcU85azhHOHVYWGFrQ3VuQzRsakNOdnQ4SUszV1hOYUNFM3BiLTBpTXdzNTlXZGZRQWJaMzBEMXloaF84ZEJiSUZqNlo0ZEdMbzY1aGNjdXFMc05FWDJiNVRPV1d1cWEtZGJkNnoyVU1Hc0ZMa3NGdXZyZU9PZDhhalJTQkNkallteTQzc0dBNXdaSXlhT3hGajFISGhsalFoZGFVdThMNlNOUGNTbUdZSGV3MFkzV2I?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
+
+Source: [Politico](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPU1NKMlZKOGlKc0JEcGhmX2lGM3dTaDkwcEVpaFc2dEhCUURWUWhFY21abFVmcU85azhHOHVYWGFrQ3VuQzRsakNOdnQ4SUszV1hOYUNFM3BiLTBpTXdzNTlXZGZRQWJaMzBEMXloaF84ZEJiSUZqNlo0ZEdMbzY1aGNjdXFMc05FWDJiNVRPV1d1cWEtZGJkNnoyVU1Hc0ZMa3NGdXZyZU9PZDhhalJTQkNkallteTQzc0dBNXdaSXlhT3hGajFISGhsalFoZGFVdThMNlNOUGNTbUdZSGV3MFkzV2I?oc=5)
+
+---
+
+### [Emmanuel Macron secures accelerated access in France to new pancreatic cancer drug Rasonque](https://news.google.com/rss/articles/CBMixAFBVV95cUxOcE5iNnJvMVJmX3JualNmUEZva19kRXEtRGtVZlJfTnhKWmVKd29PTlk4U2dpZVVPbmZjcEhwRU5CaEtzSVhpVm9TUDNrSXJyLWZuX2E4S0VUVm9kVnhWOUN6WXhnNENJWFRMell6ZnJIaHYzNDVKeTNKYzF3TGVUMklXWFNQZmZqUGlmTWVkbFQ5NFdtWFhKV3RhMmhLaWRYenVsS1FVcUJjeV9zMzExN1N2WEpDUnc0TVFrLWNoT0ZyMTNV?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
+
+Source: [Euronews.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxOcE5iNnJvMVJmX3JualNmUEZva19kRXEtRGtVZlJfTnhKWmVKd29PTlk4U2dpZVVPbmZjcEhwRU5CaEtzSVhpVm9TUDNrSXJyLWZuX2E4S0VUVm9kVnhWOUN6WXhnNENJWFRMell6ZnJIaHYzNDVKeTNKYzF3TGVUMklXWFNQZmZqUGlmTWVkbFQ5NFdtWFhKV3RhMmhLaWRYenVsS1FVcUJjeV9zMzExN1N2WEpDUnc0TVFrLWNoT0ZyMTNV?oc=5)
+
+---
+
+### [Johann Lafer on cancer treatment and support from his fans](https://news.google.com/rss/articles/CBMiwgFBVV95cUxObldlUkFlRTcwMjJESVgteFpwLWhLcmZUTktyTW9lUV9teG9KaExIcHd1MzMySVRzMG5sUWNFOG0zSnBuR1dsRm9aeWJMd3p3aGVaU1lBMkVPU2pyWUJHYkpEMUFxNktKMnRkanBOMHNOR21hVE5nZlFWalpGUmU5UWNsQUkyZXBMdks1Mk1rU09DVm9WSEVqNkMyVmQxLUNuNWlTWkVDN2RFYUNiamxyRmNWeHlvWVNHMUg0RUJ3aW1Mdw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
+
+Source: [KarloBag.eu](https://news.google.com/rss/articles/CBMiwgFBVV95cUxObldlUkFlRTcwMjJESVgteFpwLWhLcmZUTktyTW9lUV9teG9KaExIcHd1MzMySVRzMG5sUWNFOG0zSnBuR1dsRm9aeWJMd3p3aGVaU1lBMkVPU2pyWUJHYkpEMUFxNktKMnRkanBOMHNOR21hVE5nZlFWalpGUmU5UWNsQUkyZXBMdks1Mk1rU09DVm9WSEVqNkMyVmQxLUNuNWlTWkVDN2RFYUNiamxyRmNWeHlvWVNHMUg0RUJ3aW1Mdw?oc=5)
+
+---
+
+### [Breast cancer: bras adapted after a mastectomy to be reimbursable from January 2027](https://news.google.com/rss/articles/CBMiogFBVV95cUxPVUhVR3ZaY0lPelZYQW5sckYzS05oZGxDdkFUZmpUZkUyLVlZMGRuRmIzbW9EMlBVSjN6Unc4azlGbkhSVTBkRHhNQWViS205ZWdNWmg1ZkhIbnNoZmhXSGFqUEF2aHJSMTk4TVJ6UDlvYktTZHktbmM3UVdnU3VqYXRuRTFLbWk0bENpZThHYTZ0elgxTWJSZFlTYzdycDZndlE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
+
+Source: [Entrevue.fr](https://news.google.com/rss/articles/CBMiogFBVV95cUxPVUhVR3ZaY0lPelZYQW5sckYzS05oZGxDdkFUZmpUZkUyLVlZMGRuRmIzbW9EMlBVSjN6Unc4azlGbkhSVTBkRHhNQWViS205ZWdNWmg1ZkhIbnNoZmhXSGFqUEF2aHJSMTk4TVJ6UDlvYktTZHktbmM3UVdnU3VqYXRuRTFLbWk0bENpZThHYTZ0elgxTWJSZFlTYzdycDZndlE?oc=5)
+
+---
+
+### [Englewood teen's charity donates to kids fighting cancer, like he did - Bergen Record](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNkZ6Mjkwb2ZLanBqUk1VTTBVb1Foc3hSSlZLQVlPTElWWWdNNGJzaUotNFZReU1sa1J0d3FhNEF5YVNsb291YnRIakRob1lKR1lXN1RtYUY2MF9GVHVMM1JrbDJJbmV3OU1vTFNBLWdHZndSY3c3WEt0SjRqVXVFdy1pbHZtb0IwdjJlSXVFY29wNUMyUVFIS2JOZHFKeHhrcTdmazBQMUd3SzJuY29XaFlQeUZJd1lrTm1yemxLR3U3ckdKZnFQLUJEcFlSc2VzMk5CRnEydUh6NllOYUEyeTB0TUk0Z3NVS2RKTWFVdUpqTkljcXBDQkgzbHc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
+
+Source: [Bergen Record](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNkZ6Mjkwb2ZLanBqUk1VTTBVb1Foc3hSSlZLQVlPTElWWWdNNGJzaUotNFZReU1sa1J0d3FhNEF5YVNsb291YnRIakRob1lKR1lXN1RtYUY2MF9GVHVMM1JrbDJJbmV3OU1vTFNBLWdHZndSY3c3WEt0SjRqVXVFdy1pbHZtb0IwdjJlSXVFY29wNUMyUVFIS2JOZHFKeHhrcTdmazBQMUd3SzJuY29XaFlQeUZJd1lrTm1yemxLR3U3ckdKZnFQLUJEcFlSc2VzMk5CRnEydUh6NllOYUEyeTB0TUk0Z3NVS2RKTWFVdUpqTkljcXBDQkgzbHc?oc=5)
+
+---
+
+### [Breast Cancer Review Finds Vascular Links to Endocrine Resistance Unproven](https://news.google.com/rss/articles/CBMioAFBVV95cUxPOTNHcXdnTWdtOVcyZ0U3NHBzd3ZXV3JsVVQwLWw2M21pZ3c2c3MxRXFLRENrazducmxSTDNmSTFRMUZsLWM4a1lVbDRIMUgzUi1uc084cm9iX2tUa1h3YjA0SnRtRXZJMHdTSnBkb0xnMlYzNTJXSDBJWWJvRkFwalhfd3VNQ1JkMGlhOFFEcFBYYzExUGFDRzk4OXJoVmdw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPOTNHcXdnTWdtOVcyZ0U3NHBzd3ZXV3JsVVQwLWw2M21pZ3c2c3MxRXFLRENrazducmxSTDNmSTFRMUZsLWM4a1lVbDRIMUgzUi1uc084cm9iX2tUa1h3YjA0SnRtRXZJMHdTSnBkb0xnMlYzNTJXSDBJWWJvRkFwalhfd3VNQ1JkMGlhOFFEcFBYYzExUGFDRzk4OXJoVmdw?oc=5)
+
+---
+
+### [Ecuador Study Finds No Clear Farmland Link to Cancer Admissions](https://news.google.com/rss/articles/CBMikgFBVV95cUxPXzNFeUw1OURRTXlBS1ViMC1pUkhiOU5jazR3VWVMeFNKQ0wzLUQ4NWJTam9zZDgyMlh6bHBNNzJpTEZUZ1hYNzdHd2ZKSExhdlZoT1lmbU01YUxfS1FTbmZEbUlOOUdhblJSZFJfalFlV1p6bE5Za1RWSGRpT1NvZngtQTdsYlItVDVJOW93NVVnZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxPXzNFeUw1OURRTXlBS1ViMC1pUkhiOU5jazR3VWVMeFNKQ0wzLUQ4NWJTam9zZDgyMlh6bHBNNzJpTEZUZ1hYNzdHd2ZKSExhdlZoT1lmbU01YUxfS1FTbmZEbUlOOUdhblJSZFJfalFlV1p6bE5Za1RWSGRpT1NvZngtQTdsYlItVDVJOW93NVVnZw?oc=5)
+
+---
 
 ### [Targeted NGS Panel Detects Plasma Variants in Three Cancer Groups](https://news.google.com/rss/articles/CBMilAFBVV95cUxNbFVOdGxrT3QzMHNQNDVRWnQyNlVDODk4bnhXbFpDSEJSR2lJOTlQMGJkSTZkY2plTWRxVHl3d2JzblUyVFNOSWdsdnFQT3hRTkl4SFlaLU91QWVLMmxKUXRHRGRZVFg1d1QyUUJCNVppTFVLNzFGdnpLUVp4bFltRE5yRk16bkFkcGp6T1FVbnUtdXFk?oc=5)
 
@@ -64,6 +134,16 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBc2Q5c
 
 ---
 
+### [Conemaugh Valley rallies behind freshman battling cancer with upcoming fundraiser](https://news.google.com/rss/articles/CBMisAFBVV95cUxQckJTOTRPemg3NTNNeEVIOU42bUM2WGgyMlFCTnEwZTlxWk9TcG4yeTZBSkh3dFg0VGprbUZzYTl2MElqc1lZR1lRVlpYOFVGY0htVzJlNmV2c1E2akhXU2NnWTkzQkllQVVuUEhyT19DZTVGVjBQMTN0LVFEbGdyX3F0V1loQUJmQWtaSDZUWjMxVmRCX0ttTzhDQ21nelZXOXpJd2dNRnBFNTFUNi16MQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
+
+Source: [WJAC](https://news.google.com/rss/articles/CBMisAFBVV95cUxQckJTOTRPemg3NTNNeEVIOU42bUM2WGgyMlFCTnEwZTlxWk9TcG4yeTZBSkh3dFg0VGprbUZzYTl2MElqc1lZR1lRVlpYOFVGY0htVzJlNmV2c1E2akhXU2NnWTkzQkllQVVuUEhyT19DZTVGVjBQMTN0LVFEbGdyX3F0V1loQUJmQWtaSDZUWjMxVmRCX0ttTzhDQ21nelZXOXpJd2dNRnBFNTFUNi16MQ?oc=5)
+
+---
+
 ### [Experimental vaccine shows promise in protecting against stomach cancer - Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxNV2dRdmIybkZmbWFNTlpKWVN0RFpfY2RURDV0bzM5X2V5cktGeDZLSFd4Mnl1YTdEdG1MWkxfQkZQYVV0U1NYQ2szdXo1YU1LLWpzbnlweEdaTEhMcHdmSGxMNlp0am9DelNlR0dvU3ZXekdnTVJMQUJBNDNaeHJqWmJOMEd4Zw?oc=5)
 
 2026-12-23 <span class="news-indication-tag">cancer</span>
@@ -71,6 +151,16 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBc2Q5c
 <span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxNV2dRdmIybkZmbWFNTlpKWVN0RFpfY2RURDV0bzM5X2V5cktGeDZLSFd4Mnl1YTdEdG1MWkxfQkZQYVV0U1NYQ2szdXo1YU1LLWpzbnlweEdaTEhMcHdmSGxMNlp0am9DelNlR0dvU3ZXekdnTVJMQUJBNDNaeHJqWmJOMEd4Zw?oc=5)
+
+---
+
+### [Untreated RRMS Linked to More Hospitalizations, Lower Total Costs - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilAFBVV95cUxNbGtWZExyMXh4QVl3OFhsYlYzME13dnRHaE1zWjdqOG5zNTZrU1hQSFp1NFpsaXVrMW5ZYjV6cFo0RTRSbzNtTTl5clZLWGdpY3hhREtDanpUbnExME9taDBETjdqWGEtb2wyNFd2OFRxVmJkRzdzc0ZTN3ZwNU1UdzJsVE1UemxYYmhRV2FLellTWEJ2?oc=5)
+
+2026-12-23 <span class="news-indication-tag">RRMS</span>
+
+<span class="news-basis">Link: “RRMS” → predicted indication “relapsing-remitting multiple sclerosis” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilAFBVV95cUxNbGtWZExyMXh4QVl3OFhsYlYzME13dnRHaE1zWjdqOG5zNTZrU1hQSFp1NFpsaXVrMW5ZYjV6cFo0RTRSbzNtTTl5clZLWGdpY3hhREtDanpUbnExME9taDBETjdqWGEtb2wyNFd2OFRxVmJkRzdzc0ZTN3ZwNU1UdzJsVE1UemxYYmhRV2FLellTWEJ2?oc=5)
 
 ---
 
@@ -134,6 +224,16 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMitAFBVV95cUxPNWNnUkw2d
 
 ---
 
+### [Paz Vellanki: Dr. Sara Tolaney Presented Indirect Comparison of VIKTORIA-1 and evERA in Breast Cancer](https://news.google.com/rss/articles/CBMicEFVX3lxTE8yWklXN2l5SFBod0RzUUpHZ1V5OWVmbVRlVXRPN1VIa01zSUNKeVE2eExlVmYwbnV2NklBaE5DLWlXWGpRX19WN3B6VjZRd1BkRWhPSVRpLUtuYXMwWlM4RHdVWmJKM2pwa09fazVfNzE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTE8yWklXN2l5SFBod0RzUUpHZ1V5OWVmbVRlVXRPN1VIa01zSUNKeVE2eExlVmYwbnV2NklBaE5DLWlXWGpRX19WN3B6VjZRd1BkRWhPSVRpLUtuYXMwWlM4RHdVWmJKM2pwa09fazVfNzE?oc=5)
+
+---
+
 ### [Nuvation Bio Announces Positive CHMP Opinion for Taletrectinib for Patients with Advanced ROS1-Positive Non-Small Cell Lung Cancer - Investing News Network](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTWMyMDdWR09yQlI2SzZRMkNtTmh6R0ZzbkJtRnlBbWY3Yk94LVpwN2FSNkNLbGp0LWxqTDliR29acnpYUnhnbzk0b3BTM19rc2xxTnVVTmdwdmpVcFV4N3ZQcFpiazlPYVUxQ1NOWkt3ZFZpVmhKUHphdlZuRXZTS3A4Y25NSU5xeTVHbWI4SkxudUJENnZ6RGdaZm92UTE2NHdxSm9qT3lTajJ0SXpfRk5leFhXOXFFU2lSR2s0WWF1VnpaQ2xfMEdTZk5yQ2xLTVIzSVVmMXhGNDJhSjNPMUNadDdEWEdXZVROcHZn?oc=5)
 
 2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
@@ -184,6 +284,16 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMimgFBVV95cUxOSWs5WS1ZO
 
 ---
 
+### [Little-known cancer symptom can leave telltale signs on your bedsheets and pillows](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZUtfUDlFXzA2LVFIYl84Sm5zaU9EMlNFaHJFLXp0ZlJLcmh3Q0NpVXJKWWR6akdxTk5BYXI5NFU5T1JSbEZteEFnN0dqcGlxY3JkQXF6S0pIaHBQaWw3QkpSV1JLRkUxZnc5RGFsUEl0R3lVdkNiWEFfR1BTMEx3ZkJucE9BSVI0MVE3MnM4eDlQRXFMZnVQeUtoUzk?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
+
+Source: [UNILAD](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZUtfUDlFXzA2LVFIYl84Sm5zaU9EMlNFaHJFLXp0ZlJLcmh3Q0NpVXJKWWR6akdxTk5BYXI5NFU5T1JSbEZteEFnN0dqcGlxY3JkQXF6S0pIaHBQaWw3QkpSV1JLRkUxZnc5RGFsUEl0R3lVdkNiWEFfR1BTMEx3ZkJucE9BSVI0MVE3MnM4eDlQRXFMZnVQeUtoUzk?oc=5)
+
+---
+
 ### [Nick Ferrari Credits ITV Make-Up Artists for Spotting Growing Skin Mark, Cancer Removed the Next Day - International Business Times UK](https://news.google.com/rss/articles/CBMiggFBVV95cUxPNjI5bnZkMjEtYXNFSG9INkFZeXdzb2ZxUm5WZjgtMkVyblhsMWRMTDVHZnJ5aDZmcGRGMFdvcjVZQWF3UjVJVFA3Zy1TVXlZQnhYWWozUk93Nm5wRVdFdXdVaERGT1BGR0w0eEZWaXVVbDZtaTVaMFptbDBMSUV2SGRB?oc=5)
 
 2026-12-23 <span class="news-indication-tag">cancer</span>
@@ -214,6 +324,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQa
 
 ---
 
+### [West London mum's 'best Christmas present ever' as son, 11, is free from rare cancer - My London](https://news.google.com/rss/articles/CBMikgFBVV95cUxQYndMWG9iUVdnN0s5a0MybVJpZFRkMndYMXJOaHpEZEl0b0tyUDFoYjlSR000YlRiRVcyd2tBUFRuSER5WDFUYkFxU0p3WTFlcGN4anRfeTJZeGVNeFFUNmE1NXhsYll0QnhGaUhzLXR2M2gtbXc5T3lydDhqQWxHeV9lOUlRcmNSVGwxM2xtQXFtUdIBlwFBVV95cUxPOFlXVk50cU9SNy1URm5LQnFtWGNvLTN4MHVTdWZDZURpYnFMbkxxUENjaFJ1UzQ4WW8zZVk5RkdPLUN1V09oRHNHWE9iMjVwbmtlV2REbk5EZ1NibldtcmZmMEg4aXJJOWlRR3Y5VFd0RGJZYUVRbTFZZXFXcnZpUXZlcUhuRkRVYTQxRFVHVmdNbzRIbzZN?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
+
+Source: [My London](https://news.google.com/rss/articles/CBMikgFBVV95cUxQYndMWG9iUVdnN0s5a0MybVJpZFRkMndYMXJOaHpEZEl0b0tyUDFoYjlSR000YlRiRVcyd2tBUFRuSER5WDFUYkFxU0p3WTFlcGN4anRfeTJZeGVNeFFUNmE1NXhsYll0QnhGaUhzLXR2M2gtbXc5T3lydDhqQWxHeV9lOUlRcmNSVGwxM2xtQXFtUdIBlwFBVV95cUxPOFlXVk50cU9SNy1URm5LQnFtWGNvLTN4MHVTdWZDZURpYnFMbkxxUENjaFJ1UzQ4WW8zZVk5RkdPLUN1V09oRHNHWE9iMjVwbmtlV2REbk5EZ1NibldtcmZmMEg4aXJJOWlRR3Y5VFd0RGJZYUVRbTFZZXFXcnZpUXZlcUhuRkRVYTQxRFVHVmdNbzRIbzZN?oc=5)
+
+---
+
 ### [The Real Madrid Foundation supports the campaign against prostate cancer 'Don't Get Caught Offside' for another year - Real Madrid CF | Web Oficial](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQWFc4MlpQM3NTVzRIaHZqY3ZPV01DaV9iNUJnNG9Ga0tILUZTTndwMnQ0eUNBYXNFeFFRUDY4eUJybDlrRTNMX3VfQW9UX1h4Sk5ZXzAtb0RBeFR1UExicHhmS1I5Vm1zcnh3MmlJMlA4cWxWdXpKSkhWN2R5RGpwRF9IZGpaUFpSQjJKckRYNEJ4bTJDejJzYzVRZXFMTk9XZzVSSVJYcWwwajRmOVBPazZ6NXMtSmRlRXRQd3pRRk5HakhiSk5ZTnp2UlpzblpDYXFpbmdHNUxoa0c1ZnlfY2RVQlRwUnB2SDZVVWRyTnF5b3RHblVNeFBNZ1M0RWRCamxEVkd2Q1g?oc=5)
 
 2026-12-23 <span class="news-indication-tag">cancer</span>
@@ -221,6 +341,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQa
 <span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
 
 Source: [Real Madrid CF | Web Oficial](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQWFc4MlpQM3NTVzRIaHZqY3ZPV01DaV9iNUJnNG9Ga0tILUZTTndwMnQ0eUNBYXNFeFFRUDY4eUJybDlrRTNMX3VfQW9UX1h4Sk5ZXzAtb0RBeFR1UExicHhmS1I5Vm1zcnh3MmlJMlA4cWxWdXpKSkhWN2R5RGpwRF9IZGpaUFpSQjJKckRYNEJ4bTJDejJzYzVRZXFMTk9XZzVSSVJYcWwwajRmOVBPazZ6NXMtSmRlRXRQd3pRRk5HakhiSk5ZTnp2UlpzblpDYXFpbmdHNUxoa0c1ZnlfY2RVQlRwUnB2SDZVVWRyTnF5b3RHblVNeFBNZ1M0RWRCamxEVkd2Q1g?oc=5)
+
+---
+
+### ['I died for 30 hours – and what I saw there cleared my cancer in five weeks' - Yorkshire Live](https://news.google.com/rss/articles/CBMigAFBVV95cUxOdGFmb0hfdmF5WW5nbzJIaEg0cEtfX2Y3R3I3RGFNWTA3cWJ6TTczam5nRm1LQ1lhZ1pjZHEtNmtYbDFSR1VYNGx2anFicFN6LVliT3NPRXltYVdLLV9VTU95bmx1QWk0T21JNmFiUnRNYk1yV2ZjSzAwY2w3QjhZaNIBhgFBVV95cUxNRjhjZUxubC14b2NHbmhBeUNtZXotM2d2OVU0TmtXU3cxeXZCdXFCRUFKcTB5RE5hVFlJMWJDTU9mcy1sM0JkVExDUWVJaVZUbVBTVjA5M2l3WmczYTQyNDdtVUpad0N1aGRfVmZtWG5nelFabk5Ock4temN4N2RiVVBodEdMdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
+
+Source: [Yorkshire Live](https://news.google.com/rss/articles/CBMigAFBVV95cUxOdGFmb0hfdmF5WW5nbzJIaEg0cEtfX2Y3R3I3RGFNWTA3cWJ6TTczam5nRm1LQ1lhZ1pjZHEtNmtYbDFSR1VYNGx2anFicFN6LVliT3NPRXltYVdLLV9VTU95bmx1QWk0T21JNmFiUnRNYk1yV2ZjSzAwY2w3QjhZaNIBhgFBVV95cUxNRjhjZUxubC14b2NHbmhBeUNtZXotM2d2OVU0TmtXU3cxeXZCdXFCRUFKcTB5RE5hVFlJMWJDTU9mcy1sM0JkVExDUWVJaVZUbVBTVjA5M2l3WmczYTQyNDdtVUpad0N1aGRfVmZtWG5nelFabk5Ock4temN4N2RiVVBodEdMdw?oc=5)
 
 ---
 
@@ -411,136 +541,6 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMi4AJBVV95cU
 <span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
 
 Source: [Wales Online](https://news.google.com/rss/articles/CBMihAFBVV95cUxOLWZ1bWJXa2JGbzdjVk1ueTlBVzVkaDVYbjEwdWZma0gwU0VUcU1vanVKdFhhWWVYcXZxeVlvaGdWR3pPNU1NNU5DRU1QbEdzM1RtSTNJR1FCX2ZWTWxMR05peF91SmJVWGpfQXpKWWhKS0lLdFE0eTZqUXRpSHMtbVA4c0o?oc=5)
-
----
-
-### [CA parents make emotional plea for solution to rare cancer cluster affecting children](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRjdsaFRvWnJXdU02dTZTcmhuSGl6Z2hTdUJiOGdwaGxIcVhHRHZUOTMzM3NBaXlTU2dVbVlpRGswMFljYlJLU0k4UmJGZ3Q1bVBxa2RXU2dNclZOMVJnVC1GN29YMXZscVdNZjlHdXpYSFplTlBkeE44R3lBVXFmc0dnTzJNQnN6ZmExV0JrSlljVFNrdWItY9IBngFBVV95cUxPNUwteC1pR1F2VW00dnRNTWVlZE1fTzhoWm1pNW1uNUdoblZpNkh2MXg5b2w2b0NUcWhac253MzFlTWZ1Sm5jZHlVZDRLc0JpUEUtTk5pQmNyTFRRc21aZXFlT01NSUszcG1NTTBEQVJKYW51UnAwRkEzRjE5b2g4QmdkX25vWm1md01MV2ROTDJQWkthNi1qcW8weEpPdw?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
-
-Source: [NewsNation](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRjdsaFRvWnJXdU02dTZTcmhuSGl6Z2hTdUJiOGdwaGxIcVhHRHZUOTMzM3NBaXlTU2dVbVlpRGswMFljYlJLU0k4UmJGZ3Q1bVBxa2RXU2dNclZOMVJnVC1GN29YMXZscVdNZjlHdXpYSFplTlBkeE44R3lBVXFmc0dnTzJNQnN6ZmExV0JrSlljVFNrdWItY9IBngFBVV95cUxPNUwteC1pR1F2VW00dnRNTWVlZE1fTzhoWm1pNW1uNUdoblZpNkh2MXg5b2w2b0NUcWhac253MzFlTWZ1Sm5jZHlVZDRLc0JpUEUtTk5pQmNyTFRRc21aZXFlT01NSUszcG1NTTBEQVJKYW51UnAwRkEzRjE5b2g4QmdkX25vWm1md01MV2ROTDJQWkthNi1qcW8weEpPdw?oc=5)
-
----
-
-### [Baptist Health Announces New Leader for Baptist Health Cancer Care - Baptist Health](https://news.google.com/rss/articles/CBMitgFBVV95cUxQQWxBRlJPRG0yem9Ia3ZIaVh2NlM1MFJYOFFweWtuelNHbFJvT2JnMVJyRU5zeDN5T1MtaDA1M0R2NGhNcUluRUotcmY2N0h1WTl1eE1lZVRQWS11eFNhcUgxNzI4b3U2QVY2ZnRjNi1lczdSNnNZcU1neTVRRHRiLXU4TndyQ0Q4ZF9SMDU1eVNPZEdIMWRTRUlsMlRRYjN6S2JMSUFVMTNFZXZ5amtrVzlqVE9kUQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
-
-Source: [Baptist Health](https://news.google.com/rss/articles/CBMitgFBVV95cUxQQWxBRlJPRG0yem9Ia3ZIaVh2NlM1MFJYOFFweWtuelNHbFJvT2JnMVJyRU5zeDN5T1MtaDA1M0R2NGhNcUluRUotcmY2N0h1WTl1eE1lZVRQWS11eFNhcUgxNzI4b3U2QVY2ZnRjNi1lczdSNnNZcU1neTVRRHRiLXU4TndyQ0Q4ZF9SMDU1eVNPZEdIMWRTRUlsMlRRYjN6S2JMSUFVMTNFZXZ5amtrVzlqVE9kUQ?oc=5)
-
----
-
-### [Integrative multi-omics characterization of integrin alpha 11 in gastric cancer and identification of candidate therapeutic compounds - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE1mVWNGMkREaEU4U1p1V0FsSHJuRExtZ0Q0UzdTVTZfYUJYZHI3MmVVZEdxenVjaGFLTHF5ZTVPTnEyWEliZ1BxUk5tMm5LS1JtQUJYVks2Uk5ZYlB3YkplMGYtdjFndDhaay1V?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
-
-Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE1mVWNGMkREaEU4U1p1V0FsSHJuRExtZ0Q0UzdTVTZfYUJYZHI3MmVVZEdxenVjaGFLTHF5ZTVPTnEyWEliZ1BxUk5tMm5LS1JtQUJYVks2Uk5ZYlB3YkplMGYtdjFndDhaay1V?oc=5)
-
----
-
-### [Why California Health Officials Confirmed a Rare Ewing Sarcoma Cancer Cluster Among Children in Ladera Ranch](https://news.google.com/rss/articles/CBMifkFVX3lxTE9zTENrOWczeU9mbVNlRlJFeHBpRDFRcW1HYXRBSldkMUxWLS1NcllNTXJzRnFobTVBOFp5eHk4UG5UTk0xdVBiRDVZZnpDcWxpaE9PcktwaVFCcTJUQ094R1phSmdBSXR2bFk3NkpnS21IemVaZ2MzUkhlV3o3UQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ewing sarcoma</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
-
-Source: [Engineerine](https://news.google.com/rss/articles/CBMifkFVX3lxTE9zTENrOWczeU9mbVNlRlJFeHBpRDFRcW1HYXRBSldkMUxWLS1NcllNTXJzRnFobTVBOFp5eHk4UG5UTk0xdVBiRDVZZnpDcWxpaE9PcktwaVFCcTJUQ094R1phSmdBSXR2bFk3NkpnS21IemVaZ2MzUkhlV3o3UQ?oc=5)
-
----
-
-### ["Thought it was a skin tag": Nick Ferrari reveals how a routine This Morning visit led to his skin cancer diagnosis - Soap Central](https://news.google.com/rss/articles/CBMizAFBVV95cUxNM1I1T0NUSVhzYzY3UjBFQ1BaaWoxdUlQSHVKUUFmTWNYM0NGenFIdGJOeGxOUW1HYUZaWGtRQnZpTndwT0JETk4xNGY1WUEyRUtuOGVwbXNVcjJ1c05saVFRTS0xeldGankzazFNNzJBc0F4R0ktYWRuT3R6MFpUbGMwOG1KVnBVZ0ZSWWpVUGhWYUxYNENhYVAzSzlSbWFkMzZGYmZCNWU3TmJ5VENzc2ZiRHp0UGF5T3lGNUgza3A1aVpGTHplemFrU2k?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">skin tag</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
-
-Source: [Soap Central](https://news.google.com/rss/articles/CBMizAFBVV95cUxNM1I1T0NUSVhzYzY3UjBFQ1BaaWoxdUlQSHVKUUFmTWNYM0NGenFIdGJOeGxOUW1HYUZaWGtRQnZpTndwT0JETk4xNGY1WUEyRUtuOGVwbXNVcjJ1c05saVFRTS0xeldGankzazFNNzJBc0F4R0ktYWRuT3R6MFpUbGMwOG1KVnBVZ0ZSWWpVUGhWYUxYNENhYVAzSzlSbWFkMzZGYmZCNWU3TmJ5VENzc2ZiRHp0UGF5T3lGNUgza3A1aVpGTHplemFrU2k?oc=5)
-
----
-
-### [Longitudinal transcriptomic signatures associated with nilotinib treatment reveal pathway-level changes linked to cardiovascular toxicity in chronic myeloid leukemia](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0bFZoYzVBX3N0UmZNX294aGl5ZERJU09EM1NYTE02bkFNN2VJYzktaUdPWkx2Z0RQaHNOWlVVcV9pMjQ2WEF1QkRTaFZqanpDdzJfYjNEdHpUWVJSalRr?oc=5)
-
-2026-12-22 <span class="news-drug-tag">Nilotinib</span> <span class="news-indication-tag">chronic myeloid leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
-
-<span class="news-basis">Link: “chronic myeloid leukemia” → predicted indication “chronic myelogenous leukemia, BCR-ABL1 positive” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0bFZoYzVBX3N0UmZNX294aGl5ZERJU09EM1NYTE02bkFNN2VJYzktaUdPWkx2Z0RQaHNOWlVVcV9pMjQ2WEF1QkRTaFZqanpDdzJfYjNEdHpUWVJSalRr?oc=5)
-
----
-
-### [1990s rock band reunites for one last performance after lead singer diagnosed with cancer](https://news.google.com/rss/articles/CBMixAFBVV95cUxQUGREV3hGdEEzYzdoODl0anZTbUozbG9FTUh2b2VuS3lYOFFYREh0Z2UzQnYwT3Bna2MxYnVhRU92QkFFbGlSYk1HR19LQzJmNm91a28tMW9ubklLTy1GZUVoMEtrMnl1S2s0WUZuOHZmTnFYMlNpZlo3TWk4MVVjaVpQdXZaRzFSWHd6MFVrZGp6UG5qemI2UUVGVldqUnNaNnc0LW5UUFNhZFc2WXAxWXUwcVJoS1dBZDFNWHVKM25EV1ZH0gHYAUFVX3lxTE1pdzNZc3JfM2dTUmNQd0VSZHZ0ZXhmNjBXdVJfQTZWTzdJSEV2d05SelZEeWwyTzVyM0JZMkVfOTkwdHFXZThUU2hqUUxtOVJhd2FOaFEyY1dLdXg4MEpzVlN4QXFfcDdlZ0tJUGE3MXc3VDVqMjVqMER4bnBrWUtDWU5qVkV4TGJBSy1SWWdqb01nTlI4bHcwajdMcnBhaVowV3hjaDFnYTJURGRydE1pZ2MxTnEtUTZHRVU5T0N2SU9vVEFSTTRWbC11RWUzT2JzNnZTWXBTbQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
-
-Source: [AL.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxQUGREV3hGdEEzYzdoODl0anZTbUozbG9FTUh2b2VuS3lYOFFYREh0Z2UzQnYwT3Bna2MxYnVhRU92QkFFbGlSYk1HR19LQzJmNm91a28tMW9ubklLTy1GZUVoMEtrMnl1S2s0WUZuOHZmTnFYMlNpZlo3TWk4MVVjaVpQdXZaRzFSWHd6MFVrZGp6UG5qemI2UUVGVldqUnNaNnc0LW5UUFNhZFc2WXAxWXUwcVJoS1dBZDFNWHVKM25EV1ZH0gHYAUFVX3lxTE1pdzNZc3JfM2dTUmNQd0VSZHZ0ZXhmNjBXdVJfQTZWTzdJSEV2d05SelZEeWwyTzVyM0JZMkVfOTkwdHFXZThUU2hqUUxtOVJhd2FOaFEyY1dLdXg4MEpzVlN4QXFfcDdlZ0tJUGE3MXc3VDVqMjVqMER4bnBrWUtDWU5qVkV4TGJBSy1SWWdqb01nTlI4bHcwajdMcnBhaVowV3hjaDFnYTJURGRydE1pZ2MxTnEtUTZHRVU5T0N2SU9vVEFSTTRWbC11RWUzT2JzNnZTWXBTbQ?oc=5)
-
----
-
-### [Chronic Myeloid Leukemia: Fewer Treatment Interruptions with Asciminib - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxOS2ROOXBoOV80dWtVYVZxdmUtTnlhQXBsTnlpUUstSktCTm80Wml0V0M5QV9kc3MzdWZWd0p5SzNFMXB2bngzVjJGdFd0WldFMURrS1VjSEpFTElGMG1UNnljY3ZMX0t0UWlsMU9FbjExT1cwLWl5UlN6NlptVU0tM25sTHA?oc=5)
-
-2026-12-22 <span class="news-indication-tag">chronic myeloid leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
-
-<span class="news-basis">Link: “chronic myeloid leukemia” → predicted indication “chronic myelogenous leukemia, BCR-ABL1 positive” (L5)</span>
-
-Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxOS2ROOXBoOV80dWtVYVZxdmUtTnlhQXBsTnlpUUstSktCTm80Wml0V0M5QV9kc3MzdWZWd0p5SzNFMXB2bngzVjJGdFd0WldFMURrS1VjSEpFTElGMG1UNnljY3ZMX0t0UWlsMU9FbjExT1cwLWl5UlN6NlptVU0tM25sTHA?oc=5)
-
----
-
-### [Nick Ferrari Reveals Skin Cancer Diagnosis After ITV Warning](https://news.google.com/rss/articles/CBMidEFVX3lxTE5HNjZjQWR1QmFKZ1FvSlp2bjh4X1ctdk1sRWRBWEpKMlJoemFVbWVWRGlkbWNkVmgzXzFXN1VWbVNfVWtLVF80NzdwRXBWVW83SUg3QTk1Qlh1SUlac0lQeWRmRTlodXRkZVJjVnY2UVlxTEJ0?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
-
-Source: [BeritaJejaring.co.id](https://news.google.com/rss/articles/CBMidEFVX3lxTE5HNjZjQWR1QmFKZ1FvSlp2bjh4X1ctdk1sRWRBWEpKMlJoemFVbWVWRGlkbWNkVmgzXzFXN1VWbVNfVWtLVF80NzdwRXBWVW83SUg3QTk1Qlh1SUlac0lQeWRmRTlodXRkZVJjVnY2UVlxTEJ0?oc=5) · [Demokratis.co.id](https://news.google.com/rss/articles/CBMib0FVX3lxTFBOS2Z1XzhUYjMtSUxKLVZQZVJ4SFFUNGlRaEpZOUJEdXVOUWdkODJoYTRZNWNJczF1akY5LXdLTTdRV1dwbU03VWJ5Z0tPdmZyQkJySmJaVjhTUFdobnVMM1BxWW9WMERrVHF2NUY1MA?oc=5)
-
----
-
-### [November 2026... it all began with hip pain - Cancer Fighters](https://news.google.com/rss/articles/CBMibkFVX3lxTE9remZhWHoySTl4dHlwSFBLOF8xMVNfTE1wYXJRTnpCN2hicUpCLUZjUVlnSjNTNWVWWWdTR3FrZmVUblRWT3B2WmZOQm1Vcko2cUl5YXh6NTBLeU5BeldEWDlTY3pXcXh1cDd5WXZR?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
-
-Source: [Cancer Fighters](https://news.google.com/rss/articles/CBMibkFVX3lxTE9remZhWHoySTl4dHlwSFBLOF8xMVNfTE1wYXJRTnpCN2hicUpCLUZjUVlnSjNTNWVWWWdTR3FrZmVUblRWT3B2WmZOQm1Vcko2cUl5YXh6NTBLeU5BeldEWDlTY3pXcXh1cDd5WXZR?oc=5)
-
----
-
-### [Nick Ferrari praises TV make-up artist who spotted skin cancer on his face - The Independent](https://news.google.com/rss/articles/CBMimwFBVV95cUxNX2ljdGlyeHpvVXBTLUJtZmpvQzdrbjJ4Z0ZPYmlveHpSRkVuX0dyanN0YlVuOWptem9YUkduQ1hZV0tHLXp2U1FEaFY5aDRwcUpBVnZ6SERoM3ZvVnNYYi1TZTlEdnE4WHRURThrYkRFaU82VWxFMG5HbkhtZWtWV1dNbnZGS0tVTXZ5ZGxxT1RaTFQzaGRzT0pDaw?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
-
-Source: [The Independent](https://news.google.com/rss/articles/CBMimwFBVV95cUxNX2ljdGlyeHpvVXBTLUJtZmpvQzdrbjJ4Z0ZPYmlveHpSRkVuX0dyanN0YlVuOWptem9YUkduQ1hZV0tHLXp2U1FEaFY5aDRwcUpBVnZ6SERoM3ZvVnNYYi1TZTlEdnE4WHRURThrYkRFaU82VWxFMG5HbkhtZWtWV1dNbnZGS0tVTXZ5ZGxxT1RaTFQzaGRzT0pDaw?oc=5)
-
----
-
-### [Scientists discover a hidden weakness in one of the deadliest forms of breast cancer - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE93NHZVcGlXZG1IYUFkNFpQNldzNWw3dG5CZEpWVWdGbzZicW1HT1M5VFVkNHVISlJEZDg5WUpVbkJ6VER6aVY4Z3VmampHeU9pY1lVMkpOaGtZWW1SU2FtMlpqczVRYXNlWEtjZFVaTQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE93NHZVcGlXZG1IYUFkNFpQNldzNWw3dG5CZEpWVWdGbzZicW1HT1M5VFVkNHVISlJEZDg5WUpVbkJ6VER6aVY4Z3VmampHeU9pY1lVMkpOaGtZWW1SU2FtMlpqczVRYXNlWEtjZFVaTQ?oc=5)
-
----
-
-### [Smokers barely get lung cancer screening — and it’s not their fault](https://news.google.com/rss/articles/CBMipAFBVV95cUxNa3QzbzZzUkc5T0p2WUdrVTU2a2N5TWVuUDlPai1QdHZBQ0JLTUJOVjNaUkVxR3RuaGQwSjV4YkV2V2xILVozTWV6YW83ZFBhZWRLRmp4d01FM1RwR3VCdGVkUzFlbUQ4YXl6ejZxTUNZempjYnFFcFRXM2U4Q3p3N1M0OEVyajMybS1DdGtjdjRHNF90alU3SkFEbkxicTFsNU5SUQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
-
-Source: [STAT](https://news.google.com/rss/articles/CBMipAFBVV95cUxNa3QzbzZzUkc5T0p2WUdrVTU2a2N5TWVuUDlPai1QdHZBQ0JLTUJOVjNaUkVxR3RuaGQwSjV4YkV2V2xILVozTWV6YW83ZFBhZWRLRmp4d01FM1RwR3VCdGVkUzFlbUQ4YXl6ejZxTUNZempjYnFFcFRXM2U4Q3p3N1M0OEVyajMybS1DdGtjdjRHNF90alU3SkFEbkxicTFsNU5SUQ?oc=5)
 
 ---
 

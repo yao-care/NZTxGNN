@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flecainide. 9 predicted indications."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Flecainide News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 </div>
 
 ## Related News (50)
+
+### [This Traditional Herb Pair May Help Protect the Brain After a Stroke - Dr. Axe](https://news.google.com/rss/articles/CBMirgFBVV95cUxNRWFITTQxaW1Ed3Q5MTQ5NjVOLXVGWTZOTGZDWVNRcGdGQzJqUDhqNWh0YTNBNS1rNXdrUFA1QUFvOTNEd1ZFUmZ2X3I4Z0R5UHdaX05Qc0RpeGlnZFd4Ni0zSEVrOVhMYks4Z1Rmc2lzdXJ4MVRhSHBLakI2bXM5aXpNUUVES1F3RWhJZUpGd2RqTV93UGFUZW1CYWlsUTJQUXROY1dyTGs0eDVTY2c?oc=5)
+
+2026-12-24 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Dr. Axe](https://news.google.com/rss/articles/CBMirgFBVV95cUxNRWFITTQxaW1Ed3Q5MTQ5NjVOLXVGWTZOTGZDWVNRcGdGQzJqUDhqNWh0YTNBNS1rNXdrUFA1QUFvOTNEd1ZFUmZ2X3I4Z0R5UHdaX05Qc0RpeGlnZFd4Ni0zSEVrOVhMYks4Z1Rmc2lzdXJ4MVRhSHBLakI2bXM5aXpNUUVES1F3RWhJZUpGd2RqTV93UGFUZW1CYWlsUTJQUXROY1dyTGs0eDVTY2c?oc=5)
+
+---
 
 ### [Dave Keuning To Undergo Heart Surgery After Stroke And Home Invasion](https://news.google.com/rss/articles/CBMie0FVX3lxTFA4Z21LSlB0cnBVNXM2TFA5V3lQTzE4NFlQd2llNFdfaDYwelNIcEpzcnFvQ09Sd2FlY1lMeDNIRHVoNFFkcTJxdEZLUVBPSklqRFVVandhUEhmT1FweWxWUkpTcVl2SFViWTJFS2MwRW9Za0tZa05VcXJuVQ?oc=5)
 
@@ -536,16 +546,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXh1S3U
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [سانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2emtma25pam1POVRKQ1dGdlJQMGhTaXJTaGRlMW9WbDJ1MmZXX214cHc2Z0M5eFBSakc2VjRfd2lKUnRNV1d4cERB?oc=5)
-
----
-
-### [Tragic loss: Coast teen dies after stroke and tumour - The Courier Mail](https://news.google.com/rss/articles/CBMiqAJBVV95cUxOSzRZSnBNWGptZk9BNTI4OWJJbk9JOTJRTDJRMWM1T21pQ1pPcHQzY1ZGbnZsLXc1MkpWNGxxX2hlbFdWRC13UDZuMW9xWEpDTENQWHlkX2s3UG5oQzVjNDlZdVMxcW5SeEpXa1NoOE03Z1cyT3I3bG5Damp1cVJSWVpIZnlrcU5LSkxRVFVGYzJ5ek5wcXBaT0x6RFJFZnFCQTBBR2ttZ256d3NRMFE5Z2pRaUV6bWo2VEN1NmpzZDU2emVvUUd0aUJPOTlOSE00X0xveFkyWDJXUkJDb2tHcU43ZmtxNk1hVkd3LWNzX1psS1V3M2FMVWFKZlUyR3RZRDBxSjFReW1rWS1wX2RwRlp4cTJpX1FhdXdaM05Xa2twNmlfbFU4eA?oc=5)
-
-2026-12-10 <span class="news-indication-tag">tumour</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [The Courier Mail](https://news.google.com/rss/articles/CBMiqAJBVV95cUxOSzRZSnBNWGptZk9BNTI4OWJJbk9JOTJRTDJRMWM1T21pQ1pPcHQzY1ZGbnZsLXc1MkpWNGxxX2hlbFdWRC13UDZuMW9xWEpDTENQWHlkX2s3UG5oQzVjNDlZdVMxcW5SeEpXa1NoOE03Z1cyT3I3bG5Damp1cVJSWVpIZnlrcU5LSkxRVFVGYzJ5ek5wcXBaT0x6RFJFZnFCQTBBR2ttZ256d3NRMFE5Z2pRaUV6bWo2VEN1NmpzZDU2emVvUUd0aUJPOTlOSE00X0xveFkyWDJXUkJDb2tHcU43ZmtxNk1hVkd3LWNzX1psS1V3M2FMVWFKZlUyR3RZRDBxSjFReW1rWS1wX2RwRlp4cTJpX1FhdXdaM05Xa2twNmlfbFU4eA?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "follicular lymphoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about follicular lymphoma. 12 articles, 4 related drugs."
+description: "Health news about follicular lymphoma. 13 articles, 4 related drugs."
 permalink: /news/follicular-lymphoma/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # follicular lymphoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about follicular lymphoma?">
-<strong>follicular lymphoma</strong> currently has <strong>12 news articles</strong> and 4 related drugs.
+<strong>follicular lymphoma</strong> currently has <strong>13 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “follicular lymphoma”
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Follicular Lymphoma Market 2026: Chemotherapy-Free Options Gain Ground as Competition Moves Earlier | Thelansis](https://news.google.com/rss/articles/CBMimAFBVV95cUxOM2hXdFRRdG5adDVTUU9udEgtOGd0ZnRQUkdJVTFnTmN3ZWNUdFV6TE02XzF1V19Na2N1a0FrR3gxMXlVOWxuLU1SZUFCWDFLdVhwa2gzM2xyR2NTNDhfcnhmcjRYUk9sSFN6a291eWFiOFdaNWlEdktGbmNmUEJ1LWtWN05RbWJHQkxKS0MwMlFOTWJuR1p6ag?oc=5)
+
+2026-12-24
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOM2hXdFRRdG5adDVTUU9udEgtOGd0ZnRQUkdJVTFnTmN3ZWNUdFV6TE02XzF1V19Na2N1a0FrR3gxMXlVOWxuLU1SZUFCWDFLdVhwa2gzM2xyR2NTNDhfcnhmcjRYUk9sSFN6a291eWFiOFdaNWlEdktGbmNmUEJ1LWtWN05RbWJHQkxKS0MwMlFOTWJuR1p6ag?oc=5)
+
+---
 
 ### [Follicular Lymphoma Pipeline Report 2026: Discover Novel Drug](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcHBfLUZoTml3UGlwVUkzcmNWUmdDS1oweU9JTG5pZUwzWHBjWjRsWldhU3dWdHhuWWx4bS00ZFJDRTdLbE50ci05OXVSTHJXLVpiUmVaZ042bmNQSGhYTFgtbnR3aXRLT294LUdzY1BYZjJiNFZPRjRaMnpYdzRJcXFZLXFSZ2d6bXZjYXRua2YwSmdHMWdnTmNhRFM?oc=5)
 
