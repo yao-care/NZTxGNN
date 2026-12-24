@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clopidogrel. 7 predicted indications."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Clopidogrel News
@@ -40,6 +40,36 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 </div>
 
 ## Related News (50)
+
+### [A CACNA1A Frameshift Was Linked to Ataxia and Migraine](https://news.google.com/rss/articles/CBMihgFBVV95cUxNWmRjd2RZZHNVbFlLbWQtRWN4R1J0ODc1YlI1QmNQLS1XSjg0RWZZVlVXRldBUlBFVzBEcUlwYzR1bzM5SmtoWHNadndsTFpuNkc4YkpLcnR5VHBFRjU2cXFUWWRhOG5Pamh0YURYYmJ3amZDck5sQXRwNG95aEVvMGpxQURTdw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihgFBVV95cUxNWmRjd2RZZHNVbFlLbWQtRWN4R1J0ODc1YlI1QmNQLS1XSjg0RWZZVlVXRldBUlBFVzBEcUlwYzR1bzM5SmtoWHNadndsTFpuNkc4YkpLcnR5VHBFRjU2cXFUWWRhOG5Pamh0YURYYmJ3amZDck5sQXRwNG95aEVvMGpxQURTdw?oc=5)
+
+---
+
+### [Anti-CGRP Migraine Drugs Linked to Increased Miscarriage Risk With Early Pregnancy Exposure: JAMA - Medical Dialogues](https://news.google.com/rss/articles/CBMi8AFBVV95cUxORmwtczE1U2M5SVFyMENfcFlNd09MclpQdmE3elBEc1JiaWpqMjZDdWctQ0s1Nl9ydXNKT2tNNU1ySnlua2RBZUVRTVQwSzhDUExsTHFDczhwR01sSHEzRzhUXzlqWklBY25PWGpJcFdzNnBwMUFCVzhldy1mNkc0Q21hMjBRWHBLS3RVczMwQlNTNjFLS0UyMFZ4R1FJVktxbjd2ZGtsYjdHYVdVaVNrX1h4UzBlb1NBd2lGcG0xeUhzOGFMV19lcmc0RUZHeW1lYW1sbXU5MzZZWGZHWUVfVnotMDJPdVR6dFNCWW5saEHSAfYBQVVfeXFMTU1JX1VoWUU1T21pcXFjUzVIVllud2ljdDBYUk92RGNQOHVlakRYU000Qm96b3BDN2lPb0tqU29EWFE4Z1U1WEJZZ3Zrc084eDhHUVZ6Uy1Xc20wNjQ5MnlBeG05cGoyOGo4VW9OdWI2Zk9WcG5HZFhvb3NCanNrWWZRaUFlZ2ItanA2WTJsUTdOSmlnZE9NdFdqMkhEai1KbzctZ1J5M0lXdnRjYjFGYTctRjRWbXpjUmdpYUd5NHhEajRzLUpKcTRGOXA0Qms2dXZZaU9vWjBJanNPQlU3MlFBQ0dsSk9QRVAzdFlzZEYzX1lzYnlB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi8AFBVV95cUxORmwtczE1U2M5SVFyMENfcFlNd09MclpQdmE3elBEc1JiaWpqMjZDdWctQ0s1Nl9ydXNKT2tNNU1ySnlua2RBZUVRTVQwSzhDUExsTHFDczhwR01sSHEzRzhUXzlqWklBY25PWGpJcFdzNnBwMUFCVzhldy1mNkc0Q21hMjBRWHBLS3RVczMwQlNTNjFLS0UyMFZ4R1FJVktxbjd2ZGtsYjdHYVdVaVNrX1h4UzBlb1NBd2lGcG0xeUhzOGFMV19lcmc0RUZHeW1lYW1sbXU5MzZZWGZHWUVfVnotMDJPdVR6dFNCWW5saEHSAfYBQVVfeXFMTU1JX1VoWUU1T21pcXFjUzVIVllud2ljdDBYUk92RGNQOHVlakRYU000Qm96b3BDN2lPb0tqU29EWFE4Z1U1WEJZZ3Zrc084eDhHUVZ6Uy1Xc20wNjQ5MnlBeG05cGoyOGo4VW9OdWI2Zk9WcG5HZFhvb3NCanNrWWZRaUFlZ2ItanA2WTJsUTdOSmlnZE9NdFdqMkhEai1KbzctZ1J5M0lXdnRjYjFGYTctRjRWbXpjUmdpYUd5NHhEajRzLUpKcTRGOXA0Qms2dXZZaU9vWjBJanNPQlU3MlFBQ0dsSk9QRVAzdFlzZEYzX1lzYnlB?oc=5)
+
+---
+
+### [Elderly female with migraines at airport requests transport, West Palm Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeGdxLUFmemMwc1luMVg5MHQzem9Fbi1adWtVNnE2TDdsLXhvcjNnQUdGZzBOTmZFNlBSeXBzSVJtclRhM3k2NkZlMGVOREVLdzJXREhKSkJuVlppUnpPelJTYnJ5RGpMVVBXNWFuZVIzNllDdkxneDNMOHkyQjNaY3lmVVVnMF9ySWdtbGMtTTNmcnloSWhhNFNkOXlrdWdEN1BVZW4ySXoweDJXYnl2dThPNVc4RTFvSUNCM09DNU9EaU1GWk92RDNyU0hUNXNPTG1QZWVEdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeGdxLUFmemMwc1luMVg5MHQzem9Fbi1adWtVNnE2TDdsLXhvcjNnQUdGZzBOTmZFNlBSeXBzSVJtclRhM3k2NkZlMGVOREVLdzJXREhKSkJuVlppUnpPelJTYnJ5RGpMVVBXNWFuZVIzNllDdkxneDNMOHkyQjNaY3lmVVVnMF9ySWdtbGMtTTNmcnloSWhhNFNkOXlrdWdEN1BVZW4ySXoweDJXYnl2dThPNVc4RTFvSUNCM09DNU9EaU1GWk92RDNyU0hUNXNPTG1QZWVEdw?oc=5)
+
+---
 
 ### [Migraines & challenges for kids to have illnesses taken seriously (Enable: The Disability Podcast)](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMTQxbFU0WUg0SGpWb1lsUi1fb1R4LTZhdU50UWp5RkpVSy1qUXlRY04xZ0dVaFdteXJMVWFSeU94RHdPVk12QnZuZUtPa3E3eTZoU0JOaEdFSlR2dUxtOXRWOUM5QmtYY2Z1ZG1wcVhhY1RmdEMxeVNGRThtQ1BieEtzbGs5VDRITXY1cFF4eUFnSV9oa0hhdXI5RGs0YThBTUg5UTc5c1hYRjNFc2IzTURXSDEtMHZBcUZLekVucUtJV0ppSndzbzgxVFQ2RTF2aXc?oc=5)
 
@@ -510,36 +540,6 @@ Source: [TradingView](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNSnQwY
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [KarloBag.eu](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTmVLZHRrVDFYS0xtdld3OFdfNGl3Qi1jV1l6enNIelhxamtzcjNEV2d3cHdZbUxjQzVoaElkZDZ0TE9CRllhMXVScVVqNHVDS3llNFB0azkwRy1oOXRYaUZQQVFBYXdKTnNMckJHTm42VC1qR295aDNHVXcxMUNzb0pmMWpYSXRJdXNDbWdvMmtUamlSbGg1bnh0VklFblZpYkRycDFGZ3N4bm1OZzVMdUY3YVlwbXY4aXhiV1BtM0R5Zw?oc=5)
-
----
-
-### [Pam Oliver Finishes Interview Despite Severe Migraine](https://news.google.com/rss/articles/CBMigwFBVV95cUxPNXIyVk9XeE1KNWlKcFRKUS1HdklaMm5KQTQ1Z3B1U29KRHJhX3Foc3ZJU2JRWlkwcFRFNFdRM2oyaFg4bHotRlFTeFFBblZJUlhDLUFqX1dCOHpZbkRRRXNIb0FZY3hIeVVPYWZ5dzluR0luQnRfVURKM1l5NDRrOERXdw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [TotalProSports](https://news.google.com/rss/articles/CBMigwFBVV95cUxPNXIyVk9XeE1KNWlKcFRKUS1HdklaMm5KQTQ1Z3B1U29KRHJhX3Foc3ZJU2JRWlkwcFRFNFdRM2oyaFg4bHotRlFTeFFBblZJUlhDLUFqX1dCOHpZbkRRRXNIb0FZY3hIeVVPYWZ5dzluR0luQnRfVURKM1l5NDRrOERXdw?oc=5)
-
----
-
-### [José Miguel Láinez recommends keeping eating and sleeping routines to avoid migraines at Christmas](https://news.google.com/rss/articles/CBMizwFBVV95cUxOU3JVVWNnVk5OaEpmS0hFU0VNR2piV1hqUjJCOXFfRU5SWnU2WnI0OFg5YlBfMUZSSW1EcWtPQy1UaGFETV9SdkpJZ0hsOF9kNGxrZzd4bEFGN0lBMTUxd2wxN3VPRlNqVDFZZ3VucXAyQmlvX28zUUVGc01CQUEtMjhZUnA0Yy1nUzFmRnBjbml5ckNZSFFpMUVQWV9ON0k4UWZTV2prZldMRnJBMU5DY3RnYU1qNVRqQjJReDdqaFlqcWR4YjY5SHNoWTc3bmPSAdQBQVVfeXFMTThKRGJZZnRwdThYUl9va2RvelhwTjFZQk9WdnR5STBkXzg0OHRsRHBuWEE3UXVlYW5RcXoxeUlVR0NBbmladG1mZGwwRjV1WnBtcVh0djFnbDhvUV9EN2JxZHVCMnBhSUZiVmF4QVYwajl0ckluVkhxaU9mYXp1OHQ1dFNaTVlVSU14OUVqWXB4akpzbFRGSXZrMFFJbUV0VU9uTWo1OFNnT1ZaS2RCZm1ub2puWjljVktDMnlwTWR6OXRPVWJOQU5jV3d3VFlWdUtVaHc?oc=5)
-
-2026-12-14 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Demócrata](https://news.google.com/rss/articles/CBMizwFBVV95cUxOU3JVVWNnVk5OaEpmS0hFU0VNR2piV1hqUjJCOXFfRU5SWnU2WnI0OFg5YlBfMUZSSW1EcWtPQy1UaGFETV9SdkpJZ0hsOF9kNGxrZzd4bEFGN0lBMTUxd2wxN3VPRlNqVDFZZ3VucXAyQmlvX28zUUVGc01CQUEtMjhZUnA0Yy1nUzFmRnBjbml5ckNZSFFpMUVQWV9ON0k4UWZTV2prZldMRnJBMU5DY3RnYU1qNVRqQjJReDdqaFlqcWR4YjY5SHNoWTc3bmPSAdQBQVVfeXFMTThKRGJZZnRwdThYUl9va2RvelhwTjFZQk9WdnR5STBkXzg0OHRsRHBuWEE3UXVlYW5RcXoxeUlVR0NBbmladG1mZGwwRjV1WnBtcVh0djFnbDhvUV9EN2JxZHVCMnBhSUZiVmF4QVYwajl0ckluVkhxaU9mYXp1OHQ1dFNaTVlVSU14OUVqWXB4akpzbFRGSXZrMFFJbUV0VU9uTWo1OFNnT1ZaS2RCZm1ub2puWjljVktDMnlwTWR6OXRPVWJOQU5jV3d3VFlWdUtVaHc?oc=5)
-
----
-
-### [Doctors warn against treating jalebi as a migraine remedy](https://news.google.com/rss/articles/CBMiogFBVV95cUxNSEZUbl81VTNIcHgyaVlzNUZ2cUI5N2lMV1JZdlJVa3FPcTVZR2ZrZTMzZHFyRVpWNkxrcWNQRHZDWFR6eUZKRDN6cGdYa0lYcmhlc096Z3I4Z0J6ZUZrUTI4S0RWTXVxMWI0UlJ3SHhyeWFEZUk1Wmp4UUhjekUyLUg4Vk9WYk9VcHQzZXFvWTdGQ0RGUTJFNk0xMXIzM3Vqbmc?oc=5)
-
-2026-12-14 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Inshorts](https://news.google.com/rss/articles/CBMiogFBVV95cUxNSEZUbl81VTNIcHgyaVlzNUZ2cUI5N2lMV1JZdlJVa3FPcTVZR2ZrZTMzZHFyRVpWNkxrcWNQRHZDWFR6eUZKRDN6cGdYa0lYcmhlc096Z3I4Z0J6ZUZrUTI4S0RWTXVxMWI0UlJ3SHhyeWFEZUk1Wmp4UUhjekUyLUg4Vk9WYk9VcHQzZXFvWTdGQ0RGUTJFNk0xMXIzM3Vqbmc?oc=5)
 
 ---
 

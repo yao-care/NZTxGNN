@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Morphine. 10 predicted indications."
 permalink: /news/morphine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Morphine News
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Morphine with the latest hea
 <li>attention deficit hyperactivity disorder, inattentive type</li>
 <li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
 <li>trichotillomania</li>
-<li>methemoglobinemia</li>
+<li class="indication-matched">methemoglobinemia<span class="indication-tag">📰 methemoglobinemia</span></li>
 <li>migraine with brainstem aura</li>
 <li>specific developmental disorder</li>
 </ul></li>
@@ -43,6 +43,46 @@ This page combines the AI-predicted indications for Morphine with the latest hea
 </div>
 
 ## Related News (50)
+
+### [A CACNA1A Frameshift Was Linked to Ataxia and Migraine](https://news.google.com/rss/articles/CBMihgFBVV95cUxNWmRjd2RZZHNVbFlLbWQtRWN4R1J0ODc1YlI1QmNQLS1XSjg0RWZZVlVXRldBUlBFVzBEcUlwYzR1bzM5SmtoWHNadndsTFpuNkc4YkpLcnR5VHBFRjU2cXFUWWRhOG5Pamh0YURYYmJ3amZDck5sQXRwNG95aEVvMGpxQURTdw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihgFBVV95cUxNWmRjd2RZZHNVbFlLbWQtRWN4R1J0ODc1YlI1QmNQLS1XSjg0RWZZVlVXRldBUlBFVzBEcUlwYzR1bzM5SmtoWHNadndsTFpuNkc4YkpLcnR5VHBFRjU2cXFUWWRhOG5Pamh0YURYYmJ3amZDck5sQXRwNG95aEVvMGpxQURTdw?oc=5)
+
+---
+
+### [Georgina Njenga opens up about mental breakdown and worst manic episode in 2026 - K24 Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNV8yWklZVEplOG5WMnRqcTc0Ymw5QnR3blRrWFZXSlRaTUlGcWF0RE1DcktFSUVHNm10MjRQMmJBUkI4Sm5FQjRpM1pOTHdObTVXakdxaG4tdV8ySFpDX3YtQVpiTllFeVM3QzVrM0dkanQ0VkdxdGxXSFE3elZuS3U4TllodUVldVFHM3lNVnJwcTZtQUV2b0lETmF3a0I4NXJaWmIwVTNmVTBLNkVYN0hfUUxJZGdxRzBLVDlVZ2I?oc=5)
+
+2026-12-24 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [K24 Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNV8yWklZVEplOG5WMnRqcTc0Ymw5QnR3blRrWFZXSlRaTUlGcWF0RE1DcktFSUVHNm10MjRQMmJBUkI4Sm5FQjRpM1pOTHdObTVXakdxaG4tdV8ySFpDX3YtQVpiTllFeVM3QzVrM0dkanQ0VkdxdGxXSFE3elZuS3U4TllodUVldVFHM3lNVnJwcTZtQUV2b0lETmF3a0I4NXJaWmIwVTNmVTBLNkVYN0hfUUxJZGdxRzBLVDlVZ2I?oc=5)
+
+---
+
+### [Anti-CGRP Migraine Drugs Linked to Increased Miscarriage Risk With Early Pregnancy Exposure: JAMA - Medical Dialogues](https://news.google.com/rss/articles/CBMi8AFBVV95cUxORmwtczE1U2M5SVFyMENfcFlNd09MclpQdmE3elBEc1JiaWpqMjZDdWctQ0s1Nl9ydXNKT2tNNU1ySnlua2RBZUVRTVQwSzhDUExsTHFDczhwR01sSHEzRzhUXzlqWklBY25PWGpJcFdzNnBwMUFCVzhldy1mNkc0Q21hMjBRWHBLS3RVczMwQlNTNjFLS0UyMFZ4R1FJVktxbjd2ZGtsYjdHYVdVaVNrX1h4UzBlb1NBd2lGcG0xeUhzOGFMV19lcmc0RUZHeW1lYW1sbXU5MzZZWGZHWUVfVnotMDJPdVR6dFNCWW5saEHSAfYBQVVfeXFMTU1JX1VoWUU1T21pcXFjUzVIVllud2ljdDBYUk92RGNQOHVlakRYU000Qm96b3BDN2lPb0tqU29EWFE4Z1U1WEJZZ3Zrc084eDhHUVZ6Uy1Xc20wNjQ5MnlBeG05cGoyOGo4VW9OdWI2Zk9WcG5HZFhvb3NCanNrWWZRaUFlZ2ItanA2WTJsUTdOSmlnZE9NdFdqMkhEai1KbzctZ1J5M0lXdnRjYjFGYTctRjRWbXpjUmdpYUd5NHhEajRzLUpKcTRGOXA0Qms2dXZZaU9vWjBJanNPQlU3MlFBQ0dsSk9QRVAzdFlzZEYzX1lzYnlB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi8AFBVV95cUxORmwtczE1U2M5SVFyMENfcFlNd09MclpQdmE3elBEc1JiaWpqMjZDdWctQ0s1Nl9ydXNKT2tNNU1ySnlua2RBZUVRTVQwSzhDUExsTHFDczhwR01sSHEzRzhUXzlqWklBY25PWGpJcFdzNnBwMUFCVzhldy1mNkc0Q21hMjBRWHBLS3RVczMwQlNTNjFLS0UyMFZ4R1FJVktxbjd2ZGtsYjdHYVdVaVNrX1h4UzBlb1NBd2lGcG0xeUhzOGFMV19lcmc0RUZHeW1lYW1sbXU5MzZZWGZHWUVfVnotMDJPdVR6dFNCWW5saEHSAfYBQVVfeXFMTU1JX1VoWUU1T21pcXFjUzVIVllud2ljdDBYUk92RGNQOHVlakRYU000Qm96b3BDN2lPb0tqU29EWFE4Z1U1WEJZZ3Zrc084eDhHUVZ6Uy1Xc20wNjQ5MnlBeG05cGoyOGo4VW9OdWI2Zk9WcG5HZFhvb3NCanNrWWZRaUFlZ2ItanA2WTJsUTdOSmlnZE9NdFdqMkhEai1KbzctZ1J5M0lXdnRjYjFGYTctRjRWbXpjUmdpYUd5NHhEajRzLUpKcTRGOXA0Qms2dXZZaU9vWjBJanNPQlU3MlFBQ0dsSk9QRVAzdFlzZEYzX1lzYnlB?oc=5)
+
+---
+
+### [Elderly female with migraines at airport requests transport, West Palm Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeGdxLUFmemMwc1luMVg5MHQzem9Fbi1adWtVNnE2TDdsLXhvcjNnQUdGZzBOTmZFNlBSeXBzSVJtclRhM3k2NkZlMGVOREVLdzJXREhKSkJuVlppUnpPelJTYnJ5RGpMVVBXNWFuZVIzNllDdkxneDNMOHkyQjNaY3lmVVVnMF9ySWdtbGMtTTNmcnloSWhhNFNkOXlrdWdEN1BVZW4ySXoweDJXYnl2dThPNVc4RTFvSUNCM09DNU9EaU1GWk92RDNyU0hUNXNPTG1QZWVEdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeGdxLUFmemMwc1luMVg5MHQzem9Fbi1adWtVNnE2TDdsLXhvcjNnQUdGZzBOTmZFNlBSeXBzSVJtclRhM3k2NkZlMGVOREVLdzJXREhKSkJuVlppUnpPelJTYnJ5RGpMVVBXNWFuZVIzNllDdkxneDNMOHkyQjNaY3lmVVVnMF9ySWdtbGMtTTNmcnloSWhhNFNkOXlrdWdEN1BVZW4ySXoweDJXYnl2dThPNVc4RTFvSUNCM09DNU9EaU1GWk92RDNyU0hUNXNPTG1QZWVEdw?oc=5)
+
+---
 
 ### [Migraines & challenges for kids to have illnesses taken seriously (Enable: The Disability Podcast)](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMTQxbFU0WUg0SGpWb1lsUi1fb1R4LTZhdU50UWp5RkpVSy1qUXlRY04xZ0dVaFdteXJMVWFSeU94RHdPVk12QnZuZUtPa3E3eTZoU0JOaEdFSlR2dUxtOXRWOUM5QmtYY2Z1ZG1wcVhhY1RmdEMxeVNGRThtQ1BieEtzbGs5VDRITXY1cFF4eUFnSV9oa0hhdXI5RGs0YThBTUg5UTc5c1hYRjNFc2IzTURXSDEtMHZBcUZLekVucUtJV0ppSndzbzgxVFQ2RTF2aXc?oc=5)
 
@@ -131,6 +171,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMigwFBVV95cUxON
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [DocWireNews](https://news.google.com/rss/articles/CBMigwFBVV95cUxOMTJIVFQxZ1h2VmdndUw1cm5Rd2FyNmFienl3OXo5aEdkVkl5ajlRZ3FkakJaTmtLTG9walRRUU5UUXN4YWlpbDBieUNJR0t0VkwyZ3ZpeGg4NXJ5TGFVUHhjdlFQSVZfaWEzRFlUeURxaGNSaU5oOU51YllnZmhja3Rpbw?oc=5)
+
+---
+
+### [Dapsone-Induced Methemoglobinemia: A Case Report](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWUxqdDVlaUpYT1gyQ3RYY2VnM29aZklHdW9PdUpYbVBwSHZCc1B5YnVuUmZlTHZTRHVLRmpKUnpmTzAwakIxdW96VkxmdEwyVjJFaTBEcUZhckxsXzdxM3ZtM1E4TXF3aDF1ODdENE52WkRUbGNObnZmclNtMzYwU3FaVkx2ZWRESUNsLTlBaw?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Dapsone</span> <span class="news-indication-tag">methemoglobinemia</span>
+
+<span class="news-basis">Link: “methemoglobinemia” → predicted indication “methemoglobinemia” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWUxqdDVlaUpYT1gyQ3RYY2VnM29aZklHdW9PdUpYbVBwSHZCc1B5YnVuUmZlTHZTRHVLRmpKUnpmTzAwakIxdW96VkxmdEwyVjJFaTBEcUZhckxsXzdxM3ZtM1E4TXF3aDF1ODdENE52WkRUbGNObnZmclNtMzYwU3FaVkx2ZWRESUNsLTlBaw?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Source: [Asianet Newsable](https://news.google.com/rss/articles/CBMi6gFBVV95cUxP
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [ABP Live English](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdklnOFNVLUkwYjdDenI3R1MtNGdXX25aLXJ3NncyMW5YNDlDT3lzdWlzVnE5Sk1KMFA4blJpcjRpVjN0bk9KaWVvZ1ZHMnRpemNHTDc0VHY4a3kzY2VYaHROTnROMHhUbFZPV0NZX3ZMdW4tWVZPem9BODBiSktKU3R6djk1Tzd5VG1lMER4anZBRjZvUzR5Sm5jMHRCakhtMzUxNzVRLXlFdC1yeVEyQnh6bklPWkt0SlVNS9IBvAFBVV95cUxNdklnOFNVLUkwYjdDenI3R1MtNGdXX25aLXJ3NncyMW5YNDlDT3lzdWlzVnE5Sk1KMFA4blJpcjRpVjN0bk9KaWVvZ1ZHMnRpemNHTDc0VHY4a3kzY2VYaHROTnROMHhUbFZPV0NZX3ZMdW4tWVZPem9BODBiSktKU3R6djk1Tzd5VG1lMER4anZBRjZvUzR5Sm5jMHRCakhtMzUxNzVRLXlFdC1yeVEyQnh6bklPWkt0SlVNSw?oc=5)
-
----
-
-### [Woman having manic episode during welfare check, Houston TX - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPajRubTJjTUJwOFh5dldyX2lndTQ0dWdMU3hmZGdRdGxEakFWRUNOQlRvY00tME4zSG02dnY3Y3phMkxKZER4N2JZUFRwT0ZvakZnSWhNb25jSE1DUFdZM3JKYVhrZWpiRkl3UHBWZVFBZ1lhd3k0bzQ5NjBhcnQ1V3ZGX1BMTlNlb0JzOG9ySWZ4N2ZaZDQ2aHBxVUpGNEZOakFRZGZnbVgxWTcwcEItSkNVNmx2S2M?oc=5)
-
-2026-12-14 <span class="news-indication-tag">manic episode</span>
-
-<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPajRubTJjTUJwOFh5dldyX2lndTQ0dWdMU3hmZGdRdGxEakFWRUNOQlRvY00tME4zSG02dnY3Y3phMkxKZER4N2JZUFRwT0ZvakZnSWhNb25jSE1DUFdZM3JKYVhrZWpiRkl3UHBWZVFBZ1lhd3k0bzQ5NjBhcnQ1V3ZGX1BMTlNlb0JzOG9ySWZ4N2ZaZDQ2aHBxVUpGNEZOakFRZGZnbVgxWTcwcEItSkNVNmx2S2M?oc=5)
-
----
-
-### [Man in manic episode at Denny's on Wade Hampton Blvd, Greenville SC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNi1FX1h1ckFlUEoxc3ZVWjFfRXdGQ3J5VXJ6dk5TMG9Qel9nblRaektCX3JUdFhVUFM5T2F1MWVYVkhkc3NVdEE2VndsY3JYUWg5RHA3ZWJ4UjZTSFd2NTFLU2c5ekRPSGl2VmRwbi1HRnlEZFBKaWhCZzN4bFlDdmlqekZfeURIQjg4TW5JeW4xZ09tS1V5R2hnMG9Vcmw3NTRmT3JieFpoU1pKVW1nRXFRTVM4VWxFaU9PdFY4bnZmZw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">manic episode</span>
-
-<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNi1FX1h1ckFlUEoxc3ZVWjFfRXdGQ3J5VXJ6dk5TMG9Qel9nblRaektCX3JUdFhVUFM5T2F1MWVYVkhkc3NVdEE2VndsY3JYUWg5RHA3ZWJ4UjZTSFd2NTFLU2c5ekRPSGl2VmRwbi1HRnlEZFBKaWhCZzN4bFlDdmlqekZfeURIQjg4TW5JeW4xZ09tS1V5R2hnMG9Vcmw3NTRmT3JieFpoU1pKVW1nRXFRTVM4VWxFaU9PdFY4bnZmZw?oc=5)
-
----
-
-### ['I feel so alone'- Bolton girl, 13, with Tourette's speaks out - The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVkNLU1RQVUV3Q3FCVDhFSWIxSWZSZ01EdVZScU9QbjJiVUczYnlvV3prakNfTWYyd0RSVFJuR0FRT1hjOVlIVGNCbWgxNVM1d201eFpkNUlyb0dfREtoRUJEV0gxVGdJME1XUjY0NlJjNzk3SExKa3E5Vk9RaEhfcmlDMkM5WU16akhJekxJLWdQYlBkdmdZaGtNb044UEU?oc=5)
-
-2026-12-12 <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVkNLU1RQVUV3Q3FCVDhFSWIxSWZSZ01EdVZScU9QbjJiVUczYnlvV3prakNfTWYyd0RSVFJuR0FRT1hjOVlIVGNCbWgxNVM1d201eFpkNUlyb0dfREtoRUJEV0gxVGdJME1XUjY0NlJjNzk3SExKa3E5Vk9RaEhfcmlDMkM5WU16akhJekxJLWdQYlBkdmdZaGtNb044UEU?oc=5)
-
----
-
-### [AbobotulinumtoxinA reduced monthly migraine days versus placebo in adults with episodic and chronic migraine - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUWh6YkpSeHlUMEV1aEttR0Q4OXhWbmxaNFdkVVgxdHYxd2otOW1pMEszaENncVp2Tjh2eWVRZlNyWURuYkJlendQNE9oTEozWHNPQk5NdU4talZMemxjTDFCNEpqSngwdnVmTzVDSTV0a2pBdXl5REJzTllJR0tyWjBsc1JkMFJ6MUp5NzU2TWVWakZscVh3eU9HbkNXaVBIV1I5Z3Q5RERfUTdjUkpoLXRtNUlCdm9SaW51djV2cW8xU01ER3pKY2NJSmU2dG5vM3ZYS2N2RXM?oc=5)
-
-2026-12-10 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUWh6YkpSeHlUMEV1aEttR0Q4OXhWbmxaNFdkVVgxdHYxd2otOW1pMEszaENncVp2Tjh2eWVRZlNyWURuYkJlendQNE9oTEozWHNPQk5NdU4talZMemxjTDFCNEpqSngwdnVmTzVDSTV0a2pBdXl5REJzTllJR0tyWjBsc1JkMFJ6MUp5NzU2TWVWakZscVh3eU9HbkNXaVBIV1I5Z3Q5RERfUTdjUkpoLXRtNUlCdm9SaW51djV2cW8xU01ER3pKY2NJSmU2dG5vM3ZYS2N2RXM?oc=5)
-
----
-
-### [Dr. Egilius Spierings Challenges New Migraine Recommendations: 'M - The National Law Review](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbWdxRkF1NzhYcXlqSjVtSWI0LWFxSDFQdTBTOTYwSDhiam4xS2o2bmRTZEUzU0tRV0F5c3RTV1Z5dnA3SHk0S0hRTDZkTG96Q0gybGNQRi1LWFoyal9OLXFmNzNGX2RsaHpkLS0xVEtKeGp3MFdXZUJFZ2VwUFpFRUV5VjZ1bVc1NnhIdVQtZzQ2U2ZYZkoweF9rSW5TQXBkcUE4QmlySjhuMF9YeGNNUWJqNTM?oc=5)
-
-2026-12-10 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [The National Law Review](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbWdxRkF1NzhYcXlqSjVtSWI0LWFxSDFQdTBTOTYwSDhiam4xS2o2bmRTZEUzU0tRV0F5c3RTV1Z5dnA3SHk0S0hRTDZkTG96Q0gybGNQRi1LWFoyal9OLXFmNzNGX2RsaHpkLS0xVEtKeGp3MFdXZUJFZ2VwUFpFRUV5VjZ1bVc1NnhIdVQtZzQ2U2ZYZkoweF9rSW5TQXBkcUE4QmlySjhuMF9YeGNNUWJqNTM?oc=5)
 
 ---
 

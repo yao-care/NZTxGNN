@@ -44,6 +44,46 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 
 ## Related News (50)
 
+### [A CACNA1A Frameshift Was Linked to Ataxia and Migraine](https://news.google.com/rss/articles/CBMihgFBVV95cUxNWmRjd2RZZHNVbFlLbWQtRWN4R1J0ODc1YlI1QmNQLS1XSjg0RWZZVlVXRldBUlBFVzBEcUlwYzR1bzM5SmtoWHNadndsTFpuNkc4YkpLcnR5VHBFRjU2cXFUWWRhOG5Pamh0YURYYmJ3amZDck5sQXRwNG95aEVvMGpxQURTdw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihgFBVV95cUxNWmRjd2RZZHNVbFlLbWQtRWN4R1J0ODc1YlI1QmNQLS1XSjg0RWZZVlVXRldBUlBFVzBEcUlwYzR1bzM5SmtoWHNadndsTFpuNkc4YkpLcnR5VHBFRjU2cXFUWWRhOG5Pamh0YURYYmJ3amZDck5sQXRwNG95aEVvMGpxQURTdw?oc=5)
+
+---
+
+### [Georgina Njenga opens up about mental breakdown and worst manic episode in 2026 - K24 Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNV8yWklZVEplOG5WMnRqcTc0Ymw5QnR3blRrWFZXSlRaTUlGcWF0RE1DcktFSUVHNm10MjRQMmJBUkI4Sm5FQjRpM1pOTHdObTVXakdxaG4tdV8ySFpDX3YtQVpiTllFeVM3QzVrM0dkanQ0VkdxdGxXSFE3elZuS3U4TllodUVldVFHM3lNVnJwcTZtQUV2b0lETmF3a0I4NXJaWmIwVTNmVTBLNkVYN0hfUUxJZGdxRzBLVDlVZ2I?oc=5)
+
+2026-12-24 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [K24 Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNV8yWklZVEplOG5WMnRqcTc0Ymw5QnR3blRrWFZXSlRaTUlGcWF0RE1DcktFSUVHNm10MjRQMmJBUkI4Sm5FQjRpM1pOTHdObTVXakdxaG4tdV8ySFpDX3YtQVpiTllFeVM3QzVrM0dkanQ0VkdxdGxXSFE3elZuS3U4TllodUVldVFHM3lNVnJwcTZtQUV2b0lETmF3a0I4NXJaWmIwVTNmVTBLNkVYN0hfUUxJZGdxRzBLVDlVZ2I?oc=5)
+
+---
+
+### [Anti-CGRP Migraine Drugs Linked to Increased Miscarriage Risk With Early Pregnancy Exposure: JAMA - Medical Dialogues](https://news.google.com/rss/articles/CBMi8AFBVV95cUxORmwtczE1U2M5SVFyMENfcFlNd09MclpQdmE3elBEc1JiaWpqMjZDdWctQ0s1Nl9ydXNKT2tNNU1ySnlua2RBZUVRTVQwSzhDUExsTHFDczhwR01sSHEzRzhUXzlqWklBY25PWGpJcFdzNnBwMUFCVzhldy1mNkc0Q21hMjBRWHBLS3RVczMwQlNTNjFLS0UyMFZ4R1FJVktxbjd2ZGtsYjdHYVdVaVNrX1h4UzBlb1NBd2lGcG0xeUhzOGFMV19lcmc0RUZHeW1lYW1sbXU5MzZZWGZHWUVfVnotMDJPdVR6dFNCWW5saEHSAfYBQVVfeXFMTU1JX1VoWUU1T21pcXFjUzVIVllud2ljdDBYUk92RGNQOHVlakRYU000Qm96b3BDN2lPb0tqU29EWFE4Z1U1WEJZZ3Zrc084eDhHUVZ6Uy1Xc20wNjQ5MnlBeG05cGoyOGo4VW9OdWI2Zk9WcG5HZFhvb3NCanNrWWZRaUFlZ2ItanA2WTJsUTdOSmlnZE9NdFdqMkhEai1KbzctZ1J5M0lXdnRjYjFGYTctRjRWbXpjUmdpYUd5NHhEajRzLUpKcTRGOXA0Qms2dXZZaU9vWjBJanNPQlU3MlFBQ0dsSk9QRVAzdFlzZEYzX1lzYnlB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi8AFBVV95cUxORmwtczE1U2M5SVFyMENfcFlNd09MclpQdmE3elBEc1JiaWpqMjZDdWctQ0s1Nl9ydXNKT2tNNU1ySnlua2RBZUVRTVQwSzhDUExsTHFDczhwR01sSHEzRzhUXzlqWklBY25PWGpJcFdzNnBwMUFCVzhldy1mNkc0Q21hMjBRWHBLS3RVczMwQlNTNjFLS0UyMFZ4R1FJVktxbjd2ZGtsYjdHYVdVaVNrX1h4UzBlb1NBd2lGcG0xeUhzOGFMV19lcmc0RUZHeW1lYW1sbXU5MzZZWGZHWUVfVnotMDJPdVR6dFNCWW5saEHSAfYBQVVfeXFMTU1JX1VoWUU1T21pcXFjUzVIVllud2ljdDBYUk92RGNQOHVlakRYU000Qm96b3BDN2lPb0tqU29EWFE4Z1U1WEJZZ3Zrc084eDhHUVZ6Uy1Xc20wNjQ5MnlBeG05cGoyOGo4VW9OdWI2Zk9WcG5HZFhvb3NCanNrWWZRaUFlZ2ItanA2WTJsUTdOSmlnZE9NdFdqMkhEai1KbzctZ1J5M0lXdnRjYjFGYTctRjRWbXpjUmdpYUd5NHhEajRzLUpKcTRGOXA0Qms2dXZZaU9vWjBJanNPQlU3MlFBQ0dsSk9QRVAzdFlzZEYzX1lzYnlB?oc=5)
+
+---
+
+### [Elderly female with migraines at airport requests transport, West Palm Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeGdxLUFmemMwc1luMVg5MHQzem9Fbi1adWtVNnE2TDdsLXhvcjNnQUdGZzBOTmZFNlBSeXBzSVJtclRhM3k2NkZlMGVOREVLdzJXREhKSkJuVlppUnpPelJTYnJ5RGpMVVBXNWFuZVIzNllDdkxneDNMOHkyQjNaY3lmVVVnMF9ySWdtbGMtTTNmcnloSWhhNFNkOXlrdWdEN1BVZW4ySXoweDJXYnl2dThPNVc4RTFvSUNCM09DNU9EaU1GWk92RDNyU0hUNXNPTG1QZWVEdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeGdxLUFmemMwc1luMVg5MHQzem9Fbi1adWtVNnE2TDdsLXhvcjNnQUdGZzBOTmZFNlBSeXBzSVJtclRhM3k2NkZlMGVOREVLdzJXREhKSkJuVlppUnpPelJTYnJ5RGpMVVBXNWFuZVIzNllDdkxneDNMOHkyQjNaY3lmVVVnMF9ySWdtbGMtTTNmcnloSWhhNFNkOXlrdWdEN1BVZW4ySXoweDJXYnl2dThPNVc4RTFvSUNCM09DNU9EaU1GWk92RDNyU0hUNXNPTG1QZWVEdw?oc=5)
+
+---
+
 ### [Migraines & challenges for kids to have illnesses taken seriously (Enable: The Disability Podcast)](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMTQxbFU0WUg0SGpWb1lsUi1fb1R4LTZhdU50UWp5RkpVSy1qUXlRY04xZ0dVaFdteXJMVWFSeU94RHdPVk12QnZuZUtPa3E3eTZoU0JOaEdFSlR2dUxtOXRWOUM5QmtYY2Z1ZG1wcVhhY1RmdEMxeVNGRThtQ1BieEtzbGs5VDRITXY1cFF4eUFnSV9oa0hhdXI5RGs0YThBTUg5UTc5c1hYRjNFc2IzTURXSDEtMHZBcUZLekVucUtJV0ppSndzbzgxVFQ2RTF2aXc?oc=5)
 
 2026-12-23 <span class="news-indication-tag">migraines</span>
@@ -501,46 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Benefits and Pensions Monitor](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUmZrOU4yc3R2VVFvRTJVcTdQelh0amNDaDNjLUVUX3J1ZUE0WWo4NXJJdlRWT1lTckRqc3AwR1JBUVBSM1NiQ2EtMVZEVmJJbmtrR2M1bnZQM0JyUjM0NHF4UjdiYk9rVm93ekMxazJ4RFAtUHVhTTdRYkRjRERwNnF2Qk1LZjFuZzk1SldQTGFPQXlHUV9DY0gtQXo5NWZNWVM3WjhXVFBVaDh3eHFfZXQ5RVNHMk8wTmc5dzFJRl9QMjh6a0M4NWFac0RybGZ1X1lvck5rSmZvdExkSDl5Xy1GdV8yTXFR?oc=5)
-
----
-
-### [Dementia, Stroke Drive Neurological Deaths In Canada: Migraine Tops Disability Burden - Health and Me](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbGF3MHNfS3Rkc3M5ZjR0RGtBLWJYLU1TVDFodkxkVXdFdUZEYWRVbW9ISmZZYWR0Xy1mRU1uZGdIUnJVSzBEZW93VGE3eTRzSmdOQlp4Y0sxUUtqMGpHUHdkMmZEbVhLOXJVR0JJalpjTXpIQkZDM3BndGhSYUQ2S29uY0N5c0pMT0MzdW5mUDNtc2o5UENadjF0UFBOdUhYanJoNUttTkd3Y0hFUUEyanhRR3B0cHJLTE9wWXpNdEM3TjhXNk9KTjBzZVdnVXdBajExb0FqdHM?oc=5)
-
-2026-12-17 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Health and Me](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbGF3MHNfS3Rkc3M5ZjR0RGtBLWJYLU1TVDFodkxkVXdFdUZEYWRVbW9ISmZZYWR0Xy1mRU1uZGdIUnJVSzBEZW93VGE3eTRzSmdOQlp4Y0sxUUtqMGpHUHdkMmZEbVhLOXJVR0JJalpjTXpIQkZDM3BndGhSYUQ2S29uY0N5c0pMT0MzdW5mUDNtc2o5UENadjF0UFBOdUhYanJoNUttTkd3Y0hFUUEyanhRR3B0cHJLTE9wWXpNdEM3TjhXNk9KTjBzZVdnVXdBajExb0FqdHM?oc=5)
-
----
-
-### [Egle Therapeutics Doses First Patient in Phase 1b Study of EGL-003 in Atopic Dermatitis and Announces Approximately €20 Million Financing from Existing Investors - The Manila Times](https://news.google.com/rss/articles/CBMi1AJBVV95cUxOR05sbnppNGtFbXV3eDgyR0RUc2FyZE5IT3M5anNuRk5QaUNoSUFkdHNwNXpVbHJHYTlqcUVGTXA4bVNiRnh6RHZCWl9JZVJoUkdmVTVGNFFtQ2hQYzBRZVUyakJxb3JWTTRXX29JcXh4SVJtVTh3bVNDMHkyeURtNVV5TTJ4c1A1RTlsWjFYclVLWXp0UWVuT1hRRl9XZkE3UzZEckdOWDh1eXlJMGFsbExBRzFfU29fZWJRSks1Y2JKNk5vSmxTRk9WQjdWOFZGRzVVSXJ2dksydWZCSGJWUk12MzB1bkxHTFIyejJPczhQTmI2X3YzSU81WTBhN0hfdHhQWXcyS09RTFNOaGd1b3oyakVocEFEdzluUkUxdXJSak5rQ1pQT3RHN1R4R1lDQl9xX1dubnVOOTVabnU0MFphb3dKTHlINHpHY0EtbEpkcmdq0gHaAkFVX3lxTE1BaEppWVVieWRKdlVEREk4SDFiY0hxb2JvbG9FYVVzc2RNcmEtYkE2MkpoZGlrTTE1ZkxIamhLZWxraGRrUHdTeWM0YnRUbkVHZ0RYUDI0WmhCNU51cWRtaWg3OE9iazBaXzZENVlNRWVIeGc2VldCbGtGSzlWOHhxTk9UVlhlakFONjBSTzdfOTV6RFdrc0s4U3RYbjBGblhqenF2MGN6dlhrNkhzOWlpdVFRU1Z4NGx0OE9lZXItN1JtQnk2bDJHeGIzOGJvN0ota0gtYXU1SjV3UDQtZFJ3M0JqUnEwQ2FwMjF3ODJFaDVpVW9LbjQ4WjZnd1F5WmdaQ0JTNE0zTDdkY01XX3JQX1RvbGcxUGVwTFkyVzBQOGJDQThRWUlZSGY0VEtZUHBaOS12a0NqUjRzcjNWYm5TN2k1QVVId0dDY2E1dGM5cEdSZV9KaFFSbHc?oc=5)
-
-2026-12-17 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMi1AJBVV95cUxOR05sbnppNGtFbXV3eDgyR0RUc2FyZE5IT3M5anNuRk5QaUNoSUFkdHNwNXpVbHJHYTlqcUVGTXA4bVNiRnh6RHZCWl9JZVJoUkdmVTVGNFFtQ2hQYzBRZVUyakJxb3JWTTRXX29JcXh4SVJtVTh3bVNDMHkyeURtNVV5TTJ4c1A1RTlsWjFYclVLWXp0UWVuT1hRRl9XZkE3UzZEckdOWDh1eXlJMGFsbExBRzFfU29fZWJRSks1Y2JKNk5vSmxTRk9WQjdWOFZGRzVVSXJ2dksydWZCSGJWUk12MzB1bkxHTFIyejJPczhQTmI2X3YzSU81WTBhN0hfdHhQWXcyS09RTFNOaGd1b3oyakVocEFEdzluUkUxdXJSak5rQ1pQT3RHN1R4R1lDQl9xX1dubnVOOTVabnU0MFphb3dKTHlINHpHY0EtbEpkcmdq0gHaAkFVX3lxTE1BaEppWVVieWRKdlVEREk4SDFiY0hxb2JvbG9FYVVzc2RNcmEtYkE2MkpoZGlrTTE1ZkxIamhLZWxraGRrUHdTeWM0YnRUbkVHZ0RYUDI0WmhCNU51cWRtaWg3OE9iazBaXzZENVlNRWVIeGc2VldCbGtGSzlWOHhxTk9UVlhlakFONjBSTzdfOTV6RFdrc0s4U3RYbjBGblhqenF2MGN6dlhrNkhzOWlpdVFRU1Z4NGx0OE9lZXItN1JtQnk2bDJHeGIzOGJvN0ota0gtYXU1SjV3UDQtZFJ3M0JqUnEwQ2FwMjF3ODJFaDVpVW9LbjQ4WjZnd1F5WmdaQ0JTNE0zTDdkY01XX3JQX1RvbGcxUGVwTFkyVzBQOGJDQThRWUlZSGY0VEtZUHBaOS12a0NqUjRzcjNWYm5TN2k1QVVId0dDY2E1dGM5cEdSZV9KaFFSbHc?oc=5)
-
----
-
-### [Egle Therapeutics Doses First Patient in Phase 1b Study of EGL-003 in Atopic Dermatitis and Announces Approximately €20 Million Financing from Existing Investors - Yahoo Finance UK](https://news.google.com/rss/articles/CBMijwFBVV95cUxNRzJ3cTZyLWxpYkRzeWpGbU5HV2JtM3QtbU8yLVN5STN3MkVBci02WGY2ek1FTG41WVV1V2FNV1VQbE1TcTdWTkNZdHRIOW40Z1hsX1NJRVN4QVBTMkNPeVhYaV9RYXotQnQ2T3g4bG0yOHFDdWpqdFg2VzNkaFlWbjdzLUQwbFJOeUdhdGpZTQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
-
-Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMijwFBVV95cUxNRzJ3cTZyLWxpYkRzeWpGbU5HV2JtM3QtbU8yLVN5STN3MkVBci02WGY2ek1FTG41WVV1V2FNV1VQbE1TcTdWTkNZdHRIOW40Z1hsX1NJRVN4QVBTMkNPeVhYaV9RYXotQnQ2T3g4bG0yOHFDdWpqdFg2VzNkaFlWbjdzLUQwbFJOeUdhdGpZTQ?oc=5)
-
----
-
-### [Egle Therapeutics Doses First Patient in Phase 1b Study of EGL-003 in Atopic Dermatitis and Announces Approximately €20 Million Financing from Existing Investors - Yahoo Finance](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdC1GdUY4RGxZZXZCSjlXWi1HcnF2VFJsY2JpSjk3Ry1leDYzMzY1XzQ5cDh0WElLbEd6c01qSmVhZy1lSlkzWFZiXzBIekw2MEQ2WjlHY1ZaNnRaQXZSQjBPaFFSeWZrcU5IX1FUQ3VwRzduVGdZRUpiZjZTVERMY0dNZ2hDR2hWWFJFOUJGOW5DUXcwLXRWNUFsNy1wc28?oc=5)
-
-2026-12-17 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
-
-Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdC1GdUY4RGxZZXZCSjlXWi1HcnF2VFJsY2JpSjk3Ry1leDYzMzY1XzQ5cDh0WElLbEd6c01qSmVhZy1lSlkzWFZiXzBIekw2MEQ2WjlHY1ZaNnRaQXZSQjBPaFFSeWZrcU5IX1FUQ3VwRzduVGdZRUpiZjZTVERMY0dNZ2hDR2hWWFJFOUJGOW5DUXcwLXRWNUFsNy1wc28?oc=5)
 
 ---
 

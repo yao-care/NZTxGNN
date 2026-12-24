@@ -38,6 +38,26 @@ This page combines the AI-predicted indications for Lenalidomide with the latest
 
 ## Related News (50)
 
+### [Targeted NGS Panel Detects Plasma Variants in Three Cancer Groups](https://news.google.com/rss/articles/CBMilAFBVV95cUxNbFVOdGxrT3QzMHNQNDVRWnQyNlVDODk4bnhXbFpDSEJSR2lJOTlQMGJkSTZkY2plTWRxVHl3d2JzblUyVFNOSWdsdnFQT3hRTkl4SFlaLU91QWVLMmxKUXRHRGRZVFg1d1QyUUJCNVppTFVLNzFGdnpLUVp4bFltRE5yRk16bkFkcGp6T1FVbnUtdXFk?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxNbFVOdGxrT3QzMHNQNDVRWnQyNlVDODk4bnhXbFpDSEJSR2lJOTlQMGJkSTZkY2plTWRxVHl3d2JzblUyVFNOSWdsdnFQT3hRTkl4SFlaLU91QWVLMmxKUXRHRGRZVFg1d1QyUUJCNVppTFVLNzFGdnpLUVp4bFltRE5yRk16bkFkcGp6T1FVbnUtdXFk?oc=5)
+
+---
+
+### [Taking on the challenge of developing oral cancer vaccines](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBc2Q5ck5vT2ZVMTFwWmliamVyU2xveEpEOUpmUGp6OXFXY0pZTnR4cExmMVBkSlFXNHltMUNjQlpLT01LOThmdERNWUQxSlhxUU5hZEJTcURiSVRP?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBc2Q5ck5vT2ZVMTFwWmliamVyU2xveEpEOUpmUGp6OXFXY0pZTnR4cExmMVBkSlFXNHltMUNjQlpLT01LOThmdERNWUQxSlhxUU5hZEJTcURiSVRP?oc=5)
+
+---
+
 ### [Experimental vaccine shows promise in protecting against stomach cancer - Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxNV2dRdmIybkZmbWFNTlpKWVN0RFpfY2RURDV0bzM5X2V5cktGeDZLSFd4Mnl1YTdEdG1MWkxfQkZQYVV0U1NYQ2szdXo1YU1LLWpzbnlweEdaTEhMcHdmSGxMNlp0am9DelNlR0dvU3ZXekdnTVJMQUJBNDNaeHJqWmJOMEd4Zw?oc=5)
 
 2026-12-23 <span class="news-indication-tag">cancer</span>
@@ -65,6 +85,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOb
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [Manchester Evening News](https://news.google.com/rss/articles/CBMipAFBVV95cUxOUlNweW0zblhGVk5Cck1oM2lPbDZmMGJDUjUxMmNVRjlFcFI5bzdPWndGaGM1TmN1S0dSVnNqemp0LXlyY19HbXBJejhDalY0S1VsNE9YWkwwYngwYTZUSkI2UldCa3lRczFfdjhSYU5iZXJaWDQ1MWY4Tm04M3hpeHA5NFhKSWlwWnB3cWtYbDB5bnFVTDcxQ0M4dzlsUnBTVUsxT9IBqgFBVV95cUxPellDQUZ0MWJhY19udXJxNGxnTG5aT3ZKTVFUWFZGNnBHazBkMW5tclN1VlVBQ1hNYmhtTTkyTTVpZ216RWZtZXlYb3RvaUFZeXE0T21EUFNseVNkN0xicjY3eVpCdWhMcU9aQUdGZ1dnSFBSWjRlejJzemJEbEFoOEJPaDItZlpKdEpXU3ZDaW5kb0NhVTcwYWVTUHd1ZzdCVVJ0SGY0c1VCUQ?oc=5)
+
+---
+
+### [Marta Lloret Dies After Metastatic Endometrial Cancer](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVXBiRTJrSXBpZURCYXl2djZuTEktQUJxZFl6Mm5UbnBXaGxwT0wtT1ZWTGsxOGJpNlZDb0E2UzVXck5RTnJBTnZiZGRCYjBaWHdIcUhxY0YzcnFuZGJCQWJmYkZOY1h1WGM4WlU2OU5qSTg4aW1mZVp4Sk9qMDUzYTNhTnUxS2hqdmNHX0VXTWc5eTBhRFEzYnpOdEZDNHR2a1BLY1B0bDU4TWN2X1FmVW1sQnh0by1oMS02czVGODhDQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [KarloBag.eu](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVXBiRTJrSXBpZURCYXl2djZuTEktQUJxZFl6Mm5UbnBXaGxwT0wtT1ZWTGsxOGJpNlZDb0E2UzVXck5RTnJBTnZiZGRCYjBaWHdIcUhxY0YzcnFuZGJCQWJmYkZOY1h1WGM4WlU2OU5qSTg4aW1mZVp4Sk9qMDUzYTNhTnUxS2hqdmNHX0VXTWc5eTBhRFEzYnpOdEZDNHR2a1BLY1B0bDU4TWN2X1FmVW1sQnh0by1oMS02czVGODhDQQ?oc=5)
 
 ---
 
@@ -505,36 +535,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWEZKbkQzSD
 <span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdkJ5Z2N6VUUwV25vOWtkZ3dtU3dhMTQ0WVFVYXdoTnFTc1lhQjZwRlhaY1hyNjl0ZndFanhFLVdIdHZkbVBUSmI2OFJXSmE0ZjViTnFvRXB2WkpDRm9tY2N0SlpDQlNZdkR6b1dkMGVseFRrcXg4QTBqOGZEUGdtakhMT3dSY2tOT25ZQW1aS3o5R2V4NDlDc2xR?oc=5)
-
----
-
-### [California health officials confirm rare childhood cancer cluster in Ladera Ranch as residents seek answers - ABC7 Los Angeles](https://news.google.com/rss/articles/CBMiogFBVV95cUxPOFh3NW1HZ2IyM3NDSEFqaVpSeTVSTlNISDlsWVBfeWF6QU44czU3Zi0wdWlUaE96LXh4dVR2VkdEVTZoZTZHRXhvdWZUVTlsVUJTdWx4MVZ5RTFKZUJ4MWRhNmhaMzk4ckZNZURWVzhvSkFxU2tJYWtUeXNHNWtSem5KY2J6YlNQSFVTSG1mTmIyX2hoQ19LZ2wyWkYwc01fYWfSAacBQVVfeXFMUElsNGtaUzlEZ3hKdzY1TnpXeFRKS1NrZjVFZHVackxhMV9NV0xLaVoySDhjaEZueVNoM0VIZ2hMZU5VYVN6RW1sMV80WTdjQnMtRUZwWWYxQ0E1czE2TkF2X0paT3JPckRhSGVNUUFNMmZJRGtHWGJXN3MtdUtNb2paMnBONDh6SXJuaWhhQ1BuOERsNGFoREVETE5kbXNoR0NrNnA4SVE?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [ABC7 Los Angeles](https://news.google.com/rss/articles/CBMiogFBVV95cUxPOFh3NW1HZ2IyM3NDSEFqaVpSeTVSTlNISDlsWVBfeWF6QU44czU3Zi0wdWlUaE96LXh4dVR2VkdEVTZoZTZHRXhvdWZUVTlsVUJTdWx4MVZ5RTFKZUJ4MWRhNmhaMzk4ckZNZURWVzhvSkFxU2tJYWtUeXNHNWtSem5KY2J6YlNQSFVTSG1mTmIyX2hoQ19LZ2wyWkYwc01fYWfSAacBQVVfeXFMUElsNGtaUzlEZ3hKdzY1TnpXeFRKS1NrZjVFZHVackxhMV9NV0xLaVoySDhjaEZueVNoM0VIZ2hMZU5VYVN6RW1sMV80WTdjQnMtRUZwWWYxQ0E1czE2TkF2X0paT3JPckRhSGVNUUFNMmZJRGtHWGJXN3MtdUtNb2paMnBONDh6SXJuaWhhQ1BuOERsNGFoREVETE5kbXNoR0NrNnA4SVE?oc=5)
-
----
-
-### [‘I had three baths on Christmas Day to relieve the pain for my bad back – it turned out to be incurable blood cancer’ - Ireland Live News](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbGxJOEREaEpVY1B1WmxMMldzX2hDRk5yVWx1NThhN1dMbkhibFFDMW9US295OFN0RkRnQjRTNzBtNW9nemF4eTVocGlXck9LVlpZakVYemNiUW5wdkZZZnh4UXpGaGlMUHlkbzZlVUNfX05JbVNTLTV2VFd0Sk9aZG84RldYWmp0LXg2dkFMVnF2SHg0aWFfaC12S0VIMU9oZ19UUDMxbDJ1MF9zT1RaVTAwLUp0TVlfQ0dpQm0tZzNfMDVoakFkY2NBSk5YcUdoS3Nxck9jbzVvNldNcXRTMXNfUzNrZG1FMzlseUEwZWF6Zk5XdU9r?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [Ireland Live News](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbGxJOEREaEpVY1B1WmxMMldzX2hDRk5yVWx1NThhN1dMbkhibFFDMW9US295OFN0RkRnQjRTNzBtNW9nemF4eTVocGlXck9LVlpZakVYemNiUW5wdkZZZnh4UXpGaGlMUHlkbzZlVUNfX05JbVNTLTV2VFd0Sk9aZG84RldYWmp0LXg2dkFMVnF2SHg0aWFfaC12S0VIMU9oZ19UUDMxbDJ1MF9zT1RaVTAwLUp0TVlfQ0dpQm0tZzNfMDVoakFkY2NBSk5YcUdoS3Nxck9jbzVvNldNcXRTMXNfUzNrZG1FMzlseUEwZWF6Zk5XdU9r?oc=5)
-
----
-
-### [Measuring the Impact of a Quality Improvement Initiative on Patient Satisfaction, State Anxiety, and Global Health Outcomes at an Oncology Setup in India](https://news.google.com/rss/articles/CBMimgJBVV95cUxNNHAwMzJNRFY4S0JEcF9wbld5UkdQdFVsSU9ETUZsMTk1TE11SXFSLWZoNlNySnV3eXA0OUJHU3lGOGlnLXktSEx6WDBXLWlrWEU2cHhCejFPYWlqNFIwYUdZZDBVSlVLVHlrY3p3QVZDZEJnWE54MWhGVjlQcHF6MUY4TXBwWjliRHJUTkkxQUxzSU1reGQxWnQxQ19VM3Q0NndaQjNTc2VfNlA2SkRibGtNeW1iMUI5Y1hOTzVYaUN2MmFLVXJ4dkhKWkgtWGtuYjJ2M2hYb2owb3B2OEVtYnl1VldPOGZJZ0pzSXpXNG5xZFhCQmp3a0cwa3NWTEZoRlRiQ0VSSWp3THkybEt6eVpieFR4Vk9mU0E?oc=5)
-
-2026-12-22 <span class="news-indication-tag">oncology</span>
-
-<span class="news-basis">Link: “oncology” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMimgJBVV95cUxNNHAwMzJNRFY4S0JEcF9wbld5UkdQdFVsSU9ETUZsMTk1TE11SXFSLWZoNlNySnV3eXA0OUJHU3lGOGlnLXktSEx6WDBXLWlrWEU2cHhCejFPYWlqNFIwYUdZZDBVSlVLVHlrY3p3QVZDZEJnWE54MWhGVjlQcHF6MUY4TXBwWjliRHJUTkkxQUxzSU1reGQxWnQxQ19VM3Q0NndaQjNTc2VfNlA2SkRibGtNeW1iMUI5Y1hOTzVYaUN2MmFLVXJ4dkhKWkgtWGtuYjJ2M2hYb2owb3B2OEVtYnl1VldPOGZJZ0pzSXpXNG5xZFhCQmp3a0cwa3NWTEZoRlRiQ0VSSWp3THkybEt6eVpieFR4Vk9mU0E?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about malaria. 50 articles, 1 related drugs."
 permalink: /news/malaria/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # malaria News
@@ -31,6 +31,78 @@ This page brings together the latest health news about “malaria” and lists t
 </div>
 
 ## Related News (50)
+
+### [Communities push for continuity of essential HIV, TB and malaria services - KBC Digital](https://news.google.com/rss/articles/CBMimwFBVV95cUxPRVJsS1N0MnJLU3Itd0VDZ2RGWVE1ZjRRUnA2Ri1UYWEtNkpxYUF2QkZWU25CdnV3VHBteDhXNGZsMlMyanB4VlhOemRGUFVJRjV5VExtOUF5eDVKVDdUemRRN3FyQkFIVndkcHNPVDBEeEtaWWNBX2JIbmxaOVhneV9FRkNYMFFpdVo4TDN6UGQ4M0NKUS1LNi13Yw?oc=5)
+
+2026-12-24
+
+Source: [KBC Digital](https://news.google.com/rss/articles/CBMimwFBVV95cUxPRVJsS1N0MnJLU3Itd0VDZ2RGWVE1ZjRRUnA2Ri1UYWEtNkpxYUF2QkZWU25CdnV3VHBteDhXNGZsMlMyanB4VlhOemRGUFVJRjV5VExtOUF5eDVKVDdUemRRN3FyQkFIVndkcHNPVDBEeEtaWWNBX2JIbmxaOVhneV9FRkNYMFFpdVo4TDN6UGQ4M0NKUS1LNi13Yw?oc=5)
+
+---
+
+### [Histopathological scoring in avian malaria reveals major differences between adapted and non-adapted bird hosts](https://news.google.com/rss/articles/CBMiX0FVX3lxTE85S2FrTGxYeVNBTVVoeUJ1ZWd1VXhkTkxMLUsxN3VVaGstMkd5WEtlQXhLeTNPblRkOEpoaTJQQUxWNXVSVFRuTFBVWDdSNVZGOXV6OVcwbi1pTzAwOXJv?oc=5)
+
+2026-12-24
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE85S2FrTGxYeVNBTVVoeUJ1ZWd1VXhkTkxMLUsxN3VVaGstMkd5WEtlQXhLeTNPblRkOEpoaTJQQUxWNXVSVFRuTFBVWDdSNVZGOXV6OVcwbi1pTzAwOXJv?oc=5)
+
+---
+
+### [Bio Farma Secures Marketing Authorization for Malaria Vaccine, Strengthens Domestic Research](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRlAwdkRsV2llZzlxdWg2ZWlBUUV3dG5aSm0zM1VzOEVuSTU1am9ZbThqcm1pVXlRTVZQcmwzRWxPWTFrLWNyZkhDNXZrdEktWDl6VlVXV0xqaE9rNHpOODdfaXczQzhWZWw2Z0tuaC16WDFBT1lGdHkzY1FsV3d5dVJ5Z1ZWcmdEZmdnbEY2c2JWU0lkN3VHR0NGX3lqNmJVZno5ek5JcG96a1hPemRBb0VEdG5vYjZtMTN0N1dkSFJjNjFTaU5Iek5YcHN2eXZEZER2YVNPRDk?oc=5)
+
+2026-12-24
+
+Source: [www.biofarma.co.id](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRlAwdkRsV2llZzlxdWg2ZWlBUUV3dG5aSm0zM1VzOEVuSTU1am9ZbThqcm1pVXlRTVZQcmwzRWxPWTFrLWNyZkhDNXZrdEktWDl6VlVXV0xqaE9rNHpOODdfaXczQzhWZWw2Z0tuaC16WDFBT1lGdHkzY1FsV3d5dVJ5Z1ZWcmdEZmdnbEY2c2JWU0lkN3VHR0NGX3lqNmJVZno5ek5JcG96a1hPemRBb0VEdG5vYjZtMTN0N1dkSFJjNjFTaU5Iek5YcHN2eXZEZER2YVNPRDk?oc=5)
+
+---
+
+### [Malaria Is Back on the Rise: 287 Million Cases, Failing Drugs and a Funding Freeze](https://news.google.com/rss/articles/CBMirAFBVV95cUxQRkVycktrYjhiVk42SmM3MUZrdzZrVkJrSzZ4T3JRdXB6Yks4enlGajJzeDZOWmhoUkxvWW9IQ3ExSUQyUXVFRkxYNmFJNEp2ZEpQbHRlM0w4RWp3bTJ1WVRtQXlsQktLVkhSaEdzUGtMaU5vRDlZbnRic2xuNGVaallMY1dDeEdOZzI2MGUwaXEyQWotMmxERV8yeTJTN1dCTHIwT19uVm5RNURm?oc=5)
+
+2026-12-24
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMirAFBVV95cUxQRkVycktrYjhiVk42SmM3MUZrdzZrVkJrSzZ4T3JRdXB6Yks4enlGajJzeDZOWmhoUkxvWW9IQ3ExSUQyUXVFRkxYNmFJNEp2ZEpQbHRlM0w4RWp3bTJ1WVRtQXlsQktLVkhSaEdzUGtMaU5vRDlZbnRic2xuNGVaallMY1dDeEdOZzI2MGUwaXEyQWotMmxERV8yeTJTN1dCTHIwT19uVm5RNURm?oc=5)
+
+---
+
+### [Christmas: NGOs distribute food, malaria prevention items to vulnerable families in Rivers, Delta - The Guardian Nigeria News](https://news.google.com/rss/articles/CBMizwFBVV95cUxORW16VWw5RHZleTlWRGVqQWZ1UXBreHRJVmJoN0MyRnU1eUI5U0pzajNmLXNDd2pUWnE0d1M2M0Q5dXVwQk9qQjRMc3FKb21DVGNWVlppZUFXRFJQQWZuVGJ5SHV1WTk1NEtXY0lVNDJIcWNOZEhBMlhOODVxNUtCWkFZSmJtVFFCVFBRaXM3c01hTDRsOGkya3ZaQ19DRzQyTTZlWUNaVkhhejUwYV9KRVRSVURFODI2TUdlUVZ2YVp2WUFSYU9JeDBraUt4WW8?oc=5)
+
+2026-12-24
+
+Source: [The Guardian Nigeria News](https://news.google.com/rss/articles/CBMizwFBVV95cUxORW16VWw5RHZleTlWRGVqQWZ1UXBreHRJVmJoN0MyRnU1eUI5U0pzajNmLXNDd2pUWnE0d1M2M0Q5dXVwQk9qQjRMc3FKb21DVGNWVlppZUFXRFJQQWZuVGJ5SHV1WTk1NEtXY0lVNDJIcWNOZEhBMlhOODVxNUtCWkFZSmJtVFFCVFBRaXM3c01hTDRsOGkya3ZaQ19DRzQyTTZlWUNaVkhhejUwYV9KRVRSVURFODI2TUdlUVZ2YVp2WUFSYU9JeDBraUt4WW8?oc=5)
+
+---
+
+### [Poverty, poor housing fuel malaria among Nigerian children —Study - Tribune Online](https://news.google.com/rss/articles/CBMilwFBVV95cUxObGRIVVItZGpUdk41RTRoR1FLUkJucHREZkdLeGxyZS1zZmZ4ZGREZEZUQkJzTkMzTzc1cEVjVkN1MlM2N3lKSjBodkVJVDFUS1FWbGRCemhfNjJOUkRMTndNbnd5eF9MY1FzRnJuTU13eWJEaWs1WDl6WEhnY2todWRqN3NSLWFXZDA1VGxLRVZsaWtLSGh3?oc=5)
+
+2026-12-24
+
+Source: [Tribune Online](https://news.google.com/rss/articles/CBMilwFBVV95cUxObGRIVVItZGpUdk41RTRoR1FLUkJucHREZkdLeGxyZS1zZmZ4ZGREZEZUQkJzTkMzTzc1cEVjVkN1MlM2N3lKSjBodkVJVDFUS1FWbGRCemhfNjJOUkRMTndNbnd5eF9MY1FzRnJuTU13eWJEaWs1WDl6WEhnY2todWRqN3NSLWFXZDA1VGxLRVZsaWtLSGh3?oc=5)
+
+---
+
+### [Spending Summer at FICX: contracting malaria and other ways of loving cinema | S1E06 - Primavera Sound](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUVFNcEtxU3FQcURhbUxnaWoxanpkR0dUUlVMQ19iNGZIVXVfRFFLX2dfblJkeXJZeDNhTEJKNXZvcks4dDMzWHVPZmNURUNrd0gyemNNTkVHREg5VmZhNmF2ZngwT1FPRHpvVmw5WXlSdVRNbk5FRU5CdkNIbzU2NjlMcldBdVRDQkJ5bVpYbHhHbW4yQmxLNVFRWmkxcktkd2ExX2lRLUxhWG1GSWtvWHkwTVYtX2NqY0VQNU8tSF9DUk1EdG50WkliUGNlVnZMbHE4TkNfVWpqZmc?oc=5)
+
+2026-12-24
+
+Source: [Primavera Sound](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUVFNcEtxU3FQcURhbUxnaWoxanpkR0dUUlVMQ19iNGZIVXVfRFFLX2dfblJkeXJZeDNhTEJKNXZvcks4dDMzWHVPZmNURUNrd0gyemNNTkVHREg5VmZhNmF2ZngwT1FPRHpvVmw5WXlSdVRNbk5FRU5CdkNIbzU2NjlMcldBdVRDQkJ5bVpYbHhHbW4yQmxLNVFRWmkxcktkd2ExX2lRLUxhWG1GSWtvWHkwTVYtX2NqY0VQNU8tSF9DUk1EdG50WkliUGNlVnZMbHE4TkNfVWpqZmc?oc=5)
+
+---
+
+### [Frankfurt Airport workers die after malaria infection](https://news.google.com/rss/articles/CBMijwFBVV95cUxOODFrb1lWZWp3V3BoYkNrLVlzbktaSDhIeHdIeElBTkxueXAtMzlGVU03d3Vvb3QxWjllbWsyekwyNlJIOWNjUU1hOWhQNTBxcEFFb21xSkhTSmtrai14UTFtSklQZFJsUGxyanFhM3pub2Y3Y3F2NElvWndjOFN4YV9oT01PU0RBa0p5X1R0d9IBjwFBVV95cUxObXNxaEhsNXpYNkRCekU2bDJNZE96bFZnaXRwZ3NTNHpCY3ZsTzhQYmZWMDc1RnNkVWxBNDdmMFprRmJXVVhmODBqS1JGM1V2MTR4Y0djc3RyX1RLVWZBejd6TUtMUUdiUXptUC0yVDE0MnZrXzYzNEZxSlpjbDJxVzJQZWVrV3h3Zlh0bURkVQ?oc=5)
+
+2026-12-23
+
+Source: [DW.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxOODFrb1lWZWp3V3BoYkNrLVlzbktaSDhIeHdIeElBTkxueXAtMzlGVU03d3Vvb3QxWjllbWsyekwyNlJIOWNjUU1hOWhQNTBxcEFFb21xSkhTSmtrai14UTFtSklQZFJsUGxyanFhM3pub2Y3Y3F2NElvWndjOFN4YV9oT01PU0RBa0p5X1R0d9IBjwFBVV95cUxObXNxaEhsNXpYNkRCekU2bDJNZE96bFZnaXRwZ3NTNHpCY3ZsTzhQYmZWMDc1RnNkVWxBNDdmMFprRmJXVVhmODBqS1JGM1V2MTR4Y0djc3RyX1RLVWZBejd6TUtMUUdiUXptUC0yVDE0MnZrXzYzNEZxSlpjbDJxVzJQZWVrV3h3Zlh0bURkVQ?oc=5)
+
+---
+
+### [President Murmu inaugurates Golden Jubilee Celebrations of National Institute of Malaria Research - DD News](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTzlScWJYQmFEQjd2SFZLVWtqUkVhNnlaNldrWGY5bDRXanZjejd2V3pzaEQtd01jQzh4WG1UZWRuZHRYaENnbXRDTGlTeXB3UGFFMjdUeGl5eWJXUFhFV3NJN3hlS1ZUSDV2RXBWejVUMFRPV3NxZlczOXo2YTRUV1hkd2hLYmNIUXRmeDRueDJTNFpOczZtZkhlUXh3OFJ1OFUxdlZaeEZJXzhGRWhLVHVEaDJvTEZfUkl3N0pYMU0?oc=5)
+
+2026-12-23
+
+Source: [DD News](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTzlScWJYQmFEQjd2SFZLVWtqUkVhNnlaNldrWGY5bDRXanZjejd2V3pzaEQtd01jQzh4WG1UZWRuZHRYaENnbXRDTGlTeXB3UGFFMjdUeGl5eWJXUFhFV3NJN3hlS1ZUSDV2RXBWejVUMFRPV3NxZlczOXo2YTRUV1hkd2hLYmNIUXRmeDRueDJTNFpOczZtZkhlUXh3OFJ1OFUxdlZaeEZJXzhGRWhLVHVEaDJvTEZfUkl3N0pYMU0?oc=5)
+
+---
 
 ### [Sumit Mukherjee gets $752,000 grant to investigate malaria parasite invasion - The American Bazaar](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZWRxVGE0RHpCTWtSaHphWExMdUJEQ2xtWHR2czBDRFhwQTZSWi11VU52emhkTXpibWllQ0JVZmt2QWxBQjV5NW12OHdBZHB4dC1vU0JWQmxVYWZJX2szaFZlXzdmNFd0UXlFTDdoTkRVeUlPeDRULTM4NkNLOWlXNjEyYklSSlBiTTFka0RnMjh0VXhiSWVzM243TnktdERXS2Vla0ZKWHpHNkVkRllyN1VFSC1QaF9qQ2JN?oc=5)
 
@@ -256,14 +328,6 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMi-AJBVV95cU
 
 ---
 
-### [Frankfurt Airport workers die after malaria infection](https://news.google.com/rss/articles/CBMijwFBVV95cUxOODFrb1lWZWp3V3BoYkNrLVlzbktaSDhIeHdIeElBTkxueXAtMzlGVU03d3Vvb3QxWjllbWsyekwyNlJIOWNjUU1hOWhQNTBxcEFFb21xSkhTSmtrai14UTFtSklQZFJsUGxyanFhM3pub2Y3Y3F2NElvWndjOFN4YV9oT01PU0RBa0p5X1R0d9IBjwFBVV95cUxObXNxaEhsNXpYNkRCekU2bDJNZE96bFZnaXRwZ3NTNHpCY3ZsTzhQYmZWMDc1RnNkVWxBNDdmMFprRmJXVVhmODBqS1JGM1V2MTR4Y0djc3RyX1RLVWZBejd6TUtMUUdiUXptUC0yVDE0MnZrXzYzNEZxSlpjbDJxVzJQZWVrV3h3Zlh0bURkVQ?oc=5)
-
-2026-12-14
-
-Source: [DW.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxOODFrb1lWZWp3V3BoYkNrLVlzbktaSDhIeHdIeElBTkxueXAtMzlGVU03d3Vvb3QxWjllbWsyekwyNlJIOWNjUU1hOWhQNTBxcEFFb21xSkhTSmtrai14UTFtSklQZFJsUGxyanFhM3pub2Y3Y3F2NElvWndjOFN4YV9oT01PU0RBa0p5X1R0d9IBjwFBVV95cUxObXNxaEhsNXpYNkRCekU2bDJNZE96bFZnaXRwZ3NTNHpCY3ZsTzhQYmZWMDc1RnNkVWxBNDdmMFprRmJXVVhmODBqS1JGM1V2MTR4Y0djc3RyX1RLVWZBejd6TUtMUUdiUXptUC0yVDE0MnZrXzYzNEZxSlpjbDJxVzJQZWVrV3h3Zlh0bURkVQ?oc=5)
-
----
-
 ### [Weekly malaria prevention cuts admissions in Uganda sickle cell trial - DNE Africa](https://news.google.com/rss/articles/CBMifEFVX3lxTE8zdEtab0NPdWRJdVNCSEFRMWtndHZDVzdkcDRGQXNSOTdGcHNWbGhGSUVoX3ZuZ0ZuUV9zNWxUTzdxZHBkMmtMRGNQMnB6OVhhMXZISjhTV2xnUGRETTE3ZVFUX205LWZ3dHJDQ1dJY2hDZDk0NEprQ3U3TGc?oc=5)
 
 2026-12-13
@@ -365,70 +429,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxPS
 2026-12-11
 
 Source: [Health Policy Watch](https://news.google.com/rss/articles/CBMijgFBVV95cUxQWk9yY3ZYazZOOWh1VVNfRkJ4Tk53a0RZN0Y0VUlQa3pVV1kycUpHb0RjTEFTS2VIT0ZudDFHZnJwRkRvYm1lVnFTdE43dUFPdGUtbmxxaklhcUw3RllnQ2I1QmExTG12WlpVNlJqMmd0MUZVSUx2RDdlelhOYzhtVFNKX3lnLVd5YlJFYlR3?oc=5)
-
----
-
-### [Researchers develop new experimental model of relapsing malaria](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUWxnVG41aVZ0UWlyTEtBZlNMd2IzQmtxZmtTRFUtVW1XMHVuSC1jTnlJaXNjanByZS1YRmdndTRtenQyWHY5XzlQcFVzbmpOOTVsZGFOTkQ5Vm5NMFFzNWk0VGRudW9aWGlQSzJMZ2l3WnZOZzJBWDIzdWVIU3FuVk5WR0xieHJMV1F4dDAzM1VXYWwtRFktSUxNZVBiMDB4VDd1S05JbGdGMFRId3lSMw?oc=5)
-
-2026-12-11
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUWxnVG41aVZ0UWlyTEtBZlNMd2IzQmtxZmtTRFUtVW1XMHVuSC1jTnlJaXNjanByZS1YRmdndTRtenQyWHY5XzlQcFVzbmpOOTVsZGFOTkQ5Vm5NMFFzNWk0VGRudW9aWGlQSzJMZ2l3WnZOZzJBWDIzdWVIU3FuVk5WR0xieHJMV1F4dDAzM1VXYWwtRFktSUxNZVBiMDB4VDd1S05JbGdGMFRId3lSMw?oc=5)
-
----
-
-### [Artemisinin-resistant malaria parasites evade the spleen by keeping infected red cells supple](https://news.google.com/rss/articles/CBMiugFBVV95cUxQYlJfRTNMV0VxbVBvMTNSY3RrRVhOdHNrdUNCRFZBWkJzY25mY3RSZEE2NjVWdGhqTTJDZWF4U056N3YtRXhZNF9HQWpNM3hFUkE4bElESTRvclNHbDVpYUR1bzl3V1laWVo4MzdJbm12NnhQeThUdHhMbFllQzNyTy1nc0daaHpNTmNzYmpkZ24ta3pjU0VuOG1GUWgwNWZGSzlMNlltSWdHUlpabkU0MXZmWWNJMTMyaFE?oc=5)
-
-2026-12-10
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiugFBVV95cUxQYlJfRTNMV0VxbVBvMTNSY3RrRVhOdHNrdUNCRFZBWkJzY25mY3RSZEE2NjVWdGhqTTJDZWF4U056N3YtRXhZNF9HQWpNM3hFUkE4bElESTRvclNHbDVpYUR1bzl3V1laWVo4MzdJbm12NnhQeThUdHhMbFllQzNyTy1nc0daaHpNTmNzYmpkZ24ta3pjU0VuOG1GUWgwNWZGSzlMNlltSWdHUlpabkU0MXZmWWNJMTMyaFE?oc=5)
-
----
-
-### [NR-7h Shows Potential Against Malaria and Kala-Azar - GK Today](https://news.google.com/rss/articles/CBMigAFBVV95cUxQaHc1eG13WkxhdnlPcGJxeE5CckNGMmRQd0dubnlNSjVKOU5wN0hZTHlOZXhEWF9GNFVtazdkNUFqTlhJNWVuZzVpRk1ZY0E0bVNCRmowWFBvQ0VNZG1pWVFpMU9PR1A3TDF0TW1OYzg0SXV0a09DZGI0enpwVGp5bQ?oc=5)
-
-2026-12-10
-
-Source: [GK Today](https://news.google.com/rss/articles/CBMigAFBVV95cUxQaHc1eG13WkxhdnlPcGJxeE5CckNGMmRQd0dubnlNSjVKOU5wN0hZTHlOZXhEWF9GNFVtazdkNUFqTlhJNWVuZzVpRk1ZY0E0bVNCRmowWFBvQ0VNZG1pWVFpMU9PR1A3TDF0TW1OYzg0SXV0a09DZGI0enpwVGp5bQ?oc=5)
-
----
-
-### [Fact sheet about malaria - World Health Organization (WHO)](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkQ1FJUzEyY0JCRjEteVZfQjM0ZzNtdG5fZEJVeXZTcnJ6cFQ3ckV0Y0tpalBPd0tKWGt2cm5OdG54bng5Sm04UExwalZfdU0wa2pGdTBNaXZxNkRXRFpsdV94N0ZtcXc?oc=5)
-
-2026-12-09
-
-Source: [World Health Organization (WHO)](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkQ1FJUzEyY0JCRjEteVZfQjM0ZzNtdG5fZEJVeXZTcnJ6cFQ3ckV0Y0tpalBPd0tKWGt2cm5OdG54bng5Sm04UExwalZfdU0wa2pGdTBNaXZxNkRXRFpsdV94N0ZtcXc?oc=5)
-
----
-
-### [Namibia records gains in child health and malaria control, report warns of regional disease threats Staff Reporter NAMIBIA has emerged as one of Southern Africa's stronger performers in child survival, malaria control and routine immunisation, but continued v](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tOV9Kc3FHREhvMjExS1RJdWdHU1lBNU0ySE5ldktBX3lpN3Bnd1RzbTNPc0xMdnVDUVBPU0gwdkNocEhjVEhzMXBmNndEOE1aZnc?oc=5)
-
-2026-12-08
-
-Source: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tOV9Kc3FHREhvMjExS1RJdWdHU1lBNU0ySE5ldktBX3lpN3Bnd1RzbTNPc0xMdnVDUVBPU0gwdkNocEhjVEhzMXBmNndEOE1aZnc?oc=5)
-
----
-
-### [How fruits and beer could turn the tide against malaria - The Standard](https://news.google.com/rss/articles/CBMixwFBVV95cUxOcVlQemRoZkpGTzB0Vms1OGpUdW5HY3RpSThKQi1od1lCa0hIeTN2MmotRzlsUi1IMkczMnBwaEo4cXA1MFR4akxuSDNoM05ub0d6ZVhJdTlxdmkxSGp5azBES05JbjdEalBoUkFVbDdST3pFQUc4NHZ0VjVRdkp2QlNwU3hRdTQ4S1BMd0RnUnJuTzdVSUd5XzJlbEJPX2MzRTNHU19kTnVERndnT0FoQ1JvbHhQeEt2OXA3UHpYRnBsbVlkd2tV?oc=5)
-
-2026-12-07
-
-Source: [The Standard](https://news.google.com/rss/articles/CBMixwFBVV95cUxOcVlQemRoZkpGTzB0Vms1OGpUdW5HY3RpSThKQi1od1lCa0hIeTN2MmotRzlsUi1IMkczMnBwaEo4cXA1MFR4akxuSDNoM05ub0d6ZVhJdTlxdmkxSGp5azBES05JbjdEalBoUkFVbDdST3pFQUc4NHZ0VjVRdkp2QlNwU3hRdTQ4S1BMd0RnUnJuTzdVSUd5XzJlbEJPX2MzRTNHU19kTnVERndnT0FoQ1JvbHhQeEt2OXA3UHpYRnBsbVlkd2tV?oc=5)
-
----
-
-### [Dad spent 9 days in a coma after contracting malaria and covid - Telegraph and Argus](https://news.google.com/rss/articles/CBMimgFBVV95cUxPWHE5T2JCWi04TFNoQjFwSktyVTMwd1VUMWtxeWNxN2QxeElBWXNKYU15WUJ6TDFTdGhYNTZsYThPTHYwWmE0X1I3VGNUMzlTSWxyWHRqZklWUndvcUNvX1hrWl9mVExnRWZWbnhkYk9OOWFzQndWZGltTjE3ZjYxai13R0lDeHpPZVpVY1JEV2htTm5VTTdHSXR3?oc=5)
-
-2026-12-07
-
-Source: [Telegraph and Argus](https://news.google.com/rss/articles/CBMimgFBVV95cUxPWHE5T2JCWi04TFNoQjFwSktyVTMwd1VUMWtxeWNxN2QxeElBWXNKYU15WUJ6TDFTdGhYNTZsYThPTHYwWmE0X1I3VGNUMzlTSWxyWHRqZklWUndvcUNvX1hrWl9mVExnRWZWbnhkYk9OOWFzQndWZGltTjE3ZjYxai13R0lDeHpPZVpVY1JEV2htTm5VTTdHSXR3?oc=5)
-
----
-
-### [Ayo Maff – Love Na Malaria Ft. Zinoleesky](https://news.google.com/rss/articles/CBMie0FVX3lxTFB1OFNfRGw1djhKNG1ZMmNmOEZtOHM0RHJjdFh0VU44QktMSWdiNnpTMXh2ajhaWDdQVGFtcEtQX3ZVYXl2RzdwVjBTZHJsTHNPZUxvcjJFcFZsS2NyS1BIYWFYSVI4SjJiSDBBNkNZLVpuTmJRM2V4TFZOYw?oc=5)
-
-2026-12-07
-
-Source: [Voxtrendy](https://news.google.com/rss/articles/CBMie0FVX3lxTFB1OFNfRGw1djhKNG1ZMmNmOEZtOHM0RHJjdFh0VU44QktMSWdiNnpTMXh2ajhaWDdQVGFtcEtQX3ZVYXl2RzdwVjBTZHJsTHNPZUxvcjJFcFZsS2NyS1BIYWFYSVI4SjJiSDBBNkNZLVpuTmJRM2V4TFZOYw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Acyclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>34 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>36 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (36)
+
+### [NIH launches first large US trial to test long COVID treatment in kids](https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2k0WUYzbzdmLW9sbDdadU9uTFVNbFVFZ3VUcWVBeTBkNzVfbFpBdzFOdG9WanRBek52Wi1RRXNRRk5PejRNdnlGZFpkUG4tdlA3Mk1kQjhncjlNYzEtOXpocTFCSmstczA4YzBuM0NfRnhTeTVqUnhCVHJ0bTJYcmZ6MNIBiAFBVV95cUxPd0VEOENoNzhRVVIyUExnaGs1cS05dU5pclVKLVBkSFg0RXA2bTR4X0Y1Ul9KMzM1WWZVTFI4c2k1YnBrSkZOOG9CVDI5dGFqU0E1blh6c3h3SzJuaUs3MVl2NmUtOU54N0wtNzJUYVlCYlp4ZExQS3RlYW1sRWRiU2VzUU9IZ2pt?oc=5)
+
+2026-12-23 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [NewsNation](https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2k0WUYzbzdmLW9sbDdadU9uTFVNbFVFZ3VUcWVBeTBkNzVfbFpBdzFOdG9WanRBek52Wi1RRXNRRk5PejRNdnlGZFpkUG4tdlA3Mk1kQjhncjlNYzEtOXpocTFCSmstczA4YzBuM0NfRnhTeTVqUnhCVHJ0bTJYcmZ6MNIBiAFBVV95cUxPd0VEOENoNzhRVVIyUExnaGs1cS05dU5pclVKLVBkSFg0RXA2bTR4X0Y1Ul9KMzM1WWZVTFI4c2k1YnBrSkZOOG9CVDI5dGFqU0E1blh6c3h3SzJuaUs3MVl2NmUtOU54N0wtNzJUYVlCYlp4ZExQS3RlYW1sRWRiU2VzUU9IZ2pt?oc=5) · [AOL.co.uk](https://news.google.com/rss/articles/CBMifkFVX3lxTE1CSGFnMXhuQVBVeTQ4NXVXT28yQXhvamJVT3drV0FtR2R4Q1QyOVlNd2dJaWY5U2RzUzc5MGM2LU9XSzZPc3NkRko5OEN4VFJ2dXYxYVhwTmE3aWpjRkJCZUFaUFVlSTh4WlY5NmtXRVlQNkhmNkpJQW5hY0NZQQ?oc=5)
+
+---
+
+### [NIH launches first large clinical trial for possible long COVID treatment](https://news.google.com/rss/articles/CBMisgFBVV95cUxOdm4tTzNPN2oyNUswZXN0X083T2tSMjU5SjhOT0JlbldoZ2RvcEFsdnJYOUhSRmdVRlY1U1dtSU5OeFlJT1Z4Njh5YlJZUmlxYnRBWGlodERnandKTURicWtGYWlMRVdpbVhqTXdjUFFxcnRwemVNUW5ZNmN6UHk1Qy1vTnBBMExkWWh2SXNZSnNBdjljMDJMV1V6VEcySlFjbk5qSFh4MzBZNENxTEotMnpR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Audacy](https://news.google.com/rss/articles/CBMisgFBVV95cUxOdm4tTzNPN2oyNUswZXN0X083T2tSMjU5SjhOT0JlbldoZ2RvcEFsdnJYOUhSRmdVRlY1U1dtSU5OeFlJT1Z4Njh5YlJZUmlxYnRBWGlodERnandKTURicWtGYWlMRVdpbVhqTXdjUFFxcnRwemVNUW5ZNmN6UHk1Qy1vTnBBMExkWWh2SXNZSnNBdjljMDJMV1V6VEcySlFjbk5qSFh4MzBZNENxTEotMnpR?oc=5)
+
+---
 
 ### [NIH launches first large clinical trial for possible long COVID treatment](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdk50dDhKNVpSUTI3bXhsZ2xkc05pWmVxaGhfNzdocmxuRkNUUWRIdGpJREctSFp2NWhOdV92NHh6Yzh2X1NFdHFLTlJnYzR4SnV0YThmdXhoQjdHckZJa1VBdDNyOWU5VTkta2diQ0VPSnREcXoyS25SRGlHcXRJSVFwbzlYNjgzRTlBNFJxbWh6Q0ZnVlZNTGV3bm85NGl6VzY0ekZZMndLT2VMWnpORHVPVE1xdU9yZGJaODI4M3pfUDA?oc=5)
 
