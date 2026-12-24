@@ -109,6 +109,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-tenofovir_disoproxil-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for tenofovir disoproxil (listed in the United States as tenofovir disoproxil fumarate). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Tenofovir disoproxil fumarate tablets are a water soluble diester prodrug of the active ingredient tenofovir. The oral bioavailability of tenofovir from tenofovir disoproxil fumarate tablets in fasted subjects is approximately 25%." |
+| Distribution | "In vitro binding of tenofovir to human plasma or serum proteins is less than 0.7 and 7.2%, respectively, over the tenofovir concentration range 0.01 to 25 mcg/mL. The volume of distribution at steady-state is 1.3 ± 0.6 L/kg and 1.2 ± 0.4 L/kg, following intravenous administration of tenofovir 1 mg/kg and 3 mg/kg." |
+| Metabolism and Elimination | "In vitro studies indicate that neither tenofovir disoproxil nor tenofovir are substrates of CYP enzymes. Following IV administration of tenofovir, approximately 70 to 80% of the dose is recovered in the urine as unchanged tenofovir within 72 hours of dosing." |
+
+Source: [DailyMed: tenofovir disoproxil fumarate prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=08a30772-02fc-4f63-e063-6394a90afd43), label version 2026-10-30; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-tenofovir_disoproxil-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available in the data compiled for this report, and no drug interaction records were found. Please refer to the package insert for safety information.
@@ -149,6 +165,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Both licences are currently valid (2 valid licences of 2)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "Clarification of the regulatory pathway, given that both New Zealand licences are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Viread (tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33fd6418-fbdc-42ca-a50d-ce2a476a5418) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism and Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: tenofovir disoproxil fumarate prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=08a30772-02fc-4f63-e063-6394a90afd43) |
 
 <!-- review:end log -->
 

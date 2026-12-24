@@ -111,6 +111,21 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-insulin_glargine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for insulin glargine. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "The pharmacokinetic profiles for single 0.4, 0.6, and 0.9 U/kg doses of Insulin Glargine, U-300 in 24 patients with type 1 diabetes mellitus was evaluated in a euglycemic clamp study. The median time to maximum serum insulin concentration was 12 (8–14), 12 (12–18), and 16 (12–20) hours, respectively." |
+| Elimination | "After subcutaneous injection of Insulin Glargine, U-300 in diabetic patients, insulin glargine is metabolized at the carboxyl terminus of the B-chain with formation of two active metabolites M1 (21 A -Gly-insulin) and M2 (21 A -Gly-des-30 B -Thr-insulin). The in vitro activity of M1 and M2 were similar to that of human insulin." |
+
+Source: [DailyMed: Insulin Glargine U-300 Max (insulin glargine) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=99ea856d-9562-443a-9422-1006a3cff2f4), label version 2025-05-30; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-insulin_glargine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were recorded. The list reviewed here includes mostly moderate-level and a few minor-level interactions. Main ones:
@@ -162,6 +177,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "The drug is marketed in New Zealand, with 3 valid licences of 3" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "(3 valid licences of 3)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Langlara (insulin glargine-aldy) prescribing information, Lanexa Biologics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5328761e-59d3-ca7a-e063-6394a90ae810) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Insulin Glargine U-300 Max (insulin glargine) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=99ea856d-9562-443a-9422-1006a3cff2f4) |
 
 <!-- review:end log -->
 

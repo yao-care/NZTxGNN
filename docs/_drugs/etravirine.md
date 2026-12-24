@@ -88,6 +88,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-etravirine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for etravirine. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption and Bioavailability | "Following oral administration, etravirine was absorbed with a T max of about 2.5 hours to 4 hours. The absolute oral bioavailability of etravirine is unknown." |
+| Distribution | "Etravirine is about 99.9% bound to plasma proteins, primarily to albumin (99.6%) and alpha 1-acid glycoprotein (97.66% to 99.02%) in vitro. The distribution of etravirine into compartments other than plasma (e.g., cerebrospinal fluid, genital tract secretions) has not been evaluated in humans." |
+| Metabolism | "In vitro experiments with human liver microsomes (HLMs) indicate that etravirine primarily undergoes metabolism by CYP3A, CYP2C9, and CYP2C19 enzymes. The major metabolites, formed by methyl hydroxylation of the dimethylbenzonitrile moiety, were at least 90% less active than etravirine against wild-type HIV in cell culture." |
+| Elimination | "After single dose oral administration of 800 mg 14 C-etravirine, 93.7% and 1.2% of the administered dose of 14 C-etravirine was recovered in the feces and urine, respectively. Unchanged etravirine accounted for 81.2% to 86.4% of the administered dose in feces." |
+
+Source: [DailyMed: etravirine prescribing information, Bionpharma Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=458bb39e-2e87-b4b4-e063-6394a90ae867), label version 2025-12-18; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-etravirine-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signals** (from graph relationships, not package insert text): chronic hepatitis C virus infection, hepatitis C virus infection, chronic hepatitis B virus infection, peripheral nervous system disease and peripheral neuropathy.
@@ -135,6 +152,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-10-31 | Removed: "Clarification of the regulatory position, since the only New Zealand licence is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "The only New Zealand licence is valid and the drug is marketed, but no package insert safety data is available" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Intelence (etravirine) prescribing information, Janssen Products LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6a9cbc29-9f15-4b24-8d86-206b82887f3d) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption and Bioavailability, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: etravirine prescribing information, Bionpharma Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=458bb39e-2e87-b4b4-e063-6394a90ae867) |
 
 <!-- review:end log -->
 

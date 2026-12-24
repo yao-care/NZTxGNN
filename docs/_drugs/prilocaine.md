@@ -79,6 +79,21 @@ Migraine disorder (rank 4): [NCT02403687](https://clinicaltrials.gov/study/NCT02
 
 No clinical trials were found for the other predicted indications.
 
+<!-- review:begin nz-ct-20261224-prilocaine-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name prilocaine and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| neuralgia | [NCT00916942](https://clinicaltrials.gov/study/NCT00916942) | Phase 2 | Completed | 20 | 2009-06 | 2009-07 |
+| neuralgia | [NCT06899438](https://clinicaltrials.gov/study/NCT06899438) | Not applicable | Completed | 38 | 2009-08-26 | 2010-01-26 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 2 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-prilocaine-1 -->
+
 ## Literature Evidence
 
 Neuralgia (most relevant publications):
@@ -116,6 +131,20 @@ No literature was found for papillary conjunctivitis, manic bipolar disorder, br
 Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). These are not Medsafe licences, and Medsafe licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin nz-pk-20261224-prilocaine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for prilocaine (listed in the United States as prilocaine hydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "and Metabolism Information derived from diverse formulations, concentrations and usages reveals that prilocaine is completely absorbed following parenteral administration, its rate of absorption depending, for example, upon such factors as the site of administration and the presence or absence of a vasoconstrictor agent. Prilocaine is metabolized in both the liver and the kidney and excreted via the kidney. It is not metabolized by plasma esterases. Hydrolysis of prilocaine by amidases yields ortho-toluidine and N-proylalanine." |
+
+Source: [DailyMed: Citanest Plain (prilocaine hydrochloride) prescribing information, Dentsply Pharmaceutical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db23a56f-1e41-4843-9220-1b2e3059db41), label version 2021-11-10; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-prilocaine-1 -->
 
 ## Safety Considerations
 
@@ -163,6 +192,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Both New Zealand licences are cancelled, so no product is currently marketed" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "and a decision on how to supply a topical product given the cancelled licences" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Citanest Plain (prilocaine hydrochloride) prescribing information, Dentsply Pharmaceutical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db23a56f-1e41-4843-9220-1b2e3059db41) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Citanest Plain (prilocaine hydrochloride) prescribing information, Dentsply Pharmaceutical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db23a56f-1e41-4843-9220-1b2e3059db41) |
+| 2026-12-24 | Registered trials for the predicted indications listed (2 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

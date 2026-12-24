@@ -105,6 +105,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-cladribine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for cladribine. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "The bioavailability of cladribine was approximately 40%. Following fasted administration of cladribine, the median time to maximum concentration (T max ) was 0.5 h (range 0.5 to 1.5 hours)." |
+| Distribution | "Cladribine mean apparent volume of distribution ranges from 480 to 490 liters. The plasma protein binding of cladribine is 20% and is independent of concentration, in vitro." |
+| Elimination | "Cladribine estimated terminal half-life is approximately 1 day. The intracellular half-life of the cladribine phosphorylated metabolites cladribine monophosphate (Cd-AMP) is 15 hours and Cd- ATP is 10 hours." |
+| Excretion | "After administration of 10 mg oral cladribine in MS patients, 28.5 [20] (mean [SD]) percent of the dose was excreted unchanged via the renal route. Renal clearance exceeded the glomerular filtration rate, indicating active renal secretion of cladribine." |
+
+Source: [DailyMed: cladribine prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=407c52d5-6498-7da5-da35-acc9ca73ced3), label version 2026-06-08; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-cladribine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction screen. Those listed are mostly Major, including corticosteroids (hydrocortisone, prednisone, prednisolone, dexamethasone, betamethasone, budesonide, triamcinolone), deferiprone, and radiopharmaceuticals (ibritumomab tiuxetan, iobenguane I-131, tositumomab, samarium-153 lexidronam, strontium-89 chloride). Moderate interactions include palifermin, dipyridamole, cilostazol and eltrombopag.
@@ -131,11 +148,12 @@ The prediction has a high model score but no clinical trials, no publications on
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Mavenclad (cladribine) prescribing information, EMD Serono, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9c75e30a-a410-40f1-b653-04d532bd9144) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: cladribine prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=407c52d5-6498-7da5-da35-acc9ca73ced3) |
 
 <!-- review:end log -->
 

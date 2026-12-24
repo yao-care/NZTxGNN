@@ -82,6 +82,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-buprenorphine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for buprenorphine. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "BRIXADI is an extended-release formulation of buprenorphine designed for subcutaneous administration. BRIXADI is available in two regimens: weekly and monthly." |
+| Distribution | "Buprenorphine is approximately 96% protein bound, primarily to alpha and beta globulin." |
+| Elimination | "Buprenorphine is metabolized and eliminated in urine and feces. The apparent terminal plasma half-life of buprenorphine following subcutaneous injection of BRIXADI ranged between 3 to 5 days for BRIXADI (weekly) and 19 to 26 days for BRIXADI (monthly) as a result of the slow release of buprenorphine from the subcutaneous depot." |
+| Metabolism | "Buprenorphine undergoes both N-dealkylation to norbuprenorphine and glucuronidation. The N-dealkylation pathway is mediated primarily by the CYP3A4." |
+| Excretion | "A mass balance study of buprenorphine showed complete recovery of radiolabel in urine (30%) and feces (69%) collected up to 11 days after dosing. Almost all of the dose was accounted for in terms of buprenorphine, norbuprenorphine, and two unidentified buprenorphine metabolites." |
+
+Source: [DailyMed: Brixadi (buprenorphine) prescribing information, Braeburn Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5d8a8fd0-8619-422a-a664-d1d2e8970f48), label version 2025-12-31; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-buprenorphine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 264 interactions were identified. Major-level examples include alvimopan, bupropion, morphine, cisapride and dolasetron. Moderate-level examples include famotidine, hyoscyamine, loperamide, aprepitant, atropine, dexamethasone, clarithromycin and cimetidine.
@@ -105,11 +123,12 @@ The score is very high, but no clinical trial studies buprenorphine in acute int
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sublocade (buprenorphine) prescribing information, Indivior Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6189fb21-9432-45f8-8481-0bfaf3ccde95) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Brixadi (buprenorphine) prescribing information, Braeburn Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5d8a8fd0-8619-422a-a664-d1d2e8970f48) |
 
 <!-- review:end log -->
 

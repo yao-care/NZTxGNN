@@ -75,6 +75,22 @@ The evidence level of L3 reflects the mix of reviews, haemodynamic studies and s
 | [NCT04594629](https://clinicaltrials.gov/study/NCT04594629) | Phase 1 | Unknown | 120 | Nebulised PGI2 vs nebulised nitroglycerin for pulmonary hypertension after valve replacement surgery; results unverified |
 | [NCT07603037](https://clinicaltrials.gov/study/NCT07603037) | Not applicable | Not yet recruiting | 12 | Nicardipine and nitroglycerin effects on ventilation-perfusion in acute respiratory failure; physiological pilot, indirectly relevant |
 
+<!-- review:begin nz-ct-20261224-nitroglycerin-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name nitroglycerin and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| pulmonary hypertension | [NCT04594629](https://clinicaltrials.gov/study/NCT04594629) | Phase 1 | Unknown | 120 | 2020-11 | 2021-06 |
+| pulmonary hypertension | [NCT07214129](https://clinicaltrials.gov/study/NCT07214129) | Not applicable | Completed | 20 | 2022-03-01 | 2024-03-01 |
+| pulmonary hypertension | [NCT07603037](https://clinicaltrials.gov/study/NCT07603037) | Not applicable | Not Yet Recruiting | 12 | 2026-07-15 | 2027-07-30 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 3 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-nitroglycerin-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -104,6 +120,22 @@ The evidence level of L3 reflects the mix of reviews, haemodynamic studies and s
 Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). These are not Medsafe licences, and Medsafe licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin nz-pk-20261224-nitroglycerin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for nitroglycerin. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Nitroglycerin is rapidly absorbed following sublingual administration of nitroglycerin sublingual tablets. Mean peak nitroglycerin plasma concentrations occur at a mean time of approximately 6 to 7 minutes postdose (Table 1)." |
+| Distribution | "The volume of distribution (V Area ) of nitroglycerin following intravenous administration is 3.3 L/kg." |
+| Elimination | "Nitroglycerin plasma concentrations decrease rapidly, with a mean elimination half-life of 2 to 3 minutes. Half-life values range from 1.5 to 7.5 minutes." |
+
+Source: [DailyMed: nitroglycerin prescribing information, Sportpharm LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=84739085-81df-4a43-8456-c9edfbf971e9), label version 2026-04-24; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-nitroglycerin-1 -->
 
 ## Safety Considerations
 
@@ -150,6 +182,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "since no inhaled product is currently licensed in New Zealand - Clarification of the original approved indications of the cancelled licences" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "(4 valid licences of 4)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Nitroglycerin Lingual (nitroglycerin) prescribing information, Allegis Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fadd07b7-189b-4678-ad0f-bf1e4d3d1300) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: nitroglycerin prescribing information, Sportpharm LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=84739085-81df-4a43-8456-c9edfbf971e9) |
+| 2026-12-24 | Registered trials for the predicted indications listed (3 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -86,6 +86,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-pioglitazone-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for pioglitazone. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following oral administration of pioglitazone, T max of pioglitazone was within two hours. Food delays the T max to three to four hours but does not alter the extent of absorption (AUC)." |
+| Distribution | "The mean apparent volume of distribution (Vd/F) of pioglitazone following single-dose administration is 0.63 ± 0.41 (mean ± SD) L/kg of body weight. Pioglitazone is extensively protein bound (> 99%) in human serum, principally to serum albumin." |
+| Metabolism | "Pioglitazone is extensively metabolized by hydroxylation and oxidation; the metabolites also partly convert to glucuronide or sulfate conjugates. Metabolites M-III and M-IV are the major circulating active metabolites in humans." |
+
+Source: [DailyMed: pioglitazone prescribing information, NuCare Pharmaceuticals,Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a4751cb4-0700-dd22-e053-2995a90adfdb), label version 2024-07-17; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-pioglitazone-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (from knowledge graph, not label text)**: kidney disease, liver disease, gallbladder disease, congestive heart failure, adrenocortical insufficiency / Addison disease, thymus gland disease, infectious disease, pyoureter, and multiple pituitary hormone deficiency and hypogonadotropic hypogonadism-related conditions (including Kallmann syndrome and Sheehan syndrome).
@@ -131,6 +147,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Clarification of the regulatory pathway given the cancelled New Zealand licences" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "and pioglitazone is marketed in New Zealand with 3 valid licences of 3" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Actos (pioglitazone) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d2ddc491-88a9-4063-9150-443b4fa4330c) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: pioglitazone prescribing information, NuCare Pharmaceuticals,Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a4751cb4-0700-dd22-e053-2995a90adfdb) |
 
 <!-- review:end log -->
 

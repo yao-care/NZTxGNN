@@ -80,6 +80,29 @@ The studies are small, and many were terminated or very limited in size. They do
 | [NCT00355251](https://clinicaltrials.gov/study/NCT00355251) | Phase 4 | Terminated | 5 | Effect of atorvastatin on viral replication before treatment interruption; too small to be informative |
 | [NCT00017758](https://clinicaltrials.gov/study/NCT00017758) | Phase 1 | Completed | 56 | Pharmacokinetic study of efavirenz and nelfinavir effects on statin blood levels (safety and dosing, not efficacy) |
 
+<!-- review:begin nz-ct-20261224-atorvastatin-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name atorvastatin and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| HIV infectious disease | [NCT00355251](https://clinicaltrials.gov/study/NCT00355251) | Phase 4 | Terminated | 5 | 2006-07 | 2007-02 |
+| HIV infectious disease | [NCT01263938](https://clinicaltrials.gov/study/NCT01263938) | Phase 4 | Completed | 5 | 2011-09 | 2017-10 |
+| HIV infectious disease | [NCT03037372](https://clinicaltrials.gov/study/NCT03037372) | Phase 3 | Unknown | 320 | 2017-06-01 | 2022-12-31 |
+| HIV infectious disease | [NCT01766076](https://clinicaltrials.gov/study/NCT01766076) | Phase 3 | Completed | 30 | 2013-01 | 2014-03 |
+| HIV infectious disease | [NCT01442428](https://clinicaltrials.gov/study/NCT01442428) | Phase 2/3 | Withdrawn | – | 2014-01 | 2016-06 |
+| HIV infectious disease | [NCT00663234](https://clinicaltrials.gov/study/NCT00663234) | Phase 1/2 | Terminated | 28 | 2009-08 | 2014-12 |
+| HIV infectious disease | [NCT00367458](https://clinicaltrials.gov/study/NCT00367458) | Phase 2 | Completed | 24 | 2006-10-18 | 2008-06-19 |
+| HIV infectious disease | [NCT00000941](https://clinicaltrials.gov/study/NCT00000941) | Phase 1 | Completed | 56 | – | 2002-03 |
+| HIV infectious disease | [NCT00017758](https://clinicaltrials.gov/study/NCT00017758) | Phase 1 | Completed | 56 | – | – |
+| HIV infectious disease | [NCT01138072](https://clinicaltrials.gov/study/NCT01138072) | Phase 1 | Completed | 14 | 2010-06 | 2010-08 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 10 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-atorvastatin-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -112,6 +135,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-atorvastatin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for atorvastatin (listed in the United States as atorvastatin calcium). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "Mean volume of distribution of atorvastatin is approximately 381 liters. Atorvastatin is ≥98% bound to plasma proteins." |
+| Metabolism | "Atorvastatin is extensively metabolized to ortho- and parahydroxylated derivatives and various beta-oxidation products. In vitro inhibition of HMG-CoA reductase by ortho- and parahydroxylated metabolites is equivalent to that of atorvastatin." |
+| Excretion | "Atorvastatin and its metabolites are eliminated primarily in bile following hepatic and/or extra-hepatic metabolism; however, the drug does not appear to undergo enterohepatic recirculation. Mean plasma elimination half-life of atorvastatin in humans is approximately 14 hours, but the half-life of inhibitory activity for HMG-CoA reductase is 20 to 30 hours due to the contribution of active metabolites." |
+
+Source: [DailyMed: atorvastatin calcium prescribing information, NCS HealthCare of KY, LLC dba Vangard Labs](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=40e6b63f-0a20-404a-8915-2f698877a96b), label version 2024-08-19; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-atorvastatin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions:** 100 interactions are recorded. The main ones are:
@@ -139,11 +178,13 @@ Several randomized and early-phase studies have tested atorvastatin in people wi
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: atorvastatin calcium prescribing information, Accord Healthcare Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4e06b20d-cc5d-46eb-991b-5972248de3af) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: atorvastatin calcium prescribing information, NCS HealthCare of KY, LLC dba Vangard Labs](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=40e6b63f-0a20-404a-8915-2f698877a96b) |
+| 2026-12-24 | Registered trials for the predicted indications listed (10 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

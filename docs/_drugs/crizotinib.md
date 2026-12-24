@@ -64,6 +64,20 @@ No mechanistic link between these targets and gingival fibromatosis is supported
 
 Currently no related clinical trials registered.
 
+<!-- review:begin nz-ct-20261224-crizotinib-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name crizotinib and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| lung germ cell tumor | [NCT01121588](https://clinicaltrials.gov/study/NCT01121588) | Phase 1 | Terminated | 44 | 2011-03-22 | 2023-09-07 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-crizotinib-1 -->
+
 ## Literature Evidence
 
 Currently no related literature available.
@@ -91,6 +105,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Monitoring Items | Liver function, cardiac monitoring (heart rate, QT interval), full blood count. Literature reports hepatotoxicity and cardiotoxicity with crizotinib. |
 | Handling Protection | Please refer to the package insert warnings and precautions |
 
+<!-- review:begin nz-pk-20261224-crizotinib-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for crizotinib. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "A single crizotinib capsule dose was absorbed with median time to achieve peak concentration (T max ) of 4 to 6 hours, and the mean absolute bioavailability of 43% (range: 32% to 66%). The oral pellets had a comparable crizotinib bioavailability compared with the capsules." |
+| Distribution | "The geometric mean volume of distribution (V ss ) of crizotinib was 1772 L following a single intravenous dose. Protein binding of crizotinib is 91% and is independent of drug concentration in vitro." |
+| Elimination | "The mean apparent plasma terminal half-life of crizotinib was 42 hours following single doses of crizotinib in patients. The mean apparent clearance (CL/F) of crizotinib was lower at steady-state (60 L/h) after 250 mg twice daily than after a single 250 mg oral dose (100 L/h)." |
+| Metabolism | "Crizotinib is predominantly metabolized by CYP3A." |
+| Excretion | "Following administration of a single oral 250 mg dose of radiolabeled crizotinib dose to healthy subjects, 63% (53% as unchanged) of the administered dose was recovered in feces and 22% (2.3% as unchanged) in urine." |
+
+Source: [DailyMed: Xalkori (crizotinib) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2a51b0de-47d6-455e-a94c-d2c737b04ff7), label version 2026-10-29; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-crizotinib-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction screening. Examples of those listed as **Major**: clarithromycin, cisapride, dolasetron, eliglustat and granisetron. Many others are rated Moderate, including famotidine, metformin, loperamide, bupropion, aprepitant, dexamethasone and budesonide.
@@ -115,11 +147,13 @@ The prediction has a high score (0.9981) but no supporting trials or literature,
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xalkori (crizotinib) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2a51b0de-47d6-455e-a94c-d2c737b04ff7) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Xalkori (crizotinib) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2a51b0de-47d6-455e-a94c-d2c737b04ff7) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

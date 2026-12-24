@@ -105,6 +105,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-tranexamic_acid-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for tranexamic acid. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "After a single oral administration of 1300 mg of tranexamic acid USP tablets, the peak plasma concentration (C max ) occurred at approximately 3 hours (T max ). The absolute bioavailability of tranexamic acid USP tablets in women aged 18-49 is approximately 45%." |
+| Distribution | "Tranexamic acid is 3% bound to plasma proteins with no apparent binding to albumin. Tranexamic acid is distributed with an initial volume of distribution of 0.18 L/kg and steady-state apparent volume of distribution of 0.39 L/kg." |
+| Elimination | "Most elimination post intravenous administration occurred during the first 10 hours, giving an apparent elimination half-life of approximately 2 hours. The mean terminal half-life of tranexamic acid is approximately 11 hours." |
+| Metabolism | "A small fraction of the tranexamic acid is metabolized." |
+| Excretion | "Tranexamic acid is eliminated by urinary excretion primarily via glomerular filtration with more than 95% of the dose excreted unchanged. Excretion of tranexamic acid is about 90% at 24 hours after intravenous administration of 10 mg/kg." |
+
+Source: [DailyMed: tranexamic acid prescribing information, AvPAK](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e8cdb0d6-9498-2902-e053-2995a90a9de4), label version 2026-01-12; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-tranexamic_acid-1 -->
+
 ## Safety Considerations
 
 **Contraindications / disease associations (from the knowledge graph, not label text):** the knowledge graph links tranexamic acid to the following conditions, which should be reviewed against the official label.
@@ -164,6 +182,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "with 2 valid licences of 2" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "the drug is marketed in New Zealand with 2 valid licences of 2" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism of action data is not currently available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cyklokapron (tranexamic acid) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6e89a7d9-4da4-42aa-b7f8-c602c24eefe5) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: tranexamic acid prescribing information, AvPAK](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e8cdb0d6-9498-2902-e053-2995a90a9de4) |
 
 <!-- review:end log -->
 

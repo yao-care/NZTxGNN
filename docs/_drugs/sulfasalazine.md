@@ -108,6 +108,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-sulfasalazine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for sulfasalazine. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following oral administration of 1 g of SSZ to 9 healthy males, less than 15% of a dose of SSZ is absorbed as parent drug. Detectable serum concentrations of SSZ have been found in healthy subjects within 90 minutes after the ingestion." |
+| Distribution | "Following intravenous injection, the calculated volume of distribution (Vdss) for SSZ was 7.5 ± 1.6 L. SSZ is highly bound to albumin (>99.3%), while SP is only about 70% bound to albumin. Acetylsulfapyridine (AcSP), the principal metabolite of SP, is approximately 90% bound to plasma proteins." |
+| Metabolism | "As mentioned above, SSZ is metabolized by intestinal bacteria to SP and 5-ASA. Approximately 15% of a dose of SSZ is absorbed as parent and is metabolized to some extent in the liver to the same two species." |
+| Excretion | "Absorbed SP and 5-ASA and their metabolites are primarily eliminated in the urine either as free metabolites or as glucuronide conjugates. The majority of 5-ASA stays within the colonic lumen and is excreted as 5-ASA and acetyl-5-ASA with the feces." |
+
+Source: [DailyMed: sulfasalazine prescribing information, Sunrise Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d596ac59-b643-4181-80ba-f2db1cc3459c), label version 2025-12-11; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-sulfasalazine-1 -->
+
 ## Safety Considerations
 
 The package insert warnings and contraindications could not be retrieved, so please refer to the package insert for these.
@@ -150,6 +167,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Both New Zealand licences are cancelled, and no approved indication text is recorded for either" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "Both New Zealand licences are cancelled, and l" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Azulfidine En-Tabs (sulfasalazine) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b9ef541a-93c8-4428-ba45-398aa0b327d1) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: sulfasalazine prescribing information, Sunrise Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d596ac59-b643-4181-80ba-f2db1cc3459c) |
 
 <!-- review:end log -->
 

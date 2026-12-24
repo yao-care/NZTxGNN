@@ -99,6 +99,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Monitoring Items | CBC with differential, liver and renal function, electrolytes, urinalysis (haemorrhagic cystitis) |
 | Handling Protection | Must follow cytotoxic drug handling regulations |
 
+<!-- review:begin nz-pk-20261224-cyclophosphamide-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for cyclophosphamide. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "After oral administration, peak concentrations of cyclophosphamide occurred at one hour. Area under the curve ratio for the drug after oral and IV administration (AUC po: AUC iv ) ranged from 0.87 to 0.96." |
+| Distribution | "Approximately 20% of cyclophosphamide is protein bound, with no dose dependent changes. Some metabolites are protein bound to an extent greater than 60%." |
+| Metabolism | "The liver is the major site of cyclophosphamide activation. Approximately 75% of the administered dose of cyclophosphamide is activated by hepatic microsomal cytochrome P450s including CYP2A6, 2B6, 3A4, 3A5, 2C9, 2C18 and 2C19, with 2B6 displaying the highest 4-hydroxylase activity." |
+| Elimination | "Cyclophosphamide is primarily excreted as metabolites. 10% to 20% is excreted unchanged in the urine and 4% is excreted in the bile following IV administration." |
+
+Source: [DailyMed: cyclophosphamide prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b75d72ab-861c-4463-884b-d499d306bbd2), label version 2026-03-18; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-cyclophosphamide-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screen was completed with 100 interactions in total. The 20 listed are mostly Moderate, with two Minor.
@@ -131,6 +148,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "Six valid licences are recorded for single-ingredient cyclophosphamide products" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Frindovyx (cyclophosphamide) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5ad8ea65-4c98-487a-9c8d-df778765ec5e) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: cyclophosphamide prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b75d72ab-861c-4463-884b-d499d306bbd2) |
 
 <!-- review:end log -->
 

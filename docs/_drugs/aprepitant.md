@@ -91,6 +91,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 Aprepitant is not an antineoplastic drug, so this section does not apply.
 
+<!-- review:begin nz-pk-20261224-aprepitant-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for aprepitant. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following oral administration of a single 40 mg dose of aprepitant in the fasted state, mean area under the plasma concentration-time curve (AUC 0-∞ ) was 7.8 mcg•hr/mL and mean peak plasma concentration (C max ) was 0.7 mcg/mL, occurring at approximately 3 hours postdose (T max ). The absolute bioavailability at the 40 mg dose has not been determined." |
+| Distribution | "Aprepitant is greater than 95% bound to plasma proteins. The mean apparent volume of distribution at steady state (Vd ss ) was approximately 70 L in humans." |
+| Metabolism | "Aprepitant undergoes extensive metabolism. In vitro studies using human liver microsomes indicate that aprepitant is metabolized primarily by CYP3A4 with minor metabolism by CYP1A2 and CYP2C19." |
+| Excretion | "Following administration of a single intravenous 100 mg dose of [ 14 C]-aprepitant prodrug to healthy subjects, 57% of the radioactivity was recovered in urine and 45% in feces. A study was not conducted with radiolabeled capsule formulation." |
+
+Source: [DailyMed: aprepitant prescribing information, Glenmark Pharmaceuticals Inc., USA](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d72e0e10-4557-41b0-b65d-d395468cad19), label version 2026-10-01; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-aprepitant-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signal**: The TxGNN knowledge graph lists liver failure as a drug-disease contraindication. This comes from the graph, not from package insert text.
@@ -132,6 +149,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "The only New Zealand authorization on record is the Emend Tri-Pack, and no approved indication text is available for it" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "and the only New Zealand authorization has been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cinvanti (aprepitant) prescribing information, Heron Therapeutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4c218d3a-a508-4abc-9ed8-a6e8e191d1b4) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: aprepitant prescribing information, Glenmark Pharmaceuticals Inc., USA](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d72e0e10-4557-41b0-b65d-d395468cad19) |
 
 <!-- review:end log -->
 

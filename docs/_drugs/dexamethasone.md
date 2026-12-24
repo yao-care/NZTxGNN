@@ -111,6 +111,20 @@ The listed items include Maxidex eye ointment 0.1%, Dexamethasone Medsurge injec
 
 <!-- review:end nz-lic-20261124b-dexamethasone-2 -->
 
+<!-- review:begin nz-pk-20261224-dexamethasone-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for dexamethasone. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "Plasma concentrations were obtained from 21 patients with macular edema due to branch retinal vein occlusion (BRVO) and central retinal vein occlusion (CRVO), and 21 patients with diabetic macular edema (DME) prior to dosing and at 4 to 5 additional post-dose timepoints on Days 1, 7, 21, 30, 45, 60, and 90 following the administration of the first intravitreal implant containing 0.7 mg dexamethasone. In RVO and DME patients, the majority of plasma dexamethasone concentrations were below the lower limit of quantitation (LLOQ = 50 pg/mL)." |
+
+Source: [DailyMed: Ozurdex (dexamethasone) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4b204f44-6e8a-4d17-803c-268f0b04679f), label version 2026-03-11; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-dexamethasone-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications are not available in the compiled data. Please refer to the package insert for safety information.
@@ -146,6 +160,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism-of-action data for dexamethasone is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ozurdex (dexamethasone) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4b204f44-6e8a-4d17-803c-268f0b04679f) |
 | 2026-11-24 | Caption of the earlier table ("The table lists 5 of them") removed | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-24 | "The remaining licences cover …" → "The listed items include …" (these products are now in the table) | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Ozurdex (dexamethasone) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4b204f44-6e8a-4d17-803c-268f0b04679f) |
 
 <!-- review:end log -->
 

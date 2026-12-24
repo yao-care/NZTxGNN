@@ -105,6 +105,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-misoprostol-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for misoprostol. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "Misoprostol is extensively absorbed, and undergoes rapid de esterification to its free acid, which is responsible for its clinical activity and, unlike the parent compound, is detectable in plasma. The alpha side chain undergoes beta oxidation and the beta side chain undergoes omega oxidation followed by reduction of the ketone to give prostaglandin F analogs. In normal volunteers, misoprostol is rapidly absorbed after oral administration with a T max of misoprostol acid of 12 ± 3 minutes and a terminal half-life of 20 minutes to 40 minutes." |
+
+Source: [DailyMed: misoprostol prescribing information, GenBioPro, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=21e20753-4a67-ce4e-e063-6394a90aa598), label version 2026-06-06; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-misoprostol-1 -->
+
 ## Safety Considerations
 
 - **Disease associations from the knowledge graph (not label text)**: PrimeKG records drug-disease contraindication links for misoprostol with the following conditions:
@@ -159,6 +173,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-10-31 | Removed: "The only New Zealand licence is cancelled, and the label safety data could not be retrieved" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "and the regulatory status of the cancelled licence" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: diclofenac sodium and misoprostol prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a7701e8c-4e16-4165-8b83-de2c08d5ded3) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: misoprostol prescribing information, GenBioPro, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=21e20753-4a67-ce4e-e063-6394a90aa598) |
 
 <!-- review:end log -->
 

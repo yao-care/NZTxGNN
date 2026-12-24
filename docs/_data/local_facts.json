@@ -21,12 +21,13 @@
   "items_current": 1681
  },
  "reviews": {
-  "records": 1039,
-  "pages": 515,
-  "public_pages_with_records": 453,
+  "records": 1516,
+  "pages": 526,
+  "public_pages_with_records": 464,
   "by_action": {
    "correct": 554,
-   "mechanism": 485
+   "mechanism": 485,
+   "section": 477
   }
  },
  "fhir": {
@@ -40,7 +41,7 @@
    "l": "L5",
    "lt": 19,
    "lv": 19,
-   "r": 4,
+   "r": 5,
    "i": "benign paroxysmal torticollis of infancy"
   },
   {
@@ -49,7 +50,7 @@
    "l": "L2",
    "lt": 18,
    "lv": 18,
-   "r": 1,
+   "r": 3,
    "i": "alopecia areata"
   },
   {
@@ -58,7 +59,7 @@
    "l": "L5",
    "lt": 18,
    "lv": 18,
-   "r": 3,
+   "r": 4,
    "i": "faciodigitogenital syndrome"
   },
   {
@@ -67,7 +68,7 @@
    "l": "L5",
    "lt": 17,
    "lv": 17,
-   "r": 1,
+   "r": 2,
    "i": "malignant hypertensive renal disease"
   },
   {
@@ -76,7 +77,7 @@
    "l": "L5",
    "lt": 17,
    "lv": 17,
-   "r": 2,
+   "r": 4,
    "i": "myofascial pain syndrome"
   },
   {
@@ -85,7 +86,7 @@
    "l": "L5",
    "lt": 16,
    "lv": 16,
-   "r": 3,
+   "r": 5,
    "i": "pulmonary blastoma"
   },
   {
@@ -94,7 +95,7 @@
    "l": "L5",
    "lt": 15,
    "lv": 15,
-   "r": 1,
+   "r": 3,
    "i": "atopic eczema"
   },
   {
@@ -103,7 +104,7 @@
    "l": "L2",
    "lt": 15,
    "lv": 15,
-   "r": 3,
+   "r": 5,
    "i": "manic bipolar affective disorder"
   }
  ],
@@ -111,13 +112,40 @@
  "no_current_more": 0,
  "most_reviewed": [
   {
+   "t": "Dapsone",
+   "u": "/drugs/dapsone/",
+   "l": "L1",
+   "lt": 5,
+   "lv": 5,
+   "r": 6,
+   "i": "pneumocystosis"
+  },
+  {
+   "t": "Doxorubicin",
+   "u": "/drugs/doxorubicin/",
+   "l": "L1",
+   "lt": 7,
+   "lv": 7,
+   "r": 6,
+   "i": "Ewing sarcoma"
+  },
+  {
    "t": "Enoxaparin",
    "u": "/drugs/enoxaparin/",
    "l": "L5",
    "lt": 14,
    "lv": 14,
-   "r": 5,
+   "r": 6,
    "i": "thrombophilia due to protein C deficiency, autosomal recessive"
+  },
+  {
+   "t": "Etoposide",
+   "u": "/drugs/etoposide/",
+   "l": "L5",
+   "lt": 6,
+   "lv": 6,
+   "r": 6,
+   "i": "well-differentiated fetal adenocarcinoma of the lung"
   },
   {
    "t": "Fluticasone",
@@ -125,44 +153,17 @@
    "l": "L5",
    "lt": 13,
    "lv": 13,
-   "r": 5,
+   "r": 6,
    "i": "migraine disorder"
   },
   {
-   "t": "Insulin Degludec",
-   "u": "/drugs/insulin-degludec/",
-   "l": "L5",
-   "lt": 1,
-   "lv": 1,
-   "r": 5,
-   "i": "autoimmune oophoritis"
-  },
-  {
-   "t": "Pegfilgrastim",
-   "u": "/drugs/pegfilgrastim/",
-   "l": "L5",
-   "lt": 1,
-   "lv": 1,
-   "r": 5,
-   "i": "severe nonproliferative diabetic retinopathy"
-  },
-  {
-   "t": "Sacubitril",
-   "u": "/drugs/sacubitril/",
-   "l": "L5",
-   "lt": 3,
-   "lv": 3,
-   "r": 5,
-   "i": "brain small vessel disease 1 with or without ocular anomalies"
-  },
-  {
-   "t": "Dapsone",
-   "u": "/drugs/dapsone/",
-   "l": "L1",
-   "lt": 5,
-   "lv": 5,
-   "r": 4,
-   "i": "pneumocystosis"
+   "t": "Hydrocortisone Acetate",
+   "u": "/drugs/hydrocortisone-acetate/",
+   "l": "L2",
+   "lt": 14,
+   "lv": 14,
+   "r": 6,
+   "i": "alopecia areata"
   }
  ],
  "example": {
@@ -171,22 +172,156 @@
   "l": "L1",
   "lt": 7,
   "lv": 7,
-  "r": 4,
+  "r": 6,
   "i": "Ewing sarcoma"
  },
  "recent_reviews": [
   {
-   "t": "Travoprost",
-   "u": "/drugs/travoprost/",
-   "s": "\"currently available only as an ophthalmic product\" → formulated as an ophthalmic product",
-   "d": "2026-12-01"
+   "t": "Ziprasidone",
+   "u": "/drugs/ziprasidone/",
+   "s": "Pharmacokinetics section added (Absorption, Distribution, Metabolism and Elimination), quoted from the US…",
+   "d": "2026-12-24"
   },
   {
-   "t": "Mupirocin",
-   "u": "/drugs/mupirocin/",
-   "s": "\"The marketed product is for skin or nasal use\" → Mupirocin is formulated for skin or nasal use",
-   "d": "2026-12-01"
+   "t": "Zidovudine",
+   "u": "/drugs/zidovudine/",
+   "s": "Pharmacokinetics section added (Absorption and Bioavailability, Distribution, Metabolism and Elimination)…",
+   "d": "2026-12-24"
   },
+  {
+   "t": "Warfarin",
+   "u": "/drugs/warfarin/",
+   "s": "Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US…",
+   "d": "2026-12-24"
+  },
+  {
+   "t": "Vinorelbine",
+   "u": "/drugs/vinorelbine/",
+   "s": "Pharmacokinetics section added (Distribution, Elimination, Metabolism, Excretion), quoted from the US…",
+   "d": "2026-12-24"
+  },
+  {
+   "t": "Verapamil",
+   "u": "/drugs/verapamil/",
+   "s": "Pharmacokinetics section added (Absorption, Metabolism and Excretion), quoted from the US FDA-approved…",
+   "d": "2026-12-24"
+  },
+  {
+   "t": "Venetoclax",
+   "u": "/drugs/venetoclax/",
+   "s": "Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from…",
+   "d": "2026-12-24"
+  },
+  {
+   "t": "Varenicline Tartrate",
+   "u": "/drugs/varenicline-tartrate/",
+   "s": "Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from…",
+   "d": "2026-12-24"
+  },
+  {
+   "t": "Vancomycin",
+   "u": "/drugs/vancomycin/",
+   "s": "Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from…",
+   "d": "2026-12-24"
+  },
+  {
+   "t": "Valsartan",
+   "u": "/drugs/valsartan/",
+   "s": "Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US…",
+   "d": "2026-12-24"
+  },
+  {
+   "t": "Ustekinumab",
+   "u": "/drugs/ustekinumab/",
+   "s": "Pharmacokinetics section added (Absorption, Distribution, Elimination), quoted from the US FDA-approved…",
+   "d": "2026-12-24"
+  },
+  {
+   "t": "Upadacitinib",
+   "u": "/drugs/upadacitinib/",
+   "s": "Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US…",
+   "d": "2026-12-24"
+  },
+  {
+   "t": "Triamcinolone Acetonide",
+   "u": "/drugs/triamcinolone-acetonide/",
+   "s": "Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information",
+   "d": "2026-12-24"
+  },
+  {
+   "t": "Triamcinolone",
+   "u": "/drugs/triamcinolone/",
+   "s": "Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information",
+   "d": "2026-12-24"
+  },
+  {
+   "t": "Tretinoin",
+   "u": "/drugs/tretinoin/",
+   "s": "Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from…",
+   "d": "2026-12-24"
+  },
+  {
+   "t": "Travoprost",
+   "u": "/drugs/travoprost/",
+   "s": "Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information",
+   "d": "2026-12-24"
+  },
+  {
+   "t": "Trastuzumab Deruxtecan",
+   "u": "/drugs/trastuzumab-deruxtecan/",
+   "s": "Pharmacokinetics section added (Distribution, Elimination, Metabolism), quoted from the US FDA-approved…",
+   "d": "2026-12-24"
+  },
+  {
+   "t": "Trastuzumab",
+   "u": "/drugs/trastuzumab/",
+   "s": "Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information",
+   "d": "2026-12-24"
+  },
+  {
+   "t": "Tranexamic Acid",
+   "u": "/drugs/tranexamic-acid/",
+   "s": "Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from…",
+   "d": "2026-12-24"
+  },
+  {
+   "t": "Trametinib",
+   "u": "/drugs/trametinib/",
+   "s": "Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from…",
+   "d": "2026-12-24"
+  },
+  {
+   "t": "Tramadol",
+   "u": "/drugs/tramadol/",
+   "s": "Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from…",
+   "d": "2026-12-24"
+  },
+  {
+   "t": "Topiramate",
+   "u": "/drugs/topiramate/",
+   "s": "Pharmacokinetics section added (Metabolism and Excretion), quoted from the US FDA-approved prescribing…",
+   "d": "2026-12-24"
+  },
+  {
+   "t": "Tolvaptan",
+   "u": "/drugs/tolvaptan/",
+   "s": "Pharmacokinetics section added (Absorption, Distribution, Metabolism and Elimination), quoted from the US…",
+   "d": "2026-12-24"
+  },
+  {
+   "t": "Tolcapone",
+   "u": "/drugs/tolcapone/",
+   "s": "Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information",
+   "d": "2026-12-24"
+  },
+  {
+   "t": "Tocilizumab",
+   "u": "/drugs/tocilizumab/",
+   "s": "Pharmacokinetics section added (Absorption, Distribution, Elimination), quoted from the US FDA-approved…",
+   "d": "2026-12-24"
+  }
+ ],
+ "recent_licence_reviews": [
   {
    "t": "Lopinavir",
    "u": "/drugs/lopinavir/",
@@ -200,106 +335,10 @@
    "d": "2026-12-01"
   },
   {
-   "t": "Insulin Degludec",
-   "u": "/drugs/insulin-degludec/",
-   "s": "\"supplied in New Zealand as … Ryzodeg\" → in the Pharmac Schedule data, as … Ryzodeg",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Icatibant",
-   "u": "/drugs/icatibant/",
-   "s": "\"marketed in New Zealand as Firazyr prefilled syringes\" → appears in the Pharmac Schedule data as a prefilled…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Glecaprevir",
-   "u": "/drugs/glecaprevir/",
-   "s": "\"marketed in New Zealand as a fixed-dose combination\" → used in a fixed-dose combination with pibrentasvir",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Dipyridamole",
-   "u": "/drugs/dipyridamole/",
-   "s": "\"marketed in New Zealand as a modified-release capsule\" → appears in the Pharmac Schedule data as a…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Bimatoprost",
-   "u": "/drugs/bimatoprost/",
-   "s": "\"since the only available form is an eye drop\" → since the form in the Pharmac Schedule data is an eye drop",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Albendazole",
-   "u": "/drugs/albendazole/",
-   "s": "\"…marketed in New Zealand\" → no market status",
-   "d": "2026-12-01"
-  },
-  {
    "t": "Acetic Acid",
    "u": "/drugs/acetic-acid/",
    "s": "\"supplied in New Zealand as a combination jelly product\" → appears in the Pharmac Schedule data in a…",
    "d": "2026-12-01"
-  },
-  {
-   "t": "Caffeine",
-   "u": "/drugs/caffeine/",
-   "s": "Removed: \"The only licence on record is an oral liquid (20 mg per ml) product, Biomed (licence 461253)\"",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Ascorbic Acid",
-   "u": "/drugs/ascorbic-acid/",
-   "s": "Removed: \"where its only authorisation (1 of 1) is valid\"",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Prednisolone Acetate",
-   "u": "/drugs/prednisolone-acetate/",
-   "s": "\"Only the ophthalmic route\" → acetate items are eye drops; an oral prednisolone liquid is also listed",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Fluticasone Furoate",
-   "u": "/drugs/fluticasone-furoate/",
-   "s": "Premise corrected: the fluticasone furoate items on the Pharmac Schedule are inhaled",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Hydrocortisone Acetate",
-   "u": "/drugs/hydrocortisone-acetate/",
-   "s": "\"The only local product is a rectal foam\" → hydrocortisone acetate single-ingredient items are rectal foams…",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Methotrexate",
-   "u": "/drugs/methotrexate/",
-   "s": "Caption of the earlier table (\"Main licences\") removed",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Mesalazine",
-   "u": "/drugs/mesalazine/",
-   "s": "Caption of the earlier table (\"Five representative entries\") removed",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Dexamethasone",
-   "u": "/drugs/dexamethasone/",
-   "s": "\"The remaining licences cover …\" → \"The listed items include …\" (these products are now in the table)",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Clozapine",
-   "u": "/drugs/clozapine/",
-   "s": "Caption of the earlier table (\"Main products\") removed",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Betamethasone",
-   "u": "/drugs/betamethasone/",
-   "s": "\"marketed in New Zealand as topical products\" → mainly topical; an injection is also listed",
-   "d": "2026-11-24"
   },
   {
    "t": "Erythromycin",
@@ -318,56 +357,18 @@
    "u": "/drugs/zuclopenthixol/",
    "s": "Removed: \"The drug is marketed in New Zealand, and its only licence is valid\"",
    "d": "2026-11-06"
-  }
- ],
- "recent_licence_reviews": [
-  {
-   "t": "Travoprost",
-   "u": "/drugs/travoprost/",
-   "s": "\"currently available only as an ophthalmic product\" → formulated as an ophthalmic product",
-   "d": "2026-12-01"
   },
   {
-   "t": "Mupirocin",
-   "u": "/drugs/mupirocin/",
-   "s": "\"The marketed product is for skin or nasal use\" → Mupirocin is formulated for skin or nasal use",
-   "d": "2026-12-01"
+   "t": "Vincristine",
+   "u": "/drugs/vincristine/",
+   "s": "Removed: \"The licence records compiled for this report contain no approved indication text. All three…",
+   "d": "2026-11-06"
   },
   {
-   "t": "Lopinavir",
-   "u": "/drugs/lopinavir/",
-   "s": "\"marketed in a fixed-dose combination with ritonavir\" → formulated in a fixed-dose combination with ritonavir",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Levocabastine",
-   "u": "/drugs/levocabastine/",
-   "s": "\"The only marketed product is an eye drop…\" → Levocabastine eye drops have low systemic exposure",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Insulin Degludec",
-   "u": "/drugs/insulin-degludec/",
-   "s": "\"supplied in New Zealand as … Ryzodeg\" → in the Pharmac Schedule data, as … Ryzodeg",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Icatibant",
-   "u": "/drugs/icatibant/",
-   "s": "\"marketed in New Zealand as Firazyr prefilled syringes\" → appears in the Pharmac Schedule data as a prefilled…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Glecaprevir",
-   "u": "/drugs/glecaprevir/",
-   "s": "\"marketed in New Zealand as a fixed-dose combination\" → used in a fixed-dose combination with pibrentasvir",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Dipyridamole",
-   "u": "/drugs/dipyridamole/",
-   "s": "\"marketed in New Zealand as a modified-release capsule\" → appears in the Pharmac Schedule data as a…",
-   "d": "2026-12-01"
+   "t": "Valine",
+   "u": "/drugs/valine/",
+   "s": "Removed: \"Clarification of the original approved indication and the reason the licence was cancelled\"",
+   "d": "2026-11-06"
   }
  ],
  "files": {

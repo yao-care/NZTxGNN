@@ -100,6 +100,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-denosumab-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for denosumab (listed in the United States as denosumab-adet). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following subcutaneous administration, the median time to maximum denosumab concentration (T max ) was 10 days (range: 3 to 21 days)." |
+| Distribution | "The mean volume of distribution for denosumab was 5.2 L (SD = 1.7 L)." |
+| Elimination | "Serum denosumab concentrations declined over a period of 4 to 5 months with a mean half-life of 25.4 days (SD = 8.5 days; n = 46). A population pharmacokinetic analysis was performed to evaluate the effects of demographic characteristics." |
+
+Source: [DailyMed: Ponlimsi (denosumab-adet) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=177e6b81-9184-463d-9c9e-7f9f955fe95c), label version 2026-03-27; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-denosumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found, and the 20 listed are all rated Moderate. Main groups:
@@ -140,6 +156,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "Both New Zealand authorizations are cancelled, and m" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Conexxence (denosumab) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=39a0a789-778f-4695-b3a9-61643e6396cd) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Ponlimsi (denosumab-adet) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=177e6b81-9184-463d-9c9e-7f9f955fe95c) |
 
 <!-- review:end log -->
 

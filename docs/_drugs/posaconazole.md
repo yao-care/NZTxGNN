@@ -91,6 +91,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-posaconazole-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for posaconazole. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Absorption of Noxafil Delayed-Release Tablets When given orally in healthy volunteers, Noxafil delayed-release tablets are absorbed with a median T max of 4 to 5 hours. Steady-state plasma concentrations are attained by Day 6 at the 300 mg dose (once daily after twice daily loading dose at Day 1)." |
+| Distribution | "The mean volume of distribution of posaconazole after intravenous solution administration was 261 L and ranged from 226-295 L between studies and dose levels. Posaconazole is highly bound to human plasma proteins (>98%), predominantly to albumin." |
+| Excretion | "Following administration of Noxafil oral suspension, posaconazole is predominantly eliminated in the feces (71% of the radiolabeled dose up to 120 hours) with the major component eliminated as parent drug (66% of the radiolabeled dose). Renal clearance is a minor elimination pathway, with 13% of the radiolabeled dose excreted in urine up to 120 hours (&lt;0.2% of the radiolabeled dose is parent drug)." |
+
+Source: [DailyMed: Noxafil (posaconazole) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b073b082-7b57-4423-8c06-4fd4263d6f84), label version 2026-02-13; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-posaconazole-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were identified in total. The 20 listed in the data compiled for this report include:
@@ -136,6 +152,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Both New Zealand authorizations are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "since both authorizations are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Noxafil (posaconazole) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b073b082-7b57-4423-8c06-4fd4263d6f84) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Noxafil (posaconazole) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b073b082-7b57-4423-8c06-4fd4263d6f84) |
 
 <!-- review:end log -->
 

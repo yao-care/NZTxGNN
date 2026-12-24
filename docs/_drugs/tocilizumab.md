@@ -70,6 +70,21 @@ However, plausibility has not translated into demonstrated efficacy. The two Pha
 | [NCT01965132](https://clinicaltrials.gov/study/NCT01965132) | N/A | Recruiting | 10,000 | Korean registry of biologics safety in RA, AS and PsA; observational only |
 | [NCT07138898](https://clinicaltrials.gov/study/NCT07138898) | Phase 2 | Recruiting | 80 | Perioperative immunosuppressant management before shoulder arthroplasty; not an efficacy study |
 
+<!-- review:begin nz-ct-20261224-tocilizumab-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name tocilizumab and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| ankylosing spondylitis | [NCT01209702](https://clinicaltrials.gov/study/NCT01209702) | Phase 3 | Terminated | 306 | 2010-09 | 2011-12 |
+| ankylosing spondylitis | [NCT01209689](https://clinicaltrials.gov/study/NCT01209689) | Phase 3 | Terminated | 113 | 2010-10 | 2011-12 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 2 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-tocilizumab-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -97,6 +112,22 @@ However, plausibility has not translated into demonstrated efficacy. The two Pha
 Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). These are not Medsafe licences, and Medsafe licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin nz-pk-20261224-tocilizumab-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for tocilizumab. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following subcutaneous dosing, the absorption half-life was around 4 days in RA and GCA patients. The bioavailability for the subcutaneous formulation was 80%." |
+| Distribution | "Following intravenous dosing, tocilizumab undergoes biphasic elimination from the circulation." |
+| Elimination | "Tocilizumab is eliminated by a combination of linear clearance and nonlinear elimination. The concentration- dependent nonlinear elimination plays a major role at low tocilizumab concentrations." |
+
+Source: [DailyMed: Avtozma (tocilizumab) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=581c288f-8015-40ef-a4c3-683c96db193d), label version 2026-09-30; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-tocilizumab-1 -->
 
 ## Safety Considerations
 
@@ -134,6 +165,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "since all 4 authorizations are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Avtozma (tocilizumab) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=581c288f-8015-40ef-a4c3-683c96db193d) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Avtozma (tocilizumab) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=581c288f-8015-40ef-a4c3-683c96db193d) |
+| 2026-12-24 | Registered trials for the predicted indications listed (2 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

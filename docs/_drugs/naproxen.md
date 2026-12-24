@@ -88,6 +88,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-naproxen-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for naproxen. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "Naproxen has a volume of distribution of 0.16 L/kg. At therapeutic levels naproxen is greater than 99% albumin-bound." |
+| Metabolism | "Naproxen is extensively metabolized in the liver to 6-0-desmethyl naproxen, and both parent and metabolites do not induce metabolizing enzymes. Both naproxen and 6-0-desmethyl naproxen are further metabolized to their respective acylglucuronide conjugated metabolites." |
+| Excretion | "The clearance of naproxen is 0.13 mL/min/kg. Approximately 95% of the naproxen from any dose is excreted in the urine, primarily as naproxen (&lt;1%), 6-0-desmethyl naproxen (&lt;1%) or their conjugates (66% to 92%)." |
+
+Source: [DailyMed: naproxen prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=124af155-0661-4054-9800-de547d8212d7), label version 2025-09-17; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-naproxen-1 -->
+
 ## Safety Considerations
 
 - **Contraindication signals from the knowledge graph (not label text):** hypertension, liver failure and liver disease, kidney disease, congestive heart failure, coronary artery disease, myocardial infarction, stroke and cerebrovascular disorders, blood coagulation disorders, anaemia, diabetes mellitus and diabetic ketoacidosis, epilepsy, osteoporosis, obesity, gallbladder disease, benign prostatic hyperplasia, and substance abuse or dependence.
@@ -140,6 +156,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "with 5 of 5 licences valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "Confirmation of the current New Zealand regulatory and supply status, given that the drug is marketed with 5 of 5 licences valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: naproxen prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=29d98cf3-a0f2-3f89-e054-00144ff88e88) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: naproxen prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=124af155-0661-4054-9800-de547d8212d7) |
 
 <!-- review:end log -->
 

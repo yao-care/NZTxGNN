@@ -82,6 +82,20 @@ Other predictions from the model (acne, breast adenosis, primary ovarian failure
 
 ---
 
+<!-- review:begin nz-ct-20261224-desogestrel-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name desogestrel and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| acne (disease) | [NCT01466673](https://clinicaltrials.gov/study/NCT01466673) | Phase 4 | Completed | 201 | 2008-12 | 2010-03 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-desogestrel-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -163,6 +177,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "The sole New Zealand authorization is cancelled, and s" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "since the existing authorization is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1533 (desogestrel): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1533) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

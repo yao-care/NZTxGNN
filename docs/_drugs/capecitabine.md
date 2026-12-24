@@ -91,6 +91,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Monitoring Items | Complete blood count, liver and renal function; consult the package insert |
 | Handling Protection | Follow local cytotoxic drug handling regulations |
 
+<!-- review:begin nz-pk-20261224-capecitabine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for capecitabine. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following oral administration of capecitabine tablets 1,255 mg/m 2 orally twice daily (the recommended dosage when used as single agent), the median T max of capecitabine and its metabolite fluorouracil was approximately 1.5 hours and 2 hours, respectively." |
+| Distribution | "Plasma protein binding of capecitabine and its metabolites is less than 60% and is not concentration-dependent. Capecitabine was primarily bound to human albumin (approximately 35%)." |
+| Elimination | "The elimination half-lives of capecitabine and fluorouracil were approximately 0.75 hour." |
+| Metabolism | "Capecitabine undergoes metabolism by carboxylesterase and is hydrolyzed to 5’-DFCR. 5’- DFCR is subsequently converted to 5’-DFUR by cytidine deaminase." |
+| Excretion | "Following administration of radiolabeled capecitabine, 96% of the administered capecitabine dose was recovered in urine (3% unchanged and 57% as metabolite FBAL) and 2.6% in feces." |
+
+Source: [DailyMed: capecitabine prescribing information, Ascend Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=06a88b03-6c06-4dae-b3bc-1e8dd81c9067), label version 2026-06-17; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-capecitabine-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-type relations recorded in the knowledge graph (not label text):** liver disease, gallbladder disease, thrombocytopenia, infectious disease, neutropenia, agranulocytosis, coronary artery disease, anaemia, macrocytic anaemia, hyperbilirubinaemia, hereditary hyperbilirubinaemia, Gilbert syndrome, impaired renal function, sudden cardiac arrest, heart conduction disease, necrotizing enterocolitis, stomatitis, and dihydropyrimidine dehydrogenase deficiency.
@@ -115,11 +133,12 @@ The prediction score is very high, but no clinical trial or publication in the c
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xeloda (capecitabine) prescribing information, H2-Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e702d84d-7162-4751-bf37-d724cc7e45a5) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: capecitabine prescribing information, Ascend Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=06a88b03-6c06-4dae-b3bc-1e8dd81c9067) |
 
 <!-- review:end log -->
 

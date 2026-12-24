@@ -75,6 +75,27 @@ No clinical trials are registered for the top-ranked prediction, punctate epithe
 | [NCT05324904](https://clinicaltrials.gov/study/NCT05324904) | Not applicable | Unknown | 44 | Intralesional vitamin D3 vs intralesional acyclovir in plantar warts |
 | [NCT07448844](https://clinicaltrials.gov/study/NCT07448844) | Phase 4 | Recruiting | 40 | Intralesional vitamin D3 vs acyclovir in cutaneous viral warts; no results yet |
 
+<!-- review:begin nz-ct-20261224-acyclovir-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name acyclovir and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| common wart | [NCT05429151](https://clinicaltrials.gov/study/NCT05429151) | Phase 4 | Unknown | 40 | 2022-06-13 | 2023-05-01 |
+| common wart | [NCT07448844](https://clinicaltrials.gov/study/NCT07448844) | Phase 4 | Recruiting | 40 | 2026-02-20 | 2026-09-20 |
+| common wart | [NCT06261684](https://clinicaltrials.gov/study/NCT06261684) | Phase 2/3 | Unknown | 92 | 2023-10-01 | 2024-10-01 |
+| common wart | [NCT05324904](https://clinicaltrials.gov/study/NCT05324904) | Not applicable | Unknown | 44 | 2022-10 | 2023-11 |
+| disease of orbital region | [NCT00031447](https://clinicaltrials.gov/study/NCT00031447) | Phase 3 | Completed | 29 | 1999-08 | 2008-04 |
+| disease of orbital region | [NCT03389191](https://clinicaltrials.gov/study/NCT03389191) | Not applicable | Unknown | 30 | 2017-01 | 2021-12 |
+| disease of orbital region | [NCT00000693](https://clinicaltrials.gov/study/NCT00000693) | Not applicable | Completed | 25 | – | 1992-03 |
+| disease of orbital region | [NCT06757907](https://clinicaltrials.gov/study/NCT06757907) | Not applicable | Completed | 20 | 2024-10-01 | 2024-12-25 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 8 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-acyclovir-1 -->
+
 ## Literature Evidence
 
 The two publications for punctate epithelial keratoconjunctivitis (PMIDs 21934222 and 7825685) are a microsporidial case series and an AIDS corneal lipidosis report and do not support the prediction. The table below shows the most relevant literature for common wart.
@@ -111,6 +132,20 @@ The two publications for punctate epithelial keratoconjunctivitis (PMIDs 2193422
 Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). These are not Medsafe licences, and Medsafe licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin nz-pk-20261224-acyclovir-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for acyclovir. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "The pharmacokinetics of acyclovir after intravenous administration have been evaluated in adult patients with normal renal function during Phase 1/2 studies after single doses ranging from 0.5 mg/kg to 15 mg/kg and after multiple doses ranging from 2.5 to 15 mg/kg every 8 hours. Proportionality between dose and plasma levels is seen after single doses or at steady state after multiple dosing. Average steady-state peak and trough concentrations from 1-hour infusions administered every 8 hours are given in Table 1." |
+
+Source: [DailyMed: acyclovir prescribing information, Zydus Pharmaceuticals (USA) Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=69a98000-adef-4323-89a7-09e035a257d4), label version 2021-11-29; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-acyclovir-1 -->
 
 ## Safety Considerations
 
@@ -150,6 +185,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "All 4 licences are valid (4 of 4), and no indication text is recorded" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "The drug is marketed in this country, with 4 valid licences out of 4" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: acyclovir prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=499c6a98-0614-4ded-8526-909942bae8a4) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: acyclovir prescribing information, Zydus Pharmaceuticals (USA) Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=69a98000-adef-4323-89a7-09e035a257d4) |
+| 2026-12-24 | Registered trials for the predicted indications listed (8 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

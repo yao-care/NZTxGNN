@@ -97,6 +97,21 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Monitoring Items | Please refer to the package insert warnings and precautions |
 | Handling Protection | Please refer to the package insert warnings and precautions |
 
+<!-- review:begin nz-pk-20261224-letrozole-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for letrozole. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption and Distribution | "Letrozole is rapidly and completely absorbed from the gastrointestinal tract and absorption is not affected by food. It is metabolized slowly to an inactive metabolite whose glucuronide conjugate is excreted renally, representing the major clearance pathway." |
+| Metabolism and Excretion | "Metabolism to a pharmacologically-inactive carbinol metabolite (4,4'-methanol-bisbenzonitrile) and renal excretion of the glucuronide conjugate of this metabolite is the major pathway of letrozole clearance. Of the radiolabel recovered in urine, at least 75% was the glucuronide of the carbinol metabolite, about 9% was two unidentified metabolites, and 6% was unchanged letrozole." |
+
+Source: [DailyMed: letrozole prescribing information, Breckenridge Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=63e54b62-a30d-4a56-9215-75e7a0b0bf02), label version 2026-12-14; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-letrozole-1 -->
+
 ## Safety Considerations
 
 - **Conditions of concern for use** (from drug-disease contraindication records, not label text): liver failure, cirrhosis of liver, osteoporosis, postmenopausal osteoporosis, hyperbilirubinemia, hereditary hyperbilirubinemia, Gilbert syndrome, cerebrovascular disorder.
@@ -121,11 +136,12 @@ No study tests letrozole in nipple carcinoma, and the supporting literature is l
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Femara (letrozole) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=82b77d74-085f-45ac-a7dd-1f5c038bf406) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption and Distribution, Metabolism and Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: letrozole prescribing information, Breckenridge Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=63e54b62-a30d-4a56-9215-75e7a0b0bf02) |
 
 <!-- review:end log -->
 

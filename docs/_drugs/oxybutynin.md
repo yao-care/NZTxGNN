@@ -89,6 +89,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-oxybutynin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for oxybutynin (listed in the United States as oxybutynin chloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following the first dose of Oxybutynin chloride extended-release tablets, oxybutynin plasma concentrations rise for 4 to 6 hours; thereafter steady concentrations are maintained for up to 24 hours, minimizing fluctuations between peak and trough concentrations associated with oxybutynin." |
+| Distribution | "Oxybutynin is widely distributed in body tissues following systemic absorption. The volume of distribution is 193 L after intravenous administration of 5 mg oxybutynin chloride." |
+| Metabolism | "Oxybutynin is metabolized primarily by the cytochrome P450 enzyme systems, particularly CYP3A4 found mostly in the liver and gut wall. Its metabolic products include phenylcyclohexylglycolic acid, which is pharmacologically inactive, and desethyloxybutynin, which is pharmacologically active." |
+| Excretion | "Oxybutynin is extensively metabolized by the liver, with less than 0.1% of the administered dose excreted unchanged in the urine. Also, less than 0.1% of the administered dose is excreted as the metabolite desethyloxybutynin." |
+
+Source: [DailyMed: Oxybutynin Chloride Extended Release (oxybutynin chloride) prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0c71bdfb-01db-49ac-a8e9-0037df0d24af), label version 2026-06-24; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-oxybutynin-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (not label text), main groups:
@@ -139,6 +156,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-10-31 | Removed: "The mechanistic link is weak or unverifiable, there is a documented reflux safety signal for upper GI use, and the only New Zealand licence " | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-10-31 | Removed: "Confirmation of current regulatory and supply status in New Zealand, since the only licence is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Oxybutynin Chloride Extended Release (oxybutynin chloride) prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b5653b7e-1e3b-4da3-b3a2-33318f448c67) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Oxybutynin Chloride Extended Release (oxybutynin chloride) prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0c71bdfb-01db-49ac-a8e9-0037df0d24af) |
 
 <!-- review:end log -->
 

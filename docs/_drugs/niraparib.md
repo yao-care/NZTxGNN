@@ -78,6 +78,21 @@ The score alone should not be treated as strong evidence.
 
 ---
 
+<!-- review:begin nz-ct-20261224-niraparib-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name niraparib and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| cystic neoplasm | [NCT04716686](https://clinicaltrials.gov/study/NCT04716686) | Phase 2 | Recruiting | 83 | 2021-06-01 | 2026-12-31 |
+| cystic neoplasm | [NCT05289648](https://clinicaltrials.gov/study/NCT05289648) | Early Phase 1 | Withdrawn | – | 2024-05-01 | 2026-01-31 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 2 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-niraparib-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -122,6 +137,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-niraparib-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for niraparib. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "The absolute bioavailability of niraparib is approximately 73%. Time to maximum plasma concentration (T max ) is reached within 5 hours." |
+| Distribution | "Niraparib is 83% bound to human plasma proteins. Niraparib mean (±SD) apparent (oral) volume of distribution (Vd/F) is 1,220 (±1,114) L." |
+| Elimination | "Niraparib apparent (oral) total clearance (CL/F) is 15.9 (±3.8) L/h and mean half-life (t 1/2 ) is 50 (±15) hours." |
+| Metabolism | "Niraparib is metabolized by carboxylesterases to form a major inactive metabolite M1, which subsequently undergoes glucuronidation." |
+| Excretion | "Following administration of a single oral dose of radio-labeled niraparib 300 mg, 48% of the dose was recovered in urine (11% unchanged) and 39% in feces (19% unchanged)." |
+
+Source: [DailyMed: Zejula (niraparib) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b7f675e2-159c-490c-b6f4-3f16d9492b7d), label version 2026-07-28; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-niraparib-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screen returned 100 interacting drugs in total. Examples include:
@@ -151,11 +184,13 @@ The "cystic neoplasm" prediction rests on a model score that is nearly identical
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zejula (niraparib) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b7f675e2-159c-490c-b6f4-3f16d9492b7d) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Zejula (niraparib) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b7f675e2-159c-490c-b6f4-3f16d9492b7d) |
+| 2026-12-24 | Registered trials for the predicted indications listed (2 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

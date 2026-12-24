@@ -102,6 +102,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-ramipril-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for ramipril. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following oral administration of ramipril, peak plasma concentrations (C max ) of ramipril are reached within 1 hour. The extent of absorption is at least 50% to 60%, and is not significantly influenced by the presence of food in the gastrointestinal tract, although the rate of absorption is reduced." |
+| Distribution | "Cleavage of the ester group (primarily in the liver) converts ramipril to its active diacid metabolite, ramiprilat. Peak plasma concentrations of ramiprilat are reached 2 to 4 hours after drug intake." |
+| Metabolism | "Ramipril is almost completely metabolized to ramiprilat, which has about 6 times the ACE inhibitory activity of ramipril, and to the diketopiperazine ester, the diketopiperazine acid, and the glucuronides of ramipril and ramiprilat, all of which are inactive. Plasma concentrations of ramipril and ramiprilat increase with increased dose, but are not strictly dose-proportional." |
+| Excretion | "After oral administration of ramipril, about 60% of the parent drug and its metabolites are eliminated in the urine, and about 40% is found in the feces. Drug recovered in the feces may represent both biliary excretion of metabolites and/or unabsorbed drug, however the proportion of a dose eliminated by the bile has not been determined." |
+
+Source: [DailyMed: ramipril prescribing information, Chartwell RX, LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b7e49f05-6d4f-465a-b0d7-f704466a2e52), label version 2026-01-07; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-ramipril-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (from knowledge-graph drug-disease edges, not label text)**: kidney disease, liver disease, gallbladder disease, renal artery obstruction, hypotensive disorder, hereditary angioedema (including C1 inhibitor deficiency), neutropenia and agranulocytosis, systemic lupus erythematosus (including paediatric), connective tissue disease, scleroderma and systemic sclerosis, bone disease, cartilage disease, and pyoureter.
@@ -156,6 +173,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "In addition, ramipril is marketed in New Zealand, with 4 valid licences out of 4" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "Clarification of the licensing situation, since all four New Zealand licences are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: ramipril prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=245d3580-77c6-4c0f-b324-c8514b792c59) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: ramipril prescribing information, Chartwell RX, LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b7e49f05-6d4f-465a-b0d7-f704466a2e52) |
 
 <!-- review:end log -->
 

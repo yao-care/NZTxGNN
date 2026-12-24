@@ -100,6 +100,23 @@ These records should be checked against Medsafe directly.
 | Monitoring Items | Complete blood count with differential, liver and renal function |
 | Handling Protection | Follow cytotoxic drug handling regulations |
 
+<!-- review:begin nz-pk-20261224-chlorambucil-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for chlorambucil. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Chlorambucil is rapidly and completely (>70%) absorbed from the gastrointestinal tract. Consistent with the rapid, predictable absorption of chlorambucil, the inter-individual variability in the plasma pharmacokinetics of chlorambucil has been shown to be relatively small following oral dosages of between 15 and 70 mg (2-fold intra-patient variability, and a 2 to 4 fold interpatient variability in AUC)." |
+| Distribution | "The apparent volume of distribution averaged 0.31 L/kg following a single 0.2 mg/kg oral dose of chlorambucil in 11 cancer patients with chronic lymphocytic leukemia. Chlorambucil and its metabolites are extensively bound to plasma and tissue proteins." |
+| Metabolism | "Chlorambucil is extensively metabolized in the liver primarily to phenylacetic acid mustard, which has antineoplastic activity. Chlorambucil and its major metabolite undergo oxidative degradation to monohydroxy and dihydroxy derivatives." |
+| Excretion | "After a single dose of radiolabeled chlorambucil ( 14 C), approximately 20% to 60% of the radioactivity appears in the urine after 24 hours. Again, less than 1% of the urinary radioactivity is in the form of chlorambucil or phenylacetic acid mustard." |
+
+Source: [DailyMed: Leukeran (chlorambucil) prescribing information, Waylis Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=58a3c995-5ad6-465d-8437-5970c9088213), label version 2025-01-08; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-chlorambucil-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available in the data compiled for this report; please refer to the package insert.
@@ -131,6 +148,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "Local records show 1 licence, and its status is recorded as cancelled, while the overall market status is listed as marketed" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Leukeran (chlorambucil) prescribing information, Waylis Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=58a3c995-5ad6-465d-8437-5970c9088213) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Leukeran (chlorambucil) prescribing information, Waylis Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=58a3c995-5ad6-465d-8437-5970c9088213) |
 
 <!-- review:end log -->
 

@@ -99,6 +99,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-atropine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for atropine (listed in the United States as atropine sulfate). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "After intramuscular administration, atropine is absorbed with peak concentration occurring at 30 min following injection. Effects of exercise: Exercise following intramuscular administration of atropine significantly increases the absorption of atropine due to increased perfusion in the muscle, with an increase in AUC by approximately 20% and C max by approximately 80%." |
+| Distribution | "Atropine is distributed throughout the body. Atropine’s plasma protein binding is about 44% and saturable in the 2 to 20 mcg/mL concentration range." |
+| Elimination | "The pharmacokinetics of atropine is nonlinear after intravenous administration of 0.5 to 4 mg. Atropine disappears from the blood following injection with a plasma half-life of about 2 to 4 hours." |
+| Metabolism | "The major metabolites of atropine are noratropine, atropin-n-oxide, tropine, and tropic acid. The metabolism of atropine is inhibited by organophosphate pesticides." |
+
+Source: [DailyMed: atropine sulfate prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8663ff94-8bea-4061-9fd5-3ab2e85e862e), label version 2026-09-04; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-atropine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 380 known interactions were found. Most of those listed are of Moderate severity, including:
@@ -140,6 +157,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Three licences are valid (3 of 3), but no approved indication text is recorded for any of them" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "All three New Zealand licences are valid, and t" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Atropen Auto-Injector (atropine) prescribing information, Meridian Medical Technologies LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e2d4307d-da8f-49f5-aac0-02355dd9ffb7) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: atropine sulfate prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8663ff94-8bea-4061-9fd5-3ab2e85e862e) |
 
 <!-- review:end log -->
 

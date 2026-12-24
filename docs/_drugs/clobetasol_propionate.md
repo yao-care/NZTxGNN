@@ -63,6 +63,24 @@ Inverted follicular keratosis is a benign epithelial skin lesion, related to seb
 
 Currently no related clinical trials registered for vulvar inverted follicular keratosis.
 
+<!-- review:begin nz-ct-20261224-clobetasol_propionate-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name clobetasol propionate and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| exanthem (disease) | [NCT04364555](https://clinicaltrials.gov/study/NCT04364555) | Phase 2/3 | Active Not Recruiting | 90 | 2020-05-18 | 2025-12 |
+| exanthem (disease) | [NCT02573883](https://clinicaltrials.gov/study/NCT02573883) | Phase 3 | Completed | 52 | 2015-10 | 2019-09 |
+| exanthem (disease) | [NCT03592342](https://clinicaltrials.gov/study/NCT03592342) | Phase 2 | Completed | 140 | 2018-06-28 | 2019-12-20 |
+| exanthem (disease) | [NCT03026478](https://clinicaltrials.gov/study/NCT03026478) | Phase 2 | Unknown | 30 | 2016-05-06 | 2018-06 |
+| exanthem (disease) | [NCT07278999](https://clinicaltrials.gov/study/NCT07278999) | Not applicable | Recruiting | 60 | 2025-12-01 | 2026-11 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 5 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-clobetasol_propionate-1 -->
+
 ## Literature Evidence
 
 Currently no related literature available for vulvar inverted follicular keratosis.
@@ -80,6 +98,20 @@ Currently no related literature available for vulvar inverted follicular keratos
 Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). These are not Medsafe licences, and Medsafe licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin nz-pk-20261224-clobetasol_propionate-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for clobetasol propionate. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "The extent of percutaneous absorption of topical corticosteroids, including clobetasol propionate, is determined by many factors, including the vehicle, the integrity of the epidermal barrier, and the use of occlusive dressings ( see DOSAGE AND ADMINISTRATION ). As with all topical corticosteroids, clobetasol propionate can be absorbed from normal intact skin. Inflammation and/or other disease processes in the skin may increase percutaneous absorption. Occlusive dressings substantially increase the percutaneous absorption of topical corticosteroids ( see DOSAGE AND ADMINISTRATION )." |
+
+Source: [DailyMed: clobetasol propionate prescribing information, Alembic Pharmaceuticals Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=46bda1db-c2eb-461a-bcd0-dfdb6c7f542d), label version 2025-03-18; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-clobetasol_propionate-1 -->
 
 ## Safety Considerations
 
@@ -104,11 +136,13 @@ The prediction has a high model score (0.9946) but no supporting trials or publi
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action text is not available in the data compiled for this report; t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Clobetasol Propionate (Emollient) (clobetasol propionate) prescribing information, The J. Molner Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=26ccb1d8-c466-e238-e063-6394a90a0069) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: clobetasol propionate prescribing information, Alembic Pharmaceuticals Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=46bda1db-c2eb-461a-bcd0-dfdb6c7f542d) |
+| 2026-12-24 | Registered trials for the predicted indications listed (5 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

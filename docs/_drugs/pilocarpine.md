@@ -86,6 +86,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-pilocarpine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for pilocarpine (listed in the United States as pilocarpine hydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "In a multiple-dose pharmacokinetic study in male volunteers following 2 days of 5 mg or 10 mg of oral pilocarpine hydrochloride tablets given at 8 a.m., noontime, and 6 p.m., the mean elimination half-life was 0.76 hours for the 5 mg dose and 1.35 hours for the 10 mg dose. T max values were 1.25 hours and 0.85 hours. C max values were 15 ng/mL and 41 ng/mL. The AUC trapezoidal values were 33 h (ng/mL) and 108 h(ng/mL), respectively, for the 5 mg and 10 mg doses following the last 6-hour dose." |
+
+Source: [DailyMed: pilocarpine hydrochloride prescribing information, Amneal Pharmaceuticals NY LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6272ccac-b543-404d-9938-8583bb59ed2c), label version 2026-04-15; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-pilocarpine-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (from knowledge-graph disease associations, not label text)**: The following conditions are linked to pilocarpine as contraindications:
@@ -96,6 +110,18 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 - **Drug Interactions**: The interaction query returned only pharmacological target data, not drug–drug interactions. Pilocarpine acts on the muscarinic receptors M1, M2, M3, M4 and M5 (CHRM1–CHRM5). Concomitant anticholinergic or other muscarinic drugs could therefore plausibly interact, but this has not been confirmed by the data.
 
 Package insert warnings and contraindications were not available, so please refer to the package insert for full safety information.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: pilocarpine hydrochloride prescribing information, Amneal Pharmaceuticals NY LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6272ccac-b543-404d-9938-8583bb59ed2c) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

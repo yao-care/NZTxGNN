@@ -83,6 +83,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-rifaximin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for rifaximin. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "In healthy subjects, the mean time to reach peak rifaximin plasma concentrations was about an hour and the mean C max ranged 2.4 to 4 ng/mL after a single dose and multiple doses of XIFAXAN 550 mg. Travelers’ Diarrhea Systemic absorption of XIFAXAN (200 mg three times daily) was evaluated in 13 subjects challenged with shigellosis on Days 1 and 3 of a three-day course of treatment." |
+| Distribution | "Rifaximin is moderately bound to human plasma proteins. In vivo, the mean protein binding ratio was 67.5% in healthy subjects and 62% in patients with hepatic impairment when XIFAXAN was administered." |
+| Elimination | "The mean half-life of rifaximin in healthy subjects at steady-state was 5.6 hours and was 6 hours in IBS-D patients." |
+| Metabolism | "In an in vitro study, rifaximin was metabolized mainly by CYP3A4. Rifaximin accounted for 18% of radioactivity in plasma suggesting that the absorbed rifaximin undergoes extensive metabolism." |
+| Excretion | "In a mass balance study, after administration of 400 mg 14 C-rifaximin orally to healthy volunteers, of the 96.94% total recovery, 96.62% of the administered radioactivity was recovered in feces mostly as the unchanged drug and 0.32% was recovered in urine mostly as metabolites with 0.03% as the unchanged drug." |
+
+Source: [DailyMed: Xifaxan (rifaximin) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7afafa63-3236-4212-9589-045db6b01c0b), label version 2026-11-20; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-rifaximin-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindications** (from disease-level graph data, not label text): Clostridium difficile colitis; perinatal necrotizing enterocolitis.
@@ -128,6 +146,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "The product is also no longer licensed in New Zealand" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "the cancelled licence status and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data are not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xifaxan (rifaximin) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7afafa63-3236-4212-9589-045db6b01c0b) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Xifaxan (rifaximin) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7afafa63-3236-4212-9589-045db6b01c0b) |
 
 <!-- review:end log -->
 

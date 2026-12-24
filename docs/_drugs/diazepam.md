@@ -91,6 +91,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-diazepam-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for diazepam. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "After oral administration >90% of diazepam is absorbed and the average time to achieve peak plasma concentrations is 1 to 1.5 hours with a range of 0.25 to 2.5 hours. Following daily dosing, diazepam levels reach a steady state within approximately 5 days and desmethyl diazepam levels reach a steady state within approximately 10 days." |
+| Distribution | "Diazepam and its metabolites are highly bound to plasma proteins (diazepam 98%). The volume of distribution at steady-state is 0.8 to 1.0 L/kg." |
+| Metabolism | "Oxidation of diazepam is mediated by cytochrome P450 isozymes; formation of desmethyl-diazepam mainly by CYP2C19 and CYP3A and 3-hydroxy-diazepam (temazepam) and oxazepam by CYP3A." |
+| Excretion | "Diazepam and its metabolites are excreted mainly in the urine, predominantly as their glucuronide conjugates. The clearance of diazepam is 20 to 30 mL/min in young adults." |
+
+Source: [DailyMed: diazepam prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9e85abed-1a8b-4762-a31f-f2c7f196b8af), label version 2026-10-01; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-diazepam-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions are recorded. Examples:
@@ -118,11 +135,12 @@ The mechanism is plausible and one double-blind trial exists, but it is a 1981 c
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Valium (diazepam) prescribing information, Waylis Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=260e2041-2bb3-482f-850e-b5d47a7bdbe6) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: diazepam prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9e85abed-1a8b-4762-a31f-f2c7f196b8af) |
 
 <!-- review:end log -->
 

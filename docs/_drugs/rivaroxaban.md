@@ -74,6 +74,20 @@ Other predictions in the data (gout, HIV infection, brachydactyly-syndactyly syn
 
 Currently no related clinical trials registered for rheumatoid arthritis.
 
+<!-- review:begin nz-ct-20261224-rivaroxaban-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name rivaroxaban and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| HIV infectious disease | [NCT00786422](https://clinicaltrials.gov/study/NCT00786422) | Phase 2 | Completed | 25 | 2009-05 | 2011-06 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-rivaroxaban-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -96,6 +110,23 @@ Currently no related clinical trials registered for rheumatoid arthritis.
 Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). These are not Medsafe licences, and Medsafe licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin nz-pk-20261224-rivaroxaban-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for rivaroxaban. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "The absolute bioavailability of rivaroxaban is dose-dependent. For the 2.5 mg and 10 mg dose, it is estimated to be 80% to 100% and is not affected by food." |
+| Distribution | "Protein binding of rivaroxaban in human plasma is approximately 92% to 95%, with albumin being the main binding component. The steady-state volume of distribution in healthy subjects is approximately 50 L." |
+| Metabolism | "Approximately 51% of an orally administered [ 14 C]-rivaroxaban dose was recovered as inactive metabolites in urine (30%) and feces (21%). Oxidative degradation catalyzed by CYP3A4/5 and CYP2J2 and hydrolysis are the major sites of biotransformation." |
+| Excretion | "In a Phase 1 study, following the administration of [ 14 C]-rivaroxaban, approximately one-third (36%) was recovered as unchanged drug in the urine and 7% was recovered as unchanged drug in feces. Unchanged drug is excreted into urine, mainly via active tubular secretion and to a lesser extent via glomerular filtration (approximate 5:1 ratio)." |
+
+Source: [DailyMed: rivaroxaban prescribing information, Alembic Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e62f23c6-89f2-4179-95dc-5732401b3f93), label version 2026-04-15; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-rivaroxaban-1 -->
 
 ## Safety Considerations
 
@@ -144,6 +175,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "with all three licences valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "and the approved indications from the licence records , where all 3 licences are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xarelto (rivaroxaban) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: rivaroxaban prescribing information, Alembic Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e62f23c6-89f2-4179-95dc-5732401b3f93) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

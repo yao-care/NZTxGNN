@@ -93,6 +93,21 @@ Not listed on the Pharmac Pharmaceutical Schedule (Community Medicines) used for
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-ketoprofen-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for ketoprofen. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Ketoprofen capsules are rapidly and well-absorbed, with peak plasma levels occurring within 0.5 to 2 hours. Ketoprofen extended-release capsules are also well-absorbed from this dosage form, although an observable increase in plasma levels does not occur until approximately 2 to 3 hours after taking the formulation." |
+| Elimination | "The plasma clearance of ketoprofen is approximately 0.08 L/kg/h with a V d of 0.1 L/kg after IV administration. The elimination half‑life of ketoprofen has been reported to be 2.05 ± 0.58 h (Mean ± S.D.) following IV administration, from 2 to 4 h following administration of ketoprofen capsules, and 5.4 ± 2.2 h after administration of ketoprofen 200 mg extended-release capsules." |
+
+Source: [DailyMed: ketoprofen prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=198a4140-f4c0-4478-9157-ee1d68d0bb96), label version 2024-07-15; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-ketoprofen-1 -->
+
 ## Safety Considerations
 
 - **Contraindications and cautions suggested by the knowledge graph** (not taken from label text): hypertension and hypertensive disorders, liver failure, kidney disease, active peptic ulcer disease, blood coagulation disease, myocardial infarction and coronary thrombosis, cardiovascular and heart disease, hemoglobinopathy, and pyoureter.
@@ -139,6 +154,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-10-31 | Removed: "There are no clinical trials or publications, no plausible mechanistic link to the GDF5/BMP pathway, and the only New Zealand licence has be" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism of action data is not currently available for ketoprofen" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Orudis (ketoprofen) prescribing information, Allegis Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=47d0b808-7142-c7a9-e063-6394a90a6e0d) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: ketoprofen prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=198a4140-f4c0-4478-9157-ee1d68d0bb96) |
 
 <!-- review:end log -->
 

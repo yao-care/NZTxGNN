@@ -96,6 +96,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-cyclosporine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for cyclosporine. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Cyclosporine [MODIFIED] has increased bioavailability compared to Sandimmune® (cyclosporine). The absolute bioavailability of cyclosporine administered as Sandimmune® is dependent on the patient population, estimated to be less than 10% in liver transplant patients and as great as 89% in some renal transplant patients." |
+| Metabolism | "Cyclosporine is extensively metabolized by the cytochrome P-450 3A enzyme system in the liver, and to a lesser degree in the gastrointestinal tract, and the kidney. The metabolism of cyclosporine can be altered by the coadministration of a variety of agents." |
+| Excretion | "Only 0.1% of a cyclosporine dose is excreted unchanged in the urine. Elimination is primarily biliary with only 6% of the dose (parent drug and metabolites) excreted in the urine." |
+
+Source: [DailyMed: cyclosporine prescribing information, Dr. Reddy's Laboratories Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=64ec430a-e930-145c-e766-13fb49b64644), label version 2024-06-03; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-cyclosporine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: Pharmacology data show that cyclosporine interacts with several transporters and proteins, including ABCG2, OATP1B1 (SLCO1B1), OATP1B3 (SLCO1B3), the sodium/bile acid cotransporter SLC10A1, FPR1, and the cyclophilins PPIA and PPID. These point to a potential for transporter-mediated interactions with co-administered drugs. They are not graded interaction levels.
@@ -120,11 +136,12 @@ There are no clinical trials, and the only publication is about stem cell transp
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism of action data is not currently available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cyclosporine, Modfied (cyclosporine) prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5baaf78c-90f6-abcf-52c8-814490f3cf9f) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: cyclosporine prescribing information, Dr. Reddy's Laboratories Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=64ec430a-e930-145c-e766-13fb49b64644) |
 
 <!-- review:end log -->
 

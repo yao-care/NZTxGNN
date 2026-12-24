@@ -91,6 +91,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Monitoring Items | Please refer to the package insert warnings and precautions (typically blood counts, liver and renal function) |
 | Handling Protection | Handle according to cytotoxic drug handling regulations |
 
+<!-- review:begin nz-pk-20261224-trastuzumab_deruxtecan-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for trastuzumab deruxtecan (listed in the United States as fam-trastuzumab deruxtecan-nxki). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "The estimated volume of distribution of the central compartment (Vc) of fam-trastuzumab deruxtecan-nxki is 2.7 L (% CV 16%). DXd plasma protein binding is approximately 97% and the blood-to-plasma ratio is approximately 0.6 in vitro." |
+| Elimination | "The median elimination half-life of fam-trastuzumab deruxtecan-nxki is 5.4 to 5.7 days. The estimated systemic clearance of fam-trastuzumab deruxtecan-nxki is 0.4 L/day (24%)." |
+| Metabolism | "The monoclonal antibody is expected to be degraded into small peptides and amino acids via catabolic pathways. DXd is primarily metabolized by CYP3A4." |
+
+Source: [DailyMed: Enhertu (fam-trastuzumab deruxtecan-nxki) prescribing information, Daiichi Sankyo Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7e67e73e-ddf4-4e4d-8b50-09d7514910b6), label version 2026-05-15; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-trastuzumab_deruxtecan-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screening found 42 interacting drugs. Examples of the Major-level interactions shown are:
@@ -125,11 +141,12 @@ The prediction is supported only by the model score (L5). There are no clinical 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Enhertu (fam-trastuzumab deruxtecan-nxki) prescribing information, Daiichi Sankyo Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7e67e73e-ddf4-4e4d-8b50-09d7514910b6) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Elimination, Metabolism), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Enhertu (fam-trastuzumab deruxtecan-nxki) prescribing information, Daiichi Sankyo Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7e67e73e-ddf4-4e4d-8b50-09d7514910b6) |
 
 <!-- review:end log -->
 

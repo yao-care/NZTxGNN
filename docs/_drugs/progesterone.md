@@ -94,6 +94,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-progesterone-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for progesterone. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "After oral administration of progesterone as a micronized soft-gelatin capsule formulation, maximum serum concentrations were attained within 3 hours. The absolute bioavailability of micronized progesterone is not known." |
+| Metabolism | "Progesterone is metabolized primarily by the liver largely to pregnanediols and pregnanolones. Pregnanediols and pregnanolones are conjugated in the liver to glucuronide and sulfate metabolites." |
+| Excretion | "The glucuronide and sulfate conjugates of pregnanediol and pregnanolone are excreted in the bile and urine. Progesterone metabolites are eliminated mainly by the kidneys." |
+
+Source: [DailyMed: progesterone prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=947ebb7c-492b-4b83-aa1c-81e282df6421), label version 2026-12-01; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-progesterone-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions:** The interaction records compiled for this report list 100 interacting drugs. All 20 entries reviewed are rated Moderate. Most are glucose-lowering agents:
@@ -130,6 +146,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-10-31 | Removed: "Its only New Zealand licence is cancelled" | No longer present after the report was regenerated (2026-11-12: the report was regenerated in 2026-11 and no longer contains this statement; was: Corrected) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Progesterone Vaginal Insert (progesterone) prescribing information, XIROMED, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=473ab609-5b9e-3cb8-68d5-4a459a2ea6c1) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: progesterone prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=947ebb7c-492b-4b83-aa1c-81e282df6421) |
 
 <!-- review:end log -->
 

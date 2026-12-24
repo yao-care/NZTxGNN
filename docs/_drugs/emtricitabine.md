@@ -94,6 +94,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-emtricitabine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for emtricitabine. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Emtricitabine is rapidly and extensively absorbed following oral administration, with peak plasma concentrations occurring at 1 to 2 hours postdose." |
+| Distribution | "In vitro binding of FTC to human plasma proteins was less than 4% and independent of concentration over the range of 0.02 to 200 mcg/mL. At peak plasma concentration, the mean plasma to blood drug concentration ratio was ~1.0 and the mean semen to plasma drug concentration ratio was ~4.0." |
+| Metabolism | "Following administration of radiolabelled FTC, complete recovery of the dose was achieved in urine (~86%) and feces (~14%). Thirteen percent (13%) of the dose was recovered in urine as three putative metabolites." |
+| Elimination | "The plasma FTC half-life is approximately 10 hours. The renal clearance of FTC is greater than the estimated creatinine clearance, suggesting elimination by both glomerular filtration and active tubular secretion." |
+
+Source: [DailyMed: emtricitabine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cdfb7868-3eba-46e1-a286-ca40760fd98d), label version 2024-02-07; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-emtricitabine-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related associations (from a knowledge graph, not label text)**: The knowledge graph links emtricitabine to a number of conditions, including liver failure, liver disease, kidney disease, chronic hepatitis B and C virus infection, lactic acidosis, Fanconi renotubular syndrome, hypophosphatemia, osteomalacia, rickets, fatty liver disease and non-alcoholic steatohepatitis, long QT syndrome, torsades de pointes, epilepsy, and several psychiatric disorders. These are not confirmed label contraindications and should be verified against the official product information.
@@ -120,11 +137,12 @@ The predicted indication is a veterinary disease with no clinical trials and a s
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Emtriva (emtricitabine) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d6599395-3944-44f9-97f2-e0424c6b6a1f) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: emtricitabine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cdfb7868-3eba-46e1-a286-ca40760fd98d) |
 
 <!-- review:end log -->
 

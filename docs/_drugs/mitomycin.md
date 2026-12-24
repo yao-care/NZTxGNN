@@ -100,6 +100,21 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Monitoring Items | Complete blood count with platelets, renal function, and signs of haemolytic-uraemic syndrome |
 | Handling Protection | Must follow cytotoxic drug handling regulations |
 
+<!-- review:begin nz-pk-20261224-mitomycin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for mitomycin. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Elimination | "Following instillation into the pyelocalyceal system, JELMYTO forms a semisolid gel which dissolves from normal kidney urine flow releasing mitomycin for up to 4 to 6 hours. Mitomycin is eliminated unchanged in the urine." |
+| Metabolism | "Mitomycin is metabolized primarily in the liver, but metabolism occurs in other tissues as well. It is believed that the rate of clearance is inversely proportional to the maximal serum concentration because of saturation of the degradative pathways." |
+
+Source: [DailyMed: Jelmyto (mitomycin) prescribing information, UroGen Pharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3d3d5053-5427-4a68-a40b-edb60699521e), label version 2025-07-09; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-mitomycin-1 -->
+
 ## Safety Considerations
 
 - **Disease-level cautions (knowledge graph, not label text)**: Kidney disease, thrombocytopenia, blood coagulation disease, anaemia (including macrocytic anaemia), leukopenia, haemolytic-uraemic syndrome (including the typical form), congestive heart failure and heart failure, stomatitis, and pyoureter.
@@ -129,11 +144,12 @@ The prediction rests on a model score alone (L5), with no trials or direct liter
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Mutamycin (mitomycin) prescribing information, Accord BioPharma Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cbf0f6ba-3a53-4791-9a85-5c6b271eeb8e) |
+| 2026-12-24 | Pharmacokinetics section added (Elimination, Metabolism), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Jelmyto (mitomycin) prescribing information, UroGen Pharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3d3d5053-5427-4a68-a40b-edb60699521e) |
 
 <!-- review:end log -->
 

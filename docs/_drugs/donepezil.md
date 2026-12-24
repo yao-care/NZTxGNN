@@ -113,6 +113,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-donepezil-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for donepezil (listed in the United States as donepezil hydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "Pharmacokinetics of donepezil are linear over a dose range of 1-10 mg given once daily. The rate and extent of absorption of donepezil hydrochloride tablets are not influenced by food. Based on population pharmacokinetic analysis of plasma donepezil concentrations measured in patients with Alzheimer's disease, following oral dosing, peak plasma concentration is achieved for donepezil hydrochloride 23 mg tablets in approximately 8 hours, compared with 3 hours for donepezil hydrochloride 10 mg tablets. Peak plasma concentrations were about 2-fold higher for donepezil hydrochloride 23 mg tablets than donepezil hydrochloride 10 mg tablets." |
+
+Source: [DailyMed: donepezil hydrochloride prescribing information, Unichem Pharmaceuticals (USA), Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1a8906ce-96dc-4bc8-81c1-5db67a187aac), label version 2025-12-19; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-donepezil-1 -->
+
 ## Safety Considerations
 
 - **Contraindications and cautions flagged in the knowledge graph** (not taken from package insert text): epilepsy, asthma (including intrinsic and allergic asthma), bladder neck obstruction, active peptic ulcer disease, sick sinus syndrome (including the familial form), and atrioventricular block.
@@ -158,6 +172,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Both New Zealand licences are cancelled, so there is currently no marketed product in the country" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "since the existing licences are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Aricept (donepezil hydrochloride) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98e451e1-e4d7-4439-a675-c5457ba20975) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: donepezil hydrochloride prescribing information, Unichem Pharmaceuticals (USA), Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1a8906ce-96dc-4bc8-81c1-5db67a187aac) |
 
 <!-- review:end log -->
 

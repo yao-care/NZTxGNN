@@ -109,6 +109,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-insulin_aspart-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for insulin aspart. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption and Bioavailability | "In studies in healthy volunteers (total n=107) and patients with type 1 diabetes (total n=40), the median time to maximum concentration of Insulin Aspart in these trials was 40 to 50 minutes versus 80 to 120 minutes, for regular human insulin respectively. The relative bioavailability of Insulin Aspart (0.15 units/kg) compared to regular human insulin indicates that the two insulins are absorbed to a similar extent." |
+| Distribution | "Insulin aspart has a low binding affinity to plasma proteins (&lt;10%), similar to that seen with regular human insulin." |
+| Metabolism and Elimination | "In a randomized, double-blind, crossover study 17 healthy Caucasian male subjects between 18 and 40 years of age received an intravenous infusion of either Insulin Aspart or regular human insulin at 1.5 mU/kg/min for 120 minutes. The mean insulin clearance was similar for the two groups with mean values of 1.2 L/h/kg for the Insulin Aspart group and 1.2 L/h/kg for the regular human insulin group." |
+
+Source: [DailyMed: insulin aspart prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c3e4c46e-5211-4f05-b7ab-1e9ad270876b), label version 2024-09-11; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-insulin_aspart-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information. No warnings, contraindications or drug interaction records were found in the compiled data. Hypoglycaemia monitoring is the key guardrail for any insulin therapy, and repeated injection at the same site is a recognised cause of localised lipodystrophy.
@@ -130,11 +146,12 @@ Multiple completed Phase 3 trials and systematic reviews support insulin aspart 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism of action data is not currently available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Novolog Mix 70/30 (insulin aspart) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=66da64f7-ca50-47d2-95fa-de37005eef85) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption and Bioavailability, Distribution, Metabolism and Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: insulin aspart prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c3e4c46e-5211-4f05-b7ab-1e9ad270876b) |
 
 <!-- review:end log -->
 

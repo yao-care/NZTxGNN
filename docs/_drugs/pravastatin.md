@@ -70,6 +70,30 @@ Other predictions in the data are weaker. HIV infection (0.9974) reflects manage
 |---------|------|------|------|---------|
 | [NCT03510715](https://clinicaltrials.gov/study/NCT03510715) | Phase 3 | Completed | 18 | Open-label study of alirocumab in children and adolescents (8–17 years) with homozygous FH, assessing LDL-C change at week 12. Pravastatin is not the investigational drug, so this gives no direct pravastatin evidence. |
 
+<!-- review:begin nz-ct-20261224-pravastatin-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name pravastatin and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| HIV infectious disease | [NCT00117494](https://clinicaltrials.gov/study/NCT00117494) | Phase 4 | Completed | 86 | 2005-10 | 2007-06 |
+| HIV infectious disease | [NCT00843661](https://clinicaltrials.gov/study/NCT00843661) | Phase 4 | Unknown | 60 | 2009-03 | 2012-07 |
+| HIV infectious disease | [NCT00227500](https://clinicaltrials.gov/study/NCT00227500) | Phase 4 | Completed | 40 | 2001-07 | 2004-10 |
+| HIV infectious disease | [NCT00630734](https://clinicaltrials.gov/study/NCT00630734) | Phase 4 | Completed | 32 | 2008-02 | 2010-09 |
+| HIV infectious disease | [NCT00006412](https://clinicaltrials.gov/study/NCT00006412) | Phase 3 | Completed | 630 | – | 2003-05 |
+| HIV infectious disease | [NCT00221754](https://clinicaltrials.gov/study/NCT00221754) | Phase 2 | Completed | 21 | 2003-03 | 2004-03 |
+| HIV infectious disease | [NCT02841774](https://clinicaltrials.gov/study/NCT02841774) | Phase 2 | Completed | 10 | 2016-11 | 2021-06 |
+| HIV infectious disease | [NCT00000941](https://clinicaltrials.gov/study/NCT00000941) | Phase 1 | Completed | 56 | – | 2002-03 |
+| HIV infectious disease | [NCT00017758](https://clinicaltrials.gov/study/NCT00017758) | Phase 1 | Completed | 56 | – | – |
+| HIV infectious disease | [NCT00665717](https://clinicaltrials.gov/study/NCT00665717) | Phase 1 | Completed | 24 | 2008-05 | 2008-10 |
+| HIV infectious disease | [NCT04425902](https://clinicaltrials.gov/study/NCT04425902) | Phase 1 | Completed | 20 | 2020-12-16 | 2021-03-10 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 11 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-pravastatin-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -97,6 +121,22 @@ Other predictions in the data are weaker. HIV infection (0.9974) reflects manage
 Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). These are not Medsafe licences, and Medsafe licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin nz-pk-20261224-pravastatin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for pravastatin (listed in the United States as pravastatin sodium). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Pravastatin sodium is administered orally in the active form. Peak plasma pravastatin concentrations occurred 1 to 1.5 hours upon oral administration." |
+| Distribution | "Approximately 50% of the circulating drug is bound to plasma proteins." |
+| Excretion | "Approximately 20% of a radiolabeled oral dose is excreted in urine and 70% in the feces. After intravenous administration of radiolabeled pravastatin to normal volunteers, approximately 47% of total body clearance was via renal excretion and 53% by non-renal routes (i.e., biliary excretion and biotransformation)." |
+
+Source: [DailyMed: pravastatin sodium prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4015f184-b57e-4d32-9cef-15c6e1cefe24), label version 2025-05-28; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-pravastatin-1 -->
 
 ## Safety Considerations
 
@@ -136,6 +176,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "Clarification of the regulatory status given the cancelled licences" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism of action data is not currently available from the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: pravastatin sodium prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=be592e98-8a17-4c18-99b8-0f3a67000e2d) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: pravastatin sodium prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4015f184-b57e-4d32-9cef-15c6e1cefe24) |
+| 2026-12-24 | Registered trials for the predicted indications listed (11 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

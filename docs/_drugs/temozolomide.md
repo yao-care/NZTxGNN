@@ -111,6 +111,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Emetogenicity Classification | Please refer to the package insert warnings and precautions |
 | Handling Protection | Follow cytotoxic drug handling regulations |
 
+<!-- review:begin nz-pk-20261224-temozolomide-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for temozolomide. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "The median Tmax is 1 hour." |
+| Distribution | "Temozolomide has a mean apparent volume of distribution of 0.4 L/kg (%CV = 13%). The mean percent bound of drug-related total radioactivity is 15%." |
+| Elimination | "Clearance of temozolomide is about 5.5 L/hr/m 2 and the mean elimination half-life is 1.8 hours." |
+| Metabolism | "Temozolomide is spontaneously hydrolyzed at physiologic pH to the active species, MTIC and to temozolomide acid metabolite. MTIC is further hydrolyzed to 5-amino-imidazole-4-carboxamide (AIC), which is known to be an intermediate in purine and nucleic acid biosynthesis, and to methylhydrazine, which is believed to be the active alkylating species." |
+| Excretion | "About 38% of the administered temozolomide total radioactive dose is recovered over 7 days: 38% in urine and 0.8% in feces. The majority of the recovery of radioactivity in urine is unchanged temozolomide (6%), AIC (12%), temozolomide acid metabolite (2.3%), and unidentified polar metabolite(s) (17%)." |
+
+Source: [DailyMed: temozolomide prescribing information, Ascend Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33d67bce-38ae-45fc-a858-d51167b0ecfd), label version 2025-01-09; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-temozolomide-1 -->
+
 ## Safety Considerations
 
 - **Relations recorded in the knowledge graph (not label text)**: liver failure, thrombocytopenia, neutropenia, agranulocytosis, anaemia, macrocytic anaemia, pneumocystosis, pancytopenia, lymphopenia, myelodysplastic syndrome, idiopathic aplastic anaemia, aplastic anaemia. These are not confirmed by the New Zealand package insert.
@@ -141,6 +159,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "There are 8 valid single-ingredient licences in total; the table shows the first 5" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Temodar (temozolomide) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=046a9011-3911-4d3f-a15f-fbb56d5aad56) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: temozolomide prescribing information, Ascend Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33d67bce-38ae-45fc-a858-d51167b0ecfd) |
 
 <!-- review:end log -->
 

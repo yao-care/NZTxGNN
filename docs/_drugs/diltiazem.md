@@ -84,6 +84,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-diltiazem-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for diltiazem (listed in the United States as diltiazem hydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "Diltiazem is well absorbed from the gastrointestinal tract and is subject to an extensive first-pass effect, giving an absolute bioavailability (compared to intravenous administration) of about 40%. Diltiazem undergoes extensive metabolism in which only 2% to 4% of the unchanged drug appears in the urine. Drugs that induce or inhibit hepatic microsomal enzymes may alter diltiazem disposition." |
+
+Source: [DailyMed: diltiazem hydrochloride prescribing information, Cipla USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bce61158-201d-458c-be0c-9bdd2d3a0bec), label version 2026-03-01; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-diltiazem-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (from the knowledge graph, not from label text)**: the knowledge graph links diltiazem to the following conditions as contraindications:
@@ -96,6 +110,18 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 - **Drug Interactions**: the interaction query completed, but the 10 returned records are pharmacological target-binding entries, not clinical drug-drug interactions. They cover 5-HT3A, Cav1.1–1.4 calcium channels, and Kv1.1, 1.2, 1.5, 1.7 and 3.1 potassium channels, across several species. No clinically graded interaction data are available.
 
 For label-based warnings and contraindications, please refer to the package insert.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: diltiazem hydrochloride prescribing information, Cipla USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bce61158-201d-458c-be0c-9bdd2d3a0bec) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

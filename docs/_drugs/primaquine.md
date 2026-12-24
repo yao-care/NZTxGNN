@@ -73,6 +73,21 @@ Currently no related clinical trials registered.
 
 ---
 
+<!-- review:begin nz-ct-20261224-primaquine-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name primaquine and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| pneumocystosis | [NCT00000640](https://clinicaltrials.gov/study/NCT00000640) | Phase 3 | Completed | 290 | – | 1994-09 |
+| pneumocystosis | [NCT00000717](https://clinicaltrials.gov/study/NCT00000717) | Not applicable | Completed | 50 | – | 1991-11 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 2 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-primaquine-1 -->
+
 ## Literature Evidence
 
 Currently no related literature available.
@@ -101,6 +116,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin nz-pk-20261224-primaquine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for primaquine (listed in the United States as primaquine phosphate). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "Following single oral dosing, the C max and AUC of primaquine increase approximately dose-proportionally over a primaquine base dose range of 15 mg to 45 mg (3 times the approved dose). The pharmacokinetic parameters and properties of primaquine and carboxyprimaquine (main circulating metabolite not expected to be active) in patients with P. vivax malaria following Oral Administration of Primaquine phosphate Tablets are provided in TABLE 1." |
+
+Source: [DailyMed: primaquine phosphate prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1bfbf4ae-81b8-4160-a00d-6322aadd4b59), label version 2026-02-11; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-primaquine-1 -->
 
 ## Safety Considerations
 
@@ -147,6 +176,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Both authorizations are cancelled, so no primaquine product is currently authorized in New Zealand" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "A plan for G6PD screening and a regulatory pathway, given that the drug is marketed with 2 valid New Zealand authorizations out of 2" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: primaquine phosphate prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1bfbf4ae-81b8-4160-a00d-6322aadd4b59) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: primaquine phosphate prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1bfbf4ae-81b8-4160-a00d-6322aadd4b59) |
+| 2026-12-24 | Registered trials for the predicted indications listed (2 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

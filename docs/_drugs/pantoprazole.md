@@ -111,6 +111,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-pantoprazole-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for pantoprazole. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "After administration of a single or multiple oral 40 mg doses of Pantoprazole Sodium Delayed-Release Tablets, the peak plasma concentration of pantoprazole was achieved in approximately 2.5 hours, and C max was 2.5 mcg/mL. Pantoprazole undergoes little first-pass metabolism, resulting in an absolute bioavailability of approximately 77%." |
+| Distribution | "The apparent volume of distribution of pantoprazole is approximately 11 to 23.6 L, distributing mainly in extracellular fluid. The serum protein binding of pantoprazole is about 98%, primarily to albumin." |
+| Metabolism | "Pantoprazole is extensively metabolized in the liver through the cytochrome P450 (CYP) system. Pantoprazole metabolism is independent of the route of administration (intravenous or oral)." |
+| Elimination | "After a single oral or intravenous dose of 14 C-labeled pantoprazole to healthy, normal metabolizer volunteers, approximately 71% of the dose was excreted in the urine, with 18% excreted in the feces through biliary excretion. There was no renal excretion of unchanged pantoprazole." |
+
+Source: [DailyMed: Pantoprazole Sodium (pantoprazole) prescribing information, Proficient Rx LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=50a278de-bd16-417c-a741-81bfe0d745f2), label version 2024-07-01; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-pantoprazole-1 -->
+
 ## Safety Considerations
 
 - **Disease associations flagged in the knowledge graph (not label text):** osteoporosis, postmenopausal osteoporosis, bone fracture and pernicious anaemia are listed as contraindication-type associations.
@@ -141,11 +158,12 @@ Active peptic ulcer disease is an established, on-label use of pantoprazole. It 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Protonix I.V. (pantoprazole sodium) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3cde88e6-28f2-4cbe-8c3f-770b05cc0e1b) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Pantoprazole Sodium (pantoprazole) prescribing information, Proficient Rx LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=50a278de-bd16-417c-a741-81bfe0d745f2) |
 
 <!-- review:end log -->
 

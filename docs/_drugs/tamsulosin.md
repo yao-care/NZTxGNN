@@ -101,6 +101,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-tamsulosin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for tamsulosin (listed in the United States as tamsulosin hydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Absorption of tamsulosin hydrochloride from tamsulosin hydrochloride capsules, 0.4 mg is essentially complete ( > 90%) following oral administration under fasting conditions. Tamsulosin hydrochloride exhibits linear kinetics following single and multiple dosing, with achievement of steady-state concentrations by the fifth day of once-a-day dosing." |
+| Metabolism | "There is no enantiomeric bioconversion from tamsulosin hydrochloride [R(-) isomer] to the S(+) isomer in humans. Tamsulosin hydrochloride is extensively metabolized by cytochrome P450 enzymes in the liver and less than 10% of the dose is excreted in urine unchanged." |
+| Excretion | "On administration of the radiolabeled dose of tamsulosin hydrochloride to 4 healthy volunteers, 97% of the administered radioactivity was recovered, with urine (76%) representing the primary route of excretion compared to feces (21%) over 168 hours." |
+
+Source: [DailyMed: tamsulosin hydrochloride prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=85f3c911-474b-45bb-bdd3-089731390ea0), label version 2026-10-14; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-tamsulosin-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (from the knowledge graph, not label text)**: multiple system atrophy, postural orthostatic tachycardia syndrome, orthostatic hypotension, liver disease, gallbladder disease, priapism, and intraoperative floppy iris syndrome.
@@ -140,6 +156,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "the only New Zealand authorization has been cancelled, and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: tamsulosin hydrochloride prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f6b6aeab-bedd-4254-8811-4f65cf8a351f) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: tamsulosin hydrochloride prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=85f3c911-474b-45bb-bdd3-089731390ea0) |
 
 <!-- review:end log -->
 

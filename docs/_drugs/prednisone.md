@@ -108,6 +108,21 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-prednisone-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for prednisone. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Prednisone is released from prednisone delayed-release tablets when taken with food approximately 4 hours after oral ingestion. This causes a delay in the time until peak plasma concentrations (T max ) are achieved." |
+| Excretion | "The terminal half-life of both prednisone and prednisolone from the administration of prednisone delayed-release tablets was 2-3 hours, which is comparable to that from the IR formulation. Special Populations The effects of gender, age, renal impairment, and hepatic impairment on the pharmacokinetics of prednisone or prednisolone after administration of prednisone delayed-release tablets have not been evaluated." |
+
+Source: [DailyMed: Prednisone Delayed Release (prednisone) prescribing information, Dr. Reddys Laboratories Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=01bdc479-1f1f-af94-837c-12e7e861321a), label version 2026-09-23; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-prednisone-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction query returned 100 interacting drugs. The first 20 reviewed include:
@@ -150,6 +165,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "All four licences are valid single-ingredient products" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Prednisone Delayed Release (prednisone) prescribing information, Dr. Reddys Laboratories Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=01bdc479-1f1f-af94-837c-12e7e861321a) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Prednisone Delayed Release (prednisone) prescribing information, Dr. Reddys Laboratories Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=01bdc479-1f1f-af94-837c-12e7e861321a) |
 
 <!-- review:end log -->
 

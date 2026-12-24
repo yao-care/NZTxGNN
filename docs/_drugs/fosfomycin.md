@@ -93,6 +93,20 @@ It is an oral formulation.
 
 <!-- review:end nz-lic-20261106-fosfomycin-1 -->
 
+<!-- review:begin nz-pk-20261224-fosfomycin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for fosfomycin (listed in the United States as fosfomycin disodium). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Excretion | "Urine: 70% of dose is excreted unchanged at 12 hours; 74-80% of dose is excreted unchanged at 48 hours Specific Populations No clinically significant differences in the pharmacokinetics of fosfomycin based on sex, body weight/body surface area, race/ethnicity or age (18 to 89 years of age, when adjusted for renal function) were identified." |
+
+Source: [DailyMed: Contepo (fosfomycin disodium) prescribing information, Meitheal Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=855574f2-39f8-43bc-a3d2-79dbb578cb94), label version 2025-11-04; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-fosfomycin-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-type relations in the knowledge graph** (not taken from label text): kidney disease, pyoureter, *Clostridium difficile* colitis and perinatal necrotizing enterocolitis.
@@ -126,6 +140,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "The only licence is a valid single-ingredient product" | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data for fosfomycin are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Contepo (fosfomycin disodium) prescribing information, Meitheal Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=855574f2-39f8-43bc-a3d2-79dbb578cb94) |
+| 2026-12-24 | Pharmacokinetics section added (Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Contepo (fosfomycin disodium) prescribing information, Meitheal Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=855574f2-39f8-43bc-a3d2-79dbb578cb94) |
 
 <!-- review:end log -->
 

@@ -81,6 +81,20 @@ The most relevant trials of the 33 retrieved are listed below. Many others are e
 | [NCT00244933](https://clinicaltrials.gov/study/NCT00244933) | Phase 2 | Completed | 19 | Gemcitabine plus genistein in metastatic breast cancer (small, biomarker-driven) |
 | [NCT07528768](https://clinicaltrials.gov/study/NCT07528768) | Phase 2 | Not yet recruiting | 750 | Gemcitabine vs paclitaxel in metastatic triple-negative breast cancer in women of African ancestry |
 
+<!-- review:begin nz-ct-20261224-gemcitabine-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name gemcitabine and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| endometrial mucinous adenocarcinoma | [NCT01652794](https://clinicaltrials.gov/study/NCT01652794) | Phase 1 | Completed | 12 | 2012-05 | 2015-03 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-gemcitabine-1 -->
+
 ## Literature Evidence
 
 No randomized controlled trial reports were retrieved. The literature consists mainly of reviews and early clinical studies.
@@ -120,6 +134,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Monitoring Items | Complete blood count with differential, liver and renal function |
 | Handling Protection | Must follow cytotoxic drug handling regulations |
 
+<!-- review:begin nz-pk-20261224-gemcitabine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for gemcitabine (listed in the United States as gemcitabine hydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "The volume of distribution was increased with infusion length. Volume of distribution of gemcitabine was 50 L/m 2 following infusions lasting &lt;70 minutes." |
+| Metabolism | "The active metabolite, gemcitabine triphosphate, can be extracted from peripheral blood mononuclear cells. The half-life of the terminal phase for gemcitabine triphosphate from mononuclear cells ranges from 1.7 to 19.4 hours." |
+| Excretion | "Gemcitabine disposition was studied in 5 patients who received a single 1000 mg/m 2 of radiolabeled drug as a 30-minute infusion. Within one week, 92% to 98% of the dose was recovered, almost entirely in the urine." |
+
+Source: [DailyMed: Gemcitabine (gemcitabine hydrochloride) prescribing information, Meitheal Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a5949d02-29eb-4626-ad35-b7614bb0fa95), label version 2026-12-03; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-gemcitabine-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (from the knowledge graph, not label text)**: kidney disease, liver disease, gallbladder disease, thrombocytopenia, leukopenia, anaemia (including macrocytic anaemia), infectious disease, interstitial lung disease, pyoureter, and haemolytic-uremic syndrome (including typical form).
@@ -145,11 +175,13 @@ Breast carcinoma is supported by a completed Phase 3 randomized trial of gemcita
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data are not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Avgemsi (gemcitabine) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e11eeff7-bcaf-4bf1-8da8-88138e01af84) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Gemcitabine (gemcitabine hydrochloride) prescribing information, Meitheal Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a5949d02-29eb-4626-ad35-b7614bb0fa95) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

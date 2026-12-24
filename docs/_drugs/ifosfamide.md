@@ -91,6 +91,31 @@ Selected Phase 3 trials supporting the rhabdomyosarcoma prediction (rank 7, scor
 | [NCT00002641](https://clinicaltrials.gov/study/NCT00002641) | Phase 3 | Completed | 350 | Adjuvant high-dose doxorubicin and ifosfamide with lenograstim in high-grade soft tissue sarcoma |
 | [NCT00025363](https://clinicaltrials.gov/study/NCT00025363) | Phase 2 | Completed | 150 | Randomized window study of irinotecan schedules with chemotherapy in relapsed rhabdomyosarcoma |
 
+<!-- review:begin nz-ct-20261224-ifosfamide-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name ifosfamide and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| female breast carcinoma | [NCT00026078](https://clinicaltrials.gov/study/NCT00026078) | Phase 2 | Unknown | 42 | 2001-03 | – |
+| female breast carcinoma | [NCT00006032](https://clinicaltrials.gov/study/NCT00006032) | Phase 2 | Terminated | N/A | 2000-03 | 2001-04 |
+| female breast carcinoma | [NCT00002854](https://clinicaltrials.gov/study/NCT00002854) | Phase 1 | Completed | 33 | 1994-12 | 2015-08 |
+| refractory cytopenia of childhood | [NCT00003597](https://clinicaltrials.gov/study/NCT00003597) | Phase 1 | Completed | 16 | 1998-11 | 2005-09 |
+| rhabdomyosarcoma (disease) | [NCT00003212](https://clinicaltrials.gov/study/NCT00003212) | Phase 3 | Completed | 780 | 1998-01 | – |
+| rhabdomyosarcoma (disease) | [NCT00061984](https://clinicaltrials.gov/study/NCT00061984) | Phase 3 | Completed | 455 | 2003-04 | 2012-07 |
+| rhabdomyosarcoma (disease) | [NCT00002641](https://clinicaltrials.gov/study/NCT00002641) | Phase 3 | Completed | 350 | 1995-02 | 2012-06 |
+| rhabdomyosarcoma (disease) | [NCT00003052](https://clinicaltrials.gov/study/NCT00003052) | Phase 3 | Completed | 340 | 1997-07 | 2010-06 |
+| rhabdomyosarcoma (disease) | [NCT02180867](https://clinicaltrials.gov/study/NCT02180867) | Phase 2/3 | Completed | 140 | 2014-08-12 | 2026-03-31 |
+| rhabdomyosarcoma (disease) | [NCT06277154](https://clinicaltrials.gov/study/NCT06277154) | Phase 2 | Recruiting | 148 | 2024-02-21 | 2027-02 |
+| rhabdomyosarcoma (disease) | [NCT06239272](https://clinicaltrials.gov/study/NCT06239272) | Phase 1/2 | Recruiting | 139 | 2024-03-27 | 2037-06 |
+| rhabdomyosarcoma (disease) | [NCT00003292](https://clinicaltrials.gov/study/NCT00003292) | Phase 2 | Terminated | 7 | 1998-07 | 2004-01 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 12 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-ifosfamide-1 -->
+
 ## Literature Evidence
 
 Publications for female breast carcinoma:
@@ -143,6 +168,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 Please refer to the package insert warnings and precautions for full details.
 
+<!-- review:begin nz-pk-20261224-ifosfamide-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for ifosfamide. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "Ifosfamide volume of distribution (Vd) approximates the total body water volume, suggesting that distribution takes place with minimal tissue binding. Following intravenous administration of 1.5 g/m 2 over 0.5 hours once daily for 5 days to 15 patients with neoplastic disease, the median Vd of ifosfamide was 0.64 L/kg on Day 1 and 0.72 L/kg on Day 5." |
+| Metabolism | "Ifosfamide is extensively metabolized in humans through two metabolic pathways: ring oxidation ('activation') to form the active metabolite, 4-hydroxy-ifosfamide and side-chain oxidation to form the inactive metabolites, 3-dechloro-ethylifosfamide or 2-dechloroethylifosfamide with liberation of the toxic metabolite, chloroacetaldehyde." |
+| Excretion | "After administration of doses of 5 g/m 2 of 14 C-labeled ifosfamide, from 70% to 86% of the dosed radioactivity was recovered in urine as metabolites, with about 61% of the dose excreted as parent compound. At doses of 1.6 to 2.4 g/m 2 only 12% to 18% of the dose was excreted in the urine as unchanged drug within 72 hours." |
+
+Source: [DailyMed: ifosfamide prescribing information, Meitheal Pharmaceutical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ee600728-df69-4e61-9c94-5ef3801b80ad), label version 2026-10-02; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-ifosfamide-1 -->
+
 ## Safety Considerations
 
 - **Contraindication signals from the knowledge graph** (drug-disease links, not label text): kidney disease, pyoureter, liver disease, gallbladder disease, thrombocytopenia, potassium deficiency disease, anaemia, macrocytic anaemia, hyperbilirubinaemia, hereditary hyperbilirubinaemia, Gilbert syndrome, renal tubular acidosis, leukopenia, and Fanconi renotubular syndrome.
@@ -182,6 +223,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Its New Zealand licences are all cancelled, and the licence records compiled for this report contain no approved-indication text" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "All three licences are valid, so ifosfamide is currently marketed with valid New Zealand authorization" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ifex (ifosfamide) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b7241707-7538-4d1a-91e7-3a25a91e0b9a) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: ifosfamide prescribing information, Meitheal Pharmaceutical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ee600728-df69-4e61-9c94-5ef3801b80ad) |
+| 2026-12-24 | Registered trials for the predicted indications listed (12 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

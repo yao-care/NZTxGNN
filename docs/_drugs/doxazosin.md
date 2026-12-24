@@ -83,6 +83,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-doxazosin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for doxazosin (listed in the United States as doxazosin mesylate). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Pharmacokinetic parameters describing absorption following 4 and 8 mg CARDURA XL daily doses are reported in Table 2 below. The relative bioavailability of CARDURA XL compared with doxazosin IR was 54% at the 4 mg dose and 59% for the 8 mg dose." |
+| Distribution | "At the plasma concentrations achieved by therapeutic doses, approximately 98% of the circulating drug is bound to plasma proteins." |
+| Metabolism | "Doxazosin is extensively metabolized in the liver. In vitro studies suggest that the primary pathway for elimination is via CYP 3A4; however, CYP 2D6 and CYP 2C9 metabolic pathways also exist to a lesser extent." |
+| Excretion | "In a study of two subjects administered radiolabeled doxazosin IR 2 mg orally and 1 mg intravenously on two separate occasions, approximately 63% of the dose was eliminated in the feces and 9% of the dose was found in the urine. On average, only 4.8% of the dose was excreted as unchanged drug in the feces and only a trace of the total radioactivity in the urine was attributed to unchanged drug." |
+
+Source: [DailyMed: Cardura Xl (doxazosin mesylate) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=355bcdce-0481-48ba-8ebd-2009106aaf77), label version 2023-05-15; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-doxazosin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction databases. The ones listed are mostly of moderate severity, including corticosteroids (hydrocortisone, prednisolone, prednisone, dexamethasone, betamethasone, budesonide, triamcinolone), opioids (morphine, opium), SGLT2 inhibitors (canagliflozin, dapagliflozin, empagliflozin, ertugliflozin), bupropion, clarithromycin, and cannabinoids (dronabinol, nabilone).
@@ -106,11 +123,12 @@ The only support is a small 1997 uncontrolled report in which half of the patien
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cardura (doxazosin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5e1f5e49-2da1-43ab-9795-228a8bcc5a82) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Cardura Xl (doxazosin mesylate) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=355bcdce-0481-48ba-8ebd-2009106aaf77) |
 
 <!-- review:end log -->
 

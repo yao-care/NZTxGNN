@@ -81,6 +81,20 @@ Other mesothelioma-related predictions have weaker support:
 | [NCT00996385](https://clinicaltrials.gov/study/NCT00996385) | Phase 2 | Unknown | 29 | Bortezomib plus oxaliplatin in previously treated pleural or peritoneal mesothelioma; two-stage, open-label. No confirmed results. |
 | [NCT07532902](https://clinicaltrials.gov/study/NCT07532902) | Phase 1 | Recruiting | 60 | Basket trial of BMS-986504 with standard-of-care therapy in MTAP-deleted solid tumours; oxaliplatin may only be background therapy. Low relevance. |
 
+<!-- review:begin nz-ct-20261224-oxaliplatin-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name oxaliplatin and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| malignant pleural mesothelioma | [NCT00859469](https://clinicaltrials.gov/study/NCT00859469) | Phase 2 | Completed | 29 | 2004-04 | 2013-03 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-oxaliplatin-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -122,6 +136,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Monitoring Items | Full blood count, liver and renal function; neurological assessment for peripheral neuropathy |
 | Handling Protection | Must follow cytotoxic drug handling regulations |
 
+<!-- review:begin nz-pk-20261224-oxaliplatin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for oxaliplatin. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "At the end of a 2-hour infusion of oxaliplatin for injection, approximately 15% of the administered platinum is present in the systemic circulation. The remaining 85% is rapidly distributed into tissues or eliminated in the urine." |
+| Metabolism | "Oxaliplatin undergoes rapid and extensive nonenzymatic biotransformation. There is no evidence of cytochrome P450-mediated metabolism in vitro." |
+| Elimination | "The major route of platinum elimination is renal excretion. At five days after a single 2-hour infusion of oxaliplatin for injection, urinary elimination accounted for about 54% of the platinum eliminated, with fecal excretion accounting for only about 2%." |
+
+Source: [DailyMed: oxaliplatin prescribing information, Gland Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d6178bc6-9dae-413f-8f47-de75d576c5b8), label version 2017-05-26; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-oxaliplatin-1 -->
+
 ## Safety Considerations
 
 - **Disease associations flagged in the knowledge graph** (not taken from label text): kidney disease, liver disease, gallbladder disease, peripheral nervous system disease, peripheral neuropathy, interstitial lung disease, pulmonary fibrosis, post-inflammatory pulmonary fibrosis, and pyoureter.
@@ -160,6 +190,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "5 of 5 licences are valid in this country, and no approved indication text is available" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "all 5 oxaliplatin licences are valid, and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: oxaliplatin prescribing information, Gland Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6f89dc3-a594-4b5b-8728-272e20c1ecb5) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: oxaliplatin prescribing information, Gland Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d6178bc6-9dae-413f-8f47-de75d576c5b8) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

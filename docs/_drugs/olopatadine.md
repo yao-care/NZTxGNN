@@ -83,6 +83,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 The only dosage form on record is an ophthalmic one (eye drops 0.1%), which fits an ocular indication.
 
+<!-- review:begin nz-pk-20261224-olopatadine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for olopatadine (listed in the United States as olopatadine hydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Healthy Subjects: Olopatadine was absorbed with individual peak plasma concentrations observed between 30 minutes and 1 hour after twice daily intranasal administration of olopatadine hydrochloride nasal solution (nasal spray). The mean ( ± SD) steady-state peak plasma concentration (C max ) of olopatadine was 16.0 ± 8.99 ng/mL." |
+| Distribution | "The protein binding of olopatadine was moderate at approximately 55% in human serum, and independent of drug concentration over the range of 0.1 to 1000 ng/mL. Olopatadine was bound predominately to human serum albumin." |
+| Elimination | "The plasma elimination half-life of olopatadine is 8 to 12 hours. Olopatadine is mainly eliminated through urinary excretion." |
+| Metabolism | "Olopatadine is not extensively metabolized. Based on plasma metabolite profiles following oral administration of [ 14 C] olopatadine, at least six minor metabolites circulate in human plasma." |
+
+Source: [DailyMed: olopatadine hydrochloride prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=272e8f56-ee4e-456f-ab98-3e40f657c630), label version 2024-05-10; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-olopatadine-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (from the knowledge graph, not label text)**: The TxGNN knowledge graph links olopatadine to contraindications in the following disease areas: lower respiratory tract disease, paranasal sinus disease, nasal cavity disease and upper respiratory tract disease. These should be verified against the product label before they are relied on.
@@ -121,6 +138,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "and the only New Zealand authorization has been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: olopatadine hydrochloride prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3aa27224-7b72-38eb-0c21-b8d73525ee85) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: olopatadine hydrochloride prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=272e8f56-ee4e-456f-ab98-3e40f657c630) |
 
 <!-- review:end log -->
 

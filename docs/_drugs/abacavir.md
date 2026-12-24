@@ -95,6 +95,24 @@ Licence-level details are provided separately by the site.
 
 <!-- review:end nz-lic-20261106-abacavir-1 -->
 
+<!-- review:begin nz-pk-20261224-abacavir-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for abacavir. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following oral administration, abacavir is rapidly absorbed and extensively distributed. The geometric mean absolute bioavailability of the tablet was 83%." |
+| Distribution | "The apparent volume of distribution after IV administration of abacavir was 0.86 ± 0.15 L per kg, suggesting that abacavir distributes into extravascular space. In 3 subjects, the CSF AUC (0-6 h) to plasma abacavir AUC (0-6 h) ratio ranged from 27% to 33%." |
+| Elimination | "In single-dose trials, the observed elimination half-life (t½) was 1.54 ± 0.63 hours. After intravenous administration, total clearance was 0.80 ± 0.24 L per hour per kg (mean ± SD)." |
+| Metabolism | "In humans, abacavir is not significantly metabolized by cytochrome P450 enzymes. The primary routes of elimination of abacavir are metabolism by alcohol dehydrogenase to form the 5¢-carboxylic acid and glucuronyl transferase to form the 5¢-glucuronide." |
+| Excretion | "Elimination of abacavir was quantified in a mass balance trial following administration of a 600-mg dose of 14 C-abacavir: 99% of the radioactivity was recovered, 1.2% was excreted in the urine as abacavir, 30% as the 5¢-carboxylic acid metabolite, 36% as the 5¢-glucuronide metabolite, and 15% as unidentified minor metabolites in the urine. Fecal elimination accounted for 16% of the dose." |
+
+Source: [DailyMed: abacavir prescribing information, Cipla USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0d791375-e311-41f9-87b8-940657e6318c), label version 2020-12-24; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-abacavir-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 93 interactions are recorded. Those with a stated severity are Moderate: naltrexone and orlistat. Other recorded interacting drugs, with severity not classified, include metformin, morphine, omeprazole, pantoprazole, lansoprazole, prednisone, hydrocortisone, vancomycin and amphotericin B.
@@ -126,6 +144,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "Abacavir is listed as marketed in New Zealand" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-12-01 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL4303288 (abacavir sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4303288) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: abacavir prescribing information, Cipla USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0d791375-e311-41f9-87b8-940657e6318c) |
 
 <!-- review:end log -->
 

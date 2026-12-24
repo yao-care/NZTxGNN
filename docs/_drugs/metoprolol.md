@@ -78,6 +78,22 @@ Other predictions in the same run were also reviewed. None has a direct study of
 
 Currently no related clinical trials registered for malignant hypertensive renal disease.
 
+<!-- review:begin nz-ct-20261224-metoprolol-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name metoprolol and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| chronic pulmonary heart disease | [NCT06825728](https://clinicaltrials.gov/study/NCT06825728) | Phase 4 | Not Yet Recruiting | 311 | 2025-02 | 2028-02 |
+| chronic pulmonary heart disease | [NCT00384566](https://clinicaltrials.gov/study/NCT00384566) | Phase 4 | Withdrawn | – | 2005-06 | 2008-04 |
+| chronic pulmonary heart disease | [NCT02587351](https://clinicaltrials.gov/study/NCT02587351) | Phase 3 | Terminated | 532 | 2016-05-01 | 2019-12-01 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 3 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-metoprolol-1 -->
+
 ## Literature Evidence
 
 Currently no related literature available for malignant hypertensive renal disease.
@@ -110,6 +126,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-metoprolol-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for metoprolol (listed in the United States as metoprolol succinate). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "Adults: In man, absorption of metoprolol is rapid and complete. Plasma levels following oral administration of conventional metoprolol tablets, however, approximate 50% of levels following intravenous administration, indicating about 50% first-pass metabolism. Metoprolol crosses the blood-brain barrier and has been reported in the CSF in a concentration 78% of the simultaneous plasma concentration. Plasma levels achieved are highly variable after oral administration." |
+
+Source: [DailyMed: metoprolol succinate prescribing information, Proficient Rx LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1806dadd-9ebb-46ee-9b86-f153e6db3b48), label version 2022-04-01; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-metoprolol-1 -->
+
 ## Safety Considerations
 
 - **Relations recorded in the knowledge graph as contraindications** (not label text): anxiety disorder, pancreatitis, liver disease, gallbladder disease, systemic lupus erythematosus, psoriasis, diabetes mellitus, diabetic ketoacidosis, hypotensive disorder, gout, hepatic encephalopathy, anuria, myasthenia gravis and phaeochromocytoma, among others.
@@ -140,6 +170,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "Four further licences (Myloc CR long-acting tablets at 23.75, 47.5, 95 and 190 mg) are also valid, bringing the total to 9" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lopressor (metoprolol tartrate) prescribing information, Validus Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0283bc9d-6998-493a-824a-d4c85f704111) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: metoprolol succinate prescribing information, Proficient Rx LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1806dadd-9ebb-46ee-9b86-f153e6db3b48) |
+| 2026-12-24 | Registered trials for the predicted indications listed (3 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

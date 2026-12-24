@@ -98,6 +98,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-risperidone-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for risperidone. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "Once absorbed, risperidone is rapidly distributed. The volume of distribution is 1 to 2 L/kg." |
+| Elimination | "The combined clearance of the risperidone and 9-hydroxyrisperidone following UZEDY administration is 14.3 L/h at steady state. The mean apparent half-life (t1/2) of UZEDY ranges between 14 to 22 days for risperidone, 9-hydroxyrisperidone, and risperidone and 9-hydroxyrisperidone combined." |
+| Metabolism | "Risperidone is extensively metabolized in the liver. The main metabolic pathway is through hydroxylation of risperidone to 9-hydroxyrisperidone by the enzyme cytochrome CYP2D6 with minor contribution by CYP3A4." |
+| Excretion | "Risperidone and its metabolites are eliminated via the urine and, to a much lesser extent, via the feces. As illustrated by a mass balance study of a single 1 mg oral dose of 14 C-risperidone administered as a solution to three healthy male volunteers, total recovery of radioactivity at 1-week was 84%, including 70% in the urine and 14% in the feces." |
+
+Source: [DailyMed: Uzedy (risperidone) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=734eb776-4be0-4808-834b-0d8b0f9e021e), label version 2025-10-31; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-risperidone-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction screening. Major-level examples include **bupropion** and **morphine**. Moderate-level examples include acarbose, famotidine, epinephrine, hydrocortisone, metformin, atropine, loperamide, and canagliflozin. Ranitidine is rated minor.
@@ -126,6 +143,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "All 11 licences recorded are valid; the table shows the first five" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Risperdal (risperidone) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7e117c7e-02fc-4343-92a1-230061dfc5e0) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Uzedy (risperidone) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=734eb776-4be0-4808-834b-0d8b0f9e021e) |
 
 <!-- review:end log -->
 

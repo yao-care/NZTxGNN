@@ -86,12 +86,41 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-sumatriptan-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for sumatriptan (listed in the United States as sumatriptan succinate). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "The mean maximum concentration following oral dosing with 25 mg is 18 ng/mL (range: 7 to 47 ng/mL) and 51 ng/mL (range: 28 to 100 ng/mL) following oral dosing with 100 mg of sumatriptan. This compares with a C max of 5 and 16 ng/mL following dosing with a 5 and 20 mg intranasal dose, respectively." |
+| Distribution | "Protein binding, determined by equilibrium dialysis over the concentration range of 10 to 1,000 ng/mL is low, approximately 14% to 21%. The effect of sumatriptan on the protein binding of other drugs has not been evaluated." |
+| Metabolism | "In vitro studies with human microsomes suggest that sumatriptan is metabolized by MAO, predominantly the A isoenzyme. Most of a radiolabeled dose of sumatriptan excreted in the urine is the major metabolite indole acetic acid (IAA) or the IAA glucuronide, both of which are inactive." |
+| Elimination | "The elimination half-life of sumatriptan is approximately 2.5 hours. Radiolabeled 14C-sumatriptan administered orally is largely renally excreted (about 60%) with about 40% found in the feces." |
+
+Source: [DailyMed: sumatriptan succinate prescribing information, Sun Pharmaceutical Industries, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9485cc30-15e8-4b53-876d-db317145474b), label version 2026-06-25; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-sumatriptan-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (from the knowledge graph, not label text)**: hypertension, coronary artery disease, myocardial infarction, heart disease and cardiovascular disease, peripheral vascular disease, stroke and cerebrovascular disorders, cerebral infarction, liver disease and liver failure, kidney disease, epilepsy, diabetes mellitus and diabetic ketoacidosis, congestive heart failure, blood coagulation disease, hemoglobinopathy and anaemia, obesity, gallbladder disease, and substance abuse/dependence. The cardiovascular and cerebrovascular entries are particularly relevant to the vasoconstriction concern in brainstem aura.
 - **Drug Interactions** (100 interactions recorded; main ones shown):
   - **Major**: serotonergic agents (dexfenfluramine, fenfluramine, lorcaserin, sibutramine) and 5-HT3 antagonists (ondansetron, granisetron, dolasetron, palonosetron).
   - **Moderate**: morphine, including liposomal morphine.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: sumatriptan succinate prescribing information, Sun Pharmaceutical Industries, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9485cc30-15e8-4b53-876d-db317145474b) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

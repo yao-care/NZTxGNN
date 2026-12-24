@@ -93,6 +93,20 @@ For the rank 4 prediction (hyperthyroidism), one trial exists, but it does not t
 |---------|------|------|------|---------|
 | [NCT06264544](https://clinicaltrials.gov/study/NCT06264544) | Not applicable | Not yet recruiting | 150 | Placebo-controlled trial of a zinc, selenium and L-tyrosine supplement to prevent thyrotoxicosis in adults with elevated TPOAb and the SEPP1 r25191G/A polymorphism. It is a combination supplement study and provides no efficacy evidence for tyrosine. |
 
+<!-- review:begin nz-ct-20261224-tyrosine-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name tyrosine and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| hyperthyroidism | [NCT06264544](https://clinicaltrials.gov/study/NCT06264544) | Not applicable | Not Yet Recruiting | 150 | 2025-07-30 | 2025-12-30 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-tyrosine-1 -->
+
 ## Literature Evidence
 
 Currently no related literature is available for cauda equina syndrome.
@@ -176,6 +190,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Its only New Zealand authorization (a powder sachet product) has been cancelled, and no approved indication is recorded" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "Since the product license is cancelled, a current package insert may not be available from Medsafe" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "and the reason for license cancellation" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

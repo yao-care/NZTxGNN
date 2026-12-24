@@ -75,6 +75,21 @@ The very high TxGNN score supports the hypothesis. However, two completed Phase 
 | [NCT00474994](https://clinicaltrials.gov/study/NCT00474994) | Phase 2 | Completed | 53 | Continuous-dosing sunitinib in metastatic, locally advanced or recurrent non-GIST sarcomas; liposarcoma-specific results not given |
 | [NCT00400569](https://clinicaltrials.gov/study/NCT00400569) | Phase 2 | Completed | 48 | Single-site open-label study in unresectable or metastatic soft tissue sarcoma (leiomyosarcoma, liposarcoma, fibrosarcoma, MFH); dose and schedule 28 days on / 14 days off |
 
+<!-- review:begin nz-ct-20261224-sunitinib-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name sunitinib and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| liposarcoma | [NCT00474994](https://clinicaltrials.gov/study/NCT00474994) | Phase 2 | Completed | 53 | 2007-04 | 2010-11 |
+| liposarcoma | [NCT00400569](https://clinicaltrials.gov/study/NCT00400569) | Phase 2 | Completed | 48 | 2006-11 | 2011-12 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 2 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-sunitinib-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -109,6 +124,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Emetogenicity Classification | Please refer to the package insert warnings and precautions |
 | Monitoring Items | Complete blood count, liver and renal function, thyroid function and cardiac function (informed by the knowledge-graph contraindication signals below) |
 | Handling Protection | Please refer to the package insert warnings and precautions |
+
+<!-- review:begin nz-pk-20261224-sunitinib-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for sunitinib (listed in the United States as sunitinib malate). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following oral administration of sunitinib, the time to maximum plasma concentration (T max ) ranged from 6 hours to 12 hours." |
+| Distribution | "The apparent volume of distribution (Vd/F) for sunitinib is 2,230 L. Binding of sunitinib and its primary active metabolite to human plasma protein in vitro is 95% and 90%, respectively, with no concentration dependence in the range of 100 ng/mL to 4,000 ng/mL." |
+| Elimination | "Following administration of a single oral dose in healthy subjects, the terminal half-lives of sunitinib and its primary active metabolite are approximately 40 hours to 60 hours and 80 hours to 110 hours, respectively. Sunitinib total oral clearance (CL/F) ranged from 34 L/h to 62 L/h with an interpatient variability of 40%." |
+| Metabolism | "Sunitinib is metabolized primarily by CYP3A4 to its primary active metabolite, which is further metabolized by CYP3A4. The primary active metabolite comprises 23% to 37% of the total exposure." |
+| Excretion | "After a radio-labeled dose of sunitinib, approximately 61% of the dose was recovered in feces and 16% in urine. Sunitinib and its primary active metabolite were the major compounds identified in urine and feces, representing 86% and 74% of radioactivity, respectively." |
+
+Source: [DailyMed: sunitinib malate prescribing information, Novugen Pharma (USA) LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=04d34bce-1296-d2b9-e063-6394a90a7018), label version 2026-11-30; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-sunitinib-1 -->
 
 ## Safety Considerations
 
@@ -158,6 +191,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "All four authorisations are valid, and no approved indication text is available for them" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "Clarification of whether supply is feasible in New Zealand, where the drug is marketed and all 4 licences are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sutent (sunitinib malate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=43a4d7f8-48ae-4a63-9108-2fa8e3ea9d9c) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: sunitinib malate prescribing information, Novugen Pharma (USA) LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=04d34bce-1296-d2b9-e063-6394a90a7018) |
+| 2026-12-24 | Registered trials for the predicted indications listed (2 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

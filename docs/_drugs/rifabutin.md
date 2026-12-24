@@ -77,6 +77,31 @@ No listed trial tests rifabutin as an anti-HIV treatment. The trials below are t
 | [NCT00000877](https://clinicaltrials.gov/study/NCT00000877) | Phase 1 | Completed | 31 | Steady-state interaction of indinavir and rifabutin |
 | [NCT00023400](https://clinicaltrials.gov/study/NCT00023400) | Phase 4 | Completed | 20 | Nelfinavir–rifabutin pharmacokinetic interaction in HIV-related TB |
 
+<!-- review:begin nz-ct-20261224-rifabutin-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name rifabutin and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| HIV infectious disease | [NCT00002343](https://clinicaltrials.gov/study/NCT00002343) | Phase 4 | Completed | 200 | – | – |
+| HIV infectious disease | [NCT00023400](https://clinicaltrials.gov/study/NCT00023400) | Phase 4 | Completed | 20 | 2000-02 | 2002-02 |
+| HIV infectious disease | [NCT02184078](https://clinicaltrials.gov/study/NCT02184078) | Phase 4 | Completed | 19 | 1998-10 | – |
+| HIV infectious disease | [NCT00001030](https://clinicaltrials.gov/study/NCT00001030) | Phase 3 | Completed | 1100 | – | 1996-06 |
+| HIV infectious disease | [NCT00002122](https://clinicaltrials.gov/study/NCT00002122) | Phase 3 | Completed | 720 | – | – |
+| HIV infectious disease | [NCT00002101](https://clinicaltrials.gov/study/NCT00002101) | Phase 3 | Completed | 450 | – | – |
+| HIV infectious disease | [NCT00001047](https://clinicaltrials.gov/study/NCT00001047) | Phase 3 | Completed | 400 | – | 1996-08 |
+| HIV infectious disease | [NCT00023348](https://clinicaltrials.gov/study/NCT00023348) | Phase 2/3 | Completed | 150 | 1999-07 | 2002-11 |
+| HIV infectious disease | [NCT00001058](https://clinicaltrials.gov/study/NCT00001058) | Phase 2 | Completed | 246 | – | 1999-01 |
+| HIV infectious disease | [NCT01601626](https://clinicaltrials.gov/study/NCT01601626) | Phase 2 | Terminated | 71 | 2013-07-13 | 2017-06-28 |
+| HIV infectious disease | [NCT00640887](https://clinicaltrials.gov/study/NCT00640887) | Phase 2 | Completed | 48 | 2009-02 | 2010-10 |
+| HIV infectious disease | [NCT00651066](https://clinicaltrials.gov/study/NCT00651066) | Phase 2 | Completed | 47 | 2010-06 | 2012-09 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 12 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-rifabutin-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -109,6 +134,22 @@ No listed trial tests rifabutin as an anti-HIV treatment. The trials below are t
 Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). These are not Medsafe licences, and Medsafe licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin nz-pk-20261224-rifabutin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for rifabutin. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following a single oral dose of 300 mg to nine healthy adult volunteers, rifabutin was readily absorbed from the gastrointestinal tract with mean (±SD) peak plasma levels (C max ) of 375 (±267) ng/mL (range: 141 to 1033 ng/mL) attained in 3.3 (±0.9) hours (T max range: 2 to 4 hours). Absolute bioavailability assessed in five HIV-positive patients, who received both oral and intravenous doses, averaged 20%." |
+| Distribution | "Due to its high lipophilicity, rifabutin demonstrates a high propensity for distribution and intracellular tissue uptake. Following intravenous dosing, estimates of apparent steady-state distribution volume (9.3 ± 1.5 L/kg) in five HIV-positive patients exceeded total body water by approximately 15-fold." |
+| Excretion | "A mass-balance study in three healthy adult volunteers with 14 C-labeled rifabutin showed that 53% of the oral dose was excreted in the urine, primarily as metabolites. About 30% of the dose is excreted in the feces." |
+
+Source: [DailyMed: rifabutin prescribing information, i3 Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fd6062e2-17c8-48f4-a1fe-69ebe410f583), label version 2026-02-20; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-rifabutin-1 -->
 
 ## Safety Considerations
 
@@ -148,6 +189,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "The market status is marketed. One licence is on record and it is valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data were not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: rifabutin prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=25a60937-cbbe-4a50-994f-2ce15203f589) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: rifabutin prescribing information, i3 Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fd6062e2-17c8-48f4-a1fe-69ebe410f583) |
+| 2026-12-24 | Registered trials for the predicted indications listed (12 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

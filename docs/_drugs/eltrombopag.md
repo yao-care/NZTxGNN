@@ -68,6 +68,20 @@ The high TxGNN score most likely reflects this shared thrombocytopenia biology, 
 |---------|------|------|------|---------|
 | [NCT00678587](https://clinicaltrials.gov/study/NCT00678587) | Phase 3 | Terminated | 292 | Randomised, double-blind, placebo-controlled study of eltrombopag to reduce platelet transfusion need in thrombocytopenic patients with chronic liver disease undergoing elective invasive procedures. It was terminated early, and its relevance to HIV is indirect and uncertain. |
 
+<!-- review:begin nz-ct-20261224-eltrombopag-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name eltrombopag and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| HIV infectious disease | [NCT00678587](https://clinicaltrials.gov/study/NCT00678587) | Phase 3 | Terminated | 292 | 2008-06 | 2009-10 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-eltrombopag-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -93,6 +107,24 @@ The high TxGNN score most likely reflects this shared thrombocytopenia biology, 
 Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). These are not Medsafe licences, and Medsafe licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin nz-pk-20261224-eltrombopag-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for eltrombopag. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Eltrombopag is absorbed with a peak concentration occurring 2 hours to 6 hours after oral administration. Oral absorption of drug-related material following administration of a single 75 mg solution dose was estimated to be at least 52%." |
+| Distribution | "The concentration of eltrombopag in blood cells is approximately 50% to 79% of plasma concentrations based on a radiolabel study. In vitro studies suggest that eltrombopag is highly bound to human plasma proteins (greater than 99%)." |
+| Elimination | "The plasma elimination half-life of eltrombopag is approximately 21 hours to 32 hours in healthy subjects and 26 hours to 35 hours in patients with ITP." |
+| Metabolism | "Absorbed eltrombopag is extensively metabolized, predominantly through pathways, including cleavage, oxidation and conjugation with glucuronic acid, glutathione or cysteine. In vitro studies suggest that CYP1A2 and CYP2C8 are responsible for the oxidative metabolism of eltrombopag." |
+| Excretion | "The predominant route of eltrombopag excretion is via feces (59%) and 31% of the dose is found in the urine. Unchanged eltrombopag in feces accounts for approximately 20% of the dose; unchanged eltrombopag is not detectable in urine." |
+
+Source: [DailyMed: eltrombopag prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1cfdd1fa-d687-41f9-a160-9491f0beac1e), label version 2026-01-21; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-eltrombopag-1 -->
 
 ## Safety Considerations
 
@@ -132,6 +164,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "both eltrombopag licences are cancelled, and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Eltrombopag Olamine (eltrombopag) prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4af8f855-f710-e96f-e063-6294a90abb46) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: eltrombopag prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1cfdd1fa-d687-41f9-a160-9491f0beac1e) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

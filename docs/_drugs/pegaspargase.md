@@ -84,6 +84,23 @@ The table lists the 10 most relevant trials (the data contain 33 in total). In a
 | [NCT01403415](https://clinicaltrials.gov/study/NCT01403415) | Phase 1 | Completed | 13 | Temsirolimus with re-induction chemotherapy including pegaspargase in relapsed paediatric ALL/NHL |
 | [NCT02419469](https://clinicaltrials.gov/study/NCT02419469) | Phase 2 | Terminated | 1 | Augmented BFM plus ofatumumab; terminated with one patient, no usable data |
 
+<!-- review:begin nz-ct-20261224-pegaspargase-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name pegaspargase and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| lymphoid neoplasm | [NCT03914625](https://clinicaltrials.gov/study/NCT03914625) | Phase 3 | Active Not Recruiting | 6720 | 2019-07-03 | 2027-09-30 |
+| lymphoid neoplasm | [NCT06376721](https://clinicaltrials.gov/study/NCT06376721) | Phase 1/2 | Recruiting | 43 | 2024-04-14 | 2027-10-31 |
+| lymphoid neoplasm | [NCT01005914](https://clinicaltrials.gov/study/NCT01005914) | Phase 2 | Terminated | 11 | 2009-06 | 2014-05 |
+| lymphoid neoplasm | [NCT01403415](https://clinicaltrials.gov/study/NCT01403415) | Phase 1 | Completed | 13 | 2011-09 | – |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 4 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-pegaspargase-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -120,6 +137,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Emetogenicity Classification | Please refer to the package insert warnings and precautions |
 | Monitoring Items | Liver function, pancreatic enzymes/symptoms, triglycerides, glucose, coagulation parameters and signs of hypersensitivity (based on the toxicities reported in the literature) |
 | Handling Protection | Please refer to the package insert warnings and precautions |
+
+<!-- review:begin nz-pk-20261224-pegaspargase-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for pegaspargase. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "The mean maximum asparaginase activity (C max ) was reached at approximately 1 IU/mL (n=45-52) on Day 5 after a single IM injection. The mean half-life of absorption from the IM site was 1.7 days." |
+| Distribution | "The mean volume of distribution at steady state was estimated to be 1.86 L/m 2 after a single IM injection and approximately 2 L after a single IV infusion based on non-compartmental analysis." |
+| Elimination | "The mean elimination half-life was approximately 5.8 days following a single IM injection and 5.3 days following a single IV infusion. The clearance was 0.17 L/m 2 /day and 0.2 L/day, respectively, for a single IM and IV dose." |
+
+Source: [DailyMed: Oncaspar (pegaspargase) prescribing information, Servier Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ac7b6a6f-6ddb-48c6-8088-d8a8e3fea6ce), label version 2026-11-27; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-pegaspargase-1 -->
 
 ## Safety Considerations
 
@@ -166,6 +199,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-10-31 | Removed: "Confirmation of product availability in New Zealand, since only a cancelled licence exists" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "The main limits are that its individual contribution cannot be separated from the combinations, and that the New Zealand licence is cancelle" | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Oncaspar (pegaspargase) prescribing information, Servier Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ac7b6a6f-6ddb-48c6-8088-d8a8e3fea6ce) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Oncaspar (pegaspargase) prescribing information, Servier Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ac7b6a6f-6ddb-48c6-8088-d8a8e3fea6ce) |
+| 2026-12-24 | Registered trials for the predicted indications listed (4 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

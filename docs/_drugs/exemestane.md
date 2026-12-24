@@ -108,6 +108,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Monitoring Items | Please refer to the package insert warnings and precautions |
 | Handling Protection | Please refer to the package insert warnings and precautions |
 
+<!-- review:begin nz-pk-20261224-exemestane-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for exemestane. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following oral administration, exemestane appeared to be absorbed more rapidly in women with breast cancer than in the healthy women, with a mean t max of 1.2 hours in the women with breast cancer and 2.9 hours in healthy women. Approximately 42% of radiolabeled exemestane was absorbed from the gastrointestinal tract." |
+| Distribution | "Exemestane is distributed extensively into tissues. Exemestane is 90% bound to plasma proteins and the fraction bound is independent of the total concentration." |
+| Metabolism | "Exemestane is extensively metabolized, with levels of the unchanged drug in plasma accounting for less than 10% of the total radioactivity. The initial steps in the metabolism of exemestane are oxidation of the methylene group in position 6 and reduction of the 17-keto group with subsequent formation of many secondary metabolites." |
+| Elimination | "Following administration of radiolabeled exemestane to healthy postmenopausal women, the cumulative amounts of radioactivity excreted in urine and feces were similar (42 ± 3% in urine and 42 ± 6% in feces over a 1-week collection period). The amount of drug excreted unchanged in urine was less than 1% of the dose." |
+
+Source: [DailyMed: exemestane prescribing information, OPKO Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=392b5b4f-3fb4-4ba7-a15a-6022298db719), label version 2026-10-19; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-exemestane-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screen returned 100 interacting drugs. The two with a Moderate severity level among those shown are **dexamethasone** and **troglitazone**. The others shown have no assigned severity, including pantoprazole, morphine, metformin, omeprazole, simvastatin, aspirin, and rosuvastatin.
@@ -144,6 +161,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-10-31 | Removed: "The only New Zealand licence is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Aromasin (exemestane) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cf066b7a-032a-416c-8d40-15ba581423e3) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: exemestane prescribing information, OPKO Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=392b5b4f-3fb4-4ba7-a15a-6022298db719) |
 
 <!-- review:end log -->
 

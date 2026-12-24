@@ -92,6 +92,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-theophylline-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for theophylline. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Theophylline is rapidly and completely absorbed after oral administration in solution or immediate-release solid oral dosage form. After a single dose immediate release theophylline of 5 mg/kg in adults, a mean peak serum concentration of about 10 mcg/mL (range 5 mcg/mL to 15 mcg/mL) can be expected 1 to 2 hour after the dose." |
+| Distribution | "Once theophylline enters the systemic circulation, about 40% is bound to plasma protein, primarily albumin. Unbound theophylline distributes throughout body water, but distributes poorly into body fat." |
+| Metabolism | "Following oral dosing, theophylline does not undergo any measurable first-pass elimination. In adults and children beyond one year of age, approximately 90% of the dose is metabolized in the liver." |
+| Excretion | "In neonates, approximately 50% of the theophylline dose is excreted unchanged in the urine. Beyond the first three months of life, approximately 10% of the theophylline dose is excreted unchanged in the urine." |
+
+Source: [DailyMed: theophylline prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298), label version 2026-08-08; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-theophylline-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-type relations recorded in the knowledge graph** (not label text): hypertension, liver failure and liver disease, epilepsy, anxiety and other mental disorders (including psychotic disorders), porphyria, kidney disease, hypothyroidism, peptic ulcer disease, open-angle glaucoma, diabetes mellitus and diabetic ketoacidosis, benign prostatic hyperplasia, thrombocytopenia, neutropenia and agranulocytosis, and others.
@@ -114,11 +131,12 @@ The prediction rests on a high model score and a theoretical PDE/cAMP platelet m
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Theo-24 (theophylline anhydrous) prescribing information, ENDO USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7a108fa0-c230-475f-be93-6f864b98a410) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: theophylline prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298) |
 
 <!-- review:end log -->
 

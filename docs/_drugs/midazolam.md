@@ -67,6 +67,20 @@ Anxiety and insomnia are closely related conditions, and both respond to enhance
 | [NCT02142595](https://clinicaltrials.gov/study/NCT02142595) | Phase 4 | Completed | 111 | Dexmedetomidine vs midazolam sedation with spinal anaesthesia; compared postoperative sleep quality after transurethral prostatic resection. Midazolam is a comparator, so the evidence is indirect. |
 | [NCT00886314](https://clinicaltrials.gov/study/NCT00886314) | N/A | Unknown | 80 | Clown doctors vs sedative premedication in children having surgery; outcome is preoperative anxiety, not insomnia. Not relevant to this indication. |
 
+<!-- review:begin nz-ct-20261224-midazolam-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name midazolam and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| insomnia (disease) | [NCT02142595](https://clinicaltrials.gov/study/NCT02142595) | Phase 4 | Completed | 111 | 2014-05 | 2014-12 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-midazolam-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -101,6 +115,22 @@ Other retrieved publications (a lemborexant delirium pilot study, a rodent zolpi
 Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). These are not Medsafe licences, and Medsafe licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin nz-pk-20261224-midazolam-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for midazolam (listed in the United States as midazolam hydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Midazolam is rapidly absorbed after oral administration and is subject to substantial intestinal and hepatic first-pass metabolism. The pharmacokinetics of midazolam and its major metabolite, α-hydroxymidazolam, and the absolute bioavailability of midazolam HCl syrup were studied in pediatric patients of different ages (6 months to &lt;16 years old) over a 0.25 to 1.0 mg/kg dose range." |
+| Metabolism | "Midazolam is primarily metabolized in the liver and gut by human cytochrome P450 IIIA4 (CYP3A4) to its pharmacologic active metabolite, α-hydroxymidazolam, followed by glucuronidation of the α-hydroxyl metabolite which is present in unconjugated and conjugated forms in human plasma. The α-hydroxymidazolam glucuronide is then excreted in urine." |
+| Elimination | "The mean elimination half-life of midazolam ranged from 2.2 to 6.8 hours following single oral doses of 0.25, 0.5, and 1.0 mg/kg of midazolam HCl syrup. Similar results (ranged from 2.9 to 4.5 hours) for the mean elimination half-life were observed following IV administration of 0.15 mg/kg of midazolam to pediatric patients (6 months to &lt;16 years old)." |
+
+Source: [DailyMed: midazolam hydrochloride prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fc93242b-0abf-466a-8413-8a365620ee75), label version 2026-07-28; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-midazolam-1 -->
 
 ## Safety Considerations
 
@@ -140,6 +170,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "All five licences are valid and no approved indication text is recorded" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "as no approved indication text is recorded for the cancelled licences" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Midazolam In Sodium Chloride (midazolam) prescribing information, WG Critical Care, LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f051776f-94c5-4e34-80ed-f45b9c36881e) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: midazolam hydrochloride prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fc93242b-0abf-466a-8413-8a365620ee75) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

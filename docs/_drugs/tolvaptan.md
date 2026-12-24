@@ -96,6 +96,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-tolvaptan-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for tolvaptan. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "In healthy subjects, peak concentrations of tolvaptan are observed between 2 and 4 hours post-dose. Peak concentrations increase less than dose proportionally with doses greater than 240 mg." |
+| Distribution | "Tolvaptan binds to both albumin and α1-acid glycoprotein and the overall protein binding is >98%; binding is not affected by disease state. The volume of distribution of tolvaptan is about 3 L/kg." |
+| Metabolism and Elimination | "Tolvaptan is metabolized almost exclusively by CYP3A. Fourteen metabolites have been identified in plasma, urine and feces; all but one were also metabolized by CYP3A and none are pharmacodynamically active." |
+
+Source: [DailyMed: tolvaptan prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d9fd11d0-4269-12fb-95cf-b3c11d75e479), label version 2026-09-18; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-tolvaptan-1 -->
+
 ## Safety Considerations
 
 - **Hepatotoxicity**: Liver injury monitoring is the major safety guardrail. The later-stage ADPKD trial reported more aminotransferase and bilirubin elevations with tolvaptan.
@@ -124,11 +140,12 @@ Tolvaptan is an established disease-modifying therapy for ADPKD, supported by la
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Jynarque (tolvaptan) prescribing information, Otsuka America Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3febc0a1-9e5a-4ce0-843d-210f21d862c4) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism and Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: tolvaptan prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d9fd11d0-4269-12fb-95cf-b3c11d75e479) |
 
 <!-- review:end log -->
 

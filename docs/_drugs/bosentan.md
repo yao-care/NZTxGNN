@@ -98,6 +98,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-bosentan-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for bosentan. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "The absolute bioavailability of bosentan in normal volunteers is about 50% and is unaffected by food. Bosentan is highly bound (> 98%) to plasma proteins, mainly albumin." |
+| Metabolism | "Bosentan has three metabolites, one of which is pharmacologically active and may contribute 10% to 20% of the effect of bosentan. Bosentan is an inducer of CYP2C9 and CYP3A and possibly also of CYP2C19." |
+| Excretion | "Bosentan is eliminated by biliary excretion following metabolism in the liver. Less than 3% of an administered oral dose is recovered in urine." |
+
+Source: [DailyMed: bosentan prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c1e75179-cbea-4535-8709-f6d79c1d4004), label version 2025-11-12; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-bosentan-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions:** 100 interactions were recorded. The 20 listed in the data are all of moderate severity. They include corticosteroids (hydrocortisone, triamcinolone, dexamethasone, betamethasone), antidiabetic agents (pioglitazone, acetohexamide, chlorpropamide, canagliflozin, dapagliflozin, empagliflozin, ertugliflozin), and CYP-interacting drugs (clarithromycin, cimetidine, metronidazole, aprepitant, clotrimazole). This is relevant in rheumatoid arthritis, where corticosteroids are often co-prescribed.
@@ -126,6 +142,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "Two single-ingredient bosentan licences (Bosentan Dr Reddy's, 62.5 mg and 125 mg tablets) are recorded in the local data, and the market sta" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism-of-action data for bosentan are not available in the data compiled for this report, so this reasoning relies on the published preclinical literature" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Tracleer (bosentan) prescribing information, Actelion Pharmaceuticals US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=749e42fb-2fe0-45dd-9268-b43bb3f4081c) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: bosentan prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c1e75179-cbea-4535-8709-f6d79c1d4004) |
 
 <!-- review:end log -->
 

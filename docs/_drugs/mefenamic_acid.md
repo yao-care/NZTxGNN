@@ -101,6 +101,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-mefenamic_acid-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for mefenamic acid. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Mefenamic acid is rapidly absorbed after oral administration. In two 500-mg single oral dose studies, the mean extent of absorption was 30.5 mcg/hr/mL (17%CV)." |
+| Distribution | "Mefenamic acid has been reported as being greater than 90% bound to albumin. The relationship of unbound fraction to drug concentration has not been studied." |
+| Metabolism | "Mefenamic acid is metabolized by cytochrome P450 enzyme CYP2C9 to 3-hydroxymethyl mefenamic acid (Metabolite I). Further oxidation to a 3-carboxymefenamic acid (Metabolite II) may occur." |
+| Excretion | "Approximately fifty-two percent of a mefenamic acid dose is excreted into the urine primarily as glucuronides of mefenamic acid (6%), 3-hydroxymefenamic acid (25%) and 3-carboxymefenamic acid (21%). The fecal route of elimination accounts for up to 20% of the dose, mainly in the form of unconjugated 3-carboxymefenamic acid." |
+
+Source: [DailyMed: mefenamic acid prescribing information, Advanced Rx of Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e927779-411a-b5f5-e063-6394a90aae93), label version 2024-07-19; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-mefenamic_acid-1 -->
+
 ## Safety Considerations
 
 - **Key Warnings (from the literature):**
@@ -144,6 +161,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "Both New Zealand licences are valid, single-ingredient products" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: mefenamic acid prescribing information, Lupin Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d15733a9-d5fd-4d5f-86ce-e7ed8c706c7f) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: mefenamic acid prescribing information, Advanced Rx of Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e927779-411a-b5f5-e063-6394a90aae93) |
 
 <!-- review:end log -->
 

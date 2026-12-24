@@ -87,6 +87,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-lansoprazole-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for lansoprazole. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "The absorption of lansoprazole is rapid, with the mean C max occurring approximately 1.7 hours after oral dosing, and the absolute bioavailability is over 80%. In healthy subjects, the mean (±SD) plasma half-life was 1.5 (±1) hours." |
+| Distribution | "Lansoprazole is 97% bound to plasma proteins. Plasma protein binding is constant over the concentration range of 0.05 to 5 mcg/mL." |
+| Metabolism | "Lansoprazole is extensively metabolized in the liver. Two metabolites have been identified in measurable quantities in plasma (the hydroxylated sulfinyl and sulfone derivatives of lansoprazole)." |
+| Elimination | "Following single-dose oral administration of lansoprazole delayed-release capsules, virtually no unchanged lansoprazole was excreted in the urine. In one study, after a single oral dose of 14 C-lansoprazole, approximately one-third of the administered radiation was excreted in the urine and two-thirds was recovered in the feces." |
+
+Source: [DailyMed: lansoprazole prescribing information, NuCare Pharmaceuticals,Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6d81faf7-aa59-429c-e053-2a91aa0a8bb2), label version 2024-06-10; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-lansoprazole-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were identified in total; the first 20 returned are summarized here.
@@ -114,11 +131,12 @@ The mechanistic link is partial, since acid suppression does not target bile ref
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Prevacid (lansoprazole) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=71ba78cb-7e46-43eb-9425-fa130f537f84) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: lansoprazole prescribing information, NuCare Pharmaceuticals,Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6d81faf7-aa59-429c-e053-2a91aa0a8bb2) |
 
 <!-- review:end log -->
 

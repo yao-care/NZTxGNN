@@ -88,6 +88,22 @@ The approved indication text is not recorded in the local data.
 
 <!-- review:end nz-lic-20261106-carvedilol-1 -->
 
+<!-- review:begin nz-pk-20261224-carvedilol-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for carvedilol (listed in the United States as carvedilol phosphate). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Carvedilol is rapidly and extensively absorbed following oral administration of immediate-release carvedilol tablets, with an absolute bioavailability of approximately 25% to 35% due to a significant degree of first-pass metabolism. Carvedilol phosphate extended-release capsules have approximately 85% of the bioavailability of immediate-release carvedilol tablets." |
+| Distribution | "Carvedilol is more than 98% bound to plasma proteins, primarily with albumin. The plasma-protein binding is independent of concentration over the therapeutic range." |
+| Metabolism and Excretion | "Carvedilol is extensively metabolized. Following oral administration of radiolabelled carvedilol to healthy volunteers, carvedilol accounted for only about 7% of the total radioactivity in plasma as measured by AUC." |
+
+Source: [DailyMed: carvedilol phosphate prescribing information, Amneal Pharmaceuticals NY LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dbec7c4b-3db7-4c9d-b5da-e72050ee5743), label version 2025-05-06; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-carvedilol-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-type relations in the reference data (not label text):** liver failure, asthma (including intrinsic and allergic asthma), bronchitis, pulmonary emphysema and other bronchial disease, diabetes mellitus and diabetic ketoacidosis, low blood pressure, peripheral vascular disease (including intermittent claudication and peripheral arterial disease), atrioventricular block, sick sinus syndrome, Prinzmetal angina, anaphylaxis, and intraoperative floppy iris syndrome.
@@ -117,6 +133,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "The local licence records list the three single-ingredient carvedilol tablet strengths above" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Coreg (carvedilol) prescribing information, Waylis Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=07c619c6-4a0c-445e-94fa-664a54f68a39) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism and Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: carvedilol phosphate prescribing information, Amneal Pharmaceuticals NY LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dbec7c4b-3db7-4c9d-b5da-e72050ee5743) |
 
 <!-- review:end log -->
 

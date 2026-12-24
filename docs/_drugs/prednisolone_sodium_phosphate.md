@@ -96,6 +96,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 The approved indication text is not recorded in the local data. Only the oral liquid is a systemic dosage form, and that is the route used in the studies above. The eye drops are ophthalmic products and would not be expected to treat scalp or body hair loss.
 
+<!-- review:begin nz-pk-20261224-prednisolone_sodium_phosphate-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for prednisolone sodium phosphate. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Oral administration of single doses of 30 mg prednisolone base equivalent of Prednisolone Sodium Phosphate Orally Disintegrating Tablets, and Pediapred Solution to 21 adult volunteers yielded comparable pharmacokinetic data: Table 1." |
+| Metabolism | "Prednisolone is reported to be metabolized mainly in the liver and excreted in the urine as sulfate and glucuronide conjugates." |
+| Excretion | "Prednisolone is eliminated from the plasma with a mean (± SD) half-life of 2.6 (± 0.27) hours. Special Populations The systemic availability, metabolism and elimination of prednisolone after administration of single weight-based doses (0.8 mg/kg) of intravenous (IV) prednisolone and oral prednisone were reported in a small study of 19 younger (23 to 34 years) and 12 geriatric (65 to 89 years) subjects." |
+
+Source: [DailyMed: Prednisolone Sodium Phosphate Odt (prednisolone sodium phosphate) prescribing information, Ingenus Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ebbc1751-9381-4db1-89ff-ae5a2963fb2c), label version 2024-04-18; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-prednisolone_sodium_phosphate-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -118,11 +134,12 @@ The literature directly addresses alopecia areata, including a placebo-controlle
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-21 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Orapred Odt (prednisolone sodium phosphate) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e379543-c4cf-4e72-953b-db15b7f0c2a1) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Prednisolone Sodium Phosphate Odt (prednisolone sodium phosphate) prescribing information, Ingenus Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ebbc1751-9381-4db1-89ff-ae5a2963fb2c) |
 
 <!-- review:end log -->
 

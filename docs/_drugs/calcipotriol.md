@@ -87,6 +87,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-calcipotriol-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for calcipotriol (listed in the United States as calcipotriene). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "The systemic absorption of calcipotriene in subjects with psoriasis of the body was evaluated at steady state following application of either calcipotriene foam or calcipotriene ointment to a body surface area of 5% to 10%. In the calcipotriene foam treatment group, 15 out of 16 subjects had calcipotriene plasma concentrations below the limit of quantitation (10 pg/mL), while in the calcipotriene ointment treated group, 5 out of 16 subjects had measurable calcipotriene plasma concentrations at various time points. All measurable plasma calcipotriene concentrations were below 25 pg/mL." |
+
+Source: [DailyMed: calcipotriene prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=26756ac7-a80c-49db-97bb-351f76ad8a71), label version 2024-05-09; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-calcipotriol-1 -->
+
 ## Safety Considerations
 
 - **Conditions flagged as contraindication-type relations in the drug-disease data** (not taken from label text): adrenocortical insufficiency, hypercalcemia and other calcium or phosphorus metabolism disorders, nephrocalcinosis, calcinosis and calciphylaxis, hypervitaminosis, skin atrophy, telangiectasia, peripheral vascular disease, and several inherited skin conditions such as ichthyosis, Darier disease and pseudoxanthoma elasticum, as well as guttate psoriasis.
@@ -111,11 +125,12 @@ Only small, uncontrolled studies and case reports directly address seborrheic ke
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: calcipotriene prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=26756ac7-a80c-49db-97bb-351f76ad8a71) |
 
 <!-- review:end log -->
 

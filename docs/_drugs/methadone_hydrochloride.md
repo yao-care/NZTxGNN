@@ -97,6 +97,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 Methadone hydrochloride is marketed in New Zealand as single-ingredient products.
 
+<!-- review:begin nz-pk-20261224-methadone_hydrochloride-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for methadone hydrochloride. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following oral administration the bioavailability of methadone ranges between 36% to 100% and peak plasma concentrations are achieved between 1 and 7.5 hours. Dose proportionality of methadone pharmacokinetics is not known." |
+| Distribution | "Methadone is a lipophilic drug and the steady-state volume of distribution ranges between 1.0 to 8.0 L/kg. In plasma, methadone is predominantly bound to 1-acid glycoprotein (85% to 90%)." |
+| Metabolism | "Methadone is primarily metabolized by N-demethylation to an inactive metabolite, 2-ethylidene-1,5-dimethyl-3,3-diphenylpyrrolidene (EDDP). Cytochrome P450 enzymes, primarily CYP3A4, CYP2B6, CYP2C19, CYP2C9 and CYP2D6, are responsible for conversion of methadone to EDDP and other inactive metabolites, which are excreted mainly in the urine." |
+| Excretion | "The elimination of methadone is mediated by extensive biotransformation, followed by renal and fecal excretion. Published reports indicate that after multiple dose administration the apparent plasma clearance of methadone ranged between 1.4 and 126 L/h, and the terminal half-life (T 1/2 ) was highly variable and ranged between 8 and 59 hours in different studies." |
+
+Source: [DailyMed: methadone hydrochloride prescribing information, Hikma Pharmaceuticals USA](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e72841bf-364b-49b1-8e69-7e26ddcd2657), label version 2026-03-03; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-methadone_hydrochloride-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -119,11 +136,12 @@ The prediction score is very high (0.9976), but the supporting evidence is thin:
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-21 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: Report regenerated on 2026-12-22; the original sentence is no longer on the page.; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: Methadose Dispersible (methadone hydrochloride) prescribing information, SpecGx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=544483e6-6f9d-4371-9e93-313e54e0ea05) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: methadone hydrochloride prescribing information, Hikma Pharmaceuticals USA](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e72841bf-364b-49b1-8e69-7e26ddcd2657) |
 
 <!-- review:end log -->
 

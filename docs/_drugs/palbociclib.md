@@ -128,6 +128,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Monitoring Items | Complete blood count; liver and renal function |
 | Handling Protection | Please refer to the package insert warnings and precautions |
 
+<!-- review:begin nz-pk-20261224-palbociclib-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for palbociclib. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "The mean maximum observed concentration (C max ) of palbociclib is generally observed between 6 to 12 hours (time to reach maximum concentration, T max ) following oral administration. The mean absolute bioavailability of IBRANCE after an oral 125 mg dose is 46%." |
+| Distribution | "Binding of palbociclib to human plasma proteins in vitro was approximately 85%, with no concentration dependence over the concentration range of 500 ng/mL to 5000 ng/mL. The mean fraction unbound (f u ) of palbociclib in human plasma in vivo increased incrementally with worsening hepatic function." |
+| Metabolism | "In vitro and in vivo studies indicated that palbociclib undergoes hepatic metabolism in humans. Following oral administration of a single 125 mg dose of [ 14 C]palbociclib to humans, the primary metabolic pathways for palbociclib involved oxidation and sulfonation, with acylation and glucuronidation contributing as minor pathways." |
+| Elimination | "The geometric mean apparent oral clearance (CL/F) of palbociclib was 63.1 L/hr (29% CV), and the mean (± standard deviation) plasma elimination half-life was 29 (±5) hours in patients with advanced breast cancer." |
+
+Source: [DailyMed: Ibrance (palbociclib) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e0e6412f-50b4-4fd4-9364-62818d121a07), label version 2026-07-02; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-palbociclib-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were identified. Major interactions include **clarithromycin**, **cobicistat**, **deferiprone** and **samarium (153Sm) lexidronam**. Many moderate interactions were also listed, for example aprepitant, dexamethasone, cimetidine, simvastatin, saxagliptin, miconazole, clotrimazole, cisapride and cilostazol.
@@ -172,6 +189,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "In addition, all three New Zealand authorizations are valid and the drug is marketed, but the package insert safety data are missing" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "Clarification of the New Zealand regulatory pathway given the three valid licences" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ibrance (palbociclib) prescribing information, U.S. Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=89a142d5-7e61-48bf-9e77-e2cd124c4792) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Ibrance (palbociclib) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e0e6412f-50b4-4fd4-9364-62818d121a07) |
 
 <!-- review:end log -->
 

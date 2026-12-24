@@ -64,6 +64,29 @@ The high score (0.9989) is therefore most likely explained by the disease's clos
 
 Currently no related clinical trials registered.
 
+<!-- review:begin nz-ct-20261224-iron-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name iron and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| vitamin deficiency disorder | [NCT05702970](https://clinicaltrials.gov/study/NCT05702970) | Phase 4 | Unknown | 258 | 2024-01-15 | 2025-10-31 |
+| vitamin deficiency disorder | [NCT01475617](https://clinicaltrials.gov/study/NCT01475617) | Phase 2/3 | Completed | 61 | 2011-11 | 2014-06 |
+| vitamin deficiency disorder | [NCT04137354](https://clinicaltrials.gov/study/NCT04137354) | Not applicable | Completed | 504 | 2020-11-02 | 2021-12-28 |
+| vitamin deficiency disorder | [NCT06012760](https://clinicaltrials.gov/study/NCT06012760) | Not applicable | Recruiting | 400 | 2025-01-04 | 2028-03-31 |
+| vitamin deficiency disorder | [NCT01047098](https://clinicaltrials.gov/study/NCT01047098) | Not applicable | Completed | 114 | 2008-10 | 2010-04 |
+| vitamin deficiency disorder | [NCT06096103](https://clinicaltrials.gov/study/NCT06096103) | Not applicable | Completed | 96 | 2023-11-03 | 2024-02-09 |
+| vitamin deficiency disorder | [NCT06148545](https://clinicaltrials.gov/study/NCT06148545) | Not applicable | Completed | 57 | 2023-03-30 | 2023-09-29 |
+| vitamin deficiency disorder | [NCT07631312](https://clinicaltrials.gov/study/NCT07631312) | Not applicable | Completed | 36 | 2024-08-19 | 2026-05-01 |
+| vitamin deficiency disorder | [NCT02233322](https://clinicaltrials.gov/study/NCT02233322) | Not applicable | Completed | 8 | 2014-08 | 2019-11-12 |
+| esophageal disease | [NCT01927328](https://clinicaltrials.gov/study/NCT01927328) | Phase 4 | Unknown | 40 | 2013-08 | 2017-08 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 10 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-iron-1 -->
+
 ## Literature Evidence
 
 Currently no related literature available.
@@ -109,6 +132,7 @@ Below is the review log for this page: statements checked against official Pharm
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-10-31 | Removed: "The only licence in New Zealand is cancelled" | No longer present after the report was regenerated (2026-11-12: the report was regenerated in 2026-11 and no longer contains this statement; was: Corrected) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-24 | Registered trials for the predicted indications listed (10 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

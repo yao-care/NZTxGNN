@@ -90,6 +90,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-rasagiline-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for rasagiline. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Rasagiline is rapidly absorbed, reaching peak plasma concentration (C max ) in approximately 1 hour. The absolute bioavailability of rasagiline is about 36%." |
+| Distribution | "The mean volume of distribution at steady-state is 87 L, indicating that the tissue binding of rasagiline is in excess of plasma protein binding. Plasma protein binding ranges from 88-94% with mean extent of binding of 61-63% to human albumin over the concentration range of 1-100 ng/mL." |
+| Metabolism and Elimination | "Rasagiline undergoes almost complete biotransformation in the liver prior to excretion. The metabolism of rasagiline proceeds through two main pathways: N-dealkylation and/or hydroxylation to yield 1-aminoindan (AI), 3-hydroxy-N-propargyl-1 aminoindan (3-OH-PAI) and 3-hydroxy-1-aminoindan (3-OH-AI)." |
+
+Source: [DailyMed: rasagiline prescribing information, Macleods Pharmaceuticals Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e8771c7e-5ecf-47dc-a0fd-4d12e85631a6), label version 2025-08-25; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-rasagiline-1 -->
+
 ## Safety Considerations
 
 - **Disease associations flagged as contraindications in the knowledge graph** (not taken from label text): hypertension and hypertensive disorder, multiple system atrophy, postural orthostatic tachycardia syndrome, orthostatic hypotension, drug-induced dyskinesia, epilepsy, bipolar disorder and major affective disorder, liver disease, gallbladder disease, melanoma, pheochromocytoma and sympathetic paraganglioma, and several cancers (duodenum, small intestine, heart, adrenal gland).
@@ -134,6 +150,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "A clear regulatory pathway given the cancelled New Zealand authorization" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "and the New Zealand authorization has been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism of action data is not currently available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Azilect (rasagiline mesylate) prescribing information, Teva Neuroscience, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a40d0e73-3f9f-4b01-979d-402c9cdaeb60) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism and Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: rasagiline prescribing information, Macleods Pharmaceuticals Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e8771c7e-5ecf-47dc-a0fd-4d12e85631a6) |
 
 <!-- review:end log -->
 

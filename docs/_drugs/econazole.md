@@ -94,6 +94,20 @@ Neither carries an indication in the available records, so the uses listed above
 
 <!-- review:end nz-lic-20261106-econazole-1 -->
 
+<!-- review:begin nz-pk-20261224-econazole-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for econazole (listed in the United States as econazole nitrate). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "The systemic absorption of econazole nitrate topical foam, 1% following topical application was studied in one clinical trial in adults and one clinical study in pediatric subjects. In the adult trial, 19 subjects (male and female) with tinea pedis applied econazole nitrate topical foam, 1% once daily for 29 days. Subjects applied a mean daily amount of 2.4 g of econazole nitrate topical foam, 1% to soles, toes, interdigital spaces and tops of both feet up to the ankles. Blood samples were obtained on Day 29 at pre-dose and 1, 2, 4, 6, 8, and 12 hours after application." |
+
+Source: [DailyMed: econazole nitrate prescribing information, Trifluent Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3eb40c94-f369-ce4b-e063-6294a90abed4), label version 2025-10-31; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-econazole-1 -->
+
 ## Safety Considerations
 
 The pharmacology data list three recorded target interactions for econazole. They are molecular targets, not drug-drug interactions:
@@ -126,6 +140,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "Both licences are valid single-ingredient products" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data for econazole are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ecoza (econazole nitrate) prescribing information, Resilia Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0bb5fa27-32ed-ed13-e063-6394a90a1577) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: econazole nitrate prescribing information, Trifluent Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3eb40c94-f369-ce4b-e063-6294a90abed4) |
 
 <!-- review:end log -->
 

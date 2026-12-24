@@ -106,6 +106,23 @@ All available dosage forms are ophthalmic.
 
 <!-- review:end nz-lic-20261031-latanoprost-1 -->
 
+<!-- review:begin nz-pk-20261224-latanoprost-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for latanoprost. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Latanoprost is absorbed through the cornea where the isopropyl ester prodrug is hydrolyzed to the acid form to become biologically active." |
+| Distribution | "The distribution volume in humans is 0.16 ± 0.02 L/kg. The acid of latanoprost can be measured in aqueous humor during the first 4 hours, and in plasma only during the first hour after local administration." |
+| Metabolism | "Latanoprost, an isopropyl ester prodrug, is hydrolyzed by esterases in the cornea to the biologically active acid. The active acid of latanoprost reaching the systemic circulation is primarily metabolized by the liver to the 1,2-dinor and 1,2,3,4-tetranor metabolites via fatty acid β-oxidation." |
+| Excretion | "The elimination of the acid of latanoprost from human plasma is rapid (t 1/2 = 17 min) after both intravenous and topical administration. Systemic clearance is approximately 7 mL/min/kg." |
+
+Source: [DailyMed: latanoprost prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=19cdfef0-b770-4758-8f59-1769e4b6119c), label version 2024-09-27; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-latanoprost-1 -->
+
 ## Safety Considerations
 
 - **Disease associations flagged in the knowledge graph (contraindication edges, not label text)**: uveitis, iris disease, ciliary body disease, panuveitis, macular retinal edema, cystoid macular edema, iritis, conjunctivitis, and acute contagious conjunctivitis. These indicate caution in patients with active intraocular inflammation or macular oedema risk and should be verified against the product label.
@@ -151,6 +168,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-10-31 | Removed: "The only New Zealand licence is cancelled, and congenital forms of glaucoma are often surgically managed, so medical efficacy is uncertain" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "given the cancelled licence" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xelpros (latanoprost) prescribing information, Sun Pharmaceutical Industries, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=34ad5cf6-4df0-4104-bddd-4c7631133ded) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: latanoprost prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=19cdfef0-b770-4758-8f59-1769e4b6119c) |
 
 <!-- review:end log -->
 

@@ -110,6 +110,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-levonorgestrel-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for levonorgestrel. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "The apparent volume of distribution of LNG is reported to be approximately 1.8 L/kg. LNG is bound non-specifically to serum albumin and specifically to sex hormone binding globulin (SHBG)." |
+| Elimination | "Following intravenous administration of 0.09 mg LNG to healthy volunteers, the total clearance of LNG is approximately 1 mL/min/kg and the elimination half-life is approximately 20 hours. Metabolic clearance rates may differ among individuals by several-fold, and this may account in part for wide individual variations in LNG concentrations seen in individuals using LNG–containing contraceptive products." |
+| Metabolism | "Following absorption, LNG is extensively metabolized. The most important metabolic pathways are the reduction of the Δ4-3-oxo group and hydroxylations at positions 2α, 1β and 16β, followed by conjugation." |
+| Excretion | "LNG and its phase I metabolites are excreted primarily as glucuronide conjugates. About 45% of LNG and its metabolites are excreted in the urine and about 32% are excreted in feces, mostly as glucuronide conjugates." |
+
+Source: [DailyMed: Skyla (levonorgestrel) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9f44ff35-e052-49cd-a1c2-0bfd87d49309), label version 2026-03-04; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-levonorgestrel-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions are recorded in total. The ones listed here are all rated Moderate:
@@ -138,11 +155,12 @@ The only acne-specific randomized trial tested an ethinyl estradiol/levonorgestr
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Skyla (levonorgestrel) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9f44ff35-e052-49cd-a1c2-0bfd87d49309) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Skyla (levonorgestrel) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9f44ff35-e052-49cd-a1c2-0bfd87d49309) |
 
 <!-- review:end log -->
 

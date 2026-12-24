@@ -114,6 +114,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-famotidine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for famotidine. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Famotidine is incompletely absorbed. The bioavailability of oral doses is 40 to 45%. Bioavailability may be slightly increased by food, or slightly decreased by antacids; however, these effects are of no clinical consequence." |
+| Distribution | "Fifteen to 20% of famotidine in plasma is protein bound." |
+| Metabolism | "Famotidine undergoes minimal first-pass metabolism. Twenty-five to 30% of an oral dose was recovered in the urine as unchanged compound." |
+| Excretion | "Famotidine has an elimination half-life of 2.5 to 3.5 hours. Famotidine is eliminated by renal (65 to 70%) and metabolic (30 to 35%) routes." |
+
+Source: [DailyMed: famotidine prescribing information, NorthStar Rx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=04aaf296-f136-29d7-e063-6294a90affe1), label version 2023-09-07; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-famotidine-1 -->
+
 ## Safety Considerations
 
 - **Contraindications from the knowledge graph (not label text)**: kidney disease and impaired renal function, liver disease, gallbladder disease, nephrolithiasis, hypercalcaemia and related calcium/phosphorus disorders, hyperparathyroidism, sarcoidosis, diarrhoeal disease, constipation, and several gastric cancers (gastric neoplasm, gastric carcinoma, diffuse gastric adenocarcinoma, linitis plastica). These are database associations and need confirmation against the package insert.
@@ -139,11 +156,12 @@ Please refer to the package insert for further safety information.
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data is not available in the data compiled for this report, so this description reflects the drug's known drug class" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: famotidine prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=09ef39a4-c6b3-4395-8211-3f551dc44830) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: famotidine prescribing information, NorthStar Rx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=04aaf296-f136-29d7-e063-6294a90affe1) |
 
 <!-- review:end log -->
 

@@ -71,6 +71,22 @@ None of these trials enrolled patients with respiratory malformation. They studi
 | [NCT00737100](https://clinicaltrials.gov/study/NCT00737100) | Phase 2 | Completed | 510 | Placebo-controlled, 12-week comparison of tiotropium 2.5 mcg and 5 mcg via Respimat on lung function in cystic fibrosis |
 | [NCT02172534](https://clinicaltrials.gov/study/NCT02172534) | Phase 1 | Completed | 113 | Single- and multiple-dose (28-day) safety, tolerability and pharmacokinetics in children, adolescents and adults with cystic fibrosis |
 
+<!-- review:begin nz-ct-20261224-tiotropium-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name tiotropium and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| respiratory malformation | [NCT01179347](https://clinicaltrials.gov/study/NCT01179347) | Phase 3 | Completed | 464 | 2010-09 | – |
+| respiratory malformation | [NCT00737100](https://clinicaltrials.gov/study/NCT00737100) | Phase 2 | Completed | 510 | 2008-09 | – |
+| respiratory malformation | [NCT02172534](https://clinicaltrials.gov/study/NCT02172534) | Phase 1 | Completed | 113 | 2006-09 | – |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 3 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-tiotropium-1 -->
+
 ## Literature Evidence
 
 The retrieved publications do not test tiotropium in respiratory malformation. The two most loosely related items are listed below.
@@ -99,6 +115,24 @@ The retrieved publications do not test tiotropium in respiratory malformation. T
 Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). These are not Medsafe licences, and Medsafe licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin nz-pk-20261224-tiotropium-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for tiotropium (listed in the United States as tiotropium bromide). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following dry powder inhalation by young healthy volunteers, the absolute bioavailability of 19.5% suggests that the fraction reaching the lung is highly bioavailable. Oral solutions of tiotropium have an absolute bioavailability of 2-3%." |
+| Distribution | "Tiotropium is 72% bound to plasma protein and had a volume of distribution of 32 L/kg after intravenous administration to young healthy volunteers. Local concentrations in the lung are not known, but the mode of administration suggests substantially higher concentrations in the lung." |
+| Elimination | "The terminal half-life of tiotropium in COPD patients following once daily inhalation of 5 mcg tiotropium was approximately 25 hours. Total clearance was 880 mL/min after intravenous administration in young healthy volunteers." |
+| Metabolism | "The extent of metabolism is small. This is evident from a urinary excretion of 74% of unchanged substance after an intravenous dose to young healthy volunteers." |
+| Excretion | "Intravenously administered tiotropium bromide is mainly excreted unchanged in urine (74%). After dry powder inhalation to COPD patients at steady state, urinary excretion was 7% (1.3 mcg) of the unchanged dose over 24 hours." |
+
+Source: [DailyMed: tiotropium bromide prescribing information, Lupin Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=496b38ee-45b6-4bb2-a35e-9023c3b73719), label version 2026-10-31; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-tiotropium-1 -->
 
 ## Safety Considerations
 
@@ -133,6 +167,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "Both licences are currently valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism-of-action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Spiriva Handihaler (tiotropium bromide) prescribing information, Boehringer Ingelheim Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=820839ef-e53d-47e8-a3b9-d911ff92e6a9) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: tiotropium bromide prescribing information, Lupin Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=496b38ee-45b6-4bb2-a35e-9023c3b73719) |
+| 2026-12-24 | Registered trials for the predicted indications listed (3 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

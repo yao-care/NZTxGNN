@@ -95,6 +95,23 @@ The Quick Overview and the table above show the current Pharmac Schedule figures
 
 <!-- review:end nz-lic-20261106-caffeine-1 -->
 
+<!-- review:begin nz-pk-20261224-caffeine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for caffeine (listed in the United States as caffeine citrate). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "After oral administration of 10 mg caffeine base/kg to preterm neonates, the peak plasma level (C max ) for caffeine ranged from 6 to 10 mg/L and the mean time to reach peak concentration (T max ) ranged from 30 minutes to 2 hours. The T max was not affected by formula feeding." |
+| Distribution | "Caffeine is rapidly distributed into the brain. Caffeine levels in the cerebrospinal fluid of preterm neonates approximate their plasma levels." |
+| Metabolism | "Hepatic cytochrome P450 1A2 (CYP1A2) is involved in caffeine biotransformation. Caffeine metabolism in preterm neonates is limited due to their immature hepatic enzyme systems." |
+| Elimination | "In young infants, the elimination of caffeine is much slower than that in adults due to immature hepatic and/or renal function. Mean half-life (T 1/2 ) and fraction excreted unchanged in urine (A e ) of caffeine in infants have been shown to be inversely related to gestational/postconceptual age." |
+
+Source: [DailyMed: caffeine citrate prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=21489401-f2a7-47d3-897a-4b7efa04dd7a), label version 2024-04-08; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-caffeine-1 -->
+
 ## Safety Considerations
 
 - **Drug targets (pharmacology data):** Caffeine binds adenosine A1, A2A, A2B and A3 receptors, IP3 receptor 1, and ryanodine receptors 1–3. No specific drug–drug interaction entries were returned.
@@ -124,6 +141,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-12-01 | Removed: "The only licence on record is an oral liquid (20 mg per ml) product, Biomed (licence 461253)" | Corrected (revised 2026-12-01; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "The mechanism-of-action field itself is not recorded in the data compiled for this report, so this description relies on the receptor-binding data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: caffeine citrate prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f38c395-0093-4afd-89ec-f96e5dc0934a) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: caffeine citrate prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=21489401-f2a7-47d3-897a-4b7efa04dd7a) |
 
 <!-- review:end log -->
 

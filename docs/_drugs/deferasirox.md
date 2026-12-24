@@ -83,6 +83,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-deferasirox-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for deferasirox. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Based on studies in patients with the tablet for oral suspension, deferasirox is absorbed following oral administration with median times to maximum plasma concentration (T max ) of about 1.5 to 4 hours. In healthy subjects, deferasirox tablets showed comparable T max." |
+| Distribution | "Deferasirox is highly (~99%) protein bound almost exclusively to serum albumin. The percentage of deferasirox confined to the blood cells was 5% in humans." |
+| Metabolism | "Glucuronidation is the main metabolic pathway for deferasirox, with subsequent biliary excretion. Deconjugation of glucuronidates in the intestine and subsequent reabsorption (enterohepatic recycling) is likely to occur." |
+| Excretion | "Deferasirox and metabolites are primarily (84% of the dose) excreted in the feces. Renal excretion of deferasirox and metabolites is minimal (8% of the dose)." |
+
+Source: [DailyMed: deferasirox prescribing information, Alembic Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f1f952c8-89f5-4a2f-bd6b-9b384366d971), label version 2023-02-28; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-deferasirox-1 -->
+
 ## Safety Considerations
 
 - **Conditions flagged as contraindication-related in the data compiled for this report** (not label text): liver failure, liver disease, cirrhosis of liver, kidney disease, impaired renal function, thrombocytopenia, neutropenia, agranulocytosis, anemia, hyperbilirubinemia, Gilbert syndrome, gallbladder disease, active peptic ulcer disease, ocular hypertension, multiple organ dysfunction syndrome and cancer.
@@ -108,11 +125,12 @@ The prediction score is high, but there are no clinical trials and the only mech
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for deferasirox is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Exjade (deferasirox) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3495a70c-870c-4968-940e-8baea152cf85) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: deferasirox prescribing information, Alembic Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f1f952c8-89f5-4a2f-bd6b-9b384366d971) |
 
 <!-- review:end log -->
 

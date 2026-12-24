@@ -65,6 +65,20 @@ This link is weak. The retrieved literature is almost all indirect. It covers te
 
 Currently no related clinical trials registered.
 
+<!-- review:begin nz-ct-20261224-morphine-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name morphine and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| restless legs syndrome | [NCT01476124](https://clinicaltrials.gov/study/NCT01476124) | Phase 1 | Completed | 18 | 2011-08 | 2011-10 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-morphine-1 -->
+
 ## Literature Evidence
 
 None of the publications below tests morphine as a treatment for myofascial pain syndrome. The only randomized trial concerns postoperative pain after spinal fusion.
@@ -118,6 +132,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-morphine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for morphine (listed in the United States as morphine sulfate). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Morphine sulfate extended-release capsules consist of two components, an immediate-release component and an extended-release component. The oral bioavailability of morphine is less than 40% and shows large inter-individual variability due to extensive pre-systemic metabolism." |
+| Metabolism | "The major pathways of morphine metabolism include glucuronidation to produce metabolites including morphine-3-glucuronide, M3G (about 50%) and morphine-6-glucuronide, M6G (about 5 to 15%) and sulfation in the liver to produce morphine-3-etheral sulfate. A small fraction (less than 5%) of morphine is demethylated." |
+| Excretion | "Approximately 10% of a morphine dose is excreted unchanged in the urine. Elimination of morphine is primarily via hepatic metabolism to glucuronide metabolites M3G and M6G which are then renally excreted." |
+
+Source: [DailyMed: morphine sulfate prescribing information, Actavis Pharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2da87bfa-11fd-43e3-8fef-d16ebeb15680), label version 2026-03-01; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-morphine-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information. The retrieved literature raises general opioid concerns relevant to a chronic musculoskeletal pain condition: dependence, tolerance and opioid-induced hyperalgesia.
@@ -145,6 +175,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "All 4 licences on record are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ms Contin (morphine sulfate) prescribing information, Rhodes Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c354b3bf-86c0-4bb8-8b1f-be2164942698) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: morphine sulfate prescribing information, Actavis Pharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2da87bfa-11fd-43e3-8fef-d16ebeb15680) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

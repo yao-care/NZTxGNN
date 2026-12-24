@@ -88,6 +88,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-aflibercept-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for aflibercept. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "EYLEA is administered intravitreally to exert local effects in the eye. In patients with wet AMD, RVO, or DME, following intravitreal administration of EYLEA, a fraction of the administered dose is expected to bind with endogenous VEGF in the eye to form an inactive aflibercept: VEGF complex. Once absorbed into the systemic circulation, aflibercept presents in the plasma as free aflibercept (unbound to VEGF) and a more predominant stable inactive form with circulating endogenous VEGF (i.e., aflibercept: VEGF complex)." |
+
+Source: [DailyMed: Eylea (aflibercept) prescribing information, Regeneron Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f96cfd69-da34-41ee-90a9-610a4655cd1c), label version 2026-07-07; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-aflibercept-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction query returned 78 recorded interactions. Examples of those rated **Major** include deferiprone, samarium (153Sm) lexidronam, adalimumab, baricitinib, certolizumab pegol, cladribine and clozapine. Examples rated **Moderate** include strontium chloride Sr-89, roflumilast, chloramphenicol, zidovudine, alefacept, alemtuzumab, anakinra, azathioprine and canakinumab. Only 20 of the 78 interactions were available for review, so this list is partial.
@@ -117,6 +131,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "The local records list one licence for this product" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Pavblu (aflibercept-ayyh) prescribing information, Amgen, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c61062f3-80ec-4a20-8c28-46e468592a06) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Eylea (aflibercept) prescribing information, Regeneron Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f96cfd69-da34-41ee-90a9-610a4655cd1c) |
 
 <!-- review:end log -->
 

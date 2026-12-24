@@ -78,6 +78,31 @@ The table lists the 10 most relevant trials (directly busulfan-centred and in MD
 | [NCT06247917](https://clinicaltrials.gov/study/NCT06247917) | Phase 2 | Unknown | 59 | Single-arm trial of fludarabine-busulfan-melphalan conditioning in MDS |
 | [NCT02250937](https://clinicaltrials.gov/study/NCT02250937) | Phase 2 | Active, not recruiting | 116 | Venetoclax with timed sequential busulfan, cladribine and fludarabine conditioning in AML and MDS |
 
+<!-- review:begin nz-ct-20261224-busulfan-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name busulfan and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| myelodysplastic syndrome | [NCT00822393](https://clinicaltrials.gov/study/NCT00822393) | Phase 3 | Completed | 570 | 2008-11-24 | 2018-01-25 |
+| myelodysplastic syndrome | [NCT04708054](https://clinicaltrials.gov/study/NCT04708054) | Phase 2/3 | Recruiting | 324 | 2021-10-21 | 2027-12-31 |
+| myelodysplastic syndrome | [NCT00005866](https://clinicaltrials.gov/study/NCT00005866) | Phase 3 | Completed | 240 | 2000-02 | 2006-03 |
+| myelodysplastic syndrome | [NCT00416598](https://clinicaltrials.gov/study/NCT00416598) | Phase 2 | Completed | 546 | 2006-11-15 | 2016-12-01 |
+| myelodysplastic syndrome | [NCT00502905](https://clinicaltrials.gov/study/NCT00502905) | Phase 2 | Completed | 200 | 2003-10 | 2008-11 |
+| myelodysplastic syndrome | [NCT00245037](https://clinicaltrials.gov/study/NCT00245037) | Phase 1/2 | Completed | 147 | 2005-06 | 2015-08 |
+| myelodysplastic syndrome | [NCT02250937](https://clinicaltrials.gov/study/NCT02250937) | Phase 2 | Active Not Recruiting | 116 | 2014-10-27 | 2027-10-31 |
+| myelodysplastic syndrome | [NCT00582933](https://clinicaltrials.gov/study/NCT00582933) | Phase 2 | Completed | 96 | 2001-05 | 2009-04 |
+| myelodysplastic syndrome | [NCT00469014](https://clinicaltrials.gov/study/NCT00469014) | Phase 2 | Completed | 72 | 2006-09 | 2013-03 |
+| myelodysplastic syndrome | [NCT01168219](https://clinicaltrials.gov/study/NCT01168219) | Phase 2 | Completed | 68 | 2010-07-15 | 2020-02-01 |
+| myelodysplastic syndrome | [NCT00822770](https://clinicaltrials.gov/study/NCT00822770) | Phase 1/2 | Completed | 47 | 2009-01 | 2012-10 |
+| myelodysplastic syndrome | [NCT06802315](https://clinicaltrials.gov/study/NCT06802315) | Phase 2 | Recruiting | 38 | 2025-02-04 | 2032-03 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 12 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-busulfan-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -115,6 +140,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Monitoring Items | Complete blood count with differential, liver function, renal function |
 | Handling Protection | Must follow cytotoxic drug handling regulations |
 
+<!-- review:begin nz-pk-20261224-busulfan-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for busulfan. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "Busulfan achieves concentrations in the cerebrospinal fluid approximately equal to those in plasma. Busulfan primarily binds to albumin (Mean ± standard deviation=32.4 ± 2.2%)." |
+| Metabolism | "Busulfan is predominantly metabolized by conjugation with glutathione, both spontaneously and by glutathione S-transferase (GST) catalysis. This conjugate undergoes extensive oxidative metabolism in the liver." |
+| Excretion | "Following administration of 14 C-labeled busulfan to humans, approximately 30% of the radioactivity was excreted into the urine over 48 hours; negligible amounts were recovered in feces." |
+
+Source: [DailyMed: busulfan prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b9c7f0dc-988d-466e-8031-400ec4f60f21), label version 2021-08-09; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-busulfan-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction screening. Examples include metronidazole (Major), aprepitant (Moderate) and miconazole (Moderate). Levofloxacin is rated Minor. Many other pairs, such as pantoprazole, omeprazole, prednisone and ondansetron, have an unknown severity rating.
@@ -138,11 +179,13 @@ Two completed Phase 3 randomised trials (NCT00005866 and NCT00822393) and severa
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "A detailed mechanism of action entry was not available in the data compiled for this report, but t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: busulfan prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=086a715e-4958-4bb5-9ebd-86171e6b6203) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: busulfan prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b9c7f0dc-988d-466e-8031-400ec4f60f21) |
+| 2026-12-24 | Registered trials for the predicted indications listed (12 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

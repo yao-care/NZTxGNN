@@ -64,6 +64,22 @@ Anthracyclines are a core component of many lymphoma regimens (CHOP-like regimen
 
 Currently no related clinical trials registered.
 
+<!-- review:begin nz-ct-20261224-epirubicin-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name epirubicin and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| small cell lung carcinoma | [NCT00003606](https://clinicaltrials.gov/study/NCT00003606) | Phase 3 | Completed | 216 | 1996-03 | 2001-06 |
+| small cell lung carcinoma | [NCT00154739](https://clinicaltrials.gov/study/NCT00154739) | Phase 2 | Completed | 86 | 1998-10 | 2005-07 |
+| small cell lung carcinoma | [NCT03755115](https://clinicaltrials.gov/study/NCT03755115) | Phase 2 | Unknown | 40 | 2019-02-01 | 2020-05-31 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 3 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-epirubicin-1 -->
+
 ## Literature Evidence
 
 The only item directly mentioning epirubicin is a general review. The remaining items concern lymphoma without testing epirubicin. All were retrieved as related literature and none tests epirubicin in primary pulmonary lymphoma.
@@ -101,6 +117,21 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Monitoring Items | CBC with differential, liver and renal function, cardiac function (cumulative cardiotoxicity) |
 | Handling Protection | Must follow cytotoxic drug handling regulations |
 
+<!-- review:begin nz-pk-20261224-epirubicin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for epirubicin (listed in the United States as epirubicin hydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Metabolism | "Epirubicin is extensively and rapidly metabolized by the liver and is also metabolized by other organs and cells, including red blood cells." |
+| Excretion | "Epirubicin and its major metabolites are eliminated through biliary excretion and, to a lesser extent, by urinary excretion. Mass-balance data from 1 patient found about 60% of the total radioactive dose in feces (34%) and urine (27%)." |
+
+Source: [DailyMed: Ellence (epirubicin hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a03c798-a652-4895-b29c-3b521a89ba42), label version 2026-07-24; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-epirubicin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction screening. Examples include major-level interactions with cimetidine and dolasetron, and moderate-level interactions with, for example, clarithromycin, levofloxacin, bupropion and famotidine.
@@ -125,11 +156,13 @@ The prediction score is high (0.9971), but no study tests epirubicin in primary 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ellence (epirubicin hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a03c798-a652-4895-b29c-3b521a89ba42) |
+| 2026-12-24 | Pharmacokinetics section added (Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Ellence (epirubicin hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a03c798-a652-4895-b29c-3b521a89ba42) |
+| 2026-12-24 | Registered trials for the predicted indications listed (3 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

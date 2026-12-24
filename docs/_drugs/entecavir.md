@@ -70,6 +70,31 @@ The only plausible link is indirect. In patients infected with both viruses, hep
 
 Neither trial studies entecavir as a treatment for hepatitis C.
 
+<!-- review:begin nz-ct-20261224-entecavir-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name entecavir and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| HIV infectious disease | [NCT00662545](https://clinicaltrials.gov/study/NCT00662545) | Phase 4 | Completed | 10 | 2008-04 | 2010-05 |
+| HIV infectious disease | [NCT00051038](https://clinicaltrials.gov/study/NCT00051038) | Phase 2/3 | Completed | N/A | 2002-09 | 2005-10 |
+| hepatitis E virus infection | [NCT01925820](https://clinicaltrials.gov/study/NCT01925820) | Phase 4 | Unknown | 540 | 2013-01 | – |
+| hepatitis E virus infection | [NCT00393484](https://clinicaltrials.gov/study/NCT00393484) | Phase 4 | Completed | 122 | 2007-02 | 2013-09 |
+| hepatitis E virus infection | [NCT01906580](https://clinicaltrials.gov/study/NCT01906580) | Phase 4 | Unknown | 105 | 2011-07 | 2016-07 |
+| hepatitis E virus infection | [NCT00035633](https://clinicaltrials.gov/study/NCT00035633) | Phase 3 | Completed | N/A | 2001-12 | 2005-02 |
+| hepatitis E virus infection | [NCT00035789](https://clinicaltrials.gov/study/NCT00035789) | Phase 3 | Completed | N/A | 2001-11 | 2005-05 |
+| hepatitis E virus infection | [NCT01204762](https://clinicaltrials.gov/study/NCT01204762) | Phase 2 | Completed | 197 | 2010-11 | 2013-12 |
+| hepatitis E virus infection | [NCT02604199](https://clinicaltrials.gov/study/NCT02604199) | Phase 2 | Terminated | 58 | 2015-09 | 2017-01 |
+| hepatitis E virus infection | [NCT02604212](https://clinicaltrials.gov/study/NCT02604212) | Phase 2 | Terminated | 32 | 2015-11 | 2016-12 |
+| hepatitis E virus infection | [NCT02452528](https://clinicaltrials.gov/study/NCT02452528) | Phase 2 | Terminated | 4 | 2015-08 | 2016-12 |
+| hepatitis A virus infection | [NCT03357822](https://clinicaltrials.gov/study/NCT03357822) | Phase 4 | Unknown | 2000 | 2018-01-25 | 2022-07-25 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 12 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-entecavir-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -94,6 +119,22 @@ Neither trial studies entecavir as a treatment for hepatitis C.
 Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). These are not Medsafe licences, and Medsafe licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin nz-pk-20261224-entecavir-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for entecavir. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following oral administration in healthy subjects, entecavir peak plasma concentrations occurred between 0.5 and 1.5 hours. Following multiple daily doses ranging from 0.1 to 1 mg, C max and area under the concentration-time curve (AUC) at steady-state increased in proportion to dose." |
+| Distribution | "Based on the pharmacokinetic profile of entecavir after oral dosing, the estimated apparent volume of distribution is in excess of total body water, suggesting that entecavir is extensively distributed into tissues. Binding of entecavir to human serum proteins in vitro was approximately 13%." |
+| Metabolism and Elimination | "Following administration of 14 C-entecavir in humans and rats, no oxidative or acetylated metabolites were observed. Minor amounts of phase II metabolites (glucuronide and sulfate conjugates) were observed." |
+
+Source: [DailyMed: entecavir prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=007a6ad8-4d23-4543-ae48-c651cac7dd7b), label version 2019-11-24; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-entecavir-1 -->
 
 ## Safety Considerations
 
@@ -123,11 +164,13 @@ The high model score is not backed by any study of entecavir as a hepatitis C tr
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Baraclude (entecavir) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=046e61c9-9298-4b2e-b76e-b26b81fecd20) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism and Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: entecavir prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=007a6ad8-4d23-4543-ae48-c651cac7dd7b) |
+| 2026-12-24 | Registered trials for the predicted indications listed (12 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

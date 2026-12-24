@@ -75,6 +75,21 @@ A plausible niche is limited to the daytime consequences of disturbed sleep, suc
 
 ---
 
+<!-- review:begin nz-ct-20261224-modafinil-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name modafinil and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| insomnia (disease) | [NCT00124384](https://clinicaltrials.gov/study/NCT00124384) | Phase 4 | Completed | 40 | 2005-01 | 2007-08 |
+| insomnia (disease) | [NCT00626210](https://clinicaltrials.gov/study/NCT00626210) | Phase 4 | Terminated | 2 | 2008-02 | 2012-10 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 2 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-modafinil-1 -->
+
 ## Literature Evidence
 
 No publication found directly studies modafinil for insomnia. The items below are indirect background on modafinil and sleep-related daytime symptoms.
@@ -102,6 +117,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin nz-pk-20261224-modafinil-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for modafinil. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Modafinil tablet is readily absorbed after oral administration, with peak plasma concentrations occurring at 2-4 hours. The bioavailability of modafinil tablets is approximately equal to that of an aqueous suspension." |
+| Distribution | "Modafinil tablets has an apparent volume of distribution of approximately 0.9 L/kg. In human plasma, in vitro, modafinil is moderately bound to plasma protein (approximately 60%), mainly to albumin." |
+| Metabolism and Elimination | "The major route of elimination is metabolism (approximately 90%), primarily by the liver, with subsequent renal elimination of the metabolites. Urine alkalinization has no effect on the elimination of modafinil." |
+
+Source: [DailyMed: modafinil prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=60ec6e2a-2576-498f-9a8c-fddc53d4a44c), label version 2026-07-17; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-modafinil-1 -->
 
 ## Safety Considerations
 
@@ -142,6 +173,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-10-31 | Removed: "Clarification of the regulatory path, given that the only New Zealand authorization is cancelled" | No longer present after the report was regenerated (2026-11-12: the report was regenerated in 2026-11 and no longer contains this statement; was: Corrected) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Provigil (modafinil) prescribing information, Apotex Corp](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0391f182-1958-9fef-a944-53b229ce99e7) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism and Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: modafinil prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=60ec6e2a-2576-498f-9a8c-fddc53d4a44c) |
+| 2026-12-24 | Registered trials for the predicted indications listed (2 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -71,6 +71,21 @@ Two other predictions were also generated:
 
 Only one completed Phase 3 trial is registered for this indication. Results are not summarised in the data compiled for this report.
 
+<!-- review:begin nz-ct-20261224-tacrolimus-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name tacrolimus and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| seborrheic dermatitis | [NCT01591070](https://clinicaltrials.gov/study/NCT01591070) | Phase 4 | Completed | 104 | 2010-11 | 2011-05 |
+| seborrheic dermatitis | [NCT02004860](https://clinicaltrials.gov/study/NCT02004860) | Phase 3 | Completed | 120 | 2014-01 | 2017-10 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 2 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-tacrolimus-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -117,6 +132,23 @@ Only Zematop is a topical product, and it is the relevant one for seborrheic der
 > **Review correction (2026-11-06)**: Originally stated: "Only Zematop is a topical product, and it is the relevant one for seborrheic dermatitis. Its authorisation is cancelled." Removed: it said the Schedule listings were cancelled, discontinued, or not current, which did not match the Pharmac Schedule data (the Pharmaceutical Schedule as of 2026-11-06). The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures. Source: [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/).
 
 <!-- review:end nz-lic-20261106-tacrolimus-2 -->
+
+<!-- review:begin nz-pk-20261224-tacrolimus-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for tacrolimus. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Absorption of tacrolimus from the gastrointestinal tract after oral administration is incomplete and variable. The absolute bioavailability of tacrolimus was 17 ± 10% in adult kidney transplant patients (N = 26), 22 ± 6% in adult liver transplant patients (N = 17), 23 ± 9% in adult heart transplant patients (N = 11) and 18 ± 5% in healthy volunteers (N = 16)." |
+| Distribution | "The plasma protein binding of tacrolimus is approximately 99% and is independent of concentration over a range of 5‑50 ng/mL. Tacrolimus is bound mainly to albumin and alpha-1-acid glycoprotein, and has a high level of association with erythrocytes." |
+| Metabolism | "Tacrolimus is extensively metabolized by the mixed-function oxidase system, primarily the cytochrome P-450 system (CYP3A4 and CYP3A5). A metabolic pathway leading to the formation of 8 possible metabolites has been proposed." |
+| Excretion | "The mean clearance following IV administration of tacrolimus is 0.040, 0.083, 0.053, and 0.051 L/hr/kg in healthy volunteers, adult kidney transplant patients, adult liver transplant patients, and adult heart transplant patients, respectively. In man, less than 1% of the dose administered is excreted unchanged in urine." |
+
+Source: [DailyMed: Prograf (tacrolimus) prescribing information, Astellas Pharma US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7f667de1-9dfa-4bd6-8ba0-15ee2d78873b), label version 2023-08-25; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-tacrolimus-1 -->
 
 ## Safety Considerations
 
@@ -174,6 +206,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Its authorisation is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "The product is marketed in New Zealand, with 5 valid authorisations out of 5" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data for tacrolimus is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Envarsus Xr (tacrolimus) prescribing information, Veloxis Pharmaceuticals, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de2315b0-6344-43ac-9aea-3e3b68d828e7) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Prograf (tacrolimus) prescribing information, Astellas Pharma US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7f667de1-9dfa-4bd6-8ba0-15ee2d78873b) |
+| 2026-12-24 | Registered trials for the predicted indications listed (2 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

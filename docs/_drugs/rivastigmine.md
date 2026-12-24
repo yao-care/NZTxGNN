@@ -92,6 +92,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-rivastigmine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for rivastigmine (listed in the United States as rivastigmine tartrate). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Rivastigmine is rapidly and completely absorbed. Peak plasma concentrations are reached in approximately 1 hour." |
+| Distribution | "Rivastigmine is weakly bound to plasma proteins (approximately 40%) over the therapeutic range. It readily crosses the blood-brain barrier, reaching CSF peak concentrations in 1.4 to 2.6 hours." |
+| Metabolism | "Rivastigmine is rapidly and extensively metabolized, primarily via cholinesterase-mediated hydrolysis to the decarbamylated metabolite. Based on evidence from in vitro and animal studies, the major cytochrome P450 isozymes are minimally involved in rivastigmine metabolism." |
+| Elimination | "The major pathway of elimination is via the kidneys. Following administration of 14 C-rivastigmine to 6 healthy volunteers, total recovery of radioactivity over 120 hours was 97% in urine and 0.4% in feces." |
+
+Source: [DailyMed: rivastigmine tartrate prescribing information, Major Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=39aadc39-0f4f-44f7-88de-83a0ea2ac332), label version 2026-11-23; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-rivastigmine-1 -->
+
 ## Safety Considerations
 
 - **Contraindication signals (knowledge graph, not label text)**: The knowledge graph links rivastigmine to the following conditions as contraindications:
@@ -138,6 +155,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Both licences are cancelled, and no approved indication text is recorded for them" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "since the existing licences are for patches and are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: rivastigmine tartrate prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=52781229-ee82-43f9-a113-4419a611978d) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: rivastigmine tartrate prescribing information, Major Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=39aadc39-0f4f-44f7-88de-83a0ea2ac332) |
 
 <!-- review:end log -->
 

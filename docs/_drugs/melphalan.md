@@ -72,6 +72,20 @@ An important caveat: in the available trials melphalan is given within multi-dru
 | [NCT00002750](https://clinicaltrials.gov/study/NCT00002750) | Phase 1 | Completed | 6 | Intrathecal melphalan in neoplastic meningitis. Different route and setting. |
 | [NCT00003926](https://clinicaltrials.gov/study/NCT00003926) | Phase 1 | Terminated | 13 | Amifostine chemoprotection with transplant in paediatric solid tumours. Focuses on toxicity mitigation, not efficacy. |
 
+<!-- review:begin nz-ct-20261224-melphalan-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name melphalan and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| female breast carcinoma | [NCT00003425](https://clinicaltrials.gov/study/NCT00003425) | Phase 1/2 | Completed | 25 | 1997-12 | – |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-melphalan-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -101,6 +115,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Emetogenicity Classification | Please refer to the package insert warnings and precautions |
 | Monitoring Items | Complete blood count with differential, liver and renal function |
 | Handling Protection | Must follow cytotoxic drug handling regulations |
+
+<!-- review:begin nz-pk-20261224-melphalan-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for melphalan (listed in the United States as melphalan hcl). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "The melphalan steady-state volume of distribution is 0.5 L/kg. Melphalan penetration into cerebrospinal fluid (CSF) is low." |
+| Elimination | "The melphalan elimination half-life is approximately 75 minutes. Mean total body melphalan clearance varied among studies, but typical values of approximately 7 to 9 mL/min/kg (250 to 325 mL/min/m 2 ) were observed." |
+| Metabolism | "Melphalan primarily metabolized by hydrolysis to monohydroxymelphalan and dihydroxymelphalan, which are inactive." |
+| Excretion | "Following a radiolabeled dose of intravenous melphalan in 9 patients with cancer, the mean (± SD) excretion of melphalan over 24 hours was 13% ± 5.4% of the total dose." |
+
+Source: [DailyMed: Ivra (melphalan hcl) prescribing information, Apotex Corp](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c23e868a-dc62-2181-5099-76c9226602b2), label version 2026-09-14; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-melphalan-1 -->
 
 ## Safety Considerations
 
@@ -139,6 +170,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "A review of why the New Zealand licences were cancelled and whether any product is available for import or special access" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism-of-action data were not available in the data compiled for this report, so this description reflects the general understanding of the drug class" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Evomela (melphalan) prescribing information, Acrotech Biopharma Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=69f55869-dc11-408e-8fc7-47634269a52c) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Ivra (melphalan hcl) prescribing information, Apotex Corp](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c23e868a-dc62-2181-5099-76c9226602b2) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

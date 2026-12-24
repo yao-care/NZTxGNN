@@ -136,6 +136,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-flutamide-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for flutamide. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Analysis of plasma, urine, and feces following a single oral 200 mg dose of tritium-labeled Eulexin ® to human volunteers showed that the drug is rapidly and completely absorbed. Following a single 250 mg oral dose to normal adult volunteers, the biologically active alpha-hydroxylated metabolite reaches maximum plasma concentrations in about 2 hours, indicating that it is rapidly formed from flutamide." |
+| Distribution | "In male rats administered an oral 5 mg/kg dose of 14 C-flutamide neither flutamide nor any of its metabolites is preferentially accumulated in any tissue except the prostate. Total drug levels were highest 6 hours after drug administration in all tissues." |
+| Metabolism | "The composition of plasma radioactivity, following a single 200 mg oral dose of tritium-labeled Eulexin ® to normal adult volunteers, showed that Eulexin ® is rapidly and extensively metabolized, with Eulexin ® comprising only 2.5% of plasma radioactivity 1 hour after administration. At least six metabolites have been identified in plasma." |
+| Excretion | "Eulexin ® and its metabolites are excreted mainly in the urine with only 4.2% of a single dose excreted in the feces over 72 hours." |
+
+Source: [DailyMed: Eulexin (flutamide) prescribing information, Waylis Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a905e25-42b6-4937-a689-f01a8f22e644), label version 2025-02-04; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-flutamide-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (knowledge graph, not label text)**: The knowledge graph links flutamide to contraindications in liver failure, liver disease, gallbladder disease, methemoglobinemia, sulfhemoglobinemia, hyperbilirubinemia (including hereditary forms and Gilbert syndrome), G6PD deficiency, glycogen storage disease, cystinuria, galactosemia, pyruvate dehydrogenase E3 deficiency, and methemoglobinemia due to methemoglobin reductase deficiency.
@@ -176,6 +193,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "given that both licences are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL806 (flutamide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL806) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Eulexin (flutamide) prescribing information, Waylis Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a905e25-42b6-4937-a689-f01a8f22e644) |
 
 <!-- review:end log -->
 

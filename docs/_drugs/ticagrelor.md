@@ -71,6 +71,31 @@ Ticagrelor is also not affected by CYP2C19 loss-of-function status, which may be
 | [NCT05047172](https://clinicaltrials.gov/study/NCT05047172) | Phase 3 | Active, not recruiting | 1683 | CAPTIVA: tests whether rivaroxaban, ticagrelor or both are superior to clopidogrel for lowering 1-year ischemic stroke, intracerebral haemorrhage or vascular death. No results yet; ticagrelor's exact role in the arms is not confirmed. |
 | [NCT06714526](https://clinicaltrials.gov/study/NCT06714526) | N/A | Recruiting | 100 | Pilot trial of genotype-guided P2Y12 inhibitor selection (including ticagrelor) vs conventional clopidogrel in symptomatic intracranial atherosclerotic disease. Exploratory, no results. |
 
+<!-- review:begin nz-ct-20261224-ticagrelor-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name ticagrelor and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| intracranial arteriosclerosis | [NCT05047172](https://clinicaltrials.gov/study/NCT05047172) | Phase 3 | Active Not Recruiting | 1683 | 2022-08-02 | 2027-01-31 |
+| ischemic disease | [NCT04023630](https://clinicaltrials.gov/study/NCT04023630) | Phase 4 | Unknown | 4000 | 2019-10-01 | 2021-09-30 |
+| ischemic disease | [NCT06756945](https://clinicaltrials.gov/study/NCT06756945) | Phase 4 | Not Yet Recruiting | 3612 | 2025-01 | 2027-12 |
+| ischemic disease | [NCT04255602](https://clinicaltrials.gov/study/NCT04255602) | Phase 4 | Unknown | 2120 | 2020-02-19 | 2024-12-31 |
+| ischemic disease | [NCT06667349](https://clinicaltrials.gov/study/NCT06667349) | Phase 4 | Completed | 1727 | 2023-08-24 | 2024-06-16 |
+| ischemic disease | [NCT02094963](https://clinicaltrials.gov/study/NCT02094963) | Phase 4 | Completed | 800 | 2014-07-05 | 2018-11-01 |
+| ischemic disease | [NCT02206815](https://clinicaltrials.gov/study/NCT02206815) | Phase 4 | Completed | 296 | 2014-09-19 | 2019-02-20 |
+| ischemic disease | [NCT05681702](https://clinicaltrials.gov/study/NCT05681702) | Phase 4 | Recruiting | 90 | 2023-02-15 | 2027-03-31 |
+| ischemic disease | [NCT01575795](https://clinicaltrials.gov/study/NCT01575795) | Phase 4 | Completed | 83 | 2012-04 | 2013-02 |
+| ischemic disease | [NCT01373411](https://clinicaltrials.gov/study/NCT01373411) | Phase 4 | Completed | 70 | 2011-09 | 2015-03 |
+| ischemic disease | [NCT01812200](https://clinicaltrials.gov/study/NCT01812200) | Phase 4 | Completed | 60 | 2012-10 | 2013-07 |
+| ischemic disease | [NCT02931045](https://clinicaltrials.gov/study/NCT02931045) | Phase 4 | Completed | 60 | 2017-12-30 | 2019-12-30 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 12 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-ticagrelor-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -91,6 +116,23 @@ Ticagrelor is also not affected by CYP2C19 loss-of-function status, which may be
 Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). These are not Medsafe licences, and Medsafe licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin nz-pk-20261224-ticagrelor-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for ticagrelor. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Ticagrelor tablets can be taken with or without food. Absorption of ticagrelor occurs with a median tmax of 1.5 h (range 1.0–4.0)." |
+| Distribution | "The steady state volume of distribution of ticagrelor is 88 L. Ticagrelor and the active metabolite are extensively bound to human plasma proteins (>99%)." |
+| Metabolism | "CYP3A4 is the major enzyme responsible for ticagrelor metabolism and the formation of its major active metabolite. Ticagrelor and its major active metabolite are weak P-glycoprotein substrates and inhibitors." |
+| Excretion | "The primary route of ticagrelor elimination is hepatic metabolism. When radiolabeled ticagrelor is administered, the mean recovery of radioactivity is approximately 84% (58% in feces, 26% in urine)." |
+
+Source: [DailyMed: ticagrelor prescribing information, Exelan Pharmaceuticals, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eb8fb960-1f0e-40b1-9889-b02296bb3c37), label version 2026-08-01; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-ticagrelor-1 -->
 
 ## Safety Considerations
 
@@ -136,6 +178,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "Clarification of New Zealand supply and licensing, since 3 of 3 licences are valid and the drug is marketed" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Brilinta (ticagrelor) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f7b3f443-e83d-4bf2-0e96-023448fed9a8) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: ticagrelor prescribing information, Exelan Pharmaceuticals, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eb8fb960-1f0e-40b1-9889-b02296bb3c37) |
+| 2026-12-24 | Registered trials for the predicted indications listed (12 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -94,6 +94,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Monitoring Items | Please refer to the package insert; blood counts, liver and renal function are generally relevant |
 | Handling Protection | Please refer to the package insert warnings and precautions |
 
+<!-- review:begin nz-pk-20261224-colchicine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for colchicine. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "In healthy adults, colchicine tablets are absorbed when given orally, reaching a mean C max of 2.5 ng/mL (range 1.1 to 4.4 ng/mL) in one to two hours (range 0.5 to 3 hours) after a single dose administered under fasting conditions." |
+| Distribution | "The mean apparent volume of distribution in healthy young volunteers is approximately 5 to 8 L/kg. Colchicine binding to serum protein is low, 39 ± 5%, primarily to albumin regardless of concentration." |
+| Metabolism | "Colchicine is demethylated to two primary metabolites, 2-O-demethylcolchicine and 3-O-demethylcolchicine (2- and 3-DMC, respectively) and one minor metabolite, 10-O-demethylcolchicine (also known as colchicine). In vitro studies using human liver microsomes have shown that CYP3A4 is involved in the metabolism of colchicine to 2- and 3-DMC." |
+| Elimination/Excretion | "In healthy volunteers (n = 12), 40 to 65% of 1 mg orally administered colchicine was recovered unchanged in urine. Enterohepatic recirculation and biliary excretion are also postulated to play a role in colchicine elimination." |
+
+Source: [DailyMed: colchicine prescribing information, Proficient Rx LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0f69b9c6-8c00-45e2-b950-34dc5ae62352), label version 2025-07-01; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-colchicine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction database. Major-level examples include aprepitant, clarithromycin, eliglustat, rolapitant, rosuvastatin, simvastatin, cobicistat and deferiprone. Moderate-level examples include metronidazole, cimetidine, eluxadoline, miconazole, tinidazole, deferasirox, fostamatinib, ticagrelor, chloroquine, benznidazole and disulfiram.
@@ -112,6 +129,19 @@ The prediction has a very high model score but no direct clinical or laboratory 
 - Mechanism of action data for the drug
 - Package insert warnings and contraindications from Medsafe
 - A review of interaction risks, particularly with antimalarials such as chloroquine
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination/Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: colchicine prescribing information, Proficient Rx LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0f69b9c6-8c00-45e2-b950-34dc5ae62352) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

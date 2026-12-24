@@ -88,6 +88,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-amantadine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for amantadine (listed in the United States as amantadine hydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "Amantadine hydrochloride is well absorbed orally. Maximum plasma concentrations are directly related to dose for doses up to 200 mg/day. Doses above 200 mg/day may result in a greater than proportional increase in maximum plasma concentrations. It is primarily excreted unchanged in the urine by glomerular filtration and tubular secretion." |
+
+Source: [DailyMed: amantadine hydrochloride prescribing information, BAJAJ MEDICAL, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=38fccce5-1f1e-9350-e063-6394a90a045a), label version 2025-07-02; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-amantadine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction search completed and returned four pharmacology records. They describe amantadine's binding to NMDA receptor subunits (GluN2A, GluN2B, GluN2C, GluN2D), not drug–drug interactions with specific medicines. Concurrent use with other agents acting on the central nervous system should be reviewed with the package insert.
@@ -118,6 +132,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "The local data lists two licences for Symmetrel (single-ingredient capsule, 100 mg). The licence records carry no indication text" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Gocovri (amantadine) prescribing information, Supernus Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2bee0631-0028-1314-e063-6394a90aaaed) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: amantadine hydrochloride prescribing information, BAJAJ MEDICAL, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=38fccce5-1f1e-9350-e063-6394a90a045a) |
 
 <!-- review:end log -->
 

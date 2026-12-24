@@ -81,6 +81,23 @@ Direct clinical studies exist: a completed Phase 3 placebo-controlled trial in a
 
 ---
 
+<!-- review:begin nz-ct-20261224-bupropion-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name bupropion and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| attention deficit-hyperactivity disorder | [NCT00936299](https://clinicaltrials.gov/study/NCT00936299) | Phase 4 | Completed | 105 | 2009-01 | 2013-05 |
+| attention deficit-hyperactivity disorder | [NCT00048360](https://clinicaltrials.gov/study/NCT00048360) | Phase 3 | Completed | 162 | 2002-10 | 2003-06 |
+| attention deficit-hyperactivity disorder | [NCT01270555](https://clinicaltrials.gov/study/NCT01270555) | Not applicable | Completed | 32 | 1999-05 | – |
+| attention deficit-hyperactivity disorder | [NCT04553263](https://clinicaltrials.gov/study/NCT04553263) | Early Phase 1 | Withdrawn | – | 2023-06-11 | 2025-01-11 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 4 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-bupropion-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -112,6 +129,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-bupropion-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for bupropion (listed in the United States as bupropion hydrobromide). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following single oral administration of bupropion hydrobromide extended-release tablets to healthy volunteers, the median time to peak plasma concentrations for bupropion was approximately 5 hours. The presence of food did not affect the peak concentration and time to peak plasma concentration of bupropion; the area under the curve was increased by 19%." |
+| Distribution | "In vitro tests demonstrated that bupropion is 84% bound to human plasma proteins at concentrations up to 200 mcg/mL. The extent of protein binding of the hydroxybupropion metabolite is similar to that for bupropion, whereas the extent of protein binding of the threohydrobupropion metabolite is about half that of bupropion." |
+| Metabolism | "Bupropion is extensively metabolized in humans. Three metabolites are active: hydroxybupropion, which is formed via hydroxylation of the tert -butyl group of bupropion, and the amino-alcohol isomers threohydrobupropion and erythrohydrobupropion, which are formed via reduction of the carbonyl group." |
+| Elimination | "Following oral administration of 200 mg of 14 C-bupropion in humans, 87% and 10% of the radioactive dose were recovered in the urine and feces, respectively. Only 0.5% of the oral dose was excreted as unchanged bupropion." |
+
+Source: [DailyMed: bupropion hydrobromide prescribing information, Oceanside Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3ec04240-baef-44d7-8d73-a181171eec43), label version 2026-06-01; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-bupropion-1 -->
+
 ## Safety Considerations
 
 - **Neuropsychiatric and cardiovascular precautions**: The data compiled for this report contains no package insert text. Please refer to the package insert for warnings and contraindications.
@@ -136,11 +170,13 @@ A completed Phase 3 placebo-controlled trial and a Cochrane review directly addr
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Bupropion Hydrochloride Sr (bupropion hydrochloride) prescribing information, QPharma Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5d6c996e-8965-921c-e063-6394a90abb4e) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: bupropion hydrobromide prescribing information, Oceanside Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3ec04240-baef-44d7-8d73-a181171eec43) |
+| 2026-12-24 | Registered trials for the predicted indications listed (4 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

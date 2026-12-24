@@ -69,6 +69,20 @@ The very high TxGNN score is not backed by confirmed controlled clinical data in
 
 Currently no related clinical trials registered.
 
+<!-- review:begin nz-ct-20261224-ciprofloxacin-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name ciprofloxacin and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| monoclonal gammopathy | [NCT00062231](https://clinicaltrials.gov/study/NCT00062231) | Not applicable | Terminated | 351 | 2002-04 | – |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-ciprofloxacin-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -90,6 +104,23 @@ Currently no related clinical trials registered.
 Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). These are not Medsafe licences, and Medsafe licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin nz-pk-20261224-ciprofloxacin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for ciprofloxacin (listed in the United States as ciprofloxacin hydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "The absolute bioavailability of ciprofloxacin when given as an oral tablet is approximately 70% with no substantial loss by first pass metabolism. Ciprofloxacin maximum serum concentrations (C max ) and area under the curve (AUC) are shown in the chart for the 250 mg to 1000 mg dose range (Table 12)." |
+| Distribution | "The binding of ciprofloxacin to serum proteins is 20% to 40% which is not likely to be high enough to cause significant protein binding interactions with other drugs. After oral administration, ciprofloxacin is widely distributed throughout the body." |
+| Metabolism | "Four metabolites have been identified in human urine which together account for approximately 15% of an oral dose. The metabolites have antimicrobial activity, but are less active than unchanged ciprofloxacin." |
+| Excretion | "The serum elimination half-life in subjects with normal renal function is approximately 4 hours. Approximately 40 to 50% of an orally administered dose is excreted in the urine as unchanged drug." |
+
+Source: [DailyMed: Ciprofloxacin (ciprofloxacin hydrochloride) prescribing information, Aphena Pharma Solutions - Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4e74496f-4dca-4471-be32-c0a14bc62750), label version 2018-10-16; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-ciprofloxacin-1 -->
 
 ## Safety Considerations
 
@@ -114,11 +145,13 @@ The prediction score is very high, but the only scleroderma-specific publication
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ciprofloxacin In Dextrose (ciprofloxacin) prescribing information, ProPharma Distribution](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=42c758be-4d44-018a-e063-6294a90ae041) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Ciprofloxacin (ciprofloxacin hydrochloride) prescribing information, Aphena Pharma Solutions - Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4e74496f-4dca-4471-be32-c0a14bc62750) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

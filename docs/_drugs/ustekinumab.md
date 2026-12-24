@@ -78,6 +78,22 @@ Atopic dermatitis and other inflammatory skin diseases are mainly Th2-driven, bu
 
 ---
 
+<!-- review:begin nz-ct-20261224-ustekinumab-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name ustekinumab and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| dermatitis | [NCT02074982](https://clinicaltrials.gov/study/NCT02074982) | Phase 3 | Completed | 676 | 2014-02-26 | 2016-06-29 |
+| dermatitis | [NCT01945086](https://clinicaltrials.gov/study/NCT01945086) | Phase 2 | Completed | 79 | 2013-09 | 2014-12 |
+| dermatitis | [NCT01806662](https://clinicaltrials.gov/study/NCT01806662) | Phase 2 | Completed | 32 | 2013-03 | 2015-03 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 3 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-ustekinumab-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -108,6 +124,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin nz-pk-20261224-ustekinumab-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for ustekinumab. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "In adult subjects with plaque psoriasis, the median time to reach the maximum serum concentration (T max ) was 13.5 days and 7 days, respectively, after a single subcutaneous administration of 45 mg (N=22) and 90 mg (N=24) of ustekinumab." |
+| Distribution | "Population pharmacokinetic analyses showed that the volume of distribution of ustekinumab in the central compartment was 2.7 L (95% CI: 2.69, 2.78) in subjects with Crohn's disease and 3.0 L (95% CI: 2.96, 3.07) in subjects with ulcerative colitis. The total volume of distribution at steady-state was 4.6 L in subjects with Crohn's disease and 4.4 L in subjects with ulcerative colitis." |
+| Elimination | "The mean (±SD) half-life ranged from 14.9 ± 4.6 to 45.6 ± 80.2 days across all trials in subjects with plaque psoriasis following subcutaneous administration." |
+
+Source: [DailyMed: ustekinumab prescribing information, Janssen Biotech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=23b486eb-f48d-47d4-815e-1313d4ebfbfa), label version 2026-10-16; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-ustekinumab-1 -->
 
 ## Safety Considerations
 
@@ -154,6 +186,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-10-31 | Removed: "The only New Zealand licence is cancelled, and the safety data needed for screening are missing" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-10-31 | Removed: "Clarification of the New Zealand regulatory and supply status, since the only licence is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Selarsdi (ustekinumab-aekn) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87f75b59-e48b-47c7-a4c0-5fe5965660e7) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: ustekinumab prescribing information, Janssen Biotech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=23b486eb-f48d-47d4-815e-1313d4ebfbfa) |
+| 2026-12-24 | Registered trials for the predicted indications listed (3 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

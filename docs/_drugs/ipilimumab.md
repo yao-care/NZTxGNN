@@ -93,6 +93,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Monitoring Items | Immune-related adverse events (for example liver, thyroid, gastrointestinal, skin and ocular effects); please refer to the package insert for the full monitoring schedule |
 | Handling Protection | Please refer to the package insert and local institutional policy |
 
+<!-- review:begin nz-pk-20261224-ipilimumab-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for ipilimumab. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Elimination | "The mean (percent coefficient of variation) terminal half-life (t 1/2 ) was 15.4 days (34%) and then mean (percent coefficient of variation) clearance (CL) was 16.8 mL/h (38%). The CL of ipilimumab was unchanged in presence of anti-ipilimumab antibodies." |
+
+Source: [DailyMed: Yervoy (ipilimumab) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2265ef30-253e-11df-8a39-0800200c9a66), label version 2026-08-20; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-ipilimumab-1 -->
+
 ## Safety Considerations
 
 - **Ocular risk**: Checkpoint blockade may cause immune-related ocular events such as uveitis. This is a particular concern in an already degenerating retina.
@@ -130,6 +144,7 @@ Below is the review log for this page: statements checked against official Pharm
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Removed: "Confirmation of current New Zealand availability, noting that the drug is marketed and all three licences are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-24 | Pharmacokinetics section added (Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Yervoy (ipilimumab) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2265ef30-253e-11df-8a39-0800200c9a66) |
 
 <!-- review:end log -->
 

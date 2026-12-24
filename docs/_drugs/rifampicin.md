@@ -70,6 +70,26 @@ Other predictions in the list are weaker:
 
 Currently no related clinical trials registered for conjunctivitis.
 
+<!-- review:begin nz-ct-20261224-rifampicin-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name rifampicin and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| HIV infectious disease | [NCT00495326](https://clinicaltrials.gov/study/NCT00495326) | Phase 2/3 | Completed | 570 | 2007-12 | 2011-04 |
+| HIV infectious disease | [NCT00933790](https://clinicaltrials.gov/study/NCT00933790) | Phase 3 | Completed | 331 | 2009-09-14 | 2018-06-30 |
+| HIV infectious disease | [NCT03927313](https://clinicaltrials.gov/study/NCT03927313) | Phase 2 | Completed | 52 | 2019-06-12 | 2021-03-31 |
+| HIV infectious disease | [NCT03478033](https://clinicaltrials.gov/study/NCT03478033) | Not applicable | Unknown | 230 | 2018-04-15 | 2020-12-31 |
+| HIV infectious disease | [NCT03892161](https://clinicaltrials.gov/study/NCT03892161) | Phase 1 | Terminated | 17 | 2018-04-12 | 2018-11-22 |
+| HIV infectious disease | [NCT01845298](https://clinicaltrials.gov/study/NCT01845298) | Not applicable | Completed | 7 | 2014-06 | 2016-03-14 |
+| rheumatoid arthritis | [NCT01336218](https://clinicaltrials.gov/study/NCT01336218) | Phase 1 | Completed | 15 | 2011-04 | 2011-07 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 7 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-rifampicin-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -102,6 +122,20 @@ Currently no related clinical trials registered for conjunctivitis.
 Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). These are not Medsafe licences, and Medsafe licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin nz-pk-20261224-rifampicin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for rifampicin (listed in the United States as rifampin). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "Pediatrics Intravenous Administration. In pediatric patients 0.25 to 12.8 years old (n=12), the mean peak serum concentration of rifampin at the end of a 30-minute infusion of approximately 300 mg/m 2 was 25.9 ± 1.3 mcg/mL; individual peak concentrations 1 to 4 days after initiation of therapy ranged from 11.7 to 41.5 mcg/mL; individual peak concentrations 5 to 14 days after initiation of therapy were 13.6 to 37.4 mcg/mL. The individual serum half-life of rifampin changed from 1.04 to 3.81 hours early in therapy to 1.17 to 3.19 hours 5 to 14 days after therapy was initiated." |
+
+Source: [DailyMed: rifampin prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cb59a48c-f66b-4ea0-809c-de0e4be2f8c2), label version 2022-01-28; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-rifampicin-1 -->
 
 ## Safety Considerations
 
@@ -141,6 +175,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "and no rifampicin product is currently authorised in New Zealand" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: rifampin prescribing information, Mylan Institutional LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8be91604-d7cd-4f2b-997d-e3364e4092e5) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: rifampin prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cb59a48c-f66b-4ea0-809c-de0e4be2f8c2) |
+| 2026-12-24 | Registered trials for the predicted indications listed (7 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

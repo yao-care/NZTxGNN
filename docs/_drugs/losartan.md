@@ -89,6 +89,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-losartan-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for losartan (listed in the United States as losartan potassium). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following oral administration, losartan is well absorbed and undergoes substantial first-pass metabolism. The systemic bioavailability of losartan is approximately 33%." |
+| Distribution | "The volume of distribution of losartan and the active metabolite is about 34 liters and 12 liters, respectively. Both losartan and its active metabolite are highly bound to plasma proteins, primarily albumin, with plasma free fractions of 1.3% and 0.2%, respectively." |
+| Metabolism | "Losartan is an orally active agent that undergoes substantial first-pass metabolism by cytochrome P450 enzymes. It is converted, in part, to an active carboxylic acid metabolite that is responsible for most of the angiotensin II receptor antagonism that follows losartan treatment." |
+| Elimination | "Total plasma clearance of losartan and the active metabolite is about 600 mL/min and 50 mL/min, respectively, with renal clearance of about 75 mL/min and 25 mL/min, respectively. The terminal half-life of losartan is about 2 hours and of the metabolite is about 6 to 9 hours." |
+
+Source: [DailyMed: losartan potassium prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1b285c10-f468-4d87-b36d-79047f686c58), label version 2026-10-30; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-losartan-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (from the knowledge graph, not label text):** pancreatitis, liver disease, gallbladder disease, systemic lupus erythematosus (including paediatric), potassium deficiency, diabetes mellitus, diabetic ketoacidosis, hyperuricaemia, hypotension, hyperparathyroidism, osteitis fibrosa, hepatic coma and encephalopathy, neonatal jaundice, anuria, gout, hypercalcaemia, nephrocalcinosis, phosphorus metabolism disease, renal artery obstruction, impaired renal function. These come from graph edges and may reflect combination products, so they need verification against the actual label.
@@ -114,11 +131,12 @@ The prediction score is high (0.9973), but the supporting evidence is one case r
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Losartan Potassium 50 Mg (losartan potassium) prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=498f26a1-5030-4f9b-9599-07d50e912d41) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: losartan potassium prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1b285c10-f468-4d87-b36d-79047f686c58) |
 
 <!-- review:end log -->
 

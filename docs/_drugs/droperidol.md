@@ -81,6 +81,20 @@ No clinical trials are registered for Tourette syndrome (the top prediction). Fo
 |---------|------|------|------|---------|
 | [NCT01406860](https://clinicaltrials.gov/study/NCT01406860) | Not applicable | Terminated | 19 | Droperidol vs metoclopramide + diphenhydramine for primary headache in the emergency department (randomised, double-blind). Terminated early with only 19 participants, so it cannot support efficacy conclusions. |
 
+<!-- review:begin nz-ct-20261224-droperidol-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name droperidol and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| headache disorder | [NCT01406860](https://clinicaltrials.gov/study/NCT01406860) | Not applicable | Terminated | 19 | 2011-07 | 2012-07 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-droperidol-1 -->
+
 ## Literature Evidence
 
 No literature was found for Tourette syndrome. The most relevant publications for the headache disorder (migraine) prediction are:
@@ -154,6 +168,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "The original approved indication text for the cancelled licence" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1108 (droperidol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1108) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

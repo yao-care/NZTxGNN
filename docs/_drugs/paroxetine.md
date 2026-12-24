@@ -86,6 +86,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 Not applicable. Paroxetine is not an antineoplastic drug.
 
+<!-- review:begin nz-pk-20261224-paroxetine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for paroxetine. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "Paroxetine distributes throughout the body, including the central nervous system, with only 1% remaining in the plasma. Approximately 95% and 93% of paroxetine is bound to plasma protein at 100 ng/mL and 400 ng/mL, respectively." |
+| Metabolism | "Paroxetine is extensively metabolized after oral administration. The principal metabolites are polar and conjugated products of oxidation and methylation, which are readily cleared." |
+| Excretion | "Approximately 64% of a 30 mg oral solution of paroxetine was excreted in the urine with 2% as the parent compound and 62% as metabolites over a 10-day post-dosing period. About 36% of the dose was excreted in the feces (probably via the bile), mostly as metabolites and less than 1% as the parent compound over the 10-day post-dosing period." |
+
+Source: [DailyMed: paroxetine prescribing information, Padagis US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1383d713-79b9-45bd-bd06-65707f28bc99), label version 2023-09-01; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-paroxetine-1 -->
+
 ## Safety Considerations
 
 - **Contraindications / conditions of concern (from the knowledge graph, not label text)**: epilepsy, bipolar disorder, major affective disorder, liver disease, gallbladder disease, blood coagulation disease, neuroleptic malignant syndrome, inappropriate ADH syndrome (including the nephrogenic form), serotonin syndrome, drug-induced akathisia, and an obsolete pathologic fracture entry.
@@ -132,6 +148,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-10-31 | Removed: "There are no clinical trials or publications, no verifiable mechanistic link, and the only New Zealand authorization is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-10-31 | Removed: "Clarification of the regulatory pathway, since the only New Zealand licence is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Paxil Cr (paroxetine hydrochloride) prescribing information, Apotex Corp](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=483bd97f-c4d0-4e23-aaa8-6334f4471e0c) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: paroxetine prescribing information, Padagis US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1383d713-79b9-45bd-bd06-65707f28bc99) |
 
 <!-- review:end log -->
 

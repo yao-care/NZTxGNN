@@ -94,6 +94,26 @@ For reference, the most relevant trials for the best-supported indication, **inj
 
 ---
 
+<!-- review:begin nz-ct-20261224-ascorbic_acid-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name ascorbic acid and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| injury | [NCT01167569](https://clinicaltrials.gov/study/NCT01167569) | Phase 4 | Completed | 57 | 2007-10 | 2013-04 |
+| injury | [NCT03965637](https://clinicaltrials.gov/study/NCT03965637) | Phase 3 | Completed | 80 | 2019-08-23 | 2020-01-30 |
+| injury | [NCT05327348](https://clinicaltrials.gov/study/NCT05327348) | Phase 3 | Unknown | 34 | 2022-09-25 | 2023-07-31 |
+| injury | [NCT04153487](https://clinicaltrials.gov/study/NCT04153487) | Phase 2 | Completed | 40 | 2019-11-30 | 2021-07-16 |
+| injury | [NCT01434121](https://clinicaltrials.gov/study/NCT01434121) | Phase 1/2 | Completed | 24 | 2010-05 | 2012-09 |
+| injury | [NCT04505878](https://clinicaltrials.gov/study/NCT04505878) | Phase 2 | Withdrawn | – | 2023-04 | 2023-12 |
+| perinatal disease | [NCT00624871](https://clinicaltrials.gov/study/NCT00624871) | Not applicable | Completed | 60 | 2004-04 | 2006-04 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 7 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-ascorbic_acid-1 -->
+
 ## Literature Evidence
 
 There is no literature for the top-ranked indication. Currently no related literature available.
@@ -126,6 +146,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin nz-pk-20261224-ascorbic_acid-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for ascorbic acid. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "Ascorbic acid is distributed widely in the body, with large concentrations found in the liver, leukocytes, platelets, glandular tissues, and lens of the eye. Based on data from oral exposure, ascorbic acid is known to be distributed into breast milk and crosses the placental barrier." |
+| Elimination | "When the body is saturated with ascorbic acid, the plasma concentration will be about the same as that of the renal threshold; if further amounts are then administered, most of it is excreted in the urine. When body tissues are not saturated and plasma concentration is low, administration of ascorbic acid results in little or no renal excretion." |
+| Metabolism | "A major route of metabolism of ascorbic acid involves its conversion to urinary oxalate, presumably through intermediate formation of its oxidized product, dehydroascorbic acid." |
+| Excretion | "There is a renal threshold for ascorbic acid (vitamin C); the vitamin is excreted by the kidney in large amounts only when the plasma concentration exceeds this threshold, which is approximately 1.4 mg/100 mL." |
+
+Source: [DailyMed: ascorbic acid prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f0b683f8-189b-4a3f-9ffe-f91df6d798b6), label version 2026-09-03; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-ascorbic_acid-1 -->
 
 ## Safety Considerations
 
@@ -167,6 +204,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-12-01 | Removed: "where its only authorisation (1 of 1) is valid" | Corrected (revised 2026-12-01; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: ascorbic acid prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f0b683f8-189b-4a3f-9ffe-f91df6d798b6) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: ascorbic acid prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f0b683f8-189b-4a3f-9ffe-f91df6d798b6) |
+| 2026-12-24 | Registered trials for the predicted indications listed (7 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

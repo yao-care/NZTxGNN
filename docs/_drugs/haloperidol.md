@@ -94,6 +94,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-haloperidol-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for haloperidol (listed in the United States as haloperidol decanoate). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "The plasma concentrations of haloperidol gradually rise, reaching a peak at about 6 days after the haloperidol decanoate injection, and fall thereafter, with an apparent half-life of about 3 weeks. Steady state plasma concentrations of haloperidol are achieved within 2 to 4 months in patients receiving monthly haloperidol decanoate injections." |
+| Metabolism | "Haloperidol is metabolized by several routes. The major pathways are glucuronidation and ketone reduction." |
+| Excretion | "Less than 3% of administered haloperidol is eliminated unchanged in the urine. The apparent half-life of haloperidol following intramuscular injection of haloperidol decanoate injection is about 3 weeks." |
+
+Source: [DailyMed: haloperidol decanoate prescribing information, Meitheal Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=14f40303-9604-4a30-8e86-8abaeb177ce1), label version 2026-04-08; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-haloperidol-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions are recorded. Major-level examples include bupropion, morphine, clarithromycin and dolasetron. Moderate-level examples include famotidine, epinephrine, hydrocortisone, amphotericin B, atropine, loperamide and aprepitant.
@@ -130,6 +146,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Six licences were found; the five main ones are shown below. All six are cancelled, and none lists an approved-indication text" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "Confirmation of local product availability, since the drug is marketed in New Zealand with 6 valid licences out of 6" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: haloperidol decanoate prescribing information, BluePoint Laboratories](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3d011250-a517-4c27-8ce3-d59d441ea61c) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: haloperidol decanoate prescribing information, Meitheal Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=14f40303-9604-4a30-8e86-8abaeb177ce1) |
 
 <!-- review:end log -->
 

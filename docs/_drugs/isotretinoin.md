@@ -83,6 +83,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-isotretinoin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for isotretinoin. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following ABSORICA Administration The ABSORICA mean T max was 6.4 hours under fed conditions and 2.9 hours under fasting conditions following administration of a single 40 mg dose." |
+| Distribution | "Isotretinoin is more than 99.9% bound to plasma proteins, primarily albumin." |
+| Elimination | "The mean elimination half-lives of isotretinoin and its 4-oxo-isotretinoin metabolite were: •18 hours and 38 hours, respectively, after a single oral ABSORICA 40 mg dose. •Approximately 24 hours and 38 hours, respectively, after a single oral ABSORICA LD 32 mg dose." |
+| Metabolism | "Isotretinoin is primarily metabolized by CYP2C8, 2C9, 3A4, and 2B6 in vitro. Isotretinoin and its metabolites are further metabolized into conjugates." |
+| Excretion | "Following oral administration of an 80 mg dose of radiolabeled-isotretinoin as a liquid suspension, the metabolites of isotretinoin were excreted in feces and urine in relatively equal amounts (total of 65% to 83%)." |
+
+Source: [DailyMed: Absorica Ld (isotretinoin) prescribing information, Sun Pharmaceutical Industries, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3ef0cff8-19c1-4441-b780-fca6c7ee1615), label version 2026-08-19; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-isotretinoin-1 -->
+
 ## Safety Considerations
 
 - **Known safety concerns**: Teratogenicity, dyslipidaemia, and hepatotoxicity are well-recognised concerns for isotretinoin. They are not documented in the data compiled for this report, so confirm them against the package insert.
@@ -121,11 +139,12 @@ The only support is a model score, with no clinical trials, no literature, and n
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zenatane (isotretinoin) prescribing information, Dr. Reddy's Laboratories Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=27b3cf26-f22e-5b70-1c24-009933b7c6ee) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Absorica Ld (isotretinoin) prescribing information, Sun Pharmaceutical Industries, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3ef0cff8-19c1-4441-b780-fca6c7ee1615) |
 
 <!-- review:end log -->
 

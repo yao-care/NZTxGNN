@@ -88,6 +88,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-deferiprone-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for deferiprone. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Peak serum concentrations of deferiprone occur approximately 2 hours after a single dose of FERRIPROX Tablets (twice a day) in fasted healthy subjects." |
+| Distribution | "The apparent mean ± SD volume of distribution (V/F) of deferiprone was 97 ± 28 L following oral administration of a 1,000 mg dose of FERRIPROX Tablets (twice a day) with food." |
+| Elimination | "The mean ± SD elimination half-life of deferiprone is 1.8 ± 0.3 hours following the administration of FERRIPROX Tablets (twice a day)." |
+| Metabolism | "Deferiprone is metabolized primarily by UGT1A6. The major metabolite of deferiprone is the 3- O -glucuronide, which lacks iron- binding capability." |
+| Excretion | "Following oral administration, 75% to 90% of the administered dose was recovered in urine (primarily as metabolite) in the first 24 hours. FERRIPROX Tablets (three times a day), 1,000 mg The mean C max and AUC of deferiprone was 20 mcg/mL and 50 mcg∙h/mL, respectively, in healthy subjects." |
+
+Source: [DailyMed: Ferriprox (deferiprone) prescribing information, Chiesi USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=946718ff-df43-1baa-74d1-e5bcfbe8ad86), label version 2026-01-28; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-deferiprone-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in total. The ones listed are all of moderate level and involve polyvalent metal-containing products, which may bind deferiprone, an iron chelator:
@@ -114,11 +132,12 @@ The TxGNN score is high (0.9920), but no clinical trials exist and the only stud
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ferriprox (deferiprone) prescribing information, Chiesi USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=946718ff-df43-1baa-74d1-e5bcfbe8ad86) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Ferriprox (deferiprone) prescribing information, Chiesi USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=946718ff-df43-1baa-74d1-e5bcfbe8ad86) |
 
 <!-- review:end log -->
 

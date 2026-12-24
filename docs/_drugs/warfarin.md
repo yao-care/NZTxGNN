@@ -96,6 +96,22 @@ For the closest related prediction, thrombophilia, one trial exists:
 |---------|------|------|------|---------|
 | [NCT00895505](https://clinicaltrials.gov/study/NCT00895505) | Phase 3 | Unknown | 300 | D-dimer-guided duration of oral anticoagulation after unprovoked deep vein thrombosis; tests a duration strategy, no results available |
 
+<!-- review:begin nz-ct-20261224-warfarin-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name warfarin and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| rheumatoid arthritis | [NCT05392127](https://clinicaltrials.gov/study/NCT05392127) | Phase 1 | Completed | 24 | 2022-07-15 | 2022-08-18 |
+| rheumatoid arthritis | [NCT04246762](https://clinicaltrials.gov/study/NCT04246762) | Phase 1 | Completed | 17 | 2021-11-16 | 2022-10-26 |
+| rheumatoid arthritis | [NCT01311622](https://clinicaltrials.gov/study/NCT01311622) | Phase 1 | Completed | 15 | 2011-03 | 2011-05 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 3 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-warfarin-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -120,6 +136,23 @@ For the closest related prediction, thrombophilia, one trial exists:
 Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). These are not Medsafe licences, and Medsafe licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin nz-pk-20261224-warfarin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for warfarin (listed in the United States as warfarin sodium). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Warfarin is essentially completely absorbed after oral administration, with peak concentration generally attained within the first 4 hours." |
+| Distribution | "Warfarin distributes into a relatively small apparent volume of distribution of about 0.14 L/kg. A distribution phase lasting 6 to 12 hours is distinguishable after rapid intravenous or oral administration of an aqueous solution." |
+| Metabolism | "The elimination of warfarin is almost entirely by metabolism. Warfarin is stereoselectively metabolized by hepatic cytochrome P-450 (CYP450) microsomal enzymes to inactive hydroxylated metabolites (predominant route) and by reductases to reduced metabolites (warfarin alcohols) with minimal anticoagulant activity." |
+| Excretion | "The terminal half-life of warfarin after a single dose is approximately 1 week; however, the effective half-life ranges from 20 to 60 hours, with a mean of about 40 hours. The clearance of R-warfarin is generally half that of S-warfarin, thus as the volumes of distribution are similar, the half-life of R-warfarin is longer than that of S-warfarin." |
+
+Source: [DailyMed: warfarin sodium prescribing information, Proficient Rx LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=388bfa49-f4f7-412a-80ff-d09442489e2b), label version 2022-04-01; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-warfarin-1 -->
 
 ## Safety Considerations
 
@@ -165,6 +198,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Confirmation of which warfarin products are currently supplied in New Zealand, where all 6 licences are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "A sixth licence (210609, Marevan Tab 5 mg) is also cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Jantoven (warfarin sodium) prescribing information, Upsher-Smith Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: warfarin sodium prescribing information, Proficient Rx LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=388bfa49-f4f7-412a-80ff-d09442489e2b) |
+| 2026-12-24 | Registered trials for the predicted indications listed (3 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

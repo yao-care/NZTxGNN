@@ -85,6 +85,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-ocrelizumab-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for ocrelizumab. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "The population PK estimate of the central volume of distribution was 2.78 L. Peripheral volume and inter-compartment clearance were estimated at 2.68 L and 0.29 L/day, respectively." |
+| Elimination | "Constant clearance was estimated at 0.17 L/day, and initial time-dependent clearance at 0.05 L/day, which declined with a half-life of 33 weeks. The terminal elimination half-life was 26 days." |
+| Metabolism | "The metabolism of OCREVUS has not been directly studied because antibodies are cleared principally by catabolism." |
+
+Source: [DailyMed: Ocrevus (ocrelizumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9da42362-3bb5-4b83-b4bb-b59fd4e55f0d), label version 2026-11-13; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-ocrelizumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were identified in the interaction screening. Examples:
@@ -130,6 +146,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "In addition, both New Zealand licences for the drug are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "since both licences are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ocrevus (ocrelizumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9da42362-3bb5-4b83-b4bb-b59fd4e55f0d) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Elimination, Metabolism), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Ocrevus (ocrelizumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9da42362-3bb5-4b83-b4bb-b59fd4e55f0d) |
 
 <!-- review:end log -->
 

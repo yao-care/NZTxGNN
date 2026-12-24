@@ -94,6 +94,31 @@ Several other registered trials are small, terminated or withdrawn. For rhabdomy
 
 <!-- review:end nz-lic-20261106-etoposide-2 -->
 
+<!-- review:begin nz-ct-20261224-etoposide-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name etoposide and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| Ewing sarcoma | [NCT01231906](https://clinicaltrials.gov/study/NCT01231906) | Phase 3 | Completed | 642 | 2010-11-24 | 2025-12-31 |
+| Ewing sarcoma | [NCT02306161](https://clinicaltrials.gov/study/NCT02306161) | Phase 3 | Active Not Recruiting | 312 | 2014-12-12 | 2027-09-16 |
+| Ewing sarcoma | [NCT00876031](https://clinicaltrials.gov/study/NCT00876031) | Phase 3 | Completed | 195 | 2009-07-01 | 2022-06-30 |
+| Ewing sarcoma | [NCT06820957](https://clinicaltrials.gov/study/NCT06820957) | Phase 2/3 | Terminated | 2 | 2025-11-10 | 2026-09-22 |
+| Ewing sarcoma | [NCT00334867](https://clinicaltrials.gov/study/NCT00334867) | Phase 3 | Withdrawn | – | 2005-12 | – |
+| Ewing sarcoma | [NCT02574728](https://clinicaltrials.gov/study/NCT02574728) | Phase 2 | Active Not Recruiting | 46 | 2015-06 | 2026-06 |
+| Ewing sarcoma | [NCT00003657](https://clinicaltrials.gov/study/NCT00003657) | Phase 2 | Completed | 24 | 1998-07 | 2002-06 |
+| Ewing sarcoma | [NCT00788125](https://clinicaltrials.gov/study/NCT00788125) | Phase 1/2 | Terminated | 7 | 2008-09-03 | 2022-07-30 |
+| Ewing sarcoma | [NCT00014313](https://clinicaltrials.gov/study/NCT00014313) | Phase 2 | Terminated | 3 | 2001-01 | – |
+| Ewing sarcoma | [NCT04530487](https://clinicaltrials.gov/study/NCT04530487) | Phase 2 | Terminated | 1 | 2020-08-19 | 2024-08-26 |
+| Ewing sarcoma | [NCT00002466](https://clinicaltrials.gov/study/NCT00002466) | Phase 2 | Completed | N/A | 1990-05 | 2005-05 |
+| Ewing sarcoma | [NCT00002854](https://clinicaltrials.gov/study/NCT00002854) | Phase 1 | Completed | 33 | 1994-12 | 2015-08 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 12 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-etoposide-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -135,6 +160,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Monitoring Items | Complete blood count with differential, liver and renal function |
 | Handling Protection | Must follow cytotoxic drug handling regulations |
 
+<!-- review:begin nz-pk-20261224-etoposide-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for etoposide. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "On intravenous administration, the disposition of etoposide is best described as a biphasic process with a distribution half-life of about 1.5 hours and terminal elimination half-life ranging from 4 to 11 hours. Total body clearance values range from 33 mL/min to 48 mL/min or 16 mL/min/m 2 to 36 mL/min/m 2 and, like the terminal elimination half-life, are independent of dose over a range 100 mg/m 2 to 600 mg/m 2. Over the same dose range, the areas under the plasma concentration vs. time curves (AUC) and the maximum plasma concentration (C max ) values increase linearly with dose." |
+
+Source: [DailyMed: etoposide prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=508a418e-985f-4208-9324-2230655bb5c2), label version 2016-04-19; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-etoposide-1 -->
+
 ## Safety Considerations
 
 - **Contraindications / risk conditions (not label text)**: thrombocytopenia, neutropenia, agranulocytosis, anaemia (including macrocytic), leukopenia, interstitial lung disease, pulmonary fibrosis, impaired renal function, acidosis/metabolic acidosis and drug-induced liver injury.
@@ -175,6 +214,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "A sixth licence (2207613, Baxter, Inj 1 mg of etoposide base for ECP) is also cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "Confirmation of local supply or licensing, since all six New Zealand licences are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Avopef (etoposide) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=acc1e443-ef7b-486f-a638-710a20e81059) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: etoposide prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=508a418e-985f-4208-9324-2230655bb5c2) |
+| 2026-12-24 | Registered trials for the predicted indications listed (12 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

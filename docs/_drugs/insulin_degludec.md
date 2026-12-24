@@ -131,6 +131,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-insulin_degludec-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for insulin degludec. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "In patients with type 1 diabetes, after 8 days of once daily subcutaneous dosing with 0.4 units/kg of Insulin Degludec, maximum degludec concentrations of 4472 pmol/L were attained at a median of 9 hours (t max ). After the first dose of Insulin Degludec, median onset of appearance was around one hour." |
+| Distribution | "The affinity of insulin degludec to serum albumin corresponds to a plasma protein binding of >99% in human plasma. The results of the in vitro protein binding studies demonstrate that there is no clinically relevant interaction between insulin degludec and other protein bound drugs." |
+| Elimination | "The half-life after subcutaneous administration is determined primarily by the rate of absorption from the subcutaneous tissue. On average, the half-life at steady state is approximately 25 hours independent of dose." |
+
+Source: [DailyMed: insulin degludec prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7a4bd8e5-7af4-4573-97c2-9945faf6a7dd), label version 2024-06-03; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-insulin_degludec-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 351 interactions were recorded. Most of those listed are Moderate, and a few are Minor. Moderate interactions include:
@@ -185,6 +201,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "since the Ryzodeg licence is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism of action data is not currently available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tresiba (insulin degludec) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e8ccd2f4-6ba9-4839-87f8-4742dc9b1c17) |
 | 2026-12-01 | "supplied in New Zealand as … Ryzodeg" → in the Pharmac Schedule data, as … Ryzodeg | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: insulin degludec prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7a4bd8e5-7af4-4573-97c2-9945faf6a7dd) |
 
 <!-- review:end log -->
 

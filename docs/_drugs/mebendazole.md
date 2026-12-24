@@ -94,6 +94,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-mebendazole-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for mebendazole. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following oral administration of VERMOX™ CHEWABLE 500 mg tablet, the majority of the dose remains in the gastrointestinal tract where it exerts an anthelmintic effect locally. Dosing the VERMOX™ CHEWABLE 500 mg tablet with a high fat meal increases the bioavailability of mebendazole." |
+| Distribution | "The plasma protein binding of mebendazole is 90 to 95%. The volume of distribution is 1 to 2 L/kg, indicating that absorbed mebendazole penetrates areas outside the vascular space." |
+| Metabolism | "Orally administered mebendazole is extensively metabolized primarily by the liver. Plasma concentrations of its major metabolites (hydrolyzed and reduced forms of mebendazole) are higher than those of mebendazole." |
+| Elimination | "Mebendazole, the conjugated forms of mebendazole, and its metabolites likely undergo some degree of enterohepatic recirculation. The apparent elimination half-life after an oral dose ranges from 3 to 6 hours in most patients." |
+
+Source: [DailyMed: Vermox (mebendazole) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a720c424-517a-461b-8e13-6c37caf8aa3f), label version 2021-10-05; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-mebendazole-1 -->
+
 ## Safety Considerations
 
 - **Contraindication signals from the knowledge graph** (not label text): liver disease and gallbladder disease.
@@ -124,11 +141,12 @@ The prediction rests only on a model score, with no clinical trials, no relevant
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Vermox (mebendazole) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a720c424-517a-461b-8e13-6c37caf8aa3f) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Vermox (mebendazole) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a720c424-517a-461b-8e13-6c37caf8aa3f) |
 
 <!-- review:end log -->
 

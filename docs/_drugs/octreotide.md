@@ -99,6 +99,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-octreotide-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for octreotide. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "In healthy subjects, similar systemic exposure (AUC) was observed between a single dose oral administration of MYCAPSSA (20 mg octreotide acetate), and a single dose of subcutaneous Sandostatin IR (0.1 mg octreotide acetate). Peak octreotide levels (C max ) were 33% lower following oral administration compared to the subcutaneous route." |
+| Distribution | "In healthy volunteers, the distribution half-life (t α½ ) of octreotide acetate from plasma after subcutaneous administration was 0.2 h, the volume of distribution (Vdss) was estimated to be 13.6 L, and the total body clearance ranged from 7–10 L/hr. In blood, the distribution into the erythrocytes was found to be negligible and about 65% was bound in the plasma in a concentration-independent manner." |
+| Elimination | "According to data obtained with the immediate-release octreotide subcutaneous injection, approximately 32% of the dose is excreted unchanged in the urine." |
+
+Source: [DailyMed: Mycapssa (octreotide) prescribing information, Chiesi USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=58d80bc6-bdfb-4908-93e7-aace447c8d1a), label version 2025-07-24; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-octreotide-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (knowledge graph, not label text)**: The knowledge graph links octreotide to caution or contraindication in these conditions:
@@ -156,6 +172,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Octreotide is marketed in New Zealand, with 11 of 11 licences valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "(11 of 11 licences are valid)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sandostatin (octreotide acetate) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4e2c9856-1836-49f0-9472-4dbeeb408f39) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Mycapssa (octreotide) prescribing information, Chiesi USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=58d80bc6-bdfb-4908-93e7-aace447c8d1a) |
 
 <!-- review:end log -->
 

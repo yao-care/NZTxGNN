@@ -63,6 +63,20 @@ Polyclonal hyperviscosity syndrome is a protein- and immunoglobulin-driven disor
 
 Currently no related clinical trials registered.
 
+<!-- review:begin nz-ct-20261224-amoxicillin-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name amoxicillin and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| monoclonal gammopathy | [NCT00062231](https://clinicaltrials.gov/study/NCT00062231) | Not applicable | Terminated | 351 | 2002-04 | – |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-amoxicillin-1 -->
+
 ## Literature Evidence
 
 Currently no related literature available.
@@ -87,6 +101,20 @@ Currently no related literature available.
 Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). These are not Medsafe licences, and Medsafe licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin nz-pk-20261224-amoxicillin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for amoxicillin. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Metabolism and Excretion | "The half-life of amoxicillin is 61.3 minutes. Approximately 60% of an orally administered dose of amoxicillin is excreted in the urine within 6 to 8 hours." |
+
+Source: [DailyMed: amoxicillin prescribing information, USAntibiotics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=110ba6b1-f175-48a1-8e30-616c02212538), label version 2025-06-01; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-amoxicillin-1 -->
 
 ## Safety Considerations
 
@@ -113,11 +141,13 @@ The prediction rests only on a model score. There are no trials or publications 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: amoxicillin prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=05b9b595-05d9-469f-82a3-c2bc94c50be2) |
+| 2026-12-24 | Pharmacokinetics section added (Metabolism and Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: amoxicillin prescribing information, USAntibiotics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=110ba6b1-f175-48a1-8e30-616c02212538) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

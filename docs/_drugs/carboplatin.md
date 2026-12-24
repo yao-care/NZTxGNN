@@ -64,6 +64,31 @@ The model's high score most likely reflects shared mucinous tumour characteristi
 
 Currently no related clinical trials registered.
 
+<!-- review:begin nz-ct-20261224-carboplatin-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name carboplatin and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| adult germ cell tumor | [NCT01424839](https://clinicaltrials.gov/study/NCT01424839) | Phase 4 | Unknown | 400 | 2011-10 | 2018-10 |
+| adult germ cell tumor | [NCT03067181](https://clinicaltrials.gov/study/NCT03067181) | Phase 3 | Recruiting | 1780 | 2017-05-25 | 2027-06-30 |
+| adult germ cell tumor | [NCT00293358](https://clinicaltrials.gov/study/NCT00293358) | Phase 3 | Completed | 500 | 1997-01 | 2006-12 |
+| adult germ cell tumor | [NCT00995007](https://clinicaltrials.gov/study/NCT00995007) | Phase 2 | Completed | 112 | 2009-09 | 2015-12 |
+| adult germ cell tumor | [NCT00301782](https://clinicaltrials.gov/study/NCT00301782) | Phase 2 | Completed | 88 | 2005-06 | 2010-06 |
+| adult germ cell tumor | [NCT00352313](https://clinicaltrials.gov/study/NCT00352313) | Phase 1/2 | Completed | 82 | 2006-05 | 2008-01 |
+| adult germ cell tumor | [NCT00492687](https://clinicaltrials.gov/study/NCT00492687) | Phase 2 | Unknown | 80 | 2006-12 | – |
+| adult germ cell tumor | [NCT00005976](https://clinicaltrials.gov/study/NCT00005976) | Phase 2 | Completed | 60 | 2000-05 | 2007-04 |
+| adult germ cell tumor | [NCT00541138](https://clinicaltrials.gov/study/NCT00541138) | Phase 2 | Completed | 50 | 2003-05 | 2007-10 |
+| adult germ cell tumor | [NCT03744026](https://clinicaltrials.gov/study/NCT03744026) | Phase 1/2 | Completed | 38 | 2019-02-18 | 2022-06-30 |
+| adult germ cell tumor | [NCT01295944](https://clinicaltrials.gov/study/NCT01295944) | Phase 2 | Completed | 35 | 2011-04-27 | 2021-05-14 |
+| adult germ cell tumor | [NCT00423852](https://clinicaltrials.gov/study/NCT00423852) | Phase 1/2 | Completed | 26 | 2006-08 | 2013-02 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 12 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-carboplatin-1 -->
+
 ## Literature Evidence
 
 Currently no related literature available.
@@ -127,11 +152,12 @@ The prediction rests on the model score alone. No clinical trials or publication
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available for this drug in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Kyxata (carboplatin) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f91c48da-68d1-4aa7-89b8-d84a3e8b629b) |
+| 2026-12-24 | Registered trials for the predicted indications listed (12 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

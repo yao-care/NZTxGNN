@@ -103,6 +103,21 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-raltegravir-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for raltegravir. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "Raltegravir is approximately 83% bound to human plasma protein over the concentration range of 2 to 10 µM. In one study of HIV-1 infected subjects who received raltegravir 400 mg twice daily, raltegravir was measured in the cerebrospinal fluid." |
+| Metabolism and Excretion | "The apparent terminal half-life of raltegravir is approximately 9 hours, with a shorter α-phase half-life (~1 hour) accounting for much of the AUC. Following administration of an oral dose of radiolabeled raltegravir, approximately 51 and 32% of the dose was excreted in feces and urine, respectively." |
+
+Source: [DailyMed: Isentress (raltegravir) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7e659505-c902-4906-9461-1cc83e2236d2), label version 2026-09-16; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-raltegravir-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (from the knowledge graph, not label text)**: The knowledge graph links raltegravir to myopathy, muscular disease, skeletal muscle disease, familial periodic paralysis, rhabdomyolysis and nodular fasciitis. These come from graph edges and should be verified against the product label.
@@ -145,6 +160,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "since both New Zealand licences are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Isentress (raltegravir) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7e659505-c902-4906-9461-1cc83e2236d2) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Metabolism and Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Isentress (raltegravir) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7e659505-c902-4906-9461-1cc83e2236d2) |
 
 <!-- review:end log -->
 

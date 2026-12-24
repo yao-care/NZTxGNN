@@ -118,6 +118,21 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-propafenone-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for propafenone. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "Following intravenous administration of propafenone, plasma levels decline in a bi-phasic manner consistent with a 2-compartment pharmacokinetic model. The average distribution half-life corresponding to the first phase was about 5 minutes." |
+| Metabolism | "There are 2 genetically determined patterns of propafenone metabolism. In over 90% of patients, the drug is rapidly and extensively metabolized with an elimination half­life from 2 to 10 hours." |
+
+Source: [DailyMed: Propafenone Hydrochloride (propafenone) prescribing information, Vitruvias Therapeutics](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bc1d2548-15a3-4986-92b1-c3ddfb35343a), label version 2024-12-26; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-propafenone-1 -->
+
 ## Safety Considerations
 
 - **Contraindications and risk conditions from the knowledge graph (not label text):** long QT syndrome (including familial forms), torsades de pointes, kidney disease, liver disease, gallbladder disease, potassium deficiency, hypotension, myocardial infarction, coronary artery disease and atherosclerosis, myasthenia gravis and other neuromuscular junction disease, hemoglobinopathy, and agranulocytosis and neutropenia (including congenital forms).
@@ -166,6 +181,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-10-31 | Removed: "The only New Zealand authorization is cancelled, so no product is currently marketed" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "since the market status is cancelled only" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: propafenone hydrochloride prescribing information, Northstar Rx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2ecd6452-ccc3-493f-9a4a-69f0fbf67a42) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Metabolism), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Propafenone Hydrochloride (propafenone) prescribing information, Vitruvias Therapeutics](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bc1d2548-15a3-4986-92b1-c3ddfb35343a) |
 
 <!-- review:end log -->
 

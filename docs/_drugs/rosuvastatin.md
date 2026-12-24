@@ -92,6 +92,31 @@ Note that NCT01709500, NCT03510884 and NCT03510715 are alirocumab trials, and NC
 
 ---
 
+<!-- review:begin nz-ct-20261224-rosuvastatin-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name rosuvastatin and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| HIV infectious disease | [NCT00673582](https://clinicaltrials.gov/study/NCT00673582) | Phase 4 | Terminated | 250 | 2008-04 | 2013-03 |
+| HIV infectious disease | [NCT00117494](https://clinicaltrials.gov/study/NCT00117494) | Phase 4 | Completed | 86 | 2005-10 | 2007-06 |
+| HIV infectious disease | [NCT01813357](https://clinicaltrials.gov/study/NCT01813357) | Phase 4 | Completed | 84 | 2013-07-02 | 2018-11-01 |
+| HIV infectious disease | [NCT02234492](https://clinicaltrials.gov/study/NCT02234492) | Phase 4 | Completed | 35 | 2014-09 | 2018-10 |
+| HIV infectious disease | [NCT03037372](https://clinicaltrials.gov/study/NCT03037372) | Phase 3 | Unknown | 320 | 2017-06-01 | 2022-12-31 |
+| HIV infectious disease | [NCT06317051](https://clinicaltrials.gov/study/NCT06317051) | Phase 3 | Active Not Recruiting | 300 | 2024-12-16 | 2027-12 |
+| HIV infectious disease | [NCT00986999](https://clinicaltrials.gov/study/NCT00986999) | Phase 2/3 | Terminated | 7 | 2009-09 | – |
+| HIV infectious disease | [NCT01218802](https://clinicaltrials.gov/study/NCT01218802) | Phase 2 | Completed | 147 | 2011-02 | 2014-05 |
+| HIV infectious disease | [NCT00184951](https://clinicaltrials.gov/study/NCT00184951) | Phase 2 | Completed | 30 | 2004-04 | 2005-07 |
+| HIV infectious disease | [NCT00885495](https://clinicaltrials.gov/study/NCT00885495) | Phase 1/2 | Completed | 17 | 2009-01 | 2010-08 |
+| HIV infectious disease | [NCT02841774](https://clinicaltrials.gov/study/NCT02841774) | Phase 2 | Completed | 10 | 2016-11 | 2021-06 |
+| HIV infectious disease | [NCT02234882](https://clinicaltrials.gov/study/NCT02234882) | Phase 1 | Completed | 50 | 2014-09-05 | 2014-10-31 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 12 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-rosuvastatin-1 -->
+
 ## Literature Evidence
 
 Evidence for **familial hypercholesterolaemia (rank 2)**:
@@ -150,6 +175,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-rosuvastatin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for rosuvastatin. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "In clinical pharmacology studies in man, peak plasma concentrations of rosuvastatin were reached 3 to 5 hours following oral dosing. Both C max and AUC increased in approximate proportion to rosuvastatin dose." |
+| Distribution | "Mean volume of distribution at steady-state of rosuvastatin is approximately 134 liters. Rosuvastatin is 88% bound to plasma proteins, mostly albumin." |
+| Metabolism | "Rosuvastatin is not extensively metabolized; approximately 10% of a radiolabeled dose is recovered as metabolite. The major metabolite is N-desmethyl rosuvastatin, which is formed principally by cytochrome P450 / 2C9, and in vitro studies have demonstrated that N-desmethyl rosuvastatin has approximately one-sixth to one-half the HMG-CoA reductase inhibitory activity of the parent compound." |
+| Excretion | "Following oral administration, rosuvastatin and its metabolites are primarily excreted in the feces (90%). After an intravenous dose, approximately 28% of total body clearance was via the renal route, and 72% by the hepatic route." |
+
+Source: [DailyMed: rosuvastatin prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ba31486-c9e7-4361-b658-5464dc9ebc14), label version 2026-12-01; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-rosuvastatin-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions** (from the knowledge graph, not package insert text): liver disease, gallbladder disease, hypothyroidism, myxedema, congenital hypothyroidism, myopathy, muscular disease, skeletal muscle disease, familial periodic paralysis, substance abuse/dependence, rhabdomyolysis, nodular fasciitis, injury, proteinuria.
@@ -196,6 +238,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "The remaining three authorisations (Rosuvastatin Viatris 10 mg, 20 mg and 40 mg tablets) are also cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "Verification of product availability in New Zealand (8 of 8 licences valid)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Crestor (rosuvastatin) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=325a5d0e-9a72-4015-9fcd-1655fb504cee) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: rosuvastatin prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ba31486-c9e7-4361-b658-5464dc9ebc14) |
+| 2026-12-24 | Registered trials for the predicted indications listed (12 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

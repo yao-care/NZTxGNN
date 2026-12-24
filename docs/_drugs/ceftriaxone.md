@@ -86,6 +86,21 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-ceftriaxone-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for ceftriaxone (listed in the United States as ceftriaxone sodium). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "Ceftriaxone is reversibly bound to human plasma proteins and the binding of ceftriaxone decreases with increasing concentration from a value of 95% at plasma concentrations less than 25 mcg/mL to 85% at plasma concentration of 300 mcg/mL. Over a 0.15 to 3 g dose range in healthy adult subjects, the apparent volume of distribution ranged from 5.8 to 13.5 L. Ceftriaxone crosses the blood placenta barrier." |
+| Excretion | "Ceftriaxone concentrations in urine are shown in Table 5." |
+
+Source: [DailyMed: Ceftriaxone (ceftriaxone sodium) prescribing information, Samson Medical Technologies, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5cd2d96f-83e5-4326-ae87-d0ede4ba493a), label version 2023-01-15; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-ceftriaxone-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were recorded. The main ones with a Major rating are calcium chloride, calcium glucoheptonate and calcium gluconate. Moderate ratings include kanamycin, neomycin, streptomycin and picosulfuric acid.
@@ -108,11 +123,12 @@ The prediction has a high model score but no clinical trials, no publications th
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ceftriaxone And Dextrose (ceftriaxone) prescribing information, B. Braun Medical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=67153914-16bc-490d-82d7-638061618467) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Ceftriaxone (ceftriaxone sodium) prescribing information, Samson Medical Technologies, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5cd2d96f-83e5-4326-ae87-d0ede4ba493a) |
 
 <!-- review:end log -->
 

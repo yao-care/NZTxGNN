@@ -72,6 +72,22 @@ This is a mechanistic argument only. The only trial found tested sirolimus toget
 
 ---
 
+<!-- review:begin nz-ct-20261224-sirolimus-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name sirolimus and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| liposarcoma | [NCT02821507](https://clinicaltrials.gov/study/NCT02821507) | Phase 2 | Completed | 70 | 2014-06 | 2021-12 |
+| lung PEComa | [NCT02061397](https://clinicaltrials.gov/study/NCT02061397) | Phase 1/2 | Completed | 10 | 2014-03 | 2019-12-13 |
+| lung PEComa | [NCT02432560](https://clinicaltrials.gov/study/NCT02432560) | Not applicable | Recruiting | 600 | 2015-03 | 2025-07-31 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 3 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-sirolimus-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -101,6 +117,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin nz-pk-20261224-sirolimus-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for sirolimus. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following administration of sirolimus oral solution, the mean times to peak concentration (t max ) of sirolimus are approximately 1 hour and 2 hours in healthy subjects and renal transplant patients, respectively. The systemic availability of sirolimus is low, and was estimated to be approximately 14% after the administration of sirolimus oral solution." |
+| Distribution | "The mean (± SD) blood-to-plasma ratio of sirolimus was 36 ± 18 in stable renal allograft patients, indicating that sirolimus is extensively partitioned into formed blood elements. The mean volume of distribution (V ss /F) of sirolimus is 12 ± 8 L/kg." |
+| Metabolism | "Sirolimus is a substrate for both CYP3A4 and P-gp. Sirolimus is extensively metabolized in the intestinal wall and liver and undergoes counter-transport from enterocytes of the small intestine into the gut lumen." |
+| Excretion | "After a single dose of [ 14 C] sirolimus oral solution in healthy volunteers, the majority (91%) of radioactivity was recovered from the feces, and only a minor amount (2.2%) was excreted in urine. The mean ± SD terminal elimination half-life (t ½ ) of sirolimus after multiple dosing in stable renal transplant patients was estimated to be about 62 ± 16 hours." |
+
+Source: [DailyMed: sirolimus prescribing information, Major Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1bef7d8f-524b-4218-8fef-6c3f3628d33e), label version 2026-11-24; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-sirolimus-1 -->
 
 ## Safety Considerations
 
@@ -134,11 +167,13 @@ Moderate-level interactions include corticosteroids (hydrocortisone, dexamethaso
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Fyarro (sirolimus) prescribing information, Aadi Bioscience, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0f9bb784-53e2-46f9-a65d-1c6c2a230eaf) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: sirolimus prescribing information, Major Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1bef7d8f-524b-4218-8fef-6c3f3628d33e) |
+| 2026-12-24 | Registered trials for the predicted indications listed (3 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

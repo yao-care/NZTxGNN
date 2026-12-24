@@ -81,6 +81,27 @@ The main concern is that immunosuppression is a safety issue in people with HIV.
 
 ---
 
+<!-- review:begin nz-ct-20261224-mycophenolate_mofetil-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name mycophenolate mofetil and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| HIV infectious disease | [NCT01288131](https://clinicaltrials.gov/study/NCT01288131) | Phase 3 | Terminated | 8 | 2009-01 | 2012-01 |
+| HIV infectious disease | [NCT00038272](https://clinicaltrials.gov/study/NCT00038272) | Phase 2 | Completed | 56 | – | 2006-04 |
+| HIV infectious disease | [NCT00021489](https://clinicaltrials.gov/study/NCT00021489) | Phase 2 | Withdrawn | – | – | – |
+| HIV infectious disease | [NCT00112593](https://clinicaltrials.gov/study/NCT00112593) | Not applicable | Completed | 5 | 1999-11 | – |
+| multiple sclerosis | [NCT00223301](https://clinicaltrials.gov/study/NCT00223301) | Phase 2/3 | Completed | 24 | 2004-07 | 2007-03 |
+| multiple sclerosis | [NCT00324506](https://clinicaltrials.gov/study/NCT00324506) | Phase 2 | Completed | 43 | 2006-05 | 2009-06 |
+| multiple sclerosis | [NCT01413100](https://clinicaltrials.gov/study/NCT01413100) | Phase 2 | Completed | 21 | 2011-09-15 | 2024-09-11 |
+| multiple sclerosis | [NCT00618527](https://clinicaltrials.gov/study/NCT00618527) | Early Phase 1 | Completed | 31 | 2006-08 | 2012-05 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 8 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-mycophenolate_mofetil-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -111,6 +132,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin nz-pk-20261224-mycophenolate_mofetil-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for mycophenolate mofetil. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following oral administration, MMF undergoes complete conversion to MPA, the active metabolite. In 12 healthy volunteers, the mean absolute bioavailability of oral MMF relative to intravenous MMF was 94%." |
+| Distribution | "The mean (±SD) apparent volume of distribution of MPA in 12 healthy volunteers was approximately 3.6 (±1.5) L/kg. At clinically relevant concentrations, MPA is 97% bound to plasma albumin." |
+| Elimination | "Mean (±SD) apparent half-life and plasma clearance of MPA are 17.9 (±6.5) hours and 193 (±48) mL/min following oral administration." |
+| Metabolism | "MPA is metabolized principally by glucuronyl transferase to form MPAG, which is not pharmacologically active. In vivo, MPAG is converted to MPA during enterohepatic recirculation." |
+| Excretion | "Negligible amount of drug is excreted as MPA (less than 1% of dose) in the urine. Orally administered radiolabeled MMF resulted in complete recovery of the administered dose, with 93% of the administered dose recovered in the urine and 6% recovered in feces." |
+
+Source: [DailyMed: Myhibbin (mycophenolate mofetil) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d9af72d6-7b3e-4c08-94b9-1d8b499cb7f9), label version 2026-07-31; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-mycophenolate_mofetil-1 -->
 
 ## Safety Considerations
 
@@ -165,6 +204,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "All three authorizations are valid, so there is currently a marketed MMF product in the data compiled for this report" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "All 3 New Zealand authorizations are valid, but p" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the DrugBank record compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Myhibbin (mycophenolate mofetil) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d9af72d6-7b3e-4c08-94b9-1d8b499cb7f9) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Myhibbin (mycophenolate mofetil) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d9af72d6-7b3e-4c08-94b9-1d8b499cb7f9) |
+| 2026-12-24 | Registered trials for the predicted indications listed (8 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

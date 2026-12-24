@@ -62,6 +62,20 @@ The only human evidence is a letter commenting on a retrospective review of 35 p
 
 Currently no related clinical trials registered.
 
+<!-- review:begin nz-ct-20261224-bicalutamide-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name bicalutamide and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| female breast carcinoma | [NCT03650894](https://clinicaltrials.gov/study/NCT03650894) | Phase 2 | Active Not Recruiting | 30 | 2019-04-03 | 2026-12 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-bicalutamide-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -79,6 +93,21 @@ Currently no related clinical trials registered.
 Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). These are not Medsafe licences, and Medsafe licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin nz-pk-20261224-bicalutamide-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for bicalutamide. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Bicalutamide is well-absorbed following oral administration, although the absolute bioavailability is unknown. Co-administration of bicalutamide with food has no clinically significant effect on rate or extent of absorption." |
+| Distribution | "Bicalutamide is highly protein-bound (96%). Metabolism/Elimination Bicalutamide undergoes stereospecific metabolism." |
+
+Source: [DailyMed: bicalutamide prescribing information, Viona Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5a7cbe80-f119-4b3d-949a-c7824ea91908), label version 2025-08-19; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-bicalutamide-1 -->
 
 ## Safety Considerations
 
@@ -103,11 +132,13 @@ The mechanism is plausible, but the only human evidence is a letter about a smal
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Casodex (bicalutamide) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dfee4fe7-8478-4a3e-925d-00be3cd0ab67) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: bicalutamide prescribing information, Viona Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5a7cbe80-f119-4b3d-949a-c7824ea91908) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

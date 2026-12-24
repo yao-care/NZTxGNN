@@ -95,6 +95,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-phenytoin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for phenytoin. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "For phenytoin chewable tablets, peak levels occur 1½ to 3 hours after administration. Steady-state therapeutic levels are achieved at least 7 to 10 days (5 to 7 half-lives) after initiation of therapy with recommended doses of 300 mg/day." |
+| Distribution | "Phenytoin is extensively bound to serum plasma proteins." |
+| Elimination | "Clinical studies using phenytoin chewable tablets have shown an average plasma half-life of 14 hours with a range of 7 to 29 hours." |
+| Metabolism | "Phenytoin is primarily metabolized by the hepatic cytochrome P450 enzyme CYP2C9 and to a lesser extent by CYP2C19. Because phenytoin is hydroxylated in the liver by an enzyme system which is saturable at high serum levels, small incremental doses may increase the half-life and produce very substantial increases in serum levels, when these are in the upper range." |
+| Excretion | "Most of the drug is excreted in the bile as inactive metabolites which are then reabsorbed from the intestinal tract and excreted in the urine. Urinary excretion of phenytoin and its metabolites occurs partly with glomerular filtration but, more importantly, by tubular secretion." |
+
+Source: [DailyMed: phenytoin prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=31e8a777-75b1-4f48-9682-0bcc3189ad26), label version 2026-05-19; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-phenytoin-1 -->
+
 ## Safety Considerations
 
 The knowledge graph flags the following conditions as contraindication-related for phenytoin (this comes from graph data, not from package insert text):
@@ -147,6 +165,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Phenytoin is currently marketed in New Zealand, and all 5 of the 5 licences are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "The product is also no longer licensed in New Zealand" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism of action data is not currently available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Extended Phenytoin Sodium (phenytoin sodium) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=363cd347-d25e-42b9-9ce7-30642f3cb353) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: phenytoin prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=31e8a777-75b1-4f48-9682-0bcc3189ad26) |
 
 <!-- review:end log -->
 

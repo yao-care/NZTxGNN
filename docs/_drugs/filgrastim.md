@@ -107,6 +107,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-filgrastim-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for filgrastim (listed in the United States as filgrastim-sndz). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "Filgrastim products exhibit nonlinear pharmacokinetics. Clearance is dependent on filgrastim product concentration and neutrophil count: G-CSF receptor-mediated clearance is saturated by high concentration of filgrastim products and is diminished by neutropenia. In addition, filgrastim products are cleared by the kidney. Subcutaneous administration of 3.45 mcg/kg and 11.5 mcg/kg of filgrastim resulted in maximum serum concentrations of 4 and 49 ng/mL‚ respectively‚ within 2 to 8 hours." |
+
+Source: [DailyMed: Zarxio (filgrastim-sndz) prescribing information, Sandoz Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c0d1c22b-566b-4776-bdbf-00f96dad0cae), label version 2026-12-02; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-filgrastim-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were recorded, and the 20 reviewed are all rated Moderate. They include:
@@ -148,6 +162,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Both New Zealand authorizations are cancelled, and no approved indication text is available" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "since both licences are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Releuko (filgrastim) prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74e1ec6e-1630-4654-895c-2bd355f939e7) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Zarxio (filgrastim-sndz) prescribing information, Sandoz Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c0d1c22b-566b-4776-bdbf-00f96dad0cae) |
 
 <!-- review:end log -->
 

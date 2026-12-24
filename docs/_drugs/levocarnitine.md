@@ -63,6 +63,20 @@ The top-ranked predicted disease is a rare vascular basement membrane disorder c
 
 Currently no related clinical trials registered for the top-ranked indication.
 
+<!-- review:begin nz-ct-20261224-levocarnitine-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name levocarnitine and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| rheumatoid arthritis | [NCT03953703](https://clinicaltrials.gov/study/NCT03953703) | Phase 2 | Completed | 15 | 2021-11-17 | 2025-09-19 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-levocarnitine-1 -->
+
 ## Literature Evidence
 
 Currently no related literature available for the top-ranked indication.
@@ -140,6 +154,20 @@ Approved indication text is not recorded for any license. Available forms are or
 
 <!-- review:end nz-lic-20261106-levocarnitine-2 -->
 
+<!-- review:begin nz-pk-20261224-levocarnitine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for levocarnitine. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "In a relative bioavailability study in 15 healthy adult male volunteers, levocarnitine tablets were found to be bio-equivalent to levocarnitine oral solution. Following 4 days of dosing with 6 tablets of levocarnitine 330 mg b.i.d. or 2 g of levocarnitine oral solution b.i.d., the maximum plasma concentration (C max ) was about 80 µmol/L and the time to maximum plasma concentration (T max ) occurred at 3.3 hours. The plasma concentration profiles of levocarnitine after a slow 3 minute intravenous bolus dose of 20 mg/kg of levocarnitine injection were described by a two-compartment model." |
+
+Source: [DailyMed: levocarnitine prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f38ab0d-ef89-4e92-990f-9da190057e17), label version 2026-07-02; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-levocarnitine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions:** 68 interactions were identified. Two are rated Moderate: **warfarin** and **dicoumarol**, so anticoagulation monitoring is warranted. The remaining interactions listed have unclassified severity, including calcitriol, folic acid, ramipril, nicotine, lorazepam, fluconazole, pantoprazole, citalopram, metoprolol, topiramate, valproic acid, acetaminophen, omeprazole, diltiazem, sucralfate, mirtazapine, amlodipine and digoxin.
@@ -174,6 +202,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "All six licenses are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "The sixth license is 2683059 (Metabolics, Capsule 500 mg, cancelled)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: levocarnitine prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f38ab0d-ef89-4e92-990f-9da190057e17) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

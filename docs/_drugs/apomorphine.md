@@ -82,6 +82,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-apomorphine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for apomorphine (listed in the United States as apomorphine hydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "After subcutaneous administration, apomorphine appears to have bioavailability equal to that of intravenous administration. Steady-state concentrations are reached in approximately two hours after initiation of a continuous dose." |
+| Elimination | "The mean apparent clearance of apomorphine from plasma is 261 to 280 L/hr for ONAPGO with infusion rates ranging from 2 to 6 mg/hr. After administration of an extra dose, the mean elimination half-life is approximately 40 minutes." |
+| Metabolism | "Apomorphine metabolism is primarily via conjugation. Within 0.5 hours of administering a subcutaneous dose of 14 C-apomorphine, only 8.3% of plasma radioactivity was apomorphine, while 83% was associated with apomorphine sulfate, 3.5% with apomorphine glucuronide, and 1% with nor-apomorphine glucuronide." |
+| Excretion | "Eighty-six percent of the subcutaneously administered dose of 14 C-apomorphine was recovered in the urine within 48 hours as apomorphine sulfate, apomorphine glucuronide, and nor-apomorphine glucuronide. Another 4.6% of the administered dose was recovered in the feces over 144 hours as apomorphine sulfate, apomorphine glucuronide, and apomorphine." |
+
+Source: [DailyMed: Onapgo (apomorphine hydrochloride) prescribing information, MDD US Operations, LLC, a subsidiary of Supernus Pharmaceuticals, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f3552b6e-5ae7-4993-aa1a-e399c4a7080a), label version 2026-10-05; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-apomorphine-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -102,11 +119,12 @@ The prediction has no supporting trials or publications and no plausible mechani
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Onapgo (apomorphine hydrochloride) prescribing information, MDD US Operations, LLC, a subsidiary of Supernus Pharmaceuticals, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f3552b6e-5ae7-4993-aa1a-e399c4a7080a) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Onapgo (apomorphine hydrochloride) prescribing information, MDD US Operations, LLC, a subsidiary of Supernus Pharmaceuticals, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f3552b6e-5ae7-4993-aa1a-e399c4a7080a) |
 
 <!-- review:end log -->
 

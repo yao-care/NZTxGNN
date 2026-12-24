@@ -131,6 +131,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-olanzapine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for olanzapine (listed in the United States as olanzapine pamoate). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "The fundamental pharmacokinetic properties of olanzapine are similar for ZYPREXA RELPREVV and orally administered olanzapine. Refer to the section below describing the pharmacokinetics of orally administered olanzapine for details. Slow dissolution of ZYPREXA RELPREVV, a practically insoluble salt, after a deep intramuscular gluteal injection of a dose of ZYPREXA RELPREVV results in prolonged systemic olanzapine plasma concentrations that are sustained over a period of weeks to months. An injection every 2 or 4 weeks provides olanzapine plasma concentrations that are similar to those achieved by daily doses of oral olanzapine." |
+
+Source: [DailyMed: Zyprexa Relprevv (olanzapine pamoate) prescribing information, H2-Pharma LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=11544cba-64a9-49cb-8d74-da228053b252), label version 2026-05-19; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-olanzapine-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (from the knowledge graph, not label text):** The graph links olanzapine to a wide range of conditions where caution or avoidance may apply, including:
@@ -183,6 +197,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "In addition, no New Zealand licence for olanzapine is currently valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "where all 11 licences are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Weltruza (olanzapine) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a23e99c7-fb76-46d2-95af-e03d5a4d1f2c) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Zyprexa Relprevv (olanzapine pamoate) prescribing information, H2-Pharma LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=11544cba-64a9-49cb-8d74-da228053b252) |
 
 <!-- review:end log -->
 

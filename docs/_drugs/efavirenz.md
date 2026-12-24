@@ -114,6 +114,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-efavirenz-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for efavirenz. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Peak efavirenz plasma concentrations of 1.6 to 9.1 µM were attained by 5 hours following single oral doses of 100 mg to 1600 mg administered to uninfected volunteers. Dose-related increases in C max and AUC were seen for doses up to 1600 mg; the increases were less than proportional suggesting diminished absorption at higher doses." |
+| Distribution | "Efavirenz is highly bound (approximately 99.5 to 99.75%) to human plasma proteins, predominantly albumin. In HIV-1 infected patients (n=9) who received efavirenz 200 to 600 mg once daily for at least one month, cerebrospinal fluid concentrations ranged from 0.26 to 1.19% (mean 0.69%) of the corresponding plasma concentration." |
+| Metabolism | "Studies in humans and in vitro studies using human liver microsomes have demonstrated that efavirenz is principally metabolized by the cytochrome P450 system to hydroxylated metabolites with subsequent glucuronidation of these hydroxylated metabolites. These metabolites are essentially inactive against HIV-1." |
+| Elimination | "Efavirenz has a terminal half-life of 52 to 76 hours after single doses and 40 to 55 hours after multiple doses. A one-month mass balance/excretion study was conducted using 400 mg per day with a 14 C-labeled dose administered on Day 8." |
+
+Source: [DailyMed: efavirenz prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c5eedb5d-4cab-4056-a14a-ffdf67701355), label version 2026-12-01; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-efavirenz-1 -->
+
 ## Safety Considerations
 
 - **Contraindications recorded in the knowledge graph** (not label text): liver failure, liver disease, fatty liver disease, non-alcoholic steatohepatitis, chronic hepatitis B and C infection, kidney disease, Fanconi renotubular syndrome, lactic acidosis, epilepsy, anxiety disorder, neurotic disorder, dysthymic disorder, delusional disorder, paranoid schizophrenia, hypertriglyceridemia, obesity, hypophosphatemia, osteomalacia, rickets, gallbladder disease and others.
@@ -153,6 +170,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-10-31 | Removed: "The only New Zealand licence is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: efavirenz prescribing information, Macleods Pharmaceuticals Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=13ca3456-e5bf-4bb1-af95-b1378658a358) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: efavirenz prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c5eedb5d-4cab-4056-a14a-ffdf67701355) |
 
 <!-- review:end log -->
 

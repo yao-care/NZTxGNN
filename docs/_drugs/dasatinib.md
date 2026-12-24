@@ -75,6 +75,21 @@ Clinical results are less encouraging. A review notes that single-agent dasatini
 | [NCT00788125](https://clinicaltrials.gov/study/NCT00788125) | Phase 1/2 | Terminated | 7 | Dasatinib with ifosfamide, carboplatin and etoposide in paediatric Ewing sarcoma; terminated early, so only minimal safety and feasibility information and no efficacy conclusion |
 | [NCT00464620](https://clinicaltrials.gov/study/NCT00464620) | Phase 2 | Completed | 366 | Dasatinib in advanced sarcomas, measuring response rate and 6-month progression-free survival; covers multiple subtypes, including Ewing sarcoma |
 
+<!-- review:begin nz-ct-20261224-dasatinib-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name dasatinib and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| Ewing sarcoma | [NCT00464620](https://clinicaltrials.gov/study/NCT00464620) | Phase 2 | Completed | 366 | 2007-05 | 2017-05 |
+| Ewing sarcoma | [NCT00788125](https://clinicaltrials.gov/study/NCT00788125) | Phase 1/2 | Terminated | 7 | 2008-09-03 | 2022-07-30 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 2 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-dasatinib-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -111,6 +126,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Monitoring Items | Complete blood count with differential, liver function, cardiac assessment including QT interval, fluid retention (pleural and pericardial effusion) |
 | Handling Protection | Please refer to the package insert warnings and precautions |
 
+<!-- review:begin nz-pk-20261224-dasatinib-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for dasatinib. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "The maximum plasma concentrations (C max ) of dasatinib are observed between 0.5 hours and 6 hours (T max ) following oral administration." |
+| Distribution | "The apparent volume of distribution is 2505 L (CV% 93%). Binding of dasatinib to human plasma proteins in vitro was approximately 96% and of its active metabolite was 93%, with no concentration dependence over the range of 100 ng/mL to 500 ng/mL." |
+| Elimination | "The mean terminal half-life of dasatinib is 3 hours to 5 hours. The mean apparent oral clearance is 363.8 L/hr (CV% 81.3%)." |
+| Metabolism | "Dasatinib is metabolized in humans, primarily by CYP3A4. CYP3A4 is the primary enzyme responsible for the formation of the active metabolite." |
+| Excretion | "Elimination is primarily via the feces. Following a single radiolabeled dose of oral dasatinib, 4% of the administered radioactivity was recovered in the urine and 85% in the feces within 10 days." |
+
+Source: [DailyMed: dasatinib prescribing information, NorthStar RxLLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f9b79d54-9bee-4c93-9c87-f3e65d91f146), label version 2026-05-28; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-dasatinib-1 -->
+
 ## Safety Considerations
 
 - **Conditions of concern for use**: The data compiled for this report flag long QT syndrome, torsades de pointes, congestive heart failure, myocardial infarction, thrombocytopenia, neutropenia, anaemia, liver disease, active peptic ulcer disease, intracerebral haemorrhage and pericardial effusion. These come from drug-disease relation data, not from label text.
@@ -141,6 +174,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "All three licences are currently valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sprycel (dasatinib) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4764f37b-c9e6-4ede-bcc2-8a03b7c521df) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: dasatinib prescribing information, NorthStar RxLLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f9b79d54-9bee-4c93-9c87-f3e65d91f146) |
+| 2026-12-24 | Registered trials for the predicted indications listed (2 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

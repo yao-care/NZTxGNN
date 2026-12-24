@@ -90,6 +90,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-labetalol-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for labetalol (listed in the United States as labetalol hydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Labetalol hydrochloride is absorbed with peak plasma levels occurring 1 to 2 hours after oral administration. The relative bioavailability of Labetalol Hydrochloride Tablets compared to an oral solution is 100%." |
+| Distribution | "Labetalol has been shown to cross the placental barrier in humans. Labetalol is approximately 50% protein bound." |
+| Elimination | "The plasma half-life of labetalol following oral administration is about 6 to 8 hours. Steady-state plasma levels of labetalol are reached by about the third day of dosing." |
+| Metabolism | "Metabolism of labetalol is mainly through conjugation to glucuronide metabolites." |
+| Excretion | "Approximately 55% to 60% of a dose appears in the urine as conjugates or unchanged labetalol within the first 24 hours of dosing. These metabolites are present in plasma and are excreted in the urine and, via the bile, into the feces." |
+
+Source: [DailyMed: labetalol hydrochloride prescribing information, Macleods Pharmaceuticals Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=366134cd-6244-45fc-99f1-0193a0221b3a), label version 2025-10-06; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-labetalol-1 -->
+
 ## Safety Considerations
 
 - **Contraindication signals from the knowledge graph** (these are not label text and need confirmation against the package insert): liver failure, liver disease, hepatic coma/encephalopathy, kidney disease, anuria, pancreatitis, gallbladder disease, diabetes mellitus, diabetic ketoacidosis, hypotensive disorder, atrioventricular block, pulmonary emphysema, bronchial disease, gout, systemic lupus erythematosus, anxiety and neurotic disorders, and several electrolyte or metabolic conditions (potassium deficiency, hypercalcaemia, phosphorus metabolism disease, hyperparathyroidism).
@@ -130,6 +148,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "for the valid injection licence (2604116)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Labetalol Hcl In Dextrose (labetalol hydrochloride) prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=99a715a0-4579-410c-b102-7ef6fab8db55) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: labetalol hydrochloride prescribing information, Macleods Pharmaceuticals Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=366134cd-6244-45fc-99f1-0193a0221b3a) |
 
 <!-- review:end log -->
 

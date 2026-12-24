@@ -83,6 +83,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-teriflunomide-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for teriflunomide. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Median time to reach maximum plasma concentrations is between 1 to 4 hours post dose following oral administration of teriflunomide. Food does not have a clinically relevant effect on teriflunomide pharmacokinetics." |
+| Distribution | "Teriflunomide is extensively bound to plasma protein (>99%) and is mainly distributed in plasma. The volume of distribution is 11 L after a single intravenous (IV) administration." |
+| Elimination | "Teriflunomide is eliminated mainly through direct biliary excretion of unchanged drug as well as renal excretion of metabolites. Over 21 days, 60.1% of the administered dose is excreted via feces (37.5%) and urine (22.6%)." |
+
+Source: [DailyMed: teriflunomide prescribing information, Teva Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c424959d-00c9-4e76-aba6-cc7464d8e903), label version 2026-08-26; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-teriflunomide-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were identified. The interactions listed below are examples from the first 20 entries returned.
@@ -91,6 +107,18 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
   - **Minor**: zinc sulfate, zinc acetate
 
 Please refer to the package insert for warnings and contraindications.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: teriflunomide prescribing information, Teva Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c424959d-00c9-4e76-aba6-cc7464d8e903) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

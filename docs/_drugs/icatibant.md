@@ -85,6 +85,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-icatibant-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for icatibant. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "The pharmacokinetics of icatibant injection has been characterized in studies using both intravenous and subcutaneous administration to healthy subjects and patients. The pharmacokinetic profile of icatibant injection in patients with HAE is similar to that in healthy subjects. The absolute bioavailability of icatibant injection following a 30 mg subcutaneous dose is approximately 97%. Following subcutaneous administration of a single 30 mg dose of icatibant injection to healthy subjects (N=96), a mean (± standard deviation) maximum plasma concentration (C max ) of 974 ± 280 ng/mL was observed after approximately 0.75 hours." |
+
+Source: [DailyMed: icatibant prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=52c12c15-c00b-4efc-952d-1425c907706a), label version 2023-11-08; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-icatibant-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 10 interactions rated Moderate were identified, all with ACE inhibitors: benazepril, captopril, enalapril, perindopril, trandolapril, moexipril, lisinopril, quinapril, ramipril and fosinopril.
@@ -116,6 +130,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action text is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Firazyr (icatibant acetate) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ed6657ca-ab68-477a-9968-e12dc928b540) |
 | 2026-12-01 | "marketed in New Zealand as Firazyr prefilled syringes" → appears in the Pharmac Schedule data as a prefilled syringe for injection | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: icatibant prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=52c12c15-c00b-4efc-952d-1425c907706a) |
 
 <!-- review:end log -->
 

@@ -93,11 +93,41 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Monitoring Items | Please refer to the package insert; blood counts are typically monitored with PARP inhibitors |
 | Handling Protection | Please refer to the package insert and local hazardous drug handling guidance |
 
+<!-- review:begin nz-pk-20261224-olaparib-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for olaparib. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following oral administration of olaparib, the median time to peak plasma concentration is 1.5 hours." |
+| Distribution | "The mean (± standard deviation) apparent volume of distribution of olaparib is 158 ± 136 L following a single 300 mg dose of Lynparza. The protein binding of olaparib is approximately 82% in vitro." |
+| Elimination | "The mean (± standard deviation) terminal plasma half-life of olaparib is 14.9 ± 8.2 hours and the apparent plasma clearance is 7.4 ± 3.9 L/h following a single 300 mg dose of Lynparza." |
+| Metabolism | "Olaparib is metabolized by cytochrome P450 (CYP) 3A in vitro. Following an oral dose of radiolabeled olaparib to female patients, unchanged olaparib accounted for 70% of the circulating radioactivity in plasma." |
+| Excretion | "Following a single dose of radiolabeled olaparib, 86% of the dosed radioactivity was recovered within a 7-day collection period, 44% via the urine and 42% via the feces. The majority of the material was excreted as metabolites." |
+
+Source: [DailyMed: Lynparza (olaparib) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=741ff3e3-dc1a-45a6-84e5-2481b27131aa), label version 2025-07-10; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-olaparib-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were identified. Those listed in the data include **Major** interactions with aprepitant, dexamethasone and clarithromycin. Moderate interactions include metformin, bupropion, cimetidine, miconazole, clotrimazole, ondansetron, glyburide, repaglinide, rosuvastatin and simvastatin. Prucalopride is listed as Minor. The Major interactions with aprepitant and clarithromycin are consistent with CYP3A-mediated effects, but this is an inference, not stated in the data.
 
 Package insert warnings and contraindications were not available in the data compiled for this report; please refer to the package insert for them.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Lynparza (olaparib) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=741ff3e3-dc1a-45a6-84e5-2481b27131aa) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

@@ -76,6 +76,31 @@ The table lists the most relevant trials of the compiled set. It includes five P
 | [NCT03834688](https://clinicaltrials.gov/study/NCT03834688) | Phase 2 | Completed | 33 | Bendamustine + rituximab + venetoclax in untreated mantle cell lymphoma over 60 |
 | [NCT01737177](https://clinicaltrials.gov/study/NCT01737177) | Phase 2 | Completed | 42 | Bendamustine + lenalidomide + rituximab as second-line therapy in first relapsed/refractory mantle cell lymphoma |
 
+<!-- review:begin nz-ct-20261224-bendamustine-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name bendamustine and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| mantle cell lymphoma | [NCT02793583](https://clinicaltrials.gov/study/NCT02793583) | Phase 2/3 | Terminated | 710 | 2016-05-25 | 2022-07-04 |
+| mantle cell lymphoma | [NCT02972840](https://clinicaltrials.gov/study/NCT02972840) | Phase 3 | Active Not Recruiting | 635 | 2017-04-05 | 2027-02-15 |
+| mantle cell lymphoma | [NCT00991211](https://clinicaltrials.gov/study/NCT00991211) | Phase 3 | Completed | 549 | 2004-01 | 2009-08 |
+| mantle cell lymphoma | [NCT01776840](https://clinicaltrials.gov/study/NCT01776840) | Phase 3 | Completed | 523 | 2013-05-16 | 2024-06-24 |
+| mantle cell lymphoma | [NCT06363994](https://clinicaltrials.gov/study/NCT06363994) | Phase 3 | Recruiting | 476 | 2024-05-29 | 2032-06-25 |
+| mantle cell lymphoma | [NCT00877006](https://clinicaltrials.gov/study/NCT00877006) | Phase 3 | Completed | 447 | 2009-04-30 | 2012-03-31 |
+| mantle cell lymphoma | [NCT06084936](https://clinicaltrials.gov/study/NCT06084936) | Phase 3 | Recruiting | 182 | 2023-10-22 | 2028-03-31 |
+| mantle cell lymphoma | [NCT01073163](https://clinicaltrials.gov/study/NCT01073163) | Phase 3 | Completed | 54 | 2010-02 | 2012-06 |
+| mantle cell lymphoma | [NCT04115631](https://clinicaltrials.gov/study/NCT04115631) | Phase 2 | Active Not Recruiting | 360 | 2019-12-13 | 2026-12-31 |
+| mantle cell lymphoma | [NCT02733042](https://clinicaltrials.gov/study/NCT02733042) | Phase 1/2 | Completed | 106 | 2016-05-11 | 2022-08-21 |
+| mantle cell lymphoma | [NCT01662050](https://clinicaltrials.gov/study/NCT01662050) | Phase 2 | Completed | 57 | 2012-03-20 | 2017-09-11 |
+| mantle cell lymphoma | [NCT00612183](https://clinicaltrials.gov/study/NCT00612183) | Phase 2 | Completed | 56 | 2007-12 | 2009-09 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 12 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-bendamustine-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -125,6 +150,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Monitoring Items | Complete blood count with differential, liver and renal function |
 | Handling Protection | Must follow cytotoxic drug handling regulations |
 
+<!-- review:begin nz-pk-20261224-bendamustine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for bendamustine (listed in the United States as bendamustine hydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "The protein binding of bendamustine ranged from 94 to 96% and was concentration independent from 1 to 50 µg/mL. The blood to plasma concentration ratios in human blood ranged from 0.84 to 0.86 over a concentration range of 10 to 100 µg/mL." |
+| Elimination | "After a single intravenous dose of 120 mg/m 2 of bendamustine over 1 hour, the intermediate half-life (t ½ ) of the parent compound is approximately 40 minutes. The mean terminal elimination t ½ of two active metabolites, γ-hydroxybendamustine (M3) and N desmethylbendamustine (M4) are approximately 3 hours and 30 minutes, respectively." |
+| Metabolism | "Bendamustine is extensively metabolized via hydrolytic, oxidative, and conjugative pathways. Bendamustine is primarily metabolized via hydrolysis to monohydroxy (HP1) and dihydroxybendamustine (HP2) metabolites with low cytotoxic activity in vitro." |
+| Excretion | "Following IV infusion of radiolabeled bendamustine hydrochloride in cancer patients, approximately 76% of the dose was recovered. Approximately 50% of the dose was recovered in the urine (3.3% unchanged) and approximately 25% of the dose was recovered in the feces." |
+
+Source: [DailyMed: Bendeka (bendamustine hydrochloride) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ace9a43b-f9bd-4896-abfe-0ef4fec67ddf), label version 2024-01-19; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-bendamustine-1 -->
+
 ## Safety Considerations
 
 - **Conditions of concern:** Relations recorded for this drug flag liver failure, liver disease, kidney disease, gallbladder disease, pyoureter, thrombocytopenia, neutropenia, agranulocytosis, anaemia and macrocytic anaemia. These are not label text and should be confirmed against the package insert.
@@ -155,6 +197,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "The data compiled for this report records five single-ingredient bendamustine licences, listed below" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Vivimusta (bendamustine hydrochloride) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bf0e08b3-50ab-48e0-a52b-89c04787a75f) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Bendeka (bendamustine hydrochloride) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ace9a43b-f9bd-4896-abfe-0ef4fec67ddf) |
+| 2026-12-24 | Registered trials for the predicted indications listed (12 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -79,6 +79,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-mupirocin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for mupirocin. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Systemic absorption of mupirocin through intact human skin is minimal. The systemic absorption of mupirocin was studied following application of mupirocin cream 3 times daily for 5 days to various skin lesions greater than 10 cm in length or 100 cm 2 in area in 16 adults (aged 29 years to 60 years) and 10 children (aged 3 years to 12 years)." |
+| Elimination | "In a trial conducted in 7 healthy adult male subjects, the elimination half-life after intravenous administration of mupirocin was 20 minutes to 40 minutes for mupirocin and 30 minutes to 80 minutes for monic acid." |
+| Metabolism | "Following intravenous or oral administration, mupirocin is rapidly metabolized. The principal metabolite, monic acid, demonstrates no antibacterial activity." |
+| Excretion | "Monic acid is predominantly eliminated by renal excretion." |
+
+Source: [DailyMed: mupirocin prescribing information, Viona Pharmaceuticals Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6db9b0f5-fbdb-4e2c-b8d9-3e949c48b4c9), label version 2026-10-01; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-mupirocin-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signal**: The TxGNN knowledge graph records a contraindication link with **dermatitis**. This comes from graph data, not from package insert text.
@@ -110,6 +127,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism of action data is not currently available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Pirnuo (mupirocin) prescribing information, Glenmark Pharmaceuticals Inc., USA](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=89c43f7b-1a88-45bf-a356-07518d4e7870) |
 | 2026-12-01 | "The marketed product is for skin or nasal use" → Mupirocin is formulated for skin or nasal use | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: mupirocin prescribing information, Viona Pharmaceuticals Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6db9b0f5-fbdb-4e2c-b8d9-3e949c48b4c9) |
 
 <!-- review:end log -->
 

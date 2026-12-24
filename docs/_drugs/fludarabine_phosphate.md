@@ -97,6 +97,31 @@ Many of the other retrieved trials are small, terminated, or withdrawn. They do 
 
 ---
 
+<!-- review:begin nz-ct-20261224-fludarabine_phosphate-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name fludarabine phosphate and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| plasma cell myeloma | [NCT00245037](https://clinicaltrials.gov/study/NCT00245037) | Phase 1/2 | Completed | 147 | 2005-06 | 2015-08 |
+| plasma cell myeloma | [NCT00719888](https://clinicaltrials.gov/study/NCT00719888) | Phase 2 | Completed | 135 | 2005-11-18 | 2024-12-19 |
+| plasma cell myeloma | [NCT00506857](https://clinicaltrials.gov/study/NCT00506857) | Phase 1/2 | Completed | 82 | 2003-11 | 2011-08 |
+| plasma cell myeloma | [NCT00448201](https://clinicaltrials.gov/study/NCT00448201) | Phase 2 | Completed | 71 | 2011-01-07 | 2012-05-23 |
+| plasma cell myeloma | [NCT01131169](https://clinicaltrials.gov/study/NCT01131169) | Phase 2 | Completed | 66 | 2010-05 | 2020-05-15 |
+| plasma cell myeloma | [NCT00040846](https://clinicaltrials.gov/study/NCT00040846) | Phase 2 | Completed | 60 | 2001-11 | 2009-12 |
+| plasma cell myeloma | [NCT00800839](https://clinicaltrials.gov/study/NCT00800839) | Phase 2 | Completed | 56 | 2008-09 | – |
+| plasma cell myeloma | [NCT00448357](https://clinicaltrials.gov/study/NCT00448357) | Phase 1/2 | Completed | 54 | 2005-10 | 2015-11 |
+| plasma cell myeloma | [NCT00943319](https://clinicaltrials.gov/study/NCT00943319) | Phase 1/2 | Completed | 50 | 2012-03 | 2018-12 |
+| plasma cell myeloma | [NCT03303950](https://clinicaltrials.gov/study/NCT03303950) | Phase 2 | Terminated | 6 | 2018-03-30 | 2020-02-19 |
+| plasma cell myeloma | [NCT04093596](https://clinicaltrials.gov/study/NCT04093596) | Phase 1 | Completed | 73 | 2019-09-23 | 2025-01-27 |
+| plasma cell myeloma | [NCT00255710](https://clinicaltrials.gov/study/NCT00255710) | Phase 1 | Completed | 60 | 2002-07 | – |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 12 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-fludarabine_phosphate-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -147,6 +172,20 @@ Please refer to the package insert for the detailed warnings and precautions.
 
 ---
 
+<!-- review:begin nz-pk-20261224-fludarabine_phosphate-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for fludarabine phosphate. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "Phase I studies in humans have demonstrated that fludarabine phosphate is rapidly converted to the active metabolite, 2-fluoro-ara-A, within minutes after intravenous infusion. Consequently, clinical pharmacology studies have focused on 2-fluoro-ara-A pharmacokinetics. After the five daily doses of 25 mg 2-fluoro-ara-AMP/m 2 to cancer patients infused over 30 minutes, 2-fluoro-ara-A concentrations show a moderate accumulation. During a 5-day treatment schedule, 2-fluoroara-A plasma trough levels increased by a factor of about 2." |
+
+Source: [DailyMed: fludarabine phosphate prescribing information, Lannett Company, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0170c0f4-d502-4f8f-bdbf-6439f3ed33fb), label version 2023-01-31; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-fludarabine_phosphate-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information. Label warnings, contraindications and interaction data could not be retrieved for this report.
@@ -170,11 +209,13 @@ Fludarabine is widely used inside myeloma transplant and CAR-T regimens, but onl
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-21 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: fludarabine phosphate prescribing information, Hisun Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=291f6ee2-f5d2-ae6c-e063-6294a90a5951) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: fludarabine phosphate prescribing information, Lannett Company, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0170c0f4-d502-4f8f-bdbf-6439f3ed33fb) |
+| 2026-12-24 | Registered trials for the predicted indications listed (12 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

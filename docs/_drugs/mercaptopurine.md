@@ -75,6 +75,23 @@ No trial listed below is a completed randomised trial testing mercaptopurine alo
 | [NCT00002701](https://clinicaltrials.gov/study/NCT00002701) | Phase 3 | Unknown | 750 | ATRA with idarubicin and risk-adapted maintenance in acute promyelocytic leukaemia |
 | [NCT00866918](https://clinicaltrials.gov/study/NCT00866918) | Phase 3 | Completed | 106 | Risk-adapted treatment of childhood acute promyelocytic leukaemia with arsenic trioxide consolidation |
 
+<!-- review:begin nz-ct-20261224-mercaptopurine-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name mercaptopurine and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| myeloid leukemia | [NCT00003934](https://clinicaltrials.gov/study/NCT00003934) | Phase 3 | Completed | 420 | 1999-06 | – |
+| myeloid leukemia | [NCT06199557](https://clinicaltrials.gov/study/NCT06199557) | Phase 1/2 | Recruiting | 48 | 2024-05-23 | 2029-09-30 |
+| myeloid leukemia | [NCT05506332](https://clinicaltrials.gov/study/NCT05506332) | Phase 1 | Recruiting | 10 | 2022-07-15 | 2026-12 |
+| Hodgkins lymphoma | [NCT02912676](https://clinicaltrials.gov/study/NCT02912676) | Phase 1/2 | Completed | 30 | 2016-10 | 2020-04 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 4 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-mercaptopurine-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -113,6 +130,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Monitoring Items | Complete blood count with differential, liver and renal function |
 | Handling Protection | Follow cytotoxic drug handling regulations |
 
+<!-- review:begin nz-pk-20261224-mercaptopurine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for mercaptopurine. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Mercaptopurine is absorbed after oral administration with a median (min – max) T max of 0.75 (0.33 – 2.5) hours." |
+| Distribution | "The volume of distribution exceeds total body water with a mean volume of distribution of approximately 0.9 L/kg. There is negligible entry of mercaptopurine into cerebrospinal fluid." |
+| Elimination | "The median (min – max) elimination half-life (t 1/2 ) was 1.3 (0.9 – 5.4) hours." |
+| Metabolism | "Mercaptopurine is inactivated via two major pathways. One is thiol methylation, which is catalyzed by the polymorphic enzyme thiopurine S-methyltransferase (TPMT), to form the inactive metabolite methyl-mercaptopurine." |
+
+Source: [DailyMed: mercaptopurine prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a366cf3-91f0-4aa4-8f34-a7a27cad8f15), label version 2026-07-22; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-mercaptopurine-1 -->
+
 ## Safety Considerations
 
 - **Conditions of concern (listed as contraindications in the data compiled for this report, not label text)**: kidney disease, liver disease, pancreatitis, gallbladder disease, thrombocytopenia, neutropenia, leukopenia, agranulocytosis, anaemia, hyperbilirubinaemia, Gilbert syndrome, cholestasis, and hepatosplenic T-cell lymphoma.
@@ -140,11 +174,13 @@ Mercaptopurine has a plausible mechanism in myeloid blasts. Support is limited t
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: mercaptopurine prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a366cf3-91f0-4aa4-8f34-a7a27cad8f15) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: mercaptopurine prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a366cf3-91f0-4aa4-8f34-a7a27cad8f15) |
+| 2026-12-24 | Registered trials for the predicted indications listed (4 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

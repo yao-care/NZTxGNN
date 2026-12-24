@@ -86,6 +86,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-minocycline-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for minocycline (listed in the United States as minocycline hydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "Minocycline hydrochloride extended-release tablets are not bioequivalent to non-modified release minocycline products. Based on pharmacokinetic studies in healthy adults, minocycline hydrochloride extended-release tablets produce a delayed T max at 3.5 to 4 hours as compared to a non-modified release reference minocycline product (T max at 2.25 to 3 hours). At steady-state (Day 6), the mean AUC (0–24) and C max were 33.32 mcg×hr/mL and 2.63 mcg/mL for minocycline hydrochloride extended-release tablets and 46.35 mcg×hr/mL and 2.92 mcg/mL for minocycline hydrochloride capsules, respectively." |
+
+Source: [DailyMed: minocycline hydrochloride prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e7b88a48-12b3-461d-b356-0d7ae4e8fd44), label version 2025-04-11; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-minocycline-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (not taken from package insert text): kidney disease, liver disease, gallbladder disease, *Clostridium difficile* colitis, perinatal necrotizing enterocolitis, pseudotumor cerebri, intracranial hypertension, pyoureter and dyskinesia of the oesophagus.
@@ -114,11 +128,12 @@ The prediction has a high TxGNN score (0.9963) but no supporting clinical trials
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL1200881 (minocycline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200881) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: minocycline hydrochloride prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e7b88a48-12b3-461d-b356-0d7ae4e8fd44) |
 
 <!-- review:end log -->
 

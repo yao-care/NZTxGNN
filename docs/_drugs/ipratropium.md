@@ -81,6 +81,20 @@ The 10 most relevant trials for obstructive lung disease are shown below (25 wer
 
 Only one large, completed, directly relevant Phase 3 trial (NCT02177253) was graded as strong direct efficacy evidence. Several trials test combinations or compare devices, so they do not isolate the effect of ipratropium alone.
 
+<!-- review:begin nz-ct-20261224-ipratropium-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name ipratropium and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| respiratory malformation | [NCT01987219](https://clinicaltrials.gov/study/NCT01987219) | Phase 3 | Completed | 15 | 2013-03 | 2014-12 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-ipratropium-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -118,6 +132,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-ipratropium-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for ipratropium (listed in the United States as ipratropium bromide). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Ipratropium bromide is poorly absorbed into the systemic circulation following oral administration (2 to 3%). Less than 20% of an 84 mcg per nostril dose was absorbed from the nasal mucosa of normal volunteers, induced-cold patients, or perennial rhinitis patients." |
+| Distribution | "Ipratropium bromide is minimally bound (0 to 9% in vitro ) to plasma albumin and α 1 -acid glycoprotein. Its blood/plasma concentration ratio was estimated to be about 0.89." |
+| Metabolism | "Ipratropium bromide is partially metabolized to ester hydrolysis products, tropic acid and tropane. These metabolites appear to be inactive based on in vitroreceptor affinity studies using rat brain tissue homogenates." |
+| Elimination | "After intravenous administration of 2 mg ipratropium bromide to 10 healthy volunteers, the terminal half-life of ipratropium was approximately 1.6 hours. The total body clearance and renal clearance were estimated to be 2,505 and 1,019 mL/min, respectively." |
+
+Source: [DailyMed: ipratropium bromide prescribing information, Bausch & Lomb Incorporated](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e92b86d-66e1-45e4-9e23-f9310c95bf82), label version 2019-05-01; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-ipratropium-1 -->
+
 ## Safety Considerations
 
 - **Disease associations flagged as contraindications in the knowledge graph** (not taken from label text): hypertension, long QT syndrome, epilepsy, potassium deficiency, diabetes mellitus and diabetic ketoacidosis, benign prostatic hyperplasia, bladder neck obstruction, ocular hypertension, angle-closure glaucoma, acidosis, sudden cardiac arrest, heart conduction disease, hyperthyroidism/Graves disease/thyrotoxicosis, myocardial ischemia and coronary artery disease. These need verification against the current package insert.
@@ -144,11 +175,13 @@ Package insert warnings and contraindications could not be retrieved, so please 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Atrovent Hfa (ipratropium bromide) prescribing information, Boehringer Ingelheim Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=170e98ef-5560-4068-be7d-e649068eb884) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: ipratropium bromide prescribing information, Bausch & Lomb Incorporated](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e92b86d-66e1-45e4-9e23-f9310c95bf82) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

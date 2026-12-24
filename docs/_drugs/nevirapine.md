@@ -84,6 +84,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-nevirapine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for nevirapine. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "Nevirapine is highly lipophilic and is essentially nonionized at physiologic pH. Following intravenous administration to healthy adults, the apparent volume of distribution (Vdss) of nevirapine was 1.21 ± 0.09 L/kg, suggesting that nevirapine is widely distributed in humans." |
+
+Source: [DailyMed: nevirapine prescribing information, Macleods Pharmaceuticals Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2620b114-f53f-44f1-8708-697e86343090), label version 2024-08-14; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-nevirapine-1 -->
+
 ## Safety Considerations
 
 - **Conditions listed as contraindications or high-risk in the knowledge graph** (these are graph associations, not package insert text): liver failure, liver disease, drug-induced liver injury, gallbladder disease, chronic hepatitis B and C virus infection, hepatitis C virus infection, exanthem, Stevens-Johnson syndrome, toxic epidermal necrolysis, Lyell syndrome, rhabdomyolysis, nodular fasciitis.
@@ -124,6 +138,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "Nevirapine is also no longer actively marketed in New Zealand (both licences cancelled), and i" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism of action data are not available in the data compiled for this report, so this description relies on its known drug class" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: nevirapine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f6c3eed-2a5d-46ed-9a7c-59715f338a15) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: nevirapine prescribing information, Macleods Pharmaceuticals Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2620b114-f53f-44f1-8708-697e86343090) |
 
 <!-- review:end log -->
 

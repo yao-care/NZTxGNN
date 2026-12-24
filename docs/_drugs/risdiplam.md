@@ -84,6 +84,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 The available formulation is oral only.
 
+<!-- review:begin nz-pk-20261224-risdiplam-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for risdiplam. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following oral administration of risdiplam in fasted state, the median time to reach maximum plasma concentration (T max ) was 3.26 to 4 hours. The T max was delayed by up to1 hour in fed state compared to that under fasted state." |
+| Distribution | "The apparent volume of distribution at steady state is 190.4 L for a 31.3 kg patient. Risdiplam is predominantly bound to serum albumin, without any binding to alpha-1 acid glycoprotein, with a free fraction of 11%." |
+| Elimination | "The apparent clearance (CL/F) of risdiplam is 2.45 L/h for a 31.3 kg patient. The terminal elimination half-life of risdiplam was approximately 50 hours in healthy adults." |
+| Metabolism | "Risdiplam is primarily metabolized by flavin monooxygenase 1 and 3 (FMO1 and FMO3) and also by CYPs 1A1, 2J2, 3A4, and 3A7. Parent drug was the major component found in plasma, accounting for 83% of drug-related material in circulation." |
+| Excretion | "Following a dose of 18 mg, approximately 53% of the dose (14% unchanged risdiplam) was excreted in the feces and 28% in urine (8% unchanged risdiplam)." |
+
+Source: [DailyMed: Evrysdi (risdiplam) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eceb9a99-7191-4be5-87c3-0102707cf98e), label version 2026-11-02; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-risdiplam-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: Two moderate-level interactions were identified:
@@ -130,6 +148,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "The drug's New Zealand licence is cancelled, and i" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "of the regulatory status of the cancelled licence and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Evrysdi (risdiplam) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eceb9a99-7191-4be5-87c3-0102707cf98e) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Evrysdi (risdiplam) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eceb9a99-7191-4be5-87c3-0102707cf98e) |
 
 <!-- review:end log -->
 

@@ -105,6 +105,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Monitoring Items | Platelet count and complete blood count; please also refer to the package insert |
 | Handling Protection | Please refer to the package insert warnings and precautions |
 
+<!-- review:begin nz-pk-20261224-anagrelide-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for anagrelide (listed in the United States as anagrelide hydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following oral administration of AGRYLIN, at least 70% is absorbed from the gastrointestinal tract. In fasted subjects, anagrelide peak plasma concentrations occur within about 1 hour after administration." |
+| Elimination | "Anagrelide and 3 - hydroxy anagrelide are eliminated with plasma half-lives of approximately 1.5 and 2.5 hours, respectively. Anagrelide and 3-hydroxy anagrelide do not accumulate in plasma when the clinical dose regimens are administered." |
+| Metabolism | "Anagrelide is primarily metabolized by CYP1A2 to the active metabolite, 3-hydroxy anagrelide, which is subsequently metabolized by CYP1A2 to the inactive metabolite, RL603. Less than 1% of the administered dose is recovered in the urine as anagrelide, and approximately 3% and 16-20% of the administered dose is recovered as 3 - hydroxy anagrelide and RL603, respectively." |
+
+Source: [DailyMed: Agrylin (anagrelide hydrochloride) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cb960074-99c1-4a73-941f-f0644a7ec219), label version 2026-04-08; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-anagrelide-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications are not available in the data compiled for this report. Please refer to the package insert for safety information.
@@ -128,11 +144,12 @@ No clinical trial or study directly examines anagrelide in reactive thrombocytos
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Agrylin (anagrelide hydrochloride) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cb960074-99c1-4a73-941f-f0644a7ec219) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Elimination, Metabolism), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Agrylin (anagrelide hydrochloride) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cb960074-99c1-4a73-941f-f0644a7ec219) |
 
 <!-- review:end log -->
 

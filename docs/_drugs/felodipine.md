@@ -114,6 +114,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-felodipine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for felodipine. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "and Metabolism Following oral administration, felodipine is almost completely absorbed and undergoes extensive first-pass metabolism. The systemic bioavailability of felodipine is approximately 20%. Mean peak concentrations following the administration of felodipine extended-release tablets, USP are reached in 2.5 to 5 hours. Both peak plasma concentration and the area under the plasma concentration time curve (AUC) increase linearly with doses up to 20 mg." |
+
+Source: [DailyMed: felodipine prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b27a13d4-c068-43c8-b654-b8b3276e468a), label version 2024-12-06; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-felodipine-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available in the data compiled for this report. Please refer to the package insert for safety information.
@@ -159,6 +173,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Felodipine's market authorizations in New Zealand are all valid (3 of 3)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "cancelled market status and the" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Felopdipine (felodipine) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=129c48eb-29f2-462b-ad8a-b3bf1b193115) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: felodipine prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b27a13d4-c068-43c8-b654-b8b3276e468a) |
 
 <!-- review:end log -->
 

@@ -65,6 +65,24 @@ Faciodigitogenital syndrome (Aarskog-Scott syndrome) is a rare genetic developme
 
 Currently no related clinical trials registered.
 
+<!-- review:begin nz-ct-20261224-clonidine-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name clonidine and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| Tourette syndrome | [NCT00152750](https://clinicaltrials.gov/study/NCT00152750) | Phase 4 | Unknown | 32 | 2006-09 | 2008-10 |
+| Tourette syndrome | [NCT00370838](https://clinicaltrials.gov/study/NCT00370838) | Phase 4 | Completed | 12 | 2007-02 | 2009-06 |
+| obesity disorder | [NCT01983462](https://clinicaltrials.gov/study/NCT01983462) | Phase 2 | Terminated | 33 | 2013-10 | 2020-06 |
+| obesity disorder | [NCT04934228](https://clinicaltrials.gov/study/NCT04934228) | Phase 1 | Recruiting | 60 | 2021-07-01 | 2027-08-01 |
+| manic bipolar affective disorder | [NCT03065933](https://clinicaltrials.gov/study/NCT03065933) | Phase 4 | Terminated | 5 | 2012-01 | 2013-01 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 5 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-clonidine-1 -->
+
 ## Literature Evidence
 
 Currently no related literature available.
@@ -85,6 +103,20 @@ Currently no related literature available.
 Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). These are not Medsafe licences, and Medsafe licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin nz-pk-20261224-clonidine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for clonidine (listed in the United States as clonidine hydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "Single-dose Pharmacokinetics in Adults Immediate-release clonidine hydrochloride and clonidine hydrochloride extended-release have different pharmacokinetic characteristics; dose substitution on a milligram for milligram basis will result in differences in exposure. A comparison across studies suggests that the C max is 50% lower for clonidine hydrochloride extended-release compared to immediate-release clonidine hydrochloride. Following oral administration of an immediate release formulation, plasma clonidine concentration peaks in approximately 3 to 5 hours and the plasma half-life ranges from 12 to 16 hours." |
+
+Source: [DailyMed: clonidine hydrochloride prescribing information, Solco Healthcare LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=03a53175-d301-4001-b28b-78ecd763c4ae), label version 2024-05-30; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-clonidine-1 -->
 
 ## Safety Considerations
 
@@ -108,11 +140,13 @@ The prediction rests on a model score alone. There are no clinical trials or pub
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Qlonilik (clonidine hydrochloride) prescribing information, CMP Pharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=826de1dc-378e-4c90-86d1-e33f7a4248cd) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: clonidine hydrochloride prescribing information, Solco Healthcare LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=03a53175-d301-4001-b28b-78ecd763c4ae) |
+| 2026-12-24 | Registered trials for the predicted indications listed (5 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

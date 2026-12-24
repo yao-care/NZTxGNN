@@ -146,6 +146,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-zidovudine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for zidovudine. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption and Bioavailability | "Following IV dosing, dose-independent kinetics was observed over the range of 1 to 5 mg per kg. The mean steady-state peak and trough concentrations of zidovudine at 2.5 mg per kg every 4 hours were 1.1 and 0.1 mcg per mL, respectively." |
+| Distribution | "The apparent volume of distribution of zidovudine, is 1.6 ± 0.6 L per kg (Table 7); and binding to plasma protein is low (less than 38%)." |
+| Metabolism and Elimination | "Zidovudine is primarily eliminated by hepatic metabolism. The major metabolite of zidovudine is GZDV." |
+
+Source: [DailyMed: zidovudine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e7c8ddef-005d-4f1c-8c1a-ea84044ab4d4), label version 2026-10-08; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-zidovudine-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (associations only, not label text)**: liver failure, liver disease, fatty liver disease, non-alcoholic steatohepatitis, kidney disease, pancreatitis, gallbladder disease, myopathy and other muscle disease (including myositis and dermatomyositis), neutropenia, agranulocytosis, anaemia (including macrocytic anaemia), lactic acidosis, hypertriglyceridemia, obesity disorders, familial periodic paralysis, pyoureter.
@@ -197,6 +213,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "and it is marketed in New Zealand with 2 valid licences out of 2" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "given the cancelled licences" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Retrovir (zidovudine) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6df09f15-b102-431c-adde-d7aeef6f5d84) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption and Bioavailability, Distribution, Metabolism and Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: zidovudine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e7c8ddef-005d-4f1c-8c1a-ea84044ab4d4) |
 
 <!-- review:end log -->
 

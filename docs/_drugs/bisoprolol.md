@@ -91,6 +91,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-bisoprolol-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for bisoprolol (listed in the United States as bisoprolol fumarate). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "and Metabolism The absolute bioavailability after a 10 mg oral dose of bisoprolol fumarate is about 80%. Absorption is not affected by the presence of food. The first pass metabolism of bisoprolol fumarate is about 20%. Binding to serum proteins is approximately 30%." |
+
+Source: [DailyMed: bisoprolol fumarate prescribing information, Rising Pharma Holdings, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=200ab93b-6ad3-46cb-8f57-db056a14de16), label version 2025-05-16; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-bisoprolol-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -118,6 +132,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "Local regulatory data lists bisoprolol as marketed in New Zealand, in single-ingredient tablet strengths of 2.5 mg, 5 mg and 10 mg. The deta" | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: bisoprolol fumarate prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6517d564-ea55-4084-a8ab-34fea548c24e) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: bisoprolol fumarate prescribing information, Rising Pharma Holdings, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=200ab93b-6ad3-46cb-8f57-db056a14de16) |
 
 <!-- review:end log -->
 

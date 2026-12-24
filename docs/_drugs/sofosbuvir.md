@@ -87,6 +87,31 @@ For context, among the other predicted indications **hepatitis E virus infection
 
 ---
 
+<!-- review:begin nz-ct-20261224-sofosbuvir-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name sofosbuvir and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| hepatitis B virus infection | [NCT03549312](https://clinicaltrials.gov/study/NCT03549312) | Phase 4 | Unknown | 25 | 2018-02-01 | 2021-06-22 |
+| hepatitis B virus infection | [NCT02363517](https://clinicaltrials.gov/study/NCT02363517) | Phase 3 | Unknown | 420 | 2015-02 | 2019-12 |
+| hepatitis B virus infection | [NCT02483156](https://clinicaltrials.gov/study/NCT02483156) | Phase 2/3 | Completed | 80 | 2015-07 | – |
+| hepatitis B virus infection | [NCT03186313](https://clinicaltrials.gov/study/NCT03186313) | Phase 3 | Completed | 72 | 2016-09 | 2017-11-30 |
+| hepatitis B virus infection | [NCT02836925](https://clinicaltrials.gov/study/NCT02836925) | Phase 2 | Completed | 40 | 2016-03 | 2022-11 |
+| hepatitis B virus infection | [NCT03261349](https://clinicaltrials.gov/study/NCT03261349) | Phase 2 | Unknown | 21 | 2017-09-01 | 2021-08-15 |
+| hepatitis B virus infection | [NCT03312023](https://clinicaltrials.gov/study/NCT03312023) | Phase 2 | Completed | 21 | 2018-02-01 | 2021-06-30 |
+| hepatitis E virus infection | [NCT03282474](https://clinicaltrials.gov/study/NCT03282474) | Phase 2 | Completed | 10 | 2017-12-07 | 2019-02-18 |
+| hepatitis A virus infection | [NCT02992457](https://clinicaltrials.gov/study/NCT02992457) | Phase 4 | Completed | 10000 | 2015-01 | 2019-12 |
+| hepatitis A virus infection | [NCT05140941](https://clinicaltrials.gov/study/NCT05140941) | Phase 4 | Active Not Recruiting | 100 | 2022-04-04 | 2027-06 |
+| hepatitis A virus infection | [NCT02759861](https://clinicaltrials.gov/study/NCT02759861) | Phase 4 | Completed | 16 | 2016-08-01 | 2020-10-01 |
+| hepatitis A virus infection | [NCT02220868](https://clinicaltrials.gov/study/NCT02220868) | Phase 4 | Completed | 10 | 2014-07 | 2015-09 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 12 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-sofosbuvir-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -113,6 +138,23 @@ For context, among the other predicted indications **hepatitis E virus infection
 Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). These are not Medsafe licences, and Medsafe licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin nz-pk-20261224-sofosbuvir-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for sofosbuvir. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "The pharmacokinetic properties of sofosbuvir and the predominant circulating metabolite GS-331007 have been evaluated in healthy adult subjects and in subjects with chronic hepatitis C. Following oral administration of SOVALDI, sofosbuvir was absorbed with a peak plasma concentration observed at ~0.5–2 hour post-dose, regardless of dose level." |
+| Distribution | "Sofosbuvir is approximately 61–65% bound to human plasma proteins and the binding is independent of drug concentration over the range of 1 microgram/mL to 20 microgram/mL. Protein binding of GS-331007 was minimal in human plasma." |
+| Metabolism | "Sofosbuvir is extensively metabolized in the liver to form the pharmacologically active nucleoside analog triphosphate GS-461203." |
+| Elimination | "Following a single 400 mg oral dose of [ 14 C]-sofosbuvir, mean total recovery of the dose was greater than 92%, consisting of approximately 80%, 14%, and 2.5% recovered in urine, feces, and expired air, respectively. The majority of the sofosbuvir dose recovered in urine was GS-331007 (78%) while 3.5% was recovered as sofosbuvir." |
+
+Source: [DailyMed: Sovaldi (sofosbuvir) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=80beab2c-396e-4a37-a4dc-40fdb62859cf), label version 2026-12-02; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-sofosbuvir-1 -->
 
 ## Safety Considerations
 
@@ -154,6 +196,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "Clarification of the status of the cancelled New Zealand authorization" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sovaldi (sofosbuvir) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=80beab2c-396e-4a37-a4dc-40fdb62859cf) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Sovaldi (sofosbuvir) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=80beab2c-396e-4a37-a4dc-40fdb62859cf) |
+| 2026-12-24 | Registered trials for the predicted indications listed (12 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

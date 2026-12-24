@@ -66,6 +66,31 @@ The mechanistic link is therefore weak and speculative. No supporting trials or 
 
 Currently no related clinical trials registered.
 
+<!-- review:begin nz-ct-20261224-indacaterol-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name indacaterol and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| bronchial disease | [NCT02953041](https://clinicaltrials.gov/study/NCT02953041) | Phase 4 | Completed | 31 | 2016-10 | 2017-01-09 |
+| bronchial disease | [NCT00529529](https://clinicaltrials.gov/study/NCT00529529) | Phase 3 | Completed | 805 | 2007-09 | 2008-08 |
+| bronchial disease | [NCT01079130](https://clinicaltrials.gov/study/NCT01079130) | Phase 3 | Completed | 511 | 2010-02 | – |
+| bronchial disease | [NCT00403637](https://clinicaltrials.gov/study/NCT00403637) | Phase 2/3 | Completed | 45 | 2006-11 | 2007-02 |
+| bronchial disease | [NCT04259164](https://clinicaltrials.gov/study/NCT04259164) | Phase 3 | Completed | 28 | 2020-09-10 | 2022-12-29 |
+| bronchial disease | [NCT00545272](https://clinicaltrials.gov/study/NCT00545272) | Phase 2 | Completed | 392 | 2007-10 | 2008-04 |
+| bronchial disease | [NCT01609478](https://clinicaltrials.gov/study/NCT01609478) | Phase 2 | Completed | 335 | 2012-08 | 2013-07 |
+| bronchial disease | [NCT01156844](https://clinicaltrials.gov/study/NCT01156844) | Phase 2 | Completed | 191 | 2010-03 | – |
+| bronchial disease | [NCT01959412](https://clinicaltrials.gov/study/NCT01959412) | Phase 2 | Completed | 91 | 2013-11 | 2014-03 |
+| bronchial disease | [NCT02892019](https://clinicaltrials.gov/study/NCT02892019) | Phase 2 | Completed | 79 | 2017-04-18 | 2019-07-17 |
+| bronchial disease | [NCT03257995](https://clinicaltrials.gov/study/NCT03257995) | Phase 2 | Completed | 54 | 2017-09-05 | 2018-01-18 |
+| bronchial disease | [NCT00403754](https://clinicaltrials.gov/study/NCT00403754) | Phase 2 | Completed | 41 | 2006-11 | 2007-11 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 12 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-indacaterol-1 -->
+
 ## Literature Evidence
 
 Currently no related literature available.
@@ -119,11 +144,12 @@ The NSIAD prediction has a high model score but no trials, no literature, and a 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | "Detailed mechanism-of-action data for indacaterol is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842) |
+| 2026-12-24 | Registered trials for the predicted indications listed (12 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

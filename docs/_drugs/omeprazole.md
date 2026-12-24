@@ -78,6 +78,20 @@ For the second prediction (duodenal obstruction), one trial was found, [NCT00557
 
 ---
 
+<!-- review:begin nz-ct-20261224-omeprazole-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name omeprazole and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| duodenal obstruction | [NCT00557921](https://clinicaltrials.gov/study/NCT00557921) | Phase 3 | Terminated | 5000 | 2007-12 | 2009-11 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-omeprazole-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -124,6 +138,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-omeprazole-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for omeprazole. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Omeprazole delayed-release capsules contain an enteric-coated granule formulation of omeprazole (because omeprazole is acid-labile), so that absorption of omeprazole begins only after the granules leave the stomach. Absorption is rapid, with peak plasma concentrations of omeprazole occurring within 0.5 to 3.5 hours." |
+| Distribution | "Protein binding is approximately 95%." |
+| Metabolism | "Omeprazole is extensively metabolized by the cytochrome P450 (CYP) enzyme system. The major part of its metabolism is dependent on the polymorphically expressed CYP2C19, responsible for the formation of hydroxyomeprazole, the major metabolite in plasma." |
+| Excretion | "Following single dose oral administration of a buffered solution of omeprazole, little if any unchanged drug was excreted in urine. The majority of the dose (about 77%) was eliminated in urine as at least six metabolites." |
+
+Source: [DailyMed: omeprazole prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1249c42d-6358-48b3-8fe0-10333c7f501d), label version 2024-10-31; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-omeprazole-1 -->
+
 ## Safety Considerations
 
 - **Contraindications flagged in the knowledge graph** (these are model-derived associations, not label text): liver failure, liver disease, gallbladder disease, congestive heart failure, osteoporosis, postmenopausal osteoporosis, bone fracture and chronic atrophic gastritis.
@@ -161,6 +192,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "Four further cancelled licences exist (Midwest powder, Omeprazole Teva 10 mg and 40 mg capsules, and Dr Reddy's Omeprazole injection)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: omeprazole prescribing information, Proficient Rx LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=062800b1-790a-41c3-a8be-94143d2c7fb6) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: omeprazole prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1249c42d-6358-48b3-8fe0-10333c7f501d) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

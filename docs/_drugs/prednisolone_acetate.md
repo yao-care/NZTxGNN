@@ -133,6 +133,22 @@ The prednisolone acetate items on record are eye drops 1%; the table also lists 
 
 <!-- review:end nz-lic-20261125-prednisolone_acetate-1 -->
 
+<!-- review:begin nz-pk-20261224-prednisolone_acetate-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for prednisolone acetate (listed in the United States as prednisolone sodium phosphate). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Oral administration of single doses of 30 mg prednisolone base equivalent of Prednisolone Sodium Phosphate Orally Disintegrating Tablets, and Pediapred Solution to 21 adult volunteers yielded comparable pharmacokinetic data: Table 1." |
+| Metabolism | "Prednisolone is reported to be metabolized mainly in the liver and excreted in the urine as sulfate and glucuronide conjugates." |
+| Excretion | "Prednisolone is eliminated from the plasma with a mean (± SD) half-life of 2.6 (± 0.27) hours. Special Populations The systemic availability, metabolism and elimination of prednisolone after administration of single weight-based doses (0.8 mg/kg) of intravenous (IV) prednisolone and oral prednisone were reported in a small study of 19 younger (23 to 34 years) and 12 geriatric (65 to 89 years) subjects." |
+
+Source: [DailyMed: Prednisolone Sodium Phosphate Odt (prednisolone sodium phosphate) prescribing information, Ingenus Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ebbc1751-9381-4db1-89ff-ae5a2963fb2c), label version 2024-04-18; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-prednisolone_acetate-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications could not be retrieved for this report. Please refer to the package insert for safety information.
@@ -175,6 +191,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "the cancelled licence status and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Orapred Odt (prednisolone sodium phosphate) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e379543-c4cf-4e72-953b-db15b7f0c2a1) |
 | 2026-11-25 | "Only the ophthalmic route" → acetate items are eye drops; an oral prednisolone liquid is also listed | Corrected | [Pharmac Pharmaceutical Schedule, Community Medicines (CPSReporting.xlsx)](https://schedule.pharmac.govt.nz/) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Prednisolone Sodium Phosphate Odt (prednisolone sodium phosphate) prescribing information, Ingenus Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ebbc1751-9381-4db1-89ff-ae5a2963fb2c) |
 
 <!-- review:end log -->
 

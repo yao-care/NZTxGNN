@@ -136,6 +136,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-mesalazine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for mesalazine (listed in the United States as mesalamine). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "The total absorption of mesalamine from mesalamine delayed-release tablets 2.4 g or 4.8 g given once daily for 14 days to healthy subjects was found to be approximately 21% to 22% of the administered dose. Gamma-scintigraphy studies have shown that a single dose of mesalamine delayed-release tablets 1.2 g (one tablet) passed intact through the upper gastrointestinal tract of fasted healthy subjects." |
+| Distribution | "Mesalamine is approximately 43% bound to plasma proteins at the concentration of 2.5 mcg/mL." |
+| Excretion | "Excretion of mesalamine is mainly via the renal route following metabolism to N-acetyl-5-aminosalicylic acid (acetylation); however, there is also limited excretion of the parent drug in urine. Of the approximately 21% to 22% of the dose absorbed, less than 8% of the dose was excreted unchanged in the urine after 24 hours, compared with greater than 13% for N-acetyl-5-aminosalicylic acid." |
+
+Source: [DailyMed: mesalamine prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=063ca661-1b5c-4941-a5b9-5dd0fa46b3d0), label version 2024-05-29; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-mesalazine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were identified. Major-level interactions include **cidofovir** and **human botulinum neurotoxin A/B immune globulin**. Moderate-level interactions include NSAIDs (ketorolac, ibuprofen, celecoxib, bromfenac), nephrotoxic agents (acyclovir, amphotericin B and its formulations, amikacin, bacitracin, capreomycin, cisplatin), azathioprine, and sulfonylureas (acetohexamide, chlorpropamide).
@@ -177,6 +193,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Clarification of the regulatory status given that all 13 licences are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available from the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lialda (mesalamine) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3098a080-be86-4265-9818-7fc4beab77b7) |
 | 2026-11-24 | Caption of the earlier table ("Five representative entries") removed | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: mesalamine prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=063ca661-1b5c-4941-a5b9-5dd0fa46b3d0) |
 
 <!-- review:end log -->
 

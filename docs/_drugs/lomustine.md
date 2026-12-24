@@ -75,6 +75,27 @@ None of the trials below studies lymphosarcoma directly. They involve related ly
 | [NCT00003929](https://clinicaltrials.gov/study/NCT00003929) | Phase 2 | Withdrawn | 0 | Lomustine, procarbazine, filgrastim and radiation in CNS lymphoma; no data produced |
 | [NCT03678883](https://clinicaltrials.gov/study/NCT03678883) | Phase 2 | Active, not recruiting | 350 | 9-ING-41 alone or with chemotherapy in refractory cancers; indirect |
 
+<!-- review:begin nz-ct-20261224-lomustine-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name lomustine and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| lymphosarcoma | [NCT00989352](https://clinicaltrials.gov/study/NCT00989352) | Phase 2 | Unknown | 56 | 2009-09 | 2011-09 |
+| lymphosarcoma | [NCT00049439](https://clinicaltrials.gov/study/NCT00049439) | Phase 2 | Completed | 54 | 1998-03 | 2008-02 |
+| lymphosarcoma | [NCT01775475](https://clinicaltrials.gov/study/NCT01775475) | Phase 2 | Completed | 7 | 2016-09-15 | 2021-07-15 |
+| lymphosarcoma | [NCT00003114](https://clinicaltrials.gov/study/NCT00003114) | Phase 2 | Completed | 5 | 1997-07 | 2003-02 |
+| lymphosarcoma | [NCT00074191](https://clinicaltrials.gov/study/NCT00074191) | Phase 2 | Completed | 1 | 2000-01 | 2000-10 |
+| lymphosarcoma | [NCT00003929](https://clinicaltrials.gov/study/NCT00003929) | Phase 2 | Withdrawn | – | 1998-06 | – |
+| lymphosarcoma | [NCT01989052](https://clinicaltrials.gov/study/NCT01989052) | Phase 1 | Terminated | 9 | 2014-05 | 2016-02 |
+| spinal cord cancer | [NCT00100802](https://clinicaltrials.gov/study/NCT00100802) | Phase 2 | Completed | 118 | 2005-03-21 | 2017-06-30 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 8 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-lomustine-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -112,6 +133,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 Please also refer to the package insert warnings and precautions.
 
+<!-- review:begin nz-pk-20261224-lomustine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for lomustine. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Elimination | "The serum half-life of lomustine metabolites ranges from 16 hours to 48 hours." |
+| Metabolism | "Metabolic pathways involved in the elimination of lomustine have not been characterized." |
+| Excretion | "Following oral administration of radioactive lomustine at doses ranging from 30 mg/m 2 to 100 mg/m 2, approximately half of the radioactivity administered was excreted in the urine in the form of degradation products within 24 hours." |
+
+Source: [DailyMed: Gleostine (lomustine) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3529fe2f-3c23-4862-bb20-b48026957082), label version 2025-09-25; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-lomustine-1 -->
+
 ## Safety Considerations
 
 - **Contraindications or cautions in related records:** kidney disease, thrombocytopenia, leukopenia, drug-induced liver injury, hyperbilirubinemia (including Gilbert syndrome), pulmonary fibrosis, and fungal or other infectious disease. These come from relationship records, not from label text.
@@ -136,11 +173,13 @@ The only study directly on lymphosarcoma is a mouse model, so the evidence level
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Gleostine (lomustine) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3529fe2f-3c23-4862-bb20-b48026957082) |
+| 2026-12-24 | Pharmacokinetics section added (Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Gleostine (lomustine) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3529fe2f-3c23-4862-bb20-b48026957082) |
+| 2026-12-24 | Registered trials for the predicted indications listed (8 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

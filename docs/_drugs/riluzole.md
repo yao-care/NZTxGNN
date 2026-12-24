@@ -82,6 +82,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-riluzole-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for riluzole. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Bioavailability (oral) Approximately 60% Dose Proportionality Linear over a dose range of 25 mg to 100 mg every 12 hours (1/2 to 2 times the recommended dosage) Food effect Information specific to TIGLUTIK AUC ↓ 9% and Cmax ↓ 55% (high fat meal) Time to peak plasma concentration (median) 0.8 hours Distribution Plasma Protein Binding 96% (Mainly to albumin and lipoproteins)" |
+| Elimination | "Elimination half-life 12 hours (CV=35%) The high individual variability in the clearance of riluzole is potentially attributable to variability of CYP1A2. The clinical implications are not known." |
+| Excretion | "Primary elimination pathways (% dose) Feces: 5% Urine: 90% (2% unchanged riluzole)" |
+
+Source: [DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857), label version 2026-07-27; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-riluzole-1 -->
+
 ## Safety Considerations
 
 - **Contraindications / risk conditions (from knowledge-graph drug-disease links, not label text):** neutropenia, agranulocytosis, substance abuse/dependence, hyperbilirubinemia (including hereditary forms and Gilbert syndrome), interstitial lung disease, and drug-induced liver injury.
@@ -127,6 +143,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-10-31 | Removed: "The only New Zealand licence is cancelled, and the mechanistic link is speculative" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "the cancelled New Zealand licence status and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-12-01 | "Detailed mechanism of action data is not available for this drug in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL744 (riluzole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL744) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Elimination, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857) |
 
 <!-- review:end log -->
 

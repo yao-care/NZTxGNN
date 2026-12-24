@@ -84,6 +84,21 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-clarithromycin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for clarithromycin. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Clarithromycin Immediate-Release Tablets The absolute bioavailability of 250 mg clarithromycin tablets was approximately 50%. For a single 500 mg dose of clarithromycin, food slightly delays the onset of clarithromycin absorption, increasing the peak time from approximately 2 to 2.5 hours." |
+| Distribution | "Clarithromycin and the 14-OH clarithromycin metabolite distribute readily into body tissues and fluids. There are no data available on cerebrospinal fluid penetration." |
+
+Source: [DailyMed: clarithromycin prescribing information, Sportpharm LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de33ba3a-9df1-4076-8d5f-b603d2698096), label version 2026-04-17; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-clarithromycin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction data compiled for this report list 100 interacting drugs. Examples of those rated **Major** include abemaciclib, fentanyl and acalabrutinib. Examples rated **Moderate** include paclitaxel, tramadol, nifedipine, famotidine, formoterol, ethinylestradiol and hydrocortisone.
@@ -106,11 +121,12 @@ The prediction rests only on a model score. No clinical trials exist, and the si
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: clarithromycin prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1d328f5d-73c1-4df7-a3df-71d0e0221181) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: clarithromycin prescribing information, Sportpharm LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de33ba3a-9df1-4076-8d5f-b603d2698096) |
 
 <!-- review:end log -->
 

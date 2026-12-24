@@ -95,6 +95,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Monitoring Items | CBC with differential, liver function, electrolytes (including potassium), blood glucose, ECG for QT interval |
 | Handling Protection | Please refer to the package insert warnings and precautions |
 
+<!-- review:begin nz-pk-20261224-nilotinib-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for nilotinib. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Relative bioavailability of nilotinib capsule is approximately 50%, as compared to an oral drink solution (pH of 1.2 to 1.3). Peak concentrations of nilotinib are reached 3 hours after oral administration." |
+| Distribution | "The blood-to-serum ratio of nilotinib is 0.68. Serum protein binding is approximately 98%." |
+| Elimination | "The mean (CV%) apparent elimination half-life is estimated to be approximately 17 hours (69%) and the mean (CV%) apparent clearance approximates 29 L/h (61%)." |
+| Metabolism | "Nilotinib is primarily metabolized via CYP3A4-mediated oxidation and to a minor extent by CYP2C8. Nilotinib is the main circulating component in the serum." |
+| Excretion | "After a single dose of radiolabeled nilotinib, more than 90% of the administered dose was eliminated within 7 days: 93% of the dose in feces. Parent drug accounted for 69% of the dose." |
+
+Source: [DailyMed: nilotinib prescribing information, Camber Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=86dc5507-ae0a-43d2-8d5e-5b0568ce9c5e), label version 2025-11-20; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-nilotinib-1 -->
+
 ## Safety Considerations
 
 - **Conditions flagged in the knowledge graph (not label text):**
@@ -149,6 +167,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Both New Zealand licences are cancelled, and t" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "the reason for the licence cancellations and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data for nilotinib is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cavhanza (nilotinib) prescribing information, Cycle Pharmaceuticals Ltd](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98b197ea-bca4-427e-8737-97f70a3262bc) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: nilotinib prescribing information, Camber Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=86dc5507-ae0a-43d2-8d5e-5b0568ce9c5e) |
 
 <!-- review:end log -->
 

@@ -112,6 +112,21 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-enoxaparin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for enoxaparin (listed in the United States as enoxaparin sodium). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Elimination | "Following intravenous dosing, the total body clearance of enoxaparin is 26 mL/min. After intravenous dosing of enoxaparin labeled with the gamma-emitter, 99m Tc, 40% of radioactivity and 8 to 20% of anti-Factor Xa activity were recovered in urine in 24 hours." |
+| Metabolism | "Enoxaparin sodium is primarily metabolized in the liver by desulfation and/or depolymerization to lower molecular weight species with much reduced biological potency. Renal clearance of active fragments represents about 10% of the administered dose and total renal excretion of active and non-active fragments 40% of the dose." |
+
+Source: [DailyMed: enoxaparin sodium prescribing information, Meitheal Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b6fb85ab-1fe5-4dd3-a97f-adbed0674f67), label version 2026-01-08; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-enoxaparin-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (from the knowledge graph, not label text)**: The graph links enoxaparin to the following conditions as contraindications:
@@ -163,6 +178,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "and enoxaparin is marketed in New Zealand with 7 valid licences of 7" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "the cancelled licence status and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lovenox (enoxaparin sodium) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5017a927-2a24-4f27-89f9-27c805bf7d59) |
+| 2026-12-24 | Pharmacokinetics section added (Elimination, Metabolism), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: enoxaparin sodium prescribing information, Meitheal Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b6fb85ab-1fe5-4dd3-a97f-adbed0674f67) |
 
 <!-- review:end log -->
 

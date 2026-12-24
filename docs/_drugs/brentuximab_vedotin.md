@@ -79,6 +79,31 @@ Follicular lymphoma is a B-cell lymphoma that generally has low CD30 expression.
 
 ---
 
+<!-- review:begin nz-ct-20261224-brentuximab_vedotin-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name brentuximab vedotin and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| follicular lymphoma | [NCT02594163](https://clinicaltrials.gov/study/NCT02594163) | Phase 2 | Terminated | 25 | 2015-10 | 2017-09 |
+| follicular lymphoma | [NCT04587687](https://clinicaltrials.gov/study/NCT04587687) | Phase 2 | Recruiting | 23 | 2020-12-04 | 2028-05 |
+| follicular lymphoma | [NCT01805037](https://clinicaltrials.gov/study/NCT01805037) | Phase 1/2 | Terminated | 20 | 2013-03-05 | 2018-12-31 |
+| follicular lymphoma | [NCT02623920](https://clinicaltrials.gov/study/NCT02623920) | Phase 2 | Withdrawn | – | 2015-12-16 | 2017-05-17 |
+| follicular lymphoma | [NCT04138875](https://clinicaltrials.gov/study/NCT04138875) | Phase 2 | Withdrawn | – | 2022-01 | 2023-12 |
+| follicular lymphoma | [NCT04795869](https://clinicaltrials.gov/study/NCT04795869) | Phase 2 | Withdrawn | – | 2020-03-01 | 2029-03 |
+| myeloid leukemia | [NCT01461538](https://clinicaltrials.gov/study/NCT01461538) | Phase 2 | Completed | 84 | 2011-10 | 2014-12 |
+| myeloid leukemia | [NCT01807598](https://clinicaltrials.gov/study/NCT01807598) | Phase 2 | Completed | 10 | 2013-09 | 2017-09 |
+| myeloid leukemia | [NCT02096042](https://clinicaltrials.gov/study/NCT02096042) | Phase 1/2 | Terminated | 1 | 2014-04 | 2016-08 |
+| myeloid leukemia | [NCT01830777](https://clinicaltrials.gov/study/NCT01830777) | Phase 1 | Completed | 22 | 2013-05 | 2019-05 |
+| myeloid leukemia | [NCT01700751](https://clinicaltrials.gov/study/NCT01700751) | Phase 1 | Completed | 17 | 2013-02-25 | 2016-11-21 |
+| B-cell neoplasm | [NCT01990534](https://clinicaltrials.gov/study/NCT01990534) | Phase 4 | Completed | 60 | 2014-03-14 | 2020-03-12 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 12 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-brentuximab_vedotin-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -119,6 +144,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Handling Protection | Must follow cytotoxic drug handling regulations |
 
 ---
+
+<!-- review:begin nz-pk-20261224-brentuximab_vedotin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for brentuximab vedotin. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "In humans, the mean steady state volume of distribution was approximately 6–10 L for ADC. In vitro, the binding of MMAE to human plasma proteins ranged from 68–82%." |
+| Elimination | "ADC elimination exhibited a multi-exponential decline with a t1/2 of approximately 4 to 6 days. MMAE elimination exhibited a mono-exponential decline with a t1/2 of approximately 3 to 4 days." |
+| Metabolism | "A small fraction of MMAE released from brentuximab vedotin is metabolized. In vitro data indicate that the MMAE metabolism that occurs is primarily via oxidation by CYP3A4/5." |
+| Excretion | "After a single dose of 1.8 mg/kg of ADCETRIS in patients, approximately 24% of the total MMAE administered was recovered in both urine and feces over a 1-week period, approximately 72% of which was recovered in the feces, and the majority was excreted unchanged." |
+
+Source: [DailyMed: Adcetris (brentuximab vedotin) prescribing information, SEAGEN INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3904f8dd-1aef-3490-e48f-bd55f32ed67f), label version 2025-11-11; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-brentuximab_vedotin-1 -->
 
 ## Safety Considerations
 
@@ -166,6 +208,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "and the New Zealand authorization has been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "the cancelled New Zealand authorization and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Adcetris (brentuximab vedotin) prescribing information, SEAGEN INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3904f8dd-1aef-3490-e48f-bd55f32ed67f) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Adcetris (brentuximab vedotin) prescribing information, SEAGEN INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3904f8dd-1aef-3490-e48f-bd55f32ed67f) |
+| 2026-12-24 | Registered trials for the predicted indications listed (12 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

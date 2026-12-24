@@ -75,6 +75,20 @@ The very high TxGNN score is a computational prediction and not clinical evidenc
 
 ---
 
+<!-- review:begin nz-ct-20261224-ketoconazole-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name ketoconazole and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| acne (disease) | [NCT07237763](https://clinicaltrials.gov/study/NCT07237763) | Not applicable | Active Not Recruiting | 52 | 2024-01-15 | 2025-12 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-ketoconazole-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -113,6 +127,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin nz-pk-20261224-ketoconazole-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for ketoconazole. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Ketoconazole is a weak dibasic agent and thus requires acidity for dissolution and absorption. Mean peak plasma concentrations of approximately 3.5 mcg/mL are reached within 1 to 2 hours, following oral administration of a single 200 mg dose taken with a meal." |
+| Distribution | "In vitro, the plasma protein binding is about 99% mainly to the albumin fraction. Ketoconazole is widely distributed into tissues; however, only a negligible proportion reaches the cerebrospinal fluid." |
+| Metabolism | "Following absorption from the gastrointestinal tract, ketoconazole tablets are converted into several inactive metabolites. In vitro studies have shown that CYP3A4 is the major enzyme involved in the metabolism of ketoconazole." |
+| Elimination | "Elimination from plasma is biphasic with a half-life of 2 hours during the first 10 hours and 8 hours thereafter. Approximately 13% of the dose is excreted in the urine, of which 2 to 4% is unchanged drug." |
+
+Source: [DailyMed: ketoconazole prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4baebcab-a237-42c0-9183-6f447a44e371), label version 2025-11-18; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-ketoconazole-1 -->
 
 ## Safety Considerations
 
@@ -154,6 +185,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "All five licences are valid, and no approved indication text is recorded for them" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "Confirmation of whether a topical product could be supplied in New Zealand, since all five current licences are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: ketoconazole prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4baebcab-a237-42c0-9183-6f447a44e371) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: ketoconazole prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4baebcab-a237-42c0-9183-6f447a44e371) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -88,6 +88,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-varenicline_tartrate-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for varenicline tartrate. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Maximum plasma concentrations of varenicline occur typically within 3–4 hours after oral administration. Following administration of multiple oral doses of varenicline, steady-state conditions were reached within 4 days." |
+| Distribution | "Plasma protein binding of varenicline is low (≤20%) and independent of both age and renal function." |
+| Elimination | "The elimination half-life of varenicline is approximately 24 hours." |
+| Metabolism | "Varenicline undergoes minimal metabolism, with 92% excreted unchanged in the urine." |
+| Excretion | "Renal elimination of varenicline is primarily through glomerular filtration along with active tubular secretion possibly via the organic cation transporter, OCT2." |
+
+Source: [DailyMed: Chantix (varenicline tartrate) prescribing information, Aphena Pharma Solutions - Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b4403cea-6300-4d89-8fde-5149a80b08b9), label version 2017-12-18; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-varenicline_tartrate-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information. The only literature item linked to this prediction is a case report of cardiac arrest with varenicline, which should be taken into account in any future risk assessment.
@@ -109,11 +127,12 @@ The prediction rests on a model score alone. No trial or publication in the comp
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-21 | "Detailed mechanism-of-action data were not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Chantix (varenicline tartrate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f0ff4f27-5185-4881-a749-c6b7a0ca5696) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Chantix (varenicline tartrate) prescribing information, Aphena Pharma Solutions - Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b4403cea-6300-4d89-8fde-5149a80b08b9) |
 
 <!-- review:end log -->
 

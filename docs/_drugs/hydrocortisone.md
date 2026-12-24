@@ -70,6 +70,20 @@ Historical reports from the 1950s to 1970s describe hair regrowth after intrales
 |---------|------|------|------|---------|
 | [NCT01453686](https://clinicaltrials.gov/study/NCT01453686) | Phase 3 | Completed | 41 | Randomized trial in children with alopecia areata comparing clobetasol propionate 0.05% cream with hydrocortisone 1% cream. Hydrocortisone was the active comparator. The small sample limits conclusions. |
 
+<!-- review:begin nz-ct-20261224-hydrocortisone-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name hydrocortisone and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| alopecia areata | [NCT01453686](https://clinicaltrials.gov/study/NCT01453686) | Phase 3 | Completed | 41 | 2002-08 | 2003-08 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-hydrocortisone-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -114,6 +128,21 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-hydrocortisone-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for hydrocortisone. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following oral administration of KHINDIVI (5 mg) in dexamethasone-suppressed healthy adult volunteers under fasted conditions, mean (range) maximum plasma concentration (C max ) of hydrocortisone is 152 (98-210) ng/mL. Mean (range) time to reach maximum concentration (T max ) is 0.5 (0.25-0.75) hours." |
+| Elimination | "Hydrocortisone is metabolized in the liver and most body tissues to hydrogenated and degraded forms such as tetrahydrocortisone and tetrahydrocortisol which are excreted in the urine, mainly conjugated as glucuronides, together with a very small proportion of unchanged hydrocortisone." |
+
+Source: [DailyMed: Khindivi (hydrocortisone) prescribing information, Eton Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1ef80500-8386-40ee-b608-516cd687b376), label version 2026-04-02; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-hydrocortisone-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The data compiled for this report list 100 recorded interactions. One is rated Major: **adalimumab**. Many others are rated Moderate, including zidovudine, isotretinoin, acarbose, acebutolol, acetazolamide, ketorolac, nifedipine, ibuprofen, ethinylestradiol, aldesleukin, alefacept and alemtuzumab. A few, such as formoterol and salbutamol, are rated Minor.
@@ -137,11 +166,13 @@ The only Phase 3 trial used hydrocortisone 1% as the weaker comparator, so it do
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Khindivi (hydrocortisone) prescribing information, Eton Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1ef80500-8386-40ee-b608-516cd687b376) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Khindivi (hydrocortisone) prescribing information, Eton Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1ef80500-8386-40ee-b608-516cd687b376) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

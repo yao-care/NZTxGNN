@@ -113,6 +113,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-methylphenidate-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for methylphenidate (listed in the United States as methylphenidate hydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "The absolute oral bioavailability of methylphenidate in children was 22 ± 8% for d-methylphenidate and 5 ± 3% for l- methylphenidate. The relative bioavailability of methylphenidate hydrochloride extended-release capsules (LA) given once daily is comparable to the same total dose of methylphenidate hydrochloride tablets given in 2 doses 4 hours apart in both children and adults." |
+| Distribution | "Binding to plasma proteins is low (10% to 33%). The volume of distribution was 2.65 ± 1.11 L/kg for d- methylphenidate and 1.80 ± 0.91 L/kg for l-methylphenidate." |
+| Elimination | "The systemic clearance is 0.40 ± 0.12 L/h/kg for d-methylphenidate and 0.73 ± 0.28 L/h/kg for l-methylphenidate. In studies with methylphenidate hydrochloride extended-release capsules (LA) and methylphenidate hydrochloride tablets in adults, methylphenidate from methylphenidate hydrochloride tablets is eliminated from plasma with an average half-life of about 3.5 hours, (range, 1.3 to 7.7 hours)." |
+| Metabolism | "The absolute oral bioavailability of methylphenidate in children was 22 ± 8% for d-methylphenidate and 5 ± 3% for l- methylphenidate, suggesting pronounced presystemic metabolism. Biotransformation of methylphenidate by the carboxylesterase CES1A1 is rapid and extensive leading to the main, de-esterified metabolite α-phenyl-2-piperidine acetic acid (ritalinic acid), which has little or no pharmacologic activity." |
+| Excretion | "After oral administration of an immediate release formulation of methylphenidate, 78% to 97% of the dose is excreted in the urine and 1% to 3% in the feces in the form of metabolites within 48 to 96 hours. Only small quantities (less than 1%) of unchanged methylphenidate appear in the urine." |
+
+Source: [DailyMed: Methylphenidate Hydrochloride (La) (methylphenidate hydrochloride) prescribing information, Dr. Reddy's Laboratories Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d8c14df4-ac05-d69d-9308-58a51d568329), label version 2025-09-30; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-methylphenidate-1 -->
+
 ## Safety Considerations
 
 - **Contraindications flagged in the knowledge graph** (these come from drug-disease relationships in the knowledge graph, not from package insert text):
@@ -157,6 +175,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "All 13 licences are currently valid. Five representative licences are listed below" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "all 13 New Zealand licences are valid (13 of 13), and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Metadate Cd (methylphenidate hydrochloride) prescribing information, Lannett Company, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=29f06562-6b6a-4ca6-b62e-d08a45fb3dd4) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Methylphenidate Hydrochloride (La) (methylphenidate hydrochloride) prescribing information, Dr. Reddy's Laboratories Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d8c14df4-ac05-d69d-9308-58a51d568329) |
 
 <!-- review:end log -->
 

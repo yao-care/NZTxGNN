@@ -75,6 +75,21 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-siltuximab-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for siltuximab. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "Following SYLVANT administration (11 mg/kg, once every 3 weeks as 1-hour intravenous infusion) in patients with multicentric Castleman's disease, the maximum serum siltuximab concentration (C max ) occurred close to the end of infusion. At steady state, the serum mean C max value for siltuximab is 332 mcg/mL (42% CV), and the serum mean predose trough value is 84 mcg/mL (78% CV)." |
+| Elimination | "Based on the population pharmacokinetic analysis, the clearance of siltuximab in patients is 0.23 L/day (51% CV). Based on population pharmacokinetic analysis (n=378), body weight was identified as the only statistically significant covariate for siltuximab clearance." |
+
+Source: [DailyMed: Sylvant (siltuximab) prescribing information, Recordati Rare Diseases, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8d663642-f52e-49c0-a023-2da083fdfc0b), label version 2024-08-27; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-siltuximab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were identified in the interaction screening; the first 20 returned include one **Major** interaction and many Moderate ones.
@@ -114,6 +129,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "Clarification of availability, since both New Zealand licences are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sylvant (siltuximab) prescribing information, Recordati Rare Diseases, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8d663642-f52e-49c0-a023-2da083fdfc0b) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Sylvant (siltuximab) prescribing information, Recordati Rare Diseases, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8d663642-f52e-49c0-a023-2da083fdfc0b) |
 
 <!-- review:end log -->
 

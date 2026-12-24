@@ -66,6 +66,20 @@ The mechanistic rationale is plausible, but the direct clinical evidence is very
 |---------|------|------|------|---------|
 | [NCT07708480](https://clinicaltrials.gov/study/NCT07708480) | Phase 4 | Completed | 70 | Randomised comparison of apremilast (30 mg twice daily) with acitretin (25 mg twice daily) for 12 weeks in moderate-to-severe hidradenitis suppurativa, with IHS4 score as the primary outcome. It is an active-controlled study in a related disease, not acne vulgaris. No results were available. |
 
+<!-- review:begin nz-ct-20261224-acitretin-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name acitretin and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| acne (disease) | [NCT07708480](https://clinicaltrials.gov/study/NCT07708480) | Phase 4 | Completed | 70 | 2024-12-22 | 2025-05-22 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-acitretin-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -95,6 +109,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 <!-- licenses:end -->
 
 The local records contain no approved-indication text for these licences.
+
+<!-- review:begin nz-pk-20261224-acitretin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for acitretin. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Oral absorption of acitretin is optimal when given with food. For this reason, acitretin was given with food in all of the following trials." |
+| Distribution | "Acitretin is more than 99.9% bound to plasma proteins, primarily albumin." |
+| Metabolism | "( See Pharmacokinetic Drug Interactions: Ethanol. ) Following oral absorption, acitretin undergoes extensive metabolism and interconversion by simple isomerization to its 13-cis form (cis-acitretin). The formation of cis-acitretin relative to parent compound is not altered by dose or fed/fast conditions of oral administration of acitretin." |
+| Elimination | "The chain-shortened metabolites and conjugates of acitretin and cis-acitretin are ultimately excreted in the feces (34% to 54%) and urine (16% to 53%). The terminal elimination half-life of acitretin following multiple-dose administration is 49 hours (range: 33 to 96 hours), and that of cis-acitretin under the same conditions is 63 hours (range: 28 to 157 hours)." |
+
+Source: [DailyMed: acitretin prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af396c2-af3e-436d-ba9a-583637495910), label version 2026-10-20; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-acitretin-1 -->
 
 ## Safety Considerations
 
@@ -126,11 +157,13 @@ Please refer to the package insert for full warnings and contraindications.
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | "Currently, detailed mechanism of action data is not available for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL1131 (acitretin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1131) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: acitretin prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af396c2-af3e-436d-ba9a-583637495910) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

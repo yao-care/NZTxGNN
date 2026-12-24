@@ -93,6 +93,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-lithium_carbonate-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for lithium carbonate. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "After oral administration, lithium is reported to be completely absorbed in the upper gastrointestinal tract. Peak serum concentrations (T max ) occur 0.25 to 3 hours after oral administration of immediate release preparations and 2 to 6 hours after sustained-release preparations." |
+| Distribution | "The distribution space of lithium approximates that of total body water, and the plasma protein binding is negligible. After equilibrium, the apparent volume of distribution is 0.7 to 1 L/kg." |
+| Metabolism | "Lithium is not metabolized." |
+| Excretion | "Lithium is primarily excreted in urine, proportionally to its serum concentration. Lithium is filtered by the glomerulus, and 80% is reabsorbed by passive diffusion in the proximal tubule." |
+
+Source: [DailyMed: lithium carbonate prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=803eab29-0d0a-4df0-b504-bcd85ec01ead), label version 2026-07-21; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-lithium_carbonate-1 -->
+
 ## Safety Considerations
 
 - **Disease contraindications (from the knowledge graph, not label text)**: kidney disease, hypothyroidism (including myxedema and congenital hypothyroidism), diabetes insipidus (including central and neurohypophyseal forms), heart conduction disease, sudden cardiac arrest, cognitive disorder, psoriasis (including parapsoriasis), and pyoureter.
@@ -141,6 +158,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "with 2 valid licences of 2" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "Assessment of the regulatory pathway, given that both New Zealand licences are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-12-01 | "Detailed mechanism of action data is not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL1200826 (lithium carbonate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200826) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: lithium carbonate prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=803eab29-0d0a-4df0-b504-bcd85ec01ead) |
 
 <!-- review:end log -->
 

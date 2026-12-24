@@ -93,6 +93,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-pyridostigmine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for pyridostigmine (listed in the United States as pyridostigmine bromide). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Pyridostigmine bromide is poorly absorbed from the gastrointestinal tract with an absolute bioavailability of 10% to 20%. Following a single oral dose of 105 mg pyridostigmine bromide extended-release tablet in the fed state, the median T max was 10.00 (5.00 – 18.00) hours with medium fat, medium calorie meal and 16.00 (5.00 – 20.00) hours with high fat, high calorie meal." |
+| Distribution | "The volume of distribution was about 19 ± 12 liters, indicating that pyridostigmine bromide distributes into tissues. No information on protein binding of pyridostigmine bromide is available." |
+| Metabolism | "Pyridostigmine bromide undergoes hydrolysis by cholinesterases and is metabolized in the liver." |
+| Excretion | "Pyridostigmine bromide is excreted in the urine as both unchanged drug and its metabolites. The systemic clearance of pyridostigmine bromide is 830 mL/min and the elimination half-life of pyridostigmine bromide is approximately 5.6 hours." |
+
+Source: [DailyMed: pyridostigmine bromide prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=52d6f195-165a-400b-a13b-489e94bcf0b0), label version 2026-05-13; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-pyridostigmine-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available in the data compiled for this report, so please refer to the package insert for label safety information.
@@ -131,6 +148,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-10-31 | Removed: "Clarification of the regulatory position, since the only New Zealand authorization is cancelled and its approved indication text is not reco" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Pryidostigmine Bromide (pyridostigmine bromide) prescribing information, Rising Pharma Holdings, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=beda905e-005a-439d-ac74-92db4e269780) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: pyridostigmine bromide prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=52d6f195-165a-400b-a13b-489e94bcf0b0) |
 
 <!-- review:end log -->
 

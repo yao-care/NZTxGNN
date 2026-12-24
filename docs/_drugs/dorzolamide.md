@@ -88,6 +88,20 @@ The product is ophthalmic only.
 
 <!-- review:end nz-lic-20261106-dorzolamide-2 -->
 
+<!-- review:begin nz-pk-20261224-dorzolamide-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for dorzolamide (listed in the United States as dorzolamide hcl). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "When topically applied, dorzolamide reaches the systemic circulation. To assess the potential for systemic carbonic anhydrase inhibition following topical administration, drug and metabolite concentrations in RBCs and plasma and carbonic anhydrase inhibition in RBCs were measured. Dorzolamide accumulates in RBCs during chronic dosing as a result of binding to CA-II." |
+
+Source: [DailyMed: dorzolamide hcl prescribing information, Bausch & Lomb Incorporated](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8417d162-65a1-4266-bca7-707af1193bf3), label version 2026-06-29; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-dorzolamide-1 -->
+
 ## Safety Considerations
 
 - Many of these are typical of beta-blockers, so they may relate to timolol in the combination product rather than to dorzolamide alone. This should be confirmed against the product label.
@@ -133,6 +147,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "The only New Zealand authorization is a fixed combination with timolol, and it is cancelled" | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "the licence is cancelled and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Dorzolamide Hydrochloride Ophthalmic Solution (dorzolamide hydrochloride) prescribing information, Micro Labs Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4698e4e1-c5f6-4db1-9328-74464a85afea) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: dorzolamide hcl prescribing information, Bausch & Lomb Incorporated](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8417d162-65a1-4266-bca7-707af1193bf3) |
 
 <!-- review:end log -->
 

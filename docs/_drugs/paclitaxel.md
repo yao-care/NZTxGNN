@@ -128,6 +128,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Monitoring Items | Complete blood count with differential, liver function, renal function, and neurological assessment for peripheral neuropathy |
 | Handling Protection | Must follow cytotoxic drug handling regulations |
 
+<!-- review:begin nz-pk-20261224-paclitaxel-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for paclitaxel. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "Following paclitaxel protein-bound particles for injectable suspension (albumin-bound) administration to patients with solid tumors, paclitaxel is evenly distributed into blood cells and plasma and is highly bound to plasma proteins (94%). The total volume of distribution is approximately 1741 L; the large volume of distribution indicates extensive extravascular distribution and/or tissue binding of paclitaxel." |
+| Elimination | "At the clinical dose range of 80 to 300 mg/m 2 (0.31 to 1.15 times the maximum approved recommended dosage), the mean total clearance of paclitaxel ranges from 13 to 30 L/h/m 2 and the mean terminal half-life ranges from 13 to 27 hours." |
+| Metabolism | "In vitro studies with human liver microsomes and tissue slices showed that paclitaxel in paclitaxel protein-bound particles for injectable suspension (albumin-bound) was metabolized primarily to 6α-hydroxypaclitaxel by CYP2C8; and to two minor metabolites, 3'- p -hydroxypaclitaxel and 6α, 3'- p -dihydroxypaclitaxel, by CYP3A4." |
+| Excretion | "After a 30-minute infusion of 260 mg/m 2 doses of paclitaxel protein-bound particles for injectable suspension (albumin-bound), the mean values for cumulative urinary recovery of unchanged drug (4%) indicated extensive non-renal clearance. Less than 1% of the total administered dose was excreted in urine as the metabolites 6α-hydroxypaclitaxel and 3'- p -hydroxypaclitaxel." |
+
+Source: [DailyMed: Paclitaxel Protein-Bound Particles For Injectable Suspension (Albumin-Bound) (paclitaxel) prescribing information, NorthStar Rx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e9d5093-fbfc-470a-8520-811c46a8870c), label version 2026-11-30; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-paclitaxel-1 -->
+
 ## Safety Considerations
 
 - **Disease associations flagged in the knowledge graph (not label text):** neutropenia, agranulocytosis, thrombocytopenia, anaemia, liver disease, kidney disease, gallbladder disease, peripheral neuropathy, myocardial infarction, sudden cardiac arrest, hypotensive disorder, asthma, diabetes mellitus and diabetic ketoacidosis, psoriasis, hyperbilirubinaemia (including Gilbert syndrome), and several psychiatric conditions (anxiety, neurotic and dysthymic disorders). These should be treated as signals to verify against the package insert, not confirmed contraindications.
@@ -153,11 +170,12 @@ Paclitaxel has a clear mechanistic fit and extensive trial activity in breast ca
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Paclitaxel Protein-Bound Particles For Injectable Suspension (Albumin-Bound) (paclitaxel) prescribing information, NorthStar Rx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e9d5093-fbfc-470a-8520-811c46a8870c) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Paclitaxel Protein-Bound Particles For Injectable Suspension (Albumin-Bound) (paclitaxel) prescribing information, NorthStar Rx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e9d5093-fbfc-470a-8520-811c46a8870c) |
 
 <!-- review:end log -->
 

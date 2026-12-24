@@ -84,6 +84,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-nitisinone-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for nitisinone. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "The pharmacokinetic characteristics following single oral administration of ORFADIN 30 mg under fasting conditions are shown in Table 3. Compared to ORFADIN capsule, the median T max occurred about 3 hours earlier with ORFADIN oral suspension." |
+| Distribution | "In vitro binding of nitisinone to human plasma proteins is greater than 95% at 50 micromolar concentration." |
+| Elimination | "The mean terminal plasma half-life of single dose nitisinone in healthy male subjects is 54 hours. The mean (CV%)apparent plasma clearance in 18 healthy adults following multiple once daily doses of ORFADIN 80 mg is 113 mL/h." |
+| Metabolism | "In vitro studies have shown that nitisinone is relatively stable in human liver microsomes with minor metabolism possibly mediated by CYP3A4 enzyme." |
+| Excretion | "Renal elimination of nitisinone is of minor importance, since the mean of the fraction of dose excreted as unchanged nitisinone in the urine (fe(%)) was 3.0% (n=3) following multiple oral doses of 80 mg daily in healthy subjects. The estimated mean (CV%) renal clearance of nitisinone was 0.003 L/h (25%)." |
+
+Source: [DailyMed: Orfadin (nitisinone) prescribing information, Swedish Orphan Biovitrum AB (publ)](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00307f42-748d-4227-8c6f-ed5f0a89ae0a), label version 2025-12-18; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-nitisinone-1 -->
+
 ## Safety Considerations
 
 - **Disease-level cautions (knowledge graph, not label text)**: the graph links nitisinone to kidney disease, pyoureter, thrombocytopenia, leukopenia and hypophosphatemia as contraindication or caution signals. Kidney disease is particularly relevant to a renal indication and needs clarification.
@@ -121,6 +139,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "since all three New Zealand authorisations are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Nityr (nitisinone) prescribing information, Cycle Pharmaceuticals Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00fd1905-27e4-420e-8dc5-a69e4ddc1526) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Orfadin (nitisinone) prescribing information, Swedish Orphan Biovitrum AB (publ)](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00307f42-748d-4227-8c6f-ed5f0a89ae0a) |
 
 <!-- review:end log -->
 

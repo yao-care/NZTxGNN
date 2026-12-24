@@ -89,6 +89,20 @@ For the related lower-ranked prediction, congenital hematological disorder (sick
 
 ---
 
+<!-- review:begin nz-ct-20261224-azithromycin-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name azithromycin and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| congenital hematological disorder | [NCT02630394](https://clinicaltrials.gov/study/NCT02630394) | Phase 1 | Withdrawn | – | 2015-09 | 2017-12-31 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-azithromycin-1 -->
+
 ## Literature Evidence
 
 Currently no related literature available for polyclonal hyperviscosity syndrome.
@@ -127,6 +141,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin nz-pk-20261224-azithromycin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for azithromycin. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "The serum protein binding of azithromycin is variable in the concentration range approximating human exposure, decreasing from 51% at 0.02 mcg/mL to 7% at 2 mcg/mL. The antibacterial activity of azithromycin is pH related and appears to be reduced with decreasing pH, However, the extensive distribution of drug to tissues may be relevant to clinical activity." |
+| Metabolism | "In vitro and in vivo studies to assess the metabolism of azithromycin have not been performed." |
+| Excretion | "Plasma concentrations of azithromycin following single 500 mg oral and IV doses declined in a polyphasic pattern resulting in a mean apparent plasma clearance of 630 mL/min and terminal elimination half-life of 68 hr. The prolonged terminal half-life is thought to be due to extensive uptake and subsequent release of drug from tissues." |
+
+Source: [DailyMed: azithromycin prescribing information, Major Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=814abe38-da4a-48af-bf4b-2ce04a5aabd1), label version 2026-10-20; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-azithromycin-1 -->
 
 ## Safety Considerations
 
@@ -170,6 +200,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "All three licences are valid, and no approved-indication text is available for them" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "In addition, all three New Zealand azithromycin licences are currently valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zithromax (azithromycin dihydrate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8d24bacb-feff-4c6a-b8df-625e1435387a) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: azithromycin prescribing information, Major Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=814abe38-da4a-48af-bf4b-2ce04a5aabd1) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

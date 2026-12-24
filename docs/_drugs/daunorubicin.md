@@ -107,6 +107,21 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Monitoring Items | CBC with differential, liver and renal function, cardiac function (anthracycline cardiotoxicity) |
 | Handling Protection | Must follow cytotoxic drug handling regulations |
 
+<!-- review:begin nz-pk-20261224-daunorubicin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for daunorubicin (listed in the United States as daunorubicin hydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "Daunorubicin hydrochloride is rapidly and widely distributed in tissues, with highest levels in the spleen, kidneys, liver, lungs, and heart. The drug binds to many cellular components, particularly nucleic acids." |
+| Metabolism and Elimination | "Daunorubicin hydrochloride is extensively metabolized in the liver and other tissues, mainly by cytoplasmic aldo-keto reductases, producing daunorubicinol, the major metabolite which has antineoplastic activity. Approximately 40% of the drug in the plasma is present as daunorubicinol within 30 minutes and 60% in 4 hours after a dose of daunorubicin." |
+
+Source: [DailyMed: daunorubicin hydrochloride prescribing information, Meitheal Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ff6b9bd4-8a9f-400f-a0b9-70e25fa8a28f), label version 2025-05-21; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-daunorubicin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: Interaction screening returned 100 entries. Major-level interactions include cisapride, dolasetron, papaverine, deferiprone and macimorelin. Moderate-level interactions include famotidine, loperamide, clarithromycin, ondansetron, granisetron, palonosetron, levofloxacin and rolapitant.
@@ -131,11 +146,12 @@ The prediction score is high (0.9981) and the mechanism is plausible given the u
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data were not available in the data compiled for this report, so this description reflects the general known pharmacology of the anthracycline class" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: daunorubicin hydrochloride prescribing information, Meitheal Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ff6b9bd4-8a9f-400f-a0b9-70e25fa8a28f) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Metabolism and Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: daunorubicin hydrochloride prescribing information, Meitheal Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ff6b9bd4-8a9f-400f-a0b9-70e25fa8a28f) |
 
 <!-- review:end log -->
 

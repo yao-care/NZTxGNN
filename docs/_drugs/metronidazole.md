@@ -130,6 +130,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-metronidazole-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for metronidazole. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "Healthy Subjects Following a single, intravaginal 5 gram dose of metronidazole vaginal gel (equivalent to 37.5 mg of metronidazole) to 38 healthy female subjects, a mean maximum serum metronidazole concentration of 281 ng/mL was reported (range: 134 to 464 ng/mL). The average time to achieve this C max was 9.5 hours (range: 4 to 17 hours) after dosing with metronidazole vaginal gel. This C max is approximately 2% of the mean maximum serum concentration reported in healthy subjects administered a single, oral 500 mg dose of metronidazole (mean C max = 12,785 ng/mL)." |
+
+Source: [DailyMed: Vandazole (metronidazole) prescribing information, Upsher-smith Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=27d71471-8f89-4a1e-8c55-020a58961454), label version 2025-12-02; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-metronidazole-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available in the data compiled for this report, so please refer to the package insert for them.
@@ -174,6 +188,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Four of the four authorizations are valid, and no indication text is recorded for any of them" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "the reason for cancellation of the New Zealand authorizations and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: metronidazole prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49360d6f-c8b3-420e-af75-154cf7b05255) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Vandazole (metronidazole) prescribing information, Upsher-smith Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=27d71471-8f89-4a1e-8c55-020a58961454) |
 
 <!-- review:end log -->
 

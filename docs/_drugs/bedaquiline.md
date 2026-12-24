@@ -78,6 +78,21 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-bedaquiline-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for bedaquiline (listed in the United States as bedaquiline fumarate). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Elimination | "After reaching C max, bedaquiline concentrations decline tri-exponentially. Apparent clearance of bedaquiline 2.62 L/h Apparent clearance of M2 4.95 L/h Terminal half-life ~ 5.5 months for both bedaquiline and N monodesmethyl metabolite (M2)" |
+| Metabolism | "Metabolized to the M2 by CYP3A4; Relative exposure M2 versus bedaquiline: 23%~31% Excretion Major route of excretion Fecal excretion is the major route of elimination %Excreted unchanged in urine less than or equal to 0.001% of the dose in clinical studies Specific Populations Patients with Hepatic Impairment: After single-dose administration of 400 mg SIRTURO to 8 adult patients with moderate hepatic impairment (Child-Pugh B), mean exposure to bedaquiline and M2 (AUC 672h ) was approximately 20% lower compared to healthy adults." |
+
+Source: [DailyMed: Sirturo (bedaquiline fumarate) prescribing information, Janssen Products, LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1534c9ae-4948-4cf4-9f66-222a99db6d0e), label version 2025-10-17; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-bedaquiline-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction database. The entries listed here are a sample of the main ones.
@@ -103,11 +118,12 @@ The prediction has a high model score but no supporting trials or publications, 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism of action data is not otherwise available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sirturo (bedaquiline fumarate) prescribing information, Janssen Products, LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1534c9ae-4948-4cf4-9f66-222a99db6d0e) |
+| 2026-12-24 | Pharmacokinetics section added (Elimination, Metabolism), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Sirturo (bedaquiline fumarate) prescribing information, Janssen Products, LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1534c9ae-4948-4cf4-9f66-222a99db6d0e) |
 
 <!-- review:end log -->
 

@@ -66,6 +66,30 @@ Other predictions for bimatoprost, such as alopecia-related conditions, have mor
 
 Currently no related clinical trials registered.
 
+<!-- review:begin nz-ct-20261224-bimatoprost-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name bimatoprost and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| alopecia | [NCT01023841](https://clinicaltrials.gov/study/NCT01023841) | Phase 4 | Completed | 71 | 2010-06-01 | 2012-11-30 |
+| alopecia | [NCT01325337](https://clinicaltrials.gov/study/NCT01325337) | Phase 2 | Completed | 307 | 2011-06 | 2012-09 |
+| alopecia | [NCT01325350](https://clinicaltrials.gov/study/NCT01325350) | Phase 2 | Completed | 306 | 2011-06 | 2012-09 |
+| alopecia | [NCT01904721](https://clinicaltrials.gov/study/NCT01904721) | Phase 2 | Completed | 244 | 2013-08 | 2015-01 |
+| alopecia | [NCT02170662](https://clinicaltrials.gov/study/NCT02170662) | Phase 2 | Completed | 33 | 2009-11 | 2011-05 |
+| alopecia | [NCT05600673](https://clinicaltrials.gov/study/NCT05600673) | Phase 1/2 | Completed | 30 | 2019-01-01 | 2021-05-01 |
+| alopecia | [NCT02676310](https://clinicaltrials.gov/study/NCT02676310) | Phase 1 | Terminated | 53 | 2016-03 | 2017-03 |
+| alopecia | [NCT01189279](https://clinicaltrials.gov/study/NCT01189279) | Phase 1 | Completed | 42 | 2010-10 | 2011-02 |
+| alopecia | [NCT00187577](https://clinicaltrials.gov/study/NCT00187577) | Not applicable | Completed | 14 | 2005-06 | 2006-03 |
+| alopecia | [NCT02848300](https://clinicaltrials.gov/study/NCT02848300) | Phase 1 | Completed | 11 | 2016-07 | 2016-10 |
+| alopecia | [NCT00999557](https://clinicaltrials.gov/study/NCT00999557) | Not applicable | Withdrawn | – | 2016-01 | – |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 11 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-bimatoprost-1 -->
+
 ## Literature Evidence
 
 Currently no related literature available.
@@ -89,6 +113,22 @@ Its dosage form is an ophthalmic eye drop only.
 > **Review correction (2026-11-06)**: Originally stated: "The local records list one single-ingredient licence. Its dosage form is an ophthalmic eye drop only." Removed: the number or status of Schedule listings stated here did not match the Pharmac Schedule data (the Pharmaceutical Schedule as of 2026-11-06). The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures. Source: [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/).
 
 <!-- review:end nz-lic-20261106-bimatoprost-1 -->
+
+<!-- review:begin nz-pk-20261224-bimatoprost-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for bimatoprost. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "After one drop of bimatoprost ophthalmic solution 0.03% was administered once daily into both eyes (cornea and/or conjunctival sac) of 15 healthy subjects for two weeks, blood concentrations peaked within 10 minutes after dosing and were below the lower limit of detection (0.025 ng/mL) in most subjects within 1.5 hours after dosing." |
+| Distribution | "Bimatoprost is moderately distributed into body tissues with a steady-state volume of distribution of 0.67 L/kg. In human blood, bimatoprost resides mainly in the plasma." |
+| Excretion | "Following an intravenous dose of radiolabeled bimatoprost (3.12 mcg/kg) to six healthy subjects, the maximum blood concentration of unchanged drug was 12.2 ng/mL and decreased rapidly with an elimination half-life of approximately 45 minutes. The total blood clearance of bimatoprost was 1.5 L/hr/kg." |
+
+Source: [DailyMed: Latisse (bimatoprost) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=34f83d9d-2c64-463e-8a90-9a460fedfead), label version 2024-07-01; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-bimatoprost-1 -->
 
 ## Safety Considerations
 
@@ -127,6 +167,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "The local records list one single-ingredient licence" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Durysta (bimatoprost) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3f59da84-0bcc-4c84-b3e2-e215681ef341) |
 | 2026-12-01 | "since the only available form is an eye drop" → since the form in the Pharmac Schedule data is an eye drop | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Latisse (bimatoprost) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=34f83d9d-2c64-463e-8a90-9a460fedfead) |
+| 2026-12-24 | Registered trials for the predicted indications listed (11 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

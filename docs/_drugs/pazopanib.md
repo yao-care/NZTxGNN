@@ -72,6 +72,28 @@ Liposarcoma is an adipocytic soft tissue sarcoma. Adipocytic histology was exclu
 | [NCT01532687](https://clinicaltrials.gov/study/NCT01532687) | Phase 2 | Completed | 54 | Randomized, double-blind study of gemcitabine with or without pazopanib in refractory soft tissue sarcoma |
 | [NCT06239272](https://clinicaltrials.gov/study/NCT06239272) | Phase 1/2 | Recruiting | 139 | Risk-adapted multimodal study with maintenance pazopanib in non-rhabdomyosarcoma soft tissue sarcoma (indirect) |
 
+<!-- review:begin nz-ct-20261224-pazopanib-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name pazopanib and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| liposarcoma | [NCT02180867](https://clinicaltrials.gov/study/NCT02180867) | Phase 2/3 | Completed | 140 | 2014-08-12 | 2026-03-31 |
+| liposarcoma | [NCT02357810](https://clinicaltrials.gov/study/NCT02357810) | Phase 2 | Completed | 178 | 2015-03-21 | 2021-10-12 |
+| liposarcoma | [NCT06239272](https://clinicaltrials.gov/study/NCT06239272) | Phase 1/2 | Recruiting | 139 | 2024-03-27 | 2037-06 |
+| liposarcoma | [NCT01532687](https://clinicaltrials.gov/study/NCT01532687) | Phase 2 | Completed | 54 | 2012-03-13 | 2019-10-31 |
+| liposarcoma | [NCT01692496](https://clinicaltrials.gov/study/NCT01692496) | Phase 2 | Completed | 52 | 2013-01-29 | 2018-03-02 |
+| liposarcoma | [NCT01506596](https://clinicaltrials.gov/study/NCT01506596) | Phase 2 | Completed | 42 | 2012-03 | 2016-03 |
+| fibroblastic neoplasm | [NCT02066285](https://clinicaltrials.gov/study/NCT02066285) | Phase 2 | Completed | 96 | 2014-06 | 2023-03-24 |
+| dermatofibrosarcoma protuberans | [NCT02601209](https://clinicaltrials.gov/study/NCT02601209) | Phase 1/2 | Terminated | 151 | 2015-11-30 | 2022-07-11 |
+| dermatofibrosarcoma protuberans | [NCT01059656](https://clinicaltrials.gov/study/NCT01059656) | Phase 2 | Terminated | 23 | 2010-07 | 2014-04 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 9 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-pazopanib-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -109,6 +131,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Myelosuppression Risk | Please refer to the package insert warnings and precautions |
 | Emetogenicity Classification | Please refer to the package insert warnings and precautions |
 | Handling Protection | Please refer to the package insert warnings and precautions |
+
+<!-- review:begin nz-pk-20261224-pazopanib-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for pazopanib (listed in the United States as pazopanib hydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "The median time to achieve peak concentrations was 2 to 4 hours after a dose." |
+| Distribution | "Binding of pazopanib to human plasma protein in vivo was > 99% with no concentration dependence over the range of 10 to 100 mcg/mL. In vitro studies suggest that pazopanib is a substrate for P-gp and BCRP." |
+| Elimination | "Pazopanib has a mean half-life of 31 hours after administration of the recommended dose of 800 mg." |
+| Metabolism | "In vitro studies demonstrated that pazopanib is metabolized by CYP3A4 with a minor contribution from CYP1A2 and CYP2C8." |
+| Excretion | "Elimination is primarily via feces with renal elimination accounting for &lt; 4% of the administered dose." |
+
+Source: [DailyMed: Pazopanib (pazopanib hydrochloride) prescribing information, Torrent Pharmaceuticals Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7235fad0-eb5b-4fdf-a362-c8c65c9bfe1d), label version 2026-05-11; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-pazopanib-1 -->
 
 ## Safety Considerations
 
@@ -162,6 +202,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Pazopanib's New Zealand licences are both cancelled, and t" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "since both licences are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Votrient (pazopanib hydrochloride) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eeaaaf38-fb86-4d9f-a19d-0f61daac2fd7) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Pazopanib (pazopanib hydrochloride) prescribing information, Torrent Pharmaceuticals Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7235fad0-eb5b-4fdf-a362-c8c65c9bfe1d) |
+| 2026-12-24 | Registered trials for the predicted indications listed (9 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

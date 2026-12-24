@@ -116,6 +116,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-medroxyprogesterone_acetate-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for medroxyprogesterone acetate. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following a single subcutaneous injection of depo-subQ provera 104 in healthy women, serum MPA concentrations reached ≥0.2 ng/mL within 24 hours. The mean T max was attained approximately 1 week after injection." |
+| Metabolism | "MPA is extensively metabolized in the liver by P450 enzymes. Its metabolism primarily involves ring A and/or side-chain reduction, loss of the acetyl group, hydroxylation in the 2-, 6-, and 21-positions or a combination of these positions, resulting in more than 10 metabolites." |
+| Excretion | "Residual MPA concentrations at the end of the first dosing interval (12 to 14 weeks) of depo-subQ provera 104 were generally below 0.5 ng/mL, consistent with its apparent terminal half-life of ~40 days after subcutaneous administration. Most MPA metabolites were excreted in the urine as glucuronide conjugates with only small amounts excreted as sulfates." |
+
+Source: [DailyMed: Depo-Subq Provera (medroxyprogesterone acetate) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=390087a6-f3c3-4f0b-a930-79acf412f153), label version 2025-12-18; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-medroxyprogesterone_acetate-1 -->
+
 ## Safety Considerations
 
 **Disease-level cautions:** The data compiled for this report records cautions (not taken from label text) for people with the following conditions:
@@ -166,6 +182,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "Seven licences are currently valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism of action data is not currently available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Depo-Provera (medroxyprogesterone acetate) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=199cf13e-0859-4a73-9b45-e700d0cd1049) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Depo-Subq Provera (medroxyprogesterone acetate) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=390087a6-f3c3-4f0b-a930-79acf412f153) |
 
 <!-- review:end log -->
 

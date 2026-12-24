@@ -84,6 +84,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-obinutuzumab-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for obinutuzumab. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Elimination | "Terminal Half-life, days 25.5 35.3 Clearance, L/day 0.11 0.08 LN, Childhood-Onset INS, pMN, and SLE The mean steady state clearance of obinutuzumab in LN, childhood-onset INS, pMN, and SLE patients was approximately 0.13 L/day, 0.058 L/day, 0.16 L/day, and 0.11 L/day, respectively, with a median terminal elimination t 1/2 of 22.4 days, 29.5 days, 23.1 days, and 24.3 days, respectively." |
+
+Source: [DailyMed: Gazyva (obinutuzumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=df12ceb2-5b4b-4ab5-a317-2a36bf2a3cda), label version 2026-12-11; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-obinutuzumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 81 interactions were identified. Major ones include deferiprone, samarium (153Sm) lexidronam, adalimumab, baricitinib, certolizumab pegol, cladribine and clozapine. Moderate ones include live and inactivated vaccines (such as the cholera live vaccine, anthrax vaccine and tetanus toxoid), azathioprine, alemtuzumab, anakinra, canakinumab, chloramphenicol, zidovudine, roflumilast and strontium-89. Many of these relate to additive immunosuppression or myelosuppression.
@@ -91,6 +105,18 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 For warnings and contraindications, please refer to the package insert.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-24 | Pharmacokinetics section added (Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Gazyva (obinutuzumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=df12ceb2-5b4b-4ab5-a317-2a36bf2a3cda) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

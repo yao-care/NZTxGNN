@@ -82,6 +82,26 @@ None of these trials studies coenurosis. All concern neurocysticercosis and are 
 | [NCT06376396](https://clinicaltrials.gov/study/NCT06376396) | Phase 4 | Not yet recruiting | 300 | Praziquantel plus albendazole versus albendazole alone in parenchymal neurocysticercosis |
 | [NCT06565507](https://clinicaltrials.gov/study/NCT06565507) | Phase 2/3 | Not yet recruiting | 544 | Oxfendazole regimens in mild parenchymal brain cysticercosis (a different drug) |
 
+<!-- review:begin nz-ct-20261224-albendazole-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name albendazole and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| coenurosis | [NCT06376396](https://clinicaltrials.gov/study/NCT06376396) | Phase 4 | Not Yet Recruiting | 300 | 2024-06 | 2026-12 |
+| coenurosis | [NCT00283699](https://clinicaltrials.gov/study/NCT00283699) | Phase 3 | Completed | 178 | 2001-02 | 2005-02 |
+| coenurosis | [NCT00441285](https://clinicaltrials.gov/study/NCT00441285) | Phase 2/3 | Completed | 156 | 2010-01 | 2013-09 |
+| coenurosis | [NCT02947581](https://clinicaltrials.gov/study/NCT02947581) | Phase 3 | Terminated | 107 | 2016-11-14 | 2021-02-27 |
+| coenurosis | [NCT02243644](https://clinicaltrials.gov/study/NCT02243644) | Phase 3 | Completed | 97 | 2014-03 | 2015-10 |
+| coenurosis | [NCT00133458](https://clinicaltrials.gov/study/NCT00133458) | Phase 3 | Withdrawn | – | – | 2007-06 |
+| coenurosis | [NCT00004403](https://clinicaltrials.gov/study/NCT00004403) | Not applicable | Completed | 120 | 2000-05 | 2002-03 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 7 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-albendazole-1 -->
+
 ## Literature Evidence
 
 The literature is mainly reviews of neurocysticercosis. None addresses coenurosis.
@@ -110,6 +130,22 @@ The literature is mainly reviews of neurocysticercosis. None addresses coenurosi
 Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). These are not Medsafe licences, and Medsafe licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin nz-pk-20261224-albendazole-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for albendazole. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Albendazole is poorly absorbed from the gastrointestinal tract due to its low aqueous solubility. Albendazole concentrations are negligible or undetectable in plasma as it is rapidly converted to the sulfoxide metabolite prior to reaching the systemic circulation." |
+| Distribution | "Albendazole sulfoxide is 70% bound to plasma protein and is widely distributed throughout the body; it has been detected in urine, bile, liver, cyst wall, cyst fluid, and cerebrospinal fluid (CSF). Concentrations in plasma were 3‑fold to 10‑fold and 2‑fold to 4‑fold higher than those simultaneously determined in cyst fluid and CSF, respectively." |
+| Metabolism and Excretion | "Albendazole is rapidly converted in the liver to the primary metabolite, albendazole sulfoxide, which is further metabolized to albendazole sulfone and other primary oxidative metabolites that have been identified in human urine. Following oral administration, albendazole has not been detected in human urine." |
+
+Source: [DailyMed: albendazole prescribing information, Golden State Medical Supply, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8de337eb-92e1-15b5-e053-2a95a90ac4f1), label version 2026-07-27; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-albendazole-1 -->
 
 ## Safety Considerations
 
@@ -140,6 +176,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Albenza (albendazole) prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1977a867-0ee1-44c0-8da3-fe59c48699f5) |
 | 2026-12-01 | "…marketed in New Zealand" → no market status | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism and Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: albendazole prescribing information, Golden State Medical Supply, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8de337eb-92e1-15b5-e053-2a95a90ac4f1) |
+| 2026-12-24 | Registered trials for the predicted indications listed (7 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

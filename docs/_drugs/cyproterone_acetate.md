@@ -74,6 +74,20 @@ Currently no related clinical trials registered.
 
 ---
 
+<!-- review:begin nz-ct-20261224-cyproterone_acetate-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name cyproterone acetate and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| amenorrhea (disease) | [NCT01103518](https://clinicaltrials.gov/study/NCT01103518) | Phase 4 | Unknown | 100 | 2009-12 | 2011-01 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-cyproterone_acetate-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -135,6 +149,19 @@ No clinical trial or publication shows a therapeutic benefit of cyproterone acet
 - Package insert warnings and contraindications
 - Controlled clinical data directly studying cyproterone acetate in migraine
 - A benefit-risk assessment addressing thrombotic and vascular risk
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

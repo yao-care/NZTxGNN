@@ -74,6 +74,24 @@ One caveat applies. Most of the listed registered trials are in obsessive-compul
 | [NCT05737511](https://clinicaltrials.gov/study/NCT05737511) | Phase 4 | Not yet recruiting | 80 | Hydroxyzine vs treatment as usual in panic disorder; clomipramine is at most part of usual care |
 | [NCT02374567](https://clinicaltrials.gov/study/NCT02374567) | Phase 3 | Terminated | 407 | Pharmacovigilance in elderly psychiatric inpatients; may add safety information for older adults |
 
+<!-- review:begin nz-ct-20261224-clomipramine-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name clomipramine and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| anxiety disorder | [NCT00466609](https://clinicaltrials.gov/study/NCT00466609) | Phase 4 | Completed | 54 | 2007-05 | 2010-04 |
+| anxiety disorder | [NCT00564564](https://clinicaltrials.gov/study/NCT00564564) | Phase 4 | Completed | 21 | 2006-01 | 2007-12 |
+| anxiety disorder | [NCT00254735](https://clinicaltrials.gov/study/NCT00254735) | Phase 3 | Completed | 44 | 2002-04 | 2006-03 |
+| anxiety disorder | [NCT00004310](https://clinicaltrials.gov/study/NCT00004310) | Phase 2 | Unknown | 76 | 1999-10 | – |
+| anxiety disorder | [NCT01404871](https://clinicaltrials.gov/study/NCT01404871) | Not applicable | Completed | 26 | 2009-04 | 2011-12 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 5 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-clomipramine-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -101,6 +119,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-clomipramine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for clomipramine (listed in the United States as clomipramine hydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "Absorption/Bioavailability – CMI from Clomipramine hydrochloride capsules, USP is as bioavailable as CMI from a solution. The bioavailability of CMI from capsules is not significantly affected by food. In a dose proportionality study involving multiple CMI doses, steady-state plasma concentrations (C ss ) and area-under-plasma-concentration-time curves (AUC) of CMI and CMI’s major active metabolite, desmethylclomipramine (DMI), were not proportional to dose over the ranges evaluated, i.e., between 25 to 100 mg/day and between 25 to 150 mg/day, although C ss and AUC are approximately linearly related to dose between 100 to 150 mg/day." |
+
+Source: [DailyMed: clomipramine hydrochloride prescribing information, Leading Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fa0d4de8-c96e-429d-a65c-928afbf46863), label version 2025-12-26; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-clomipramine-1 -->
+
 ## Safety Considerations
 
 - **Literature notes**: Reviews describe clomipramine as having many anticholinergic effects and a seizure incidence of about 0.4%. Reviews of paediatric use also flag gastrointestinal, autonomic, hepatic and cardiac problems.
@@ -124,11 +156,13 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data from DrugBank are not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Anafranil (clomipramine hydrochloride) prescribing information, SpecGx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4074b555-7635-41a9-809d-fae3b3610059) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: clomipramine hydrochloride prescribing information, Leading Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fa0d4de8-c96e-429d-a65c-928afbf46863) |
+| 2026-12-24 | Registered trials for the predicted indications listed (5 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

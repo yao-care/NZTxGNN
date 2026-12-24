@@ -99,6 +99,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Monitoring Items | Complete blood count with differential, liver function, ECG/QT interval and electrolytes (per standard practice for this class; confirm against the package insert) |
 | Handling Protection | Please refer to the package insert warnings and precautions |
 
+<!-- review:begin nz-pk-20261224-ribociclib-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for ribociclib. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "The T max following KISQALI administration was between 1 and 4 hours. The mean absolute bioavailability of ribociclib after a single oral dose of 600 mg was 65.8%." |
+| Distribution | "Ribociclib protein binding in vitro was approximately 70% and independent of concentration (10 to 10,000 ng/mL). The mean in vivo blood-to-plasma ratio was 1.04." |
+| Metabolism | "Ribociclib undergoes extensive hepatic metabolism mainly via CYP3A4 in humans. Following oral administration of a single 600 mg dose of radio-labeled ribociclib to humans, the primary metabolic pathways for ribociclib involved oxidation (dealkylation, C and/or N-oxygenation, oxidation (-2H)) and combinations thereof." |
+| Elimination | "The mean plasma effective half-life (CV%) was 32.0 hours (63%) and the mean apparent oral clearance (CL/F) was 25.5 L/hr (66%) at steady-state following 600 mg dose of KISQALI in patients with advanced cancer. The steady state mean CL/F was 38.4 L/hr following the 400 mg dose of KISQALI in patients with early breast cancer." |
+
+Source: [DailyMed: Kisqali (ribociclib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=aaeaef94-f3f5-4367-8ea2-b181d7be2da8), label version 2026-07-01; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-ribociclib-1 -->
+
 ## Safety Considerations
 
 - **Haematological toxicity**: Published reports describe myelosuppression (neutropenia, leukopenia, thrombocytopenia) with CDK4/6 inhibitors. This is especially relevant in leukemia, where bone marrow function is already compromised.
@@ -150,6 +167,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "The drug is marketed in New Zealand, with 3 of 3 licenses valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "Review of the New Zealand supply situation, given that the drug is marketed and all 3 of 3 licenses are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Kisqali (ribociclib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=aaeaef94-f3f5-4367-8ea2-b181d7be2da8) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Kisqali (ribociclib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=aaeaef94-f3f5-4367-8ea2-b181d7be2da8) |
 
 <!-- review:end log -->
 

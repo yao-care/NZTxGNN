@@ -79,6 +79,21 @@ No clinical trials are registered for the top-ranked prediction, hyperamylasemia
 
 ---
 
+<!-- review:begin nz-ct-20261224-moxifloxacin-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name moxifloxacin and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| monoclonal gammopathy | [NCT00062231](https://clinicaltrials.gov/study/NCT00062231) | Not applicable | Terminated | 351 | 2002-04 | – |
+| congenital hematological disorder | [NCT00324324](https://clinicaltrials.gov/study/NCT00324324) | Phase 3 | Terminated | 240 | 2006-05 | 2012-12 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 2 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-moxifloxacin-1 -->
+
 ## Literature Evidence
 
 No literature is available for hyperamylasemia. The publications below relate to other predictions.
@@ -110,6 +125,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin nz-pk-20261224-moxifloxacin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for moxifloxacin (listed in the United States as moxifloxacin hydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Moxifloxacin, given as an oral tablet, is well absorbed from the gastrointestinal tract. The absolute bioavailability of moxifloxacin is approximately 90 percent." |
+| Distribution | "Moxifloxacin is approximately 30 to 50% bound to serum proteins, independent of drug concentration. The volume of distribution of moxifloxacin ranges from 1.7 to 2.7 L/kg." |
+| Excretion | "Approximately 45% of an oral or intravenous dose of moxifloxacin is excreted as unchanged drug (~20% in urine and ~25% in feces). A total of 96% ± 4% of an oral dose is excreted as either unchanged drug or known metabolites." |
+
+Source: [DailyMed: moxifloxacin hydrochloride prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1ed191f5-7df5-488c-bb72-91ac0b618d9a), label version 2026-07-02; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-moxifloxacin-1 -->
 
 ## Safety Considerations
 
@@ -159,6 +190,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "given the cancelled licence" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report, but t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Moxifloxacin (moxifloxacin hydrochloride) prescribing information, Kesin Pharma Corportation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5a6d3ff1-e853-a3d8-e063-6394a90a18f5) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: moxifloxacin hydrochloride prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1ed191f5-7df5-488c-bb72-91ac0b618d9a) |
+| 2026-12-24 | Registered trials for the predicted indications listed (2 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

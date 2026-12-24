@@ -91,6 +91,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Monitoring Items | Please refer to the package insert warnings and precautions (typically blood counts, liver function and lipids for systemic use) |
 | Handling Protection | Please refer to the package insert warnings and precautions |
 
+<!-- review:begin nz-pk-20261224-tretinoin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for tretinoin. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Time to reach peak concentration was between 1 and 2 hours. The absolute bioavailability of tretinoin capsules was approximately 50%." |
+| Distribution | "The apparent volume of distribution of tretinoin has not been determined. Protein binding is greater than 95%, predominately to albumin." |
+| Elimination | "The terminal elimination half-life of tretinoin following initial dosing is 0.5 to 2 hours in patients with APL." |
+| Metabolism | "Tretinoin induced its own metabolism with plasma concentrations after 1 week of continuous therapy decreased to one-third of their day 1 values. Tretinoin is metabolized by cytochrome P450 enzymes, CYP3A4, 2C8, and 2E and undergoes glucuronidation by UGT2B7." |
+| Excretion | "Following administration of radiolabeled tretinoin 2.75 mg and 50 mg (0.53 to 9.6 times the approved recommended dosage based on 1.7 m 2 ), approximately 63% of radioactivity was recovered in the urine within 72 hours and 31% appeared in the feces within 6 days." |
+
+Source: [DailyMed: tretinoin prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b22d5a07-623a-4645-b87d-a151b86da8d5), label version 2026-11-16; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-tretinoin-1 -->
+
 ## Safety Considerations
 
 - **Disease associations flagged in the knowledge graph (not label text):** sunburn, anxiety and other neurotic or mental disorders (including psychotic, schizophreniform and schizoaffective disorders), dysthymic disorder, kidney disease, liver disease, gallbladder disease, pancreatitis, congestive heart failure, adrenocortical insufficiency and Addison disease, Crohn disease and inflammatory bowel disease, atopic eczema, osteoporosis (including postmenopausal), cutaneous T-cell lymphomas (mycosis fungoides and variants), diabetes mellitus and diabetic ketoacidosis, and pyoureter.
@@ -117,11 +135,12 @@ The prediction for rheumatoid nodulosis has a very high model score but no suppo
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: tretinoin prescribing information, Par Health USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9c4ae9d9-c2a0-4995-a27a-e3f0f0284db9) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: tretinoin prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b22d5a07-623a-4645-b87d-a151b86da8d5) |
 
 <!-- review:end log -->
 

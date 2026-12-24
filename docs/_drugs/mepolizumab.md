@@ -84,6 +84,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-mepolizumab-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for mepolizumab. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following 100-mg subcutaneous administration in the upper arm of adult and adolescent subjects with asthma, the bioavailability of mepolizumab was estimated to be approximately 80%. Following repeat subcutaneous administration once every 4 weeks, there was approximately a 2-fold accumulation at steady state." |
+| Distribution | "The population central volume of distribution of mepolizumab in adult subjects with asthma is estimated to be 3.6 L for a 70-kg individual." |
+| Elimination | "Following subcutaneous administration of mepolizumab in adult subjects with asthma, the mean terminal half-life (t 1/2 ) ranged from 16 to 22 days. The population apparent systemic clearance of mepolizumab in adult and adolescent subjects with asthma is estimated to be 0.28 L/day for a 70-kg individual." |
+| Metabolism | "Mepolizumab is a humanized IgG1 monoclonal antibody that is degraded by the proteolytic enzymes widely distributed in the body and not restricted to hepatic tissue." |
+
+Source: [DailyMed: Nucala (mepolizumab) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fefb887c-e4ac-431e-8893-e9d1a5a63fea), label version 2025-08-06; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-mepolizumab-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information. No drug interaction records were found in the data compiled for this report.
@@ -134,6 +151,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-10-31 | Removed: "The only New Zealand licence is cancelled, so there is no marketed product to build on" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "given the cancelled licence" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Nucala (mepolizumab) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fefb887c-e4ac-431e-8893-e9d1a5a63fea) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Nucala (mepolizumab) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fefb887c-e4ac-431e-8893-e9d1a5a63fea) |
 
 <!-- review:end log -->
 

@@ -68,6 +68,25 @@ The link to bronchitis is indirect. It runs through allergic asthma and asthma-C
 
 Neither trial provides direct support for bronchitis.
 
+<!-- review:begin nz-ct-20261224-omalizumab-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name omalizumab and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| bronchitis | [NCT02049294](https://clinicaltrials.gov/study/NCT02049294) | Phase 2/3 | Completed | 11 | 2014-03 | 2017-09 |
+| atopic eczema | [NCT02300701](https://clinicaltrials.gov/study/NCT02300701) | Phase 4 | Completed | 62 | 2014-12 | 2018-08 |
+| atopic eczema | [NCT00367016](https://clinicaltrials.gov/study/NCT00367016) | Phase 4 | Completed | 6 | 2004-02 | 2012-10-17 |
+| atopic eczema | [NCT01179529](https://clinicaltrials.gov/study/NCT01179529) | Phase 2 | Completed | N/A | – | – |
+| atopic eczema | [NCT01678092](https://clinicaltrials.gov/study/NCT01678092) | Phase 1 | Completed | 8 | 2004-05 | 2006-12 |
+| dermatitis | [NCT00260702](https://clinicaltrials.gov/study/NCT00260702) | Phase 1 | Completed | 1 | 2005-11-24 | 2010-03-19 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 6 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-omalizumab-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -102,6 +121,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-omalizumab-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for omalizumab. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "After SC administration, omalizumab was absorbed with an average absolute bioavailability of 62%. Following a single SC dose in adult and adolescent patients with asthma, omalizumab was absorbed slowly, reaching peak serum concentrations after an average of 7–8 days. In patients with CSU, the peak serum concentration was reached at a similar time after a single SC dose. The pharmacokinetics of omalizumab was linear at doses greater than 0.5 mg/kg." |
+
+Source: [DailyMed: Xolair (omalizumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7f6a2191-adfb-48b9-9bfa-0d9920479f0d), label version 2026-11-13; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-omalizumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions:** 8 interaction records were found. One is rated Moderate (omacetaxine mepesuccinate). Six are rated Minor (zinc sulfate, zinc acetate, zinc gluconate, zinc chloride, Echinacea, vitamin E). The remaining record describes the drug's target, immunoglobulin heavy constant epsilon (IgE), and carries no severity rating.
@@ -130,6 +163,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "All 3 licences are valid, and the drug is marketed in New Zealand" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Omlyclo (omalizumab-igec) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dbd8709f-1636-45d9-ba94-5a3bc5f22f84) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Xolair (omalizumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7f6a2191-adfb-48b9-9bfa-0d9920479f0d) |
+| 2026-12-24 | Registered trials for the predicted indications listed (6 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -76,6 +76,22 @@ Preclinical work adds support. Microtubule-interfering drugs, including vinorelb
 | [NCT00003234](https://clinicaltrials.gov/study/NCT00003234) | Phase 2 | Completed | 50 | Vinorelbine in children with recurrent or refractory malignancies. Mixed paediatric population, so the Ewing-specific signal is indirect. |
 | [NCT06451302](https://clinicaltrials.gov/study/NCT06451302) | N/A | Active, not recruiting | 100 | Prospective cohort of risk-stratified treatment in paediatric Ewing sarcoma in China. Observational design that does not isolate vinorelbine. |
 
+<!-- review:begin nz-ct-20261224-vinorelbine-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name vinorelbine and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| Ewing sarcoma | [NCT00180947](https://clinicaltrials.gov/study/NCT00180947) | Phase 2 | Unknown | 210 | 2003-06 | – |
+| Ewing sarcoma | [NCT00003234](https://clinicaltrials.gov/study/NCT00003234) | Phase 2 | Completed | 50 | 1998-05 | 2007-03 |
+| lung germ cell tumor | [NCT01155258](https://clinicaltrials.gov/study/NCT01155258) | Phase 1 | Completed | 19 | 2010-06 | 2014-05 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 3 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-vinorelbine-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -114,6 +130,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Monitoring Items | CBC with differential, liver function, renal function |
 | Handling Protection | Must follow cytotoxic drug handling regulations |
 
+<!-- review:begin nz-pk-20261224-vinorelbine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for vinorelbine. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "Steady-state volume of distribution (V SS ) values range from 25.4 to 40.1 L/kg. Vinorelbine demonstrated high binding to human platelets and lymphocytes." |
+| Elimination | "The terminal phase half-life averages 27.7 to 43.6 hours and the mean plasma clearance ranges from 0.97 to 1.26 L/hr/kg." |
+| Metabolism | "Vinorelbine undergoes substantial hepatic elimination in humans, with large amounts recovered in feces. Two metabolites of vinorelbine have been identified in human blood, plasma and urine; vinorelbine N-oxide and deacetylvinorelbine." |
+| Excretion | "After intravenous administration of radioactive vinorelbine, approximately 18% and 46% of administered radioactivity was recovered in urine and feces, respectively. In a different study, 10.9% ± 0.7% of a 30 mg/m 2 intravenous dose was excreted as parent drug in urine." |
+
+Source: [DailyMed: vinorelbine prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10a70995-e04d-4044-b1dc-c9aa27460397), label version 2026-09-28; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-vinorelbine-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (from the knowledge graph, not label text)**: liver failure, infectious disease, ileus, intestinal obstruction, interstitial lung disease, lung disease, obsolete rare pulmonary disease, leukopenia.
@@ -151,6 +184,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "All seven licences are valid and no approved indication text is recorded" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "The drug is marketed in New Zealand, with all 7 licences valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available from the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: vinorelbine prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10a70995-e04d-4044-b1dc-c9aa27460397) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: vinorelbine prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10a70995-e04d-4044-b1dc-c9aa27460397) |
+| 2026-12-24 | Registered trials for the predicted indications listed (3 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

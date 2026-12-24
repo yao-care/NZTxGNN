@@ -85,6 +85,21 @@ No clinical trials are registered for the top-ranked prediction (heart fibrosarc
 
 ---
 
+<!-- review:begin nz-ct-20261224-imatinib-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name imatinib and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| kidney fibrosarcoma | [NCT00154388](https://clinicaltrials.gov/study/NCT00154388) | Phase 2 | Completed | 185 | 2001-02 | 2007-01 |
+| liposarcoma | [NCT00031915](https://clinicaltrials.gov/study/NCT00031915) | Phase 2 | Completed | N/A | 2002-06 | 2007-05 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 2 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-imatinib-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -129,6 +144,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Handling Protection | Please refer to the package insert warnings and precautions |
 
 ---
+
+<!-- review:begin nz-pk-20261224-imatinib-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for imatinib (listed in the United States as imatinib mesylate). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption and Distribution | "Imatinib is well absorbed after oral administration with C max achieved within 2-4 hours post-dose. Mean absolute bioavailability is 98%." |
+| Metabolism | "CYP3A4 is the major enzyme responsible for metabolism of imatinib. Other cytochrome P450 enzymes, such as CYP1A2, CYP2D6, CYP2C9, and CYP2C19, play a minor role in its metabolism." |
+| Excretion | "Imatinib elimination is predominately in the feces, mostly as metabolites. Based on the recovery of compound(s) after an oral 14 C-labeled dose of imatinib, approximately 81% of the dose was eliminated within 7 days, in feces (68% of dose) and urine (13% of dose)." |
+
+Source: [DailyMed: imatinib mesylate prescribing information, Archis Pharma LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9de8d8b9-cf88-4960-82b7-89e5ceb7720e), label version 2023-09-21; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-imatinib-1 -->
 
 ## Safety Considerations
 
@@ -180,6 +211,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "The New Zealand licences are cancelled, and p" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "why the licences were cancelled and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Gleevec (imatinib mesylate) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=211ef2da-2868-4a77-8055-1cb2cd78e24b) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption and Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: imatinib mesylate prescribing information, Archis Pharma LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9de8d8b9-cf88-4960-82b7-89e5ceb7720e) |
+| 2026-12-24 | Registered trials for the predicted indications listed (2 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -77,6 +77,20 @@ For the better-supported prediction, migraine disorder:
 | [NCT00447369](https://clinicaltrials.gov/study/NCT00447369) | Phase 3 | Withdrawn | 70 (planned) | Pregabalin vs sodium valproate for migraine prevention (randomized, blinded crossover); withdrawn, so no efficacy data |
 | [NCT02747940](https://clinicaltrials.gov/study/NCT02747940) | Phase 4 | Completed | 200 | Brain imaging signatures of chronic pain (chronic migraine and fibromyalgia); not designed to test pregabalin efficacy in migraine |
 
+<!-- review:begin nz-ct-20261224-pregabalin-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name pregabalin and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| migraine disorder | [NCT00447369](https://clinicaltrials.gov/study/NCT00447369) | Phase 3 | Withdrawn | 70 | 2007-05 | 2008-03 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-pregabalin-1 -->
+
 ## Literature Evidence
 
 For tendinitis, the retrieved publications do not show efficacy:
@@ -132,6 +146,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-pregabalin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for pregabalin. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Pregabalin is absorbed from the small intestine and proximal colon. Pregabalin extended-release tablets absorption is linear and dose proportional." |
+| Distribution | "Pregabalin does not bind to plasma proteins. The apparent volume of distribution of pregabalin following oral administration is approximately 0.5 L/kg." |
+| Metabolism | "Pregabalin undergoes negligible metabolism in humans. Following a dose of radiolabeled pregabalin, approximately 90% of the administered dose was recovered in the urine as unchanged pregabalin." |
+| Excretion | "Pregabalin is eliminated from the systemic circulation primarily by renal excretion as unchanged drug with a mean elimination half-life of 6.3 hours in subjects with normal renal function. Mean renal clearance was estimated to be 67.0 to 80.9 mL/min in young healthy subjects." |
+
+Source: [DailyMed: pregabalin prescribing information, Advagen Pharma Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2ffee7e7-bfa0-4933-9baf-7df55080816e), label version 2026-02-04; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-pregabalin-1 -->
+
 ## Safety Considerations
 
 **Contraindication signals from the knowledge graph (not label text):** anxiety disorder, neurotic disorder, dysthymic disorder, thrombocytopenia, angioedema (including hereditary and ACE-inhibitor-type forms), myopathy and other muscle diseases (including rhabdomyolysis and familial periodic paralysis), nodular fasciitis, impaired renal function, and atrioventricular block. The graph's contraindication for anxiety disorder conflicts with its own indication edge for the same condition, so these edges should be verified against the label. The muscle-disease signals are particularly relevant to the predicted myositis indications.
@@ -177,6 +208,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Three further cancelled licences (Lyrica 150 mg and 25 mg, Pregabalin Pfizer 25 mg) are not listed here" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "Clarification of the regulatory pathway, given that this drug is marketed with 8 valid licences of 8" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Pregabalin Extended Release (pregabalin) prescribing information, ScieGen Pharmaceuticals, INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1544a657-353c-47f8-96ac-a63fa78373f0) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: pregabalin prescribing information, Advagen Pharma Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2ffee7e7-bfa0-4933-9baf-7df55080816e) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

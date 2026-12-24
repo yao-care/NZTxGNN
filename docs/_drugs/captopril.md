@@ -96,6 +96,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-captopril-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for captopril. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "After oral administration of therapeutic doses of captopril tablets, rapid absorption occurs with peak blood levels at about one hour. The presence of food in the gastrointestinal tract reduces absorption by about 30 to 40 percent; captopril therefore should be given one hour before meals. Based on carbon-14 labeling, average minimal absorption is approximately 75 percent. In a 24-hour period, over 95 percent of the absorbed dose is eliminated in the urine; 40 to 50 percent is unchanged drug; most of the remainder is the disulfide dimer of captopril tablets and captopril-cysteine disulfide." |
+
+Source: [DailyMed: captopril prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9b54feb0-13cd-46a8-9924-f12880381196), label version 2024-12-02; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-captopril-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction database lists 100 interacting drugs for captopril. The main examples are below.
@@ -123,11 +137,12 @@ The prediction has a high model score but no clinical trials and no publication 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data was not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: captopril prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ccbffd30-4b21-4522-bdb8-abba8d592017) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: captopril prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9b54feb0-13cd-46a8-9924-f12880381196) |
 
 <!-- review:end log -->
 

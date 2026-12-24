@@ -63,6 +63,24 @@ Head and neck tumours, including those arising in the epiglottis, can be vascula
 
 Currently no related clinical trials registered for this predicted indication.
 
+<!-- review:begin nz-ct-20261224-bevacizumab-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name bevacizumab and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| cervical neuroblastoma | [NCT00101348](https://clinicaltrials.gov/study/NCT00101348) | Phase 1/2 | Completed | 66 | 2005-01 | 2008-05 |
+| cervical neuroblastoma | [NCT00492089](https://clinicaltrials.gov/study/NCT00492089) | Phase 2 | Completed | 11 | 2007-06 | 2010-08 |
+| cervical neuroblastoma | [NCT00023959](https://clinicaltrials.gov/study/NCT00023959) | Phase 1 | Completed | 39 | 2001-07 | – |
+| cystic neoplasm | [NCT00565851](https://clinicaltrials.gov/study/NCT00565851) | Phase 3 | Active Not Recruiting | 1052 | 2007-12-06 | 2028-01-01 |
+| cystic neoplasm | [NCT03074513](https://clinicaltrials.gov/study/NCT03074513) | Phase 2 | Active Not Recruiting | 133 | 2017-03-03 | 2027-09-30 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 5 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-bevacizumab-1 -->
+
 ## Literature Evidence
 
 Currently no related literature available for this predicted indication.
@@ -90,6 +108,21 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Emetogenicity Classification | Please refer to the package insert warnings and precautions |
 | Monitoring Items | Please refer to the package insert warnings and precautions |
 | Handling Protection | Please refer to the package insert warnings and precautions |
+
+<!-- review:begin nz-pk-20261224-bevacizumab-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for bevacizumab (listed in the United States as bevacizumab-adcd). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "The mean (% coefficient of variation [CV%]) central volume of distribution is 2.9 (22%) L." |
+| Elimination | "The mean (CV%) clearance is 0.23 L/day. The estimated half-life is 20 days (11 to 50 days)." |
+
+Source: [DailyMed: Vegzelma (bevacizumab-adcd) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4cdcccda-7b9a-49d0-ac50-f4605a3c0ebe), label version 2026-08-21; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-bevacizumab-1 -->
 
 ## Safety Considerations
 
@@ -122,11 +155,13 @@ The prediction score is very high (0.9990), but no trial or publication studies 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Vegzelma (bevacizumab-adcd) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4cdcccda-7b9a-49d0-ac50-f4605a3c0ebe) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Vegzelma (bevacizumab-adcd) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4cdcccda-7b9a-49d0-ac50-f4605a3c0ebe) |
+| 2026-12-24 | Registered trials for the predicted indications listed (5 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

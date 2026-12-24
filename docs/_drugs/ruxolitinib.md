@@ -113,6 +113,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Monitoring Items | Please refer to the package insert warnings and precautions (typically blood counts and liver and renal function) |
 | Handling Protection | Please refer to the package insert warnings and precautions |
 
+<!-- review:begin nz-pk-20261224-ruxolitinib-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for ruxolitinib. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "JAKAFI Ruxolitinib achieves C max within 1 hour to 2 hours post-dose. Oral absorption of ruxolitinib is estimated to be at least 95%." |
+| Distribution | "The mean ruxolitinib volume of distribution at steady-state is 72 L (coefficient of variation [CV] 29%) in patients with MF and 75 L (23%) in patients with PV. Protein binding of ruxolitinib is approximately 97%, mostly to albumin." |
+| Elimination | "JAKAFI The mean elimination half-life of ruxolitinib is approximately 3 hours and the mean elimination half-life of ruxolitinib and its metabolites is approximately 5.8 hours in healthy volunteers. Ruxolitinib clearance (%CV) was 17.7 L/h in women and 22.1 L/h in men with MF (39%)." |
+| Metabolism | "Ruxolitinib is metabolized by CYP3A4 and to a lesser extent by CYP2C9." |
+| Excretion | "Following a single oral dose of radiolabeled ruxolitinib, 74% of radioactivity was excreted in urine and 22% via feces. Unchanged drug accounted for less than 1% of the excreted total radioactivity." |
+
+Source: [DailyMed: Jakafi (ruxolitinib) prescribing information, Incyte Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f1c82580-87ae-11e0-bc84-0002a5d5c51b), label version 2026-07-20; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-ruxolitinib-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions:** The interaction screen returned 100 interacting drugs. The sample reviewed includes the following:
@@ -160,6 +178,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Ruxolitinib is currently marketed in New Zealand (4 of 4 licences valid)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "why the licences were cancelled, and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Jakafi (ruxolitinib) prescribing information, Incyte Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f1c82580-87ae-11e0-bc84-0002a5d5c51b) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Jakafi (ruxolitinib) prescribing information, Incyte Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f1c82580-87ae-11e0-bc84-0002a5d5c51b) |
 
 <!-- review:end log -->
 

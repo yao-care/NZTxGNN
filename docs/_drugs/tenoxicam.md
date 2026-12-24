@@ -85,6 +85,20 @@ For reference, the trial relevant to the rank-3 candidate (headache disorder):
 |---------|------|------|------|---------|
 | [NCT06786650](https://clinicaltrials.gov/study/NCT06786650) | Phase 4 | Active, not recruiting | 100 | IV tenoxicam vs IV ibuprofen for analgesia in acute migraine attack; no results available yet |
 
+<!-- review:begin nz-ct-20261224-tenoxicam-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name tenoxicam and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| headache disorder | [NCT06786650](https://clinicaltrials.gov/study/NCT06786650) | Phase 4 | Active Not Recruiting | 100 | 2024-05-15 | 2025-06-30 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-tenoxicam-1 -->
+
 ## Literature Evidence
 
 For the top-ranked prediction (brachydactyly-syndactyly syndrome): currently no related literature available.
@@ -146,6 +160,7 @@ Below is the review log for this page: statements checked against official Pharm
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Removed: "Both licences are valid, single-ingredient products" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

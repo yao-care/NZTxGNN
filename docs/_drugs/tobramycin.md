@@ -74,6 +74,21 @@ Currently no related clinical trials registered for exposure keratitis.
 
 ---
 
+<!-- review:begin nz-ct-20261224-tobramycin-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name tobramycin and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| post-bacterial disorder | [NCT00982930](https://clinicaltrials.gov/study/NCT00982930) | Phase 3 | Completed | 55 | 2009-08-12 | 2011-10-06 |
+| post-bacterial disorder | [NCT01069705](https://clinicaltrials.gov/study/NCT01069705) | Phase 3 | Completed | 49 | 2010-02-12 | 2012-03-19 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 2 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-tobramycin-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -113,6 +128,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin nz-pk-20261224-tobramycin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for tobramycin. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "TOBI Podhaler contains tobramycin, a cationic polar molecule that does not readily cross epithelial membranes. TOBI Podhaler is specifically formulated for administration by oral inhalation." |
+| Distribution | "A population pharmacokinetic analysis for TOBI Podhaler in cystic fibrosis patients estimated the apparent volume of distribution of tobramycin in the central compartment to be 85.1 L for a typical cystic fibrosis (CF) patient. Binding of tobramycin to serum proteins is negligible." |
+| Metabolism | "Tobramycin is not metabolized and is primarily excreted unchanged in the urine." |
+| Elimination | "Tobramycin is eliminated from the systemic circulation primarily by glomerular filtration of the unchanged compound. Systemically absorbed tobramycin following TOBI Podhaler administration is also expected to be eliminated principally by glomerular filtration." |
+
+Source: [DailyMed: Tobi Podhaler (tobramycin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c4b5bb1f-e158-4ac1-9c35-e98a416c743a), label version 2026-04-15; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-tobramycin-1 -->
 
 ## Safety Considerations
 
@@ -169,6 +201,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "All four authorizations are valid, so tobramycin products are currently marketed in New Zealand under these licences" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "In addition, all four New Zealand authorizations are valid, so the drug is currently marketed locally" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tobi Podhaler (tobramycin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c4b5bb1f-e158-4ac1-9c35-e98a416c743a) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Tobi Podhaler (tobramycin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c4b5bb1f-e158-4ac1-9c35-e98a416c743a) |
+| 2026-12-24 | Registered trials for the predicted indications listed (2 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

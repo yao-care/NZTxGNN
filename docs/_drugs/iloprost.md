@@ -107,6 +107,21 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-iloprost-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for iloprost. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption and Distribution | "Following intravenous infusion, the apparent steady-state volume of distribution was 0.7 to 0.8 L/kg in healthy subjects. Iloprost is approximately 60% protein-bound, mainly to albumin, and this ratio is concentration-independent in the range of 30 to 3000 pg/mL." |
+| Metabolism and Excretion | "In vitro studies reveal that cytochrome P450-dependent metabolism plays only a minor role in the biotransformation of iloprost. Iloprost is metabolized principally via β-oxidation of the carboxyl side chain." |
+
+Source: [DailyMed: Aurlumyn (iloprost) prescribing information, BTG International Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=34036fc0-6832-d066-e063-6394a90a18a4), label version 2026-08-13; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-iloprost-1 -->
+
 ## Safety Considerations
 
 - **Disease-level contraindication signals (knowledge graph, not label text):** liver failure, chronic obstructive pulmonary disease (including severe early onset), hypotensive disorder, pulmonary edema, bronchial disease.
@@ -153,6 +168,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "Iloprost's New Zealand authorizations are both cancelled, so there is no currently marketed product" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Aurlumyn (iloprost) prescribing information, BTG International Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=34036fc0-6832-d066-e063-6394a90a18a4) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption and Distribution, Metabolism and Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Aurlumyn (iloprost) prescribing information, BTG International Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=34036fc0-6832-d066-e063-6394a90a18a4) |
 
 <!-- review:end log -->
 

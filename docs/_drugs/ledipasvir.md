@@ -80,6 +80,31 @@ The other predicted indications scored similarly (HEV, HAV, HIV, Omsk haemorrhag
 
 ---
 
+<!-- review:begin nz-ct-20261224-ledipasvir-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name ledipasvir and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| hepatitis B virus infection | [NCT02836925](https://clinicaltrials.gov/study/NCT02836925) | Phase 2 | Completed | 40 | 2016-03 | 2022-11 |
+| hepatitis B virus infection | [NCT03261349](https://clinicaltrials.gov/study/NCT03261349) | Phase 2 | Unknown | 21 | 2017-09-01 | 2021-08-15 |
+| hepatitis B virus infection | [NCT03312023](https://clinicaltrials.gov/study/NCT03312023) | Phase 2 | Completed | 21 | 2018-02-01 | 2021-06-30 |
+| hepatitis A virus infection | [NCT02759861](https://clinicaltrials.gov/study/NCT02759861) | Phase 4 | Completed | 16 | 2016-08-01 | 2020-10-01 |
+| hepatitis A virus infection | [NCT02858180](https://clinicaltrials.gov/study/NCT02858180) | Phase 4 | Completed | 15 | 2016-12 | 2019-07-04 |
+| hepatitis A virus infection | [NCT02660905](https://clinicaltrials.gov/study/NCT02660905) | Phase 3 | Completed | 25 | 2016-04 | 2018-06 |
+| hepatitis A virus infection | [NCT04353986](https://clinicaltrials.gov/study/NCT04353986) | Phase 3 | Unknown | 24 | 2018-06-11 | 2023-12 |
+| hepatitis A virus infection | [NCT02825212](https://clinicaltrials.gov/study/NCT02825212) | Phase 2/3 | Completed | 10 | 2016-02 | 2019-07-19 |
+| hepatitis A virus infection | [NCT02405013](https://clinicaltrials.gov/study/NCT02405013) | Phase 2 | Completed | 120 | 2015-10 | 2017-11 |
+| hepatitis A virus infection | [NCT03488485](https://clinicaltrials.gov/study/NCT03488485) | Not applicable | Unknown | 50000 | 2016-06-18 | 2020-12 |
+| hepatitis A virus infection | [NCT02683005](https://clinicaltrials.gov/study/NCT02683005) | Phase 1 | Completed | 9 | 2016-09 | 2020-02-03 |
+| HIV infectious disease | [NCT02125500](https://clinicaltrials.gov/study/NCT02125500) | Phase 2 | Completed | 68 | 2014-08 | 2015-12 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 12 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-ledipasvir-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -152,6 +177,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-10-31 | Removed: "The only New Zealand licence is cancelled, and the package insert safety data are not available" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL2374220 (ledipasvir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2374220) |
+| 2026-12-24 | Registered trials for the predicted indications listed (12 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

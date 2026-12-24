@@ -83,6 +83,27 @@ Several trials directly compare dapsone with other PCP regimens. The data compil
 | [NCT02550080](https://clinicaltrials.gov/study/NCT02550080) | Phase 4 | Unknown | 3130 | HLA-B*1301 genetic screening to reduce dapsone hypersensitivity syndrome (relevance to PCP not confirmed) |
 | [NCT00636935](https://clinicaltrials.gov/study/NCT00636935) | Phase 4 | Withdrawn | 0 | Corticosteroids in mild PCP; not a dapsone study and no data produced |
 
+<!-- review:begin nz-ct-20261224-dapsone-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name dapsone and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| pneumocystosis | [NCT02550080](https://clinicaltrials.gov/study/NCT02550080) | Phase 4 | Unknown | 3130 | 2015-07 | 2019-05 |
+| pneumocystosis | [NCT00000802](https://clinicaltrials.gov/study/NCT00000802) | Phase 3 | Completed | 700 | – | 1997-07 |
+| pneumocystosis | [NCT00001028](https://clinicaltrials.gov/study/NCT00001028) | Phase 3 | Completed | 400 | – | 1994-06 |
+| pneumocystosis | [NCT00000640](https://clinicaltrials.gov/study/NCT00000640) | Phase 3 | Completed | 290 | – | 1994-09 |
+| pneumocystosis | [NCT00000739](https://clinicaltrials.gov/study/NCT00000739) | Phase 1 | Completed | 96 | – | 1998-06 |
+| pneumocystosis | [NCT00002120](https://clinicaltrials.gov/study/NCT00002120) | Phase 1 | Completed | 20 | – | – |
+| pneumocystosis | [NCT00002043](https://clinicaltrials.gov/study/NCT00002043) | Not applicable | Completed | N/A | – | – |
+| pneumocystosis | [NCT00002283](https://clinicaltrials.gov/study/NCT00002283) | Not applicable | Completed | N/A | – | – |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 8 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-dapsone-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -113,6 +134,20 @@ Several trials directly compare dapsone with other PCP regimens. The data compil
 Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). These are not Medsafe licences, and Medsafe licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin nz-pk-20261224-dapsone-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for dapsone. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "In a pharmacokinetic study, male and female subjects 16 years of age or older with acne vulgaris (N=19) applied 2 grams of dapsone gel, 7.5% to the face, upper chest, upper back and shoulders once daily for 28 days. Steady state for dapsone was reached within 7 days of dosing. On Day 28, the mean dapsone maximum plasma concentration (C max ) and area under the concentration-time curve from 0 to 24 hours post dose (AUC 0-24h ) were 13.0 ± 6.8 ng/mL and 282 ± 146 ng∙h/mL, respectively. The systemic exposure from dapsone gel, 7.5% is expected to be about 1% of that from a 100 mg oral dose." |
+
+Source: [DailyMed: dapsone prescribing information, Viona Pharmaceuticals Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=30867c69-cf3c-4360-8e56-db96e0b0c3ab), label version 2024-05-11; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-dapsone-1 -->
 
 ## Safety Considerations
 
@@ -161,6 +196,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Both New Zealand licences are cancelled, and t" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "since both licences are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: dapsone prescribing information, Proficient Rx LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=347c753b-8daa-40f8-9391-0339c9d6679c) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: dapsone prescribing information, Viona Pharmaceuticals Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=30867c69-cf3c-4360-8e56-db96e0b0c3ab) |
+| 2026-12-24 | Registered trials for the predicted indications listed (8 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

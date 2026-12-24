@@ -92,6 +92,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-spironolactone-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for spironolactone. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "The peak plasma concentration (C max ) of spironolactone is reached 0.5 to 1.5 hours after dosing in healthy volunteers; for the active metabolite canrenone, the C max is reached around 2.5 to 5 hours after dosing. Effect of food: A high fat and high calorie meal (57% of the ~1000 kcal of the meal were from fat) increased the bioavailability of spironolactone (as measured by AUC) by approximately 90%." |
+| Distribution | "Spironolactone and its metabolites are more than 90% bound to plasma proteins." |
+| Elimination | "The half-life of spironolactone is approximately 1- 2 hour, and the half-life of canrenone, 7-α-(thiomethyl) spirolactone (TMS), and 6-ß-hydroxy-7-α-(thiomethyl) spirolactone (HTMS) ranged from 10 to 35 hours." |
+| Metabolism | "Spironolactone is rapidly and extensively metabolized primarily by CYP 3A4/5, and to a lesser extent by CYP2C8. Metabolites can be divided into two main categories: those in which sulfur of the parent molecule is removed (e.g., canrenone) and those in which the sulfur is retained (e.g., TMS and HTMS)." |
+| Excretion | "The metabolites are excreted primarily in the urine and secondarily in bile." |
+
+Source: [DailyMed: spironolactone prescribing information, Atlantic Biologicals Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5a203ae4-0ed1-0099-e063-6294a90abc85), label version 2026-08-28; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-spironolactone-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindications** (from drug-disease contraindication edges, not package insert text): kidney disease, anuria, diabetes mellitus, diabetic ketoacidosis, potassium deficiency disease, gout, hyperuricemia, hypercalcemia, hyperparathyroidism, osteitis fibrosa, nephrocalcinosis, phosphorus metabolism disease, hepatic coma, hepatic encephalopathy, pancreatitis, pyoureter, systemic lupus erythematosus (including paediatric), and neonatal jaundice.
@@ -132,6 +150,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "All three licences are valid, so spironolactone is currently marketed in New Zealand according to the data compiled for this report" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "the cancelled licences and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism of action data is not currently available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Aldactone (spironolactone) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: spironolactone prescribing information, Atlantic Biologicals Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5a203ae4-0ed1-0099-e063-6294a90abc85) |
 
 <!-- review:end log -->
 

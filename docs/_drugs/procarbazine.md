@@ -103,6 +103,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Monitoring Items | CBC with differential and platelets, liver and renal function |
 | Handling Protection | Must follow cytotoxic drug handling regulations |
 
+<!-- review:begin nz-pk-20261224-procarbazine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for procarbazine (listed in the United States as procarbazine hydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Procarbazine is rapidly and completely absorbed. Following oral administration of 30 mg of 14 C-labeled procarbazine, maximum peak plasma radioactive concentrations were reached within 60 minutes." |
+| Elimination | "After intravenous injection, the plasma half-life of procarbazine is approximately 10 minutes." |
+| Metabolism | "Procarbazine is metabolized primarily in the liver and kidneys. The drug appears to be auto-oxidized to the azo derivative with the release of hydrogen peroxide." |
+| Excretion | "Approximately 70% of the drug is excreted in the urine as N -isopropylterephthalamic acid within 24 hours following both oral and intravenous administration of 14 C-labeled procarbazine." |
+
+Source: [DailyMed: Matulane (procarbazine hydrochloride) prescribing information, Leadiant Biosciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1aa75a3a-18c9-49e1-91a6-293d0b7da756), label version 2026-10-09; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-procarbazine-1 -->
+
 ## Safety Considerations
 
 - **Conditions flagged in the knowledge graph (not label text):** liver failure and liver disease, kidney disease, gallbladder disease, thrombocytopenia, leukopenia, anaemia (including macrocytic anaemia), blood coagulation disease, peripheral neuropathy and peripheral nervous system disease, infectious disease (including fungal infection and dermatophytosis), pyoureter, and substance abuse or dependence.
@@ -139,6 +156,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "A regulatory pathway, since the only New Zealand authorization has been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Matulane (procarbazine hydrochloride) prescribing information, Leadiant Biosciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1aa75a3a-18c9-49e1-91a6-293d0b7da756) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Matulane (procarbazine hydrochloride) prescribing information, Leadiant Biosciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1aa75a3a-18c9-49e1-91a6-293d0b7da756) |
 
 <!-- review:end log -->
 

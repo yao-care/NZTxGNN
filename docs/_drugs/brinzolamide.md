@@ -82,11 +82,37 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-brinzolamide-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for brinzolamide. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "Following topical ocular administration, brinzolamide is absorbed into the systemic circulation. Due to its affinity for carbonic anhydrase II, brinzolamide distributes extensively into the RBCs and exhibits a long half-life in whole blood (approximately 111 days). In humans, the metabolite N-desethyl brinzolamide is formed, which also binds to carbonic anhydrase and accumulates in RBCs. This metabolite binds mainly to carbonic anhydrase I in the presence of brinzolamide." |
+
+Source: [DailyMed: brinzolamide prescribing information, Sandoz Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ed6dbc25-47d7-42db-9787-5814d71f45ce), label version 2023-06-30; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-brinzolamide-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 32 potential interactions were identified in the DDInter database, but none has a severity level assigned. Examples include warfarin, clopidogrel, prednisone, dexamethasone, simvastatin, rosuvastatin, pantoprazole and omeprazole. Clinical significance needs to be confirmed against authoritative references.
 
 Please refer to the package insert for warnings and contraindications.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: brinzolamide prescribing information, Sandoz Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ed6dbc25-47d7-42db-9787-5814d71f45ce) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

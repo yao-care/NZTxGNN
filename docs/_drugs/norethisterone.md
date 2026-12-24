@@ -68,6 +68,21 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-norethisterone-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for norethisterone (listed in the United States as norethindrone). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Metabolism | "Norethindrone undergoes extensive biotransformation, primarily via reduction, followed by sulfate and glucuronide conjugation; less than 5% of a norethindrone dose is excreted unchanged; greater than 50% and 20-40% of a dose is excreted in urine and feces, respectively. The majority of metabolites in the circulation are sulfate, with glucuronides accounting for most of the urinary metabolites." |
+| Excretion | "Plasma clearance rate for norethindrone has been estimated to be approximately 600 L/day. Norethindrone is excreted in both urine and feces, primarily as metabolites." |
+
+Source: [DailyMed: Heather (norethindrone) prescribing information, Glenmark Pharmaceuticals Inc., USA](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=35b5ddb5-1729-4588-b2a2-ead56d78b6f9), label version 2026-01-23; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-norethisterone-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (from the knowledge graph, not label text)**: hypertension, epilepsy, anxiety and neurotic disorders, porphyria, kidney disease, liver disease, gallbladder disease, hyperglycaemia and diabetes mellitus (including diabetic ketoacidosis), hypertriglyceridaemia, hypercalcaemia, hypothyroidism, systemic lupus erythematosus, asthma, and female breast carcinoma.
@@ -76,6 +91,18 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 Package insert warnings and contraindications were not available, so please refer to the current package insert for authoritative safety information.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-24 | Pharmacokinetics section added (Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Heather (norethindrone) prescribing information, Glenmark Pharmaceuticals Inc., USA](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=35b5ddb5-1729-4588-b2a2-ead56d78b6f9) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

@@ -78,6 +78,20 @@ The other two predictions (renal hypoplasia and renal hypoplasia, bilateral) hav
 
 ---
 
+<!-- review:begin nz-ct-20261224-goserelin-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name goserelin and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| amenorrhea (disease) | [NCT02132390](https://clinicaltrials.gov/study/NCT02132390) | Phase 3 | Unknown | 300 | 2014-05 | – |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-goserelin-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -109,6 +123,21 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin nz-pk-20261224-goserelin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for goserelin. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Metabolism | "Metabolism of goserelin, by hydrolysis of the C-terminal amino acids, is the major clearance mechanism. The major circulating component in serum appeared to be 1–7 fragment, and the major component present in urine of one healthy male volunteer was 5-10 fragment." |
+| Excretion | "Clearance of goserelin following subcutaneous administration of a radiolabeled solution of goserelin was very rapid and occurred via a combination of hepatic and urinary excretion. More than 90% of a subcutaneous radiolabeled solution formulation dose of goserelin was excreted in urine." |
+
+Source: [DailyMed: Zoladex (goserelin) prescribing information, TerSera Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e4cb3c20-2738-400a-b522-3f36f71fe6c5), label version 2026-03-24; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-goserelin-1 -->
 
 ## Safety Considerations
 
@@ -150,6 +179,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "In New Zealand, both goserelin licences are cancelled, so there is no currently marketed product" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zoladex (goserelin) prescribing information, TerSera Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=294b168b-6e5f-4db9-bf70-d599271458b3) |
+| 2026-12-24 | Pharmacokinetics section added (Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Zoladex (goserelin) prescribing information, TerSera Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e4cb3c20-2738-400a-b522-3f36f71fe6c5) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

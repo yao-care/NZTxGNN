@@ -138,6 +138,21 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-propranolol-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for propranolol (listed in the United States as propranolol hydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "Approximately 90% of circulating propranolol is bound to plasma proteins (albumin and alpha-1-acid glycoprotein). The binding is enantiomer-selective." |
+| Metabolism and Elimination | "Propranolol is extensively metabolized with most metabolites appearing in the urine. Propranolol is metabolized through three primary routes: aromatic hydroxylation (mainly 4-hydroxylation), N-dealkylation followed by further side-chain oxidation, and direct glucuronidation." |
+
+Source: [DailyMed: propranolol hydrochloride prescribing information, Golden State Medical Supply, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5affa0ea-db84-86fd-e063-6294a90a4d16), label version 2026-09-08; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-propranolol-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available. Please refer to the package insert for safety information.
@@ -182,6 +197,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "All five licences are valid; propranolol is marketed in this country with 5 valid licences of 5" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "since propranolol is marketed in New Zealand with 5 valid licences of 5" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Propranolol Hydrochloride Er (propranolol hydrochloride) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5415904b-90da-48e8-9f9e-f86749aa129c) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Metabolism and Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: propranolol hydrochloride prescribing information, Golden State Medical Supply, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5affa0ea-db84-86fd-e063-6294a90a4d16) |
 
 <!-- review:end log -->
 

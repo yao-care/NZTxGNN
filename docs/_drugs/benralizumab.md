@@ -64,6 +64,22 @@ A mechanistic link between IL-5Rα-mediated eosinophil and basophil depletion an
 
 Currently no related clinical trials registered for thrombocytopenia due to immune destruction.
 
+<!-- review:begin nz-ct-20261224-benralizumab-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name benralizumab and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| dermatitis | [NCT04605094](https://clinicaltrials.gov/study/NCT04605094) | Phase 2 | Terminated | 194 | 2020-11-12 | 2022-09-13 |
+| dermatitis | [NCT06734884](https://clinicaltrials.gov/study/NCT06734884) | Phase 2 | Not Yet Recruiting | 96 | 2027-01-06 | 2029-09-01 |
+| dermatitis | [NCT03563066](https://clinicaltrials.gov/study/NCT03563066) | Phase 2 | Completed | 20 | 2018-09-04 | 2021-09-28 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 3 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-benralizumab-1 -->
+
 ## Literature Evidence
 
 Currently no related literature available for thrombocytopenia due to immune destruction.
@@ -86,6 +102,23 @@ Currently no related literature available for thrombocytopenia due to immune des
 Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). These are not Medsafe licences, and Medsafe licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin nz-pk-20261224-benralizumab-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for benralizumab. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following subcutaneous administration to patients with asthma, the absorption half-life was approximately 3.5 days. Based on population pharmacokinetic analysis, the estimated absolute bioavailability was approximately 59% and there was no clinically relevant difference in relative bioavailability in the administration to the abdomen, thigh, or arm." |
+| Distribution | "Based on population pharmacokinetic analysis, central and peripheral volume of distribution of benralizumab was 3.1 L and 2.5 L, respectively, for a 70 kg individual." |
+| Elimination | "From population pharmacokinetic analysis, benralizumab exhibited linear pharmacokinetics and no evidence of target receptor-mediated clearance pathway. The estimated typical systemic clearance (CL) for benralizumab was 0.29 L/d for an asthma patient weighing 70 kg." |
+| Metabolism | "Benralizumab is a humanized IgG1 monoclonal antibody that is degraded by proteolytic enzymes widely distributed in the body and not restricted to hepatic tissue." |
+
+Source: [DailyMed: Fasenra (benralizumab) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=da6aca1a-19ed-44a4-abb7-696c7d58b784), label version 2026-05-13; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-benralizumab-1 -->
 
 ## Safety Considerations
 
@@ -116,6 +149,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "The local data record market status as marketed and show this single authorization (single-ingredient product)" | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism-of-action data are not available in the data compiled for this report, so this description is based on the drug's known target" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Fasenra (benralizumab) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=da6aca1a-19ed-44a4-abb7-696c7d58b784) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Fasenra (benralizumab) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=da6aca1a-19ed-44a4-abb7-696c7d58b784) |
+| 2026-12-24 | Registered trials for the predicted indications listed (3 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

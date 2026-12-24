@@ -88,6 +88,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-darunavir-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for darunavir. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption and Bioavailability | "Darunavir, co-administered with 100 mg ritonavir twice daily, was absorbed following oral administration with a T max of approximately 2.5–4 hours. The absolute oral bioavailability of a single 600 mg dose of darunavir alone and after co-administration with 100 mg ritonavir twice daily was 37% and 82%, respectively." |
+| Distribution | "Darunavir is approximately 95% bound to plasma proteins. Darunavir binds primarily to plasma alpha 1-acid glycoprotein (AAG)." |
+| Metabolism | "In vitro experiments with human liver microsomes (HLMs) indicate that darunavir primarily undergoes oxidative metabolism. Darunavir is extensively metabolized by CYP enzymes, primarily by CYP3A." |
+| Elimination | "A mass balance study in healthy volunteers showed that after single dose administration of 400 mg 14 C-darunavir, co-administered with 100 mg ritonavir, approximately 79.5% and 13.9% of the administered dose of 14 C-darunavir was recovered in the feces and urine, respectively. Unchanged darunavir accounted for approximately 41.2% and 7.7% of the administered dose in feces and urine, respectively." |
+
+Source: [DailyMed: Prezista (darunavir) prescribing information, Janssen Products LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=814301f9-c990-46a5-b481-2879a521a16f), label version 2026-12-03; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-darunavir-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions are recorded. Examples include a major interaction with cisapride, and moderate interactions with clarithromycin, aprepitant, metformin, pioglitazone, several corticosteroids (hydrocortisone, dexamethasone, betamethasone, budesonide, triamcinolone) and other glucose-lowering drugs (acarbose, alogliptin, canagliflozin, dapagliflozin, saxagliptin).
@@ -111,11 +128,12 @@ The prediction rests on the similarity of SIV to HIV and on preclinical macaque 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Prezista (darunavir) prescribing information, Janssen Products LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=814301f9-c990-46a5-b481-2879a521a16f) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption and Bioavailability, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Prezista (darunavir) prescribing information, Janssen Products LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=814301f9-c990-46a5-b481-2879a521a16f) |
 
 <!-- review:end log -->
 

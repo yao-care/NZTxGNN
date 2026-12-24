@@ -83,6 +83,31 @@ Bronchitis is a broad term, and the evidence differs by subtype. The data for in
 | [NCT00656058](https://clinicaltrials.gov/study/NCT00656058) | Phase 2 | Completed | 25 | Montelukast for bronchiolitis obliterans after stem cell transplantation (related condition) |
 | [NCT01211509](https://clinicaltrials.gov/study/NCT01211509) | Phase 4 | Completed | 30 | Placebo-controlled trial of montelukast for bronchiolitis obliterans syndrome after lung transplantation (related condition) |
 
+<!-- review:begin nz-ct-20261224-montelukast-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name montelukast and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| bronchitis | [NCT03369119](https://clinicaltrials.gov/study/NCT03369119) | Phase 4 | Completed | 100 | 2011-08 | 2012-12 |
+| bronchitis | [NCT04613180](https://clinicaltrials.gov/study/NCT04613180) | Phase 4 | Unknown | 100 | 2018-01-03 | 2024-06-01 |
+| bronchitis | [NCT01121016](https://clinicaltrials.gov/study/NCT01121016) | Phase 4 | Unknown | 63 | 2010-06 | 2011-06 |
+| bronchitis | [NCT02479074](https://clinicaltrials.gov/study/NCT02479074) | Phase 4 | Completed | 49 | 2016-01 | 2017-03-09 |
+| bronchitis | [NCT01211509](https://clinicaltrials.gov/study/NCT01211509) | Phase 4 | Completed | 30 | 2010-10 | 2015-03 |
+| bronchitis | [NCT05922761](https://clinicaltrials.gov/study/NCT05922761) | Phase 2 | Recruiting | 45 | 2024-05-31 | 2027-12-31 |
+| bronchitis | [NCT01307462](https://clinicaltrials.gov/study/NCT01307462) | Phase 2 | Completed | 36 | 2011-06 | 2015-12 |
+| bronchitis | [NCT00656058](https://clinicaltrials.gov/study/NCT00656058) | Phase 2 | Completed | 25 | 2008-06-17 | 2018-02-22 |
+| bronchitis | [NCT00394069](https://clinicaltrials.gov/study/NCT00394069) | Phase 2 | Completed | 14 | 2003-07 | 2003-12 |
+| bronchitis | [NCT00394160](https://clinicaltrials.gov/study/NCT00394160) | Phase 2 | Completed | 12 | 2004-12 | 2005-10 |
+| bronchitis | [NCT01370187](https://clinicaltrials.gov/study/NCT01370187) | Not applicable | Completed | 146 | 2010-07 | 2011-06 |
+| bronchitis | [NCT00863317](https://clinicaltrials.gov/study/NCT00863317) | Not applicable | Completed | 141 | 2008-12 | 2011-07 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 12 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-montelukast-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -113,6 +138,23 @@ Bronchitis is a broad term, and the evidence differs by subtype. The data for in
 Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). These are not Medsafe licences, and Medsafe licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin nz-pk-20261224-montelukast-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for montelukast (listed in the United States as montelukast sodium). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Montelukast is rapidly absorbed following oral administration. After administration of the 10-mg film-coated tablet to fasted adults, the mean peak montelukast plasma concentration (C max ) is achieved in 3 to 4 hours (T max )." |
+| Distribution | "Montelukast is more than 99% bound to plasma proteins. The steady state volume of distribution of montelukast averages 8 to 11 liters." |
+| Metabolism | "Montelukast is extensively metabolized. In studies with therapeutic doses, plasma concentrations of metabolites of montelukast are undetectable at steady state in adults and pediatric patients." |
+| Elimination | "The plasma clearance of montelukast averages 45 mL/min in healthy adults. Following an oral dose of radiolabeled montelukast, 86% of the radioactivity was recovered in 5-day fecal collections and &lt;0.2% was recovered in urine." |
+
+Source: [DailyMed: montelukast sodium prescribing information, Proficient Rx LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=54014b67-3163-4c8f-b93a-229cd231ca6b), label version 2021-01-01; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-montelukast-1 -->
 
 ## Safety Considerations
 
@@ -152,6 +194,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "All three single-ingredient licences are currently valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Singulair (montelukast sodium) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=482dcc92-b47f-4ea6-854a-f5ac2aea7842) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: montelukast sodium prescribing information, Proficient Rx LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=54014b67-3163-4c8f-b93a-229cd231ca6b) |
+| 2026-12-24 | Registered trials for the predicted indications listed (12 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

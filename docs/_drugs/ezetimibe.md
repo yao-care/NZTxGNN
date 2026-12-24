@@ -108,6 +108,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-ezetimibe-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for ezetimibe. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "After oral administration, ezetimibe is absorbed and extensively conjugated to a pharmacologically active phenolic glucuronide (ezetimibe-glucuronide). After a single 10-mg dose of Ezetimibe Tablets to fasted adults, mean ezetimibe peak plasma concentrations (C max ) of 3.4 to 5.5 ng/mL were attained within 4 to 12 hours (T max )." |
+| Distribution | "Ezetimibe and ezetimibe-glucuronide are highly bound (>90%) to human plasma proteins." |
+| Metabolism and Excretion | "Ezetimibe is primarily metabolized in the small intestine and liver via glucuronide conjugation (a phase II reaction) with subsequent biliary and renal excretion. Minimal oxidative metabolism (a phase I reaction) has been observed in all species evaluated." |
+
+Source: [DailyMed: ezetimibe prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9a04678f-e961-45aa-b3bb-e38e66856edc), label version 2023-09-21; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-ezetimibe-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (relations recorded in the knowledge graph, not label text):** pancreatitis, liver disease, gallbladder disease, myopathy, muscular disease, skeletal muscle disease, familial periodic paralysis, substance abuse/dependence, rhabdomyolysis, nodular fasciitis.
@@ -141,11 +157,12 @@ The prediction rests on model output alone. No clinical trial or publication dir
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for ezetimibe is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: ezetimibe prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c37c695b-fb40-423c-9b73-d1aa58a34db9) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism and Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: ezetimibe prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9a04678f-e961-45aa-b3bb-e38e66856edc) |
 
 <!-- review:end log -->
 

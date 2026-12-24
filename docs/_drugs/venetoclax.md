@@ -74,6 +74,31 @@ Currently no related clinical trials registered.
 
 ---
 
+<!-- review:begin nz-ct-20261224-venetoclax-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name venetoclax and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| Hodgkins lymphoma | [NCT03112174](https://clinicaltrials.gov/study/NCT03112174) | Phase 3 | Completed | 366 | 2017-06-19 | 2024-06-27 |
+| Hodgkins lymphoma | [NCT03984448](https://clinicaltrials.gov/study/NCT03984448) | Phase 2/3 | Active Not Recruiting | 363 | 2019-10-22 | 2028-04-01 |
+| Hodgkins lymphoma | [NCT03844048](https://clinicaltrials.gov/study/NCT03844048) | Phase 3 | Active Not Recruiting | 165 | 2019-09-06 | 2027-08 |
+| Hodgkins lymphoma | [NCT02055820](https://clinicaltrials.gov/study/NCT02055820) | Phase 1/2 | Completed | 267 | 2013-11-17 | 2019-06-28 |
+| Hodgkins lymphoma | [NCT02187861](https://clinicaltrials.gov/study/NCT02187861) | Phase 2 | Completed | 163 | 2014-12-01 | 2018-03-16 |
+| Hodgkins lymphoma | [NCT03223610](https://clinicaltrials.gov/study/NCT03223610) | Phase 1/2 | Recruiting | 155 | 2018-02-09 | 2027-12-01 |
+| Hodgkins lymphoma | [NCT02611323](https://clinicaltrials.gov/study/NCT02611323) | Phase 1/2 | Completed | 133 | 2016-03-09 | 2022-08-04 |
+| Hodgkins lymphoma | [NCT03379051](https://clinicaltrials.gov/study/NCT03379051) | Phase 1/2 | Terminated | 78 | 2018-03-27 | 2022-06-16 |
+| Hodgkins lymphoma | [NCT03505944](https://clinicaltrials.gov/study/NCT03505944) | Phase 1/2 | Unknown | 59 | 2018-07-01 | 2022-12-01 |
+| Hodgkins lymphoma | [NCT03113422](https://clinicaltrials.gov/study/NCT03113422) | Phase 2 | Completed | 56 | 2017-12-27 | 2023-01-06 |
+| Hodgkins lymphoma | [NCT02265731](https://clinicaltrials.gov/study/NCT02265731) | Phase 1/2 | Completed | 38 | 2014-09-22 | 2021-03-12 |
+| Hodgkins lymphoma | [NCT05529069](https://clinicaltrials.gov/study/NCT05529069) | Phase 2 | Recruiting | 30 | 2023-01-25 | 2027-04-28 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 12 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-venetoclax-1 -->
+
 ## Literature Evidence
 
 Currently no related literature available.
@@ -117,6 +142,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Handling Protection | Please refer to the package insert warnings and precautions |
 
 ---
+
+<!-- review:begin nz-pk-20261224-venetoclax-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for venetoclax. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Maximum plasma concentration of venetoclax was reached 5 to 8 hours following multiple oral administration under fed conditions." |
+| Distribution | "Venetoclax is highly bound to human plasma protein with unbound fraction in plasma &lt;0.01 across a concentration range of 1-30 micromolar (0.87-26 mcg/mL). The mean blood-to-plasma ratio was 0.57." |
+| Elimination | "The terminal elimination half-life of venetoclax was approximately 26 hours." |
+| Metabolism | "Venetoclax is predominantly metabolized by CYP3A in vitro. The major metabolite identified in plasma, M27, has an inhibitory activity against BCL-2 that is at least 58-fold lower than venetoclax in vitro and its AUC represented 80% of the parent AUC." |
+| Excretion | "After single oral dose of radiolabeled [ 14 C]-venetoclax 200 mg to healthy subjects, >99.9% of the dose was recovered in feces (21% as unchanged) and &lt;0.1% in urine within 9 days." |
+
+Source: [DailyMed: Venclexta (venetoclax) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b118a40d-6b56-cee3-10f6-ded821a97018), label version 2026-12-10; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-venetoclax-1 -->
 
 ## Safety Considerations
 
@@ -163,6 +206,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "All four licences for the single-ingredient product Venclexta are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Venclexta (venetoclax) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b118a40d-6b56-cee3-10f6-ded821a97018) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Venclexta (venetoclax) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b118a40d-6b56-cee3-10f6-ded821a97018) |
+| 2026-12-24 | Registered trials for the predicted indications listed (12 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

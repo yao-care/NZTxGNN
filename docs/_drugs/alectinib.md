@@ -76,6 +76,20 @@ For reference, the only trial found among the top 10 predictions is for lung ger
 |---------|------|------|------|---------|
 | [NCT04644315](https://clinicaltrials.gov/study/NCT04644315) | Phase 2 | Terminated | 1 | Single-arm, home-based study of alectinib in ALK-positive solid tumours other than lung cancer. Enrolled only 1 participant, so no usable efficacy data. |
 
+<!-- review:begin nz-ct-20261224-alectinib-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name alectinib and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| lung germ cell tumor | [NCT04644315](https://clinicaltrials.gov/study/NCT04644315) | Phase 2 | Terminated | 1 | 2021-05-24 | 2022-05-16 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-alectinib-1 -->
+
 ## Literature Evidence
 
 For the top-ranked prediction (gingival fibromatosis), currently no related literature is available.
@@ -116,6 +130,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Emetogenicity Classification | Please refer to the package insert warnings and precautions |
 | Monitoring Items | Please refer to the package insert. Published reports also point to blood counts, lipids, liver function and cardiac parameters (ECG) |
 | Handling Protection | Please refer to the package insert warnings and precautions |
+
+<!-- review:begin nz-pk-20261224-alectinib-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for alectinib (listed in the United States as alectinib hydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Alectinib reached maximal concentrations at 4 hours following administration of ALECENSA 600 mg twice daily under fed conditions in patients with ALK-positive NSCLC. The absolute bioavailability of alectinib was 37% (90% CI: 34%, 40%) under fed conditions." |
+| Distribution | "The apparent volume of distribution is 4,016 L for alectinib and 10,093 L for M4. Alectinib and M4 are bound to human plasma proteins greater than 99%, independent of drug concentration." |
+| Elimination | "The apparent clearance (CL/F) is 81.9 L/hour for alectinib and 217 L/hour for M4. The geometric mean elimination half-life is 33 hours for alectinib and 31 hours for M4 in patients with ALK-positive NSCLC." |
+| Metabolism | "Alectinib is metabolized by CYP3A4 to its major active metabolite M4. The geometric mean metabolite/parent exposure ratio at steady-state is 0.40." |
+| Excretion | "Ninety-eight percent of the radioactivity was excreted in feces following oral administration of a single radiolabeled dose of alectinib under fed conditions. Eighty-four percent of the dose was excreted in the feces as unchanged alectinib, and 6% of the dose was excreted as M4." |
+
+Source: [DailyMed: Alecensa (alectinib hydrochloride) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=42c49deb-713b-427a-9670-08af08adcffb), label version 2026-08-21; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-alectinib-1 -->
 
 ## Safety Considerations
 
@@ -159,6 +191,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-10-31 | Removed: "Clarification of the current New Zealand regulatory status of alectinib, since the only licence is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "In addition, the only New Zealand licence for alectinib is cancelled, which limits near-term local access" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Alecensa (alectinib hydrochloride) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=42c49deb-713b-427a-9670-08af08adcffb) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Alecensa (alectinib hydrochloride) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=42c49deb-713b-427a-9670-08af08adcffb) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

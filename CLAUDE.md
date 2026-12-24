@@ -167,3 +167,61 @@ gate（licenses.py 的 page_problems 第 5 項）擋「公開頁快照有程式�
 - 量測（2026-12-02 本機：搜尋跑一輪 60 詞＋既有來源）：新聞 155 則、對到 62 則；新聞頁 藥物 99、適應症 24；關鍵字 823 個（有預測藥物 821、有原適應症藥物 24；太寬的詞 4 個）。新聞頁由每小時排程產生，本機產生的頁沒有提交。gate exit 0。
 - 異常追蹤（2026-12-03 用戶決定「每個 repo 固定一個 issue」）：news-monitor.yml 最後一步 `scripts/news_health.py`（`if: always()`，不論前面成敗都跑）。異常＝本次有步驟失敗，或某個新聞來源（data/news/*.json 裡有 fetched_at 與筆數的檔，例如 google_rss、google_search、本站 *_news）連續 3 次排程收 0 則或沒更新（google_search 全部查詢失敗也算 0 則；單次 0 則可能剛好沒新聞，不算）。異常時重開本 repo 唯一的 `news-health` issue（標題「新聞排程異常追蹤（自動）」）並留言，同樣的異常不重複留言；恢復時留言並關閉。issue 不另開，歷次重開與留言就是反覆發生的紀錄；各來源連續次數存在 issue 內文的隱藏註解，不寫進 repo。google_search.py 連線失敗或回錯誤頁（feedparser 不丟例外）改算查詢失敗。
 - 來源修正（2026-12-03，用戶要求檢查 CH、FR 的 google_rss 0 則與 Tw 的慈濟嘉義來源）：`scripts/process_news.py`（30 站同一份）以前只讀來源檔的 `news` 欄，存在 `articles`／`items`（Ca／Hk／Sg 是 `{"articles": {"all": [...]}}`）的來源（多站的 google_rss.json、Ca／Hk／Sg／Eu／Th 的在地新聞）一直沒被讀到；改由 `source_items()` 轉成統一格式（日期解析不了用來源檔 fetched_at），已是統一格式的不動。`scripts/fetchers/google_rss.py` 加 `parse_with_retry`（Google News 偶爾整次回空或錯誤頁，最多試 3 次、間隔 20 秒）。`scripts/news_health.py` 來源檔從 repo 移除後不再追蹤。
+
+## 藥物頁四個新區塊：試點站（2026-12-24）
+
+用戶 2026-12-24 決定：30 站藥物頁近似重複（英文 10 站公開藥物頁彼此重疊 28–60%，重疊藥物裡 84%（2,417/2,863）的
+`predicted_indications` 逐位元組相同；首頁與多數藥物頁至今沒有被 Google 收錄），用四個新區塊做差異化，**本站是第一個試點站**，
+其餘 29 站這一輪不動、推廣由用戶決定。
+
+### 1. 藥物動力學（已做）
+
+`scripts/build_pharmacokinetics_reviews.py`（2026-12-24 建）：公開藥物頁加「## Pharmacokinetics」區塊，內容是
+**美國 FDA 核准仿單 12.3 Pharmacokinetics 段的原文節錄**（openFDA drug label，連到 DailyMed 同一份 SPL setid），
+依仿單自己的小標分成 Absorption／Distribution／Metabolism／Excretion 四格；沒有小標時整段節錄 2～4 句。
+- 仿單挑選與藥名比對（單一成分、主成分名相同、處方藥；INN→USAN、前驅藥／鹽類放寬）一律 import
+  `scripts/build_mechanism_reviews.py` 的函式，**那支一個字都沒改**，所以兩個區塊引用的是同一份仿單規則。複方仿單不用。
+- 程式自驗：節錄必須是 12.3 原文（清理後）的連續片段，不是就丟掉那一格；跳過圖表說明句（「Figure 4. …」）後若會造成
+  不連續就停在前一句；每一格都要有藥動學字樣（PK_WORDS），整段一開頭就是特殊族群段（Geriatric Pharmacology…）的不收。
+- 美國仿單的成分名跟本頁藥名不同時（calcipotriol→calcipotriene 等 6 頁），前言寫明「listed in the United States as …」。
+- 紀錄走既有的 `action: section`（id `nz-pk-<日期>-<藥>-1`），由 `scripts/apply_drug_reviews.py` 套用；補不到的頁列進
+  `docs/_data/drug_reviews_uncertain.json`（source＝pharmacokinetics）並寫明原因。
+- gate（`scripts/check_seo_docs.py` 第 24 項，函式 `build_pharmacokinetics_reviews.gate_errors`）：公開頁沒有區塊也沒列待查、
+  區塊內容不等於依紀錄來源重算的結果、任何一格沒有藥動學內容、同一頁兩個 Pharmacokinetics 標題 → 擋。四種都以假資料實測會擋。
+- 2026-12-24 全量：公開頁 477 → 新區塊 **345**、列待查 **132**（345＋132＝477）；待查原因多是美國只有 OTC 或複方仿單
+  （paracetamol、adrenaline 等）、生物製劑或只在別國上市。
+
+### 2. 臨床試驗表（已做）
+
+`scripts/build_trial_tables.py`（2026-12-24 建）：公開藥物頁加「## Registered Trials for the Predicted Indications」區塊，
+只列「本藥 × **本頁 front matter predicted_indications**」的登記試驗，欄位照登錄原文（試驗編號、期別、狀態、收案數、起訖日），
+不寫 AI 的結論、不重新抓資料——重用證據包 `data/bundles/<藥>/drug_bundle.json` 的
+`drug.predicted_indications[].clinical_trials`（collectors 當初從 ClinicalTrials.gov 收的）。
+- 過濾：試驗紀錄本身要提到本藥（藥名出現在 title 或 brief_summary）。證據包是依「藥名＋病名」查的，回來的結果有一部分
+  其實是別的藥的試驗（例 pembrolizumab 的證據包收到 pralsetinib 的第 3 期試驗）；套這個條件後配對 256→214、頁 153→132。
+- 每頁最多 12 列，依期別、收案數排序；期別寫法（PHASE2、「PHASE1, PHASE2」、EARLY_PHASE1、NA）統一成可讀寫法。
+- 沒有合格試驗的頁**不加區塊、也不列待查**（「沒有登記試驗」是正常狀態，頁面原本的 Clinical Trial Evidence 段已經寫了）；
+  gate 會用證據包重算確認這些頁真的沒有。
+- gate（`check_seo_docs.py` 第 25 項，`build_trial_tables.gate_errors`）：表不等於依紀錄重算的結果、表跟證據包現在的試驗不一致、
+  有合格試驗卻沒有表、同一頁兩個標題 → 擋；沒有 data/（Pages 建置）時只比對頁面與紀錄，照本站其他吃資料的檢查的慣例。
+- 2026-12-24 全量：公開頁 477 → 新區塊 **132**、沒有合格試驗 345；表上 **649** 列。
+- 注意：頁面原本的「## Clinical Trial Evidence」是 AI 寫的散文與自由格式表（120 頁有表、338 頁寫沒有試驗），這一輪沒有動它；
+  那張 AI 表會過期、也無法驗證，要不要比照許可證表改成程式產生（取代 AI 表）待用戶決定。
+
+### 3. 賦形劑：30 站的國家資料都沒有（這一輪不做）
+
+2026-12-24 全量量測：30 站 `config/fields.yaml` 的欄位對照、以及 20 個本機有 `data/raw/*.json` 的站的實際欄位名，
+**沒有任何一站的主管機關資料帶賦形劑／非活性成分**。帶「ingredient／composition」字樣的欄位全部是有效成分
+（Kr `ingredients`、My `active_ingredient`、SE `ingredients_simple`、Za `ingredients`、In `short_composition2`、
+UA `composition_uk`＝Склад (діючі)、CZ `substance_table`＝INN 物質表、Th `pertento_formula.json` 的 `fml` 是處方成分列，
+抽樣看過也都是有效成分）。用戶指示「沒有就明講沒有，不要去外部湊」，所以不做。
+
+### 4. 結構式／2D 圖：只評估（這一輪不做）
+
+- 授權：PubChem 由 NCBI／NLM 維運，PubChem 自己產生的 2D 結構圖屬美國政府公開資料，可自由使用（署名 PubChem CID 與 NLM）。
+- 取用：PUG-REST（`/rest/pug/compound/name/<INN>/cids/JSON`、`/compound/cid/<CID>/PNG`）**從雲端容器一律回
+  503 PUGREST.ServerBusy**（2026-12-24 實測 25 個藥名全失敗、隔數分鐘重試仍 503；共用出口 IP 被限流），所以這一輪連涵蓋率
+  都量不到。PUG-REST 的限制是每秒 5 次、每分鐘 400 次。
+- 建議做法（不靠 PUG-REST）：`https://ftp.ncbi.nlm.nih.gov/pubchem/Compound/Extras/CID-Synonym-filtered.gz`
+  （名稱→CID）與 `CID-SMILES.gz` 可以下載（2026-12-24 實測 HTTP 206，連得上），離線對出 CID 與 SMILES，再用 RDKit 在本機
+  畫 2D 圖、把 PNG／SVG 存進 repo（不 hot-link，部署時不依賴外部服務），圖說附 CID 與來源。

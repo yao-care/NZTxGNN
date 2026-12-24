@@ -84,6 +84,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-dolutegravir-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for dolutegravir (listed in the United States as dolutegravir sodium). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following oral administration of dolutegravir, peak plasma concentrations were observed 1 to 3 hours postdose. With once-daily dosing, pharmacokinetic steady state is achieved within approximately 5 days with average accumulation ratios for AUC, C max, and C 24 h ranging from 1.2 to 1.5." |
+| Distribution | "Dolutegravir is highly bound (greater than or equal to 98.9%) to human plasma proteins based on in vivo data and binding is independent of plasma concentration of dolutegravir. The apparent volume of distribution (Vd/F) following 50-mg once-daily administration is estimated at 17.4 L based on a population pharmacokinetic analysis." |
+| Elimination | "Dolutegravir has a terminal half-life of approximately 14 hours and an apparent clearance (CL/F) of 1.0 L/h based on population pharmacokinetic analyses." |
+| Metabolism | "Dolutegravir is primarily metabolized via UGT1A1 with some contribution from CYP3A. Polymorphisms in Drug Metabolizing Enzymes: In a meta-analysis of healthy participant trials, participants with UGT1A1 (n = 7) genotypes conferring poor dolutegravir metabolism had a 32% lower clearance of dolutegravir and 46% higher AUC compared with participants with genotypes associated with normal metabolism via UGT1A1 (n = 41)." |
+| Excretion | "After a single oral dose of [ 14 C] dolutegravir, 53% of the total oral dose was excreted unchanged in feces. Thirty-one percent of the total oral dose was excreted in urine, represented by an ether glucuronide of dolutegravir (18.9% of total dose), a metabolite formed by oxidation at the benzylic carbon (3.0% of total dose), and its hydrolytic N-dealkylation product (3.6% of total dose)." |
+
+Source: [DailyMed: Tivicay (dolutegravir sodium) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=63df5af3-b8ac-4e76-9830-2dbb340af922), label version 2026-08-25; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-dolutegravir-1 -->
+
 ## Safety Considerations
 
 The 62 drug interactions recorded include these main ones:
@@ -110,11 +128,12 @@ The prediction score is high and the mechanism is plausible, since FIV is a lent
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tivicay (dolutegravir sodium) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=63df5af3-b8ac-4e76-9830-2dbb340af922) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Tivicay (dolutegravir sodium) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=63df5af3-b8ac-4e76-9830-2dbb340af922) |
 
 <!-- review:end log -->
 

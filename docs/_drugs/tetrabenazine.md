@@ -88,6 +88,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 Not applicable. Tetrabenazine is not an antineoplastic drug, so this section is omitted.
 
+<!-- review:begin nz-pk-20261224-tetrabenazine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for tetrabenazine. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following oral administration of tetrabenazine, the extent of absorption is at least 75%. After single oral doses ranging from 12.5 to 50 mg, plasma concentrations of tetrabenazine are generally below the limit of detection because of the rapid and extensive hepatic metabolism of tetrabenazine by carbonyl reductase to the active metabolites α-HTBZ and β-HTBZ. α-HTBZ and β-HTBZ are metabolized principally by CYP2D6." |
+| Distribution | "Results of PET-scan studies in humans show that radioactivity is rapidly distributed to the brain following intravenous injection of 11C-labeled tetrabenazine or α-HTBZ, with the highest binding in the striatum and lowest binding in the cortex. The in vitro protein binding of tetrabenazine, α-HTBZ, and β-HTBZ was examined in human plasma for concentrations ranging from 50 to 200 ng/mL." |
+| Metabolism | "After oral administration in humans, at least 19 metabolites of tetrabenazine have been identified. α-HTBZ, β-HTBZ and 9-desmethyl-β-DHTBZ are the major circulating metabolites and are subsequently metabolized to sulfate or glucuronide conjugates. α-HTBZ and β-HTBZ are formed by carbonyl reductase that occurs mainly in the liver. α-HTBZ is O-dealkylated by CYP450 enzymes, principally CYP2D6, with some contribution of CYP1A2 to form 9-desmethyl-α-DHTBZ, a minor metabolite. β-HTBZ is O-dealkylated principally by CYP2D6 to form 9-desmethyl-β-DHTBZ." |
+| Elimination | "After oral administration, tetrabenazine is extensively hepatically metabolized, and the metabolites are primarily renally eliminated. α-HTBZ, β-HTBZ and 9-desmethyl-β-DHTBZ have half-lives of 7 hours, 5 hours and 12 hours respectively. In a mass balance study in 6 healthy volunteers, approximately 75% of the dose was excreted in the urine, and fecal recovery accounted for approximately 7 to 16% of the dose." |
+
+Source: [DailyMed: tetrabenazine prescribing information, Precision Dose Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=aca55884-1eb4-4a76-8c7f-96c782849337), label version 2023-08-31; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-tetrabenazine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were identified in total. The Major-level ones among those listed include:
@@ -142,6 +159,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-10-31 | Removed: "The only New Zealand licence is cancelled, and the safety profile is not fully characterized" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "the cancelled New Zealand licence and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xenazine (tetrabenazine) prescribing information, Lundbeck Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ac768bab-8afa-4446-bc7f-caeeffec0cda) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: tetrabenazine prescribing information, Precision Dose Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=aca55884-1eb4-4a76-8c7f-96c782849337) |
 
 <!-- review:end log -->
 

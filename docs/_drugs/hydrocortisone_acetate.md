@@ -64,6 +64,20 @@ Alopecia areata is an autoimmune, T-cell-mediated attack on hair follicles. Cort
 |---------|------|------|------|---------|
 | [NCT01453686](https://clinicaltrials.gov/study/NCT01453686) | Phase 3 | Completed | 41 | Randomised trial in children with alopecia areata comparing clobetasol propionate 0.05% cream with hydrocortisone 1% cream. Hydrocortisone served as the low-potency comparator, not the investigational arm. Results are not stated in the data compiled for this report, and the product tested was hydrocortisone cream rather than the acetate salt. |
 
+<!-- review:begin nz-ct-20261224-hydrocortisone_acetate-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name hydrocortisone acetate and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| alopecia areata | [NCT01453686](https://clinicaltrials.gov/study/NCT01453686) | Phase 3 | Completed | 41 | 2002-08 | 2003-08 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-hydrocortisone_acetate-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -103,6 +117,21 @@ It is a rectal foam, so the available formulation differs from the topical or in
 > **Review correction (2026-11-06)**: Originally stated: "The one local licence is currently valid. It is a rectal foam, so the available formulation differs from the topical or intralesional forms used in alopecia areata." Removed: the number or status of Schedule listings stated here did not match the Pharmac Schedule data (the Pharmaceutical Schedule as of 2026-11-06). The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures. Source: [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/).
 
 <!-- review:end nz-lic-20261106-hydrocortisone_acetate-1 -->
+
+<!-- review:begin nz-pk-20261224-hydrocortisone_acetate-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for hydrocortisone acetate (listed in the United States as hydrocortisone). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following oral administration of KHINDIVI (5 mg) in dexamethasone-suppressed healthy adult volunteers under fasted conditions, mean (range) maximum plasma concentration (C max ) of hydrocortisone is 152 (98-210) ng/mL. Mean (range) time to reach maximum concentration (T max ) is 0.5 (0.25-0.75) hours." |
+| Elimination | "Hydrocortisone is metabolized in the liver and most body tissues to hydrogenated and degraded forms such as tetrahydrocortisone and tetrahydrocortisol which are excreted in the urine, mainly conjugated as glucuronides, together with a very small proportion of unchanged hydrocortisone." |
+
+Source: [DailyMed: Khindivi (hydrocortisone) prescribing information, Eton Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1ef80500-8386-40ee-b608-516cd687b376), label version 2026-04-02; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-hydrocortisone_acetate-1 -->
 
 ## Safety Considerations
 
@@ -146,6 +175,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-20 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Alkindi Sprinkle (hydrocortisone) prescribing information, Eton Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=26c13a5f-7119-4c6a-bf10-fda4e07d7682) |
 | 2026-11-25 | "The only local product is a rectal foam" → hydrocortisone acetate single-ingredient items are rectal foams; other hydrocortisone products also listed | Corrected (revised 2026-11-25; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-24 | Premise "the local product is a rectal foam" removed | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Khindivi (hydrocortisone) prescribing information, Eton Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1ef80500-8386-40ee-b608-516cd687b376) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

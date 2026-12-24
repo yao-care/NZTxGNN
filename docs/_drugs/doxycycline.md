@@ -84,6 +84,29 @@ For reference, the trials below were identified for the fourth-ranked prediction
 | [NCT06468462](https://clinicaltrials.gov/study/NCT06468462) | Phase 4 | Recruiting | 2900 | WHO-recommended periodic presumptive treatment versus doxycycline PEP for STI control in Kenya |
 | [NCT06069141](https://clinicaltrials.gov/study/NCT06069141) | N/A | Recruiting | 688 | Benzathine penicillin G with or without doxycycline for early syphilis in people living with HIV |
 
+<!-- review:begin nz-ct-20261224-doxycycline-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name doxycycline and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| post-bacterial disorder | [NCT06468462](https://clinicaltrials.gov/study/NCT06468462) | Phase 4 | Recruiting | 2900 | 2025-10-29 | 2029-04-30 |
+| post-bacterial disorder | [NCT03980223](https://clinicaltrials.gov/study/NCT03980223) | Phase 4 | Completed | 641 | 2019-11-26 | 2023-06-12 |
+| post-bacterial disorder | [NCT04050540](https://clinicaltrials.gov/study/NCT04050540) | Phase 4 | Completed | 449 | 2020-02-05 | 2022-10-30 |
+| post-bacterial disorder | [NCT07397403](https://clinicaltrials.gov/study/NCT07397403) | Phase 4 | Recruiting | 400 | 2025-10-06 | 2027-05-31 |
+| post-bacterial disorder | [NCT06188442](https://clinicaltrials.gov/study/NCT06188442) | Phase 4 | Active Not Recruiting | 300 | 2025-03-29 | 2028-12 |
+| post-bacterial disorder | [NCT00237016](https://clinicaltrials.gov/study/NCT00237016) | Phase 2/3 | Completed | 140 | 2002-04 | 2003-04 |
+| post-bacterial disorder | [NCT04067011](https://clinicaltrials.gov/study/NCT04067011) | Phase 2 | Completed | 210 | 2019-08-12 | 2020-03-19 |
+| post-bacterial disorder | [NCT06069141](https://clinicaltrials.gov/study/NCT06069141) | Not applicable | Recruiting | 688 | 2024-01-01 | 2028-12-31 |
+| post-bacterial disorder | [NCT04762134](https://clinicaltrials.gov/study/NCT04762134) | Not applicable | Recruiting | 560 | 2023-06-02 | 2027-06-30 |
+| post-bacterial disorder | [NCT07500415](https://clinicaltrials.gov/study/NCT07500415) | Not applicable | Recruiting | 200 | 2025-10-28 | 2028-05 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 10 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-doxycycline-1 -->
+
 ## Literature Evidence
 
 For the top-ranked indication, punctate epithelial keratoconjunctivitis, only one publication was found:
@@ -125,6 +148,21 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-doxycycline-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for doxycycline (listed in the United States as doxycycline hyclate). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Doxycycline is virtually completely absorbed after oral administration." |
+| Elimination | "Tetracyclines are concentrated in bile by the liver and excreted in the urine and feces at high concentrations and in a biologically active form. Excretion of doxycycline by the kidney is about 40%/72 hours in individuals with a creatinine clearance of about 75 mL/min." |
+
+Source: [DailyMed: doxycycline hyclate prescribing information, Alembic Pharmaceuticals Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=44ac5de1-c0c6-4d58-9a49-b2dae60ea921), label version 2023-04-10; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-doxycycline-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (TxGNN model (deep learning) associations, not label text; they may reflect similarities the model learned between related diseases, not biological evidence)**: *Clostridium difficile* colitis, perinatal necrotizing enterocolitis, and dyskinesia of the oesophagus.
@@ -160,6 +198,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "Doxycycline is marketed in New Zealand, with 1 valid licence out of 1 in the data compiled for this report" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Doxycyclate Hyclate (doxycycline hyclate) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4dc319c1-b7ef-40e4-9e66-fb24cfdefea8) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: doxycycline hyclate prescribing information, Alembic Pharmaceuticals Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=44ac5de1-c0c6-4d58-9a49-b2dae60ea921) |
+| 2026-12-24 | Registered trials for the predicted indications listed (10 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

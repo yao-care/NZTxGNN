@@ -72,6 +72,21 @@ Currently no related clinical trials registered.
 
 ---
 
+<!-- review:begin nz-ct-20261224-aripiprazole-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name aripiprazole and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| trichotillomania | [NCT05545891](https://clinicaltrials.gov/study/NCT05545891) | Phase 2 | Not Yet Recruiting | 100 | 2026-06 | 2027-12 |
+| trichotillomania | [NCT00947154](https://clinicaltrials.gov/study/NCT00947154) | Not applicable | Completed | 12 | 2009-07 | 2010-07 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 2 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-aripiprazole-1 -->
+
 ## Literature Evidence
 
 Currently no related literature available.
@@ -106,6 +121,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-aripiprazole-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for aripiprazole. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "The steady-state volume of distribution of aripiprazole following intravenous administration is high (404 L or 4.9 L/kg), indicating extensive extravascular distribution. At therapeutic concentrations, aripiprazole and its major metabolite are greater than 99% bound to serum proteins, primarily to albumin." |
+| Metabolism | "Aripiprazole is metabolized primarily by three biotransformation pathways: dehydrogenation, hydroxylation, and N-dealkylation. Based on in vitro studies, CYP3A4 and CYP2D6 enzymes are responsible for dehydrogenation and hydroxylation of aripiprazole, and N-dealkylation is catalyzed by CYP3A4." |
+| Excretion | "Following a single oral dose of [ 14 C]-labeled aripiprazole, approximately 25% and 55% of the administered radioactivity was recovered in the urine and feces, respectively. Less than 1% of unchanged aripiprazole was excreted in the urine and approximately 18% of the oral dose was recovered unchanged in the feces." |
+
+Source: [DailyMed: aripiprazole prescribing information, Bionpharma Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=720bc395-777d-4e5d-9571-aad5827dbf6d), label version 2025-01-19; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-aripiprazole-1 -->
+
 ## Safety Considerations
 
 Drug interaction screening was completed (100 interactions recorded). Selected examples:
@@ -139,6 +170,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "The table below shows 5 of the 9 valid licences" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data for aripiprazole is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Opipza (aripiprazole) prescribing information, Carwin Pharmaceutical Associates, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b47ede68-8942-4432-af7e-57afc14b2ba4) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: aripiprazole prescribing information, Bionpharma Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=720bc395-777d-4e5d-9571-aad5827dbf6d) |
+| 2026-12-24 | Registered trials for the predicted indications listed (2 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

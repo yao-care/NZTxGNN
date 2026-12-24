@@ -83,6 +83,25 @@ No clinical trials are registered for the top-ranked prediction (upper aerodiges
 
 ---
 
+<!-- review:begin nz-ct-20261224-mitoxantrone-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name mitoxantrone and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| head and neck cancer | [NCT07354698](https://clinicaltrials.gov/study/NCT07354698) | Phase 4 | Not Yet Recruiting | 114 | 2026-02-01 | 2028-02-01 |
+| head and neck cancer | [NCT05717764](https://clinicaltrials.gov/study/NCT05717764) | Phase 3 | Not Yet Recruiting | 500 | 2023-02 | 2027-09 |
+| head and neck cancer | [NCT07070479](https://clinicaltrials.gov/study/NCT07070479) | Phase 2 | Recruiting | 208 | 2025-06-24 | 2028-01-30 |
+| head and neck cancer | [NCT06892431](https://clinicaltrials.gov/study/NCT06892431) | Phase 2 | Not Yet Recruiting | 150 | 2025-04-01 | 2027-04-30 |
+| head and neck cancer | [NCT06472713](https://clinicaltrials.gov/study/NCT06472713) | Phase 2 | Recruiting | 32 | 2024-07-20 | 2027-09-30 |
+| head and neck cancer | [NCT04902027](https://clinicaltrials.gov/study/NCT04902027) | Phase 1 | Completed | 45 | 2021-07-01 | 2023-10-23 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 6 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-mitoxantrone-1 -->
+
 ## Literature Evidence
 
 Publications for the top-ranked prediction (upper aerodigestive tract neoplasm) and for head and neck cancer:
@@ -135,6 +154,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-mitoxantrone-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for mitoxantrone. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Metabolism and Elimination | "Mitoxantrone is excreted in urine and feces as either unchanged drug or as inactive metabolites. In human studies, 11% and 25% of the dose were recovered in urine and feces, respectively, as either parent drug or metabolite during the 5-day period following drug administration." |
+
+Source: [DailyMed: mitoxantrone prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=accf9569-4b57-4e83-a7db-4e890a75d1ba), label version 2025-07-14; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-mitoxantrone-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (model associations, not label text)**: liver failure, liver disease, gallbladder disease, epilepsy, heart failure, thrombocytopenia, neutropenia, agranulocytosis, leukopenia, anaemia (including macrocytic anaemia), infectious disease, fungal infectious disease, dermatophytosis. These drug-disease links come from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence. They should be verified against the official package insert.
@@ -185,6 +218,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Both New Zealand authorisations are cancelled, and m" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "given the cancelled licences" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled drug record, but t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: mitoxantrone prescribing information, Meitheal Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1634528a-30c5-4309-acc8-4c0293ae14ae) |
+| 2026-12-24 | Pharmacokinetics section added (Metabolism and Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: mitoxantrone prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=accf9569-4b57-4e83-a7db-4e890a75d1ba) |
+| 2026-12-24 | Registered trials for the predicted indications listed (6 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

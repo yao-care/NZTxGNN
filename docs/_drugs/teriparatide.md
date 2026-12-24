@@ -102,6 +102,20 @@ Any future use would therefore depend on obtaining a product through other chann
 
 ---
 
+<!-- review:begin nz-pk-20261224-teriparatide-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for teriparatide. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "The pharmacokinetic parameters of teriparatide following single subcutaneous administration of teriparatide injection in patients with osteoporosis are shown in Table 2." |
+
+Source: [DailyMed: teriparatide prescribing information, Alvogen, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1b007339-dd0d-f019-5e0a-9b1b0f75011c), label version 2026-08-31; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-teriparatide-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (these come from graph edges, not from package insert text): hypotensive disorder, hypercalcaemia, nephrocalcinosis, phosphorus metabolism disease, bone osteosarcoma, bone Paget disease, juvenile Paget disease, osteomalacia, rickets, urolithiasis, renal osteodystrophy, osteitis fibrosa, and hyperparathyroidism.
@@ -147,6 +161,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Both licences are for single-ingredient injectable products, and neither is currently valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "Confirm product availability, since both New Zealand licences are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action text is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Bonsity (teriparatide) prescribing information, Alvogen Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d0c89a2-3849-adf6-007d-aeca21cf417c) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: teriparatide prescribing information, Alvogen, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1b007339-dd0d-f019-5e0a-9b1b0f75011c) |
 
 <!-- review:end log -->
 

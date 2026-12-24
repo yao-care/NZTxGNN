@@ -63,6 +63,20 @@ Histrionic personality disorder is characterised by emotional instability and at
 
 Currently no related clinical trials registered.
 
+<!-- review:begin nz-ct-20261224-sertraline-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name sertraline and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| schizotypal personality disorder | [NCT00169988](https://clinicaltrials.gov/study/NCT00169988) | Not applicable | Completed | 8 | 2004-03 | 2007-04 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-sertraline-1 -->
+
 ## Literature Evidence
 
 Currently no related literature available.
@@ -85,6 +99,22 @@ Currently no related literature available.
 Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). These are not Medsafe licences, and Medsafe licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin nz-pk-20261224-sertraline-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for sertraline (listed in the United States as sertraline hydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following oral once-daily sertraline hydrochloride dosing over the range of 50 mg to 200 mg for 14 days, mean peak plasma concentrations (C max ) of sertraline occurred between 4.5 to 8.4 hours post-dosing. The average terminal elimination half-life of plasma sertraline is about 26 hours." |
+| Metabolism | "Sertraline undergoes extensive first pass metabolism. The principal initial pathway of metabolism for sertraline is N-demethylation." |
+| Protein Binding | "In vitro protein binding studies performed with radiolabeled 3H-sertraline showed that sertraline is highly bound to serum proteins (98%) in the range of 20 ng/mL to 500 ng/mL. However, at up to 300 ng/mL and 200 ng/mL concentrations, respectively, sertraline and N-desmethylsertraline did not alter the plasma protein binding of two other highly protein bound drugs, warfarin and propranolol." |
+
+Source: [DailyMed: sertraline hydrochloride prescribing information, ScieGen Pharmaceuticals Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10b9cae4-b452-4abb-866a-9f9d2568f212), label version 2023-11-08; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-sertraline-1 -->
 
 ## Safety Considerations
 
@@ -115,6 +145,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "Both authorisations are currently valid, and both are single-ingredient products" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: sertraline hydrochloride prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=687ebdc4-6946-454e-8d46-3207488ccf32) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Metabolism, Protein Binding), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: sertraline hydrochloride prescribing information, ScieGen Pharmaceuticals Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10b9cae4-b452-4abb-866a-9f9d2568f212) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

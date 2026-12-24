@@ -90,6 +90,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Monitoring Items | Please refer to the package insert warnings and precautions |
 | Handling Protection | Please refer to the package insert warnings and precautions |
 
+<!-- review:begin nz-pk-20261224-anastrozole-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for anastrozole. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Inhibition of aromatase activity is primarily due to anastrozole, the parent drug. Absorption of anastrozole is rapid and maximum plasma concentrations typically occur within 2 hours of dosing under fasted conditions." |
+| Distribution | "Steady-state plasma levels are approximately 3- to 4-fold higher than levels observed after a single dose of anastrozole tablets. Plasma concentrations approach steady-state levels at about 7 days of once daily dosing." |
+| Metabolism | "Metabolism of anastrozole occurs by N-dealkylation, hydroxylation and glucuronidation. Three metabolites of anastrozole (triazole, a glucuronide conjugate of hydroxy-anastrozole, and a glucuronide conjugate of anastrozole itself) have been identified in human plasma and urine." |
+| Excretion | "Eighty-five percent of radiolabeled anastrozole was recovered in feces and urine. Hepatic metabolism accounts for approximately 85% of anastrozole elimination." |
+
+Source: [DailyMed: anastrozole prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dface914-5135-4136-82f4-75429b496a35), label version 2025-08-29; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-anastrozole-1 -->
+
 ## Safety Considerations
 
 - **Conditions flagged for caution:** myocardial ischemia and coronary artery disease are listed as contraindication-related conditions in the compiled data. This is not taken from label text and should be checked against the package insert.
@@ -114,11 +131,12 @@ The prediction is supported only by the model score. There are no trials or publ
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Arimidex (anastrozole) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=acbfaaa9-503c-4691-9828-76a7146ed6de) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: anastrozole prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dface914-5135-4136-82f4-75429b496a35) |
 
 <!-- review:end log -->
 

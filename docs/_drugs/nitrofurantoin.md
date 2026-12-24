@@ -106,6 +106,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-nitrofurantoin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for nitrofurantoin. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Orally administered nitrofurantoin oral suspension is readily absorbed. Blood concentrations at therapeutic dosage are usually low." |
+| Distribution | "Nitrofurantoin is highly soluble in urine. Nitrofurantoin lacks the broader tissue distribution of other therapeutic agents approved for urinary tract infections." |
+| Excretion | "Nitrofurantoin is rapidly excreted in urine, to which it may impart a brown color. Following a dose regimen of 100 mg four times a day for 7 days, average urinary drug recoveries (0 hour to 24 hours) on Day 1 and Day 7 were 42.7% and 43.6%." |
+
+Source: [DailyMed: nitrofurantoin prescribing information, Biocon Pharma Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=68c718a7-2e8f-288c-37d2-053372ee61b9), label version 2024-11-14; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-nitrofurantoin-1 -->
+
 ## Safety Considerations
 
 - **Disease-level contraindication signals (knowledge graph, not label text)**: The knowledge graph links nitrofurantoin to the following conditions:
@@ -155,6 +171,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "The drug is marketed in New Zealand, with 3 of 3 authorisations valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: nitrofurantoin prescribing information, Somerset Therapeutics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dd99ba40-edff-47c3-9ee4-7e5b7774e5b5) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: nitrofurantoin prescribing information, Biocon Pharma Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=68c718a7-2e8f-288c-37d2-053372ee61b9) |
 
 <!-- review:end log -->
 

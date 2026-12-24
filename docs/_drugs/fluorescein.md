@@ -92,6 +92,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-fluorescein-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for fluorescein. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "Within 7 seconds to 14 seconds after intravenous (IV) administration into the antecubital vein, fluorescein usually appears in the central retinal artery of the eye. Within a few minutes of IV administration of fluorescein sodium, a yellowish discoloration of the skin occurs, which begins to fade 6 hours to 12 hours after dosing." |
+| Metabolism | "Fluorescein is metabolized to fluorescein monoglucuronide. After IV administration of fluorescein sodium (14 mg/kg) to 7 healthy subjects, approximately 80% of fluorescein in plasma was converted to glucuronide conjugate after a period of 1 hour post dose." |
+| Excretion | "Fluorescein and its metabolite are mainly eliminated via renal excretion. After IV administration, the urine remains slightly fluorescent for 24 hours to 36 hours." |
+
+Source: [DailyMed: fluorescein prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=19aea137-3f47-4b69-9884-3bff5f79b04a), label version 2026-09-14; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-fluorescein-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -135,6 +151,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "The only New Zealand licence on record for it is cancelled, and no approved indication text is available" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "and the status of the cancelled licence" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ak-Fluor (fluorescein) prescribing information, Long Grove Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=73511e79-c050-4dc0-aa2f-a79ed320b5b0) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: fluorescein prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=19aea137-3f47-4b69-9884-3bff5f79b04a) |
 
 <!-- review:end log -->
 

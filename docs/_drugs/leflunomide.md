@@ -82,6 +82,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-leflunomide-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for leflunomide. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following oral administration, peak teriflunomide concentrations occurred between 6 to 12 hours after dosing. Due to the very long half-life of teriflunomide (18 to 19 days), a loading dose of 100 mg for 3 days was used in clinical studies to facilitate the rapid attainment of steady-state teriflunomide concentrations." |
+| Distribution | "Teriflunomide is extensively bound to plasma protein (>99%) and is mainly distributed in plasma. The volume of distribution is 11 L after a single intravenous (IV) administration." |
+| Elimination | "Teriflunomide, the active metabolite of leflunomide, has a median half-life of 18 to 19 days in healthy volunteers. The elimination of teriflunomide can be accelerated by administration of cholestyramine or activated charcoal." |
+| Metabolism | "In vitro inhibition studies in human liver microsomes suggest that cytochrome P450 (CYP) 1A2, 2C19 and 3A4 are involved in leflunomide metabolism. In vivo, leflunomide is metabolized to one primary (teriflunomide) and many minor metabolites." |
+| Excretion | "Teriflunomide, the active metabolite of leflunomide, is eliminated by direct biliary excretion of unchanged drug as well as renal excretion of metabolites. Over 21 days, 60.1% of the administered dose is excreted via feces (37.5%) and urine (22.6%)." |
+
+Source: [DailyMed: leflunomide prescribing information, NuCare Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2b5c98d0-de59-85f6-e063-6394a90ab67a), label version 2025-01-10; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-leflunomide-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (these come from drug-disease relationships in the knowledge graph, not from label text):
@@ -134,6 +152,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Leflunomide is marketed in New Zealand, with 2 valid licences out of 2" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "and the cancelled New Zealand licence status before any further consideration" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Arava (leflunomide) prescribing information, sanofi-aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=320f63f2-fac3-4aee-aff8-85724e00ef52) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: leflunomide prescribing information, NuCare Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2b5c98d0-de59-85f6-e063-6394a90ab67a) |
 
 <!-- review:end log -->
 

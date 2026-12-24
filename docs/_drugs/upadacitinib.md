@@ -92,6 +92,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-upadacitinib-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for upadacitinib. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following oral administration of RINVOQ extended-release tablets, upadacitinib is absorbed with a median T max of 2 to 4 hours. Following oral administration of 6 mg RINVOQ LQ, upadacitinib is absorbed with a median T max of 1 hour." |
+| Distribution | "Upadacitinib is 52% bound to plasma proteins. Upadacitinib partitions similarly between plasma and blood cellular components with a blood to plasma ratio of 1.0." |
+| Metabolism | "Upadacitinib metabolism is mediated by mainly CYP3A4 with a potential minor contribution from CYP2D6. The pharmacologic activity of upadacitinib is attributed to the parent molecule." |
+| Excretion | "Following single dose administration of [ 14 C]-upadacitinib immediate-release solution, upadacitinib was eliminated predominantly as the unchanged parent drug in urine (24%) and feces (38%). Approximately 34% of upadacitinib dose was excreted as metabolites." |
+
+Source: [DailyMed: Rinvoq (upadacitinib) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2966aec7-2ef0-923c-d8ff-fe1a957bf095), label version 2026-11-19; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-upadacitinib-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: An interaction screen returned 100 interacting drugs in total; the 20 below were reviewed, and 12 of those 20 are rated Major.
@@ -131,6 +148,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "All three authorizations are valid, and the drug is marketed" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "Clarification of the regulatory position, given that all three Rinvoq authorizations in New Zealand are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Rinvoq (upadacitinib) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2966aec7-2ef0-923c-d8ff-fe1a957bf095) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Rinvoq (upadacitinib) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2966aec7-2ef0-923c-d8ff-fe1a957bf095) |
 
 <!-- review:end log -->
 

@@ -105,6 +105,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-trametinib-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for trametinib. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "The median time to achieve peak plasma concentrations (T max ) is 1.5 hours post-dose. The mean absolute bioavailability of MEKINIST tablets is 72% and MEKINIST for oral solution is 81%." |
+| Distribution | "Trametinib is 97.4% bound to human plasma proteins. The apparent volume of distribution (V c /F) is 214 L." |
+| Elimination | "The estimated elimination half-life is 3.9 to 4.8 days. The apparent clearance is 4.9 L/h." |
+| Metabolism | "Trametinib is metabolized predominantly via deacetylation alone or with mono-oxygenation or in combination with glucuronidation biotransformation pathways in vitro. Deacetylation is mediated by carboxylesterases (i.e., carboxylesterase 1b/c and 2) and may also be mediated by other hydrolytic enzymes." |
+| Excretion | "Following oral administration of [ 14 C]-trametinib, greater than 80% of excreted radioactivity was recovered in the feces while less than 20% of excreted radioactivity was recovered in the urine with less than 0.1% of the excreted dose as parent." |
+
+Source: [DailyMed: Mekinist (trametinib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0002ad27-779d-42ab-83b5-bc65453412a1), label version 2026-05-07; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-trametinib-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screen identified 15 moderate-level interactions. The interacting drugs are:
@@ -165,6 +183,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "In addition, trametinib is marketed in New Zealand, with 2 of 2 authorizations valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "Confirmation of the regulatory pathway, given that the New Zealand authorizations are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Mekinist (trametinib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0002ad27-779d-42ab-83b5-bc65453412a1) |
 
 <!-- review:end log -->
 

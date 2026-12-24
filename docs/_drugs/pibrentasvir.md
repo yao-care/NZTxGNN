@@ -66,6 +66,31 @@ The other nine predictions (for example HIV, hepatitis E, hepatitis A, Omsk hemo
 
 Currently no related clinical trials registered for hepatitis B virus infection.
 
+<!-- review:begin nz-ct-20261224-pibrentasvir-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name pibrentasvir and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| HIV infectious disease | [NCT03222583](https://clinicaltrials.gov/study/NCT03222583) | Phase 3 | Completed | 546 | 2017-10-04 | 2019-02-15 |
+| HIV infectious disease | [NCT03235349](https://clinicaltrials.gov/study/NCT03235349) | Phase 3 | Completed | 160 | 2017-09-29 | 2019-02-25 |
+| HIV infectious disease | [NCT02634008](https://clinicaltrials.gov/study/NCT02634008) | Phase 3 | Completed | 83 | 2016-06 | 2021-04-30 |
+| HIV infectious disease | [NCT04042740](https://clinicaltrials.gov/study/NCT04042740) | Phase 2 | Completed | 45 | 2019-11-20 | 2023-08-22 |
+| HIV infectious disease | [NCT07040319](https://clinicaltrials.gov/study/NCT07040319) | Phase 1/2 | Recruiting | 30 | 2026-06-25 | 2028-03-03 |
+| hepatitis A virus infection | [NCT03781726](https://clinicaltrials.gov/study/NCT03781726) | Phase 4 | Completed | 30 | 2019-04-10 | 2021-12-31 |
+| hepatitis A virus infection | [NCT03855917](https://clinicaltrials.gov/study/NCT03855917) | Phase 4 | Recruiting | 30 | 2020-02-11 | 2029-07-31 |
+| hepatitis A virus infection | [NCT02441283](https://clinicaltrials.gov/study/NCT02441283) | Phase 2/3 | Completed | 384 | 2015-06-22 | 2019-10-15 |
+| hepatitis A virus infection | [NCT03117569](https://clinicaltrials.gov/study/NCT03117569) | Phase 3 | Completed | 380 | 2017-08-21 | 2018-12-19 |
+| hepatitis A virus infection | [NCT03089944](https://clinicaltrials.gov/study/NCT03089944) | Phase 3 | Completed | 343 | 2017-04-28 | 2019-11-08 |
+| hepatitis A virus infection | [NCT04903626](https://clinicaltrials.gov/study/NCT04903626) | Phase 3 | Completed | 286 | 2021-08-24 | 2024-09-17 |
+| hepatitis A virus infection | [NCT03212521](https://clinicaltrials.gov/study/NCT03212521) | Phase 3 | Completed | 230 | 2017-08-07 | 2018-08-13 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 12 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-pibrentasvir-1 -->
+
 ## Literature Evidence
 
 The publications linked to this prediction all address HCV or general viral hepatitis. None reports pibrentasvir activity against HBV.
@@ -131,6 +156,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-10-31 | Removed: "There is no plausible mechanism, no HBV trials, no HBV literature, and the only New Zealand authorization is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-10-31 | Removed: "Evidence of an active New Zealand regulatory pathway, since the only authorization is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL3545123 (pibrentasvir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545123) |
+| 2026-12-24 | Registered trials for the predicted indications listed (12 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

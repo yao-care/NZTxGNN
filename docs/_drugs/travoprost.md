@@ -68,6 +68,25 @@ The "vascular disease" prediction (rank 5) did return trials and publications. H
 
 Currently no related clinical trials registered for visceral calciphylaxis.
 
+<!-- review:begin nz-ct-20261224-travoprost-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name travoprost and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| vascular disease | [NCT01510145](https://clinicaltrials.gov/study/NCT01510145) | Phase 4 | Completed | 191 | 2012-02 | 2013-05 |
+| vascular disease | [NCT02136589](https://clinicaltrials.gov/study/NCT02136589) | Phase 4 | Completed | 40 | 2008-09 | 2008-12 |
+| vascular disease | [NCT00308945](https://clinicaltrials.gov/study/NCT00308945) | Phase 4 | Completed | 20 | 2003-11 | 2005-02 |
+| vascular disease | [NCT00672997](https://clinicaltrials.gov/study/NCT00672997) | Phase 3 | Completed | 301 | 2008-05 | 2008-12 |
+| vascular disease | [NCT00760539](https://clinicaltrials.gov/study/NCT00760539) | Phase 3 | Completed | 87 | 2008-06 | 2008-12 |
+| vascular disease | [NCT02140060](https://clinicaltrials.gov/study/NCT02140060) | Phase 2 | Completed | 327 | 2014-06 | 2014-11 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 6 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-travoprost-1 -->
+
 ## Literature Evidence
 
 Currently no related literature available for visceral calciphylaxis.
@@ -83,6 +102,20 @@ Currently no related literature available for visceral calciphylaxis.
 Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). These are not Medsafe licences, and Medsafe licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin nz-pk-20261224-travoprost-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for travoprost. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "Travoprost is absorbed through the cornea and is hydrolyzed to the active free acid. Data from four multiple dose pharmacokinetic studies (totaling 107 subjects) have shown that plasma concentrations of the free acid are below 0.01 ng/mL (the quantitation limit of the assay) in two-thirds of the subjects. In those individuals with quantifiable plasma concentrations (N = 38), the mean plasma C max was 0.018 ± 0.007 ng/mL (ranged 0.01 to 0.052 ng/mL) and was reached within 30 minutes. From these studies, travoprost is estimated to have a plasma half-life of 45 minutes." |
+
+Source: [DailyMed: travoprost prescribing information, Golden State Medical Supply, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=efe2861a-f7ca-ae06-e053-2995a90a50e9), label version 2026-10-30; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-travoprost-1 -->
 
 ## Safety Considerations
 
@@ -129,6 +162,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "The only New Zealand authorization has been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Travoprost Ophthalmic Soluton (travoprost) prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=498a376e-a74e-48d8-a022-ad15a1ecadb5) |
 | 2026-12-01 | "currently available only as an ophthalmic product" → formulated as an ophthalmic product | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: travoprost prescribing information, Golden State Medical Supply, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=efe2861a-f7ca-ae06-e053-2995a90a50e9) |
+| 2026-12-24 | Registered trials for the predicted indications listed (6 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

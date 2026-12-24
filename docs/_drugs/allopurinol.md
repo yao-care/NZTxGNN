@@ -84,6 +84,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-allopurinol-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for allopurinol (listed in the United States as allopurinol sodium). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "The steady-state allopurinol volume of distribution (mean ± S.D.) is approximately 0.87 ± 0.13 L/Kg following intravenous adminstration." |
+| Elimination | "The half-life (mean ± S.D.) of allopurinol and oxypurinol are approximately 1.21 ± 0.33 and 23.5 ± 4.5 hours following intravenous administration, respectively. The net renal clearance of oxypurinol about 30 mL/min." |
+| Metabolism | "Allopurinol is a weak CYP1A2 inhibitor. Allopurinol is rapidly eliminated from the systemic circulation primarily via oxidative metabolism to oxypurinol." |
+| Excretion | "Approximately 12% of an allopurinol intravenous dose was excreted unchanged, 76% excreted as oxypurinol, and the remaining dose excreted as riboside conjugates in the urine. Oxypurinol was primarily eliminated unchanged in urine by glomerular filtration and tubular reabsorption." |
+
+Source: [DailyMed: allopurinol sodium prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9ae58f3c-dbf9-4c10-9b79-233b10e0e9f1), label version 2022-03-01; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-allopurinol-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screen returned 100 recorded interactions. Those listed in the data include moderate-level interactions with aluminium hydroxide, attapulgite, kaolin, magaldrate and sucralfate (mostly antacids and adsorbent or protective agents), and minor-level interactions with amoxicillin and chlorpropamide. Other listed pairs (for example metformin, omeprazole, pantoprazole, doxycycline, morphine) have an unrated severity.
@@ -107,11 +124,12 @@ The prediction score is high, but no clinical trial or study directly tests allo
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Aloprim (allopurinol) prescribing information, Mylan Institutional LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10cc918f-aa44-415b-932d-2404695ac449) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: allopurinol sodium prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9ae58f3c-dbf9-4c10-9b79-233b10e0e9f1) |
 
 <!-- review:end log -->
 

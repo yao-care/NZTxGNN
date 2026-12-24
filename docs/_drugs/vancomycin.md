@@ -84,6 +84,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-vancomycin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for vancomycin (listed in the United States as vancomycin hydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Vancomycin is poorly absorbed after oral administration. During multiple dosing of 250 mg every 8 hours for 7 doses, fecal concentrations of vancomycin in volunteers exceeded 100 mg/kg in the majority of samples." |
+| Distribution | "The volume of distribution ranges from 0.3 to 0.43 L/kg after intravenous administration. Vancomycin is approximately 55% serum protein bound as measured by ultrafiltration at vancomycin serum concentrations of 10 to 100 mcg/mL." |
+| Elimination | "Mean plasma clearance is about 0.058 L/kg/h, and mean renal clearance is about 0.048 L/kg/h. The mean elimination half-life of vancomycin from plasma is 4 to 6 hours in subjects with normal renal function." |
+| Metabolism | "There is no apparent metabolism of vancomycin." |
+| Excretion | "In the first 24 hours after intravenous administration, about 75% of an administered dose of vancomycin is excreted in urine by glomerular filtration. Renal impairment slows excretion of vancomycin." |
+
+Source: [DailyMed: vancomycin hydrochloride prescribing information, Avenacy, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c757e65b-ca6f-4c00-afe2-025962b43d31), label version 2026-07-31; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-vancomycin-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related diseases (from the knowledge graph, not package insert text)**: kidney disease, pyoureter, neutropenia, agranulocytosis, hearing disorder, auditory system disease.
@@ -122,6 +140,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "The only authorization in New Zealand has been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tyzavan (vancomycin) prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e9c5e2-07cc-4a8b-ba64-b2e7619ea560) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: vancomycin hydrochloride prescribing information, Avenacy, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c757e65b-ca6f-4c00-afe2-025962b43d31) |
 
 <!-- review:end log -->
 

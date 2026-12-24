@@ -68,6 +68,20 @@ The very high TxGNN score comes from the TxGNN model (deep learning) and may ref
 |---------|------|------|------|---------|
 | [NCT05213104](https://clinicaltrials.gov/study/NCT05213104) | Phase 3 | Active, not recruiting | 186 | Flecainide to lower the risk of atrial arrhythmia or tachycardia after PFO closure. The primary endpoint is arrhythmia, not stroke recurrence, so it supports stroke care only indirectly. No results yet; completion expected September 2026. |
 
+<!-- review:begin nz-ct-20261224-flecainide-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name flecainide and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| stroke disorder | [NCT05213104](https://clinicaltrials.gov/study/NCT05213104) | Phase 3 | Active Not Recruiting | 186 | 2022-03-23 | 2026-09-11 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-flecainide-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -146,6 +160,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "One further cancelled authorization (2567113, Flecainide Controlled Release Teva, long-acting capsule 100 mg) is not shown" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "Confirmation of New Zealand availability: the drug is marketed, with 6 valid licences of 6" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: flecainide acetate prescribing information, Amneal Pharmaceuticals of New York LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ee9595d5-08a1-4529-9215-ddc3c7f929c4) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

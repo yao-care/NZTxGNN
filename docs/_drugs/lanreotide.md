@@ -118,6 +118,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-lanreotide-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for lanreotide (listed in the United States as lanreotide acetate). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "Lanreotide acetate is thought to form a drug depot at the injection site due to the interaction of the formulation with physiological fluids. The most likely mechanism of drug release is a passive diffusion of the precipitated drug from the depot towards the surrounding tissues, followed by the absorption to the bloodstream. After a single, deep subcutaneous administration, the mean absolute bioavailability of lanreotide acetate in healthy subjects was 73.4%, 69%, and 78.4% for the 60 mg, 90 mg, and 120 mg doses, respectively. Mean C max values ranged from 4.3 ng/mL to 8.4 ng/mL during the first day." |
+
+Source: [DailyMed: lanreotide acetate prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e240b3b9-7a07-46b5-bacc-04e915d4ebd4), label version 2026-09-23; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-lanreotide-1 -->
+
 ## Safety Considerations
 
 - **Disease-level cautions from the knowledge graph** (these are drug-disease contraindication links, not package insert text): hypertension, liver disease, gallbladder disease and gallstones (cholelithiasis, cholecystolithiasis, choledocholithiasis), hyperglycaemia, hypoglycaemia, hypothyroidism (including myxedema and congenital hypothyroidism), and impaired renal function.
@@ -162,6 +176,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Two further cancelled licences (2659131 and 2698145) are also on record" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "A review of the current registration and supply situation, since all seven licences are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Somatuline Depot (lanreotide acetate) prescribing information, Ipsen Biopharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6e4a41fd-a753-4362-87ee-8cc56ed3660d) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: lanreotide acetate prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e240b3b9-7a07-46b5-bacc-04e915d4ebd4) |
 
 <!-- review:end log -->
 

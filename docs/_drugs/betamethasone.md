@@ -117,6 +117,20 @@ Most of the listed forms are topical; the Schedule also lists an injection (Cele
 
 <!-- review:end nz-lic-20261106-betamethasone-1 -->
 
+<!-- review:begin nz-pk-20261224-betamethasone-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for betamethasone (listed in the United States as betamethasone dipropionate). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "The extent of percutaneous absorption of topical corticosteroids is determined by many factors including the vehicle, the integrity of the epidermal barrier, and the use of occlusive dressings. (See DOSAGE AND ADMINISTRATION ). Topical corticosteroids can be absorbed through normal intact skin. Inflammation and/or other disease processes in the skin increase percutaneous absorption." |
+
+Source: [DailyMed: betamethasone dipropionate prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5137f94e-6818-440b-a33e-228aa27de61d), label version 2026-10-29; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-betamethasone-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -145,6 +159,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "Four further valid licences are not listed (Betnovate lotion 0.1%, Diprosone OV ointment, and two additional Diprosone products)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-24 | "marketed in New Zealand as topical products" → mainly topical; an injection is also listed | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: betamethasone dipropionate prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5137f94e-6818-440b-a33e-228aa27de61d) |
 
 <!-- review:end log -->
 

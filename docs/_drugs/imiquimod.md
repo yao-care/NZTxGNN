@@ -79,6 +79,21 @@ Caution: actinic keratosis is already an established use, so it should not be co
 
 ---
 
+<!-- review:begin nz-ct-20261224-imiquimod-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name imiquimod and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| pre-malignant neoplasm | [NCT00175643](https://clinicaltrials.gov/study/NCT00175643) | Phase 3 | Completed | 20 | 2005-02 | 2005-11 |
+| pre-malignant neoplasm | [NCT02329171](https://clinicaltrials.gov/study/NCT02329171) | Phase 3 | Terminated | 9 | 2014-12 | 2016-06 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 2 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-imiquimod-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -109,6 +124,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin nz-pk-20261224-imiquimod-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for imiquimod. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Systemic absorption of imiquimod across the affected skin of 58 subjects with AK was observed with a dosing frequency of 3 applications per week for 16 weeks. Mean peak serum drug concentrations at the end of Week 16 were approximately 0.1, 0.2, and 3.5 ng/mL for the applications to face (12.5 mg imiquimod, 1 unit-dose packet), scalp (25 mg, 2 packets), and hands/arms (75 mg, 6 packets), respectively." |
+
+Source: [DailyMed: imiquimod prescribing information, Glenmark Pharmaceuticals Inc., USA](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=663e39a9-a29e-473f-89ec-4c7c6bc27b8a), label version 2025-01-23; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-imiquimod-1 -->
 
 ## Safety Considerations
 
@@ -153,6 +182,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "and the New Zealand licences are all cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL1282 (imiquimod): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1282) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: imiquimod prescribing information, Glenmark Pharmaceuticals Inc., USA](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=663e39a9-a29e-473f-89ec-4c7c6bc27b8a) |
+| 2026-12-24 | Registered trials for the predicted indications listed (2 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

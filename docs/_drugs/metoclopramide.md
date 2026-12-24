@@ -107,6 +107,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 Not applicable. Metoclopramide is not an antineoplastic drug, so this section is omitted.
 
+<!-- review:begin nz-pk-20261224-metoclopramide-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for metoclopramide (listed in the United States as metoclopramide hydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Relative to an intravenous dose of 20 mg, the absolute oral bioavailability of metoclopramide was 80% ± 15.5% as demonstrated in a crossover study of 18 subjects." |
+| Distribution | "Metoclopramide is not extensively bound to plasma proteins (about 30%). The whole body volume of distribution is high (about 3.5 L/kg) which suggests extensive distribution of drug to the tissues." |
+| Elimination | "The average elimination half-life of metoclopramide in subjects with normal renal function was 5 to 6 hours Metabolism Metoclopramide undergoes enzymatic metabolism via oxidation as well as glucuronide and sulfate conjugation reactions in the liver. Monodeethylmetoclopramide, a major oxidative metabolite, is formed primarily by CYP2D6, an enzyme subject to genetic variability." |
+| Excretion | "Approximately 85% of the radioactivity of an orally administered dose appears in the urine within 72 hours. After oral administration of 10 or 20 mg, a mean of 18% and 22% of the dose, respectively, was recovered as free metoclopramide in urine within 36 hours." |
+
+Source: [DailyMed: metoclopramide hydrochloride prescribing information, Lupin Pharmaceuticals,Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7cd1dc35-2fb2-4f1d-8769-24c3c3aa34fa), label version 2020-12-02; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-metoclopramide-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available in the data compiled for this report. Please refer to the current package insert for safety information.
@@ -150,6 +167,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "Confirmation of whether any metoclopramide product is currently marketed in New Zealand, since both licences are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Reglan (metoclopramide hydrochloride) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de55c133-eb08-4a35-91a2-5dc093027397) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: metoclopramide hydrochloride prescribing information, Lupin Pharmaceuticals,Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7cd1dc35-2fb2-4f1d-8769-24c3c3aa34fa) |
 
 <!-- review:end log -->
 

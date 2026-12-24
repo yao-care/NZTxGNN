@@ -107,6 +107,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-clonazepam-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for clonazepam. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "​​​​​​​ ​​​​Clonazepam is rapidly and completely absorbed after oral administration. The absolute bioavailability of clonazepam is about 90%. Maximum plasma concentrations of clonazepam are reached within 1 to 4 hours after oral administration. Clonazepam is approximately 85% bound to plasma proteins." |
+
+Source: [DailyMed: clonazepam prescribing information, TruPharma LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fa50aceb-a113-4c07-98e0-f1824d4ff30e), label version 2026-09-18; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-clonazepam-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (not label text):** Conditions recorded as contraindicated for clonazepam include liver failure and liver disease, kidney disease, porphyria, open-angle and angle-closure glaucoma, obstructive sleep apnoea, respiratory failure and substance-related disorders.
@@ -134,11 +148,12 @@ There is a plausible mechanistic link and several publications, including a syst
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report, so t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Klonopin (clonazepam) prescribing information, H2-Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cfa0d79a-843c-4b88-95a1-e9511d649ca1) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: clonazepam prescribing information, TruPharma LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fa50aceb-a113-4c07-98e0-f1824d4ff30e) |
 
 <!-- review:end log -->
 

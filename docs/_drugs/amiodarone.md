@@ -93,6 +93,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-amiodarone-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for amiodarone (listed in the United States as amiodarone hydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following oral administration in humans, amiodarone hydrochloride tablets is slowly and variably absorbed. The bioavailability of amiodarone hydrochloride tablets is approximately 50%." |
+| Distribution | "Amiodarone hydrochloride tablets are highly protein-bound (approximately 96%). Amiodarone hydrochloride tablets have a very large but variable volume of distribution, averaging about 60 L/kg, because of extensive accumulation in various sites, especially adipose tissue and highly perfused organs, such as the liver, lung, and spleen." |
+| Elimination | "Following single dose administration in 12 healthy subjects, amiodarone hydrochloride tablets exhibited multi-compartmental pharmacokinetics with a mean apparent plasma terminal elimination half-life of 58 days (range 15 to 142 days) for amiodarone and 36 days (range 14 to 75 days) for the active metabolite (DEA)." |
+| Metabolism | "Amiodarone is metabolized to DEA by the cytochrome P450 (CYP) enzyme group, specifically CYP3A and CYP2C8. The CYP3A isoenzyme is present in both the liver and intestines." |
+| Excretion | "Amiodarone is eliminated primarily by hepatic metabolism and biliary excretion and there is negligible excretion of amiodarone or DEA in urine. Neither amiodarone nor DEA are dialyzable." |
+
+Source: [DailyMed: amiodarone hydrochloride prescribing information, Dr. Reddy's Labratories Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=95cef33b-c0e6-b17c-7cbb-f5c066872705), label version 2026-04-23; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-amiodarone-1 -->
+
 ## Safety Considerations
 
 - **Conditions listed as contraindications or cautions in the data compiled for this report** (not taken from product label text): long QT syndrome (including familial), torsades de pointes, sick sinus syndrome, atrioventricular block, thyroid disease (hypothyroidism, hyperthyroidism, Graves disease, thyrotoxicosis), liver disease and drug-induced liver injury, lung conditions (interstitial lung disease, eosinophilic pneumonia, hypersensitivity pneumonitis), optic neuritis and optic nerve disease, peripheral neuropathy, potassium deficiency and corneal deposits.
@@ -117,11 +135,12 @@ The prediction score is very high, but no clinical trials exist and no publicati
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism of action data is not currently available for amiodarone" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Pacerone (amiodarone hydrochloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dcadce9c-d0a0-4235-8ff8-dd93c09e03b3) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: amiodarone hydrochloride prescribing information, Dr. Reddy's Labratories Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=95cef33b-c0e6-b17c-7cbb-f5c066872705) |
 
 <!-- review:end log -->
 

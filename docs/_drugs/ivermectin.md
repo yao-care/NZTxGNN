@@ -88,6 +88,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-ivermectin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for ivermectin. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "Following oral administration of ivermectin, plasma concentrations are approximately proportional to the dose. In two studies, after single 12-mg doses of ivermectin in fasting healthy volunteers (representing a mean dose of 165 mcg/kg), the mean peak plasma concentrations of the major component (H2B1a) were 46.6 (±21.9) (range: 16.4 to 101.1) and 30.6 (±15.6) (range: 13.9 to 68.4) ng/mL, respectively, at approximately 4 hours after dosing." |
+
+Source: [DailyMed: ivermectin prescribing information, DR. REDDY'S LABORATORIES, INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4cb062d7-0597-4e92-b2f6-7129a95e9500), label version 2024-11-19; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-ivermectin-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (from the TxGNN model (deep learning), not label text; may reflect similarities the model learned between related diseases, not biological evidence)**: Loiasis and filariasis.
@@ -138,6 +152,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "A review of the licensing situation, since both New Zealand authorizations are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Stromectol (ivermectin) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=681888c9-af79-4b7d-ae80-c3f4f6f1effd) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: ivermectin prescribing information, DR. REDDY'S LABORATORIES, INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4cb062d7-0597-4e92-b2f6-7129a95e9500) |
 
 <!-- review:end log -->
 

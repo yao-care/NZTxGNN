@@ -99,6 +99,21 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Monitoring Items | Please refer to the package insert warnings and precautions |
 | Handling Protection | Please refer to the package insert warnings and precautions |
 
+<!-- review:begin nz-pk-20261224-axitinib-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for axitinib. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption and Distribution | "Following single oral 5-mg dose administration, the median Tmax ranged from 2.5 to 4.1 hours. Based on the plasma half-life, steady state is expected within 2 to 3 days of dosing." |
+| Metabolism and Elimination | "The plasma half-life of axitinib ranges from 2.5 to 6.1 hours. Axitinib is metabolized primarily in the liver by CYP3A4/5 and to a lesser extent by CYP1A2, CYP2C19, and UGT1A1." |
+
+Source: [DailyMed: axitinib prescribing information, Prasco Laboratories](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8134c0da-9985-461e-85f4-d33709233535), label version 2026-11-18; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-axitinib-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions:** The interaction screening returned 100 records. The first 20 reviewed include:
@@ -131,6 +146,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "Local records show axitinib as marketed in New Zealand. The detailed licence table is generated separately by the site program" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Inlyta (axitinib) prescribing information, U.S. Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8a903e31-936e-4ed7-8a59-59f32374f338) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption and Distribution, Metabolism and Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: axitinib prescribing information, Prasco Laboratories](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8134c0da-9985-461e-85f4-d33709233535) |
 
 <!-- review:end log -->
 

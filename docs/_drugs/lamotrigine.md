@@ -79,6 +79,21 @@ No clinical trials are registered for trigeminal nerve neoplasm. The trials belo
 
 ---
 
+<!-- review:begin nz-ct-20261224-lamotrigine-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name lamotrigine and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| trigeminal neuralgia | [NCT00913107](https://clinicaltrials.gov/study/NCT00913107) | Phase 2/3 | Completed | 21 | 2007-09 | 2008-06 |
+| trigeminal neuralgia | [NCT00203229](https://clinicaltrials.gov/study/NCT00203229) | Not applicable | Completed | 20 | 2003-06 | 2006-07 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 2 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-lamotrigine-1 -->
+
 ## Literature Evidence
 
 For the top-ranked prediction (trigeminal nerve neoplasm), the two publications retrieved are about trigeminal neuralgia: a 2007 review (PMID 17997704) and a 2018 Gamma Knife case report (PMID 30650431). The table below shows the most relevant publications for trigeminal neuralgia and for startle epilepsy.
@@ -122,6 +137,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-lamotrigine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for lamotrigine. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Elimination | "Half-life (h) CL/F: Apparent Plasma Clearance (mL/min/kg) Healthy volunteers taking no other medications: Single-dose lamotrigine Multiple-dose lamotrigine 179 36 2.2 (0.25 to 12.0) 1.7 (0.5 to 4.0) 32.8 (14.0 to 103.0) 25.4 (11.6 to 61.6) 0.44 (0.12 to 1.10) 0.58 (0.24 to 1.15) Healthy volunteers taking valproate: Single-dose lamotrigine Multiple-dose lamotrigine 6 18 1.8 (1.0 to 4.0) 1.9 (0.5 to 3.5) 48.3 (31.5 to 88.6) 70.3 (41.9 to 113.5) 0.30 (0.14 to 0.42) 0.18 (0.12 to 0.33) Subjects with epilepsy taking valproate only: Single-dose lamotrigine 4 4.8 (1.8 to 8.4) 58.8 (30.5 to 88.8) 0.28 (0.16 to 0.40) Subjects with epilepsy taking carbamazepine, phenytoin, phenobarbital, or primidone b plus valproate: Single-dose lamotrigine 25 3.8 (1.0 to 10.0) 27.2 (11.2 to 51.6) 0.53 (0.27 to 1.04) Subjects with epilepsy taking carbamazepine, phenytoin, phenobarbital, or primidone: b Single-dose lamotrigine Multiple-dose lamotrigine 24 17 2.3 (0.5 to 5.0) 2.0 (0.75 to 5.93) 14.4 (6.4 to 30.4) 12.6 (7.5 to 23.1) 1.10 (0.51 to 2.22) 1.21 (0.66 to 1.82)" |
+| Absorption | "Lamotrigine is rapidly and completely absorbed after oral administration with negligible first-pass metabolism (absolute bioavailability is 98%). The bioavailability is not affected by food." |
+| Distribution | "Estimates of the mean apparent volume of distribution (Vd/F) of lamotrigine following oral administration ranged from 0.9 to 1.3 L/kg. Vd/F is independent of dose and is similar following single and multiple doses in both patients with epilepsy and in healthy volunteers." |
+| Protein Binding | "Data from in vitro studies indicate that lamotrigine is approximately 55% bound to human plasma proteins at plasma lamotrigine concentrations from 1 to 10 mcg/mL (10 mcg/mL is 4 to 6 times the trough plasma concentration observed in the controlled efficacy trials)." |
+| Metabolism | "Lamotrigine is metabolized predominantly by glucuronic acid conjugation; the major metabolite is an inactive 2-N-glucuronide conjugate. After oral administration of 240 mg of 14 C-lamotrigine (15 μCi) to 6 healthy volunteers, 94% was recovered in the urine and 2% was recovered in the feces." |
+
+Source: [DailyMed: Lamotrigine Kit (lamotrigine) prescribing information, OWP Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=474fb321-575c-4b97-9dbe-080061652ee4), label version 2026-10-12; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-lamotrigine-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (knowledge graph):** The TxGNN knowledge graph links lamotrigine to the following conditions as contraindications. This is not label text and should be confirmed against the product information: anxiety disorder, neurotic disorder, dysthymic disorder, liver disease, gallbladder disease, thrombocytopenia, neutropenia, agranulocytosis, anaemia (including macrocytic anaemia), pancytopenia, aplastic anaemia (including idiopathic) and non-infectious meningitis.
@@ -164,6 +197,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "All five licences are valid, and no approved indication text is available" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "Regulatory pathway clarification, noting that the drug is marketed in New Zealand with 5 valid licences out of 5" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lamotrigine Kit (lamotrigine) prescribing information, OWP Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=474fb321-575c-4b97-9dbe-080061652ee4) |
+| 2026-12-24 | Pharmacokinetics section added (Elimination, Absorption, Distribution, Protein Binding, Metabolism), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Lamotrigine Kit (lamotrigine) prescribing information, OWP Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=474fb321-575c-4b97-9dbe-080061652ee4) |
+| 2026-12-24 | Registered trials for the predicted indications listed (2 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -79,6 +79,31 @@ Other predictions in this analysis are weaker:
 | [NCT04207840](https://clinicaltrials.gov/study/NCT04207840) | Phase 4 | Completed | 28 | Systemic exposure of Primatene Mist vs intramuscular epinephrine and ProAir in healthy adults (pharmacokinetics) |
 | [NCT01255709](https://clinicaltrials.gov/study/NCT01255709) | Phase 2 | Completed | 24 | Pharmacokinetics of epinephrine HFA inhaler in healthy volunteers |
 
+<!-- review:begin nz-ct-20261224-epinephrine-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name epinephrine and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| obstructive lung disease | [NCT01834820](https://clinicaltrials.gov/study/NCT01834820) | Phase 4 | Completed | 120 | 2013-01 | 2015-06 |
+| obstructive lung disease | [NCT01705964](https://clinicaltrials.gov/study/NCT01705964) | Phase 4 | Completed | 49 | 2013-06 | 2018-04-30 |
+| obstructive lung disease | [NCT04207840](https://clinicaltrials.gov/study/NCT04207840) | Phase 4 | Completed | 28 | 2019-12-09 | 2019-12-23 |
+| obstructive lung disease | [NCT01357642](https://clinicaltrials.gov/study/NCT01357642) | Phase 3 | Completed | 373 | 2011-07 | 2011-12 |
+| obstructive lung disease | [NCT01476904](https://clinicaltrials.gov/study/NCT01476904) | Phase 3 | Completed | 208 | 2011-11 | 2012-07 |
+| obstructive lung disease | [NCT01460511](https://clinicaltrials.gov/study/NCT01460511) | Phase 3 | Completed | 70 | 2011-10 | 2012-07 |
+| obstructive lung disease | [NCT02585531](https://clinicaltrials.gov/study/NCT02585531) | Phase 2 | Unknown | 100 | 2015-11 | 2017-04 |
+| obstructive lung disease | [NCT01255709](https://clinicaltrials.gov/study/NCT01255709) | Phase 2 | Completed | 24 | 2010-12 | 2011-01 |
+| obstructive lung disease | [NCT01188577](https://clinicaltrials.gov/study/NCT01188577) | Phase 1/2 | Completed | 23 | 2010-08 | 2011-01 |
+| obstructive lung disease | [NCT01737892](https://clinicaltrials.gov/study/NCT01737892) | Phase 1/2 | Terminated | 21 | 2012-11 | 2012-11 |
+| obstructive lung disease | [NCT00114478](https://clinicaltrials.gov/study/NCT00114478) | Not applicable | Unknown | 600 | 2003-11 | 2006-05 |
+| obstructive lung disease | [NCT00622817](https://clinicaltrials.gov/study/NCT00622817) | Not applicable | Completed | 65 | 2004-10 | 2005-03 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 12 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-epinephrine-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -117,6 +142,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-epinephrine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for epinephrine. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "When administered parenterally or intraocularly, epinephrine has a rapid onset and short duration of action. Following intravenous injection, epinephrine is rapidly cleared from the plasma with an effective half-life of &lt; 5 min. A pharmacokinetic steady state following continuous intravenous infusion is achieved within 10-15 min. In patients with septic shock, epinephrine displays dose-proportional pharmacokinetics in the infusion dose range of 0.03 to 1.7 mcg/kg/min." |
+
+Source: [DailyMed: epinephrine prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=386519ba-7a44-4edd-9eb1-748419b7a71b), label version 2026-07-06; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-epinephrine-1 -->
+
 ## Safety Considerations
 
 **Contraindications flagged in the knowledge graph** (drug-disease associations, not package insert text): hypertension, cardiovascular and heart disease, coronary artery disease, myocardial infarction, atrial fibrillation, heart conduction disease, sudden cardiac arrest, hyperthyroidism, diabetes mellitus and diabetic ketoacidosis, liver and kidney disease or failure, epilepsy, angle-closure glaucoma, benign prostatic hyperplasia, respiratory failure, myasthenia gravis and other neuromuscular junction disease, gallbladder disease, potassium deficiency, hemoglobinopathy, butyrylcholinesterase deficiency, and pyoureter.
@@ -150,6 +189,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "A sixth licence (223972, Epipen, Inj 0.3 mg per 0.3 ml auto-injector) is also cancelled. All six licences are injectable forms; no inhaled e" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the source data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Auvi-Q (epinephrine) prescribing information, Sportpharm LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f40988b-8365-4f7b-84d1-b88e053725cf) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: epinephrine prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=386519ba-7a44-4edd-9eb1-748419b7a71b) |
+| 2026-12-24 | Registered trials for the predicted indications listed (12 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

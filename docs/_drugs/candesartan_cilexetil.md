@@ -94,6 +94,21 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-candesartan_cilexetil-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for candesartan cilexetil. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "The volume of distribution of candesartan is 0.13 L/kg. Candesartan is highly bound to plasma proteins (> 99%) and does not penetrate red blood cells." |
+| Metabolism and Excretion | "Because candesartan is not significantly metabolized by the cytochrome P450 system and at therapeutic concentrations has no effects on P450 enzymes, interactions with drugs that inhibit or are metabolized by those enzymes would not be expected. Total plasma clearance of candesartan is 0.37 mL/min/kg, with a renal clearance of 0.19 mL/min/kg." |
+
+Source: [DailyMed: candesartan cilexetil prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=904b357e-97bf-475e-90a5-f0449f2a428e), label version 2021-05-12; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-candesartan_cilexetil-1 -->
+
 ## Safety Considerations
 
 - **Disease-level cautions (not from label text):** Relationships recorded for this drug suggest caution in conditions such as impaired renal function, renal artery obstruction, anuria, hypotensive disorder, potassium deficiency, diabetes mellitus, gout, liver disease, hepatic encephalopathy, pancreatitis, gallbladder disease, systemic lupus erythematosus, hyperparathyroidism and hypercalcemia. These must be verified against the official package insert.
@@ -117,11 +132,12 @@ The prediction is supported only by the TxGNN score, with no trials or publicati
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report, but t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Atacand (candesartan cilexetil) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=94a59260-d2b6-464a-b5b9-bbc599e57e10) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Metabolism and Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: candesartan cilexetil prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=904b357e-97bf-475e-90a5-f0449f2a428e) |
 
 <!-- review:end log -->
 

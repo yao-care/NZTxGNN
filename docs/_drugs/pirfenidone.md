@@ -96,6 +96,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-pirfenidone-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for pirfenidone. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "After single oral-dose administration of 801 mg pirfenidone (three 267 mg capsules), the maximum observed plasma concentration (C max ) was achieved between 30 minutes and 4 hours (median time of 0.5 hours). Food decreased the rate and extent of absorption." |
+| Distribution | "Pirfenidone binds to human plasma proteins, primarily to serum albumin, in a concentration- independent manner over the range of concentrations observed in clinical trials. The overall mean binding was 58% at concentrations observed in clinical studies (1 to 10 mcg/mL)." |
+| Metabolism | "In vitro profiling studies in hepatocytes and liver microsomes have shown that pirfenidone is primarily metabolized in the liver by CYP1A2 and multiple other CYPs (CYP2C9, 2C19, 2D6, and 2E1). Oral administration of pirfenidone tablets results in the formation of four metabolites." |
+| Elimination | "The mean terminal half-life is approximately 3 hours in healthy subjects. Pirfenidone is excreted predominantly as metabolite 5-carboxy-pirfenidone, mainly in the urine (approximately 80% of the dose)." |
+
+Source: [DailyMed: pirfenidone prescribing information, Micro Labs Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1abc06c7-6a45-4a0b-b2da-c228aaa137ed), label version 2025-06-04; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-pirfenidone-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were identified in the interaction database. The 20 reviewed here are all rated Moderate. They include:
@@ -137,6 +154,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "Clarification of the New Zealand licence status, given that both licences are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Esbriet (pirfenidone) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2e8c3537-36d7-4de5-9b5c-7a624b9a9e6e) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: pirfenidone prescribing information, Micro Labs Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1abc06c7-6a45-4a0b-b2da-c228aaa137ed) |
 
 <!-- review:end log -->
 

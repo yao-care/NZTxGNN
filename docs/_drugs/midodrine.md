@@ -111,6 +111,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-midodrine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for midodrine (listed in the United States as midodrine hydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Metabolism and Excretion | "Thorough metabolic studies have not been conducted, but it appears that deglycination of midodrine to desglymidodrine takes place in many tissues, and both compounds are metabolized in part by the liver. Neither midodrine nor desglymidodrine is a substrate for monoamine oxidase." |
+
+Source: [DailyMed: midodrine hydrochloride prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=66bccee4-b466-4fe9-89d6-8c9eaaa92413), label version 2026-10-27; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-midodrine-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (knowledge-graph based, not label text):** The knowledge graph links midodrine to contraindications in phaeochromocytoma (including adrenal and sympathetic paraganglioma), thyrotoxicosis, hyperthyroidism, Graves disease, and several cancers (duodenum, small intestine, heart, adrenal gland).
@@ -153,6 +167,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Both authorizations are cancelled, so availability in New Zealand may be a practical constraint" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "since both licences are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: midodrine hydrochloride prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5a6705af-bb72-4edb-863a-93a351bd6dba) |
+| 2026-12-24 | Pharmacokinetics section added (Metabolism and Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: midodrine hydrochloride prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=66bccee4-b466-4fe9-89d6-8c9eaaa92413) |
 
 <!-- review:end log -->
 

@@ -82,6 +82,31 @@ The data include 29 trials. The most relevant ones are listed below (up to 10, p
 
 Several of these are regimen-level trials, so they show doxorubicin as part of an effective combination rather than isolating its own contribution. Some of the larger trials (for example the EURO-E.W.I.N.G.99 and EICESS 92 studies) did not have a relevance grade assigned in the compiled data.
 
+<!-- review:begin nz-ct-20261224-doxorubicin-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name doxorubicin and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| Ewing sarcoma | [NCT01231906](https://clinicaltrials.gov/study/NCT01231906) | Phase 3 | Completed | 642 | 2010-11-24 | 2025-12-31 |
+| Ewing sarcoma | [NCT02306161](https://clinicaltrials.gov/study/NCT02306161) | Phase 3 | Active Not Recruiting | 312 | 2014-12-12 | 2027-09-16 |
+| Ewing sarcoma | [NCT06820957](https://clinicaltrials.gov/study/NCT06820957) | Phase 2/3 | Terminated | 2 | 2025-11-10 | 2026-09-22 |
+| Ewing sarcoma | [NCT00334867](https://clinicaltrials.gov/study/NCT00334867) | Phase 3 | Withdrawn | – | 2005-12 | – |
+| Ewing sarcoma | [NCT01095926](https://clinicaltrials.gov/study/NCT01095926) | Phase 2 | Completed | 101 | 2010-05 | 2013-05 |
+| Ewing sarcoma | [NCT00038142](https://clinicaltrials.gov/study/NCT00038142) | Phase 2 | Terminated | 46 | 1997-11 | 2016-03 |
+| Ewing sarcoma | [NCT00949325](https://clinicaltrials.gov/study/NCT00949325) | Phase 1/2 | Completed | 24 | 2009-09 | 2012-09 |
+| Ewing sarcoma | [NCT00002601](https://clinicaltrials.gov/study/NCT00002601) | Phase 2 | Completed | 13 | 1994-09 | 2014-09 |
+| Ewing sarcoma | [NCT00544778](https://clinicaltrials.gov/study/NCT00544778) | Phase 2 | Terminated | 7 | 2001-08 | – |
+| Ewing sarcoma | [NCT01313884](https://clinicaltrials.gov/study/NCT01313884) | Phase 2 | Terminated | 3 | 2011-05 | 2014-07 |
+| Ewing sarcoma | [NCT00002466](https://clinicaltrials.gov/study/NCT00002466) | Phase 2 | Completed | N/A | 1990-05 | 2005-05 |
+| Ewing sarcoma | [NCT00003667](https://clinicaltrials.gov/study/NCT00003667) | Phase 2 | Completed | N/A | 1998-09 | 2000-08 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 12 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-doxorubicin-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -134,6 +159,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Handling Protection | Must follow cytotoxic drug handling regulations |
 
 Dexrazoxane has been studied as a cardioprotectant in Ewing sarcoma regimens containing doxorubicin.
+
+<!-- review:begin nz-pk-20261224-doxorubicin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for doxorubicin (listed in the United States as doxorubicin hydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "Steady-state distribution volume ranges from 809 to 1214 L/m 2. Binding of doxorubicin and its major metabolite, doxorubicinol, to plasma proteins is about 75% and is independent of plasma concentration of doxorubicin up to 1.1 mcg/mL." |
+| Metabolism | "Enzymatic reduction at the 7 position and cleavage of the daunosamine sugar yields aglycones which are accompanied by free radical formation, the local production of which may contribute to the cardiotoxic activity of doxorubicin hydrochloride. Disposition of doxorubicinol in patients is formation rate limited, with the terminal half-life of doxorubicinol being similar to doxorubicin." |
+| Excretion | "Plasma clearance is in the range 324 to 809 mL/min/m 2 and is predominately by metabolism and biliary excretion. Approximately 40% of the dose appears in the bile in 5 days, while only 5 to 12% of the drug and its metabolites appear in the urine during the same time period." |
+
+Source: [DailyMed: doxorubicin hydrochloride prescribing information, Mylan Institutional LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f71f79a-4f14-472d-b982-e28c3ce8f972), label version 2022-07-01; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-doxorubicin-1 -->
 
 ## Safety Considerations
 
@@ -197,6 +238,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "and no doxorubicin product is currently licensed in New Zealand" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "although the drug is marketed, with 7 valid licences of 7" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism of action data from the drug database is not available, so this description is based on the mechanistic rationale compiled for the report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Oxderys (doxorubicin hydrochloride) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f280fb2e-5070-46e1-a4ed-ba191359cedd) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: doxorubicin hydrochloride prescribing information, Mylan Institutional LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f71f79a-4f14-472d-b982-e28c3ce8f972) |
+| 2026-12-24 | Registered trials for the predicted indications listed (12 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

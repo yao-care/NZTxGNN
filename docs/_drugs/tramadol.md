@@ -97,6 +97,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-tramadol-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for tramadol (listed in the United States as tramadol hydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "In healthy subjects, the bioavailability of a tramadol hydrochloride extended-release 200 mg tablet administered once daily relative to a 50 mg immediate-release (IR) tablet (tramadol hydrochloride) administered every six hours was approximately 85 to 90%." |
+| Distribution | "The volume of distribution of tramadol was 2.6 and 2.9 L/kg in male and female subjects, respectively, following a 100-mg intravenous dose. The binding of tramadol to human plasma proteins is approximately 20% and binding also appears to be independent of concentration up to 10 mcg/mL." |
+| Elimination | "Tramadol is eliminated primarily through metabolism by the liver and the metabolites are eliminated primarily by the kidneys. The mean terminal plasma elimination half-lives of racemic tramadol and racemic M1 after administration of tramadol hydrochloride extended-release tablets are approximately 7.9 and 8.8 hours, respectively." |
+| Metabolism | "Tramadol is extensively metabolized after oral administration. The metabolic pathways appear to be N – demethylation (mediated by CYP3A4 and CYP2D6), O – demethylation (mediated by CYP2D6) and glucuronidation or sulfation in the liver." |
+| Excretion | "Approximately 30% of the dose is excreted in the urine as unchanged drug, whereas 60% of the dose is excreted as metabolites. The remainder is excreted either as unidentified or as unextractable metabolites." |
+
+Source: [DailyMed: tramadol hydrochloride prescribing information, NuCare Pharmaceuticals,Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=93c9c960-afbf-6d3d-e053-2995a90a8d15), label version 2024-07-15; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-tramadol-1 -->
+
 ## Safety Considerations
 
 - **Disease contraindications from the knowledge graph** (drug-disease contraindication links, not label text): hypertension, liver failure, liver disease, cirrhosis, gallbladder disease, epilepsy, anxiety disorder, neurotic disorder, dysthymic disorder, diabetes mellitus, diabetic ketoacidosis, substance abuse/dependence, substance-related disorder, hyperlipidemia, familial hyperlipidemia, respiratory failure, paracetamol poisoning, serotonin syndrome, pseudotumor cerebri, intracranial hypertension, alcohol withdrawal, Wernicke-Korsakoff syndrome, substance withdrawal syndrome, and central nervous system infectious disorders.
@@ -143,6 +161,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "all 7 New Zealand licences are currently valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "and the drug is marketed with 7 valid New Zealand licences out of 7" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tramadol Hydrochloride Extended-Release (tramadol hydrochloride) prescribing information, Trigen Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c0bc7218-3fd0-4646-96f4-25355fc84aa9) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: tramadol hydrochloride prescribing information, NuCare Pharmaceuticals,Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=93c9c960-afbf-6d3d-e053-2995a90a8d15) |
 
 <!-- review:end log -->
 

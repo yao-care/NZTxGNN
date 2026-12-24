@@ -81,6 +81,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-hydroxocobalamin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for hydroxocobalamin. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "The volume of distribution at steady state (V ss ) for both free and total cobalamins-(III) showed no apparent relationship to dose. The V ss ranged from 280.7 to 349.5 L for free cobalamins-(III), and from 21.8 to 25.6 L for total cobalamins-(III)." |
+| Elimination | "The mean total amount of cobalamins-(III) excreted in urine during the collection period of 72 hours was about 60% of a 5 g dose and about 50% of a 10 g dose of hydroxocobalamin. Overall, the total urinary excretion was calculated to be at least 60 to 70% of the administered dose." |
+| Metabolism | "Hydroxocobalamin does not undergo metabolism." |
+| Excretion | "Hydroxocobalamin is mainly excreted in urine. In cyanide poisoning victims, hydroxocobalamin binds to cyanide to form cyanocobalamin, which is mainly excreted in urine." |
+
+Source: [DailyMed: Cyanokit (hydroxocobalamin) prescribing information, BTG INTERNATIONAL INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d56fcc8d-bd64-46ab-b0c0-2124bd745a6b), label version 2023-04-27; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-hydroxocobalamin-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (knowledge-graph based, not from label text)**: Hypertensive disorder and hypertension are listed as contraindicated conditions. This is relevant to the speculative NO-scavenging mechanism, which could raise blood pressure.
@@ -125,6 +142,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-10-31 | Removed: "Confirmation of a currently available formulation and route in New Zealand, since the only licence is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "The New Zealand authorization has also been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cyanokit (hydroxocobalamin) prescribing information, BTG INTERNATIONAL INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d56fcc8d-bd64-46ab-b0c0-2124bd745a6b) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Cyanokit (hydroxocobalamin) prescribing information, BTG INTERNATIONAL INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d56fcc8d-bd64-46ab-b0c0-2124bd745a6b) |
 
 <!-- review:end log -->
 

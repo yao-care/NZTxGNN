@@ -109,6 +109,23 @@ All locally listed products are inhaled aerosols; no topical skin formulation ap
 
 ---
 
+<!-- review:begin nz-pk-20261224-beclomethasone_dipropionate-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for beclomethasone dipropionate. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following intranasal administration, most of the beclomethasone dipropionate undergoes extensive conversion to its active metabolite, beclomethasone-17-monopropionate, during absorption. Plasma concentrations of beclomethasone dipropionate and beclomethasone-17-monopropionate have been measured with QNASL Nasal Aerosol in 2 adult and/or adolescent clinical trials and 1 pediatric clinical trial." |
+| Distribution | "The in vitro protein binding for beclomethasone-17-monopropionate was reported to be 94% to 96% over the concentration range of 1000 to 5000 pg/mL. The volume of distribution at steady state for beclomethasone dipropionate is moderate (20 L) but more extensive for beclomethasone-17-monopropionate (424 L)." |
+| Metabolism | "Beclomethasone dipropionate undergoes extensive first-pass metabolism, forming three metabolites via CYP3A4, beclomethasone-17-monopropionate, beclomethasone-21-monopropionate, and beclomethasone. Beclomethasone-17-monopropionate is the major and most active metabolite." |
+| Elimination | "The major route of elimination of inhaled beclomethasone dipropionate appears to be via metabolism. More than 90% of inhaled beclomethasone dipropionate is found as beclomethasone-17-monopropionate in the systemic circulation." |
+
+Source: [DailyMed: Qnasl (beclomethasone dipropionate) prescribing information, Teva Respiratory, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4b8d8e84-b5d2-4e56-97ec-4f72971465c5), label version 2020-02-29; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-beclomethasone_dipropionate-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 49 interactions were recorded. Notable ones include:
@@ -139,11 +156,12 @@ The TxGNN score is high (0.9941), and the glucocorticoid mechanism is plausible 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Qnasl (beclomethasone dipropionate) prescribing information, Teva Respiratory, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4b8d8e84-b5d2-4e56-97ec-4f72971465c5) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Qnasl (beclomethasone dipropionate) prescribing information, Teva Respiratory, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4b8d8e84-b5d2-4e56-97ec-4f72971465c5) |
 
 <!-- review:end log -->
 

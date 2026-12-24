@@ -81,6 +81,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-acarbose-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for acarbose. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "In a study of 6 healthy men, less than 2% of an oral dose of acarbose was absorbed as active drug, while approximately 35% of total radioactivity from a 14 C-labeled oral dose was absorbed. An average of 51% of an oral dose was excreted in the feces as unabsorbed drug-related radioactivity within 96 hours of ingestion." |
+| Metabolism | "Acarbose is metabolized exclusively within the gastrointestinal tract, principally by intestinal bacteria, but also by digestive enzymes. A fraction of these metabolites (approximately 34% of the dose) was absorbed and subsequently excreted in the urine." |
+| Excretion | "The fraction of acarbose that is absorbed as intact drug is almost completely excreted by the kidneys. When acarbose was given intravenously, 89% of the dose was recovered in the urine as active drug within 48 hours." |
+
+Source: [DailyMed: acarbose prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1ba7a072-03b0-41f2-be7a-101145bdef3a), label version 2026-08-11; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-acarbose-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction query returned 100 records. Examples at moderate level include acetazolamide, salbutamol, aloe vera leaf, alpelisib, amprenavir, aripiprazole, asenapine, atazanavir, bedaquiline, bendroflumethiazide and betamethasone. Minor-level examples include albiglutide, alclometasone (topical), lipoic acid and amcinonide.
@@ -104,11 +120,12 @@ The prediction has no supporting trials or publications, and no plausible mechan
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: acarbose prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1ba7a072-03b0-41f2-be7a-101145bdef3a) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: acarbose prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1ba7a072-03b0-41f2-be7a-101145bdef3a) |
 
 <!-- review:end log -->
 

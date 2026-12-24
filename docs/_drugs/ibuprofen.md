@@ -101,6 +101,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-ibuprofen-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for ibuprofen. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "The ibuprofen in Ibuprofen tablets is rapidly absorbed. Peak serum ibuprofen levels are generally attained one to two hours after administration. With single doses up to 800 mg, a linear relationship exists between amount of drug administered and the integrated area under the serum drug concentration vs time curve. Above 800 mg, however, the area under the curve increases less than proportional to increases in dose." |
+
+Source: [DailyMed: ibuprofen prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0fa4cd66-66ad-4ec9-b38c-6b5840df39df), label version 2026-10-22; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-ibuprofen-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (from the knowledge graph, not label text)**: Hypertension, liver failure and liver disease, kidney disease, epilepsy, COPD, thrombocytopenia, peptic ulcer disease, inflammatory bowel disease, systemic lupus erythematosus, diabetes mellitus and diabetic ketoacidosis, blood coagulation disorders, stroke and cerebrovascular disorders, cerebral infarction, myocardial infarction, hypothyroidism, potassium deficiency, benign prostatic hyperplasia, hypotensive disorder, gallbladder disease and substance abuse/dependence.
@@ -138,6 +152,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "All three authorizations are valid, so valid ibuprofen products are currently registered and marketed in the data compiled for this report" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: ibuprofen prescribing information, NuCare Pharmaceuticals,Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=141b7964-cce6-74e4-e063-6294a90af746) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: ibuprofen prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0fa4cd66-66ad-4ec9-b38c-6b5840df39df) |
 
 <!-- review:end log -->
 

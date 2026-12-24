@@ -71,6 +71,25 @@ The manic bipolar affective disorder prediction also has a plausible link (share
 | [NCT05632133](https://clinicaltrials.gov/study/NCT05632133) | Phase 3 | Completed | 200 | Pilot study of lacosamide 50 mg twice daily plus ibuprofen vs ibuprofen alone; serum CGRP measured before and after 3 months (biomarker-oriented) |
 | [NCT00440518](https://clinicaltrials.gov/study/NCT00440518) | Phase 2 | Completed | 218 | Multicenter, randomized, double-blind, placebo-controlled trial of lacosamide 100 and 300 mg/day for migraine prophylaxis; outcomes not provided |
 
+<!-- review:begin nz-ct-20261224-lacosamide-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name lacosamide and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| migraine disorder | [NCT05851781](https://clinicaltrials.gov/study/NCT05851781) | Phase 3 | Completed | 600 | 2022-06-01 | 2023-08-30 |
+| migraine disorder | [NCT06243692](https://clinicaltrials.gov/study/NCT06243692) | Phase 3 | Unknown | 600 | 2024-02-01 | 2025-02-25 |
+| migraine disorder | [NCT05632133](https://clinicaltrials.gov/study/NCT05632133) | Phase 3 | Completed | 200 | 2022-06-01 | 2023-08-10 |
+| migraine disorder | [NCT00440518](https://clinicaltrials.gov/study/NCT00440518) | Phase 2 | Completed | 218 | 2007-02 | 2008-07 |
+| myofascial pain syndrome | [NCT00401830](https://clinicaltrials.gov/study/NCT00401830) | Phase 2 | Completed | 159 | 2006-10 | 2008-02 |
+| obsessive-compulsive disorder | [NCT03271528](https://clinicaltrials.gov/study/NCT03271528) | Phase 1 | Completed | 66 | 2018-04-15 | 2020-08-31 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 6 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-lacosamide-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -106,6 +125,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-lacosamide-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for lacosamide. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption and Bioavailability | "Lacosamide is completely absorbed after oral administration. The oral bioavailability of lacosamide tablets is approximately 100%." |
+| Distribution | "The volume of distribution is approximately 0.6 L/kg and thus close to the volume of total body water. Lacosamide is less than 15% bound to plasma proteins." |
+| Metabolism and Elimination | "Lacosamide is primarily eliminated from the systemic circulation by renal excretion and biotransformation. After oral and intravenous administration of 100 mg [14C]-lacosamide approximately 95% of radioactivity administered was recovered in the urine and less than 0.5% in the feces." |
+
+Source: [DailyMed: lacosamide prescribing information, Kanchan Healthcare Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=41f02424-231d-4039-a122-df4b49dc9998), label version 2026-01-29; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-lacosamide-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 25 interactions were identified. Major interactions include dolasetron, ceritinib and siponimod. Moderate interactions include clarithromycin, ethanol, cobicistat, chloroquine, hydroxychloroquine, mefloquine, lidocaine, ketoconazole, pasireotide, alectinib, brigatinib, crizotinib, fingolimod, idelalisib, imatinib, ozanimod and sunitinib. Many of these relate to cardiac conduction effects.
@@ -138,6 +173,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "A sixth licence (2378388, Vimpat Tab 100 mg) is also valid. All 6 licences are currently valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data were not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lacosamide Oral Solution (lacosamide) prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5b10986e-0809-b6d1-e063-6394a90a5738) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption and Bioavailability, Distribution, Metabolism and Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: lacosamide prescribing information, Kanchan Healthcare Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=41f02424-231d-4039-a122-df4b49dc9998) |
+| 2026-12-24 | Registered trials for the predicted indications listed (6 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

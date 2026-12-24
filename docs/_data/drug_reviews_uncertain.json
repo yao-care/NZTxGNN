@@ -1452,6 +1452,1590 @@
     "ChEMBL drug mechanism"
    ],
    "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'zuclopenthixol' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'zuclopenthixol'"
+  },
+  {
+   "file": "acetaminophen.md",
+   "drug": "acetaminophen",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'acetaminophen' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "acetazolamide.md",
+   "drug": "acetazolamide",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'acetazolamide' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "acetic_acid.md",
+   "drug": "acetic_acid",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'acetic acid' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "acetylsalicylic_acid.md",
+   "drug": "acetylsalicylic_acid",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'acetylsalicylic acid' / 'aspirin' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "alfacalcidol.md",
+   "drug": "alfacalcidol",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'alfacalcidol' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "allantoin.md",
+   "drug": "allantoin",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'allantoin' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "amiloride.md",
+   "drug": "amiloride",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'amiloride' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "amorolfine.md",
+   "drug": "amorolfine",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'amorolfine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "amsacrine.md",
+   "drug": "amsacrine",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'amsacrine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "arginine.md",
+   "drug": "arginine",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'arginine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "azathioprine.md",
+   "drug": "azathioprine",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'azathioprine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "benzatropine.md",
+   "drug": "benzatropine",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'benzatropine' / 'benztropine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "benzbromarone.md",
+   "drug": "benzbromarone",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'benzbromarone' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "benzydamine_hydrochloride.md",
+   "drug": "benzydamine_hydrochloride",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'benzydamine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "bumetanide.md",
+   "drug": "bumetanide",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "the 12.3 Pharmacokinetics section of the selected US label has no quotable absorption, distribution, metabolism or excretion text (section headings not found or the text is not pharmacokinetic)"
+  },
+  {
+   "file": "carbimazole.md",
+   "drug": "carbimazole",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'carbimazole' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "carboplatin.md",
+   "drug": "carboplatin",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "the 12.3 Pharmacokinetics section of the selected US label has no quotable absorption, distribution, metabolism or excretion text (section headings not found or the text is not pharmacokinetic)"
+  },
+  {
+   "file": "cefuroxime.md",
+   "drug": "cefuroxime",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'cefuroxime' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "chloramphenicol.md",
+   "drug": "chloramphenicol",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'chloramphenicol' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "chlorpromazine.md",
+   "drug": "chlorpromazine",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'chlorpromazine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "cholecalciferol.md",
+   "drug": "cholecalciferol",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'cholecalciferol' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "cinchocaine.md",
+   "drug": "cinchocaine",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'cinchocaine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "clavulanic_acid.md",
+   "drug": "clavulanic_acid",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'clavulanic acid' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "clobetasone_butyrate.md",
+   "drug": "clobetasone_butyrate",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'clobetasone' / 'clobetasone butyrate' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "clotrimazole.md",
+   "drug": "clotrimazole",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'clotrimazole' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "cyclizine.md",
+   "drug": "cyclizine",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'cyclizine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "cyclopentolate.md",
+   "drug": "cyclopentolate",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'cyclopentolate' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "cycloserine.md",
+   "drug": "cycloserine",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'cycloserine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "cyproterone_acetate.md",
+   "drug": "cyproterone_acetate",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'cyproterone' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "cytarabine.md",
+   "drug": "cytarabine",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'cytarabine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "dacarbazine.md",
+   "drug": "dacarbazine",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'dacarbazine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "dantrolene.md",
+   "drug": "dantrolene",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'dantrolene' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "desogestrel.md",
+   "drug": "desogestrel",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'desogestrel' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "diazoxide.md",
+   "drug": "diazoxide",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'diazoxide' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "dihydrocodeine.md",
+   "drug": "dihydrocodeine",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'dihydrocodeine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "docusate.md",
+   "drug": "docusate",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'docusate' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "domperidone.md",
+   "drug": "domperidone",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'domperidone' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "droperidol.md",
+   "drug": "droperidol",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'droperidol' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "ergometrine_maleate.md",
+   "drug": "ergometrine_maleate",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'ergometrine' / 'ergonovine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "erythromycin.md",
+   "drug": "erythromycin",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'erythromycin' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "ethambutol.md",
+   "drug": "ethambutol",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'ethambutol' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "ethinylestradiol.md",
+   "drug": "ethinylestradiol",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'ethinylestradiol' / 'ethinyl estradiol' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "ethosuximide.md",
+   "drug": "ethosuximide",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'ethosuximide' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "ferrous_fumarate.md",
+   "drug": "ferrous_fumarate",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'ferrous' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "ferrous_sulfate_anhydrous.md",
+   "drug": "ferrous_sulfate_anhydrous",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'ferrous' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "fexofenadine.md",
+   "drug": "fexofenadine",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'fexofenadine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "flecainide.md",
+   "drug": "flecainide",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'flecainide' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "flucloxacillin.md",
+   "drug": "flucloxacillin",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'flucloxacillin' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "fludrocortisone_acetate.md",
+   "drug": "fludrocortisone_acetate",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'fludrocortisone' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "fluorometholone.md",
+   "drug": "fluorometholone",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'fluorometholone' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "flupentixol.md",
+   "drug": "flupentixol",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'flupentixol' / 'flupenthixol' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "framycetin.md",
+   "drug": "framycetin",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'framycetin' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "glatiramer_acetate.md",
+   "drug": "glatiramer_acetate",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "the 12.3 Pharmacokinetics section of the selected US label has no quotable absorption, distribution, metabolism or excretion text (section headings not found or the text is not pharmacokinetic)"
+  },
+  {
+   "file": "glecaprevir.md",
+   "drug": "glecaprevir",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'glecaprevir' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "glycerin.md",
+   "drug": "glycerin",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'glycerin' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "imipramine.md",
+   "drug": "imipramine",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'imipramine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "indacaterol.md",
+   "drug": "indacaterol",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'indacaterol' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "iron.md",
+   "drug": "iron",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'iron' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "isoleucine.md",
+   "drug": "isoleucine",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'isoleucine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "isoniazid.md",
+   "drug": "isoniazid",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'isoniazid' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "lactulose.md",
+   "drug": "lactulose",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'lactulose' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "ledipasvir.md",
+   "drug": "ledipasvir",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'ledipasvir' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "lenvatinib.md",
+   "drug": "lenvatinib",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'lenvatinib' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "levocabastine.md",
+   "drug": "levocabastine",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'levocabastine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "levothyroxine.md",
+   "drug": "levothyroxine",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "the 12.3 Pharmacokinetics section of the selected US label has no quotable absorption, distribution, metabolism or excretion text (section headings not found or the text is not pharmacokinetic)"
+  },
+  {
+   "file": "loperamide.md",
+   "drug": "loperamide",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'loperamide' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "lopinavir.md",
+   "drug": "lopinavir",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'lopinavir' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "magnesium_hydroxide.md",
+   "drug": "magnesium_hydroxide",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'hydroxide' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "methenamine.md",
+   "drug": "methenamine",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'methenamine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "methionine.md",
+   "drug": "methionine",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'methionine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "methylprednisolone.md",
+   "drug": "methylprednisolone",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'methylprednisolone' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "metolazone.md",
+   "drug": "metolazone",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'metolazone' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "miconazole.md",
+   "drug": "miconazole",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'miconazole' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "minoxidil.md",
+   "drug": "minoxidil",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'minoxidil' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "moclobemide.md",
+   "drug": "moclobemide",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'moclobemide' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "nadolol.md",
+   "drug": "nadolol",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'nadolol' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "naphazoline_hydrochloride.md",
+   "drug": "naphazoline_hydrochloride",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'naphazoline' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "natamycin.md",
+   "drug": "natamycin",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'natamycin' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "nefopam_hydrochloride.md",
+   "drug": "nefopam_hydrochloride",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'nefopam' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "nicorandil.md",
+   "drug": "nicorandil",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'nicorandil' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "norfloxacin.md",
+   "drug": "norfloxacin",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'norfloxacin' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "nortriptyline.md",
+   "drug": "nortriptyline",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'nortriptyline' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "olodaterol.md",
+   "drug": "olodaterol",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'olodaterol' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "orphenadrine.md",
+   "drug": "orphenadrine",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'orphenadrine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "palivizumab.md",
+   "drug": "palivizumab",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'palivizumab' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "papaverine.md",
+   "drug": "papaverine",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'papaverine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "paromomycin.md",
+   "drug": "paromomycin",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'paromomycin' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "perhexiline_maleate.md",
+   "drug": "perhexiline_maleate",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'perhexiline' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "periciazine.md",
+   "drug": "periciazine",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'periciazine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "perindopril.md",
+   "drug": "perindopril",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'perindopril' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "phenol.md",
+   "drug": "phenol",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'phenol' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "phenoxybenzamine.md",
+   "drug": "phenoxybenzamine",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'phenoxybenzamine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "phenoxymethylpenicillin.md",
+   "drug": "phenoxymethylpenicillin",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'phenoxymethylpenicillin' / 'penicillin v' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "phenylalanine.md",
+   "drug": "phenylalanine",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'phenylalanine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "pibrentasvir.md",
+   "drug": "pibrentasvir",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'pibrentasvir' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "polyethylene_glycol.md",
+   "drug": "polyethylene_glycol",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'polyethylene glycol' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "polymyxin_b.md",
+   "drug": "polymyxin_b",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'polymyxin b' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "potassium_citrate.md",
+   "drug": "potassium_citrate",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'potassium citrate' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "primidone.md",
+   "drug": "primidone",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'primidone' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "probenecid.md",
+   "drug": "probenecid",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'probenecid' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "prochlorperazine.md",
+   "drug": "prochlorperazine",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'prochlorperazine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "procyclidine.md",
+   "drug": "procyclidine",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'procyclidine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "propylene_glycol.md",
+   "drug": "propylene_glycol",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'propylene glycol' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "propylthiouracil.md",
+   "drug": "propylthiouracil",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'propylthiouracil' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "pyrazinamide.md",
+   "drug": "pyrazinamide",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'pyrazinamide' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "remdesivir.md",
+   "drug": "remdesivir",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "the 12.3 Pharmacokinetics section of the selected US label has no quotable absorption, distribution, metabolism or excretion text (section headings not found or the text is not pharmacokinetic)"
+  },
+  {
+   "file": "roxithromycin.md",
+   "drug": "roxithromycin",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'roxithromycin' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "saccharin.md",
+   "drug": "saccharin",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'saccharin' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "sacubitril.md",
+   "drug": "sacubitril",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'sacubitril' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "salicylic_acid.md",
+   "drug": "salicylic_acid",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'salicylic acid' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "sennosides.md",
+   "drug": "sennosides",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'sennosides' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "sodium_citrate.md",
+   "drug": "sodium_citrate",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'sodium citrate' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "sucralfate.md",
+   "drug": "sucralfate",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'sucralfate' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "sulfadiazine.md",
+   "drug": "sulfadiazine",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'sulfadiazine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "taliglucerase_alfa.md",
+   "drug": "taliglucerase_alfa",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "the 12.3 Pharmacokinetics section of the selected US label has no quotable absorption, distribution, metabolism or excretion text (section headings not found or the text is not pharmacokinetic)"
+  },
+  {
+   "file": "tenoxicam.md",
+   "drug": "tenoxicam",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'tenoxicam' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "tetracycline.md",
+   "drug": "tetracycline",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'tetracycline' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "tezacaftor.md",
+   "drug": "tezacaftor",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'tezacaftor' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "thiamine_hydrochloride.md",
+   "drug": "thiamine_hydrochloride",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'thiamine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "threonine.md",
+   "drug": "threonine",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'threonine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "tranylcypromine.md",
+   "drug": "tranylcypromine",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'tranylcypromine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "trastuzumab_emtansine.md",
+   "drug": "trastuzumab_emtansine",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'trastuzumab emtansine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "trimethoprim.md",
+   "drug": "trimethoprim",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'trimethoprim' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "tropicamide.md",
+   "drug": "tropicamide",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'tropicamide' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "tyrosine.md",
+   "drug": "tyrosine",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'tyrosine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "ursodeoxycholic_acid.md",
+   "drug": "ursodeoxycholic_acid",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'ursodeoxycholic acid' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "valine.md",
+   "drug": "valine",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'valine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "vilanterol.md",
+   "drug": "vilanterol",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'vilanterol' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "vildagliptin.md",
+   "drug": "vildagliptin",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'vildagliptin' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "vinblastine.md",
+   "drug": "vinblastine",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'vinblastine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "vincristine.md",
+   "drug": "vincristine",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'vincristine' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "zuclopenthixol.md",
+   "drug": "zuclopenthixol",
+   "source": "pharmacokinetics",
+   "status": "open",
+   "added": "2026-12-24",
+   "issue": "No pharmacokinetics section could be sourced for this page",
+   "searched": [
+    "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
+   ],
+   "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'zuclopenthixol' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
   }
  ]
 }

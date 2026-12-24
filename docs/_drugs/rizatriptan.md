@@ -99,6 +99,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-rizatriptan-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for rizatriptan. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Rizatriptan is completely absorbed following oral administration. The mean oral absolute bioavailability of the rizatriptan benzoate tablet is about 45%, and mean peak plasma concentrations (C max ) are reached in approximately 1 to 1.5 hours (T max )." |
+| Distribution | "The mean volume of distribution is approximately 140 liters in male subjects and 110 liters in female subjects. Rizatriptan is minimally bound (14%) to plasma proteins." |
+| Metabolism | "The primary route of rizatriptan metabolism is via oxidative deamination by monoamine oxidase-A (MAO-A) to the indole acetic acid metabolite, which is not active at the 5-HT 1B/1D receptor. N-monodesmethyl-rizatriptan, a metabolite with activity similar to that of parent compound at the 5-HT 1B/1D receptor, is formed to a minor degree." |
+| Elimination | "The total radioactivity of the administered dose recovered over 120 hours in urine and feces was 82% and 12%, respectively, following a single 10-mg oral administration of 14 C-rizatriptan. Following oral administration of 14 C-rizatriptan, rizatriptan accounted for about 17% of circulating plasma radioactivity." |
+
+Source: [DailyMed: rizatriptan prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f000d96c-42a0-4aac-96ca-8cef289979ce), label version 2025-11-26; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-rizatriptan-1 -->
+
 ## Safety Considerations
 
 - **Contraindications flagged in the knowledge graph** (these come from drug-disease links, not from label text): hypertension, liver disease, gallbladder disease, stroke and cerebrovascular disorders, cerebral infarction, myocardial infarction, coronary artery disease, myocardial ischaemia, Prinzmetal angina, peripheral vascular disease, chronic kidney disease and end-stage renal failure, hemoglobinopathy, and familial or sporadic hemiplegic migraine. The cardiovascular and cerebrovascular entries and the hemiplegic migraine entry are particularly relevant to a brainstem aura indication.
@@ -135,6 +152,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "The only New Zealand authorization has been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: rizatriptan prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f000d96c-42a0-4aac-96ca-8cef289979ce) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: rizatriptan prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f000d96c-42a0-4aac-96ca-8cef289979ce) |
 
 <!-- review:end log -->
 

@@ -64,6 +64,21 @@ The predicted disease entry is marked "obsolete", which suggests a legacy ontolo
 
 Currently no related clinical trials registered.
 
+<!-- review:begin nz-ct-20261224-calcitriol-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name calcitriol and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| hereditary hypophosphatemic rickets | [NCT03820518](https://clinicaltrials.gov/study/NCT03820518) | Phase 4 | Unknown | 100 | 2017-01-01 | 2022-12-31 |
+| hereditary hypophosphatemic rickets | [NCT03748966](https://clinicaltrials.gov/study/NCT03748966) | Early Phase 1 | Completed | 16 | 2019-03-28 | 2026-02-26 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 2 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-calcitriol-1 -->
+
 ## Literature Evidence
 
 Currently no related literature available.
@@ -84,6 +99,22 @@ Currently no related literature available.
 Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). These are not Medsafe licences, and Medsafe licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin nz-pk-20261224-calcitriol-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for calcitriol. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Calcitriol is rapidly absorbed from the intestine. Peak serum concentrations (above basal values) were reached within 3 to 6 hours following oral administration of single doses of 0.25 to 1.0 mcg of Calcitriol Oral Solution." |
+| Metabolism | "In vivo and in vitro studies indicate the presence of two pathways of metabolism for calcitriol. The first pathway involves the 24-hydroxylase as the first step in catabolism of calcitriol." |
+| Excretion | "Enterohepatic recycling and biliary excretion of calcitriol occur. The metabolites of calcitriol are excreted primarily in feces." |
+
+Source: [DailyMed: calcitriol prescribing information, Rising Pharma Holdings, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1bd717a4-5fdf-4697-a6b2-9df55c6517bb), label version 2025-04-18; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-calcitriol-1 -->
 
 ## Safety Considerations
 
@@ -116,11 +147,13 @@ The predicted entry is an obsolete term with no clinical trials or publications 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: calcitriol prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=45f78bbe-4bbc-404d-a061-ead3db50908e) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: calcitriol prescribing information, Rising Pharma Holdings, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1bd717a4-5fdf-4697-a6b2-9df55c6517bb) |
+| 2026-12-24 | Registered trials for the predicted indications listed (2 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

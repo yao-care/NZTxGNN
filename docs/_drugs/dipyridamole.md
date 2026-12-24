@@ -106,6 +106,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-dipyridamole-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for dipyridamole. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "and Metabolism Following an oral dose of dipyridamole tablets, the average time to peak concentration is about 75 minutes. The decline in plasma concentration following a dose of dipyridamole tablets fits a two-compartment model. The alpha half-life (the initial decline following peak concentration) is approximately 40 minutes. The beta half-life (the terminal decline in plasma concentration) is approximately 10 hours." |
+
+Source: [DailyMed: dipyridamole prescribing information, Amneal Pharmaceuticals of New York LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a18b2af5-7c4a-4b7f-92c7-8a76e34da373), label version 2026-04-15; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-dipyridamole-1 -->
+
 ## Safety Considerations
 
 - **Conditions listed as contraindications in the underlying relationship data (not label text):** kidney disease, liver disease, gallbladder disease, thrombocytopenia, peptic ulcer disease (including active), hypotensive disorder, gout, hemophilia, acute coronary syndrome, myocardial infarction, coronary thrombosis, anaemia, hemoglobinopathy, thrombocytopenic purpura, gastritis, Reye syndrome, Alzheimer disease, Pick disease, and others. These should be verified against the official package insert.
@@ -140,6 +154,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "One licence is valid, for a single-ingredient product" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: dipyridamole prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=226099e2-70bb-4b9b-bb52-c20fbca2aec5) |
 | 2026-12-01 | "marketed in New Zealand as a modified-release capsule" → appears in the Pharmac Schedule data as a modified-release capsule | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: dipyridamole prescribing information, Amneal Pharmaceuticals of New York LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a18b2af5-7c4a-4b7f-92c7-8a76e34da373) |
 
 <!-- review:end log -->
 

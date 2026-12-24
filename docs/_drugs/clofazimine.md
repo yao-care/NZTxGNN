@@ -89,6 +89,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 This section is omitted because clofazimine is not an antineoplastic drug.
 
+<!-- review:begin nz-pk-20261224-clofazimine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for clofazimine. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Clofazimine absorption ranges from 45% to 62% in leprosy patients." |
+| Elimination | "The mean elimination half-life of clofazimine is approximately 25 days (range 6.5 to 160 days) following repeated oral doses of 50 or 100 mg LAMPRENE in leprosy patients." |
+| Metabolism | "Information on the metabolism of clofazimine is limited. Three clofazimine metabolites were found in urine following repeated oral doses of LAMPRENE." |
+| Excretion | "After a single dose of LAMPRENE 300 mg, elimination of unchanged clofazimine and its metabolites was negligible in a 24-hour urine collection. Part of the ingested drug recovered from the feces may represent excretion via the bile." |
+
+Source: [DailyMed: Lamprene (clofazimine) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2e07448f-f888-4747-80ab-570c1b621250), label version 2026-08-17; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-clofazimine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction screening. Examples:
@@ -115,11 +132,12 @@ The prediction rests on a model score alone. There are no registered trials, and
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lamprene (clofazimine) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2e07448f-f888-4747-80ab-570c1b621250) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Lamprene (clofazimine) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2e07448f-f888-4747-80ab-570c1b621250) |
 
 <!-- review:end log -->
 

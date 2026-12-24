@@ -67,6 +67,20 @@ Neither registered trial studies respiratory malformation as a treatment target.
 | [NCT00005110](https://clinicaltrials.gov/study/NCT00005110) | NA | Suspended | Not reported | Six-month inhaled salmeterol vs albuterol or placebo in cystic fibrosis. This is a different disease. |
 | [NCT01681979](https://clinicaltrials.gov/study/NCT01681979) | Not applicable | Completed | 1 | Asthma treatment in pregnancy and adverse pregnancy outcomes. It does not evaluate malformation as a treatment target. |
 
+<!-- review:begin nz-ct-20261224-salmeterol-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name salmeterol and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| respiratory malformation | [NCT00005110](https://clinicaltrials.gov/study/NCT00005110) | Not applicable | Suspended | N/A | – | – |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-salmeterol-1 -->
+
 ## Literature Evidence
 
 The publications retrieved concern related airway conditions, mostly asthma and COPD, and none studies respiratory malformation.
@@ -103,6 +117,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-salmeterol-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for salmeterol (listed in the United States as salmeterol xinafoate). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "The percentage of salmeterol bound to human plasma proteins averages 96% in vitro over the concentration range of 8 to 7,722 ng of salmeterol base per milliliter, much higher concentrations than those achieved following therapeutic doses of salmeterol." |
+| Metabolism | "Salmeterol base is extensively metabolized by hydroxylation, with subsequent elimination predominantly in the feces. No significant amount of unchanged salmeterol base was detected in either urine or feces." |
+| Elimination | "In 2 healthy adult subjects who received 1 mg of radiolabeled salmeterol (as salmeterol xinafoate) orally, approximately 25% and 60% of the radiolabeled salmeterol was eliminated in urine and feces, respectively, over a period of 7 days. The terminal elimination half-life was about 5.5 hours (1 volunteer only)." |
+
+Source: [DailyMed: Serevent Diskus (salmeterol xinafoate) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=12d9728e-6b5c-4aee-bfb0-745e542ed2e4), label version 2022-10-10; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-salmeterol-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -134,6 +164,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "Both licences are single-ingredient products and both are currently valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Serevent Diskus (salmeterol xinafoate) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=12d9728e-6b5c-4aee-bfb0-745e542ed2e4) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Serevent Diskus (salmeterol xinafoate) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=12d9728e-6b5c-4aee-bfb0-745e542ed2e4) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

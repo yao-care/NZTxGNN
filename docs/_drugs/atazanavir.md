@@ -81,6 +81,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-atazanavir-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for atazanavir. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "Atazanavir is 86% bound to human serum proteins and protein binding is independent of concentration. Atazanavir binds to both alpha-1-acid glycoprotein (AAG) and albumin to a similar extent (89% and 86%, respectively)." |
+| Metabolism | "Atazanavir is extensively metabolized in humans. The major biotransformation pathways of atazanavir in humans consisted of monooxygenation and dioxygenation." |
+| Elimination | "Following a single 400-mg dose of 14 C-atazanavir, 79% and 13% of the total radioactivity was recovered in the feces and urine, respectively. Unchanged drug accounted for approximately 20% and 7% of the administered dose in the feces and urine, respectively." |
+
+Source: [DailyMed: Reyataz (atazanavir) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=165cff62-b284-4a27-a65d-9ec8a5bfcdd8), label version 2026-11-19; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-atazanavir-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 277 interacting drugs were identified. Examples of Major-level interactions include famotidine, ranitidine, rabeprazole, omeprazole (acid-reducing agents), loperamide, triamcinolone and budesonide. Moderate-level examples include acarbose, metformin, pioglitazone, hydrocortisone, aprepitant and calcium carbonate.
@@ -103,11 +119,12 @@ The prediction has no supporting clinical trials or publications, and the target
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Reyataz (atazanavir) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=165cff62-b284-4a27-a65d-9ec8a5bfcdd8) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Reyataz (atazanavir) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=165cff62-b284-4a27-a65d-9ec8a5bfcdd8) |
 
 <!-- review:end log -->
 

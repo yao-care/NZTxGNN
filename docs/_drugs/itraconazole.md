@@ -102,6 +102,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-itraconazole-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for itraconazole. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Elimination | "The terminal half-life of itraconazole following repeated dose administration of TOLSURA ranges between 34 to 42 hours under fed conditions." |
+| Metabolism | "Itraconazole is extensively metabolized by the liver into a large number of metabolites. In vitro studies have shown that CYP3A4 is the major enzyme involved in the metabolism of itraconazole." |
+| Excretion | "Itraconazole is excreted mainly as inactive metabolites in urine (35%) and in feces (54%) within one week of an oral solution dose. Renal excretion of itraconazole and the active metabolite hydroxyitraconazole account for less than 1% of an intravenous dose." |
+
+Source: [DailyMed: Tolsura (itraconazole) prescribing information, Mayne Pharma Commercial LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=306352d1-9d5a-49ad-b72d-893b99546861), label version 2025-04-23; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-itraconazole-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available in the compiled data, so please refer to the package insert for these.
@@ -140,6 +156,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "All three licences are valid, and no approved indication text is recorded for them" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "since 3 of 3 New Zealand licences are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sporanox (itraconazole) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a4d555fa-787c-40fb-bb7d-b0d4f7318fd0) |
+| 2026-12-24 | Pharmacokinetics section added (Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Tolsura (itraconazole) prescribing information, Mayne Pharma Commercial LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=306352d1-9d5a-49ad-b72d-893b99546861) |
 
 <!-- review:end log -->
 

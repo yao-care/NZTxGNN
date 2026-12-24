@@ -85,6 +85,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-mirtazapine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for mirtazapine. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Mirtazapine has an absolute bioavailability of about 50% following oral administration. Peak plasma concentrations of mirtazapine are reached within about 2 hours post dose." |
+| Distribution | "Mirtazapine is approximately 85% bound to plasma proteins over a concentration range of 0.01 to 10 mcg/mL." |
+| Elimination | "Mirtazapine has a half-life of about 20 to 40 hours following oral administration of mirtazapine tablets." |
+| Metabolism | "Mirtazapine is extensively metabolized after oral administration. Major pathways of bio-transformation are demethylation and hydroxylation followed by glucuronide conjugation." |
+| Excretion | "Mirtazapine and its metabolites are eliminated predominantly (75%) via urine with 15% in feces." |
+
+Source: [DailyMed: mirtazapine prescribing information, Camber Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b4b9b66e-87a1-4dbb-9eaf-71221bcb2265), label version 2026-10-01; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-mirtazapine-1 -->
+
 ## Safety Considerations
 
 - **Contraindications / disease associations (knowledge graph, not label text)**: The knowledge graph links mirtazapine to the following conditions as contraindications:
@@ -134,6 +152,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "since both New Zealand licences are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Remeronsoltab (mirtazapine) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98ad1917-a094-44f5-a28f-a64a8cfcd887) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: mirtazapine prescribing information, Camber Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b4b9b66e-87a1-4dbb-9eaf-71221bcb2265) |
 
 <!-- review:end log -->
 

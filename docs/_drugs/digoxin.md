@@ -96,6 +96,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-digoxin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for digoxin. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following oral administration, peak serum concentrations of digoxin occur at 1 to 3 hours. Absorption of digoxin from digoxin tablets has been demonstrated to be 60% to 80% complete compared to an identical intravenous dose of digoxin (absolute bioavailability) or digoxin solution in capsules (relative bioavailability)." |
+| Distribution | "Following drug administration, a 6- to 8-hour tissue distribution phase is observed. This is followed by a much more gradual decline in the serum concentration of the drug, which is dependent on the elimination of digoxin from the body." |
+| Metabolism | "Only a small percentage (16%) of a dose of digoxin is metabolized. The end metabolites, which include 3 β-digoxigenin, 3-keto-digoxigenin, and their glucuronide and sulfate conjugates, are polar in nature and are postulated to be formed via hydrolysis, oxidation, and conjugation." |
+| Excretion | "Elimination of digoxin follows first-order kinetics (that is, the quantity of digoxin eliminated at any time is proportional to the total body content). Following intravenous administration to healthy volunteers, 50% to 70% of a digoxin dose is excreted unchanged in the urine." |
+
+Source: [DailyMed: digoxin prescribing information, Amneal Pharmaceuticals NY LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f3d29508-e7cc-47ff-845d-b5375ee30407), label version 2023-12-29; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-digoxin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction screening. Examples at moderate level include acarbose, rabeprazole, doxycycline, epinephrine, hydrocortisone, metformin, amphotericin B, bupropion, acetylsalicylic acid, dexamethasone and tetracycline. Minor-level examples include albiglutide, hyoscyamine, atropine and glycopyrronium.
@@ -120,11 +137,12 @@ The prediction rests on a model score alone. No clinical trials exist, the only 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lanoxin (digoxin) prescribing information, Covis Pharma US, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9ec84cac-6ecc-43dc-8006-6ccc029e2707) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: digoxin prescribing information, Amneal Pharmaceuticals NY LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f3d29508-e7cc-47ff-845d-b5375ee30407) |
 
 <!-- review:end log -->
 

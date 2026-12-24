@@ -73,6 +73,29 @@ Several studies directly in Ewing sarcoma support this. They include a prospecti
 | [NCT05116800](https://clinicaltrials.gov/study/NCT05116800) | Phase 2 | Withdrawn | 0 | 9-ING-41 with gemcitabine/docetaxel in advanced sarcomas; no patients enrolled |
 | [NCT04183062](https://clinicaltrials.gov/study/NCT04183062) | Phase 2 | Withdrawn | 0 | BIO-11006 with gemcitabine/docetaxel for lung metastases of osteosarcoma and Ewing sarcoma; no patients enrolled |
 
+<!-- review:begin nz-ct-20261224-docetaxel-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name docetaxel and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| Ewing sarcoma | [NCT03449901](https://clinicaltrials.gov/study/NCT03449901) | Phase 2 | Completed | 98 | 2018-05-09 | 2022-07-08 |
+| Ewing sarcoma | [NCT00073983](https://clinicaltrials.gov/study/NCT00073983) | Phase 2 | Completed | 54 | 2006-10 | 2010-12 |
+| Ewing sarcoma | [NCT02511132](https://clinicaltrials.gov/study/NCT02511132) | Phase 2 | Completed | 22 | 2016-02-10 | 2020-12-23 |
+| Ewing sarcoma | [NCT00002825](https://clinicaltrials.gov/study/NCT00002825) | Phase 2 | Completed | 20 | 1997-01 | – |
+| Ewing sarcoma | [NCT04183062](https://clinicaltrials.gov/study/NCT04183062) | Phase 2 | Withdrawn | – | 2019-10-04 | 2021-12-12 |
+| Ewing sarcoma | [NCT05116800](https://clinicaltrials.gov/study/NCT05116800) | Phase 2 | Withdrawn | – | 2022-03-01 | 2030-08 |
+| Ewing sarcoma | [NCT00014456](https://clinicaltrials.gov/study/NCT00014456) | Phase 1 | Completed | 35 | 2000-03 | 2005-10 |
+| Ewing sarcoma | [NCT00049296](https://clinicaltrials.gov/study/NCT00049296) | Phase 1 | Completed | 26 | 2002-07 | 2006-01 |
+| primary pulmonary lymphoma | [NCT05142189](https://clinicaltrials.gov/study/NCT05142189) | Phase 1 | Recruiting | 320 | 2022-06-17 | 2031-11 |
+| rhabdomyosarcoma (disease) | [NCT04906876](https://clinicaltrials.gov/study/NCT04906876) | Phase 2 | Withdrawn | – | 2021-09 | 2025-07 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 10 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-docetaxel-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -114,6 +137,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Monitoring Items | CBC with differential, liver function (including bilirubin), renal function, signs of neuropathy, fluid retention |
 | Handling Protection | Must follow cytotoxic drug handling regulations |
 
+<!-- review:begin nz-pk-20261224-docetaxel-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for docetaxel. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "The pharmacokinetics of docetaxel have been evaluated in cancer patients after administration of 20 mg/m 2 to 115 mg/m 2 in phase 1 studies. The area under the curve (AUC) was dose proportional following doses of 70 mg/m 2 to 115 mg/m 2 with infusion times of 1 to 2 hours." |
+| Distribution | "The initial rapid decline represents distribution to the peripheral compartments and the late (terminal) phase is due, in part, to a relatively slow efflux of docetaxel from the peripheral compartment. Mean steady state volume of distribution was 113 L. In vitro studies showed that docetaxel is about 94% protein bound, mainly to α1-acid glycoprotein, albumin, and lipoproteins." |
+| Metabolism | "In vitro drug interaction studies revealed that docetaxel is metabolized by the CYP3A4 isoenzyme, and its metabolism may be modified by the concomitant administration of compounds that induce, inhibit, or are metabolized by cytochrome P450 3A4." |
+| Elimination | "A study of 14 C-docetaxel was conducted in three cancer patients. Docetaxel was eliminated in both the urine and feces following oxidative metabolism of the tert -butyl ester group, but fecal excretion was the main elimination route." |
+
+Source: [DailyMed: docetaxel prescribing information, Alembic Pharmaceuticals Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=682a0b1a-3277-4718-a94e-9645633062bf), label version 2023-04-27; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-docetaxel-1 -->
+
 ## Safety Considerations
 
 - **Conditions of concern:** The data compiled for this report flag several conditions that need caution with docetaxel. These come from drug–disease relationship data, not from label text.
@@ -145,11 +185,13 @@ Several phase 2 studies directly in Ewing sarcoma, mostly in relapsed or refract
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Beizray (docetaxel) prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8fb7d980-d6c7-468b-a9f0-adff16101a4b) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: docetaxel prescribing information, Alembic Pharmaceuticals Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=682a0b1a-3277-4718-a94e-9645633062bf) |
+| 2026-12-24 | Registered trials for the predicted indications listed (10 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

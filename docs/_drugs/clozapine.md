@@ -66,6 +66,25 @@ Many patients with mania do not respond adequately to conventional treatment or 
 |---------|------|------|------|---------|
 | [NCT00029458](https://clinicaltrials.gov/study/NCT00029458) | Phase 2 | Completed | 42 | Double-blind study of clozapine's safety and efficacy in treatment-resistant mania, plus a pathophysiology component. No published results appear in the data compiled for this report. |
 
+<!-- review:begin nz-ct-20261224-clozapine-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name clozapine and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| manic bipolar affective disorder | [NCT00029458](https://clinicaltrials.gov/study/NCT00029458) | Phase 2 | Completed | 42 | 2002-01 | 2005-10 |
+| bipolar disorder | [NCT04580134](https://clinicaltrials.gov/study/NCT04580134) | Phase 4 | Recruiting | 524 | 2022-03-01 | 2027-04-30 |
+| bipolar disorder | [NCT03857581](https://clinicaltrials.gov/study/NCT03857581) | Phase 4 | Unknown | 100 | 2020-07 | 2021-07 |
+| bipolar disorder | [NCT02562287](https://clinicaltrials.gov/study/NCT02562287) | Phase 4 | Unknown | 54 | 2015-10 | 2020-12 |
+| bipolar disorder | [NCT00036582](https://clinicaltrials.gov/study/NCT00036582) | Phase 3 | Completed | 116 | 2002-05 | 2004-02 |
+| bipolar disorder | [NCT06011460](https://clinicaltrials.gov/study/NCT06011460) | Not applicable | Enrolling By Invitation | 30 | 2023-02-23 | 2027-06-30 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 6 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-clozapine-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -127,6 +146,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-clozapine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for clozapine. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "In man, clozapine tablets (25 mg and 100 mg) are equally bioavailable relative to a clozapine solution. Clozapine orally disintegrating tablets are bioequivalent to Clozaril ® (clozapine) tablets, a registered trademark of Novartis Pharmaceuticals Corporation." |
+| Distribution | "Clozapine is approximately 97% bound to serum proteins. The interaction between clozapine and other highly protein-bound drugs has not been fully evaluated but may be important." |
+| Metabolism and Excretion | "Clozapine is almost completely metabolized prior to excretion, and only trace amounts of unchanged drug are detected in the urine and feces. Clozapine is a substrate for many cytochrome P450 isozymes, in particular CYP1A2, CYP2D6, and CYP3A4." |
+
+Source: [DailyMed: clozapine prescribing information, Mylan Institutional Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=976be6e3-a9db-49c6-9b02-1ab168cf17b1), label version 2025-07-18; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-clozapine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction check. Those rated Major among the first 20 reviewed include **bupropion**, **morphine** and **potassium citrate**. Moderate interactions include antidiabetic drugs (metformin, pioglitazone, alogliptin, canagliflozin, acarbose, chlorpropamide), anticholinergic agents (atropine, hyoscyamine, glycopyrronium), acid-suppressing drugs (omeprazole, famotidine, cimetidine) and epinephrine.
@@ -159,6 +194,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "All 15 licences in the local data are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "The list is limited to five of the 15 licences" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-24 | Caption of the earlier table ("Main products") removed | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism and Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: clozapine prescribing information, Mylan Institutional Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=976be6e3-a9db-49c6-9b02-1ab168cf17b1) |
+| 2026-12-24 | Registered trials for the predicted indications listed (6 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

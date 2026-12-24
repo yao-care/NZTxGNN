@@ -89,6 +89,31 @@ The compiled data records no completed Phase 3 trial in myeloid leukemia itself.
 
 ---
 
+<!-- review:begin nz-ct-20261224-lenalidomide-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name lenalidomide and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| myeloid leukemia | [NCT01198054](https://clinicaltrials.gov/study/NCT01198054) | Phase 4 | Terminated | 4 | 2011-01 | 2013-02 |
+| myeloid leukemia | [NCT00843882](https://clinicaltrials.gov/study/NCT00843882) | Phase 3 | Active Not Recruiting | 247 | 2009-04-20 | 2027-05-28 |
+| myeloid leukemia | [NCT04490707](https://clinicaltrials.gov/study/NCT04490707) | Phase 3 | Unknown | 60 | 2020-09-01 | 2022-12-30 |
+| myeloid leukemia | [NCT01522976](https://clinicaltrials.gov/study/NCT01522976) | Phase 2 | Active Not Recruiting | 282 | 2012-03-01 | 2027-03-31 |
+| myeloid leukemia | [NCT01038635](https://clinicaltrials.gov/study/NCT01038635) | Phase 1/2 | Completed | 94 | 2009-12 | 2015-11 |
+| myeloid leukemia | [NCT01358734](https://clinicaltrials.gov/study/NCT01358734) | Phase 2 | Completed | 88 | 2012-04-27 | 2018-05-15 |
+| myeloid leukemia | [NCT00885508](https://clinicaltrials.gov/study/NCT00885508) | Phase 2 | Unknown | 85 | 2009-02 | 2015-12 |
+| myeloid leukemia | [NCT01556477](https://clinicaltrials.gov/study/NCT01556477) | Phase 2 | Unknown | 72 | 2012-03 | 2014-11 |
+| myeloid leukemia | [NCT01772420](https://clinicaltrials.gov/study/NCT01772420) | Phase 2 | Completed | 52 | 2012-10 | 2020-07-09 |
+| myeloid leukemia | [NCT00831766](https://clinicaltrials.gov/study/NCT00831766) | Phase 1/2 | Completed | 51 | 2009-06-25 | 2020-11-16 |
+| myeloid leukemia | [NCT02472691](https://clinicaltrials.gov/study/NCT02472691) | Phase 2 | Completed | 50 | 2015-05 | 2020-04-23 |
+| myeloid leukemia | [NCT00546897](https://clinicaltrials.gov/study/NCT00546897) | Phase 2 | Completed | 48 | 2007-02 | 2012-03 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 12 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-lenalidomide-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -152,6 +177,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-lenalidomide-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for lenalidomide. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following single and multiple doses of lenalidomide capsules in patients with MM or MDS, the maximum plasma concentrations occurred between 0.5 and 6 hours post-dose. The single and multiple dose pharmacokinetic disposition of lenalidomide is linear with AUC and C max values increasing proportionally with dose." |
+| Distribution | "In vitro [ 14 C]-lenalidomide binding to plasma proteins is approximately 30%. Lenalidomide is present in semen at 2 hours (1379 ng/ejaculate) and 24 hours (35 ng/ejaculate) after the administration of lenalidomide capsules 25 mg daily." |
+| Elimination | "The mean half-life of lenalidomide is 3 hours in healthy subjects and 3 to 5 hours in patients with MM, MDS or MCL." |
+| Metabolism | "Lenalidomide undergoes limited metabolism. Unchanged lenalidomide is the predominant circulating component in humans." |
+| Excretion | "Elimination is primarily renal. Following a single oral administration of [ 14 C]-lenalidomide 25 mg to healthy subjects, approximately 90% and 4% of the radioactive dose was eliminated within ten days in urine and feces, respectively." |
+
+Source: [DailyMed: lenalidomide prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=76f6c1e7-985b-43d9-892c-849df50ae80e), label version 2023-10-31; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-lenalidomide-1 -->
+
 ## Safety Considerations
 
 - **Disease associations flagged in the knowledge graph (not label text):** thrombocytopenia, neutropenia, agranulocytosis, pulmonary embolism, impaired renal function, cancer, embryoma.
@@ -192,6 +235,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "A haematological and thromboembolic monitoring plan, and a regulatory pathway given that all 6 New Zealand licences are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "A sixth licence (2707535, Capsule 10 mg) is also cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Revlimid (lenalidomide) prescribing information, Celgene Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5fa97bf5-28a2-48f1-8955-f56012d296be) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: lenalidomide prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=76f6c1e7-985b-43d9-892c-849df50ae80e) |
+| 2026-12-24 | Registered trials for the predicted indications listed (12 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

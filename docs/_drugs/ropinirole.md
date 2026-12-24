@@ -95,6 +95,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-ropinirole-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for ropinirole. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "In clinical trials with immediate-release ropinirole, more than 88% of a radiolabeled dose was recovered in urine, and the absolute bioavailability was 45% to 55%, indicating approximately 50% first-pass effect. The bioavailability of ropinirole extended-release tablets is similar to that of immediate-release ropinirole tablets." |
+| Distribution | "Ropinirole is widely distributed throughout the body, with an apparent volume of distribution of 7.5 L/kg. It is up to 40% bound to plasma proteins and has a blood-to-plasma ratio of 1:1." |
+| Metabolism | "Ropinirole is extensively metabolized by the liver. The major metabolic pathways are N-despropylation and hydroxylation to form the inactive N-despropyl metabolite and hydroxy metabolites." |
+| Elimination | "The clearance of ropinirole after oral administration is 47 L/h and its elimination half-life is approximately 6 hours. Less than 10% of the administered dose is excreted as unchanged drug in urine." |
+
+Source: [DailyMed: ropinirole prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=518e7407-8ef2-4596-8218-c318b4fd7634), label version 2026-05-26; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-ropinirole-1 -->
+
 ## Safety Considerations
 
 - **Contraindications flagged in the knowledge graph (not label text)**: multiple system atrophy, postural orthostatic tachycardia syndrome, orthostatic hypotension, drug-induced dyskinesia, liver failure, psychotic disorder, schizophreniform disorder, mental disorder, schizoaffective disorder, hypotensive disorder.
@@ -134,6 +151,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "the drug is marketed, and all four New Zealand licences are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: ropinirole prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e9ba4108-7095-4771-840e-bf1e08b5f4da) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: ropinirole prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=518e7407-8ef2-4596-8218-c318b4fd7634) |
 
 <!-- review:end log -->
 

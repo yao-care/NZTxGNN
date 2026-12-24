@@ -92,6 +92,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-laronidase-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for laronidase. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "The pharmacokinetics of laronidase were evaluated in 6-year-old or older patients (N=10 to 12) with MPS I who received 0.58 mg/kg of body weight once weekly of ALDURAZYME as a 4-hour infusion in the placebo-controlled clinical study (Study 1). After the 1 st, 12 th, and 26 th weekly infusions, the mean maximum plasma concentrations (C max ) ranged from 1.2 to 1.7 mcg/mL for the 3 time points. The mean area under the plasma concentration-time curve (AUC ∞ ) ranged from 4.5 to 6.9 mcg ∙ hour/mL. The mean volume of distribution (V z ) ranged from 0.24 to 0.60 L/kg." |
+
+Source: [DailyMed: Aldurazyme (laronidase) prescribing information, Genzyme Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a80ac249-cae4-41f3-88bb-344088b20e60), label version 2026-09-11; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-laronidase-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions** (2 minor interactions recorded):
@@ -123,6 +137,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-10-31 | Removed: "The available literature is limited to reviews, an in vitro study and a single case report, and the only licence in New Zealand is cancelled" | No longer present after the report was regenerated (2026-11-12: the report was regenerated in 2026-11 and no longer contains this statement; was: Corrected) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Aldurazyme (laronidase) prescribing information, Genzyme Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a80ac249-cae4-41f3-88bb-344088b20e60) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Aldurazyme (laronidase) prescribing information, Genzyme Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a80ac249-cae4-41f3-88bb-344088b20e60) |
 
 <!-- review:end log -->
 

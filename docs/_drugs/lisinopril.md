@@ -114,6 +114,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-lisinopril-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for lisinopril. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "Adult Patients Following oral administration of lisinopril tablets, peak serum concentrations of lisinopril occur within about 7 hours, although there was a trend to a small delay in time taken to reach peak serum concentrations in acute myocardial infarction patients. Food does not alter the bioavailability of lisinopril tablets. Declining serum concentrations exhibit a prolonged terminal phase, which does not contribute to drug accumulation. This terminal phase probably represents saturable binding to ACE and is not proportional to dose." |
+
+Source: [DailyMed: lisinopril prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3451292b-7867-4dc2-afaa-da66b4016017), label version 2026-12-03; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-lisinopril-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available in the compiled data. Please refer to the package insert for these.
@@ -153,6 +167,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "Clarification of why the licences were cancelled and whether any re-registration is planned" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: lisinopril prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=03a497fe-fb09-4b2c-8ee0-2019600192b8) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: lisinopril prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3451292b-7867-4dc2-afaa-da66b4016017) |
 
 <!-- review:end log -->
 

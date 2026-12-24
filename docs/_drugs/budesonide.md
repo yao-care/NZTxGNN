@@ -64,6 +64,22 @@ Topical corticosteroids as a class are already established in atopic eczema, so 
 
 Currently no related clinical trials registered.
 
+<!-- review:begin nz-ct-20261224-budesonide-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name budesonide and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| bronchitis | [NCT00483743](https://clinicaltrials.gov/study/NCT00483743) | Phase 2 | Completed | 62 | 2007-11 | 2008-12 |
+| bronchitis | [NCT00624754](https://clinicaltrials.gov/study/NCT00624754) | Phase 2 | Completed | 32 | 2008-03 | 2012-07 |
+| bronchitis | [NCT01560689](https://clinicaltrials.gov/study/NCT01560689) | Phase 2 | Completed | 32 | 2008-06 | 2012-07 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 3 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-budesonide-1 -->
+
 ## Literature Evidence
 
 No randomized or clinical efficacy studies of budesonide in atopic eczema were retrieved. The most relevant items are listed below.
@@ -107,6 +123,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-budesonide-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for budesonide. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Mean oral bioavailability of budesonide ranged from 9% to 21% both in patients and in healthy subjects, demonstrating a high first-pass elimination of the drug. Budesonide pharmacokinetics were dose-proportional following repeated administration in the dose range of 3 to 15 mg." |
+| Distribution | "The mean volume of distribution (V ss ) of budesonide varied between 2.2 and 3.9 L/kg in healthy subjects and in patients. Plasma protein binding was estimated to be 85% to 90% in the concentration range 0.43 to 99.02 ng/mL, independent of gender." |
+| Elimination | "Budesonide had a plasma clearance, 0.9 to 1.8 L/min in healthy adults. Mean plasma clearance after intravenous administration of budesonide in patients with Crohn's disease was 1.0 L/min." |
+| Metabolism | "Following absorption, budesonide is subject to high first pass metabolism (80% to 90%). In vitro experiments in human liver microsomes demonstrated that budesonide is rapidly and extensively biotransformed, mainly by CYP3A4, to its 2 major metabolites, 6β-hydroxy budesonide and 16α-hydroxy prednisolone." |
+| Excretion | "Budesonide was excreted in urine and feces in the form of metabolites. After oral as well as intravenous administration of micronized [ 3 H]-budesonide, approximately 60% of the recovered radioactivity was found in urine." |
+
+Source: [DailyMed: budesonide prescribing information, Major Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e7aca8d1-159e-4aac-b92d-3a69a8edceec), label version 2026-11-25; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-budesonide-1 -->
+
 ## Safety Considerations
 
 Contraindication relations compiled for this report (not label text) include hypertension, epilepsy, liver disease, gallbladder disease, hyperglycemia, congestive heart failure, herpes simplex virus keratitis, measles, and pituitary deficiency conditions. These need confirmation against the product label.
@@ -135,11 +169,13 @@ The score is very high, but no clinical trials exist and the literature contains
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Budesonide Inhalation Suspension (budesonide) prescribing information, Cipla USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c52c5382-1400-44b9-95be-a30e1cf706da) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: budesonide prescribing information, Major Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e7aca8d1-159e-4aac-b92d-3a69a8edceec) |
+| 2026-12-24 | Registered trials for the predicted indications listed (3 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

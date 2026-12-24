@@ -72,6 +72,31 @@ Currently no related clinical trials registered.
 
 ---
 
+<!-- review:begin nz-ct-20261224-pembrolizumab-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name pembrolizumab and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| lung germ cell tumor | [NCT02628067](https://clinicaltrials.gov/study/NCT02628067) | Phase 2 | Active Not Recruiting | 1609 | 2015-12-18 | 2027-05-04 |
+| lung germ cell tumor | [NCT04198766](https://clinicaltrials.gov/study/NCT04198766) | Phase 1/2 | Recruiting | 340 | 2019-12-10 | 2033-07 |
+| lung germ cell tumor | [NCT04130516](https://clinicaltrials.gov/study/NCT04130516) | Phase 1/2 | Active Not Recruiting | 200 | 2019-10-21 | 2026-08-15 |
+| lung germ cell tumor | [NCT02437136](https://clinicaltrials.gov/study/NCT02437136) | Phase 1/2 | Completed | 191 | 2015-08-26 | 2022-09-29 |
+| lung germ cell tumor | [NCT07410676](https://clinicaltrials.gov/study/NCT07410676) | Phase 1/2 | Recruiting | 83 | 2026-02-01 | 2029-12-21 |
+| lung germ cell tumor | [NCT02452424](https://clinicaltrials.gov/study/NCT02452424) | Phase 1/2 | Terminated | 78 | 2015-07-02 | 2018-10-12 |
+| lung germ cell tumor | [NCT03637803](https://clinicaltrials.gov/study/NCT03637803) | Phase 1/2 | Terminated | 63 | 2019-01-10 | 2023-05-08 |
+| lung germ cell tumor | [NCT05708950](https://clinicaltrials.gov/study/NCT05708950) | Phase 1/2 | Completed | 40 | 2023-03-03 | 2025-12-18 |
+| lung germ cell tumor | [NCT03050060](https://clinicaltrials.gov/study/NCT03050060) | Phase 2 | Terminated | 21 | 2017-06-09 | 2020-07-12 |
+| lung germ cell tumor | [NCT03474497](https://clinicaltrials.gov/study/NCT03474497) | Phase 1/2 | Active Not Recruiting | 18 | 2019-05-20 | 2026-02 |
+| lung germ cell tumor | [NCT03901378](https://clinicaltrials.gov/study/NCT03901378) | Phase 2 | Withdrawn | – | 2019-10-02 | 2021-01-21 |
+| lung germ cell tumor | [NCT04485013](https://clinicaltrials.gov/study/NCT04485013) | Phase 1 | Active Not Recruiting | 240 | 2020-07-14 | 2027-06-01 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 12 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-pembrolizumab-1 -->
+
 ## Literature Evidence
 
 Currently no related literature available.
@@ -112,6 +137,21 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Handling Protection | Please refer to the package insert warnings and precautions |
 
 ---
+
+<!-- review:begin nz-pk-20261224-pembrolizumab-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for pembrolizumab. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "The geometric mean value (CV%) for volume of distribution at steady state is 6.0 L (20%)." |
+| Elimination | "Pembrolizumab clearance (CV%) is approximately 23% lower [geometric mean, 195 mL/day (40%)] at steady state than that after the first dose [252 mL/day (37%)]; this decrease in clearance with time is not considered clinically important. The terminal half-life (t 1/2 ) is 22 days (32%)." |
+
+Source: [DailyMed: Keytruda (pembrolizumab) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287), label version 2026-10-16; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-pembrolizumab-1 -->
 
 ## Safety Considerations
 
@@ -160,6 +200,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Both New Zealand licences for pembrolizumab are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "since both New Zealand licences are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Keytruda (pembrolizumab) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Keytruda (pembrolizumab) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287) |
+| 2026-12-24 | Registered trials for the predicted indications listed (12 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

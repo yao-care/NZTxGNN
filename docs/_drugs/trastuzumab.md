@@ -139,6 +139,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-trastuzumab-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for trastuzumab (listed in the United States as trastuzumab-dkst). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "The pharmacokinetics of trastuzumab were evaluated in a pooled population pharmacokinetic (PK) model analysis of 1,582 subjects with primarily breast cancer and metastatic gastric cancer (MGC) receiving intravenous trastuzumab. Total trastuzumab clearance increases with decreasing concentrations due to parallel linear and non-linear elimination pathways. Although the average trastuzumab exposure was higher following the first cycle in breast cancer patients receiving the once every three week schedule compared to the weekly schedule of trastuzumab, the average steady-state exposure was essentially the same at both dosages." |
+
+Source: [DailyMed: Ogivri (trastuzumab-dkst) prescribing information, Biocon Biologics Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b6465b44-a6dd-f99c-d009-6851cf05169c), label version 2026-06-26; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-trastuzumab-1 -->
+
 ## Safety Considerations
 
 - **Cardiotoxicity**: The literature compiled for this report highlights trastuzumab-related cardiotoxicity (PMID 17687157), and cardiac monitoring is recommended.
@@ -166,11 +180,12 @@ Package insert warnings and contraindications were not available, so please refe
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ogivri (trastuzumab-dkst) prescribing information, Biocon Biologics Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b6465b44-a6dd-f99c-d009-6851cf05169c) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Ogivri (trastuzumab-dkst) prescribing information, Biocon Biologics Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b6465b44-a6dd-f99c-d009-6851cf05169c) |
 
 <!-- review:end log -->
 

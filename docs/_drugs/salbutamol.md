@@ -64,6 +64,20 @@ This link is speculative. Papillary conjunctivitis is often driven by contact le
 
 Currently no related clinical trials registered.
 
+<!-- review:begin nz-ct-20261224-salbutamol-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name salbutamol and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| anaphylaxis | [NCT05653024](https://clinicaltrials.gov/study/NCT05653024) | Phase 3 | Terminated | 24 | 2023-07-01 | 2025-05-05 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-salbutamol-1 -->
+
 ## Literature Evidence
 
 Currently no related literature available.
@@ -99,6 +113,20 @@ Other forms include an infusion (1 mg per ml, 5 ml) and an injection (500 mcg pe
 > **Review correction (2026-11-06)**: Originally stated: "These are 5 of the 9 valid licences. Other forms include an infusion (1 mg per ml, 5 ml) and an injection (500 mcg per ml, 1 ml)." Removed: the number or status of Schedule listings stated here did not match the Pharmac Schedule data (the Pharmaceutical Schedule as of 2026-11-06). The Quick Overview and the table under New Zealand Market Information show the current Pharmac Schedule figures. Source: [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/).
 
 <!-- review:end nz-lic-20261106-salbutamol-1 -->
+
+<!-- review:begin nz-pk-20261224-salbutamol-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for salbutamol (listed in the United States as albuterol sulfate). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Metabolism and Elimination | "Information available in the published literature suggests that the primary enzyme responsible for the metabolism of albuterol in humans is SULTIA3 (sulfotransferase)." |
+
+Source: [DailyMed: Albuterol Sulfate Inhalation (albuterol sulfate) prescribing information, Amneal Pharmaceuticals NY LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2e449282-ee58-4e36-b983-85c4e6f0864d), label version 2024-12-20; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-salbutamol-1 -->
 
 ## Safety Considerations
 
@@ -137,6 +165,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "These are 5 of the 9 valid licences" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "(no ocular product is currently licensed in New Zealand)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism of action data is not currently available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Albuterol Sulfate Inhalation (albuterol sulfate) prescribing information, Amneal Pharmaceuticals NY LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2e449282-ee58-4e36-b983-85c4e6f0864d) |
+| 2026-12-24 | Pharmacokinetics section added (Metabolism and Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Albuterol Sulfate Inhalation (albuterol sulfate) prescribing information, Amneal Pharmaceuticals NY LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2e449282-ee58-4e36-b983-85c4e6f0864d) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

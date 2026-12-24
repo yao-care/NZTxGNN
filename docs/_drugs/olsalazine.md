@@ -83,6 +83,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-olsalazine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for olsalazine (listed in the United States as olsalazine sodium). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Based on oral and intravenous dosing studies, approximately 2.4% of a single 1 g oral dose is absorbed. Following oral administration of olsalazine, the 98 to 99% of a dose will reach the colon, where each molecule is rapidly converted into two molecules of 5‑ aminosalicylic acid (5-ASA) by colonic bacteria and the low prevailing redox potential found in this environment." |
+| Distribution | "Olsalazine is more than 99% bound to plasma proteins. It does not interfere with protein binding of warfarin." |
+| Metabolism | "The conversion of olsalazine to mesalamine (5-ASA) in the colon is similar to that of sulfasalazine, which is converted into sulfapyridine and mesalamine. Approximately 0.1% of an oral dose of olsalazine is metabolized in the liver to olsalazine-S." |
+| Excretion | "Olsalazine has a very short serum half-life, approximately 0.9 hour. The urinary recovery of olsalazine is below 1%." |
+
+Source: [DailyMed: Dipentum (olsalazine sodium) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8512d0c6-db4e-4673-b3b4-28975c18413f), label version 2026-10-15; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-olsalazine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: A screening query returned 100 potential interactions. Examples of the **Major**-level interactions are:
@@ -126,6 +143,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "Olsalazine has minimal systemic absorption, and it is marketed in New Zealand, with 3 valid licences out of 3" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Dipentum (olsalazine sodium) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8512d0c6-db4e-4673-b3b4-28975c18413f) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Dipentum (olsalazine sodium) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8512d0c6-db4e-4673-b3b4-28975c18413f) |
 
 <!-- review:end log -->
 

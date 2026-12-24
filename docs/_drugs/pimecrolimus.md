@@ -76,6 +76,26 @@ The literature supports the link. Two systematic reviews of randomized controlle
 
 ---
 
+<!-- review:begin nz-ct-20261224-pimecrolimus-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name pimecrolimus and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| seborrheic dermatitis | [NCT00403559](https://clinicaltrials.gov/study/NCT00403559) | Phase 2 | Completed | 113 | 2007-05-07 | 2009-02-27 |
+| exanthem (disease) | [NCT02443311](https://clinicaltrials.gov/study/NCT02443311) | Phase 4 | Completed | 24 | 2010-09 | 2012-08 |
+| exanthem (disease) | [NCT00130572](https://clinicaltrials.gov/study/NCT00130572) | Phase 3 | Completed | 20 | 2004-06 | 2007-12 |
+| exanthem (disease) | [NCT01524744](https://clinicaltrials.gov/study/NCT01524744) | Phase 2 | Unknown | 40 | 2009-03 | 2012-12 |
+| exanthem (disease) | [NCT00393263](https://clinicaltrials.gov/study/NCT00393263) | Phase 2 | Completed | 38 | 2006-10 | 2009-10 |
+| exanthem (disease) | [NCT00297037](https://clinicaltrials.gov/study/NCT00297037) | Phase 2 | Completed | 21 | 2005-08 | 2009-02 |
+| exanthem (disease) | [NCT01692626](https://clinicaltrials.gov/study/NCT01692626) | Phase 2 | Terminated | 13 | 2012-02 | 2014-04 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 7 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-pimecrolimus-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -112,6 +132,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 Pimecrolimus is not an antineoplastic drug, so no cytotoxicity assessment applies.
 
 ---
+
+<!-- review:begin nz-pk-20261224-pimecrolimus-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for pimecrolimus. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "In adult subjects (n=52) being treated for atopic dermatitis [13% to 62% Body Surface Area (BSA) involvement] for periods up to a year, a maximum pimecrolimus concentration of 1.4 ng/mL was observed among those subjects with detectable blood levels. In the majority of samples in adult (91%; 1,244/1,362) subjects, blood concentrations of pimecrolimus were below 0.5 ng/mL." |
+| Distribution | "Laboratory in vitro plasma protein binding studies using equilibrium gel filtration have shown that 99.5% of pimecrolimus in plasma is bound to proteins over the pimecrolimus concentration range of 2 ng/mL to 100 ng/mL tested. The major fraction of pimecrolimus in plasma appears to be bound to various lipoproteins." |
+| Metabolism | "Following the administration of a single oral radiolabeled dose of pimecrolimus numerous circulating Odemethylation metabolites were seen. Studies with human liver microsomes indicate that pimecrolimus is metabolized in vitro by the CYP3A sub-family of metabolizing enzymes." |
+| Elimination | "Based on the results of the aforementioned radiolabeled study, following a single oral dose of pimecrolimus ~81% of the administered radioactivity was recovered, primarily in the feces (78.4%) as metabolites. Less than 1% of the radioactivity found in the feces was due to unchanged pimecrolimus." |
+
+Source: [DailyMed: pimecrolimus prescribing information, Actavis Pharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d5b0403a-065f-42e3-96d6-7dcb9ab127d3), label version 2018-05-07; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-pimecrolimus-1 -->
 
 ## Safety Considerations
 
@@ -169,6 +206,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-10-31 | Removed: "Confirmation of a regulatory pathway and product availability in New Zealand, since the only licence is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "and the New Zealand licence is cancelled, so there is currently no marketed product in New Zealand" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: pimecrolimus prescribing information, Oceanside Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6601e43e-ce7d-446a-8568-8e7b24b86f06) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: pimecrolimus prescribing information, Actavis Pharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d5b0403a-065f-42e3-96d6-7dcb9ab127d3) |
+| 2026-12-24 | Registered trials for the predicted indications listed (7 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

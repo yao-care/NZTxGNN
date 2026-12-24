@@ -118,6 +118,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-folic_acid-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for folic acid. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Folic acid is absorbed from the small intestine, primarily from the proximal portion. Folic acid appears in the plasma approximately 15 to 30 minutes after an oral dose; peak levels are generally reached within 1 hour." |
+| Distribution | "Folic acid as well as its physiologically active metabolite, L-5-methyl tetrahydro folate (L-5-MTHF), can be bound to plasma proteins when entering the systemic circulation. The fraction of folic acid bound to plasma proteins, particularly albumin, ranges between ~50% to 64%." |
+| Metabolism | "The first step in the metabolism of folic acid is its reduction to dihydrofolate via dihydrofolate reductase. Subsequently, dihydrofolate is further reduced to tetrahydrofolate (THF)." |
+| Elimination | "After intravenous administration, folic acid is rapidly cleared from the plasma. Following oral administration, majority of the dose was recovered in the urine." |
+
+Source: [DailyMed: folic acid prescribing information, Ayurax, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=96618bf8-6c03-4df3-9896-b7ef27ca392a), label version 2026-10-05; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-folic_acid-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in total. Of those listed, pancrelipase is rated Moderate and sulfasalazine Minor. Others are of unknown severity, including calcitriol, pantoprazole, omeprazole, lansoprazole, glimepiride, metformin, acarbose, rosiglitazone, mesalazine, sucralfate, morphine, prednisone, triamcinolone, simvastatin, vancomycin, lactulose, nizatidine and palonosetron.
@@ -158,6 +175,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "All 3 licences are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "since all 3 New Zealand licences are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: folic acid prescribing information, Ayurax, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=96618bf8-6c03-4df3-9896-b7ef27ca392a) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: folic acid prescribing information, Ayurax, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=96618bf8-6c03-4df3-9896-b7ef27ca392a) |
 
 <!-- review:end log -->
 

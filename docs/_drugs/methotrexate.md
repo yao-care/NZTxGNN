@@ -76,6 +76,31 @@ Currently no related clinical trials registered for primary pulmonary lymphoma.
 
 ---
 
+<!-- review:begin nz-ct-20261224-methotrexate-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name methotrexate and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| Hodgkins lymphoma | [NCT00928018](https://clinicaltrials.gov/study/NCT00928018) | Phase 3 | Completed | 139 | 2009-06 | 2014-11 |
+| Hodgkins lymphoma | [NCT00003056](https://clinicaltrials.gov/study/NCT00003056) | Phase 3 | Terminated | 105 | 1997-04-01 | 2003-06-01 |
+| Hodgkins lymphoma | [NCT01951885](https://clinicaltrials.gov/study/NCT01951885) | Phase 3 | Completed | 101 | 2014-07-07 | 2021-08-11 |
+| Hodgkins lymphoma | [NCT00005977](https://clinicaltrials.gov/study/NCT00005977) | Phase 3 | Completed | 83 | 2000-09 | 2006-09 |
+| Hodgkins lymphoma | [NCT01399372](https://clinicaltrials.gov/study/NCT01399372) | Phase 2 | Completed | 91 | 2011-09 | 2022-05-20 |
+| Hodgkins lymphoma | [NCT00290498](https://clinicaltrials.gov/study/NCT00290498) | Phase 2 | Completed | 67 | 2005-08-01 | 2017-08-11 |
+| Hodgkins lymphoma | [NCT00210379](https://clinicaltrials.gov/study/NCT00210379) | Phase 2 | Completed | 64 | 2000-11 | 2007-03 |
+| Hodgkins lymphoma | [NCT00068250](https://clinicaltrials.gov/study/NCT00068250) | Phase 1/2 | Completed | 60 | 2003-07 | 2016-12 |
+| Hodgkins lymphoma | [NCT04514393](https://clinicaltrials.gov/study/NCT04514393) | Phase 2 | Unknown | 33 | 2020-10-10 | 2024-06-01 |
+| Hodgkins lymphoma | [NCT02912676](https://clinicaltrials.gov/study/NCT02912676) | Phase 1/2 | Completed | 30 | 2016-10 | 2020-04 |
+| Hodgkins lymphoma | [NCT05583071](https://clinicaltrials.gov/study/NCT05583071) | Phase 2 | Recruiting | 20 | 2024-08-23 | 2027-04 |
+| Hodgkins lymphoma | [NCT01789255](https://clinicaltrials.gov/study/NCT01789255) | Phase 2 | Completed | 12 | 2013-06 | 2014-03 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 12 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-methotrexate-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -148,6 +173,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-methotrexate-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for methotrexate. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "In adults, oral absorption appears to be dose dependent. Peak serum levels are reached within one to two hours." |
+| Distribution | "After intravenous administration, the initial volume of distribution is approximately 0.18 L/kg (18% of body weight) and steady-state volume of distribution is approximately 0.4 to 0.8 L/kg (40 to 80% of body weight). Methotrexate competes with reduced folates for active transport across cell membranes by means of a single carrier-mediated active transport process." |
+| Metabolism | "After absorption, methotrexate undergoes hepatic and intracellular metabolism to polyglutamated forms which can be converted back to methotrexate by hydrolase enzymes. These polyglutamates act as inhibitors of dihydrofolate reductase and thymidylate synthetase." |
+| Excretion | "Renal excretion is the primary route of elimination and is dependent upon dosage and route of administration. With IV administration, 80% to 90% of the administered dose is excreted unchanged in the urine within 24 hours." |
+
+Source: [DailyMed: Otrexup (methotrexate) prescribing information, Antares Pharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9ab8ce16-f7de-41d4-a4c8-1c742621b6d5), label version 2025-01-31; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-methotrexate-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (from the knowledge graph, not label text)**: liver failure and liver disease, kidney disease, thrombocytopenia, leukopenia, anaemia (including macrocytic), interstitial lung disease, pulmonary fibrosis, peptic and gastric ulcer, ulcerative colitis and inflammatory bowel disease, stomatitis, gallbladder disease, immune system disease, substance abuse/dependence.
@@ -194,6 +236,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "All 15 licences are valid (15 of 15), so methotrexate is currently marketed in New Zealand according to the data compiled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Jylamvo (methotrexate) prescribing information, SHORLA ONCOLOGY INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=96e931f5-51ae-4bdf-a441-bb0dd26d4c0e) |
 | 2026-11-24 | Caption of the earlier table ("Main licences") removed | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Otrexup (methotrexate) prescribing information, Antares Pharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9ab8ce16-f7de-41d4-a4c8-1c742621b6d5) |
+| 2026-12-24 | Registered trials for the predicted indications listed (12 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -89,6 +89,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-cetirizine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for cetirizine (listed in the United States as cetirizine hydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Cetirizine was rapidly absorbed with a time to maximum concentration (Tmax) of approximately 1 hour following oral administration of tablets or solution in adults. Comparable bioavailability was found between the tablet and solution dosage forms." |
+| Distribution | "The mean plasma protein binding of cetirizine is 93%, independent of concentration in the range of 25-1000 ng/mL, which includes the therapeutic plasma levels observed." |
+| Metabolism | "A mass balance study in 6 healthy male volunteers indicated that 70% of the administered radioactivity was recovered in the urine and 10% in the feces. Approximately 50% of the radioactivity was identified in the urine as unchanged drug." |
+| Elimination | "The mean elimination half-life in 146 healthy volunteers across multiple pharmacokinetic studies was 8.3 hours and the apparent total body clearance for cetirizine was approximately 53 mL/min. Interaction Studies Pharmacokinetic interaction studies with cetirizine in adults were conducted with pseudoephedrine, antipyrine, ketoconazole, erythromycin and azithromycin." |
+
+Source: [DailyMed: cetirizine hydrochloride prescribing information, Padagis Israel Pharmaceuticals Ltd](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2f47dbc5-dfb4-425c-9fe4-777fa3c4e72e), label version 2025-08-31; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-cetirizine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction query completed, but it returned only a pharmacological target entry (the H1 receptor, HRH1), not any specific interacting drugs.
@@ -112,11 +129,12 @@ The prediction score is high, but the term "nasal cavity disease" is too broad, 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: cetirizine hydrochloride prescribing information, BAJAJ MEDICAL, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=05324e41-ee3f-0e4b-e063-6294a90a102c) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: cetirizine hydrochloride prescribing information, Padagis Israel Pharmaceuticals Ltd](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2f47dbc5-dfb4-425c-9fe4-777fa3c4e72e) |
 
 <!-- review:end log -->
 

@@ -100,6 +100,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-isosorbide_mononitrate-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for isosorbide mononitrate. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "Isosorbide mononitrate is rapidly and completely absorbed from the gastrointestinal tract. In humans, isosorbide mononitrate is not subject to first pass metabolism in the liver. The absolute bioavailability of isosorbide mononitrate from isosorbide mononitrate tablets is nearly 100%. Peak plasma concentrations usually occur in about 30-60 minutes." |
+
+Source: [DailyMed: isosorbide mononitrate prescribing information, Coupler LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=55f240e1-3056-38cc-e063-6294a90a814e), label version 2026-07-06; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-isosorbide_mononitrate-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signals** (from drug–disease contraindication edges, not label text): hypotensive disorder, hypertrophic cardiomyopathy, myocardial infarction, coronary thrombosis, hemoglobinopathy, anaemia (including macrocytic anaemia), hyperthyroidism, Graves disease, thyrotoxicosis, and intracerebral haemorrhage.
@@ -126,11 +140,12 @@ The top prediction (hypertrichosis) is supported only by the model score, with n
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: isosorbide mononitrate prescribing information, Golden State Medical Supply, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=86be0e85-5337-bee4-e053-2a91aa0a8158) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: isosorbide mononitrate prescribing information, Coupler LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=55f240e1-3056-38cc-e063-6294a90a814e) |
 
 <!-- review:end log -->
 

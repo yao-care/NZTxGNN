@@ -87,6 +87,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-desmopressin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for desmopressin (listed in the United States as desmopressin acetate). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Elimination | "The geometric mean terminal half-life is 2.8 hours." |
+| Metabolism | "Desmopressin is not metabolized by human CYP450 system." |
+| Excretion | "After intravenous administration of 2 mcg, 52% of the dose was recovered in the urine within 24 hours as unchanged desmopressin." |
+
+Source: [DailyMed: desmopressin acetate prescribing information, XGen Pharmaceuticals DJB, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1052a869-b64d-655d-e063-6294a90ad0e2), label version 2026-07-24; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-desmopressin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction screening. Examples of those rated **Major** include systemic and inhaled corticosteroids: hydrocortisone, triamcinolone, dexamethasone, beclomethasone dipropionate, betamethasone, budesonide, prednisolone and prednisone. **Moderate** examples include epinephrine, loperamide, morphine, opium and chlorpropamide. Acetylsalicylic acid is rated Minor.
@@ -110,11 +126,12 @@ The prediction has no supporting clinical trials and only one general review tha
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ddavp (desmopressin acetate) prescribing information, Ferring Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=651f6fee-a2c7-431b-8d5d-58b156c72244) |
+| 2026-12-24 | Pharmacokinetics section added (Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: desmopressin acetate prescribing information, XGen Pharmaceuticals DJB, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1052a869-b64d-655d-e063-6294a90ad0e2) |
 
 <!-- review:end log -->
 

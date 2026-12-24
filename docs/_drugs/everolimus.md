@@ -75,6 +75,22 @@ An important caveat is that the supporting clinical evidence is a single-arm com
 
 ---
 
+<!-- review:begin nz-ct-20261224-everolimus-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name everolimus and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| liposarcoma | [NCT03114527](https://clinicaltrials.gov/study/NCT03114527) | Phase 2 | Active Not Recruiting | 48 | 2017-08-08 | 2026-12 |
+| rhabdomyosarcoma (disease) | [NCT03245151](https://clinicaltrials.gov/study/NCT03245151) | Phase 1/2 | Completed | 64 | 2017-11-16 | 2022-09-30 |
+| rhabdomyosarcoma (disease) | [NCT00187174](https://clinicaltrials.gov/study/NCT00187174) | Phase 1 | Completed | 41 | 2004-10 | 2008-10 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 3 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-everolimus-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -112,6 +128,24 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Handling Protection | Please refer to the package insert warnings and precautions |
 
 ---
+
+<!-- review:begin nz-pk-20261224-everolimus-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for everolimus. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "After administration of everolimus tablets in patients with advanced solid tumors, peak everolimus concentrations are reached 1 to 2 hours after administration of oral doses ranging from 5 mg to 70 mg. Following single doses, C max is dose-proportional with daily dosing between 5 mg and 10 mg." |
+| Distribution | "The blood-to-plasma ratio of everolimus, which is concentration-dependent over the range of 5 to 5000 ng/mL, is 17% to 73%. The amount of everolimus confined to the plasma is approximately 20% at blood concentrations observed in cancer patients given everolimus tablets 10 mg orally once daily." |
+| Elimination | "The mean elimination half-life of everolimus is approximately 30 hours." |
+| Metabolism | "Everolimus is a substrate of CYP3A4. Following oral administration, everolimus is the main circulating component in human blood." |
+| Excretion | "No specific elimination studies have been undertaken in cancer patients. Following the administration of a 3 mg single dose of radiolabeled everolimus in patients who were receiving cyclosporine, 80% of the radioactivity was recovered from the feces, while 5% was excreted in the urine." |
+
+Source: [DailyMed: everolimus prescribing information, Breckenridge Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=01f7b5fb-be0d-4adf-acd2-6899018de966), label version 2025-09-05; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-everolimus-1 -->
 
 ## Safety Considerations
 
@@ -158,6 +192,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "the cancelled New Zealand authorizations, and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zortress (everolimus) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e082a024-7850-400b-a5c2-2a140612562a) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: everolimus prescribing information, Breckenridge Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=01f7b5fb-be0d-4adf-acd2-6899018de966) |
+| 2026-12-24 | Registered trials for the predicted indications listed (3 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -85,6 +85,22 @@ Only two trials (NCT00552097 and NCT00129402) directly evaluate simvastatin as p
 
 ---
 
+<!-- review:begin nz-ct-20261224-simvastatin-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name simvastatin and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| HIV infectious disease | [NCT00000941](https://clinicaltrials.gov/study/NCT00000941) | Phase 1 | Completed | 56 | – | 2002-03 |
+| HIV infectious disease | [NCT00017758](https://clinicaltrials.gov/study/NCT00017758) | Phase 1 | Completed | 56 | – | – |
+| HIV infectious disease | [NCT01138072](https://clinicaltrials.gov/study/NCT01138072) | Phase 1 | Completed | 14 | 2010-06 | 2010-08 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 3 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-simvastatin-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -130,6 +146,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-simvastatin-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for simvastatin. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "Simvastatin is a lactone that is readily hydrolyzed in vivo to the corresponding β-hydroxyacid, a potent inhibitor of HMG-CoA reductase. Inhibition of HMG-CoA reductase is the basis for an assay in pharmacokinetic studies of the β-hydroxyacid metabolites (active inhibitors) and, following base hydrolysis, active plus latent inhibitors (total inhibitors) in plasma following administration of simvastatin. Following an oral dose of 14 C-labeled simvastatin in man, 13% of the dose was excreted in urine and 60% in feces." |
+
+Source: [DailyMed: simvastatin prescribing information, NCS HealthCare of KY, LLC dba Vangard Labs](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8850724a-a431-46e5-b88e-1d77b0b62d6e), label version 2022-09-26; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-simvastatin-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (from the knowledge graph, not label text)**: The knowledge graph links simvastatin to caution in liver disease, pancreatitis, gallbladder disease, myopathy and other muscle diseases, rhabdomyolysis, diabetes and hyperglycemia, thrombocytopenia, blood coagulation disease, gout, peptic ulcer disease, and hypotensive disorder, among others. These should be verified against the official label.
@@ -157,11 +187,13 @@ Multiple completed Phase 3 trials and a Cochrane review support simvastatin-base
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zocor (simvastatin) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8f55d5de-5a4f-4a39-8c84-c53976dd6af9) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: simvastatin prescribing information, NCS HealthCare of KY, LLC dba Vangard Labs](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8850724a-a431-46e5-b88e-1d77b0b62d6e) |
+| 2026-12-24 | Registered trials for the predicted indications listed (3 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

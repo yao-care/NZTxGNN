@@ -89,6 +89,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-finasteride-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for finasteride. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "In a study of 15 healthy young subjects, the mean bioavailability of finasteride 5-mg tablets was 63% (range 34 to 108%), based on the ratio of area under the curve (AUC) relative to an intravenous (IV) reference dose. Maximum finasteride plasma concentration averaged 37 ng/mL (range, 27 to 49 ng/mL) and was reached 1 to 2 hours postdose." |
+| Distribution | "Mean steady-state volume of distribution was 76 liters (range, 44 to 96 liters). Approximately 90% of circulating finasteride is bound to plasma proteins." |
+| Metabolism | "Finasteride is extensively metabolized in the liver, primarily via the cytochrome P450 3A4 enzyme subfamily. Two metabolites, the t-butyl side chain monohydroxylated and monocarboxylic acid metabolites, have been identified that possess no more than 20% of the 5α-reductase inhibitory activity of finasteride." |
+| Excretion | "In healthy young subjects (n=15), mean plasma clearance of finasteride was 165 mL/min (range, 70 to 279 mL/min) and mean elimination half-life in plasma was 6 hours (range, 3 to 16 hours). Following an oral dose of 14 C-finasteride in man (n=6), a mean of 39% (range, 32 to 46%) of the dose was excreted in the urine in the form of metabolites; 57% (range, 51 to 64%) was excreted in the feces." |
+
+Source: [DailyMed: finasteride prescribing information, Aphena Pharma Solutions - Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=845cad9c-c50d-4c98-8df8-893d1241836a), label version 2022-03-03; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-finasteride-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (knowledge graph, not label text)**: liver disease and gallbladder disease.
@@ -133,6 +150,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-10-31 | Removed: "In addition, the only New Zealand licence is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "Review of the cancelled licence status and its implications for local availability" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Proscar (finasteride) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6f988153-fc74-4ca4-b29a-111f750c4a4b) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: finasteride prescribing information, Aphena Pharma Solutions - Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=845cad9c-c50d-4c98-8df8-893d1241836a) |
 
 <!-- review:end log -->
 

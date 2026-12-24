@@ -71,6 +71,20 @@ For reference, the only trial retrieved among the top 10 predictions was for a l
 |---------|------|------|------|---------|
 | [NCT00068497](https://clinicaltrials.gov/study/NCT00068497) | Phase NA (described as phase I) | Completed | 40 | Single-agent gefitinib safety study in advanced head and neck carcinoma or NSCLC in patients aged 75+ (and a cohort aged 50 or younger). No germ cell tumour patients enrolled. |
 
+<!-- review:begin nz-ct-20261224-gefitinib-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name gefitinib and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| lung germ cell tumor | [NCT00068497](https://clinicaltrials.gov/study/NCT00068497) | Not applicable | Completed | 40 | 2003-08 | – |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-gefitinib-1 -->
+
 ## Literature Evidence
 
 Currently no related literature available for gingival fibromatosis.
@@ -106,6 +120,21 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 | Emetogenicity Classification | Please refer to the package insert warnings and precautions |
 | Monitoring Items | Liver function and respiratory symptoms (see safety section); otherwise please refer to the package insert |
 | Handling Protection | Please refer to the package insert warnings and precautions |
+
+<!-- review:begin nz-pk-20261224-gefitinib-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for gefitinib. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption and Distribution | "The mean oral bioavailability of gefitinib is 60%, with peak plasma levels occurring 3 to 7 hours after dosing. Food does not alter gefitinib bioavailability to a clinically meaningful extent." |
+| Metabolism and Elimination | "Gefitinib undergoes extensive hepatic metabolism in humans, predominantly by CYP3A4. Three sites of biotransformation have been identified: metabolism of the N-propoxymorpholino-group, demethylation of the methoxysubstituent on the quinazoline, and oxidative defluorination of the halogenated phenyl group." |
+
+Source: [DailyMed: gefitinib prescribing information, Teva Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3dd135f0-5db1-4236-9756-04533b66dc9d), label version 2022-02-01; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-gefitinib-1 -->
 
 ## Safety Considerations
 
@@ -146,6 +175,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "the cancelled Iressa authorization and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Iressa (gefitinib) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=827d60e8-7e07-41b7-c28b-49ef1c4a5a41) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption and Distribution, Metabolism and Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: gefitinib prescribing information, Teva Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3dd135f0-5db1-4236-9756-04533b66dc9d) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

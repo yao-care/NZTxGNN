@@ -99,6 +99,22 @@ Brands and products include Voltaren, Voltaren D, Voltaren SR, Diclofenac Sandoz
 
 <!-- review:end nz-lic-20261106-diclofenac-1 -->
 
+<!-- review:begin nz-pk-20261224-diclofenac-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for diclofenac (listed in the United States as diclofenac potassium). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "The apparent volume of distribution (V/F) of diclofenac potassium is 1.3 L/kg. Diclofenac is more than 99% bound to human serum proteins, primarily to albumin." |
+| Metabolism | "Five diclofenac metabolites have been identified in human plasma and urine. The metabolites include 4'-hydroxy-, 5-hydroxy-, 3'-hydroxy-, 4',5-dihydroxy- and 3'-hydroxy-4'-methoxy diclofenac." |
+| Excretion | "Diclofenac is eliminated through metabolism and subsequent urinary and biliary excretion of the glucuronide and the sulfate conjugates of the metabolites. Little or no free unchanged diclofenac is excreted in the urine." |
+
+Source: [DailyMed: diclofenac potassium prescribing information, Strides Pharma Science Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2184805c-b9b3-4be8-8726-4ce1b1197477), label version 2026-06-29; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-diclofenac-1 -->
+
 ## Safety Considerations
 
 - **Drug interactions:** The pharmacology data list diclofenac interactions with COX-1, COX-2, TRPM3, PPARG, ASIC3 and the SLC36A1 transporter. These are target-level interactions and carry no severity grading.
@@ -128,6 +144,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "Local records show 11 licences for single-ingredient diclofenac products, in several dosage forms: suppositories (12.5, 25, 50 and 100 mg), " | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data for diclofenac are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Diclofenac Sodium Delayed Release (diclofenac sodium) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10991fe6-fafd-49af-9684-83b447c19c67) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: diclofenac potassium prescribing information, Strides Pharma Science Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2184805c-b9b3-4be8-8726-4ce1b1197477) |
 
 <!-- review:end log -->
 

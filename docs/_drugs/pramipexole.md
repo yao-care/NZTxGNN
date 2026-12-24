@@ -74,6 +74,20 @@ Currently no related clinical trials registered.
 
 ---
 
+<!-- review:begin nz-ct-20261224-pramipexole-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name pramipexole and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| schizophrenia | [NCT01320982](https://clinicaltrials.gov/study/NCT01320982) | Phase 3 | Unknown | 400 | 2011-03 | 2012-07 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-pramipexole-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -102,6 +116,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin nz-pk-20261224-pramipexole-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for pramipexole (listed in the United States as pramipexole dihydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "The absolute bioavailability of pramipexole is greater than 90%, indicating that it is well absorbed and undergoes little presystemic metabolism. Increase in systemic exposure of pramipexole following oral administration of 0.375 mg to 4.5 mg of pramipexole dihydrochloride extended- release tablets was dose-proportional." |
+| Distribution | "Pramipexole is extensively distributed, having a volume of distribution of about 500 L (coefficient of variation [CV] = 20%). It is about 15% bound to plasma proteins." |
+| Metabolism | "Pramipexole is metabolized only to a negligible extent (&lt;10%). No specific active metabolite has been identified in human plasma or urine." |
+| Elimination | "Urinary excretion is the major route of pramipexole elimination, with 90% of a pramipexole dose recovered in urine, almost all as unchanged drug. The renal clearance of pramipexole is approximately 400 mL/min (CV=25%), approximately three times higher than the glomerular filtration rate." |
+
+Source: [DailyMed: pramipexole dihydrochloride prescribing information, Ingenus Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1d2b1d2c-ae22-424a-bad7-ce24a817b042), label version 2025-04-24; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-pramipexole-1 -->
 
 ## Safety Considerations
 
@@ -151,6 +182,8 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "No pramipexole product is currently authorized in New Zealand" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "since both New Zealand authorizations are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action text is not available in the data compiled for this report, but t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: pramipexole dihydrochloride prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=29b639e3-25a5-4c2f-b4ea-a119db79fe0c) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: pramipexole dihydrochloride prescribing information, Ingenus Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1d2b1d2c-ae22-424a-bad7-ce24a817b042) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

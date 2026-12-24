@@ -90,6 +90,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-fluticasone_furoate-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for fluticasone furoate. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Fluticasone furoate plasma levels may not predict therapeutic effect. Peak plasma concentrations are reached within 0.5 to 1 hour." |
+| Distribution | "Following intravenous administration to healthy subjects, the mean volume of distribution at steady state was 661 L. Binding of fluticasone furoate to human plasma proteins was high (99.6%)." |
+| Metabolism | "Fluticasone furoate is cleared from systemic circulation principally by hepatic metabolism via CYP3A4 to metabolites with significantly reduced corticosteroid activity. There was no in vivo evidence for cleavage of the furoate moiety resulting in the formation of fluticasone." |
+| Excretion | "Fluticasone furoate and its metabolites are eliminated primarily in the feces, accounting for approximately 101% and 90% of the orally and intravenously administered doses, respectively. Urinary excretion accounted for approximately 1% and 2% of the orally and intravenously administered doses, respectively." |
+
+Source: [DailyMed: Arnuity Ellipta (fluticasone furoate) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=50f193ee-1691-486d-9370-a664df63695c), label version 2023-10-18; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-fluticasone_furoate-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (TxGNN model associations, not label text)**: The TxGNN model (deep learning) links the drug to the following conditions as contraindications. These associations may reflect similarities the model learned between related diseases, not biological evidence: measles, herpes simplex virus keratitis, adrenocortical insufficiency, Addison disease, varicella zoster infection, fungal infectious disease, dermatophytosis, pulmonary tuberculosis, ocular hypertension, glaucoma, parasitic infection, infectious disease, lower respiratory tract disease, paranasal sinus disease, nasal cavity disease, upper respiratory tract disease, adrenal gland hyperfunction and Cushing syndrome.
@@ -134,6 +151,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Both authorizations are combination inhalers and both are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Arnuity Ellipta (fluticasone furoate) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=50f193ee-1691-486d-9370-a664df63695c) |
 | 2026-11-25 | Premise corrected: the fluticasone furoate items on the Pharmac Schedule are inhaled | Corrected | [Pharmac Pharmaceutical Schedule, Community Medicines (CPSReporting.xlsx)](https://schedule.pharmac.govt.nz/) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Arnuity Ellipta (fluticasone furoate) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=50f193ee-1691-486d-9370-a664df63695c) |
 
 <!-- review:end log -->
 

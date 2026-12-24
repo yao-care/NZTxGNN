@@ -85,6 +85,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-natalizumab-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for natalizumab (listed in the United States as natalizumab-sztn). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "Multiple Sclerosis (MS) Patients In patients with MS, following the repeat intravenous administration of a 300 mg dose of natalizumab, the mean ± SD maximum observed serum concentration was 110 ± 52 mcg/mL. Mean average steady-state trough concentrations ranged from 23 mcg/mL to 29 mcg/mL. The observed time to steady-state was approximately 24 weeks after every four weeks of dosing. The mean ± SD half-life, volume of distribution, and clearance of natalizumab were 11 ± 4 days, 5.7 ± 1.9 L, and 16 ± 5 mL/hour, respectively." |
+
+Source: [DailyMed: Tyruko (natalizumab-sztn) prescribing information, Sandoz Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ef653c36-dd4b-4e71-9d2d-40b8fea24b67), label version 2026-12-11; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-natalizumab-1 -->
+
 ## Safety Considerations
 
 - **Contraindication (knowledge graph)**: Progressive multifocal leukoencephalopathy (PML). This comes from the knowledge graph, not from label text. Multiple reviews (e.g., PMIDs 20298966, 19647202, 30324046) describe natalizumab-associated PML, a rare and often fatal brain infection caused by JC virus.
@@ -135,6 +149,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "together with the cancelled New Zealand authorization" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "given the cancelled authorization" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tysabri (natalizumab) prescribing information, Biogen Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c5fdde91-1989-4dd2-9129-4f3323ea2962) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Tyruko (natalizumab-sztn) prescribing information, Sandoz Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ef653c36-dd4b-4e71-9d2d-40b8fea24b67) |
 
 <!-- review:end log -->
 

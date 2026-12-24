@@ -102,6 +102,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-febuxostat-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for febuxostat. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "The absorption of radiolabeled febuxostat following oral dose administration was estimated to be at least 49% (based on total radioactivity recovered in urine). Maximum plasma concentrations of febuxostat occurred between 1 and 1.5 hours postdose." |
+| Distribution | "The mean apparent steady state volume of distribution (V ss /F) of febuxostat was approximately 50 L (CV ~40%). The plasma protein binding of febuxostat is approximately 99.2% (primarily to albumin), and is constant over the concentration range achieved with 40 mg and 80 mg doses." |
+| Metabolism | "Febuxostat is extensively metabolized by both conjugation via uridine diphosphate glucuronosyltransferase (UGT) enzymes including UGT1A1, UGT1A3, UGT1A9, and UGT2B7 and oxidation via cytochrome P450 (CYP) enzymes including CYP1A2, 2C8 and 2C9 and non-P450 enzymes. The relative contribution of each enzyme isoform in the metabolism of febuxostat is not clear." |
+| Elimination | "Febuxostat is eliminated by both hepatic and renal pathways. Following an 80 mg oral dose of 14 C-labeled febuxostat, approximately 49% of the dose was recovered in the urine as unchanged febuxostat (3%), the acyl glucuronide of the drug (30%), its known oxidative metabolites and their conjugates (13%), and other unknown metabolites (3%)." |
+
+Source: [DailyMed: febuxostat prescribing information, Alembic Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9a87099f-d82d-42c7-872a-b87d3917e960), label version 2023-04-27; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-febuxostat-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signals** (from drug-disease contraindication links, not label text): stroke, cerebrovascular disorder, cerebral infarction, myocardial infarction, coronary thrombosis, and hemoglobinopathy. Cardiovascular and cerebrovascular conditions deserve particular attention.
@@ -144,6 +161,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "the cancelled New Zealand regulatory status and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Uloric (febuxostat) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=54de10ef-fe5f-4930-b91d-6bbb04c664bd) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: febuxostat prescribing information, Alembic Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9a87099f-d82d-42c7-872a-b87d3917e960) |
 
 <!-- review:end log -->
 

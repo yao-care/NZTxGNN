@@ -794,6 +794,16 @@ if _dl_p.exists():
 #     （drug_reviews.json action=mechanism，由 scripts/build_mechanism_reviews.py 產生），要嘛列在待查清單並寫明補不到的原因。
 from build_mechanism_reviews import gate_errors as _moa_errors  # noqa: E402
 errors += _moa_errors()
+# 24) 藥物動力學區塊（2026-12-24）：公開頁要嘛有附出處的 Pharmacokinetics 區塊（drug_reviews.json action=section、
+#     id nz-pk-*，由 scripts/build_pharmacokinetics_reviews.py 依美國仿單 12.3 產生），要嘛列在待查清單並寫明補不到的原因；
+#     區塊內容要等於依紀錄的來源重算的結果，每一格都要有藥動學內容，同一頁不得有兩個 Pharmacokinetics 標題。
+from build_pharmacokinetics_reviews import gate_errors as _pk_errors  # noqa: E402
+errors += _pk_errors()
+# 25) 試驗表（2026-12-24）：公開頁的預測適應症有登記試驗就要有程式產生的試驗表（drug_reviews.json action=section、
+#     id nz-ct-*，由 scripts/build_trial_tables.py 依證據包的登錄紀錄產生），表要等於依紀錄重算的結果、
+#     也要等於證據包現在的試驗（沒有 data/ 時只比對頁面與紀錄）。
+from build_trial_tables import gate_errors as _ct_errors  # noqa: E402
+errors += _ct_errors()
 # 22) 正文 Pharmac 品項張數＝程式改寫結果（2026-11-24；scripts/rewrite_license_counts.py、src/nztxgnn/regulatory/count_prose.py：再跑一次會變就擋）
 from rewrite_license_counts import check_errors as _count_errors  # noqa: E402
 errors += _count_errors()

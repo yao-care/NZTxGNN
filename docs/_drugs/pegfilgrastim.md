@@ -95,6 +95,20 @@ The only dosage form listed is a prefilled injection syringe.
 
 <!-- review:end nz-lic-20261106-pegfilgrastim-2 -->
 
+<!-- review:begin nz-pk-20261224-pegfilgrastim-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for pegfilgrastim (listed in the United States as pegfilgrastim-cbqv). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "The pharmacokinetics of pegfilgrastim were studied in 379 patients with cancer. The pharmacokinetics of pegfilgrastim were nonlinear, and clearance decreased with increases in dose. Neutrophil receptor binding is an important component of the clearance of pegfilgrastim, and serum clearance is directly related to the number of neutrophils. In addition to numbers of neutrophils, body weight appeared to be a factor." |
+
+Source: [DailyMed: Udenyca (pegfilgrastim-cbqv) prescribing information, Accord BioPharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=77a8576f-b91e-42ce-b613-2fa3c3d4a571), label version 2026-04-23; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-pegfilgrastim-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screening returned 100 entries. The 20 reviewed were all rated Moderate. Examples include:
@@ -143,6 +157,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "The product is also not currently licensed in New Zealand" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "Clarification of the original approved indication and the regulatory pathway, given that the drug is marketed with 2 valid licences of 2" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Armlupeg (pegfilgrastim-unne) prescribing information, Lupin Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c48fe1a7-63d7-4dce-bb53-a913cb0ade83) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Udenyca (pegfilgrastim-cbqv) prescribing information, Accord BioPharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=77a8576f-b91e-42ce-b613-2fa3c3d4a571) |
 
 <!-- review:end log -->
 

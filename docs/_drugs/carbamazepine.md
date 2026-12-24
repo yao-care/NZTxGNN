@@ -98,6 +98,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-carbamazepine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for carbamazepine. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "Following a single 200 mg oral extended-release dose of carbamazepine, peak plasma concentration was 1.9 ± 0.3 mcg/mL and the time to reach the peak was 19 ± 7 hours. Following repeat dose administration (800 mg every 12 hours), the peak levels were 11.0 ± 2.5 mcg/mL and the time to reach the peak was 5.9 ± 1.8 hours." |
+| Elimination | "After oral administration of 14 C-carbamazepine, 72% of the administered radioactivity was found in the urine and 28% was found in the feces. This urinary radioactivity was composed largely of hydroxylated and conjugated metabolites, with only 3% of unchanged carbamazepine." |
+| Metabolism | "In vitro data indicate carbamazepine is metabolized mainly by cytochrome P450 (CYP) 3A4 to the active carbamazepine-10,11-epoxide, which is further metabolized to the transdiol by epoxide hydrolase. Human microsomal epoxide hydrolase has been identified as the enzyme responsible for the formation of the 10,11-transdiol derivative from carbamazepine-10,11-epoxide." |
+
+Source: [DailyMed: Equetro (carbamazepine) prescribing information, Validus Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=be478f3c-40f6-47cc-8ab9-f420a9372b1c), label version 2025-08-19; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-carbamazepine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screen returned 100 records. Major-level examples are clarithromycin and eliglustat. Moderate-level examples include doxycycline, hydrocortisone, dexamethasone, bupropion, aprepitant, morphine, metronidazole and cimetidine.
@@ -132,6 +148,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "Clarification of which New Zealand licences are currently valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tegretol (carbamazepine) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8d409411-aa9f-4f3a-a52c-fbcb0c3ec053) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Elimination, Metabolism), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Equetro (carbamazepine) prescribing information, Validus Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=be478f3c-40f6-47cc-8ab9-f420a9372b1c) |
 
 <!-- review:end log -->
 

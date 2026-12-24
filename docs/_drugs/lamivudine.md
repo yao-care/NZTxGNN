@@ -109,6 +109,23 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-pk-20261224-lamivudine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for lamivudine. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption and Bioavailability | "Absolute bioavailability in 12 adult subjects was 86% ± 16% (mean ± SD) for the 150 mg tablet and 87% ± 13% for the oral solution. After oral administration of 2 mg per kg twice a day to 9 adults with HIV-1, the peak serum lamivudine concentration (C max ) was 1.5 ± 0.5 mcg per mL (mean ± SD)." |
+| Distribution | "The apparent volume of distribution after IV administration of lamivudine to 20 subjects was 1.3 ± 0.4 L per kg, suggesting that lamivudine distributes into extravascular spaces. Volume of distribution was independent of dose and did not correlate with body weight." |
+| Metabolism | "Metabolism of lamivudine is a minor route of elimination. In humans, the only known metabolite of lamivudine is the trans-sulfoxide metabolite (approximately 5% of an oral dose after 12 hours)." |
+| Elimination | "The majority of lamivudine is eliminated unchanged in urine by active organic cationic secretion. In 9 healthy subjects given a single 300 mg oral dose of lamivudine, renal clearance was 199.7 ± 56.9 mL per min (mean ± SD)." |
+
+Source: [DailyMed: lamivudine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ba7ee31e-e8d4-4e17-b27a-d2ce69e3bb00), label version 2026-09-23; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-lamivudine-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications could not be retrieved. Please refer to the package insert for safety information.
@@ -161,6 +178,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "all four lamivudine licences are valid, and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "Confirmation of the licensing status; all four New Zealand licences are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Epivir (lamivudine) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=89226149-47fa-4f7d-bb1f-1aa7034486b8) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption and Bioavailability, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: lamivudine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ba7ee31e-e8d4-4e17-b27a-d2ce69e3bb00) |
 
 <!-- review:end log -->
 

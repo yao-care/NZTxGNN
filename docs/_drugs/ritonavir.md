@@ -101,6 +101,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 Ritonavir is an antiviral and not an antineoplastic drug, so this section does not apply.
 
+<!-- review:begin nz-pk-20261224-ritonavir-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for ritonavir. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Absorption | "The absolute bioavailability of ritonavir has not been determined. After a 600 mg dose of oral solution, peak concentrations of ritonavir were achieved approximately 2 hours and 4 hours after dosing under fasting and non-fasting (514 KCal; 9% fat, 12% protein, and 79% carbohydrate) conditions, respectively." |
+| Metabolism | "Nearly all of the plasma radioactivity after a single oral 600 mg dose of 14 C-ritonavir oral solution (n = 5) was attributed to unchanged ritonavir. Five ritonavir metabolites have been identified in human urine and feces." |
+| Elimination | "In a study of five subjects receiving a 600 mg dose of 14 C-ritonavir oral solution, 11.3 ± 2.8% of the dose was excreted into the urine, with 3.5 ± 1.8% of the dose excreted as unchanged parent drug. In that study, 86.4 ± 2.9% of the dose was excreted in the feces with 33.8 ± 10.8% of the dose excreted as unchanged parent drug." |
+
+Source: [DailyMed: ritonavir prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=19503bc4-3443-4ad4-aa27-437f4f3288b1), label version 2024-04-13; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-ritonavir-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions are recorded. Examples include:
@@ -145,6 +161,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-10-31 | Removed: "Ritonavir's only New Zealand licence is cancelled, and its interaction burden is heavy" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism-of-action data are not available in the data compiled for this report, so this description relies on general pharmacological knowledge" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Norvir (ritonavir) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2849298e-de6e-47bb-8194-56e075b33fc3) |
+| 2026-12-24 | Pharmacokinetics section added (Absorption, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: ritonavir prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=19503bc4-3443-4ad4-aa27-437f4f3288b1) |
 
 <!-- review:end log -->
 

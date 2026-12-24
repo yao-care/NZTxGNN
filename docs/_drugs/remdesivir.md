@@ -81,6 +81,20 @@ For the second-ranked prediction (HIV infectious disease), one trial was retriev
 |---------|------|------|------|---------|
 | [NCT04385719](https://clinicaltrials.gov/study/NCT04385719) | Phase 2 | Completed | 24 | Pharmacokinetic study in healthy Ugandan volunteers, testing how tenofovir/lamivudine or atazanavir/ritonavir affect remdesivir blood levels. It provides no HIV efficacy evidence (relevance grade C). |
 
+<!-- review:begin nz-ct-20261224-remdesivir-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name remdesivir and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| HIV infectious disease | [NCT04385719](https://clinicaltrials.gov/study/NCT04385719) | Phase 2 | Completed | 24 | 2021-05-05 | 2021-07-16 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-remdesivir-1 -->
+
 ## Literature Evidence
 
 No literature is available for the top-ranked prediction, multiple endocrine neoplasia.
@@ -160,6 +174,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "The New Zealand licence record compiled for this report does not state an approved indication" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "the cancelled licence status and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Veklury (remdesivir) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c0978fa8-53ff-4ca2-82a7-567fd3e958ca) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

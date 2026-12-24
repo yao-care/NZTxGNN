@@ -86,6 +86,20 @@ Clinical trials were found only for diabetic nephropathy (rank 3). No trials wer
 |---------|------|------|------|---------|
 | [NCT06501651](https://clinicaltrials.gov/study/NCT06501651) | Phase 4 | Unknown | 297 | Randomised (2:1), controlled, multicentre 12-week comparison of sacubitril/valsartan vs valsartan in essential hypertension with type 2 diabetic nephropathy; no results available |
 
+<!-- review:begin nz-ct-20261224-sacubitril-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name sacubitril and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| diabetic nephropathy | [NCT06501651](https://clinicaltrials.gov/study/NCT06501651) | Phase 4 | Unknown | 297 | 2024-08-01 | 2025-04-10 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-sacubitril-1 -->
+
 ## Literature Evidence
 
 Literature for diabetic nephropathy (rank 3), with the most clinically relevant items listed first.
@@ -169,6 +183,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Also, the drug is marketed in New Zealand, with 3 valid licences of 3" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "Clarification of the regulatory pathway, given that the drug is marketed in New Zealand with 3 valid licences of 3" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: sacubitril and valsartan prescribing information, Novadoz Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=44db8114-622e-41f6-96a1-447d47b0267c) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

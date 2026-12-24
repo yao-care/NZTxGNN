@@ -73,6 +73,20 @@ Currently no related clinical trials registered.
 
 ---
 
+<!-- review:begin nz-ct-20261224-fluoxetine-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name fluoxetine and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| phobic disorder | [NCT00043537](https://clinicaltrials.gov/study/NCT00043537) | Phase 3 | Completed | 139 | 2001-04 | 2006-09 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 1 record matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-fluoxetine-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -104,6 +118,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin nz-pk-20261224-fluoxetine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for fluoxetine (listed in the United States as fluoxetine hydrochloride). It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Pharmacokinetics | "Systemic bioavailability- In man, following a single, oral dose of fluoxetine 60 mg tablet, USP, the peak plasma concentration of fluoxetine and time to achieve peak plasma concentration were 49.6 ± 10.0 ng/mL, and 7.20 ± 1.41 hours, respectively (both values are mean ± SD). The capsule, tablet, and oral solution dosage forms of fluoxetine are bioequivalent. The exposure (C max, AUC) to fluoxetine was similar after administration of either 1 × 60 mg fluoxetine tablet USP or 3 × 20 mg fluoxetine tablets." |
+
+Source: [DailyMed: Fluoxetine (fluoxetine hydrochloride) prescribing information, ScieGen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3e8912e2-2a0c-5047-e063-6294a90a7e32), label version 2025-08-31; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-fluoxetine-1 -->
 
 ## Safety Considerations
 
@@ -142,6 +170,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "Both licences are valid single-ingredient products" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: fluoxetine prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=620ecf00-5473-4420-afd1-94b5b38e7301) |
+| 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Fluoxetine (fluoxetine hydrochloride) prescribing information, ScieGen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3e8912e2-2a0c-5047-e063-6294a90a7e32) |
+| 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

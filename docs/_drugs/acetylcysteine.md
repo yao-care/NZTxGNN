@@ -74,6 +74,31 @@ The "thrombotic disease" label is broad. The supporting evidence is concentrated
 | [NCT03460808](https://clinicaltrials.gov/study/NCT03460808) | Phase 1/2 | Unknown | 200 | Atorvastatin, NAC and danazol in steroid-resistant or relapsed ITP; combination design confounds attribution to NAC |
 | [NCT05551624](https://clinicaltrials.gov/study/NCT05551624) | Early Phase 1 | Completed | 15 | Atorvastatin plus NAC on platelet count in ITP (indirect relevance) |
 
+<!-- review:begin nz-ct-20261224-acetylcysteine-1 -->
+
+## Registered Trials for the Predicted Indications
+
+The table lists registered clinical trials that name acetylcysteine and that were found for the predicted indications shown on this page. The entries are reproduced from the registry record (ClinicalTrials.gov); registration is not evidence that the drug works for the indication, and nothing in this table changes the evidence level or the recommendation on this page.
+
+| Predicted indication | Trial | Phase | Status | Enrolment | Start | Completion |
+|------|------|------|------|------|------|------|
+| thrombotic disease | [NCT03252925](https://clinicaltrials.gov/study/NCT03252925) | Phase 3 | Completed | 170 | 2017-11-01 | 2021-10-01 |
+| thrombotic disease | [NCT07279610](https://clinicaltrials.gov/study/NCT07279610) | Phase 2/3 | Active Not Recruiting | 44 | 2024-05-01 | 2026-12-31 |
+| thrombotic disease | [NCT03460808](https://clinicaltrials.gov/study/NCT03460808) | Phase 1/2 | Unknown | 200 | 2018-03-10 | 2023-01-01 |
+| thrombotic disease | [NCT04368598](https://clinicaltrials.gov/study/NCT04368598) | Phase 2 | Unknown | 44 | 2019-04-01 | 2020-12-31 |
+| thrombotic disease | [NCT03636932](https://clinicaltrials.gov/study/NCT03636932) | Phase 2 | Completed | 40 | 2019-04-30 | 2023-05-23 |
+| thrombotic disease | [NCT01808521](https://clinicaltrials.gov/study/NCT01808521) | Early Phase 1 | Completed | 3 | 2013-05 | 2017-07 |
+| dry eye syndrome | [NCT01424033](https://clinicaltrials.gov/study/NCT01424033) | Phase 2/3 | Terminated | 5 | 2011-12 | – |
+| dry eye syndrome | [NCT01753752](https://clinicaltrials.gov/study/NCT01753752) | Phase 2 | Completed | 32 | 2012-09 | 2013-03 |
+| dry eye syndrome | [NCT04793646](https://clinicaltrials.gov/study/NCT04793646) | Not applicable | Completed | 60 | 2021-04-30 | 2025-01-21 |
+| dry eye syndrome | [NCT01747616](https://clinicaltrials.gov/study/NCT01747616) | Phase 1 | Completed | 48 | 2011-07 | 2012-12 |
+| dry eye syndrome | [NCT01015209](https://clinicaltrials.gov/study/NCT01015209) | Phase 1 | Completed | 30 | 2010-09 | 2011-01 |
+| dry eye syndrome | [NCT01278784](https://clinicaltrials.gov/study/NCT01278784) | Phase 1 | Completed | 24 | 2011-03 | 2011-09 |
+
+Source: trial registry records collected for this report (ClinicalTrials.gov); 12 records matched the predicted indications on this page. Checked 2026-12-24.
+
+<!-- review:end nz-ct-20261224-acetylcysteine-1 -->
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
@@ -108,6 +133,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-pk-20261224-acetylcysteine-1 -->
+
+## Pharmacokinetics
+
+The pharmacokinetic description below is quoted from the Pharmacokinetics section (12.3) of the US FDA-approved prescribing information for acetylcysteine. It describes the drug substance itself, not any prediction on this page; the dosage forms and approved uses covered by that label may differ from the products funded in New Zealand.
+
+| Phase | Quoted from the US prescribing information |
+|------|------|
+| Distribution | "The steady-state volume of distribution (Vd ss ) and the protein binding for acetylcysteine were reported to be 0.47 liter/kg and 83%, respectively." |
+| Metabolism | "Acetylcysteine may form cysteine, disulfides and conjugates in vivo (N, N'-diacetylcysteine, N-acetylcysteine-cysteine, N-acetylcysteine- glutathione, N-acetylcysteine-protein, etc). Based on published data, it was reported that after an oral dose of 35 S-acetylcysteine, about 22% of total radioactivity was excreted in urine after 24 hours." |
+| Elimination | "After a single intravenous dose of acetylcysteine, the plasma concentration of total acetylcysteine declined in a poly-exponential decay manner with a mean terminal half-life (T 1/2 ) of 5.6 hours. The mean clearance (CL) for acetylcysteine was reported to be 0.11 liter/hr/kg and renal CL constituted about 30% of total CL." |
+
+Source: [DailyMed: acetylcysteine prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8cca4e4c-85a2-d575-e053-2995a90a6599), label version 2022-10-31; accessed 2026-12-24.
+
+<!-- review:end nz-pk-20261224-acetylcysteine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction query returned 100 records. Listed examples include activated charcoal (minor) and inhaled rapid-acting human insulin (moderate). Many others, such as mannitol, bupropion, metformin, morphine, omeprazole and prednisone, have an unclassified severity.
@@ -137,6 +178,8 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "Local records list two single-ingredient injectable licences. Both are recorded as cancelled, although the overall market status is recorded" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Acetadote (acetylcysteine) prescribing information, Cumberland Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=472f158a-5ab9-4308-8e49-1116e6ea3d39) |
+| 2026-12-24 | Pharmacokinetics section added (Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: acetylcysteine prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8cca4e4c-85a2-d575-e053-2995a90a6599) |
+| 2026-12-24 | Registered trials for the predicted indications listed (12 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 
