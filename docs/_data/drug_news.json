@@ -506,13 +506,13 @@
       "count": 8
     },
     {
-      "url": "/news/relapsing-remitting-multiple-sclerosis/",
-      "title": "RRMS (relapsing-remitting multiple sclerosis) News",
+      "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
+      "title": "chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive) News",
       "count": 6
     },
     {
-      "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
-      "title": "chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive) News",
+      "url": "/news/relapsing-remitting-multiple-sclerosis/",
+      "title": "RRMS (relapsing-remitting multiple sclerosis) News",
       "count": 6
     },
     {
@@ -1165,7 +1165,12 @@
     {
       "url": "/news/cyclizine/",
       "title": "Cyclizine News",
-      "count": 4
+      "count": 10
+    },
+    {
+      "url": "/news/cold-urticaria/",
+      "title": "cold allergy (cold urticaria) News",
+      "count": 6
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
@@ -1443,7 +1448,12 @@
     {
       "url": "/news/dihydrocodeine/",
       "title": "Dihydrocodeine News",
-      "count": 5
+      "count": 11
+    },
+    {
+      "url": "/news/cold-urticaria/",
+      "title": "cold allergy (cold urticaria) News",
+      "count": 6
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
@@ -1509,12 +1519,12 @@
     {
       "url": "/news/respiratory-failure/",
       "title": "respiratory failure News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/congestive-heart-failure/",
       "title": "congestive heart failure News",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/doxazosin/": [
@@ -1592,7 +1602,7 @@
     {
       "url": "/news/common-cold/",
       "title": "common cold News",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
@@ -1694,12 +1704,12 @@
     {
       "url": "/news/epinephrine/",
       "title": "Epinephrine News",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "COPD (obstructive lung disease) News",
-      "count": 24
+      "count": 25
     }
   ],
   "/drugs/epirubicin/": [
@@ -2548,13 +2558,13 @@
       "count": 13
     },
     {
-      "url": "/news/sclerosing-cholangitis/",
-      "title": "sclerosing cholangitis News",
-      "count": 4
-    },
-    {
       "url": "/news/congestive-heart-failure/",
       "title": "congestive heart failure News",
+      "count": 6
+    },
+    {
+      "url": "/news/sclerosing-cholangitis/",
+      "title": "sclerosing cholangitis News",
       "count": 4
     }
   ],
@@ -3259,12 +3269,12 @@
     {
       "url": "/news/papaverine/",
       "title": "Papaverine News",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/venous-thromboembolism/",
       "title": "pulmonary embolism (venous thromboembolism) News",
-      "count": 21
+      "count": 22
     }
   ],
   "/drugs/paromomycin/": [
@@ -4101,7 +4111,7 @@
     {
       "url": "/news/salbutamol/",
       "title": "Salbutamol News",
-      "count": 45
+      "count": 47
     },
     {
       "url": "/news/anaphylaxis/",
@@ -4111,7 +4121,7 @@
     {
       "url": "/news/common-cold/",
       "title": "common cold News",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/pharyngitis/",
@@ -4370,12 +4380,12 @@
     {
       "url": "/news/tetracycline/",
       "title": "Tetracycline News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
       "title": "chronic sinusitis (chronic rhinosinusitis) News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/tezacaftor/": [

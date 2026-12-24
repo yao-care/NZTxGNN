@@ -48,6 +48,26 @@ Source: [Politico](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPU1NKMlZK
 
 ---
 
+### [Liver cancer prevention must look beyond viral infections](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fY2VKTHlJZkJaaXRJc3dIXzRfVWg1VjhfWXJ0Zk5zdkZtTFg1bVNZUjEyXzVRbHY0UG51U25XRlRzSzFTQkNtZ0xTZlQyakFhQ0U0VnhlN05ETk44?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L4)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fY2VKTHlJZkJaaXRJc3dIXzRfVWg1VjhfWXJ0Zk5zdkZtTFg1bVNZUjEyXzVRbHY0UG51U25XRlRzSzFTQkNtZ0xTZlQyakFhQ0U0VnhlN05ETk44?oc=5)
+
+---
+
+### [Most colorectal cancer DNA packaging changes happen in precancerous polyps](https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ0dSUlk4RF85Vld0aUdxZXNUU0RPUmxOUExkR2V6ejh0SW51Y19zY015bkxsR2xCcjFqclFyTUlKbGlFTG8zRlJzY1R2c01CMmpvLVF4eFNJNGhoVVlpSk40bXoyRGE5LTVZbklVcm9WNkw2WkhCOFlLS2N4aDNVMDVwVS00UjhGUW5uYXJ4WTkydGMzQUppczFmQXo0NmhPR25Mank4Zy1CM0IwR29BSHhCMjVDUWFGdTNZWExyRQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L4)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ0dSUlk4RF85Vld0aUdxZXNUU0RPUmxOUExkR2V6ejh0SW51Y19zY015bkxsR2xCcjFqclFyTUlKbGlFTG8zRlJzY1R2c01CMmpvLVF4eFNJNGhoVVlpSk40bXoyRGE5LTVZbklVcm9WNkw2WkhCOFlLS2N4aDNVMDVwVS00UjhGUW5uYXJ4WTkydGMzQUppczFmQXo0NmhPR25Mank4Zy1CM0IwR29BSHhCMjVDUWFGdTNZWExyRQ?oc=5)
+
+---
+
 ### [Emmanuel Macron secures accelerated access in France to new pancreatic cancer drug Rasonque](https://news.google.com/rss/articles/CBMixAFBVV95cUxOcE5iNnJvMVJmX3JualNmUEZva19kRXEtRGtVZlJfTnhKWmVKd29PTlk4U2dpZVVPbmZjcEhwRU5CaEtzSVhpVm9TUDNrSXJyLWZuX2E4S0VUVm9kVnhWOUN6WXhnNENJWFRMell6ZnJIaHYzNDVKeTNKYzF3TGVUMklXWFNQZmZqUGlmTWVkbFQ5NFdtWFhKV3RhMmhLaWRYenVsS1FVcUJjeV9zMzExN1N2WEpDUnc0TVFrLWNoT0ZyMTNV?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cancer</span>
@@ -515,26 +535,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMieEFVX3lxTE5tOGYyeGN
 <span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L4)</span>
 
 Source: [NewsNation](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRjdsaFRvWnJXdU02dTZTcmhuSGl6Z2hTdUJiOGdwaGxIcVhHRHZUOTMzM3NBaXlTU2dVbVlpRGswMFljYlJLU0k4UmJGZ3Q1bVBxa2RXU2dNclZOMVJnVC1GN29YMXZscVdNZjlHdXpYSFplTlBkeE44R3lBVXFmc0dnTzJNQnN6ZmExV0JrSlljVFNrdWItY9IBngFBVV95cUxPNUwteC1pR1F2VW00dnRNTWVlZE1fTzhoWm1pNW1uNUdoblZpNkh2MXg5b2w2b0NUcWhac253MzFlTWZ1Sm5jZHlVZDRLc0JpUEUtTk5pQmNyTFRRc21aZXFlT01NSUszcG1NTTBEQVJKYW51UnAwRkEzRjE5b2g4QmdkX25vWm1md01MV2ROTDJQWkthNi1qcW8weEpPdw?oc=5)
-
----
-
-### [Baptist Health Announces New Leader for Baptist Health Cancer Care - Baptist Health](https://news.google.com/rss/articles/CBMitgFBVV95cUxQQWxBRlJPRG0yem9Ia3ZIaVh2NlM1MFJYOFFweWtuelNHbFJvT2JnMVJyRU5zeDN5T1MtaDA1M0R2NGhNcUluRUotcmY2N0h1WTl1eE1lZVRQWS11eFNhcUgxNzI4b3U2QVY2ZnRjNi1lczdSNnNZcU1neTVRRHRiLXU4TndyQ0Q4ZF9SMDU1eVNPZEdIMWRTRUlsMlRRYjN6S2JMSUFVMTNFZXZ5amtrVzlqVE9kUQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L4)</span>
-
-Source: [Baptist Health](https://news.google.com/rss/articles/CBMitgFBVV95cUxQQWxBRlJPRG0yem9Ia3ZIaVh2NlM1MFJYOFFweWtuelNHbFJvT2JnMVJyRU5zeDN5T1MtaDA1M0R2NGhNcUluRUotcmY2N0h1WTl1eE1lZVRQWS11eFNhcUgxNzI4b3U2QVY2ZnRjNi1lczdSNnNZcU1neTVRRHRiLXU4TndyQ0Q4ZF9SMDU1eVNPZEdIMWRTRUlsMlRRYjN6S2JMSUFVMTNFZXZ5amtrVzlqVE9kUQ?oc=5)
-
----
-
-### [Integrative multi-omics characterization of integrin alpha 11 in gastric cancer and identification of candidate therapeutic compounds - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE1mVWNGMkREaEU4U1p1V0FsSHJuRExtZ0Q0UzdTVTZfYUJYZHI3MmVVZEdxenVjaGFLTHF5ZTVPTnEyWEliZ1BxUk5tMm5LS1JtQUJYVks2Uk5ZYlB3YkplMGYtdjFndDhaay1V?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L4)</span>
-
-Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE1mVWNGMkREaEU4U1p1V0FsSHJuRExtZ0Q0UzdTVTZfYUJYZHI3MmVVZEdxenVjaGFLTHF5ZTVPTnEyWEliZ1BxUk5tMm5LS1JtQUJYVks2Uk5ZYlB3YkplMGYtdjFndDhaay1V?oc=5)
 
 ---
 

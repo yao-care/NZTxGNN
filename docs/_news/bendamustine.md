@@ -54,6 +54,26 @@ Source: [Politico](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPU1NKMlZK
 
 ---
 
+### [Liver cancer prevention must look beyond viral infections](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fY2VKTHlJZkJaaXRJc3dIXzRfVWg1VjhfWXJ0Zk5zdkZtTFg1bVNZUjEyXzVRbHY0UG51U25XRlRzSzFTQkNtZ0xTZlQyakFhQ0U0VnhlN05ETk44?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fY2VKTHlJZkJaaXRJc3dIXzRfVWg1VjhfWXJ0Zk5zdkZtTFg1bVNZUjEyXzVRbHY0UG51U25XRlRzSzFTQkNtZ0xTZlQyakFhQ0U0VnhlN05ETk44?oc=5)
+
+---
+
+### [Most colorectal cancer DNA packaging changes happen in precancerous polyps](https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ0dSUlk4RF85Vld0aUdxZXNUU0RPUmxOUExkR2V6ejh0SW51Y19zY015bkxsR2xCcjFqclFyTUlKbGlFTG8zRlJzY1R2c01CMmpvLVF4eFNJNGhoVVlpSk40bXoyRGE5LTVZbklVcm9WNkw2WkhCOFlLS2N4aDNVMDVwVS00UjhGUW5uYXJ4WTkydGMzQUppczFmQXo0NmhPR25Mank4Zy1CM0IwR29BSHhCMjVDUWFGdTNZWExyRQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ0dSUlk4RF85Vld0aUdxZXNUU0RPUmxOUExkR2V6ejh0SW51Y19zY015bkxsR2xCcjFqclFyTUlKbGlFTG8zRlJzY1R2c01CMmpvLVF4eFNJNGhoVVlpSk40bXoyRGE5LTVZbklVcm9WNkw2WkhCOFlLS2N4aDNVMDVwVS00UjhGUW5uYXJ4WTkydGMzQUppczFmQXo0NmhPR25Mank4Zy1CM0IwR29BSHhCMjVDUWFGdTNZWExyRQ?oc=5)
+
+---
+
 ### [Emmanuel Macron secures accelerated access in France to new pancreatic cancer drug Rasonque](https://news.google.com/rss/articles/CBMixAFBVV95cUxOcE5iNnJvMVJmX3JualNmUEZva19kRXEtRGtVZlJfTnhKWmVKd29PTlk4U2dpZVVPbmZjcEhwRU5CaEtzSVhpVm9TUDNrSXJyLWZuX2E4S0VUVm9kVnhWOUN6WXhnNENJWFRMell6ZnJIaHYzNDVKeTNKYzF3TGVUMklXWFNQZmZqUGlmTWVkbFQ5NFdtWFhKV3RhMmhLaWRYenVsS1FVcUJjeV9zMzExN1N2WEpDUnc0TVFrLWNoT0ZyMTNV?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cancer</span>
@@ -521,26 +541,6 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wdFBoTjdFOXBpa
 <span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
 
 Source: [Daily Mail](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRzN1TjdwZlV0QmJzYmNRblNXWUZMZWpRZFFKZ29lNV9QQVMxaDNhTUZOVk5XLWhtZmpjTFdyeTdGeVFEdktSWWk4UThMQXFDbVBwajItWGdLSEl0a29EeTV6dkptNWRqN25EV2ZzNVVXM1psd092R0x3MFhETGxBeWFrQ19fOThqa19mU0h6TVVHR3hCM3ZCQU9VUmY4TUhYWTd0MXliM3d0SjA?oc=5)
-
----
-
-### [$100,000 for a cause close to his heart: How WWE Superstar Titus O'Neil and the Bullard Family Foundation supported children fighting cancer through a partnership - The Times of India](https://news.google.com/rss/articles/CBMi4AJBVV95cUxQeWVSSzBneUxURTlZSldBbVpJRzBta1NOVEFDa3NiYjJnV01ONjFfeHJ3TXN1TE5IVDFJSlFZeWg3RzJyc3U5SUZrS2lTdHI4VzhFTld6Mnp0QW44NXlYeWM4TDFfbFhJOXBIZGh4Q3JSN2V6T2t4bk9pb2dFUWhjSDZoalVCZ1FuQVhqck1DVGY5MzVwZ0xybmxSd3BjZFRWOWlnOS1TRFhEdnFpbHRvVFFFdFBWZUdhX0ZwOVF6Wkh6Tk02UXNlMUhQTzRQYVFNMkkwQkc4aktYQkVXY1JPN2tDT01uM0xQYmcwRjM2S1NwMGt1QnE1WTJmRlJ2Q05YUmd0MlphU3NUS2lzYmNMbzU1bUlHVnZXam5ad0p4cDZrNVB1aV9mOEdJUVNjT0dWQ2N3WWJ3aGtIMXk3bHVCZm8tbmhDQnB0SnFHTDRtRk9UeVZzX0t0T094aU9DdktC?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMi4AJBVV95cUxQeWVSSzBneUxURTlZSldBbVpJRzBta1NOVEFDa3NiYjJnV01ONjFfeHJ3TXN1TE5IVDFJSlFZeWg3RzJyc3U5SUZrS2lTdHI4VzhFTld6Mnp0QW44NXlYeWM4TDFfbFhJOXBIZGh4Q3JSN2V6T2t4bk9pb2dFUWhjSDZoalVCZ1FuQVhqck1DVGY5MzVwZ0xybmxSd3BjZFRWOWlnOS1TRFhEdnFpbHRvVFFFdFBWZUdhX0ZwOVF6Wkh6Tk02UXNlMUhQTzRQYVFNMkkwQkc4aktYQkVXY1JPN2tDT01uM0xQYmcwRjM2S1NwMGt1QnE1WTJmRlJ2Q05YUmd0MlphU3NUS2lzYmNMbzU1bUlHVnZXam5ad0p4cDZrNVB1aV9mOEdJUVNjT0dWQ2N3WWJ3aGtIMXk3bHVCZm8tbmhDQnB0SnFHTDRtRk9UeVZzX0t0T094aU9DdktC?oc=5)
-
----
-
-### [Skin cancer signs to watch out for as Nick Ferrari diagnosed - Wales Online](https://news.google.com/rss/articles/CBMihAFBVV95cUxOLWZ1bWJXa2JGbzdjVk1ueTlBVzVkaDVYbjEwdWZma0gwU0VUcU1vanVKdFhhWWVYcXZxeVlvaGdWR3pPNU1NNU5DRU1QbEdzM1RtSTNJR1FCX2ZWTWxMR05peF91SmJVWGpfQXpKWWhKS0lLdFE0eTZqUXRpSHMtbVA4c0o?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
-
-Source: [Wales Online](https://news.google.com/rss/articles/CBMihAFBVV95cUxOLWZ1bWJXa2JGbzdjVk1ueTlBVzVkaDVYbjEwdWZma0gwU0VUcU1vanVKdFhhWWVYcXZxeVlvaGdWR3pPNU1NNU5DRU1QbEdzM1RtSTNJR1FCX2ZWTWxMR05peF91SmJVWGpfQXpKWWhKS0lLdFE0eTZqUXRpSHMtbVA4c0o?oc=5)
 
 ---
 

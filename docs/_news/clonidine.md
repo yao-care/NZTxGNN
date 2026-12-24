@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Clonidine with the latest he
 
 ## Related News (50)
 
+### [Exploring Diet Manipulation for Migraine Relief](https://news.google.com/rss/articles/CBMimAFBVV95cUxNaV84QmtpeUw3bVdYa0IwaXRHTGZrb3NfbElBR0g0UXNUS2FyVHBDcDhjWkFMR2FQUEQ0X3pwRUtKNTc4aEFoeTJwQmM4WVAzTGY1UnJUaGJtVUl0SDVYOGg3RnAwNUl6QXNvWEQxeU9idGJMbmd4MFFFTVhRc0w4c0xjWGowdzFveUVsOXBCTWJpSExnMmRINQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMimAFBVV95cUxNaV84QmtpeUw3bVdYa0IwaXRHTGZrb3NfbElBR0g0UXNUS2FyVHBDcDhjWkFMR2FQUEQ0X3pwRUtKNTc4aEFoeTJwQmM4WVAzTGY1UnJUaGJtVUl0SDVYOGg3RnAwNUl6QXNvWEQxeU9idGJMbmd4MFFFTVhRc0w4c0xjWGowdzFveUVsOXBCTWJpSExnMmRINQ?oc=5)
+
+---
+
 ### [A CACNA1A Frameshift Was Linked to Ataxia and Migraine](https://news.google.com/rss/articles/CBMihgFBVV95cUxNWmRjd2RZZHNVbFlLbWQtRWN4R1J0ODc1YlI1QmNQLS1XSjg0RWZZVlVXRldBUlBFVzBEcUlwYzR1bzM5SmtoWHNadndsTFpuNkc4YkpLcnR5VHBFRjU2cXFUWWRhOG5Pamh0YURYYmJ3amZDck5sQXRwNG95aEVvMGpxQURTdw?oc=5)
 
 2026-12-24 <span class="news-indication-tag">migraine</span>
@@ -531,16 +541,6 @@ Source: [The National Law Review](https://news.google.com/rss/articles/CBMitAFBV
 <span class="news-basis">Link: “bipolar mania” → predicted indication “manic bipolar affective disorder” (L5)</span>
 
 Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE0yQlhtZ2ZZZ2wxYlh2dVpHM1VNLUZMWFVKWXJQWlowSXJ2RDdWbDNJRFltU3JkY2lJb1h6a2o5bDV3Z3ZxeThpYzR2Ml9yMmRlcG9nd0pzX0o5NTRiU2hmemZaWnBNcElsRGFvcFctbDVNdi04Z2RCY0tidFJjZENXcmhTRVpsUGhmeVZYUE9EUWxhQWVRX1hVYWpUVVB1Mk1Vek5sU0NOOVdFVlJZ?oc=5)
-
----
-
-### [New Canadian Real-World Evidence at EHC 2026 Finds Approximately Half of Patients Reported Normal Functioning Four Hours After Acute Migraine Treatment with Ubrogepant - Investing News Network](https://news.google.com/rss/articles/CBMinwJBVV95cUxNRTVpVlhQNThmQTVYOXpzZW9JTzI5THF3Qm84M0pJZk1odnM5RFNldVNoSkR0SWZ6YUpXQ0R3dkNJdC1vQVZVbVUzVGFJUzJfcGcxeDdYY042Zldib0M4bHR5ejBiRjBWVlItRGx0bE52RXVIb3N6WElyNU1kWmFxd1VfNmRCR2dUQ0RyMGpIUDRvRHJleVkxS29ka3NMTnhIUThPUVVoWDJuZzNCUHNaOU1CZ1N1NHBDLTFpWTVRdkZ6SXRURkh2Y25vUHNXNGhtdXBMYTR6bFpDRmhWWk12WjV4V0J6azFWUU5RQ3RfS0RMdkxmYXN0TjJuM3hBbnA3ODRrMDJtVG1vclBKaTFEV3kxRTB0RlNhQkhzTGtDMA?oc=5)
-
-2026-12-10 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Investing News Network](https://news.google.com/rss/articles/CBMinwJBVV95cUxNRTVpVlhQNThmQTVYOXpzZW9JTzI5THF3Qm84M0pJZk1odnM5RFNldVNoSkR0SWZ6YUpXQ0R3dkNJdC1vQVZVbVUzVGFJUzJfcGcxeDdYY042Zldib0M4bHR5ejBiRjBWVlItRGx0bE52RXVIb3N6WElyNU1kWmFxd1VfNmRCR2dUQ0RyMGpIUDRvRHJleVkxS29ka3NMTnhIUThPUVVoWDJuZzNCUHNaOU1CZ1N1NHBDLTFpWTVRdkZ6SXRURkh2Y25vUHNXNGhtdXBMYTR6bFpDRmhWWk12WjV4V0J6azFWUU5RQ3RfS0RMdkxmYXN0TjJuM3hBbnA3ODRrMDJtVG1vclBKaTFEV3kxRTB0RlNhQkhzTGtDMA?oc=5)
 
 ---
 

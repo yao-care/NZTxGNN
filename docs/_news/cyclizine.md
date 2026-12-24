@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cyclizine. 7 predicted indications."
 permalink: /news/cyclizine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-24
 ---
 
 # Cyclizine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclizine?">
-<strong>Cyclizine</strong> currently has <strong>4 news articles</strong>, with 7 predicted indications.
+<strong>Cyclizine</strong> currently has <strong>10 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Cyclizine with the latest he
 <li><strong>Predicted indications (7)</strong>:<ul>
 <li>allergic urticaria</li>
 <li>nasal cavity disease</li>
-<li>cold urticaria</li>
+<li class="indication-matched">cold urticaria<span class="indication-tag">📰 cold urticaria</span></li>
 <li>rosacea conjunctivitis</li>
 <li>headache disorder</li>
 <li class="indication-matched">trigeminal autonomic cephalalgia<span class="indication-tag">📰 cluster headache</span></li>
@@ -39,7 +39,67 @@ This page combines the AI-predicted indications for Cyclizine with the latest he
 <p><a href="{{ '/drugs/cyclizine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (10)
+
+### [Scottish schoolboy with rare cold urticaria allergy has never met Santa - Coventry Telegraph](https://news.google.com/rss/articles/CBMiogFBVV95cUxQOFV2R0dQS0hhdFhUQ0VvNHhzNm5tNERMUmpOTXZQeVpUcndYckZvWXQzWEJMYkhGTEpBYkhZZFlIRUxCc3ZnNEpDMnJSdk1SOFZQNGtaUkJyOVhXNlBxUkNoeExHTktBMzdmcVNXQWVtTlE4RVVCR1N5eVMxNF92VjVjWGhGZ1E0SGhFYWN3dWlNa01FbG90Tjg3WEZUUTBzZXfSAacBQVVfeXFMTkhycnQtNVVFdGFXUVhBY3RJY1dYNUlSaDV6cXA5cURmSF8tWnl6TkdXMEIxWU80c09jZGFRa0Z4c2Y3cGlicldwZnVGX2VoQWdBNDRWTFdTVy1UdFVnUElkelVfajQ5aWpQcEpkc0JXRnhPYzVKTDZfaUh5X3dpc1RMbFhFcFh0cDRBUTN1SFJ1UG91dmhNUWtjYjF5REF5VE1CdVY3ckE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cold urticaria</span>
+
+<span class="news-basis">Link: “cold urticaria” → predicted indication “cold urticaria” (L5)</span>
+
+Source: [Coventry Telegraph](https://news.google.com/rss/articles/CBMiogFBVV95cUxQOFV2R0dQS0hhdFhUQ0VvNHhzNm5tNERMUmpOTXZQeVpUcndYckZvWXQzWEJMYkhGTEpBYkhZZFlIRUxCc3ZnNEpDMnJSdk1SOFZQNGtaUkJyOVhXNlBxUkNoeExHTktBMzdmcVNXQWVtTlE4RVVCR1N5eVMxNF92VjVjWGhGZ1E0SGhFYWN3dWlNa01FbG90Tjg3WEZUUTBzZXfSAacBQVVfeXFMTkhycnQtNVVFdGFXUVhBY3RJY1dYNUlSaDV6cXA5cURmSF8tWnl6TkdXMEIxWU80c09jZGFRa0Z4c2Y3cGlicldwZnVGX2VoQWdBNDRWTFdTVy1UdFVnUElkelVfajQ5aWpQcEpkc0JXRnhPYzVKTDZfaUh5X3dpc1RMbFhFcFh0cDRBUTN1SFJ1UG91dmhNUWtjYjF5REF5VE1CdVY3ckE?oc=5)
+
+---
+
+### [Edinburgh boy has never met Santa due to rare life-threatening cold allergy - Edinburgh Live](https://news.google.com/rss/articles/CBMilAFBVV95cUxOV0p5YU04cXFOLVFSM3hKM1Bfa19nM0ktUV9pcy1QY1k3TXhDNU4ybTZOTzE4SXFQUTVGcVUwSDZBNWpXdUVhQ05BZmUyeWJIWG1IdWozRFJaWHRnZmJTbjdDYm9ZN2dob1FtaWRBRlFNUnQ0bVZmR1FSZFQ3N3ljMHI4NnBfN2ZvMGVTOUNwWTlpNlVI?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cold allergy</span>
+
+<span class="news-basis">Link: “cold allergy” → predicted indication “cold urticaria” (L5)</span>
+
+Source: [Edinburgh Live](https://news.google.com/rss/articles/CBMilAFBVV95cUxOV0p5YU04cXFOLVFSM3hKM1Bfa19nM0ktUV9pcy1QY1k3TXhDNU4ybTZOTzE4SXFQUTVGcVUwSDZBNWpXdUVhQ05BZmUyeWJIWG1IdWozRFJaWHRnZmJTbjdDYm9ZN2dob1FtaWRBRlFNUnQ0bVZmR1FSZFQ3N3ljMHI4NnBfN2ZvMGVTOUNwWTlpNlVI?oc=5)
+
+---
+
+### [Heartbreak as boy with rare cold urticaria has never been able to meet Santa - Irish Mirror](https://news.google.com/rss/articles/CBMijwFBVV95cUxQR3lJODFOTmMyZWtpdW9RczdpV0pSS2JHa2gwNzFWQk5ZX0I5cUdqZG4wV1RLVWZNMjZSeXl6TEpVVWs2cl9XT1BkYVFzSDdodFdhN0IxLXdFQlBHY3FKd0pYajM1eHNGdzRZTGFyNDRGaGx6aF9TdzFxbFgtaHRJVWx0d2VQQmdKMW5NajFVONIBlAFBVV95cUxOSGJTRm16a09fdVBwOUtKbGNFNHZ1d0pmWEhnY2E1cmt0N2tQaGZxSHdhWkJFekdtUVFINzZJdDF2S1BpeGdxLUVtV0llb3B0Q3VteERnMGlleGJydHdIVGVHVVNHbTJzcURIcENuOUR5X2l4M1lGczQ2RWdqaTg5NmFFeTFWa25Fc1pBZXlWLWMwckY4?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cold urticaria</span>
+
+<span class="news-basis">Link: “cold urticaria” → predicted indication “cold urticaria” (L5)</span>
+
+Source: [Irish Mirror](https://news.google.com/rss/articles/CBMijwFBVV95cUxQR3lJODFOTmMyZWtpdW9RczdpV0pSS2JHa2gwNzFWQk5ZX0I5cUdqZG4wV1RLVWZNMjZSeXl6TEpVVWs2cl9XT1BkYVFzSDdodFdhN0IxLXdFQlBHY3FKd0pYajM1eHNGdzRZTGFyNDRGaGx6aF9TdzFxbFgtaHRJVWx0d2VQQmdKMW5NajFVONIBlAFBVV95cUxOSGJTRm16a09fdVBwOUtKbGNFNHZ1d0pmWEhnY2E1cmt0N2tQaGZxSHdhWkJFekdtUVFINzZJdDF2S1BpeGdxLUVtV0llb3B0Q3VteERnMGlleGJydHdIVGVHVVNHbTJzcURIcENuOUR5X2l4M1lGczQ2RWdqaTg5NmFFeTFWa25Fc1pBZXlWLWMwckY4?oc=5)
+
+---
+
+### [Edinburgh boy, 6, with cold urticaria has never been able to meet Santa Claus - Yorkshire Live](https://news.google.com/rss/articles/CBMikwFBVV95cUxQSlVSa3JvOWdkbXZreUd1Vmt0ZmlmdGF6WHk1THF0bnloaDVQM0MzWlZieldmcXJRLWpOQTJxWkx3MHl0ZU1KYzNiVHBFUkRIaGNVNTNfemtRdU5EeXJnblFLbE82YlhidklmbjdXWWRKanBXbkJ1WEZTMS0yWVNBNmpScldrV0sxZFQxVFMwbHVzLTjSAZgBQVVfeXFMTUx3cXVuLVlNRjB0S3ZOaTljckF3NEZSWTFKRGZkbUhlS21BNnR3QS0tZXh0LTVVU1Z1QTl1QXRYZW12N1RvcDVPRmg0TFIxNWtpcjlUek9sVGw1QXZuOGZSYVhCaVEtNkZQemQ1cmZocmkwYWlvZlZnRUxMclpnZUowc2czMUktNWx4SUh6MzVIOGtKY3BKQnQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cold urticaria</span>
+
+<span class="news-basis">Link: “cold urticaria” → predicted indication “cold urticaria” (L5)</span>
+
+Source: [Yorkshire Live](https://news.google.com/rss/articles/CBMikwFBVV95cUxQSlVSa3JvOWdkbXZreUd1Vmt0ZmlmdGF6WHk1THF0bnloaDVQM0MzWlZieldmcXJRLWpOQTJxWkx3MHl0ZU1KYzNiVHBFUkRIaGNVNTNfemtRdU5EeXJnblFLbE82YlhidklmbjdXWWRKanBXbkJ1WEZTMS0yWVNBNmpScldrV0sxZFQxVFMwbHVzLTjSAZgBQVVfeXFMTUx3cXVuLVlNRjB0S3ZOaTljckF3NEZSWTFKRGZkbUhlS21BNnR3QS0tZXh0LTVVU1Z1QTl1QXRYZW12N1RvcDVPRmg0TFIxNWtpcjlUek9sVGw1QXZuOGZSYVhCaVEtNkZQemQ1cmZocmkwYWlvZlZnRUxMclpnZUowc2czMUktNWx4SUh6MzVIOGtKY3BKQnQ?oc=5)
+
+---
+
+### [Does cold weather make your skin itch?: It could be cold urticaria: 7 warning signs you shouldn't ignore - Bhaskar English](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQlhsUHNaSlZzTTlRTjN4OFo4bWh3T0JyVjJYVjdQNksxVjhvdzRENjY5WDhtUi02MnEwTmlHVTRlZE14c0Q2QzdDUWZJcmY1Z0RJdThfMHZic1QtQXVBY2tveGhtRzFZbjlWanNZX3VMNlpHY2htYXQ1V2lhR0EzYUlRR2lBUmloRTYybVNEd1Y0TzdKZWxLdmN6enJqQS1CQ1hfeGVxT2RvbDZWT2JOeGFXNE0tdXdwNEFRbXlOdlJnRzhBQjJBdg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cold urticaria</span>
+
+<span class="news-basis">Link: “cold urticaria” → predicted indication “cold urticaria” (L5)</span>
+
+Source: [Bhaskar English](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQlhsUHNaSlZzTTlRTjN4OFo4bWh3T0JyVjJYVjdQNksxVjhvdzRENjY5WDhtUi02MnEwTmlHVTRlZE14c0Q2QzdDUWZJcmY1Z0RJdThfMHZic1QtQXVBY2tveGhtRzFZbjlWanNZX3VMNlpHY2htYXQ1V2lhR0EzYUlRR2lBUmloRTYybVNEd1Y0TzdKZWxLdmN6enJqQS1CQ1hfeGVxT2RvbDZWT2JOeGFXNE0tdXdwNEFRbXlOdlJnRzhBQjJBdg?oc=5)
+
+---
+
+### [Can you be allergic to winter? Cold urticaria can turn an ice cream into a health risk](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYlRHSFdMT19ocFRrWTR5OUVodUNiNjl4Y2NVOW91TjAydEtUX1k1UEVyLUJVZTg2X0lKQ2F0QjR1YmlvdWljNUZKZV9RSVpRcUJNZ2pRUnVSS3lJS3h0dFZ4OC0xQmZ6NGRrUDlFQkNfaU9fdTQ3NXJNVmhRckh2N3dfTnRtd3FDV1pFY25zT1ZNYlXSAZgBQVVfeXFMTkQya0FZWUVGVmh3ODR5YjM1M1c5ODItbTlXMmZBYzVtWXB4ZjVXRlVaWmRSMXVUNDNfTHZLcnR0bkFTQ2lsWG40aE5BMjdKUDZGUkZCUWtzanBtVGpSc29jeHFpbk44V1RxYXJVQ01xaHhEZTktQmJ2OE90Vk9RV0JobzNncTR6dFJnRnRTTTJoVFMzbnJoMDk?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cold urticaria</span>
+
+<span class="news-basis">Link: “cold urticaria” → predicted indication “cold urticaria” (L5)</span>
+
+Source: [ThePrint](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYlRHSFdMT19ocFRrWTR5OUVodUNiNjl4Y2NVOW91TjAydEtUX1k1UEVyLUJVZTg2X0lKQ2F0QjR1YmlvdWljNUZKZV9RSVpRcUJNZ2pRUnVSS3lJS3h0dFZ4OC0xQmZ6NGRrUDlFQkNfaU9fdTQ3NXJNVmhRckh2N3dfTnRtd3FDV1pFY25zT1ZNYlXSAZgBQVVfeXFMTkQya0FZWUVGVmh3ODR5YjM1M1c5ODItbTlXMmZBYzVtWXB4ZjVXRlVaWmRSMXVUNDNfTHZLcnR0bkFTQ2lsWG40aE5BMjdKUDZGUkZCUWtzanBtVGpSc29jeHFpbk44V1RxYXJVQ01xaHhEZTktQmJ2OE90Vk9RV0JobzNncTR6dFJnRnRTTTJoVFMzbnJoMDk?oc=5)
+
+---
 
 ### [Cluster Headache Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZmVWZzE5Q3p6dVUxU0pzclBRaWp1WjBTY25FV09GMHl4RU5tSmt6ZFNkVkVONkhSdnE0MDNzd1hYZ2o2U3Nvb1JwOVdXdTdTTE5zTldlc3BIRGZ5SHJuMHRSM1ltOUE2THNpNkN0Y3BGUmtPTUZpNFByZGtsRHB0cmQ5WkVlekdZZkZCcTliYw?oc=5)
 

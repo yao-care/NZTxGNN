@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart failure (heart disease). 50 articles, 1 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # heart failure (heart disease) News
@@ -31,6 +31,30 @@ This page brings together the latest health news about “heart failure” and l
 </div>
 
 ## Related News (50)
+
+### [Alexander County inmate, released early, likely died of congestive heart failure - Hickory Daily Record](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQTFnV1dwS0w4R0ZkTGd2M3N4RkNtd1JFTFEtLW9Dc1VuTlJ6U3hseFRwQS1FV2I1WVR2YV96dERycE13YTBNcE81UXE2MmIyYlVReGhDcTh3eXNVa3VBS29VZTFIOHo5a25KbHZLS1BTbzhRMUpCbzdrUkR0YXhFUWJOYUJNZjVSN0tpcm5rbndfNDQ4dndpMldEQnFJM1V0?oc=5)
+
+2026-12-24
+
+Source: [Hickory Daily Record](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQTFnV1dwS0w4R0ZkTGd2M3N4RkNtd1JFTFEtLW9Dc1VuTlJ6U3hseFRwQS1FV2I1WVR2YV96dERycE13YTBNcE81UXE2MmIyYlVReGhDcTh3eXNVa3VBS29VZTFIOHo5a25KbHZLS1BTbzhRMUpCbzdrUkR0YXhFUWJOYUJNZjVSN0tpcm5rbndfNDQ4dndpMldEQnFJM1V0?oc=5)
+
+---
+
+### [Elderly man with heart failure unable to walk, Brookings SD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPSjFrU1gteHRScDJIeC1BSmR3RFhmOE1jTkh6TmExcU1QYjUxSm9wQm5XLVpyd012RjdpNmRrbVNRaU9Pc3NlZGhFeHFCakduYjFURWE4R1pidlV1eEpXRzdYdXAwN3dYNVF3VGFRODN6RnpzRkVoT1BjVVpSMlA5cFhDMGVqbEtWSzNaNDFYZnMtZlRkc2RwRkh6dWhYX1l6RWViWWFvS2htcnRGS3Z3dTdDQkxURmc?oc=5)
+
+2026-12-23
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPSjFrU1gteHRScDJIeC1BSmR3RFhmOE1jTkh6TmExcU1QYjUxSm9wQm5XLVpyd012RjdpNmRrbVNRaU9Pc3NlZGhFeHFCakduYjFURWE4R1pidlV1eEpXRzdYdXAwN3dYNVF3VGFRODN6RnpzRkVoT1BjVVpSMlA5cFhDMGVqbEtWSzNaNDFYZnMtZlRkc2RwRkh6dWhYX1l6RWViWWFvS2htcnRGS3Z3dTdDQkxURmc?oc=5)
+
+---
+
+### [Person with congestive heart failure and breathing trouble, Fort Wayne IN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPNWxWX2E2ME5USkR4SDBWS0VZT0VpcnBXWV9LekoyMzN2U3Y2Ukw1ZTNob3BhamMwR01oMzlHN18tcFdkZnVHUXBnaUlCcndabUg2RGNlaEowQ1dYMUZHOEh4WUZpSE9VZHdYSi1LNWU5QTVVc1BsRWN5R2FLaDZfdzdVSVpfY1Y2aFg1emVLRlNCSWRrdW9jN3NZUkVLRm8yYXFIRUV3NHJMNEdsendfSUx3OHBtZDlwMEd2VjBKQVpEV3VRZ1ZIenJ3?oc=5)
+
+2026-12-23
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPNWxWX2E2ME5USkR4SDBWS0VZT0VpcnBXWV9LekoyMzN2U3Y2Ukw1ZTNob3BhamMwR01oMzlHN18tcFdkZnVHUXBnaUlCcndabUg2RGNlaEowQ1dYMUZHOEh4WUZpSE9VZHdYSi1LNWU5QTVVc1BsRWN5R2FLaDZfdzdVSVpfY1Y2aFg1emVLRlNCSWRrdW9jN3NZUkVLRm8yYXFIRUV3NHJMNEdsendfSUx3OHBtZDlwMEd2VjBKQVpEV3VRZ1ZIenJ3?oc=5)
+
+---
 
 ### [Social factors influence accuracy of genetic heart disease risk scores](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYURTamc3SkRqalZkeVVBZ0pwRWlyRlVnU2NNcG83Sl9zOXFmMC1ka1RMX2swdk5ESzlVTWpfTXdFeHVMZ054VE0xY3JicU5ESUxsMTVRYVp1UGVMcnNQNzNHazBqRzRfai1MSmpzeV9FS2tzc0otNGVncng0Um1BZ0JpMmp3SEtybkpyUEFjbDdiRmdtQkU2UTRKR21NODkxZjJGZjZZc2ktaUlYWUxETHFRQVM4LVhyblE?oc=5)
 
@@ -405,30 +429,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNG5O
 2026-12-14
 
 Source: [Newswise](https://news.google.com/rss/articles/CBMipAFBVV95cUxOM2xVVVNlcEhxNjk0ejlaMG1xQ0hjWmdGZkllWDlhRGV0cThnRFFTQVUydTU5LVh0SzNLM00zVFlzbnVuMnE0dDVyTzFKdndEczVsOWM1X2p2Mmo3ZWRvYVpZTmkwM016MXVGS2pOV2hldGZwWGJyTC1yOE5ucHAwZldVZjVFMENOa1pyQ0F3bmtFcGVuLVJoQzRLSVNpaklqWVp1NdIBpAFBVV95cUxOM2xVVVNlcEhxNjk0ejlaMG1xQ0hjWmdGZkllWDlhRGV0cThnRFFTQVUydTU5LVh0SzNLM00zVFlzbnVuMnE0dDVyTzFKdndEczVsOWM1X2p2Mmo3ZWRvYVpZTmkwM016MXVGS2pOV2hldGZwWGJyTC1yOE5ucHAwZldVZjVFMENOa1pyQ0F3bmtFcGVuLVJoQzRLSVNpaklqWVp1NQ?oc=5)
-
----
-
-### [Primary cardiovascular disease prevention in a 55-year-old woman with a family history of coronary artery disease - CMAJ | Journal](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ld1FPY1dmZktNZEJOOFhia3dGTE9IUkhHamZBeG9YbUhkOTdUd2dzTW5TSlppT2ZQRWRkc1J0WThrSlRmaERQZC0yNFhxSHo5V3c?oc=5)
-
-2026-12-14
-
-Source: [CMAJ | Journal](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ld1FPY1dmZktNZEJOOFhia3dGTE9IUkhHamZBeG9YbUhkOTdUd2dzTW5TSlppT2ZQRWRkc1J0WThrSlRmaERQZC0yNFhxSHo5V3c?oc=5)
-
----
-
-### [After only two days of fever and cough, the woman developed severe heart failure, with a poor prognosis.](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNEQ2ZlFaTjU0RXV4RTFkYTFxb1N1ZlZXbTNVR1VNaGpNZE9uc3JSdmZyNHJrbncxLWhTVFBSTEZSbjVaSXhmOWc0bEZ6QTZPcUZsTHJCN1lHeFZIZVRrM3VnSGJ0V3BDcDhxa0dNY2RFNG1GWTc4V0hMZXFlZjVSa29laG9YNzRRdks0Wk9QU2ljdnBkRlNF?oc=5)
-
-2026-12-13
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNEQ2ZlFaTjU0RXV4RTFkYTFxb1N1ZlZXbTNVR1VNaGpNZE9uc3JSdmZyNHJrbncxLWhTVFBSTEZSbjVaSXhmOWc0bEZ6QTZPcUZsTHJCN1lHeFZIZVRrM3VnSGJ0V3BDcDhxa0dNY2RFNG1GWTc4V0hMZXFlZjVSa29laG9YNzRRdks0Wk9QU2ljdnBkRlNF?oc=5)
-
----
-
-### [Erectile Dysfunction and Early Menopause May Signal Cardiovascular Disease Risk](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQVF0ejNfcUxEamh0TUlxMEs3VHpma2ZRVjI0LVVLdFJTR2o3OFpiODNjMVZMMGZKMldvVGJFbGk1d3NOVkktcF9ScDYyTDhxU091d2NvOXAzNmFyNGdDOGRQbkdHcThNTnltb3BMWTFWQmw1aGttZkQ4OHdzNFdYdEo5QmF6MGFwLVE?oc=5)
-
-2026-12-13
-
-Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQVF0ejNfcUxEamh0TUlxMEs3VHpma2ZRVjI0LVVLdFJTR2o3OFpiODNjMVZMMGZKMldvVGJFbGk1d3NOVkktcF9ScDYyTDhxU091d2NvOXAzNmFyNGdDOGRQbkdHcThNTnltb3BMWTFWQmw1aGttZkQ4OHdzNFdYdEo5QmF6MGFwLVE?oc=5)
 
 ---
 

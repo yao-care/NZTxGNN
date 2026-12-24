@@ -3,9 +3,9 @@ layout: default
 title: "common cold News"
 parent: Health News
 nav_exclude: true
-description: "Health news about common cold. 11 articles, 3 related drugs."
+description: "Health news about common cold. 13 articles, 3 related drugs."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # common cold News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about common cold?">
-<strong>common cold</strong> currently has <strong>11 news articles</strong> and 3 related drugs.
+<strong>common cold</strong> currently has <strong>13 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “common cold” and lis
 </ul>
 </div>
 
-## Related News (11)
+## Related News (13)
+
+### [Like common cold, Covid-19 may keep playing cat-and-mouse game - The Times of India](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQbjB2dXUyc1g3WmtSNFkwWUFPSHoyMlJ5UjBrUUpmWVctd2xxazhWYTM5ODliTE56UkI5bnpILUNKcnRNbGNobFJ4cVU3di1QV0NzU3Rfc2M5dEZGemRQU3pYU05KSnltc1BKWEU2TnkxdW9pdnpIRkhKMVF1bmUzUXZfV1NMYXlRVVNyY2RiTWMxeVVMVmhQV0ZpaVNTYlhQMlpxWXdNeTVlUV9xbVRMY3liRTNra3ctVGczVVpkV1VqVWNXTnlIVUxkVWxNSUctNlVOSjNaMFBsQjIwUTBGTi1wY2FTbmFJWWphM04xWDd5SmxHc2xfdGtB?oc=5)
+
+2026-12-24
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQbjB2dXUyc1g3WmtSNFkwWUFPSHoyMlJ5UjBrUUpmWVctd2xxazhWYTM5ODliTE56UkI5bnpILUNKcnRNbGNobFJ4cVU3di1QV0NzU3Rfc2M5dEZGemRQU3pYU05KSnltc1BKWEU2TnkxdW9pdnpIRkhKMVF1bmUzUXZfV1NMYXlRVVNyY2RiTWMxeVVMVmhQV0ZpaVNTYlhQMlpxWXdNeTVlUV9xbVRMY3liRTNra3ctVGczVVpkV1VqVWNXTnlIVUxkVWxNSUctNlVOSjNaMFBsQjIwUTBGTi1wY2FTbmFJWWphM04xWDd5SmxHc2xfdGtB?oc=5)
+
+---
+
+### [We’ve Found a Cure for the Common Cold—by Calling It Something Else](https://news.google.com/rss/articles/CBMifkFVX3lxTE1KUWFSU3VkRm9qcmlOZDJVbjhMVGNlTDBSSTJQYVJZLWUtaHM4QmVENWRpbzEzVzh2MDNaRzZHTEozRDh5LVVSbDRMVktrWnlBcmVYVEQ1VW1QZVdvRUZGOEpzbGdRbmx0ZVZfSzkyN2kzRXFYOFczZUV4U3pxQQ?oc=5)
+
+2026-12-24
+
+Source: [Newsweek](https://news.google.com/rss/articles/CBMifkFVX3lxTE1KUWFSU3VkRm9qcmlOZDJVbjhMVGNlTDBSSTJQYVJZLWUtaHM4QmVENWRpbzEzVzh2MDNaRzZHTEozRDh5LVVSbDRMVktrWnlBcmVYVEQ1VW1QZVdvRUZGOEpzbGdRbmx0ZVZfSzkyN2kzRXFYOFczZUV4U3pxQQ?oc=5)
+
+---
 
 ### [For depression — to the family doctor, just like with a common cold: the Rada wants to simplify access to antidepressants - Судово-юридична газета](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVk1DcjNWa1psTnNhbGpXVnRDSkE1TjJROEcxME1zTldrNjI1eXlQZUxPOHhpRkRaYUhYSEtZLU1pTldfTTM5MlNQXzBCYTJhc1Q4WldVX090d2Ixa0pWVWVDd1JpUVJiM2xOYjdVbE00RXRMd2Q5QVlmc2oxNzVZZjhnMzl0aUV5TG1ySml1XzdzMVZMRjd0aFlXUThKSUcyUXFlSXN5TWtMRFFuazV5V2ZLTUdpdGRLa0dxWE5pT0ZWRFhlQWlEX183TlpBUWhTUm1WRWxLcHpRTzI2cHljQ1M1TllSQQ?oc=5)
 
