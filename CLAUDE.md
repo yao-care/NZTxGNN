@@ -230,3 +230,38 @@ UA `composition_uk`＝Склад (діючі)、CZ `substance_table`＝INN 物�
 - 建議做法（不靠 PUG-REST）：`https://ftp.ncbi.nlm.nih.gov/pubchem/Compound/Extras/CID-Synonym-filtered.gz`
   （名稱→CID）與 `CID-SMILES.gz` 可以下載（2026-12-24 實測 HTTP 206，連得上），離線對出 CID 與 SMILES，再用 RDKit 在本機
   畫 2D 圖、把 PNG／SVG 存進 repo（不 hot-link，部署時不依賴外部服務），圖說附 CID 與來源。
+
+## 在地仿單（Medsafe 資料表 4.1）區塊（2026-12-25）
+
+用戶 2026-12-25 決定：藥物頁差異化改做**在地資料**。本站原有的作用機轉（2026-11-19）與藥物動力學（2026-12-24）
+兩個區塊都取自**美國仿單**，英文 10 站之間逐字相同、反而加重跨站重複；Medsafe 資料表的 4.1「Therapeutic
+indications」是紐西蘭自己核准的適應症原文，頁面上原本沒有任何地方講（快速總覽的原適應症格寫「Not recorded in
+the local data」，Pharmac 給付清單只有品項與價格、沒有適應症文字）。不翻譯（本站語言就是英文）。
+
+| 層 | 檔案 | 內容 |
+|----|------|------|
+| 共用 | 母 repo `.claude/local_smpc_lib.py`＋`.claude/local_smpc_medsafe.py` → `tools/txgnn/.claude/`（sync_site_tools.py 同步） | 索引與文件抓取、切段、節錄、區塊產生、紀錄寫入、gate、CLI |
+| 薄殼 | `scripts/build_local_smpc_reviews.py` | 只有一份 CFG（adapter 名、段落在地字樣、鍵、頁面文字、待查說明字樣） |
+
+- 來源：Medsafe 資料表索引 `https://www.medsafe.govt.nz/profs/Datasheet/datasheet.htm`（2,318 個 PDF 連結，有文字層）。
+- **鍵是商品名，本站是 30 站裡唯一這樣的站**（用戶 2026-12-25 裁定）：Medsafe 索引列的是商品名、不是登記號，
+  本站快照 `own` 是 Pharmac 品項代碼，兩邊沒有共同編號。只做正規化（去重音、小寫、只留英數字）後的**完全相符**，
+  而且必須**唯一對到一筆**資料表；對到兩筆以上就換下一個商品名，整頁沒有唯一相符就列待查。
+  **不做模糊比對、不做子字串、不做相似度**，命中率因此較低，照實回報。每筆紀錄記兩邊的品名原文
+  （`pharmac_product`／`medsafe_product`／`medsafe_listing`）與 `match`＝"brand name (exact, unique)"，頁面上也寫明是以商品名對照。
+- 只用單方品項（Pharmac 化學成分欄寫「X with Y」就是複方，不用）；節錄照原文 1～4 句、不改寫、不跳句。
+- 出處句不寫資料表日期：Medsafe 索引沒有日期欄，315 份資料表只有 8 份在內文寫得出可靠的製備日期。
+- 紀錄走既有的 `action: section`（id `nz-lsmpc-<日期>-<藥>-1`），由 `scripts/apply_drug_reviews.py` 套用；
+  切段結果（整段原文＋來源 PDF 的 sha256）存 `config/local_smpc_sections.json`，商品名→資料表的對照存
+  `config/medsafe_index.json`（gate 不連網也能重算）。查不到的進 `docs/_data/drug_reviews_uncertain.json`（source＝`local smpc`）。
+- gate（`scripts/check_seo_docs.py` 第 26 項）：公開頁沒有區塊也沒列待查、區塊不等於依紀錄來源重算的結果、
+  同頁兩個同名標題、商品名現在不再唯一相符到紀錄裡那份資料表——四種都擋。
+- 2026-12-25 結果：公開頁 477 ＝ **新區塊 315** ＋ **列待查 162**。鍵命中率：單方品項且商品名唯一完全相符 318 頁（66.7%），
+  其中 3 頁的資料表沒有可用的 4.1。待查 162 筆：159 筆沒有唯一相符的商品名（對到多筆 34、只有複方 39、
+  品名不在索引 85、快照沒有品項 1），3 筆有資料表但沒有可用的 4.1。
+- 驗證：`--verify` 對原始 PDF 重新切段 315 筆不符 0（另清 15 份快取真的重新下載，也是 0）；另寫一支規則不同的獨立偵測
+  全量掃（引文逐字在 PDF 原文、取自 4.1 區間、Pharmac 品項屬本頁快照與頁面程式表、區塊在頁面上）五項都 0；
+  待查頁逐頁複查「其實有可用 4.1」0 筆；`scripts/check_seo_docs.py` 只剩與本次無關的既有項目；
+  `bash .claude/full_check.sh NZTxGNN` checker 0、skipped 0、row-status 0。
+- 資料更新後要跑：`python3 scripts/build_local_smpc_reviews.py --cache <目錄>`（只補還沒有區塊、也還沒列待查的頁）→
+  `python3 scripts/apply_drug_reviews.py` → `python3 scripts/check_seo_docs.py`。

@@ -70,6 +70,17 @@ def dump_json(p, data):
                  encoding="utf-8")
 
 
+# pdftotext 偶爾把 PDF 裡的控制碼原樣吐出來（例加拿大 riluzole 產品專論的 U+0083）。
+# 控制碼不是原文的字、看不見，但 Jekyll 讀 docs/_data/*.json 時 Psych 會直接報
+# 「control characters are not allowed」讓整個站建不起來，所以切段時就去掉。
+_CTRL = re.compile(r"[\x00-\x08\x0b\x0e-\x1f\x7f-\x9f]")
+
+
+def strip_ctrl(s):
+    """去掉 C0／C1 控制碼（保留 \n、\t 與換頁 \x0c；換頁由切段自己處理）。"""
+    return _CTRL.sub("", s)
+
+
 def md_safe(t):
     """原文放進 markdown：只換會被當成語法的符號，不改字。"""
     return (t.replace("<", "&lt;").replace("|", "&#124;").replace("{", "&#123;").replace("}", "&#125;")
@@ -216,9 +227,9 @@ def pick_excerpt(cfg, section_text):
 
 
 def normalize_section(s):
-    """存進 config/local_smpc_sections.json 的段落原文（只去行尾空白與前後空行，字一個都不改）。
+    """存進 config/local_smpc_sections.json 的段落原文（只去行尾空白、控制碼與前後空行，字一個都不改）。
     建置與 gate 都從這個字串切節錄，兩邊才會逐字相同。"""
-    return re.sub(r"[ \t]+\n", "\n", s).strip()
+    return re.sub(r"[ \t]+\n", "\n", strip_ctrl(s)).strip()
 
 
 def split_section(text, head_re, next_re, max_chars=12000):

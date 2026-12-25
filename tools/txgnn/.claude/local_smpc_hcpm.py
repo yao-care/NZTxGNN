@@ -23,11 +23,15 @@ eng 00047998.PDF、fra 00048743.PDF）。語言由薄殼的 `CFG["pm_lang"]`（"
 """
 import hashlib
 import json
+import os
 import re
 import time
 from pathlib import Path
 
 from local_smpc_lib import Adapter, _curl, _pdf_text, register
+
+# 同一個容器可能有好幾條線在抓外部來源：請求之間的間隔由 SMPC_SLEEP 控（秒，預設 1.5；同 CIMA adapter）
+SLEEP = float(os.environ.get("SMPC_SLEEP", "1.5"))
 
 PM_RE = re.compile(r"https://pdf\.hres\.ca/[A-Za-z0-9_/.\-]+\.PDF", re.I)
 # 產品專論那一列：<strong>Date:</strong> <span>2018-10-24</span> … <a href="https://pdf.hres.ca/…">
@@ -115,7 +119,7 @@ class HCPM(Adapter):
             if code != "200":
                 f.unlink(missing_ok=True)
                 return "", "", f"HTTP {code}"
-            time.sleep(0.3)
+            time.sleep(SLEEP)
         html = f.read_text(encoding="utf-8", errors="replace")
         m = PM_RE.search(html)
         if not m:
@@ -141,7 +145,7 @@ class HCPM(Adapter):
                 code = _curl(url, pdf)
                 if code != "200":
                     return "", f"HTTP {code}"
-                time.sleep(0.3)
+                time.sleep(SLEEP)
             _pdf_text(pdf, txt)
         if not txt.exists() or not txt.read_text(encoding="utf-8", errors="replace").strip():
             for x in (pdf, txt):      # 下載到的不是 PDF：刪掉壞檔，下次重跑重新下載
