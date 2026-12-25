@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Sanfilippo (sanfilippo syndrome) News"
+title: "childhood dementia (sanfilippo syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Sanfilippo (sanfilippo syndrome). 35 articles, 1 related drugs."
+description: "Health news about childhood dementia (sanfilippo syndrome). 41 articles, 1 related drugs."
 permalink: /news/sanfilippo-syndrome/
 last_modified_at: 2026-12-24
 ---
 
-# Sanfilippo (sanfilippo syndrome) News
+# childhood dementia (sanfilippo syndrome) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about Sanfilippo (sanfilippo syndrome)?">
-<strong>Sanfilippo (sanfilippo syndrome)</strong> currently has <strong>35 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about childhood dementia (sanfilippo syndrome)?">
+<strong>childhood dementia (sanfilippo syndrome)</strong> currently has <strong>41 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “Sanfilippo” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “childhood dementia” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,55 @@ This page brings together the latest health news about “Sanfilippo” and list
 </ul>
 </div>
 
-## Related News (35)
+## Related News (41)
+
+### [David Walline on funding research for a Sanfilippo Syndrome cure for daughter Elle. - The Detroit News](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTFAzT0R3YzZVUVBuMk8zYVFPZjNib0lVTENVWTlZX0dmX01xbzBZUG12bzM5U0dvMTkwU01VM053SHllb2lHWFdhTklTNVEtMG5tMlZzdDNSNXdHSk16WHFMSERYQjkwc2RXQ3pLdVlzYzZRck5hVWpCY1dKNHZIQWdrVVNXNzUzQUxubW85VHFMRjVKZ3JMMDA1WUVXOUZqNFBKRmZJZ3NsYm9DcFdmeGNPbndZVUR5X1ZnUm9EQ01fZjJXdmQzYmVDQlN6clJZSVhyNnZqbFBqYkp5T01rek5EaW1DMzdKZVRPYQ?oc=5)
+
+2026-12-24
+
+Source: [The Detroit News](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTFAzT0R3YzZVUVBuMk8zYVFPZjNib0lVTENVWTlZX0dmX01xbzBZUG12bzM5U0dvMTkwU01VM053SHllb2lHWFdhTklTNVEtMG5tMlZzdDNSNXdHSk16WHFMSERYQjkwc2RXQ3pLdVlzYzZRck5hVWpCY1dKNHZIQWdrVVNXNzUzQUxubW85VHFMRjVKZ3JMMDA1WUVXOUZqNFBKRmZJZ3NsYm9DcFdmeGNPbndZVUR5X1ZnUm9EQ01fZjJXdmQzYmVDQlN6clJZSVhyNnZqbFBqYkp5T01rek5EaW1DMzdKZVRPYQ?oc=5)
+
+---
+
+### [8-year-old Traverse City girl with rare childhood dementia loves Santa - The Detroit News](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRFQwcUloaHBNOEZ5TnpmSlgzLWE3aFdJUzNEaHZQdWdPRy1YRzhyU2hfRVkxRUo5SlpWRFNhbWxrSVR3QW16MDhNXzlfRFJKU0I1djB5c0VtVVBQUXN5bVlmQ3gwbUNnbnpiYnJkaUlwVy1PX01FenZKSkdaVWYxSmZSaHZvblVPYi1PT0NpOVNjbmkyaWk4QkI3VkVmNThQMXZ3RkJOLWQtMTNEOXRlbmFuU2ZETkhmOGRvQTFCNi1DNXVjS2NCU0MtVWQ1WEFBMnhxVVZkUQ?oc=5)
+
+2026-12-24
+
+Source: [The Detroit News](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRFQwcUloaHBNOEZ5TnpmSlgzLWE3aFdJUzNEaHZQdWdPRy1YRzhyU2hfRVkxRUo5SlpWRFNhbWxrSVR3QW16MDhNXzlfRFJKU0I1djB5c0VtVVBQUXN5bVlmQ3gwbUNnbnpiYnJkaUlwVy1PX01FenZKSkdaVWYxSmZSaHZvblVPYi1PT0NpOVNjbmkyaWk4QkI3VkVmNThQMXZ3RkJOLWQtMTNEOXRlbmFuU2ZETkhmOGRvQTFCNi1DNXVjS2NCU0MtVWQ1WEFBMnhxVVZkUQ?oc=5)
+
+---
+
+### [British Boy, 6, with childhood dementia targeted by £100k online scam](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRXRZeEM0SWVscjI1b1ZVdk5EZEFvZWQ1RzZIWlZwNG1rVFdmNmlDbGgzZ1dOa2NBMFVhXzNfYUtLUEJ6bmo5MEJoNnUtMXZPRVBTdGY3RUxLcnpIRmo2UUtNcTBUc2ZQZU1SMDlGcjhFcFhTZDU1QThlX041d0EzTUJXN2NlZU00NUxUQ0tmd3Y5Vmc?oc=5)
+
+2026-12-24
+
+Source: [LADbible](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRXRZeEM0SWVscjI1b1ZVdk5EZEFvZWQ1RzZIWlZwNG1rVFdmNmlDbGgzZ1dOa2NBMFVhXzNfYUtLUEJ6bmo5MEJoNnUtMXZPRVBTdGY3RUxLcnpIRmo2UUtNcTBUc2ZQZU1SMDlGcjhFcFhTZDU1QThlX041d0EzTUJXN2NlZU00NUxUQ0tmd3Y5Vmc?oc=5)
+
+---
+
+### [Cedartown Father on Son's Sanfilippo Syndrome Diagnosis](https://news.google.com/rss/articles/CBMirgFBVV95cUxPVk9BMGpRMFpOV0FWSDJUQnBHaXYtcEhOaGxpMmhSWGNzRS1qVVVXbzJ3akNYNlV3OWhNcXZManFsbW5kSHZzemI4eTVnZGxSWmgtZDFtTlF5LU8tN2FOYzBaN2xxQ2VqQlBzVTJ1TzRrM3pDMHNSSGN5SHY5TW04bHZCT3hpcnBncmRpMUN6VnJMTER3eW5WM2xUZFY2N2l1cThIa1ltbEUwYU1GeHc?oc=5)
+
+2026-12-24
+
+Source: [Hoodline](https://news.google.com/rss/articles/CBMirgFBVV95cUxPVk9BMGpRMFpOV0FWSDJUQnBHaXYtcEhOaGxpMmhSWGNzRS1qVVVXbzJ3akNYNlV3OWhNcXZManFsbW5kSHZzemI4eTVnZGxSWmgtZDFtTlF5LU8tN2FOYzBaN2xxQ2VqQlBzVTJ1TzRrM3pDMHNSSGN5SHY5TW04bHZCT3hpcnBncmRpMUN6VnJMTER3eW5WM2xUZFY2N2l1cThIa1ltbEUwYU1GeHc?oc=5)
+
+---
+
+### [Parents talk about 8-year-old daughter's disease, Sanfilippo Syndrome - The Detroit News](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVEltSzRiZ0oydlFQU0Vrc3dUNkZuTTdaOFBHbDMycndnZTRVcUMyaXRZLUJ0dG1LOEVoUTdfOXkyRzMwVUJRWWxsS0d4dkV1bUg3d1Z1ZUd0dzE3OGxoSFUyVDBWUVk0anNkeDJJZ3Y0dW9hT3d0OEVhZGhpbjBTY3FLb0hpU2JMdmRlSXpPMzJWeGJCSV92S29uX0tOVUdyMXhvVkMtdnRXZGFRRVpndTIzV3hmaWotS2hMWGl4MTFFX0xaZDRNRVg3dnFpMjhKc2hEQWxJcE5SeFQwYkRR?oc=5)
+
+2026-12-24
+
+Source: [The Detroit News](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVEltSzRiZ0oydlFQU0Vrc3dUNkZuTTdaOFBHbDMycndnZTRVcUMyaXRZLUJ0dG1LOEVoUTdfOXkyRzMwVUJRWWxsS0d4dkV1bUg3d1Z1ZUd0dzE3OGxoSFUyVDBWUVk0anNkeDJJZ3Y0dW9hT3d0OEVhZGhpbjBTY3FLb0hpU2JMdmRlSXpPMzJWeGJCSV92S29uX0tOVUdyMXhvVkMtdnRXZGFRRVpndTIzV3hmaWotS2hMWGl4MTFFX0xaZDRNRVg3dnFpMjhKc2hEQWxJcE5SeFQwYkRR?oc=5)
+
+---
+
+### [Parents on the potential of finding a treatment for Sanfilippo Syndrome - The Detroit News](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYlRnQmpjNjkxZDNuX1VHRHJyM0cyclFCZEg0X3RuSVpqVW54WklnTGRBSHJqdXVvcWt0cU9jYzd5M1k3T1d2c1BLdlJlTjJDZTVhMnBKTFBnbmZOd2hKd0RaQnpxUmJCZHB2emh2U0hnU2IxUURFLWFaSUNfN0ViUHhJRHZ5dUU3WVY5c1JrSmVLT2hwWmd2Ni0tNUdIQTBKY0x3MjJicVVUWkxYSU0tZ1JEd1d0N1J2eFhzVlFHVkdXa0wzUkhFZVdEQ0pUNmNsY1ZtM19zU3E0VTd1ZWk0RGg3NjM?oc=5)
+
+2026-12-24
+
+Source: [The Detroit News](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYlRnQmpjNjkxZDNuX1VHRHJyM0cyclFCZEg0X3RuSVpqVW54WklnTGRBSHJqdXVvcWt0cU9jYzd5M1k3T1d2c1BLdlJlTjJDZTVhMnBKTFBnbmZOd2hKd0RaQnpxUmJCZHB2emh2U0hnU2IxUURFLWFaSUNfN0ViUHhJRHZ5dUU3WVY5c1JrSmVLT2hwWmd2Ni0tNUdIQTBKY0x3MjJicVVUWkxYSU0tZ1JEd1d0N1J2eFhzVlFHVkdXa0wzUkhFZVdEQ0pUNmNsY1ZtM19zU3E0VTd1ZWk0RGg3NjM?oc=5)
+
+---
 
 ### [John B. Sanfilippo & Son, Inc. (JBSS) Stock Forecasts - Yahoo Finance](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ3BRRGI0RUVrT0p6STFOUDVRR3N4aEowaDhIT0RpRG9nTTR3STA3azVZRTYyMFlQN3MwREItOHZaQ2J2WmVqN1lnSFc5VDU2TkUxb2Y2aXFESHE5R29oUW9PT25YbGhaUTRUNmowS0ZVc2RIT19DN0lpU1ZlQUVoWk5MNURUWnBmSElfaVNhQQ?oc=5)
 

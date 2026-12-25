@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 
 ## Related News (50)
 
+### [Exploring Diet Manipulation for Migraine Relief](https://news.google.com/rss/articles/CBMimAFBVV95cUxNaV84QmtpeUw3bVdYa0IwaXRHTGZrb3NfbElBR0g0UXNUS2FyVHBDcDhjWkFMR2FQUEQ0X3pwRUtKNTc4aEFoeTJwQmM4WVAzTGY1UnJUaGJtVUl0SDVYOGg3RnAwNUl6QXNvWEQxeU9idGJMbmd4MFFFTVhRc0w4c0xjWGowdzFveUVsOXBCTWJpSExnMmRINQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMimAFBVV95cUxNaV84QmtpeUw3bVdYa0IwaXRHTGZrb3NfbElBR0g0UXNUS2FyVHBDcDhjWkFMR2FQUEQ0X3pwRUtKNTc4aEFoeTJwQmM4WVAzTGY1UnJUaGJtVUl0SDVYOGg3RnAwNUl6QXNvWEQxeU9idGJMbmd4MFFFTVhRc0w4c0xjWGowdzFveUVsOXBCTWJpSExnMmRINQ?oc=5)
+
+---
+
 ### [A CACNA1A Frameshift Was Linked to Ataxia and Migraine](https://news.google.com/rss/articles/CBMihgFBVV95cUxNWmRjd2RZZHNVbFlLbWQtRWN4R1J0ODc1YlI1QmNQLS1XSjg0RWZZVlVXRldBUlBFVzBEcUlwYzR1bzM5SmtoWHNadndsTFpuNkc4YkpLcnR5VHBFRjU2cXFUWWRhOG5Pamh0YURYYmJ3amZDck5sQXRwNG95aEVvMGpxQURTdw?oc=5)
 
 2026-12-24 <span class="news-indication-tag">migraine</span>
@@ -530,16 +540,6 @@ Source: [MedCity News](https://news.google.com/rss/articles/CBMizAFBVV95cUxOamNS
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [TradingView](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNSnQwY0lXSE1JY3dJTy11UEVDY2s4b3VCRlRjZFZoZ2trdzFab2xob3YxUEFod2d0ajBpZlRxUXJjNDlvNzFSWTBJZXlKRm1wLU1oM0llalBPemw0UWptdm1YajBMX2hZTlQxMUxsVkNtVE5UaXUtWUZCLTUyOGNETjlKOHpsUThMVXZ5SHdnNzF2ZEZrSUZ2eDRJMkFuR0szRmJSc0JfTXNQSWthZjVhUHBlTFdlc1pmY3ZQcFBwYnBab0szTXZuUkx2SGY0bHBiLWNWaV9wUUpGWjhqQU5Vd2EzTGpDTjR5V1JaNDgzNUxfY0ttSkg5ajl3N1RucjNSb1FCYXA4ZVlsZW8?oc=5)
-
----
-
-### [Marijana Mikulić Shares Health Struggles: Migraine, Chronic Exhaustion and Rest During Her Days Off at Home](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTmVLZHRrVDFYS0xtdld3OFdfNGl3Qi1jV1l6enNIelhxamtzcjNEV2d3cHdZbUxjQzVoaElkZDZ0TE9CRllhMXVScVVqNHVDS3llNFB0azkwRy1oOXRYaUZQQVFBYXdKTnNMckJHTm42VC1qR295aDNHVXcxMUNzb0pmMWpYSXRJdXNDbWdvMmtUamlSbGg1bnh0VklFblZpYkRycDFGZ3N4bm1OZzVMdUY3YVlwbXY4aXhiV1BtM0R5Zw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [KarloBag.eu](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTmVLZHRrVDFYS0xtdld3OFdfNGl3Qi1jV1l6enNIelhxamtzcjNEV2d3cHdZbUxjQzVoaElkZDZ0TE9CRllhMXVScVVqNHVDS3llNFB0azkwRy1oOXRYaUZQQVFBYXdKTnNMckJHTm42VC1qR295aDNHVXcxMUNzb0pmMWpYSXRJdXNDbWdvMmtUamlSbGg1bnh0VklFblZpYkRycDFGZ3N4bm1OZzVMdUY3YVlwbXY4aXhiV1BtM0R5Zw?oc=5)
 
 ---
 

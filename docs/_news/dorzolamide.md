@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <li><strong>Predicted indications (7)</strong>:<ul>
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
 <li>diffuse alopecia areata</li>
 <li class="indication-matched">congestive heart failure<span class="indication-tag">📰 congestive heart failure</span></li>
 <li>acute pulmonary heart disease</li>
@@ -40,6 +40,26 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 </div>
 
 ## Related News (50)
+
+### [Seasonal flu outbreaks increase, risk of spread during Tet holiday: Proactive prevention to avoid pneumonia and respiratory failure.](https://news.google.com/rss/articles/CBMivwFBVV95cUxNcUZjcXlUeWZXTEZiQk5mcldxZXVRUzdQZmdqT2NFaHdTSXBnU19lOWhvX3hIakliclhWU3dUSzhwT2xvOXVVN2R2ZnljODBLXzg4bDVtSXh4dkt1ZDJvNG41NWhVVVVZZzBvc1FzNU1GU3BXMG1pVDdweFV0Q09SNk1nVDRELXAwUkk3NTJPUWdBUHBQR0Z3WGlCbzRJYVRCb2lIYmJOWkVZMGNNUHBIcTZ5Q2w3OGEtVUg3RDZSSQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMivwFBVV95cUxNcUZjcXlUeWZXTEZiQk5mcldxZXVRUzdQZmdqT2NFaHdTSXBnU19lOWhvX3hIakliclhWU3dUSzhwT2xvOXVVN2R2ZnljODBLXzg4bDVtSXh4dkt1ZDJvNG41NWhVVVVZZzBvc1FzNU1GU3BXMG1pVDdweFV0Q09SNk1nVDRELXAwUkk3NTJPUWdBUHBQR0Z3WGlCbzRJYVRCb2lIYmJOWkVZMGNNUHBIcTZ5Q2w3OGEtVUg3RDZSSQ?oc=5)
+
+---
+
+### [Alexander County inmate, released early, likely died of congestive heart failure - Hickory Daily Record](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQTFnV1dwS0w4R0ZkTGd2M3N4RkNtd1JFTFEtLW9Dc1VuTlJ6U3hseFRwQS1FV2I1WVR2YV96dERycE13YTBNcE81UXE2MmIyYlVReGhDcTh3eXNVa3VBS29VZTFIOHo5a25KbHZLS1BTbzhRMUpCbzdrUkR0YXhFUWJOYUJNZjVSN0tpcm5rbndfNDQ4dndpMldEQnFJM1V0?oc=5)
+
+2026-12-24 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">congestive heart failure</span>
+
+<span class="news-basis">Link: “congestive heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [Hickory Daily Record](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQTFnV1dwS0w4R0ZkTGd2M3N4RkNtd1JFTFEtLW9Dc1VuTlJ6U3hseFRwQS1FV2I1WVR2YV96dERycE13YTBNcE81UXE2MmIyYlVReGhDcTh3eXNVa3VBS29VZTFIOHo5a25KbHZLS1BTbzhRMUpCbzdrUkR0YXhFUWJOYUJNZjVSN0tpcm5rbndfNDQ4dndpMldEQnFJM1V0?oc=5)
+
+---
 
 ### [Lizzo shows her bloody scalp in hair transplant video after traction alopecia](https://news.google.com/rss/articles/CBMidEFVX3lxTE91RXplbzRERWRkdzB0TUJmNWM5aFlpdHFTOWlmSUR5cjhDWktObGJOUXR0M01FLVF2UmRrdVYzb0xLbDNyOVI5QmZFUlRMLXBQR2J3ZHRHVXVIWTJOcXRLYjF2QTNYeUtlYS01LVlYV1M1VXRN?oc=5)
 
@@ -148,6 +168,16 @@ Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi0AFBVV95cUx
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWHdrTFZ2VHN5N3Vwa1dYRVZBNkN6MExxTlJJbVBXM0V2VUQyRzhlaHNvVkRucFBiYm8xN0ZQUDJoU2g0a1hjZ2IwUTFUVGxqc3d1eGpmVEw5QWlhZklzRHJTdU5aRk10U0tVSGduNVRzaUFvQ1J3bXpnLURlNVktdnNUUUFiSWxwYXRpWGVUWndIenB2ZEE?oc=5)
+
+---
+
+### [Person with congestive heart failure and breathing trouble, Fort Wayne IN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPNWxWX2E2ME5USkR4SDBWS0VZT0VpcnBXWV9LekoyMzN2U3Y2Ukw1ZTNob3BhamMwR01oMzlHN18tcFdkZnVHUXBnaUlCcndabUg2RGNlaEowQ1dYMUZHOEh4WUZpSE9VZHdYSi1LNWU5QTVVc1BsRWN5R2FLaDZfdzdVSVpfY1Y2aFg1emVLRlNCSWRrdW9jN3NZUkVLRm8yYXFIRUV3NHJMNEdsendfSUx3OHBtZDlwMEd2VjBKQVpEV3VRZ1ZIenJ3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">congestive heart failure</span>
+
+<span class="news-basis">Link: “congestive heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPNWxWX2E2ME5USkR4SDBWS0VZT0VpcnBXWV9LekoyMzN2U3Y2Ukw1ZTNob3BhamMwR01oMzlHN18tcFdkZnVHUXBnaUlCcndabUg2RGNlaEowQ1dYMUZHOEh4WUZpSE9VZHdYSi1LNWU5QTVVc1BsRWN5R2FLaDZfdzdVSVpfY1Y2aFg1emVLRlNCSWRrdW9jN3NZUkVLRm8yYXFIRUV3NHJMNEdsendfSUx3OHBtZDlwMEd2VjBKQVpEV3VRZ1ZIenJ3?oc=5)
 
 ---
 
@@ -508,36 +538,6 @@ Source: [Demokratis.co.id](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9O
 <span class="news-basis">Link: “congestive heart failure” → predicted indication “congestive heart failure” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNelNQdjBkZWl2VlJDYzlVSUFRZGZTVUhrNEJDZTd3NWtfMmJTWGJBelpNZjQ5dkdCbE92OVZqbGRjUC04Z2dEWkF3amVkMVY3U3hQSGdpTkZmZ01YQkI4QUZTLWZuV2xValNkaDJXVUdtLW1JUDVldVFac3BudzZpVnVyM0tVLXRqN2VZYXNWS3BfNXRYM200SDZMekUwVkZLRHA1WDMtTmxqeTRJUjFmc3BWQ2pVc2NkV0ZoNTl3WmlVTnBlam8zWEwxYzFPNWtrNmdwcA?oc=5)
-
----
-
-### [Daily hair loss pill could attract ‘GLP-1’ buzz without side effects, drugmaker says - Fox News](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNzA5dHlmWTFGRVY0M2hBaGZ0LXBYaXpOcnNON3ZaSmtlSHlzNzdfZENXTU1jMjhHd1VwOTRWbk9HcThZTUpMSS1QMUQwOVYtZktMNzVxT3V6VlZUTTg5ajctaExXVEhnbDBhUWtsLU95eWVCUVVTNnN3OGl4MFFESG80S0F6WDNuOTdOXzVFckVYWWlGalZPbW45ckhNaHdfWmFBWkEyOEdwOGVKVWhBcm9B0gG3AUFVX3lxTFBXYTVEY01TbnZ1dS1aV0prWU9WR1QxVUlXS2ctaDl5dWh3cThmclFoaTB6b01WX3dBbU52UFRLT3YzUUZsd1N4VjlCazlra0pxcTBibWU3UTcwR290UjAyQ3lqMk1wNlBJQ1phMDFEbURhM0dYcFp6TTB0Vld5cjlrZ2VzVkVwQ21OMjQxRGxvNTAtVGNadV9KeXRBaThvSlBHeXA2RHRTZnFTTWJsZy1FMUotRkFhWQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Fox News](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNzA5dHlmWTFGRVY0M2hBaGZ0LXBYaXpOcnNON3ZaSmtlSHlzNzdfZENXTU1jMjhHd1VwOTRWbk9HcThZTUpMSS1QMUQwOVYtZktMNzVxT3V6VlZUTTg5ajctaExXVEhnbDBhUWtsLU95eWVCUVVTNnN3OGl4MFFESG80S0F6WDNuOTdOXzVFckVYWWlGalZPbW45ckhNaHdfWmFBWkEyOEdwOGVKVWhBcm9B0gG3AUFVX3lxTFBXYTVEY01TbnZ1dS1aV0prWU9WR1QxVUlXS2ctaDl5dWh3cThmclFoaTB6b01WX3dBbU52UFRLT3YzUUZsd1N4VjlCazlra0pxcTBibWU3UTcwR290UjAyQ3lqMk1wNlBJQ1phMDFEbURhM0dYcFp6TTB0Vld5cjlrZ2VzVkVwQ21OMjQxRGxvNTAtVGNadV9KeXRBaThvSlBHeXA2RHRTZnFTTWJsZy1FMUotRkFhWQ?oc=5)
-
----
-
-### [Alopecia Medication Market to Reach US$20.49 Billion by 2033 as](https://news.google.com/rss/articles/CBMioAFBVV95cUxOemtlUnRHQUsxRzNSOVVweWNIQUtZV1lLMHdMNk1Vb0FJV0xNUV9MMzk1ekhRcmxmUjZJYVBVR1Jxdl94VWdnTklzQnZzanFHQXlBekVseURUREdUVUcyREV0NjZnX19YSzY0M1VvNks3cWw2N0NGWkVWNWxZeTVOQ1lpWEdjcmEwdGJHSW9BSFd0TGJGMHhTLWxzd3p4U0tN?oc=5)
-
-2026-12-16 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxOemtlUnRHQUsxRzNSOVVweWNIQUtZV1lLMHdMNk1Vb0FJV0xNUV9MMzk1ekhRcmxmUjZJYVBVR1Jxdl94VWdnTklzQnZzanFHQXlBekVseURUREdUVUcyREV0NjZnX19YSzY0M1VvNks3cWw2N0NGWkVWNWxZeTVOQ1lpWEdjcmEwdGJHSW9BSFd0TGJGMHhTLWxzd3p4U0tN?oc=5)
-
----
-
-### [Cow-Calf Corner Mark Johnson: Bovine Congestive Heart Failure in Feedlot Cattle - Oklahoma Farm Report](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNkQ5VUlWV2xZaXhSZzVoQmpGQmdlSDZ3NTA5ZmR0RmRGWVlBRU1yUS1rX2Z1UGtGVFY5T0J3aW83bmRqOEdpRDBZbWpkN2F0TC1aOHpXeDNiQ2gwT0tzME9QanJlLUpJZjBXbG9fVTlKS1dPdWRFekpsamswLTAyQnM5R0VGNzZPZVRLR0d4cHI3VHlzZTZSZGxES1ZTY055ZFR2V2N1cnc5MEh5SXhOZnZnTEpSSDlXUnJ2a0lDcUpkeFJRWVRzNQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">congestive heart failure</span>
-
-<span class="news-basis">Link: “congestive heart failure” → predicted indication “congestive heart failure” (L5)</span>
-
-Source: [Oklahoma Farm Report](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNkQ5VUlWV2xZaXhSZzVoQmpGQmdlSDZ3NTA5ZmR0RmRGWVlBRU1yUS1rX2Z1UGtGVFY5T0J3aW83bmRqOEdpRDBZbWpkN2F0TC1aOHpXeDNiQ2gwT0tzME9QanJlLUpJZjBXbG9fVTlKS1dPdWRFekpsamswLTAyQnM5R0VGNzZPZVRLR0d4cHI3VHlzZTZSZGxES1ZTY055ZFR2V2N1cnc5MEh5SXhOZnZnTEpSSDlXUnJ2a0lDcUpkeFJRWVRzNQ?oc=5)
 
 ---
 

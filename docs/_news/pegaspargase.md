@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pegaspargase. 7 predicted indications."
 permalink: /news/pegaspargase/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Pegaspargase News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Pegaspargase?">
-<strong>Pegaspargase</strong> currently has <strong>20 news articles</strong>, with 7 predicted indications.
+<strong>Pegaspargase</strong> currently has <strong>21 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Pegaspargase with the latest
 <p><a href="{{ '/drugs/pegaspargase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [Follicular Lymphoma Market 2026: Chemotherapy-Free Options Gain Ground as Competition Moves Earlier | Thelansis](https://news.google.com/rss/articles/CBMimAFBVV95cUxOM2hXdFRRdG5adDVTUU9udEgtOGd0ZnRQUkdJVTFnTmN3ZWNUdFV6TE02XzF1V19Na2N1a0FrR3gxMXlVOWxuLU1SZUFCWDFLdVhwa2gzM2xyR2NTNDhfcnhmcjRYUk9sSFN6a291eWFiOFdaNWlEdktGbmNmUEJ1LWtWN05RbWJHQkxKS0MwMlFOTWJuR1p6ag?oc=5)
+
+2026-12-24 <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOM2hXdFRRdG5adDVTUU9udEgtOGd0ZnRQUkdJVTFnTmN3ZWNUdFV6TE02XzF1V19Na2N1a0FrR3gxMXlVOWxuLU1SZUFCWDFLdVhwa2gzM2xyR2NTNDhfcnhmcjRYUk9sSFN6a291eWFiOFdaNWlEdktGbmNmUEJ1LWtWN05RbWJHQkxKS0MwMlFOTWJuR1p6ag?oc=5)
+
+---
 
 ### [Follicular Lymphoma Pipeline Report 2026: Discover Novel Drug](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcHBfLUZoTml3UGlwVUkzcmNWUmdDS1oweU9JTG5pZUwzWHBjWjRsWldhU3dWdHhuWWx4bS00ZFJDRTdLbE50ci05OXVSTHJXLVpiUmVaZ042bmNQSGhYTFgtbnR3aXRLT294LUdzY1BYZjJiNFZPRjRaMnpYdzRJcXFZLXFSZ2d6bXZjYXRua2YwSmdHMWdnTmNhRFM?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "pulmonary embolism (venous thromboembolism) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pulmonary embolism (venous thromboembolism). 21 articles, 1 related drugs."
+description: "Health news about pulmonary embolism (venous thromboembolism). 22 articles, 1 related drugs."
 permalink: /news/venous-thromboembolism/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # pulmonary embolism (venous thromboembolism) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about pulmonary embolism (venous thromboembolism)?">
-<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>21 news articles</strong> and 1 related drugs.
+<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>22 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “pulmonary embolism” 
 </ul>
 </div>
 
-## Related News (21)
+## Related News (22)
 
 ### [Bilateral Pulmonary Embolism in a Patient With Acute Brucellosis: A Diagnostic Challenge in the Emergency Department](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZlZ5bHUtUHZSRmRvU3lINHQ4OWpOS2JUM01KdkhINVFUOVJ2TjFDMGZ0aDJSaVZiZ3NOcVpSWnRCUmx3Um54MDlUU3hDMTA1eTlKMElQOHdvS0FnMnlFMXIzMG1MRFRhdW5nS2xiaWYyODZmXzRBZExBQVhsUHp6bGYyXzgzSl9yR0FXYUVOdnpxSldSVmNHMndndEhpVmNsclhUX2MwaFo2SjFTbTMxQ0lXbVNjVHlySktQUnBpeVlSbFNFVGRFdGotVGdZaE0zYVJFS1B3MG80eTJOZGczaDJ1eGplU0N5WGc?oc=5)
 
@@ -45,6 +45,14 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZlZ5bHUtUH
 2026-12-21
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMikgJBVV95cUxQWkhPV0doYnlkaWNhQW82WE9NaVpIUS1SNmthOWw2ZXQ2SW5oVXZTVEFCeXhPNU9nVE9qTmR3WlBqQnB0RDlnY0NJeXNjTXB3ZWtlV244UWdYTG9sQ2RFeEpMbFlmSHRzaFBncUl1M1hNYVFKYV9hOW5HQXFPa1dXYzBBeTFwQjR5S1dYYzNIRWFhY1RGV0VXLVNoLWp0dFhfZ0FyTXJKdEd3dmxyVlR6Tlo3SjFuenAwb0J4YzZ2dGhRZ0VyQzFEUGpYazJ3UlJpVkFXaHBuUHRwNXFJa3VoQ1lXT2dYdmt3bkNnUDNRZm9sdFVTZFlabHItNi1zVEZvR2FWcllpeUd2MU96QXd3MjZ3?oc=5)
+
+---
+
+### [Adult with deep vein thrombosis moved to intensive care unit, Rocky Mount NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkRwb2lISWQtbnVoQzM0VC1VUFVjdVFLT3ZrdE9IcWx0LUVVSlBPbC01dDdLcGJncW9HaTVNRTVLY3d1TWtEbmdxSzczQ3NqNHpMdGRTUVBVYnVJenp1MDZqYmVCa3NNdkUwZVNtZHpLa2RjY2FQUGh0MV9qclpfWTBOR0taT25Dbk1hRWpWd0xkUk43VEVLS2Z1UmU4SDlEQXhSYTRtY1hXTmlTMjlyZ20tc1JheDNNaDRWNEg0bjlyTUNmOXFoV0laNFlmYW5YX05KNw?oc=5)
+
+2026-12-21
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkRwb2lISWQtbnVoQzM0VC1VUFVjdVFLT3ZrdE9IcWx0LUVVSlBPbC01dDdLcGJncW9HaTVNRTVLY3d1TWtEbmdxSzczQ3NqNHpMdGRTUVBVYnVJenp1MDZqYmVCa3NNdkUwZVNtZHpLa2RjY2FQUGh0MV9qclpfWTBOR0taT25Dbk1hRWpWd0xkUk43VEVLS2Z1UmU4SDlEQXhSYTRtY1hXTmlTMjlyZ20tc1JheDNNaDRWNEg0bjlyTUNmOXFoV0laNFlmYW5YX05KNw?oc=5)
 
 ---
 

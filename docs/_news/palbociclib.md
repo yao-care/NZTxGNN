@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Palbociclib. 4 predicted indications."
 permalink: /news/palbociclib/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Palbociclib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Palbociclib?">
-<strong>Palbociclib</strong> currently has <strong>17 news articles</strong>, with 4 predicted indications.
+<strong>Palbociclib</strong> currently has <strong>19 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Palbociclib with the latest 
 <p><a href="{{ '/drugs/palbociclib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (19)
+
+### [Palbociclib Combination Linked to Longer Treatment Durability in Chinese Cohort](https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkRVQkxUZ0czUmE2WHJYTFR5RUplckdRVUZUOFNsR3ZWdTNDY3R5UXZkNGVSYlRwN1hZN0RqMjNLRkhBT2p3ZV9UWXQydDRaZFlId3F5TG5qQ3hFeFgwX1Z4cmtreVpIbDlWNm1ab19MU3Z2TmNLU2hVMEtMdF8yQzFPcjBDTHdfamNZRTFNMEVDZVJaeEFDX05XUlFNRVhYOHFBVEpTMA?oc=5)
+
+2026-12-24 <span class="news-drug-tag">Palbociclib</span>
+
+<span class="news-basis">Link: “palbociclib” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkRVQkxUZ0czUmE2WHJYTFR5RUplckdRVUZUOFNsR3ZWdTNDY3R5UXZkNGVSYlRwN1hZN0RqMjNLRkhBT2p3ZV9UWXQydDRaZFlId3F5TG5qQ3hFeFgwX1Z4cmtreVpIbDlWNm1ab19MU3Z2TmNLU2hVMEtMdF8yQzFPcjBDTHdfamNZRTFNMEVDZVJaeEFDX05XUlFNRVhYOHFBVEpTMA?oc=5)
+
+---
 
 ### [Childhood adversity linked to rheumatoid arthritis in later life among 44,000 Canadians - Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRVBZV0dMNXZOcm12SkRUUFJETEFfT2dmRjFHMTgzWkpILXByYVVHMUxkT2xzbmRISzdFRHAxTExQUzFhMGRwbVJ5T3QxMzcxeVlrcC1VYnlhU09xa0NxM0pyeC1LbS1DSG1xdUlwb2taLU14ajV0MXlDSVlzQ1NhWEVPdE96QzdVTVhVT00tOHkxRE1VZ2c?oc=5)
 
@@ -45,6 +55,16 @@ This page combines the AI-predicted indications for Palbociclib with the latest 
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRVBZV0dMNXZOcm12SkRUUFJETEFfT2dmRjFHMTgzWkpILXByYVVHMUxkT2xzbmRISzdFRHAxTExQUzFhMGRwbVJ5T3QxMzcxeVlrcC1VYnlhU09xa0NxM0pyeC1LbS1DSG1xdUlwb2taLU14ajV0MXlDSVlzQ1NhWEVPdE96QzdVTVhVT00tOHkxRE1VZ2c?oc=5)
+
+---
+
+### [First-Line Palbociclib Plus an Aromatase Inhibitor Linked to Longer Survival in HR+/HER2− Metastatic Breast Cancer](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBCQ2wzdnExWHFzcFVHdU8wVEdiR0Z4aG9FMUtJNDlTYWlDU1FNd2xoc1ZCMXpuMzZJTHpRY1lZVjhoQjJyUkZubGdqZzYwYXpIZWdpZFVlczhpUVFmZGxMWm0wTlVzUQ?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Palbociclib</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “palbociclib” → the news mentions this drug</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBCQ2wzdnExWHFzcFVHdU8wVEdiR0Z4aG9FMUtJNDlTYWlDU1FNd2xoc1ZCMXpuMzZJTHpRY1lZVjhoQjJyUkZubGdqZzYwYXpIZWdpZFVlczhpUVFmZGxMWm0wTlVzUQ?oc=5)
 
 ---
 

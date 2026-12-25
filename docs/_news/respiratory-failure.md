@@ -3,9 +3,9 @@ layout: default
 title: "respiratory failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about respiratory failure. 9 articles, 1 related drugs."
+description: "Health news about respiratory failure. 10 articles, 1 related drugs."
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # respiratory failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about respiratory failure?">
-<strong>respiratory failure</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<strong>respiratory failure</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “respiratory failure”
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Seasonal flu outbreaks increase, risk of spread during Tet holiday: Proactive prevention to avoid pneumonia and respiratory failure.](https://news.google.com/rss/articles/CBMivwFBVV95cUxNcUZjcXlUeWZXTEZiQk5mcldxZXVRUzdQZmdqT2NFaHdTSXBnU19lOWhvX3hIakliclhWU3dUSzhwT2xvOXVVN2R2ZnljODBLXzg4bDVtSXh4dkt1ZDJvNG41NWhVVVVZZzBvc1FzNU1GU3BXMG1pVDdweFV0Q09SNk1nVDRELXAwUkk3NTJPUWdBUHBQR0Z3WGlCbzRJYVRCb2lIYmJOWkVZMGNNUHBIcTZ5Q2w3OGEtVUg3RDZSSQ?oc=5)
+
+2026-12-24
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMivwFBVV95cUxNcUZjcXlUeWZXTEZiQk5mcldxZXVRUzdQZmdqT2NFaHdTSXBnU19lOWhvX3hIakliclhWU3dUSzhwT2xvOXVVN2R2ZnljODBLXzg4bDVtSXh4dkt1ZDJvNG41NWhVVVVZZzBvc1FzNU1GU3BXMG1pVDdweFV0Q09SNk1nVDRELXAwUkk3NTJPUWdBUHBQR0Z3WGlCbzRJYVRCb2lIYmJOWkVZMGNNUHBIcTZ5Q2w3OGEtVUg3RDZSSQ?oc=5)
+
+---
 
 ### [Warning: RSV virus can cause pneumonia and severe respiratory failure.](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JY0FHZkpCTjNmRVo0Z3RRcXBRYm9oektXU1ZUbDRybGZTV1NycWR0d05IVTRmbUVWcEt1clBaUWtSeFNMeFBRQzc5aXMycXc0dzZ5bkVjQlRPcmZuNEhMdVZKcVpvUTA4UlhBd0ZOR2dzeHNMWnVCTlM1a2EzTDA?oc=5)
 
