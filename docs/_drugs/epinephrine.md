@@ -156,6 +156,18 @@ Source: [DailyMed: epinephrine prescribing information, A-S Medication Solutions
 
 <!-- review:end nz-pk-20261224-epinephrine-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-epinephrine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for EpiPen Jr, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> For the emergency treatment of anaphylaxis (acute severe allergic reactions) due to insect stings or bites, foods, drugs or other allergens.
+
+Source: [EpiPen Jr — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/e/EpiPenJnrinj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 208191; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-epinephrine-1 -->
+
 ## Safety Considerations
 
 **Contraindications flagged in the knowledge graph** (drug-disease associations, not package insert text): hypertension, cardiovascular and heart disease, coronary artery disease, myocardial infarction, atrial fibrillation, heart conduction disease, sudden cardiac arrest, hyperthyroidism, diabetes mellitus and diabetic ketoacidosis, liver and kidney disease or failure, epilepsy, angle-closure glaucoma, benign prostatic hyperplasia, respiratory failure, myasthenia gravis and other neuromuscular junction disease, gallbladder disease, potassium deficiency, hemoglobinopathy, butyrylcholinesterase deficiency, and pyoureter.
@@ -191,6 +203,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism of action data is not available in the source data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Auvi-Q (epinephrine) prescribing information, Sportpharm LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f40988b-8365-4f7b-84d1-b88e053725cf) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: epinephrine prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=386519ba-7a44-4edd-9eb1-748419b7a71b) |
 | 2026-12-24 | Registered trials for the predicted indications listed (12 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for EpiPen Jr added as a quotation | Added a sourced section | [EpiPen Jr — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/e/EpiPenJnrinj.pdf) |
 
 <!-- review:end log -->
 

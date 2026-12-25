@@ -125,6 +125,18 @@ Source: [DailyMed: Ozurdex (dexamethasone) prescribing information, Allergan, In
 
 <!-- review:end nz-pk-20261224-dexamethasone-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-dexamethasone-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Dexmethsone, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Dexamethasone is indicated for replacement therapy in secondary adrenal insufficiency arising from insufficient corticotrophin secretion. It is not indicated for primary adrenal insufficiency states, such as Addison’s disease or after adrenalectomy. In such cases hydrocortisone and fludrocortisone in combination is more appropriate.
+
+Source: [Dexmethsone — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/d/dexmethsonetab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2490218; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-dexamethasone-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications are not available in the compiled data. Please refer to the package insert for safety information.
@@ -161,6 +173,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-24 | Caption of the earlier table ("The table lists 5 of them") removed | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-24 | "The remaining licences cover …" → "The listed items include …" (these products are now in the table) | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Ozurdex (dexamethasone) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4b204f44-6e8a-4d17-803c-268f0b04679f) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Dexmethsone added as a quotation | Added a sourced section | [Dexmethsone — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/d/dexmethsonetab.pdf) |
 
 <!-- review:end log -->
 

@@ -103,6 +103,25 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-metoclopramide-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Metoclopramide Actavis 10, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Adults (20 years and over)
+> Digestive Disorders
+> Metoclopramide Actavis restores normal co-ordination and tone to the upper digestive tract and relieves symptoms of gastroduodenal dysfunction including:
+> • Dyspepsia
+> • Heartburn
+> • Flatulence
+> • Sickness
+> • Regurgitation of bile
+
+Source: [Metoclopramide Actavis 10 — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/m/MetoclopramideActavistab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2528878; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-metoclopramide-1 -->
+
 ## Cytotoxicity
 
 Not applicable. Metoclopramide is not an antineoplastic drug, so this section is omitted.
@@ -168,6 +187,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Confirmation of whether any metoclopramide product is currently marketed in New Zealand, since both licences are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Reglan (metoclopramide hydrochloride) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de55c133-eb08-4a35-91a2-5dc093027397) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: metoclopramide hydrochloride prescribing information, Lupin Pharmaceuticals,Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7cd1dc35-2fb2-4f1d-8769-24c3c3aa34fa) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Metoclopramide Actavis 10 added as a quotation | Added a sourced section | [Metoclopramide Actavis 10 — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/m/MetoclopramideActavistab.pdf) |
 
 <!-- review:end log -->
 

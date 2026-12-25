@@ -127,6 +127,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-lsmpc-20261225-trastuzumab-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for HERZUMA, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Metastatic breast cancer
+> Herzuma is indicated for the treatment of patients with metastatic breast cancer who have tumours that overexpress HER2:
+> • as monotherapy for the treatment of those patients who have received one or more chemotherapy regimens for their metastatic disease; or
+> • in combination with taxanes for the treatment of those patients who have not received chemotherapy for their metastatic disease; or
+> • in combination with an aromatase inhibitor for the treatment of post-menopausal patients with hormone-receptor positive metastatic breast cancer.
+
+Source: [HERZUMA — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/h/herzumainf.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2670127; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-trastuzumab-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -186,6 +202,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ogivri (trastuzumab-dkst) prescribing information, Biocon Biologics Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b6465b44-a6dd-f99c-d009-6851cf05169c) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Ogivri (trastuzumab-dkst) prescribing information, Biocon Biologics Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b6465b44-a6dd-f99c-d009-6851cf05169c) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for HERZUMA added as a quotation | Added a sourced section | [HERZUMA — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/h/herzumainf.pdf) |
 
 <!-- review:end log -->
 

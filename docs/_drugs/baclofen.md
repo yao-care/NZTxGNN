@@ -123,6 +123,18 @@ Source: [DailyMed: Lyvispah (baclofen) prescribing information, Anvi Pharmaceuti
 
 <!-- review:end nz-pk-20261224-baclofen-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-baclofen-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Lioresal Intrathecal, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Lioresal Intrathecal is indicated in patients with severe chronic spasticity of spinal origin (associated with injury, multiple sclerosis, or other spinal cord diseases) or of cerebral origin who are unresponsive to orally administered antispastics (including oral baclofen) and/or who experience unacceptable side effects at effective oral doses.
+
+Source: [Lioresal Intrathecal — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/l/LioresalIntrathecainj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2162334; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-baclofen-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interacting drugs were identified. The main ones are:
@@ -154,6 +166,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lyvispah (baclofen) prescribing information, Anvi Pharmaceuticals Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5b13c40d-a109-f838-e063-6294a90aecf2) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Lyvispah (baclofen) prescribing information, Anvi Pharmaceuticals Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5b13c40d-a109-f838-e063-6294a90aecf2) |
 | 2026-12-24 | Registered trials for the predicted indications listed (3 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Lioresal Intrathecal added as a quotation | Added a sourced section | [Lioresal Intrathecal — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/l/LioresalIntrathecainj.pdf) |
 
 <!-- review:end log -->
 

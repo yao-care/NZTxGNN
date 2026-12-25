@@ -111,6 +111,19 @@ Source: [DailyMed: amiodarone hydrochloride prescribing information, Dr. Reddy's
 
 <!-- review:end nz-pk-20261224-amiodarone-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-amiodarone-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Aratac, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Treatment should be initiated only under hospital or specialist supervision.
+> Tachyarrhythmias associated with Wolff-Parkinson-White Syndrome. Atrial flutter and fibrillation when other agents cannot be used.
+
+Source: [Aratac — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/aratactab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 770620; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-amiodarone-1 -->
+
 ## Safety Considerations
 
 - **Conditions listed as contraindications or cautions in the data compiled for this report** (not taken from product label text): long QT syndrome (including familial), torsades de pointes, sick sinus syndrome, atrioventricular block, thyroid disease (hypothyroidism, hyperthyroidism, Graves disease, thyrotoxicosis), liver disease and drug-induced liver injury, lung conditions (interstitial lung disease, eosinophilic pneumonia, hypersensitivity pneumonitis), optic neuritis and optic nerve disease, peripheral neuropathy, potassium deficiency and corneal deposits.
@@ -141,6 +154,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism of action data is not currently available for amiodarone" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Pacerone (amiodarone hydrochloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dcadce9c-d0a0-4235-8ff8-dd93c09e03b3) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: amiodarone hydrochloride prescribing information, Dr. Reddy's Labratories Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=95cef33b-c0e6-b17c-7cbb-f5c066872705) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Aratac added as a quotation | Added a sourced section | [Aratac — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/aratactab.pdf) |
 
 <!-- review:end log -->
 

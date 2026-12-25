@@ -100,6 +100,20 @@ Source: [DailyMed: cefazolin sodium prescribing information, B. Braun Medical In
 
 <!-- review:end nz-pk-20261224-cefazolin-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-cefazolin-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Cefazolin-AFT, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Cefazolin-AFT is indicated in the treatment of the following serious infections due to susceptible organisms:
+> Respiratory Tract Infection:
+> Due to S. pneumoniae, Klebsiella sp, H. influenzae, Staph aureus (including penicillinase-producing strains), and Group A β-haemolytic streptococci.
+
+Source: [Cefazolin-AFT — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/cefazolinAFTinj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2391317; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-cefazolin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction screening. Moderate-level interactions include the aminoglycosides kanamycin, neomycin and streptomycin, and picosulfuric acid. Other listed interactions have an unclassified severity (for example calcitriol, epinephrine, amphotericin B, mannitol, acetylsalicylic acid, amoxicillin, metformin and omeprazole).
@@ -129,6 +143,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cefazolin (cefazolin sodium) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d91a8d13-99a0-4d87-88dc-71cbd37922b4) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: cefazolin sodium prescribing information, B. Braun Medical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=17f8f038-c204-4dab-80d7-6f7ac41ddbec) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Cefazolin-AFT added as a quotation | Added a sourced section | [Cefazolin-AFT — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/cefazolinAFTinj.pdf) |
 
 <!-- review:end log -->
 

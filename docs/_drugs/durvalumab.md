@@ -119,6 +119,21 @@ Source: [DailyMed: Imfinzi (durvalumab) prescribing information, AstraZeneca Pha
 
 <!-- review:end nz-pk-20261224-durvalumab-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-durvalumab-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Imfinzi, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Urothelial carcinoma
+> IMFINZI is indicated for the treatment of adult patients with locally advanced or metastatic urothelial carcinoma who:
+> • have disease progression during or following platinum-containing chemotherapy.
+> • have disease progression within 12 months of neoadjuvant or adjuvant treatment with platinum-containing chemotherapy.
+
+Source: [Imfinzi — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/i/imfinziinf.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2578425; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-durvalumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 81 interactions were identified. Examples include:
@@ -153,6 +168,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Imfinzi (durvalumab) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8baba4ea-2855-42fa-9bd9-5a7548d4cec3) |
 | 2026-12-24 | Pharmacokinetics section added (Distribution, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Imfinzi (durvalumab) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8baba4ea-2855-42fa-9bd9-5a7548d4cec3) |
 | 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Imfinzi added as a quotation | Added a sourced section | [Imfinzi — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/i/imfinziinf.pdf) |
 
 <!-- review:end log -->
 

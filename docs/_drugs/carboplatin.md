@@ -110,6 +110,25 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 Carboplatin is currently marketed in New Zealand. The injectable products are supplied as 10 mg per ml, 45 ml vials and as a 1 mg injection for ECP. The data compiled for this report contain no approved-indication text for these products.
 
+<!-- review:begin nz-lsmpc-20261225-carboplatin-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Carboplatin Accord, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Carboplatin is indicated in the treatment of:
+> • advanced stage ovarian cancer of epithelial origin
+> • small cell lung carcinoma
+> • carcinoma of the head and neck
+> • carcinoma of the testis
+> • paediatric cerebral tumours
+> • soft tissue sarcoma
+> • neuroblastoma
+
+Source: [Carboplatin Accord — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/CarboplatinAccordinj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2678926; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-carboplatin-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -158,6 +177,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available for this drug in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Kyxata (carboplatin) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f91c48da-68d1-4aa7-89b8-d84a3e8b629b) |
 | 2026-12-24 | Registered trials for the predicted indications listed (12 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Carboplatin Accord added as a quotation | Added a sourced section | [Carboplatin Accord — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/CarboplatinAccordinj.pdf) |
 
 <!-- review:end log -->
 

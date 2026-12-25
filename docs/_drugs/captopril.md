@@ -110,6 +110,19 @@ Source: [DailyMed: captopril prescribing information, American Health Packaging]
 
 <!-- review:end nz-pk-20261224-captopril-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-captopril-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for DP-Captopril, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Hypertension
+> DP-Captopril is indicated for the treatment of hypertension.
+
+Source: [DP-Captopril — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/d/dpCaptoprilsol.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2657775; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-captopril-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction database lists 100 interacting drugs for captopril. The main examples are below.
@@ -143,6 +156,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data was not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: captopril prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ccbffd30-4b21-4522-bdb8-abba8d592017) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: captopril prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9b54feb0-13cd-46a8-9924-f12880381196) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for DP-Captopril added as a quotation | Added a sourced section | [DP-Captopril — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/d/dpCaptoprilsol.pdf) |
 
 <!-- review:end log -->
 

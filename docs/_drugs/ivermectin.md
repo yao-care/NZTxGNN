@@ -102,6 +102,19 @@ Source: [DailyMed: ivermectin prescribing information, DR. REDDY'S LABORATORIES,
 
 <!-- review:end nz-pk-20261224-ivermectin-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-ivermectin-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Stromectol, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> • Treatment of intestinal strongyloidiasis (anguillulosis).
+> • Treatment of proven suspected microfilaraemia in patients with lymphatic filariasis caused by Wuchereria bancrofti.
+
+Source: [Stromectol — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/s/Stromectoltab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2087057; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-ivermectin-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (from the TxGNN model (deep learning), not label text; may reflect similarities the model learned between related diseases, not biological evidence)**: Loiasis and filariasis.
@@ -153,6 +166,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "A review of the licensing situation, since both New Zealand authorizations are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Stromectol (ivermectin) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=681888c9-af79-4b7d-ae80-c3f4f6f1effd) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: ivermectin prescribing information, DR. REDDY'S LABORATORIES, INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4cb062d7-0597-4e92-b2f6-7129a95e9500) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Stromectol added as a quotation | Added a sourced section | [Stromectol — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/s/Stromectoltab.pdf) |
 
 <!-- review:end log -->
 

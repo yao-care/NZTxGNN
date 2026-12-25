@@ -81,6 +81,18 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 Both are single-ingredient products. The local data record no indication text for them.
 
+<!-- review:begin nz-lsmpc-20261225-dantrolene-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Dantrium, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> DANTRIUM is indicated in controlling the manifestations of clinical spasticity resulting from serious chronic disorders such as spinal cord injury, stroke, cerebral palsy, or multiple sclerosis. It is of particular benefit to the patient whose functional rehabilitation has been retarded by the sequelae of spasticity. Such patients must have presumably reversible spasticity where relief of spasticity will aid in restoring residual function. There is no evidence that patients with contractures will benefit.
+
+Source: [Dantrium — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/d/Dantriumcap.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 252417; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-dantrolene-1 -->
+
 ## Safety Considerations
 
 - **Conditions flagged for caution (not label text):** liver disease, gallbladder disease, myopathy, muscular disease, skeletal muscle disease, familial periodic paralysis, lung disease, and a rare pulmonary disease. Because the predicted disease is itself a muscle disease, the flags for myopathy and muscular disease need careful review before any use here.
@@ -110,11 +122,12 @@ The evidence level is L5. The score is high, but there are no trials or publicat
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ryanodex Dantrolene Sodium (dantrolene sodium) prescribing information, Eagle Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8f7b3ac0-604d-4c78-b545-5e0f8ea3d698) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Dantrium added as a quotation | Added a sourced section | [Dantrium — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/d/Dantriumcap.pdf) |
 
 <!-- review:end log -->
 

@@ -113,6 +113,18 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-lsmpc-20261225-fluorometholone-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for FML, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> For steroid responsive inflammation of the palpebral and bulbar conjunctiva, cornea and anterior segment of the globe.
+
+Source: [FML — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/f/FMLdrops.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 264415; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-fluorometholone-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (knowledge graph, not label text)**: the knowledge graph links fluorometholone to the following conditions as contraindications:
@@ -163,6 +175,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "and both New Zealand licences are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "why the licences were cancelled and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Fluorometholone Ophthalmic Suspension (fluorometholone) prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e7988a3b-e432-4d42-a8d2-63ca017e6a01) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for FML added as a quotation | Added a sourced section | [FML — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/f/FMLdrops.pdf) |
 
 <!-- review:end log -->
 

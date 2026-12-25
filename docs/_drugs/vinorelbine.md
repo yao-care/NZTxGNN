@@ -120,6 +120,19 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-vinorelbine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Vinorelbine Te Arai, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Vinorelbine is indicated in adults over 18
+> Non-small cell lung cancer
+
+Source: [Vinorelbine Te Arai — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/v/vinorelbineTeAraicap.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2547880; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-vinorelbine-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -186,6 +199,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available from the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: vinorelbine prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10a70995-e04d-4044-b1dc-c9aa27460397) |
 | 2026-12-24 | Pharmacokinetics section added (Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: vinorelbine prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10a70995-e04d-4044-b1dc-c9aa27460397) |
 | 2026-12-24 | Registered trials for the predicted indications listed (3 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Vinorelbine Te Arai added as a quotation | Added a sourced section | [Vinorelbine Te Arai — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/v/vinorelbineTeAraicap.pdf) |
 
 <!-- review:end log -->
 

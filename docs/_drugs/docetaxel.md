@@ -127,6 +127,19 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-docetaxel-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Docetaxel Accord, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Breast cancer
+> Docetaxel Accord is indicated for the treatment of patients with locally advanced or metastatic breast cancer in whom previous chemotherapy has failed.
+
+Source: [Docetaxel Accord — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/d/docetaxelaccordinj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2571161; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-docetaxel-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -192,6 +205,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Beizray (docetaxel) prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8fb7d980-d6c7-468b-a9f0-adff16101a4b) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: docetaxel prescribing information, Alembic Pharmaceuticals Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=682a0b1a-3277-4718-a94e-9645633062bf) |
 | 2026-12-24 | Registered trials for the predicted indications listed (10 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Docetaxel Accord added as a quotation | Added a sourced section | [Docetaxel Accord — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/d/docetaxelaccordinj.pdf) |
 
 <!-- review:end log -->
 

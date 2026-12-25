@@ -122,6 +122,18 @@ Source: [DailyMed: potassium chloride prescribing information, REMEDYREPACK INC.
 
 <!-- review:end nz-pk-20261224-potassium_chloride-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-potassium_chloride-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Span-K, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Treatment of all types of potassium deficiencies, particularly hypochloraemic or hypokalaemic alkalosis, associated with prolonged or intensive diuretic therapy, eg.
+
+Source: [Span-K — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/s/spanktab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2144468; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-potassium_chloride-1 -->
+
 ## Safety Considerations
 
 - **Disease contraindications (knowledge graph, not label text)**: The knowledge graph links potassium chloride to a number of conditions where it may be contraindicated or need caution. They include kidney disease, anuria, heart disease, congestive heart failure, coronary artery disease, hypertension, peptic and gastric ulcer disease, pancreatitis, liver disease, hypercalcaemia, nephrocalcinosis, COPD, epilepsy, sickle cell anaemia, Wilson disease and hereditary haemochromatosis. Kidney disease and nephrocalcinosis are particularly relevant because they are common in RTA.
@@ -156,6 +168,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "One further cancelled injection licence (2678942, LumaCina) is also on record" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: potassium chloride prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=16c775e4-0dd8-4e9f-b2bf-dd2b639374cf) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Span-K added as a quotation | Added a sourced section | [Span-K — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/s/spanktab.pdf) |
 
 <!-- review:end log -->
 

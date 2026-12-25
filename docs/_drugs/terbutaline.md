@@ -107,6 +107,19 @@ Source: [DailyMed: terbutaline sulfate prescribing information, Amneal Pharmaceu
 
 <!-- review:end nz-pk-20261224-terbutaline-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-terbutaline-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Bricanyl Turbuhaler, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Relief of bronchospasm occurring in bronchial asthma, bronchitis and other bronchopulmonary conditions where bronchospasm is a complicating factor.
+> Acute prophylaxis in situations known to induce bronchospasm, e.g. exercise- induced asthma.
+
+Source: [Bricanyl Turbuhaler — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/b/Bricanylturb.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2578417; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-terbutaline-1 -->
+
 ## Safety Considerations
 
 - **Conditions flagged as cautions or contraindications in reference data** (not label text): hypertension and hypertensive disorders, epilepsy, hyperglycaemia, diabetes mellitus and diabetic ketoacidosis, potassium deficiency, hyperthyroidism (Graves disease, thyrotoxicosis), coronary artery disease and myocardial ischaemia, heart conduction disease, sudden cardiac arrest, pulmonary oedema, respiratory failure, and placental abruption.
@@ -141,6 +154,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-10-31 | Removed: "However, the evidence is mostly indirect, the use overlaps the existing indications, and the only New Zealand authorization is cancelled" | No longer present after the report was regenerated (2026-11-12: the report was regenerated in 2026-11 and no longer contains this statement; was: Corrected) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: terbutaline sulfate prescribing information, Chartwell RX, LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=859267c6-3d14-4123-9b9d-4fc248f09726) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: terbutaline sulfate prescribing information, Amneal Pharmaceuticals of New York LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=382dcebb-6e41-4335-818d-b5822e3fb884) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Bricanyl Turbuhaler added as a quotation | Added a sourced section | [Bricanyl Turbuhaler — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/b/Bricanylturb.pdf) |
 
 <!-- review:end log -->
 

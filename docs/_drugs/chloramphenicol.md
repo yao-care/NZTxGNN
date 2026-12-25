@@ -90,6 +90,18 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-chloramphenicol-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Chlorafast, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> For the treatment of bacterial conjunctivitis and other superficial ocular infections caused by chloramphenicol-sensitive organisms.
+
+Source: [Chlorafast — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/chlorafasteyedrops.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2368137; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-chloramphenicol-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available in the data compiled for this report. Please refer to the package insert for safety information.
@@ -114,11 +126,12 @@ The only supporting literature is laboratory work on collagen regulation in whic
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: chloramphenicol sodium succinate prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=aed29594-211d-49ef-813f-131975a8d0e3) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Chlorafast added as a quotation | Added a sourced section | [Chlorafast — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/chlorafasteyedrops.pdf) |
 
 <!-- review:end log -->
 

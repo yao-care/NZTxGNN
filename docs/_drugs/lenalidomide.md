@@ -165,6 +165,19 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-lsmpc-20261225-lenalidomide-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Lenalidomide Viatris, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> 4.1.1 Multiple myeloma (MM)
+> Lenalidomide Viatris is indicated for the treatment of patients with newly diagnosed multiple myeloma who are ineligible for autologous stem cell transplantation.
+
+Source: [Lenalidomide Viatris — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/l/LenalidomideViatriscap.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2673568; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-lenalidomide-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -237,6 +250,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Revlimid (lenalidomide) prescribing information, Celgene Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5fa97bf5-28a2-48f1-8955-f56012d296be) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: lenalidomide prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=76f6c1e7-985b-43d9-892c-849df50ae80e) |
 | 2026-12-24 | Registered trials for the predicted indications listed (12 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Lenalidomide Viatris added as a quotation | Added a sourced section | [Lenalidomide Viatris — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/l/LenalidomideViatriscap.pdf) |
 
 <!-- review:end log -->
 

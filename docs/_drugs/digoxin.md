@@ -113,6 +113,19 @@ Source: [DailyMed: digoxin prescribing information, Amneal Pharmaceuticals NY LL
 
 <!-- review:end nz-pk-20261224-digoxin-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-digoxin-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Lanoxin PG, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Cardiac Failure
+> LANOXIN is indicated in the management of chronic cardiac failure where the dominant problem is systolic dysfunction. Its therapeutic benefit is greatest in those patients with ventricular dilatation.
+
+Source: [Lanoxin PG — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/l/Lanoxintabelixinj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2377012; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-digoxin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction screening. Examples at moderate level include acarbose, rabeprazole, doxycycline, epinephrine, hydrocortisone, metformin, amphotericin B, bupropion, acetylsalicylic acid, dexamethasone and tetracycline. Minor-level examples include albiglutide, hyoscyamine, atropine and glycopyrronium.
@@ -143,6 +156,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lanoxin (digoxin) prescribing information, Covis Pharma US, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9ec84cac-6ecc-43dc-8006-6ccc029e2707) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: digoxin prescribing information, Amneal Pharmaceuticals NY LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f3d29508-e7cc-47ff-845d-b5375ee30407) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Lanoxin PG added as a quotation | Added a sourced section | [Lanoxin PG — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/l/Lanoxintabelixinj.pdf) |
 
 <!-- review:end log -->
 

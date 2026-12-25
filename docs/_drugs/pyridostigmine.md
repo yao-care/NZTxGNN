@@ -110,6 +110,18 @@ Source: [DailyMed: pyridostigmine bromide prescribing information, Amneal Pharma
 
 <!-- review:end nz-pk-20261224-pyridostigmine-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-pyridostigmine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Mestinon, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Myasthenia gravis, paralytic ileus, and postoperative urinary retention.
+
+Source: [Mestinon — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/m/Mestinontab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 251011; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-pyridostigmine-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available in the data compiled for this report, so please refer to the package insert for label safety information.
@@ -149,6 +161,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-10-31 | Removed: "Clarification of the regulatory position, since the only New Zealand authorization is cancelled and its approved indication text is not reco" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Pryidostigmine Bromide (pyridostigmine bromide) prescribing information, Rising Pharma Holdings, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=beda905e-005a-439d-ac74-92db4e269780) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: pyridostigmine bromide prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=52d6f195-165a-400b-a13b-489e94bcf0b0) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Mestinon added as a quotation | Added a sourced section | [Mestinon — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/m/Mestinontab.pdf) |
 
 <!-- review:end log -->
 

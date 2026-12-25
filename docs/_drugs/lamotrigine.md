@@ -155,6 +155,20 @@ Source: [DailyMed: Lamotrigine Kit (lamotrigine) prescribing information, OWP Ph
 
 <!-- review:end nz-pk-20261224-lamotrigine-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-lamotrigine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Lamictal, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Epilepsy
+> Adults and Adolescents (over 12 years of age)
+> LAMICTAL is indicated as adjunctive therapy in the treatment of epilepsy, for partial seizures and generalised seizures, including tonic-clonic seizures and the seizures associated with Lennox-Gastaut syndrome.
+
+Source: [Lamictal — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/l/Lamictalchewtab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2040034; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-lamotrigine-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (knowledge graph):** The TxGNN knowledge graph links lamotrigine to the following conditions as contraindications. This is not label text and should be confirmed against the product information: anxiety disorder, neurotic disorder, dysthymic disorder, liver disease, gallbladder disease, thrombocytopenia, neutropenia, agranulocytosis, anaemia (including macrocytic anaemia), pancytopenia, aplastic anaemia (including idiopathic) and non-infectious meningitis.
@@ -199,6 +213,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lamotrigine Kit (lamotrigine) prescribing information, OWP Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=474fb321-575c-4b97-9dbe-080061652ee4) |
 | 2026-12-24 | Pharmacokinetics section added (Elimination, Absorption, Distribution, Protein Binding, Metabolism), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Lamotrigine Kit (lamotrigine) prescribing information, OWP Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=474fb321-575c-4b97-9dbe-080061652ee4) |
 | 2026-12-24 | Registered trials for the predicted indications listed (2 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Lamictal added as a quotation | Added a sourced section | [Lamictal — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/l/Lamictalchewtab.pdf) |
 
 <!-- review:end log -->
 

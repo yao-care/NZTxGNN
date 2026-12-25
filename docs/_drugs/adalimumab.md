@@ -108,6 +108,19 @@ Source: [DailyMed: Hyrimoz (adalimumab-adaz) prescribing information, Cordavis L
 
 <!-- review:end nz-pk-20261224-adalimumab-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-adalimumab-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Amgevita, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Rheumatoid Arthritis (RA)
+> AMGEVITA is indicated for reducing signs and symptoms, as well as inhibiting the progression of structural damage in adult patients with moderate to severely active rheumatoid arthritis. This includes the treatment of patients with recently diagnosed moderate to severely active disease who have not received methotrexate (MTX).
+
+Source: [Amgevita — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/amgevitainj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2631105; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-adalimumab-1 -->
+
 ## Safety Considerations
 
 - **Package insert:** Warnings and contraindications from the Medsafe package insert have not yet been obtained. Please refer to the package insert for these.
@@ -140,6 +153,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Six licences are recorded in the local data, and all are currently valid. The licence records carry no approved-indication text" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Simlandi (adalimumab-ryvk) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=12f609c9-2088-bb05-e063-6394a90a9ecc) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Hyrimoz (adalimumab-adaz) prescribing information, Cordavis Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3e303a4a-980b-4f2a-9d03-786928758637) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Amgevita added as a quotation | Added a sourced section | [Amgevita — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/amgevitainj.pdf) |
 
 <!-- review:end log -->
 

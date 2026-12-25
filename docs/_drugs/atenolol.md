@@ -110,6 +110,19 @@ Source: [DailyMed: atenolol prescribing information, Proficient Rx LP](https://d
 
 <!-- review:end nz-pk-20261224-atenolol-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-atenolol-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Atenolol-AFT, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> • Management of hypertension.
+> • Management of angina pectoris.
+
+Source: [Atenolol-AFT — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/atenololaftsol.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2403366; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-atenolol-1 -->
+
 ## Safety Considerations
 
 - **Relations recorded in the knowledge graph (not label text)**: Atenolol is linked to contraindication relations with several conditions, including:
@@ -146,6 +159,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tenormin (atenolol) prescribing information, Upsher-Smith Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6e850b1e-28a4-4ff8-8ed7-bb0b29faa28a) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: atenolol prescribing information, Proficient Rx LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e115f27a-6a7c-498c-b4a1-2d4c5716af22) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Atenolol-AFT added as a quotation | Added a sourced section | [Atenolol-AFT — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/atenololaftsol.pdf) |
 
 <!-- review:end log -->
 

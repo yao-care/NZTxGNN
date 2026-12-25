@@ -126,6 +126,21 @@ Source: [DailyMed: eltrombopag prescribing information, Zydus Pharmaceuticals US
 
 <!-- review:end nz-pk-20261224-eltrombopag-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-eltrombopag-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Revolade, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> REVOLADE is indicated for the treatment of:
+> • Adult patients with immune thrombocytopenia (ITP) who have had an inadequate response or are intolerant to corticosteroids and immunoglobulins; or
+> • Thrombocytopenia in adult patients with chronic hepatitis C to allow the initiation and maintenance of interferon-based therapy; or
+> • Severe aplastic anaemia (SAA) in combination with standard immunosuppressive therapy for the first-line treatment of adult and paediatric patients 2 years and older; or
+
+Source: [Revolade — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/r/revoladetab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2391406; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-eltrombopag-1 -->
+
 ## Safety Considerations
 
 - **Disease-level contraindication signals (from the knowledge graph, not label text)**: kidney disease, liver disease (including acute liver failure and hepatitis), gallbladder disease, anaemia, macrocytic anaemia, hyperbilirubinaemia (including hereditary forms and Gilbert syndrome), leukopenia, myelodysplastic syndrome, thrombocytosis, hepatic vein thrombosis and Budd-Chiari syndrome.
@@ -166,6 +181,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Eltrombopag Olamine (eltrombopag) prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4af8f855-f710-e96f-e063-6294a90abb46) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: eltrombopag prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1cfdd1fa-d687-41f9-a160-9491f0beac1e) |
 | 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Revolade added as a quotation | Added a sourced section | [Revolade — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/r/revoladetab.pdf) |
 
 <!-- review:end log -->
 

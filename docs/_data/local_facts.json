@@ -21,13 +21,13 @@
   "items_current": 1681
  },
  "reviews": {
-  "records": 1516,
-  "pages": 526,
-  "public_pages_with_records": 464,
+  "records": 1831,
+  "pages": 530,
+  "public_pages_with_records": 468,
   "by_action": {
    "correct": 554,
    "mechanism": 485,
-   "section": 477
+   "section": 792
   }
  },
  "fhir": {
@@ -41,7 +41,7 @@
    "l": "L5",
    "lt": 19,
    "lv": 19,
-   "r": 5,
+   "r": 6,
    "i": "benign paroxysmal torticollis of infancy"
   },
   {
@@ -50,7 +50,7 @@
    "l": "L2",
    "lt": 18,
    "lv": 18,
-   "r": 3,
+   "r": 4,
    "i": "alopecia areata"
   },
   {
@@ -59,7 +59,7 @@
    "l": "L5",
    "lt": 18,
    "lv": 18,
-   "r": 4,
+   "r": 5,
    "i": "faciodigitogenital syndrome"
   },
   {
@@ -68,7 +68,7 @@
    "l": "L5",
    "lt": 17,
    "lv": 17,
-   "r": 2,
+   "r": 3,
    "i": "malignant hypertensive renal disease"
   },
   {
@@ -77,7 +77,7 @@
    "l": "L5",
    "lt": 17,
    "lv": 17,
-   "r": 4,
+   "r": 5,
    "i": "myofascial pain syndrome"
   },
   {
@@ -86,7 +86,7 @@
    "l": "L5",
    "lt": 16,
    "lv": 16,
-   "r": 5,
+   "r": 6,
    "i": "pulmonary blastoma"
   },
   {
@@ -95,7 +95,7 @@
    "l": "L5",
    "lt": 15,
    "lv": 15,
-   "r": 3,
+   "r": 4,
    "i": "atopic eczema"
   },
   {
@@ -104,7 +104,7 @@
    "l": "L2",
    "lt": 15,
    "lv": 15,
-   "r": 5,
+   "r": 6,
    "i": "manic bipolar affective disorder"
   }
  ],
@@ -117,7 +117,7 @@
    "l": "L1",
    "lt": 5,
    "lv": 5,
-   "r": 6,
+   "r": 7,
    "i": "pneumocystosis"
   },
   {
@@ -126,7 +126,7 @@
    "l": "L1",
    "lt": 7,
    "lv": 7,
-   "r": 6,
+   "r": 7,
    "i": "Ewing sarcoma"
   },
   {
@@ -135,7 +135,7 @@
    "l": "L5",
    "lt": 14,
    "lv": 14,
-   "r": 6,
+   "r": 7,
    "i": "thrombophilia due to protein C deficiency, autosomal recessive"
   },
   {
@@ -144,7 +144,7 @@
    "l": "L5",
    "lt": 6,
    "lv": 6,
-   "r": 6,
+   "r": 7,
    "i": "well-differentiated fetal adenocarcinoma of the lung"
   },
   {
@@ -153,7 +153,7 @@
    "l": "L5",
    "lt": 13,
    "lv": 13,
-   "r": 6,
+   "r": 7,
    "i": "migraine disorder"
   },
   {
@@ -162,7 +162,7 @@
    "l": "L2",
    "lt": 14,
    "lv": 14,
-   "r": 6,
+   "r": 7,
    "i": "alopecia areata"
   }
  ],
@@ -172,153 +172,153 @@
   "l": "L1",
   "lt": 7,
   "lv": 7,
-  "r": 6,
+  "r": 7,
   "i": "Ewing sarcoma"
  },
  "recent_reviews": [
   {
-   "t": "Ziprasidone",
-   "u": "/drugs/ziprasidone/",
-   "s": "Pharmacokinetics section added (Absorption, Distribution, Metabolism and Elimination), quoted from the US…",
-   "d": "2026-12-24"
+   "t": "Zuclopenthixol",
+   "u": "/drugs/zuclopenthixol/",
+   "s": "Section 4.1 Therapeutic indications of the New Zealand data sheet for Clopixol added as a quotation",
+   "d": "2026-12-25"
   },
   {
-   "t": "Zidovudine",
-   "u": "/drugs/zidovudine/",
-   "s": "Pharmacokinetics section added (Absorption and Bioavailability, Distribution, Metabolism and Elimination)…",
-   "d": "2026-12-24"
+   "t": "Ziprasidone",
+   "u": "/drugs/ziprasidone/",
+   "s": "Section 4.1 Therapeutic indications of the New Zealand data sheet for Zusdone added as a quotation",
+   "d": "2026-12-25"
   },
   {
    "t": "Warfarin",
    "u": "/drugs/warfarin/",
-   "s": "Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US…",
-   "d": "2026-12-24"
+   "s": "Section 4.1 Therapeutic indications of the New Zealand data sheet for Marevan added as a quotation",
+   "d": "2026-12-25"
   },
   {
    "t": "Vinorelbine",
    "u": "/drugs/vinorelbine/",
-   "s": "Pharmacokinetics section added (Distribution, Elimination, Metabolism, Excretion), quoted from the US…",
-   "d": "2026-12-24"
+   "s": "Section 4.1 Therapeutic indications of the New Zealand data sheet for Vinorelbine Te Arai added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vildagliptin",
+   "u": "/drugs/vildagliptin/",
+   "s": "Section 4.1 Therapeutic indications of the New Zealand data sheet for Galvus added as a quotation",
+   "d": "2026-12-25"
   },
   {
    "t": "Verapamil",
    "u": "/drugs/verapamil/",
-   "s": "Pharmacokinetics section added (Absorption, Metabolism and Excretion), quoted from the US FDA-approved…",
-   "d": "2026-12-24"
+   "s": "Section 4.1 Therapeutic indications of the New Zealand data sheet for Isoptin SR added as a quotation",
+   "d": "2026-12-25"
   },
   {
    "t": "Venetoclax",
    "u": "/drugs/venetoclax/",
-   "s": "Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from…",
-   "d": "2026-12-24"
+   "s": "Section 4.1 Therapeutic indications of the New Zealand data sheet for Venclexta added as a quotation",
+   "d": "2026-12-25"
   },
   {
    "t": "Varenicline Tartrate",
    "u": "/drugs/varenicline-tartrate/",
-   "s": "Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from…",
-   "d": "2026-12-24"
+   "s": "Section 4.1 Therapeutic indications of the New Zealand data sheet for Pharmacor Varenicline added as a…",
+   "d": "2026-12-25"
   },
   {
    "t": "Vancomycin",
    "u": "/drugs/vancomycin/",
-   "s": "Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from…",
-   "d": "2026-12-24"
+   "s": "Section 4.1 Therapeutic indications of the New Zealand data sheet for Vancomycin Viatris added as a quotation",
+   "d": "2026-12-25"
   },
   {
-   "t": "Valsartan",
-   "u": "/drugs/valsartan/",
-   "s": "Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US…",
-   "d": "2026-12-24"
-  },
-  {
-   "t": "Ustekinumab",
-   "u": "/drugs/ustekinumab/",
-   "s": "Pharmacokinetics section added (Absorption, Distribution, Elimination), quoted from the US FDA-approved…",
-   "d": "2026-12-24"
+   "t": "Ursodeoxycholic Acid",
+   "u": "/drugs/ursodeoxycholic-acid/",
+   "s": "Section 4.1 Therapeutic indications of the New Zealand data sheet for Ursosan added as a quotation",
+   "d": "2026-12-25"
   },
   {
    "t": "Upadacitinib",
    "u": "/drugs/upadacitinib/",
-   "s": "Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US…",
-   "d": "2026-12-24"
+   "s": "Section 4.1 Therapeutic indications of the New Zealand data sheet for Rinvoq added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Tropicamide",
+   "u": "/drugs/tropicamide/",
+   "s": "Section 4.1 Therapeutic indications of the New Zealand data sheet for Mydriacyl added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Trimethoprim",
+   "u": "/drugs/trimethoprim/",
+   "s": "Section 4.1 Therapeutic indications of the New Zealand data sheet for TMP added as a quotation",
+   "d": "2026-12-25"
   },
   {
    "t": "Triamcinolone Acetonide",
    "u": "/drugs/triamcinolone-acetonide/",
-   "s": "Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information",
-   "d": "2026-12-24"
+   "s": "Section 4.1 Therapeutic indications of the New Zealand data sheet for Kenacort-A 40 added as a quotation",
+   "d": "2026-12-25"
   },
   {
    "t": "Triamcinolone",
    "u": "/drugs/triamcinolone/",
-   "s": "Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information",
-   "d": "2026-12-24"
+   "s": "Section 4.1 Therapeutic indications of the New Zealand data sheet for Kenacort-A 40 added as a quotation",
+   "d": "2026-12-25"
   },
   {
    "t": "Tretinoin",
    "u": "/drugs/tretinoin/",
-   "s": "Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from…",
-   "d": "2026-12-24"
+   "s": "Section 4.1 Therapeutic indications of the New Zealand data sheet for Vesanoid added as a quotation",
+   "d": "2026-12-25"
   },
   {
    "t": "Travoprost",
    "u": "/drugs/travoprost/",
-   "s": "Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information",
-   "d": "2026-12-24"
+   "s": "Section 4.1 Therapeutic indications of the New Zealand data sheet for Travatan added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Trastuzumab Emtansine",
+   "u": "/drugs/trastuzumab-emtansine/",
+   "s": "Section 4.1 Therapeutic indications of the New Zealand data sheet for Kadcyla added as a quotation",
+   "d": "2026-12-25"
   },
   {
    "t": "Trastuzumab Deruxtecan",
    "u": "/drugs/trastuzumab-deruxtecan/",
-   "s": "Pharmacokinetics section added (Distribution, Elimination, Metabolism), quoted from the US FDA-approved…",
-   "d": "2026-12-24"
+   "s": "Section 4.1 Therapeutic indications of the New Zealand data sheet for ENHERTU added as a quotation",
+   "d": "2026-12-25"
   },
   {
    "t": "Trastuzumab",
    "u": "/drugs/trastuzumab/",
-   "s": "Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information",
-   "d": "2026-12-24"
+   "s": "Section 4.1 Therapeutic indications of the New Zealand data sheet for HERZUMA added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Tranylcypromine",
+   "u": "/drugs/tranylcypromine/",
+   "s": "Section 4.1 Therapeutic indications of the New Zealand data sheet for Parnate added as a quotation",
+   "d": "2026-12-25"
   },
   {
    "t": "Tranexamic Acid",
    "u": "/drugs/tranexamic-acid/",
-   "s": "Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from…",
-   "d": "2026-12-24"
-  },
-  {
-   "t": "Trametinib",
-   "u": "/drugs/trametinib/",
-   "s": "Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from…",
-   "d": "2026-12-24"
+   "s": "Section 4.1 Therapeutic indications of the New Zealand data sheet for Tranexamic-AFT added as a quotation",
+   "d": "2026-12-25"
   },
   {
    "t": "Tramadol",
    "u": "/drugs/tramadol/",
-   "s": "Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from…",
-   "d": "2026-12-24"
+   "s": "Section 4.1 Therapeutic indications of the New Zealand data sheet for Arrow - Tramadol added as a quotation",
+   "d": "2026-12-25"
   },
   {
    "t": "Topiramate",
    "u": "/drugs/topiramate/",
-   "s": "Pharmacokinetics section added (Metabolism and Excretion), quoted from the US FDA-approved prescribing…",
-   "d": "2026-12-24"
-  },
-  {
-   "t": "Tolvaptan",
-   "u": "/drugs/tolvaptan/",
-   "s": "Pharmacokinetics section added (Absorption, Distribution, Metabolism and Elimination), quoted from the US…",
-   "d": "2026-12-24"
-  },
-  {
-   "t": "Tolcapone",
-   "u": "/drugs/tolcapone/",
-   "s": "Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information",
-   "d": "2026-12-24"
-  },
-  {
-   "t": "Tocilizumab",
-   "u": "/drugs/tocilizumab/",
-   "s": "Pharmacokinetics section added (Absorption, Distribution, Elimination), quoted from the US FDA-approved…",
-   "d": "2026-12-24"
+   "s": "Section 4.1 Therapeutic indications of the New Zealand data sheet for Topamax added as a quotation",
+   "d": "2026-12-25"
   }
  ],
  "recent_licence_reviews": [
@@ -341,22 +341,10 @@
    "d": "2026-12-01"
   },
   {
-   "t": "Erythromycin",
-   "u": "/drugs/erythromycin/",
-   "s": "\"The only New Zealand product is an intravenous injection\" → \"The New Zealand Pharmac Schedule items are all…",
-   "d": "2026-11-24"
-  },
-  {
    "t": "Tetracycline",
    "u": "/drugs/tetracycline/",
    "s": "Removed: \"Tetracycline is also cancelled-only in New Zealand, which limits practical use.\"",
    "d": "2026-11-12"
-  },
-  {
-   "t": "Zuclopenthixol",
-   "u": "/drugs/zuclopenthixol/",
-   "s": "Removed: \"The drug is marketed in New Zealand, and its only licence is valid\"",
-   "d": "2026-11-06"
   },
   {
    "t": "Vincristine",
@@ -368,6 +356,18 @@
    "t": "Valine",
    "u": "/drugs/valine/",
    "s": "Removed: \"Clarification of the original approved indication and the reason the licence was cancelled\"",
+   "d": "2026-11-06"
+  },
+  {
+   "t": "Threonine",
+   "u": "/drugs/threonine/",
+   "s": "Removed: \"the drug is marketed in New Zealand, with 4 valid licences out of 4, and\"",
+   "d": "2026-11-06"
+  },
+  {
+   "t": "Tezacaftor",
+   "u": "/drugs/tezacaftor/",
+   "s": "Removed: \"A sixth authorization, 2649748 (Trikafta tablet: elexacaftor 50 mg / tezacaftor 25 mg / ivacaftor…",
    "d": "2026-11-06"
   }
  ],

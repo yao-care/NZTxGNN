@@ -97,6 +97,18 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-ritonavir-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Norvir, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Ritonavir is indicated as a pharmacokinetic enhancer of co-administered protease inhibitors as part of antiretroviral combination therapy for the treatment of adults and children aged 12 years and older with HIV-1 infection.
+
+Source: [Norvir — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/n/norvirtaboralsolnNewPresentation.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2379317; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-ritonavir-1 -->
+
 ## Cytotoxicity
 
 Ritonavir is an antiviral and not an antineoplastic drug, so this section does not apply.
@@ -162,6 +174,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-10-31 | Removed: "Ritonavir's only New Zealand licence is cancelled, and its interaction burden is heavy" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism-of-action data are not available in the data compiled for this report, so this description relies on general pharmacological knowledge" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Norvir (ritonavir) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2849298e-de6e-47bb-8194-56e075b33fc3) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: ritonavir prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=19503bc4-3443-4ad4-aa27-437f4f3288b1) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Norvir added as a quotation | Added a sourced section | [Norvir — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/n/norvirtaboralsolnNewPresentation.pdf) |
 
 <!-- review:end log -->
 

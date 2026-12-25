@@ -84,6 +84,18 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-tetrabenazine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Motetis, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Movement disorders associated with organic central nervous system conditions, such as Huntington's chorea, hemiballismus and senile chorea. Tetrabenazine is also indicated for the treatment of moderate to severe tardive dyskinesia, which is disabling and/or socially embarrassing. The condition should be persistent despite withdrawal of antipsychotic therapy, or in cases where withdrawal of antipsychotic medication is not a realistic option; also, where the condition persists despite reduction in dosage of antipsychotic medication or switching to atypical antipsychotic medication.
+
+Source: [Motetis — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/m/motetistab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2394383; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-tetrabenazine-1 -->
+
 ## Cytotoxicity
 
 Not applicable. Tetrabenazine is not an antineoplastic drug, so this section is omitted.
@@ -160,6 +172,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "the cancelled New Zealand licence and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xenazine (tetrabenazine) prescribing information, Lundbeck Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ac768bab-8afa-4446-bc7f-caeeffec0cda) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: tetrabenazine prescribing information, Precision Dose Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=aca55884-1eb4-4a76-8c7f-96c782849337) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Motetis added as a quotation | Added a sourced section | [Motetis — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/m/motetistab.pdf) |
 
 <!-- review:end log -->
 

@@ -98,6 +98,18 @@ Source: [DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC]
 
 <!-- review:end nz-pk-20261224-riluzole-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-riluzole-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Rilutek, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Riluzole is indicated for the treatment of patients with amyotrophic lateral sclerosis (ALS ).
+
+Source: [Rilutek — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/r/Rilutektab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 238732; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-riluzole-1 -->
+
 ## Safety Considerations
 
 - **Contraindications / risk conditions (from knowledge-graph drug-disease links, not label text):** neutropenia, agranulocytosis, substance abuse/dependence, hyperbilirubinemia (including hereditary forms and Gilbert syndrome), interstitial lung disease, and drug-induced liver injury.
@@ -144,6 +156,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "the cancelled New Zealand licence status and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-12-01 | "Detailed mechanism of action data is not available for this drug in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL744 (riluzole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL744) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Elimination, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Rilutek added as a quotation | Added a sourced section | [Rilutek — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/r/Rilutektab.pdf) |
 
 <!-- review:end log -->
 

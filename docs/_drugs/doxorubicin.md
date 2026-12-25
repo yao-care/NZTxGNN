@@ -148,6 +148,19 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-doxorubicin-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Doxorubicin Ebewe, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Doxorubicin has been used successfully to produce regression in neoplastic conditions, e.g.
+> acute leukaemia, Wilms' tumour, neuroblastoma, soft tissue and bone sarcomas, breast carcinoma, lymphomas of both Hodgkin's and non-Hodgkin's type, bronchogenic (lung) carcinoma, thyroid carcinoma, hepatomas and ovarian carcinoma etc. The main antitumour activities are listed in Table 1.
+
+Source: [Doxorubicin Ebewe — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/d/doxorubicinEbeweinj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2224070; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-doxorubicin-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -240,6 +253,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-20 | "Detailed mechanism of action data from the drug database is not available, so this description is based on the mechanistic rationale compiled for the report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Oxderys (doxorubicin hydrochloride) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f280fb2e-5070-46e1-a4ed-ba191359cedd) |
 | 2026-12-24 | Pharmacokinetics section added (Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: doxorubicin hydrochloride prescribing information, Mylan Institutional LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f71f79a-4f14-472d-b982-e28c3ce8f972) |
 | 2026-12-24 | Registered trials for the predicted indications listed (12 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Doxorubicin Ebewe added as a quotation | Added a sourced section | [Doxorubicin Ebewe — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/d/doxorubicinEbeweinj.pdf) |
 
 <!-- review:end log -->
 

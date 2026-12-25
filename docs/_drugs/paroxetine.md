@@ -82,6 +82,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-paroxetine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Loxamine, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Adults 18 years and over
+> Major depressive disorder
+> LOXAMINE is indicated for the treatment of major depressive disorder (MDD).
+
+Source: [Loxamine — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/l/loxaminetab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2626799; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-paroxetine-1 -->
+
 ## Cytotoxicity
 
 Not applicable. Paroxetine is not an antineoplastic drug.
@@ -149,6 +163,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-10-31 | Removed: "Clarification of the regulatory pathway, since the only New Zealand licence is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Paxil Cr (paroxetine hydrochloride) prescribing information, Apotex Corp](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=483bd97f-c4d0-4e23-aaa8-6334f4471e0c) |
 | 2026-12-24 | Pharmacokinetics section added (Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: paroxetine prescribing information, Padagis US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1383d713-79b9-45bd-bd06-65707f28bc99) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Loxamine added as a quotation | Added a sourced section | [Loxamine — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/l/loxaminetab.pdf) |
 
 <!-- review:end log -->
 

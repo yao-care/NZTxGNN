@@ -107,6 +107,19 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-epirubicin-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Epirubicin Ebewe, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Epirubicin hydrochloride has produced responses in a wide spectrum of neoplastic diseases, and is indicated for the treatment of breast cancer, gastric cancer, ovarian cancer, small cell lung cancer, lymphoma (non-Hodgkin's lymphoma), advanced/ metastatic soft tissue sarcoma, and superficial bladder cancer (Tis, Ta).
+> In bladder cancer, epirubicin hydrochloride is also indicated in the prophylaxis of recurrence after transurethral resection of stage T1 papillary cancers and stage Ta multifocal papillary cancers (grade 2 and 3).
+
+Source: [Epirubicin Ebewe — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/e/epirubicinEbeweinj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2224127; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-epirubicin-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -163,6 +176,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ellence (epirubicin hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a03c798-a652-4895-b29c-3b521a89ba42) |
 | 2026-12-24 | Pharmacokinetics section added (Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Ellence (epirubicin hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a03c798-a652-4895-b29c-3b521a89ba42) |
 | 2026-12-24 | Registered trials for the predicted indications listed (3 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Epirubicin Ebewe added as a quotation | Added a sourced section | [Epirubicin Ebewe — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/e/epirubicinEbeweinj.pdf) |
 
 <!-- review:end log -->
 

@@ -3036,6 +3036,2216 @@
     "openFDA drug label (US prescribing information), 12.3 Pharmacokinetics"
    ],
    "reason": "no single-ingredient US prescription label with a 12.3 Pharmacokinetics section for 'zuclopenthixol' in openFDA (prodrug/salt moieties and INN→USAN names also tried; combination labels are not used)"
+  },
+  {
+   "file": "acetazolamide.md",
+   "drug": "acetazolamide",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2670801 “Medsurge” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "acetic_acid.md",
+   "drug": "acetic_acid",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 536962 “Aci-Jel” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "acetylcysteine.md",
+   "drug": "acetylcysteine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2260794 “DBL Acetylcysteine” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2701928 “Hikma Acetylcysteine” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "acetylsalicylic_acid.md",
+   "drug": "acetylsalicylic_acid",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2184338 “Ethics Aspirin” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2213621 “Ethics Aspirin EC” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "adapalene.md",
+   "drug": "adapalene",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 456160 “Differin” → brand name matches 2 Medsafe data sheets (not unique)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 1 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "albendazole.md",
+   "drug": "albendazole",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2429977 “Eskazole” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "alfacalcidol.md",
+   "drug": "alfacalcidol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 203084 “One-Alpha” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 203092 “One-Alpha” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 315761 “One-Alpha” → brand name matches 2 Medsafe data sheets (not unique)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (3 Pharmac item(s); 3 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "allantoin.md",
+   "drug": "allantoin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 201855 “Egopsoryl TA” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 201863 “Egopsoryl TA” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "amiloride.md",
+   "drug": "amiloride",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2125536 “Frumil” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2364433 “Moduretic” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2643022 “Wockhardt” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2663120 “Padagis” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 344710 “Biomed” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (5 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "aminophylline.md",
+   "drug": "aminophylline",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 333956 “DBL Aminophylline” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "amorolfine.md",
+   "drug": "amorolfine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2461633 “MycoNail” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "amsacrine.md",
+   "drug": "amsacrine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2577437 “Amsidine” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2680521 “AmsaLyo” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "arginine.md",
+   "drug": "arginine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2393786 “Biomed” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2400588 “Clinicians” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2609282 “Solgar” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2668750 “Arginine2000” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (4 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "ascorbic_acid.md",
+   "drug": "ascorbic_acid",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2642255 “Cvite” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "azithromycin.md",
+   "drug": "azithromycin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 204218 “Zithromax” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2144042 “Zithromax” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2405296 “Apo-Azithromycin” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (3 Pharmac item(s); 2 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "beclomethasone_dipropionate.md",
+   "drug": "beclomethasone_dipropionate",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2023857 “Qvar” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2023873 “Qvar” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2326159 “Beclazone 50” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2326167 “Beclazone 100” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2326175 “Beclazone 250” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (5 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "benralizumab.md",
+   "drug": "benralizumab",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2638746 “Fasenra” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2731843 “Fasenra” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "benzbromarone.md",
+   "drug": "benzbromarone",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2583194 “Narcaricin mite” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "benzydamine_hydrochloride.md",
+   "drug": "benzydamine_hydrochloride",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 538825 “Difflam” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "bleomycin.md",
+   "drug": "bleomycin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2204215 “Baxter” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2343207 “DBL Bleomycin Sulfate” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "buprenorphine.md",
+   "drug": "buprenorphine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2574004 “Buprenorphine Naloxone BNM” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2574012 “Buprenorphine Naloxone BNM” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "caffeine.md",
+   "drug": "caffeine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 461253 “Biomed” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "cefuroxime.md",
+   "drug": "cefuroxime",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2658445 “Ascend-Cefuroxime” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "chlorambucil.md",
+   "drug": "chlorambucil",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2057409 “Leukeran FC” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "chlorpromazine.md",
+   "drug": "chlorpromazine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 202525 “Largactil” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 202576 “Largactil” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 202592 “Largactil” → brand name matches 2 Medsafe data sheets (not unique)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (3 Pharmac item(s); 3 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "cinchocaine.md",
+   "drug": "cinchocaine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 208388 “Proctosedyl” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 208396 “Proctosedyl” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 257451 “Ultraproct” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 257478 “Ultraproct” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2725509 “Scheriproct” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (5 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "clarithromycin.md",
+   "drug": "clarithromycin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2535378 “Klacid” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2605295 “Klacid” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2606038 “Klacid” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2698056 “Klaricid” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (4 Pharmac item(s); 3 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "clavulanic_acid.md",
+   "drug": "clavulanic_acid",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2602121 “Curam Duo 500/125” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2684748 “Amoxiclav Devatis Forte” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 319473 “Augmentin” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (3 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "clindamycin.md",
+   "drug": "clindamycin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2387131 “Dalacin C” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2576392 “Dalacin C” → brand name matches 2 Medsafe data sheets (not unique)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 2 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "clobetasol_propionate.md",
+   "drug": "clobetasol_propionate",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 229040 “Dermol” → brand name matches 3 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 229059 “Dermol” → brand name matches 3 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 772755 “Dermol” → brand name matches 3 Medsafe data sheets (not unique)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (3 Pharmac item(s); 3 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "clobetasone_butyrate.md",
+   "drug": "clobetasone_butyrate",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 713945 “Eumovate” → brand name matches 2 Medsafe data sheets (not unique)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 1 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "clofazimine.md",
+   "drug": "clofazimine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 654450 “Lamprene” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "clomifene.md",
+   "drug": "clomifene",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2502666 “Mylan Clomiphen” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "clotrimazole.md",
+   "drug": "clotrimazole",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 202223 “Canesten” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2155656 “Clomazol” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2184362 “Clomazol” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2249634 “Clomazol” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (4 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "codeine.md",
+   "drug": "codeine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2461234 “Paracetamol + Codeine (Relieve)” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2643200 “Noumed” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2643219 “Noumed” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2643227 “Noumed” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (4 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "cyclizine.md",
+   "drug": "cyclizine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2231220 “Nausicalm” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2595877 “Hameln” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2696290 “Cyclizine lactate Medsurge” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (3 Pharmac item(s); 1 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "cycloserine.md",
+   "drug": "cycloserine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2566508 “Cyclorin” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "cyclosporine.md",
+   "drug": "cyclosporine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2011344 “Neoral” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 455563 “Neoral” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 455571 “Neoral” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 455598 “Neoral” → brand name matches 2 Medsafe data sheets (not unique)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (4 Pharmac item(s); 4 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "cytarabine.md",
+   "drug": "cytarabine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2204231 “Baxter” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2359413 “Baxter” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2359537 “Pfizer” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2695758 “Pfizer” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 341711 “Cytarabine DBL” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 786365 “Pfizer” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (6 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "dacarbazine.md",
+   "drug": "dacarbazine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2204207 “Baxter” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 299308 “DBL Dacarbazine” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "daunorubicin.md",
+   "drug": "daunorubicin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2204193 “Baxter” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2710978 “Baxter” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2710986 “Pfizer” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2720922 “Cerubidine” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (4 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "deferiprone.md",
+   "drug": "deferiprone",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2369524 “Ferriprox” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2369532 “Ferriprox” → brand name matches 2 Medsafe data sheets (not unique)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 2 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "diazepam.md",
+   "drug": "diazepam",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2327996 “Arrow-Diazepam” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2328003 “Arrow-Diazepam” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 399019 “Hospira” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 425877 “Stesolid” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (4 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "diazoxide.md",
+   "drug": "diazoxide",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2434601 “Proglicem” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2434628 “Proglicem” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2635674 “e5 Pharma” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (3 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "dihydrocodeine.md",
+   "drug": "dihydrocodeine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 772887 “DHC Continus” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "dipyridamole.md",
+   "drug": "dipyridamole",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2710919 “Dipyridamole - Strides” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "disopyramide_phosphate.md",
+   "drug": "disopyramide_phosphate",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2658062 “Rythmodan - Cheplafarm” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2713616 “Rythmodan Neon” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2737221 “Rythmodan (Cheplapharm)” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (3 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "docusate.md",
+   "drug": "docusate",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 252832 “Coloxyl” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 252859 “Coloxyl” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2712172 “Solax” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (3 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "donepezil.md",
+   "drug": "donepezil",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2666871 “Ipca-Donepezil” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2666898 “Ipca-Donepezil” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "dorzolamide.md",
+   "drug": "dorzolamide",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2398354 “Dortimopt” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "doxazosin.md",
+   "drug": "doxazosin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2608766 “Doxazosin Clinect” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2608774 “Doxazosin Clinect” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "econazole.md",
+   "drug": "econazole",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2165953 “Pevaryl” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 383872 “Pevaryl” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "efavirenz.md",
+   "drug": "efavirenz",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2644967 “Viatris” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2705508 “TEEVIR” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2727994 “TEEVIR (India)” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2732041 “Tenofovir Efavirenz Emtricitabine(Mylan)” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (4 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "ergometrine_maleate.md",
+   "drug": "ergometrine_maleate",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 256269 “Syntometrine” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 500372 “DBL Ergometrine” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "etanercept.md",
+   "drug": "etanercept",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2006561 “Enbrel” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2382113 “Enbrel” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2510456 “Enbrel” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2602113 “Enbrel” → brand name matches 2 Medsafe data sheets (not unique)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (4 Pharmac item(s); 4 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "ethambutol.md",
+   "drug": "ethambutol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2244969 “Myambutol” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2540746 “EMB Fatol” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "ethinylestradiol.md",
+   "drug": "ethinylestradiol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2455455 “Ginet” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2636077 “Norimin” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2637111 “Lo-Oralcon 20 ED” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2637138 “Oralcon 30 ED” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 303542 “Brevinor 1/28” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 410691 “Norimin” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 682055 “Mercilon 28” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (7 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "exemestane.md",
+   "drug": "exemestane",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2500647 “Pfizer Exemestane” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "famotidine.md",
+   "drug": "famotidine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2581752 “Famotidine Hovid” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2602776 “Mylan” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2706229 “Famotidine Hovid MY” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (3 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "febuxostat.md",
+   "drug": "febuxostat",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2670356 “Febuxostat (Teva)” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2670364 “Febuxostat (Teva)” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "ferrous_fumarate.md",
+   "drug": "ferrous_fumarate",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2162156 “Ferro-tab” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2615584 “Ferro-F-Tabs” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "ferrous_sulfate_anhydrous.md",
+   "drug": "ferrous_sulfate_anhydrous",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2664429 “Ferro-Liquid” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "fexofenadine.md",
+   "drug": "fexofenadine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2697092 “Fexaclear” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2701405 “Telfast” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2711222 “Fexaclear” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (3 Pharmac item(s); 1 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "fluorescein.md",
+   "drug": "fluorescein",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 307661 “Pinetarsol” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "fluticasone_furoate.md",
+   "drug": "fluticasone_furoate",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2494299 “Breo Ellipta” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2674904 “Trelegy Ellipta” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "glecaprevir.md",
+   "drug": "glecaprevir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2552019 “Maviret” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "glycerin.md",
+   "drug": "glycerin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2377217 “Ora-Blend” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2377225 “Ora-Blend SF” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2377241 “Ora-Sweet” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2377268 “Ora-Sweet SF” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (4 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "goserelin.md",
+   "drug": "goserelin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 362107 “Zoladex” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 678066 “Zoladex” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "heparin.md",
+   "drug": "heparin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2034255 “Hospira” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2339889 “Pfizer” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2339897 “Pfizer” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2717840 “Wockhardt” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 333085 “Hospira” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (5 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "imatinib.md",
+   "drug": "imatinib",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2594315 “Imatinib-Rex” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2594323 “Imatinib-Rex” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "imiquimod.md",
+   "drug": "imiquimod",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2543907 “Perrigo” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2715775 “Padagis” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2728087 “Aldara” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (3 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "insulin_degludec.md",
+   "drug": "insulin_degludec",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2704471 “Ryzodeg 70/30 Penfill” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "isoleucine.md",
+   "drug": "isoleucine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2010364 “MSUD Maxamum” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2184257 “MSUD Anamix Infant” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2514060 “Isoleucine50” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2528649 “MSUD Anamix Junior” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2637413 “MSUD Anamix Junior LQ” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2668580 “MSUD Explore 5” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2668599 “MSUD Express 15” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2711451 “MSUD Lophlex LQ 20” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 469564 “MSUD Maxamum” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (9 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "isoniazid.md",
+   "drug": "isoniazid",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 251232 “Rifinah” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 251240 “Rifinah” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2689294 “Isoniazid Teva” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2695901 “Noumed Isoniazid” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2718243 “Rifamazid” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (5 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "labetalol.md",
+   "drug": "labetalol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2565579 “Presolol” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2582155 “Trandate” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2582163 “Trandate” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2604116 “Trandate” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2708809 “Biocon” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (5 Pharmac item(s); 3 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "lacosamide.md",
+   "drug": "lacosamide",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2378353 “Vimpat” → brand name matches 3 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2378388 “Vimpat” → brand name matches 3 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2378396 “Vimpat” → brand name matches 3 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2378418 “Vimpat” → brand name matches 3 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2378426 “Vimpat” → brand name matches 3 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2378442 “Vimpat” → brand name matches 3 Medsafe data sheets (not unique)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (6 Pharmac item(s); 6 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "lactulose.md",
+   "drug": "lactulose",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2440210 “Laevolac” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "latanoprost.md",
+   "drug": "latanoprost",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2553139 “Teva” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2597861 “Arrow - Lattim” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "ledipasvir.md",
+   "drug": "ledipasvir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2504111 “Harvoni” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "levetiracetam.md",
+   "drug": "levetiracetam",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2472406 “Levetiracetam-AFT” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2472414 “Levetiracetam-AFT” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2479532 “Everet” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2479540 “Everet” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2479559 “Everet” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2479567 “Everet” → brand name matches 2 Medsafe data sheets (not unique)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (6 Pharmac item(s); 6 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "levocabastine.md",
+   "drug": "levocabastine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2712571 “Livostin” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "levocarnitine.md",
+   "drug": "levocarnitine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2439816 “Balance” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2502151 “Solgar” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2609266 “Balance” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2609274 “Solgar” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2683059 “Metabolics” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2711281 “Lacuna” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (6 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "levodopa.md",
+   "drug": "levodopa",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 201413 “Madopar 62.5” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 201421 “Madopar 125” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 201448 “Madopar 250” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2429985 “Sinemet” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2429993 “Sinemet” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2430002 “Sinemet CR” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2696533 “Stalevo” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2696541 “Stalevo” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2696568 “Stalevo” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2696576 “Stalevo” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 635960 “Madopar Rapid” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 693960 “Madopar HBS” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (12 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "lisinopril.md",
+   "drug": "lisinopril",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2643669 “Teva Lisinopril” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2643677 “Teva Lisinopril” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2643685 “Teva Lisinopril” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (3 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "lomustine.md",
+   "drug": "lomustine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2681137 “Medac” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "lopinavir.md",
+   "drug": "lopinavir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2613549 “Lopinavir/Ritonavir Mylan” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "magnesium_hydroxide.md",
+   "drug": "magnesium_hydroxide",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2599953 “Phillips Milk of Magnesia” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "mebendazole.md",
+   "drug": "mebendazole",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 239852 “Vermox” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 258040 “Vermox” → brand name matches 2 Medsafe data sheets (not unique)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 2 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "mefenamic_acid.md",
+   "drug": "mefenamic_acid",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2469499 “Ponstan” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2720523 “Ponstan” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 616168 “Ponstan” → brand name matches 2 Medsafe data sheets (not unique)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (3 Pharmac item(s); 3 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "mesalazine.md",
+   "drug": "mesalazine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2111985 “Pentasa” → brand name matches 4 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 241113 “Asacol” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2470616 “Asacol” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2536544 “Asacol” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2536552 “Asacol” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2536560 “Asacol” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2601354 “Pentasa” → brand name matches 4 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2676982 “Asacol S29” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2709325 “Asacol” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2714523 “Octasa” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 462543 “Asacol” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 715867 “Pentasa” → brand name matches 4 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 768618 “Pentasa” → brand name matches 4 Medsafe data sheets (not unique)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (13 Pharmac item(s); 11 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "methionine.md",
+   "drug": "methionine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2386313 “MMA/PA Anamix Infant” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "metolazone.md",
+   "drug": "metolazone",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2438232 “Zaroxolyn” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "mexiletine_hydrochloride.md",
+   "drug": "mexiletine_hydrochloride",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2605562 “Teva” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2607263 “Teva” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "midodrine.md",
+   "drug": "midodrine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2632063 “Midodrine Medsurge” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2632071 “Midodrine Medsurge” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "mirtazapine.md",
+   "drug": "mirtazapine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2678802 “Noumed” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2678810 “Noumed” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "mitomycin.md",
+   "drug": "mitomycin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2137844 “Accord” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2207605 “Baxter” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2601761 “Teva” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2677016 “Mitomycin (Fresenius Kabi)” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2686937 “Mitomycin (Sagent)” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (5 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "montelukast.md",
+   "drug": "montelukast",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2643618 “Montelukast Viatris” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2643626 “Montelukast Viatris” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2643634 “Montelukast Viatris” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2728079 “Montelukast Paediatric (Relonchem)” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2735954 “Montelukast (Sandoz)” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (5 Pharmac item(s); 3 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "mycophenolate_mofetil.md",
+   "drug": "mycophenolate_mofetil",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2093774 “Cellcept” → brand name matches 4 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2124912 “Cellcept” → brand name matches 4 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 350516 “Cellcept” → brand name matches 4 Medsafe data sheets (not unique)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (3 Pharmac item(s); 3 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "naphazoline_hydrochloride.md",
+   "drug": "naphazoline_hydrochloride",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 200182 “Albalon” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "naproxen.md",
+   "drug": "naproxen",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2518619 “Naprosyn SR 1000” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2518627 “Naprosyn SR 750” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2654458 “Noflam 250” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2654466 “Noflam 500” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2725495 “Noflam 250” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2727919 “Inza” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2727927 “Inza” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (7 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "natalizumab.md",
+   "drug": "natalizumab",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2467062 “Tysabri” → brand name matches 2 Medsafe data sheets (not unique)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 1 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "natamycin.md",
+   "drug": "natamycin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 260282 “Pimafucort” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "nicorandil.md",
+   "drug": "nicorandil",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2669242 “Max Health” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2669250 “Max Health” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "niraparib.md",
+   "drug": "niraparib",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2690683 “Zejula” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2690691 “Zejula” → brand name matches 2 Medsafe data sheets (not unique)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 2 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "nystatin.md",
+   "drug": "nystatin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2083078 “Viaderm KC” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 253634 “Kenacomb” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 254851 “Nilstat” → brand name matches 3 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 254908 “Nilstat” → brand name matches 3 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 648345 “Nilstat” → brand name matches 3 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 770752 “Nilstat” → brand name matches 3 Medsafe data sheets (not unique)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (6 Pharmac item(s); 4 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "octreotide.md",
+   "drug": "octreotide",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2595885 “Octreotide GH” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2595893 “Octreotide GH” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2595907 “Octreotide GH” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2629518 “Max Health” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2629526 “Max Health” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2629534 “Max Health” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2669382 “Sun Pharma” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2669390 “Sun Pharma” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2687275 “Omega” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2694433 “Omega” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2695375 “Omega” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (11 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "olodaterol.md",
+   "drug": "olodaterol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2494027 “Spiolto Respimat” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "olopatadine.md",
+   "drug": "olopatadine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2588048 “Olopatadine Teva” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "olsalazine.md",
+   "drug": "olsalazine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2641704 “Atnahs Olsalazine” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 426342 “Dipentum” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 588679 “Dipentum” → brand name matches 2 Medsafe data sheets (not unique)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (3 Pharmac item(s); 2 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "oxybutynin.md",
+   "drug": "oxybutynin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2627167 “Alchemy Oxybutynin” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "papaverine.md",
+   "drug": "papaverine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 333328 “Hospira” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "paromomycin.md",
+   "drug": "paromomycin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2434652 “Humatin” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "pazopanib.md",
+   "drug": "pazopanib",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2695332 “Pazopanib Teva” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2695340 “Pazopanib Teva” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2726645 “Pazopanib ADVZ” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (3 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "phenol.md",
+   "drug": "phenol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 201855 “Egopsoryl TA” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 201863 “Egopsoryl TA” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "phenoxybenzamine.md",
+   "drug": "phenoxybenzamine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2457636 “BNM” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "phenylalanine.md",
+   "drug": "phenylalanine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2474557 “Phenylalanine50” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2668726 “TYR Sphere 20” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2668734 “TYR Sphere 20” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (3 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "pibrentasvir.md",
+   "drug": "pibrentasvir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2552019 “Maviret” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "polyethylene_glycol.md",
+   "drug": "polyethylene_glycol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2194864 “Movicol” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2519887 “Molaxole” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2718332 “Molaxole” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2718634 “Systane Unit Dose” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (4 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "polymyxin_b.md",
+   "drug": "polymyxin_b",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 207381 “Maxitrol” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 207454 “Maxitrol” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "potassium_citrate.md",
+   "drug": "potassium_citrate",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2378728 “Biomed” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "pravastatin.md",
+   "drug": "pravastatin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2665204 “Clinect” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2665212 “Clinect” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "prednisone.md",
+   "drug": "prednisone",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2608715 “Prednisone Clinect” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2608723 “Prednisone Clinect” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2608731 “Prednisone Clinect” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2608758 “Prednisone Clinect” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (4 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "prilocaine.md",
+   "drug": "prilocaine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 657697 “EMLA” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 719757 “EMLA” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "primaquine.md",
+   "drug": "primaquine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2587637 “Sanofi Primaquine” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2664062 “Bayshore” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "primidone.md",
+   "drug": "primidone",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2621746 “Primidone Clinect” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "procarbazine.md",
+   "drug": "procarbazine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 336548 “Natulan” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "progesterone.md",
+   "drug": "progesterone",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2086905 “Utrogestan” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2730340 “Utrogestan” → brand name matches 2 Medsafe data sheets (not unique)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 2 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "propylene_glycol.md",
+   "drug": "propylene_glycol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2177447 “Midwest” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2718634 “Systane Unit Dose” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "propylthiouracil.md",
+   "drug": "propylthiouracil",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2010526 “PTU” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "pyrazinamide.md",
+   "drug": "pyrazinamide",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2142023 “AFT-Pyrazinamide” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "rasagiline.md",
+   "drug": "rasagiline",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2611449 “Azilect” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "rifampicin.md",
+   "drug": "rifampicin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 251186 “Rifadin” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 251194 “Rifadin” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 251208 “Rifadin” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 251232 “Rifinah” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 251240 “Rifinah” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2669838 “Rifadin Sanofi” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2718243 “Rifamazid” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (7 Pharmac item(s); 3 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "risdiplam.md",
+   "drug": "risdiplam",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2649403 “Evrysdi” → brand name matches 2 Medsafe data sheets (not unique)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 1 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "roxithromycin.md",
+   "drug": "roxithromycin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2246228 “Arrow-Roxithromycin” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2246236 “Arrow-Roxithromycin” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "saccharin.md",
+   "drug": "saccharin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2377225 “Ora-Blend SF” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2377268 “Ora-Sweet SF” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "sacubitril.md",
+   "drug": "sacubitril",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2554720 “Entresto 24/26” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2554739 “Entresto 49/51” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2554747 “Entresto 97/103” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (3 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "salicylic_acid.md",
+   "drug": "salicylic_acid",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2130017 “Coco-Scalp” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2574136 “Midwest” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "sennosides.md",
+   "drug": "sennosides",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2712172 “Solax” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "sirolimus.md",
+   "drug": "sirolimus",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2059339 “Rapamune” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2109638 “Rapamune” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2258218 “Rapamune” → brand name matches 2 Medsafe data sheets (not unique)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (3 Pharmac item(s); 3 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "sodium_citrate.md",
+   "drug": "sodium_citrate",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2262673 “Micolette” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "sofosbuvir.md",
+   "drug": "sofosbuvir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2504111 “Harvoni” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "sotalol.md",
+   "drug": "sotalol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2127903 “Mylan” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2127911 “Mylan” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "sulfadiazine.md",
+   "drug": "sulfadiazine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2674912 “Sulfadiazin-Heyl” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "tamsulosin.md",
+   "drug": "tamsulosin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2438526 “Tamsulosin-Rex” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "tetracycline.md",
+   "drug": "tetracycline",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2587106 “Accord” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2734575 “Tetracycline AA” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "tezacaftor.md",
+   "drug": "tezacaftor",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2611694 “Trikafta” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2649748 “Trikafta” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2726203 “Alyftrek” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2726211 “Alyftrek” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2726238 “Trikafta” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2726246 “Trikafta” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (6 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "threonine.md",
+   "drug": "threonine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2386313 “MMA/PA Anamix Infant” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2498812 “MMA/PA Anamix Junior” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2668564 “MMA/PA Explore 5” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2668572 “MMA/PA Express 15” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (4 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "tocilizumab.md",
+   "drug": "tocilizumab",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2337983 “Actemra” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2337991 “Actemra” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2440571 “Actemra” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2478439 “Baxter” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (4 Pharmac item(s); 3 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "tolvaptan.md",
+   "drug": "tolvaptan",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2647451 “Jinarc” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2647478 “Jinarc” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2647486 “Jinarc” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2647494 “Jinarc” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2647508 “Jinarc” → brand name matches 2 Medsafe data sheets (not unique)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (5 Pharmac item(s); 5 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "trametinib.md",
+   "drug": "trametinib",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2483254 “Mekinist” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 2483262 “Mekinist” → brand name matches 2 Medsafe data sheets (not unique)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 2 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "tyrosine.md",
+   "drug": "tyrosine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2405342 “TYR Anamix Infant” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2482444 “TYR Anamix Junior” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2668696 “TYR Explore 5” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2668742 “Tyrosine1000” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2683024 “TYR Anamix Junior LQ” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2711443 “TYR Lophlex LQ 20” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (6 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "ustekinumab.md",
+   "drug": "ustekinumab",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2455544 “Stelara” → brand name matches 2 Medsafe data sheets (not unique)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (1 Pharmac item(s); 1 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "valine.md",
+   "drug": "valine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2386313 “MMA/PA Anamix Infant” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2498812 “MMA/PA Anamix Junior” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2514079 “Valine50” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2668564 “MMA/PA Explore 5” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 2668572 “MMA/PA Express 15” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (5 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "valsartan.md",
+   "drug": "valsartan",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2554720 “Entresto 24/26” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2554739 “Entresto 49/51” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2554747 “Entresto 97/103” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (3 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "vilanterol.md",
+   "drug": "vilanterol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2494272 “Anoro Ellipta” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2494299 “Breo Ellipta” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2674904 “Trelegy Ellipta” → combination product (Pharmac chemical lists more than one substance)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (3 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "vinblastine.md",
+   "drug": "vinblastine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2204061 “Baxter” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 779989 “Hospira” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (2 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "vincristine.md",
+   "drug": "vincristine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2204053 “Baxter” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 604585 “DBL Vincristine Sulfate” → brand name not in the Medsafe data sheet index",
+    "Pharmac item code / brand name: 604593 “DBL Vincristine Sulfate” → brand name not in the Medsafe data sheet index"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (3 Pharmac item(s); 0 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "zidovudine.md",
+   "drug": "zidovudine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2645300 “Lamivudine/Zidovudine Viatris” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 2724952 “Lamivudine/Zidovudine Viatris” → combination product (Pharmac chemical lists more than one substance)",
+    "Pharmac item code / brand name: 552666 “Retrovir” → brand name matches 2 Medsafe data sheets (not unique)",
+    "Pharmac item code / brand name: 818682 “Retrovir” → brand name matches 2 Medsafe data sheets (not unique)"
+   ],
+   "reason": "no Medsafe data sheet uniquely matched by brand name for this drug (4 Pharmac item(s); 2 brand name(s) matched more than one data sheet). Medsafe's index lists brand names, not licence numbers, so only an exact and unique brand-name match is accepted; nothing is matched approximately."
+  },
+  {
+   "file": "atomoxetine.md",
+   "drug": "atomoxetine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2637065 → https://www.medsafe.govt.nz/profs/datasheet/a/apoatomoxetinecap.pdf (no section 4.1 Therapeutic indications in this data sheet)"
+   ],
+   "reason": "the matched New Zealand data sheet has no usable section 4.1 Therapeutic indications"
+  },
+  {
+   "file": "calcipotriol.md",
+   "drug": "calcipotriol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 2592673 → https://www.medsafe.govt.nz/profs/datasheet/d/Daivonexoint.pdf (no section 4.1 Therapeutic indications in this data sheet)"
+   ],
+   "reason": "the matched New Zealand data sheet has no usable section 4.1 Therapeutic indications"
+  },
+  {
+   "file": "salmeterol.md",
+   "drug": "salmeterol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: 479489 → https://www.medsafe.govt.nz/profs/datasheet/s/Sereventaccuhal.pdf (no section 4.1 Therapeutic indications in this data sheet)"
+   ],
+   "reason": "the matched New Zealand data sheet has no usable section 4.1 Therapeutic indications"
+  },
+  {
+   "file": "ketoprofen.md",
+   "drug": "ketoprofen",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "No Medsafe data sheet section 4.1 could be matched for this page",
+   "searched": [
+    "Pharmac item code / brand name: (none)"
+   ],
+   "reason": "no Pharmac item code / brand name for this drug in nz_licenses.json.gz"
   }
  ]
 }

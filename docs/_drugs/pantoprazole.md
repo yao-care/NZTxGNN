@@ -128,6 +128,25 @@ Source: [DailyMed: Pantoprazole Sodium (pantoprazole) prescribing information, P
 
 <!-- review:end nz-pk-20261224-pantoprazole-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-pantoprazole-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Panzop Relief, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> 1. For the symptomatic improvement and healing of gastrointestinal diseases which require a reduction in acid secretion:
+> • Duodenal ulcer
+> • Gastric ulcer
+> • Gastro-oesophageal reflux disease (GORD)
+> • For the treatment of mild reflux disease and associated symptoms (e.g. heartburn, acid regurgitation, pain on swallowing)
+> • Reflux oesophagitis
+> • Zollinger-Ellison Syndrome
+> 2. Eradication of Helicobacter pylori (hereinafter referred to as H. pylori) in combination with
+
+Source: [Panzop Relief — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/p/panzoptab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2637146; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-pantoprazole-1 -->
+
 ## Safety Considerations
 
 - **Disease associations flagged in the knowledge graph (not label text):** osteoporosis, postmenopausal osteoporosis, bone fracture and pernicious anaemia are listed as contraindication-type associations.
@@ -164,6 +183,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Protonix I.V. (pantoprazole sodium) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3cde88e6-28f2-4cbe-8c3f-770b05cc0e1b) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Pantoprazole Sodium (pantoprazole) prescribing information, Proficient Rx LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=50a278de-bd16-417c-a741-81bfe0d745f2) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Panzop Relief added as a quotation | Added a sourced section | [Panzop Relief — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/p/panzoptab.pdf) |
 
 <!-- review:end log -->
 

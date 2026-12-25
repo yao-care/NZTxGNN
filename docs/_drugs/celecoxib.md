@@ -98,6 +98,19 @@ Source: [DailyMed: celecoxib prescribing information, Proficient Rx LP](https://
 
 <!-- review:end nz-pk-20261224-celecoxib-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-celecoxib-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Celostea, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Symptomatic treatment of pain and inflammation in osteoarthritis, rheumatoid arthritis and ankylosing spondylitis.
+> For the management of acute pain and treatment of primary dysmenorrhoea in adults.
+
+Source: [Celostea — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/CelosteaCap.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2468840; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-celecoxib-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interacting drugs were identified. One is rated Major: eliglustat. Many others are rated Moderate, including hydrocortisone, metformin, sulfonylureas (acetohexamide, chlorpropamide, glimepiride, glipizide, glyburide), nateglinide, exenatide, cimetidine, levofloxacin, metronidazole, kanamycin, naltrexone, and the aminosalicylates (balsalazide, mesalazine, olsalazine).
@@ -127,6 +140,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data for the compiled record is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Vyscoxa (celecoxib) prescribing information, Carwin Pharmaceutical Associates, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5094d47e-f791-4190-9397-b7500143a74d) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: celecoxib prescribing information, Proficient Rx LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3a450db8-313c-4120-9b8e-58c956323fa4) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Celostea added as a quotation | Added a sourced section | [Celostea — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/CelosteaCap.pdf) |
 
 <!-- review:end log -->
 

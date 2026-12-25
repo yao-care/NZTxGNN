@@ -101,6 +101,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-lsmpc-20261225-periciazine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Neulactil, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Periciazine is indicated:
+> 1. In adults with schizophrenia or other psychoses, for the treatment of symptoms or prevention of relapse.
+> 2. In anxiety, psychomotor agitation, violent or dangerously impulsive behaviour. periciazine is used as an adjunct to the short-term management of these conditions.
+
+Source: [Neulactil — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/n/Neulactiltab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 254665; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-periciazine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction query completed with one entry. It is a pharmacology record of periciazine acting on the dopamine D1 receptor, not a drug-drug interaction with a severity level.
@@ -145,6 +159,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "and supply situation given the cancelled licences" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "and both New Zealand licences are cancelled, so no product is currently marketed" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Neulactil added as a quotation | Added a sourced section | [Neulactil — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/n/Neulactiltab.pdf) |
 
 <!-- review:end log -->
 

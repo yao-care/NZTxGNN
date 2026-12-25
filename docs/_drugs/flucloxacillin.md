@@ -102,6 +102,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-flucloxacillin-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Staphlex, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Flucloxacillin is indicated for the treatment of infections due to sensitive Gram-positive organisms, including -lactamase producing staphylococci and streptococci.
+> Typical indications include:
+> Skin and soft tissue infections
+
+Source: [Staphlex — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/s/StaphlexCap.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2139006; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-flucloxacillin-1 -->
+
 ## Safety Considerations
 
 Literature retrieved for other predicted indications points to the following flucloxacillin-associated concerns:
@@ -149,6 +163,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Two further cancelled AFT oral granule licences (2431432 at 50 mg per ml and 2431424 at 25 mg per ml) are also on record" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "Clarification of the regulatory pathway, given that all seven licences are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "since only oral and injectable forms were previously licensed" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Staphlex added as a quotation | Added a sourced section | [Staphlex — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/s/StaphlexCap.pdf) |
 
 <!-- review:end log -->
 

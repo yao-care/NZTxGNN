@@ -97,6 +97,18 @@ Source: [DailyMed: acarbose prescribing information, Bryant Ranch Prepack](https
 
 <!-- review:end nz-pk-20261224-acarbose-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-acarbose-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Accarb, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Acarbose is indicated for the additional treatment of insulin dependent and non-insulin dependent diabetes mellitus in association with diet.
+
+Source: [Accarb — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/accarbtab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2402408; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-acarbose-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction query returned 100 records. Examples at moderate level include acetazolamide, salbutamol, aloe vera leaf, alpelisib, amprenavir, aripiprazole, asenapine, atazanavir, bedaquiline, bendroflumethiazide and betamethasone. Minor-level examples include albiglutide, alclometasone (topical), lipoic acid and amcinonide.
@@ -126,6 +138,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: acarbose prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1ba7a072-03b0-41f2-be7a-101145bdef3a) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: acarbose prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1ba7a072-03b0-41f2-be7a-101145bdef3a) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Accarb added as a quotation | Added a sourced section | [Accarb — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/accarbtab.pdf) |
 
 <!-- review:end log -->
 

@@ -93,6 +93,19 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-lsmpc-20261225-vildagliptin-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Galvus, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Galvus is indicated as an adjunct to diet and exercise to improve glycaemic control in patients with type 2 diabetes mellitus.
+>  as monotherapy.
+
+Source: [Galvus — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/g/galvustab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2455161; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-vildagliptin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions (pharmacology records):** Four target-level records were found, with no graded drug-drug interactions. The targets are dipeptidyl peptidase 4 (DPP4), dipeptidyl peptidase 8 (DPP8), dipeptidyl peptidase 9 (DPP9) and TRPV4.
@@ -129,6 +142,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-10-31 | Removed: "Clarification of the regulatory position, since the only New Zealand licence is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL142703 (vildagliptin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL142703) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Galvus added as a quotation | Added a sourced section | [Galvus — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/g/galvustab.pdf) |
 
 <!-- review:end log -->
 

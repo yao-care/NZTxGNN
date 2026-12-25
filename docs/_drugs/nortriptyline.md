@@ -102,6 +102,18 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-nortriptyline-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Allegron, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Nortriptyline hydrochloride is indicated for the relief of symptoms of depression. Endogenous depressions are more likely to be alleviated than are other depressive states.
+
+Source: [Allegron — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/AllegronTab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2710692; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-nortriptyline-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (knowledge graph, not label text)**: Cardiac conditions (long QT syndrome, torsades de pointes, myocardial infarction, heart conduction disease, sudden cardiac arrest), liver failure, kidney failure, epilepsy, manic bipolar disorder, glaucoma, benign prostatic hyperplasia, substance abuse/dependence, stroke and cerebrovascular disorders, hyperthyroidism, and hemoglobinopathy.
@@ -147,6 +159,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "No nortriptyline product is currently authorized in New Zealand, and l" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "Regulatory pathway for supply: the drug is marketed in this country, with 2 valid licences of 2" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Pamelor (nortriptyline hydrochloride) prescribing information, SpecGx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e17dc299-f52d-414d-ab6e-e809bd6f8acb) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Allegron added as a quotation | Added a sourced section | [Allegron — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/AllegronTab.pdf) |
 
 <!-- review:end log -->
 

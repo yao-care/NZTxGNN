@@ -121,6 +121,19 @@ Source: [DailyMed: Zarxio (filgrastim-sndz) prescribing information, Sandoz Inc.
 
 <!-- review:end nz-pk-20261224-filgrastim-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-filgrastim-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Nivestim, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Established Cytotoxic Chemotherapy
+> Nivestim is indicated for reduction in the duration of neutropenia and the incidence of febrile neutropenia in patients treated with established cytotoxic chemotherapy for malignancy (with the exception of chronic myeloid leukaemia and myelodysplastic syndromes) and for the reduction in the duration of neutropenia and its clinical sequelae in patients undergoing myeloablative therapy followed by bone marrow transplantation considered to be at increased risk of prolonged severe neutropenia. The safety and efficacy of filgrastim are similar in adults and children receiving cytotoxic chemotherapy.
+
+Source: [Nivestim — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/n/nivestiminj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2561956; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-filgrastim-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were recorded, and the 20 reviewed are all rated Moderate. They include:
@@ -163,6 +176,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "since both licences are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Releuko (filgrastim) prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74e1ec6e-1630-4654-895c-2bd355f939e7) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Zarxio (filgrastim-sndz) prescribing information, Sandoz Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c0d1c22b-566b-4776-bdbf-00f96dad0cae) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Nivestim added as a quotation | Added a sourced section | [Nivestim — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/n/nivestiminj.pdf) |
 
 <!-- review:end log -->
 

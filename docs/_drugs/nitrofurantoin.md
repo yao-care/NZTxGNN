@@ -122,6 +122,19 @@ Source: [DailyMed: nitrofurantoin prescribing information, Biocon Pharma Inc](ht
 
 <!-- review:end nz-pk-20261224-nitrofurantoin-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-nitrofurantoin-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Macrobid, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Macrobid is indicated for the treatment of acute uncomplicated urinary tract infections (acute cystitis) caused by susceptible strains of Escherichia coli or Staphylococcus saprophyticus.
+> Therapy with Macrobid may be initiated before results of culture and susceptibility tests are known; therapy should be continued or altered, as appropriate, in accordance with results of the tests.
+
+Source: [Macrobid — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/m/macrobidcap.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2493624; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-nitrofurantoin-1 -->
+
 ## Safety Considerations
 
 - **Disease-level contraindication signals (knowledge graph, not label text)**: The knowledge graph links nitrofurantoin to the following conditions:
@@ -172,6 +185,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "The drug is marketed in New Zealand, with 3 of 3 authorisations valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: nitrofurantoin prescribing information, Somerset Therapeutics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dd99ba40-edff-47c3-9ee4-7e5b7774e5b5) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: nitrofurantoin prescribing information, Biocon Pharma Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=68c718a7-2e8f-288c-37d2-053372ee61b9) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Macrobid added as a quotation | Added a sourced section | [Macrobid — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/m/macrobidcap.pdf) |
 
 <!-- review:end log -->
 

@@ -84,6 +84,18 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-nefopam_hydrochloride-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Acupan, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> ACUPAN is indicated for the relief of acute pain, including post-operative, dental, musculoskeletal and acute traumatic pain.
+
+Source: [Acupan — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/acupantabinj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 225665; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-nefopam_hydrochloride-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -103,6 +115,19 @@ The prediction rests on a model score alone. No trials or publications directly 
 - Preclinical or clinical studies that directly examine nefopam in this disease
 - Confirmation of the approved indication text for the local licence
 - Assessment of whether any route of administration would be suitable for an ocular condition
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Acupan added as a quotation | Added a sourced section | [Acupan — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/acupantabinj.pdf) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

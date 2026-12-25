@@ -147,6 +147,18 @@ Source: [DailyMed: acyclovir prescribing information, Zydus Pharmaceuticals (USA
 
 <!-- review:end nz-pk-20261224-acyclovir-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-acyclovir-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for ViruPOS, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Treatment of herpes simplex keratitis.
+
+Source: [ViruPOS — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/v/ViruPOSoint.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2490803; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-acyclovir-1 -->
+
 ## Safety Considerations
 
 - **Disease associations from the knowledge graph (not label text):** The knowledge graph links acyclovir to contraindication edges with conditions including kidney disease and impaired renal function, hypertension, diabetes mellitus and diabetic ketoacidosis, hyperglycemia, adrenocortical insufficiency (Addison disease), obesity, stroke and cerebrovascular disorders, myocardial infarction, hemolytic-uremic syndrome, thrombocytopenic purpura, hemoglobinopathy, peripheral vascular disease and related vascular conditions, and skin atrophy. These are model-derived associations and need verification against the official label.
@@ -187,6 +199,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: acyclovir prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=499c6a98-0614-4ded-8526-909942bae8a4) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: acyclovir prescribing information, Zydus Pharmaceuticals (USA) Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=69a98000-adef-4323-89a7-09e035a257d4) |
 | 2026-12-24 | Registered trials for the predicted indications listed (8 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for ViruPOS added as a quotation | Added a sourced section | [ViruPOS — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/v/ViruPOSoint.pdf) |
 
 <!-- review:end log -->
 

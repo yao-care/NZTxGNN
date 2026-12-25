@@ -106,6 +106,19 @@ Source: [DailyMed: finasteride prescribing information, Aphena Pharma Solutions 
 
 <!-- review:end nz-pk-20261224-finasteride-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-finasteride-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Ricit, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Ricit 5mg film coated tablets are indicated for the treatment and control of benign prostatic hyperplasia (BPH) and for the prevention of urologic events to;
+> • Reduce the risk of acute urinary retention
+
+Source: [Ricit — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/f/Finasteridetab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2522756; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-finasteride-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (knowledge graph, not label text)**: liver disease and gallbladder disease.
@@ -151,6 +164,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Review of the cancelled licence status and its implications for local availability" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Proscar (finasteride) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6f988153-fc74-4ca4-b29a-111f750c4a4b) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: finasteride prescribing information, Aphena Pharma Solutions - Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=845cad9c-c50d-4c98-8df8-893d1241836a) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Ricit added as a quotation | Added a sourced section | [Ricit — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/f/Finasteridetab.pdf) |
 
 <!-- review:end log -->
 

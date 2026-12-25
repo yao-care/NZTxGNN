@@ -149,6 +149,18 @@ Source: [DailyMed: Prednisolone Sodium Phosphate Odt (prednisolone sodium phosph
 
 <!-- review:end nz-pk-20261224-prednisolone_acetate-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-prednisolone_acetate-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Prednisolone-AFT, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Prednisolone-AFT 1% is indicated for the treatment of steroid-responsive inflammation of the palpebral and bulbar conjunctiva, cornea, and anterior segment of the globe.
+
+Source: [Prednisolone-AFT — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/p/PrednisoloneAFTDrops.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2501511; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-prednisolone_acetate-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications could not be retrieved for this report. Please refer to the package insert for safety information.
@@ -192,6 +204,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Orapred Odt (prednisolone sodium phosphate) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e379543-c4cf-4e72-953b-db15b7f0c2a1) |
 | 2026-11-25 | "Only the ophthalmic route" → acetate items are eye drops; an oral prednisolone liquid is also listed | Corrected | [Pharmac Pharmaceutical Schedule, Community Medicines (CPSReporting.xlsx)](https://schedule.pharmac.govt.nz/) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Prednisolone Sodium Phosphate Odt (prednisolone sodium phosphate) prescribing information, Ingenus Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ebbc1751-9381-4db1-89ff-ae5a2963fb2c) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Prednisolone-AFT added as a quotation | Added a sourced section | [Prednisolone-AFT — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/p/PrednisoloneAFTDrops.pdf) |
 
 <!-- review:end log -->
 

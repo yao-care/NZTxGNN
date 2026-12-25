@@ -95,6 +95,19 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-methylprednisolone-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Medrol, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> MEDROL (methylprednisolone) is indicated in the following conditions:
+> Endocrine Disorders
+
+Source: [Medrol — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/m/Medroltab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 210692; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-methylprednisolone-1 -->
+
 ## Safety Considerations
 
 Label warnings and contraindications from the New Zealand package insert were not available for this report. Please refer to the package insert for them.
@@ -127,6 +140,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "All 7 licences are currently valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: methylprednisolone prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=97256c7e-5694-4148-926f-594b9d5c34f4) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Medrol added as a quotation | Added a sourced section | [Medrol — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/m/Medroltab.pdf) |
 
 <!-- review:end log -->
 

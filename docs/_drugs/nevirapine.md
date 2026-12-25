@@ -98,6 +98,19 @@ Source: [DailyMed: nevirapine prescribing information, Macleods Pharmaceuticals 
 
 <!-- review:end nz-pk-20261224-nevirapine-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-nevirapine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Nevirapine Viatris, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Nevirapine Viatris is indicated for use in combination with other antiretroviral agents for the treatment of HIV-1 infection in adults.
+> Resistant virus emerges rapidly and uniformly when nevirapine is administered as monotherapy.
+
+Source: [Nevirapine Viatris — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/n/NevirapineAlphapharmtab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2640023; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-nevirapine-1 -->
+
 ## Safety Considerations
 
 - **Conditions listed as contraindications or high-risk in the knowledge graph** (these are graph associations, not package insert text): liver failure, liver disease, drug-induced liver injury, gallbladder disease, chronic hepatitis B and C virus infection, hepatitis C virus infection, exanthem, Stevens-Johnson syndrome, toxic epidermal necrolysis, Lyell syndrome, rhabdomyolysis, nodular fasciitis.
@@ -139,6 +152,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Nevirapine is also no longer actively marketed in New Zealand (both licences cancelled), and i" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism of action data are not available in the data compiled for this report, so this description relies on its known drug class" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: nevirapine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f6c3eed-2a5d-46ed-9a7c-59715f338a15) |
 | 2026-12-24 | Pharmacokinetics section added (Distribution), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: nevirapine prescribing information, Macleods Pharmaceuticals Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2620b114-f53f-44f1-8708-697e86343090) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Nevirapine Viatris added as a quotation | Added a sourced section | [Nevirapine Viatris — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/n/NevirapineAlphapharmtab.pdf) |
 
 <!-- review:end log -->
 

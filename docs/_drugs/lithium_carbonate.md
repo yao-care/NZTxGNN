@@ -110,6 +110,19 @@ Source: [DailyMed: lithium carbonate prescribing information, REMEDYREPACK INC.]
 
 <!-- review:end nz-pk-20261224-lithium_carbonate-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-lithium_carbonate-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Priadel, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> 1. Treatment of mania and hypomania.
+> 2. Treatment of patients with recurrent bipolar depression, for which treatment with other antidepressants has been unsuccessful.
+
+Source: [Priadel — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/p/priadeltab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 260851; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-lithium_carbonate-1 -->
+
 ## Safety Considerations
 
 - **Disease contraindications (from the knowledge graph, not label text)**: kidney disease, hypothyroidism (including myxedema and congenital hypothyroidism), diabetes insipidus (including central and neurohypophyseal forms), heart conduction disease, sudden cardiac arrest, cognitive disorder, psoriasis (including parapsoriasis), and pyoureter.
@@ -159,6 +172,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Assessment of the regulatory pathway, given that both New Zealand licences are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-12-01 | "Detailed mechanism of action data is not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL1200826 (lithium carbonate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200826) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: lithium carbonate prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=803eab29-0d0a-4df0-b504-bcd85ec01ead) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Priadel added as a quotation | Added a sourced section | [Priadel — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/p/priadeltab.pdf) |
 
 <!-- review:end log -->
 

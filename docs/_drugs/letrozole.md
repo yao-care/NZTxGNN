@@ -87,6 +87,19 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-letrozole-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Letrole, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> • Adjuvant treatment of postmenopausal women with hormone receptor positive early breast cancer.
+> • Extended adjuvant treatment of early breast cancer in post-menopausal women who have received ≥4.5 and ≤6.0 years prior standard adjuvant tamoxifen therapy.
+
+Source: [Letrole — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/l/letroletab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2656655; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-letrozole-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -142,6 +155,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Femara (letrozole) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=82b77d74-085f-45ac-a7dd-1f5c038bf406) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption and Distribution, Metabolism and Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: letrozole prescribing information, Breckenridge Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=63e54b62-a30d-4a56-9215-75e7a0b0bf02) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Letrole added as a quotation | Added a sourced section | [Letrole — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/l/letroletab.pdf) |
 
 <!-- review:end log -->
 

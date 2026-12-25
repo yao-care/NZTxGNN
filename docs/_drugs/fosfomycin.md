@@ -107,6 +107,19 @@ Source: [DailyMed: Contepo (fosfomycin disodium) prescribing information, Meithe
 
 <!-- review:end nz-pk-20261224-fosfomycin-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-fosfomycin-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for UroFos, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Treatment of uncomplicated acute cystitis caused by pathogens susceptible to fosfomycin in adult women and adolescents aged over 12.
+> Prophylaxis of urinary tract infections during surgery and trans-urethral diagnostic maneuvers.
+
+Source: [UroFos — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/u/UroFosgranules.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2538210; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-fosfomycin-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-type relations in the knowledge graph** (not taken from label text): kidney disease, pyoureter, *Clostridium difficile* colitis and perinatal necrotizing enterocolitis.
@@ -141,6 +154,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "The only licence is a valid single-ingredient product" | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data for fosfomycin are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Contepo (fosfomycin disodium) prescribing information, Meitheal Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=855574f2-39f8-43bc-a3d2-79dbb578cb94) |
 | 2026-12-24 | Pharmacokinetics section added (Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Contepo (fosfomycin disodium) prescribing information, Meitheal Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=855574f2-39f8-43bc-a3d2-79dbb578cb94) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for UroFos added as a quotation | Added a sourced section | [UroFos — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/u/UroFosgranules.pdf) |
 
 <!-- review:end log -->
 

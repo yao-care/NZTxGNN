@@ -119,6 +119,18 @@ Source: [DailyMed: ramipril prescribing information, Chartwell RX, LLC.](https:/
 
 <!-- review:end nz-pk-20261224-ramipril-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-ramipril-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Tryzan, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> • Treatment of hypertension. Data are currently not available to support the use of ramipril in renovascular hypertension.
+
+Source: [Tryzan — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/t/tryzancap.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2635747; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-ramipril-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (from knowledge-graph drug-disease edges, not label text)**: kidney disease, liver disease, gallbladder disease, renal artery obstruction, hypotensive disorder, hereditary angioedema (including C1 inhibitor deficiency), neutropenia and agranulocytosis, systemic lupus erythematosus (including paediatric), connective tissue disease, scleroderma and systemic sclerosis, bone disease, cartilage disease, and pyoureter.
@@ -174,6 +186,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Clarification of the licensing situation, since all four New Zealand licences are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: ramipril prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=245d3580-77c6-4c0f-b324-c8514b792c59) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: ramipril prescribing information, Chartwell RX, LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b7e49f05-6d4f-465a-b0d7-f704466a2e52) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Tryzan added as a quotation | Added a sourced section | [Tryzan — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/t/tryzancap.pdf) |
 
 <!-- review:end log -->
 

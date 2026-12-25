@@ -80,6 +80,19 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-fludrocortisone_acetate-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Florinef, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Partial replacement therapy for primary adrenocortical insufficiency in
+> Addison's disease and for the treatment of salt losing adrenogenital syndrome.
+
+Source: [Florinef — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/f/Florineftab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 204951; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-fludrocortisone_acetate-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information. No drug interaction records were found in the data compiled for this report.
@@ -101,11 +114,12 @@ The prediction rests on a model score alone. There are no trials or publications
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-21 | "Detailed mechanism of action data are not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: fludrocortisone acetate prescribing information, Major Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=933e28ef-05e8-419e-a786-21eab67f33a2) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Florinef added as a quotation | Added a sourced section | [Florinef — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/f/Florineftab.pdf) |
 
 <!-- review:end log -->
 

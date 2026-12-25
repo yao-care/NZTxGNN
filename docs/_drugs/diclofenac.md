@@ -115,6 +115,21 @@ Source: [DailyMed: diclofenac potassium prescribing information, Strides Pharma 
 
 <!-- review:end nz-pk-20261224-diclofenac-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-diclofenac-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Voltaren SR, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Treatment of:
+> • Inflammatory and degenerative forms of rheumatism: rheumatoid arthritis, ankylosing spondylitis, osteoarthritis and spondylarthritis, painful syndromes of the vertebral column, non- articular rheumatism.
+> • Post-traumatic and post-operative pain, inflammation, and swelling, e.g. following dental or orthopaedic surgery.
+> • Painful and/or inflammatory conditions in gynaecology, e.g. primary dysmenorrhoea or adnexitis.
+
+Source: [Voltaren SR — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/v/voltarensrtab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2140276; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-diclofenac-1 -->
+
 ## Safety Considerations
 
 - **Drug interactions:** The pharmacology data list diclofenac interactions with COX-1, COX-2, TRPM3, PPARG, ASIC3 and the SLC36A1 transporter. These are target-level interactions and carry no severity grading.
@@ -145,6 +160,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Local records show 11 licences for single-ingredient diclofenac products, in several dosage forms: suppositories (12.5, 25, 50 and 100 mg), " | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data for diclofenac are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Diclofenac Sodium Delayed Release (diclofenac sodium) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10991fe6-fafd-49af-9684-83b447c19c67) |
 | 2026-12-24 | Pharmacokinetics section added (Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: diclofenac potassium prescribing information, Strides Pharma Science Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2184805c-b9b3-4be8-8726-4ce1b1197477) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Voltaren SR added as a quotation | Added a sourced section | [Voltaren SR — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/v/voltarensrtab.pdf) |
 
 <!-- review:end log -->
 

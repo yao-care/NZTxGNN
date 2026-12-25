@@ -107,6 +107,22 @@ Source: [DailyMed: Noxafil (posaconazole) prescribing information, Merck Sharp &
 
 <!-- review:end nz-pk-20261224-posaconazole-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-posaconazole-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Posaconazole JUNO, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Posaconazole JUNO is indicated for use in the treatment of the following invasive fungal infections in patients 18 years of age or older:
+> • Invasive aspergillosis in patients with disease that is refractory to, or are intolerant of, amphotericin B, itraconazole or voriconazole.
+> • Oesophageal candidiasis or candidemia in patients with disease that is refractory to, or who are intolerant of, amphotericin B, fluconazole or itraconazole.
+> • Fusariosis, zygomycosis, cryptococcosis, chromoblastomycosis, and mycetoma in patients with disease refractory to other therapy, or patients who are intolerant of other therapy.
+> • Coccidioidomycosis.
+
+Source: [Posaconazole JUNO — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/p/posaconazolejunotab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2631008; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-posaconazole-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were identified in total. The 20 listed in the data compiled for this report include:
@@ -153,6 +169,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "since both authorizations are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Noxafil (posaconazole) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b073b082-7b57-4423-8c06-4fd4263d6f84) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Noxafil (posaconazole) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b073b082-7b57-4423-8c06-4fd4263d6f84) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Posaconazole JUNO added as a quotation | Added a sourced section | [Posaconazole JUNO — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/p/posaconazolejunotab.pdf) |
 
 <!-- review:end log -->
 

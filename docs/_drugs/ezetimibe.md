@@ -124,6 +124,19 @@ Source: [DailyMed: ezetimibe prescribing information, A-S Medication Solutions](
 
 <!-- review:end nz-pk-20261224-ezetimibe-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-ezetimibe-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Ezetimibe Sandoz, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Primary Hypercholesterolaemia
+> Ezetimibe Sandoz, administered with an HMG-CoA reductase inhibitor (statin) or alone, is indicated as adjunctive therapy to diet for the reduction of elevated total cholesterol (total-C), low-density lipoprotein cholesterol (LDL-C), apolipoprotein B (Apo B), and triglycerides (TG) and to increase high-density lipoprotein cholesterol (HDL-C) in adult and adolescent (10 to 17 years of age) patients with primary (heterozygous familial and non-familial) hypercholesterolaemia.
+
+Source: [Ezetimibe Sandoz — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/e/ezetimibesandoztab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2545861; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-ezetimibe-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (relations recorded in the knowledge graph, not label text):** pancreatitis, liver disease, gallbladder disease, myopathy, muscular disease, skeletal muscle disease, familial periodic paralysis, substance abuse/dependence, rhabdomyolysis, nodular fasciitis.
@@ -163,6 +176,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for ezetimibe is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: ezetimibe prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c37c695b-fb40-423c-9b73-d1aa58a34db9) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism and Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: ezetimibe prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9a04678f-e961-45aa-b3bb-e38e66856edc) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Ezetimibe Sandoz added as a quotation | Added a sourced section | [Ezetimibe Sandoz — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/e/ezetimibesandoztab.pdf) |
 
 <!-- review:end log -->
 

@@ -98,6 +98,18 @@ Source: [DailyMed: diltiazem hydrochloride prescribing information, Cipla USA, I
 
 <!-- review:end nz-pk-20261224-diltiazem-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-diltiazem-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Cardizem CD, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Cardizem CD is indicated for the treatment of hypertension. It may be used alone or in combination with other antihypertensive medications such as diuretics.
+
+Source: [Cardizem CD — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/CardizemCDcap.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 254584; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-diltiazem-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (from the knowledge graph, not from label text)**: the knowledge graph links diltiazem to the following conditions as contraindications:
@@ -120,6 +132,7 @@ Below is the review log for this page: statements checked against official Pharm
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: diltiazem hydrochloride prescribing information, Cipla USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bce61158-201d-458c-be0c-9bdd2d3a0bec) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Cardizem CD added as a quotation | Added a sourced section | [Cardizem CD — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/CardizemCDcap.pdf) |
 
 <!-- review:end log -->
 

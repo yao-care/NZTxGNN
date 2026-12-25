@@ -132,6 +132,21 @@ Source: [DailyMed: lanreotide acetate prescribing information, Amneal Pharmaceut
 
 <!-- review:end nz-pk-20261224-lanreotide-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-lanreotide-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Somatuline Autogel, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Somatuline Autogel is indicated for:
+> • the treatment of acromegaly when the circulating levels of growth hormone and IGF-1 remain abnormal after surgery and/or radiotherapy or in patients who are dopamine agonist treatment refractory
+> • the treatment of symptoms of carcinoid syndrome associated with carcinoid (neuroendocrine) tumours
+> • the treatment of well or moderately differentiated gastroenteropancreatic neuroendocrine tumours (GEP-NETs) in adult patients with unresectable locally advanced or metastatic disease.
+
+Source: [Somatuline Autogel — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/s/SomatulineAutoGel.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2659131; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-lanreotide-1 -->
+
 ## Safety Considerations
 
 - **Disease-level cautions from the knowledge graph** (these are drug-disease contraindication links, not package insert text): hypertension, liver disease, gallbladder disease and gallstones (cholelithiasis, cholecystolithiasis, choledocholithiasis), hyperglycaemia, hypoglycaemia, hypothyroidism (including myxedema and congenital hypothyroidism), and impaired renal function.
@@ -177,6 +192,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "A review of the current registration and supply situation, since all seven licences are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Somatuline Depot (lanreotide acetate) prescribing information, Ipsen Biopharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6e4a41fd-a753-4362-87ee-8cc56ed3660d) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: lanreotide acetate prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e240b3b9-7a07-46b5-bacc-04e915d4ebd4) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Somatuline Autogel added as a quotation | Added a sourced section | [Somatuline Autogel — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/s/SomatulineAutoGel.pdf) |
 
 <!-- review:end log -->
 

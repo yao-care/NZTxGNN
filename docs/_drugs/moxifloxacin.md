@@ -142,6 +142,19 @@ Source: [DailyMed: moxifloxacin hydrochloride prescribing information, American 
 
 <!-- review:end nz-pk-20261224-moxifloxacin-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-moxifloxacin-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Avelox, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Avelox tablets and solution for infusion are indicated for the treatment of the following bacterial infections caused by moxifloxacin susceptible organisms strains:
+> • Bronchitis (acute exacerbations of chronic bronchitis)
+
+Source: [Avelox — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/AveloxtabIVinf.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2022362; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-moxifloxacin-1 -->
+
 ## Safety Considerations
 
 **Contraindication-related conditions (from the knowledge graph, not label text):**
@@ -192,6 +205,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report, but t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Moxifloxacin (moxifloxacin hydrochloride) prescribing information, Kesin Pharma Corportation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5a6d3ff1-e853-a3d8-e063-6394a90a18f5) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: moxifloxacin hydrochloride prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1ed191f5-7df5-488c-bb72-91ac0b618d9a) |
 | 2026-12-24 | Registered trials for the predicted indications listed (2 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Avelox added as a quotation | Added a sourced section | [Avelox — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/AveloxtabIVinf.pdf) |
 
 <!-- review:end log -->
 

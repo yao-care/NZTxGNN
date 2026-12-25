@@ -128,6 +128,19 @@ Source: [DailyMed: felodipine prescribing information, Bryant Ranch Prepack](htt
 
 <!-- review:end nz-pk-20261224-felodipine-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-felodipine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Felo 10 ER, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+>  Hypertension
+>  Chronic, stable angina pectoris. Felo ER may be used alone or in combination with other anti-anginal medication.
+
+Source: [Felo 10 ER — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/f/felotab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2041499; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-felodipine-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available in the data compiled for this report. Please refer to the package insert for safety information.
@@ -174,6 +187,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "cancelled market status and the" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Felopdipine (felodipine) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=129c48eb-29f2-462b-ad8a-b3bf1b193115) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: felodipine prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b27a13d4-c068-43c8-b654-b8b3276e468a) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Felo 10 ER added as a quotation | Added a sourced section | [Felo 10 ER — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/f/felotab.pdf) |
 
 <!-- review:end log -->
 

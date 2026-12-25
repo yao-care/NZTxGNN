@@ -113,6 +113,18 @@ Source: [DailyMed: pirfenidone prescribing information, Micro Labs Limited](http
 
 <!-- review:end nz-pk-20261224-pirfenidone-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-pirfenidone-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Pirfenidone Sandoz, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Pirfenidone Sandoz is indicated for the treatment of idiopathic pulmonary fibrosis (IPF)
+
+Source: [Pirfenidone Sandoz — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/p/PirfenidoneSandoztab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2715961; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-pirfenidone-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were identified in the interaction database. The 20 reviewed here are all rated Moderate. They include:
@@ -155,6 +167,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Clarification of the New Zealand licence status, given that both licences are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Esbriet (pirfenidone) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2e8c3537-36d7-4de5-9b5c-7a624b9a9e6e) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: pirfenidone prescribing information, Micro Labs Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1abc06c7-6a45-4a0b-b2da-c228aaa137ed) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Pirfenidone Sandoz added as a quotation | Added a sourced section | [Pirfenidone Sandoz — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/p/PirfenidoneSandoztab.pdf) |
 
 <!-- review:end log -->
 

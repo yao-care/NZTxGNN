@@ -104,6 +104,19 @@ Source: [DailyMed: carvedilol phosphate prescribing information, Amneal Pharmace
 
 <!-- review:end nz-pk-20261224-carvedilol-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-carvedilol-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Carvedilol Sandoz, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Hypertension:
+> Carvedilol Sandoz is indicated for the management of essential hypertension. It can be used alone or in combination with other antihypertensive agents (e.g. calcium channel blockers, diuretics).
+
+Source: [Carvedilol Sandoz — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/CarvedilolSandoztab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2527316; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-carvedilol-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-type relations in the reference data (not label text):** liver failure, asthma (including intrinsic and allergic asthma), bronchitis, pulmonary emphysema and other bronchial disease, diabetes mellitus and diabetic ketoacidosis, low blood pressure, peripheral vascular disease (including intermittent claudication and peripheral arterial disease), atrioventricular block, sick sinus syndrome, Prinzmetal angina, anaphylaxis, and intraoperative floppy iris syndrome.
@@ -134,6 +147,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "The local licence records list the three single-ingredient carvedilol tablet strengths above" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Coreg (carvedilol) prescribing information, Waylis Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=07c619c6-4a0c-445e-94fa-664a54f68a39) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism and Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: carvedilol phosphate prescribing information, Amneal Pharmaceuticals NY LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dbec7c4b-3db7-4c9d-b5da-e72050ee5743) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Carvedilol Sandoz added as a quotation | Added a sourced section | [Carvedilol Sandoz — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/CarvedilolSandoztab.pdf) |
 
 <!-- review:end log -->
 

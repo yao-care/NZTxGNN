@@ -133,6 +133,18 @@ Source: [DailyMed: Propafenone Hydrochloride (propafenone) prescribing informati
 
 <!-- review:end nz-pk-20261224-propafenone-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-propafenone-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Rytmonorm, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> For the treatment of supraventricular extrasystoles and supraventricular tachycardias, and in Wolff- Parkinson-White (WPW) syndrome. Also for the treatment of life-threatening documented ventricular tachyarrhythmia.
+
+Source: [Rytmonorm — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/r/Rytmonormtab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2534339; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-propafenone-1 -->
+
 ## Safety Considerations
 
 - **Contraindications and risk conditions from the knowledge graph (not label text):** long QT syndrome (including familial forms), torsades de pointes, kidney disease, liver disease, gallbladder disease, potassium deficiency, hypotension, myocardial infarction, coronary artery disease and atherosclerosis, myasthenia gravis and other neuromuscular junction disease, hemoglobinopathy, and agranulocytosis and neutropenia (including congenital forms).
@@ -182,6 +194,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "since the market status is cancelled only" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: propafenone hydrochloride prescribing information, Northstar Rx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2ecd6452-ccc3-493f-9a4a-69f0fbf67a42) |
 | 2026-12-24 | Pharmacokinetics section added (Distribution, Metabolism), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Propafenone Hydrochloride (propafenone) prescribing information, Vitruvias Therapeutics](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bc1d2548-15a3-4986-92b1-c3ddfb35343a) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Rytmonorm added as a quotation | Added a sourced section | [Rytmonorm — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/r/Rytmonormtab.pdf) |
 
 <!-- review:end log -->
 

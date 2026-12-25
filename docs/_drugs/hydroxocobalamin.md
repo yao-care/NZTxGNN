@@ -98,6 +98,18 @@ Source: [DailyMed: Cyanokit (hydroxocobalamin) prescribing information, BTG INTE
 
 <!-- review:end nz-pk-20261224-hydroxocobalamin-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-hydroxocobalamin-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Hydroxocobalamin Panpharma, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Addisonian pernicious anaemia. Prophylaxis and treatment of other macrocytic anaemias associated with vitamin B12 deficiency. Tobacco amblyopia and Leber’s optic atrophy.
+
+Source: [Hydroxocobalamin Panpharma — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/h/HydroxocobalaminPanpharmainj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2637391; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-hydroxocobalamin-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (knowledge-graph based, not from label text)**: Hypertensive disorder and hypertension are listed as contraindicated conditions. This is relevant to the speculative NO-scavenging mechanism, which could raise blood pressure.
@@ -143,6 +155,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "The New Zealand authorization has also been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cyanokit (hydroxocobalamin) prescribing information, BTG INTERNATIONAL INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d56fcc8d-bd64-46ab-b0c0-2124bd745a6b) |
 | 2026-12-24 | Pharmacokinetics section added (Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Cyanokit (hydroxocobalamin) prescribing information, BTG INTERNATIONAL INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d56fcc8d-bd64-46ab-b0c0-2124bd745a6b) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Hydroxocobalamin Panpharma added as a quotation | Added a sourced section | [Hydroxocobalamin Panpharma — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/h/HydroxocobalaminPanpharmainj.pdf) |
 
 <!-- review:end log -->
 

@@ -95,6 +95,20 @@ Source: [DailyMed: ambrisentan prescribing information, A-S Medication Solutions
 
 <!-- review:end nz-pk-20261224-ambrisentan-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-ambrisentan-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Ambrisentan Viatris, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> AMBRISENTAN VIATRIS is indicated in adults aged ≥ 18 years for the treatment of:
+> • idiopathic pulmonary arterial hypertension (PAH),
+> • pulmonary arterial hypertension associated with connective tissue disease (PAH-CTD),
+
+Source: [Ambrisentan Viatris — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/AmbrisentanMylantab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2626446; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-ambrisentan-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction database. Those listed as moderate include canagliflozin, dapagliflozin, empagliflozin, ertugliflozin, eliglustat and naltrexone. Minor ones include clarithromycin, miconazole and omeprazole.
@@ -126,6 +140,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Letairis (ambrisentan) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=725d4e73-6c83-477a-adc6-0ae4a133a844) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: ambrisentan prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a7dcdea4-d3da-4dc1-9193-6ebdb5b4e690) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Ambrisentan Viatris added as a quotation | Added a sourced section | [Ambrisentan Viatris — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/AmbrisentanMylantab.pdf) |
 
 <!-- review:end log -->
 

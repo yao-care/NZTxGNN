@@ -81,6 +81,19 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-palivizumab-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Synagis, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> SYNAGIS (palivizumab) is indicated for the prevention of serious lower respiratory tract disease caused by respiratory syncytial virus (RSV) in children at high risk of RSV disease.
+> Safety and efficacy were established in children with bronchopulmonary dysplasia (BPD), infants with a history of prematurity (gestational age less than or equal to 35 weeks at birth) and children with haemodynamically significant congenital heart disease (CHD), see section 5.1 - Clinical Efficacy and Safety.
+
+Source: [Synagis — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/s/synagisinj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2621835; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-palivizumab-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -117,6 +130,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-10-31 | Removed: "The product's only licence has been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1201586 (palivizumab): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201586) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Synagis added as a quotation | Added a sourced section | [Synagis — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/s/synagisinj.pdf) |
 
 <!-- review:end log -->
 

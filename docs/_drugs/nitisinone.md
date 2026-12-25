@@ -102,6 +102,18 @@ Source: [DailyMed: Orfadin (nitisinone) prescribing information, Swedish Orphan 
 
 <!-- review:end nz-pk-20261224-nitisinone-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-nitisinone-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Nitisinone (LogixX Pharma), as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Treatment of adult and paediatric (in any age range) patients with confirmed diagnosis of hereditary tyrosinemia type 1 (HT-1) in combination with dietary restriction of tyrosine and phenylalanine.
+
+Source: [Nitisinone (LogixX Pharma) — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/n/NitisinoneDiPharmacap.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2677687; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-nitisinone-1 -->
+
 ## Safety Considerations
 
 - **Disease-level cautions (knowledge graph, not label text)**: the graph links nitisinone to kidney disease, pyoureter, thrombocytopenia, leukopenia and hypophosphatemia as contraindication or caution signals. Kidney disease is particularly relevant to a renal indication and needs clarification.
@@ -140,6 +152,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "since all three New Zealand authorisations are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Nityr (nitisinone) prescribing information, Cycle Pharmaceuticals Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00fd1905-27e4-420e-8dc5-a69e4ddc1526) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Orfadin (nitisinone) prescribing information, Swedish Orphan Biovitrum AB (publ)](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00307f42-748d-4227-8c6f-ed5f0a89ae0a) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Nitisinone (LogixX Pharma) added as a quotation | Added a sourced section | [Nitisinone (LogixX Pharma) — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/n/NitisinoneDiPharmacap.pdf) |
 
 <!-- review:end log -->
 

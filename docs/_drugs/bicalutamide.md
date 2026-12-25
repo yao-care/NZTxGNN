@@ -109,6 +109,19 @@ Source: [DailyMed: bicalutamide prescribing information, Viona Pharmaceuticals I
 
 <!-- review:end nz-pk-20261224-bicalutamide-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-bicalutamide-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Binarex, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Advanced prostate cancer in combination with GnRH luteinizing-hormone releasing hormone (LHRH) agonist therapy or surgical castration.
+> Prevention of disease flare associated with the use of LHRH agonists.
+
+Source: [Binarex — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/b/binarextab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2523655; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-bicalutamide-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were recorded. Examples of major-level interactions include **cisapride** and **dolasetron**. Many moderate-level interactions were also recorded, for example with famotidine, loperamide, aprepitant, clarithromycin, levofloxacin, granisetron and eliglustat.
@@ -139,6 +152,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Casodex (bicalutamide) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dfee4fe7-8478-4a3e-925d-00be3cd0ab67) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: bicalutamide prescribing information, Viona Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5a7cbe80-f119-4b3d-949a-c7824ea91908) |
 | 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Binarex added as a quotation | Added a sourced section | [Binarex — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/b/binarextab.pdf) |
 
 <!-- review:end log -->
 

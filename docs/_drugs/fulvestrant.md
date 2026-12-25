@@ -109,6 +109,19 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-fulvestrant-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Fulvestrant Ever Pharma, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Fulvestrant EVER Pharma is indicated for the treatment of locally advanced or metastatic breast cancer in postmenopausal women of any age:
+> • previously treated with endocrine therapy (anti-oestrogen or aromatase inhibitor) therapy, irrespective of whether their postmenopausal status occurred naturally or was artificially induced.
+
+Source: [Fulvestrant Ever Pharma — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/f/FulvestrantEverPharmainj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2663139; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-fulvestrant-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -176,6 +189,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cligavyx (fulvestrant) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e20d8ca3-8837-4003-8b01-1ebec342062a) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: fulvestrant prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fabe9bd8-ac23-4df1-a89a-223d5cd38914) |
 | 2026-12-24 | Registered trials for the predicted indications listed (9 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Fulvestrant Ever Pharma added as a quotation | Added a sourced section | [Fulvestrant Ever Pharma — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/f/FulvestrantEverPharmainj.pdf) |
 
 <!-- review:end log -->
 

@@ -116,6 +116,19 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-lsmpc-20261225-cyproterone_acetate-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Siterone, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Indications in the man
+> • Antiandrogen treatment in inoperable carcinoma of the prostate
+
+Source: [Siterone — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/s/Siteronetab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2220482; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-cyproterone_acetate-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -159,6 +172,7 @@ Below is the review log for this page: statements checked against official Pharm
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Siterone added as a quotation | Added a sourced section | [Siterone — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/s/Siteronetab.pdf) |
 
 <!-- review:end log -->
 

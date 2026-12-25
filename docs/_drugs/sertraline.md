@@ -116,6 +116,19 @@ Source: [DailyMed: sertraline hydrochloride prescribing information, ScieGen Pha
 
 <!-- review:end nz-pk-20261224-sertraline-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-sertraline-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Setrona, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Children and Adolescents
+> SETRONA is indicated for the treatment of paediatric patients (6- 17 years of age) with obsessive- compulsive disorder (OCD).
+
+Source: [Setrona — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/s/setronatab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2570831; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-sertraline-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were recorded. Examples classed as **Major** include bupropion, lorcaserin, diethylpropion, dolasetron, eliglustat, palonosetron and phentermine. Examples classed as **Moderate** include famotidine, loperamide, morphine, acetylsalicylic acid, clarithromycin, glimepiride and insulin aspart.
@@ -147,6 +160,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: sertraline hydrochloride prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=687ebdc4-6946-454e-8d46-3207488ccf32) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Metabolism, Protein Binding), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: sertraline hydrochloride prescribing information, ScieGen Pharmaceuticals Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10b9cae4-b452-4abb-866a-9f9d2568f212) |
 | 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Setrona added as a quotation | Added a sourced section | [Setrona — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/s/setronatab.pdf) |
 
 <!-- review:end log -->
 

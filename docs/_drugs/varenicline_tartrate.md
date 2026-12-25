@@ -106,6 +106,18 @@ Source: [DailyMed: Chantix (varenicline tartrate) prescribing information, Aphen
 
 <!-- review:end nz-pk-20261224-varenicline_tartrate-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-varenicline_tartrate-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Pharmacor Varenicline, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> PHARMACOR VARENICLINE is indicated as an aid to smoking cessation in adults over the age of 18 years.
+
+Source: [Pharmacor Varenicline — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/p/PharmacorVareniclineTab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2719932; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-varenicline_tartrate-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information. The only literature item linked to this prediction is a case report of cardiac arrest with varenicline, which should be taken into account in any future risk assessment.
@@ -133,6 +145,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-12-21 | "Detailed mechanism-of-action data were not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Chantix (varenicline tartrate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f0ff4f27-5185-4881-a749-c6b7a0ca5696) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Chantix (varenicline tartrate) prescribing information, Aphena Pharma Solutions - Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b4403cea-6300-4d89-8fde-5149a80b08b9) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Pharmacor Varenicline added as a quotation | Added a sourced section | [Pharmacor Varenicline — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/p/PharmacorVareniclineTab.pdf) |
 
 <!-- review:end log -->
 

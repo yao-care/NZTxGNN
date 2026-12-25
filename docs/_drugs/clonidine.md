@@ -118,6 +118,19 @@ Source: [DailyMed: clonidine hydrochloride prescribing information, Solco Health
 
 <!-- review:end nz-pk-20261224-clonidine-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-clonidine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Clonidine (Teva), as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> The prophylactic management of migraine or recurrent vascular headaches in adult patients.
+> The management of vasomotor conditions commonly associated with menopause and characterised by flushing.
+
+Source: [Clonidine (Teva) — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/clonidinebnmtab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2630249; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-clonidine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found. The ones listed are all moderate-level, including corticosteroids (hydrocortisone, dexamethasone, betamethasone, triamcinolone, budesonide), bupropion, morphine, dronabinol, and glucose-lowering agents (insulin products, sulfonylureas such as glipizide, glimepiride and glyburide, and SGLT2 inhibitors such as dapagliflozin, empagliflozin and canagliflozin).
@@ -147,6 +160,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Qlonilik (clonidine hydrochloride) prescribing information, CMP Pharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=826de1dc-378e-4c90-86d1-e33f7a4248cd) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: clonidine hydrochloride prescribing information, Solco Healthcare LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=03a53175-d301-4001-b28b-78ecd763c4ae) |
 | 2026-12-24 | Registered trials for the predicted indications listed (5 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Clonidine (Teva) added as a quotation | Added a sourced section | [Clonidine (Teva) — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/clonidinebnmtab.pdf) |
 
 <!-- review:end log -->
 

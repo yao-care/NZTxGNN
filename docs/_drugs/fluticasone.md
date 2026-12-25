@@ -129,6 +129,19 @@ Source: [DailyMed: fluticasone propionate prescribing information, Teva Pharmace
 
 <!-- review:end nz-pk-20261224-fluticasone-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-fluticasone-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Flixotide, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> FLIXOTIDE is indicated in adults and children aged from 1 year and above for prophylactic treatment of asthma.
+> Fluticasone propionate has a marked anti-inflammatory effect in the lungs.
+
+Source: [Flixotide — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/f/FlixotideCFCfree.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2004887; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-fluticasone-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were identified. Those with a graded severity are:
@@ -181,6 +194,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "since only inhaled forms were licensed - A decision on whether any product would be re-registered, given the cancelled market status" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xhance (fluticasone propionate) prescribing information, Paratek Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=44fcea33-8cfa-3a5c-e063-6394a90aafb2) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: fluticasone propionate prescribing information, Teva Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=531fac72-94c4-44e1-a40e-3719823e670e) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Flixotide added as a quotation | Added a sourced section | [Flixotide — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/f/FlixotideCFCfree.pdf) |
 
 <!-- review:end log -->
 

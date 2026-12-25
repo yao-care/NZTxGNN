@@ -106,6 +106,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-melphalan-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Melpha, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> MELPHA Injection, administered by regional arterial perfusion, is indicated in the treatment of:
+> • Localised malignant melanoma of the extremities;
+> • Localised soft tissue sarcoma of the extremities.
+
+Source: [Melpha — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/m/melphainj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2647699; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-melphalan-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -172,6 +186,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-20 | "Detailed mechanism-of-action data were not available in the data compiled for this report, so this description reflects the general understanding of the drug class" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Evomela (melphalan) prescribing information, Acrotech Biopharma Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=69f55869-dc11-408e-8fc7-47634269a52c) |
 | 2026-12-24 | Pharmacokinetics section added (Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Ivra (melphalan hcl) prescribing information, Apotex Corp](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c23e868a-dc62-2181-5099-76c9226602b2) |
 | 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Melpha added as a quotation | Added a sourced section | [Melpha — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/m/melphainj.pdf) |
 
 <!-- review:end log -->
 

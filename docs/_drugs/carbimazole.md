@@ -84,6 +84,19 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-carbimazole-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Neo-Mercazole, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Primary thyrotoxicosis, even in pregnancy.
+> Secondary thyrotoxicosis - toxic nodular goitre.
+
+Source: [Neo-Mercazole — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/n/Neo-Mercazoletab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 594423; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-carbimazole-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -107,11 +120,12 @@ The prediction rests on a model score alone. The single retrieved article is a c
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data are not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL508102 (carbimazole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL508102) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Neo-Mercazole added as a quotation | Added a sourced section | [Neo-Mercazole — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/n/Neo-Mercazoletab.pdf) |
 
 <!-- review:end log -->
 

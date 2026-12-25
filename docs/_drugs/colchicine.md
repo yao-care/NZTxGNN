@@ -84,6 +84,18 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-colchicine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Colgout, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Treatment of acute gout. Colchicine should not be used unless NSAIDS are contraindicated, or have been used and found to lack efficacy or to have unacceptable side effects in the individual patient.
+
+Source: [Colgout — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/Colgouttab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2200503; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-colchicine-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -139,6 +151,7 @@ Below is the review log for this page: statements checked against official Pharm
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination/Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: colchicine prescribing information, Proficient Rx LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0f69b9c6-8c00-45e2-b950-34dc5ae62352) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Colgout added as a quotation | Added a sourced section | [Colgout — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/Colgouttab.pdf) |
 
 <!-- review:end log -->
 

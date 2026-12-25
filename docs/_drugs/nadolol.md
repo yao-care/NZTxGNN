@@ -110,6 +110,19 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-nadolol-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Nadolol BNM, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> • Prophylaxis of angina pectoris
+> • Management of mild to moderate hypertension. Although nadolol may be used alone, it is more commonly prescribed in combination with other medicines, particularly thiazide diuretics. Nadolol is not recommended for the emergency treatment of hypertensive crises.
+
+Source: [Nadolol BNM — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/n/NadololBNMtab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2621118; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-nadolol-1 -->
+
 ## Safety Considerations
 
 The package insert warnings and contraindications were not available, so please refer to the package insert for authoritative safety information. The following comes from the drug-disease knowledge graph, not from label text.
@@ -159,6 +172,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "All four authorizations are valid (4 valid licences of 4)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "since the drug is marketed and all four New Zealand authorizations are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: nadolol prescribing information, BluePoint Laboratories](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f11553f1-18ec-41b0-a7ad-1c9f21ef2c9f) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Nadolol BNM added as a quotation | Added a sourced section | [Nadolol BNM — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/n/NadololBNMtab.pdf) |
 
 <!-- review:end log -->
 

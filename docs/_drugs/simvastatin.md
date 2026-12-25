@@ -160,6 +160,24 @@ Source: [DailyMed: simvastatin prescribing information, NCS HealthCare of KY, LL
 
 <!-- review:end nz-pk-20261224-simvastatin-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-simvastatin-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Simvastatin Viatris, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Patients at high risk of coronary heart disease (CHD) or with existing CHD
+> In patients at high risk of CHD (with or without hyperlipidaemia but with a total cholesterol of >3.5 mmol/L), i.e. patients with diabetes, history of stroke or other cerebrovascular disease, peripheral vessel disease, or with existing CHD, simvastatin is indicated to:
+> • Reduce the risk of total mortality by reducing CHD deaths;
+> • Reduce the risk of major vascular events (a composite of non-fatal myocardial infarction, CHD death, stroke, or revascularisation procedures;
+> • Reduce the risk of major coronary events (a composite of non-fatal myocardial infarction or CHD deaths);
+> • Reduce the risk of stroke;
+> • Reduce the need for coronary revascularisation procedures (including coronary artery bypass grafting and percutaneous transluminal coronary angioplasty);
+
+Source: [Simvastatin Viatris — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/s/simvastatinmylantab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2643553; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-simvastatin-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (from the knowledge graph, not label text)**: The knowledge graph links simvastatin to caution in liver disease, pancreatitis, gallbladder disease, myopathy and other muscle diseases, rhabdomyolysis, diabetes and hyperglycemia, thrombocytopenia, blood coagulation disease, gout, peptic ulcer disease, and hypotensive disorder, among others. These should be verified against the official label.
@@ -194,6 +212,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zocor (simvastatin) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8f55d5de-5a4f-4a39-8c84-c53976dd6af9) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: simvastatin prescribing information, NCS HealthCare of KY, LLC dba Vangard Labs](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8850724a-a431-46e5-b88e-1d77b0b62d6e) |
 | 2026-12-24 | Registered trials for the predicted indications listed (3 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Simvastatin Viatris added as a quotation | Added a sourced section | [Simvastatin Viatris — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/s/simvastatinmylantab.pdf) |
 
 <!-- review:end log -->
 

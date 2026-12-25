@@ -116,6 +116,18 @@ Source: [DailyMed: Ponlimsi (denosumab-adet) prescribing information, Teva Pharm
 
 <!-- review:end nz-pk-20261224-denosumab-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-denosumab-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Prolia, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> The treatment of osteoporosis in postmenopausal women. Prolia significantly reduces the risk of vertebral, non-vertebral and hip fractures.
+
+Source: [Prolia — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/p/proliainj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2406047; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-denosumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found, and the 20 listed are all rated Moderate. Main groups:
@@ -157,6 +169,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Both New Zealand authorizations are cancelled, and m" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Conexxence (denosumab) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=39a0a789-778f-4695-b3a9-61643e6396cd) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Ponlimsi (denosumab-adet) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=177e6b81-9184-463d-9c9e-7f9f955fe95c) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Prolia added as a quotation | Added a sourced section | [Prolia — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/p/proliainj.pdf) |
 
 <!-- review:end log -->
 

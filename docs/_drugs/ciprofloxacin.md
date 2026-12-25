@@ -122,6 +122,19 @@ Source: [DailyMed: Ciprofloxacin (ciprofloxacin hydrochloride) prescribing infor
 
 <!-- review:end nz-pk-20261224-ciprofloxacin-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-ciprofloxacin-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Ipca-Ciprofloxacin, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Ciprofloxacin is indicated for the treatment of bacterial infections caused by susceptible organisms.
+> Ciprofloxacin should only be prescribed when other antibiotics commonly recommended for the infection are inappropriate.
+
+Source: [Ipca-Ciprofloxacin — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/i/Ipca-Ciprofoxacintab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2676877; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-ciprofloxacin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions:** 100 interactions were found in the interaction databases. Major-level examples include hydrocortisone, triamcinolone, dexamethasone, betamethasone and bupropion. Moderate-level examples include metformin, pioglitazone, famotidine, acetylsalicylic acid and loperamide.
@@ -152,6 +165,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ciprofloxacin In Dextrose (ciprofloxacin) prescribing information, ProPharma Distribution](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=42c758be-4d44-018a-e063-6294a90ae041) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Ciprofloxacin (ciprofloxacin hydrochloride) prescribing information, Aphena Pharma Solutions - Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4e74496f-4dca-4471-be32-c0a14bc62750) |
 | 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Ipca-Ciprofloxacin added as a quotation | Added a sourced section | [Ipca-Ciprofloxacin — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/i/Ipca-Ciprofoxacintab.pdf) |
 
 <!-- review:end log -->
 

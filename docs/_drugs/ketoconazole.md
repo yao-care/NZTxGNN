@@ -145,6 +145,19 @@ Source: [DailyMed: ketoconazole prescribing information, Bryant Ranch Prepack](h
 
 <!-- review:end nz-pk-20261224-ketoconazole-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-ketoconazole-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Sebizole, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Topical treatment of severe seborrhoeic dermatitis and severe dandruff of the scalp in adults.
+> For both conditions, Sebizole Shampoo provides only temporary relief during the period of its
+
+Source: [Sebizole — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/s/Sebizoleshampoo.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 461504; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-ketoconazole-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (not taken from label text): long QT syndrome (including familial), torsades de pointes, liver disease, gallbladder disease, adrenocortical insufficiency, Addison disease, skin atrophy, telangiectasis and capillary disease (including hereditary hemorrhagic telangiectasia), peripheral vascular and arterial disease (including intermittent claudication), and achlorhydria.
@@ -187,6 +200,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: ketoconazole prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4baebcab-a237-42c0-9183-6f447a44e371) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: ketoconazole prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4baebcab-a237-42c0-9183-6f447a44e371) |
 | 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Sebizole added as a quotation | Added a sourced section | [Sebizole — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/s/Sebizoleshampoo.pdf) |
 
 <!-- review:end log -->
 

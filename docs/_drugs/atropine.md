@@ -116,6 +116,18 @@ Source: [DailyMed: atropine sulfate prescribing information, REMEDYREPACK INC.](
 
 <!-- review:end nz-pk-20261224-atropine-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-atropine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Atropt, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> ATROPT EYE DROPS are indicated where it is necessary to dilate the pupil and paralyse accommodation.
+
+Source: [Atropt — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/Atropteyedrop.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 200905; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-atropine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 380 known interactions were found. Most of those listed are of Moderate severity, including:
@@ -158,6 +170,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "All three New Zealand licences are valid, and t" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Atropen Auto-Injector (atropine) prescribing information, Meridian Medical Technologies LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e2d4307d-da8f-49f5-aac0-02355dd9ffb7) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: atropine sulfate prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8663ff94-8bea-4061-9fd5-3ab2e85e862e) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Atropt added as a quotation | Added a sourced section | [Atropt — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/Atropteyedrop.pdf) |
 
 <!-- review:end log -->
 

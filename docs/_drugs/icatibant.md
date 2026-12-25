@@ -99,6 +99,18 @@ Source: [DailyMed: icatibant prescribing information, Fresenius Kabi USA, LLC](h
 
 <!-- review:end nz-pk-20261224-icatibant-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-icatibant-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Icatibant Lupin, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Icatibant Lupin is indicated for symptomatic treatment of acute attacks of hereditary angioedema (HAE) in adults, adolescents and children aged 2 years and older with C1-esterase-inhibitor deficiency.
+
+Source: [Icatibant Lupin — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/I/IcatibantLupinSol.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2720531; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-icatibant-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 10 interactions rated Moderate were identified, all with ACE inhibitors: benazepril, captopril, enalapril, perindopril, trandolapril, moexipril, lisinopril, quinapril, ramipril and fosinopril.
@@ -131,6 +143,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism-of-action text is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Firazyr (icatibant acetate) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ed6657ca-ab68-477a-9968-e12dc928b540) |
 | 2026-12-01 | "marketed in New Zealand as Firazyr prefilled syringes" → appears in the Pharmac Schedule data as a prefilled syringe for injection | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: icatibant prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=52c12c15-c00b-4efc-952d-1425c907706a) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Icatibant Lupin added as a quotation | Added a sourced section | [Icatibant Lupin — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/I/IcatibantLupinSol.pdf) |
 
 <!-- review:end log -->
 

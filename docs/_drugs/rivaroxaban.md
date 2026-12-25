@@ -128,6 +128,19 @@ Source: [DailyMed: rivaroxaban prescribing information, Alembic Pharmaceuticals 
 
 <!-- review:end nz-pk-20261224-rivaroxaban-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-rivaroxaban-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Xarelto, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> XARELTO is indicated for
+> • Prevention of venous thromboembolism (VTE) in adult patients undergoing elective hip or knee replacement surgery.
+
+Source: [Xarelto — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/x/Xareltotab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2425920; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-rivaroxaban-1 -->
+
 ## Safety Considerations
 
 - **Disease associations from the knowledge graph (not label text)**: The TxGNN knowledge graph links rivaroxaban to contraindication-type relationships with liver failure, liver disease, kidney disease, gallbladder disease, pyoureter and blood coagulation disease. These need verification against the official product information.
@@ -177,6 +190,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xarelto (rivaroxaban) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: rivaroxaban prescribing information, Alembic Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e62f23c6-89f2-4179-95dc-5732401b3f93) |
 | 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Xarelto added as a quotation | Added a sourced section | [Xarelto — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/x/Xareltotab.pdf) |
 
 <!-- review:end log -->
 

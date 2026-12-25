@@ -123,6 +123,19 @@ Source: [DailyMed: Apidra (insulin glulisine) prescribing information, sanofi-av
 
 <!-- review:end nz-pk-20261224-insulin_glulisine-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-insulin_glulisine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Apidra SoloStar, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Apidra is indicated for the treatment of type 1 and type 2 diabetes mellitus in adults and children of 4 years or above who require insulin for the control of hyperglycaemia.
+> api-ccdsv12-dsv10-20jun22
+
+Source: [Apidra SoloStar — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/ApidraApidraSoloStarinj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2316870; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-insulin_glulisine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were identified; the 20 reviewed here are mostly Moderate, with a few Minor. Notable moderate interactions fall into these groups:
@@ -159,6 +172,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Apidra (insulin glulisine) prescribing information, sanofi-aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e7af6a7a-8046-4fb4-9979-4ec4230b23aa) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption and Bioavailability), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Apidra (insulin glulisine) prescribing information, sanofi-aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e7af6a7a-8046-4fb4-9979-4ec4230b23aa) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Apidra SoloStar added as a quotation | Added a sourced section | [Apidra SoloStar — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/ApidraApidraSoloStarinj.pdf) |
 
 <!-- review:end log -->
 

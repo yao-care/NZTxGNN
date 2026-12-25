@@ -102,6 +102,23 @@ Source: [DailyMed: Eylea (aflibercept) prescribing information, Regeneron Pharma
 
 <!-- review:end nz-pk-20261224-aflibercept-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-aflibercept-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Eylea, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> EYLEA (aflibercept) is indicated in adults for the treatment of:
+> • neovascular (wet) age-related macular degeneration (wet AMD)
+> • visual impairment due to macular oedema secondary to central retinal vein occlusion (CRVO)
+> • visual impairment due to macular oedema secondary to branch retinal vein occlusion (BRVO)
+> • diabetic macular oedema (DME)
+> • visual impairment due to myopic choroidal neovascularisation (myopic CNV).
+
+Source: [Eylea — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/e/eyleainj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2441195; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-aflibercept-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction query returned 78 recorded interactions. Examples of those rated **Major** include deferiprone, samarium (153Sm) lexidronam, adalimumab, baricitinib, certolizumab pegol, cladribine and clozapine. Examples rated **Moderate** include strontium chloride Sr-89, roflumilast, chloramphenicol, zidovudine, alefacept, alemtuzumab, anakinra, azathioprine and canakinumab. Only 20 of the 78 interactions were available for review, so this list is partial.
@@ -132,6 +149,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "The local records list one licence for this product" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Pavblu (aflibercept-ayyh) prescribing information, Amgen, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c61062f3-80ec-4a20-8c28-46e468592a06) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Eylea (aflibercept) prescribing information, Regeneron Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f96cfd69-da34-41ee-90a9-610a4655cd1c) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Eylea added as a quotation | Added a sourced section | [Eylea — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/e/eyleainj.pdf) |
 
 <!-- review:end log -->
 

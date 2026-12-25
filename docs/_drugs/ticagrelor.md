@@ -134,6 +134,19 @@ Source: [DailyMed: ticagrelor prescribing information, Exelan Pharmaceuticals, I
 
 <!-- review:end nz-pk-20261224-ticagrelor-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-ticagrelor-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Ticagrelor Sandoz, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Ticagrelor Sandoz, co-administered with acetylsalicylic acid (aspirin), is indicated for the prevention of atherothrombotic events (cardiovascular death, myocardial infarction and stroke)
+> • in patients with Acute Coronary Syndromes (unstable angina \[UA\], non ST elevation Myocardial Infarction \[NSTEMI\] or ST elevation Myocardial Infarction \[STEMI\]);
+
+Source: [Ticagrelor Sandoz — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/t/TicagrelorSandoztab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2638770; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-ticagrelor-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication associations** (not from label text): liver failure, liver disease, gallbladder disease, intracranial haemorrhage. The last is particularly relevant for intracranial disease, where the CAPTIVA primary outcome includes intracerebral haemorrhage.
@@ -180,6 +193,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Brilinta (ticagrelor) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f7b3f443-e83d-4bf2-0e96-023448fed9a8) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: ticagrelor prescribing information, Exelan Pharmaceuticals, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eb8fb960-1f0e-40b1-9889-b02296bb3c37) |
 | 2026-12-24 | Registered trials for the predicted indications listed (12 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Ticagrelor Sandoz added as a quotation | Added a sourced section | [Ticagrelor Sandoz — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/t/TicagrelorSandoztab.pdf) |
 
 <!-- review:end log -->
 

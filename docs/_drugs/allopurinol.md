@@ -101,6 +101,19 @@ Source: [DailyMed: allopurinol sodium prescribing information, Hikma Pharmaceuti
 
 <!-- review:end nz-pk-20261224-allopurinol-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-allopurinol-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Ipca-Allopurinol, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> • Allopurinol is mainly used in the management of primary gout or secondary hyperuricaemia associated with chronic gout.
+> It is not, however, used to treat an acute attack of gout as it has no analgesic, anti-inflammatory or uricosuric activity and may prolong the attack.
+
+Source: [Ipca-Allopurinol — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/I/IpcaAllopurinoltab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2666855; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-allopurinol-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screen returned 100 recorded interactions. Those listed in the data include moderate-level interactions with aluminium hydroxide, attapulgite, kaolin, magaldrate and sucralfate (mostly antacids and adsorbent or protective agents), and minor-level interactions with amoxicillin and chlorpropamide. Other listed pairs (for example metformin, omeprazole, pantoprazole, doxycycline, morphine) have an unrated severity.
@@ -130,6 +143,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Aloprim (allopurinol) prescribing information, Mylan Institutional LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10cc918f-aa44-415b-932d-2404695ac449) |
 | 2026-12-24 | Pharmacokinetics section added (Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: allopurinol sodium prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9ae58f3c-dbf9-4c10-9b79-233b10e0e9f1) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Ipca-Allopurinol added as a quotation | Added a sourced section | [Ipca-Allopurinol — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/I/IpcaAllopurinoltab.pdf) |
 
 <!-- review:end log -->
 

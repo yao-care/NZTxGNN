@@ -106,6 +106,18 @@ Source: [DailyMed: cetirizine hydrochloride prescribing information, Padagis Isr
 
 <!-- review:end nz-pk-20261224-cetirizine-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-cetirizine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for ZISTA, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Cetirizine is indicated for the relief of symptoms associated with seasonal allergic rhinitis (hay fever) and perennial allergic rhinitis. Symptoms treated effectively include sneezing, rhinorrhea, post-nasal discharge, nasal pruritus, ocular pruritus and tearing.
+
+Source: [ZISTA — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/z/zistatab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2500728; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-cetirizine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction query completed, but it returned only a pharmacological target entry (the H1 receptor, HRH1), not any specific interacting drugs.
@@ -135,6 +147,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: cetirizine hydrochloride prescribing information, BAJAJ MEDICAL, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=05324e41-ee3f-0e4b-e063-6294a90a102c) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: cetirizine hydrochloride prescribing information, Padagis Israel Pharmaceuticals Ltd](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2f47dbc5-dfb4-425c-9fe4-777fa3c4e72e) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for ZISTA added as a quotation | Added a sourced section | [ZISTA — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/z/zistatab.pdf) |
 
 <!-- review:end log -->
 

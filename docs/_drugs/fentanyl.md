@@ -123,6 +123,19 @@ Source: [DailyMed: fentanyl citrate prescribing information, Phlow Corp.](https:
 
 <!-- review:end nz-pk-20261224-fentanyl-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-fentanyl-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Fentanyl Sandoz, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Fentanyl Sandoz is indicated in the management of chronic cancer pain.
+> Fentanyl Sandoz is also indicated in the management of opioid-responsive chronic severe pain of non-malignant origin in opioid tolerant patients, after other conservative methods of analgesia have been tried.
+
+Source: [Fentanyl Sandoz — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/f/fentanylsandozpatch.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2472880; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-fentanyl-1 -->
+
 ## Safety Considerations
 
 - **Disease associations flagged by the knowledge graph (not label text):** The TxGNN knowledge graph lists contraindication links with conditions including hypertension, orthostatic hypotension and other hypotensive disorders, long QT syndrome and torsades de pointes, liver failure and liver disease, kidney disease, chronic obstructive pulmonary disease, asthma, pancreatitis, gallbladder disease, inflammatory bowel disease, benign prostatic hyperplasia, anxiety and neurotic disorders, potassium deficiency, and substance abuse/dependence.
@@ -156,6 +169,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Two further cancelled authorizations (Boucher and Muir injection, 50 mcg per ml, 2 ml and 10 ml ampoules; 2381176 and 2381168) are not shown" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: fentanyl citrate prescribing information, Phlow Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=58dcd3f7-e3d8-4929-a186-8f680a51ff11) |
 | 2026-12-24 | Pharmacokinetics section added (Distribution, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: fentanyl citrate prescribing information, Phlow Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=58dcd3f7-e3d8-4929-a186-8f680a51ff11) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Fentanyl Sandoz added as a quotation | Added a sourced section | [Fentanyl Sandoz — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/f/fentanylsandozpatch.pdf) |
 
 <!-- review:end log -->
 

@@ -102,6 +102,21 @@ Source: [DailyMed: Jardiance (empagliflozin) prescribing information, Aphena Pha
 
 <!-- review:end nz-pk-20261224-empagliflozin-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-empagliflozin-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Jardiance, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Type 2 diabetes mellitus
+> Glycaemic control:
+> JARDIANCE is indicated in the treatment of type 2 diabetes mellitus to improve glycaemic control in adults and children aged 10 years and above as:
+> Monotherapy
+
+Source: [Jardiance — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/j/jardiancetab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2599694; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-empagliflozin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 potential interactions were identified in the interaction screening. Most of those listed are Moderate, with a few Minor. Examples include:
@@ -139,6 +154,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Clarification of the regulatory status of empagliflozin in New Zealand, given that both Jardiance licences are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Jardiance (empagliflozin) prescribing information, Boehringer Ingelheim Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=faf3dd6a-9cd0-39c2-0d2e-232cb3f67565) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Jardiance (empagliflozin) prescribing information, Aphena Pharma Solutions - Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8b6261f6-4bdc-462e-8af1-4064664c62f3) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Jardiance added as a quotation | Added a sourced section | [Jardiance — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/j/jardiancetab.pdf) |
 
 <!-- review:end log -->
 

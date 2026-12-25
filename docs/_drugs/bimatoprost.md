@@ -130,6 +130,18 @@ Source: [DailyMed: Latisse (bimatoprost) prescribing information, Allergan, Inc.
 
 <!-- review:end nz-pk-20261224-bimatoprost-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-bimatoprost-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Lumigan, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> LUMIGAN® eye drops is indicated as monotherapy for the reduction of elevated intraocular pressure (IOP) in patients with chronic glaucoma or ocular hypertension; or as adjunctive therapy in patients not adequately controlled on other agents.
+
+Source: [Lumigan — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/l/Lumigandrop.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2109220; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-bimatoprost-1 -->
+
 ## Safety Considerations
 
 - **Interactions:** 66 potential drug interactions were retrieved, and all of the 20 shown carry an "Unknown" severity level. Examples include calcitriol, metformin, omeprazole, prednisone, simvastatin and ondansetron. These have not been graded for clinical significance.
@@ -169,6 +181,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-12-01 | "since the only available form is an eye drop" → since the form in the Pharmac Schedule data is an eye drop | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Latisse (bimatoprost) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=34f83d9d-2c64-463e-8a90-9a460fedfead) |
 | 2026-12-24 | Registered trials for the predicted indications listed (11 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Lumigan added as a quotation | Added a sourced section | [Lumigan — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/l/Lumigandrop.pdf) |
 
 <!-- review:end log -->
 

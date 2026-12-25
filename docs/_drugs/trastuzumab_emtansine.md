@@ -87,6 +87,19 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-trastuzumab_emtansine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Kadcyla, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Early Breast Cancer
+> Kadcyla, as a single agent, is indicated for the adjuvant treatment of patients with HER2- positive early breast cancer who have residual disease after pre-operative systemic treatment that included HER2-targeted therapy.
+
+Source: [Kadcyla — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/k/kadcylainj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2444186; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-trastuzumab_emtansine-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -108,6 +121,18 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 Please refer to the package insert for other safety information, as warnings and contraindications were not available in the data compiled for this report.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Kadcyla added as a quotation | Added a sourced section | [Kadcyla — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/k/kadcylainj.pdf) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

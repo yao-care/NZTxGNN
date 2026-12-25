@@ -117,6 +117,21 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-lsmpc-20261225-everolimus-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Afinitor, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Afinitor is indicated for the treatment of patients with:
+> • Progressive, unresectable or metastatic, well or moderately differentiated neuroendocrine tumours (NETs) of pancreatic origin
+> • Advanced renal cell carcinoma in patients who have received prior VEGF-targeted therapy
+> • Subependymal giant cell astrocytoma (SEGA) associated with tuberous sclerosis complex (TSC) who require therapeutic intervention but are not amenable to surgery. The evidence is based on change in SEGA volume. Further clinical benefit, such as improvement in disease- related symptoms, has not been demonstrated.
+
+Source: [Afinitor — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/Afinitortab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2334860; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-everolimus-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -194,6 +209,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zortress (everolimus) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e082a024-7850-400b-a5c2-2a140612562a) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: everolimus prescribing information, Breckenridge Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=01f7b5fb-be0d-4adf-acd2-6899018de966) |
 | 2026-12-24 | Registered trials for the predicted indications listed (3 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Afinitor added as a quotation | Added a sourced section | [Afinitor — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/Afinitortab.pdf) |
 
 <!-- review:end log -->
 

@@ -101,6 +101,19 @@ Source: [DailyMed: Ocrevus (ocrelizumab) prescribing information, Genentech, Inc
 
 <!-- review:end nz-pk-20261224-ocrelizumab-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-ocrelizumab-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Ocrevus, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Ocrevus is indicated for the treatment of adult patients with relapsing forms of multiple sclerosis (RMS) to suppress relapses and disease progression (clinical and subclinical disease activity).
+> Ocrevus is indicated for the treatment of adult patients with primary progressive multiple sclerosis (PPMS) to delay disease progression and reduce deterioration in walking speed.
+
+Source: [Ocrevus — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/o/Ocrevusinf.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2540789; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-ocrelizumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were identified in the interaction screening. Examples:
@@ -147,6 +160,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "since both licences are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ocrevus (ocrelizumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9da42362-3bb5-4b83-b4bb-b59fd4e55f0d) |
 | 2026-12-24 | Pharmacokinetics section added (Distribution, Elimination, Metabolism), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Ocrevus (ocrelizumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9da42362-3bb5-4b83-b4bb-b59fd4e55f0d) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Ocrevus added as a quotation | Added a sourced section | [Ocrevus — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/o/Ocrevusinf.pdf) |
 
 <!-- review:end log -->
 

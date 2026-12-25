@@ -142,6 +142,22 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-lsmpc-20261225-mitoxantrone-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Mitozantrone Ebewe, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Mitozantrone Ebewe is indicated for the treatment of:
+> • metastatic carcinoma of the breast
+> • non-Hodgkin's lymphoma
+> • adult acute non-lymphocytic leukaemia (ANLL)
+> • chronic myelogenous leukaemia in blast crisis.
+
+Source: [Mitozantrone Ebewe — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/m/MitozantroneEbeweinj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2270463; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-mitoxantrone-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -220,6 +236,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled drug record, but t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: mitoxantrone prescribing information, Meitheal Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1634528a-30c5-4309-acc8-4c0293ae14ae) |
 | 2026-12-24 | Pharmacokinetics section added (Metabolism and Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: mitoxantrone prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=accf9569-4b57-4e83-a7db-4e890a75d1ba) |
 | 2026-12-24 | Registered trials for the predicted indications listed (6 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Mitozantrone Ebewe added as a quotation | Added a sourced section | [Mitozantrone Ebewe — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/m/MitozantroneEbeweinj.pdf) |
 
 <!-- review:end log -->
 

@@ -114,6 +114,19 @@ Source: [DailyMed: bosentan prescribing information, Zydus Pharmaceuticals USA I
 
 <!-- review:end nz-pk-20261224-bosentan-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-bosentan-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Bosentan Dr Reddy's, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Bosentan may cause birth defects and is contraindicated in pregnancy, see
+> Contraindications and Warnings and Precautions.
+
+Source: [Bosentan Dr Reddy's — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/b/bosentandrreddystab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2550067; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-bosentan-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions:** 100 interactions were recorded. The 20 listed in the data are all of moderate severity. They include corticosteroids (hydrocortisone, triamcinolone, dexamethasone, betamethasone), antidiabetic agents (pioglitazone, acetohexamide, chlorpropamide, canagliflozin, dapagliflozin, empagliflozin, ertugliflozin), and CYP-interacting drugs (clarithromycin, cimetidine, metronidazole, aprepitant, clotrimazole). This is relevant in rheumatoid arthritis, where corticosteroids are often co-prescribed.
@@ -143,6 +156,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Two single-ingredient bosentan licences (Bosentan Dr Reddy's, 62.5 mg and 125 mg tablets) are recorded in the local data, and the market sta" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism-of-action data for bosentan are not available in the data compiled for this report, so this reasoning relies on the published preclinical literature" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Tracleer (bosentan) prescribing information, Actelion Pharmaceuticals US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=749e42fb-2fe0-45dd-9268-b43bb3f4081c) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: bosentan prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c1e75179-cbea-4535-8709-f6d79c1d4004) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Bosentan Dr Reddy's added as a quotation | Added a sourced section | [Bosentan Dr Reddy's — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/b/bosentandrreddystab.pdf) |
 
 <!-- review:end log -->
 

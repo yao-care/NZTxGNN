@@ -134,6 +134,18 @@ Source: [DailyMed: tiotropium bromide prescribing information, Lupin Pharmaceuti
 
 <!-- review:end nz-pk-20261224-tiotropium-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-tiotropium-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Spiriva, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> SPIRIVA is indicated for the long term once daily maintenance treatment of bronchospasm and dyspnoea associated with chronic obstructive pulmonary disease (COPD), including chronic bronchitis and emphysema. SPIRIVA reduces the frequency of exacerbations and improves exercise tolerance and health-related quality of life.
+
+Source: [Spiriva — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/s/Spirivacap.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2115468; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-tiotropium-1 -->
+
 ## Safety Considerations
 
 The data compiled for this report flag the following conditions as ones in which tiotropium may need caution, as is typical for anticholinergic drugs. They are not taken from package insert text:
@@ -169,6 +181,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-20 | "Detailed mechanism-of-action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Spiriva Handihaler (tiotropium bromide) prescribing information, Boehringer Ingelheim Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=820839ef-e53d-47e8-a3b9-d911ff92e6a9) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: tiotropium bromide prescribing information, Lupin Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=496b38ee-45b6-4bb2-a35e-9023c3b73719) |
 | 2026-12-24 | Registered trials for the predicted indications listed (3 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Spiriva added as a quotation | Added a sourced section | [Spiriva — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/s/Spirivacap.pdf) |
 
 <!-- review:end log -->
 

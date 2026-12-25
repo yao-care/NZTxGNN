@@ -116,6 +116,19 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-lsmpc-20261225-pemetrexed-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Pemetrexed-AFT, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Malignant Pleural Mesothelioma
+> Pemetrexed-AFT, in combination with cisplatin, is indicated for the treatment of patients with malignant pleural mesothelioma.
+
+Source: [Pemetrexed-AFT — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/p/PemetrexedAFTinf.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2693917; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-pemetrexed-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -185,6 +198,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Pemfexy (pemetrexed) prescribing information, Acacia Pharma, Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=caef07ce-066b-4c48-98dc-974b05ebbbe0) |
 | 2026-12-24 | Pharmacokinetics section added (Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: pemetrexed prescribing information, Teva Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8b660f68-b770-4e0a-b2f9-25e663deecc3) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Pemetrexed-AFT added as a quotation | Added a sourced section | [Pemetrexed-AFT — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/p/PemetrexedAFTinf.pdf) |
 
 <!-- review:end log -->
 

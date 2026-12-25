@@ -89,12 +89,37 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-acetaminophen-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Pacimol, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> For the temporary relief of pain & discomfort, in headaches, colds and flu symptoms, rheumatic.
+> muscular and neuralgic conditions and dental pain. Assist in reducing fever.
+
+Source: [Pacimol — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/p/pacimoltab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2612712; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-acetaminophen-1 -->
+
 ## Safety Considerations
 
 - **Contraindications / cautions from the knowledge graph** (not label text): liver failure, liver disease, gallbladder disease, cirrhosis of liver, hepatic encephalopathy, hepatic coma.
 - **Pharmacological interactions**: the data compiled lists interactions with TRPV4, COX-1 and COX-2, which are target-level pharmacology associations rather than graded drug-drug interactions.
 
 Please refer to the package insert for full warnings and contraindications, as label-based safety data were not available.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Pacimol added as a quotation | Added a sourced section | [Pacimol — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/p/pacimoltab.pdf) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

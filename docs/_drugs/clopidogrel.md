@@ -133,6 +133,19 @@ Source: [DailyMed: clopidogrel prescribing information, Camber Pharmaceuticals, 
 
 <!-- review:end nz-pk-20261224-clopidogrel-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-clopidogrel-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Arrow - Clopid, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Prevention of vascular ischaemia associated with atherothrombotic events (MI, stroke and vascular death) in patients with a history of symptomatic atherosclerotic disease.
+> Acute Coronary Syndrome
+
+Source: [Arrow - Clopid — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/arrowClopidtab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2648954; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-clopidogrel-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (from the knowledge graph, not label text)**: acute liver failure, hepatitis, blood coagulation disease, injury, thrombocytopenic purpura, active peptic ulcer disease, intracranial haemorrhage.
@@ -186,6 +199,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Plavix (clopidogrel) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: clopidogrel prescribing information, Camber Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b573aefa-e337-478f-97e4-eb8472a7e497) |
 | 2026-12-24 | Registered trials for the predicted indications listed (2 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Arrow - Clopid added as a quotation | Added a sourced section | [Arrow - Clopid — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/arrowClopidtab.pdf) |
 
 <!-- review:end log -->
 

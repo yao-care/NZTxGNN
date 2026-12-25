@@ -110,6 +110,19 @@ Source: [DailyMed: spironolactone prescribing information, Atlantic Biologicals 
 
 <!-- review:end nz-pk-20261224-spironolactone-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-spironolactone-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Spiractin, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Essential hypertension; oedematous conditions including congestive heart failure, cirrhosis of the liver, (with or without ascites) and the nephrotic syndrome; idiopathic oedema; diagnosis and treatment of primary aldosteronism, as adjunctive therapy in malignant hypertension; in hypokalaemia when other measures are considered inappropriate or inadequate; prophylaxis of hypokalaemia in patients taking digitalis when other measures are considered inadequate or inappropriate.
+> Hirsutism in females
+
+Source: [Spiractin — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/s/Spiractintab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2435179; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-spironolactone-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindications** (from drug-disease contraindication edges, not package insert text): kidney disease, anuria, diabetes mellitus, diabetic ketoacidosis, potassium deficiency disease, gout, hyperuricemia, hypercalcemia, hyperparathyroidism, osteitis fibrosa, nephrocalcinosis, phosphorus metabolism disease, hepatic coma, hepatic encephalopathy, pancreatitis, pyoureter, systemic lupus erythematosus (including paediatric), and neonatal jaundice.
@@ -151,6 +164,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "the cancelled licences and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism of action data is not currently available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Aldactone (spironolactone) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: spironolactone prescribing information, Atlantic Biologicals Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5a203ae4-0ed1-0099-e063-6294a90abc85) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Spiractin added as a quotation | Added a sourced section | [Spiractin — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/s/Spiractintab.pdf) |
 
 <!-- review:end log -->
 

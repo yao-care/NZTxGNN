@@ -112,6 +112,20 @@ Source: [DailyMed: ropinirole prescribing information, Bryant Ranch Prepack](htt
 
 <!-- review:end nz-pk-20261224-ropinirole-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-ropinirole-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Ropin, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Treatment of Parkinson’s Disease under the following conditions:
+> • Initial treatment as monotherapy, in order to delay the introduction of levodopa.
+> • In combination with levodopa, over the course of the disease, when the effect of levodopa wears off or becomes inconsistent and fluctuations in the therapeutic effect occurs (“end of dose” or “on-off” type fluctuations).
+
+Source: [Ropin — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/r/ropintab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2310856; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-ropinirole-1 -->
+
 ## Safety Considerations
 
 - **Contraindications flagged in the knowledge graph (not label text)**: multiple system atrophy, postural orthostatic tachycardia syndrome, orthostatic hypotension, drug-induced dyskinesia, liver failure, psychotic disorder, schizophreniform disorder, mental disorder, schizoaffective disorder, hypotensive disorder.
@@ -152,6 +166,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "the drug is marketed, and all four New Zealand licences are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: ropinirole prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e9ba4108-7095-4771-840e-bf1e08b5f4da) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: ropinirole prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=518e7407-8ef2-4596-8218-c318b4fd7634) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Ropin added as a quotation | Added a sourced section | [Ropin — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/r/ropintab.pdf) |
 
 <!-- review:end log -->
 

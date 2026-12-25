@@ -83,6 +83,21 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-olaparib-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Lynparza, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Ovarian Cancer
+> LYNPARZA is indicated as monotherapy for the:
+> • maintenance treatment of adult patients with newly diagnosed advanced BRCA- mutated high-grade epithelial ovarian, fallopian tube or primary peritoneal cancer who are in response (complete response or partial response) to first-line platinum-based chemotherapy
+> • maintenance treatment of adult patients with platinum-sensitive relapsed high-grade epithelial ovarian, fallopian tube or primary peritoneal cancer who are in response (complete response or partial response) after platinum-based chemotherapy. Prior treatment must have included at least 2 courses of platinum-based regimens.
+
+Source: [Lynparza — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/l/lynparzatab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2578441; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-olaparib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -126,6 +141,7 @@ Below is the review log for this page: statements checked against official Pharm
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Lynparza (olaparib) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=741ff3e3-dc1a-45a6-84e5-2481b27131aa) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Lynparza added as a quotation | Added a sourced section | [Lynparza — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/l/lynparzatab.pdf) |
 
 <!-- review:end log -->
 

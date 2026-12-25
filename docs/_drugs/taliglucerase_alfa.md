@@ -90,6 +90,18 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-taliglucerase_alfa-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Elelyso, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> ELELYSO is indicated for long-term enzyme replacement therapy for adult and paediatric patients with a confirmed diagnosis of Type 1 Gaucher disease associated with at least one of the following: splenomegaly, hepatomegaly, anaemia, thrombocytopenia.
+
+Source: [Elelyso — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/e/elelysoinj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2541106; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-taliglucerase_alfa-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information. No drug interaction records were found for this drug, and the data compiled for this report did not include warnings or contraindications from the New Zealand package insert.
@@ -131,6 +143,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-10-31 | Removed: "The only New Zealand licence is cancelled, and safety data are missing" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "given the cancelled licence" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the source database" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Elelyso (taliglucerase alfa) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fa3cbd5d-677c-4b19-9032-d9182cb69a83) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Elelyso added as a quotation | Added a sourced section | [Elelyso — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/e/elelysoinj.pdf) |
 
 <!-- review:end log -->
 

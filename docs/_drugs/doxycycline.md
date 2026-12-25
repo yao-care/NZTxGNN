@@ -163,6 +163,18 @@ Source: [DailyMed: doxycycline hyclate prescribing information, Alembic Pharmace
 
 <!-- review:end nz-pk-20261224-doxycycline-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-doxycycline-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Doxine, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Doxycycline is indicated in the treatment of uncomplicated chest, urethral, endocervical or rectal infections in adults caused by susceptible organisms (see section 5.1) as shown by culture and sensitivity testing. It may also be a useful adjunct to amoebicides in acute intestinal amoebiasis and has a place as adjunctive therapy in severe acne.
+
+Source: [Doxine — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/d/Doxinetab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2545136; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-doxycycline-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (TxGNN model (deep learning) associations, not label text; they may reflect similarities the model learned between related diseases, not biological evidence)**: *Clostridium difficile* colitis, perinatal necrotizing enterocolitis, and dyskinesia of the oesophagus.
@@ -200,6 +212,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Doxycyclate Hyclate (doxycycline hyclate) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4dc319c1-b7ef-40e4-9e66-fb24cfdefea8) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: doxycycline hyclate prescribing information, Alembic Pharmaceuticals Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=44ac5de1-c0c6-4d58-9a49-b2dae60ea921) |
 | 2026-12-24 | Registered trials for the predicted indications listed (10 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Doxine added as a quotation | Added a sourced section | [Doxine — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/d/Doxinetab.pdf) |
 
 <!-- review:end log -->
 

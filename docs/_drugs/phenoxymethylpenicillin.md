@@ -100,6 +100,18 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-phenoxymethylpenicillin-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Cilicaine VK, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> When oral therapy is required in the treatment of mild to moderately severe infections due to penicillin sensitive organisms. Therapy should be guided by bacteriological studies, including sensitivity tests, and by clinical response.
+
+Source: [Cilicaine VK — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/CilcaineVKcap.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2602865; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-phenoxymethylpenicillin-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (not taken from package insert text): kidney disease, pyoureter, *Clostridium difficile* colitis, perinatal necrotizing enterocolitis, infectious mononucleosis, and chronic Epstein-Barr virus infection syndrome.
@@ -141,6 +153,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "All four licences are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "since all 4 New Zealand licences are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: penicillin v potassium prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ceddc406-4a17-471f-917e-63b4b03779ea) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Cilicaine VK added as a quotation | Added a sourced section | [Cilicaine VK — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/CilcaineVKcap.pdf) |
 
 <!-- review:end log -->
 

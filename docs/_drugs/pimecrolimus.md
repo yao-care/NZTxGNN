@@ -127,6 +127,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-lsmpc-20261225-pimecrolimus-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Elidel, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Treatment of patients 3 months of age and older with atopic dermatitis (eczema) for the:
+> • short-term treatment of signs and symptoms; and
+> • intermittent long-term treatment of emerging and resolving lesions in atopic dermatitis, where topical corticosteroids are ineffective, intolerable or inappropriate.
+
+Source: [Elidel — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/e/Elidelcr.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2098873; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-pimecrolimus-1 -->
+
 ## Cytotoxicity
 
 Pimecrolimus is not an antineoplastic drug, so no cytotoxicity assessment applies.
@@ -208,6 +222,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: pimecrolimus prescribing information, Oceanside Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6601e43e-ce7d-446a-8568-8e7b24b86f06) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: pimecrolimus prescribing information, Actavis Pharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d5b0403a-065f-42e3-96d6-7dcb9ab127d3) |
 | 2026-12-24 | Registered trials for the predicted indications listed (7 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Elidel added as a quotation | Added a sourced section | [Elidel — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/e/Elidelcr.pdf) |
 
 <!-- review:end log -->
 

@@ -133,6 +133,20 @@ Source: [DailyMed: clomipramine hydrochloride prescribing information, Leading P
 
 <!-- review:end nz-pk-20261224-clomipramine-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-clomipramine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Apo-Clomipramine, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> • Major depression
+> • Obsessive-compulsive syndromes
+> • Phobias and panic attacks.
+
+Source: [Apo-Clomipramine — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/Apoclomipraminetab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2565773; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-clomipramine-1 -->
+
 ## Safety Considerations
 
 - **Literature notes**: Reviews describe clomipramine as having many anticholinergic effects and a seizure incidence of about 0.4%. Reviews of paediatric use also flag gastrointestinal, autonomic, hepatic and cardiac problems.
@@ -163,6 +177,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism-of-action data from DrugBank are not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Anafranil (clomipramine hydrochloride) prescribing information, SpecGx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4074b555-7635-41a9-809d-fae3b3610059) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: clomipramine hydrochloride prescribing information, Leading Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fa0d4de8-c96e-429d-a65c-928afbf46863) |
 | 2026-12-24 | Registered trials for the predicted indications listed (5 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Apo-Clomipramine added as a quotation | Added a sourced section | [Apo-Clomipramine — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/Apoclomipraminetab.pdf) |
 
 <!-- review:end log -->
 

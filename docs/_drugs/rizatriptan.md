@@ -116,6 +116,18 @@ Source: [DailyMed: rizatriptan prescribing information, Bryant Ranch Prepack](ht
 
 <!-- review:end nz-pk-20261224-rizatriptan-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-rizatriptan-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Rizamelt, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> RIZAMELT is indicated for the acute treatment of migraine attacks with or without aura.
+
+Source: [Rizamelt — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/r/rizamelttab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2394634; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-rizatriptan-1 -->
+
 ## Safety Considerations
 
 - **Contraindications flagged in the knowledge graph** (these come from drug-disease links, not from label text): hypertension, liver disease, gallbladder disease, stroke and cerebrovascular disorders, cerebral infarction, myocardial infarction, coronary artery disease, myocardial ischaemia, Prinzmetal angina, peripheral vascular disease, chronic kidney disease and end-stage renal failure, hemoglobinopathy, and familial or sporadic hemiplegic migraine. The cardiovascular and cerebrovascular entries and the hemiplegic migraine entry are particularly relevant to a brainstem aura indication.
@@ -153,6 +165,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "The only New Zealand authorization has been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: rizatriptan prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f000d96c-42a0-4aac-96ca-8cef289979ce) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: rizatriptan prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f000d96c-42a0-4aac-96ca-8cef289979ce) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Rizamelt added as a quotation | Added a sourced section | [Rizamelt — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/r/rizamelttab.pdf) |
 
 <!-- review:end log -->
 

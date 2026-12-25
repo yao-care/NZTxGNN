@@ -114,6 +114,19 @@ Source: [DailyMed: Equetro (carbamazepine) prescribing information, Validus Phar
 
 <!-- review:end nz-pk-20261224-carbamazepine-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-carbamazepine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Tegretol CR, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> • Epilepsy
+> – Complex or simple partial seizures (with or without loss of consciousness) with or without secondary generalization.
+
+Source: [Tegretol CR — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/t/Tegretoltabsyrup.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2649098; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-carbamazepine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screen returned 100 records. Major-level examples are clarithromycin and eliglustat. Moderate-level examples include doxycycline, hydrocortisone, dexamethasone, bupropion, aprepitant, morphine, metronidazole and cimetidine.
@@ -149,6 +162,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Clarification of which New Zealand licences are currently valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tegretol (carbamazepine) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8d409411-aa9f-4f3a-a52c-fbcb0c3ec053) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Elimination, Metabolism), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Equetro (carbamazepine) prescribing information, Validus Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=be478f3c-40f6-47cc-8ab9-f420a9372b1c) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Tegretol CR added as a quotation | Added a sourced section | [Tegretol CR — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/t/Tegretoltabsyrup.pdf) |
 
 <!-- review:end log -->
 

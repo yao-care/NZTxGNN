@@ -107,6 +107,19 @@ Only tablet forms appear in the local records. The literature on this condition 
 
 ---
 
+<!-- review:begin nz-lsmpc-20261225-minoxidil-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Loniten, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> LONITEN (minoxidil) is an orally active peripheral vasodilator.
+> Indicated as adjunctive therapy in adults with severe refractory hypertension which has failed to respond to extensive multiple therapy.
+
+Source: [Loniten — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/l/lonitentab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 300438; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-minoxidil-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions:** The data compiled for this report list 100 recorded interactions. The main ones at Moderate level are:
@@ -144,6 +157,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "Minoxidil is marketed in New Zealand with 2 valid licences, both for 10 mg tablets" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL802 (minoxidil): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL802) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Loniten added as a quotation | Added a sourced section | [Loniten — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/l/lonitentab.pdf) |
 
 <!-- review:end log -->
 

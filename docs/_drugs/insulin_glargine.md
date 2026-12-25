@@ -126,6 +126,19 @@ Source: [DailyMed: Insulin Glargine U-300 Max (insulin glargine) prescribing inf
 
 <!-- review:end nz-pk-20261224-insulin_glargine-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-insulin_glargine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Lantus, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Lantus is an insulin analogue indicated for once-daily subcutaneous administration in the treatment of type 1 or type 2 diabetes mellitus patients who require insulin for the control of hyperglycaemia.
+> lantus-ccdsv20-dsv13-20jun22 Page 1
+
+Source: [Lantus — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/l/lantusinj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2146746; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-insulin_glargine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were recorded. The list reviewed here includes mostly moderate-level and a few minor-level interactions. Main ones:
@@ -178,6 +191,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "(3 valid licences of 3)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Langlara (insulin glargine-aldy) prescribing information, Lanexa Biologics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5328761e-59d3-ca7a-e063-6394a90ae810) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Insulin Glargine U-300 Max (insulin glargine) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=99ea856d-9562-443a-9422-1006a3cff2f4) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Lantus added as a quotation | Added a sourced section | [Lantus — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/l/lantusinj.pdf) |
 
 <!-- review:end log -->
 

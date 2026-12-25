@@ -149,6 +149,18 @@ Source: [DailyMed: ipratropium bromide prescribing information, Bausch & Lomb In
 
 <!-- review:end nz-pk-20261224-ipratropium-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-ipratropium-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Atrovent, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> ATROVENT is indicated as a bronchodilator for maintenance treatment of bronchospasm associated with chronic obstructive pulmonary disease, including chronic bronchitis, emphysema and asthma.
+
+Source: [Atrovent — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/AtroventHFAinh.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2145782; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-ipratropium-1 -->
+
 ## Safety Considerations
 
 - **Disease associations flagged as contraindications in the knowledge graph** (not taken from label text): hypertension, long QT syndrome, epilepsy, potassium deficiency, diabetes mellitus and diabetic ketoacidosis, benign prostatic hyperplasia, bladder neck obstruction, ocular hypertension, angle-closure glaucoma, acidosis, sudden cardiac arrest, heart conduction disease, hyperthyroidism/Graves disease/thyrotoxicosis, myocardial ischemia and coronary artery disease. These need verification against the current package insert.
@@ -182,6 +194,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Atrovent Hfa (ipratropium bromide) prescribing information, Boehringer Ingelheim Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=170e98ef-5560-4068-be7d-e649068eb884) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: ipratropium bromide prescribing information, Bausch & Lomb Incorporated](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e92b86d-66e1-45e4-9e23-f9310c95bf82) |
 | 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Atrovent added as a quotation | Added a sourced section | [Atrovent — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/AtroventHFAinh.pdf) |
 
 <!-- review:end log -->
 

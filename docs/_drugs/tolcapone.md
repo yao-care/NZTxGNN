@@ -98,6 +98,18 @@ Source: [DailyMed: Tasmar (tolcapone) prescribing information, Bausch Health US 
 
 <!-- review:end nz-pk-20261224-tolcapone-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-tolcapone-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Tasmar, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> TASMAR is indicated for use in combination with levodopa/benserazide and levodopa/carbidopa in Parkinson's disease, including both fluctuating and non-fluctuating patients.
+
+Source: [Tasmar — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/t/Tasmartab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 487236; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-tolcapone-1 -->
+
 ## Safety Considerations
 
 - **Knowledge graph contraindication signals** (from drug-disease relationships, not label text): liver disease, gallbladder disease, melanoma, hypotensive disorder, rhabdomyolysis, nodular fasciitis, tardive dyskinesia, lingual-facial-buccal dyskinesia.
@@ -142,6 +154,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Tolcapone is also no longer actively authorized in New Zealand, and i" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism of action data are not available in the data compiled for this report, so this is based on its known drug class only" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Tasmar (tolcapone) prescribing information, Bausch Health US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a0e47a9d-78e7-4523-983a-aa259f221736) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Tasmar (tolcapone) prescribing information, Bausch Health US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a0e47a9d-78e7-4523-983a-aa259f221736) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Tasmar added as a quotation | Added a sourced section | [Tasmar — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/t/Tasmartab.pdf) |
 
 <!-- review:end log -->
 

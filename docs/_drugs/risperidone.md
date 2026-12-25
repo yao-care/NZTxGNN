@@ -115,6 +115,18 @@ Source: [DailyMed: Uzedy (risperidone) prescribing information, Teva Pharmaceuti
 
 <!-- review:end nz-pk-20261224-risperidone-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-risperidone-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Risperon, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Risperidone is indicated for the treatment of schizophrenia and other psychotic disorders. These include first episode psychoses, acute schizophrenic exacerbations, chronic schizophrenia and other psychotic conditions, in which positive symptoms (such as hallucinations, delusions, thought disturbances, hostility, suspiciousness), and/or negative symptoms (such as blunted effect, emotional and social withdrawal, poverty of speech) are prominent.
+
+Source: [Risperon — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/r/Risperonoralsoln.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2325640; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-risperidone-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction screening. Major-level examples include **bupropion** and **morphine**. Moderate-level examples include acarbose, famotidine, epinephrine, hydrocortisone, metformin, atropine, loperamide, and canagliflozin. Ranitidine is rated minor.
@@ -144,6 +156,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "All 11 licences recorded are valid; the table shows the first five" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Risperdal (risperidone) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7e117c7e-02fc-4343-92a1-230061dfc5e0) |
 | 2026-12-24 | Pharmacokinetics section added (Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Uzedy (risperidone) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=734eb776-4be0-4808-834b-0d8b0f9e021e) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Risperon added as a quotation | Added a sourced section | [Risperon — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/r/Risperonoralsoln.pdf) |
 
 <!-- review:end log -->
 

@@ -141,6 +141,19 @@ Source: [DailyMed: budesonide prescribing information, Major Pharmaceuticals](ht
 
 <!-- review:end nz-pk-20261224-budesonide-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-budesonide-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for SteroClear, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> STEROCLEAR 50 Aqueous Nasal Spray is indicated for the short-term prevention and treatment of seasonal allergic rhinitis (hayfever).
+> STEROCLEAR 100 Aqueous Nasal Spray is indicated for the prevention and treatment of seasonal and perennial allergic rhinitis and vasomotor rhinitis.
+
+Source: [SteroClear — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/s/steroclearspray.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2541068; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-budesonide-1 -->
+
 ## Safety Considerations
 
 Contraindication relations compiled for this report (not label text) include hypertension, epilepsy, liver disease, gallbladder disease, hyperglycemia, congestive heart failure, herpes simplex virus keratitis, measles, and pituitary deficiency conditions. These need confirmation against the product label.
@@ -176,6 +189,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-20 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Budesonide Inhalation Suspension (budesonide) prescribing information, Cipla USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c52c5382-1400-44b9-95be-a30e1cf706da) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: budesonide prescribing information, Major Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e7aca8d1-159e-4aac-b92d-3a69a8edceec) |
 | 2026-12-24 | Registered trials for the predicted indications listed (3 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for SteroClear added as a quotation | Added a sourced section | [SteroClear — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/s/steroclearspray.pdf) |
 
 <!-- review:end log -->
 

@@ -97,6 +97,18 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-prochlorperazine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Nausafix, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Nausafix is used in vertigo due to Meniere’s syndrome, labyrinthitis and other causes, and for nausea and vomiting from whatever cause. It may also be used for migraine, schizophrenia (particularly in the chronic stage), acute mania and as an adjunct to the short term management of anxiety.
+
+Source: [Nausafix — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/n/Nausafixtab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2528886; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-prochlorperazine-1 -->
+
 ## Safety Considerations
 
 - **Contraindications flagged in the knowledge graph** (drug-disease associations, not package insert text): cardiovascular conditions (hypertension, orthostatic hypotension, long QT syndrome, torsades de pointes, coronary artery disease, myocardial infarction); neurological conditions (epilepsy, basal ganglia disease, multiple system atrophy, blepharospasm, focal hand dystonia); blood disorders (neutropenia, agranulocytosis, thrombocytopenia); liver, kidney and gallbladder disease; hyperglycaemia; benign prostatic hyperplasia; gastric ulcer; obesity; substance abuse/dependence; and female breast carcinoma.
@@ -122,11 +134,12 @@ The top prediction (retinal dystrophy with or without extraocular anomalies) is 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL728 (prochlorperazine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL728) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Nausafix added as a quotation | Added a sourced section | [Nausafix — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/n/Nausafixtab.pdf) |
 
 <!-- review:end log -->
 

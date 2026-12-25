@@ -96,6 +96,18 @@ Source: [DailyMed: brinzolamide prescribing information, Sandoz Inc](https://dai
 
 <!-- review:end nz-pk-20261224-brinzolamide-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-brinzolamide-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Azopt, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Decrease in intraocular pressure in ocular hypertension and open angle glaucoma.
+
+Source: [Azopt — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/Azopteyedrop.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2117061; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-brinzolamide-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 32 potential interactions were identified in the DDInter database, but none has a severity level assigned. Examples include warfarin, clopidogrel, prednisone, dexamethasone, simvastatin, rosuvastatin, pantoprazole and omeprazole. Clinical significance needs to be confirmed against authoritative references.
@@ -111,6 +123,7 @@ Below is the review log for this page: statements checked against official Pharm
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: brinzolamide prescribing information, Sandoz Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ed6dbc25-47d7-42db-9787-5814d71f45ce) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Azopt added as a quotation | Added a sourced section | [Azopt — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/Azopteyedrop.pdf) |
 
 <!-- review:end log -->
 

@@ -135,6 +135,18 @@ Source: [DailyMed: folic acid prescribing information, Ayurax, LLC](https://dail
 
 <!-- review:end nz-pk-20261224-folic_acid-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-folic_acid-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Folic Acid Viatris, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> FOLIC ACID VIATRIS 5 mg tablets are indicated for the treatment of megaloblastic anaemia when folate deficiency is identified as the exclusive cause. Folate deficiency is a consequence of inadequate dietary intake, malabsorption, or increased utilisation in conditions such as pregnancy, lactation, haemolytic anaemia, hyperthyroidism, exfoliative dermatitis, and chronic infection.
+
+Source: [Folic Acid Viatris — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/f/FolicAcidMylantab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2633450; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-folic_acid-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in total. Of those listed, pancrelipase is rated Moderate and sulfasalazine Minor. Others are of unknown severity, including calcitriol, pantoprazole, omeprazole, lansoprazole, glimepiride, metformin, acarbose, rosiglitazone, mesalazine, sucralfate, morphine, prednisone, triamcinolone, simvastatin, vancomycin, lactulose, nizatidine and palonosetron.
@@ -176,6 +188,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "since all 3 New Zealand licences are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: folic acid prescribing information, Ayurax, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=96618bf8-6c03-4df3-9896-b7ef27ca392a) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: folic acid prescribing information, Ayurax, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=96618bf8-6c03-4df3-9896-b7ef27ca392a) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Folic Acid Viatris added as a quotation | Added a sourced section | [Folic Acid Viatris — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/f/FolicAcidMylantab.pdf) |
 
 <!-- review:end log -->
 

@@ -131,6 +131,19 @@ Source: [DailyMed: Methylphenidate Hydrochloride (La) (methylphenidate hydrochlo
 
 <!-- review:end nz-pk-20261224-methylphenidate-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-methylphenidate-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Rubifen SR, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Attention Deficit/Hyperactivity Disorder (ADHD)
+> ADHD was previously known as attention-deficit disorder or minimal brain dysfunction. Other terms used to describe this behavioural syndrome include: hyperkinetic disorder, minimal brain damage, minimal cerebral dysfunction, minor cerebral dysfunction and psycho-organic syndrome of children.
+
+Source: [Rubifen SR — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/r/rubifentabsrtab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2116782; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-methylphenidate-1 -->
+
 ## Safety Considerations
 
 - **Contraindications flagged in the knowledge graph** (these come from drug-disease relationships in the knowledge graph, not from package insert text):
@@ -176,6 +189,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "all 13 New Zealand licences are valid (13 of 13), and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Metadate Cd (methylphenidate hydrochloride) prescribing information, Lannett Company, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=29f06562-6b6a-4ca6-b62e-d08a45fb3dd4) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Methylphenidate Hydrochloride (La) (methylphenidate hydrochloride) prescribing information, Dr. Reddy's Laboratories Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d8c14df4-ac05-d69d-9308-58a51d568329) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Rubifen SR added as a quotation | Added a sourced section | [Rubifen SR — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/r/rubifentabsrtab.pdf) |
 
 <!-- review:end log -->
 

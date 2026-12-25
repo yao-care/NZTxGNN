@@ -100,6 +100,19 @@ Source: [DailyMed: leflunomide prescribing information, NuCare Pharmaceuticals, 
 
 <!-- review:end nz-pk-20261224-leflunomide-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-leflunomide-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Arava, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Arava is indicated for the treatment of:
+> • Rheumatoid arthritis, to improve signs and symptoms, to retard joint destruction and to improve functional ability and quality of life. Arava may be used in patients who have failed to respond to other treatments or as a first line of treatment in patients who have a contraindication to other treatments
+
+Source: [Arava — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/aravatab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 306843; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-leflunomide-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (these come from drug-disease relationships in the knowledge graph, not from label text):
@@ -153,6 +166,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "and the cancelled New Zealand licence status before any further consideration" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Arava (leflunomide) prescribing information, sanofi-aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=320f63f2-fac3-4aee-aff8-85724e00ef52) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: leflunomide prescribing information, NuCare Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2b5c98d0-de59-85f6-e063-6394a90ab67a) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Arava added as a quotation | Added a sourced section | [Arava — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/aravatab.pdf) |
 
 <!-- review:end log -->
 

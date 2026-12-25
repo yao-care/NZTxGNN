@@ -101,6 +101,19 @@ Source: [DailyMed: Ceftriaxone (ceftriaxone sodium) prescribing information, Sam
 
 <!-- review:end nz-pk-20261224-ceftriaxone-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-ceftriaxone-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Ceftriaxone-AFT, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Ceftriaxone-AFT is indicated in the treatment of the following infections when caused by susceptible aerobic organisms:
+> Lower Respiratory Tract Infections
+
+Source: [Ceftriaxone-AFT — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/ceftriaxoneaftinj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2400820; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-ceftriaxone-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were recorded. The main ones with a Major rating are calcium chloride, calcium glucoheptonate and calcium gluconate. Moderate ratings include kanamycin, neomycin, streptomycin and picosulfuric acid.
@@ -129,6 +142,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ceftriaxone And Dextrose (ceftriaxone) prescribing information, B. Braun Medical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=67153914-16bc-490d-82d7-638061618467) |
 | 2026-12-24 | Pharmacokinetics section added (Distribution, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Ceftriaxone (ceftriaxone sodium) prescribing information, Samson Medical Technologies, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5cd2d96f-83e5-4326-ae87-d0ede4ba493a) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Ceftriaxone-AFT added as a quotation | Added a sourced section | [Ceftriaxone-AFT — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/ceftriaxoneaftinj.pdf) |
 
 <!-- review:end log -->
 

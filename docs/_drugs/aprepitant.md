@@ -87,6 +87,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-aprepitant-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Emend Tri-pack, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> EMEND, in combination with other antiemetic agents, is indicated for the prevention of acute and delayed nausea and vomiting associated with initial and repeat courses of:
+> • highly emetogenic cancer chemotherapy (see Section 4.2)
+> • moderately emetogenic cancer chemotherapy (see Section 4.2).
+
+Source: [Emend Tri-pack — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/e/Emendcap.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2244098; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-aprepitant-1 -->
+
 ## Cytotoxicity
 
 Aprepitant is not an antineoplastic drug, so this section does not apply.
@@ -150,6 +164,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "and the only New Zealand authorization has been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cinvanti (aprepitant) prescribing information, Heron Therapeutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4c218d3a-a508-4abc-9ed8-a6e8e191d1b4) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: aprepitant prescribing information, Glenmark Pharmaceuticals Inc., USA](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d72e0e10-4557-41b0-b65d-d395468cad19) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Emend Tri-pack added as a quotation | Added a sourced section | [Emend Tri-pack — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/e/Emendcap.pdf) |
 
 <!-- review:end log -->
 

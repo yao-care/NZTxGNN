@@ -116,6 +116,19 @@ Source: [DailyMed: teriparatide prescribing information, Alvogen, Inc.](https://
 
 <!-- review:end nz-pk-20261224-teriparatide-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-teriparatide-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Teriparatide-Teva, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Teriparatide-Teva, in combination with calcium and vitamin D, is indicated for the treatment of osteoporosis in postmenopausal women and in men at high risk of fracture (see 5.1 Pharmacodynamic properties - Clinical Efficacy and Safety).
+> Teriparatide-Teva is indicated for the treatment of osteoporosis associated with sustained systemic glucocorticoid therapy in women and men at high risk for fracture (see 5.1 Pharmacodynamic properties - Clinical Efficacy and Safety).
+
+Source: [Teriparatide-Teva — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/t/TeriparatideTevainj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2670399; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-teriparatide-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (these come from graph edges, not from package insert text): hypotensive disorder, hypercalcaemia, nephrocalcinosis, phosphorus metabolism disease, bone osteosarcoma, bone Paget disease, juvenile Paget disease, osteomalacia, rickets, urolithiasis, renal osteodystrophy, osteitis fibrosa, and hyperparathyroidism.
@@ -162,6 +175,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Confirm product availability, since both New Zealand licences are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action text is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Bonsity (teriparatide) prescribing information, Alvogen Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d0c89a2-3849-adf6-007d-aeca21cf417c) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: teriparatide prescribing information, Alvogen, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1b007339-dd0d-f019-5e0a-9b1b0f75011c) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Teriparatide-Teva added as a quotation | Added a sourced section | [Teriparatide-Teva — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/t/TeriparatideTevainj.pdf) |
 
 <!-- review:end log -->
 

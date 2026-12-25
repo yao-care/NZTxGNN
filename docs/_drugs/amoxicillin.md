@@ -116,6 +116,25 @@ Source: [DailyMed: amoxicillin prescribing information, USAntibiotics, LLC](http
 
 <!-- review:end nz-pk-20261224-amoxicillin-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-amoxicillin-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Ibiamox, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Amoxicillin should be used in accordance with local official antibiotic-prescribing guidelines and local susceptibility data.
+> Amoxicillin is indicated for treatment of infections in adults and children at the following sites, when caused by sensitive organisms:
+> • upper respiratory tract including ear, nose and throat infections, e.g., tonsillitis, sinusitis, otitis media
+> • lower respiratory tract, e.g., acute exacerbations of chronic bronchitis, lobar and bronchopneumonia
+> • gastrointestinal tract, e.g., typhoid fever
+> • genito-urinary tract, e.g., cystitis, urethritis, pyelonephritis, bacteriuria in pregnancy, gonorrhoea, septic abortion, puerperal sepsis
+> • other infections including Borreliosis (Borrelia burgdorferi) (Lyme Disease)
+> • prophylaxis of endocarditis: amoxicillin may be used for the prevention of bacteraemia associated with the development of endocarditis (see table in section 4.2 Dose and method of administration)
+
+Source: [Ibiamox — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/i/ibiamoxinj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2272601; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-amoxicillin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: Interaction screening returned 100 records. Notable examples:
@@ -148,6 +167,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: amoxicillin prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=05b9b595-05d9-469f-82a3-c2bc94c50be2) |
 | 2026-12-24 | Pharmacokinetics section added (Metabolism and Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: amoxicillin prescribing information, USAntibiotics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=110ba6b1-f175-48a1-8e30-616c02212538) |
 | 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Ibiamox added as a quotation | Added a sourced section | [Ibiamox — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/i/ibiamoxinj.pdf) |
 
 <!-- review:end log -->
 

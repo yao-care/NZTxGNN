@@ -83,6 +83,19 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-glatiramer_acetate-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Copaxone, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Reduction of the frequency of relapses in patients with Relapsing Remitting Multiple Sclerosis.
+> Treatment of patients with a single clinical event suggestive of multiple sclerosis and at least two clinically silent MRI lesions characteristic of multiple sclerosis, if alternative diagnoses have been excluded.
+
+Source: [Copaxone — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/CopaxonePFSinj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2545349; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-glatiramer_acetate-1 -->
+
 ## Conclusion and Next Steps
 
 **Decision: Hold**
@@ -99,11 +112,12 @@ The prediction is supported only by the model score. No trial or publication stu
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-21 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Glatopa (glatiramer acetate) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=028fdf0e-2340-407b-bcd8-5a99accdddbf) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Copaxone added as a quotation | Added a sourced section | [Copaxone — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/CopaxonePFSinj.pdf) |
 
 <!-- review:end log -->
 

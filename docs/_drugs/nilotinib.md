@@ -85,6 +85,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-nilotinib-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Tasigna, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> TASIGNA is indicated for the:
+> • treatment of adult patients with newly diagnosed Philadelphia chromosome positive chronic myeloid leukaemia (Ph+ CML) in chronic phase,
+> • treatment of chronic phase and accelerated phase Philadelphia chromosome positive chronic myelogenous leukaemia (CML) in adult patients resistant to or intolerant to at least one prior therapy including imatinib.
+
+Source: [Tasigna — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/t/Tasignacap.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2439360; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-nilotinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -168,6 +182,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "the reason for the licence cancellations and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data for nilotinib is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cavhanza (nilotinib) prescribing information, Cycle Pharmaceuticals Ltd](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98b197ea-bca4-427e-8737-97f70a3262bc) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: nilotinib prescribing information, Camber Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=86dc5507-ae0a-43d2-8d5e-5b0568ce9c5e) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Tasigna added as a quotation | Added a sourced section | [Tasigna — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/t/Tasignacap.pdf) |
 
 <!-- review:end log -->
 

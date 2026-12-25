@@ -132,6 +132,19 @@ Source: [DailyMed: midazolam hydrochloride prescribing information, American Hea
 
 <!-- review:end nz-pk-20261224-midazolam-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-midazolam-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Midazolam-Baxter, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Midazolam is a short-acting sleep-inducing agent for sedation for short procedures, induction of anaesthesia, and for prolonged sedation in intensive care units.
+> Intravenous
+
+Source: [Midazolam-Baxter — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/m/MidazolamClarisinj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2599260; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-midazolam-1 -->
+
 ## Safety Considerations
 
 - **Disease-related cautions (knowledge graph, not label text)**: Contraindication links exist for chronic obstructive pulmonary disease, cirrhosis of the liver, angle-closure glaucoma, and chronic kidney disease / end-stage renal failure.
@@ -172,6 +185,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Midazolam In Sodium Chloride (midazolam) prescribing information, WG Critical Care, LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f051776f-94c5-4e34-80ed-f45b9c36881e) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: midazolam hydrochloride prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fc93242b-0abf-466a-8413-8a365620ee75) |
 | 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Midazolam-Baxter added as a quotation | Added a sourced section | [Midazolam-Baxter — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/m/MidazolamClarisinj.pdf) |
 
 <!-- review:end log -->
 

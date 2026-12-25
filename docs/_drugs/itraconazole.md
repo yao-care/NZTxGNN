@@ -118,6 +118,24 @@ Source: [DailyMed: Tolsura (itraconazole) prescribing information, Mayne Pharma 
 
 <!-- review:end nz-pk-20261224-itraconazole-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-itraconazole-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Itrazole, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Itrazole capsule is indicated for the treatment of:
+> • vulvovaginal candidiasis.
+> • pityriasis versicolor,
+> • dermatomycosis – including highly keratinised regions as in plantar tinea pedis and palmer tinea manus,
+> • fungal keratitis,
+> • oral candidiasis,
+> • onychomycosis caused by dermatophytes and/or yeasts,
+
+Source: [Itrazole — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/i/itrazolecap.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2354322; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-itraconazole-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available in the compiled data, so please refer to the package insert for these.
@@ -157,6 +175,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "since 3 of 3 New Zealand licences are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sporanox (itraconazole) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a4d555fa-787c-40fb-bb7d-b0d4f7318fd0) |
 | 2026-12-24 | Pharmacokinetics section added (Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Tolsura (itraconazole) prescribing information, Mayne Pharma Commercial LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=306352d1-9d5a-49ad-b72d-893b99546861) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Itrazole added as a quotation | Added a sourced section | [Itrazole — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/i/itrazolecap.pdf) |
 
 <!-- review:end log -->
 

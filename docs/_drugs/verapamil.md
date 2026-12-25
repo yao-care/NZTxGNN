@@ -111,6 +111,20 @@ Source: [DailyMed: verapamil hydrochloride prescribing information, Wilshire Pha
 
 <!-- review:end nz-pk-20261224-verapamil-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-verapamil-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Isoptin SR, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Isoptin SR
+> • Essential hypertension
+> • Secondary prevention post myocardial infarction - for secondary prevention after acute myocardial infarction, especially where  blocking agents are not tolerated such as in patients with asthma, diabetes, peripheral vascular disease with intermittent claudication, etc.
+
+Source: [Isoptin SR — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/i/IsoptintabSRtab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2535343; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-verapamil-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (graph associations, not label text): heart failure, atrioventricular block, hypotensive disorder, aortic stenosis, hypertrophic cardiomyopathy, ventricular tachycardia (certain forms), myasthenia gravis and other neuromuscular junction disease, kidney disease, liver disease, gallbladder disease, angioedema (several forms), neutropenia, agranulocytosis, renal artery obstruction, and connective tissue, bone and cartilage disease.
@@ -143,6 +157,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "All six licences are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: verapamil hydrochloride prescribing information, Preferred Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=af1249b0-e889-4f02-bdc2-54862de0545e) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Metabolism and Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: verapamil hydrochloride prescribing information, Wilshire Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f665d08-e1e4-422a-88c2-d8834abf9e1a) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Isoptin SR added as a quotation | Added a sourced section | [Isoptin SR — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/i/IsoptintabSRtab.pdf) |
 
 <!-- review:end log -->
 

@@ -102,6 +102,19 @@ Source: [DailyMed: amantadine hydrochloride prescribing information, BAJAJ MEDIC
 
 <!-- review:end nz-pk-20261224-amantadine-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-amantadine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Symmetrel, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Treatment of Parkinson's disease
+>  Idiopathic parkinsonism,
+
+Source: [Symmetrel — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/s/symmetrelcap.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 204749; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-amantadine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction search completed and returned four pharmacology records. They describe amantadine's binding to NMDA receptor subunits (GluN2A, GluN2B, GluN2C, GluN2D), not drug–drug interactions with specific medicines. Concurrent use with other agents acting on the central nervous system should be reviewed with the package insert.
@@ -133,6 +146,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "The local data lists two licences for Symmetrel (single-ingredient capsule, 100 mg). The licence records carry no indication text" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Gocovri (amantadine) prescribing information, Supernus Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2bee0631-0028-1314-e063-6394a90aaaed) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: amantadine hydrochloride prescribing information, BAJAJ MEDICAL, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=38fccce5-1f1e-9350-e063-6394a90a045a) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Symmetrel added as a quotation | Added a sourced section | [Symmetrel — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/s/symmetrelcap.pdf) |
 
 <!-- review:end log -->
 

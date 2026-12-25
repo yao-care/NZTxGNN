@@ -131,6 +131,25 @@ Source: [DailyMed: betamethasone dipropionate prescribing information, A-S Medic
 
 <!-- review:end nz-pk-20261224-betamethasone-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-betamethasone-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Betnovate, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> BETNOVATE Lotion is a potent topical corticosteroid indicated for adults, elderly and children over 1 year for the relief of the inflammatory and pruritic manifestations of steroid responsive dermatoses. These include the following:
+> • Atopic dermatitis (including infantile atopic dermatitis)
+> • Nummular dermatitis (discoid eczema)
+> • Prurigo nodularis
+> • Psoriasis (excluding widespread plaque psoriasis)
+> • Lichen simplex chronicus (neurodermatitis) and lichen planus
+> • Seborrhoeic dermatitis
+> • Irritant or allergic contact dermatitis
+
+Source: [Betnovate — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/b/Betnovatelot.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 210110; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-betamethasone-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -160,6 +179,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Four further valid licences are not listed (Betnovate lotion 0.1%, Diprosone OV ointment, and two additional Diprosone products)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-24 | "marketed in New Zealand as topical products" → mainly topical; an injection is also listed | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: betamethasone dipropionate prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5137f94e-6818-440b-a33e-228aa27de61d) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Betnovate added as a quotation | Added a sourced section | [Betnovate — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/b/Betnovatelot.pdf) |
 
 <!-- review:end log -->
 

@@ -150,6 +150,18 @@ Source: [DailyMed: Prograf (tacrolimus) prescribing information, Astellas Pharma
 
 <!-- review:end nz-pk-20261224-tacrolimus-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-tacrolimus-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Tacrolimus Sandoz, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Primary immunosuppression in liver, kidney, pancreas, kidney-pancreas, lung or heart allograft recipients and rescue use in liver, kidney or other solid organ (heart, lung, pancreas or kidney- pancreas) transplantation, that has either failed conventional immunosuppressive agents, or where such agents are producing intolerable side effects.
+
+Source: [Tacrolimus Sandoz — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/t/tacrolimussandozcap.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2431238; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-tacrolimus-1 -->
+
 ## Safety Considerations
 
 **Contraindication signals from the knowledge graph** (these are not label text and need confirmation against the package insert). The graph links tacrolimus with:
@@ -208,6 +220,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism-of-action data for tacrolimus is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Envarsus Xr (tacrolimus) prescribing information, Veloxis Pharmaceuticals, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de2315b0-6344-43ac-9aea-3e3b68d828e7) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Prograf (tacrolimus) prescribing information, Astellas Pharma US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7f667de1-9dfa-4bd6-8ba0-15ee2d78873b) |
 | 2026-12-24 | Registered trials for the predicted indications listed (2 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Tacrolimus Sandoz added as a quotation | Added a sourced section | [Tacrolimus Sandoz — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/t/tacrolimussandozcap.pdf) |
 
 <!-- review:end log -->
 

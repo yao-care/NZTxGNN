@@ -102,6 +102,19 @@ Source: [DailyMed: pioglitazone prescribing information, NuCare Pharmaceuticals,
 
 <!-- review:end nz-pk-20261224-pioglitazone-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-pioglitazone-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Vexazone, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Vexazone is indicated for the treatment of type 2 diabetes mellitus inadequately controlled by diet.
+> Vexazone is effective as a single agent and may also be used in combination with sulfonylureas, metformin or insulin when diet plus the single agent does not result in adequate glycaemic control.
+
+Source: [Vexazone — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/v/Vexazonetab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2479435; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-pioglitazone-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (from knowledge graph, not label text)**: kidney disease, liver disease, gallbladder disease, congestive heart failure, adrenocortical insufficiency / Addison disease, thymus gland disease, infectious disease, pyoureter, and multiple pituitary hormone deficiency and hypogonadotropic hypogonadism-related conditions (including Kallmann syndrome and Sheehan syndrome).
@@ -148,6 +161,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "and pioglitazone is marketed in New Zealand with 3 valid licences of 3" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Actos (pioglitazone) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d2ddc491-88a9-4063-9150-443b4fa4330c) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: pioglitazone prescribing information, NuCare Pharmaceuticals,Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a4751cb4-0700-dd22-e053-2995a90adfdb) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Vexazone added as a quotation | Added a sourced section | [Vexazone — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/v/Vexazonetab.pdf) |
 
 <!-- review:end log -->
 

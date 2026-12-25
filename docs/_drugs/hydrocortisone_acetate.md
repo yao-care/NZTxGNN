@@ -133,6 +133,18 @@ Source: [DailyMed: Khindivi (hydrocortisone) prescribing information, Eton Pharm
 
 <!-- review:end nz-pk-20261224-hydrocortisone_acetate-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-hydrocortisone_acetate-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Colifoam, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Topical treatment of inflammation occurring in the rectal mucosa, e.g. ulcerative colitis, proctosigmoiditis and granular proctitis.
+
+Source: [Colifoam — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/colifoamfoam.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2611120; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-hydrocortisone_acetate-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -177,6 +189,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-24 | Premise "the local product is a rectal foam" removed | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Khindivi (hydrocortisone) prescribing information, Eton Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1ef80500-8386-40ee-b608-516cd687b376) |
 | 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Colifoam added as a quotation | Added a sourced section | [Colifoam — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/colifoamfoam.pdf) |
 
 <!-- review:end log -->
 

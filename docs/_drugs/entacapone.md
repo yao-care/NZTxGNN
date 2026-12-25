@@ -118,6 +118,18 @@ Source: [DailyMed: entacapone prescribing information, Rising Pharma Holdings, I
 
 <!-- review:end nz-pk-20261224-entacapone-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-entacapone-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Entacapone Viatris, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Entacapone Viatris is indicated as an adjunct to standard preparations of levodopa/benserazide or levodopa/carbidopa for use in patients with Parkinson's disease and end-of-dose motor fluctuations, who cannot be stabilized on those combinations.
+
+Source: [Entacapone Viatris — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/e/EntacaponeViatrisTab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2685299; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-entacapone-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available in the data compiled for this report. Please refer to the package insert for safety information.
@@ -163,6 +175,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "the cancelled licence status and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: entacapone prescribing information, Rising Pharma Holdings, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ee02a04a-4b42-4cfa-8d9d-b1459c0ee9fd) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: entacapone prescribing information, Rising Pharma Holdings, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ee02a04a-4b42-4cfa-8d9d-b1459c0ee9fd) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Entacapone Viatris added as a quotation | Added a sourced section | [Entacapone Viatris — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/e/EntacaponeViatrisTab.pdf) |
 
 <!-- review:end log -->
 

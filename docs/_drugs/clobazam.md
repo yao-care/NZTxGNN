@@ -100,6 +100,18 @@ Source: [DailyMed: clobazam prescribing information, Lupin Pharmaceuticals, Inc.
 
 <!-- review:end nz-pk-20261224-clobazam-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-clobazam-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Frisium, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Adjunctive therapy in partial or generalised epilepsy and monotherapy in certain forms of epilepsy such as Lennox-Gastaut and catamenial epilepsy.
+
+Source: [Frisium — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/f/Frisiumtab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 538620; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-clobazam-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions** (100 interactions recorded; examples below):
@@ -133,6 +145,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Onfi (clobazam) prescribing information, Lundbeck Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de03bd69-2dca-459c-93b4-541fd3e9571c) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism and Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: clobazam prescribing information, Lupin Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d9e03a2a-3fea-4c98-ab71-415e6ebda3e0) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Frisium added as a quotation | Added a sourced section | [Frisium — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/f/Frisiumtab.pdf) |
 
 <!-- review:end log -->
 

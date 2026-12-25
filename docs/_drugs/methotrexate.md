@@ -161,6 +161,19 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-lsmpc-20261225-methotrexate-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Methotrexate Ebewe, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Antineoplastic chemotherapy
+> Methotrexate has a broad spectrum of antineoplastic activity. It is indicated for the treatment of breast cancer and the palliation of acute and subacute lymphocytic leukaemia (greatest effect has been observed in palliation of acute lymphoblastic (stem-cell) leukaemias). Methotrexate is now most commonly used for the maintenance of medicine induced remissions.
+
+Source: [Methotrexate Ebewe — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/m/MethotrexateEbeweinj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2215675; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-methotrexate-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -238,6 +251,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-24 | Caption of the earlier table ("Main licences") removed | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Otrexup (methotrexate) prescribing information, Antares Pharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9ab8ce16-f7de-41d4-a4c8-1c742621b6d5) |
 | 2026-12-24 | Registered trials for the predicted indications listed (12 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Methotrexate Ebewe added as a quotation | Added a sourced section | [Methotrexate Ebewe — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/m/MethotrexateEbeweinj.pdf) |
 
 <!-- review:end log -->
 

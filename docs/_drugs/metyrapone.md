@@ -112,6 +112,18 @@ Source: [DailyMed: Metopirone (metyrapone) prescribing information, ESTEVE PHARM
 
 <!-- review:end nz-pk-20261224-metyrapone-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-metyrapone-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Metopirone, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> METOPIRONE is a diagnostic drug for testing the function of the anterior pituitary-adrenal axis. It can also be used for therapeutic purposes.
+
+Source: [Metopirone — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/m/metopironecap.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 388130; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-metyrapone-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (from the knowledge graph, not label text)**: Metyrapone is linked to contraindications in adrenal insufficiency conditions, including Addison disease, chronic primary adrenal insufficiency, adrenal insufficiency, adrenocortical insufficiency, congenital adrenal hyperplasia, familial glucocorticoid deficiency, X-linked adrenal hypoplasia congenita, familial adrenal hypoplasia with absent pituitary luteinizing hormone, and inherited isolated adrenal insufficiency due to partial CYP11A1 deficiency.
@@ -154,6 +166,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "he drug is marketed in New Zealand (1 valid licence of 1), and t" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Metopirone (metyrapone) prescribing information, ESTEVE PHARMACEUTICALS, S.A.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4046b167-7a46-8f4a-e063-6394a90a147f) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Elimination, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Metopirone (metyrapone) prescribing information, ESTEVE PHARMACEUTICALS, S.A.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4046b167-7a46-8f4a-e063-6394a90a147f) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Metopirone added as a quotation | Added a sourced section | [Metopirone — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/m/metopironecap.pdf) |
 
 <!-- review:end log -->
 

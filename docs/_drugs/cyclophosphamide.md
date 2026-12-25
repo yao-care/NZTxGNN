@@ -89,6 +89,18 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-cyclophosphamide-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Endoxan, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> The proper use of cyclophosphamide requires accurate diagnosis, careful assessment of the anatomic extent of the disease, knowledge of the type and effects of any previous therapy, and continued evaluation of the patient's general and haematologic status. It is essential that adequate clinical and laboratory facilities be available for proper monitoring of patients during treatment with cyclophosphamide.
+
+Source: [Endoxan — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/e/Endoxaninj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2034212; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-cyclophosphamide-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -149,6 +161,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Six valid licences are recorded for single-ingredient cyclophosphamide products" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Frindovyx (cyclophosphamide) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5ad8ea65-4c98-487a-9c8d-df778765ec5e) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: cyclophosphamide prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b75d72ab-861c-4463-884b-d499d306bbd2) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Endoxan added as a quotation | Added a sourced section | [Endoxan — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/e/Endoxaninj.pdf) |
 
 <!-- review:end log -->
 

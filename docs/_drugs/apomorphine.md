@@ -99,6 +99,18 @@ Source: [DailyMed: Onapgo (apomorphine hydrochloride) prescribing information, M
 
 <!-- review:end nz-pk-20261224-apomorphine-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-apomorphine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Movapo, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> MOVAPO Injection is indicated to reduce the number and severity of ‘off’ phases in patients with Parkinson’s disease severely disabled by motor fluctuations refractory to conventional therapy. Initiation of therapy with MOVAPO Injection should be undertaken in a specialist unit in a hospital setting. Conventional therapy should be continued during ‘on’ phases.
+
+Source: [Movapo — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/m/movapoinj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2498723; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-apomorphine-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -125,6 +137,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Onapgo (apomorphine hydrochloride) prescribing information, MDD US Operations, LLC, a subsidiary of Supernus Pharmaceuticals, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f3552b6e-5ae7-4993-aa1a-e399c4a7080a) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Onapgo (apomorphine hydrochloride) prescribing information, MDD US Operations, LLC, a subsidiary of Supernus Pharmaceuticals, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f3552b6e-5ae7-4993-aa1a-e399c4a7080a) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Movapo added as a quotation | Added a sourced section | [Movapo — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/m/movapoinj.pdf) |
 
 <!-- review:end log -->
 

@@ -109,6 +109,19 @@ Source: [DailyMed: Rinvoq (upadacitinib) prescribing information, AbbVie Inc.](h
 
 <!-- review:end nz-pk-20261224-upadacitinib-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-upadacitinib-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Rinvoq, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Rheumatoid Arthritis
+> Rinvoq is indicated for the treatment of adults with moderately to severely active rheumatoid arthritis.
+
+Source: [Rinvoq — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/r/rinvoqtab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2619415; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-upadacitinib-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: An interaction screen returned 100 interacting drugs in total; the 20 below were reviewed, and 12 of those 20 are rated Major.
@@ -149,6 +162,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Clarification of the regulatory position, given that all three Rinvoq authorizations in New Zealand are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Rinvoq (upadacitinib) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2966aec7-2ef0-923c-d8ff-fe1a957bf095) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Rinvoq (upadacitinib) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2966aec7-2ef0-923c-d8ff-fe1a957bf095) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Rinvoq added as a quotation | Added a sourced section | [Rinvoq — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/r/rinvoqtab.pdf) |
 
 <!-- review:end log -->
 

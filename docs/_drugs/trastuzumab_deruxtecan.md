@@ -81,6 +81,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-trastuzumab_deruxtecan-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for ENHERTU, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Breast Cancer
+> HER2-positive Breast Cancer
+> ENHERTU in combination with pertuzumab is indicated for the first-line treatment of adult patients with unresectable or metastatic HER2-positive breast cancer.
+
+Source: [ENHERTU — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/e/Enhertuinf.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2678276; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-trastuzumab_deruxtecan-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -147,6 +161,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Enhertu (fam-trastuzumab deruxtecan-nxki) prescribing information, Daiichi Sankyo Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7e67e73e-ddf4-4e4d-8b50-09d7514910b6) |
 | 2026-12-24 | Pharmacokinetics section added (Distribution, Elimination, Metabolism), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Enhertu (fam-trastuzumab deruxtecan-nxki) prescribing information, Daiichi Sankyo Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7e67e73e-ddf4-4e4d-8b50-09d7514910b6) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for ENHERTU added as a quotation | Added a sourced section | [ENHERTU — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/e/Enhertuinf.pdf) |
 
 <!-- review:end log -->
 

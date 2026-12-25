@@ -81,6 +81,18 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-tretinoin-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Vesanoid, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Vesanoid should be used for induction of remission in acute promyelocytic leukaemia (APL; FAB classification AML-M3). Previously untreated patients as well as patients who relapse after or are refractory to standard chemotherapy (anthracycline and cytosine arabinoside or equivalent therapies) may be treated with tretinoin. Following complete remission, consolidation full-dose chemotherapy should be employed. The addition of chemotherapy to tretinoin improves the chance of longer survival as this combination reduces the risk of relapse as compared to chemotherapy alone.
+
+Source: [Vesanoid — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/v/Vesanoidcap.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 235229; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-tretinoin-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -141,6 +153,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: tretinoin prescribing information, Par Health USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9c4ae9d9-c2a0-4995-a27a-e3f0f0284db9) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: tretinoin prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b22d5a07-623a-4645-b87d-a151b86da8d5) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Vesanoid added as a quotation | Added a sourced section | [Vesanoid — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/v/Vesanoidcap.pdf) |
 
 <!-- review:end log -->
 

@@ -136,6 +136,19 @@ Source: [DailyMed: entecavir prescribing information, Amneal Pharmaceuticals LLC
 
 <!-- review:end nz-pk-20261224-entecavir-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-entecavir-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Entecavir Sandoz, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Entecavir Sandoz is indicated for the treatment of chronic hepatitis B virus (HBV) infection in adults 16 years or older with evidence of active liver inflammation.
+> This indication is based on histologic, virologic, biochemical and serological responses in nucleoside-treatment naive and lamivudine-resistant adult patients with HBeAg-positive or HBeAg-negative chronic HBV infection with compensated liver disease.
+
+Source: [Entecavir Sandoz — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/e/entecavirsandoztab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2549301; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-entecavir-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions:** 44 interactions are recorded, and the ones listed below are all rated Moderate.
@@ -171,6 +184,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Baraclude (entecavir) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=046e61c9-9298-4b2e-b76e-b26b81fecd20) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism and Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: entecavir prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=007a6ad8-4d23-4543-ae48-c651cac7dd7b) |
 | 2026-12-24 | Registered trials for the predicted indications listed (12 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Entecavir Sandoz added as a quotation | Added a sourced section | [Entecavir Sandoz — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/e/entecavirsandoztab.pdf) |
 
 <!-- review:end log -->
 

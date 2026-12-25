@@ -109,6 +109,18 @@ Source: [DailyMed: rivastigmine tartrate prescribing information, Major Pharmace
 
 <!-- review:end nz-pk-20261224-rivastigmine-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-rivastigmine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Rivastigmine Patch BNM 5, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Treatment of patients with mild to moderately severe dementia of the Alzheimer’s type (also termed probable Alzheimer’s disease or Alzheimer’s disease)
+
+Source: [Rivastigmine Patch BNM 5 — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/r/rivastigminepatchBNM.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2611570; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-rivastigmine-1 -->
+
 ## Safety Considerations
 
 - **Contraindication signals (knowledge graph, not label text)**: The knowledge graph links rivastigmine to the following conditions as contraindications:
@@ -156,6 +168,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "since the existing licences are for patches and are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: rivastigmine tartrate prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=52781229-ee82-43f9-a113-4419a611978d) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: rivastigmine tartrate prescribing information, Major Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=39aadc39-0f4f-44f7-88de-83a0ea2ac332) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Rivastigmine Patch BNM 5 added as a quotation | Added a sourced section | [Rivastigmine Patch BNM 5 — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/r/rivastigminepatchBNM.pdf) |
 
 <!-- review:end log -->
 

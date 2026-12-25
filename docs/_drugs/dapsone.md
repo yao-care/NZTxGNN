@@ -149,6 +149,18 @@ Source: [DailyMed: dapsone prescribing information, Viona Pharmaceuticals Inc](h
 
 <!-- review:end nz-pk-20261224-dapsone-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-dapsone-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Dapsomed, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Dermatitis herpetiformis. Leprosy. Actinomycotic mycetoma.
+
+Source: [Dapsomed — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/d/Dapsomedtab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2734621; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-dapsone-1 -->
+
 ## Safety Considerations
 
 - **Disease-based cautions (from the knowledge graph, not label text)**: Dapsone is linked to contraindications in liver disease, gallbladder disease, anemia (including macrocytic anemia), G6PD deficiency, glycogen storage disease, cystinuria, galactosemia, pyruvate dehydrogenase E3 deficiency, and methemoglobinemia due to methemoglobin reductase deficiency.
@@ -198,6 +210,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: dapsone prescribing information, Proficient Rx LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=347c753b-8daa-40f8-9391-0339c9d6679c) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: dapsone prescribing information, Viona Pharmaceuticals Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=30867c69-cf3c-4360-8e56-db96e0b0c3ab) |
 | 2026-12-24 | Registered trials for the predicted indications listed (8 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Dapsomed added as a quotation | Added a sourced section | [Dapsomed — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/d/Dapsomedtab.pdf) |
 
 <!-- review:end log -->
 

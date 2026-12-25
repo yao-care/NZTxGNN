@@ -101,6 +101,18 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-lsmpc-20261225-bumetanide-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Burinex, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Burinex® is indicated for the treatment of oedema, particularly that associated with congestive heart failure, hepatic and renal diseases including the nephrotic syndrome and acute pulmonary oedema.
+
+Source: [Burinex — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/b/burinextab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 210323; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-bumetanide-1 -->
+
 ## Safety Considerations
 
 - **Conditions listed as contraindications in the data compiled for this report:** liver disease, gallbladder disease, thrombocytopenia, potassium deficiency, diabetes mellitus, diabetic ketoacidosis, hyperuricaemia, hepatic coma, hepatic encephalopathy, anuria, hypercalcaemia, nephrocalcinosis, phosphorus metabolism disease, hearing disorder and auditory system disease. These do not come from label text, so confirm them against the package insert.
@@ -134,11 +146,12 @@ Please refer to the package insert for the full warnings and contraindications.
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Enbumyst (bumetanide) prescribing information, Corstasis USA LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d6f752c5-d2bd-4f77-9611-ca2110066d1f) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Burinex added as a quotation | Added a sourced section | [Burinex — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/b/burinextab.pdf) |
 
 <!-- review:end log -->
 

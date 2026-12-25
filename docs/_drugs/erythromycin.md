@@ -84,6 +84,19 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-erythromycin-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Erythrocin - IV, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Oral erythromycin is not considered to be the antibiotic of choice in severely ill patients.
+> Erythrocin IV (sterile erythromycin lactobionate) is indicated in the treatment of infections caused by susceptible strains of the designated organisms in the diseases listed below when oral administration is not possible or when the severity of the infection requires immediate high serum levels of erythromycin.
+
+Source: [Erythrocin - IV — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/e/ErythrocinIVinj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2270234; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-erythromycin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction database. Examples include major-level interactions with **clarithromycin** and **loperamide**. Moderate-level interactions include famotidine, hydrocortisone, dexamethasone, pioglitazone, aprepitant, cimetidine and chlorpropamide.
@@ -120,6 +133,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ery-Tab (erythromycin) prescribing information, Arbor Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fda44eb6-7901-4b80-ba0b-216f6cacf3fd) |
 | 2026-11-24 | "The only New Zealand product is an intravenous injection" → "The New Zealand Pharmac Schedule items are all intravenous injections" | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Erythrocin - IV added as a quotation | Added a sourced section | [Erythrocin - IV — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/e/ErythrocinIVinj.pdf) |
 
 <!-- review:end log -->
 

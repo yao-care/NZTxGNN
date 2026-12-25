@@ -100,6 +100,19 @@ Source: [DailyMed: minocycline hydrochloride prescribing information, Aurobindo 
 
 <!-- review:end nz-pk-20261224-minocycline-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-minocycline-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Mino tabs, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> In the treatment of a variety of infections due to susceptible gram-positive and gram-negative organisms. These infections include:
+> Respiratory tract infections: Laryngotracheitis, tracheobronchitis, bronchitis, bronchiolitis, bronchiectasis, bronchopneumonia, pneumonia (single lobe and multilobe), lung abscess.
+
+Source: [Mino tabs — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/m/Minotabtab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 472212; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-minocycline-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (not taken from package insert text): kidney disease, liver disease, gallbladder disease, *Clostridium difficile* colitis, perinatal necrotizing enterocolitis, pseudotumor cerebri, intracranial hypertension, pyoureter and dyskinesia of the oesophagus.
@@ -134,6 +147,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL1200881 (minocycline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200881) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: minocycline hydrochloride prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e7b88a48-12b3-461d-b356-0d7ae4e8fd44) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Mino tabs added as a quotation | Added a sourced section | [Mino tabs — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/m/Minotabtab.pdf) |
 
 <!-- review:end log -->
 

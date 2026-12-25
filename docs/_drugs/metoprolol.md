@@ -140,6 +140,19 @@ Source: [DailyMed: metoprolol succinate prescribing information, Proficient Rx L
 
 <!-- review:end nz-pk-20261224-metoprolol-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-metoprolol-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Slow Lopresor, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> All forms
+> Disturbances of cardiac rhythm, including supraventricular and ventricular arrhythmias.
+
+Source: [Slow Lopresor — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/l/lopresortab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2108682; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-metoprolol-1 -->
+
 ## Safety Considerations
 
 - **Relations recorded in the knowledge graph as contraindications** (not label text): anxiety disorder, pancreatitis, liver disease, gallbladder disease, systemic lupus erythematosus, psoriasis, diabetes mellitus, diabetic ketoacidosis, hypotensive disorder, gout, hepatic encephalopathy, anuria, myasthenia gravis and phaeochromocytoma, among others.
@@ -172,6 +185,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lopressor (metoprolol tartrate) prescribing information, Validus Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0283bc9d-6998-493a-824a-d4c85f704111) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: metoprolol succinate prescribing information, Proficient Rx LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1806dadd-9ebb-46ee-9b86-f153e6db3b48) |
 | 2026-12-24 | Registered trials for the predicted indications listed (3 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Slow Lopresor added as a quotation | Added a sourced section | [Slow Lopresor — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/l/lopresortab.pdf) |
 
 <!-- review:end log -->
 

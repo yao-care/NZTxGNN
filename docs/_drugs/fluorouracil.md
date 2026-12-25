@@ -112,6 +112,19 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-lsmpc-20261225-fluorouracil-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Efudix, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> EFUDIX is used for the topical treatment of superficial pre-malignant and malignant skin lesions;
+> keratoses including senile, actinic and arsenical forms; keratoa canthoma; Bowen’s disease; superficial basal-cell carcinoma.
+
+Source: [Efudix — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/e/Efudixcr.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 253065; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-fluorouracil-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -180,6 +193,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "the drug is marketed in New Zealand (5 of 5 licences valid), and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Favlyxa (fluorouracil) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1daf714b-704c-4bcc-b6e0-6f0eb2bfe66b) |
 | 2026-12-24 | Pharmacokinetics section added (Distribution, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: fluorouracil prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=beb8c6c5-4b6e-4770-b6d4-718e33c7a2ff) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Efudix added as a quotation | Added a sourced section | [Efudix — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/e/Efudixcr.pdf) |
 
 <!-- review:end log -->
 

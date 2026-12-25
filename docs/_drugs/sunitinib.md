@@ -115,6 +115,19 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-sunitinib-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Sunitinib (Rex), as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Sunitinib is indicated for the treatment of advanced renal cell carcinoma.
+> Sunitinib is indicated for the treatment of gastrointestinal stromal tumour (GIST) after failure of imatinib mesilate treatment due to resistance or intolerance.
+
+Source: [Sunitinib (Rex) — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/s/SunitinibcapRex.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2675463; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-sunitinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -193,6 +206,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sutent (sunitinib malate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=43a4d7f8-48ae-4a63-9108-2fa8e3ea9d9c) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: sunitinib malate prescribing information, Novugen Pharma (USA) LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=04d34bce-1296-d2b9-e063-6394a90a7018) |
 | 2026-12-24 | Registered trials for the predicted indications listed (2 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Sunitinib (Rex) added as a quotation | Added a sourced section | [Sunitinib (Rex) — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/s/SunitinibcapRex.pdf) |
 
 <!-- review:end log -->
 

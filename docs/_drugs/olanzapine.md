@@ -145,6 +145,19 @@ Source: [DailyMed: Zyprexa Relprevv (olanzapine pamoate) prescribing information
 
 <!-- review:end nz-pk-20261224-olanzapine-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-olanzapine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Zyprexa Relprevv, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> ZYPREXA RELPREVV is a long-acting injectable formulation of olanzapine indicated for acute and maintenance treatment of schizophrenia in adults.
+> The effectiveness of ZYPREXA RELPREVV is consistent with the established effectiveness of orally administered olanzapine for acute or maintenance treatment of schizophrenia.
+
+Source: [Zyprexa Relprevv — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/z/zyprexarelprevvinj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2337339; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-olanzapine-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (from the knowledge graph, not label text):** The graph links olanzapine to a wide range of conditions where caution or avoidance may apply, including:
@@ -198,6 +211,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "where all 11 licences are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Weltruza (olanzapine) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a23e99c7-fb76-46d2-95af-e03d5a4d1f2c) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Zyprexa Relprevv (olanzapine pamoate) prescribing information, H2-Pharma LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=11544cba-64a9-49cb-8d74-da228053b252) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Zyprexa Relprevv added as a quotation | Added a sourced section | [Zyprexa Relprevv — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/z/zyprexarelprevvinj.pdf) |
 
 <!-- review:end log -->
 

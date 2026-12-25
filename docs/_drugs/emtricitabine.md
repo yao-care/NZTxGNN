@@ -111,6 +111,19 @@ Source: [DailyMed: emtricitabine prescribing information, Aurobindo Pharma Limit
 
 <!-- review:end nz-pk-20261224-emtricitabine-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-emtricitabine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Emtriva, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> EMTRIVA is indicated for the treatment of HIV in combination with other antiretroviral agents in adults and paediatric patients 12 years of age and older, weighing more than 33 kg.
+> Evidence to support this claim is based on surrogate markers (plasma HIV RNA and CD4 count) in antiretroviral naïve individuals and in antiretroviral experienced individuals with virological suppression (see section 5.1 Pharmacodynamic properties, Clinical trials).
+
+Source: [Emtriva — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/e/Emtrivacap.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2250063; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-emtricitabine-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related associations (from a knowledge graph, not label text)**: The knowledge graph links emtricitabine to a number of conditions, including liver failure, liver disease, kidney disease, chronic hepatitis B and C virus infection, lactic acidosis, Fanconi renotubular syndrome, hypophosphatemia, osteomalacia, rickets, fatty liver disease and non-alcoholic steatohepatitis, long QT syndrome, torsades de pointes, epilepsy, and several psychiatric disorders. These are not confirmed label contraindications and should be verified against the official product information.
@@ -143,6 +156,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Emtriva (emtricitabine) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d6599395-3944-44f9-97f2-e0424c6b6a1f) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: emtricitabine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cdfb7868-3eba-46e1-a286-ca40760fd98d) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Emtriva added as a quotation | Added a sourced section | [Emtriva — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/e/Emtrivacap.pdf) |
 
 <!-- review:end log -->
 

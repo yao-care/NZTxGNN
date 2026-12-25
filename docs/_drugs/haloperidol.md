@@ -110,6 +110,18 @@ Source: [DailyMed: haloperidol decanoate prescribing information, Meitheal Pharm
 
 <!-- review:end nz-pk-20261224-haloperidol-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-haloperidol-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Haldol, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> HALDOL is indicated for the maintenance therapy of psychoses in adults, particularly for patients requiring prolonged parenteral neuroleptic therapy.
+
+Source: [Haldol — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/h/Haldolinj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 714615; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-haloperidol-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions are recorded. Major-level examples include bupropion, morphine, clarithromycin and dolasetron. Moderate-level examples include famotidine, epinephrine, hydrocortisone, amphotericin B, atropine, loperamide and aprepitant.
@@ -147,6 +159,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Confirmation of local product availability, since the drug is marketed in New Zealand with 6 valid licences out of 6" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: haloperidol decanoate prescribing information, BluePoint Laboratories](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3d011250-a517-4c27-8ce3-d59d441ea61c) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: haloperidol decanoate prescribing information, Meitheal Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=14f40303-9604-4a30-8e86-8abaeb177ce1) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Haldol added as a quotation | Added a sourced section | [Haldol — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/h/Haldolinj.pdf) |
 
 <!-- review:end log -->
 

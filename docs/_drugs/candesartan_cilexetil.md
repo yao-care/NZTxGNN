@@ -109,6 +109,19 @@ Source: [DailyMed: candesartan cilexetil prescribing information, Mylan Pharmace
 
 <!-- review:end nz-pk-20261224-candesartan_cilexetil-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-candesartan_cilexetil-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Candestar, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> • Hypertension
+> • Treatment of patients with heart failure and left ventricular systolic dysfunction. Treatment with candesartan cilexetil reduces mortality, reduces hospitalisation due to heart failure, and improves symptoms.
+
+Source: [Candestar — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/candestartab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2380404; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-candesartan_cilexetil-1 -->
+
 ## Safety Considerations
 
 - **Disease-level cautions (not from label text):** Relationships recorded for this drug suggest caution in conditions such as impaired renal function, renal artery obstruction, anuria, hypotensive disorder, potassium deficiency, diabetes mellitus, gout, liver disease, hepatic encephalopathy, pancreatitis, gallbladder disease, systemic lupus erythematosus, hyperparathyroidism and hypercalcemia. These must be verified against the official package insert.
@@ -138,6 +151,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report, but t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Atacand (candesartan cilexetil) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=94a59260-d2b6-464a-b5b9-bbc599e57e10) |
 | 2026-12-24 | Pharmacokinetics section added (Distribution, Metabolism and Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: candesartan cilexetil prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=904b357e-97bf-475e-90a5-f0449f2a428e) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Candestar added as a quotation | Added a sourced section | [Candestar — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/candestartab.pdf) |
 
 <!-- review:end log -->
 

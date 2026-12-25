@@ -107,6 +107,19 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 ---
 
+<!-- review:begin nz-lsmpc-20261225-orphenadrine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Norflex, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> For the relief of stiffness and pain resulting from skeletal muscle spasm in sprains and strains, local muscle injury, prolapsed intervertebral disc, lumbago, fibrositis, non-articular rheumatism, acute torticollis, surgery, fractures, anxiety and tension.
+> Orphenadrine citrate has also been shown to be effective for treatment of tension headache and persistent hiccoughs.
+
+Source: [Norflex — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/n/Norflextabinj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2645564; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-orphenadrine-1 -->
+
 ## Safety Considerations
 
 - **Contraindications flagged in the knowledge graph** (not taken from label text): hypertension, liver failure and liver disease, kidney disease and impaired renal function, epilepsy, insomnia, glaucoma, benign prostatic hyperplasia and bladder neck obstruction, peptic ulcer disease, pyloric stenosis, achalasia and megaesophagus, myasthenia gravis and other neuromuscular junction disease, heart conduction disease, sudden cardiac arrest, thrombocytopenia, anaemia, hemophilia, gout, gallbladder disease, pyoureter, substance abuse/dependence, and paracetamol poisoning.
@@ -153,6 +166,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-10-31 | Removed: "Orphenadrine's only New Zealand licence has been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "A decision on whether the cancelled New Zealand licence matters for the intended use, since no current product is marketed" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: orphenadrine citrate prescribing information, Actavis Pharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=aec8ad3a-f717-4e74-b7b9-19debdaad79a) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Norflex added as a quotation | Added a sourced section | [Norflex — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/n/Norflextabinj.pdf) |
 
 <!-- review:end log -->
 

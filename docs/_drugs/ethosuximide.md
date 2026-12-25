@@ -75,6 +75,18 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-ethosuximide-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Zarontin, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> ZARONTIN is indicated for the control of petit mal epilepsy.
+
+Source: [Zarontin — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/z/Zarontinsyrcap.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2106019; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-ethosuximide-1 -->
+
 ## Safety Considerations
 
 - **Disease associations flagged in the knowledge graph (not label text)**: the TxGNN knowledge graph links ethosuximide to contraindication or caution signals in the following conditions:
@@ -123,6 +135,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "since both New Zealand licences are cancelled and the route compatibility for the new indication has not been assessed" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zarontin (ethosuximide) prescribing information, Parke-Davis Div of Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0e008f33-70a1-4bc6-b3a0-d45214418ab6) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Zarontin added as a quotation | Added a sourced section | [Zarontin — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/z/Zarontinsyrcap.pdf) |
 
 <!-- review:end log -->
 

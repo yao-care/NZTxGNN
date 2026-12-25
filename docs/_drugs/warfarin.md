@@ -154,6 +154,19 @@ Source: [DailyMed: warfarin sodium prescribing information, Proficient Rx LP](ht
 
 <!-- review:end nz-pk-20261224-warfarin-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-warfarin-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Marevan, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Coronary occlusion; deep vein thrombosis; pulmonary embolism; peripheral vascular thromboembolic states; mesenteric and retinal thromboembolism.
+> In emergencies, such as the conditions listed above, anticoagulant therapy should be initiated with heparin and MAREVAN together. Where there is less urgency, as in patients disposed to or at special risk of thromboembolism, anticoagulant therapy may be initiated with MAREVAN alone. Appropriate indications include predisposition to thromboembolism following surgery and chronic embolic pulmonary hypertensive disease.
+
+Source: [Marevan — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/m/Marevantab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 210587; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-warfarin-1 -->
+
 ## Safety Considerations
 
 The package insert warnings and contraindications could not be retrieved, so please refer to the package insert for safety information.
@@ -200,6 +213,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Jantoven (warfarin sodium) prescribing information, Upsher-Smith Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: warfarin sodium prescribing information, Proficient Rx LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=388bfa49-f4f7-412a-80ff-d09442489e2b) |
 | 2026-12-24 | Registered trials for the predicted indications listed (3 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Marevan added as a quotation | Added a sourced section | [Marevan — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/m/Marevantab.pdf) |
 
 <!-- review:end log -->
 

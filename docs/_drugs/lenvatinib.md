@@ -102,6 +102,19 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-lenvatinib-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Lenvima, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Endometrial carcinoma (EC)
+> LENVIMA, in combination with pembrolizumab, is indicated for the treatment of patients with advanced endometrial carcinoma who have disease progression following prior systemic therapy in any setting and are not candidates for curative surgery or radiation.
+
+Source: [Lenvima — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/l/lenvimacap.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2607158; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-lenvatinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -144,6 +157,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism of action data were not available in the data compiled for this report, so this description reflects the drug's generally known targets" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Lenvima (lenvatinib) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f4bedd21-efde-44c6-9d9c-b48b78d7ed1e) |
 | 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Lenvima added as a quotation | Added a sourced section | [Lenvima — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/l/lenvimacap.pdf) |
 
 <!-- review:end log -->
 

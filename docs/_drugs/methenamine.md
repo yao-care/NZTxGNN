@@ -101,6 +101,18 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-methenamine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Hiprex, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Methenamine hippurate tablets are indicated for prophylaxis or suppression of bacteriuria associated with recurrent infection of the urinary tract.
+
+Source: [Hiprex — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/h/hiprextab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 209538; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-methenamine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 14 interactions were identified. The main ones are:
@@ -140,6 +152,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "why both New Zealand licences were cancelled and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1201104 (methenamine hippurate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201104) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Hiprex added as a quotation | Added a sourced section | [Hiprex — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/h/hiprextab.pdf) |
 
 <!-- review:end log -->
 

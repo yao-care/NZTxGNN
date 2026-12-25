@@ -109,6 +109,18 @@ Source: [DailyMed: theophylline prescribing information, Amneal Pharmaceuticals 
 
 <!-- review:end nz-pk-20261224-theophylline-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-theophylline-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Nuelin-SR, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> NUELIN-SR tablets are indicated for the relief and prophylaxis of reversible bronchospasm associated with asthma, chronic bronchitis and emphysema.
+
+Source: [Nuelin-SR — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/n/NuelinSRtab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 255149; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-theophylline-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-type relations recorded in the knowledge graph** (not label text): hypertension, liver failure and liver disease, epilepsy, anxiety and other mental disorders (including psychotic disorders), porphyria, kidney disease, hypothyroidism, peptic ulcer disease, open-angle glaucoma, diabetes mellitus and diabetic ketoacidosis, benign prostatic hyperplasia, thrombocytopenia, neutropenia and agranulocytosis, and others.
@@ -137,6 +149,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Theo-24 (theophylline anhydrous) prescribing information, ENDO USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7a108fa0-c230-475f-be93-6f864b98a410) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: theophylline prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Nuelin-SR added as a quotation | Added a sourced section | [Nuelin-SR — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/n/NuelinSRtab.pdf) |
 
 <!-- review:end log -->
 

@@ -96,6 +96,18 @@ Source: [DailyMed: temazepam prescribing information, REMEDYREPACK INC.](https:/
 
 <!-- review:end nz-pk-20261224-temazepam-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-temazepam-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Normison, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> NORMISON is indicated for use as a hypnotic or night-time sedative. As a hypnotic, NORMISON is indicated for severe or disabling insomnia characterised by difficulty in falling asleep, frequent nocturnal awakenings and/or early morning awakening.
+
+Source: [Normison — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/n/Normisontab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2184877; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-temazepam-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (these come from drug-disease relationship data, not package insert text): anxiety disorder, neurotic disorder, dysthymic disorder, kidney disease, liver disease, gallbladder disease, pyoureter, obstructive sleep apnoea syndrome, sleep apnoea syndrome, congenital central hypoventilation syndrome, Haddad syndrome, amnestic disorder, retrograde amnesia, substance-related disorder, and substance abuse/dependence.
@@ -115,6 +127,7 @@ Below is the review log for this page: statements checked against official Pharm
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: temazepam prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=85919240-0bac-4ed9-97aa-f1aa29be7ffa) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Normison added as a quotation | Added a sourced section | [Normison — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/n/Normisontab.pdf) |
 
 <!-- review:end log -->
 

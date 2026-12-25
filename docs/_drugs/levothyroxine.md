@@ -98,6 +98,18 @@ Others include Eltroxin and Mercury Pharma products in 50 mcg and 100 mcg streng
 
 <!-- review:end nz-lic-20261106-levothyroxine-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-levothyroxine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Eltroxin, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Levothyroxine is indicated for the treatment of hypothyroidism.
+
+Source: [Eltroxin — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/e/EltroxintabNEW.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 250287; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-levothyroxine-1 -->
+
 ## Safety Considerations
 
 - **Contraindication relations in the knowledge graph** (not label text): hypertension, pituitary hormone deficiencies and hypopituitarism, hypogonadotropic hypogonadism (including Kallmann syndrome), osteoporosis (including postmenopausal), diabetes mellitus and diabetic ketoacidosis, coronary artery disease, myocardial infarction, and thymus gland disease.
@@ -128,6 +140,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "Showing 5 of 9 valid single-ingredient authorizations" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Thyquidity (levothyroxine sodium) prescribing information, Oliva Therapeutics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0c839877-50e4-455f-9b6c-462efb09cb96) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Eltroxin added as a quotation | Added a sourced section | [Eltroxin — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/e/EltroxintabNEW.pdf) |
 
 <!-- review:end log -->
 

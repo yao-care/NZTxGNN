@@ -138,6 +138,22 @@ Source: [DailyMed: topiramate prescribing information, Proficient Rx LP](https:/
 
 <!-- review:end nz-pk-20261224-topiramate-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-topiramate-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Topamax, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> EPILEPSY
+> TOPAMAX is indicated in adults and children, 2 years and over:
+> • as monotherapy in patients with newly diagnosed epilepsy
+> • for conversion to monotherapy in patients with epilepsy
+> • as add-on therapy in partial onset seizures, generalised tonic-clonic seizures or seizures associated with Lennox-Gastaut syndrome.
+
+Source: [Topamax — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/t/topamaxtabcap.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 437212; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-topiramate-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available in the data compiled for this report. Please refer to the package insert for safety information.
@@ -187,6 +203,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Clarification of the current availability of the product in New Zealand, where 14 of 14 licences are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Trokendi Xr (topiramate) prescribing information, Supernus Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2dc7957e-a3e5-46bb-aa66-f3250f872f5e) |
 | 2026-12-24 | Pharmacokinetics section added (Metabolism and Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: topiramate prescribing information, Proficient Rx LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7d6752ce-7a56-4b04-ab15-cbd40aa5cc94) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Topamax added as a quotation | Added a sourced section | [Topamax — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/t/topamaxtabcap.pdf) |
 
 <!-- review:end log -->
 

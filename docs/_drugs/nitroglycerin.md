@@ -137,6 +137,19 @@ Source: [DailyMed: nitroglycerin prescribing information, Sportpharm LLC](https:
 
 <!-- review:end nz-pk-20261224-nitroglycerin-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-nitroglycerin-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Nitrolingual Pump Spray, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Adults
+> Treatment of acute angina pectoris. As well as relieving the pain of an acute attack, Nitrolingual Pumpspray may be used prophylactically five to ten minutes prior to engaging in activities which may precipitate an acute attack.
+
+Source: [Nitrolingual Pump Spray — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/n/nitrolingualpumpspray.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2017962; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-nitroglycerin-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (disease-level links, not label text): hypotensive disorder, hypertrophic cardiomyopathy, methaemoglobinaemia, sulfhaemoglobinaemia, anaemia, macrocytic anaemia, intracerebral haemorrhage, constrictive pericarditis, restrictive cardiomyopathy and cardiac tamponade.
@@ -184,6 +197,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Nitroglycerin Lingual (nitroglycerin) prescribing information, Allegis Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fadd07b7-189b-4678-ad0f-bf1e4d3d1300) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: nitroglycerin prescribing information, Sportpharm LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=84739085-81df-4a43-8456-c9edfbf971e9) |
 | 2026-12-24 | Registered trials for the predicted indications listed (3 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Nitrolingual Pump Spray added as a quotation | Added a sourced section | [Nitrolingual Pump Spray — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/n/nitrolingualpumpspray.pdf) |
 
 <!-- review:end log -->
 

@@ -103,6 +103,19 @@ Source: [DailyMed: triamcinolone acetonide prescribing information, REMEDYREPACK
 
 <!-- review:end nz-pk-20261224-triamcinolone_acetonide-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-triamcinolone_acetonide-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Kenacort-A 40, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Intramuscular:
+> The intramuscular administration of Kenacort-A 40 (Sterile Triamcinolone Acetonide Suspension USP) is indicated for systemic corticosteroid therapy in such conditions as allergic diseases, dermatoses, or generalised rheumatoid arthritis and other connective tissue disorders. Intramuscular administration is particularly valuable in such conditions when oral corticosteroid therapy is not feasible.
+
+Source: [Kenacort-A 40 — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/k/KenacortA40inj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 253766; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-triamcinolone_acetonide-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -130,6 +143,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-12-21 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Kenalog-40 (triamcinolone acetonide) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ce116aa-b330-4da9-9cdd-ba8e6be0c4ad) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: triamcinolone acetonide prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=484766b9-cec6-4379-b79d-398c921b32b2) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Kenacort-A 40 added as a quotation | Added a sourced section | [Kenacort-A 40 — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/k/KenacortA40inj.pdf) |
 
 <!-- review:end log -->
 

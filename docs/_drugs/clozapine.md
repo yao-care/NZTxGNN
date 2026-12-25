@@ -162,6 +162,19 @@ Source: [DailyMed: clozapine prescribing information, Mylan Institutional Inc.](
 
 <!-- review:end nz-pk-20261224-clozapine-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-clozapine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Clopine, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Treatment-resistant schizophrenia.
+> Clopine is indicated in patients with treatment-resistant schizophrenia, i.e. patients with schizophrenia who are non-responsive to or intolerant of classic antipsychotics.
+
+Source: [Clopine — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/Clopinetaboralsuspen.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2229110; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-clozapine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction check. Those rated Major among the first 20 reviewed include **bupropion**, **morphine** and **potassium citrate**. Moderate interactions include antidiabetic drugs (metformin, pioglitazone, alogliptin, canagliflozin, acarbose, chlorpropamide), anticholinergic agents (atropine, hyoscyamine, glycopyrronium), acid-suppressing drugs (omeprazole, famotidine, cimetidine) and epinephrine.
@@ -196,6 +209,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-24 | Caption of the earlier table ("Main products") removed | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism and Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: clozapine prescribing information, Mylan Institutional Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=976be6e3-a9db-49c6-9b02-1ab168cf17b1) |
 | 2026-12-24 | Registered trials for the predicted indications listed (6 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Clopine added as a quotation | Added a sourced section | [Clopine — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/Clopinetaboralsuspen.pdf) |
 
 <!-- review:end log -->
 

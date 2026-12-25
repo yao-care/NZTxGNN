@@ -105,6 +105,19 @@ Source: [DailyMed: Prezista (darunavir) prescribing information, Janssen Product
 
 <!-- review:end nz-pk-20261224-darunavir-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-darunavir-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Darunavir Viatris, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Adult Patients
+> Darunavir Viatris (with low dose ritonavir as a pharmacokinetic enhancer) is indicated in combination with other antiretroviral agents for the treatment of human immunodeficiency virus-1 (HIV-1) infection in adult patients.
+
+Source: [Darunavir Viatris — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/d/darunavirmylantab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2626462; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-darunavir-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions are recorded. Examples include a major interaction with cisapride, and moderate interactions with clarithromycin, aprepitant, metformin, pioglitazone, several corticosteroids (hydrocortisone, dexamethasone, betamethasone, budesonide, triamcinolone) and other glucose-lowering drugs (acarbose, alogliptin, canagliflozin, dapagliflozin, saxagliptin).
@@ -134,6 +147,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Prezista (darunavir) prescribing information, Janssen Products LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=814301f9-c990-46a5-b481-2879a521a16f) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption and Bioavailability, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Prezista (darunavir) prescribing information, Janssen Products LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=814301f9-c990-46a5-b481-2879a521a16f) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Darunavir Viatris added as a quotation | Added a sourced section | [Darunavir Viatris — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/d/darunavirmylantab.pdf) |
 
 <!-- review:end log -->
 

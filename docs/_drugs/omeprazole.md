@@ -155,6 +155,18 @@ Source: [DailyMed: omeprazole prescribing information, Bryant Ranch Prepack](htt
 
 <!-- review:end nz-pk-20261224-omeprazole-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-omeprazole-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Dr Reddy's Omeprazole, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Dr Reddy’s Omeprazole capsules are for the short-term relief of gastric reflux-like symptoms in sufferers aged 18 years and over.
+
+Source: [Dr Reddy's Omeprazole — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/o/Omeprazole20mgcap.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2310201; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-omeprazole-1 -->
+
 ## Safety Considerations
 
 - **Contraindications flagged in the knowledge graph** (these are model-derived associations, not label text): liver failure, liver disease, gallbladder disease, congestive heart failure, osteoporosis, postmenopausal osteoporosis, bone fracture and chronic atrophic gastritis.
@@ -194,6 +206,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: omeprazole prescribing information, Proficient Rx LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=062800b1-790a-41c3-a8be-94143d2c7fb6) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: omeprazole prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1249c42d-6358-48b3-8fe0-10333c7f501d) |
 | 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Dr Reddy's Omeprazole added as a quotation | Added a sourced section | [Dr Reddy's Omeprazole — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/o/Omeprazole20mgcap.pdf) |
 
 <!-- review:end log -->
 

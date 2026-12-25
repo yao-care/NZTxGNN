@@ -97,6 +97,19 @@ Source: [DailyMed: Reyataz (atazanavir) prescribing information, E.R. Squibb & S
 
 <!-- review:end nz-pk-20261224-atazanavir-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-atazanavir-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Atazanavir Viatris, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Atazanavir Viatris is indicated for the treatment of HIV 1 infection, in combination with other antiretroviral agents in adult patients and in paediatric patients 6 to 18 years of age.
+> This indication is based on analyses of plasma HIV-1 RNA levels and CD4 cell counts from controlled studies (see section 5.1).
+
+Source: [Atazanavir Viatris — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/atazanavirMylancap.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2660016; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-atazanavir-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 277 interacting drugs were identified. Examples of Major-level interactions include famotidine, ranitidine, rabeprazole, omeprazole (acid-reducing agents), loperamide, triamcinolone and budesonide. Moderate-level examples include acarbose, metformin, pioglitazone, hydrocortisone, aprepitant and calcium carbonate.
@@ -125,6 +138,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Reyataz (atazanavir) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=165cff62-b284-4a27-a65d-9ec8a5bfcdd8) |
 | 2026-12-24 | Pharmacokinetics section added (Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Reyataz (atazanavir) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=165cff62-b284-4a27-a65d-9ec8a5bfcdd8) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Atazanavir Viatris added as a quotation | Added a sourced section | [Atazanavir Viatris — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/atazanavirMylancap.pdf) |
 
 <!-- review:end log -->
 

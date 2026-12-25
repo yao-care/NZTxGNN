@@ -151,6 +151,18 @@ Source: [DailyMed: atorvastatin calcium prescribing information, NCS HealthCare 
 
 <!-- review:end nz-pk-20261224-atorvastatin-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-atorvastatin-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Lorstat, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Lorstat is indicated as an adjunct to diet to reduce elevated total cholesterol (total-C), low density lipoprotein cholesterol (LDL-C) and triglycerides (TG) levels in patients with primary hypercholesterolaemia or mixed dyslipidaemia where the primary abnormality is either elevated cholesterol or triglycerides when response to diet and other non-pharmacological measures is inadequate.
+
+Source: [Lorstat — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/l/lorstattab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2493586; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-atorvastatin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions:** 100 interactions are recorded. The main ones are:
@@ -185,6 +197,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: atorvastatin calcium prescribing information, Accord Healthcare Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4e06b20d-cc5d-46eb-991b-5972248de3af) |
 | 2026-12-24 | Pharmacokinetics section added (Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: atorvastatin calcium prescribing information, NCS HealthCare of KY, LLC dba Vangard Labs](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=40e6b63f-0a20-404a-8915-2f698877a96b) |
 | 2026-12-24 | Registered trials for the predicted indications listed (10 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Lorstat added as a quotation | Added a sourced section | [Lorstat — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/l/lorstattab.pdf) |
 
 <!-- review:end log -->
 

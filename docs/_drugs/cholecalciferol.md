@@ -119,6 +119,19 @@ Cholecalciferol is marketed in New Zealand. The available forms are an oral liqu
 
 ---
 
+<!-- review:begin nz-lsmpc-20261225-cholecalciferol-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Vit.D3, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> The treatment of vitamin D deficiency in adults.
+> The prevention of vitamin D deficiency in high-risk adults.
+
+Source: [Vit.D3 — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/v/VitD3cap.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2523590; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-cholecalciferol-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -149,6 +162,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Both licences on record are valid, single-ingredient products" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1042 (cholecalciferol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1042) |
 | 2026-12-24 | Registered trials for the predicted indications listed (2 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Vit.D3 added as a quotation | Added a sourced section | [Vit.D3 — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/v/VitD3cap.pdf) |
 
 <!-- review:end log -->
 

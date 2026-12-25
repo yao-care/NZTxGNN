@@ -137,6 +137,20 @@ Source: [DailyMed: aripiprazole prescribing information, Bionpharma Inc.](https:
 
 <!-- review:end nz-pk-20261224-aripiprazole-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-aripiprazole-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Aripiprazole Sandoz, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Aripiprazole Sandoz is indicated for:
+> • the treatment of schizophrenia including maintenance of clinical improvement during continuation therapy.
+> • for acute and maintenance treatment of manic and mixed episodes with Bipolar I
+
+Source: [Aripiprazole Sandoz — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/aripiprazolesandoztab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2544520; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-aripiprazole-1 -->
+
 ## Safety Considerations
 
 Drug interaction screening was completed (100 interactions recorded). Selected examples:
@@ -172,6 +186,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism of action data for aripiprazole is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Opipza (aripiprazole) prescribing information, Carwin Pharmaceutical Associates, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b47ede68-8942-4432-af7e-57afc14b2ba4) |
 | 2026-12-24 | Pharmacokinetics section added (Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: aripiprazole prescribing information, Bionpharma Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=720bc395-777d-4e5d-9571-aad5827dbf6d) |
 | 2026-12-24 | Registered trials for the predicted indications listed (2 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Aripiprazole Sandoz added as a quotation | Added a sourced section | [Aripiprazole Sandoz — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/aripiprazolesandoztab.pdf) |
 
 <!-- review:end log -->
 

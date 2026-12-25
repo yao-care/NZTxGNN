@@ -100,6 +100,18 @@ Source: [DailyMed: pilocarpine hydrochloride prescribing information, Amneal Pha
 
 <!-- review:end nz-pk-20261224-pilocarpine-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-pilocarpine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Isopto Carpine, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Pilocarpine hydrochloride is a miotic (parasympathomimetic) used to control intraocular pressure. It may be used in combination with other miotics, beta blockers, carbonic anhydrase inhibitors, sympathomimetics, or hyperosmotic agents.
+
+Source: [Isopto Carpine — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/i/Isoptocarpinedrops.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 252514; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-pilocarpine-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (from knowledge-graph disease associations, not label text)**: The following conditions are linked to pilocarpine as contraindications:
@@ -120,6 +132,7 @@ Below is the review log for this page: statements checked against official Pharm
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: pilocarpine hydrochloride prescribing information, Amneal Pharmaceuticals NY LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6272ccac-b543-404d-9938-8583bb59ed2c) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Isopto Carpine added as a quotation | Added a sourced section | [Isopto Carpine — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/i/Isoptocarpinedrops.pdf) |
 
 <!-- review:end log -->
 

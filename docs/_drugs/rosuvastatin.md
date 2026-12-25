@@ -192,6 +192,18 @@ Source: [DailyMed: rosuvastatin prescribing information, Bryant Ranch Prepack](h
 
 <!-- review:end nz-pk-20261224-rosuvastatin-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-rosuvastatin-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Rosuvastatin Viatris, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Rosuvastatin Viatris should be used as an adjunct to diet when the response to diet and exercise is inadequate.
+
+Source: [Rosuvastatin Viatris — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/r/rosuvastatinviatristab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2651130; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-rosuvastatin-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions** (from the knowledge graph, not package insert text): liver disease, gallbladder disease, hypothyroidism, myxedema, congenital hypothyroidism, myopathy, muscular disease, skeletal muscle disease, familial periodic paralysis, substance abuse/dependence, rhabdomyolysis, nodular fasciitis, injury, proteinuria.
@@ -240,6 +252,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Crestor (rosuvastatin) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=325a5d0e-9a72-4015-9fcd-1655fb504cee) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: rosuvastatin prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ba31486-c9e7-4361-b658-5464dc9ebc14) |
 | 2026-12-24 | Registered trials for the predicted indications listed (12 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Rosuvastatin Viatris added as a quotation | Added a sourced section | [Rosuvastatin Viatris — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/r/rosuvastatinviatristab.pdf) |
 
 <!-- review:end log -->
 

@@ -115,6 +115,19 @@ Source: [DailyMed: Ziprasidone Mesylate 20 Mg/Ml (ziprasidone mesylate) prescrib
 
 <!-- review:end nz-pk-20261224-ziprasidone-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-ziprasidone-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Zusdone, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Ziprasidone is indicated for the treatment of acute schizophrenia, and maintenance or continuation therapy.
+> Ziprasidone is also indicated as a monotherapy for the short-term treatment of acute manic or mixed episodes associated with bipolar 1 disorder.
+
+Source: [Zusdone — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/z/zusdonecap.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2479575; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-ziprasidone-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions:** The interaction screening retrieved 100 records. Among the entries reviewed, the following are rated **Major**:
@@ -154,6 +167,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "All four licences are single-ingredient ziprasidone products and all are currently valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data for ziprasidone are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ziprasidone Mesylate 20 Mg/Ml (ziprasidone mesylate) prescribing information, Armas Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c5c27f0f-4e45-4bca-bb9a-2d3f1c243348) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism and Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Ziprasidone Mesylate 20 Mg/Ml (ziprasidone mesylate) prescribing information, Armas Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c5c27f0f-4e45-4bca-bb9a-2d3f1c243348) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Zusdone added as a quotation | Added a sourced section | [Zusdone — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/z/zusdonecap.pdf) |
 
 <!-- review:end log -->
 

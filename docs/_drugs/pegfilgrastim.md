@@ -109,6 +109,18 @@ Source: [DailyMed: Udenyca (pegfilgrastim-cbqv) prescribing information, Accord 
 
 <!-- review:end nz-pk-20261224-pegfilgrastim-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-pegfilgrastim-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Ziextenzo, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Reduction in the duration of neutropenia, the incidence of febrile neutropenia and the incidence of infection as manifested by febrile neutropenia in patients treated with cytotoxic chemotherapy for malignancy (with the exception of chronic myeloid leukaemia and myelodysplastic syndromes).
+
+Source: [Ziextenzo — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/z/Ziextenzoinj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2724251; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-pegfilgrastim-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screening returned 100 entries. The 20 reviewed were all rated Moderate. Examples include:
@@ -158,6 +170,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Clarification of the original approved indication and the regulatory pathway, given that the drug is marketed with 2 valid licences of 2" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Armlupeg (pegfilgrastim-unne) prescribing information, Lupin Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c48fe1a7-63d7-4dce-bb53-a913cb0ade83) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Udenyca (pegfilgrastim-cbqv) prescribing information, Accord BioPharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=77a8576f-b91e-42ce-b613-2fa3c3d4a571) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Ziextenzo added as a quotation | Added a sourced section | [Ziextenzo — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/z/Ziextenzoinj.pdf) |
 
 <!-- review:end log -->
 

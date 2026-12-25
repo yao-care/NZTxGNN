@@ -103,6 +103,19 @@ Source: [DailyMed: sumatriptan succinate prescribing information, Sun Pharmaceut
 
 <!-- review:end nz-pk-20261224-sumatriptan-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-sumatriptan-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Sumagran, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Sumagran film-coated tablets are indicated for the acute relief of migraine attacks with or without aura.
+> There is no information available on the use of Sumagran in the treatment of basilar or hemiplegic migraine.
+
+Source: [Sumagran — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/s/sumagrantab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2605848; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-sumatriptan-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (from the knowledge graph, not label text)**: hypertension, coronary artery disease, myocardial infarction, heart disease and cardiovascular disease, peripheral vascular disease, stroke and cerebrovascular disorders, cerebral infarction, liver disease and liver failure, kidney disease, epilepsy, diabetes mellitus and diabetic ketoacidosis, congestive heart failure, blood coagulation disease, hemoglobinopathy and anaemia, obesity, gallbladder disease, and substance abuse/dependence. The cardiovascular and cerebrovascular entries are particularly relevant to the vasoconstriction concern in brainstem aura.
@@ -119,6 +132,7 @@ Below is the review log for this page: statements checked against official Pharm
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: sumatriptan succinate prescribing information, Sun Pharmaceutical Industries, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9485cc30-15e8-4b53-876d-db317145474b) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Sumagran added as a quotation | Added a sourced section | [Sumagran — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/s/sumagrantab.pdf) |
 
 <!-- review:end log -->
 

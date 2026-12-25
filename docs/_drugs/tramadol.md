@@ -115,6 +115,18 @@ Source: [DailyMed: tramadol hydrochloride prescribing information, NuCare Pharma
 
 <!-- review:end nz-pk-20261224-tramadol-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-tramadol-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Arrow - Tramadol, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Relief of moderate to severe pain.
+
+Source: [Arrow - Tramadol — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/arrowtramadolcap.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2351889; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-tramadol-1 -->
+
 ## Safety Considerations
 
 - **Disease contraindications from the knowledge graph** (drug-disease contraindication links, not label text): hypertension, liver failure, liver disease, cirrhosis, gallbladder disease, epilepsy, anxiety disorder, neurotic disorder, dysthymic disorder, diabetes mellitus, diabetic ketoacidosis, substance abuse/dependence, substance-related disorder, hyperlipidemia, familial hyperlipidemia, respiratory failure, paracetamol poisoning, serotonin syndrome, pseudotumor cerebri, intracranial hypertension, alcohol withdrawal, Wernicke-Korsakoff syndrome, substance withdrawal syndrome, and central nervous system infectious disorders.
@@ -162,6 +174,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "and the drug is marketed with 7 valid New Zealand licences out of 7" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tramadol Hydrochloride Extended-Release (tramadol hydrochloride) prescribing information, Trigen Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c0bc7218-3fd0-4646-96f4-25355fc84aa9) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: tramadol hydrochloride prescribing information, NuCare Pharmaceuticals,Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=93c9c960-afbf-6d3d-e053-2995a90a8d15) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Arrow - Tramadol added as a quotation | Added a sourced section | [Arrow - Tramadol — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/arrowtramadolcap.pdf) |
 
 <!-- review:end log -->
 

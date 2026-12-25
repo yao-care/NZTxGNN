@@ -83,6 +83,18 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-cyclopentolate-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Cyclogyl, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> For mydriasis and cycloplegia in diagnostic procedures. For some pre- and post-operative states when mydriasis is required and when a shorter acting mydriatic and cycloplegic is needed in the therapy of iridocyclitis.
+
+Source: [Cyclogyl — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/Cyclogyleyedrop.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 203351; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-cyclopentolate-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available in the data compiled for this report. Please refer to the package insert for safety information.
@@ -106,11 +118,12 @@ The prediction rests on the model score and a general class-level argument alone
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cyclogyl (cyclopentolate hydrochloride) prescribing information, Alcon Laboratories, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1d008c76-7210-4ace-90fa-7cd22762e12e) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Cyclogyl added as a quotation | Added a sourced section | [Cyclogyl — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/Cyclogyleyedrop.pdf) |
 
 <!-- review:end log -->
 

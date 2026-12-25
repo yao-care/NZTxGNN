@@ -101,6 +101,19 @@ Source: [DailyMed: Absorica Ld (isotretinoin) prescribing information, Sun Pharm
 
 <!-- review:end nz-pk-20261224-isotretinoin-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-isotretinoin-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Oratane, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Severe forms of nodulo-cystic acne which are resistant to therapy, particularly cystic acne and acne conglobata, especially when the lesions involve the trunk.
+> 1&#124;Page
+
+Source: [Oratane — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/o/oratanecap.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2339161; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-isotretinoin-1 -->
+
 ## Safety Considerations
 
 - **Known safety concerns**: Teratogenicity, dyslipidaemia, and hepatotoxicity are well-recognised concerns for isotretinoin. They are not documented in the data compiled for this report, so confirm them against the package insert.
@@ -145,6 +158,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zenatane (isotretinoin) prescribing information, Dr. Reddy's Laboratories Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=27b3cf26-f22e-5b70-1c24-009933b7c6ee) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Absorica Ld (isotretinoin) prescribing information, Sun Pharmaceutical Industries, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3ef0cff8-19c1-4441-b780-fca6c7ee1615) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Oratane added as a quotation | Added a sourced section | [Oratane — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/o/oratanecap.pdf) |
 
 <!-- review:end log -->
 

@@ -111,6 +111,19 @@ Source: [DailyMed: glucagon prescribing information, Fresenius Kabi USA, LLC](ht
 
 <!-- review:end nz-pk-20261224-glucagon_hydrochloride-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-glucagon_hydrochloride-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Glucagen Hypokit, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Therapeutic
+> Treatment of severe hypoglycaemic reactions, which may occur in the management of diabetic patients receiving insulin or oral hypoglycaemic agents.
+
+Source: [Glucagen Hypokit — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/g/GlucaGeninj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 462519; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-glucagon_hydrochloride-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -137,6 +150,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-12-21 | "Detailed mechanism-of-action data for glucagon is not available in the data compiled for this report. The rationale below therefore rests on the related hormone GLP-1, which comes from the same precursor (proglucagon)" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: glucagon prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e4be1c0e-0fe6-45a0-9229-5cde98434b84) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: glucagon prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e4be1c0e-0fe6-45a0-9229-5cde98434b84) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Glucagen Hypokit added as a quotation | Added a sourced section | [Glucagen Hypokit — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/g/GlucaGeninj.pdf) |
 
 <!-- review:end log -->
 

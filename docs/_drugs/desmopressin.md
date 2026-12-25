@@ -103,6 +103,19 @@ Source: [DailyMed: desmopressin acetate prescribing information, XGen Pharmaceut
 
 <!-- review:end nz-pk-20261224-desmopressin-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-desmopressin-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Minirin Melt, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> MINIRIN Melt is indicated for the treatment of central diabetes insipidus.
+> MINIRIN Melt is indicated for the treatment of primary nocturnal enuresis in patients (from 5 years of age) with normal ability to concentrate urine.
+
+Source: [Minirin Melt — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/m/minirinmeltwafer.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2603268; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-desmopressin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction screening. Examples of those rated **Major** include systemic and inhaled corticosteroids: hydrocortisone, triamcinolone, dexamethasone, beclomethasone dipropionate, betamethasone, budesonide, prednisolone and prednisone. **Moderate** examples include epinephrine, loperamide, morphine, opium and chlorpropamide. Acetylsalicylic acid is rated Minor.
@@ -132,6 +145,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ddavp (desmopressin acetate) prescribing information, Ferring Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=651f6fee-a2c7-431b-8d5d-58b156c72244) |
 | 2026-12-24 | Pharmacokinetics section added (Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: desmopressin acetate prescribing information, XGen Pharmaceuticals DJB, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1052a869-b64d-655d-e063-6294a90ad0e2) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Minirin Melt added as a quotation | Added a sourced section | [Minirin Melt — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/m/minirinmeltwafer.pdf) |
 
 <!-- review:end log -->
 

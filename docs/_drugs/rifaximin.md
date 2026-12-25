@@ -101,6 +101,18 @@ Source: [DailyMed: Xifaxan (rifaximin) prescribing information, Cardinal Health 
 
 <!-- review:end nz-pk-20261224-rifaximin-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-rifaximin-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Xifaxan, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Prevention of the recurrence of hepatic encephalopathy where other treatments have failed or are contraindicated.
+
+Source: [Xifaxan — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/x/xifaxantab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2449935; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-rifaximin-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindications** (from disease-level graph data, not label text): Clostridium difficile colitis; perinatal necrotizing enterocolitis.
@@ -147,6 +159,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "the cancelled licence status and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data are not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xifaxan (rifaximin) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7afafa63-3236-4212-9589-045db6b01c0b) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Xifaxan (rifaximin) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7afafa63-3236-4212-9589-045db6b01c0b) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Xifaxan added as a quotation | Added a sourced section | [Xifaxan — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/x/xifaxantab.pdf) |
 
 <!-- review:end log -->
 

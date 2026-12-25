@@ -83,6 +83,19 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-perhexiline_maleate-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Pexsig, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> To reduce the frequency of moderate to severe attacks of angina pectoris due to coronary artery disease in patients who have not responded to other conventional therapy or in whom such therapy may be contraindicated.
+> Note: Because of the serious nature of potential side effects, perhexiline maleate should be reserved for use in patients with intractable angina who are refractory or intolerant to other agents and are not suitable candidates for coronary bypass surgery.
+
+Source: [Pexsig — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/p/pexsigtab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 352713; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-perhexiline_maleate-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -104,11 +117,12 @@ The prediction rests only on a model score, with no clinical trials or publicati
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-21 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1334033 (perhexiline maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1334033) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Pexsig added as a quotation | Added a sourced section | [Pexsig — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/p/pexsigtab.pdf) |
 
 <!-- review:end log -->
 

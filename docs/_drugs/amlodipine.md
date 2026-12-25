@@ -94,6 +94,18 @@ Source: [DailyMed: amlodipine besylate prescribing information, Aphena Pharma So
 
 <!-- review:end nz-pk-20261224-amlodipine-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-amlodipine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Vasorex, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Vasorex is indicated for the first line treatment of hypertension and can be used as the sole agent to control blood pressure in the majority of patients. Patients not adequately controlled on a single antihypertensive agent may benefit from the addition of amlodipine, which has been used in combination with a thiazide diuretic, beta adrenoceptor blocking agent, or an angiotensin-converting enzyme inhibitor.
+
+Source: [Vasorex — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/v/vasorextab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2592509; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-amlodipine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were recorded in total. The ones listed are all of moderate severity, and include:
@@ -126,6 +138,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Amlodipine Besylate 2.5 Mg (amlodipine besylate) prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1080fcea-a5da-499d-a855-690c13559071) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: amlodipine besylate prescribing information, Aphena Pharma Solutions - Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4a2bba2d-9b7a-f43a-e063-6294a90af80e) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Vasorex added as a quotation | Added a sourced section | [Vasorex — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/v/vasorextab.pdf) |
 
 <!-- review:end log -->
 

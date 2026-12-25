@@ -125,6 +125,18 @@ Source: [DailyMed: insulin aspart prescribing information, A-S Medication Soluti
 
 <!-- review:end nz-pk-20261224-insulin_aspart-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-insulin_aspart-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for NovoRapid Penfill, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Treatment of diabetes mellitus.
+
+Source: [NovoRapid Penfill — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/n/NovoRapid.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2105098; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-insulin_aspart-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information. No warnings, contraindications or drug interaction records were found in the compiled data. Hypoglycaemia monitoring is the key guardrail for any insulin therapy, and repeated injection at the same site is a recognised cause of localised lipodystrophy.
@@ -152,6 +164,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism of action data is not currently available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Novolog Mix 70/30 (insulin aspart) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=66da64f7-ca50-47d2-95fa-de37005eef85) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption and Bioavailability, Distribution, Metabolism and Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: insulin aspart prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c3e4c46e-5211-4f05-b7ab-1e9ad270876b) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for NovoRapid Penfill added as a quotation | Added a sourced section | [NovoRapid Penfill — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/n/NovoRapid.pdf) |
 
 <!-- review:end log -->
 

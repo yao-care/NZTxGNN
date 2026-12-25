@@ -95,6 +95,19 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-zuclopenthixol-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Clopixol, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Clopixol tablets
+> Acute and chronic schizophrenia and other psychoses, especially those with symptoms such as hallucinations, delusions, thought disturbances, agitation, restlessness, hostility or aggressiveness.
+
+Source: [Clopixol — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/Clopixoltabinj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 390372; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-zuclopenthixol-1 -->
+
 ## Cytotoxicity
 
 Not applicable. Zuclopenthixol is an antipsychotic, not an antineoplastic drug.
@@ -142,6 +155,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-10-31 | Removed: "Clarification of current New Zealand availability, since the only licence is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "The drug is marketed in New Zealand, and its only licence is valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Clopixol added as a quotation | Added a sourced section | [Clopixol — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/Clopixoltabinj.pdf) |
 
 <!-- review:end log -->
 

@@ -163,6 +163,19 @@ Source: [DailyMed: pregabalin prescribing information, Advagen Pharma Ltd.](http
 
 <!-- review:end nz-pk-20261224-pregabalin-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-pregabalin-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Lyrica, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> LYRICA (pregabalin) is indicated for the treatment of neuropathic pain in adults.
+> LYRICA (pregabalin) is indicated as adjunctive therapy in adults with partial seizures with or without secondary generalisation.
+
+Source: [Lyrica — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/l/Lyricacaps.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2704498; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-pregabalin-1 -->
+
 ## Safety Considerations
 
 **Contraindication signals from the knowledge graph (not label text):** anxiety disorder, neurotic disorder, dysthymic disorder, thrombocytopenia, angioedema (including hereditary and ACE-inhibitor-type forms), myopathy and other muscle diseases (including rhabdomyolysis and familial periodic paralysis), nodular fasciitis, impaired renal function, and atrioventricular block. The graph's contraindication for anxiety disorder conflicts with its own indication edge for the same condition, so these edges should be verified against the label. The muscle-disease signals are particularly relevant to the predicted myositis indications.
@@ -210,6 +223,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Pregabalin Extended Release (pregabalin) prescribing information, ScieGen Pharmaceuticals, INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1544a657-353c-47f8-96ac-a63fa78373f0) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: pregabalin prescribing information, Advagen Pharma Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2ffee7e7-bfa0-4933-9baf-7df55080816e) |
 | 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Lyrica added as a quotation | Added a sourced section | [Lyrica — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/l/Lyricacaps.pdf) |
 
 <!-- review:end log -->
 

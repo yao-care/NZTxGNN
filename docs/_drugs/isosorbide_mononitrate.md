@@ -114,6 +114,19 @@ Source: [DailyMed: isosorbide mononitrate prescribing information, Coupler LLC](
 
 <!-- review:end nz-pk-20261224-isosorbide_mononitrate-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-isosorbide_mononitrate-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Ismo 20, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> • long-term treatment of coronary heart disease (CHD)
+> • prophylaxis of angina pectoris
+
+Source: [Ismo 20 — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/i/Ismo20tabs.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 214833; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-isosorbide_mononitrate-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signals** (from drug–disease contraindication edges, not label text): hypotensive disorder, hypertrophic cardiomyopathy, myocardial infarction, coronary thrombosis, hemoglobinopathy, anaemia (including macrocytic anaemia), hyperthyroidism, Graves disease, thyrotoxicosis, and intracerebral haemorrhage.
@@ -146,6 +159,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: isosorbide mononitrate prescribing information, Golden State Medical Supply, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=86be0e85-5337-bee4-e053-2a91aa0a8158) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: isosorbide mononitrate prescribing information, Coupler LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=55f240e1-3056-38cc-e063-6294a90a814e) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Ismo 20 added as a quotation | Added a sourced section | [Ismo 20 — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/i/Ismo20tabs.pdf) |
 
 <!-- review:end log -->
 

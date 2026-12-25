@@ -93,6 +93,21 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-perindopril-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Coversyl, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Coversyl is indicated for:
+> • the treatment of hypertension;
+> • the treatment of heart failure. In such patients it is recommended that Coversyl be given with a diuretic and/or digoxin under close medical supervision. (The safety and efficacy of Coversyl has not been demonstrated for New York Heart Association Category IV patients); and
+> • patients with established coronary artery disease (see section 5.1 - Pharmacodynamic properties) who are stable on concomitant therapy and have no heart failure to reduce the risk of non-fatal myocardial infarction or cardiac arrest.
+
+Source: [Coversyl — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/CoversylPerindoprilErbumineTab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2603942; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-perindopril-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (knowledge graph, not label text)**: The knowledge graph links perindopril with these conditions, which warrant caution: kidney disease, liver disease, gallbladder disease, pyoureter, renal artery obstruction, hypotensive disorder, angioedema (including acquired, hereditary, non-histaminic and RAAS-blocker-induced forms), neutropenia, agranulocytosis, connective tissue disease, bone disease and cartilage disease.
@@ -130,6 +145,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "and the drug is marketed in New Zealand with 3 valid licences of 3" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: perindopril erbumine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Coversyl added as a quotation | Added a sourced section | [Coversyl — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/CoversylPerindoprilErbumineTab.pdf) |
 
 <!-- review:end log -->
 

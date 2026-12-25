@@ -127,6 +127,19 @@ Source: [DailyMed: Skyla (levonorgestrel) prescribing information, Bayer HealthC
 
 <!-- review:end nz-pk-20261224-levonorgestrel-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-levonorgestrel-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Mirena, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Contraception
+> Treatment of idiopathic menorrhagia provided there is no underlying pathology.
+
+Source: [Mirena — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/m/Mirenaius.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2013908; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-levonorgestrel-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions are recorded in total. The ones listed here are all rated Moderate:
@@ -161,6 +174,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Skyla (levonorgestrel) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9f44ff35-e052-49cd-a1c2-0bfd87d49309) |
 | 2026-12-24 | Pharmacokinetics section added (Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Skyla (levonorgestrel) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9f44ff35-e052-49cd-a1c2-0bfd87d49309) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Mirena added as a quotation | Added a sourced section | [Mirena — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/m/Mirenaius.pdf) |
 
 <!-- review:end log -->
 

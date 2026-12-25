@@ -125,6 +125,19 @@ Source: [DailyMed: tenofovir disoproxil fumarate prescribing information, PD-Rx 
 
 <!-- review:end nz-pk-20261224-tenofovir_disoproxil-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-tenofovir_disoproxil-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Tenofovir Disoproxil Viatris, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Tenofovir Disoproxil Viatris in combination with other antiretroviral agents is indicated for the treatment of HIV infected adults and paediatric patients 12 years of age and older.
+> Tenofovir Disoproxil Viatris is indicated for the treatment of chronic hepatitis B in adults and in paediatric patients 12 years of age and older.
+
+Source: [Tenofovir Disoproxil Viatris — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/t/tenofovirdisoproxiltabMylan.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2638061; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-tenofovir_disoproxil-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available in the data compiled for this report, and no drug interaction records were found. Please refer to the package insert for safety information.
@@ -166,6 +179,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Clarification of the regulatory pathway, given that both New Zealand licences are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Viread (tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33fd6418-fbdc-42ca-a50d-ce2a476a5418) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism and Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: tenofovir disoproxil fumarate prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=08a30772-02fc-4f63-e063-6394a90afd43) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Tenofovir Disoproxil Viatris added as a quotation | Added a sourced section | [Tenofovir Disoproxil Viatris — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/t/tenofovirdisoproxiltabMylan.pdf) |
 
 <!-- review:end log -->
 

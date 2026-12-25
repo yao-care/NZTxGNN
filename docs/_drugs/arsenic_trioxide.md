@@ -108,6 +108,19 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-arsenic_trioxide-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Phenasen, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> For the induction of remission and consolidation in patients with acute promyelocytic leukaemia (APL) who are refractory to, or have relapsed from, retinoid and anthracycline chemotherapy, and whose APL is characterised by the presence of the t(15:17) translocation or PML/RAR-alpha gene expression.
+> For the induction of remission and consolidation in patients with previously untreated acute promyelocytic leukaemia (APL) in combination with all-trans retinoic acid (ATRA) and/or chemotherapy and whose APL is characterised by the presence of the t(15:17) translocation or PML/RAR-alpha gene expression.
+
+Source: [Phenasen — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/p/phenaseninj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2560518; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-arsenic_trioxide-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -163,6 +176,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Trisenox (arsenic trioxide) prescribing information, Cephalon, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=101fc347-d0ad-4aee-8b06-9feb187fd741) |
 | 2026-12-24 | Pharmacokinetics section added (Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: arsenic trioxide prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3e1d2b63-ccb2-4e97-a009-5983eabf65e4) |
 | 2026-12-24 | Registered trials for the predicted indications listed (12 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Phenasen added as a quotation | Added a sourced section | [Phenasen — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/p/phenaseninj.pdf) |
 
 <!-- review:end log -->
 

@@ -99,6 +99,18 @@ Source: [DailyMed: teriflunomide prescribing information, Teva Pharmaceuticals, 
 
 <!-- review:end nz-pk-20261224-teriflunomide-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-teriflunomide-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Teriflunomide Sandoz, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Teriflunomide Sandoz is indicated for the treatment of patients with relapsing forms of Multiple Sclerosis to reduce the frequency of clinical relapses and to delay the progression of physical disability.
+
+Source: [Teriflunomide Sandoz — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/t/teriflunomideSandoztab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2691426; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-teriflunomide-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were identified. The interactions listed below are examples from the first 20 entries returned.
@@ -117,6 +129,7 @@ Below is the review log for this page: statements checked against official Pharm
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: teriflunomide prescribing information, Teva Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c424959d-00c9-4e76-aba6-cc7464d8e903) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Teriflunomide Sandoz added as a quotation | Added a sourced section | [Teriflunomide Sandoz — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/t/teriflunomideSandoztab.pdf) |
 
 <!-- review:end log -->
 

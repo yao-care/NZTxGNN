@@ -110,6 +110,19 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-cetuximab-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Erbitux, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Erbitux is indicated for the treatment of patients with epidermal growth factor receptor (EGFR)-expressing, RAS wild-type metastatic colorectal cancer
+> • in combination with infusional 5-fluorouracil/folinic acid plus irinotecan
+
+Source: [Erbitux — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/e/Erbituxinf.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2304457; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-cetuximab-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -171,6 +184,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-20 | "The compiled data lack a detailed mechanism-of-action entry for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Erbitux (cetuximab) prescribing information, ImClone LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bc6397e-4bd8-4d37-a007-a327e4da34d9) |
 | 2026-12-24 | Pharmacokinetics section added (Distribution, Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Erbitux (cetuximab) prescribing information, ImClone LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bc6397e-4bd8-4d37-a007-a327e4da34d9) |
 | 2026-12-24 | Registered trials for the predicted indications listed (7 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Erbitux added as a quotation | Added a sourced section | [Erbitux — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/e/Erbituxinf.pdf) |
 
 <!-- review:end log -->
 

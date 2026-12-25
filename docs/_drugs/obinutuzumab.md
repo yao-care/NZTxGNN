@@ -98,6 +98,19 @@ Source: [DailyMed: Gazyva (obinutuzumab) prescribing information, Genentech, Inc
 
 <!-- review:end nz-pk-20261224-obinutuzumab-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-obinutuzumab-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Gazyva, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Chronic Lymphocytic Leukaemia
+> Gazyva in combination with chlorambucil is indicated for the treatment of patients with previously untreated chronic lymphocytic leukaemia (CLL).
+
+Source: [Gazyva — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/g/GazyvaInfusion.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2471981; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-obinutuzumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 81 interactions were identified. Major ones include deferiprone, samarium (153Sm) lexidronam, adalimumab, baricitinib, certolizumab pegol, cladribine and clozapine. Moderate ones include live and inactivated vaccines (such as the cholera live vaccine, anthrax vaccine and tetanus toxoid), azathioprine, alemtuzumab, anakinra, canakinumab, chloramphenicol, zidovudine, roflumilast and strontium-89. Many of these relate to additive immunosuppression or myelosuppression.
@@ -115,6 +128,7 @@ Below is the review log for this page: statements checked against official Pharm
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-24 | Pharmacokinetics section added (Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Gazyva (obinutuzumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=df12ceb2-5b4b-4ab5-a317-2a36bf2a3cda) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Gazyva added as a quotation | Added a sourced section | [Gazyva — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/g/GazyvaInfusion.pdf) |
 
 <!-- review:end log -->
 

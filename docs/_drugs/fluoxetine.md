@@ -133,6 +133,22 @@ Source: [DailyMed: Fluoxetine (fluoxetine hydrochloride) prescribing information
 
 <!-- review:end nz-pk-20261224-fluoxetine-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-fluoxetine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Arrow - Fluoxetine, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Fluoxetine is indicated for adults who suffer from the following conditions:
+> • Depression and its associated anxiety.
+> • Bulimia nervosa.
+> • Obsessive-Compulsive disorder.
+> • Premenstrual dysphoric disorder (PMDD) - a severe form of PMS.
+
+Source: [Arrow - Fluoxetine — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/arrowfluoxetinetab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2450860; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-fluoxetine-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available in the data compiled for this report. Please refer to the package insert for authoritative safety information.
@@ -172,6 +188,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: fluoxetine prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=620ecf00-5473-4420-afd1-94b5b38e7301) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Fluoxetine (fluoxetine hydrochloride) prescribing information, ScieGen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3e8912e2-2a0c-5047-e063-6294a90a7e32) |
 | 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Arrow - Fluoxetine added as a quotation | Added a sourced section | [Arrow - Fluoxetine — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/arrowfluoxetinetab.pdf) |
 
 <!-- review:end log -->
 

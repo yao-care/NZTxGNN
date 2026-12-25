@@ -83,6 +83,18 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-azathioprine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Azamun, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Azamun is used as an immunosuppressant anti-metabolite either alone, or more commonly in combination with other agents (usually corticosteroids) and procedures that influence the immune response. The therapeutic effect of Azamun may be evident only after weeks or months and can include a steroid-sparing effect, thereby reducing the toxicity associated with high dosage and the prolonged use of corticosteroids.
+
+Source: [Azamun — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/Azamuntab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2465345; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-azathioprine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions:** The interaction screen completed and returned 100 recorded interacting drugs. The main ones are listed below.
@@ -110,11 +122,12 @@ The prediction has no supporting trials or publications, and no plausible mechan
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data for azathioprine is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1542 (azathioprine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1542) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Azamun added as a quotation | Added a sourced section | [Azamun — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/Azamuntab.pdf) |
 
 <!-- review:end log -->
 

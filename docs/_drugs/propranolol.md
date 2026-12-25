@@ -153,6 +153,19 @@ Source: [DailyMed: propranolol hydrochloride prescribing information, Golden Sta
 
 <!-- review:end nz-pk-20261224-propranolol-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-propranolol-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Drofate, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> • Management of angina pectoris.
+> • Long term prophylaxis after recovery from acute myocardial infarction.
+
+Source: [Drofate — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/d/drofatetab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2611414; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-propranolol-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available. Please refer to the package insert for safety information.
@@ -198,6 +211,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "since propranolol is marketed in New Zealand with 5 valid licences of 5" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Propranolol Hydrochloride Er (propranolol hydrochloride) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5415904b-90da-48e8-9f9e-f86749aa129c) |
 | 2026-12-24 | Pharmacokinetics section added (Distribution, Metabolism and Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: propranolol hydrochloride prescribing information, Golden State Medical Supply, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5affa0ea-db84-86fd-e063-6294a90a4d16) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Drofate added as a quotation | Added a sourced section | [Drofate — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/d/drofatetab.pdf) |
 
 <!-- review:end log -->
 

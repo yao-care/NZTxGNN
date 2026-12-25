@@ -83,6 +83,19 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-ipilimumab-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Yervoy, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Melanoma
+> YERVOY, as monotherapy, is indicated for the treatment of patients with unresectable or metastatic melanoma in adults, 18 years of age or older.
+
+Source: [Yervoy — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/y/yervoyinj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2703238; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-ipilimumab-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -145,6 +158,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "Confirmation of current New Zealand availability, noting that the drug is marketed and all three licences are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-12-24 | Pharmacokinetics section added (Elimination), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Yervoy (ipilimumab) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2265ef30-253e-11df-8a39-0800200c9a66) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Yervoy added as a quotation | Added a sourced section | [Yervoy — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/y/yervoyinj.pdf) |
 
 <!-- review:end log -->
 

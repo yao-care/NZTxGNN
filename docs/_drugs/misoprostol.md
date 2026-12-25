@@ -119,6 +119,19 @@ Source: [DailyMed: misoprostol prescribing information, GenBioPro, Inc.](https:/
 
 <!-- review:end nz-pk-20261224-misoprostol-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-misoprostol-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Cytotec, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> CYTOTEC is indicated for coadministration with non-steroidal anti-inflammatory drugs (NSAIDs) for the prevention of ulcers and erosions induced by NSAIDs in adults.
+> CYTOTEC is indicated for the treatment of duodenal and gastric ulcers in adults. CYTOTEC is also effective in healing a significant number of duodenal ulcers refractory to H2-blocker therapy.
+
+Source: [Cytotec — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/Cytotectab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 561630; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-misoprostol-1 -->
+
 ## Safety Considerations
 
 - **Disease associations from the knowledge graph (not label text)**: PrimeKG records drug-disease contraindication links for misoprostol with the following conditions:
@@ -174,6 +187,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "and the regulatory status of the cancelled licence" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: diclofenac sodium and misoprostol prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a7701e8c-4e16-4165-8b83-de2c08d5ded3) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: misoprostol prescribing information, GenBioPro, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=21e20753-4a67-ce4e-e063-6394a90aa598) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Cytotec added as a quotation | Added a sourced section | [Cytotec — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/Cytotectab.pdf) |
 
 <!-- review:end log -->
 

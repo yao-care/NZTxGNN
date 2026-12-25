@@ -96,6 +96,19 @@ Source: [DailyMed: mupirocin prescribing information, Viona Pharmaceuticals Inc]
 
 <!-- review:end nz-pk-20261224-mupirocin-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-mupirocin-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Bactroban, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> BACTROBAN Ointment is indicated for the topical treatment of the following primary and secondary skin infections due to susceptible pathogens: primary pyodermas such as impetigo, folliculitis, furunculosis, ecthyma; secondary infected dermatoses such as eczema, psoriasis, atopic dermatitis, herpes, epidermolysis bullosa, icthyosis, and infected traumatic lesions such as ulcers, minor burns, cuts, abrasions, lacerations, wounds, biopsy sites, surgical incisions and insect bites.
+> Prophylactically, BACTROBAN Ointment may be used to prevent bacterial contamination in minor burns, biopsy sites, incisions and other clean lesions.
+
+Source: [Bactroban — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/b/Bactrobanoint.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 523712; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-mupirocin-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signal**: The TxGNN knowledge graph records a contraindication link with **dermatitis**. This comes from graph data, not from package insert text.
@@ -128,6 +141,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-20 | "Detailed mechanism of action data is not currently available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Pirnuo (mupirocin) prescribing information, Glenmark Pharmaceuticals Inc., USA](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=89c43f7b-1a88-45bf-a356-07518d4e7870) |
 | 2026-12-01 | "The marketed product is for skin or nasal use" → Mupirocin is formulated for skin or nasal use | Corrected | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: mupirocin prescribing information, Viona Pharmaceuticals Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6db9b0f5-fbdb-4e2c-b8d9-3e949c48b4c9) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Bactroban added as a quotation | Added a sourced section | [Bactroban — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/b/Bactrobanoint.pdf) |
 
 <!-- review:end log -->
 

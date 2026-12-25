@@ -83,6 +83,19 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-ursodeoxycholic_acid-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Ursosan, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Ursosan is indicated in the treatment of chronic cholestatic liver diseases, including primary biliary cirrhosis (PBC) and primary sclerosing cholangitis (PSC).
+> In primary biliary cirrhosis ursodeoxycholic acid improves liver enzymes and IgM and prevents worsening of liver histology in patients with less advanced forms of the disease, i.e. serum bilirubin less that 2 mg/dL and histologic changes in liver confined to the portal regions. Prevention of complications of chronic liver disease has not been established.
+
+Source: [Ursosan — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/u/Ursosancap.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2397528; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-ursodeoxycholic_acid-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screening returned 100 potential interacting drugs in total; the first 20 listed are summarized here. Three are rated **Minor**: cyclosporine, aluminum hydroxide, and magaldrate. The remaining 17 have an unclassified severity (for example cyanocobalamin, calcitriol, folic acid, pravastatin, ramipril, lorazepam, tramadol, fluconazole, oseltamivir, erythromycin, sildenafil, pantoprazole, citalopram, moxifloxacin, nelfinavir, glimepiride, and indinavir). Notably, aluminum-containing antacids are commonly reported to bind bile acids and may reduce absorption, and cyclosporine absorption can be affected, so these warrant attention if the drug is used.
@@ -124,6 +137,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "In addition, the only New Zealand authorization has been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-06 | Removed: "Clarification of the regulatory status and available formulations in New Zealand, since the sole licence is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Ursosan added as a quotation | Added a sourced section | [Ursosan — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/u/Ursosancap.pdf) |
 
 <!-- review:end log -->
 

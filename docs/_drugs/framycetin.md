@@ -100,6 +100,18 @@ Route compatibility with the predicted indication has not been assessed. A topic
 
 <!-- review:end nz-lic-20261106-framycetin-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-framycetin-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Soframycin, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> In the eye: Conjunctivitis, blepharitis, styes, corneal abrasions and burns. Prophylactically following removal of foreign bodies. Also indicated for corneal ulcers.
+
+Source: [Soframycin — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/s/Soframycineyeeardrop.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 254894; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-framycetin-1 -->
+
 ## Cytotoxicity
 
 Not applicable. Framycetin is not an antineoplastic drug, so this section is omitted from the assessment.
@@ -134,6 +146,7 @@ Below is the review log for this page: statements checked against official Pharm
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Removed: "Both authorizations are valid and cover ophthalmic/otic routes only" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Soframycin added as a quotation | Added a sourced section | [Soframycin — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/s/Soframycineyeeardrop.pdf) |
 
 <!-- review:end log -->
 

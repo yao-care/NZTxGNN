@@ -116,6 +116,18 @@ Source: [DailyMed: citalopram prescribing information, PD-Rx Pharmaceuticals, In
 
 <!-- review:end nz-pk-20261224-citalopram-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-citalopram-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Celapram, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Treatment of depressive illness in the initial phase and as maintenance against potential relapse/recurrence.
+
+Source: [Celapram — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/celapramtab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2638738; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-citalopram-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: Pharmacology records show citalopram acting on the serotonin transporter (SERT) and the norepinephrine transporter (NET). These are target interactions, not interactions with other drugs.
@@ -145,6 +157,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data for citalopram are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Celexa (citalopram) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4259d9b1-de34-43a4-85a8-41dd214e9177) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: citalopram prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75f6db65-e4ed-470a-9e56-12791f22ee9b) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Celapram added as a quotation | Added a sourced section | [Celapram — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/celapramtab.pdf) |
 
 <!-- review:end log -->
 

@@ -91,6 +91,18 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-benzatropine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Benztrop, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> BENZTROP tablets are indicated for the treatment of all forms of Parkinsonism and the treatment of extrapyramidal reactions (except tardive dyskinesia \[see Contraindications and Warnings and Precautions\]) due to neuroleptic drugs.
+
+Source: [Benztrop — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/b/Benztroptab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2123169; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-benzatropine-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available in the data compiled for this report. Please refer to the package insert for label safety information.
@@ -120,11 +132,12 @@ The prediction score is very high (0.9917), but there are no clinical trials or 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for benzatropine are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: benztropine mesylate prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=01688e6f-7b22-41bf-9a85-1c88d90f99b6) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Benztrop added as a quotation | Added a sourced section | [Benztrop — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/b/Benztroptab.pdf) |
 
 <!-- review:end log -->
 

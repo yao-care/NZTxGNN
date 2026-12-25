@@ -125,6 +125,19 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-gemcitabine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Gemcitabine Ebewe, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Non-Small Cell Lung Cancer: Gemcitabine Ebewe, alone or in combination with cisplatin, is indicated for the first line treatment of patients with locally advanced or metastatic non-small cell lung cancer.
+> Pancreatic Cancer: Gemcitabine Ebewe is indicated for treatment of patients with locally advanced or metastatic adenocarcinoma of the pancreas. Gemcitabine Ebewe is indicated for patients with 5-FU refractory pancreatic cancer. Patients treated with Gemcitabine Ebewe may derive improvement in survival, significant clinical benefit, or both.
+
+Source: [Gemcitabine Ebewe — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/g/GemcitabineEbeweinj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2320304; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-gemcitabine-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -182,6 +195,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism of action data are not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Avgemsi (gemcitabine) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e11eeff7-bcaf-4bf1-8da8-88138e01af84) |
 | 2026-12-24 | Pharmacokinetics section added (Distribution, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Gemcitabine (gemcitabine hydrochloride) prescribing information, Meitheal Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a5949d02-29eb-4626-ad35-b7614bb0fa95) |
 | 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Gemcitabine Ebewe added as a quotation | Added a sourced section | [Gemcitabine Ebewe — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/g/GemcitabineEbeweinj.pdf) |
 
 <!-- review:end log -->
 

@@ -123,6 +123,20 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-remdesivir-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Veklury, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> VEKLURY is indicated for the treatment of coronavirus disease 2019 (COVID-19) in:
+> • adults and paediatric patients (at least 4 weeks of age and weighing at least 3 kg) who have pneumonia due to SARS-CoV-2, and who require supplemental oxygen.
+> • adults and paediatric patients (weighing at least 40 kg) who do not require supplemental oxygen and who are at high risk of progressing to severe COVID-19.
+
+Source: [Veklury — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/v/vekluryinj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2640139; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-remdesivir-1 -->
+
 ## Cytotoxicity
 
 Remdesivir is an antiviral rather than an antineoplastic drug, so no cytotoxicity assessment applies.
@@ -175,6 +189,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "the cancelled licence status and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Veklury (remdesivir) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c0978fa8-53ff-4ca2-82a7-567fd3e958ca) |
 | 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Veklury added as a quotation | Added a sourced section | [Veklury — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/v/vekluryinj.pdf) |
 
 <!-- review:end log -->
 

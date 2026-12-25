@@ -144,6 +144,18 @@ Source: [DailyMed: Vandazole (metronidazole) prescribing information, Upsher-smi
 
 <!-- review:end nz-pk-20261224-metronidazole-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-metronidazole-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Flagyl, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> 1. The prevention of post-operative infections due to anaerobic bacteria, particularly species of bacteroides and anaerobic streptococci.
+
+Source: [Flagyl — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/f/Flagylsuppossusp.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 250511; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-metronidazole-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available in the data compiled for this report, so please refer to the package insert for them.
@@ -189,6 +201,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "the reason for cancellation of the New Zealand authorizations and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: metronidazole prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49360d6f-c8b3-420e-af75-154cf7b05255) |
 | 2026-12-24 | Pharmacokinetics section added (Pharmacokinetics), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Vandazole (metronidazole) prescribing information, Upsher-smith Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=27d71471-8f89-4a1e-8c55-020a58961454) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Flagyl added as a quotation | Added a sourced section | [Flagyl — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/f/Flagylsuppossusp.pdf) |
 
 <!-- review:end log -->
 

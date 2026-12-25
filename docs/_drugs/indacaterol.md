@@ -109,6 +109,18 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-indacaterol-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Onbrez Breezhaler, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> ONBREZ® BREEZHALER® is a long-acting β2-agonist indicated for long-term, once-daily, maintenance bronchodilator treatment of airflow limitation in patients with chronic obstructive pulmonary disease (See section 5.1).
+
+Source: [Onbrez Breezhaler — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/o/onbrezcap.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2465922; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-indacaterol-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (from the knowledge graph, not label text)**: hypertension and hypertensive disorder, long QT syndrome (including the familial form), sudden cardiac arrest, heart conduction disease, coronary artery disease, epilepsy, hyperglycemia, diabetes mellitus, diabetic ketoacidosis, potassium deficiency disease, thyrotoxicosis, hyperthyroidism, and Graves disease.
@@ -150,6 +162,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-12-01 | "Detailed mechanism-of-action data for indacaterol is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842) |
 | 2026-12-24 | Registered trials for the predicted indications listed (12 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Onbrez Breezhaler added as a quotation | Added a sourced section | [Onbrez Breezhaler — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/o/onbrezcap.pdf) |
 
 <!-- review:end log -->
 

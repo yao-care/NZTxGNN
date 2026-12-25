@@ -102,6 +102,19 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-trimethoprim-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for TMP, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> TMP tablets are indicated for the treatment of acute urinary tract infections.
+> TMP tablets are also indicated for long term prophylaxis of recurrent, or suppression of chronic urinary tract infections following sterilisation of the urine.
+
+Source: [TMP — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/t/tmptab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 648507; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-trimethoprim-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available. The following comes from knowledge graph contraindication links, not label text:
@@ -135,6 +148,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-06 | Removed: "The drug is marketed in this country, and the 1 licence on record (1 of 1) is valid. The record is a 300 mg oral tablet" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: trimethoprim prescribing information, SQUARE PHARMACEUTICALS PLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e53ccf1b-315f-4454-824e-f69769908597) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for TMP added as a quotation | Added a sourced section | [TMP — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/t/tmptab.pdf) |
 
 <!-- review:end log -->
 

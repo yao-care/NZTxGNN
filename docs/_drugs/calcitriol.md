@@ -116,6 +116,19 @@ Source: [DailyMed: calcitriol prescribing information, Rising Pharma Holdings, I
 
 <!-- review:end nz-pk-20261224-calcitriol-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-calcitriol-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Calcitriol-AFT, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> • Established postmenopausal osteoporosis.
+> • Renal osteodystrophy in patients with chronic renal failure, particularly those undergoing haemodialysis.
+
+Source: [Calcitriol-AFT — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/Calcitriolcap.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2091011; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-calcitriol-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications are not available in the data compiled for this report. Please refer to the package insert for these.
@@ -154,6 +167,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: calcitriol prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=45f78bbe-4bbc-404d-a061-ead3db50908e) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: calcitriol prescribing information, Rising Pharma Holdings, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1bd717a4-5fdf-4697-a6b2-9df55c6517bb) |
 | 2026-12-24 | Registered trials for the predicted indications listed (2 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Calcitriol-AFT added as a quotation | Added a sourced section | [Calcitriol-AFT — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/Calcitriolcap.pdf) |
 
 <!-- review:end log -->
 

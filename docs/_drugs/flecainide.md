@@ -120,6 +120,21 @@ Approved indication text was not available for any of these products.
 
 <!-- review:end nz-lic-20261106-flecainide-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-flecainide-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Flecainide Controlled Release (Teva), as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> In patients without structural heart disease and without myocardial infarction Flecainide Controlled Release capsules are indicated for the prevention of:
+> Supraventricular arrhythmias
+> • Paroxysmal supraventricular tachycardias (PSVT) including atrioventricularnodal reentrant tachycardia, atrioventricular reentrant tachycardia and other supraventricular tachycardias of unspecified mechanism associated with disabling symptoms;
+> • Paroxysmal atrial fibrillation/flutter (PAF) associated with disabling symptoms.
+
+Source: [Flecainide Controlled Release (Teva) — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/f/FlecainideTevacap.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2567113; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-flecainide-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (not label text): kidney disease, liver disease, gallbladder disease, potassium deficiency, myocardial infarction and coronary thrombosis, hemoglobinopathy, atrioventricular block, and sick sinus syndrome (including the familial form).
@@ -161,6 +176,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "Confirmation of New Zealand availability: the drug is marketed, with 6 valid licences of 6" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: flecainide acetate prescribing information, Amneal Pharmaceuticals of New York LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ee9595d5-08a1-4529-9215-ddc3c7f929c4) |
 | 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Flecainide Controlled Release (Teva) added as a quotation | Added a sourced section | [Flecainide Controlled Release (Teva) — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/f/FlecainideTevacap.pdf) |
 
 <!-- review:end log -->
 

@@ -127,6 +127,19 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-droperidol-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Droperidol Panpharma, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Droperidol is indicated for the following conditions provided certain precautions are taken (see sections 4.3 and 4.4):
+> Droperidol is indicated for the prevention and treatment of post-operative nausea and vomiting in adults and children (> 2 years of age).
+
+Source: [Droperidol Panpharma — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/d/droperidolpanpharmainj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2527138; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-droperidol-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signals** (from drug-disease contraindication links, not label text), grouped by theme:
@@ -169,6 +182,7 @@ Below is the review log for this page: statements checked against official Pharm
 | 2026-11-06 | Removed: "The original approved indication text for the cancelled licence" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-11-20 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1108 (droperidol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1108) |
 | 2026-12-24 | Registered trials for the predicted indications listed (1 record), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Droperidol Panpharma added as a quotation | Added a sourced section | [Droperidol Panpharma — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/d/droperidolpanpharmainj.pdf) |
 
 <!-- review:end log -->
 

@@ -86,6 +86,18 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 The local licence records do not include approved-indication text. The site's licence listing gives the full details.
 
+<!-- review:begin nz-lsmpc-20261225-thiamine_hydrochloride-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Thiamine multichem, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Prophylaxis and treatment of vitamin B1 deficiency states including beriberi and Wernicke’s encephalopathy.
+
+Source: [Thiamine multichem — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/Apo-Thiaminetab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2646552; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-thiamine_hydrochloride-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information. The compiled data contains no usable warning, contraindication or drug-interaction information for this drug.
@@ -102,6 +114,19 @@ The prediction has no supporting clinical trials or publications and no plausibl
 - Preclinical or clinical studies that directly address this disease
 - Package insert warnings and contraindications from Medsafe, so a safety screen can be completed
 - Review of the other diseases in the predicted list, assessed separately from this one
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Thiamine multichem added as a quotation | Added a sourced section | [Thiamine multichem — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/a/Apo-Thiaminetab.pdf) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

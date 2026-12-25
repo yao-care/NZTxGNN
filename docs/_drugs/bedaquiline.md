@@ -93,6 +93,19 @@ Source: [DailyMed: Sirturo (bedaquiline fumarate) prescribing information, Janss
 
 <!-- review:end nz-pk-20261224-bedaquiline-1 -->
 
+<!-- review:begin nz-lsmpc-20261225-bedaquiline-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Sirturo, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Adult and Paediatric Patients (12 years to less than 18 years of age)
+> SIRTURO is indicated as part of combination therapy in adult (≥ 18 years) and paediatric patients (12 years to less than 18 years of age and weighing at least 30 kg) with pulmonary tuberculosis (TB) due to Mycobacterium tuberculosis resistant to at least rifampicin and isoniazid.
+
+Source: [Sirturo — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/s/Sirturotab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2659956; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-bedaquiline-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction database. The entries listed here are a sample of the main ones.
@@ -124,6 +137,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism of action data is not otherwise available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sirturo (bedaquiline fumarate) prescribing information, Janssen Products, LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1534c9ae-4948-4cf4-9f66-222a99db6d0e) |
 | 2026-12-24 | Pharmacokinetics section added (Elimination, Metabolism), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: Sirturo (bedaquiline fumarate) prescribing information, Janssen Products, LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1534c9ae-4948-4cf4-9f66-222a99db6d0e) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Sirturo added as a quotation | Added a sourced section | [Sirturo — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/s/Sirturotab.pdf) |
 
 <!-- review:end log -->
 

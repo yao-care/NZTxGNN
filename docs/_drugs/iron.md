@@ -103,6 +103,19 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-iron-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Ferinject, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> FERINJECT is indicated for the treatment of iron deficiency when
+> • oral iron preparations are ineffective
+
+Source: [Ferinject — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/f/ferinjectinj.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2401088; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-iron-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 79 interactions were recorded. The most notable are rated **Major**: dolutegravir and bictegravir (integrase inhibitors, whose absorption can be reduced by iron). Many **Moderate** interactions involve drugs whose absorption may be affected when taken with iron or that reduce iron absorption, including doxycycline, tetracycline, ciprofloxacin, delafloxacin, alendronic acid, risedronic acid, ibandronate, levodopa, cefdinir, omeprazole, rabeprazole, magnesium oxide, sodium citrate, deferiprone and chloramphenicol. Cimetidine is rated Minor.
@@ -133,6 +146,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-10-31 | Removed: "The only licence in New Zealand is cancelled" | No longer present after the report was regenerated (2026-11-12: the report was regenerated in 2026-11 and no longer contains this statement; was: Corrected) | [Pharmac Pharmaceutical Schedule](https://schedule.pharmac.govt.nz/) |
 | 2026-12-24 | Registered trials for the predicted indications listed (10 records), quoted from the trial registry entries | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Ferinject added as a quotation | Added a sourced section | [Ferinject — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/f/ferinjectinj.pdf) |
 
 <!-- review:end log -->
 

@@ -804,6 +804,12 @@ errors += _pk_errors()
 #     也要等於證據包現在的試驗（沒有 data/ 時只比對頁面與紀錄）。
 from build_trial_tables import gate_errors as _ct_errors  # noqa: E402
 errors += _ct_errors()
+# 26) 在地仿單區塊（2026-12-25）：公開頁要嘛有附出處的 Medsafe 資料表 4.1 區塊（drug_reviews.json
+#     action=section、id nz-lsmpc-*，由 scripts/build_local_smpc_reviews.py 產生），要嘛列在待查清單並寫明原因；
+#     區塊內容要等於依紀錄的來源重算的結果，同一頁不得有兩個同名標題；另外本站的鍵是商品名
+#     （Medsafe 索引沒有登記號），每一筆紀錄的商品名必須仍然唯一完全相符到紀錄裡的那份資料表。
+from build_local_smpc_reviews import gate_errors as _lsmpc_errors  # noqa: E402
+errors += _lsmpc_errors()
 # 22) 正文 Pharmac 品項張數＝程式改寫結果（2026-11-24；scripts/rewrite_license_counts.py、src/nztxgnn/regulatory/count_prose.py：再跑一次會變就擋）
 from rewrite_license_counts import check_errors as _count_errors  # noqa: E402
 errors += _count_errors()

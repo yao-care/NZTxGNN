@@ -81,6 +81,19 @@ Source: Pharmac Pharmaceutical Schedule, Community Medicines (funding list). The
 
 <!-- licenses:end -->
 
+<!-- review:begin nz-lsmpc-20261225-capecitabine-1 -->
+
+## Approved Indications in New Zealand
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the New Zealand data sheet for Capecitabine Viatris, as published by Medsafe (New Zealand Medicines and Medical Devices Safety Authority). It is the indication approved in New Zealand for that product itself — not a prediction on this page. The data sheet was matched to this page by an exact brand name from the Pharmac Schedule (Medsafe's index lists brand names, not licence numbers); other products containing the same active ingredient may have different approved indications.
+
+> Breast cancer
+> CAPECITABINE VIATRIS tablets in combination with docetaxel is indicated for the treatment of patients with locally-advanced or metastatic breast cancer after failure of prior anthracycline- containing chemotherapy.
+
+Source: [Capecitabine Viatris — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/CapecitabineViatristab.pdf), section 4.1 Therapeutic indications; matched from Pharmac item 2634929; accessed 2026-12-25.
+
+<!-- review:end nz-lsmpc-20261225-capecitabine-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -139,6 +152,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xeloda (capecitabine) prescribing information, H2-Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e702d84d-7162-4751-bf37-d724cc7e45a5) |
 | 2026-12-24 | Pharmacokinetics section added (Absorption, Distribution, Elimination, Metabolism, Excretion), quoted from the US FDA-approved prescribing information | Added a sourced section | [DailyMed: capecitabine prescribing information, Ascend Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=06a88b03-6c06-4dae-b3bc-1e8dd81c9067) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Capecitabine Viatris added as a quotation | Added a sourced section | [Capecitabine Viatris — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/c/CapecitabineViatristab.pdf) |
 
 <!-- review:end log -->
 
