@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "phobias (phobic disorder) News"
+title: "phobia (phobic disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about phobias (phobic disorder). 9 articles, 1 related drugs."
+description: "Health news about phobia (phobic disorder). 14 articles, 1 related drugs."
 permalink: /news/phobic-disorder/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
-# phobias (phobic disorder) News
+# phobia (phobic disorder) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about phobias (phobic disorder)?">
-<strong>phobias (phobic disorder)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about phobia (phobic disorder)?">
+<strong>phobia (phobic disorder)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “phobias” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “phobia” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,47 @@ This page brings together the latest health news about “phobias” and lists t
 </ul>
 </div>
 
-## Related News (9)
+## Related News (14)
+
+### [A Mathematics Clinic turns phobia into fascination - Ghana News Agency](https://news.google.com/rss/articles/CBMihAFBVV95cUxObWdFRTJ5Ni03eno2VVdZQmh3TVQzOS12QlFYRkZXdnhSWDItNG1UbXZFTG1XZ2oyZElwMkZYYURhY3JfVThtbm10ZXBEd0xQeHQ5QTFrcUZnLVEyMXJYRTUydHcwcnpBMjlkNXpDMVA0Uno3SW9JdjJ1RGdXOHNCR20wWmI?oc=5)
+
+2026-12-23
+
+Source: [Ghana News Agency](https://news.google.com/rss/articles/CBMihAFBVV95cUxObWdFRTJ5Ni03eno2VVdZQmh3TVQzOS12QlFYRkZXdnhSWDItNG1UbXZFTG1XZ2oyZElwMkZYYURhY3JfVThtbm10ZXBEd0xQeHQ5QTFrcUZnLVEyMXJYRTUydHcwcnpBMjlkNXpDMVA0Uno3SW9JdjJ1RGdXOHNCR20wWmI?oc=5)
+
+---
+
+### [I was haunted by a phobia so bad I risked heart attack & paralysis rather than face it…now I'm cured after 11 treatments - The Sun](https://news.google.com/rss/articles/CBMijAFBVV95cUxNb19BNldZeHVUb3pYYXlINWVRcVJUN1pOYVpJZE5ueW44M3FHNjlrU0VFMVprejBlTW80ekhFV2I0NFlvbzJtYzcyWGR6a1k2N3FJMnJMQU5vTTd5RE8ydUMtb3k3YlRrMEVlSVlxODVzRDl3SkhoYklCRFg2VzdLSWtXUG4zNGRiMXpydw?oc=5)
+
+2026-12-23
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMijAFBVV95cUxNb19BNldZeHVUb3pYYXlINWVRcVJUN1pOYVpJZE5ueW44M3FHNjlrU0VFMVprejBlTW80ekhFV2I0NFlvbzJtYzcyWGR6a1k2N3FJMnJMQU5vTTd5RE8ydUMtb3k3YlRrMEVlSVlxODVzRDl3SkhoYklCRFg2VzdLSWtXUG4zNGRiMXpydw?oc=5)
+
+---
+
+### [Jailed actor Darshan seeks more time for MRI scan, cites phobia](https://news.google.com/rss/articles/CBMingFBVV95cUxNTGQwRGN5NWJSZUNjSFVXWUJfTG9BNXpkUG9tNDNpYzA0aW5Pb2ZuYkVqMThNeGNFV1JuYmdGWXUyUU11cWdLZlJ6dDV3d0hzWVdQQVNQYV9Ya2RKMWR0b0hmRWdMNGFHZE8tXzlfbGZnOFZzOFlSYU5kaV9KZGNyeEUxLU0tSTR1V0dBZ0t1MjYzbWFhTGt0Y2NyVFhGZ9IBowFBVV95cUxPX3NkY0RQbzFGMTNVSEVJbmk0VjlEZ1BFcUdCRDlfOEd5QlRhbVVLcWNPazZsU0dieGhLWFlRdHZXN1MxVjZSa0g2QlVUUklaQ3BnTHZsMWxyVWk3clNpWEUwbzFpX2VRVVoxQ2JIV1A5RHlQdWhDODVwdG1zQWpmVkF0Nm5jZTFrRzRDdUZ2UXFuZHJLdEE4NzZ3ZndubnRITko4?oc=5)
+
+2026-12-23
+
+Source: [ThePrint](https://news.google.com/rss/articles/CBMingFBVV95cUxNTGQwRGN5NWJSZUNjSFVXWUJfTG9BNXpkUG9tNDNpYzA0aW5Pb2ZuYkVqMThNeGNFV1JuYmdGWXUyUU11cWdLZlJ6dDV3d0hzWVdQQVNQYV9Ya2RKMWR0b0hmRWdMNGFHZE8tXzlfbGZnOFZzOFlSYU5kaV9KZGNyeEUxLU0tSTR1V0dBZ0t1MjYzbWFhTGt0Y2NyVFhGZ9IBowFBVV95cUxPX3NkY0RQbzFGMTNVSEVJbmk0VjlEZ1BFcUdCRDlfOEd5QlRhbVVLcWNPazZsU0dieGhLWFlRdHZXN1MxVjZSa0g2QlVUUklaQ3BnTHZsMWxyVWk3clNpWEUwbzFpX2VRVVoxQ2JIV1A5RHlQdWhDODVwdG1zQWpmVkF0Nm5jZTFrRzRDdUZ2UXFuZHJLdEE4NzZ3ZndubnRITko4?oc=5)
+
+---
+
+### [Nike Phobia Collection Brings Aztec Monster to Chivas Third Kit For 27/28 Season - Thick Accent](https://news.google.com/rss/articles/CBMivAFBVV95cUxOZGFhSkdyMjI0QnFMTUZZS250SklZay1uTHVrMjd5bk1EMFFvdUVGNE82VzFGQlNYaDdMMzJkUmRlaFp0NEt0OEJHQzh1NGpXelIzZHpFd3lKMnVOTjVoRnIyS085RFZhQjdLNWdrRjFyX25CRXhpYVdScmtIajdaLU82d1g2alA4eW01QTZXV3RhT0RsYmtNbWFWcWJMZWw1cmpZUExKRk84RFRBRTZ4am5ZejZxWGNVX1FCdA?oc=5)
+
+2026-12-22
+
+Source: [Thick Accent](https://news.google.com/rss/articles/CBMivAFBVV95cUxOZGFhSkdyMjI0QnFMTUZZS250SklZay1uTHVrMjd5bk1EMFFvdUVGNE82VzFGQlNYaDdMMzJkUmRlaFp0NEt0OEJHQzh1NGpXelIzZHpFd3lKMnVOTjVoRnIyS085RFZhQjdLNWdrRjFyX25CRXhpYVdScmtIajdaLU82d1g2alA4eW01QTZXV3RhT0RsYmtNbWFWcWJMZWw1cmpZUExKRk84RFRBRTZ4am5ZejZxWGNVX1FCdA?oc=5)
+
+---
+
+### [Measuring the Quality of Engineering Education and Mathematics Phobia](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQSHRvc0tnRzFxa25NcUhISWpxQmVKMllpOUpLSXJiaGxQMjN0VDJXaFhOQXZVcGh5Q3hVdGprUF9Pa2lQWTZ4OHlwby1yVTRSb0J5WVBISjNMcUFBZjhmS051RHo4eDU5RlBYSzJndkdxbUYzZmdRWG15VWNqaV9mTHRIZ1ZxeFg1NlBJdTYyTll3ZlZZQlYxUm9qSmdxWGh5VXFod09kb0FwZFdFWEJiLUVKRmRjbVVyMERwOWJkbTJBR0dEYzRWaTd3cGNmV2ljLW03U0dreGRUS0llNkhwOE1pV21HVzdhR0hOakUxZERoUmlHS1VRM2c2bjQxbXZjNjd0dGJRZDhpYThDdGRBWFB4WHlHYUNnT2k4c2Q0Zjk0aXU3aWVPdFZHbTlMS1hnajZhZjJac2ZGVUgzZlBuVEUzRUhwMUJr?oc=5)
+
+2026-12-22
+
+Source: [TechPana](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQSHRvc0tnRzFxa25NcUhISWpxQmVKMllpOUpLSXJiaGxQMjN0VDJXaFhOQXZVcGh5Q3hVdGprUF9Pa2lQWTZ4OHlwby1yVTRSb0J5WVBISjNMcUFBZjhmS051RHo4eDU5RlBYSzJndkdxbUYzZmdRWG15VWNqaV9mTHRIZ1ZxeFg1NlBJdTYyTll3ZlZZQlYxUm9qSmdxWGh5VXFod09kb0FwZFdFWEJiLUVKRmRjbVVyMERwOWJkbTJBR0dEYzRWaTd3cGNmV2ljLW03U0dreGRUS0llNkhwOE1pV21HVzdhR0hOakUxZERoUmlHS1VRM2c2bjQxbXZjNjd0dGJRZDhpYThDdGRBWFB4WHlHYUNnT2k4c2Q0Zjk0aXU3aWVPdFZHbTlMS1hnajZhZjJac2ZGVUgzZlBuVEUzRUhwMUJr?oc=5)
+
+---
 
 ### [Elvira’s TOP 5 Dark and Twisted Phobias #elvirastwistedcircus #elviramarquez #phobias #darkandtwisted #horrorqueen - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMigwJBVV95cUxOWmcyQVpZaTFKVzhyTVVzWW04T2Z5bzdKS2ZCV1NoYXVfNl8yWXN1d01zV2wzYXg5bDAwaE5mNXRUa2oxQVZQcmZCd21lcmN0enBzb2FzMGZVVUU1WENjVll5YW5GSC1QaUN1V1dscTBlZmpqbDRtaUhLWlpubFZrRDNKak1JVmg2WTRpNkJPbGhIWWRnNjFfVi1TYnJGYUoyZFZtX19lcVNvRkxpMmsweEcyV2Q4ZmU4UFFBUmVHUWZGdnNrY0oxTEdIZzhxMnJpWEdIbnB4M1VIWHNDTE5fOW0yRE01Y2VRMk5ucWlGbkhBVlVxd1ZDclgtT3JKWXdMTVJN?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "COPD (obstructive lung disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about COPD (obstructive lung disease). 25 articles, 1 related drugs."
+description: "Health news about COPD (obstructive lung disease). 27 articles, 1 related drugs."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # COPD (obstructive lung disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about COPD (obstructive lung disease)?">
-<strong>COPD (obstructive lung disease)</strong> currently has <strong>25 news articles</strong> and 1 related drugs.
+<strong>COPD (obstructive lung disease)</strong> currently has <strong>27 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “COPD” and lists the 
 </ul>
 </div>
 
-## Related News (25)
+## Related News (27)
 
 ### [COPD Muscle Shows Broad mRNA Response to Aerobic Training](https://news.google.com/rss/articles/CBMiigFBVV95cUxQZWw5dWRRZWtUTHppUHNMUThETlhvMnJqOC1tSU5JbjcwcllZc24zMkQ3N2owdVpyYzVFQ01vd3JRTmxaQVJJdXlYaURWdnk1Qno0QVpXTGFiTzUxVDRoMkkwbUhrcnZ5S3N3dHliU0RsY2drR3ZhNjhxZ3pCbVhHcnUwTE1saHVvd2c?oc=5)
 
@@ -45,6 +45,22 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ
 2026-12-22
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdXpGa1ltaTR5TWpMSjRWa3QxbmtTOFNNQUVMSGhIT2MxYmZEZ3hPRERwbHYtT2pjVkVXNXJJUTJJSF84czRaMkRTWHhzQ1ZxamFFbFdQdHpuVlBLZ2dMeG5mQWE5S3FPZlAxSnZJYjN2Um9yZTk0S3lxdk4zZENKTDRFc3JMU0dGYS1rY2ZuTDVid29sMjJGSEFBZw?oc=5)
+
+---
+
+### [Real-World Data Show Heavier COPD Burden on Triple Therapy](https://news.google.com/rss/articles/CBMipgFBVV95cUxNREQ2ckh3c042Q1dKSGkxckdrYTlSamNUZ2VRRUtORU1Bem1hbFY1NlhJdVBzaTlFN0QtaFl5Q3IwZF85alRidFdIclVTR1dya2NJQndONm5uLXhiQlJCTVlCNWNoX1V0QW96Qmw4RktIenJvVHBSYXZObUpwQ2c5OWxtMDAtdlBobUQyOVhndnNscGt2eHd0SUs4emRHQU50OVQtd1RR?oc=5)
+
+2026-12-22
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipgFBVV95cUxNREQ2ckh3c042Q1dKSGkxckdrYTlSamNUZ2VRRUtORU1Bem1hbFY1NlhJdVBzaTlFN0QtaFl5Q3IwZF85alRidFdIclVTR1dya2NJQndONm5uLXhiQlJCTVlCNWNoX1V0QW96Qmw4RktIenJvVHBSYXZObUpwQ2c5OWxtMDAtdlBobUQyOVhndnNscGt2eHd0SUs4emRHQU50OVQtd1RR?oc=5)
+
+---
+
+### [Longitudinal salivary microbial signatures of exacerbations in COPD](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lOU1XS1JOMzh6dUtFQ1p2dTR5Wkp0ZE5BUml1UXdMUmhERHJpZXF6NWc3RFZIU2pGQmRDRU10MWwxYUN2M3RiTkVxOFdOYXFTaldxMlVJY3VXckhOYWJ3?oc=5)
+
+2026-12-19
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lOU1XS1JOMzh6dUtFQ1p2dTR5Wkp0ZE5BUml1UXdMUmhERHJpZXF6NWc3RFZIU2pGQmRDRU10MWwxYUN2M3RiTkVxOFdOYXFTaldxMlVJY3VXckhOYWJ3?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Diclofenac. 10 predicted indications."
 permalink: /news/diclofenac/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-25
 ---
 
 # Diclofenac News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Diclofenac?">
-<strong>Diclofenac</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Diclofenac</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Diclofenac with the latest h
 <p><a href="{{ '/drugs/diclofenac/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Hydrogel System Releases Diclofenac in Lab Tests and Shifts Macrophage Markers](https://news.google.com/rss/articles/CBMipgFBVV95cUxPT1JvM3dCZU4wbUtQYW5sQTV4Y3ZkbGpDLUdMQnIzSzNCM25VSmZVQmFnc3FqMml6QmVza2R4TUZsbF9ETEt3d0dXM3hKWWRzNS0yOXZ2SnBqSnFmdmFvam9UbndXcjdNM2NuSW1LamRiNmpoT2xZMUpPQ0E4U1N0b3Y0bHRMdFNGUjRrNTcycUdTVHlaOUE0UkRVaFFCMGlfbTVCSmdn?oc=5)
+
+2026-12-24 <span class="news-drug-tag">Diclofenac</span>
+
+<span class="news-basis">Link: “diclofenac” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxPT1JvM3dCZU4wbUtQYW5sQTV4Y3ZkbGpDLUdMQnIzSzNCM25VSmZVQmFnc3FqMml6QmVza2R4TUZsbF9ETEt3d0dXM3hKWWRzNS0yOXZ2SnBqSnFmdmFvam9UbndXcjdNM2NuSW1LamRiNmpoT2xZMUpPQ0E4U1N0b3Y0bHRMdFNGUjRrNTcycUdTVHlaOUE0UkRVaFFCMGlfbTVCSmdn?oc=5)
+
+---
 
 ### [AbbVie secures EU approval for RINVOQ in juvenile arthritis patients](https://news.google.com/rss/articles/CBMiugFBVV95cUxQWVJ2QmhYR2Z0bXBpYkxMTWpTdzJKTDBZNTVIRFlEMzBCQUE4ZFBTcHJnZ19BOGtpbXpWY1duLWVNTkJmZzZWYVRKYklCX1BncF95QmNiWDJYTmx0bTlPWmhJdmZ5TEJjVlU3RE1IS19XQ1ZGdlhoY2F6MW9MSHFSZmdlcTE0SVQ1bDRxemxYZ1VaLXpiMEtaMUVJRDdvX1pVZTA5SWx1elJxOUpBY1BDNzNFNXVfV1RaZnc?oc=5)
 
