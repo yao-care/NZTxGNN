@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Iron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>30 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>32 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (32)
+
+### [Can Iron Deficiency Anemia Cause Erectile Dysfunction? - View TKnJg5VN3](https://news.google.com/rss/articles/CBMilwFBVV95cUxQeDJUeEhmbTN2Q2JDV2hPLTRuMlhpNXJHbXRMS2oybHBRLWdZbGZfWXVpWkw3Q0JqTW9IWFBfWktucUw0VVQ0aGptenhWMmNuQW1FM1NJVW5FV1FzQ0ZxeTNnVkdhYUhrZHJyVTltRW4xcVduNThmOC1Ud1NYX0hFZFhSNGdYU2JpTHJIeExoRlhMazVfQng4?oc=5)
+
+2026-12-24 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxQeDJUeEhmbTN2Q2JDV2hPLTRuMlhpNXJHbXRMS2oybHBRLWdZbGZfWXVpWkw3Q0JqTW9IWFBfWktucUw0VVQ0aGptenhWMmNuQW1FM1NJVW5FV1FzQ0ZxeTNnVkdhYUhrZHJyVTltRW4xcVduNThmOC1Ud1NYX0hFZFhSNGdYU2JpTHJIeExoRlhMazVfQng4?oc=5)
+
+---
 
 ### [You Might Be Iron Deficient and Not Know It - Time Magazine](https://news.google.com/rss/articles/CBMie0FVX3lxTE1HTGlyWk0waVhrRU1yWVIyZTRpRWFSVnMtbmUyb1ZPT0hvaklTZnl2Z0pwbHVVeEVjQnVrUTlmdElNNFZKczNaVGhBOW1pbHBLTks3Z1dZcFdkMjlRVUxqRjVjdTBrOXE5MndEN3R0SVc3WWlBSTd5ZnVhdw?oc=5)
 
@@ -46,6 +56,16 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
 Source: [Time Magazine](https://news.google.com/rss/articles/CBMie0FVX3lxTE1HTGlyWk0waVhrRU1yWVIyZTRpRWFSVnMtbmUyb1ZPT0hvaklTZnl2Z0pwbHVVeEVjQnVrUTlmdElNNFZKczNaVGhBOW1pbHBLTks3Z1dZcFdkMjlRVUxqRjVjdTBrOXE5MndEN3R0SVc3WWlBSTd5ZnVhdw?oc=5)
+
+---
+
+### [High-Iron Diet Alters Liver Zonation and Lipid Metabolism in Mice](https://news.google.com/rss/articles/CBMilAFBVV95cUxQdHhwOGVDY1Q3cUp3MXBkSlhVTWNla2ZScXNTcGREWExOUkt5SlpqRWFlclQ3T1QyLUFIQUtMZk5mLWpPdXpUdnJZNDhGckZGOXJPVEhFV2lyZmg3ZWRKSGg3ZmdkX2FjQWh3YkRnVkRVcFdwZXM4VWdRRWptUXBlRE5wZUxXVDhkNUd0OWN3TWJ3R3JI?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxQdHhwOGVDY1Q3cUp3MXBkSlhVTWNla2ZScXNTcGREWExOUkt5SlpqRWFlclQ3T1QyLUFIQUtMZk5mLWpPdXpUdnJZNDhGckZGOXJPVEhFV2lyZmg3ZWRKSGg3ZmdkX2FjQWh3YkRnVkRVcFdwZXM4VWdRRWptUXBlRE5wZUxXVDhkNUd0OWN3TWJ3R3JI?oc=5)
 
 ---
 
@@ -59,7 +79,7 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi3wFBVV95cUx
 
 ---
 
-### [Ferroportin Inhibition for MDS Iron Overload Treatment - Specialty Pharmacy Continuum](https://news.google.com/rss/articles/CBMiygFBVV95cUxPTExEVS0tR2NaakFBSWRwMW90YjJfTHpvT1NmUnBhck1iMFZTQjk4US1GNEVTb0pxUlZ5OW5JNnFBYmVBNTNRU1NoNWZNQVNhaHNnbURUNDdJa2UyUkpBT3JVTWIyekdYVjhTSmR1UEk3YzNvSzBJWEpsMEFMRTJxTklPMW8xN2stYW9qOHpmR0s0OVRXMWczRVVKUnk4RUxHTHhvZ0lnWlRrNWVwUlVzRER5MnZPTnNOSUd1cnN5bFd2d1ZUQlZQM2Rn?oc=5)
+### [Iron Inhibition Holds Possibilities for MDS Treatment - Specialty Pharmacy Continuum](https://news.google.com/rss/articles/CBMiygFBVV95cUxPTExEVS0tR2NaakFBSWRwMW90YjJfTHpvT1NmUnBhck1iMFZTQjk4US1GNEVTb0pxUlZ5OW5JNnFBYmVBNTNRU1NoNWZNQVNhaHNnbURUNDdJa2UyUkpBT3JVTWIyekdYVjhTSmR1UEk3YzNvSzBJWEpsMEFMRTJxTklPMW8xN2stYW9qOHpmR0s0OVRXMWczRVVKUnk4RUxHTHhvZ0lnWlRrNWVwUlVzRER5MnZPTnNOSUd1cnN5bFd2d1ZUQlZQM2Rn?oc=5)
 
 2026-12-20 <span class="news-drug-tag">Iron</span>
 

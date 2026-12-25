@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Ramipril?">
-<strong>Ramipril</strong> currently has <strong>32 news articles</strong>, with 9 predicted indications.
+<strong>Ramipril</strong> currently has <strong>33 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Ramipril with the latest hea
 <p><a href="{{ '/drugs/ramipril/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (33)
+
+### [Guidelines Developed for Managing Intracerebral Hemorrhage](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcFZoNjN6eU5xMnRMQzl5MnhET0ZDWmpMT1NlMkp0LXVaNU1kZDE1ODdzZ1hXYk10WGxvSGVZLWowclJsZHpVQ0pEa1FKcHl3RXk3V1BHbGVJdkFiSnJmU0JKSy0wOW1reHpUV041MTFrWGhGVzM5LWEyc3pIcEtrb1pmZWpWU1RaRHA2NWNhRzlyNDRHTWJDbnRvRUg4czNDQ09jcnVBWXg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">intracerebral hemorrhage</span>
+
+<span class="news-basis">Link: “intracerebral hemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [HealthDay](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcFZoNjN6eU5xMnRMQzl5MnhET0ZDWmpMT1NlMkp0LXVaNU1kZDE1ODdzZ1hXYk10WGxvSGVZLWowclJsZHpVQ0pEa1FKcHl3RXk3V1BHbGVJdkFiSnJmU0JKSy0wOW1reHpUV041MTFrWGhGVzM5LWEyc3pIcEtrb1pmZWpWU1RaRHA2NWNhRzlyNDRHTWJDbnRvRUg4czNDQ09jcnVBWXg?oc=5)
+
+---
 
 ### [Man suffers bleed on the brain and broken leg in early hours Sunderland city centre attack - Chronicle Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxPM3R5bXd2OTZSdDBGVXFqWVg3ZkVkV2tkUkJvUEl4TWRiVFZSbmJrNTdqTDAzOWlIR19PcDE2MDNKbkpRenNWRF8wVlVJU3dQRkNHenQ2cDdaUjZTdlFWMkFqT3BxQ1B3WDViSGhTME1ya29SWFdjd25xbzRzaEJlMWx1eTAwUmVfNWloMzRMejJ2TmJEUTg40gGcAUFVX3lxTE1qckxFQTdZWWJQTlVfYXhoTDdXajFTRS1FRzhmM0Y4Zy1MUmF4b25JZ2swU0I4ZjBjSkl6QVRQbnhtbk1UZ05tTnlwNUlUc2hMUERma2tUTi1Gd2J5RlJ5cmVaVlF3MkNoTXdkdzhVcTZkRkRqS3MwS3ppbDlXQ2tlM0hLWW1RdktZa2JuSnJ1eXZRdEg5R05CRkFDag?oc=5)
 

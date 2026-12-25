@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bicalutamide. 10 predicted indications."
 permalink: /news/bicalutamide/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Bicalutamide News
@@ -44,6 +44,36 @@ This page combines the AI-predicted indications for Bicalutamide with the latest
 
 ## Related News (50)
 
+### [Makana Eyre: A Christmas Letter And A Family Torn Apart By Leprosy - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPaWRlWHMwUzZTQ2ltNHNMVW9xNHp2QkQ3bDdBMU5kbzFTVHpZZmIyTnoza1I0UmR5ZUlkbklzcnhLSW5PN2hSdmpWS3V4elhHMlJTWjRjenJFeG93M05MQXI1Y0MwcmxYX0QxV1l4Tl80cVc2STA1d0VheU9UOFNqelVNU1J5cGhiazg3WFBHNXk3eGJXOGpUTVNSenBVUWk0UFNXWGVuMHdtWDlMTU5nX3FabTFnTUIxbW9sbHdEWEd0aU5YUlRobVN6WkY?oc=5)
+
+2026-12-25 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPaWRlWHMwUzZTQ2ltNHNMVW9xNHp2QkQ3bDdBMU5kbzFTVHpZZmIyTnoza1I0UmR5ZUlkbklzcnhLSW5PN2hSdmpWS3V4elhHMlJTWjRjenJFeG93M05MQXI1Y0MwcmxYX0QxV1l4Tl80cVc2STA1d0VheU9UOFNqelVNU1J5cGhiazg3WFBHNXk3eGJXOGpUTVNSenBVUWk0UFNXWGVuMHdtWDlMTU5nX3FabTFnTUIxbW9sbHdEWEd0aU5YUlRobVN6WkY?oc=5)
+
+---
+
+### [Makana Eyre: A Christmas Letter And A Family Torn Apart By Leprosy - Honolulu Civil Beat](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSFBBaVNyT0p5RGRtamNveWFxQkpqbWZSN09fd0ZUS2xDdWZjV3doV0VJc1YwQ0lCWHktbWNmZk43NnZhNFpfSzlxSTBKR3VYSWNvNFRCekhMT1I2dnFERldZVW1hQ2lIZjVOam40NjlrRjl6OGROb29HWUQyWjFsUURENVdiTHc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Honolulu Civil Beat](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSFBBaVNyT0p5RGRtamNveWFxQkpqbWZSN09fd0ZUS2xDdWZjV3doV0VJc1YwQ0lCWHktbWNmZk43NnZhNFpfSzlxSTBKR3VYSWNvNFRCekhMT1I2dnFERldZVW1hQ2lIZjVOam40NjlrRjl6OGROb29HWUQyWjFsUURENVdiTHc?oc=5)
+
+---
+
+### [Applications Open for LRI Flagship Grant for Leprosy Research](https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtCQy1HWkw3NFlLQnNzMmp4UmlYM1I0ZTBhWnowcW5iN1gtWFBJWmFrOFdoRTZBSi1VdXk5VkcwVXM0ZjFfcnRlZzFFclQ0R3BJb2lXS1ljYkhRbE9QZkE3WFZJaUxwTk55cG9BUk5ENHlCQ25DM251ZW1zbG5nMUtfR051XzlWZjRhNzltVHRXVDd1bmlpSm5idkFXTkZabXlDLWRkUdIBrAFBVV95cUxOVl9yQVFxRWx5a3pCanhhT0lreks1bVZhVGMzWXRIVk1zc0RUM2ItVFo0WXF2V0FydEVObVZBNnBIUVVQNW5wdFVxNHdObngza2tmWno1dGlXUVluYlMtRURaQXNlSlE2OVNDNi1hNGUtemV1eG1aTmc2QU9PcXBqTnN5WjVFR21jUEtIejNmZGxBMHA1NHF2NlpMVmtIRTlsYlBmZFY5TEVuZnhJ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [fundsforNGOs](https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtCQy1HWkw3NFlLQnNzMmp4UmlYM1I0ZTBhWnowcW5iN1gtWFBJWmFrOFdoRTZBSi1VdXk5VkcwVXM0ZjFfcnRlZzFFclQ0R3BJb2lXS1ljYkhRbE9QZkE3WFZJaUxwTk55cG9BUk5ENHlCQ25DM251ZW1zbG5nMUtfR051XzlWZjRhNzltVHRXVDd1bmlpSm5idkFXTkZabXlDLWRkUdIBrAFBVV95cUxOVl9yQVFxRWx5a3pCanhhT0lreks1bVZhVGMzWXRIVk1zc0RUM2ItVFo0WXF2V0FydEVObVZBNnBIUVVQNW5wdFVxNHdObngza2tmWno1dGlXUVluYlMtRURaQXNlSlE2OVNDNi1hNGUtemV1eG1aTmc2QU9PcXBqTnN5WjVFR21jUEtIejNmZGxBMHA1NHF2NlpMVmtIRTlsYlBmZFY5TEVuZnhJ?oc=5)
+
+---
+
 ### [Breast cancer: bras adapted after a mastectomy to be reimbursable from January 2027](https://news.google.com/rss/articles/CBMiogFBVV95cUxPVUhVR3ZaY0lPelZYQW5sckYzS05oZGxDdkFUZmpUZkUyLVlZMGRuRmIzbW9EMlBVSjN6Unc4azlGbkhSVTBkRHhNQWViS205ZWdNWmg1ZkhIbnNoZmhXSGFqUEF2aHJSMTk4TVJ6UDlvYktTZHktbmM3UVdnU3VqYXRuRTFLbWk0bENpZThHYTZ0elgxTWJSZFlTYzdycDZndlE?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -71,6 +101,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPO
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTE8yWklXN2l5SFBod0RzUUpHZ1V5OWVmbVRlVXRPN1VIa01zSUNKeVE2eExlVmYwbnV2NklBaE5DLWlXWGpRX19WN3B6VjZRd1BkRWhPSVRpLUtuYXMwWlM4RHdVWmJKM2pwa09fazVfNzE?oc=5)
+
+---
+
+### [Volta Regional Minister supports cured leprosy patients with Christmas donation](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTEVyMmZTUXNkRkdBazdJN2ViNmFHTlhKNVg0elJSaWNBQnhwejJXZEQ3cy16U05mcGV0UndsWDlwZGZyaFF1TlozOE14bk5xV3BhdlI3ZjV3U2YzSHdhTldMbTVyVXNNUGNabEZDWkVoX2Z3Rm9yMVJCY0RSYkJWZFFPWm15VEN5QWdkNVNGZm5SS2lZQ2VVXzJBaFhUbXZfU2hab0VUX19rdzg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Adomonline.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTEVyMmZTUXNkRkdBazdJN2ViNmFHTlhKNVg0elJSaWNBQnhwejJXZEQ3cy16U05mcGV0UndsWDlwZGZyaFF1TlozOE14bk5xV3BhdlI3ZjV3U2YzSHdhTldMbTVyVXNNUGNabEZDWkVoX2Z3Rm9yMVJCY0RSYkJWZFFPWm15VEN5QWdkNVNGZm5SS2lZQ2VVXzJBaFhUbXZfU2hab0VUX19rdzg?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Hospital Clínic Barcelona](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUnNNOWlmMm9KTnhrbUx5bl9CSVQ4ZVVwYld0RmZHY1I2LTVXUnVteFFIY3hfcDc5YW9pWjZ1NmdUODNTVzVCQ3FMa0VabXhNdEtkSFBnRktYODVqM1JIRkVBYldzTFozTkZXRXhmQ1dtRG96Y0lnaHZ3c3hNQ0RtcUxuYXNHOUM3aEpGYmdtWDhiYnNvM2FUam1rOVFxOUJvWFVxcTNIb3FqWVd3dlRfNDR0Qy0xN3E2V21FblZHUVNaYUJNdVJhS2I0bTZ5dEVzQ2NMUHdUcVZTei1RUDZlUEV3LTE?oc=5)
-
----
-
-### [Can T-DXd Alone Treat Early Breast Cancer?](https://news.google.com/rss/articles/CBMilgFBVV95cUxPT3lRbTRKSF9KSkg0ZVNkQ0dCU2VpQ2ZZRkIyM2Ryd1g4bjVXNUV2SHUxU1JFSmlQTFhMQU05VUhVZFp6RE9yNmVHN2FqQm14b1FwbUtXZUp5ak5JQnlNbFUtZGp1eU9UQ3VKdzJ5VE16cXBUakxKZm5KSnNaQ1E4dXJPSG12U3pBWTJTNks2YV85aG41OGc?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMilgFBVV95cUxPT3lRbTRKSF9KSkg0ZVNkQ0dCU2VpQ2ZZRkIyM2Ryd1g4bjVXNUV2SHUxU1JFSmlQTFhMQU05VUhVZFp6RE9yNmVHN2FqQm14b1FwbUtXZUp5ak5JQnlNbFUtZGp1eU9UQ3VKdzJ5VE16cXBUakxKZm5KSnNaQ1E4dXJPSG12U3pBWTJTNks2YV85aG41OGc?oc=5)
-
----
-
-### [Some Patients with Metastatic HER2-Positive Breast Cancer May Be Able to Stop Treatment - Breast Cancer Research Foundation | BCRF](https://news.google.com/rss/articles/CBMijwFBVV95cUxOOUpZTURWelp6TjhOYndvYUJuWFREMm5QTGgtZHAzUkVfWmUya0lDOUZjaTR6OWg3MEJHYng3RVhncnNvUkpzdjBuWEZqREJaVzFZZEZzQ0NCNGU5R3U3N2VCRVR1cmJ3b2x3UFRGOF82eTVnZS1hMkNVd2Nkb1RQQjlPVk1DRlhJTXJFOXRHRQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Breast Cancer Research Foundation | BCRF](https://news.google.com/rss/articles/CBMijwFBVV95cUxOOUpZTURWelp6TjhOYndvYUJuWFREMm5QTGgtZHAzUkVfWmUya0lDOUZjaTR6OWg3MEJHYng3RVhncnNvUkpzdjBuWEZqREJaVzFZZEZzQ0NCNGU5R3U3N2VCRVR1cmJ3b2x3UFRGOF82eTVnZS1hMkNVd2Nkb1RQQjlPVk1DRlhJTXJFOXRHRQ?oc=5)
-
----
-
-### [Gilberto Lopes: STOP-HER2 Study Explores Safe Treatment Discontinuation in Metastatic Breast Cancer](https://news.google.com/rss/articles/CBMickFVX3lxTFBkdEw1VEt5NGQzUFhCY0o4VWVMNHpPUk1NblNsTnNScjZQUmV0VFNlVi1iT1Q0YzVaVUpacXVNVmUySXRoa1gyRkNfbWpvLUJqOTJ6REIyaEl5V2NhUVZ5STZOeU5yTFdnbnB5Z2p2RVhEQQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMickFVX3lxTFBkdEw1VEt5NGQzUFhCY0o4VWVMNHpPUk1NblNsTnNScjZQUmV0VFNlVi1iT1Q0YzVaVUpacXVNVmUySXRoa1gyRkNfbWpvLUJqOTJ6REIyaEl5V2NhUVZ5STZOeU5yTFdnbnB5Z2p2RVhEQQ?oc=5)
-
----
-
-### [Claims-Identified Recurrence Tied to Higher Costs in High-Risk Early-Stage ER+/HER2− Breast Cancer](https://news.google.com/rss/articles/CBMiygFBVV95cUxNeVp0Y05wV3g0aF9wZ25UcnZQZUY0ZFpISUxYWS16WmpFcHVvVjFnOWpTSDJfbDVxLUI5SmM4c0ZXN2lYWEt3OE1ITk1kaGtsaFhKNHU4d28yeTlMTHRUc3hjRHRWZ1pxSjFZcncxRUItX01XVUhjT2FEcnlUNjFNNlczMU52bFlhNGpyZ2JWbU9jRjgwemlNYklyTlNLaGN5QXlIZW1XQm1kTWJhbHNDTGVrajJ6czVsdF95NDY2UUhqbnJHTjA0ME5R?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiygFBVV95cUxNeVp0Y05wV3g0aF9wZ25UcnZQZUY0ZFpISUxYWS16WmpFcHVvVjFnOWpTSDJfbDVxLUI5SmM4c0ZXN2lYWEt3OE1ITk1kaGtsaFhKNHU4d28yeTlMTHRUc3hjRHRWZ1pxSjFZcncxRUItX01XVUhjT2FEcnlUNjFNNlczMU52bFlhNGpyZ2JWbU9jRjgwemlNYklyTlNLaGN5QXlIZW1XQm1kTWJhbHNDTGVrajJ6czVsdF95NDY2UUhqbnJHTjA0ME5R?oc=5)
 
 ---
 

@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Glycerin with the latest hea
 <li>primary hereditary glaucoma</li>
 <li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
 <li>congenital hypotrichosis milia</li>
-<li>irritable bowel syndrome</li>
+<li class="indication-matched">irritable bowel syndrome<span class="indication-tag">📰 irritable bowel syndrome</span></li>
 <li>hypotrichosis simplex of the scalp</li>
 <li>diffuse alopecia areata</li>
 <li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
@@ -251,6 +251,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxPT
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxOcFJLUnVJemVSUG9ETjBUVXRrMnpnN05qRU1Wd1AxbzY2MWw2LWFKU0dCUWk3N3psWkNLUFlfUWsxZ2dRQkZPNFJBeTNiYXdOc3daOHYtNkV5QUpZSTc1S2tMVnkxd3FxWWlCalV6NDJ5ZUZNaVdZOS1ySVB5ZkJ0eFEwNXhsd3dHQkx1SFFFYks?oc=5)
+
+---
+
+### [Antibiotics Taken During Childhood Linked to Irritable Bowel Syndrome in Adulthood: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRHhjYzZDMzktQ0ViWGY3bEJib1ZLTFB1bXd2TEpkZ0dEUVpIdkJZTjhQLWlnR2JxODNLWTNmSkhIOVJGa3p2b2xoUVBMUGVudTF5anhlNW56a05CdzZFZHdKUWdBUGlrQkNvRE4wNHVpR3lCbXRWR0JXdWZIZUxpN0VUcXpUZ0U2NTF3OG53R0xFV3M2dGlPXzF4WEhsRDF0dFZLVDRWQjdSc0RjUldzUm40SHRGb3ExS1dPcHA0M05jZGszN0NGanFmMFhDa0RKdGFaLW1pWEt4dTBhTkp3dlFFWlhuUUnSAewBQVVfeXFMTUFXdnl4ZmRXTS1heElyWUgyOGJIbFZtNGw5VzZLUVhONHZkM2ZaWkhFeXBOYTFMcm90QkxUTVFrWlZPNWdJRTNwTUY0TUVOYlRPN1dRYmtsVEdkVDQ1RTh4cGMzREt1dEMwVnQ3UnYyWTBoNkRrQmZpWDBjSEdILVNsd2lfZHhaRmxlTVVVVzludFA0ck10MTY2TVVSTnhJaEF2dG03WFNyM2Z1VEJlN3VXTjd1NWxJMnh2dEd3NU00TDFBVUtUZWlUMFM0U3N1R0NodnBYSlVtTEJ0d0FsX01KSm1jem9zUkRkMno?oc=5)
+
+2026-12-23 <span class="news-indication-tag">irritable bowel syndrome</span>
+
+<span class="news-basis">Link: “irritable bowel syndrome” → predicted indication “irritable bowel syndrome” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRHhjYzZDMzktQ0ViWGY3bEJib1ZLTFB1bXd2TEpkZ0dEUVpIdkJZTjhQLWlnR2JxODNLWTNmSkhIOVJGa3p2b2xoUVBMUGVudTF5anhlNW56a05CdzZFZHdKUWdBUGlrQkNvRE4wNHVpR3lCbXRWR0JXdWZIZUxpN0VUcXpUZ0U2NTF3OG53R0xFV3M2dGlPXzF4WEhsRDF0dFZLVDRWQjdSc0RjUldzUm40SHRGb3ExS1dPcHA0M05jZGszN0NGanFmMFhDa0RKdGFaLW1pWEt4dTBhTkp3dlFFWlhuUUnSAewBQVVfeXFMTUFXdnl4ZmRXTS1heElyWUgyOGJIbFZtNGw5VzZLUVhONHZkM2ZaWkhFeXBOYTFMcm90QkxUTVFrWlZPNWdJRTNwTUY0TUVOYlRPN1dRYmtsVEdkVDQ1RTh4cGMzREt1dEMwVnQ3UnYyWTBoNkRrQmZpWDBjSEdILVNsd2lfZHhaRmxlTVVVVzludFA0ck10MTY2TVVSTnhJaEF2dG03WFNyM2Z1VEJlN3VXTjd1NWxJMnh2dEd3NU00TDFBVUtUZWlUMFM0U3N1R0NodnBYSlVtTEJ0d0FsX01KSm1jem9zUkRkMno?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVHVaSF9WbW5YQW85cUt2Q1BYdnBOWjBrWEk1YURiNkhsNmdoTnlwRHRMVF9MU1QwY3hPT2t5NHp1bHlJQmJhTl9JQldGT2N6aklOajlxZlNiZDFBYzNHdjZvOFlYbEV2czIxOU1DZnNLT3E1LUlWMmpnQ3ZLWHlydFNBb0t0YUV5Qm5qSGVUMjc5SjJrTnBDSmt5SDVoOHpjbVM2WFViUnp0ekU2cTFrUWNobHA3RnFiUlVj0gHAAUFVX3lxTE44SzZHNFdRWmk5Q1MzajJrR21tZHNteHdIRUZwcGkzWEhGQkJkY3E1bEQwTGNIbzdaRk5PNjN4bFFLYXg1Q1B3VDJNeHRmYlNtVzNjSkxaWW5fSnZlVHpybXc1aU9OTXhkaWZyaTktSXRFUXkxRGNTQnlCX2k3MlNQWXVXMHhJRm1QREVoYWxkYWN3enlhbFRkYm5aVGNwTDl4UGVjNGUtTWFmUlRHanMxVGNWZGE5N2lUQUZRcG9ZOA?oc=5)
-
----
-
-### [What do dermatologists actually use for hair loss? Here are the 3 shampoos they start their routines with - Vogue Adria](https://news.google.com/rss/articles/CBMiWkFVX3lxTE84ckFOaE1aYUgwUmYtblRfcXlYTUQ0S0h2N21talRfQVdXb3dJVGNUZ0EyYjVOcm1CbmxrVFNldm1RUXBOVkkzeXZFaGpPX3Vuc0k5Z2JMamRwUQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Vogue Adria](https://news.google.com/rss/articles/CBMiWkFVX3lxTE84ckFOaE1aYUgwUmYtblRfcXlYTUQ0S0h2N21talRfQVdXb3dJVGNUZ0EyYjVOcm1CbmxrVFNldm1RUXBOVkkzeXZFaGpPX3Vuc0k5Z2JMamRwUQ?oc=5)
 
 ---
 

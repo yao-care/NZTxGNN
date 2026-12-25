@@ -3,9 +3,9 @@ layout: default
 title: "low blood pressure (hypotensive disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about low blood pressure (hypotensive disorder). 14 articles, 1 related drugs."
+description: "Health news about low blood pressure (hypotensive disorder). 15 articles, 1 related drugs."
 permalink: /news/hypotensive-disorder/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # low blood pressure (hypotensive disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about low blood pressure (hypotensive disorder)?">
-<strong>low blood pressure (hypotensive disorder)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
+<strong>low blood pressure (hypotensive disorder)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “low blood pressure” 
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
 
 ### [Elderly woman with low blood pressure on I-880, Union City CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxPY0dETTFjaTBsN2o4Z2xjZkJWTHJzQkt1Nm5wcDlnUFdjSnpMWVNpenEteDVxaVRIZE03Y3dBdFVwLW1JWWpuSUVDcGNqbXNydmR5NERBa3ZXTjhRVEptOTBzOGVHeDctZ2h3Nmp3S0ppNW5oWWRSa0l4RmNpNFpGb01pSUZMNGlhRERwdk5qdWRpM2o0ejhRdnVJNWhQY3hQSUNRQzAwRU9Wa1BITk9LMEhwNFBZYzlkbnc?oc=5)
 
 2026-12-23
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxPY0dETTFjaTBsN2o4Z2xjZkJWTHJzQkt1Nm5wcDlnUFdjSnpMWVNpenEteDVxaVRIZE03Y3dBdFVwLW1JWWpuSUVDcGNqbXNydmR5NERBa3ZXTjhRVEptOTBzOGVHeDctZ2h3Nmp3S0ppNW5oWWRSa0l4RmNpNFpGb01pSUZMNGlhRERwdk5qdWRpM2o0ejhRdnVJNWhQY3hQSUNRQzAwRU9Wa1BITk9LMEhwNFBZYzlkbnc?oc=5)
+
+---
+
+### [Man with low blood pressure after medicine change, Boynton Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPNXk4MjFXVkxKamxocnBwMzcxNS11VjIzZFlrcmYzazBaU3VwREw0Tmlrb3UtZnZjQTlqbmZ3MFBFQzRUMlFYQ0ZKYWZjTzNfN3FiVDl5SjRIRGswZG12UFpYajluWHQ1Nkk1VkNmX0RFN3FQTnYyMjFNeWY1Z2RFZFRCWDA1TEFWLUxqaDV5b1E1SGcwRXhLTjRPYmlobEdxYXlPVDQ2QTA2TGtJOWNQT3dhYUhfX3A3ZFpsUmdCSnFsZWZiWkpv?oc=5)
+
+2026-12-23
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPNXk4MjFXVkxKamxocnBwMzcxNS11VjIzZFlrcmYzazBaU3VwREw0Tmlrb3UtZnZjQTlqbmZ3MFBFQzRUMlFYQ0ZKYWZjTzNfN3FiVDl5SjRIRGswZG12UFpYajluWHQ1Nkk1VkNmX0RFN3FQTnYyMjFNeWY1Z2RFZFRCWDA1TEFWLUxqaDV5b1E1SGcwRXhLTjRPYmlobEdxYXlPVDQ2QTA2TGtJOWNQT3dhYUhfX3A3ZFpsUmdCSnFsZWZiWkpv?oc=5)
 
 ---
 

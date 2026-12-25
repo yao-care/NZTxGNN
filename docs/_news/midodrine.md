@@ -104,6 +104,16 @@ Source: [Contemporary Pediatrics](https://news.google.com/rss/articles/CBMivAFBV
 
 ---
 
+### [Man with low blood pressure after medicine change, Boynton Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPNXk4MjFXVkxKamxocnBwMzcxNS11VjIzZFlrcmYzazBaU3VwREw0Tmlrb3UtZnZjQTlqbmZ3MFBFQzRUMlFYQ0ZKYWZjTzNfN3FiVDl5SjRIRGswZG12UFpYajluWHQ1Nkk1VkNmX0RFN3FQTnYyMjFNeWY1Z2RFZFRCWDA1TEFWLUxqaDV5b1E1SGcwRXhLTjRPYmlobEdxYXlPVDQ2QTA2TGtJOWNQT3dhYUhfX3A3ZFpsUmdCSnFsZWZiWkpv?oc=5)
+
+2026-12-23 <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “low blood pressure” → predicted indication “hypotensive disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPNXk4MjFXVkxKamxocnBwMzcxNS11VjIzZFlrcmYzazBaU3VwREw0Tmlrb3UtZnZjQTlqbmZ3MFBFQzRUMlFYQ0ZKYWZjTzNfN3FiVDl5SjRIRGswZG12UFpYajluWHQ1Nkk1VkNmX0RFN3FQTnYyMjFNeWY1Z2RFZFRCWDA1TEFWLUxqaDV5b1E1SGcwRXhLTjRPYmlobEdxYXlPVDQ2QTA2TGtJOWNQT3dhYUhfX3A3ZFpsUmdCSnFsZWZiWkpv?oc=5)
+
+---
+
 ### [Brain recordings reveal a double hit behind listening struggles in children with ADHD](https://news.google.com/rss/articles/CBMirwFBVV95cUxQa3dwenEwSEdYWVZjZk1kSTZsbU41QXV4bFlkb0h6ZENfWUJVMVpzYXdNZmYxVl9ReXFJUXdaaHpJZWpMVWI0dnRmc2RUQ2VCQ0w0dmJUSG9rSEJHVGdGbHdoclRhbVRnaDB6MzlXbjNnNi16QU8wdE45Q1ZyTkxTZXhEQ1BSRnRfZDlJMUUzbkxlejZxS2piMHo2eFdERWozTEhaQU8wZXVNOU5yYzJZ?oc=5)
 
 2026-12-23 <span class="news-indication-tag">ADHD</span>
@@ -531,16 +541,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZW1aSy1vYzNvckJiNkd3aF93VmVJSF9yQVlPYXVadFh2clppVnk2UXlfR05Nc3hjWVV1c1JZcUZGRzJMcXdFZ1BIX2lyaGV3TjNpWjI2TkxSVDdMSUdtMEpSNTFVRk9tbEc5X0l2TFYxTmh1YWVSeFNGWkpYVjJOYkQzTmlIcFdReXZPeno2Wmpfa2R4N3lac05B?oc=5)
-
----
-
-### [Warwickshire mum tells of devastating impact of diagnosis delays with son’s ADHD - Stratford Herald](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVUZSNW1BbjVSczNCUmFzWHJvbk1DaXVjNTlrNkptSElEY0JTOVJ3WWJPNEVMV0JIMDBOX2VJaUNKQzJrbElZT0VlQXJxWmhTa1kyel9xdlJJSnRNaHB2TXBodEMzaXVjVlUtR2hDeTlOd2x2bHVMeC1aRlU5QmZ4bDcwNmlxajNmb1o4TzFYRlM5RTFhZ1NNQXE1RHJwRDZEZU52RnZzR2hUTGc?oc=5)
-
-2026-12-12 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Stratford Herald](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVUZSNW1BbjVSczNCUmFzWHJvbk1DaXVjNTlrNkptSElEY0JTOVJ3WWJPNEVMV0JIMDBOX2VJaUNKQzJrbElZT0VlQXJxWmhTa1kyel9xdlJJSnRNaHB2TXBodEMzaXVjVlUtR2hDeTlOd2x2bHVMeC1aRlU5QmZ4bDcwNmlxajNmb1o4TzFYRlM5RTFhZ1NNQXE1RHJwRDZEZU52RnZzR2hUTGc?oc=5)
 
 ---
 

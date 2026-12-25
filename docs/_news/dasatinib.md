@@ -113,6 +113,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uYkxzalh
 
 ---
 
+### [When Imaging Guides Complex Visceral Surgery in a Giant Dedifferentiated Retroperitoneal Liposarcoma: A Case Report](https://news.google.com/rss/articles/CBMi6AFBVV95cUxORGVSRmtxN1Izby1ibGN3NW9iWjFWdmNLZnRQX0FlUEVMdF9scXBSa2JqMlU5UTVQeFkzNHAtazBSVlBQV3Q5WTh3WUZ3cUp3VUNUblhrODFRcFRtOHZIdEFLdGpNUTRXZDVrS2UtcWk5Vkd6SWFmbGh2YTNFZ1ZxdnBDRUNLaG52UExBWnMtam0zSmxscUJpOWdVRmNUbVg5ZVhLeXQyMTJwanFSclphQUZjbmxUNHkxOWxGM0JUd1RVd003SmpreVFwWnVEM0RBSU5KdWpjQ285WHdINDFCemdXVFdmR1df?oc=5)
+
+2026-12-24 <span class="news-indication-tag">liposarcoma</span>
+
+<span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi6AFBVV95cUxORGVSRmtxN1Izby1ibGN3NW9iWjFWdmNLZnRQX0FlUEVMdF9scXBSa2JqMlU5UTVQeFkzNHAtazBSVlBQV3Q5WTh3WUZ3cUp3VUNUblhrODFRcFRtOHZIdEFLdGpNUTRXZDVrS2UtcWk5Vkd6SWFmbGh2YTNFZ1ZxdnBDRUNLaG52UExBWnMtam0zSmxscUJpOWdVRmNUbVg5ZVhLeXQyMTJwanFSclphQUZjbmxUNHkxOWxGM0JUd1RVd003SmpreVFwWnVEM0RBSU5KdWpjQ285WHdINDFCemdXVFdmR1df?oc=5)
+
+---
+
 ### [One Platform for Exploring Thoracic Oncology Research and Curated Scientific Resources - IASLC](https://news.google.com/rss/articles/CBMib0FVX3lxTE9rS1dwUFpnVExzdWE4VVNMeXBFT1NxSFBTM2czc2ZmOF9CWmFqQ1Jzd3FOb3lvQkNHZ2tTaFdBa05tLWROT2VHQW53UEdCR1dQZGx2SWd6bmRTN3QzTkRWTkNBUmhmazlqVXhELXhJQQ?oc=5)
 
 2026-12-24 <span class="news-indication-tag">oncology</span>
@@ -393,6 +403,16 @@ Source: [Manchester Evening News](https://news.google.com/rss/articles/CBMipAFBV
 
 ---
 
+### [Lifileucel Shows 50% Response Rate in Refractory UPS and Liposarcoma - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">liposarcoma</span>
+
+<span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
+
+---
+
 ### [Marta Lloret Dies After Metastatic Endometrial Cancer](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVXBiRTJrSXBpZURCYXl2djZuTEktQUJxZFl6Mm5UbnBXaGxwT0wtT1ZWTGsxOGJpNlZDb0E2UzVXck5RTnJBTnZiZGRCYjBaWHdIcUhxY0YzcnFuZGJCQWJmYkZOY1h1WGM4WlU2OU5qSTg4aW1mZVp4Sk9qMDUzYTNhTnUxS2hqdmNHX0VXTWc5eTBhRFEzYnpOdEZDNHR2a1BLY1B0bDU4TWN2X1FmVW1sQnh0by1oMS02czVGODhDQQ?oc=5)
 
 2026-12-23 <span class="news-indication-tag">cancer</span>
@@ -520,26 +540,6 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMimgFBVV95cUxOSWs5WS1ZO
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L3)</span>
 
 Source: [UNILAD](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZUtfUDlFXzA2LVFIYl84Sm5zaU9EMlNFaHJFLXp0ZlJLcmh3Q0NpVXJKWWR6akdxTk5BYXI5NFU5T1JSbEZteEFnN0dqcGlxY3JkQXF6S0pIaHBQaWw3QkpSV1JLRkUxZnc5RGFsUEl0R3lVdkNiWEFfR1BTMEx3ZkJucE9BSVI0MVE3MnM4eDlQRXFMZnVQeUtoUzk?oc=5)
-
----
-
-### [Nick Ferrari Credits ITV Make-Up Artists for Spotting Growing Skin Mark, Cancer Removed the Next Day - International Business Times UK](https://news.google.com/rss/articles/CBMiggFBVV95cUxPNjI5bnZkMjEtYXNFSG9INkFZeXdzb2ZxUm5WZjgtMkVyblhsMWRMTDVHZnJ5aDZmcGRGMFdvcjVZQWF3UjVJVFA3Zy1TVXlZQnhYWWozUk93Nm5wRVdFdXdVaERGT1BGR0w0eEZWaXVVbDZtaTVaMFptbDBMSUV2SGRB?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L3)</span>
-
-Source: [International Business Times UK](https://news.google.com/rss/articles/CBMiggFBVV95cUxPNjI5bnZkMjEtYXNFSG9INkFZeXdzb2ZxUm5WZjgtMkVyblhsMWRMTDVHZnJ5aDZmcGRGMFdvcjVZQWF3UjVJVFA3Zy1TVXlZQnhYWWozUk93Nm5wRVdFdXdVaERGT1BGR0w0eEZWaXVVbDZtaTVaMFptbDBMSUV2SGRB?oc=5)
-
----
-
-### [Gilead’s CAR T-cell therapy Zenddmya secures FDA approval in blood cancer - Pharmaceutical Technology](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzgxR1ZtU0dWWW5kbDBmS2FxaTI5N2tXZ01DdmhFMUsyMk5UMjBZRVBFUE5UWndjV2VBbGdjMTB1UW80b2pVSmY3b3JaT1dCTlNqMmkybEx3aWk3SUZBN1piY0JVV0ZWb0FxalBHOGlkRmNqMDNSbHh2aFlCa01ud2VtWQ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L3)</span>
-
-Source: [Pharmaceutical Technology](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzgxR1ZtU0dWWW5kbDBmS2FxaTI5N2tXZ01DdmhFMUsyMk5UMjBZRVBFUE5UWndjV2VBbGdjMTB1UW80b2pVSmY3b3JaT1dCTlNqMmkybEx3aWk3SUZBN1piY0JVV0ZWb0FxalBHOGlkRmNqMDNSbHh2aFlCa01ud2VtWQ?oc=5)
 
 ---
 

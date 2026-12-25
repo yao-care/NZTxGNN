@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart failure (heart disease). 50 articles, 1 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # heart failure (heart disease) News
@@ -45,6 +45,14 @@ Source: [Hickory Daily Record](https://news.google.com/rss/articles/CBMioAFBVV95
 2026-12-23
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPSjFrU1gteHRScDJIeC1BSmR3RFhmOE1jTkh6TmExcU1QYjUxSm9wQm5XLVpyd012RjdpNmRrbVNRaU9Pc3NlZGhFeHFCakduYjFURWE4R1pidlV1eEpXRzdYdXAwN3dYNVF3VGFRODN6RnpzRkVoT1BjVVpSMlA5cFhDMGVqbEtWSzNaNDFYZnMtZlRkc2RwRkh6dWhYX1l6RWViWWFvS2htcnRGS3Z3dTdDQkxURmc?oc=5)
+
+---
+
+### [Heart Disease Review Finds Vesicle Effects on Ferroptosis Depend on Context](https://news.google.com/rss/articles/CBMiogFBVV95cUxQb0ZqNW9HVTZCNXc3ci1RYWUwNEh3RlEzbUVKMTAxNkdNNFU1MXVfLUFpRjkydllaTkpyS2p3SUgzd1lPYWsyejlUbVdsWWQ3Y0hLZVNIVU1OdEZBTjV1R0E2eVZBM1hyX0pjZFJIZDRjdV9tMXhYeElzOXZtZThGWkJrM2luWV9JR0Zia09uTF9zQ2pPVl82VS1pT1F1Zm5aWGc?oc=5)
+
+2026-12-23
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQb0ZqNW9HVTZCNXc3ci1RYWUwNEh3RlEzbUVKMTAxNkdNNFU1MXVfLUFpRjkydllaTkpyS2p3SUgzd1lPYWsyejlUbVdsWWQ3Y0hLZVNIVU1OdEZBTjV1R0E2eVZBM1hyX0pjZFJIZDRjdV9tMXhYeElzOXZtZThGWkJrM2luWV9JR0Zia09uTF9zQ2pPVl82VS1pT1F1Zm5aWGc?oc=5)
 
 ---
 
@@ -421,14 +429,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxOYl
 2026-12-14
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNG5OQm5uMDB1QVJqSV9EVjh5TW1xbTJYNzVQbXpZelJ4cmtCNVdoRmZwZGVZNVV2WENLdDVLblFlQ2h3ZjJ4X1ZaME02X2Jra0FjOFFyTVVOLWd4aDJCbmhrNUhDVW0ydEVUQzNfSmQxUWRhMzQyUk02UkQwNmFqaFFkOXlLT1R0VGZSU2Y1d24wM3lBVzRIQVFjc0ZfdHFSRGZWaF9OYUxudzlxNGtQb0RFM2hHcXVrSEltU2ZZOGQxVEFGSUFScXA1SF8?oc=5)
-
----
-
-### [UC San Diego Health Leads Research for AI in Heart Failure Treatment | Newswise](https://news.google.com/rss/articles/CBMipAFBVV95cUxOM2xVVVNlcEhxNjk0ejlaMG1xQ0hjWmdGZkllWDlhRGV0cThnRFFTQVUydTU5LVh0SzNLM00zVFlzbnVuMnE0dDVyTzFKdndEczVsOWM1X2p2Mmo3ZWRvYVpZTmkwM016MXVGS2pOV2hldGZwWGJyTC1yOE5ucHAwZldVZjVFMENOa1pyQ0F3bmtFcGVuLVJoQzRLSVNpaklqWVp1NdIBpAFBVV95cUxOM2xVVVNlcEhxNjk0ejlaMG1xQ0hjWmdGZkllWDlhRGV0cThnRFFTQVUydTU5LVh0SzNLM00zVFlzbnVuMnE0dDVyTzFKdndEczVsOWM1X2p2Mmo3ZWRvYVpZTmkwM016MXVGS2pOV2hldGZwWGJyTC1yOE5ucHAwZldVZjVFMENOa1pyQ0F3bmtFcGVuLVJoQzRLSVNpaklqWVp1NQ?oc=5)
-
-2026-12-14
-
-Source: [Newswise](https://news.google.com/rss/articles/CBMipAFBVV95cUxOM2xVVVNlcEhxNjk0ejlaMG1xQ0hjWmdGZkllWDlhRGV0cThnRFFTQVUydTU5LVh0SzNLM00zVFlzbnVuMnE0dDVyTzFKdndEczVsOWM1X2p2Mmo3ZWRvYVpZTmkwM016MXVGS2pOV2hldGZwWGJyTC1yOE5ucHAwZldVZjVFMENOa1pyQ0F3bmtFcGVuLVJoQzRLSVNpaklqWVp1NdIBpAFBVV95cUxOM2xVVVNlcEhxNjk0ejlaMG1xQ0hjWmdGZkllWDlhRGV0cThnRFFTQVUydTU5LVh0SzNLM00zVFlzbnVuMnE0dDVyTzFKdndEczVsOWM1X2p2Mmo3ZWRvYVpZTmkwM016MXVGS2pOV2hldGZwWGJyTC1yOE5ucHAwZldVZjVFMENOa1pyQ0F3bmtFcGVuLVJoQzRLSVNpaklqWVp1NQ?oc=5)
 
 ---
 

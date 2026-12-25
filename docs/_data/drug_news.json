@@ -15,12 +15,12 @@
     {
       "url": "/news/acetazolamide/",
       "title": "Acetazolamide News",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/intestinal-obstruction/",
       "title": "bowel obstruction (intestinal obstruction) News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/cardiomyopathy/",
@@ -64,12 +64,12 @@
     {
       "url": "/news/acyclovir/",
       "title": "Acyclovir News",
-      "count": 36
+      "count": 38
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "long COVID (sequela of covid-19) News",
-      "count": 19
+      "count": 21
     },
     {
       "url": "/news/common-wart/",
@@ -202,12 +202,12 @@
     {
       "url": "/news/amlodipine/",
       "title": "Amlodipine News",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "bleed on the brain (intracerebral hemorrhage) News",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/mri-defined-brain-infarct/",
@@ -304,12 +304,12 @@
     {
       "url": "/news/aprepitant/",
       "title": "Aprepitant News",
-      "count": 38
+      "count": 42
     },
     {
       "url": "/news/leprosy/",
       "title": "leprosy News",
-      "count": 20
+      "count": 24
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -433,7 +433,7 @@
     {
       "url": "/news/liposarcoma/",
       "title": "liposarcoma News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/azathioprine/": [
@@ -581,7 +581,7 @@
     {
       "url": "/news/leprosy/",
       "title": "leprosy News",
-      "count": 20
+      "count": 24
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1187,12 +1187,12 @@
     {
       "url": "/news/cyclopentolate/",
       "title": "Cyclopentolate News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "irritable bowel syndrome News",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/cyclophosphamide/": [
@@ -1206,12 +1206,12 @@
     {
       "url": "/news/cycloserine/",
       "title": "Cycloserine News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "irritable bowel syndrome News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/conjunctivitis/",
@@ -1228,12 +1228,12 @@
     {
       "url": "/news/cyclosporine/",
       "title": "Cyclosporine News",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/brain-aneurysm/",
-      "title": "intracranial aneurysm (brain aneurysm) News",
-      "count": 21
+      "title": "cerebral aneurysm (brain aneurysm) News",
+      "count": 22
     }
   ],
   "/drugs/cytarabine/": [
@@ -1291,12 +1291,12 @@
     {
       "url": "/news/leprosy/",
       "title": "leprosy News",
-      "count": 20
+      "count": 24
     },
     {
       "url": "/news/acne/",
       "title": "zits (acne) News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/pneumocystosis/",
@@ -1323,7 +1323,7 @@
     {
       "url": "/news/liposarcoma/",
       "title": "liposarcoma News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/daunorubicin/": [
@@ -1404,8 +1404,8 @@
     },
     {
       "url": "/news/sleep-disorder-initiating-and-maintaining-sleep/",
-      "title": "sleeplessness (sleep disorder, initiating and maintaining sleep) News",
-      "count": 21
+      "title": "insomnia (sleep disorder, initiating and maintaining sleep) News",
+      "count": 22
     }
   ],
   "/drugs/diazoxide/": [
@@ -1672,7 +1672,7 @@
     {
       "url": "/news/entacapone/",
       "title": "Entacapone News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/myelitis/",
@@ -1687,7 +1687,7 @@
     {
       "url": "/news/paralysis-agitans-juvenile-of-hunt/",
       "title": "juvenile parkinsonism (paralysis agitans, juvenile, of hunt) News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/entecavir/": [
@@ -1794,7 +1794,7 @@
     {
       "url": "/news/liposarcoma/",
       "title": "liposarcoma News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/exemestane/": [
@@ -1880,12 +1880,12 @@
     {
       "url": "/news/flucloxacillin/",
       "title": "Flucloxacillin News",
-      "count": 39
+      "count": 43
     },
     {
       "url": "/news/leprosy/",
       "title": "leprosy News",
-      "count": 20
+      "count": 24
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2107,19 +2107,19 @@
       "count": 50
     },
     {
-      "url": "/news/migraine-disorder/",
-      "title": "migraine (migraine disorder) News",
-      "count": 50
-    },
-    {
       "url": "/news/alopecia/",
       "title": "baldness (alopecia) News",
       "count": 50
     },
     {
+      "url": "/news/migraine-disorder/",
+      "title": "migraine (migraine disorder) News",
+      "count": 50
+    },
+    {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "irritable bowel syndrome News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/open-angle-glaucoma/",
@@ -2203,12 +2203,12 @@
     {
       "url": "/news/imatinib/",
       "title": "Imatinib News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/liposarcoma/",
       "title": "liposarcoma News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/imipramine/": [
@@ -2305,7 +2305,7 @@
     {
       "url": "/news/iron/",
       "title": "Iron News",
-      "count": 30
+      "count": 32
     },
     {
       "url": "/news/vitamin-deficiency-disorder/",
@@ -2414,7 +2414,7 @@
     {
       "url": "/news/nephrolithiasis/",
       "title": "kidney stones (nephrolithiasis) News",
-      "count": 34
+      "count": 42
     },
     {
       "url": "/news/bile-duct-neoplasm/",
@@ -2533,7 +2533,7 @@
     {
       "url": "/news/liposarcoma/",
       "title": "liposarcoma News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/levocabastine/": [
@@ -2802,7 +2802,7 @@
     {
       "url": "/news/hypotensive-disorder/",
       "title": "low blood pressure (hypotensive disorder) News",
-      "count": 14
+      "count": 15
     }
   ],
   "/drugs/minoxidil/": [
@@ -2986,12 +2986,12 @@
     {
       "url": "/news/nintedanib/",
       "title": "Nintedanib News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/liposarcoma/",
       "title": "liposarcoma News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/niraparib/": [
@@ -3332,7 +3332,7 @@
     {
       "url": "/news/liposarcoma/",
       "title": "liposarcoma News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/pegaspargase/": [
@@ -3751,7 +3751,7 @@
     {
       "url": "/news/paralysis-agitans-juvenile-of-hunt/",
       "title": "juvenile parkinsonism (paralysis agitans, juvenile, of hunt) News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/propafenone/": [
@@ -3821,12 +3821,12 @@
     {
       "url": "/news/ramipril/",
       "title": "Ramipril News",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "bleed on the brain (intracerebral hemorrhage) News",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/prinzmetal-angina/",
@@ -3848,7 +3848,7 @@
     {
       "url": "/news/rasagiline/",
       "title": "Rasagiline News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/myelitis/",
@@ -3858,7 +3858,7 @@
     {
       "url": "/news/paralysis-agitans-juvenile-of-hunt/",
       "title": "juvenile parkinsonism (paralysis agitans, juvenile, of hunt) News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/remdesivir/": [
@@ -3914,7 +3914,7 @@
     {
       "url": "/news/leprosy/",
       "title": "leprosy News",
-      "count": 20
+      "count": 24
     },
     {
       "url": "/news/endocarditis/",
@@ -4065,12 +4065,12 @@
     {
       "url": "/news/roxithromycin/",
       "title": "Roxithromycin News",
-      "count": 38
+      "count": 42
     },
     {
       "url": "/news/leprosy/",
       "title": "leprosy News",
-      "count": 20
+      "count": 24
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -4087,12 +4087,12 @@
     {
       "url": "/news/ruxolitinib/",
       "title": "Ruxolitinib News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/liposarcoma/",
       "title": "liposarcoma News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/saccharin/": [
@@ -4230,12 +4230,12 @@
     {
       "url": "/news/sirolimus/",
       "title": "Sirolimus News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/liposarcoma/",
       "title": "liposarcoma News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/sofosbuvir/": [
@@ -4332,7 +4332,7 @@
     {
       "url": "/news/liposarcoma/",
       "title": "liposarcoma News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/tacrolimus/": [
@@ -4409,7 +4409,7 @@
     {
       "url": "/news/tezacaftor/",
       "title": "Tezacaftor News",
-      "count": 47
+      "count": 50
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -4419,7 +4419,7 @@
     {
       "url": "/news/leprosy/",
       "title": "leprosy News",
-      "count": 20
+      "count": 24
     }
   ],
   "/drugs/theophylline/": [
@@ -4482,7 +4482,7 @@
     {
       "url": "/news/tolcapone/",
       "title": "Tolcapone News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/myelitis/",
@@ -4497,7 +4497,7 @@
     {
       "url": "/news/paralysis-agitans-juvenile-of-hunt/",
       "title": "juvenile parkinsonism (paralysis agitans, juvenile, of hunt) News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/tolvaptan/": [
@@ -4620,12 +4620,12 @@
     {
       "url": "/news/tropicamide/",
       "title": "Tropicamide News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "irritable bowel syndrome News",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/tyrosine/": [

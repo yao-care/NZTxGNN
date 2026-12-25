@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "intracranial aneurysm (brain aneurysm) News"
+title: "cerebral aneurysm (brain aneurysm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about intracranial aneurysm (brain aneurysm). 21 articles, 1 related drugs."
+description: "Health news about cerebral aneurysm (brain aneurysm). 22 articles, 1 related drugs."
 permalink: /news/brain-aneurysm/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-25
 ---
 
-# intracranial aneurysm (brain aneurysm) News
+# cerebral aneurysm (brain aneurysm) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about intracranial aneurysm (brain aneurysm)?">
-<strong>intracranial aneurysm (brain aneurysm)</strong> currently has <strong>21 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about cerebral aneurysm (brain aneurysm)?">
+<strong>cerebral aneurysm (brain aneurysm)</strong> currently has <strong>22 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “intracranial aneurysm” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “cerebral aneurysm” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “intracranial aneurysm�
 </ul>
 </div>
 
-## Related News (21)
+## Related News (22)
+
+### [Hyperelastic modeling reveals mechanical markers that differentiate stable and unstable cerebral aneurysm tissue](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iSDh1em0xYVFpRXo5SFlkRFozUk44WDJvLS01S0piSUxTX3JmcVBFQXpaZFRaOVFpNXRGOVR6TGltcXJuREJOeUc3SzhDMVVmbHJzZWNDUGxqa2dPV1Ew?oc=5)
+
+2026-12-24
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iSDh1em0xYVFpRXo5SFlkRFozUk44WDJvLS01S0piSUxTX3JmcVBFQXpaZFRaOVFpNXRGOVR6TGltcXJuREJOeUc3SzhDMVVmbHJzZWNDUGxqa2dPV1Ew?oc=5)
+
+---
 
 ### [Segmentation Choices Alter Intracranial Aneurysm Model Geometry](https://news.google.com/rss/articles/CBMikgFBVV95cUxOa1NJb1pCcE5vVEhFd1ZQYWNleVdSMkMtQ3ZhRXZ6WnV2RmhqMFBoNzQ2Z1B0ZHcxeHRtUlNBR1pmczZqOEZLc1liMXlPemR1bWFySURTRy1JV25DX29rbGx0Mlk5MG02QmRhbXlIOURXbk9wZmVVMG8tNkRqYmlLU2MzTHB0elNxMVRnLWpPaU5Pdw?oc=5)
 

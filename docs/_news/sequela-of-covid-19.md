@@ -3,9 +3,9 @@ layout: default
 title: "long COVID (sequela of covid-19) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about long COVID (sequela of covid-19). 19 articles, 1 related drugs."
+description: "Health news about long COVID (sequela of covid-19). 21 articles, 1 related drugs."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # long COVID (sequela of covid-19) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about long COVID (sequela of covid-19)?">
-<strong>long COVID (sequela of covid-19)</strong> currently has <strong>19 news articles</strong> and 1 related drugs.
+<strong>long COVID (sequela of covid-19)</strong> currently has <strong>21 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “long COVID” and list
 </ul>
 </div>
 
-## Related News (19)
+## Related News (21)
+
+### [Canadian doctors release new guidelines for prevention of long COVID](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcWtZU3ZwRklCMHNnc0dDanB5bHUxM2VtbWg0MWw3SW1KWjlpWnZaYWI5X2lleUx0TDktWmxFWVo1TUNBbEFob0F3QVVTUDBjLUU5TExhS2dxZEVkdlpwVk5JanNnQlVFRUxzSkJpR2tJdGJaTDBUYnZVNExTMXRYN0p2OHhWX0ZIUW9xT3REbEk5eXlfSzVXYk5LWDF1VzZQalU2UWsxT0xrS2Q2a25aSldIdU5ycF9a?oc=5)
+
+2026-12-24
+
+Source: [https://unpublished.ca/](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcWtZU3ZwRklCMHNnc0dDanB5bHUxM2VtbWg0MWw3SW1KWjlpWnZaYWI5X2lleUx0TDktWmxFWVo1TUNBbEFob0F3QVVTUDBjLUU5TExhS2dxZEVkdlpwVk5JanNnQlVFRUxzSkJpR2tJdGJaTDBUYnZVNExTMXRYN0p2OHhWX0ZIUW9xT3REbEk5eXlfSzVXYk5LWDF1VzZQalU2UWsxT0xrS2Q2a25aSldIdU5ycF9a?oc=5) · [Global News](https://news.google.com/rss/articles/CBMicEFVX3lxTE5RSWpTRGswNzRJeWg5OGtKWnpGd1B2aUZFQ0ZXVFpOZWs0eGZMRHAxSklLTGpkNjBCa0VYTGo4SVdkWmRHTUc5OVk0RG5vRm5BaDk1X3BSamNhcnJDRHVpbkgzSFZPWmwyMkNLbjBUczE?oc=5)
+
+---
+
+### [Researchers create new guidelines to help prevent long COVID - CTV News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcjVHMzBGTExYZ2lpX19JZ0tacEdMRzlJUFkxR2tjek10c2pyQ2VBU0VWQVl4OGpSYlFDUzMyeXhjV1ZhN29HclVfUmU3d0JuVmEwTllzTjVReVRBY3BPLUM2Nm56UTZ2YVhweml3dzRzWkRGTUdWa1J0MEhUUDc5X3F6ZHB2Tlp3Wmw5UEJ1a1hKSWtjOVUyeThxZl9LaHV1Wk9v?oc=5)
+
+2026-12-24
+
+Source: [CTV News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcjVHMzBGTExYZ2lpX19JZ0tacEdMRzlJUFkxR2tjek10c2pyQ2VBU0VWQVl4OGpSYlFDUzMyeXhjV1ZhN29HclVfUmU3d0JuVmEwTllzTjVReVRBY3BPLUM2Nm56UTZ2YVhweml3dzRzWkRGTUdWa1J0MEhUUDc5X3F6ZHB2Tlp3Wmw5UEJ1a1hKSWtjOVUyeThxZl9LaHV1Wk9v?oc=5) · [CP24](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQclVncXZkeV84Yjl3RTAyOG1BdVJhdFBqQ0d5N2k0bkxJYnp4a3hzWmJlRmt4cUt2NUxMb2pnZUFYSjh5UkRVNVFDdU0zNC1KN21XaTJZdC1la0NoRHN3RjUweE44RnlhdmF6QmRPdU1VM0JGd0FTb3pTOXBhdW5sVUhYXzliNDVwM2ZRalBVVXBtM1NyUHRlbWkyV1BBMTF5UkdwVHdqdW4?oc=5) · [CTV News](https://news.google.com/rss/articles/CBMiswFBVV95cUxORmtvQkJpMWZsYU50Smh3WWxublQ2elNuZWRHLUJfZEl6a2VDV0pVWDRSeDJrd0dNZXUyeHFMMmJRNlZIQW90RFhxSDZGbGFsenhOSlB4aS1lMl94b0t4X0FodnNpMGJFeVc2OU5uZmFNY0Jjb1l0TUxtX3h0MmpHMTMxWmh0T0RrUlh2YTh3aTZYcW1uSjFSVFNGeWpuNDB3Nmh2N21peWVHaHpTam9sb2k2RQ?oc=5)
+
+---
 
 ### [NIH launches first large US trial to test long COVID treatment in kids](https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2k0WUYzbzdmLW9sbDdadU9uTFVNbFVFZ3VUcWVBeTBkNzVfbFpBdzFOdG9WanRBek52Wi1RRXNRRk5PejRNdnlGZFpkUG4tdlA3Mk1kQjhncjlNYzEtOXpocTFCSmstczA4YzBuM0NfRnhTeTVqUnhCVHJ0bTJYcmZ6MNIBiAFBVV95cUxPd0VEOENoNzhRVVIyUExnaGs1cS05dU5pclVKLVBkSFg0RXA2bTR4X0Y1Ul9KMzM1WWZVTFI4c2k1YnBrSkZOOG9CVDI5dGFqU0E1blh6c3h3SzJuaUs3MVl2NmUtOU54N0wtNzJUYVlCYlp4ZExQS3RlYW1sRWRiU2VzUU9IZ2pt?oc=5)
 

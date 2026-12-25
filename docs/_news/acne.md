@@ -3,9 +3,9 @@ layout: default
 title: "zits (acne) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about zits (acne). 7 articles, 1 related drugs."
+description: "Health news about zits (acne). 8 articles, 1 related drugs."
 permalink: /news/acne/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # zits (acne) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about zits (acne)?">
-<strong>zits (acne)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
+<strong>zits (acne)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “zits” and lists the 
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [8 Common Household Items to Never Use for Acne Treatment - Everyday Health](https://news.google.com/rss/articles/CBMikAFBVV95cUxNZmJkUmR4Z3g5clVQNG1La2pPLXQ5VklDZGN3WU5saVc3MTNtSGhzMTZvN1YzTUtJSFFONTNaMk5kSWlhaFEydkZmdXpMRlF6bTVLTk1KWV9JQVBhQ3NlVlZrMjhHd0RtR25paEdnTWU2YlVzRFFtTVN4elV5Ti0wNXd3ZkZaTTJjWHdPS0Zac2Q?oc=5)
+
+2026-12-22
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMikAFBVV95cUxNZmJkUmR4Z3g5clVQNG1La2pPLXQ5VklDZGN3WU5saVc3MTNtSGhzMTZvN1YzTUtJSFFONTNaMk5kSWlhaFEydkZmdXpMRlF6bTVLTk1KWV9JQVBhQ3NlVlZrMjhHd0RtR25paEdnTWU2YlVzRFFtTVN4elV5Ti0wNXd3ZkZaTTJjWHdPS0Zac2Q?oc=5)
+
+---
 
 ### [Upadacitinib vs Abrocitinib Acne Findings: Diego Ruiz Dasilva, MD](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdTVMcExQQWVld1E5RWtCczExRVNjYzZ6UHNfUUFEUmROSERCaFliV2MzWDM0WHBzUWtDSDZkQUxyVFhmbHZrNEFmdkZKOGpJVlZoSGRFOWNEcV9SaW5mdmJHU0VlUm9EMzVnamNTakw2dlFJSUxBRnVRcHFiUlFyYWZuZ0x4Xzd6Vjdzdk1hT3UyRGxzTFZ3?oc=5)
 
