@@ -44,7 +44,12 @@ seo-ops 轉交：搜「<藥名> mechanism of action／moa」落在本站藥物�
 作用機轉是藥物本身的基本藥理事實、不是模型預測，所以照查核機制補：每段都節錄官方仿單或資料庫原文、附可點的出處與取用日期，不自己寫。
 
 - 來源評估（2026-11-19，雲端實測）：
-  - Medsafe Data Sheet（紐西蘭主管機關仿單，最適合）：Data Sheet 查詢 /DbSearch/InfoSearch 是 Blazor Server 互動頁，沒有可下載的清單或 API，舊的 /profs/Datasheet/<字母>/<名>.pdf 網址已不通（回 Page not found），雲端無法依藥名逐一取得 PDF，這次沒用；之後能取得時應優先換成 Medsafe。
+  - Medsafe Data Sheet（紐西蘭主管機關仿單，最適合）：2026-11-19 當時判定「沒有可下載的清單或 API、舊的 PDF 網址已不通」，
+    **2026-12-25 重測發現這兩點都不成立**（當初只試了 /DbSearch/InfoSearch 這個 Blazor 互動頁就下結論）：
+    `https://www.medsafe.govt.nz/profs/Datasheet/datasheet.htm` 是完整索引、實測 200、含 **2,318 個 PDF 連結**；
+    `/profs/datasheet/m/Metforminmylantab.pdf` 實測 200、pdftotext 32,827 字（有文字層）。
+    索引列的是**商品名**不是 INN，所以直接拿 monitor_inn 在索引文字找只命中 215/477（45%），改用 Pharmac 快照的品名當鍵可大幅提高。
+    結論：Medsafe 可以程式取得，之後的在地仿單區塊應優先用它取代美國仿單。
   - 證據包／data/ 的 DrugBank 欄位：本站證據包只有 vocab（drugbank.mechanism_of_action 全是 None），而且 DrugBank 文字授權不允許轉載，沒用。
   - **美國 FDA 核准仿單（採用）**：openFDA drug label API（https://api.fda.gov/drug/label.json，雲端可連、免金鑰每日 1,000 次；FDA 仿單是美國政府公開資料），連結到 NLM DailyMed 同一份 SPL（setid）。PLR 格式用「12.1 Mechanism of Action」，抗感染藥 12.1 只有一句時接 12.4 Microbiology 的「Mechanism of Action」小標，舊格式用「Clinical Pharmacology」段（沒有小標時從第一句講作用、不講藥動學的句子起，到第一句藥動學句為止）。
   - ChEMBL drug mechanism 表（CC BY-SA 3.0，結構化：作用機轉＋標靶）：美國沒有仿單時的備援；ChEMBL API 從雲端很慢（每次 5 秒～3 分鐘）。
