@@ -3,9 +3,9 @@ layout: default
 title: "pulmonary embolism (venous thromboembolism) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pulmonary embolism (venous thromboembolism). 22 articles, 1 related drugs."
+description: "Health news about pulmonary embolism (venous thromboembolism). 23 articles, 1 related drugs."
 permalink: /news/venous-thromboembolism/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # pulmonary embolism (venous thromboembolism) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about pulmonary embolism (venous thromboembolism)?">
-<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>22 news articles</strong> and 1 related drugs.
+<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>23 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “pulmonary embolism” 
 </ul>
 </div>
 
-## Related News (22)
+## Related News (23)
+
+### [Primary Central Nervous System Burkitt Lymphoma: From Uveitis With Normal Neuroimaging to Complete Remission and Fatal Pulmonary Embolism](https://news.google.com/rss/articles/CBMihgJBVV95cUxNdWhuejlKY0JwODBKSmZYcHhPZ1lHbWh2cENPNU90NE93dTc3bmJLNWx4VjU3cGo3X1JaanBHNFBTN29lNnU1ZGRld0llQ3hnRnpoVzRPZkJ4VDhzT2g4ai0yT1NvczkwN055ZWU0ekdLRXJYQkE0WmdlT1h1ZHB2QmstNTlfVHpLU2xRTUNqT3V2TElTcUpUdXR3S0dMaUJXaE44MHVPNDhKelFOcTBFMk5pWTJBTE0zZzhwdk9HcW1tbFNOY2cxYVlmVmdsQjQwZW12UWwySlJENDJFeGh6NzAxYVZwNVJhWUhIR1ZoRmVLQ1d3UFJPc2Y3d1VJT3hpRnFfVkd3?oc=5)
+
+2026-12-25
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMihgJBVV95cUxNdWhuejlKY0JwODBKSmZYcHhPZ1lHbWh2cENPNU90NE93dTc3bmJLNWx4VjU3cGo3X1JaanBHNFBTN29lNnU1ZGRld0llQ3hnRnpoVzRPZkJ4VDhzT2g4ai0yT1NvczkwN055ZWU0ekdLRXJYQkE0WmdlT1h1ZHB2QmstNTlfVHpLU2xRTUNqT3V2TElTcUpUdXR3S0dMaUJXaE44MHVPNDhKelFOcTBFMk5pWTJBTE0zZzhwdk9HcW1tbFNOY2cxYVlmVmdsQjQwZW12UWwySlJENDJFeGh6NzAxYVZwNVJhWUhIR1ZoRmVLQ1d3UFJPc2Y3d1VJT3hpRnFfVkd3?oc=5)
+
+---
 
 ### [Bilateral Pulmonary Embolism in a Patient With Acute Brucellosis: A Diagnostic Challenge in the Emergency Department](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZlZ5bHUtUHZSRmRvU3lINHQ4OWpOS2JUM01KdkhINVFUOVJ2TjFDMGZ0aDJSaVZiZ3NOcVpSWnRCUmx3Um54MDlUU3hDMTA1eTlKMElQOHdvS0FnMnlFMXIzMG1MRFRhdW5nS2xiaWYyODZmXzRBZExBQVhsUHp6bGYyXzgzSl9yR0FXYUVOdnpxSldSVmNHMndndEhpVmNsclhUX2MwaFo2SjFTbTMxQ0lXbVNjVHlySktQUnBpeVlSbFNFVGRFdGotVGdZaE0zYVJFS1B3MG80eTJOZGczaDJ1eGplU0N5WGc?oc=5)
 

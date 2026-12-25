@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Epirubicin. 7 predicted indications."
 permalink: /news/epirubicin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Epirubicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Epirubicin?">
-<strong>Epirubicin</strong> currently has <strong>33 news articles</strong>, with 7 predicted indications.
+<strong>Epirubicin</strong> currently has <strong>34 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Epirubicin with the latest h
 <p><a href="{{ '/drugs/epirubicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (34)
+
+### [Severe Fatigue and Night Sweats Mistaken for Menopause Revealed as Acute Myeloid Leukemia](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdFBTVDFaQkhpVXlkUVFzRThJdXp6Q3pxZEFxZ2FXYTB6TTJwOVpzMVoyNnA2WFFYVU85Z3g0SnJyYk1tcm9RbWhwaGVCdGVsU0NITHRJcEJFUjdWc3o2TlAyZlI3aHNxNG8tX2tCRE13TUEyQTRkVndmdGEwTkRaR1BKV0cyRExRcEE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdFBTVDFaQkhpVXlkUVFzRThJdXp6Q3pxZEFxZ2FXYTB6TTJwOVpzMVoyNnA2WFFYVU85Z3g0SnJyYk1tcm9RbWhwaGVCdGVsU0NITHRJcEJFUjdWc3o2TlAyZlI3aHNxNG8tX2tCRE13TUEyQTRkVndmdGEwTkRaR1BKV0cyRExRcEE?oc=5)
+
+---
 
 ### [Nuvation Bio Announces Positive CHMP Opinion for Taletrectinib for Patients with Advanced ROS1-Positive Non-Small Cell Lung Cancer - Investing News Network](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTWMyMDdWR09yQlI2SzZRMkNtTmh6R0ZzbkJtRnlBbWY3Yk94LVpwN2FSNkNLbGp0LWxqTDliR29acnpYUnhnbzk0b3BTM19rc2xxTnVVTmdwdmpVcFV4N3ZQcFpiazlPYVUxQ1NOWkt3ZFZpVmhKUHphdlZuRXZTS3A4Y25NSU5xeTVHbWI4SkxudUJENnZ6RGdaZm92UTE2NHdxSm9qT3lTajJ0SXpfRk5leFhXOXFFU2lSR2s0WWF1VnpaQ2xfMEdTZk5yQ2xLTVIzSVVmMXhGNDJhSjNPMUNadDdEWEdXZVROcHZn?oc=5)
 

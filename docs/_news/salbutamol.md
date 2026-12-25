@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Salbutamol. 8 predicted indications."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Salbutamol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Salbutamol?">
-<strong>Salbutamol</strong> currently has <strong>47 news articles</strong>, with 8 predicted indications.
+<strong>Salbutamol</strong> currently has <strong>48 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (48)
+
+### [Taking a cold shower can trigger an anaphylactic reaction in people with cold urticaria.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cold urticaria</span> <span class="news-indication-tag">anaphylactic reaction</span>
+
+<span class="news-basis">Link: “anaphylactic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
+
+---
 
 ### [Like common cold, Covid-19 may keep playing cat-and-mouse game - The Times of India](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQbjB2dXUyc1g3WmtSNFkwWUFPSHoyMlJ5UjBrUUpmWVctd2xxazhWYTM5ODliTE56UkI5bnpILUNKcnRNbGNobFJ4cVU3di1QV0NzU3Rfc2M5dEZGemRQU3pYU05KSnltc1BKWEU2TnkxdW9pdnpIRkhKMVF1bmUzUXZfV1NMYXlRVVNyY2RiTWMxeVVMVmhQV0ZpaVNTYlhQMlpxWXdNeTVlUV9xbVRMY3liRTNra3ctVGczVVpkV1VqVWNXTnlIVUxkVWxNSUctNlVOSjNaMFBsQjIwUTBGTi1wY2FTbmFJWWphM04xWDd5SmxHc2xfdGtB?oc=5)
 

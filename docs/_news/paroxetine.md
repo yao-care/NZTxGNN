@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Paroxetine. 1 predicted indications."
 permalink: /news/paroxetine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Paroxetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Paroxetine?">
-<strong>Paroxetine</strong> currently has <strong>19 news articles</strong>, with 1 predicted indications.
+<strong>Paroxetine</strong> currently has <strong>21 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Paroxetine with the latest h
 <p><a href="{{ '/drugs/paroxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (21)
+
+### [Can Anxiety Disorder Cause Erectile Dysfunction? - View wvAPzjKod](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRk44MVUtcXJYZ1EyZDcteXJ0NkJxZTdOaXJmU1lXdnplb2Y5X04yYVZUVXBoUUFPdjZtaDRWWEw2TjBibE01b1Ric2N6Ul95MlhvdkxJa2NMNDQ3aW85bFJ3cU9vRElqZm85MUVHMW1OQThtQ2Z1cUdKVFpvZG1Kc2FYNWhPUm1EZm0tSjBicXRtTDU3MWEw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">anxiety disorder</span>
+
+<span class="news-basis">Link: “anxiety disorder” → original (approved) indication</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRk44MVUtcXJYZ1EyZDcteXJ0NkJxZTdOaXJmU1lXdnplb2Y5X04yYVZUVXBoUUFPdjZtaDRWWEw2TjBibE01b1Ric2N6Ul95MlhvdkxJa2NMNDQ3aW85bFJ3cU9vRElqZm85MUVHMW1OQThtQ2Z1cUdKVFpvZG1Kc2FYNWhPUm1EZm0tSjBicXRtTDU3MWEw?oc=5)
+
+---
 
 ### [Best Music of 2026, Part 2: Madonna, Neurosis, Noah Kahan, Brian Bromberg - Local Spins](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNEpidklKamFHUThtUU1JSXRta1RQZ1VfV3RaSjNTblAzRHVOOXVzdnRzUHNHYzJrbDRLbS1lV0x1Rl9NMGIzTHNUR3lQLUJRS2lOalNVRmIwLWpKZkE4eFRKbmZpMUZfNkU2X0lQbFdseXlTZXh0MGd3elQzSVZmeGd0bHRSWnBZYkRhS2YyaVZxMkZDczYwd1B5WG1LM2gzcFJqRENPbw?oc=5)
 
@@ -52,6 +62,16 @@ Source: [Local Spins](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNEpid
 <span class="news-basis">Link: “neurosis” → original (approved) indication</span>
 
 Source: [Substack](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fQzIxUlBlLWtxY2xuX20tQWlMWWV1aGVaYlFmU1BRQktQUUF2LU9wbHdIQWVCUENOZnpzWFdjZ0dSeXhoajcwd3R1cUs0MFJyanJSWVFuQUhmSURQZzVpTkU4N20?oc=5)
+
+---
+
+### [Young people with anxiety disorders have older brains - Mare Online](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSk8xeXBrZWZIZVluc2NrS1hYWjBmWmFYSFdKZ3JpQ0ZJcHAyNTlQb3lTM0tBdWZ1NVBLOHRJWllMS2hocm9PM3JKZkdULWUtbjJBSlJNd1FHc21qeTNudEVTNTdQOGZfRi1mOTNfREc5MWRMdmZWb2tFTmw4clRHV1l1LXhLaXBjVGU1UTdfUEtseW9Q?oc=5)
+
+2026-12-21 <span class="news-indication-tag">anxiety disorders</span>
+
+<span class="news-basis">Link: “anxiety disorders” → original (approved) indication</span>
+
+Source: [Mare Online](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSk8xeXBrZWZIZVluc2NrS1hYWjBmWmFYSFdKZ3JpQ0ZJcHAyNTlQb3lTM0tBdWZ1NVBLOHRJWllMS2hocm9PM3JKZkdULWUtbjJBSlJNd1FHc21qeTNudEVTNTdQOGZfRi1mOTNfREc5MWRMdmZWb2tFTmw4clRHV1l1LXhLaXBjVGU1UTdfUEtseW9Q?oc=5)
 
 ---
 
