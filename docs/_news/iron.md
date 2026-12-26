@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>34 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>35 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (35)
 
 ### [Can Iron Deficiency Anemia Cause Erectile Dysfunction? - View TKnJg5VN3](https://news.google.com/rss/articles/CBMilwFBVV95cUxQeDJUeEhmbTN2Q2JDV2hPLTRuMlhpNXJHbXRMS2oybHBRLWdZbGZfWXVpWkw3Q0JqTW9IWFBfWktucUw0VVQ0aGptenhWMmNuQW1FM1NJVW5FV1FzQ0ZxeTNnVkdhYUhrZHJyVTltRW4xcVduNThmOC1Ud1NYX0hFZFhSNGdYU2JpTHJIeExoRlhMazVfQng4?oc=5)
 
@@ -56,6 +56,16 @@ Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxQeDJUeEhmbTN2
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMiekFVX3lxTE1tdTVMenFKLWQtMUg0SmVjTmhsYkU3X0J3S0xZS1dDVjl5R1ZSMEFjNUdRYjNtSUVwR2lXMzBrVHhsbTZCVkk5VEVaQnBoYjZKWmtCaGhyTEp6V2g5alJXaHlYanRBTzFSYmtmNWFROUtKQVhLc2hJTnhB0gF_QVVfeXFMTXRnc0FLMmltWFJSZXk1Z1E2aXE5bVBKZzI3SE1ER1M3WVEzZ2tRVndrdnJ0bDBVTHRWcFNCUmRaNTY5UTFQVjFXRkRDNGV3a3ZMNnBjRm1tZU1RTm9SMVFlbDNQQlRPRGFTb1NqcjlmbEdfNkNPckpTNkxKcUVjZw?oc=5)
+
+---
+
+### [Chronic Alpha-Synuclein Reshapes Iron Responses in M17 Cells](https://news.google.com/rss/articles/CBMijgFBVV95cUxNbHVVT0xHQi1uU2lOXzZ1T3RuU1J6Qjdma05hWGg2aXUtbHlZRC12RDd0dzg2VUUwYm4xT0lDS2xDZWZCTDRZM0haZTZqYllqMTNkUjNsOXQ2Y2dib2hFbV9lejA3NlZ0Z3VqRzFrWVM5dkt1TnVjcXQ1YnRRc1pBdUdIdVVXQXM4NUVrTWln?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxNbHVVT0xHQi1uU2lOXzZ1T3RuU1J6Qjdma05hWGg2aXUtbHlZRC12RDd0dzg2VUUwYm4xT0lDS2xDZWZCTDRZM0haZTZqYllqMTNkUjNsOXQ2Y2dib2hFbV9lejA3NlZ0Z3VqRzFrWVM5dkt1TnVjcXQ1YnRRc1pBdUdIdVVXQXM4NUVrTWln?oc=5)
 
 ---
 

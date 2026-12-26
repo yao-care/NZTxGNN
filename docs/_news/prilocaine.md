@@ -96,6 +96,16 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5AFBVV95cUx
 
 ---
 
+### [Smaller surgery helps MU Health Care doctors treat back, nerve pain with fewer side effect](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZWtMSFhMaXRHV0NGV0xsTzhQSzZqcW01TXhfaHlpUW9DZWg5YjRWTm1raVRXNmNiQVBTei1TQWt4TXotbnlzLTRDd2c0a2p2TVIzNUxjaExIRGdUOGZGVVVMa1NQZUtfVWFnU0xjVnVNbU56c2NtNS1iSld0dE05dVZZSldXdnBZZUdxSXBmMXBld1VXN1JNVmtkV014Vk9JbTFMMWV3SzBpdmdYMUY0cjBFRXdQcGYwM2NuWlZCR0daaXVDUndaa0lxRU01UGREVEZOTw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">nerve pain</span>
+
+<span class="news-basis">Link: “nerve pain” → predicted indication “neuralgia” (L5)</span>
+
+Source: [KRCG](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZWtMSFhMaXRHV0NGV0xsTzhQSzZqcW01TXhfaHlpUW9DZWg5YjRWTm1raVRXNmNiQVBTei1TQWt4TXotbnlzLTRDd2c0a2p2TVIzNUxjaExIRGdUOGZGVVVMa1NQZUtfVWFnU0xjVnVNbU56c2NtNS1iSld0dE05dVZZSldXdnBZZUdxSXBmMXBld1VXN1JNVmtkV014Vk9JbTFMMWV3SzBpdmdYMUY0cjBFRXdQcGYwM2NuWlZCR0daaXVDUndaa0lxRU01UGREVEZOTw?oc=5)
+
+---
+
 ### [A CACNA1A Frameshift Was Linked to Ataxia and Migraine](https://news.google.com/rss/articles/CBMihgFBVV95cUxNWmRjd2RZZHNVbFlLbWQtRWN4R1J0ODc1YlI1QmNQLS1XSjg0RWZZVlVXRldBUlBFVzBEcUlwYzR1bzM5SmtoWHNadndsTFpuNkc4YkpLcnR5VHBFRjU2cXFUWWRhOG5Pamh0YURYYmJ3amZDck5sQXRwNG95aEVvMGpxQURTdw?oc=5)
 
 2026-12-24 <span class="news-indication-tag">migraine</span>
@@ -543,16 +553,6 @@ Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMimAFBVV95cUx
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [MDLinx](https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHBTbWN5Zzg2VHpJdWU5N3AwQmlZVG1wRlUtV0tUQkJyeURlOGlzVFM2aVhoT0Q1RWI5SVNjZk10cEZRZktfUEpXSDFPeWhCMm9pcUdZTS1SX1FUREwydmdZYUxsMUtkOW8yc1dpOERURlNVdm1wbDgzbFVNVVBkbmlnZnFyM043X01nbTZYbEtJci1LOUZNMWk4T1dDVTdiMHFWQUthNXR2M3BPRDF3ZTVZMkU4d25Pakw5NjN3?oc=5)
-
----
-
-### [Man with migraine and vertigo falls and hits head, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxNN3dzNGU5SXA2VGJaOEZfMkV3dU43eVZIS3p6VnNJb3pfLU9RX3E4UEFUc2dHYk40d3ZOeGVCQ0NWUlJNbjkzN1R0V0NYUkZtSEY4TklNdEdHeHVSMFhZU2xZd050azNwZjlDZjdkVnplQzZRSXIwaDVZMzBaM3R0djNDdTQxclhQT2lYdVp1bUdCbHUzZTAtZDBQMlNZbi1Lc3g0M0ktUk9XUHhveDNhclRYYlM5VUlUcGpPZHlhUTNhaDRn?oc=5)
-
-2026-12-18 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxNN3dzNGU5SXA2VGJaOEZfMkV3dU43eVZIS3p6VnNJb3pfLU9RX3E4UEFUc2dHYk40d3ZOeGVCQ0NWUlJNbjkzN1R0V0NYUkZtSEY4TklNdEdHeHVSMFhZU2xZd050azNwZjlDZjdkVnplQzZRSXIwaDVZMzBaM3R0djNDdTQxclhQT2lYdVp1bUdCbHUzZTAtZDBQMlNZbi1Lc3g0M0ktUk9XUHhveDNhclRYYlM5VUlUcGpPZHlhUTNhaDRn?oc=5)
 
 ---
 

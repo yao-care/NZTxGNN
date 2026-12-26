@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Anastrozole. 5 predicted indications."
 permalink: /news/anastrozole/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Anastrozole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Anastrozole?">
-<strong>Anastrozole</strong> currently has <strong>16 news articles</strong>, with 5 predicted indications.
+<strong>Anastrozole</strong> currently has <strong>17 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Anastrozole with the latest 
 <p><a href="{{ '/drugs/anastrozole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (17)
+
+### [‘We are so grateful for the support of our church family’ - Concert raises over £6000 for Neuroblastoma UK - Inverness Courier](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ3pZb2c4eW00V1VTRWNzUktRSmUxdF9UNVFEMUFhSjg2X0hDVHBoaEthVWU0V0FzQVhTZkRoZm5ueUZLUHM4YjhSNFdGTld2enNkTEpOcDlHVlBFTFlUbTdBb3JkNERKenVjS2d4S1ZlU0RKVmFtSnE1RGNEUTJsMXFQR0JpTE9QNUgwX3luSnNPRVpwVzlDbXJOOVduNk9pMWNPNEVrcw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Inverness Courier](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ3pZb2c4eW00V1VTRWNzUktRSmUxdF9UNVFEMUFhSjg2X0hDVHBoaEthVWU0V0FzQVhTZkRoZm5ueUZLUHM4YjhSNFdGTld2enNkTEpOcDlHVlBFTFlUbTdBb3JkNERKenVjS2d4S1ZlU0RKVmFtSnE1RGNEUTJsMXFQR0JpTE9QNUgwX3luSnNPRVpwVzlDbXJOOVduNk9pMWNPNEVrcw?oc=5)
+
+---
 
 ### [Sonny’s Story - Neuroblastoma UK](https://news.google.com/rss/articles/CBMib0FVX3lxTE5GMGJTb2k4Q2tlSkcyS1hfM0Z5UVBQWmpKWGNRLTdGNFNUbG9DUEJhMy1tOGtzb3d2RkV2WnN0WWtwN0tSa05kMU9Ia25aWG9BUGthY0JFT1ZIVGl3VGwxNU9GZDZRYUZnNGM3R3JQTQ?oc=5)
 

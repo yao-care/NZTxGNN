@@ -3,9 +3,9 @@ layout: default
 title: "myeloid leukaemia (myeloid leukemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myeloid leukaemia (myeloid leukemia). 31 articles, 5 related drugs."
+description: "Health news about myeloid leukaemia (myeloid leukemia). 32 articles, 5 related drugs."
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # myeloid leukaemia (myeloid leukemia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about myeloid leukaemia (myeloid leukemia)?">
-<strong>myeloid leukaemia (myeloid leukemia)</strong> currently has <strong>31 news articles</strong> and 5 related drugs.
+<strong>myeloid leukaemia (myeloid leukemia)</strong> currently has <strong>32 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,13 +33,21 @@ This page brings together the latest health news about “myeloid leukaemia” a
 </ul>
 </div>
 
-## Related News (31)
+## Related News (32)
 
 ### [Severe Fatigue and Night Sweats Mistaken for Menopause Revealed as Acute Myeloid Leukemia](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdFBTVDFaQkhpVXlkUVFzRThJdXp6Q3pxZEFxZ2FXYTB6TTJwOVpzMVoyNnA2WFFYVU85Z3g0SnJyYk1tcm9RbWhwaGVCdGVsU0NITHRJcEJFUjdWc3o2TlAyZlI3aHNxNG8tX2tCRE13TUEyQTRkVndmdGEwTkRaR1BKV0cyRExRcEE?oc=5)
 
 2026-12-24
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdFBTVDFaQkhpVXlkUVFzRThJdXp6Q3pxZEFxZ2FXYTB6TTJwOVpzMVoyNnA2WFFYVU85Z3g0SnJyYk1tcm9RbWhwaGVCdGVsU0NITHRJcEJFUjdWc3o2TlAyZlI3aHNxNG8tX2tCRE13TUEyQTRkVndmdGEwTkRaR1BKV0cyRExRcEE?oc=5)
+
+---
+
+### [Genome-Wide Association Study Identifies 23 Genetic Variants Linked to Acute Myeloid Leukemia Susceptibility](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTDZPb0VkM2FMcmxfdGVJc2ZhS2NsdUc0X3JxcnlTSmVyMy1wYW9pMlFTVGZYaXgxbTVteFlkSUlaSUdmTG1wZzFQb0tmaGFSTXNtaDRBMkhLR1JXdEkwbFhfQm9YUlM3TW1IUU5FQWpJenRDcEdmTUFDaXFZcDFLQ3J4STFjMi1hdWsyZUVkTUlfVDF2akdrUko0c0RBdGdpcElVNWpwSENSNjJ2d0RmV2djVlViM0Nzc2otRU5qOWpkTGNyczZ1dGdJdHZmVmV5MXc?oc=5)
+
+2026-12-24
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTDZPb0VkM2FMcmxfdGVJc2ZhS2NsdUc0X3JxcnlTSmVyMy1wYW9pMlFTVGZYaXgxbTVteFlkSUlaSUdmTG1wZzFQb0tmaGFSTXNtaDRBMkhLR1JXdEkwbFhfQm9YUlM3TW1IUU5FQWpJenRDcEdmTUFDaXFZcDFLQ3J4STFjMi1hdWsyZUVkTUlfVDF2akdrUko0c0RBdGdpcElVNWpwSENSNjJ2d0RmV2djVlViM0Nzc2otRU5qOWpkTGNyczZ1dGdJdHZmVmV5MXc?oc=5)
 
 ---
 

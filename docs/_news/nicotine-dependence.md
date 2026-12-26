@@ -3,9 +3,9 @@ layout: default
 title: "tobacco addiction (nicotine dependence) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about tobacco addiction (nicotine dependence). 16 articles, 1 related drugs."
+description: "Health news about tobacco addiction (nicotine dependence). 17 articles, 1 related drugs."
 permalink: /news/nicotine-dependence/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # tobacco addiction (nicotine dependence) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about tobacco addiction (nicotine dependence)?">
-<strong>tobacco addiction (nicotine dependence)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
+<strong>tobacco addiction (nicotine dependence)</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “tobacco addiction” a
 </ul>
 </div>
 
-## Related News (16)
+## Related News (17)
 
 ### [Alcohol and tobacco addiction taking hold among schoolchildren](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3VBSnVSaXRTdGdLcHZYZnlkUFRmbmNkYWQtNFdzeHNtdC0yWEVoaVlOYm8wTldQam82bHJwLUhfc1UzZE9FT1RnbmExcHlLbVIxeU1rYThqS0NmMVZTOGE1c0hnRVdMRENSYzBNeGozRWlUT0RnM1NUWE5VRGxTNU1LVWJoUXlkRHM4YWEzT1F0azljU2RmLVFNRUlkeWFnRnZ0Z2hlQTN1Xzl4TWJtMHM5S0o1bU5U?oc=5)
 
 2026-12-23
 
 Source: [myRepublica](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3VBSnVSaXRTdGdLcHZYZnlkUFRmbmNkYWQtNFdzeHNtdC0yWEVoaVlOYm8wTldQam82bHJwLUhfc1UzZE9FT1RnbmExcHlLbVIxeU1rYThqS0NmMVZTOGE1c0hnRVdMRENSYzBNeGozRWlUT0RnM1NUWE5VRGxTNU1LVWJoUXlkRHM4YWEzT1F0azljU2RmLVFNRUlkeWFnRnZ0Z2hlQTN1Xzl4TWJtMHM5S0o1bU5U?oc=5)
+
+---
+
+### [Tobacco wars: Lives on the line as Kenya confronts the cost of nicotine addiction - The Standard](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWWVSNVktWWlKMW1nZ3JoTzlub29salFzTlpPeGVjYmhvVmdWRnlCanFOV3RyVUJwS3RNM1JaaXZMbmgyMWhmdngtMzJrd3dKemhFNzBjVDlBeW1iMU5UbGt4N1h1OXp0UFpUY2JXMXVfZTBDQVZPajRxWHcxUmh6SFVwY0xDb1RGQUpRQ2VteC1fenVGOGx4Vjk3NVJ0LUZ5WmY3UFlzcFU2ekFVM1BqVmFvTEZtTU9iS1RRQnBTNDlfc3hTdWRGZF84cTVETHpOcHhlaHJiNWV0SS1FaFZZaGx0a2NWTnhP?oc=5)
+
+2026-12-23
+
+Source: [The Standard](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWWVSNVktWWlKMW1nZ3JoTzlub29salFzTlpPeGVjYmhvVmdWRnlCanFOV3RyVUJwS3RNM1JaaXZMbmgyMWhmdngtMzJrd3dKemhFNzBjVDlBeW1iMU5UbGt4N1h1OXp0UFpUY2JXMXVfZTBDQVZPajRxWHcxUmh6SFVwY0xDb1RGQUpRQ2VteC1fenVGOGx4Vjk3NVJ0LUZ5WmY3UFlzcFU2ekFVM1BqVmFvTEZtTU9iS1RRQnBTNDlfc3hTdWRGZF84cTVETHpOcHhlaHJiNWV0SS1FaFZZaGx0a2NWTnhP?oc=5)
 
 ---
 
@@ -48,19 +56,19 @@ Source: [logos-pres](https://news.google.com/rss/articles/CBMinAFBVV95cUxOT0plbE
 
 ---
 
-### [Tobacco wars: Lives on the line as Kenya confronts the cost of nicotine addiction - The Standard](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWWVSNVktWWlKMW1nZ3JoTzlub29salFzTlpPeGVjYmhvVmdWRnlCanFOV3RyVUJwS3RNM1JaaXZMbmgyMWhmdngtMzJrd3dKemhFNzBjVDlBeW1iMU5UbGt4N1h1OXp0UFpUY2JXMXVfZTBDQVZPajRxWHcxUmh6SFVwY0xDb1RGQUpRQ2VteC1fenVGOGx4Vjk3NVJ0LUZ5WmY3UFlzcFU2ekFVM1BqVmFvTEZtTU9iS1RRQnBTNDlfc3hTdWRGZF84cTVETHpOcHhlaHJiNWV0SS1FaFZZaGx0a2NWTnhP?oc=5)
-
-2026-12-21
-
-Source: [The Standard](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWWVSNVktWWlKMW1nZ3JoTzlub29salFzTlpPeGVjYmhvVmdWRnlCanFOV3RyVUJwS3RNM1JaaXZMbmgyMWhmdngtMzJrd3dKemhFNzBjVDlBeW1iMU5UbGt4N1h1OXp0UFpUY2JXMXVfZTBDQVZPajRxWHcxUmh6SFVwY0xDb1RGQUpRQ2VteC1fenVGOGx4Vjk3NVJ0LUZ5WmY3UFlzcFU2ekFVM1BqVmFvTEZtTU9iS1RRQnBTNDlfc3hTdWRGZF84cTVETHpOcHhlaHJiNWV0SS1FaFZZaGx0a2NWTnhP?oc=5)
-
----
-
 ### [Social media and the changing face of nicotine addiction - Medical Independent](https://news.google.com/rss/articles/CBMitAFBVV95cUxPTzR3ZDBKdzByU2NqU2VpX0ZsTHNSUWY0WXJpdTB4RHpqdm5sVm85Q3BqTVV0TW92a0wtNlBxS3BOZlJ4bGZybWJQT1dCeFdvc0dVTy01X2hrRVEtT0s1RE81V0tMTERveGZ2S1d3d0ZMeVQwb0dMaTZWc3F4SnVLbEJFS041MTdlOTRDUEoteW9tdFBxS2o5WUZCblZyLVhraGxJNGxfVUVlTnFBckFDUU8wdng?oc=5)
 
 2026-12-21
 
 Source: [Medical Independent](https://news.google.com/rss/articles/CBMitAFBVV95cUxPTzR3ZDBKdzByU2NqU2VpX0ZsTHNSUWY0WXJpdTB4RHpqdm5sVm85Q3BqTVV0TW92a0wtNlBxS3BOZlJ4bGZybWJQT1dCeFdvc0dVTy01X2hrRVEtT0s1RE81V0tMTERveGZ2S1d3d0ZMeVQwb0dMaTZWc3F4SnVLbEJFS041MTdlOTRDUEoteW9tdFBxS2o5WUZCblZyLVhraGxJNGxfVUVlTnFBckFDUU8wdng?oc=5)
+
+---
+
+### [Vaping Becomes More Popular Than Smoking in the UK as Millions Develop Nicotine Dependence](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcldNWkZTS1Nvbkl4MUxUSnVodDRMLWRUUzMxZy15c0pfcGtQaXh0dTNWVzNJTmo1TVdDYURJVDNWMXJJcktvM3A2LWFBa2ZScFNtazZhaTJFRW9uMkRwTm9yQWNmemlhZ09RYjRjVU1jRjZlYWxaV0JvcmtBbUc0OG5GeTVlVkV5Q0c2ck9uVm9qR0hDNGRFRHMyOXd1YlV2ZnJ2WDN0R3JzbzgxQVhfMzJfRFJIdHVD?oc=5)
+
+2026-12-20
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcldNWkZTS1Nvbkl4MUxUSnVodDRMLWRUUzMxZy15c0pfcGtQaXh0dTNWVzNJTmo1TVdDYURJVDNWMXJJcktvM3A2LWFBa2ZScFNtazZhaTJFRW9uMkRwTm9yQWNmemlhZ09RYjRjVU1jRjZlYWxaV0JvcmtBbUc0OG5GeTVlVkV5Q0c2ck9uVm9qR0hDNGRFRHMyOXd1YlV2ZnJ2WDN0R3JzbzgxQVhfMzJfRFJIdHVD?oc=5)
 
 ---
 

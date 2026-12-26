@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about multiple myeloma (plasma cell myeloma). 50 articles, 2 related drugs."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # multiple myeloma (plasma cell myeloma) News
@@ -31,6 +31,54 @@ This page brings together the latest health news about “multiple myeloma” an
 </div>
 
 ## Related News (50)
+
+### [The Top Multiple Myeloma News of 2026 - Targeted Oncology](https://news.google.com/rss/articles/CBMiekFVX3lxTE5NMV9IWm5jazc4QTRHX3EwVGRoakpxM19ERjAtcWFhRktWdlpSSEVFSkFXUktLdGRVQ1k2WnVPNlExUklCWHlXWDVVMnBNbTYtczB6UWx4U1gyWHpZTGNjRTRFeEpEd2wyM0dLQU8weW9pU3B1am8xak93?oc=5)
+
+2026-12-26
+
+Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMiekFVX3lxTE5NMV9IWm5jazc4QTRHX3EwVGRoakpxM19ERjAtcWFhRktWdlpSSEVFSkFXUktLdGRVQ1k2WnVPNlExUklCWHlXWDVVMnBNbTYtczB6UWx4U1gyWHpZTGNjRTRFeEpEd2wyM0dLQU8weW9pU3B1am8xak93?oc=5)
+
+---
+
+### [Multimodal Intravenous Rescue Analgesia With Lidocaine, Magnesium Sulfate, and Dexamethasone for Refractory Bone Pain in Multiple Myeloma: A Case Report](https://news.google.com/rss/articles/CBMilwJBVV95cUxOY3p1Q29WZU9zaTZPbWxYREdYaG96NjJUSlZKUUhEcE9DMWxFbVhaTElwVGM2bGdKRVZSUTZwTDd6RlRwZzFqakZMS2RLaUNRM2pUbVJ3eGhCOV9LWEt0YTJWa1RjMFg3Sm05VmVkMzBYMG9LWndpcmxNeG03OUxWaGppM3M4THVRQUZHdExtZjhYZEZHZW1ZeUhpWGdHT1E3OUhVcDZIeTY1dXJXZjJ3Q2FuSUlGVVExdHFZdVZ0d2E2YUJvNzlOOFlKU3IzS2F4cTF2dURyYmFTVzRQRmM0bHFLWC16MlFxZEd5MXQtS1VldG56UldLbS1PZDZmTElJZi1sRFhnRGwyTmVDNzRiQ2tXYzJjUUU?oc=5)
+
+2026-12-26
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMilwJBVV95cUxOY3p1Q29WZU9zaTZPbWxYREdYaG96NjJUSlZKUUhEcE9DMWxFbVhaTElwVGM2bGdKRVZSUTZwTDd6RlRwZzFqakZMS2RLaUNRM2pUbVJ3eGhCOV9LWEt0YTJWa1RjMFg3Sm05VmVkMzBYMG9LWndpcmxNeG03OUxWaGppM3M4THVRQUZHdExtZjhYZEZHZW1ZeUhpWGdHT1E3OUhVcDZIeTY1dXJXZjJ3Q2FuSUlGVVExdHFZdVZ0d2E2YUJvNzlOOFlKU3IzS2F4cTF2dURyYmFTVzRQRmM0bHFLWC16MlFxZEd5MXQtS1VldG56UldLbS1PZDZmTElJZi1sRFhnRGwyTmVDNzRiQ2tXYzJjUUU?oc=5)
+
+---
+
+### [mRNA-2808 Shows Early Activity Without Step-Up Dosing in R/R Multiple Myeloma](https://news.google.com/rss/articles/CBMisgFBVV95cUxPVmM3NUNqRTJmdUlxbjJGWWNqNzN0WC1kZmxVeVFCanZWQnNJSFRRYThSem9CUUVnYkpfdzNNQmpRcjVnNk56d2JzXzdHdldCeXp4MWdkakpjZG5WZ2NtY1hHeTRZMnhSTWEwTWFCY0tiSzF2cjVMdTNzeVNnc0k2NmN4LWxMVHdSZXdhSFk4WWQ3NEluanhXX3Q1bVgydHVwQzlDSzZXeHZVTUh5Nmk3cFBR?oc=5)
+
+2026-12-25
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMisgFBVV95cUxPVmM3NUNqRTJmdUlxbjJGWWNqNzN0WC1kZmxVeVFCanZWQnNJSFRRYThSem9CUUVnYkpfdzNNQmpRcjVnNk56d2JzXzdHdldCeXp4MWdkakpjZG5WZ2NtY1hHeTRZMnhSTWEwTWFCY0tiSzF2cjVMdTNzeVNnc0k2NmN4LWxMVHdSZXdhSFk4WWQ3NEluanhXX3Q1bVgydHVwQzlDSzZXeHZVTUh5Nmk3cFBR?oc=5)
+
+---
+
+### [Lore Gruenbaum: New CAR T-Cell Therapy Expands Treatment Options for Relapsed/Refractory Multiple Myeloma](https://news.google.com/rss/articles/CBMieEFVX3lxTE1oeXNBQy15SHVwMnBKWjlja2hBaEtqVVZXRU53SFJvaExsVFVPV3dRMVVYMmprRk5hM3dOR3YyYnI5anBOUkxYSW5GRjhwT1lXUnR1R0lzY2FnTEdlaU5rNmZPTVh5U3lxM3ZqR19VRC0tbVRiRUNLZQ?oc=5)
+
+2026-12-25
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMieEFVX3lxTE1oeXNBQy15SHVwMnBKWjlja2hBaEtqVVZXRU53SFJvaExsVFVPV3dRMVVYMmprRk5hM3dOR3YyYnI5anBOUkxYSW5GRjhwT1lXUnR1R0lzY2FnTEdlaU5rNmZPTVh5U3lxM3ZqR19VRC0tbVRiRUNLZQ?oc=5)
+
+---
+
+### [FDA Approves Next-Generation CAR-T Therapy for Multiple Myeloma - Cancer Health](https://news.google.com/rss/articles/CBMimgFBVV95cUxOV18tQ09oMnZ4VmlFTzEzc2lTSUwzeGltWExFalcwVUFhNVEyTEU0dkE2M0FvbTh1TVMxQ2thSy1zaEtXQnY2U19sLTlVYkdyb2VQeThtaHJEU29SOTl4OVJNUzJkVkRZN1lXV3FkTENBOEQ0UzBpd3hLUWFGSE9HRzlic2lzM2Q2MFk4THI2VG5sSHNJVkhOTzdn?oc=5)
+
+2026-12-25
+
+Source: [Cancer Health](https://news.google.com/rss/articles/CBMimgFBVV95cUxOV18tQ09oMnZ4VmlFTzEzc2lTSUwzeGltWExFalcwVUFhNVEyTEU0dkE2M0FvbTh1TVMxQ2thSy1zaEtXQnY2U19sLTlVYkdyb2VQeThtaHJEU29SOTl4OVJNUzJkVkRZN1lXV3FkTENBOEQ0UzBpd3hLUWFGSE9HRzlic2lzM2Q2MFk4THI2VG5sSHNJVkhOTzdn?oc=5)
+
+---
+
+### [Rafat Abonour: Raising the Bar for Drug Approvals and Clinical Trials in Multiple Myeloma](https://news.google.com/rss/articles/CBMidEFVX3lxTE40MlpDbEwwNXo4c2l3dkVicDh2b1MtUGZNM2psb0lNS0drZEdlYWVrQlNnUEViWTV2aVFqaW9pV2tFS0hYaW9LN1BqZkhWTGdLYzJFMWFUNnI3MHIzaEt1aDNQLXVZSmJEVE5kUHM0MHQtTHh1?oc=5)
+
+2026-12-24
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMidEFVX3lxTE40MlpDbEwwNXo4c2l3dkVicDh2b1MtUGZNM2psb0lNS0drZEdlYWVrQlNnUEViWTV2aVFqaW9pV2tFS0hYaW9LN1BqZkhWTGdLYzJFMWFUNnI3MHIzaEt1aDNQLXVZSmJEVE5kUHM0MHQtTHh1?oc=5)
+
+---
 
 ### [Gilead Gets FDA Nod for Multiple Myeloma Cell Therapy From $7.8B Arcellx Acquisition - MedCity News](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTWJrZExRSEJsWmttUE9mXzM3eXR5cDFCN29uZzZjTFZZUWVDYWszX0pDQWI2dmlvSTlxdU9oektaWjBvd2oyQkpiMkVpc1JTU1BkdHdIN0hrajB4bEd6R1VUUno5WnNoc3NJSnJwRlVraWU4NXRXN1JiY3hiTWYxWlFHazhTd0lsMEpldGxkSzVKR0N6aWlHSHJxaktMakp1dGhuenhVVG8weWVxeUNuVjh6ZUU5YlJrbTIwWFYxTWY3akJN?oc=5)
 
@@ -381,54 +429,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaXhLZ0dqeF
 2026-12-14
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiygFBVV95cUxNY1gtSkJOaGxpWFpnVUMybFd5c2ZHWTFhSDdHcTc3Z01OUTNIZWxGSnYyMDk2ajl3RHVMUUFjMHhEVzVZZHB1VE1wX1RlRVlUSVB6cnkycWxfaHRkVGY3RVlsVDJaT095eW12VzZOeHVpaURvaHRheHl5TXd2QnhMcGd5XzdkcXJJcFpDWmNZbUh3Zy16NlpoRnQwajRWaEptd0hwNzZEXzhmTDFEaU9wSUVGWDJMdnoxdGc1S3NJMUZuaDJSSlVzdURB?oc=5)
-
----
-
-### [Short-course immunotherapy eliminates detectable multiple myeloma in 92% of patients in clinical trial - Medical Xpress](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYWNtaXRhVUxhZzA1NnpHS3FhNkRQeDhZbzhJdEVPRFFKTTJhdXM2TjMtWDNoRmJ5UmR0SGNQWEhsM080WWwwS2ZkRTVyWlQwdkNhekFReG9ROXF0Wk1lTXQzRjBnOHdyQTQ5Z1lBTjNydENDcmpvMHZDMUJZMzNkSmJid1k2cF9XWndfVWhEV0xqYk0?oc=5)
-
-2026-12-12
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYWNtaXRhVUxhZzA1NnpHS3FhNkRQeDhZbzhJdEVPRFFKTTJhdXM2TjMtWDNoRmJ5UmR0SGNQWEhsM080WWwwS2ZkRTVyWlQwdkNhekFReG9ROXF0Wk1lTXQzRjBnOHdyQTQ5Z1lBTjNydENDcmpvMHZDMUJZMzNkSmJid1k2cF9XWndfVWhEV0xqYk0?oc=5)
-
----
-
-### [Johnson & Johnson reports deep, durable responses with DARZALEX FASPRO (daratumumab and hyaluronidase-fihj)-based quadruplet regimen in newly diagnosed multiple myeloma after nearly seven years of follow up](https://news.google.com/rss/articles/CBMivgJBVV95cUxQVU5BbHctUkg0UkktY2l3LW5ZUE5mcENGVjRJV0xtb2VOUWszUHpTZ291QjlGbUkxQXE3bXhDMzR2WG1kaS0zNE1nRG5STUV5dklDYlRXU1R0c2xBSGotU1JxMVpmTVlZc0V0Y1BsOW1TclAzOFFZWmZIblBKZ3dFN3ViZVZnbmI3TURKMExWNDJJMTZXYXhrMTBaSWZWaHRIMWV0S3libFE0b2Z1Q2V5eUxvN011NENHM1VKdkJiUGZtb0ttNHJZWnBORklxTWtFaTZIa3k2T1BhMlMzREFRcThIOHVRQ1NYVGQtUTUxcFZsaE1hNkk5cjRNSkszWXdiM1huZ3NBN2NIWHp3RmlEeVA5MWIxRmNzeHNPcXhmbHRtZjFCRW5HSEpfR0FMNUoyOEN1V2l5djQ5bWU2WGc?oc=5)
-
-2026-12-12
-
-Source: [mtairynews.com](https://news.google.com/rss/articles/CBMivgJBVV95cUxQVU5BbHctUkg0UkktY2l3LW5ZUE5mcENGVjRJV0xtb2VOUWszUHpTZ291QjlGbUkxQXE3bXhDMzR2WG1kaS0zNE1nRG5STUV5dklDYlRXU1R0c2xBSGotU1JxMVpmTVlZc0V0Y1BsOW1TclAzOFFZWmZIblBKZ3dFN3ViZVZnbmI3TURKMExWNDJJMTZXYXhrMTBaSWZWaHRIMWV0S3libFE0b2Z1Q2V5eUxvN011NENHM1VKdkJiUGZtb0ttNHJZWnBORklxTWtFaTZIa3k2T1BhMlMzREFRcThIOHVRQ1NYVGQtUTUxcFZsaE1hNkk5cjRNSkszWXdiM1huZ3NBN2NIWHp3RmlEeVA5MWIxRmNzeHNPcXhmbHRtZjFCRW5HSEpfR0FMNUoyOEN1V2l5djQ5bWU2WGc?oc=5)
-
----
-
-### [DVRd Improves PFS in Transplant-Ineligible Multiple Myeloma - Physicians Weekly](https://news.google.com/rss/articles/CBMingFBVV95cUxOcHpzbVgxVEt2dFJDVndEUVdxaEp5MHEyWDVPZEZGNVp0dmdnVnRUcmx4V2NaY3hheFh6NEx3MmZnNVdHUVVKVGs4czdBN2VaSkpwbmFtMHhSR05MWEFNZVVzOGVrVjZrQ3pZV3RteXFyY2tLYTV0V0dSaHRpM2lxWUlRS21BZWxubXR6QmxhVFhua3FMXzNwcFJ0cEQtdw?oc=5)
-
-2026-12-12
-
-Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMingFBVV95cUxOcHpzbVgxVEt2dFJDVndEUVdxaEp5MHEyWDVPZEZGNVp0dmdnVnRUcmx4V2NaY3hheFh6NEx3MmZnNVdHUVVKVGs4czdBN2VaSkpwbmFtMHhSR05MWEFNZVVzOGVrVjZrQ3pZV3RteXFyY2tLYTV0V0dSaHRpM2lxWUlRS21BZWxubXR6QmxhVFhua3FMXzNwcFJ0cEQtdw?oc=5)
-
----
-
-### [FDA Approves Teclistamab Monotherapy for R/R Multiple Myeloma at First Relapse Based on MajesTEC-9](https://news.google.com/rss/articles/CBMicEFVX3lxTFBacmVlWjdHWE5BaUQzeGxlYVh4Ry1lU1p1SkE1bThkaGt3NEJiemxNRXpZNzN2Y21QaDhBR2FaS2FrbTVxZENjbFNULTV3UG15MS1qejBnSkpfUW1iQXJOemxtOU5UclNqWG1HcGhNMFY?oc=5)
-
-2026-12-10
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTFBacmVlWjdHWE5BaUQzeGxlYVh4Ry1lU1p1SkE1bThkaGt3NEJiemxNRXpZNzN2Y21QaDhBR2FaS2FrbTVxZENjbFNULTV3UG15MS1qejBnSkpfUW1iQXJOemxtOU5UclNqWG1HcGhNMFY?oc=5)
-
----
-
-### [Johnson & Johnson Receives FDA Approval For Talvey Plus Darzalex Faspro, The First And Only Gprc5d-Targeted Regimen, As Early As Second-Line Relapsed Or Refractory Multiple Myeloma](https://news.google.com/rss/articles/CBMi5AJBVV95cUxOUjUzblp0Ykw1S01ONGFwRFhpcjFvN1lWOGZGUjZTYlhiZUp3LTRQQk9tYnpsV2xvaVJlQUJpNE92TnFiaGNOcW1kTVM5ZTRyZFJtZUFGTWp1MS00THFqZ1lmRjhWdW5XNFNvVnl1YXdLOXBtdWtDRzZNajlybWNVVkVCdjdvWHI2RUdiRWFjNVJ6Ylk2OVBFbkRqVEg5bTRCSWdHdEZZX0N0dWswajBhaEJXUXk1RGdRVmFEbXlfMlFkX2tqbzhuY1dfcXVnSnN2Sjd4VVFTb3E1dkpXTDJJSnRPcVpvX2pMREdKa2YyV3dqLTNPZkNvT2h4b0VSc3I2eHdhZm1haHJqQ19EUHFDNU91djYyam90QzZDc2pmb1EtQXpUaS1wR0dQN1hsWU5xRkZ2cWRJd20zRTRLbXZnQ28xWFlBX3QwbExIZWYxUjN1U3FxSzRiS2V0MU82a20yT2pGNw?oc=5)
-
-2026-12-10
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMi5AJBVV95cUxOUjUzblp0Ykw1S01ONGFwRFhpcjFvN1lWOGZGUjZTYlhiZUp3LTRQQk9tYnpsV2xvaVJlQUJpNE92TnFiaGNOcW1kTVM5ZTRyZFJtZUFGTWp1MS00THFqZ1lmRjhWdW5XNFNvVnl1YXdLOXBtdWtDRzZNajlybWNVVkVCdjdvWHI2RUdiRWFjNVJ6Ylk2OVBFbkRqVEg5bTRCSWdHdEZZX0N0dWswajBhaEJXUXk1RGdRVmFEbXlfMlFkX2tqbzhuY1dfcXVnSnN2Sjd4VVFTb3E1dkpXTDJJSnRPcVpvX2pMREdKa2YyV3dqLTNPZkNvT2h4b0VSc3I2eHdhZm1haHJqQ19EUHFDNU91djYyam90QzZDc2pmb1EtQXpUaS1wR0dQN1hsWU5xRkZ2cWRJd20zRTRLbXZnQ28xWFlBX3QwbExIZWYxUjN1U3FxSzRiS2V0MU82a20yT2pGNw?oc=5)
-
----
-
-### [FDA Approves Talquetamab-tgvs Combination for Earlier-Line Relapsed or Refractory Multiple Myeloma - Pharmacy Times](https://news.google.com/rss/articles/CBMizgFBVV95cUxQd2Nuci1LVEpuNERSLXRYYU5zemJUdU0tdjczWUNVMDZzREVEZldQOVdjNXZZZXdpbHBURWVUTmpYVU42aE41MFMxUjNvX04tWExmWWxMeEMtOHl3clpuNEs5TEtqQjJZa0h0S29oUEVib3FIZjN3RkFQMW1aUlF5WEpVRkhEV3Q3NzhpSzItX0tXVW1zNFJVTHM3TDFKYVNYUGpGRmljUlVzN2xGU3dVTk9FOUxKdXlfM2N0MGtYTzZPTGltb1dfX29ud2tPZw?oc=5)
-
-2026-12-10
-
-Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMizgFBVV95cUxQd2Nuci1LVEpuNERSLXRYYU5zemJUdU0tdjczWUNVMDZzREVEZldQOVdjNXZZZXdpbHBURWVUTmpYVU42aE41MFMxUjNvX04tWExmWWxMeEMtOHl3clpuNEs5TEtqQjJZa0h0S29oUEVib3FIZjN3RkFQMW1aUlF5WEpVRkhEV3Q3NzhpSzItX0tXVW1zNFJVTHM3TDFKYVNYUGpGRmljUlVzN2xGU3dVTk9FOUxKdXlfM2N0MGtYTzZPTGltb1dfX29ud2tPZw?oc=5)
 
 ---
 

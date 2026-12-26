@@ -3,9 +3,9 @@ layout: default
 title: "narcissistic personality disorder News"
 parent: Health News
 nav_exclude: true
-description: "Health news about narcissistic personality disorder. 3 articles, 1 related drugs."
+description: "Health news about narcissistic personality disorder. 5 articles, 1 related drugs."
 permalink: /news/narcissistic-personality-disorder/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # narcissistic personality disorder News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about narcissistic personality disorder?">
-<strong>narcissistic personality disorder</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>narcissistic personality disorder</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “narcissistic personali
 </ul>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [Nick Cannon gets real about his narcissistic personality disorder: "I get a lot of s***" - TAG24 NEWS USA INC](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPb2N6cHNCRW1Xd0dVTnNfWmE3ZkRnblRaQS13b09oazRvZVloUVZORGFmZXdJNzdXeDJGYzlfbnM2VzA2QWIzdzFzMlJmQzhkOW85MFRNM2tDREZlWGhXbXRDUF93bDFnY0lXNGdON1NZTDNSR2hKbXhON25pbU95SFZiVndOWjMwYkFfSnZpTEVKWFFuZlhaVTdLbEtIN3RmdXM3ZEloV1VCMUxiOTFUT2MwOVFGV3FsQlRQaG5Dc3pyd9IBxwFBVV95cUxQMzV1TTFVYVFOMzJXOGpxQ2pLVkYySjducjJLUW9tVHhKUU4xaHJBV2h0UmxJQ05hWnBlNTZ4LTF0bV9haEhSTGN3SXpOaE80dDVhaG94TGxaeEJQYzY1RzVyUVkwV1RYZFFpaS0xTXNRRmR0eVVlY2JIVjhNQjRMVE9HYTJsUGY4VHVpaDVpMm1Qd1FuajlCTlg2blV5NDVlcFFRTVFybWtxRExnOFhubUlNdWZQT3M0WkJGMmRPSzh4NEVQc1JF?oc=5)
+
+2026-12-24
+
+Source: [TAG24 NEWS USA INC](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPb2N6cHNCRW1Xd0dVTnNfWmE3ZkRnblRaQS13b09oazRvZVloUVZORGFmZXdJNzdXeDJGYzlfbnM2VzA2QWIzdzFzMlJmQzhkOW85MFRNM2tDREZlWGhXbXRDUF93bDFnY0lXNGdON1NZTDNSR2hKbXhON25pbU95SFZiVndOWjMwYkFfSnZpTEVKWFFuZlhaVTdLbEtIN3RmdXM3ZEloV1VCMUxiOTFUT2MwOVFGV3FsQlRQaG5Dc3pyd9IBxwFBVV95cUxQMzV1TTFVYVFOMzJXOGpxQ2pLVkYySjducjJLUW9tVHhKUU4xaHJBV2h0UmxJQ05hWnBlNTZ4LTF0bV9haEhSTGN3SXpOaE80dDVhaG94TGxaeEJQYzY1RzVyUVkwV1RYZFFpaS0xTXNRRmR0eVVlY2JIVjhNQjRMVE9HYTJsUGY4VHVpaDVpMm1Qd1FuajlCTlg2blV5NDVlcFFRTVFybWtxRExnOFhubUlNdWZQT3M0WkJGMmRPSzh4NEVQc1JF?oc=5)
+
+---
+
+### [Nick Cannon Addresses Biggest Misconceptions About His Narcissistic Personality Disorder - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQjZITDJ4QlBUQTBfYVN0S0tKV2d1RG5Fa0o1bkJiWVhHR2dVSGI5NHlZQTBqWkhCWUlZTEw0NkduXzFIV2FCWkY4TENmWGxKRUpQYUY3ekYwS2otdk1CN01sN3lzajlOLUZDd0J0eU90N1JpSVBkUEU5MklEYm5oMmtDVkd3cEczSkZYNHB6VEd4dWwySE9MTU8yWEZwMjZKdVlrdjZ1Smt2aUR0UG5LX2VfT0tyRDFYVDF4YlNyeFRCWWgzcFhzT3lHVGRTbzdDZU9mU21Fdmx2QQ?oc=5)
+
+2026-12-24
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQjZITDJ4QlBUQTBfYVN0S0tKV2d1RG5Fa0o1bkJiWVhHR2dVSGI5NHlZQTBqWkhCWUlZTEw0NkduXzFIV2FCWkY4TENmWGxKRUpQYUY3ekYwS2otdk1CN01sN3lzajlOLUZDd0J0eU90N1JpSVBkUEU5MklEYm5oMmtDVkd3cEczSkZYNHB6VEd4dWwySE9MTU8yWEZwMjZKdVlrdjZ1Smt2aUR0UG5LX2VfT0tyRDFYVDF4YlNyeFRCWWgzcFhzT3lHVGRTbzdDZU9mU21Fdmx2QQ?oc=5)
+
+---
 
 ### [Nick Cannon's Narcissistic Personality Disorder Comments May Change How You See His New Series](https://news.google.com/rss/articles/CBMixgFBVV95cUxPMmdndndzTkNHcjU0VFFRLS0zWHREM2xEYkh3dEtUZU4zeThSSVJ3bk5MMWt6Y1BmVVlNUlA4TUVnWkFpM3JOZVFaMFRBTDJ5RzhTU2M4VUVSOGFHZWxndERXYjhLUGFGeDRWeG5sVUszdWs0ME5rWEV0WmZITUZYWmxaOXB1azdsdE82R1lMcFlFWmU0ZERKZ2ttdjJSM3JKOVYycWVWdmdSRGZJMHNCQ1hjMXFGbmJTTkVJYzVsUzVEdEhvN3c?oc=5)
 

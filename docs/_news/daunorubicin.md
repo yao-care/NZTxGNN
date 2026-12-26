@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Daunorubicin. 10 predicted indications."
 permalink: /news/daunorubicin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Daunorubicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Daunorubicin?">
-<strong>Daunorubicin</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
+<strong>Daunorubicin</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Daunorubicin with the latest
 <p><a href="{{ '/drugs/daunorubicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (28)
+
+### [‘We are so grateful for the support of our church family’ - Concert raises over £6000 for Neuroblastoma UK - Inverness Courier](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ3pZb2c4eW00V1VTRWNzUktRSmUxdF9UNVFEMUFhSjg2X0hDVHBoaEthVWU0V0FzQVhTZkRoZm5ueUZLUHM4YjhSNFdGTld2enNkTEpOcDlHVlBFTFlUbTdBb3JkNERKenVjS2d4S1ZlU0RKVmFtSnE1RGNEUTJsMXFQR0JpTE9QNUgwX3luSnNPRVpwVzlDbXJOOVduNk9pMWNPNEVrcw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Inverness Courier](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ3pZb2c4eW00V1VTRWNzUktRSmUxdF9UNVFEMUFhSjg2X0hDVHBoaEthVWU0V0FzQVhTZkRoZm5ueUZLUHM4YjhSNFdGTld2enNkTEpOcDlHVlBFTFlUbTdBb3JkNERKenVjS2d4S1ZlU0RKVmFtSnE1RGNEUTJsMXFQR0JpTE9QNUgwX3luSnNPRVpwVzlDbXJOOVduNk9pMWNPNEVrcw?oc=5)
+
+---
 
 ### [Nuvation Bio Announces Positive CHMP Opinion for Taletrectinib for Patients with Advanced ROS1-Positive Non-Small Cell Lung Cancer - Investing News Network](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTWMyMDdWR09yQlI2SzZRMkNtTmh6R0ZzbkJtRnlBbWY3Yk94LVpwN2FSNkNLbGp0LWxqTDliR29acnpYUnhnbzk0b3BTM19rc2xxTnVVTmdwdmpVcFV4N3ZQcFpiazlPYVUxQ1NOWkt3ZFZpVmhKUHphdlZuRXZTS3A4Y25NSU5xeTVHbWI4SkxudUJENnZ6RGdaZm92UTE2NHdxSm9qT3lTajJ0SXpfRk5leFhXOXFFU2lSR2s0WWF1VnpaQ2xfMEdTZk5yQ2xLTVIzSVVmMXhGNDJhSjNPMUNadDdEWEdXZVROcHZn?oc=5)
 

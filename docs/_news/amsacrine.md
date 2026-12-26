@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Amsacrine with the latest he
 <li><strong>Predicted indications (5)</strong>:<ul>
 <li class="indication-matched">hyperthyroidism<span class="indication-tag">📰 hyperthyroidism</span></li>
 <li class="indication-matched">plasma cell myeloma<span class="indication-tag">📰 multiple myeloma</span></li>
-<li class="indication-matched">indolent plasma cell myeloma<span class="indication-tag">📰 smoldering multiple myeloma</span></li>
+<li class="indication-matched">indolent plasma cell myeloma<span class="indication-tag">📰 smoldering myeloma</span></li>
 <li>resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta</li>
 <li class="indication-matched">bronchitis<span class="indication-tag">📰 bronchitis</span></li>
 </ul></li>
@@ -38,6 +38,36 @@ This page combines the AI-predicted indications for Amsacrine with the latest he
 </div>
 
 ## Related News (50)
+
+### [The Top Multiple Myeloma News of 2026 - Targeted Oncology](https://news.google.com/rss/articles/CBMiekFVX3lxTE5NMV9IWm5jazc4QTRHX3EwVGRoakpxM19ERjAtcWFhRktWdlpSSEVFSkFXUktLdGRVQ1k2WnVPNlExUklCWHlXWDVVMnBNbTYtczB6UWx4U1gyWHpZTGNjRTRFeEpEd2wyM0dLQU8weW9pU3B1am8xak93?oc=5)
+
+2026-12-26 <span class="news-indication-tag">oncology</span> <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
+
+Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMiekFVX3lxTE5NMV9IWm5jazc4QTRHX3EwVGRoakpxM19ERjAtcWFhRktWdlpSSEVFSkFXUktLdGRVQ1k2WnVPNlExUklCWHlXWDVVMnBNbTYtczB6UWx4U1gyWHpZTGNjRTRFeEpEd2wyM0dLQU8weW9pU3B1am8xak93?oc=5)
+
+---
+
+### [Multimodal Intravenous Rescue Analgesia With Lidocaine, Magnesium Sulfate, and Dexamethasone for Refractory Bone Pain in Multiple Myeloma: A Case Report](https://news.google.com/rss/articles/CBMilwJBVV95cUxOY3p1Q29WZU9zaTZPbWxYREdYaG96NjJUSlZKUUhEcE9DMWxFbVhaTElwVGM2bGdKRVZSUTZwTDd6RlRwZzFqakZMS2RLaUNRM2pUbVJ3eGhCOV9LWEt0YTJWa1RjMFg3Sm05VmVkMzBYMG9LWndpcmxNeG03OUxWaGppM3M4THVRQUZHdExtZjhYZEZHZW1ZeUhpWGdHT1E3OUhVcDZIeTY1dXJXZjJ3Q2FuSUlGVVExdHFZdVZ0d2E2YUJvNzlOOFlKU3IzS2F4cTF2dURyYmFTVzRQRmM0bHFLWC16MlFxZEd5MXQtS1VldG56UldLbS1PZDZmTElJZi1sRFhnRGwyTmVDNzRiQ2tXYzJjUUU?oc=5)
+
+2026-12-26 <span class="news-drug-tag">Dexamethasone</span> <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMilwJBVV95cUxOY3p1Q29WZU9zaTZPbWxYREdYaG96NjJUSlZKUUhEcE9DMWxFbVhaTElwVGM2bGdKRVZSUTZwTDd6RlRwZzFqakZMS2RLaUNRM2pUbVJ3eGhCOV9LWEt0YTJWa1RjMFg3Sm05VmVkMzBYMG9LWndpcmxNeG03OUxWaGppM3M4THVRQUZHdExtZjhYZEZHZW1ZeUhpWGdHT1E3OUhVcDZIeTY1dXJXZjJ3Q2FuSUlGVVExdHFZdVZ0d2E2YUJvNzlOOFlKU3IzS2F4cTF2dURyYmFTVzRQRmM0bHFLWC16MlFxZEd5MXQtS1VldG56UldLbS1PZDZmTElJZi1sRFhnRGwyTmVDNzRiQ2tXYzJjUUU?oc=5)
+
+---
+
+### [mRNA-2808 Shows Early Activity Without Step-Up Dosing in R/R Multiple Myeloma](https://news.google.com/rss/articles/CBMisgFBVV95cUxPVmM3NUNqRTJmdUlxbjJGWWNqNzN0WC1kZmxVeVFCanZWQnNJSFRRYThSem9CUUVnYkpfdzNNQmpRcjVnNk56d2JzXzdHdldCeXp4MWdkakpjZG5WZ2NtY1hHeTRZMnhSTWEwTWFCY0tiSzF2cjVMdTNzeVNnc0k2NmN4LWxMVHdSZXdhSFk4WWQ3NEluanhXX3Q1bVgydHVwQzlDSzZXeHZVTUh5Nmk3cFBR?oc=5)
+
+2026-12-25 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMisgFBVV95cUxPVmM3NUNqRTJmdUlxbjJGWWNqNzN0WC1kZmxVeVFCanZWQnNJSFRRYThSem9CUUVnYkpfdzNNQmpRcjVnNk56d2JzXzdHdldCeXp4MWdkakpjZG5WZ2NtY1hHeTRZMnhSTWEwTWFCY0tiSzF2cjVMdTNzeVNnc0k2NmN4LWxMVHdSZXdhSFk4WWQ3NEluanhXX3Q1bVgydHVwQzlDSzZXeHZVTUh5Nmk3cFBR?oc=5)
+
+---
 
 ### [Meet baby Caleb. His parents were told he would not survive before they even met him—now they just want to watch a film together in matching Christmas pyjamas ❤️‍🩹
 
@@ -58,6 +88,36 @@ Another procedure on June 2 changed everything, with his mum saying it was like 
 <span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
 
 Source: [Facebook](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZml6RVc2b1BfSGxROFlnS3licXlpZ3pVcjZuLTAtY3hGcU51QnhSYkxraTV4QUtjdW81dGY4TWttaVdBZlY0d0lBVjl5QnhlajRkNk03MG0zM1AyY0RrNHNObTNJZGUwMVV5X3RtdVpXSnRrRE9OT0loQi0yNDJHYUJWc2g1Tm81SEdpcXM5Qy0zTEJYQlNPUHNwNGZqUE1lUnZtdGRyaXJCVTFKQjBOQXQ1VW1mVHNDdm55UXo4ZGZfMWlfN1p0UW9ad2h3OXpTcXFvSzFuWDd1bVF0MkhPUUN4ZnhpeHc?oc=5)
+
+---
+
+### [Lore Gruenbaum: New CAR T-Cell Therapy Expands Treatment Options for Relapsed/Refractory Multiple Myeloma](https://news.google.com/rss/articles/CBMieEFVX3lxTE1oeXNBQy15SHVwMnBKWjlja2hBaEtqVVZXRU53SFJvaExsVFVPV3dRMVVYMmprRk5hM3dOR3YyYnI5anBOUkxYSW5GRjhwT1lXUnR1R0lzY2FnTEdlaU5rNmZPTVh5U3lxM3ZqR19VRC0tbVRiRUNLZQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMieEFVX3lxTE1oeXNBQy15SHVwMnBKWjlja2hBaEtqVVZXRU53SFJvaExsVFVPV3dRMVVYMmprRk5hM3dOR3YyYnI5anBOUkxYSW5GRjhwT1lXUnR1R0lzY2FnTEdlaU5rNmZPTVh5U3lxM3ZqR19VRC0tbVRiRUNLZQ?oc=5)
+
+---
+
+### [FDA Approves Next-Generation CAR-T Therapy for Multiple Myeloma - Cancer Health](https://news.google.com/rss/articles/CBMimgFBVV95cUxOV18tQ09oMnZ4VmlFTzEzc2lTSUwzeGltWExFalcwVUFhNVEyTEU0dkE2M0FvbTh1TVMxQ2thSy1zaEtXQnY2U19sLTlVYkdyb2VQeThtaHJEU29SOTl4OVJNUzJkVkRZN1lXV3FkTENBOEQ0UzBpd3hLUWFGSE9HRzlic2lzM2Q2MFk4THI2VG5sSHNJVkhOTzdn?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
+
+Source: [Cancer Health](https://news.google.com/rss/articles/CBMimgFBVV95cUxOV18tQ09oMnZ4VmlFTzEzc2lTSUwzeGltWExFalcwVUFhNVEyTEU0dkE2M0FvbTh1TVMxQ2thSy1zaEtXQnY2U19sLTlVYkdyb2VQeThtaHJEU29SOTl4OVJNUzJkVkRZN1lXV3FkTENBOEQ0UzBpd3hLUWFGSE9HRzlic2lzM2Q2MFk4THI2VG5sSHNJVkhOTzdn?oc=5)
+
+---
+
+### [Rafat Abonour: Raising the Bar for Drug Approvals and Clinical Trials in Multiple Myeloma](https://news.google.com/rss/articles/CBMidEFVX3lxTE40MlpDbEwwNXo4c2l3dkVicDh2b1MtUGZNM2psb0lNS0drZEdlYWVrQlNnUEViWTV2aVFqaW9pV2tFS0hYaW9LN1BqZkhWTGdLYzJFMWFUNnI3MHIzaEt1aDNQLXVZSmJEVE5kUHM0MHQtTHh1?oc=5)
+
+2026-12-24 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMidEFVX3lxTE40MlpDbEwwNXo4c2l3dkVicDh2b1MtUGZNM2psb0lNS0drZEdlYWVrQlNnUEViWTV2aVFqaW9pV2tFS0hYaW9LN1BqZkhWTGdLYzJFMWFUNnI3MHIzaEt1aDNQLXVZSmJEVE5kUHM0MHQtTHh1?oc=5)
 
 ---
 
@@ -488,66 +548,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yZWstWWgwd3
 <span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
 
 Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUXB2M0lIWTJNYUdHbEtFNWlZOWRfNnhsRUpSVXRBTmVvNnJZbm1NSWpiS1pfbGszc2V5WmNTU1Z6R3NHUU5CbFdWZ2lsOEphb05JX0FDRm5WYkpQa0dDRENkdEk2aUJsV0RlbFVNYzUtdVgzLWF1U1VMUWRTYnNtVHhSYWFsQ0Z1cTJUN2FQX0Y2cU5Rbm1xeUlWVWdBZG4yMDRVbE9VbUo4V25UelRCc0NTejRhczd1SW1PMlpqeE1TQ2Q5LUNucVQ5eFlsbmNMN2VicVJn?oc=5)
-
----
-
-### [ASH 2026: ‘Strong Early Signal’ With Novel Trispecific Antibody Regimen in Newly Diagnosed Multiple Myeloma - The ASCO Post](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPemVTd0Qwak9YaUd6RlJtQlpiZ0tvM3BMWW5vd3JmWUYxenpLUXVDMjd5SWhWM21jVDlZUWJiZDF5bWxwR0dJZFZEamw1Q3pCWi1GakQ2c291cGVkcURSVlhJaXp1N3l2RlFwZTVfRFZZZWpsNDdCLVc2bjFOM2lCQktHWW9ULVBLVlpGYTdnSHE4aW5DbC03aGlJaHIzRnFoNWhQbDg0aHpJQmMzQ0FGWWZoNFhhM2cxYWlJUWtaZjByYlNzOWxUeGlMdl9lS1hkbGdMZ0lBcFRsaUU?oc=5)
-
-2026-12-14 <span class="news-indication-tag">multiple myeloma</span>
-
-<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
-
-Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPemVTd0Qwak9YaUd6RlJtQlpiZ0tvM3BMWW5vd3JmWUYxenpLUXVDMjd5SWhWM21jVDlZUWJiZDF5bWxwR0dJZFZEamw1Q3pCWi1GakQ2c291cGVkcURSVlhJaXp1N3l2RlFwZTVfRFZZZWpsNDdCLVc2bjFOM2lCQktHWW9ULVBLVlpGYTdnSHE4aW5DbC03aGlJaHIzRnFoNWhQbDg0aHpJQmMzQ0FGWWZoNFhhM2cxYWlJUWtaZjByYlNzOWxUeGlMdl9lS1hkbGdMZ0lBcFRsaUU?oc=5)
-
----
-
-### [Vincent Rajkumar Presents AQUILA Trial Overall Survival Results in Smoldering Multiple Myeloma at ASH 2026](https://news.google.com/rss/articles/CBMifEFVX3lxTE1tRVJndFpPOGFQVlE0Wlh0V3dKUUd3V1lTMUF0d1MxdHBVR2M2LUMtQVpBWGd4dDM3SDBqR1lNTGN5ZVMzTGoxNUxuLWtWVXhTQWJ2Z05KNnZsam9wOHlURHVXUFNVa1BnQzRSQWlYREhqQlRhTDA2RTA3VGw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">multiple myeloma</span> <span class="news-indication-tag">smoldering multiple myeloma</span>
-
-<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5); “smoldering multiple myeloma” → predicted indication “indolent plasma cell myeloma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMifEFVX3lxTE1tRVJndFpPOGFQVlE0Wlh0V3dKUUd3V1lTMUF0d1MxdHBVR2M2LUMtQVpBWGd4dDM3SDBqR1lNTGN5ZVMzTGoxNUxuLWtWVXhTQWJ2Z05KNnZsam9wOHlURHVXUFNVa1BnQzRSQWlYREhqQlRhTDA2RTA3VGw?oc=5)
-
----
-
-### [Relapsed/Refractory Multiple Myeloma: Fixed-Duration Elranatamab Following CAR T-Cell Therapy - The ASCO Post](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOExxazBMZHBFRWliMndYNXdwRHdhd0VXbC1sVHpZVkVURmlyNFlZUGg4UHJuNVBfTGdBd1NoT3JiQ3ZiOVRLWUFEckI0eHRSUE9LN19mR2l6SFRzM3ZYYnZROE4zeTJqUEE0UE9QMWRMUGlzakotWlBEcHlxRDVUNDc1ZGl0eGE0d2p3WUpVcGprNkJ4RDZNOVlqYTdJeV9Za3VzVUQ4NlFnOGVZNDdlenY1T2VaaXNiSTZodzhOWWljRVJVc19FZUhqc2tRS19oMFFJMzE3SHpkMU9nWHN6aXVHd2pHcnJ6QXhj?oc=5)
-
-2026-12-14 <span class="news-indication-tag">multiple myeloma</span>
-
-<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
-
-Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOExxazBMZHBFRWliMndYNXdwRHdhd0VXbC1sVHpZVkVURmlyNFlZUGg4UHJuNVBfTGdBd1NoT3JiQ3ZiOVRLWUFEckI0eHRSUE9LN19mR2l6SFRzM3ZYYnZROE4zeTJqUEE0UE9QMWRMUGlzakotWlBEcHlxRDVUNDc1ZGl0eGE0d2p3WUpVcGprNkJ4RDZNOVlqYTdJeV9Za3VzVUQ4NlFnOGVZNDdlenY1T2VaaXNiSTZodzhOWWljRVJVc19FZUhqc2tRS19oMFFJMzE3SHpkMU9nWHN6aXVHd2pHcnJ6QXhj?oc=5)
-
----
-
-### [Teclistamab-Talquetamab Improves Survival in Relapsed or Refractory Multiple Myeloma - Oncology News Central](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNldSZHI4RXRkbWVBejMzOU1EVXVOR2NkV2VxbFJCRkpXMGF0cUtZT0dlN19xVXkyX1Q4XzJNZTR6YXRLZHZfaVFTSldRMDRTVGZSMnhIdzVQRy14VC1sZWxuSy1UTTU1b1lld3RfNGl1N1M5Y0ZTbFFHbXJobTB2Z0M5QzREZWY0Z3k1LVExVThzM3ZJSXB2cHltSWNUNGVILUxvc1ZwTkxlRTRnZmlodjk3cFpmUElEUDVIY1JZcGgyQXd4TFBRZ1pfdDBuVEM1SjJR?oc=5)
-
-2026-12-14 <span class="news-indication-tag">oncology</span> <span class="news-indication-tag">multiple myeloma</span>
-
-<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
-
-Source: [Oncology News Central](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNldSZHI4RXRkbWVBejMzOU1EVXVOR2NkV2VxbFJCRkpXMGF0cUtZT0dlN19xVXkyX1Q4XzJNZTR6YXRLZHZfaVFTSldRMDRTVGZSMnhIdzVQRy14VC1sZWxuSy1UTTU1b1lld3RfNGl1N1M5Y0ZTbFFHbXJobTB2Z0M5QzREZWY0Z3k1LVExVThzM3ZJSXB2cHltSWNUNGVILUxvc1ZwTkxlRTRnZmlodjk3cFpmUElEUDVIY1JZcGgyQXd4TFBRZ1pfdDBuVEM1SjJR?oc=5)
-
----
-
-### [Spontaneous Tumor Lysis Syndrome in Relapsed Multiple Myeloma: A Rare and Unexpected Complication](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaXhLZ0dqeFp6ZU5fbVducTNfdkFMWmJzelZ4dUQ0UVZ4WjFPVmtBNkJzR0JkOE52eEdiZFJ4UlJWMVlSUkJnZEh2NGJjdzIxdEVBWFZSR21sN0NoRnpLbnNqVmtGbEt3VjVSbTVQXzFnQzdnWXNBX1lBZTVCbWRBUE5Xa2FKbDNZVzlmWDVRR3dPWFd4dTI1WXo0RExLYnI4VUM5M1FBTEdLYnpOM1ktSDN4Nk5KZlZqZlZIMTFTalBwXzdvd3FtWWpnT2QtTnU0ZVJpOUVEeFQ3WmFtMmF5TVBDR0pRZDdWQmc?oc=5)
-
-2026-12-14 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">multiple myeloma</span>
-
-<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaXhLZ0dqeFp6ZU5fbVducTNfdkFMWmJzelZ4dUQ0UVZ4WjFPVmtBNkJzR0JkOE52eEdiZFJ4UlJWMVlSUkJnZEh2NGJjdzIxdEVBWFZSR21sN0NoRnpLbnNqVmtGbEt3VjVSbTVQXzFnQzdnWXNBX1lBZTVCbWRBUE5Xa2FKbDNZVzlmWDVRR3dPWFd4dTI1WXo0RExLYnI4VUM5M1FBTEdLYnpOM1ktSDN4Nk5KZlZqZlZIMTFTalBwXzdvd3FtWWpnT2QtTnU0ZVJpOUVEeFQ3WmFtMmF5TVBDR0pRZDdWQmc?oc=5)
-
----
-
-### [Short-course immunotherapy eliminates residual cancer in multiple myeloma patients](https://news.google.com/rss/articles/CBMiygFBVV95cUxNY1gtSkJOaGxpWFpnVUMybFd5c2ZHWTFhSDdHcTc3Z01OUTNIZWxGSnYyMDk2ajl3RHVMUUFjMHhEVzVZZHB1VE1wX1RlRVlUSVB6cnkycWxfaHRkVGY3RVlsVDJaT095eW12VzZOeHVpaURvaHRheHl5TXd2QnhMcGd5XzdkcXJJcFpDWmNZbUh3Zy16NlpoRnQwajRWaEptd0hwNzZEXzhmTDFEaU9wSUVGWDJMdnoxdGc1S3NJMUZuaDJSSlVzdURB?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">multiple myeloma</span>
-
-<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiygFBVV95cUxNY1gtSkJOaGxpWFpnVUMybFd5c2ZHWTFhSDdHcTc3Z01OUTNIZWxGSnYyMDk2ajl3RHVMUUFjMHhEVzVZZHB1VE1wX1RlRVlUSVB6cnkycWxfaHRkVGY3RVlsVDJaT095eW12VzZOeHVpaURvaHRheHl5TXd2QnhMcGd5XzdkcXJJcFpDWmNZbUh3Zy16NlpoRnQwajRWaEptd0hwNzZEXzhmTDFEaU9wSUVGWDJMdnoxdGc1S3NJMUZuaDJSSlVzdURB?oc=5)
 
 ---
 

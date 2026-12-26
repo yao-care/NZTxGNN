@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Baclofen. 2 predicted indications."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Baclofen News
@@ -116,6 +116,16 @@ Source: [Cosmopolitan](https://news.google.com/rss/articles/CBMie0FVX3lxTE1VMEZv
 
 ---
 
+### [Tobacco wars: Lives on the line as Kenya confronts the cost of nicotine addiction - The Standard](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWWVSNVktWWlKMW1nZ3JoTzlub29salFzTlpPeGVjYmhvVmdWRnlCanFOV3RyVUJwS3RNM1JaaXZMbmgyMWhmdngtMzJrd3dKemhFNzBjVDlBeW1iMU5UbGt4N1h1OXp0UFpUY2JXMXVfZTBDQVZPajRxWHcxUmh6SFVwY0xDb1RGQUpRQ2VteC1fenVGOGx4Vjk3NVJ0LUZ5WmY3UFlzcFU2ekFVM1BqVmFvTEZtTU9iS1RRQnBTNDlfc3hTdWRGZF84cTVETHpOcHhlaHJiNWV0SS1FaFZZaGx0a2NWTnhP?oc=5)
+
+2026-12-23 <span class="news-indication-tag">nicotine addiction</span>
+
+<span class="news-basis">Link: “nicotine addiction” → predicted indication “nicotine dependence” (L5)</span>
+
+Source: [The Standard](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWWVSNVktWWlKMW1nZ3JoTzlub29salFzTlpPeGVjYmhvVmdWRnlCanFOV3RyVUJwS3RNM1JaaXZMbmgyMWhmdngtMzJrd3dKemhFNzBjVDlBeW1iMU5UbGt4N1h1OXp0UFpUY2JXMXVfZTBDQVZPajRxWHcxUmh6SFVwY0xDb1RGQUpRQ2VteC1fenVGOGx4Vjk3NVJ0LUZ5WmY3UFlzcFU2ekFVM1BqVmFvTEZtTU9iS1RRQnBTNDlfc3hTdWRGZF84cTVETHpOcHhlaHJiNWV0SS1FaFZZaGx0a2NWTnhP?oc=5)
+
+---
+
 ### [Sweden cuts daily smoking to 4.6%, but nicotine addiction persists](https://news.google.com/rss/articles/CBMinAFBVV95cUxOT0plbE9pNHA1Tno1QTZXTWRHTXlodlMwMzRQa0VJWXc5VWwwc0MzLTNZYkNYY1BTbnpJME9qcFp2bDNJWkdJZnYyVXdaRTF2dE93TDRRWnRUVGtwdDhleGNSNnVIZnh0eXEwOFBXQmY0SmpUdnR1ZFdUNVZZNVVQaTNOeXpJa2xnSzVSUkJGRC03RGpmWEFZOVJMa3Y?oc=5)
 
 2026-12-21 <span class="news-indication-tag">nicotine addiction</span>
@@ -133,16 +143,6 @@ Source: [logos-pres](https://news.google.com/rss/articles/CBMinAFBVV95cUxOT0plbE
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [The Manila Times](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZUQ2LU1ZMnNJWmpuTldhTjJKcVlMM2JIcGRVNnlGek5IMTlQWlA3VTBRazl4a1VYaWMydzVJRnRWbHZGQjdHYU05Z1hmV0NKblVKYWZycUNoV0JJQ1B5MUhVRWpBVGFOR1p2QVBYdTBNanZJeG1TVjVLdUVQQmlUNFkxV3dMVnpmVXcxdDJUVl9DOURNOGh0VHhOc3FEN0ZGWEd2a0RERGNiQUUzQTJMTjM1TmM3Q0FlXzBDclNGMzhLbWk3SzQ1ZlN1aHUzUkFWTjAwYTF5Qnl3anBLdkZuazBlN1lCQdIB6wFBVV95cUxNaHJISzVSMFQyU2k1VVRtcU9JT3NUNGV6dU9Ca1J2djVwYmlvWUhac2d5X2RHU1RKUVZLemxBYnhvN3pOeXBFVWNhT1l6SUhkT1MzRHphaU1CRWlJTTRBOWZudDNxZ1dkZFpqY3BtUnJRWi1UVGtCZVVaVXcyNHoyLUVCd01rVTdVTENHeW5aNjN2d0N3UXdlSTExaXVsQ3RFLU1JQzZkcURsdV9xdC1ZRl95c3JCQjdmZU95WGw5VTFkVmstYTY3S1NQTkgydUtEWjg2ZU9HNHY0SmJ2Q2dvOTUyLVlPY3oxU1FB?oc=5)
-
----
-
-### [Tobacco wars: Lives on the line as Kenya confronts the cost of nicotine addiction - The Standard](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWWVSNVktWWlKMW1nZ3JoTzlub29salFzTlpPeGVjYmhvVmdWRnlCanFOV3RyVUJwS3RNM1JaaXZMbmgyMWhmdngtMzJrd3dKemhFNzBjVDlBeW1iMU5UbGt4N1h1OXp0UFpUY2JXMXVfZTBDQVZPajRxWHcxUmh6SFVwY0xDb1RGQUpRQ2VteC1fenVGOGx4Vjk3NVJ0LUZ5WmY3UFlzcFU2ekFVM1BqVmFvTEZtTU9iS1RRQnBTNDlfc3hTdWRGZF84cTVETHpOcHhlaHJiNWV0SS1FaFZZaGx0a2NWTnhP?oc=5)
-
-2026-12-21 <span class="news-indication-tag">nicotine addiction</span>
-
-<span class="news-basis">Link: “nicotine addiction” → predicted indication “nicotine dependence” (L5)</span>
-
-Source: [The Standard](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWWVSNVktWWlKMW1nZ3JoTzlub29salFzTlpPeGVjYmhvVmdWRnlCanFOV3RyVUJwS3RNM1JaaXZMbmgyMWhmdngtMzJrd3dKemhFNzBjVDlBeW1iMU5UbGt4N1h1OXp0UFpUY2JXMXVfZTBDQVZPajRxWHcxUmh6SFVwY0xDb1RGQUpRQ2VteC1fenVGOGx4Vjk3NVJ0LUZ5WmY3UFlzcFU2ekFVM1BqVmFvTEZtTU9iS1RRQnBTNDlfc3hTdWRGZF84cTVETHpOcHhlaHJiNWV0SS1FaFZZaGx0a2NWTnhP?oc=5)
 
 ---
 
@@ -173,6 +173,16 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3M1
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Magzter](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdVFaaHdLS1JQQVo5WGlETjZDTDBqSlVuZHZ0blJLX1A0SVZia3BMUExmOEJyaVZkTE4wOWpJMzBkMnlVZ3NwOUhrYzNON0tXbEZWdTNmcjVMaDVEWVhaUjd5VzNiN0dUelJBTXJZSkFrZVZFYmdHSjYtVUhUY25xUXRPUXZ6cW1SSmQ0cEs4UXdxcGg2M05WZmlMVHdHVUNVZHdxaw?oc=5)
+
+---
+
+### [Vaping Becomes More Popular Than Smoking in the UK as Millions Develop Nicotine Dependence](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcldNWkZTS1Nvbkl4MUxUSnVodDRMLWRUUzMxZy15c0pfcGtQaXh0dTNWVzNJTmo1TVdDYURJVDNWMXJJcktvM3A2LWFBa2ZScFNtazZhaTJFRW9uMkRwTm9yQWNmemlhZ09RYjRjVU1jRjZlYWxaV0JvcmtBbUc0OG5GeTVlVkV5Q0c2ck9uVm9qR0hDNGRFRHMyOXd1YlV2ZnJ2WDN0R3JzbzgxQVhfMzJfRFJIdHVD?oc=5)
+
+2026-12-20 <span class="news-indication-tag">nicotine dependence</span>
+
+<span class="news-basis">Link: “nicotine dependence” → predicted indication “nicotine dependence” (L5)</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcldNWkZTS1Nvbkl4MUxUSnVodDRMLWRUUzMxZy15c0pfcGtQaXh0dTNWVzNJTmo1TVdDYURJVDNWMXJJcktvM3A2LWFBa2ZScFNtazZhaTJFRW9uMkRwTm9yQWNmemlhZ09RYjRjVU1jRjZlYWxaV0JvcmtBbUc0OG5GeTVlVkV5Q0c2ck9uVm9qR0hDNGRFRHMyOXd1YlV2ZnJ2WDN0R3JzbzgxQVhfMzJfRFJIdHVD?oc=5)
 
 ---
 
@@ -523,16 +533,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMixAFBVV95cUxNTDZ3
 <span class="news-basis">Link: “nicotine addiction” → predicted indication “nicotine dependence” (L5)</span>
 
 Source: [hungamaexpress.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUzB2QmhlSkxvQkR2dzJjNEJUamJsd1J0VFc4aWRuTUphS216Nm9DZFFXRXI3Q1JScUdkVXpMbmt0cFdKNnNQZkNmNkFfZjFEX1NSUG5DbGFUVGlGTUlmaEJoTUFzdzNaVno5ZkZVc3FRWUp4bDFHd0dLTlUwWHNBNW9ZVXpoTlAyZ2xTbGo2YXJTdjg1Q1RjVTI2UlpjUk9lU09aODllZ1lhMmRHbkVwTEdyeWFON2llX09fOHJ1ak5EaU9xLW40aQ?oc=5)
-
----
-
-### [Parliament Urged to Shield Youth From Nicotine Addiction](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLUhlVXlVa21zNHdqOF9lbHpNOTBEWXc5N3U3ZExMd0dFM0Vld2FvdEVWQUVGYXNXQUloNWlOcWg2aE5sRHh4R2pYOUdMYWdXelFUamcwWVdrTFhuZm9OOFh4R3Z3ZUlPSzQ1aURhV2s4WlFaZDhaUXQ4RWhIQ1ljM2tuYmRJaXdqOE5B?oc=5)
-
-2026-12-09 <span class="news-indication-tag">nicotine addiction</span>
-
-<span class="news-basis">Link: “nicotine addiction” → predicted indication “nicotine dependence” (L5)</span>
-
-Source: [ghettoradio.co.ke](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLUhlVXlVa21zNHdqOF9lbHpNOTBEWXc5N3U3ZExMd0dFM0Vld2FvdEVWQUVGYXNXQUloNWlOcWg2aE5sRHh4R2pYOUdMYWdXelFUamcwWVdrTFhuZm9OOFh4R3Z3ZUlPSzQ1aURhV2s4WlFaZDhaUXQ4RWhIQ1ljM2tuYmRJaXdqOE5B?oc=5)
 
 ---
 

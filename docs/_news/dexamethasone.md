@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dexamethasone. 9 predicted indications."
 permalink: /news/dexamethasone/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Dexamethasone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Dexamethasone?">
-<strong>Dexamethasone</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
+<strong>Dexamethasone</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Dexamethasone with the lates
 <p><a href="{{ '/drugs/dexamethasone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Multimodal Intravenous Rescue Analgesia With Lidocaine, Magnesium Sulfate, and Dexamethasone for Refractory Bone Pain in Multiple Myeloma: A Case Report](https://news.google.com/rss/articles/CBMilwJBVV95cUxOY3p1Q29WZU9zaTZPbWxYREdYaG96NjJUSlZKUUhEcE9DMWxFbVhaTElwVGM2bGdKRVZSUTZwTDd6RlRwZzFqakZMS2RLaUNRM2pUbVJ3eGhCOV9LWEt0YTJWa1RjMFg3Sm05VmVkMzBYMG9LWndpcmxNeG03OUxWaGppM3M4THVRQUZHdExtZjhYZEZHZW1ZeUhpWGdHT1E3OUhVcDZIeTY1dXJXZjJ3Q2FuSUlGVVExdHFZdVZ0d2E2YUJvNzlOOFlKU3IzS2F4cTF2dURyYmFTVzRQRmM0bHFLWC16MlFxZEd5MXQtS1VldG56UldLbS1PZDZmTElJZi1sRFhnRGwyTmVDNzRiQ2tXYzJjUUU?oc=5)
+
+2026-12-26 <span class="news-drug-tag">Dexamethasone</span> <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “dexamethasone” → the news mentions this drug</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMilwJBVV95cUxOY3p1Q29WZU9zaTZPbWxYREdYaG96NjJUSlZKUUhEcE9DMWxFbVhaTElwVGM2bGdKRVZSUTZwTDd6RlRwZzFqakZMS2RLaUNRM2pUbVJ3eGhCOV9LWEt0YTJWa1RjMFg3Sm05VmVkMzBYMG9LWndpcmxNeG03OUxWaGppM3M4THVRQUZHdExtZjhYZEZHZW1ZeUhpWGdHT1E3OUhVcDZIeTY1dXJXZjJ3Q2FuSUlGVVExdHFZdVZ0d2E2YUJvNzlOOFlKU3IzS2F4cTF2dURyYmFTVzRQRmM0bHFLWC16MlFxZEd5MXQtS1VldG56UldLbS1PZDZmTElJZi1sRFhnRGwyTmVDNzRiQ2tXYzJjUUU?oc=5)
+
+---
 
 ### [Lymphocyte-Guided Dexamethasone Is Associated With Low Parkinsonism Incidence After Cilta-Cel in R/R Myeloma](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVzRfcjZWcEUxWjN2WV94VTQ5NURQTmg4QVFFYVhBR3NZQ2d5M09FRERDQUcybDhHNzJ2V2o4V1NlbTRqVlpCbU1veDREQ0N5X3R5eXJBQmNoYko1czEzU2YtQXoySW5TeTl1dGZMWWRBRXFSUkJpUUtGY1V4VmtMVzYyX053akRBV1JKdml4bF9GdXJ6OWo3dEJnZDdqNTN2alNfYmZubmc0TXNZUWo3MkdZeGIwYnRvTUpKQjNR?oc=5)
 

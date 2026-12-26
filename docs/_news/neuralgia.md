@@ -3,9 +3,9 @@ layout: default
 title: "nerve pain (neuralgia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about nerve pain (neuralgia). 9 articles, 2 related drugs."
+description: "Health news about nerve pain (neuralgia). 10 articles, 2 related drugs."
 permalink: /news/neuralgia/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # nerve pain (neuralgia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about nerve pain (neuralgia)?">
-<strong>nerve pain (neuralgia)</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
+<strong>nerve pain (neuralgia)</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “nerve pain” and list
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Smaller surgery helps MU Health Care doctors treat back, nerve pain with fewer side effect](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZWtMSFhMaXRHV0NGV0xsTzhQSzZqcW01TXhfaHlpUW9DZWg5YjRWTm1raVRXNmNiQVBTei1TQWt4TXotbnlzLTRDd2c0a2p2TVIzNUxjaExIRGdUOGZGVVVMa1NQZUtfVWFnU0xjVnVNbU56c2NtNS1iSld0dE05dVZZSldXdnBZZUdxSXBmMXBld1VXN1JNVmtkV014Vk9JbTFMMWV3SzBpdmdYMUY0cjBFRXdQcGYwM2NuWlZCR0daaXVDUndaa0lxRU01UGREVEZOTw?oc=5)
+
+2026-12-24
+
+Source: [KRCG](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZWtMSFhMaXRHV0NGV0xsTzhQSzZqcW01TXhfaHlpUW9DZWg5YjRWTm1raVRXNmNiQVBTei1TQWt4TXotbnlzLTRDd2c0a2p2TVIzNUxjaExIRGdUOGZGVVVMa1NQZUtfVWFnU0xjVnVNbU56c2NtNS1iSld0dE05dVZZSldXdnBZZUdxSXBmMXBld1VXN1JNVmtkV014Vk9JbTFMMWV3SzBpdmdYMUY0cjBFRXdQcGYwM2NuWlZCR0daaXVDUndaa0lxRU01UGREVEZOTw?oc=5)
+
+---
 
 ### [Health & Wellness: Motion is Lotion: When nerve pain brought life to a halt, surgery got things moving again - Up and Coming Weekly](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZFVjUTFwd25aQng5YU5ycFBqSzhxY1g3RFQ2cDNOV2tkeUpzeUd0Mnh6d2s3WG9Lck05X19ydHRzeUNSUmFFTF93UEZMZC1GWW9fUFM2WEFLczZJT3h0TVIwc0NlaEpJcTB5V0JHVG9oendabWpvcGVBMFRuRTE0VHh4cG14TzZHX1pORjd3VFdHVTRUZVN5bm11aWJ2OVJFa2VueFdRTEo1eXg5ei01R3AwV3Nxa0JlekQ5T2h5V3YtX3JRYkpDR2NjWEZyUTBwZlc5Rzl3cnlEczRtT1NoZVNQRDhuS2dzTGZodTUtSG8weFE?oc=5)
 

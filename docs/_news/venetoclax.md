@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Venetoclax. 6 predicted indications."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Venetoclax News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Venetoclax?">
-<strong>Venetoclax</strong> currently has <strong>45 news articles</strong>, with 6 predicted indications.
+<strong>Venetoclax</strong> currently has <strong>46 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Venetoclax with the latest h
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (46)
 
 ### [Follicular Lymphoma Market 2026: Chemotherapy-Free Options Gain Ground as Competition Moves Earlier | Thelansis](https://news.google.com/rss/articles/CBMimAFBVV95cUxOM2hXdFRRdG5adDVTUU9udEgtOGd0ZnRQUkdJVTFnTmN3ZWNUdFV6TE02XzF1V19Na2N1a0FrR3gxMXlVOWxuLU1SZUFCWDFLdVhwa2gzM2xyR2NTNDhfcnhmcjRYUk9sSFN6a291eWFiOFdaNWlEdktGbmNmUEJ1LWtWN05RbWJHQkxKS0MwMlFOTWJuR1p6ag?oc=5)
 
@@ -57,6 +57,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOM2hXdF
 <span class="news-basis">Link: “venetoclax” → the news mentions this drug</span>
 
 Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVXpHSWpGR3VwVWhaUWlHU0pTak9rbmQtT2Rlei1oYWFteTdrUmdaUURXVG1tajY5d01UT0lvNEdtM1VEcE93SnBNVDlyX0FFUGdvVVZZUjRfMzg5SXREQlRYS0pWR0dxRTZRV1hVNTJCUl9pZ0ZmSC1CWVgwaXM3b3UtRkNkVE9SeGFzMl9oSGZCTjYyWEhvMldoSndSQ0RPbHY4c0JaYTFVWEtneUZnZktmZ1M3cXdCckI4bkRVaW55OGtzRVBmcThPbEl6WmZNUG5hYlNVUQ?oc=5)
+
+---
+
+### [TAG Triplet: Tagraxofusp, Venetoclax and Azacitidine in Blastic Plasmacytoid Dendritic Cell Neoplasm](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYml5NUQwT3pCa3RQcTFYWG1hWTJRSWpCdS14Q053WXhtSF85dWJSN0hoUzUzamx6TWxrM3BFTXFJR0prVGpaaHhrOG80ODZUZy14U3JCUEdZeTdyOWZyRTR3YklDQ2lSeUZvU3h2REp1WmRqM201aFdQNm1BMl9IcWxyMVViRk94enZWR2R3TUoyZGtEeWNxZXFDcGJGUEVyeHgtV0JBaUs?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Venetoclax</span> <span class="news-indication-tag">neoplasm</span>
+
+<span class="news-basis">Link: “venetoclax” → the news mentions this drug</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYml5NUQwT3pCa3RQcTFYWG1hWTJRSWpCdS14Q053WXhtSF85dWJSN0hoUzUzamx6TWxrM3BFTXFJR0prVGpaaHhrOG80ODZUZy14U3JCUEdZeTdyOWZyRTR3YklDQ2lSeUZvU3h2REp1WmRqM201aFdQNm1BMl9IcWxyMVViRk94enZWR2R3TUoyZGtEeWNxZXFDcGJGUEVyeHgtV0JBaUs?oc=5)
 
 ---
 
