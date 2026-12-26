@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 
 ## Related News (50)
 
+### [Person having a possible stroke at Life Revitalization Center, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQVzNJbzdxLVh6RWNIRGtYY0lieGRSeEZvOGlJZTlxU3Z6ckZjSm11NkF0OFh6MUt4TV81WXROVTEwUTZaTzlmWjhfdUFEZzBjMS04M0NndFh0UFVaejdHaE5TZGFJVW8yLXZ0eWFldU5NcXRMSTBIQTUwbE1PUW56cTU2VzluZWozOXZZOTBIWUpCeDJyMmhWU21tYkVWblFaLVl6bVNpaVpnSE9yNWpZcS1VOU9uZHl1bzFWYm16VlBMWXp4UURyNVl6XzlZbFU?oc=5)
+
+2026-12-26 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQVzNJbzdxLVh6RWNIRGtYY0lieGRSeEZvOGlJZTlxU3Z6ckZjSm11NkF0OFh6MUt4TV81WXROVTEwUTZaTzlmWjhfdUFEZzBjMS04M0NndFh0UFVaejdHaE5TZGFJVW8yLXZ0eWFldU5NcXRMSTBIQTUwbE1PUW56cTU2VzluZWozOXZZOTBIWUpCeDJyMmhWU21tYkVWblFaLVl6bVNpaVpnSE9yNWpZcS1VOU9uZHl1bzFWYm16VlBMWXp4UURyNVl6XzlZbFU?oc=5)
+
+---
+
 ### [Acute Ischaemic Stroke During Hospitalisation for Recurrent Takotsubo Cardiomyopathy: A Case Report](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMTVuZjVOSWZqYkIyN3k0UjFZdEttZkxkRlkwRkFUemRZaTVxSjNWNXVKYWlNdmpuM1p4cmI4OVloM3FCMlN4cWpreUZxMDBtUE1ETWtDang5YWpjWm53Sjl4VzR0UWRWS05VWmdVaTBaMndSWXBxYTNJUy1BV0VqUWdENWpWQ1FNN09PSGZ0djI1WnZsTE9VdXh5Ui02eGxqVWYyX0xZUEEyZTg1cnNKeHYtMmZNVjRPTXVRbDc1N1dERG1RLUZzU21WOFpEMG5RbUpB?oc=5)
 
 2026-12-26 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">cardiomyopathy</span>
@@ -536,16 +546,6 @@ Source: [Bhaskar English](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [EatingWell](https://news.google.com/rss/articles/CBMikgFBVV95cUxPMV82cF82QkRzOWxMWGhSdXhWT0JidzQ1WThKM0RuSFJERmtyZEotbzdEOXBtWDE1R0MyMmg5WU5LVjFnamhBODhZVHpYUl9pTzMtbC1IaFk0UkZDclE4Q01sYmpxdDBHLVdlQkszbHBBNmt5UVdSOTR5TF9YeUFYWGFyNWRIcmNRUUZaZ0Q5RThLQQ?oc=5)
-
----
-
-### [Brain Cooling During Stroke Thrombectomy Improves Recovery in One Trial but Not Another](https://news.google.com/rss/articles/CBMihgFBVV95cUxPOWdtZVRDMnJ1Zm5KSUYtenhGLWhZOUtCNm9UaUdKUGxxRTc0THNLc0JQeXhwN0NyQXUtLXhDQ2VLWktnVThCazRKYllwRDRLLVQ3a2VzeTVBNHBDdlNoWjdWdDBBUlRTNDM0Wmc2X1BCV3JDcGZuN3F1d2VQQmp2eWJSSEwwQQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMihgFBVV95cUxPOWdtZVRDMnJ1Zm5KSUYtenhGLWhZOUtCNm9UaUdKUGxxRTc0THNLc0JQeXhwN0NyQXUtLXhDQ2VLWktnVThCazRKYllwRDRLLVQ3a2VzeTVBNHBDdlNoWjdWdDBBUlRTNDM0Wmc2X1BCV3JDcGZuN3F1d2VQQmp2eWJSSEwwQQ?oc=5)
 
 ---
 

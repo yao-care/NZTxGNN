@@ -32,6 +32,14 @@ This page brings together the latest health news about “stroke” and lists th
 
 ## Related News (50)
 
+### [Person having a possible stroke at Life Revitalization Center, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQVzNJbzdxLVh6RWNIRGtYY0lieGRSeEZvOGlJZTlxU3Z6ckZjSm11NkF0OFh6MUt4TV81WXROVTEwUTZaTzlmWjhfdUFEZzBjMS04M0NndFh0UFVaejdHaE5TZGFJVW8yLXZ0eWFldU5NcXRMSTBIQTUwbE1PUW56cTU2VzluZWozOXZZOTBIWUpCeDJyMmhWU21tYkVWblFaLVl6bVNpaVpnSE9yNWpZcS1VOU9uZHl1bzFWYm16VlBMWXp4UURyNVl6XzlZbFU?oc=5)
+
+2026-12-26
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQVzNJbzdxLVh6RWNIRGtYY0lieGRSeEZvOGlJZTlxU3Z6ckZjSm11NkF0OFh6MUt4TV81WXROVTEwUTZaTzlmWjhfdUFEZzBjMS04M0NndFh0UFVaejdHaE5TZGFJVW8yLXZ0eWFldU5NcXRMSTBIQTUwbE1PUW56cTU2VzluZWozOXZZOTBIWUpCeDJyMmhWU21tYkVWblFaLVl6bVNpaVpnSE9yNWpZcS1VOU9uZHl1bzFWYm16VlBMWXp4UURyNVl6XzlZbFU?oc=5)
+
+---
+
 ### [Acute Ischaemic Stroke During Hospitalisation for Recurrent Takotsubo Cardiomyopathy: A Case Report](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMTVuZjVOSWZqYkIyN3k0UjFZdEttZkxkRlkwRkFUemRZaTVxSjNWNXVKYWlNdmpuM1p4cmI4OVloM3FCMlN4cWpreUZxMDBtUE1ETWtDang5YWpjWm53Sjl4VzR0UWRWS05VWmdVaTBaMndSWXBxYTNJUy1BV0VqUWdENWpWQ1FNN09PSGZ0djI1WnZsTE9VdXh5Ui02eGxqVWYyX0xZUEEyZTg1cnNKeHYtMmZNVjRPTXVRbDc1N1dERG1RLUZzU21WOFpEMG5RbUpB?oc=5)
 
 2026-12-26
@@ -427,14 +435,6 @@ Source: [EatingWell](https://news.google.com/rss/articles/CBMikgFBVV95cUxPMV82cF
 2026-12-11
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMihgFBVV95cUxPOWdtZVRDMnJ1Zm5KSUYtenhGLWhZOUtCNm9UaUdKUGxxRTc0THNLc0JQeXhwN0NyQXUtLXhDQ2VLWktnVThCazRKYllwRDRLLVQ3a2VzeTVBNHBDdlNoWjdWdDBBUlRTNDM0Wmc2X1BCV3JDcGZuN3F1d2VQQmp2eWJSSEwwQQ?oc=5)
-
----
-
-### [Petition · Scan First, Don't Dismiss: Fix Stroke Protocols in Queensland Emergency Departments - Australia](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLTVMVnVoN2thMzVSakFzdjhONVc2d3A2d0F5eDVCNG9kVHlQSGlCWUJ6dUtYX2g1eFNhZVpibEI1UVM0aURVUGVHRGNJZ2JhNlFnQzc2S0x2bEJDWFZFOWhEZ1lDU1BSREN0NW5iUU1QZ05DY3pOaGk5bWZHcFBxaTdreC0zTEZ4Zk5WaHc4S25SN2xsNUhfaXVKYXVBWlBoTXBmQ0lUd083QQ?oc=5)
-
-2026-12-11
-
-Source: [Change.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLTVMVnVoN2thMzVSakFzdjhONVc2d3A2d0F5eDVCNG9kVHlQSGlCWUJ6dUtYX2g1eFNhZVpibEI1UVM0aURVUGVHRGNJZ2JhNlFnQzc2S0x2bEJDWFZFOWhEZ1lDU1BSREN0NW5iUU1QZ05DY3pOaGk5bWZHcFBxaTdreC0zTEZ4Zk5WaHc4S25SN2xsNUhfaXVKYXVBWlBoTXBmQ0lUd083QQ?oc=5)
 
 ---
 

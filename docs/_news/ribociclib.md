@@ -468,6 +468,16 @@ Source: [PennLive.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxQT193
 
 ---
 
+### [Lung Cancer Case Links PD-L1 Therapy to Rare AVP Deficiency](https://news.google.com/rss/articles/CBMijAFBVV95cUxOR0RQeGlTZVAwSGtVYUw3MEg0M1JyaklMNlh0cTZHU0lGTl9xbUY1WmIwZFBvM203cjIxS3FRM2xkc1cxd2FOU3V5dFYwNVlSVmpJSHdsT2tveVp3NzFvdDNDVmV3bnhiQlRvOEtaRkdaa1F1Vlc4ZC13cmlpR0tTeEctS2JjOW1MQml1Xw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxOR0RQeGlTZVAwSGtVYUw3MEg0M1JyaklMNlh0cTZHU0lGTl9xbUY1WmIwZFBvM203cjIxS3FRM2xkc1cxd2FOU3V5dFYwNVlSVmpJSHdsT2tveVp3NzFvdDNDVmV3bnhiQlRvOEtaRkdaa1F1Vlc4ZC13cmlpR0tTeEctS2JjOW1MQml1Xw?oc=5)
+
+---
+
 ### [Awake Videolaryngoscopy for Laryngeal Spindle Cell Carcinoma: A Case Report and Focused Literature Review](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZEdXMGM3d3laUWlLZFdCN0xEVFExb3lPNjdvTzZvbU83eXFKUGNhMTllcFIzSDlYOWZVOUp3alpqUmpyUmFBRXcwQVhKTlN1aUFxZnZwTmxNVlcza1FNSDd3XzZWeWZ4RE9Fb2pyQlVNamkwYUVmWk80RXo4OVVBOExiYVRINmxfbTVFNDVkWG9oZ3NGOUFlcUlMRGlVN1FpMVBlWktTRFRjUmtGMjNfM3doTEZlVnUxMDlvQ3JPU0xOT0RrN0ZlSUdONzR1dHdDM1dkYzRjdHdCc2M?oc=5)
 
 2026-12-25 <span class="news-indication-tag">carcinoma</span>
@@ -525,16 +535,6 @@ Source: [SelectScience](https://news.google.com/rss/articles/CBMirwFBVV95cUxQc0h
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
 
 Source: [Bệnh viện FV](https://news.google.com/rss/articles/CBMisgFBVV95cUxQcE84VUZBVDBDTU1SQWwxOWlCaTYyMHh0TjlBTk9FMmQxZlVQdzBKTllwM0ZXNGxaUVVTNkxhTjVqcmEwUkdCM09mZ2tMVWo1bUQxTG1YS01pT1piVENiaHQyU3ZfREJSR0JfWktvQUVEa1UxUllzblQ1TVQ3ZjBWYUtPTjJPU0YzQzEwTEhCeHZVZHl4M1B5UTRkUm1JSzZTUjZsSHlrVnk2Y01QeDRZcDFR?oc=5)
-
----
-
-### [Recapping Breast Cancer at ESMO 2026: Standout Data From Phase 1 to Phase 3](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTnpuTm92Wm5Jak5kRGs0OUd0bU1RM0dnUV9VYWJ4b1JkREI1WGVKc2ZEVEE5TUdWX1RJdXZpM0tGN0pSVkVacXZiZFktTjlyZHJTRzRyTHk1eHNHWHVXZHlDYjNkS0FjVzM2UzU2d1BhNlhMcGFveURMdzBhUGxxcTFIMzdNanNLUVphc04yaVJYT2pxaVVIenY1WXJ3OE5ibW9fRDJ5TGlPVDREZnc?oc=5)
-
-2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTnpuTm92Wm5Jak5kRGs0OUd0bU1RM0dnUV9VYWJ4b1JkREI1WGVKc2ZEVEE5TUdWX1RJdXZpM0tGN0pSVkVacXZiZFktTjlyZHJTRzRyTHk1eHNHWHVXZHlDYjNkS0FjVzM2UzU2d1BhNlhMcGFveURMdzBhUGxxcTFIMzdNanNLUVphc04yaVJYT2pxaVVIenY1WXJ3OE5ibW9fRDJ5TGlPVDREZnc?oc=5)
 
 ---
 
