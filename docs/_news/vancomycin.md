@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Vancomycin?">
-<strong>Vancomycin</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
+<strong>Vancomycin</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Vancomycin with the latest h
 <p><a href="{{ '/drugs/vancomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (20)
+
+### [Suspected Enteric Fever Presenting As Acute Emphysematous Cholangitis and Pneumobilia: A Rare Case](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNXlnbGZMbWNfMnZIVXYyTi1fTEpKZHRYWjU5U1d4aENMeWNycEY2VlY0U1hKNzZsMzZ6OE9hNFY3cXBWTVNjaXNvbHhrQUJkSjFLV2d4UlU2OEZjSnlTUy1zNlVZeFh0bEhiMDBuZTU5X2QxX3B2R1poNWhTUWZ1YzhJcmFta2l2RFYwVmpjZFJSTzJmMmY0RW5Tb0h6SkNCUG0xc0NwdzZfV2YzbzlWc3AtTmFlZ2tDa2ZMdUsySjdWQUNvelBlbW5QS2t3OVBjUVE?oc=5)
+
+2026-12-26 <span class="news-indication-tag">enteric fever</span>
+
+<span class="news-basis">Link: “enteric fever” → predicted indication “typhoid fever” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNXlnbGZMbWNfMnZIVXYyTi1fTEpKZHRYWjU5U1d4aENMeWNycEY2VlY0U1hKNzZsMzZ6OE9hNFY3cXBWTVNjaXNvbHhrQUJkSjFLV2d4UlU2OEZjSnlTUy1zNlVZeFh0bEhiMDBuZTU5X2QxX3B2R1poNWhTUWZ1YzhJcmFta2l2RFYwVmpjZFJSTzJmMmY0RW5Tb0h6SkNCUG0xc0NwdzZfV2YzbzlWc3AtTmFlZ2tDa2ZMdUsySjdWQUNvelBlbW5QS2t3OVBjUVE?oc=5)
+
+---
 
 ### [Oral Vancomycin Therapy in Adults With Primary Sclerosing Cholangitis: A Single-Center Experience](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ2FuRW1RMVJmbGphTEtLa2g5MnVkRU1VOW9BYmhOem0yTERqR1lIOWlKZE4tOVV0UXdHcUczOEc5VDdRdkVXeGRwaFoySkVwVWNpZFlHMFFXYXpsMVhGWmR2c29mTEhYXzFFMFR3WE5memx1Y09jWHFlWFdIcWJLRXItbnlkaXBoVzl3ZDJVX210YVpLR0k2UzBSUkg1OXZsQUQ1ekQxbHlkbktWNzllZS00M09iUklQU3Eyc3lRaG1Ta2tlUW5LRkhpUWRucE15?oc=5)
 
@@ -51,6 +61,26 @@ This page combines the AI-predicted indications for Vancomycin with the latest h
 <span class="news-basis">Link: “vancomycin” → the news mentions this drug</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ2FuRW1RMVJmbGphTEtLa2g5MnVkRU1VOW9BYmhOem0yTERqR1lIOWlKZE4tOVV0UXdHcUczOEc5VDdRdkVXeGRwaFoySkVwVWNpZFlHMFFXYXpsMVhGWmR2c29mTEhYXzFFMFR3WE5memx1Y09jWHFlWFdIcWJLRXItbnlkaXBoVzl3ZDJVX210YVpLR0k2UzBSUkg1OXZsQUQ1ekQxbHlkbktWNzllZS00M09iUklQU3Eyc3lRaG1Ta2tlUW5LRkhpUWRucE15?oc=5)
+
+---
+
+### [Health Ministry warns of cholera, typhoid and road accident risks this festive season - The Eastleigh Voice](https://news.google.com/rss/articles/CBMixgFBVV95cUxQNVlLWTRINEhkVmV0QTRLSFN5RnlaeWYwek5Cb08tMnliUzB2Rlk4cFF4amNaTjBFSV9iSXpVT1RjOTBUSUxEb1U5enRmajBKU1R2RzJLMGd0bEFUMmVvLWV6QWpTWFN6UkpiRGFCbjFmdzdFb1lydTBmOUFzeFA1eHdnT25tZ3RIUUNWR1RrRmVxRzZ6ZTVsQUFhc2xFWEtjYnR5X2VXZEVvQ1doQklXWm1ONkltcWV3eWtzUV9UUkZycG0xUXc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">typhoid</span>
+
+<span class="news-basis">Link: “typhoid” → predicted indication “typhoid fever” (L5)</span>
+
+Source: [The Eastleigh Voice](https://news.google.com/rss/articles/CBMixgFBVV95cUxQNVlLWTRINEhkVmV0QTRLSFN5RnlaeWYwek5Cb08tMnliUzB2Rlk4cFF4amNaTjBFSV9iSXpVT1RjOTBUSUxEb1U5enRmajBKU1R2RzJLMGd0bEFUMmVvLWV6QWpTWFN6UkpiRGFCbjFmdzdFb1lydTBmOUFzeFA1eHdnT25tZ3RIUUNWR1RrRmVxRzZ6ZTVsQUFhc2xFWEtjYnR5X2VXZEVvQ1doQklXWm1ONkltcWV3eWtzUV9UUkZycG0xUXc?oc=5)
+
+---
+
+### [Minister alarmed as typhoid fever cases in Oti region hit 22,000](https://news.google.com/rss/articles/CBMixwFBVV95cUxNWjRiX1JuUjJzOGhkcWswNHpCMUVFdWFkVzZZTklVeGMtM0JWdkVOQ3FCLU5jVmtSalVULUd6TTNuVEZZVl8wS0JyOFZRLXJ4ZERpd2FVMnNia2k3V1VSVTIxT2g2T1p3TEoxZGxPbjVFcm5sdXpIdnhIaXZsS0UxaW8tUGh4LWg2dlk0SGdOclpNZlY4Rjc0aGd2R21VTy16SjlJYU4zMUxfckdMQ1ZwWUN6dDI2SkxORXhrWFExOUtjSTYyUmg4?oc=5)
+
+2026-12-21 <span class="news-indication-tag">typhoid fever</span>
+
+<span class="news-basis">Link: “typhoid fever” → predicted indication “typhoid fever” (L5)</span>
+
+Source: [GhanaWeb](https://news.google.com/rss/articles/CBMixwFBVV95cUxNWjRiX1JuUjJzOGhkcWswNHpCMUVFdWFkVzZZTklVeGMtM0JWdkVOQ3FCLU5jVmtSalVULUd6TTNuVEZZVl8wS0JyOFZRLXJ4ZERpd2FVMnNia2k3V1VSVTIxT2g2T1p3TEoxZGxPbjVFcm5sdXpIdnhIaXZsS0UxaW8tUGh4LWg2dlk0SGdOclpNZlY4Rjc0aGd2R21VTy16SjlJYU4zMUxfckdMQ1ZwWUN6dDI2SkxORXhrWFExOUtjSTYyUmg4?oc=5)
 
 ---
 

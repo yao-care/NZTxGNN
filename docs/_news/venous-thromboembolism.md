@@ -3,9 +3,9 @@ layout: default
 title: "pulmonary embolism (venous thromboembolism) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pulmonary embolism (venous thromboembolism). 23 articles, 1 related drugs."
+description: "Health news about pulmonary embolism (venous thromboembolism). 26 articles, 1 related drugs."
 permalink: /news/venous-thromboembolism/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # pulmonary embolism (venous thromboembolism) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about pulmonary embolism (venous thromboembolism)?">
-<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>23 news articles</strong> and 1 related drugs.
+<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>26 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “pulmonary embolism” 
 </ul>
 </div>
 
-## Related News (23)
+## Related News (26)
 
 ### [Primary Central Nervous System Burkitt Lymphoma: From Uveitis With Normal Neuroimaging to Complete Remission and Fatal Pulmonary Embolism](https://news.google.com/rss/articles/CBMihgJBVV95cUxNdWhuejlKY0JwODBKSmZYcHhPZ1lHbWh2cENPNU90NE93dTc3bmJLNWx4VjU3cGo3X1JaanBHNFBTN29lNnU1ZGRld0llQ3hnRnpoVzRPZkJ4VDhzT2g4ai0yT1NvczkwN055ZWU0ekdLRXJYQkE0WmdlT1h1ZHB2QmstNTlfVHpLU2xRTUNqT3V2TElTcUpUdXR3S0dMaUJXaE44MHVPNDhKelFOcTBFMk5pWTJBTE0zZzhwdk9HcW1tbFNOY2cxYVlmVmdsQjQwZW12UWwySlJENDJFeGh6NzAxYVZwNVJhWUhIR1ZoRmVLQ1d3UFJPc2Y3d1VJT3hpRnFfVkd3?oc=5)
 
@@ -40,11 +40,35 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMihgJBVV95cUxNdWhuejlKY0
 
 ---
 
+### [Inflammatory Arthritis Tied to Higher Risk for Venous Thromboembolism Across Subtypes](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdm1JSUFsQ3hNOWU0dnRaRFdISTctSmNic2Z1Zkx5WnpHSkljX2M5VjFwaUtaWEI1am5nUFl2YUdJRWUxVVJzenM0dGJEOGwtMXZza3AzUExfR1E5WXEwRmZFMVV0aGlPU20yQS1KV1J1eExVZzliTWU1dFRpb3pCOHVsOXFUUGJ5T2VvMkZtZGtfZTdRU3FrZkdzcmRhejBTOGZCN2ZsNVVNaTg?oc=5)
+
+2026-12-22
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdm1JSUFsQ3hNOWU0dnRaRFdISTctSmNic2Z1Zkx5WnpHSkljX2M5VjFwaUtaWEI1am5nUFl2YUdJRWUxVVJzenM0dGJEOGwtMXZza3AzUExfR1E5WXEwRmZFMVV0aGlPU20yQS1KV1J1eExVZzliTWU1dFRpb3pCOHVsOXFUUGJ5T2VvMkZtZGtfZTdRU3FrZkdzcmRhejBTOGZCN2ZsNVVNaTg?oc=5)
+
+---
+
+### [Bilateral Pulmonary Embolism in a Patient With Acute Brucellosis: A Diagnostic Challenge in the Emergency Department](https://news.google.com/rss/articles/CBMigwJBVV95cUxPVk5LaHVidmVjdFhheVRJY2xDZE1FTDdIMjFfdzRrZ09DQUNWcER4WE43am1mM1NxQU9wbTZSZlY2NVVDX01iUG5PWGFBZXdvZm9YMzdQQ0RxZmNQWGRZVklTOFpvVnNFVDJOM0VKNDZ3ZDFra2RMWnI4d2dpYUh2ZTV4N2VYSmFMal94NjloVTl6d2RmSlgxOEQtN19wcFd5OXZ2T2MyTFE3QUR2TjRkdkx0TkloLThOOERWQ2lTX2QwNlpVdFpwdHpuNndGMkRjZ2hVdjZDS2ZmVUZ2bmttem1xT25sb1NUOEQwamdkUnFoS3lzWHJlbjVMaG93dF9NY2ZN?oc=5)
+
+2026-12-22
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMigwJBVV95cUxPVk5LaHVidmVjdFhheVRJY2xDZE1FTDdIMjFfdzRrZ09DQUNWcER4WE43am1mM1NxQU9wbTZSZlY2NVVDX01iUG5PWGFBZXdvZm9YMzdQQ0RxZmNQWGRZVklTOFpvVnNFVDJOM0VKNDZ3ZDFra2RMWnI4d2dpYUh2ZTV4N2VYSmFMal94NjloVTl6d2RmSlgxOEQtN19wcFd5OXZ2T2MyTFE3QUR2TjRkdkx0TkloLThOOERWQ2lTX2QwNlpVdFpwdHpuNndGMkRjZ2hVdjZDS2ZmVUZ2bmttem1xT25sb1NUOEQwamdkUnFoS3lzWHJlbjVMaG93dF9NY2ZN?oc=5)
+
+---
+
 ### [Bilateral Pulmonary Embolism in a Patient With Acute Brucellosis: A Diagnostic Challenge in the Emergency Department](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZlZ5bHUtUHZSRmRvU3lINHQ4OWpOS2JUM01KdkhINVFUOVJ2TjFDMGZ0aDJSaVZiZ3NOcVpSWnRCUmx3Um54MDlUU3hDMTA1eTlKMElQOHdvS0FnMnlFMXIzMG1MRFRhdW5nS2xiaWYyODZmXzRBZExBQVhsUHp6bGYyXzgzSl9yR0FXYUVOdnpxSldSVmNHMndndEhpVmNsclhUX2MwaFo2SjFTbTMxQ0lXbVNjVHlySktQUnBpeVlSbFNFVGRFdGotVGdZaE0zYVJFS1B3MG80eTJOZGczaDJ1eGplU0N5WGc?oc=5)
 
 2026-12-22
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZlZ5bHUtUHZSRmRvU3lINHQ4OWpOS2JUM01KdkhINVFUOVJ2TjFDMGZ0aDJSaVZiZ3NOcVpSWnRCUmx3Um54MDlUU3hDMTA1eTlKMElQOHdvS0FnMnlFMXIzMG1MRFRhdW5nS2xiaWYyODZmXzRBZExBQVhsUHp6bGYyXzgzSl9yR0FXYUVOdnpxSldSVmNHMndndEhpVmNsclhUX2MwaFo2SjFTbTMxQ0lXbVNjVHlySktQUnBpeVlSbFNFVGRFdGotVGdZaE0zYVJFS1B3MG80eTJOZGczaDJ1eGplU0N5WGc?oc=5)
+
+---
+
+### [Recurrent Early Coronary Stent Thrombosis With Venous Thromboembolism and Cardiogenic Shock in a Patient With Suspected Antiphospholipid Syndrome](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNNFAwMUN2QXVadnlHcC1qVl9HV3V6X2NzV1F4dXI3Z2E5dlA5bEJjRW9pNmhoRzJhZmpzSmJ5dWRWeHFTd3U1a0gyMDF3RnBqMUc4M3lpREJoNlJVUEJ2M3NrWXpiZUhfV1ZsbWh1QWJPMk9HZ19sUjd0bG0tbU5LbWRmRENXTG9HaVJST3dMYVdDNXpUOENlbndQTlE3R3AxdGp1Y2JTMUFiVnNMd0c0RHJZYWFVS0pWdnJTSEd5dWdBNEhYUlBKQjdjZ205VG5XbDFtSVd2SjhLd1VuakRvMjRUSHc0d3l3TVVZbGphY1U4U1lxdklWLUJiZTFRVXZJajlZWFFHTjBmZDM3OWRyUWwwOFg1MXl5Y2pkWFl2SlBpYWVfb0t4RGpRQQ?oc=5)
+
+2026-12-21
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNNFAwMUN2QXVadnlHcC1qVl9HV3V6X2NzV1F4dXI3Z2E5dlA5bEJjRW9pNmhoRzJhZmpzSmJ5dWRWeHFTd3U1a0gyMDF3RnBqMUc4M3lpREJoNlJVUEJ2M3NrWXpiZUhfV1ZsbWh1QWJPMk9HZ19sUjd0bG0tbU5LbWRmRENXTG9HaVJST3dMYVdDNXpUOENlbndQTlE3R3AxdGp1Y2JTMUFiVnNMd0c0RHJZYWFVS0pWdnJTSEd5dWdBNEhYUlBKQjdjZ205VG5XbDFtSVd2SjhLd1VuakRvMjRUSHc0d3l3TVVZbGphY1U4U1lxdklWLUJiZTFRVXZJajlZWFFHTjBmZDM3OWRyUWwwOFg1MXl5Y2pkWFl2SlBpYWVfb0t4RGpRQQ?oc=5)
 
 ---
 

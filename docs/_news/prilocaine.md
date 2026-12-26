@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 
 ## Related News (50)
 
+### [Depo jab victim suffered 8-hour migraine before brain tumour bulged out forehead - Daily Record](https://news.google.com/rss/articles/CBMijAFBVV95cUxObG1qcXlYY1N4TFRidkpuNWRpZmxGSEVKcXJISHItdjJoRC1mbVhHdGVTamdBTXFlLUlSOHoxdkRpQVg1TTJYbkJJYnIxenRPaFFYbjlGLUZoeHZHQWpidTZyb3hKMDl2VHlUejRTRGRsNXd2SDBPOFRxdEo5SXlkWjNIUHVPSVl5UzJlaQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">tumour</span> <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Daily Record](https://news.google.com/rss/articles/CBMijAFBVV95cUxObG1qcXlYY1N4TFRidkpuNWRpZmxGSEVKcXJISHItdjJoRC1mbVhHdGVTamdBTXFlLUlSOHoxdkRpQVg1TTJYbkJJYnIxenRPaFFYbjlGLUZoeHZHQWpidTZyb3hKMDl2VHlUejRTRGRsNXd2SDBPOFRxdEo5SXlkWjNIUHVPSVl5UzJlaQ?oc=5)
+
+---
+
 ### [Meet baby Caleb. His parents were told he would not survive before they even met him—now they just want to watch a film together in matching Christmas pyjamas ❤️‍🩹
 
 Caleb was born at Royal Manchester Children's Hospital on December 3 last year.
@@ -543,16 +553,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSTg3b1BRb3FnT
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMimAFBVV95cUxQczZlU3FsZUt3cHlhQkhiaC1MTEFNcFBjbzViZ2F4bTZJemFQQTZHSGFiejFyd0lUcGo3aFhrZUoxVnpBbm4zdGZxTmt4WVVMdUE4dmZITXcwaHNnU1pLNkFlMTVaOGh1VFVuUGtnUlc4X3FROFpxZmVYbE9uVnp6a2wwUGZNZHlrZG5rUC1oMW1PMjJ6eGU0UA?oc=5)
-
----
-
-### [Raw roadkill for migraine relief? Inside the risks of ‘dark nutrition’](https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHBTbWN5Zzg2VHpJdWU5N3AwQmlZVG1wRlUtV0tUQkJyeURlOGlzVFM2aVhoT0Q1RWI5SVNjZk10cEZRZktfUEpXSDFPeWhCMm9pcUdZTS1SX1FUREwydmdZYUxsMUtkOW8yc1dpOERURlNVdm1wbDgzbFVNVVBkbmlnZnFyM043X01nbTZYbEtJci1LOUZNMWk4T1dDVTdiMHFWQUthNXR2M3BPRDF3ZTVZMkU4d25Pakw5NjN3?oc=5)
-
-2026-12-18 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [MDLinx](https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHBTbWN5Zzg2VHpJdWU5N3AwQmlZVG1wRlUtV0tUQkJyeURlOGlzVFM2aVhoT0Q1RWI5SVNjZk10cEZRZktfUEpXSDFPeWhCMm9pcUdZTS1SX1FUREwydmdZYUxsMUtkOW8yc1dpOERURlNVdm1wbDgzbFVNVVBkbmlnZnFyM043X01nbTZYbEtJci1LOUZNMWk4T1dDVTdiMHFWQUthNXR2M3BPRDF3ZTVZMkU4d25Pakw5NjN3?oc=5)
 
 ---
 

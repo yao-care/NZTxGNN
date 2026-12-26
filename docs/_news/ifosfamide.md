@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Ifosfamide with the latest h
 
 ## Related News (50)
 
+### [Breast Cancer Case Links Extreme Leukocytosis to Tumor Burden](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTmF3XzRSV1YyM0ozZEtNUEVSNDhpaXE4ZHczRkdCdEVpeDFyTmREUXJ5SjJYcVBpTG5IWUhDQkNoUUpIQ1FTWi1HVzJLU1p4NW5SWHY4ZkhLNnhpcU5RMTlwaHdDYkpDanBKSEd6WFV6dmc1MjZBWXlzOHVNejRzVWNuN0F5ck9SQTE3dVV2QQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTmF3XzRSV1YyM0ozZEtNUEVSNDhpaXE4ZHczRkdCdEVpeDFyTmREUXJ5SjJYcVBpTG5IWUhDQkNoUUpIQ1FTWi1HVzJLU1p4NW5SWHY4ZkhLNnhpcU5RMTlwaHdDYkpDanBKSEd6WFV6dmc1MjZBWXlzOHVNejRzVWNuN0F5ck9SQTE3dVV2QQ?oc=5)
+
+---
+
 ### [Host immune signatures offer new avenues for early breast cancer detection](https://news.google.com/rss/articles/CBMivwFBVV95cUxPWGt6YTN1TmhGdGF3YTZZZHJRT3NRZ0t2WFZ1dElXYnNDdlVMUnJuNnBfUU9QN3U4bThPVEpVb2RkSWw1bmZJRDY3elVhaEdDZVBfSWR0cGhHc1NwMXhCRXZMZldzYXduQWoxUWxmdGdjN0tLUzBiVWpLR09iT0dDNzI2azlySnB2S3N5MzhRVlRWSE9sa3hJZ29DVjNraHdfSzRpdUdEalJ2ZEh3ZmQ5RVR5YmttcmJQYkNFemlOSQ?oc=5)
 
 2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -531,16 +541,6 @@ Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMilwFBVV95cUx
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [BioWorld News](https://news.google.com/rss/articles/CBMisgFBVV95cUxNdW1MQld1bVAwMll3UWpabU5RUE5vZjYteG1kUDdXa2xsVmZGdW9pZnFQd2laQ0piSC00bXItcHBQeWk5OGdaUW14TkhYMjFIODV4NU5yVnh4SzUtOVFWTmJ6VFhwWG1INlFsSERpSmYzNnlBWjFoZjlVb1RlOFFPRzUxUUF5S0Eycm44WG9DbUJjVkRPcFU1TUMzTjM0S21EV0xWeGtRX2hwWWhDSFZIc3FB?oc=5)
-
----
-
-### [AstraZeneca details oral SERD failure from Phase III breast cancer trial - Clinical Trials Arena](https://news.google.com/rss/articles/CBMitAFBVV95cUxNRWZzczRieWVPWXRNS3JkTWJaNF9rMVBXaTdZTlI5eXY5NlZaTVVOT29oaVlVNHJZVUx3aF9rUHotUGpBZ1hqYU5JMzNPR2lKN0RNOVdDamluNHpLSGhGQ0dCM1hqd3kwSVFkUktjYXZraWtRRDg2V1Vfd1hwTVUzVnRPbVc2OEVKYlRZUjRnLWhaYmJvcG9kZk1mSkNlVXVwLTgwTzdCMmhIejZNMXoxcjlLOGo?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMitAFBVV95cUxNRWZzczRieWVPWXRNS3JkTWJaNF9rMVBXaTdZTlI5eXY5NlZaTVVOT29oaVlVNHJZVUx3aF9rUHotUGpBZ1hqYU5JMzNPR2lKN0RNOVdDamluNHpLSGhGQ0dCM1hqd3kwSVFkUktjYXZraWtRRDg2V1Vfd1hwTVUzVnRPbVc2OEVKYlRZUjRnLWhaYmJvcG9kZk1mSkNlVXVwLTgwTzdCMmhIejZNMXoxcjlLOGo?oc=5)
 
 ---
 

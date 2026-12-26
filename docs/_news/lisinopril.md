@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Lisinopril with the latest h
 
 ## Related News (50)
 
+### [Fabry Case Shows Wall Thinning Can Mask Advanced Heart Disease](https://news.google.com/rss/articles/CBMikAFBVV95cUxNd1B1aFlUa0xUOFNfZzNjTnNqejZWcGN2OF9OcHF5YmkzV2xocFM1Unowc05UeDUtZ1JVdXVJUFgxVE1WUF9BWWlJdWRWRXd3RFB2M0RIcml1ekUtS3lzWDlZelpDMGNmSDBULTJrcXJmUU5MUEQ1WFBpbzh1aXMtX0RFd01hRk01V05sb0JZMkk?oc=5)
+
+2026-12-26 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxNd1B1aFlUa0xUOFNfZzNjTnNqejZWcGN2OF9OcHF5YmkzV2xocFM1Unowc05UeDUtZ1JVdXVJUFgxVE1WUF9BWWlJdWRWRXd3RFB2M0RIcml1ekUtS3lzWDlZelpDMGNmSDBULTJrcXJmUU5MUEQ1WFBpbzh1aXMtX0RFd01hRk01V05sb0JZMkk?oc=5)
+
+---
+
 ### [Delicious dishes for Tet (Lunar New Year) that people with cardiovascular disease and diabetes should eat in moderation.](https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2VkUzN0NGM2cEd0NGZxZVYxcEV1OTJfekdRVXhrZWxhMjBJc0ZvZ1h2cW9BaVViTE94bVBpYjNQMDgxUFE1bGIxM0VMZ3BkX3c4VFlJSDQzSXRsTTV4YVBJeUlYdmF0UFV3UDluRHdIMTMyZktpbWd4UC1YRno5RE8wNmtvc08tNGxyOA?oc=5)
 
 2026-12-25 <span class="news-indication-tag">cardiovascular disease</span>
@@ -167,6 +177,16 @@ Source: [Food & Wine](https://news.google.com/rss/articles/CBMimgFBVV95cUxObHV3U
 <span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
 
 Source: [https://politicsuk.com/](https://news.google.com/rss/articles/CBMicEFVX3lxTE90TjNqV1ZCRm54eHFVU3JaY09EUXRna2djdTdBQWljb1loOW1WNGh5NVFOUlllX1hSOU9GcElrQ0pvaktkZDF0OFcyQk80U09yNzNlZC14WjB4Z1Z3WHhNVzNfNFJ1U3lZdVcxQXluTWw?oc=5)
+
+---
+
+### [A PharmD Explains Whether Taking Vitamin D Can Actually Lower Heart Disease Risk - Verywell Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxNdDJtbldfTktBZU9TOTRtRzNHNzFXUDBLZVhUcGlmTmVOelhzRW1SV2gtUXFqenNCLXRBY19DbWVoZUVmakdOZDBaZlFTZHU3XzZpZWdGbEtnb2JiVWExQ25pN083cVZJb2JTRGh2UFg4aWpiSklGeDFvUUZHWXRrNThNN2lyZGF2MTZ2dDZHVmcwbDZRUS1SdTEzdw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Verywell Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxNdDJtbldfTktBZU9TOTRtRzNHNzFXUDBLZVhUcGlmTmVOelhzRW1SV2gtUXFqenNCLXRBY19DbWVoZUVmakdOZDBaZlFTZHU3XzZpZWdGbEtnb2JiVWExQ25pN083cVZJb2JTRGh2UFg4aWpiSklGeDFvUUZHWXRrNThNN2lyZGF2MTZ2dDZHVmcwbDZRUS1SdTEzdw?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ Source: [Aidsmap](https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWV3WjBnU
 <span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
 
 Source: [American Medical Association | AMA](https://news.google.com/rss/articles/CBMivgFBVV95cUxQdWN1V0RWMUZIa3Utd2IwR1NUU0dWU1dWbVQwRWhyN2F0WnhDZHBVUjRybVlsWjZCbldNdEFQUnpmNHFmUXB5MlgwTGFTdzI5VVZHUnEzOF8xaVpXQXl2OXFsMEpVVWQxUWpHV2lwUEdiY2w2Um52X25GcWJQb3pYVXotNkhsT2FKLWYySXdodkFTeFNvTXZGV0xpeUd1UGdzU0NaU054Y3pwMjVvbjZvWDdZaWlDQ2NVekxoMnFB?oc=5)
-
----
-
-### [Cow-Calf Corner Mark Johnson: Bovine Congestive Heart Failure in Feedlot Cattle - Oklahoma Farm Report](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNkQ5VUlWV2xZaXhSZzVoQmpGQmdlSDZ3NTA5ZmR0RmRGWVlBRU1yUS1rX2Z1UGtGVFY5T0J3aW83bmRqOEdpRDBZbWpkN2F0TC1aOHpXeDNiQ2gwT0tzME9QanJlLUpJZjBXbG9fVTlKS1dPdWRFekpsamswLTAyQnM5R0VGNzZPZVRLR0d4cHI3VHlzZTZSZGxES1ZTY055ZFR2V2N1cnc5MEh5SXhOZnZnTEpSSDlXUnJ2a0lDcUpkeFJRWVRzNQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">congestive heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
-
-Source: [Oklahoma Farm Report](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNkQ5VUlWV2xZaXhSZzVoQmpGQmdlSDZ3NTA5ZmR0RmRGWVlBRU1yUS1rX2Z1UGtGVFY5T0J3aW83bmRqOEdpRDBZbWpkN2F0TC1aOHpXeDNiQ2gwT0tzME9QanJlLUpJZjBXbG9fVTlKS1dPdWRFekpsamswLTAyQnM5R0VGNzZPZVRLR0d4cHI3VHlzZTZSZGxES1ZTY055ZFR2V2N1cnc5MEh5SXhOZnZnTEpSSDlXUnJ2a0lDcUpkeFJRWVRzNQ?oc=5)
-
----
-
-### [Vanderbilt Health receives CMS Innovation Center Award to study impact of lifestyle medicine on cardiovascular disease - Vanderbilt Health News](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT0pjclJveHFWQ2lMcUd5OE45VVZFRDdQR292TnFVZVI2bHRKX3FOY093NWgwdmR6bEtVeGQ4S3Nzam5mWkdJYUFrSENybGZHN2hfVVdWcnBFM0o1Y05yUmhDMWhTLTdKTHVyLVJqdExocGJWX29GVFZWMVVpYjFaQVdBRTNsRU1hZ1drYXo3VEZTWWYtc25HQ1ZxejJrSk56YW53SDJFZVcxeWdleHVDSFFvVVBxeFFNZ0c4dzczbmxoVlcteWt2eks5eFZzWHF6cDFkZnNOcWVHYzZZakY1RUFHanlrcTQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cardiovascular disease</span>
-
-<span class="news-basis">Link: “cardiovascular disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
-
-Source: [Vanderbilt Health News](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT0pjclJveHFWQ2lMcUd5OE45VVZFRDdQR292TnFVZVI2bHRKX3FOY093NWgwdmR6bEtVeGQ4S3Nzam5mWkdJYUFrSENybGZHN2hfVVdWcnBFM0o1Y05yUmhDMWhTLTdKTHVyLVJqdExocGJWX29GVFZWMVVpYjFaQVdBRTNsRU1hZ1drYXo3VEZTWWYtc25HQ1ZxejJrSk56YW53SDJFZVcxeWdleHVDSFFvVVBxeFFNZ0c4dzczbmxoVlcteWt2eks5eFZzWHF6cDFkZnNOcWVHYzZZakY1RUFHanlrcTQ?oc=5)
 
 ---
 

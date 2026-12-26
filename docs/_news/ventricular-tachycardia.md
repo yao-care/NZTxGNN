@@ -3,9 +3,9 @@ layout: default
 title: "ventricular tachycardia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ventricular tachycardia. 3 articles, 1 related drugs."
+description: "Health news about ventricular tachycardia. 4 articles, 1 related drugs."
 permalink: /news/ventricular-tachycardia/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # ventricular tachycardia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about ventricular tachycardia?">
-<strong>ventricular tachycardia</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>ventricular tachycardia</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “ventricular tachycardi
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Man with ventricular tachycardia transported by ALS, Charlotte NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNcXZxZExwWVNWd3BNUU9xc2JCaVFkY1hrSVJ6d3JHaVpWTHgxMktfVUtzN1B2emhRMDhDdnF4NGFiTzZkYmRLVkVTVFgwZ1AtYUJXbng5VGEtOHJvNU45WEttUW1ORzB6NHYyWDZfTGFZWkEtYjdHYV9fbmRhX3hGd0JJRkY5NXZUWUk5czE2VEJkRXcteXdFTm1abkhZS0xPbkFNR096QzVzdkhBZ3UtWVpKb1FuMUx5Rmg1NjVBZDNOTkNTOGc?oc=5)
+
+2026-12-25
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNcXZxZExwWVNWd3BNUU9xc2JCaVFkY1hrSVJ6d3JHaVpWTHgxMktfVUtzN1B2emhRMDhDdnF4NGFiTzZkYmRLVkVTVFgwZ1AtYUJXbng5VGEtOHJvNU45WEttUW1ORzB6NHYyWDZfTGFZWkEtYjdHYV9fbmRhX3hGd0JJRkY5NXZUWUk5czE2VEJkRXcteXdFTm1abkhZS0xPbkFNR096QzVzdkhBZ3UtWVpKb1FuMUx5Rmg1NjVBZDNOTkNTOGc?oc=5)
+
+---
 
 ### [77-year-old man with ventricular tachycardia transported, Dearborn MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOanV1RVdoNml3VWs3UmdRS1AxalNGVjcwZG1BUmszSFZZLVBZM2NaOUxKaEYyZXBkbk9kSEdtYlB6ampPWlIxWmY0dmEyYUM4ek5rQS1VOXhTYUtwRlU0TDRfSGdtNXNMZEtMbTdldmlDNVBZNXFSbFhtTVRHc1NKNEppYnAzS200NXNSSnppSm05Q2Z3S0NwMmg3eGdvTWJRWElNRlRoR1o1NTBZUFQ5N1padERfU19pNXVLcGZMWktYbFlkM2Z1aHFn?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Saccharin. 2 predicted indications."
 permalink: /news/saccharin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Saccharin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Saccharin?">
-<strong>Saccharin</strong> currently has <strong>3 news articles</strong>, with 2 predicted indications.
+<strong>Saccharin</strong> currently has <strong>4 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Saccharin with the latest he
 <p><a href="{{ '/drugs/saccharin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Man with ventricular tachycardia transported by ALS, Charlotte NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNcXZxZExwWVNWd3BNUU9xc2JCaVFkY1hrSVJ6d3JHaVpWTHgxMktfVUtzN1B2emhRMDhDdnF4NGFiTzZkYmRLVkVTVFgwZ1AtYUJXbng5VGEtOHJvNU45WEttUW1ORzB6NHYyWDZfTGFZWkEtYjdHYV9fbmRhX3hGd0JJRkY5NXZUWUk5czE2VEJkRXcteXdFTm1abkhZS0xPbkFNR096QzVzdkhBZ3UtWVpKb1FuMUx5Rmg1NjVBZDNOTkNTOGc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ventricular tachycardia</span>
+
+<span class="news-basis">Link: “ventricular tachycardia” → predicted indication “ventricular tachycardia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNcXZxZExwWVNWd3BNUU9xc2JCaVFkY1hrSVJ6d3JHaVpWTHgxMktfVUtzN1B2emhRMDhDdnF4NGFiTzZkYmRLVkVTVFgwZ1AtYUJXbng5VGEtOHJvNU45WEttUW1ORzB6NHYyWDZfTGFZWkEtYjdHYV9fbmRhX3hGd0JJRkY5NXZUWUk5czE2VEJkRXcteXdFTm1abkhZS0xPbkFNR096QzVzdkhBZ3UtWVpKb1FuMUx5Rmg1NjVBZDNOTkNTOGc?oc=5)
+
+---
 
 ### [77-year-old man with ventricular tachycardia transported, Dearborn MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOanV1RVdoNml3VWs3UmdRS1AxalNGVjcwZG1BUmszSFZZLVBZM2NaOUxKaEYyZXBkbk9kSEdtYlB6ampPWlIxWmY0dmEyYUM4ek5rQS1VOXhTYUtwRlU0TDRfSGdtNXNMZEtMbTdldmlDNVBZNXFSbFhtTVRHc1NKNEppYnAzS200NXNSSnppSm05Q2Z3S0NwMmg3eGdvTWJRWElNRlRoR1o1NTBZUFQ5N1padERfU19pNXVLcGZMWktYbFlkM2Z1aHFn?oc=5)
 

@@ -439,7 +439,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -509,7 +509,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -785,16 +785,16 @@
     {
       "url": "/news/calcitriol/",
       "title": "Calcitriol News",
+      "count": 3
+    },
+    {
+      "url": "/news/obsolete-vitamin-d-deficiency/",
+      "title": "vitamin D deficiency (obsolete vitamin d deficiency) News",
       "count": 2
     },
     {
       "url": "/news/renal-tubular-acidosis/",
       "title": "renal tubular acidosis News",
-      "count": 1
-    },
-    {
-      "url": "/news/obsolete-vitamin-d-deficiency/",
-      "title": "vitamin D deficiency (obsolete vitamin d deficiency) News",
       "count": 1
     }
   ],
@@ -1266,7 +1266,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -1334,7 +1334,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -1501,7 +1501,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -1574,7 +1574,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -1810,7 +1810,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -2129,13 +2129,13 @@
       "count": 50
     },
     {
-      "url": "/news/alopecia/",
-      "title": "baldness (alopecia) News",
+      "url": "/news/migraine-disorder/",
+      "title": "migraine (migraine disorder) News",
       "count": 50
     },
     {
-      "url": "/news/migraine-disorder/",
-      "title": "migraine (migraine disorder) News",
+      "url": "/news/alopecia/",
+      "title": "baldness (alopecia) News",
       "count": 50
     },
     {
@@ -2327,7 +2327,7 @@
     {
       "url": "/news/iron/",
       "title": "Iron News",
-      "count": 35
+      "count": 37
     },
     {
       "url": "/news/vitamin-deficiency-disorder/",
@@ -2532,7 +2532,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -2549,7 +2549,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -2622,7 +2622,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     }
   ],
@@ -2677,7 +2677,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -2750,7 +2750,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -3237,7 +3237,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -3303,12 +3303,12 @@
     {
       "url": "/news/papaverine/",
       "title": "Papaverine News",
-      "count": 23
+      "count": 26
     },
     {
       "url": "/news/venous-thromboembolism/",
       "title": "pulmonary embolism (venous thromboembolism) News",
-      "count": 23
+      "count": 26
     }
   ],
   "/drugs/paromomycin/": [
@@ -3348,7 +3348,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -3723,7 +3723,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -3908,7 +3908,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -4121,12 +4121,12 @@
     {
       "url": "/news/saccharin/",
       "title": "Saccharin News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/ventricular-tachycardia/",
       "title": "ventricular tachycardia News",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/sacubitril/": [
@@ -4348,7 +4348,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -4613,7 +4613,7 @@
     {
       "url": "/news/vascular-disease/",
       "title": "vascular disease News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/open-angle-glaucoma/",
@@ -4739,12 +4739,12 @@
     {
       "url": "/news/vancomycin/",
       "title": "Vancomycin News",
-      "count": 17
+      "count": 20
     },
     {
       "url": "/news/typhoid-fever/",
-      "title": "typhoid (typhoid fever) News",
-      "count": 8
+      "title": "enteric fever (typhoid fever) News",
+      "count": 11
     },
     {
       "url": "/news/salmonellosis/",
@@ -4845,7 +4845,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
