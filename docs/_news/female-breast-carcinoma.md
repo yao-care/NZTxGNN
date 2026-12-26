@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about breast cancer (female breast carcinoma). 50 articles, 4 related drugs."
 permalink: /news/female-breast-carcinoma/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # breast cancer (female breast carcinoma) News
@@ -35,6 +35,70 @@ This page brings together the latest health news about “breast cancer” and l
 
 ## Related News (50)
 
+### [Host immune signatures offer new avenues for early breast cancer detection](https://news.google.com/rss/articles/CBMivwFBVV95cUxPWGt6YTN1TmhGdGF3YTZZZHJRT3NRZ0t2WFZ1dElXYnNDdlVMUnJuNnBfUU9QN3U4bThPVEpVb2RkSWw1bmZJRDY3elVhaEdDZVBfSWR0cGhHc1NwMXhCRXZMZldzYXduQWoxUWxmdGdjN0tLUzBiVWpLR09iT0dDNzI2azlySnB2S3N5MzhRVlRWSE9sa3hJZ29DVjNraHdfSzRpdUdEalJ2ZEh3ZmQ5RVR5YmttcmJQYkNFemlOSQ?oc=5)
+
+2026-12-26
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxPWGt6YTN1TmhGdGF3YTZZZHJRT3NRZ0t2WFZ1dElXYnNDdlVMUnJuNnBfUU9QN3U4bThPVEpVb2RkSWw1bmZJRDY3elVhaEdDZVBfSWR0cGhHc1NwMXhCRXZMZldzYXduQWoxUWxmdGdjN0tLUzBiVWpLR09iT0dDNzI2azlySnB2S3N5MzhRVlRWSE9sa3hJZ29DVjNraHdfSzRpdUdEalJ2ZEh3ZmQ5RVR5YmttcmJQYkNFemlOSQ?oc=5)
+
+---
+
+### [Breast Cancer Pill Palbociclib Slowed Spread of Triple-Negative Tumors in Mice, Pointing to a Possible Weak Spot - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxObUZsc1czZHVSTnlhbml1a1lqVVcyeWdLSVpUUDRfNVJ0V2k3dEFxcEgyTmFwM0lRRXowQldpZm1haElMYm15cmd5NzJQN2Rqc0EyNWV5d2dNSFlmcmhWeS1UOE81bzRteTdoT3B0TFRwOXpSdG93a1RtbUEzUl9GcHdqZzN0aGhyRklxaWJjWmtnQQ?oc=5)
+
+2026-12-26
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxObUZsc1czZHVSTnlhbml1a1lqVVcyeWdLSVpUUDRfNVJ0V2k3dEFxcEgyTmFwM0lRRXowQldpZm1haElMYm15cmd5NzJQN2Rqc0EyNWV5d2dNSFlmcmhWeS1UOE81bzRteTdoT3B0TFRwOXpSdG93a1RtbUEzUl9GcHdqZzN0aGhyRklxaWJjWmtnQQ?oc=5)
+
+---
+
+### [Laura Esserman։ Exploring Breast Cancer Risk Reduction Through the Lens of Women's Health at SABCS](https://news.google.com/rss/articles/CBMickFVX3lxTE5oUUFwcjNTeWhkZldsRTVkZXJUbWxENDN2VnROZkVmQXFLbUc3WmVKNUtzSGZJeGdndXkxcHpTdTVUeTcydkNEMHVybkMxRW11V201NXRqbWhCdnl5UllBY3Fkb3gwa2RSTk50NnQwVEF3UQ?oc=5)
+
+2026-12-25
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMickFVX3lxTE5oUUFwcjNTeWhkZldsRTVkZXJUbWxENDN2VnROZkVmQXFLbUc3WmVKNUtzSGZJeGdndXkxcHpTdTVUeTcydkNEMHVybkMxRW11V201NXRqbWhCdnl5UllBY3Fkb3gwa2RSTk50NnQwVEF3UQ?oc=5)
+
+---
+
+### [Can Breast Cancer Care Keep Pace With 3 Million New Cases a Year?](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EVl9zTzBmelFpUWNEQlJyUzN3Y05DNXhBNVdXUzdhZmdYdGZ4NU5JUDhfMEszWTYtZ0JONU9CWHB4bDVyQ0tiS0VMVGNmYW9hWm5VUzBNNW1RakQ2VW4tNTlEb3dWdm8?oc=5)
+
+2026-12-25
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EVl9zTzBmelFpUWNEQlJyUzN3Y05DNXhBNVdXUzdhZmdYdGZ4NU5JUDhfMEszWTYtZ0JONU9CWHB4bDVyQ0tiS0VMVGNmYW9hWm5VUzBNNW1RakQ2VW4tNTlEb3dWdm8?oc=5)
+
+---
+
+### [Recapping Breast Cancer at ESMO 2026: Standout Data From Phase 1 to Phase 3](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTnpuTm92Wm5Jak5kRGs0OUd0bU1RM0dnUV9VYWJ4b1JkREI1WGVKc2ZEVEE5TUdWX1RJdXZpM0tGN0pSVkVacXZiZFktTjlyZHJTRzRyTHk1eHNHWHVXZHlDYjNkS0FjVzM2UzU2d1BhNlhMcGFveURMdzBhUGxxcTFIMzdNanNLUVphc04yaVJYT2pxaVVIenY1WXJ3OE5ibW9fRDJ5TGlPVDREZnc?oc=5)
+
+2026-12-25
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTnpuTm92Wm5Jak5kRGs0OUd0bU1RM0dnUV9VYWJ4b1JkREI1WGVKc2ZEVEE5TUdWX1RJdXZpM0tGN0pSVkVacXZiZFktTjlyZHJTRzRyTHk1eHNHWHVXZHlDYjNkS0FjVzM2UzU2d1BhNlhMcGFveURMdzBhUGxxcTFIMzdNanNLUVphc04yaVJYT2pxaVVIenY1WXJ3OE5ibW9fRDJ5TGlPVDREZnc?oc=5)
+
+---
+
+### [Kefah Mokbel: ADC Sequencing in Metastatic Breast Cancer and the Challenge of Resistance](https://news.google.com/rss/articles/CBMicEFVX3lxTFBSX1hueUpnU0JyeWNPa1ZZVkRtWUVFTHBxemJCSHRrb3BaUXRBc1Q4Mmc4VkZUSUhpU1FlZS1oUk02cmdScFJFTEVfLVlMTUFuWDhjSF9LRnJNTkFKRDFlWlJZeGpqcW9ycVhUTFVMazc?oc=5)
+
+2026-12-24
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTFBSX1hueUpnU0JyeWNPa1ZZVkRtWUVFTHBxemJCSHRrb3BaUXRBc1Q4Mmc4VkZUSUhpU1FlZS1oUk02cmdScFJFTEVfLVlMTUFuWDhjSF9LRnJNTkFKRDFlWlJZeGpqcW9ycVhUTFVMazc?oc=5)
+
+---
+
+### [Kunal Sharma Presents India's Perspective on Breast Cancer Diagnostics at the 9th Annual ABP Meeting](https://news.google.com/rss/articles/CBMibEFVX3lxTFB0ai1yOWVOZG8xa2pQWV9rYkQzNHFWSjdxYVkxU3Z0WEpJdGJYVnZkYThzcFNHbGF1cDlmVndlT1Y0UG10V0lrb1lIazRCODJmR2JKT3J0cUk5Tm9UamtXMURXRTF2bG5rWkgybw?oc=5)
+
+2026-12-24
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibEFVX3lxTFB0ai1yOWVOZG8xa2pQWV9rYkQzNHFWSjdxYVkxU3Z0WEpJdGJYVnZkYThzcFNHbGF1cDlmVndlT1Y0UG10V0lrb1lIazRCODJmR2JKT3J0cUk5Tm9UamtXMURXRTF2bG5rWkgybw?oc=5)
+
+---
+
+### [Fertility Talks Belong in the First Visit, Even in Aggressive Breast Cancer](https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ1NIMGhKcU8xY2Nma2JRaWU0WkVfYXRISkc5blp1NGpCZFZWdW1vMUE4Y1hLVFRDdHdDUmdHTDlzZG5RTjdiQl8xa3pkQVFYYU55eXNrVlF3OG1obGx4MGlpYklPTWQ5SXZQMW50dUZZRzQ5MmhyZHk0bC1aOXZHVEdvdXBFVDlfQmVValBQSklPV09id2NCWUIycXctbDFDSmZIRmZTX2hDN3ZueXc?oc=5)
+
+2026-12-24
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ1NIMGhKcU8xY2Nma2JRaWU0WkVfYXRISkc5blp1NGpCZFZWdW1vMUE4Y1hLVFRDdHdDUmdHTDlzZG5RTjdiQl8xa3pkQVFYYU55eXNrVlF3OG1obGx4MGlpYklPTWQ5SXZQMW50dUZZRzQ5MmhyZHk0bC1aOXZHVEdvdXBFVDlfQmVValBQSklPV09id2NCWUIycXctbDFDSmZIRmZTX2hDN3ZueXc?oc=5)
+
+---
+
 ### [Breast cancer: bras adapted after a mastectomy to be reimbursable from January 2027](https://news.google.com/rss/articles/CBMiogFBVV95cUxPVUhVR3ZaY0lPelZYQW5sckYzS05oZGxDdkFUZmpUZkUyLVlZMGRuRmIzbW9EMlBVSjN6Unc4azlGbkhSVTBkRHhNQWViS205ZWdNWmg1ZkhIbnNoZmhXSGFqUEF2aHJSMTk4TVJ6UDlvYktTZHktbmM3UVdnU3VqYXRuRTFLbWk0bENpZThHYTZ0elgxTWJSZFlTYzdycDZndlE?oc=5)
 
 2026-12-24
@@ -48,6 +112,22 @@ Source: [Entrevue.fr](https://news.google.com/rss/articles/CBMiogFBVV95cUxPVUhVR
 2026-12-24
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPOTNHcXdnTWdtOVcyZ0U3NHBzd3ZXV3JsVVQwLWw2M21pZ3c2c3MxRXFLRENrazducmxSTDNmSTFRMUZsLWM4a1lVbDRIMUgzUi1uc084cm9iX2tUa1h3YjA0SnRtRXZJMHdTSnBkb0xnMlYzNTJXSDBJWWJvRkFwalhfd3VNQ1JkMGlhOFFEcFBYYzExUGFDRzk4OXJoVmdw?oc=5)
+
+---
+
+### [Case Report Classifies Cerebellar Syndrome as Probable Breast Cancer-Related PNS](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdkM4clNrMFJYYjhHVUZrVW5jdGE0ZE5HYjRXS0tvUmFteDNBXzBUb1hhOVhYMjZSaU5lbmN0RTdXX2J2V0U2WW9kamF3SjJjLUl1dEExX2pqOGxWT2F3R2JYbFJCZlQ5NmNJWjZSTGdndEQ4RHlpTzk1ZElKV3l5MEJmdkppMS1kLWtLM3lIYWZ6MWVubkFMWkdscHE0dFgycExpd0psREc?oc=5)
+
+2026-12-24
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdkM4clNrMFJYYjhHVUZrVW5jdGE0ZE5HYjRXS0tvUmFteDNBXzBUb1hhOVhYMjZSaU5lbmN0RTdXX2J2V0U2WW9kamF3SjJjLUl1dEExX2pqOGxWT2F3R2JYbFJCZlQ5NmNJWjZSTGdndEQ4RHlpTzk1ZElKV3l5MEJmdkppMS1kLWtLM3lIYWZ6MWVubkFMWkdscHE0dFgycExpd0psREc?oc=5)
+
+---
+
+### [Kefah Mokbel: How Much Cardiac Risk Can We Attribute to Modern Breast Cancer Radiotherapy?](https://news.google.com/rss/articles/CBMicEFVX3lxTE42c1N4bG9WaGNzRkVQUGJMaTgzakI3SjhKZWI0TXpCVXppVjFhanQ3X3dMclNKV1E3UUg1UXAyUk95V3ZWRlFjVnBOcG1EaVpHeGtIT09zakRaMGpMazRZZUhrTy1ybmF3SjQtWC10Qlg?oc=5)
+
+2026-12-23
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTE42c1N4bG9WaGNzRkVQUGJMaTgzakI3SjhKZWI0TXpCVXppVjFhanQ3X3dMclNKV1E3UUg1UXAyUk95V3ZWRlFjVnBOcG1EaVpHeGtIT09zakRaMGpMazRZZUhrTy1ybmF3SjQtWC10Qlg?oc=5)
 
 ---
 
@@ -352,86 +432,6 @@ Source: [Cancer Health](https://news.google.com/rss/articles/CBMilwFBVV95cUxPb2J
 2026-12-13
 
 Source: [The Guardian](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQmwzMkk1U3NsSEc2MVVua0IwTFJfb25yTE5JYzJ1djdiOHJYWWxHSE1oeFh3LU04bmRWOHVxdVB2WGJmOEFpOUpiM2w0Y3E1S1JDeGxNOWsyOHpqLV9mQWlTby1sUjBWTzJXc0FOcldMNUhiWmFaQXpNa1RhVmJTVFExNEo0cF9DTVMyZWdwZHJwc3h6RWdLUGFXWkJqYkh0ZW02bXY2eWFNaW5vOWV0OEFWQnR3UnNIS0E2aE11YUVSRWFSakZyTXVmM25WSlJKZEI0Vm5wWmk?oc=5)
-
----
-
-### [Sophia's Story: Grief and Wonder: My Life With MBC - Breast Cancer.org](https://news.google.com/rss/articles/CBMib0FVX3lxTE5tUTNnRUpuUUJZWWlud0pTNEdtcHRxVDEyYXRScXRJaUZqSEhGdXFpWjMzV0RLVzVxalppd3JzYk8wVlBnYnd3X0dOMHlKY0hnTXZRZVJxYU1mdnlIRmtTOTlUT1ZIUGFJbXBHc280Zw?oc=5)
-
-2026-12-13
-
-Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMib0FVX3lxTE5tUTNnRUpuUUJZWWlud0pTNEdtcHRxVDEyYXRScXRJaUZqSEhGdXFpWjMzV0RLVzVxalppd3JzYk8wVlBnYnd3X0dOMHlKY0hnTXZRZVJxYU1mdnlIRmtTOTlUT1ZIUGFJbXBHc280Zw?oc=5)
-
----
-
-### [Comparative analysis of female breast cancer burden in China along the global sociodemographic gradient: risk attribution, decomposition, and age-period-cohort evidence from GBD 2021](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSFhtenBuWWYxU3NmOXhtXzVqcHdCT1JRQmthY1gwUm5EaXRMbWVjYlJrcTdfSmFuY2ZNVjZ6MlNBaVJEem50Y1VYRXFmTkFsRm9Fd0pwRUtHdHl5Z3loblZrNDFQTVYyQWVSOWU0aHJZOVExYkpMcV9RdEJyQ3FIQktoMElPOERSWTlUTUpJaVJJcW5jZ1ZRX3lGOW9CaWxJckVUc20yMTA2eE5pU1JSdEFLT2o?oc=5)
-
-2026-12-12
-
-Source: [www.elsevier.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSFhtenBuWWYxU3NmOXhtXzVqcHdCT1JRQmthY1gwUm5EaXRMbWVjYlJrcTdfSmFuY2ZNVjZ6MlNBaVJEem50Y1VYRXFmTkFsRm9Fd0pwRUtHdHl5Z3loblZrNDFQTVYyQWVSOWU0aHJZOVExYkpMcV9RdEJyQ3FIQktoMElPOERSWTlUTUpJaVJJcW5jZ1ZRX3lGOW9CaWxJckVUc20yMTA2eE5pU1JSdEFLT2o?oc=5)
-
----
-
-### [Olubukola Ayodele: Are We Ready to Rethink Breast Cancer Treatment Strategies?](https://news.google.com/rss/articles/CBMidkFVX3lxTE5vVGlQVUQ1OTBhMDZyLWZvaDVveUJwNDROQjhXNGZISzAtdWZMYjQwajhYTjZKTEFsc1NDTS1VU0NtOVU0Y1E1bjNBcXAtUnh0c2t0VlRXZWYzMGZha3d0SEJFTnQ0X0dwQTl2Y2c0UGhrc3lwNlE?oc=5)
-
-2026-12-12
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMidkFVX3lxTE5vVGlQVUQ1OTBhMDZyLWZvaDVveUJwNDROQjhXNGZISzAtdWZMYjQwajhYTjZKTEFsc1NDTS1VU0NtOVU0Y1E1bjNBcXAtUnh0c2t0VlRXZWYzMGZha3d0SEJFTnQ0X0dwQTl2Y2c0UGhrc3lwNlE?oc=5)
-
----
-
-### [Isabella Drumond: Body Weight May Influence T-DXd Tolerability in Breast Cancer](https://news.google.com/rss/articles/CBMidkFVX3lxTFBfOXBuaDd0eVFibVZXMXNTa3lGcTJ5cFlQeENqdFBCakxXdHB6MFlPcC1qUENqaUNVS2lpNWpDVFhVb25tVnJXRXlGYkFkN2VjX1VidmRZUHJoNV9sekJORkhydnBUX0Z2c0tzVi1UQkd1MEVZY0E?oc=5)
-
-2026-12-12
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMidkFVX3lxTFBfOXBuaDd0eVFibVZXMXNTa3lGcTJ5cFlQeENqdFBCakxXdHB6MFlPcC1qUENqaUNVS2lpNWpDVFhVb25tVnJXRXlGYkFkN2VjX1VidmRZUHJoNV9sekJORkhydnBUX0Z2c0tzVi1UQkd1MEVZY0E?oc=5)
-
----
-
-### [APBCS 2027: Celebrating 15 Years of Advancing Breast Cancer Care Across Asia-Pacific](https://news.google.com/rss/articles/CBMiV0FVX3lxTE90WlpYNHFJclYya3ZheU5paGI4eXExMnQ0dU9IaU95OVhQX2pxWDR2RVJHN0I1NlFTUFhLVjFkSUt4SnBPQ294RmVvekJzNXdTYTNRT1Z5aw?oc=5)
-
-2026-12-12
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiV0FVX3lxTE90WlpYNHFJclYya3ZheU5paGI4eXExMnQ0dU9IaU95OVhQX2pxWDR2RVJHN0I1NlFTUFhLVjFkSUt4SnBPQ294RmVvekJzNXdTYTNRT1Z5aw?oc=5)
-
----
-
-### [Sustained GLP-1 Use, Weight Loss Tied to Lower Breast Cancer Incidence](https://news.google.com/rss/articles/CBMipwFBVV95cUxQWjVPZmo4WjkweXV4dDN4c0d0M2RhaDQxNHhaWU44dkdtd1lFTkJzSE9KTmlnSXA0S1ZnTnJSSXp6RS1CNXFBNEhOdmVqMnlTU2RaYkI3UkNYMVZGSDRKMnlhYzF6MXZEa1RTYTBYeWw5c2VKZ3BwZE1tdllFcjFEY05CVVdmWkdvdkdBUUJ2UXVpTWRCdEFuTDlxcTdDckhDR0dMb3dOZw?oc=5)
-
-2026-12-12
-
-Source: [CancerNetwork](https://news.google.com/rss/articles/CBMipwFBVV95cUxQWjVPZmo4WjkweXV4dDN4c0d0M2RhaDQxNHhaWU44dkdtd1lFTkJzSE9KTmlnSXA0S1ZnTnJSSXp6RS1CNXFBNEhOdmVqMnlTU2RaYkI3UkNYMVZGSDRKMnlhYzF6MXZEa1RTYTBYeWw5c2VKZ3BwZE1tdllFcjFEY05CVVdmWkdvdkdBUUJ2UXVpTWRCdEFuTDlxcTdDckhDR0dMb3dOZw?oc=5)
-
----
-
-### [Olubukola Ayodele: Does Metastatic Breast Cancer Always Require Lifelong Treatment?](https://news.google.com/rss/articles/CBMidkFVX3lxTE01aW1URjdfdEtUOTFfb1h2alZNYThpeHBPZ1dnTnBzdkkyVWJuekV3WnZ6a1c5b1Q3WjVaMWgwRUw5c3dYMkNjVEk2SU95S3d6U1Z1VFktTEpYdEpqSEVOcFpMdEpMdmNFNlBzWVA1WF90eVlnNUE?oc=5)
-
-2026-12-12
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMidkFVX3lxTE01aW1URjdfdEtUOTFfb1h2alZNYThpeHBPZ1dnTnBzdkkyVWJuekV3WnZ6a1c5b1Q3WjVaMWgwRUw5c3dYMkNjVEk2SU95S3d6U1Z1VFktTEpYdEpqSEVOcFpMdEpMdmNFNlBzWVA1WF90eVlnNUE?oc=5)
-
----
-
-### [She stopped treatment for Stage 4 breast cancer. She’s still okay. - The Boston Globe](https://news.google.com/rss/articles/CBMikgFBVV95cUxNaEpWdzQtRFQ5VGJDQ2Z3UDFDN3pLZXd1NHhKNm1hbzd1WWpsYTFjMkRTWVBmS0JYdUsxTDVYb24wZkJXY3BlRWQtMm1peWN5eDRNUGkyR0c3eUxTRkdCVHRoNnF1dkpGY1dULVBTeE14T2lESUxsdFhYV3VWQkZsMkVYU2VSNGs2YXdnQWJoT18tdw?oc=5)
-
-2026-12-12
-
-Source: [The Boston Globe](https://news.google.com/rss/articles/CBMikgFBVV95cUxNaEpWdzQtRFQ5VGJDQ2Z3UDFDN3pLZXd1NHhKNm1hbzd1WWpsYTFjMkRTWVBmS0JYdUsxTDVYb24wZkJXY3BlRWQtMm1peWN5eDRNUGkyR0c3eUxTRkdCVHRoNnF1dkpGY1dULVBTeE14T2lESUxsdFhYV3VWQkZsMkVYU2VSNGs2YXdnQWJoT18tdw?oc=5)
-
----
-
-### [Dr Bachelot on AI-Based Risk Stratification in High-Risk, Node-Positive, HR+/HER2– Breast Cancer](https://news.google.com/rss/articles/CBMivgFBVV95cUxQbnk0STVMYW83UkluRC1hbDNmbzJCbjRvNU83Nzh3a3U1d0ozMm1ZTkVRLS16Uk9rYjJ0TnBKZDl2OHhzc29yM2VJTVJEMlRTSEd3UVJKV0dhYWcxOGFIeDhVUlAtTTJFZzhNUUtXb2JmU2xOYTBXZERXTkRzR08tNDM2U2ZyaUVlZF9lQ1Yya1R6UTFMTXJYVkFDRlRHcjNOMVpub1Fld3QwcHp1SXllWS1RU0M3aHFpU2xiT3hB?oc=5)
-
-2026-12-12
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMivgFBVV95cUxQbnk0STVMYW83UkluRC1hbDNmbzJCbjRvNU83Nzh3a3U1d0ozMm1ZTkVRLS16Uk9rYjJ0TnBKZDl2OHhzc29yM2VJTVJEMlRTSEd3UVJKV0dhYWcxOGFIeDhVUlAtTTJFZzhNUUtXb2JmU2xOYTBXZERXTkRzR08tNDM2U2ZyaUVlZF9lQ1Yya1R6UTFMTXJYVkFDRlRHcjNOMVpub1Fld3QwcHp1SXllWS1RU0M3aHFpU2xiT3hB?oc=5)
-
----
-
-### [Selected breast cancer patients may safely discontinue long-term HER2-targeted treatment](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOT0U5RmJOTWhnTE5XSXcwV1l2YTRza1pMSFhMbzZ0S3R3UFNYTWpOV2EwWjFNT1MzZ0V3VDMxNUQzZ19FbDFueHdUcU84X05mazNaNkNNT1RPc1JNYUhObFZZaktHV2gzaEtQX0FDb0NnRTJiQl9vVTBEZVZoT3gteVdyZ1AzSUwtSTZld1U1N0hLSmN4MUlEdVJqSk5sX2NWLXQ0Y2lpNTFTQ3lFU01RR1pJNi1fTExsZWFLT0JhZG1ySEVheVRCb1IydmNidzh1aFE?oc=5)
-
-2026-12-12
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOT0U5RmJOTWhnTE5XSXcwV1l2YTRza1pMSFhMbzZ0S3R3UFNYTWpOV2EwWjFNT1MzZ0V3VDMxNUQzZ19FbDFueHdUcU84X05mazNaNkNNT1RPc1JNYUhObFZZaktHV2gzaEtQX0FDb0NnRTJiQl9vVTBEZVZoT3gteVdyZ1AzSUwtSTZld1U1N0hLSmN4MUlEdVJqSk5sX2NWLXQ0Y2lpNTFTQ3lFU01RR1pJNi1fTExsZWFLT0JhZG1ySEVheVRCb1IydmNidzh1aFE?oc=5)
 
 ---
 

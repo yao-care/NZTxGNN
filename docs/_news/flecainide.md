@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flecainide. 9 predicted indications."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Flecainide News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 
 ## Related News (50)
 
+### [Acute Ischaemic Stroke During Hospitalisation for Recurrent Takotsubo Cardiomyopathy: A Case Report](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMTVuZjVOSWZqYkIyN3k0UjFZdEttZkxkRlkwRkFUemRZaTVxSjNWNXVKYWlNdmpuM1p4cmI4OVloM3FCMlN4cWpreUZxMDBtUE1ETWtDang5YWpjWm53Sjl4VzR0UWRWS05VWmdVaTBaMndSWXBxYTNJUy1BV0VqUWdENWpWQ1FNN09PSGZ0djI1WnZsTE9VdXh5Ui02eGxqVWYyX0xZUEEyZTg1cnNKeHYtMmZNVjRPTXVRbDc1N1dERG1RLUZzU21WOFpEMG5RbUpB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMTVuZjVOSWZqYkIyN3k0UjFZdEttZkxkRlkwRkFUemRZaTVxSjNWNXVKYWlNdmpuM1p4cmI4OVloM3FCMlN4cWpreUZxMDBtUE1ETWtDang5YWpjWm53Sjl4VzR0UWRWS05VWmdVaTBaMndSWXBxYTNJUy1BV0VqUWdENWpWQ1FNN09PSGZ0djI1WnZsTE9VdXh5Ui02eGxqVWYyX0xZUEEyZTg1cnNKeHYtMmZNVjRPTXVRbDc1N1dERG1RLUZzU21WOFpEMG5RbUpB?oc=5)
+
+---
+
 ### [This Traditional Herb Pair May Help Protect the Brain After a Stroke - Dr. Axe](https://news.google.com/rss/articles/CBMirgFBVV95cUxNRWFITTQxaW1Ed3Q5MTQ5NjVOLXVGWTZOTGZDWVNRcGdGQzJqUDhqNWh0YTNBNS1rNXdrUFA1QUFvOTNEd1ZFUmZ2X3I4Z0R5UHdaX05Qc0RpeGlnZFd4Ni0zSEVrOVhMYks4Z1Rmc2lzdXJ4MVRhSHBLakI2bXM5aXpNUUVES1F3RWhJZUpGd2RqTV93UGFUZW1CYWlsUTJQUXROY1dyTGs0eDVTY2c?oc=5)
 
 2026-12-24 <span class="news-indication-tag">stroke</span>
@@ -50,6 +60,16 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Dr. Axe](https://news.google.com/rss/articles/CBMirgFBVV95cUxNRWFITTQxaW1Ed3Q5MTQ5NjVOLXVGWTZOTGZDWVNRcGdGQzJqUDhqNWh0YTNBNS1rNXdrUFA1QUFvOTNEd1ZFUmZ2X3I4Z0R5UHdaX05Qc0RpeGlnZFd4Ni0zSEVrOVhMYks4Z1Rmc2lzdXJ4MVRhSHBLakI2bXM5aXpNUUVES1F3RWhJZUpGd2RqTV93UGFUZW1CYWlsUTJQUXROY1dyTGs0eDVTY2c?oc=5)
+
+---
+
+### [Humanized TRPM4 Antibody Reduced Stroke Injury in Rats](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTF9pemxRdXBvdGtrSlJmV2YzYXBkYTFRRHowRDlXcGxWeFl4TEZEZWVHUlFzWDJFVEdKXzdhSXgyNkRDakR5MWZUOEd2eGhRV3ZlMlBWX3RwR0xJTF9kQklRNV9HTjM5RUthZ1hvREdyb2RUX0xHaUdiRTV0WUgxQ09fQjZTUQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTF9pemxRdXBvdGtrSlJmV2YzYXBkYTFRRHowRDlXcGxWeFl4TEZEZWVHUlFzWDJFVEdKXzdhSXgyNkRDakR5MWZUOEd2eGhRV3ZlMlBWX3RwR0xJTF9kQklRNV9HTjM5RUthZ1hvREdyb2RUX0xHaUdiRTV0WUgxQ09fQjZTUQ?oc=5)
 
 ---
 
@@ -113,6 +133,16 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxNTVdZZWZG
 
 ---
 
+### [Protocol Sets Out Rodent Review of Acupuncture for Post-Stroke Depression](https://news.google.com/rss/articles/CBMinwFBVV95cUxPWVBVWGhfdWhyOUZMeWRueHJRTVFGdmhPb2l2MUY3cG5rREpIbzZlS2xUenBqT3U1YWtWLW1BZ2FWZUV5SC1LVUEwQ2ZXWlVwUjZidWIzQ1pxUWFUVVFvWFdwTTYzS1NJUFFwNHc3T2hPQWgwb2RVbGhUdDBPUVpqQzBGZEVhX01RYzI3Qm9MSHo2VGd6b0EzVjdXTjZhaTg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPWVBVWGhfdWhyOUZMeWRueHJRTVFGdmhPb2l2MUY3cG5rREpIbzZlS2xUenBqT3U1YWtWLW1BZ2FWZUV5SC1LVUEwQ2ZXWlVwUjZidWIzQ1pxUWFUVVFvWFdwTTYzS1NJUFFwNHc3T2hPQWgwb2RVbGhUdDBPUVpqQzBGZEVhX01RYzI3Qm9MSHo2VGd6b0EzVjdXTjZhaTg?oc=5)
+
+---
+
 ### [Ribo Submits Phase 2 CTA for RBD1119 in Secondary Stroke Prevention - The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMisAFBVV95cUxNdEY5Yy1HZ0tfNnViN0cydlU1RHVNSDlMd3FuLWxKMDFjM0dvTDdhTEtPUjVkb3ZuRDhiMU0xX2ZZWlJ0dU9FSDVaVW5WWFEtam9ybGFGZThIc0ZmaTdTTkJfZlNiRXBCeHBNU3N3ODlMSTVSTWpwSFhjWWQxT0Q5Q1FsMWVWMnp0SGdnVUx5MnBsRFVXTUNpNnBBV2luakZVcE80WjRhQnFINmhobXZLQw?oc=5)
 
 2026-12-23 <span class="news-indication-tag">stroke</span>
@@ -160,6 +190,16 @@ Source: [WCYB](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY25hbVpfUVBt
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [WKRC](https://news.google.com/rss/articles/CBMihAJBVV95cUxOdV9oMU1HUWwtVThrejFrUWo5NEVHTVJnQlA3bDRTeGNLdUp4Y2JBMUdVUjlId196SmtLX3pvRDJJUHBqdEs1dEpLZjNGVGJjOVZlRjdvQ1lYUXVBWllPNXRLTXJISXpxWllIdVlaSTllTUhtUUFPVnItR3ZlV2hoc19ZODBLdHFIR3FwajUycVZPaEFSdkNSelVTMlFKOE9kSnA3X0JXQ2pwSF84NUdGTFRfT1dWdW11VXhOdHFoOEJmQVlNM0xtUFlpM2huOXFiazhNajQ3YXpEUk42NnJMaFJLQ3cwdTRCT3JBRUZxbHpxSzBsVEZyMmVJVjZQS1lLdjJMaw?oc=5)
+
+---
+
+### [Combining exercise with RNA therapy boosts stroke recovery in rats](https://news.google.com/rss/articles/CBMitAFBVV95cUxOaXNKZUVsdE5JY1FlVTBhdXZIT01TbWRIVEJ2YW5VdEZvQVY5MFltdkplVEJpcllGZnE4WDhfbFFEZGpFak1ZdHhFckJqdGtmUzdEZ19BVDZMVmVpbW0tM1E3NV9fOHBTUWEzX2VpaE5PM19SejlRTVcyWTdUV1hUV0J6SG1yUmVGYVVrcVhnME9vTy11VDR1RUo5SDdjdTdWZlhWNUswQkRkdmNzaldaUDAzM3g?oc=5)
+
+2026-12-22 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMitAFBVV95cUxOaXNKZUVsdE5JY1FlVTBhdXZIT01TbWRIVEJ2YW5VdEZvQVY5MFltdkplVEJpcllGZnE4WDhfbFFEZGpFak1ZdHhFckJqdGtmUzdEZ19BVDZMVmVpbW0tM1E3NV9fOHBTUWEzX2VpaE5PM19SejlRTVcyWTdUV1hUV0J6SG1yUmVGYVVrcVhnME9vTy11VDR1RUo5SDdjdTdWZlhWNUswQkRkdmNzaldaUDAzM3g?oc=5)
 
 ---
 
@@ -216,6 +256,26 @@ Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOGl5OGJI
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Knoxville News Sentinel](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTU9WSXRGTDk0QWk1ZC1NQVVuYl9GZXgzQl9GWk9PYnhzR2xqcHpQcE54OUVEbkxaQWRDdXdIb2cwMzdUX1ZLSko1eGMwenA0VXBMdGFaZVhOZ0s3VWg3SmRLV1VDWDI0R1BVUzRnemRadFpDTUIydTI0UzhHNUZnM3lnWDJnU1hQZnFqU1pTV1NrQTBXQl8tR1lwZVpuNlJZSk8wek8wY0ZmN2JWZ0hhT3ljSUV6VTFva3BPQU5YWHJJVkg5SmNBOEJOaWg1Umw2MDktc0lPc1RmMlI4QTRDNVllSHlsbWV1NTRCRWstdEJlbVJNLVNYZnBCYTMzc2M?oc=5) · [PRLog](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNaVlGZ0diOGRBX1dNZ1NyejV2R29VSHRoUDRIZzFnZ18xZkdYNGpDMHV0Rks4OWNQUUJmc1laMlRIYmRTWlZYemUwUXZCZW9ESTJkXzEwMTJNTkJYTVotRm50Y3V5QS1MRVc4WFpzODVqQ2JOa1o2VjM0R2tIRGJadlZySG5TZG9HeFhJV1pROHhoZ3RGWnhCWjhPaHJCQTRkZ1hmb1VWWWdUNGd3YWZ0WFFOelVha3FPWTZsTXBHcmFZc0cxTkx6a0dOSEkwRm9QVnhJZHBJV0xzUlpmTDJJd3FwMWNaOGRXYU4xUWFRdGxPdkFnMUdJQVlB?oc=5)
+
+---
+
+### [A Complete Preclinical Stroke Research Workflow: From MCAO Modeling to Functional Recovery Assessment](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUjdCUm9RLWZmbDYzMG9iam81bzdVamxGM1VETjg5TGludklZdGhzRTk3RVRlU1NWQ2dNcnFGcnV3X0F3UEV5UzlTN2NibHIyRnRFX0poSFl2QUNGU3N0SlNLQndvQ1dma0JYMlZFLW5FYzNObHJmaTJOajk4RDFScmlxeEpwUnBFMV9oTDB0ekxWUFZCdTlLTEZVWlBJbm5vbk9abzMzbTYtZWlFV284c2JGeUwza0VBUEhwWGhJYmktSHg5d042MHBWQlA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Nerdbot](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUjdCUm9RLWZmbDYzMG9iam81bzdVamxGM1VETjg5TGludklZdGhzRTk3RVRlU1NWQ2dNcnFGcnV3X0F3UEV5UzlTN2NibHIyRnRFX0poSFl2QUNGU3N0SlNLQndvQ1dma0JYMlZFLW5FYzNObHJmaTJOajk4RDFScmlxeEpwUnBFMV9oTDB0ekxWUFZCdTlLTEZVWlBJbm5vbk9abzMzbTYtZWlFV284c2JGeUwza0VBUEhwWGhJYmktSHg5d042MHBWQlA?oc=5)
+
+---
+
+### [Co-Processed Vesicle Formulation Reduced Stroke Injury Measures in Rats](https://news.google.com/rss/articles/CBMinAFBVV95cUxNQTlISTVlVld4enZkSm94NVM0Vl93Z1FhSVdockxtQ19TY0ZOVzlzVlNsalZENlk4Y3l6S1Z2a2ZRcU9QMXpZbFNGWTNYTjdMcFNMMVF6QV9Zc2xKSUwxWFhYblVOMWs0X2FjclFSZk85bVNyTzcya2N3eWlkOTVxektVQ0gzb2Q1MkdoWnZObFFnX1BBdVJUZWt3OUU?oc=5)
+
+2026-12-21 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxNQTlISTVlVld4enZkSm94NVM0Vl93Z1FhSVdockxtQ19TY0ZOVzlzVlNsalZENlk4Y3l6S1Z2a2ZRcU9QMXpZbFNGWTNYTjdMcFNMMVF6QV9Zc2xKSUwxWFhYblVOMWs0X2FjclFSZk85bVNyTzcya2N3eWlkOTVxektVQ0gzb2Q1MkdoWnZObFFnX1BBdVJUZWt3OUU?oc=5)
 
 ---
 
@@ -486,66 +546,6 @@ Source: [EatingWell](https://news.google.com/rss/articles/CBMikgFBVV95cUxPMV82cF
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMihgFBVV95cUxPOWdtZVRDMnJ1Zm5KSUYtenhGLWhZOUtCNm9UaUdKUGxxRTc0THNLc0JQeXhwN0NyQXUtLXhDQ2VLWktnVThCazRKYllwRDRLLVQ3a2VzeTVBNHBDdlNoWjdWdDBBUlRTNDM0Wmc2X1BCV3JDcGZuN3F1d2VQQmp2eWJSSEwwQQ?oc=5)
-
----
-
-### [Petition · Scan First, Don't Dismiss: Fix Stroke Protocols in Queensland Emergency Departments - Australia](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLTVMVnVoN2thMzVSakFzdjhONVc2d3A2d0F5eDVCNG9kVHlQSGlCWUJ6dUtYX2g1eFNhZVpibEI1UVM0aURVUGVHRGNJZ2JhNlFnQzc2S0x2bEJDWFZFOWhEZ1lDU1BSREN0NW5iUU1QZ05DY3pOaGk5bWZHcFBxaTdreC0zTEZ4Zk5WaHc4S25SN2xsNUhfaXVKYXVBWlBoTXBmQ0lUd083QQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Change.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLTVMVnVoN2thMzVSakFzdjhONVc2d3A2d0F5eDVCNG9kVHlQSGlCWUJ6dUtYX2g1eFNhZVpibEI1UVM0aURVUGVHRGNJZ2JhNlFnQzc2S0x2bEJDWFZFOWhEZ1lDU1BSREN0NW5iUU1QZ05DY3pOaGk5bWZHcFBxaTdreC0zTEZ4Zk5WaHc4S25SN2xsNUhfaXVKYXVBWlBoTXBmQ0lUd083QQ?oc=5)
-
----
-
-### [Why support matters after a stroke or serious heart event - Medical Xpress](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHSEhjX2tlTUZnVi1XUjlRMEtxQVhueHlLNlhJWmJ4S2VvUldYT1JwY0Z2cWpNajMzR3lJdG0yXzRaT3RyOGFRd21ZX2R2c294cEkyQlQ2czY0ZW5Ka0tvTWRvTVhyUQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHSEhjX2tlTUZnVi1XUjlRMEtxQVhueHlLNlhJWmJ4S2VvUldYT1JwY0Z2cWpNajMzR3lJdG0yXzRaT3RyOGFRd21ZX2R2c294cEkyQlQ2czY0ZW5Ka0tvTWRvTVhyUQ?oc=5)
-
----
-
-### [Updated guideline emphasizes primary prevention of heart disease, stroke across the life course - Medical Xpress](https://news.google.com/rss/articles/CBMijwFBVV95cUxQQVlKb201VXVQV1FPVDZsa3JYNHZwRFBjVFNaS1VGcjUxOEstUmhseXhBZHZrRjJIcHZwU0VvenNWRkhLc2tYSEJpOWlQX0I4V0FJZjVKMWZNZGV5VFdPNjVzNDBveTZ6V1ZYZ0pndGMtdHpwSEI3WVo1dnYzeDZjWWczc3RaUjdWZ0F1LUY0bw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijwFBVV95cUxQQVlKb201VXVQV1FPVDZsa3JYNHZwRFBjVFNaS1VGcjUxOEstUmhseXhBZHZrRjJIcHZwU0VvenNWRkhLc2tYSEJpOWlQX0I4V0FJZjVKMWZNZGV5VFdPNjVzNDBveTZ6V1ZYZ0pndGMtdHpwSEI3WVo1dnYzeDZjWWczc3RaUjdWZ0F1LUY0bw?oc=5)
-
----
-
-### [Eamonn Holmes death - doctor's stroke symptom warning to over-35s - Cambridge News](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcm9aTWlpcjRMYTFOSnJIa3c2YTBoQ21WblEyNTlLc1Y2V203SVozdFlVM19fRXc1VzlreUZXRm00S2RCUU4wLURRTk9UbVNfVEtvQlRCc3FCVE5lOFNIREYwLXltdndpc1pwbXduXy1FdTF6bFU3QkNKUFRGX3pIM3EtZV9Xd080NnRlamRTWGhxQQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Cambridge News](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcm9aTWlpcjRMYTFOSnJIa3c2YTBoQ21WblEyNTlLc1Y2V203SVozdFlVM19fRXc1VzlreUZXRm00S2RCUU4wLURRTk9UbVNfVEtvQlRCc3FCVE5lOFNIREYwLXltdndpc1pwbXduXy1FdTF6bFU3QkNKUFRGX3pIM3EtZV9Xd080NnRlamRTWGhxQQ?oc=5)
-
----
-
-### [Stroke awareness and prevention - Diabetes Australia](https://news.google.com/rss/articles/CBMif0FVX3lxTE9hYU8wSjltZnJzbnVIX1pyTUpkQk85RDFucWc1MlpGQWFBX2t6ajliSmN6Nzl2Yk90MTFTT1NrUUw2MzQ2V2JyV1liUmdsTnJ4TjFyN1ZhYlN3cFZ2Xy1NdnRfZkQ5eUVFU01iSlhzZU1lME1CbEdHMm14dklYb3c?oc=5)
-
-2026-12-10 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Diabetes Australia](https://news.google.com/rss/articles/CBMif0FVX3lxTE9hYU8wSjltZnJzbnVIX1pyTUpkQk85RDFucWc1MlpGQWFBX2t6ajliSmN6Nzl2Yk90MTFTT1NrUUw2MzQ2V2JyV1liUmdsTnJ4TjFyN1ZhYlN3cFZ2Xy1NdnRfZkQ5eUVFU01iSlhzZU1lME1CbEdHMm14dklYb3c?oc=5)
-
----
-
-### [Women Who Smoke and Have Migraines Face Highest Stroke Risk, Study Finds](https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXh1S3U1NEdPQ3hZZTg3Q1hyNW43dURYSy1MSFZuWUROaWxUajRwa3hoakQ2RkxQWWs3SWlLajNwc2JlaHZOLUpBTkoxSkJYS2tRQjlvVUllYzlxRkxJdzFMZU5zS0ExQ3otSkJheUlJbVRPZzZkTDNMOXQwbjdIeXJjYWRDeHM?oc=5)
-
-2026-12-10 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXh1S3U1NEdPQ3hZZTg3Q1hyNW43dURYSy1MSFZuWUROaWxUajRwa3hoakQ2RkxQWWs3SWlLajNwc2JlaHZOLUpBTkoxSkJYS2tRQjlvVUllYzlxRkxJdzFMZU5zS0ExQ3otSkJheUlJbVRPZzZkTDNMOXQwbjdIeXJjYWRDeHM?oc=5)
 
 ---
 

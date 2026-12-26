@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "heart failure (heart disease) News"
+title: "cardiovascular disease (heart disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure (heart disease). 50 articles, 1 related drugs."
+description: "Health news about cardiovascular disease (heart disease). 50 articles, 1 related drugs."
 permalink: /news/heart-disease/
 last_modified_at: 2026-12-26
 ---
 
-# heart failure (heart disease) News
+# cardiovascular disease (heart disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about heart failure (heart disease)?">
-<strong>heart failure (heart disease)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about cardiovascular disease (heart disease)?">
+<strong>cardiovascular disease (heart disease)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “heart failure” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “cardiovascular disease” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,30 @@ This page brings together the latest health news about “heart failure” and l
 </div>
 
 ## Related News (50)
+
+### [Delicious dishes for Tet (Lunar New Year) that people with cardiovascular disease and diabetes should eat in moderation.](https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2VkUzN0NGM2cEd0NGZxZVYxcEV1OTJfekdRVXhrZWxhMjBJc0ZvZ1h2cW9BaVViTE94bVBpYjNQMDgxUFE1bGIxM0VMZ3BkX3c4VFlJSDQzSXRsTTV4YVBJeUlYdmF0UFV3UDluRHdIMTMyZktpbWd4UC1YRno5RE8wNmtvc08tNGxyOA?oc=5)
+
+2026-12-25
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2VkUzN0NGM2cEd0NGZxZVYxcEV1OTJfekdRVXhrZWxhMjBJc0ZvZ1h2cW9BaVViTE94bVBpYjNQMDgxUFE1bGIxM0VMZ3BkX3c4VFlJSDQzSXRsTTV4YVBJeUlYdmF0UFV3UDluRHdIMTMyZktpbWd4UC1YRno5RE8wNmtvc08tNGxyOA?oc=5)
+
+---
+
+### [Erectile Dysfunction and Subsequent Cardiovascular Disease: What the Evidence Really Shows - View HUFRMjKqg](https://news.google.com/rss/articles/CBMilwFBVV95cUxPei1CSHBDUzFTOENEUEw5RVg5NXdpVkpZeVQzdmdHdGQ0M21SeXFEU2ZkM3FkU1RheGhrbXhOMl9HV1NrTEF6Nkh4S3BfV0hvWWVZaFlOcFFkRURMUDBxakRxdklDMlhBQkJHaDV6T1lJSUV4aHRsVWltQWVQRjZaM2tXMWNnY1l0NkhxT042cTVEc3QtUDJZ?oc=5)
+
+2026-12-25
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxPei1CSHBDUzFTOENEUEw5RVg5NXdpVkpZeVQzdmdHdGQ0M21SeXFEU2ZkM3FkU1RheGhrbXhOMl9HV1NrTEF6Nkh4S3BfV0hvWWVZaFlOcFFkRURMUDBxakRxdklDMlhBQkJHaDV6T1lJSUV4aHRsVWltQWVQRjZaM2tXMWNnY1l0NkhxT042cTVEc3QtUDJZ?oc=5)
+
+---
+
+### [Statins may reduce risk for atherosclerotic cardiovascular disease, mortality in high-risk young adults - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNzhfZVVEcEhBSUtKRVp3TzI5OVVHa0RCQ3RXMG1SQUQzN2toSTFRN29BbGhUc1RyaDYzSm1tZW1POVBOellrOVdZclRDQjJ4LUx0eGw2Z3BRRHF4TzRZejJWNF9Sb0djSkkweU1nRjAtMF9BQ1lvMHRnOVpEY0hYM1BDZlpUbWdiTzVzYzZad05BMlVDeWREclQ1bXh3X3I3XzE5Y2F6cEJLbjFwMXFQY0Jpdm9CSl94c1loOXdZandGRi1JaEZoZ2laenhVR3hq?oc=5)
+
+2026-12-24
+
+Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNzhfZVVEcEhBSUtKRVp3TzI5OVVHa0RCQ3RXMG1SQUQzN2toSTFRN29BbGhUc1RyaDYzSm1tZW1POVBOellrOVdZclRDQjJ4LUx0eGw2Z3BRRHF4TzRZejJWNF9Sb0djSkkweU1nRjAtMF9BQ1lvMHRnOVpEY0hYM1BDZlpUbWdiTzVzYzZad05BMlVDeWREclQ1bXh3X3I3XzE5Y2F6cEJLbjFwMXFQY0Jpdm9CSl94c1loOXdZandGRi1JaEZoZ2laenhVR3hq?oc=5)
+
+---
 
 ### [Alexander County inmate, released early, likely died of congestive heart failure - Hickory Daily Record](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQTFnV1dwS0w4R0ZkTGd2M3N4RkNtd1JFTFEtLW9Dc1VuTlJ6U3hseFRwQS1FV2I1WVR2YV96dERycE13YTBNcE81UXE2MmIyYlVReGhDcTh3eXNVa3VBS29VZTFIOHo5a25KbHZLS1BTbzhRMUpCbzdrUkR0YXhFUWJOYUJNZjVSN0tpcm5rbndfNDQ4dndpMldEQnFJM1V0?oc=5)
 
@@ -205,6 +229,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ
 2026-12-19
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbGpWdGQ4V0RYM0xfSDA3NXY0OFRDdEJSQTJkbDJVaHlNNEJNOGRRN1lSMzk3cW1tRC1vWENLOHpCcTdodmk0SXdYQnhIUmJna0tVMnEtbFh4MzJUU2FTd2lWbzhRc0hySHdHZU4xYkp5NDE2V3NIQWM0WWtXQVRZd0tVU1ZPdUh4cFpqZHNHU29WX2pkVDdyVTBIT2FMeV9HSmlxRmhZWHpZelhXZnRheU9SQmlqcUZPblROS1Z5a0VaZlk?oc=5)
+
+---
+
+### [Preventive dose of statins means lower deaths and hospitalisation from cardiac disease: study - The Hindu](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPN0ttSVVkUFJmVjd1VmJ1SG1WeEZrckR2R2JhQWUxaTkyQ1ZUSk81NC1pSWFEb0M5V1VBdzVNWFJYemc5YTBtVjJmMkJuYmVWaGJuVEJhaFVHdlVyV0QzaGFrdXpuQXR1X3FxX2I2c1Y1alhPVjFKcHYxZWpWZ3hscHYtSUprcnF3V214dUluQVZYMzE5VXdQQk05ZVhGZ3BlUWJObTVIUnZFYkszMUx1YjlJcTBvR0M4S1hNTFlJUGJVM1Mxa1hCR0VqaE5Ud0kxR3JNY1JoUS1oeUpWQzQzejBTeUpReVBQ0gHvAUFVX3lxTE5fNDZzTDBiQWhhZDc4ZDVlbkhxMzFuQ3FVRGNwV1BGTGVIWDRsaDZaOGZya19TRVlNY2VxVHNQdjdBbThzcWZtb21hX01LMWhPazVGcWcyTG9mbnJRQ1Y1RWE4RnJCckZoT0xIclhPek00NGVvOC1EVzNRRWRMcEJkYjNLVF9SMEtYZXA0blBHN3Q5RDZZdEkwYmNnMm9vM2RfZHNEaHlYV3pGN2pzeVV3WlRjMG9TdmVNZFQtYWtVVFpuU3BQenpHVnJobC16VW1NMGQ3N0M0UUVkem5FX01WNHpNX1VFWmpudy0tU1J3?oc=5)
+
+2026-12-19
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPN0ttSVVkUFJmVjd1VmJ1SG1WeEZrckR2R2JhQWUxaTkyQ1ZUSk81NC1pSWFEb0M5V1VBdzVNWFJYemc5YTBtVjJmMkJuYmVWaGJuVEJhaFVHdlVyV0QzaGFrdXpuQXR1X3FxX2I2c1Y1alhPVjFKcHYxZWpWZ3hscHYtSUprcnF3V214dUluQVZYMzE5VXdQQk05ZVhGZ3BlUWJObTVIUnZFYkszMUx1YjlJcTBvR0M4S1hNTFlJUGJVM1Mxa1hCR0VqaE5Ud0kxR3JNY1JoUS1oeUpWQzQzejBTeUpReVBQ0gHvAUFVX3lxTE5fNDZzTDBiQWhhZDc4ZDVlbkhxMzFuQ3FVRGNwV1BGTGVIWDRsaDZaOGZya19TRVlNY2VxVHNQdjdBbThzcWZtb21hX01LMWhPazVGcWcyTG9mbnJRQ1Y1RWE4RnJCckZoT0xIclhPek00NGVvOC1EVzNRRWRMcEJkYjNLVF9SMEtYZXA0blBHN3Q5RDZZdEkwYmNnMm9vM2RfZHNEaHlYV3pGN2pzeVV3WlRjMG9TdmVNZFQtYWtVVFpuU3BQenpHVnJobC16VW1NMGQ3N0M0UUVkem5FX01WNHpNX1VFWmpudy0tU1J3?oc=5)
 
 ---
 
@@ -397,38 +429,6 @@ Source: [Oklahoma Farm Report](https://news.google.com/rss/articles/CBMiyAFBVV95
 2026-12-15
 
 Source: [Vanderbilt Health News](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT0pjclJveHFWQ2lMcUd5OE45VVZFRDdQR292TnFVZVI2bHRKX3FOY093NWgwdmR6bEtVeGQ4S3Nzam5mWkdJYUFrSENybGZHN2hfVVdWcnBFM0o1Y05yUmhDMWhTLTdKTHVyLVJqdExocGJWX29GVFZWMVVpYjFaQVdBRTNsRU1hZ1drYXo3VEZTWWYtc25HQ1ZxejJrSk56YW53SDJFZVcxeWdleHVDSFFvVVBxeFFNZ0c4dzczbmxoVlcteWt2eks5eFZzWHF6cDFkZnNOcWVHYzZZakY1RUFHanlrcTQ?oc=5)
-
----
-
-### [A simple five-minute ultrasound could reveal hidden heart disease - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZVzB0T2hWcl9WQTVDNkxMckhEdnhGbHN2R0dHb1ZPelc1aGY4S0hKa0RVRU80RHcwSU9xTXJ1V1ByeFNfeXo0c21EZXVqcnJ5aEZGMWxfaG0yY3JsUmVHNVhvbnBCSk9XZzRESFdFYw?oc=5)
-
-2026-12-15
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZVzB0T2hWcl9WQTVDNkxMckhEdnhGbHN2R0dHb1ZPelc1aGY4S0hKa0RVRU80RHcwSU9xTXJ1V1ByeFNfeXo0c21EZXVqcnJ5aEZGMWxfaG0yY3JsUmVHNVhvbnBCSk9XZzRESFdFYw?oc=5)
-
----
-
-### [Tectonic Therapeutic: Downgrading To Hold Despite Major Heart Disease Catalyst Due Q1 2027 - Seeking Alpha](https://news.google.com/rss/articles/CBMiugFBVV95cUxOdWVNWTBENF8xcHhjUFdoUnh4N2RxalZ6VkV5TnRvS084LWctNXBqMDZua3RpNlQxVHI0R1dYNTNuamxIaVRHak1OWUQ1dkhLYXVwY0czT0NGSGl5b1V2YkZzY2RZQkw4UEVqd0owU21XazNxZUtYMnpmZlQtdi1UTlNCR3pZU19BZlQ4dVl1c0JRRkFFaERNV2pSTW14dHItbDNLTFJlYXRPTjFmLUEweXc4RkYybUR5NHc?oc=5)
-
-2026-12-14
-
-Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMiugFBVV95cUxOdWVNWTBENF8xcHhjUFdoUnh4N2RxalZ6VkV5TnRvS084LWctNXBqMDZua3RpNlQxVHI0R1dYNTNuamxIaVRHak1OWUQ1dkhLYXVwY0czT0NGSGl5b1V2YkZzY2RZQkw4UEVqd0owU21XazNxZUtYMnpmZlQtdi1UTlNCR3pZU19BZlQ4dVl1c0JRRkFFaERNV2pSTW14dHItbDNLTFJlYXRPTjFmLUEweXc4RkYybUR5NHc?oc=5)
-
----
-
-### [Tectonic Therapeutic: Downgrading To Hold Despite Major Heart Disease Catalyst Due Q1 2027 - Seeking Alpha](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUXZxM0RTUEFqUFUxTHFiQmFlYmdJNmZpdW9vMkpCaVNRVHRocmpUT2x5cVNEZGIyTERKck5Ja1l2Rm1rNzlxamhDVHFBOGNycHh6ZXpSY0VWbF9NMldqb09aRGoxUlJJaG8teHk2VmFMQzY0N2xpSFdROGxFcXVhRUxWQnc0cUxyMnFNYklLQkJadGJSQm5mVTVqRnc5RVN6TldLUVlUXzFjVEZYVXRXSTVGZUg0M2gwZTZxSmJPc2V3VmM5dGVGVDhJRl9LSnFJdlZjdzhxMFktODg?oc=5)
-
-2026-12-14
-
-Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUXZxM0RTUEFqUFUxTHFiQmFlYmdJNmZpdW9vMkpCaVNRVHRocmpUT2x5cVNEZGIyTERKck5Ja1l2Rm1rNzlxamhDVHFBOGNycHh6ZXpSY0VWbF9NMldqb09aRGoxUlJJaG8teHk2VmFMQzY0N2xpSFdROGxFcXVhRUxWQnc0cUxyMnFNYklLQkJadGJSQm5mVTVqRnc5RVN6TldLUVlUXzFjVEZYVXRXSTVGZUg0M2gwZTZxSmJPc2V3VmM5dGVGVDhJRl9LSnFJdlZjdzhxMFktODg?oc=5)
-
----
-
-### [Food color additives draw new scrutiny for links to high blood pressure and heart disease - Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxOYldOTGN2TjF5MGtrckhxcTBKSmR6d25FMndvR19jWG9lc09ST0lMREpyb1NMNUI2aUtLRmhOZk1YMHE2aS1HLTBkZU9sTzNucmg3SGkyLTB5Z2tERHZndE1aV19oMS0zOHVWd3hxaXBDNUE4bktJMWZrTmQ5NVF5VlpPT3M?oc=5)
-
-2026-12-14
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxOYldOTGN2TjF5MGtrckhxcTBKSmR6d25FMndvR19jWG9lc09ST0lMREpyb1NMNUI2aUtLRmhOZk1YMHE2aS1HLTBkZU9sTzNucmg3SGkyLTB5Z2tERHZndE1aV19oMS0zOHVWd3hxaXBDNUE4bktJMWZrTmQ5NVF5VlpPT3M?oc=5)
 
 ---
 

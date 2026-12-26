@@ -3,9 +3,9 @@ layout: default
 title: "vascular disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about vascular disease. 4 articles, 1 related drugs."
+description: "Health news about vascular disease. 5 articles, 1 related drugs."
 permalink: /news/vascular-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # vascular disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about vascular disease?">
-<strong>vascular disease</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<strong>vascular disease</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “vascular disease” an
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [The Cardiovascular Care Group Takes Aim at Silent Vascular Disease with Preventive Screening Program - Knoxville News Sentinel](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeXBOTWNXVHVLQmVKQV9NcHpCRnhJZnh5eVRPRDdDYmR0RjdxSFdCLU9DWU9aSEpMdUVQeUNTZWlJSXNseWs2SGhEa2NHQlRKZ1NVVmxDc2dGMnlYdTR4RlRodV9hT2NGWFltRkRoQl9OdmlRSjVrcFhjenBPdUNKeU14R2FSWGNqaGs4S2ZiX2VYd2JzMUgwcVhYMG1PTHNDeUNIUGdvWWtZQUxDYW9fa0YzVTFwVEZ6Y0lRa051QmgzTE5kcnp5WEN0SlM3TTgyMDZNUHlVRDJuQW5xMlVvMEdYd0JCQkN1?oc=5)
+
+2026-12-24
+
+Source: [Knoxville News Sentinel](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeXBOTWNXVHVLQmVKQV9NcHpCRnhJZnh5eVRPRDdDYmR0RjdxSFdCLU9DWU9aSEpMdUVQeUNTZWlJSXNseWs2SGhEa2NHQlRKZ1NVVmxDc2dGMnlYdTR4RlRodV9hT2NGWFltRkRoQl9OdmlRSjVrcFhjenBPdUNKeU14R2FSWGNqaGs4S2ZiX2VYd2JzMUgwcVhYMG1PTHNDeUNIUGdvWWtZQUxDYW9fa0YzVTFwVEZ6Y0lRa051QmgzTE5kcnp5WEN0SlM3TTgyMDZNUHlVRDJuQW5xMlVvMEdYd0JCQkN1?oc=5) · [Battle Creek Enquirer](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPSHdfT1JYa1dDSWY3enRMTW9GY2J2azFnV1NQd04zNzNaWjREZkV6NmswNU03eUhPV0RES2JRSU9HTFI1OTJKQ3FZa3FIZzFMdlROWDdtNVdXWFM4UThwcUJVQTBoWUpRa3NINXFzRXEyNTdrNmtOcGFCcy1TT3p2Qk5Qd2I2RWs1VnhmNXd3RTNCOURsaV9QY2dtSTdtLUxJTVpfeHpJUXNzYzlZdGtYQk5lTkpaaExWUm83WVB5RFJzNmVhRGw4blZuTGxUZ1puOFQyVXZMbGNhMUNDWXVKTG5OLTlkMFBXTkpNb3N0Z0p3WWZkQ2FB?oc=5)
+
+---
 
 ### [Clinical and neurocognitive outcomes in patients with supra-arch vascular disease following transcatheter aortic valve replacement](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnR1I4NWVZM3dtWkswSi1fdWFJT0MxTFZrSTJsc1FzZmEwN0cyUm1BNnEySEpkYnZaNmNrbXY0aEotREpua0tjR1dkNjBYWVdqMUZZY0pUc25CbXFnSG1V?oc=5)
 

@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (5)</strong>:<ul>
-<li>bronchitis</li>
+<li class="indication-matched">bronchitis<span class="indication-tag">📰 bronchitis</span></li>
 <li>parapsoriasis</li>
 <li class="indication-matched">psoriasis<span class="indication-tag">📰 psoriasis</span></li>
 <li>severe nonproliferative diabetic retinopathy</li>
@@ -38,6 +38,38 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 </div>
 
 ## Related News (50)
+
+### [Meet baby Caleb. His parents were told he would not survive before they even met him—now they just want to watch a film together in matching Christmas pyjamas ❤️‍🩹
+
+Caleb was born at Royal Manchester Children's Hospital on December 3 last year.
+
+During pregnancy, doctors discovered the left side of his diaphragm had not formed properly, pushing his stomach into his chest and his heart to the right.
+
+At 26 weeks, his family also learned he had Pallister-Killian syndrome, a rare genetic condition affecting muscle tone and development.
+
+He had major surgery when he was just eight days old. And even after he went home with oxygen and feeding tubes, the setbacks kept coming.
+
+"We had him home for eight nights... He then ended up at Blackburn Hospital for three nights with bronchitis. We got him home for another five nights, and then on May 5 we took him back because his oxygen requirement just tripled."
+
+Another procedure on June 2 changed everything, with his mum saying it was like having](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZml6RVc2b1BfSGxROFlnS3licXlpZ3pVcjZuLTAtY3hGcU51QnhSYkxraTV4QUtjdW81dGY4TWttaVdBZlY0d0lBVjl5QnhlajRkNk03MG0zM1AyY0RrNHNObTNJZGUwMVV5X3RtdVpXSnRrRE9OT0loQi0yNDJHYUJWc2g1Tm81SEdpcXM5Qy0zTEJYQlNPUHNwNGZqUE1lUnZtdGRyaXJCVTFKQjBOQXQ1VW1mVHNDdm55UXo4ZGZfMWlfN1p0UW9ad2h3OXpTcXFvSzFuWDd1bVF0MkhPUUN4ZnhpeHc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">bronchitis</span> <span class="news-indication-tag">Pallister-Killian syndrome</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZml6RVc2b1BfSGxROFlnS3licXlpZ3pVcjZuLTAtY3hGcU51QnhSYkxraTV4QUtjdW81dGY4TWttaVdBZlY0d0lBVjl5QnhlajRkNk03MG0zM1AyY0RrNHNObTNJZGUwMVV5X3RtdVpXSnRrRE9OT0loQi0yNDJHYUJWc2g1Tm81SEdpcXM5Qy0zTEJYQlNPUHNwNGZqUE1lUnZtdGRyaXJCVTFKQjBOQXQ1VW1mVHNDdm55UXo4ZGZfMWlfN1p0UW9ad2h3OXpTcXFvSzFuWDd1bVF0MkhPUUN4ZnhpeHc?oc=5)
+
+---
+
+### [Woman with bronchitis transported to hospital in stable condition, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUwzNjZtbHZyRDNPc2M4bkNjODlacEJwODdCMmZkeWpqM1RkbFV2S1JEYlA2TElHdy16bzJyVVEwaTBPZnl5dmtYaUpoVDFTOXdGMDdqb01RWHB6N0liejJ0WTMxSkNPTjBiWXk2LVNvSnpDMFFWT21MdVVxMXlfLWJFTU5IdGNRUUIydDFPZFhBTG5zcVFoeExVNHpZend5TmVmQUQ1NjZEdW1YajVqRWhZNkFQR0N0N2l6SHdDZTFhYllyV1R0aENkbDROWWxvcDlnT194Uzk0dw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUwzNjZtbHZyRDNPc2M4bkNjODlacEJwODdCMmZkeWpqM1RkbFV2S1JEYlA2TElHdy16bzJyVVEwaTBPZnl5dmtYaUpoVDFTOXdGMDdqb01RWHB6N0liejJ0WTMxSkNPTjBiWXk2LVNvSnpDMFFWT21MdVVxMXlfLWJFTU5IdGNRUUIydDFPZFhBTG5zcVFoeExVNHpZend5TmVmQUQ1NjZEdW1YajVqRWhZNkFQR0N0N2l6SHdDZTFhYllyV1R0aENkbDROWWxvcDlnT194Uzk0dw?oc=5)
+
+---
 
 ### [sNDA filed for roflumilast foam in psoriasis for children aged 2-11 - Contemporary Pediatrics](https://news.google.com/rss/articles/CBMisAFBVV95cUxPbUJWM2RkMFFScVBEQmxhYzlyRHI5cHRpOF91dmItRVVCTldabjRuRlV5ZDRTSVlpQmdaZEZ3T1hONjhvd2hMbV8zLXIyc2JBZVBSemhmcFNUaGJIbjM4THBhRmtucVF2MTBucXY1MERjNnVCVm1iTEVValhYR0hnbUgwWm9FREIwSUVwTENSMUxPaXJicGYwX2M1M09pbllqdjl2dk5RbkprZFZsWlRBeg?oc=5)
 
@@ -516,26 +548,6 @@ Source: [Labroots](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOXpQOWU3
 <span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQSm15NS1MV3dWUi1ZSFhPc2NNcWZQcWxvVDJuX2MtZUZ6cTFaM19jTVNSZ2w2Mmw5ck5jSlJvbUtWQ0o0TnhvdWhuMlVSQ1NHNFRzaEdnRVQ5Z2FmSUhjLXA1VWJaQVctOUdVZHEwYmdObGdSeUtLZ2QzNDRvMkZDdWZEVVcxMzRNZ3lWa0x6cXZkenNxLVFydVdLX3BqNGxYMWl0Zw?oc=5)
-
----
-
-### [Can Health Canada's Expanded Approval of ZORYVE Cream Reach Younger Children With Psoriasis for Arcutis (Nasdaq:ARQT)?](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNT2FKbksxNl92Z1kzVXdQMC1tRmxDeHg2NEFWNjNVd1B1X0xVUTNwQjZxajNuUldCRks3NHR2enl4WDcxSEllSEpQVGFOVVBkc0VDVXdVdkRSMVhnVFd4LXBPNzFtTGhWczQ2TG1GWTJqLURZbXlKWUx4S3FCbU5GS2g5aHJPTDF4R1VwVWZyVEc3YkJlTGoyWGJvelNwZ2FWd1ZjVUpTSEFxRVMyV3cyc0RvRlhNazB3R19kM0FVVW93X2hrNnhmUnJPSXpzNXRGY1JPM0Y4ZE9UYk5HMjdGRTVBTVRWRms?oc=5)
-
-2026-12-08 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
-
-Source: [Kalkine](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNT2FKbksxNl92Z1kzVXdQMC1tRmxDeHg2NEFWNjNVd1B1X0xVUTNwQjZxajNuUldCRks3NHR2enl4WDcxSEllSEpQVGFOVVBkc0VDVXdVdkRSMVhnVFd4LXBPNzFtTGhWczQ2TG1GWTJqLURZbXlKWUx4S3FCbU5GS2g5aHJPTDF4R1VwVWZyVEc3YkJlTGoyWGJvelNwZ2FWd1ZjVUpTSEFxRVMyV3cyc0RvRlhNazB3R19kM0FVVW93X2hrNnhmUnJPSXpzNXRGY1JPM0Y4ZE9UYk5HMjdGRTVBTVRWRms?oc=5)
-
----
-
-### [Psoriasis Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2034 - DelveInsight](https://news.google.com/rss/articles/CBMikwFBVV95cUxPMjlQWV9BMHVSNGZhckg2TUoxMjEyLTU3UG8tSXB3X21JaVJOUGdyRVpKazg3Vlh3OG1YdUxRcnVkR0xZMkRHcG5vVXBxVF95ZzlqMU80bGI5MlhsaG1zYktZX0E3WDIxLVRmSHR1N01ubnktY2s4VEVzN3dGU1hQZmpwd29CUjMwWVBYQTVSMzNGbUU?oc=5)
-
-2026-12-08 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxPMjlQWV9BMHVSNGZhckg2TUoxMjEyLTU3UG8tSXB3X21JaVJOUGdyRVpKazg3Vlh3OG1YdUxRcnVkR0xZMkRHcG5vVXBxVF95ZzlqMU80bGI5MlhsaG1zYktZX0E3WDIxLVRmSHR1N01ubnktY2s4VEVzN3dGU1hQZmpwd29CUjMwWVBYQTVSMzNGbUU?oc=5)
 
 ---
 
