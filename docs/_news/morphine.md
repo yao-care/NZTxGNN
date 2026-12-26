@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Morphine. 10 predicted indications."
 permalink: /news/morphine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Morphine News
@@ -131,6 +131,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxPT
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxOcFJLUnVJemVSUG9ETjBUVXRrMnpnN05qRU1Wd1AxbzY2MWw2LWFKU0dCUWk3N3psWkNLUFlfUWsxZ2dRQkZPNFJBeTNiYXdOc3daOHYtNkV5QUpZSTc1S2tMVnkxd3FxWWlCalV6NDJ5ZUZNaVdZOS1ySVB5ZkJ0eFEwNXhsd3dHQkx1SFFFYks?oc=5)
+
+---
+
+### [Restless Legs Syndrome: People feel exhausted but their legs still want to "run" even when they need to rest.](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDk2VUk0d3FSUTdqUnd6M1JUZGhHajNWWTQ2Q0tMNGVtSm9qempuMDlUZlJSVy1CS0lZUnBkR1UyRkhDN0c5VkJRUkEtZjE4a3ZzdnIxMkxjSThlV2ZGS0RPRGRMbVowT1RVUXNucFlEOURqR1huOUI0emNUYm92SFlUcklLMWVqcWNGOW5PYS1VWUdjM0hOZGF1a0JjZzBaVk4taGZCZXZGVGloaU93SU1tYw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">restless legs syndrome</span>
+
+<span class="news-basis">Link: “restless legs syndrome” → predicted indication “restless legs syndrome” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDk2VUk0d3FSUTdqUnd6M1JUZGhHajNWWTQ2Q0tMNGVtSm9qempuMDlUZlJSVy1CS0lZUnBkR1UyRkhDN0c5VkJRUkEtZjE4a3ZzdnIxMkxjSThlV2ZGS0RPRGRMbVowT1RVUXNucFlEOURqR1huOUI0emNUYm92SFlUcklLMWVqcWNGOW5PYS1VWUdjM0hOZGF1a0JjZzBaVk4taGZCZXZGVGloaU93SU1tYw?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Demócrata](https://news.google.com/rss/articles/CBMizwFBVV95cUxOU3JVVW
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Inshorts](https://news.google.com/rss/articles/CBMiogFBVV95cUxNSEZUbl81VTNIcHgyaVlzNUZ2cUI5N2lMV1JZdlJVa3FPcTVZR2ZrZTMzZHFyRVpWNkxrcWNQRHZDWFR6eUZKRDN6cGdYa0lYcmhlc096Z3I4Z0J6ZUZrUTI4S0RWTXVxMWI0UlJ3SHhyeWFEZUk1Wmp4UUhjekUyLUg4Vk9WYk9VcHQzZXFvWTdGQ0RGUTJFNk0xMXIzM3Vqbmc?oc=5)
-
----
-
-### [Can Jalebi and Rabri Cure Migraine? Doctors Explain The Truth - Asianet Newsable](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRGU1WDJOVjhPVDF1UDBET2pPeHVIT09IUmhIVGZXblBrXzZPZHVnaW5ycktLT1N1dTFmZEN5RVJZM1pONm0xbHRPeGVNcGMwMDhZb1FnOEVTZHozRldwOEFwZHAxM3JqVXB4Y1ZvYlhPcWQtcl9fN3NvRmhCbnZrRGtXWko3R2p0M3R2WVhHOHlDQ01NalY4OTdBME5lS0VMLXk3Ui1XSXNoYS1yX2ktLXZib3gzVVJiaDBfcnRLR2VoT2VRdWJ4amVXOExQYzBMZ09HSEgxNmdqU2NIOGtWTkd5TFhWR0JqQ3fSAe8BQVVfeXFMTWxfSFc1Q2stVjhFLTdVTFZWVVhJb0JyVkZ3UHVWN1RQOWJ1M0h0Vy1CeUgzQlVFN28yMWlINHRkRHhKTVo4X0J0bF9aVGx0NTBzMG9YaDNKV0tGME5aNVNjbTY5RU9TTnU5aDNNSEh5UGRDUXAwWkl0SGk2b1FzR0M3MlJGQkl6S1RwS19Pd2dfWVEzVzNxaHRfSkh5QV9SV1MzWkNrdEZrQTAzMkk0RC1iMElkb3lTLW1PYk5XTzNCSUZobGJsWjM1Z1BtcHNBOGpIYWRPYjZqNVF5Ym9MN2Q0UzZSSDhqRFBNWVQ1SlU?oc=5)
-
-2026-12-14 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Asianet Newsable](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRGU1WDJOVjhPVDF1UDBET2pPeHVIT09IUmhIVGZXblBrXzZPZHVnaW5ycktLT1N1dTFmZEN5RVJZM1pONm0xbHRPeGVNcGMwMDhZb1FnOEVTZHozRldwOEFwZHAxM3JqVXB4Y1ZvYlhPcWQtcl9fN3NvRmhCbnZrRGtXWko3R2p0M3R2WVhHOHlDQ01NalY4OTdBME5lS0VMLXk3Ui1XSXNoYS1yX2ktLXZib3gzVVJiaDBfcnRLR2VoT2VRdWJ4amVXOExQYzBMZ09HSEgxNmdqU2NIOGtWTkd5TFhWR0JqQ3fSAe8BQVVfeXFMTWxfSFc1Q2stVjhFLTdVTFZWVVhJb0JyVkZ3UHVWN1RQOWJ1M0h0Vy1CeUgzQlVFN28yMWlINHRkRHhKTVo4X0J0bF9aVGx0NTBzMG9YaDNKV0tGME5aNVNjbTY5RU9TTnU5aDNNSEh5UGRDUXAwWkl0SGk2b1FzR0M3MlJGQkl6S1RwS19Pd2dfWVEzVzNxaHRfSkh5QV9SV1MzWkNrdEZrQTAzMkk0RC1iMElkb3lTLW1PYk5XTzNCSUZobGJsWjM1Z1BtcHNBOGpIYWRPYjZqNVF5Ym9MN2Q0UzZSSDhqRFBNWVQ1SlU?oc=5)
 
 ---
 

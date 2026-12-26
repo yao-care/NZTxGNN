@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluoxetine. 8 predicted indications."
 permalink: /news/fluoxetine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Fluoxetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Fluoxetine?">
-<strong>Fluoxetine</strong> currently has <strong>23 news articles</strong>, with 8 predicted indications.
+<strong>Fluoxetine</strong> currently has <strong>24 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Fluoxetine with the latest h
 <p><a href="{{ '/drugs/fluoxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (24)
 
 ### [Georgina Njenga opens up about mental breakdown and worst manic episode in 2026 - K24 Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNV8yWklZVEplOG5WMnRqcTc0Ymw5QnR3blRrWFZXSlRaTUlGcWF0RE1DcktFSUVHNm10MjRQMmJBUkI4Sm5FQjRpM1pOTHdObTVXakdxaG4tdV8ySFpDX3YtQVpiTllFeVM3QzVrM0dkanQ0VkdxdGxXSFE3elZuS3U4TllodUVldVFHM3lNVnJwcTZtQUV2b0lETmF3a0I4NXJaWmIwVTNmVTBLNkVYN0hfUUxJZGdxRzBLVDlVZ2I?oc=5)
 
@@ -99,6 +99,16 @@ Source: [Thick Accent](https://news.google.com/rss/articles/CBMivAFBVV95cUxOZGFh
 <span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
 
 Source: [TechPana](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQSHRvc0tnRzFxa25NcUhISWpxQmVKMllpOUpLSXJiaGxQMjN0VDJXaFhOQXZVcGh5Q3hVdGprUF9Pa2lQWTZ4OHlwby1yVTRSb0J5WVBISjNMcUFBZjhmS051RHo4eDU5RlBYSzJndkdxbUYzZmdRWG15VWNqaV9mTHRIZ1ZxeFg1NlBJdTYyTll3ZlZZQlYxUm9qSmdxWGh5VXFod09kb0FwZFdFWEJiLUVKRmRjbVVyMERwOWJkbTJBR0dEYzRWaTd3cGNmV2ljLW03U0dreGRUS0llNkhwOE1pV21HVzdhR0hOakUxZERoUmlHS1VRM2c2bjQxbXZjNjd0dGJRZDhpYThDdGRBWFB4WHlHYUNnT2k4c2Q0Zjk0aXU3aWVPdFZHbTlMS1hnajZhZjJac2ZGVUgzZlBuVEUzRUhwMUJr?oc=5)
+
+---
+
+### [Schizoid (1980)](https://news.google.com/rss/articles/CBMibkFVX3lxTE4tRjhCdTFTOHhUN1hFVkZ6Wk9aODR4UkxRNU1aMHY2ZEF6b29faEJUVGxCZWpFQjA2UWFFdlVvaVdCTzdvVG9CczBRSHVNb3A5U3JxMjAtcmpvZkl1UnNNZFpmS3JWTE5EdnZwMU1R?oc=5)
+
+2026-12-21 <span class="news-indication-tag">schizoid</span>
+
+<span class="news-basis">Link: “schizoid” → predicted indication “schizoid personality disorder” (L5)</span>
+
+Source: [IMDb](https://news.google.com/rss/articles/CBMibkFVX3lxTE4tRjhCdTFTOHhUN1hFVkZ6Wk9aODR4UkxRNU1aMHY2ZEF6b29faEJUVGxCZWpFQjA2UWFFdlVvaVdCTzdvVG9CczBRSHVNb3A5U3JxMjAtcmpvZkl1UnNNZFpmS3JWTE5EdnZwMU1R?oc=5)
 
 ---
 

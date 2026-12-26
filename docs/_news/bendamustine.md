@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bendamustine. 10 predicted indications."
 permalink: /news/bendamustine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Bendamustine News
@@ -364,16 +364,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxNV2
 
 ---
 
-### [Former Premier League goalkeeper Russell Hoult dies aged 54 after long battle with cancer - Daily Mail](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVE8wSk5ra0N5YVlDZjdPWVBWaHI0ZUZlU0piTko1QW5OTTRLSmRzTmJWb0E3NnNRZHI3OThtaXRoT2tselc2cHl6Qnp0TDNfXzRPa2pWRXlwSnpIZ1B5MXlyWXJTYXllUGtOdTVSZTRZQmJvQmowczBnMXUtaklvLXhaeGF6QnU4Z1YwdEVBUDU3SWl5NXFDNFQ3YllxWGY4cDRNWUNkRWpDQjMxTGRiSEhqMlVuNW84azZUOU4zU2EyRjUtSkhNcHVKcHZyVmlYeE1jdTJBSmI?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
-
-Source: [Daily Mail](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVE8wSk5ra0N5YVlDZjdPWVBWaHI0ZUZlU0piTko1QW5OTTRLSmRzTmJWb0E3NnNRZHI3OThtaXRoT2tselc2cHl6Qnp0TDNfXzRPa2pWRXlwSnpIZ1B5MXlyWXJTYXllUGtOdTVSZTRZQmJvQmowczBnMXUtaklvLXhaeGF6QnU4Z1YwdEVBUDU3SWl5NXFDNFQ3YllxWGY4cDRNWUNkRWpDQjMxTGRiSEhqMlVuNW84azZUOU4zU2EyRjUtSkhNcHVKcHZyVmlYeE1jdTJBSmI?oc=5)
-
----
-
 ### [Untreated RRMS Linked to More Hospitalizations, Lower Total Costs - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilAFBVV95cUxNbGtWZExyMXh4QVl3OFhsYlYzME13dnRHaE1zWjdqOG5zNTZrU1hQSFp1NFpsaXVrMW5ZYjV6cFo0RTRSbzNtTTl5clZLWGdpY3hhREtDanpUbnExME9taDBETjdqWGEtb2wyNFd2OFRxVmJkRzdzc0ZTN3ZwNU1UdzJsVE1UemxYYmhRV2FLellTWEJ2?oc=5)
 
 2026-12-23 <span class="news-indication-tag">RRMS</span>
@@ -394,13 +384,13 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOb
 
 ---
 
-### [Former Premier League goalkeeper Russell Hoult dies aged 54 after cancer battle - Manchester Evening News](https://news.google.com/rss/articles/CBMipAFBVV95cUxOUlNweW0zblhGVk5Cck1oM2lPbDZmMGJDUjUxMmNVRjlFcFI5bzdPWndGaGM1TmN1S0dSVnNqemp0LXlyY19HbXBJejhDalY0S1VsNE9YWkwwYngwYTZUSkI2UldCa3lRczFfdjhSYU5iZXJaWDQ1MWY4Tm04M3hpeHA5NFhKSWlwWnB3cWtYbDB5bnFVTDcxQ0M4dzlsUnBTVUsxT9IBqgFBVV95cUxPellDQUZ0MWJhY19udXJxNGxnTG5aT3ZKTVFUWFZGNnBHazBkMW5tclN1VlVBQ1hNYmhtTTkyTTVpZ216RWZtZXlYb3RvaUFZeXE0T21EUFNseVNkN0xicjY3eVpCdWhMcU9aQUdGZ1dnSFBSWjRlejJzemJEbEFoOEJPaDItZlpKdEpXU3ZDaW5kb0NhVTcwYWVTUHd1ZzdCVVJ0SGY0c1VCUQ?oc=5)
+### [Former Premier League goalkeeper Russell Hoult dies aged 54 after long battle with cancer - Daily Mail](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVE8wSk5ra0N5YVlDZjdPWVBWaHI0ZUZlU0piTko1QW5OTTRLSmRzTmJWb0E3NnNRZHI3OThtaXRoT2tselc2cHl6Qnp0TDNfXzRPa2pWRXlwSnpIZ1B5MXlyWXJTYXllUGtOdTVSZTRZQmJvQmowczBnMXUtaklvLXhaeGF6QnU4Z1YwdEVBUDU3SWl5NXFDNFQ3YllxWGY4cDRNWUNkRWpDQjMxTGRiSEhqMlVuNW84azZUOU4zU2EyRjUtSkhNcHVKcHZyVmlYeE1jdTJBSmI?oc=5)
 
 2026-12-23 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
 
-Source: [Manchester Evening News](https://news.google.com/rss/articles/CBMipAFBVV95cUxOUlNweW0zblhGVk5Cck1oM2lPbDZmMGJDUjUxMmNVRjlFcFI5bzdPWndGaGM1TmN1S0dSVnNqemp0LXlyY19HbXBJejhDalY0S1VsNE9YWkwwYngwYTZUSkI2UldCa3lRczFfdjhSYU5iZXJaWDQ1MWY4Tm04M3hpeHA5NFhKSWlwWnB3cWtYbDB5bnFVTDcxQ0M4dzlsUnBTVUsxT9IBqgFBVV95cUxPellDQUZ0MWJhY19udXJxNGxnTG5aT3ZKTVFUWFZGNnBHazBkMW5tclN1VlVBQ1hNYmhtTTkyTTVpZ216RWZtZXlYb3RvaUFZeXE0T21EUFNseVNkN0xicjY3eVpCdWhMcU9aQUdGZ1dnSFBSWjRlejJzemJEbEFoOEJPaDItZlpKdEpXU3ZDaW5kb0NhVTcwYWVTUHd1ZzdCVVJ0SGY0c1VCUQ?oc=5)
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVE8wSk5ra0N5YVlDZjdPWVBWaHI0ZUZlU0piTko1QW5OTTRLSmRzTmJWb0E3NnNRZHI3OThtaXRoT2tselc2cHl6Qnp0TDNfXzRPa2pWRXlwSnpIZ1B5MXlyWXJTYXllUGtOdTVSZTRZQmJvQmowczBnMXUtaklvLXhaeGF6QnU4Z1YwdEVBUDU3SWl5NXFDNFQ3YllxWGY4cDRNWUNkRWpDQjMxTGRiSEhqMlVuNW84azZUOU4zU2EyRjUtSkhNcHVKcHZyVmlYeE1jdTJBSmI?oc=5) · [Manchester Evening News](https://news.google.com/rss/articles/CBMipAFBVV95cUxOUlNweW0zblhGVk5Cck1oM2lPbDZmMGJDUjUxMmNVRjlFcFI5bzdPWndGaGM1TmN1S0dSVnNqemp0LXlyY19HbXBJejhDalY0S1VsNE9YWkwwYngwYTZUSkI2UldCa3lRczFfdjhSYU5iZXJaWDQ1MWY4Tm04M3hpeHA5NFhKSWlwWnB3cWtYbDB5bnFVTDcxQ0M4dzlsUnBTVUsxT9IBqgFBVV95cUxPellDQUZ0MWJhY19udXJxNGxnTG5aT3ZKTVFUWFZGNnBHazBkMW5tclN1VlVBQ1hNYmhtTTkyTTVpZ216RWZtZXlYb3RvaUFZeXE0T21EUFNseVNkN0xicjY3eVpCdWhMcU9aQUdGZ1dnSFBSWjRlejJzemJEbEFoOEJPaDItZlpKdEpXU3ZDaW5kb0NhVTcwYWVTUHd1ZzdCVVJ0SGY0c1VCUQ?oc=5)
 
 ---
 
@@ -541,6 +531,16 @@ Source: [International Business Times UK](https://news.google.com/rss/articles/C
 <span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
 
 Source: [Pharmaceutical Technology](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzgxR1ZtU0dWWW5kbDBmS2FxaTI5N2tXZ01DdmhFMUsyMk5UMjBZRVBFUE5UWndjV2VBbGdjMTB1UW80b2pVSmY3b3JaT1dCTlNqMmkybEx3aWk3SUZBN1piY0JVV0ZWb0FxalBHOGlkRmNqMDNSbHh2aFlCa01ud2VtWQ?oc=5)
+
+---
+
+### [Eight-Patient Review Shows Pulmonary MALT Lymphoma Can Mimic Cancer](https://news.google.com/rss/articles/CBMilwFBVV95cUxQal91LTZSYVBnS2YzM0Z0QlFvMWdFV0Jka3VyMkpETThBRVF5Y3o1YzlDUnhZTmJPUVprR0ZnUmsxQkJmNmVKOW81NkxqVU1YZDlacnBQQ2c0VHBVSGl3eFJBS0FUaElwOFR6a3dZSWZaWVFMMHBfS005SXRabC01eFBoX0pwS3VPZVhBNmlnRG1tYTdKRW9z?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">malt lymphoma</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1); “malt lymphoma” → predicted indication “MALT lymphoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQal91LTZSYVBnS2YzM0Z0QlFvMWdFV0Jka3VyMkpETThBRVF5Y3o1YzlDUnhZTmJPUVprR0ZnUmsxQkJmNmVKOW81NkxqVU1YZDlacnBQQ2c0VHBVSGl3eFJBS0FUaElwOFR6a3dZSWZaWVFMMHBfS005SXRabC01eFBoX0pwS3VPZVhBNmlnRG1tYTdKRW9z?oc=5)
 
 ---
 

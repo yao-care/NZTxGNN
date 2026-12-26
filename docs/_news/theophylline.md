@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>26 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>27 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (27)
+
+### [Viagra and Asthma: Understanding the Clinical Intersection and Safety Realities - View Yz9h5lKxT](https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3BaT3lJeWE2MHdIQkhRcTZOSUp3c0dQZkNmVjVtdnNpODZDUDY1eENRcmVqNzgyWjBGT3NzOFNSRDZMSmJ3dzZTdzVMbGtlOEp6MjludjRld3VtLTAxdVd1YzFJcFdmWEtxZFZjVWQxV1Rkb0w2ZWJYekFFei0tYmhDNjdTWE1mOUdxOTRyYUJCTzkwd3Q4?oc=5)
+
+2026-12-24 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3BaT3lJeWE2MHdIQkhRcTZOSUp3c0dQZkNmVjVtdnNpODZDUDY1eENRcmVqNzgyWjBGT3NzOFNSRDZMSmJ3dzZTdzVMbGtlOEp6MjludjRld3VtLTAxdVd1YzFJcFdmWEtxZFZjVWQxV1Rkb0w2ZWJYekFFei0tYmhDNjdTWE1mOUdxOTRyYUJCTzkwd3Q4?oc=5)
+
+---
 
 ### [Colon-to-lung migration of IgA plasma cells drives a mucosal immune trade-off in allergic asthma](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oU3lfaWF0LV9iLTZQY0FidkdfN0otV1Z1Vll0MndZNlFlMDd0eFpnc21Zbk0wT3FvRmdpaFJFVmJ3cmNNMUF1cklSY3hLdGpmZ2plY0JtNjdnMmtWdGxz?oc=5)
 

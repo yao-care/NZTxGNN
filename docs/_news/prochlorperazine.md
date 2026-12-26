@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prochlorperazine. 10 predicted indications."
 permalink: /news/prochlorperazine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Prochlorperazine News
@@ -44,6 +44,66 @@ This page combines the AI-predicted indications for Prochlorperazine with the la
 
 ## Related News (50)
 
+### [Researchers Develop Experimental mRNA Therapy for Schizophrenia - Mount Sinai](https://news.google.com/rss/articles/CBMirwFBVV95cUxPWTN5TzZhdWlKWjZ2bEs3SzBZejJ0QXFfcW53cFFyRE1VRldhVDZGWFRWWjgydFhIdWc0NGNvWVdDVE5oSFRmZ3BmZnpVcGRVMXZOOU9uMk93aFJ3NE9CUVljeXgtX3FHWHFmeXh5bW92LTJVVV8zaHpzcHIyRDdkUDhreDM1ekhnWVprNjF6MndKZ3NnN3ZyMmY4R21KNHdTcDNkRDJGRkhKcDgySklN?oc=5)
+
+2026-12-25 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Mount Sinai](https://news.google.com/rss/articles/CBMirwFBVV95cUxPWTN5TzZhdWlKWjZ2bEs3SzBZejJ0QXFfcW53cFFyRE1VRldhVDZGWFRWWjgydFhIdWc0NGNvWVdDVE5oSFRmZ3BmZnpVcGRVMXZOOU9uMk93aFJ3NE9CUVljeXgtX3FHWHFmeXh5bW92LTJVVV8zaHpzcHIyRDdkUDhreDM1ekhnWVprNjF6MndKZ3NnN3ZyMmY4R21KNHdTcDNkRDJGRkhKcDgySklN?oc=5)
+
+---
+
+### [Schizophrenic man having episode refuses to enter vehicle, Jersey City NJ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOazVrMEl3eWo4WXdaZm1Wc3JaNGxuRXNVVTNZOUEyZ3ZuZW1wQm5zRUVQc0taTjBmNzhYLS1qSW44WXdONzFFZ1VwVEFHN3BxbDFEeS1vTUFhblBfZFUwVW14VDRQZnhyWUVVMl9ZUWNwSWVidC1wZmswN0o5V0RLM1ZXSkJLbUVfUHlRaWZOSjN1LUd6SmdkcEZZckN2TVJRZ3dXbXFVTzJleS16S3Z5d2VQSE9acGhCdVRCVUNpN3dMUzBBYmlKZ3J3?oc=5)
+
+2026-12-25 <span class="news-indication-tag">schizophrenic</span>
+
+<span class="news-basis">Link: “schizophrenic” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOazVrMEl3eWo4WXdaZm1Wc3JaNGxuRXNVVTNZOUEyZ3ZuZW1wQm5zRUVQc0taTjBmNzhYLS1qSW44WXdONzFFZ1VwVEFHN3BxbDFEeS1vTUFhblBfZFUwVW14VDRQZnhyWUVVMl9ZUWNwSWVidC1wZmswN0o5V0RLM1ZXSkJLbUVfUHlRaWZOSjN1LUd6SmdkcEZZckN2TVJRZ3dXbXFVTzJleS16S3Z5d2VQSE9acGhCdVRCVUNpN3dMUzBBYmlKZ3J3?oc=5)
+
+---
+
+### [Monica says Shannon Brown has schizophrenia and needs medication](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNGFsWC1ockpEcGNPZ0EzSHFNTlZOUzJLZm9lYmdwRW5IakpIMVpfZDZjN3R4OVNKUXZEc0xPSldrSnkyaHFxOTRCWDVHLU83NFBBcDVhUS1tZDA0bDZRMlVtYk1ZSjVKemkyN19vWmJ2Y2ZNMG0waHNmRU9RWFN4TkxlZi1xa1ROSzM4?oc=5)
+
+2026-12-25 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [dukagjini.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNGFsWC1ockpEcGNPZ0EzSHFNTlZOUzJLZm9lYmdwRW5IakpIMVpfZDZjN3R4OVNKUXZEc0xPSldrSnkyaHFxOTRCWDVHLU83NFBBcDVhUS1tZDA0bDZRMlVtYk1ZSjVKemkyN19vWmJ2Y2ZNMG0waHNmRU9RWFN4TkxlZi1xa1ROSzM4?oc=5)
+
+---
+
+### [Welfare check for man possibly with schizophrenia at hotel, Howell MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxOaHdzRnc0N3JGQkJ3a1lqZTA1aVpYLXpTUFVxeVFldUxhVHJjTGFMdlBMc3h3dzQtMmp1d0lSb2pGVGQ0bzRfeENEaXcwdlcxd1dfcnNua3JuNlo4SUhZQ051bE5hbTYwUGFPX20zdWtiT2tTUE9EbEFoeE1ac3pWamk3MkRUbXFLekZtNjl5LU1OSlRiTjdGNHdpLWNXQXI4WGVVRFJHSkdJLW1FZDVRcm5OY25Pb2R0SnVWNHkyT3g0RVdC?oc=5)
+
+2026-12-24 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxOaHdzRnc0N3JGQkJ3a1lqZTA1aVpYLXpTUFVxeVFldUxhVHJjTGFMdlBMc3h3dzQtMmp1d0lSb2pGVGQ0bzRfeENEaXcwdlcxd1dfcnNua3JuNlo4SUhZQ051bE5hbTYwUGFPX20zdWtiT2tTUE9EbEFoeE1ac3pWamk3MkRUbXFLekZtNjl5LU1OSlRiTjdGNHdpLWNXQXI4WGVVRFJHSkdJLW1FZDVRcm5OY25Pb2R0SnVWNHkyT3g0RVdC?oc=5)
+
+---
+
+### [Precision Therapeutics for Schizophrenia: Highlights From the Inaugural Symposium - Psychiatric Times](https://news.google.com/rss/articles/CBMiugFBVV95cUxQX0F0WG9UY3hFbDNtcW5KS0kxbXhiZ0h1ZHNJN2VoNnYzd0luQlN4Mlc0QXUyNDJCYk5IMjFKcnh1eFJpZE93bGxnNmRSMmNaTGpkS01uZWlKWnhQSGkzQ202YkM1VkxCS3RFYVZpSXJ6VjlyWktBZU81V2s3UmRpRW1SUjAyV2p1X2h0Sm84RVhESGpiSXNxVTlPNVBJZ0ZwM0M5UlRSU1JNYXlDc0VORGVZTkpzRWZ3cEE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMiugFBVV95cUxQX0F0WG9UY3hFbDNtcW5KS0kxbXhiZ0h1ZHNJN2VoNnYzd0luQlN4Mlc0QXUyNDJCYk5IMjFKcnh1eFJpZE93bGxnNmRSMmNaTGpkS01uZWlKWnhQSGkzQ202YkM1VkxCS3RFYVZpSXJ6VjlyWktBZU81V2s3UmRpRW1SUjAyV2p1X2h0Sm84RVhESGpiSXNxVTlPNVBJZ0ZwM0M5UlRSU1JNYXlDc0VORGVZTkpzRWZ3cEE?oc=5)
+
+---
+
+### [This coverage is schizophrenic. One feature implies that the king - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitANBVV95cUxPSDlfUkpPV1lLUklxWEFmZjAyMXpmMnNrdDhURFNvNUJPc19rRnp3ajBhX2dBM3RYWGRPQXJUdFFqODRFWEswTEFXbFBsS0RKNjc3QUJUV3ZCTFN1bnlHUmEwMUFlamJnWWVGZG5UejR5Y2pPV1poUTBjay1BTGdEa0c5cTUtVFcydWRZazNyX2dnTTZvaXFIY1dkOHJYSTlmT1JHTXhOT0tEdEdnNXVHZC1ZdUdJWjczZlRHWk4xRHFUUGdYWllCWG1vLWloaWpiR1l2bjZOZ2IwLWhGLUtKbUhzNTAzVEEwRTFpdVhnOGd0VklLYWlXVzhFV1JmSDdJbmJpS3l3ZTR4VGwxZTdkWHpZTlB4YmxicXZKZUtUMjFsWFJSZk5ienpaekYxT212ZTRDbTFZTjBrSUdKWWVDZ011Z2g1WC12TXpVQ19ETzlmbWdxeFViX0J4bnFLQVVKY1IxUFgzNWtVdGZLbUtVVnRWaGU0NTN3anJwNUlYczV0dkk1S2YxMXBKX1NOMVpFbWtKaHMwVVh6bFp0N3M3YnZ2XzFFZngyV2d2dzRzX2ViT1lm?oc=5)
+
+2026-12-24 <span class="news-indication-tag">schizophrenic</span>
+
+<span class="news-basis">Link: “schizophrenic” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitANBVV95cUxPSDlfUkpPV1lLUklxWEFmZjAyMXpmMnNrdDhURFNvNUJPc19rRnp3ajBhX2dBM3RYWGRPQXJUdFFqODRFWEswTEFXbFBsS0RKNjc3QUJUV3ZCTFN1bnlHUmEwMUFlamJnWWVGZG5UejR5Y2pPV1poUTBjay1BTGdEa0c5cTUtVFcydWRZazNyX2dnTTZvaXFIY1dkOHJYSTlmT1JHTXhOT0tEdEdnNXVHZC1ZdUdJWjczZlRHWk4xRHFUUGdYWllCWG1vLWloaWpiR1l2bjZOZ2IwLWhGLUtKbUhzNTAzVEEwRTFpdVhnOGd0VklLYWlXVzhFV1JmSDdJbmJpS3l3ZTR4VGwxZTdkWHpZTlB4YmxicXZKZUtUMjFsWFJSZk5ienpaekYxT212ZTRDbTFZTjBrSUdKWWVDZ011Z2g1WC12TXpVQ19ETzlmbWdxeFViX0J4bnFLQVVKY1IxUFgzNWtVdGZLbUtVVnRWaGU0NTN3anJwNUlYczV0dkk1S2YxMXBKX1NOMVpFbWtKaHMwVVh6bFp0N3M3YnZ2XzFFZngyV2d2dzRzX2ViT1lm?oc=5)
+
+---
+
 ### [Georgina Njenga opens up about mental breakdown and worst manic episode in 2026 - K24 Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNV8yWklZVEplOG5WMnRqcTc0Ymw5QnR3blRrWFZXSlRaTUlGcWF0RE1DcktFSUVHNm10MjRQMmJBUkI4Sm5FQjRpM1pOTHdObTVXakdxaG4tdV8ySFpDX3YtQVpiTllFeVM3QzVrM0dkanQ0VkdxdGxXSFE3elZuS3U4TllodUVldVFHM3lNVnJwcTZtQUV2b0lETmF3a0I4NXJaWmIwVTNmVTBLNkVYN0hfUUxJZGdxRzBLVDlVZ2I?oc=5)
 
 2026-12-24 <span class="news-indication-tag">manic episode</span>
@@ -54,6 +114,66 @@ Source: [K24 Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNV8yW
 
 ---
 
+### [Family seeks help finding woman with schizophrenia, missing eight days and needing medication - Action News Jax](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOSy02ZXFSMDJHWmpOU3Y1SmdmczZlVDdPOWFtVl9SbzVHZjlmYVBWazZNUkpiRERfcUtSQlpzaFZxNHQ4QTVJbkY0Y1p1OGN6VzZrOS1oeEtCMzZMY2RqemNDcTZFX0RCa2laQkJpRmp3SnBLdTBwc2dvMFJZQmNSQzYzZTJoQUdwZWlDZnRBSlpSM3F4dVFYWWdUOEw1QlJDdTVKUDEtNTN2bE83dEtlb2lZeXVHSnhWTWVna2J5R0oyNzUzUmE0TXEya2UyOFh1a1VtMlFKbmU2a0xWMzhQSzNIODl6Y0ZyTkUxRU5iVkwzcFVUT1o2T216TQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Action News Jax](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOSy02ZXFSMDJHWmpOU3Y1SmdmczZlVDdPOWFtVl9SbzVHZjlmYVBWazZNUkpiRERfcUtSQlpzaFZxNHQ4QTVJbkY0Y1p1OGN6VzZrOS1oeEtCMzZMY2RqemNDcTZFX0RCa2laQkJpRmp3SnBLdTBwc2dvMFJZQmNSQzYzZTJoQUdwZWlDZnRBSlpSM3F4dVFYWWdUOEw1QlJDdTVKUDEtNTN2bE83dEtlb2lZeXVHSnhWTWVna2J5R0oyNzUzUmE0TXEya2UyOFh1a1VtMlFKbmU2a0xWMzhQSzNIODl6Y0ZyTkUxRU5iVkwzcFVUT1o2T216TQ?oc=5) · [Action News Jax](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQUZZVGtaXzVSNG1xLWtHRjROX2pzS2VjdFB1QXhQUDlaOEhfWE95Z09DeWVsSnFFRmZsb2hpZVhfdTNWN3lXVkFmVjE4OEJwb1R2THotODd5X0pOZkktd0Y4NjZUbWFjbnp0YWVRSzZDTWxTbnh6QjNIanJkc3hSWEVkRnBCWC1fRnREanpmZkpLSDN0QzAyTnhTRnA2aHRaXzRMZ0FtSVJOcWJCdm5HRGs3QTdZeUhzNVZGbHMtVm1pRXB6NkN0a3dEMHY1RHRQWmNTT1BmVjlieE9YSjJTWk4yMldfTUJab0ZpUnNB0gGCAkFVX3lxTE9EdmJLY3RqYlFRdC00dndvaDNmMlFCTmZpV2ZWM3pjY1I2UjRyZC10WFBOVDI5b0FKbTgwMENWNnhzb3dSXzBneGRVZHJvUVY4ZFRmaGlmYjB5NU5RLXpST1o0eDVfT1lVRmpQQWRCMFVaejNkbUlqRUJWMFlDbHdGeVBPR3JCRTl1V2ZSUTZkMG5Wc1RDaUpTX3hnX1hKOFhCWTB2VExfUjF4R1l5eTJkLWtNM3gxZEVaVkR3V2ZtVWpYLWJMNWx4eDVielJYMnF3N3YzcDQ0TWlqZXhPMnJUMmpQOHJKNGVOaENUcTNmeFRTNmF5TlJZR2lPRnVaYlBqZw?oc=5)
+
+---
+
+### [Monica Says Ex Shannon Brown Has Schizophrenia in Plea for Prayers](https://news.google.com/rss/articles/CBMif0FVX3lxTE56bzktQVkxaWY3d0RRMFh1MU9CMnc2c1J2Q0cxU0I1cTJ4TUc2QU1rUVdJOUU3eG05d1hKY19oRU5iNndGNnZ2NWpjS0RzQzcxY3hkZXdNV3hQdVVoRlNzOU41WTlpa0hSZ1dVaVRnbkR4T2V5RTNYLWY1YmlYNjA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMif0FVX3lxTE56bzktQVkxaWY3d0RRMFh1MU9CMnc2c1J2Q0cxU0I1cTJ4TUc2QU1rUVdJOUU3eG05d1hKY19oRU5iNndGNnZ2NWpjS0RzQzcxY3hkZXdNV3hQdVVoRlNzOU41WTlpa0hSZ1dVaVRnbkR4T2V5RTNYLWY1YmlYNjA?oc=5) · [AOL.ca](https://news.google.com/rss/articles/CBMie0FVX3lxTFBCT1d5ZFRPU2N1NVVIUFN4dFZyU0t2WkFnWmR1eTZLbU5VUUcwMzJIazdadU81OEpxTGNzdkljdjRFLU5rSmxMVU1VdVllRnBCVTRibkx2UnNWRzAwRlpQd21RTE1Udk9ITjZycU5tY3luTzlDcnc2dWgzOA?oc=5)
+
+---
+
+### [Former Lakers guard Shannon Brown’s rant leads Monica to reveal his schizophrenia diagnosis - Los Angeles Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxOMF9HMEZGdjJVZEdsdnZkRjZQYlFaZG1KM2x3QzhNVi1TNFJNZ3Njb3RjZGVocDZJd1BFeFZzRTB3clROYW4xeFpGazlmU3JxZXhGSjZmOHZYNHl2bjBJdmM2YnZGUktSdmNEcm1ubVdZa0ZxUHVCQ2txb1BEc2JnRHBnMlF0by1aQWk5WDlyaG5WZV94Sl8wSVJPdkZZd1FYczgwbjNscW0wdVBiV2N0QkttWW9yM2tiY3M1ZUNR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Los Angeles Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxOMF9HMEZGdjJVZEdsdnZkRjZQYlFaZG1KM2x3QzhNVi1TNFJNZ3Njb3RjZGVocDZJd1BFeFZzRTB3clROYW4xeFpGazlmU3JxZXhGSjZmOHZYNHl2bjBJdmM2YnZGUktSdmNEcm1ubVdZa0ZxUHVCQ2txb1BEc2JnRHBnMlF0by1aQWk5WDlyaG5WZV94Sl8wSVJPdkZZd1FYczgwbjNscW0wdVBiV2N0QkttWW9yM2tiY3M1ZUNR?oc=5)
+
+---
+
+### [Ex-Wife of Two-Time NBA Champ Begs Public for Help Locating Him Safely, Says He Is a 'Diagnosed Schizophrenic' - The Western Journal](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTlhCNXdwUDZwMnRYVmJHcWhJLVNfSHRnM2lHTklkTFhCUWRkRXk3UWdmRHdHb0dZNl9CT1Rhdk1HOFJtYTF5ckJXNEJpc2dpVXZCNXd1MkE2WmtHOV9NWXVMbFl6MFk1UG9CUjkyQ3k3UmlsZ1ptVkxncG5yNG5VMmRudHV2ZjcwZmYzdzBRbEg1RGNQRThaZmF3VWd3M05zd3pJR2VrM1owWjBhLUZMVVhHZ2lPS1hsOWJFT2lzdHdRelU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">schizophrenic</span>
+
+<span class="news-basis">Link: “schizophrenic” → original (approved) indication</span>
+
+Source: [The Western Journal](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTlhCNXdwUDZwMnRYVmJHcWhJLVNfSHRnM2lHTklkTFhCUWRkRXk3UWdmRHdHb0dZNl9CT1Rhdk1HOFJtYTF5ckJXNEJpc2dpVXZCNXd1MkE2WmtHOV9NWXVMbFl6MFk1UG9CUjkyQ3k3UmlsZ1ptVkxncG5yNG5VMmRudHV2ZjcwZmYzdzBRbEg1RGNQRThaZmF3VWd3M05zd3pJR2VrM1owWjBhLUZMVVhHZ2lPS1hsOWJFT2lzdHdRelU?oc=5)
+
+---
+
+### [Monica Says Ex Shannon Brown Has Schizophrenia, Asks for Prayers After His Concerning Posts - Us Weekly](https://news.google.com/rss/articles/CBMipAFBVV95cUxQZHFhVmdKWjYtRDRuTHpRN3VUVmppUnB1UDQ1VF9PVHo2di1yaklmNHN1aEgxaDlOWl9xUVRWdWItS1d4RDJ4aG92Yl8zVmdtSElSQnpaNnRfaVlLWHJvaGRWS3IzRkxiQ3ltdzlkRDJsQ2hEcThjTk41RTdZaC1qajRqaEpGSDdYMVNqUWZyMzZ5aHFJbE95NWd5WHRtVkRWbjhCMg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Us Weekly](https://news.google.com/rss/articles/CBMipAFBVV95cUxQZHFhVmdKWjYtRDRuTHpRN3VUVmppUnB1UDQ1VF9PVHo2di1yaklmNHN1aEgxaDlOWl9xUVRWdWItS1d4RDJ4aG92Yl8zVmdtSElSQnpaNnRfaVlLWHJvaGRWS3IzRkxiQ3ltdzlkRDJsQ2hEcThjTk41RTdZaC1qajRqaEpGSDdYMVNqUWZyMzZ5aHFJbE95NWd5WHRtVkRWbjhCMg?oc=5)
+
+---
+
+### [Schizophrenic man needs treatment at group home in Toledo, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSks1eHVqaDZoRndfUjExTWtSWDVlT0JBdnBPbGYxTlBlNjd1NVNoWkxERlYwQlp5NFEwcXVPVVJ5Q3dDaEZHTXdDWEtabUZxZUtVM3ozUzVwWGVpN3VQNkE1YjlQTzMwLTFjYnlwSjdUa1FQajB5ZFdfRTNic0hUMklYSXVlOEVONHJ3d3EzQ0RFWGNKYlAyWTZLZjdhZWNWUDNRZ1lIbUp3ZU5MTE5UcFVOYTk4QVJYVzZPQ1E3T0lFTzQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">schizophrenic</span>
+
+<span class="news-basis">Link: “schizophrenic” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSks1eHVqaDZoRndfUjExTWtSWDVlT0JBdnBPbGYxTlBlNjd1NVNoWkxERlYwQlp5NFEwcXVPVVJ5Q3dDaEZHTXdDWEtabUZxZUtVM3ozUzVwWGVpN3VQNkE1YjlQTzMwLTFjYnlwSjdUa1FQajB5ZFdfRTNic0hUMklYSXVlOEVONHJ3d3EzQ0RFWGNKYlAyWTZLZjdhZWNWUDNRZ1lIbUp3ZU5MTE5UcFVOYTk4QVJYVzZPQ1E3T0lFTzQ?oc=5)
+
+---
+
 ### [Experimental mRNA therapy targets genetic cause of schizophrenia](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGVwbldFb3NlR3ZVWkNURkJmNERHRm1zNmxqRVNscXczZ3ZZblpDLXJQNUU1WnJoRHpaVFJBc1hZaEN6Y0ZTU2RvbURkMnZiVmRnbWc1YWF2T0lndEQzdk4xQjljbVh6RXZYU2RHai1IdEhmdDVqU1BuUDdCNHBPckNNWHN4S2lCdzc5MjY5em5aR2M3cGZDbWxmVV9JSG9GLUlqRkJrc0otVGdFWHJXdzdB?oc=5)
 
 2026-12-22 <span class="news-indication-tag">schizophrenia</span>
@@ -61,16 +181,6 @@ Source: [K24 Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNV8yW
 <span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGVwbldFb3NlR3ZVWkNURkJmNERHRm1zNmxqRVNscXczZ3ZZblpDLXJQNUU1WnJoRHpaVFJBc1hZaEN6Y0ZTU2RvbURkMnZiVmRnbWc1YWF2T0lndEQzdk4xQjljbVh6RXZYU2RHai1IdEhmdDVqU1BuUDdCNHBPckNNWHN4S2lCdzc5MjY5em5aR2M3cGZDbWxmVV9JSG9GLUlqRkJrc0otVGdFWHJXdzdB?oc=5)
-
----
-
-### [Researchers Develop Experimental mRNA Therapy for Schizophrenia - Mount Sinai](https://news.google.com/rss/articles/CBMirwFBVV95cUxPWTN5TzZhdWlKWjZ2bEs3SzBZejJ0QXFfcW53cFFyRE1VRldhVDZGWFRWWjgydFhIdWc0NGNvWVdDVE5oSFRmZ3BmZnpVcGRVMXZOOU9uMk93aFJ3NE9CUVljeXgtX3FHWHFmeXh5bW92LTJVVV8zaHpzcHIyRDdkUDhreDM1ekhnWVprNjF6MndKZ3NnN3ZyMmY4R21KNHdTcDNkRDJGRkhKcDgySklN?oc=5)
-
-2026-12-21 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
-
-Source: [Mount Sinai](https://news.google.com/rss/articles/CBMirwFBVV95cUxPWTN5TzZhdWlKWjZ2bEs3SzBZejJ0QXFfcW53cFFyRE1VRldhVDZGWFRWWjgydFhIdWc0NGNvWVdDVE5oSFRmZ3BmZnpVcGRVMXZOOU9uMk93aFJ3NE9CUVljeXgtX3FHWHFmeXh5bW92LTJVVV8zaHpzcHIyRDdkUDhreDM1ekhnWVprNjF6MndKZ3NnN3ZyMmY4R21KNHdTcDNkRDJGRkhKcDgySklN?oc=5)
 
 ---
 
@@ -431,116 +541,6 @@ Source: [MSN](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWEZMY0dRRUxuQ
 <span class="news-basis">Link: “schizophrenic” → original (approved) indication</span>
 
 Source: [Borneo Post](https://news.google.com/rss/articles/CBMivAFBVV95cUxPQjZ3bVktZHdPVDgzLWJhT0NCZE41clBRV2J4VnJwdk1BNTZmekxlQjlCWkZ4b0IzRVk3V0ktcGo2NllxdDhsY3RBNTRwUEM3NnB2ajU3QjRiUVBrbGVPZDJESkFLamNRYnFVRkt6Z2lBMWJLWllDdkJLNC0ycmNiX0FhRHRHb3ZraG81MldBYlVLaXpZSW1EaVRXbmNxQXN5NnhJMW9kNXh6bkFKeG55VEpQVmRCclFxXzNxTw?oc=5)
-
----
-
-### [New Study Explores Global Lifetime Prevalence of Schizophrenia - Psychology Today](https://news.google.com/rss/articles/CBMiygFBVV95cUxQbTNjNUNJek54bkFvd1dpd3Y3RnMzTW5UNWcyUWlDUWt2SWkyT2FlZ0NidjdjNDRjU0xkWUtCaVAxVTBuemU4VXVSWG9xWGdjc0hIWmNhZTlMcUt3eUZsRzdYSGlON094Uk1JSVFzVl80ZGZrMThjanhTQzZ3NVJ5R19vN19jS1dVdVNTS0IwZElzejBXeW5JZjlpcUdoS2ZrN0YyOHBzQmhoQmE3LUpYbDRTeXJhQzE2ejNmY2xRMXF2dTJsbW9hNHNB?oc=5)
-
-2026-12-07 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
-
-Source: [Psychology Today](https://news.google.com/rss/articles/CBMiygFBVV95cUxQbTNjNUNJek54bkFvd1dpd3Y3RnMzTW5UNWcyUWlDUWt2SWkyT2FlZ0NidjdjNDRjU0xkWUtCaVAxVTBuemU4VXVSWG9xWGdjc0hIWmNhZTlMcUt3eUZsRzdYSGlON094Uk1JSVFzVl80ZGZrMThjanhTQzZ3NVJ5R19vN19jS1dVdVNTS0IwZElzejBXeW5JZjlpcUdoS2ZrN0YyOHBzQmhoQmE3LUpYbDRTeXJhQzE2ejNmY2xRMXF2dTJsbW9hNHNB?oc=5)
-
----
-
-### [From Betel Nuts to Xanomeline-Trospium: The Origin Story of Muscarinic Treatment for Schizophrenia - Psychiatric Times](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRlctWHI0OGpNRkFmd3duSnEtSmlKNmVzSnhHOVBBelRGVmRHaS1xSzJnRllnQWs1SmRjaUZ4MXhDaTZ1eW1HN3JIVmstVXlVdjlXZlRDaVpEdDdyNExuWGJFTzR6dVdBZUhDQkx5MEVLY0FOM19kQV9SWGFjQUxldG0tS1BuMmtuT2NEMzFkUi1GeWFNTVcwY3BsUUFKVGVsUVZOS3dEQ0w0RGVmUFNlaGxKeFo4QUpjTXBUV0Y4dU5OUFVOX3FlVkVzbnpxSjJP?oc=5)
-
-2026-12-05 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
-
-Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRlctWHI0OGpNRkFmd3duSnEtSmlKNmVzSnhHOVBBelRGVmRHaS1xSzJnRllnQWs1SmRjaUZ4MXhDaTZ1eW1HN3JIVmstVXlVdjlXZlRDaVpEdDdyNExuWGJFTzR6dVdBZUhDQkx5MEVLY0FOM19kQV9SWGFjQUxldG0tS1BuMmtuT2NEMzFkUi1GeWFNTVcwY3BsUUFKVGVsUVZOS3dEQ0w0RGVmUFNlaGxKeFo4QUpjTXBUV0Y4dU5OUFVOX3FlVkVzbnpxSjJP?oc=5)
-
----
-
-### [How This Mother-Daughter Duo Handles Schizophrenia as a Team](https://news.google.com/rss/articles/CBMic0FVX3lxTFBiNndpX1hjbGpIem43bUoyQ0RDa0VkTTNHb0lsVFdod25oY3IyNDlLUkNici1RS29ONU9sMWN3dFBPYUY3Sy1SUGI3MHY2V3RLemFtNkx3bTE1UklxM1Q1SGxneWlsdURUeGluc2JlVE03ZVk?oc=5)
-
-2026-12-04 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
-
-Source: [theSkimm](https://news.google.com/rss/articles/CBMic0FVX3lxTFBiNndpX1hjbGpIem43bUoyQ0RDa0VkTTNHb0lsVFdod25oY3IyNDlLUkNici1RS29ONU9sMWN3dFBPYUY3Sy1SUGI3MHY2V3RLemFtNkx3bTE1UklxM1Q1SGxneWlsdURUeGluc2JlVE03ZVk?oc=5)
-
----
-
-### [Turmeric for Schizophrenia: Can It Help? - Yahoo Health](https://news.google.com/rss/articles/CBMitgFBVV95cUxNR19CckRVSk1CSDFBRllpNUpzWnA4VVBFNno3bm8yR2RkSTdBWkR0OFc5bmh2aVkweDhjTW1jNVhtV2FNTkVnUkpfVnl3UDNvTl9saDZOSGMxZkRPdXZMODA2RGtKNGNERjBpNGRqRUlDWXV2V0dibUxVbHdwWlVUbUlwbUdCRjF0b0x5eU1QRjdfTS13SGRpeXJWSEI2UWpUeUFqZVNyN2tLTzBta2NQY05lcUdLdw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
-
-Source: [Yahoo Health](https://news.google.com/rss/articles/CBMitgFBVV95cUxNR19CckRVSk1CSDFBRllpNUpzWnA4VVBFNno3bm8yR2RkSTdBWkR0OFc5bmh2aVkweDhjTW1jNVhtV2FNTkVnUkpfVnl3UDNvTl9saDZOSGMxZkRPdXZMODA2RGtKNGNERjBpNGRqRUlDWXV2V0dibUxVbHdwWlVUbUlwbUdCRjF0b0x5eU1QRjdfTS13SGRpeXJWSEI2UWpUeUFqZVNyN2tLTzBta2NQY05lcUdLdw?oc=5)
-
----
-
-### [7 Complementary and Integrative Therapies That Might Help Schizophrenia - Yahoo Health](https://news.google.com/rss/articles/CBMiywFBVV95cUxNelJPeGg4cUZLaWQ0TFBCSkd6RVQwVTBjNmpuYURodjJvR2tZa2ZkU05XRU95cWZZSl9DOUlHdDVwcWlnNU1pSzZlTUstd1ZqelByWkw4QmVPS0o5bWhwWWtKZWk4bUo0Ymx6QmpBWXJ4WHE2WE5QZUxLR1I2cElCMmtTbElibG0tdkljb21TaFZCUllYZGNuR1RSMFB3VjU4NFUzaGFVSU5UUnZFbGNtUDBCamV3ZVNBcEREUWZzU21IX20xa0lmRFF3Yw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
-
-Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiywFBVV95cUxNelJPeGg4cUZLaWQ0TFBCSkd6RVQwVTBjNmpuYURodjJvR2tZa2ZkU05XRU95cWZZSl9DOUlHdDVwcWlnNU1pSzZlTUstd1ZqelByWkw4QmVPS0o5bWhwWWtKZWk4bUo0Ymx6QmpBWXJ4WHE2WE5QZUxLR1I2cElCMmtTbElibG0tdkljb21TaFZCUllYZGNuR1RSMFB3VjU4NFUzaGFVSU5UUnZFbGNtUDBCamV3ZVNBcEREUWZzU21IX20xa0lmRFF3Yw?oc=5)
-
----
-
-### [Russian man with schizophrenia was abducted and forced to sign army contract, his mother says - Новая газета Европа](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWDRQRXhpcHFSZmVpZG1EVmRwVmNZblJtRFlxZFZQUHAzSVVaSDRvYXlxejFkTFdJb09GUmZyalM5S1BWTUVNNXh5QmVNM2ZvTGl5THcwWkF4WU5HVDE5cUVPaTVPOVBFUFdSWlBUdi1GQ0VXRzMzT2pqTUZXWlJZc0lCWEk0ZHQ4eGhqcVc2Yk1WZ1dKUG1zNGVfSEhkZWJqeWh2SlkzMVJqdFp4bzVBOGdKNTEyZ0ZBc0tHMlMwR18zU29VZ3BOMHRaQUJneGowSUlFX0xuN25HSVZ4YWlRZkUwNF9UZ9IB5gFBVV95cUxQWDRQRXhpcHFSZmVpZG1EVmRwVmNZblJtRFlxZFZQUHAzSVVaSDRvYXlxejFkTFdJb09GUmZyalM5S1BWTUVNNXh5QmVNM2ZvTGl5THcwWkF4WU5HVDE5cUVPaTVPOVBFUFdSWlBUdi1GQ0VXRzMzT2pqTUZXWlJZc0lCWEk0ZHQ4eGhqcVc2Yk1WZ1dKUG1zNGVfSEhkZWJqeWh2SlkzMVJqdFp4bzVBOGdKNTEyZ0ZBc0tHMlMwR18zU29VZ3BOMHRaQUJneGowSUlFX0xuN25HSVZ4YWlRZkUwNF9UZw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
-
-Source: [Новая газета Европа](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWDRQRXhpcHFSZmVpZG1EVmRwVmNZblJtRFlxZFZQUHAzSVVaSDRvYXlxejFkTFdJb09GUmZyalM5S1BWTUVNNXh5QmVNM2ZvTGl5THcwWkF4WU5HVDE5cUVPaTVPOVBFUFdSWlBUdi1GQ0VXRzMzT2pqTUZXWlJZc0lCWEk0ZHQ4eGhqcVc2Yk1WZ1dKUG1zNGVfSEhkZWJqeWh2SlkzMVJqdFp4bzVBOGdKNTEyZ0ZBc0tHMlMwR18zU29VZ3BOMHRaQUJneGowSUlFX0xuN25HSVZ4YWlRZkUwNF9UZ9IB5gFBVV95cUxQWDRQRXhpcHFSZmVpZG1EVmRwVmNZblJtRFlxZFZQUHAzSVVaSDRvYXlxejFkTFdJb09GUmZyalM5S1BWTUVNNXh5QmVNM2ZvTGl5THcwWkF4WU5HVDE5cUVPaTVPOVBFUFdSWlBUdi1GQ0VXRzMzT2pqTUZXWlJZc0lCWEk0ZHQ4eGhqcVc2Yk1WZ1dKUG1zNGVfSEhkZWJqeWh2SlkzMVJqdFp4bzVBOGdKNTEyZ0ZBc0tHMlMwR18zU29VZ3BOMHRaQUJneGowSUlFX0xuN25HSVZ4YWlRZkUwNF9UZw?oc=5)
-
----
-
-### [Assessing the Standard of Care in Schizophrenia - Psychiatric Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxQWXJOVFJvRkppck1lMTc2bElSVWYtWnJENWxKVWlLYzFEcF9mODJvcjE3aFZHQ3ZSa1JlWWlyZVNIa0lyZVZwWU9RUUU3M2QzOWZkRDdMMFpfeWloZ1ZyNGczeUVpOC0wTnNKZkx2bHNIU2duZ201ZExmT1NYZVlCLTdwLXllODl1Q3k1Q0F3?oc=5)
-
-2026-12-04 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
-
-Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxQWXJOVFJvRkppck1lMTc2bElSVWYtWnJENWxKVWlLYzFEcF9mODJvcjE3aFZHQ3ZSa1JlWWlyZVNIa0lyZVZwWU9RUUU3M2QzOWZkRDdMMFpfeWloZ1ZyNGczeUVpOC0wTnNKZkx2bHNIU2duZ201ZExmT1NYZVlCLTdwLXllODl1Q3k1Q0F3?oc=5)
-
----
-
-### [Tyson Fury says he was diagnosed with schizophrenia after 2015 world title win](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GUHpfUjhVQURYQTZ0OEdBb0xyc2ZiMnN3V2VVd1RaWHFRVWlVcnlNVTRwRzlLdnRIZDNBMEVhSnA2OVZTcmFv?oc=5)
-
-2026-12-04 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
-
-Source: [Digg](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GUHpfUjhVQURYQTZ0OEdBb0xyc2ZiMnN3V2VVd1RaWHFRVWlVcnlNVTRwRzlLdnRIZDNBMEVhSnA2OVZTcmFv?oc=5)
-
----
-
-### [When to Switch Schizophrenia Treatment - Psychiatric Times](https://news.google.com/rss/articles/CBMiggFBVV95cUxQeTBaSjN3WmFLTm5VNGNxRkVWOExSUGVZR2NfeFFZcHJLRjRNV1J6a1VrNU5CU3RLc0kxMEdJdUxrUjJGM1NtWExWMkZsS29MV2tuTF9HYURfR1FEeWZMcFNyV1QxTkhJa3F1Y21hS2FuVW13bGd4ZGlBdmh2ZFlyZWtn?oc=5)
-
-2026-12-04 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
-
-Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMiggFBVV95cUxQeTBaSjN3WmFLTm5VNGNxRkVWOExSUGVZR2NfeFFZcHJLRjRNV1J6a1VrNU5CU3RLc0kxMEdJdUxrUjJGM1NtWExWMkZsS29MV2tuTF9HYURfR1FEeWZMcFNyV1QxTkhJa3F1Y21hS2FuVW13bGd4ZGlBdmh2ZFlyZWtn?oc=5)
-
----
-
-### [Review Links Music Interventions to Reduced Schizophrenia Symptoms With Mixed Certainty](https://news.google.com/rss/articles/CBMisgFBVV95cUxPQTV5eHFvWFEwZ1ZpUjBydWRXQUJKRm1DMUVFRGhObUN3UmZjSU1tb2oweUpVaFhZVThLaElpZ2x3Qi1LMW5jUjN4aWRzUHkwMHU2MjF2VWtVTDdZV2xWY3JFcE5CU0NWelFWVV81QWZWMlVCbVRaSl81bXNvdFEzTnpxMEw0dEMyZl9OaWloRERKMThEeWNrdnVQQmNoYmljS0VQQnZXZlJWVW1SMldvbklR?oc=5)
-
-2026-12-02 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxPQTV5eHFvWFEwZ1ZpUjBydWRXQUJKRm1DMUVFRGhObUN3UmZjSU1tb2oweUpVaFhZVThLaElpZ2x3Qi1LMW5jUjN4aWRzUHkwMHU2MjF2VWtVTDdZV2xWY3JFcE5CU0NWelFWVV81QWZWMlVCbVRaSl81bXNvdFEzTnpxMEw0dEMyZl9OaWloRERKMThEeWNrdnVQQmNoYmljS0VQQnZXZlJWVW1SMldvbklR?oc=5)
-
----
-
-### [Bipolar-Schizophrenic Woman Reported Missing Out Of Lindenwold: Authorities](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcGdVZUFMSGpWSTZaQUNRQ21sRkhQbWdoYlBRZ2pvMG1YQ0FLSk1PZV9aSVdTTFY3Qm5aOUV5UThKUkdDVHpMRTl0b2lYRTJFTHdGQUgyMHR1eUk2eHAtMTJzRjdJSGhxQ1dqQ0RyT19FdXhDd3RkRGNEVVUtWDB4Ri1hZm9PYmFnT3NHdkc0UWxjNkJEODBzRngzTEs2aEZKZmxiRFlVM0tBXzTSAdABQVVfeXFMUC1FNGk4Z04ta1JIMlBDYXZTY1BpLW9jWXdKY2RuMXJWYTB3ZS1BVW1oS1lzcEZ5LWRYX2ZpODZhTzlMcjFFdVh6aWFvWXI0LTdqcElYRzdPMFg0UGo4LWpVVUpQZzlfS29WTmNDSE1Nb1B2Unl4UUpod3BiYnRiTjVhTnk4TXJmR1UwYjR3MkpaaWUxYUVlNzYxSDV5XzVMWml1bXltM1RlSWlvbVJVNEEwM29ocHEtaUhMZVdjREVUNlFnbWZwbGZUYVhheERfSQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">schizophrenic</span> <span class="news-indication-tag">bipolar</span>
-
-<span class="news-basis">Link: “schizophrenic” → original (approved) indication</span>
-
-Source: [Patch](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcGdVZUFMSGpWSTZaQUNRQ21sRkhQbWdoYlBRZ2pvMG1YQ0FLSk1PZV9aSVdTTFY3Qm5aOUV5UThKUkdDVHpMRTl0b2lYRTJFTHdGQUgyMHR1eUk2eHAtMTJzRjdJSGhxQ1dqQ0RyT19FdXhDd3RkRGNEVVUtWDB4Ri1hZm9PYmFnT3NHdkc0UWxjNkJEODBzRngzTEs2aEZKZmxiRFlVM0tBXzTSAdABQVVfeXFMUC1FNGk4Z04ta1JIMlBDYXZTY1BpLW9jWXdKY2RuMXJWYTB3ZS1BVW1oS1lzcEZ5LWRYX2ZpODZhTzlMcjFFdVh6aWFvWXI0LTdqcElYRzdPMFg0UGo4LWpVVUpQZzlfS29WTmNDSE1Nb1B2Unl4UUpod3BiYnRiTjVhTnk4TXJmR1UwYjR3MkpaaWUxYUVlNzYxSDV5XzVMWml1bXltM1RlSWlvbVJVNEEwM29ocHEtaUhMZVdjREVUNlFnbWZwbGZUYVhheERfSQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "childhood dementia (sanfilippo syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about childhood dementia (sanfilippo syndrome). 41 articles, 1 related drugs."
+description: "Health news about childhood dementia (sanfilippo syndrome). 44 articles, 1 related drugs."
 permalink: /news/sanfilippo-syndrome/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # childhood dementia (sanfilippo syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about childhood dementia (sanfilippo syndrome)?">
-<strong>childhood dementia (sanfilippo syndrome)</strong> currently has <strong>41 news articles</strong> and 1 related drugs.
+<strong>childhood dementia (sanfilippo syndrome)</strong> currently has <strong>44 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “childhood dementia” 
 </ul>
 </div>
 
-## Related News (41)
+## Related News (44)
+
+### [Mom Raising Money for Son, 6, with Childhood Dementia Learns Someone Is Using His Story to Scam Donors](https://news.google.com/rss/articles/CBMiowFBVV95cUxNc3dYSUY1Y2FXWU96aFFCclpVQ0ozZi1Ucmc3Rk1yYnVLaVN2UGhodFlRYVV4M2JObXMtZ19VZVp4SkE5TFVwUTc3dXFGNkMzM3RaNU1PVGxfN203QXczY2Zwc1hXMURmakVmVGJhaUFvcVpMdWFLc3YzZkxtZmh2ZjVGQnVEZE5Mb1J2bDBiY3dKLUc4bTBQcGFlR0Y4dVJwY2Fv?oc=5)
+
+2026-12-26
+
+Source: [People.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxNc3dYSUY1Y2FXWU96aFFCclpVQ0ozZi1Ucmc3Rk1yYnVLaVN2UGhodFlRYVV4M2JObXMtZ19VZVp4SkE5TFVwUTc3dXFGNkMzM3RaNU1PVGxfN203QXczY2Zwc1hXMURmakVmVGJhaUFvcVpMdWFLc3YzZkxtZmh2ZjVGQnVEZE5Mb1J2bDBiY3dKLUc4bTBQcGFlR0Y4dVJwY2Fv?oc=5)
+
+---
+
+### [Parents of girl, 8, with rare childhood dementia wish for 'more time' this Christmas - The Mirror](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcDcxVmotNlV0bXFsbEdVd3lQUHhBbDNSbndiandsQ1Npam9VUUxUZ0ZRM1BydUd2SHRfdm9rX3VzY1h0OVZSYUlvOFlTampZaHpiMjdUVmlOcXE2ZDA1MGx6QVJnRzNrdWFLdnFJcEM3YU9GdzlVZC1POFlXZHFGVDFreDg0VS05bm1ocThNVHdpd9IBlwFBVV95cUxQejdQWnZOQW9feEtZaEV6Rzl4bzJDbXhuazd0YjhQNENTSGVYclBRUGhzcjdQd3NpS0U3QVZraHBMeTRibVZsQl9yUWpTRWpCZ0ptcm9oUG9WaFcwYWRUMkxMX0MxVXhRQjlRNTVUT0tnNW94QlNsWm14MElCcE9DRXhwSDNRMmpCTVhqVTMtS1JYeWlQdy1Z?oc=5)
+
+2026-12-25
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcDcxVmotNlV0bXFsbEdVd3lQUHhBbDNSbndiandsQ1Npam9VUUxUZ0ZRM1BydUd2SHRfdm9rX3VzY1h0OVZSYUlvOFlTampZaHpiMjdUVmlOcXE2ZDA1MGx6QVJnRzNrdWFLdnFJcEM3YU9GdzlVZC1POFlXZHFGVDFreDg0VS05bm1ocThNVHdpd9IBlwFBVV95cUxQejdQWnZOQW9feEtZaEV6Rzl4bzJDbXhuazd0YjhQNENTSGVYclBRUGhzcjdQd3NpS0U3QVZraHBMeTRibVZsQl9yUWpTRWpCZ0ptcm9oUG9WaFcwYWRUMkxMX0MxVXhRQjlRNTVUT0tnNW94QlNsWm14MElCcE9DRXhwSDNRMmpCTVhqVTMtS1JYeWlQdy1Z?oc=5)
+
+---
+
+### [Mum's horror as scammers raise £100k using son's childhood dementia story in sickening con - The Mirror](https://news.google.com/rss/articles/CBMihgFBVV95cUxPY3djOHlYWU10ZWp0TWRhOFRWX0VsSXhjaTZWdjB3WF96NXNOYkhOSFg5SW81a0hPMzN0d0p4cXpCZkYwbEJ6Ql90MF8wSld5SEU0aVpmNjQ1R0dvNFdYZlZxVkdLSWJZd1BvakM2dEd2bkFiOUMwNURaWGc4MFRjTloxaTU4QdIBiwFBVV95cUxNbVowa1lBVjNJd1p4anhHQy1fUm5rVHBleWNvY0Zsdm5ZdXk2OFpmcGg2X3o2ZjdPMjVOTm9aTmx2RmQ4N2U1UTNoaUZnaTlWM2thNDBWWk5nZi0zNTgyU2R1N0R3STVRbTJ6VkdGZWljY2VfTXhzVGtwdHZ2YlRjbFR6QXpYU3JaYVFB?oc=5)
+
+2026-12-24
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMihgFBVV95cUxPY3djOHlYWU10ZWp0TWRhOFRWX0VsSXhjaTZWdjB3WF96NXNOYkhOSFg5SW81a0hPMzN0d0p4cXpCZkYwbEJ6Ql90MF8wSld5SEU0aVpmNjQ1R0dvNFdYZlZxVkdLSWJZd1BvakM2dEd2bkFiOUMwNURaWGc4MFRjTloxaTU4QdIBiwFBVV95cUxNbVowa1lBVjNJd1p4anhHQy1fUm5rVHBleWNvY0Zsdm5ZdXk2OFpmcGg2X3o2ZjdPMjVOTm9aTmx2RmQ4N2U1UTNoaUZnaTlWM2thNDBWWk5nZi0zNTgyU2R1N0R3STVRbTJ6VkdGZWljY2VfTXhzVGtwdHZ2YlRjbFR6QXpYU3JaYVFB?oc=5)
+
+---
 
 ### [David Walline on funding research for a Sanfilippo Syndrome cure for daughter Elle. - The Detroit News](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTFAzT0R3YzZVUVBuMk8zYVFPZjNib0lVTENVWTlZX0dmX01xbzBZUG12bzM5U0dvMTkwU01VM053SHllb2lHWFdhTklTNVEtMG5tMlZzdDNSNXdHSk16WHFMSERYQjkwc2RXQ3pLdVlzYzZRck5hVWpCY1dKNHZIQWdrVVNXNzUzQUxubW85VHFMRjVKZ3JMMDA1WUVXOUZqNFBKRmZJZ3NsYm9DcFdmeGNPbndZVUR5X1ZnUm9EQ01fZjJXdmQzYmVDQlN6clJZSVhyNnZqbFBqYkp5T01rek5EaW1DMzdKZVRPYQ?oc=5)
 

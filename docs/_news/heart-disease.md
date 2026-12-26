@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart failure (heart disease). 50 articles, 1 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # heart failure (heart disease) News
@@ -37,6 +37,14 @@ This page brings together the latest health news about “heart failure” and l
 2026-12-24
 
 Source: [Hickory Daily Record](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQTFnV1dwS0w4R0ZkTGd2M3N4RkNtd1JFTFEtLW9Dc1VuTlJ6U3hseFRwQS1FV2I1WVR2YV96dERycE13YTBNcE81UXE2MmIyYlVReGhDcTh3eXNVa3VBS29VZTFIOHo5a25KbHZLS1BTbzhRMUpCbzdrUkR0YXhFUWJOYUJNZjVSN0tpcm5rbndfNDQ4dndpMldEQnFJM1V0?oc=5)
+
+---
+
+### [Correlation Between Cerebral Oximetry and Peripheral Oxygenation Measures in Mechanically Ventilated Adults With Cardiovascular Disease and Acute Hypoxemic Respiratory Failure](https://news.google.com/rss/articles/CBMiugJBVV95cUxNT2sxaGVSNnR5NEl3YW1jWVlLTHpRZHlld1RmT2c4UXAtUWRTLVlYNnlmOEJDVC1JWDNodGJzN2ZxWUFDMDJLbm04LV9pZ0R4UlBjMnA2OVV3ZF82TlJSOHZaTWVDSkU3NmM5M0gyWHFiLTU0aVVsY1pyQ252TVRqZUJyMnNOU2lSLVBhZW1IS0NELXVrNzdxUXdXb3JzMkdjelB2QUpnbjNEOGtPcGZvdVMzRU10UW93MTVwVWwwUjBIYW5NTGVrMDBzb3hsd1VjWFlUb1RDdXFUMGYwWndhN1MzX1Z4b290eG9ib2R0V2lqOWUxeEpEbzNHaXBIaFlZYml1TjFNeUk1NHlMdThrV2ZsZ2Z4NXJqNmRQZmk2NHVWWkdmTlBPcWV5M1pfZVh4eWhXZm4tdmhZdw?oc=5)
+
+2026-12-23
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiugJBVV95cUxNT2sxaGVSNnR5NEl3YW1jWVlLTHpRZHlld1RmT2c4UXAtUWRTLVlYNnlmOEJDVC1JWDNodGJzN2ZxWUFDMDJLbm04LV9pZ0R4UlBjMnA2OVV3ZF82TlJSOHZaTWVDSkU3NmM5M0gyWHFiLTU0aVVsY1pyQ252TVRqZUJyMnNOU2lSLVBhZW1IS0NELXVrNzdxUXdXb3JzMkdjelB2QUpnbjNEOGtPcGZvdVMzRU10UW93MTVwVWwwUjBIYW5NTGVrMDBzb3hsd1VjWFlUb1RDdXFUMGYwWndhN1MzX1Z4b290eG9ib2R0V2lqOWUxeEpEbzNHaXBIaFlZYml1TjFNeUk1NHlMdThrV2ZsZ2Z4NXJqNmRQZmk2NHVWWkdmTlBPcWV5M1pfZVh4eWhXZm4tdmhZdw?oc=5)
 
 ---
 
@@ -421,14 +429,6 @@ Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUXZ
 2026-12-14
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxOYldOTGN2TjF5MGtrckhxcTBKSmR6d25FMndvR19jWG9lc09ST0lMREpyb1NMNUI2aUtLRmhOZk1YMHE2aS1HLTBkZU9sTzNucmg3SGkyLTB5Z2tERHZndE1aV19oMS0zOHVWd3hxaXBDNUE4bktJMWZrTmQ5NVF5VlpPT3M?oc=5)
-
----
-
-### [UC San Diego Health leads effort to ensure AI provides safe heart failure treatments](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNG5OQm5uMDB1QVJqSV9EVjh5TW1xbTJYNzVQbXpZelJ4cmtCNVdoRmZwZGVZNVV2WENLdDVLblFlQ2h3ZjJ4X1ZaME02X2Jra0FjOFFyTVVOLWd4aDJCbmhrNUhDVW0ydEVUQzNfSmQxUWRhMzQyUk02UkQwNmFqaFFkOXlLT1R0VGZSU2Y1d24wM3lBVzRIQVFjc0ZfdHFSRGZWaF9OYUxudzlxNGtQb0RFM2hHcXVrSEltU2ZZOGQxVEFGSUFScXA1SF8?oc=5)
-
-2026-12-14
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNG5OQm5uMDB1QVJqSV9EVjh5TW1xbTJYNzVQbXpZelJ4cmtCNVdoRmZwZGVZNVV2WENLdDVLblFlQ2h3ZjJ4X1ZaME02X2Jra0FjOFFyTVVOLWd4aDJCbmhrNUhDVW0ydEVUQzNfSmQxUWRhMzQyUk02UkQwNmFqaFFkOXlLT1R0VGZSU2Y1d24wM3lBVzRIQVFjc0ZfdHFSRGZWaF9OYUxudzlxNGtQb0RFM2hHcXVrSEltU2ZZOGQxVEFGSUFScXA1SF8?oc=5)
 
 ---
 

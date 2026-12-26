@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Iron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>32 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>34 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (34)
 
 ### [Can Iron Deficiency Anemia Cause Erectile Dysfunction? - View TKnJg5VN3](https://news.google.com/rss/articles/CBMilwFBVV95cUxQeDJUeEhmbTN2Q2JDV2hPLTRuMlhpNXJHbXRMS2oybHBRLWdZbGZfWXVpWkw3Q0JqTW9IWFBfWktucUw0VVQ0aGptenhWMmNuQW1FM1NJVW5FV1FzQ0ZxeTNnVkdhYUhrZHJyVTltRW4xcVduNThmOC1Ud1NYX0hFZFhSNGdYU2JpTHJIeExoRlhMazVfQng4?oc=5)
 
@@ -49,6 +49,16 @@ Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxQeDJUeEhmbTN2
 
 ---
 
+### [Dr Amir Khan warns women over 5 signs of iron deficiency - including tongue symptom - The Mirror](https://news.google.com/rss/articles/CBMiekFVX3lxTE1tdTVMenFKLWQtMUg0SmVjTmhsYkU3X0J3S0xZS1dDVjl5R1ZSMEFjNUdRYjNtSUVwR2lXMzBrVHhsbTZCVkk5VEVaQnBoYjZKWmtCaGhyTEp6V2g5alJXaHlYanRBTzFSYmtmNWFROUtKQVhLc2hJTnhB0gF_QVVfeXFMTXRnc0FLMmltWFJSZXk1Z1E2aXE5bVBKZzI3SE1ER1M3WVEzZ2tRVndrdnJ0bDBVTHRWcFNCUmRaNTY5UTFQVjFXRkRDNGV3a3ZMNnBjRm1tZU1RTm9SMVFlbDNQQlRPRGFTb1NqcjlmbEdfNkNPckpTNkxKcUVjZw?oc=5)
+
+2026-12-24 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMiekFVX3lxTE1tdTVMenFKLWQtMUg0SmVjTmhsYkU3X0J3S0xZS1dDVjl5R1ZSMEFjNUdRYjNtSUVwR2lXMzBrVHhsbTZCVkk5VEVaQnBoYjZKWmtCaGhyTEp6V2g5alJXaHlYanRBTzFSYmtmNWFROUtKQVhLc2hJTnhB0gF_QVVfeXFMTXRnc0FLMmltWFJSZXk1Z1E2aXE5bVBKZzI3SE1ER1M3WVEzZ2tRVndrdnJ0bDBVTHRWcFNCUmRaNTY5UTFQVjFXRkRDNGV3a3ZMNnBjRm1tZU1RTm9SMVFlbDNQQlRPRGFTb1NqcjlmbEdfNkNPckpTNkxKcUVjZw?oc=5)
+
+---
+
 ### [You Might Be Iron Deficient and Not Know It - Time Magazine](https://news.google.com/rss/articles/CBMie0FVX3lxTE1HTGlyWk0waVhrRU1yWVIyZTRpRWFSVnMtbmUyb1ZPT0hvaklTZnl2Z0pwbHVVeEVjQnVrUTlmdElNNFZKczNaVGhBOW1pbHBLTks3Z1dZcFdkMjlRVUxqRjVjdTBrOXE5MndEN3R0SVc3WWlBSTd5ZnVhdw?oc=5)
 
 2026-12-22 <span class="news-drug-tag">Iron</span>
@@ -56,6 +66,16 @@ Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxQeDJUeEhmbTN2
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
 Source: [Time Magazine](https://news.google.com/rss/articles/CBMie0FVX3lxTE1HTGlyWk0waVhrRU1yWVIyZTRpRWFSVnMtbmUyb1ZPT0hvaklTZnl2Z0pwbHVVeEVjQnVrUTlmdElNNFZKczNaVGhBOW1pbHBLTks3Z1dZcFdkMjlRVUxqRjVjdTBrOXE5MndEN3R0SVc3WWlBSTd5ZnVhdw?oc=5)
+
+---
+
+### [Under New Criteria, Many Women Are Iron Deficient - The People's Pharmacy](https://news.google.com/rss/articles/CBMikwFBVV95cUxPcjlIY3hXc2ptNEZ4MjA4MlIyS0hPai1FVEVmYUpwWDBmNFljRDJXekQySklRT0pvVU5FNVd5Q1N6MF9aMWd3Q1VTRzhXanl4SUxveEp0bE1YaUhRaUI3TzhYLTdwalNBYWxQV0RzMzYwZ0YzOVQzS1htZjJQMWNIZFMzblUzY2dyV2FFVnFndHdJcWM?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [The People's Pharmacy](https://news.google.com/rss/articles/CBMikwFBVV95cUxPcjlIY3hXc2ptNEZ4MjA4MlIyS0hPai1FVEVmYUpwWDBmNFljRDJXekQySklRT0pvVU5FNVd5Q1N6MF9aMWd3Q1VTRzhXanl4SUxveEp0bE1YaUhRaUI3TzhYLTdwalNBYWxQV0RzMzYwZ0YzOVQzS1htZjJQMWNIZFMzblUzY2dyV2FFVnFndHdJcWM?oc=5)
 
 ---
 
