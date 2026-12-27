@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Iron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>37 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>36 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (36)
 
 ### [Can Iron Deficiency Anemia Cause Erectile Dysfunction? - View TKnJg5VN3](https://news.google.com/rss/articles/CBMilwFBVV95cUxQeDJUeEhmbTN2Q2JDV2hPLTRuMlhpNXJHbXRMS2oybHBRLWdZbGZfWXVpWkw3Q0JqTW9IWFBfWktucUw0VVQ0aGptenhWMmNuQW1FM1NJVW5FV1FzQ0ZxeTNnVkdhYUhrZHJyVTltRW4xcVduNThmOC1Ud1NYX0hFZFhSNGdYU2JpTHJIeExoRlhMazVfQng4?oc=5)
 
@@ -396,16 +396,6 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi1gFBVV95cUx
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
 Source: [mahamedianews](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZzZyOFZibUVaMGlYeTJWczdDZEVwU3hldXBleDJpaDVEYlprSGdySEpxUmxvREFtNU1xWkRuZklRb3MwYWs0R0J1cmdXRkw4c3l3a0FCblQxNkloUWhMLTZhYzNESm14TmgybDI0UUppMVpnQXFFUTFpV056U25xMThFelhodjNYaVREZlduUXotZXlURTM5QWMySkZPTkM0ZGc?oc=5)
-
----
-
-### [Why does sleep get worse with age? A common vitamin deficiency may offer a clue](https://news.google.com/rss/articles/CBMisAFBVV95cUxQNzhPMEF0NkRSYWpoWEZBZWZja2hBRldBaHZINU9EQnJnem9zdWVTSDBxRnBiM0xLbkpDZXdrTURUV3ZrbmlTMjlfRWQ2X2NkbWRFSXRYUWlOUjdmVWFBV2tUMHljZDZuWHdpNEpJM0NoOUlydTYwR2RzS2NzT2RhWlVUMkluakdncVEtUHJIOUlLOHl3TzJiVGNhVzRnSUxJUkJUaUFUNU5reTViMlRNOA?oc=5)
-
-2026-11-27 <span class="news-indication-tag">vitamin deficiency</span>
-
-<span class="news-basis">Link: “vitamin deficiency” → predicted indication “vitamin deficiency disorder” (L5)</span>
-
-Source: [Earth.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxQNzhPMEF0NkRSYWpoWEZBZWZja2hBRldBaHZINU9EQnJnem9zdWVTSDBxRnBiM0xLbkpDZXdrTURUV3ZrbmlTMjlfRWQ2X2NkbWRFSXRYUWlOUjdmVWFBV2tUMHljZDZuWHdpNEpJM0NoOUlydTYwR2RzS2NzT2RhWlVUMkluakdncVEtUHJIOUlLOHl3TzJiVGNhVzRnSUxJUkJUaUFUNU5reTViMlRNOA?oc=5)
 
 ---
 

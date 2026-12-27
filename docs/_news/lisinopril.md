@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lisinopril. 6 predicted indications."
 permalink: /news/lisinopril/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Lisinopril News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Lisinopril with the latest h
 </div>
 
 ## Related News (50)
+
+### [CHOP and Penn opened new research institutes with major gifts in 2026, from brain cancer to heart disease](https://news.google.com/rss/articles/CBMipgFBVV95cUxOZmI3VXc3dDVYY3dNY2NCcHVxeDY4OXVKYUR1bGszVHlZXzRpNnJWM3d3T3dsWlVSM21LVGp0N1BkR3ZSclU3aWpJY2ljdVBJTE5XOHFJaVUtRWlYWWREZmU4cWUxcWZxSlJ5b1Yxajh1NTQ4bmNTQUx5SmdkVmZTNDNVSXJmejdJUEh1OXVRNFZZRkFxSUtkZlgxWkR0R1lFdnpJU0hn?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Inquirer.com](https://news.google.com/rss/articles/CBMipgFBVV95cUxOZmI3VXc3dDVYY3dNY2NCcHVxeDY4OXVKYUR1bGszVHlZXzRpNnJWM3d3T3dsWlVSM21LVGp0N1BkR3ZSclU3aWpJY2ljdVBJTE5XOHFJaVUtRWlYWWREZmU4cWUxcWZxSlJ5b1Yxajh1NTQ4bmNTQUx5SmdkVmZTNDNVSXJmejdJUEh1OXVRNFZZRkFxSUtkZlgxWkR0R1lFdnpJU0hn?oc=5)
+
+---
 
 ### [Fabry Case Shows Wall Thinning Can Mask Advanced Heart Disease](https://news.google.com/rss/articles/CBMikAFBVV95cUxNd1B1aFlUa0xUOFNfZzNjTnNqejZWcGN2OF9OcHF5YmkzV2xocFM1Unowc05UeDUtZ1JVdXVJUFgxVE1WUF9BWWlJdWRWRXd3RFB2M0RIcml1ekUtS3lzWDlZelpDMGNmSDBULTJrcXJmUU5MUEQ1WFBpbzh1aXMtX0RFd01hRk01V05sb0JZMkk?oc=5)
 
@@ -527,16 +537,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMitwFBVV95cUxNNml0
 <span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
 
 Source: [Aidsmap](https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWV3WjBnU2NNVjhQeGFienBKVHR0VkVENGN4RWRUNUhOZExVQW9adDVYRi1GaDlCX0F5SEpjXzZNQURkeTNteXprNHR3UXRKU2x5WWE0djRmZm0zMDBiZzR2cTR1bDdUWjBweDBubFlYdzVvRnFyTWVyV1N4UEZKQUFaTC1SRml1MGI1TkVjbkxrNnYyRmw5XzQ3blp4dXpTOUlj?oc=5)
-
----
-
-### [What doctors want patients to know about preventing heart disease - American Medical Association | AMA](https://news.google.com/rss/articles/CBMivgFBVV95cUxQdWN1V0RWMUZIa3Utd2IwR1NUU0dWU1dWbVQwRWhyN2F0WnhDZHBVUjRybVlsWjZCbldNdEFQUnpmNHFmUXB5MlgwTGFTdzI5VVZHUnEzOF8xaVpXQXl2OXFsMEpVVWQxUWpHV2lwUEdiY2w2Um52X25GcWJQb3pYVXotNkhsT2FKLWYySXdodkFTeFNvTXZGV0xpeUd1UGdzU0NaU054Y3pwMjVvbjZvWDdZaWlDQ2NVekxoMnFB?oc=5)
-
-2026-12-16 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
-
-Source: [American Medical Association | AMA](https://news.google.com/rss/articles/CBMivgFBVV95cUxQdWN1V0RWMUZIa3Utd2IwR1NUU0dWU1dWbVQwRWhyN2F0WnhDZHBVUjRybVlsWjZCbldNdEFQUnpmNHFmUXB5MlgwTGFTdzI5VVZHUnEzOF8xaVpXQXl2OXFsMEpVVWQxUWpHV2lwUEdiY2w2Um52X25GcWJQb3pYVXotNkhsT2FKLWYySXdodkFTeFNvTXZGV0xpeUd1UGdzU0NaU054Y3pwMjVvbjZvWDdZaWlDQ2NVekxoMnFB?oc=5)
 
 ---
 

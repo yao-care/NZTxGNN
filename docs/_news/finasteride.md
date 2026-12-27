@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Finasteride. 6 predicted indications."
 permalink: /news/finasteride/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # Finasteride News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Finasteride?">
-<strong>Finasteride</strong> currently has <strong>5 news articles</strong>, with 6 predicted indications.
+<strong>Finasteride</strong> currently has <strong>4 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Finasteride with the latest 
 <p><a href="{{ '/drugs/finasteride/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (4)
 
 ### [Finasteride and Viagra interaction: what men need to know before combining them - View mYgiRVdP7](https://news.google.com/rss/articles/CBMilwFBVV95cUxQUm5Wb1psZnJHdzI0WlhCSENxdDNrY2o4ZGxfX1h1NlR6UlNVOTlrOVBjNklZV2t0YkVzNHJwQ3JEZVRRYmotUGhJOUFDU0w3UmdrT0ZHT0dPYlNhVnA4V0NGT3lqMGYyeTBWVnl5bHByOV8wUzVqNHJMV09Fb2xRSlZOem1MMUZuRWVDcjlDbm5sWXlvTUpV?oc=5)
 
@@ -77,16 +77,6 @@ Source: [Daily Mail](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTGg4R2
 <span class="news-basis">Link: “finasteride” → the news mentions this drug</span>
 
 Source: [SMH.com.au](https://news.google.com/rss/articles/CBMirwFBVV95cUxOTWVnOGxIWlNsS3FLeGpHc09DcWd3Y09IUGF2SlZwdmFrTHJ5dEFFdjF0VjJPYTN4LTRsY2dBc2NQeGc3Mnphakw0OUpNUTk5YWtuWUlsbk5PcmVBaUVCRjJvSkF2SGQzdmhEemZCTzBvckFYV2piN041QTNTYXQ3N2hSa1Z1Z29YSlFtN0tpTGJJZURCTE1iR081bVFSckloR2RuNE1ZLUI0V0N1TFVR?oc=5) · [The Age](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNXJTeDE3TUVsZjA1TmFzQW1rNkJkbm43NUNYb2FIVDBvZzdZSWJUZy04TFdLZG9oYTY2VURIVm8tV2I3czB4Q0pEeTJ0NkpmRTJBVjBaSFJHbF9JN1Jyd3RVMjNHNHlXNFVZR0JsMXVna29LNUhSM3BtYWJBblRBSFM4azE2Sk5rODBIcGgyYktPSEhxeUhtQ18tdFdrNnk0NFJZclNTbWlka3V5a2xPSFViRQ?oc=5)
-
----
-
-### ['World's hairiest man' shares heartbreaking story of living with 'werewolf syndrome' - The Mirror](https://news.google.com/rss/articles/CBMijgFBVV95cUxPelJrYjJJNUg4dXl2M0xySnVPYUlVZXJMcjhYVkZKZy00RklFYS1YNWdlVzNyc3hEemZtZXNNTXdNbEM2VjAydU1CYnRVaG1OdUZPeldmbUp0OXVwS0VSamZibTlSdVN6dEZveGhaeUxDMG9odkNqOTBsaFRFdDEzUWN3RlBmNkk2dzZxdE530gGTAUFVX3lxTE1GamZ0RnlhbXE4NTY4elp0aDRUSi1qWk1Ja2J1WWZpZmVGUmo3eEdDWllTWHRmWkxPYzdRaEpMY0RZS2tjRlZEa01hZGU2QjkyTWRubmdrVzRHSGpIM002X3ZZYzYweHNzTm4zZ1hHa2pOMm13MzNlbUg0dG1ydVZWNlRNSmY4SXA4R2xXLVNGbnlDQQ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">werewolf syndrome</span>
-
-<span class="news-basis">Link: “werewolf syndrome” → predicted indication “Ambras type hypertrichosis universalis congenita” (L5)</span>
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMijgFBVV95cUxPelJrYjJJNUg4dXl2M0xySnVPYUlVZXJMcjhYVkZKZy00RklFYS1YNWdlVzNyc3hEemZtZXNNTXdNbEM2VjAydU1CYnRVaG1OdUZPeldmbUp0OXVwS0VSamZibTlSdVN6dEZveGhaeUxDMG9odkNqOTBsaFRFdDEzUWN3RlBmNkk2dzZxdE530gGTAUFVX3lxTE1GamZ0RnlhbXE4NTY4elp0aDRUSi1qWk1Ja2J1WWZpZmVGUmo3eEdDWllTWHRmWkxPYzdRaEpMY0RZS2tjRlZEa01hZGU2QjkyTWRubmdrVzRHSGpIM002X3ZZYzYweHNzTm4zZ1hHa2pOMm13MzNlbUg0dG1ydVZWNlRNSmY4SXA4R2xXLVNGbnlDQQ?oc=5)
 
 ---
 
