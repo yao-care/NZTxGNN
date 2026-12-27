@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Eltrombopag. 1 predicted indications."
 permalink: /news/eltrombopag/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-27
 ---
 
 # Eltrombopag News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Eltrombopag?">
-<strong>Eltrombopag</strong> currently has <strong>28 news articles</strong>, with 1 predicted indications.
+<strong>Eltrombopag</strong> currently has <strong>29 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Eltrombopag with the latest 
 <p><a href="{{ '/drugs/eltrombopag/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (29)
+
+### [How Sokoto State Is Fighting To Curb The Spread Of HIV/AIDS - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L3)</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5)
+
+---
 
 ### [Eltrombopag Drugs Market Expected to Grow at an 8.6% CAGR Until 2030](https://news.google.com/rss/articles/CBMinwFBVV95cUxQbW5STTdPUTVMRnlBYXZkWUpqSi1pdHFsZHJnZVZjTVZHZk1hTWplQk1zb1VCd3lLWDlUYVpuZVFaUmQ0Q1RtcHJPSV9ZcTYxX29sZjJFNUJjUnkzSEw4MEMtRmFRRkFtSFJMQnQycUkycmtuOEVwbDRjNldkZFY1ZEh5NXJBRU4xMng2ZmNHczU5Y2xaYTl3cmpTU0xiUDQ?oc=5)
 

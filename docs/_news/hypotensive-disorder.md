@@ -3,7 +3,7 @@ layout: default
 title: "low blood pressure (hypotensive disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about low blood pressure (hypotensive disorder). 19 articles, 1 related drugs."
+description: "Health news about low blood pressure (hypotensive disorder). 20 articles, 1 related drugs."
 permalink: /news/hypotensive-disorder/
 last_modified_at: 2026-12-27
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about low blood pressure (hypotensive disorder)?">
-<strong>low blood pressure (hypotensive disorder)</strong> currently has <strong>19 news articles</strong> and 1 related drugs.
+<strong>low blood pressure (hypotensive disorder)</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ This page brings together the latest health news about “low blood pressure” 
 </ul>
 </div>
 
-## Related News (19)
+## Related News (20)
+
+### [Patient admitted with low blood pressure and heart block, Overland Park KS - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMEZyMkk0WWVwcV8xY1JQMFJuQ3A0cERKenVlRS1EZWI3M2pKWnpuZjlYRE1YLUdRZXVZWU9YZmo1ZU4yUjZ4cjhEOXQ3WGtjZEVOVjl3d0xhRHJja2lCVzBpaWhkckpERzFZWWxtVkJtY1daeTFPZ0pwWWVwYWdFMHVFaFBtYVBqUmdmd0FjZ19Ga3YyZl9kd3AtaWVCS0JMRl96d0V5UzlNWVN2MVl4YXVWQXZzQUhuN3NrT2VNb3RMd25vNHI2NG02MG1ibmFWX0E?oc=5)
+
+2026-12-27
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMEZyMkk0WWVwcV8xY1JQMFJuQ3A0cERKenVlRS1EZWI3M2pKWnpuZjlYRE1YLUdRZXVZWU9YZmo1ZU4yUjZ4cjhEOXQ3WGtjZEVOVjl3d0xhRHJja2lCVzBpaWhkckpERzFZWWxtVkJtY1daeTFPZ0pwWWVwYWdFMHVFaFBtYVBqUmdmd0FjZ19Ga3YyZl9kd3AtaWVCS0JMRl96d0V5UzlNWVN2MVl4YXVWQXZzQUhuN3NrT2VNb3RMd25vNHI2NG02MG1ibmFWX0E?oc=5)
+
+---
 
 ### [94-year-old man with low blood pressure arrives at hospital, West Palm Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa2t3Z2J4MURJY0w1MHRNcHp3cnFaNmU5ZTRaa0xfS1laZTRSSl9hU0NUREVDaEt5ck94bEFyWVk0MEE1S1RlaTU4UlVWb2JGZlZCTDRqUUVLZHEzalpIeUV0M24wbHpZWXA5elg3M2oySUw1cmtObi1qdjc2QUlkOTZVdXRXRTZwSVdqa3hKV2RnU3hDWG5Za0xTUDFXeDhfMVRGNHdrYTFPeklOc25RVEYxTEpMTjV3eU9wZl9mZzBnM2t1UDU1ZkxabDlLc3dOM2dtUlBLbw?oc=5)
 
 2026-12-25
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa2t3Z2J4MURJY0w1MHRNcHp3cnFaNmU5ZTRaa0xfS1laZTRSSl9hU0NUREVDaEt5ck94bEFyWVk0MEE1S1RlaTU4UlVWb2JGZlZCTDRqUUVLZHEzalpIeUV0M24wbHpZWXA5elg3M2oySUw1cmtObi1qdjc2QUlkOTZVdXRXRTZwSVdqa3hKV2RnU3hDWG5Za0xTUDFXeDhfMVRGNHdrYTFPeklOc25RVEYxTEpMTjV3eU9wZl9mZzBnM2t1UDU1ZkxabDlLc3dOM2dtUlBLbw?oc=5)
+
+---
+
+### [Person suffering from low blood pressure at nursing home, Broomall PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWjFZU2lmSzJRSmJla1hiZWNhakdSUDcxcy1RLXBwY21mVFdxNTJVNnRwdlpiUTluaTk3ZWVrN2FyMjBrNzRFWS1ObUI0bjhqZmJiQnVKQWhMbktyX3hlOWVuRVFRNGRNTTJLZmhzQUVEWHNvQmFub19KMHhyVzJaUjZybXZmRGNBTXlHazNHZTMteHp2bHFnQnhzRTNLX2ViXzVLV3owLUl2eVl5dmtzWklTSmp2LW11VnJoQ3QwOWFFMmc?oc=5)
+
+2026-12-25
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWjFZU2lmSzJRSmJla1hiZWNhakdSUDcxcy1RLXBwY21mVFdxNTJVNnRwdlpiUTluaTk3ZWVrN2FyMjBrNzRFWS1ObUI0bjhqZmJiQnVKQWhMbktyX3hlOWVuRVFRNGRNTTJLZmhzQUVEWHNvQmFub19KMHhyVzJaUjZybXZmRGNBTXlHazNHZTMteHp2bHFnQnhzRTNLX2ViXzVLV3owLUl2eVl5dmtzWklTSmp2LW11VnJoQ3QwOWFFMmc?oc=5)
 
 ---
 
@@ -53,14 +69,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 2026-12-25
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSmEzZERrU29UZFB1MEw1a2tEYlMxdFNmdmkxRHZoTjVrb1g5ckhDOFM5dGxkeUd5T2VhRnZ6ampETG9ZUENLUk5DeHY0SWNKWEtKOTViZWRaTkdHTlFEMWdLMnE2dU00QTJQQmlqM0ozakprdzB0aGFUZWFqTUZLcXJtcGVzMHIyaW9kRnpPejVWeXl3LXNJOUM5bGdLcmo0aVIxMVVKc21WbE9qRE4yOF8yWWRPR2NJQnI5OWZBeGdGUQ?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxONXEzZjBZbjl0T2prc2pwUVNmdXQ3cDdGNkc4dF9GajRSQUdUdUJOT3VIUjdIUy1maXFRZlYwYWttTUREQWlKdDVFQmszdFk3cFJJX2E0dkc3OG5ULXNrdDZtYVc2b3ZlOFJtbXhXbzRZUzJacmpXUTB3XzZNeXh5NXAwM1JHZF9xYkdMTlY3Y2hwXzk1S2JMRnFKRzMxQ0dSMnYwSFJtSXhFNFdUZEV0bG9TazhOTGFfbV9mNXQxWWhZaWxBV3lJZFpHSnNnZEk?oc=5)
-
----
-
-### [Person suffering from low blood pressure at nursing home, Broomall PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWjFZU2lmSzJRSmJla1hiZWNhakdSUDcxcy1RLXBwY21mVFdxNTJVNnRwdlpiUTluaTk3ZWVrN2FyMjBrNzRFWS1ObUI0bjhqZmJiQnVKQWhMbktyX3hlOWVuRVFRNGRNTTJLZmhzQUVEWHNvQmFub19KMHhyVzJaUjZybXZmRGNBTXlHazNHZTMteHp2bHFnQnhzRTNLX2ViXzVLV3owLUl2eVl5dmtzWklTSmp2LW11VnJoQ3QwOWFFMmc?oc=5)
-
-2026-12-24
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWjFZU2lmSzJRSmJla1hiZWNhakdSUDcxcy1RLXBwY21mVFdxNTJVNnRwdlpiUTluaTk3ZWVrN2FyMjBrNzRFWS1ObUI0bjhqZmJiQnVKQWhMbktyX3hlOWVuRVFRNGRNTTJLZmhzQUVEWHNvQmFub19KMHhyVzJaUjZybXZmRGNBTXlHazNHZTMteHp2bHFnQnhzRTNLX2ViXzVLV3owLUl2eVl5dmtzWklTSmp2LW11VnJoQ3QwOWFFMmc?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQXk1aHRPMDJjclJsOGExRV91NnlMNDFYcUNvYWp3cWdYUEl0Smc3VmtZZEN3UEpDbmQ3OGJTX0IzdXVuYlZmbC0weC16bXEwREZQTy1sWUhKYVFqWjYwNXJHdWRnMlZsVnFMOUVVNWlvd3lCeHlMVXFEaEtmY0c3cnNNSWNHTjZpTHR3ZWJQR3NjSWd5SGdWVEloS2xwVU9UNE94ZkgtbWM0cU91cTIwU1AyLTUtcHVoOW1GYzliNEQ?oc=5)
 
 ---
 

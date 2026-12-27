@@ -37,6 +37,26 @@ This page combines the AI-predicted indications for Tezacaftor with the latest h
 
 ## Related News (50)
 
+### [Leprosy Village - A place where memories linger.](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTb0dwcU5aZ2w5aTZCbjBjQUgzX3F5aDNod3o1czhBU1h3cmRDOGxjN1kwQi1FcWl1MFJnXzU5N3ktWnB4TlI1clJLYkJmTlZJRnA5bmRkbnFkbmh4NlJxcDNLcjFzUGR5?oc=5)
+
+2026-12-27 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTb0dwcU5aZ2w5aTZCbjBjQUgzX3F5aDNod3o1czhBU1h3cmRDOGxjN1kwQi1FcWl1MFJnXzU5N3ktWnB4TlI1clJLYkJmTlZJRnA5bmRkbnFkbmh4NlJxcDNLcjFzUGR5?oc=5)
+
+---
+
+### [How Sokoto State Is Fighting To Curb The Spread Of HIV/AIDS - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5)
+
+---
+
 ### [Applications Open for LRI Flagship Grant for Leprosy Research](https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtCQy1HWkw3NFlLQnNzMmp4UmlYM1I0ZTBhWnowcW5iN1gtWFBJWmFrOFdoRTZBSi1VdXk5VkcwVXM0ZjFfcnRlZzFFclQ0R3BJb2lXS1ljYkhRbE9QZkE3WFZJaUxwTk55cG9BUk5ENHlCQ25DM251ZW1zbG5nMUtfR051XzlWZjRhNzltVHRXVDd1bmlpSm5idkFXTkZabXlDLWRkUdIBrAFBVV95cUxOVl9yQVFxRWx5a3pCanhhT0lreks1bVZhVGMzWXRIVk1zc0RUM2ItVFo0WXF2V0FydEVObVZBNnBIUVVQNW5wdFVxNHdObngza2tmWno1dGlXUVluYlMtRURaQXNlSlE2OVNDNi1hNGUtemV1eG1aTmc2QU9PcXBqTnN5WjVFR21jUEtIejNmZGxBMHA1NHF2NlpMVmtIRTlsYlBmZFY5TEVuZnhJ?oc=5)
 
 2026-12-26 <span class="news-indication-tag">leprosy</span>
@@ -514,26 +534,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWHZyQk
 <span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Head Topics](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2p4VmEyUDFsYzcwM0EwMEkwc3Y4MDJ1OG42RnZrazRIVmhSdXMyMmVUbWRBWExkYVQzbEZkU1RJVmhYZDZfaFdsRkYyUWxrckVsRnlyNGtDYmhzeHNUU1RaYkdBamhkazB3cTE4SXdKLUtBZngxU2l2dDhwc0hJMWR4Mm40OWE3WGlXYWM1MXdjRkY3?oc=5)
-
----
-
-### [HIV and Cancer: The Hidden Burden Beyond AIDS](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QZUxLVl9MaVBTYUptcXNIUzJ1NEpaQ0dYSHlzSzFNV2dFRnAtSU1scG9OVTFteGVtLTRVMzdvQU1YSlg2RXh0Mzk0TmltSllVRmVRTU9yaDNLQ1Ut?oc=5)
-
-2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QZUxLVl9MaVBTYUptcXNIUzJ1NEpaQ0dYSHlzSzFNV2dFRnAtSU1scG9OVTFteGVtLTRVMzdvQU1YSlg2RXh0Mzk0TmltSllVRmVRTU9yaDNLQ1Ut?oc=5)
-
----
-
-### [Whatever happened to AIDS? - American Council on Science and Health](https://news.google.com/rss/articles/CBMic0FVX3lxTFBUTGtucXJEUlIwU2haTVQwS0R4Z09ZN05nQ1lZbnBlNHk0MGpXajR4RllnZGROMXZkaDdoVkY5Q19IZTBmV0RrVll6YXJpRHFpTmtnTVc2OVJwQUxIWXIxdm9RWkJaQ3BaQmRBWWxsRkVHNlE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [American Council on Science and Health](https://news.google.com/rss/articles/CBMic0FVX3lxTFBUTGtucXJEUlIwU2haTVQwS0R4Z09ZN05nQ1lZbnBlNHk0MGpXajR4RllnZGROMXZkaDdoVkY5Q19IZTBmV0RrVll6YXJpRHFpTmtnTVc2OVJwQUxIWXIxdm9RWkJaQ3BaQmRBWWxsRkVHNlE?oc=5)
 
 ---
 

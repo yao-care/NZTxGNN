@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Glycerin. 10 predicted indications."
 permalink: /news/glycerin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Glycerin News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Glycerin with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Irritable Bowel Syndrome: How Imbalanced Gut Motility Can Undermine Appetite and Reduce Sex Drive - View GeublrCFQ](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMzMza1gwNkF3cWNwazZXNDdTMlZnS2JBb09qZEQ4TDg3ZjloTWN2LS05ZmFNaHBWMFlsY0VRcEVMeWFzTXlac3VLVUJxVEY0bkU2MXh0WmZfQ2FKbkc3SVo2WjExMXhKVVFpZnFYZFNscWQ4bnlSTG02UTg2NU4wcjVKZldXNWFWZmZqYktZYUlhZGtJR0E4?oc=5)
+
+2026-12-27 <span class="news-indication-tag">irritable bowel syndrome</span>
+
+<span class="news-basis">Link: “irritable bowel syndrome” → predicted indication “irritable bowel syndrome” (L5)</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMzMza1gwNkF3cWNwazZXNDdTMlZnS2JBb09qZEQ4TDg3ZjloTWN2LS05ZmFNaHBWMFlsY0VRcEVMeWFzTXlac3VLVUJxVEY0bkU2MXh0WmZfQ2FKbkc3SVo2WjExMXhKVVFpZnFYZFNscWQ4bnlSTG02UTg2NU4wcjVKZldXNWFWZmZqYktZYUlhZGtJR0E4?oc=5)
+
+---
 
 ### [Executive Insights: Prolactin Beyond Hair Loss, From Acne to Autoimmunity - Dermatology Times](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc1N2MkEzdzV3SGFyZHZKbFJuUHg1UzAwejd1Z29XM2RSZHp2LTZfT2toV2tBREU0Wk42YjZSR19RVVlKRXprc0pJTEJLWDkzUm1yWjlhOVBHOWNwY2t2OTdJTjk1aW5YWS13TXJhUkFVblZqMEd6TDExalpiTDVMeU1pai1seGxBX2E2bHBITTB3ZElDMzJYbzJSdlpPS2pyQjctWnhRX1VKQQ?oc=5)
 
@@ -531,16 +541,6 @@ Source: [The Independent](https://news.google.com/rss/articles/CBMihwFBVV95cUxPL
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYjM0WWtyUEdmbXZDTFdFeWExZ2dZTnkxS0pUaFgyUXhyTEkxc2xEdGJRYUR0ZVBERXNsSjhzTUJ6Y0lDb2pKLUZObnZqeVdQWnBFdk82cHQ0R2JDb1h2ekZ5Qll0YUtrV1VqOTNSVGlrdURYd2hEY3hJeWY4LXRhQ3dfUnBJWXpTZ1B3QXo4M3lnYnN3RHdRR0phdWw4Nnh4X2ttQ2FwSGlLRzJpclFISml3WEtPU3hBMG85TU1VMmlvazg?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPZzU4UVFyWVZ6SzB1WE1TNXJtZS13ZkFIbndYZXBxSXZ4SW83Z3g4NU1YRnBSRHE5LURVSnh6UjhlTkRVbTdaTkJfTWc3bkdLdm4wMkFJc3p4X041UkRXc1BldWowNHJzcWFRcVEzZVFiNW0ySjlkdGdZd3ZXZkxOWFU2ZDFIQ21NakdQLWlPVUp2MGJCRzhEbXdlN0d0bEwxS2VwS2dyN3B6NFhKUjZrUmVFSXZjQVZoWEF2UDZwTERFZ0pyNmNSdU13?oc=5)
-
----
-
-### [Does Creatine Actually Cause Hair Loss? Here's What the Science Says - Esquire India](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkNEb1RFczZvWEpVMmVLWThyVVJDZk9uUnJiSnVmZS1GY0RpeGhGZWRaWHBqakY4QlBVbDRZeHhUd21rNnNaZGFQMGVrRDhzdndVSzZrb29sTG01dERjbk9qcTFEU3IyR3lGVXVFU3BnR2Qtai1kOXRrblpLQ0dwalV2V0VrYlViMVE5TmFsb0l1TE5NeUNjTVBHcnBIQ214dGhoTThCSTQ5dkNQU0NtS1FsM2FVXzVoMnJYaGhPNWI0a25La1HSAdMBQVVfeXFMTjFGSVR4ZWZGZ2lHYVJNYnVlcEY2Z1NlTTk5VEZ6M3VVRWVoajdCVTBlYWdwb3lmTzBXeEdwQ0plWTRhZkhsVkQtMzAwVG9falkxOEJyZDFieG9NcjI2N0RLTWJGLXVWa29VM25wSFk3Y2hCdkVWaUljYk1LeVVzVldsWDFqWHdVNmZZU3Zpby1pMTI3cnc5V2RHREdZaEFVTTBiOFZCenVaQkRqcDNpWFg2emZteEV0ZEFXdlMtTFJUNUNHX1N4dkY3WE1oM0tUeWhKRQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Esquire India](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkNEb1RFczZvWEpVMmVLWThyVVJDZk9uUnJiSnVmZS1GY0RpeGhGZWRaWHBqakY4QlBVbDRZeHhUd21rNnNaZGFQMGVrRDhzdndVSzZrb29sTG01dERjbk9qcTFEU3IyR3lGVXVFU3BnR2Qtai1kOXRrblpLQ0dwalV2V0VrYlViMVE5TmFsb0l1TE5NeUNjTVBHcnBIQ214dGhoTThCSTQ5dkNQU0NtS1FsM2FVXzVoMnJYaGhPNWI0a25La1HSAdMBQVVfeXFMTjFGSVR4ZWZGZ2lHYVJNYnVlcEY2Z1NlTTk5VEZ6M3VVRWVoajdCVTBlYWdwb3lmTzBXeEdwQ0plWTRhZkhsVkQtMzAwVG9falkxOEJyZDFieG9NcjI2N0RLTWJGLXVWa29VM25wSFk3Y2hCdkVWaUljYk1LeVVzVldsWDFqWHdVNmZZU3Zpby1pMTI3cnc5V2RHREdZaEFVTTBiOFZCenVaQkRqcDNpWFg2emZteEV0ZEFXdlMtTFJUNUNHX1N4dkY3WE1oM0tUeWhKRQ?oc=5)
 
 ---
 

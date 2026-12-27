@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Methotrexate with the latest
 
 ## Related News (50)
 
+### [Abdu Adem Yesufe Looks Back on a Year of Progress in Cancer Care and Medical Education](https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wbjFkbkgyTlhUeVpoMDVkdWJ2TXpWOUtUbTgwY1daa0ZJYWtpd1Vkc0NHZWZDdG1iR0Q1RmRoQWNEZzF3bFBZdkxwRElLMHR3NE12TWhEVlNHVWpRbUlIeTZobDU?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L2)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wbjFkbkgyTlhUeVpoMDVkdWJ2TXpWOUtUbTgwY1daa0ZJYWtpd1Vkc0NHZWZDdG1iR0Q1RmRoQWNEZzF3bFBZdkxwRElLMHR3NE12TWhEVlNHVWpRbUlIeTZobDU?oc=5)
+
+---
+
 ### [Unlocking Precision Medicine in Stomach Cancer Through Biomarker Testing - Future of Personal Health](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMkdXNnNHeDVGbjl3MVByMXFWYWNIVFpScUlrU3gyZkw4MlgtVXJsTktYdjdCSzlIdVJpek0wWThMRHJaenZNUl9vQVdQbDBzR2JBNzRCalRKVGhJUHpPQ3Q3VHdaWEJ4Nl9WM29XRVBRcF9PeHF0UGczc0JySVlGbEEzeWFuSUF1MFJJa1A1VHhpS3VQYUxnelJIY1E0M19pZ3p5cnBrU1M2VDZ1NGJXam84UERmS1hfLVRVOVhvbF9MeWJraGVlRVA5clkwa1JTbjBjbXZ4c2ZlTTg?oc=5)
 
 2026-12-27 <span class="news-indication-tag">cancer</span>
@@ -131,13 +141,13 @@ Source: [Drug Discovery News](https://news.google.com/rss/articles/CBMisAFBVV95c
 
 ---
 
-### [Blocking just one protein supercharges the immune system against cancer - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE54LW5rRm4xenl6Q3labnQ3ajMzdlNvTTExMk1zUG9GZUtiZENQQ0U3N1JCazdMUkJiMTE3WUdkcXA1S0RyLUZTNDFrbTVtTnhsdGwtNWo0NnF5eUoyY2gzVWtFTmpuRXVEemhJZG1WZw?oc=5)
+### [Blocking just one protein supercharges the immune system against cancer - Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZZzl1MFVaQlpYbC1lR0tjSkRMbkVTdXJ5TmdyZV9yRHFxMlpaczVJSzg5cmlUUnRGRG5YR215Ujg5dTFkbXhqR2ZkdERXenpnQWdkalpFUklZUFpuQkd4MjIwQ1VGYmJFUUFPUTFn?oc=5)
 
 2026-12-27 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L2)</span>
 
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE54LW5rRm4xenl6Q3labnQ3ajMzdlNvTTExMk1zUG9GZUtiZENQQ0U3N1JCazdMUkJiMTE3WUdkcXA1S0RyLUZTNDFrbTVtTnhsdGwtNWo0NnF5eUoyY2gzVWtFTmpuRXVEemhJZG1WZw?oc=5) · [Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZZzl1MFVaQlpYbC1lR0tjSkRMbkVTdXJ5TmdyZV9yRHFxMlpaczVJSzg5cmlUUnRGRG5YR215Ujg5dTFkbXhqR2ZkdERXenpnQWdkalpFUklZUFpuQkd4MjIwQ1VGYmJFUUFPUTFn?oc=5)
+Source: [Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZZzl1MFVaQlpYbC1lR0tjSkRMbkVTdXJ5TmdyZV9yRHFxMlpaczVJSzg5cmlUUnRGRG5YR215Ujg5dTFkbXhqR2ZkdERXenpnQWdkalpFUklZUFpuQkd4MjIwQ1VGYmJFUUFPUTFn?oc=5)
 
 ---
 
@@ -238,6 +248,16 @@ Source: [The Independent](https://news.google.com/rss/articles/CBMitwFBVV95cUxNN
 <span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L2)</span>
 
 Source: [People.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxPS2JBLWRvUHVHcHlGdURxOUFYcy1GVnhJY0ZtS1lBUmkyS0N3YmlfMDJILWNmX000bktWZGJRZGRodXFCdndkUlM2b1BUbExZdjBBR0Z0aTZlb0k5VHh4aGNLMEJNeUI2SGJZTmFRdHRTUEM4VktBZE9qMmVVSXVMZkdXbVpUQmcxVmlkQ0J1WnpUN0oyQlBQUTNadkhoZ3c3Qm9pbkNITzJzS3pT?oc=5)
+
+---
+
+### [Excess Mortality Persists Among Adults Surviving Hodgkin Lymphoma - Pharmacy Practice News](https://news.google.com/rss/articles/CBMizgFBVV95cUxPOUs3WDBuWWYxdVFyd0ZZS3F1Z0FoaGVhVDJ2YzN3UG9oS0JKdldoZXNJcndsUnRFR1NZY19hTW5tdTBleEI3NWVHVktWcS1QUWVDQ0RqZEljLXBaSWdySzRaSVpQOEk5RHM2X3RZYkV6TW0tUTFIeDBWaWp4ai1zYjNGckhqWDZKUG1CaDhFUWdlaTRpaFdKbGJLX2JoTklocWFaVXlOaHhOVkwxTWZpMnlSVnh3SEs3YlNRV1ljSzRwSmQtT2JUOHNjUzdrQQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Hodgkin lymphoma</span>
+
+<span class="news-basis">Link: “Hodgkin lymphoma” → predicted indication “Hodgkins lymphoma” (L2)</span>
+
+Source: [Pharmacy Practice News](https://news.google.com/rss/articles/CBMizgFBVV95cUxPOUs3WDBuWWYxdVFyd0ZZS3F1Z0FoaGVhVDJ2YzN3UG9oS0JKdldoZXNJcndsUnRFR1NZY19hTW5tdTBleEI3NWVHVktWcS1QUWVDQ0RqZEljLXBaSWdySzRaSVpQOEk5RHM2X3RZYkV6TW0tUTFIeDBWaWp4ai1zYjNGckhqWDZKUG1CaDhFUWdlaTRpaFdKbGJLX2JoTklocWFaVXlOaHhOVkwxTWZpMnlSVnh3SEs3YlNRV1ljSzRwSmQtT2JUOHNjUzdrQQ?oc=5)
 
 ---
 
@@ -491,16 +511,6 @@ Source: [3News](https://news.google.com/rss/articles/CBMilgFBVV95cUxON3dXSjlJRmV
 
 ---
 
-### [Excess Mortality Persists Among Adults Surviving Hodgkin Lymphoma - Pharmacy Practice News](https://news.google.com/rss/articles/CBMizgFBVV95cUxPOUs3WDBuWWYxdVFyd0ZZS3F1Z0FoaGVhVDJ2YzN3UG9oS0JKdldoZXNJcndsUnRFR1NZY19hTW5tdTBleEI3NWVHVktWcS1QUWVDQ0RqZEljLXBaSWdySzRaSVpQOEk5RHM2X3RZYkV6TW0tUTFIeDBWaWp4ai1zYjNGckhqWDZKUG1CaDhFUWdlaTRpaFdKbGJLX2JoTklocWFaVXlOaHhOVkwxTWZpMnlSVnh3SEs3YlNRV1ljSzRwSmQtT2JUOHNjUzdrQQ?oc=5)
-
-2026-12-26 <span class="news-indication-tag">Hodgkin lymphoma</span>
-
-<span class="news-basis">Link: “Hodgkin lymphoma” → predicted indication “Hodgkins lymphoma” (L2)</span>
-
-Source: [Pharmacy Practice News](https://news.google.com/rss/articles/CBMizgFBVV95cUxPOUs3WDBuWWYxdVFyd0ZZS3F1Z0FoaGVhVDJ2YzN3UG9oS0JKdldoZXNJcndsUnRFR1NZY19hTW5tdTBleEI3NWVHVktWcS1QUWVDQ0RqZEljLXBaSWdySzRaSVpQOEk5RHM2X3RZYkV6TW0tUTFIeDBWaWp4ai1zYjNGckhqWDZKUG1CaDhFUWdlaTRpaFdKbGJLX2JoTklocWFaVXlOaHhOVkwxTWZpMnlSVnh3SEs3YlNRV1ljSzRwSmQtT2JUOHNjUzdrQQ?oc=5)
-
----
-
 ### [Barrow wife’s campaign for better help after husband's rare cancer diagnosis - NW Mail](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNW03dkdxXzRHUHR1ckwwM2ZDVmM0dndmMF9rbmVMRGw4aGlwZ2J1S3QtcGFwMFAyS0ZoUC1aTW10Y0QzTURQdmt0QmtiLWh4MGpkUFZmOVZFNFoxU3pEZEVOY2kyaFlvdDBtVm04WVBHSm9DT2xiM0t5SjVUZGo0NFZHMkVyamd3WDV2Q0R2LWUtWmY3SGc?oc=5)
 
 2026-12-26 <span class="news-indication-tag">cancer</span>
@@ -528,16 +538,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQnNiWjhoRF
 <span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L2)</span>
 
 Source: [The Northern Echo](https://news.google.com/rss/articles/CBMilwFBVV95cUxOT1pfNjhSZEpWUWlJaEtOLTllUVAwbnNXbldVT1VyLWpfQk5ldmxfelFaazF6YWZvVEtpazc5U0NZMzd0SG44TVpWZFY2TU56UHJJd2pOWkprMklLZEVCWnVTdzNqN1dQcHVsSHg3QTAxLXhBNXVTTVpoV2tqRWVNeEZ3eUZNM00waXJhby03aTJNRUZSdnFR?oc=5)
-
----
-
-### [Depo jab victim suffered 8-hour migraine before brain tumour bulged out forehead - Daily Record](https://news.google.com/rss/articles/CBMijAFBVV95cUxObG1qcXlYY1N4TFRidkpuNWRpZmxGSEVKcXJISHItdjJoRC1mbVhHdGVTamdBTXFlLUlSOHoxdkRpQVg1TTJYbkJJYnIxenRPaFFYbjlGLUZoeHZHQWpidTZyb3hKMDl2VHlUejRTRGRsNXd2SDBPOFRxdEo5SXlkWjNIUHVPSVl5UzJlaQ?oc=5)
-
-2026-12-26 <span class="news-indication-tag">tumour</span> <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “tumour” → predicted indication “Hodgkins lymphoma” (L2)</span>
-
-Source: [Daily Record](https://news.google.com/rss/articles/CBMijAFBVV95cUxObG1qcXlYY1N4TFRidkpuNWRpZmxGSEVKcXJISHItdjJoRC1mbVhHdGVTamdBTXFlLUlSOHoxdkRpQVg1TTJYbkJJYnIxenRPaFFYbjlGLUZoeHZHQWpidTZyb3hKMDl2VHlUejRTRGRsNXd2SDBPOFRxdEo5SXlkWjNIUHVPSVl5UzJlaQ?oc=5)
 
 ---
 

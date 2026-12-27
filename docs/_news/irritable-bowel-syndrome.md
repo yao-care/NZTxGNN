@@ -3,9 +3,9 @@ layout: default
 title: "irritable bowel syndrome News"
 parent: Health News
 nav_exclude: true
-description: "Health news about irritable bowel syndrome. 4 articles, 5 related drugs."
+description: "Health news about irritable bowel syndrome. 5 articles, 5 related drugs."
 permalink: /news/irritable-bowel-syndrome/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # irritable bowel syndrome News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about irritable bowel syndrome?">
-<strong>irritable bowel syndrome</strong> currently has <strong>4 news articles</strong> and 5 related drugs.
+<strong>irritable bowel syndrome</strong> currently has <strong>5 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “irritable bowel syndro
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Irritable Bowel Syndrome: How Imbalanced Gut Motility Can Undermine Appetite and Reduce Sex Drive - View GeublrCFQ](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMzMza1gwNkF3cWNwazZXNDdTMlZnS2JBb09qZEQ4TDg3ZjloTWN2LS05ZmFNaHBWMFlsY0VRcEVMeWFzTXlac3VLVUJxVEY0bkU2MXh0WmZfQ2FKbkc3SVo2WjExMXhKVVFpZnFYZFNscWQ4bnlSTG02UTg2NU4wcjVKZldXNWFWZmZqYktZYUlhZGtJR0E4?oc=5)
+
+2026-12-27
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMzMza1gwNkF3cWNwazZXNDdTMlZnS2JBb09qZEQ4TDg3ZjloTWN2LS05ZmFNaHBWMFlsY0VRcEVMeWFzTXlac3VLVUJxVEY0bkU2MXh0WmZfQ2FKbkc3SVo2WjExMXhKVVFpZnFYZFNscWQ4bnlSTG02UTg2NU4wcjVKZldXNWFWZmZqYktZYUlhZGtJR0E4?oc=5)
+
+---
 
 ### [Antibiotics Taken During Childhood Linked to Irritable Bowel Syndrome in Adulthood: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRHhjYzZDMzktQ0ViWGY3bEJib1ZLTFB1bXd2TEpkZ0dEUVpIdkJZTjhQLWlnR2JxODNLWTNmSkhIOVJGa3p2b2xoUVBMUGVudTF5anhlNW56a05CdzZFZHdKUWdBUGlrQkNvRE4wNHVpR3lCbXRWR0JXdWZIZUxpN0VUcXpUZ0U2NTF3OG53R0xFV3M2dGlPXzF4WEhsRDF0dFZLVDRWQjdSc0RjUldzUm40SHRGb3ExS1dPcHA0M05jZGszN0NGanFmMFhDa0RKdGFaLW1pWEt4dTBhTkp3dlFFWlhuUUnSAewBQVVfeXFMTUFXdnl4ZmRXTS1heElyWUgyOGJIbFZtNGw5VzZLUVhONHZkM2ZaWkhFeXBOYTFMcm90QkxUTVFrWlZPNWdJRTNwTUY0TUVOYlRPN1dRYmtsVEdkVDQ1RTh4cGMzREt1dEMwVnQ3UnYyWTBoNkRrQmZpWDBjSEdILVNsd2lfZHhaRmxlTVVVVzludFA0ck10MTY2TVVSTnhJaEF2dG03WFNyM2Z1VEJlN3VXTjd1NWxJMnh2dEd3NU00TDFBVUtUZWlUMFM0U3N1R0NodnBYSlVtTEJ0d0FsX01KSm1jem9zUkRkMno?oc=5)
 

@@ -63,6 +63,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
+### [Lowering Your Blood Pressure by Just This Much May Cut Heart Attack and Stroke Risk—Even if You're Not 'High Risk,' Researchers Say - Parade Magazine](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWGJGN0hWRVlQSGlCeEFicjBSSTR1ZjZEN1RxM0FUekczQmM5UzBfSTRGWmVtQWs4dDlqTmplbFNLUGFOREVWbVVBZnlEb2JsWGxDTXJNV1ZPSE5zMTBRdVYtb1pJRG8yakhyTkJvVWlQeXB3dk1zVG5WSUR2SGQ3YUo0Vm5ocnZiVEhn?oc=5)
+
+2026-12-26 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Parade Magazine](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWGJGN0hWRVlQSGlCeEFicjBSSTR1ZjZEN1RxM0FUekczQmM5UzBfSTRGWmVtQWs4dDlqTmplbFNLUGFOREVWbVVBZnlEb2JsWGxDTXJNV1ZPSE5zMTBRdVYtb1pJRG8yakhyTkJvVWlQeXB3dk1zVG5WSUR2SGQ3YUo0Vm5ocnZiVEhn?oc=5)
+
+---
+
 ### [Acute Ischaemic Stroke During Hospitalisation for Recurrent Takotsubo Cardiomyopathy: A Case Report](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMTVuZjVOSWZqYkIyN3k0UjFZdEttZkxkRlkwRkFUemRZaTVxSjNWNXVKYWlNdmpuM1p4cmI4OVloM3FCMlN4cWpreUZxMDBtUE1ETWtDang5YWpjWm53Sjl4VzR0UWRWS05VWmdVaTBaMndSWXBxYTNJUy1BV0VqUWdENWpWQ1FNN09PSGZ0djI1WnZsTE9VdXh5Ui02eGxqVWYyX0xZUEEyZTg1cnNKeHYtMmZNVjRPTXVRbDc1N1dERG1RLUZzU21WOFpEMG5RbUpB?oc=5)
 
 2026-12-26 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">cardiomyopathy</span>
@@ -536,16 +546,6 @@ Source: [The News Mill](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUU9
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Kalinga TV](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSDg2c0stSTVOLWVLcjVzM1RKMlZZVGVUb2NPOXlPVUl2TGdleTA1Z3JqMFgwNVh2ZU1GekVhWUYzNUhEeEdCNzBGNS1XU1EyWC15UXpIM05EZUZXeURWNmZEZHFsMWg1b2VkM0xLLS1EQ09aTGlnZ09pRktiS0FTLVVvN21zdmp2eHoyUEZqUFBlZkNLRmcxRg?oc=5)
-
----
-
-### [India records over 12 lakh new stroke cases annually; doctors warn of heightened risk during winter](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOUEzVlU3QjhlLUZSNHNXX2gwdkNCRlBrTXNMRlNoSHVmSGw4SjMyVWwtTG5ST3FZdXJkWW1Hbm9qdHVXeWNHU190N1dhN00waTlPcTBYNlN5ejRueHpaTjFIc3JsZjJLcEtzVW5kVm1kS1kweHJ3aEQwbUMzRzgzTWF1Yy1BMWIyb2dFWklTTVA2QnFpbjEyNG5Xc3pjNUctbHdRQURlam5fckFJaUFFV2FRM1VuOENZWWxGeGdwRzVEcy1aSFo0VnpUTEY0bkxEQTVhVjVPODh0dw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [https://www.indiagazette.com/](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOUEzVlU3QjhlLUZSNHNXX2gwdkNCRlBrTXNMRlNoSHVmSGw4SjMyVWwtTG5ST3FZdXJkWW1Hbm9qdHVXeWNHU190N1dhN00waTlPcTBYNlN5ejRueHpaTjFIc3JsZjJLcEtzVW5kVm1kS1kweHJ3aEQwbUMzRzgzTWF1Yy1BMWIyb2dFWklTTVA2QnFpbjEyNG5Xc3pjNUctbHdRQURlam5fckFJaUFFV2FRM1VuOENZWWxGeGdwRzVEcy1aSFo0VnpUTEY0bkxEQTVhVjVPODh0dw?oc=5)
 
 ---
 

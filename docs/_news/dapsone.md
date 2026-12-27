@@ -35,6 +35,16 @@ This page combines the AI-predicted indications for Dapsone with the latest heal
 
 ## Related News (50)
 
+### [Leprosy Village - A place where memories linger.](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTb0dwcU5aZ2w5aTZCbjBjQUgzX3F5aDNod3o1czhBU1h3cmRDOGxjN1kwQi1FcWl1MFJnXzU5N3ktWnB4TlI1clJLYkJmTlZJRnA5bmRkbnFkbmh4NlJxcDNLcjFzUGR5?oc=5)
+
+2026-12-27 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTb0dwcU5aZ2w5aTZCbjBjQUgzX3F5aDNod3o1czhBU1h3cmRDOGxjN1kwQi1FcWl1MFJnXzU5N3ktWnB4TlI1clJLYkJmTlZJRnA5bmRkbnFkbmh4NlJxcDNLcjFzUGR5?oc=5)
+
+---
+
 ### [Applications Open for LRI Flagship Grant for Leprosy Research](https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtCQy1HWkw3NFlLQnNzMmp4UmlYM1I0ZTBhWnowcW5iN1gtWFBJWmFrOFdoRTZBSi1VdXk5VkcwVXM0ZjFfcnRlZzFFclQ0R3BJb2lXS1ljYkhRbE9QZkE3WFZJaUxwTk55cG9BUk5ENHlCQ25DM251ZW1zbG5nMUtfR051XzlWZjRhNzltVHRXVDd1bmlpSm5idkFXTkZabXlDLWRkUdIBrAFBVV95cUxOVl9yQVFxRWx5a3pCanhhT0lreks1bVZhVGMzWXRIVk1zc0RUM2ItVFo0WXF2V0FydEVObVZBNnBIUVVQNW5wdFVxNHdObngza2tmWno1dGlXUVluYlMtRURaQXNlSlE2OVNDNi1hNGUtemV1eG1aTmc2QU9PcXBqTnN5WjVFR21jUEtIejNmZGxBMHA1NHF2NlpMVmtIRTlsYlBmZFY5TEVuZnhJ?oc=5)
 
 2026-12-26 <span class="news-indication-tag">leprosy</span>
@@ -522,16 +532,6 @@ Source: [Kenya News Agency](https://news.google.com/rss/articles/CBMikAFBVV95cUx
 <span class="news-basis">Link: “acne” → original (approved) indication</span>
 
 Source: [Whole Foods Market](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaWRLd25GZG1MWEdsTnRzcXExdXl6UHd5U25HVDdrdzg0b20zQlBsQndjY2FtXzR1S1NxOUNmZ2tUbFBuX2lIbW5XOU1LSm0wRkpkbmg3emNLMEU2SE1ybnJjRWthcWtja29DckpVV05DWEZVdkhHNkI2VnpkZGVFMV9uS2Y?oc=5)
-
----
-
-### [Sable Lager takes centre stage as Delta backs ZITS Games - Newsday - NewsDay Zimbabwe](https://news.google.com/rss/articles/CBMikgFBVV95cUxQRTFFaktYdTdfYUF4a0JmelN4allqZ2d5czQzTHpwNWd0NnM2QV9wSTNtWi1mcEx4bW53Sll3V093Y3FxbnJlMGR4QlBaMWgxN0lsNW1YdWdJa3hPS2NoYW56MUdWdHBsaUhOYjJ6dTEzRnZYeFdXVmNLMk5EcTNKZVpCcU8zVlo3UE9Dc3V6U0pWZw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">zits</span>
-
-<span class="news-basis">Link: “zits” → original (approved) indication</span>
-
-Source: [NewsDay Zimbabwe](https://news.google.com/rss/articles/CBMikgFBVV95cUxQRTFFaktYdTdfYUF4a0JmelN4allqZ2d5czQzTHpwNWd0NnM2QV9wSTNtWi1mcEx4bW53Sll3V093Y3FxbnJlMGR4QlBaMWgxN0lsNW1YdWdJa3hPS2NoYW56MUdWdHBsaUhOYjJ6dTEzRnZYeFdXVmNLMk5EcTNKZVpCcU8zVlo3UE9Dc3V6U0pWZw?oc=5)
 
 ---
 

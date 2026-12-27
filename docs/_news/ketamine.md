@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Ketamine?">
-<strong>Ketamine</strong> currently has <strong>4 news articles</strong>, with 1 predicted indications.
+<strong>Ketamine</strong> currently has <strong>6 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ This page combines the AI-predicted indications for Ketamine with the latest hea
 <p><a href="{{ '/drugs/ketamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Ketamine Shows Promise in Pilot Trial for Long COVID Symptoms](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQnIyT1FPUkptOWdhU21MclZXZmFPaTZ0clRVeFZab3pLRDJYbHhKbk9LUmtDTlNBZHBBMkVyMEwyMzJSNjF5cldvZlcyU0JDbGRVRFh6S0dVVnVIMXdYc3FNOGlFNmRXZW5odlByNVNNOGNRcHVKOHpRY0F6TjZuekprV2ZXTUUzQ2h6WUx0VmNtUQ?oc=5)
+
+2026-12-27 <span class="news-drug-tag">Ketamine</span>
+
+<span class="news-basis">Link: “ketamine” → the news mentions this drug</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQnIyT1FPUkptOWdhU21MclZXZmFPaTZ0clRVeFZab3pLRDJYbHhKbk9LUmtDTlNBZHBBMkVyMEwyMzJSNjF5cldvZlcyU0JDbGRVRFh6S0dVVnVIMXdYc3FNOGlFNmRXZW5odlByNVNNOGNRcHVKOHpRY0F6TjZuekprV2ZXTUUzQ2h6WUx0VmNtUQ?oc=5)
+
+---
+
+### [Ketamine eases Long COVID brain fog in 70% of early trial patients](https://news.google.com/rss/articles/CBMijwFBVV95cUxPeVBzb0llOXNaczdJNmlGYm5SS2M4S3pPbmxwV2YyNDFHd2lhaXR0NXloWmhUaGgyeW9NSm1sYTdPc0FuNmlJTHVJbW9wX0ZWaGdCU2dBcEJ5WmpQZjVOM2wwbVRyOTVhT0RTWklBMjRnY1BLd1I3R1pBT2dRUFlwV05fbDI3SVRWSkhaUFRodw?oc=5)
+
+2026-12-27 <span class="news-drug-tag">Ketamine</span>
+
+<span class="news-basis">Link: “ketamine” → the news mentions this drug</span>
+
+Source: [MLQ.ai](https://news.google.com/rss/articles/CBMijwFBVV95cUxPeVBzb0llOXNaczdJNmlGYm5SS2M4S3pPbmxwV2YyNDFHd2lhaXR0NXloWmhUaGgyeW9NSm1sYTdPc0FuNmlJTHVJbW9wX0ZWaGdCU2dBcEJ5WmpQZjVOM2wwbVRyOTVhT0RTWklBMjRnY1BLd1I3R1pBT2dRUFlwV05fbDI3SVRWSkhaUFRodw?oc=5)
+
+---
 
 ### [Ketamine May Ease Long COVID Brain Fog And Fatigue, Early Trial Finds](https://news.google.com/rss/articles/CBMisgFBVV95cUxPUkFVWTZ1VEFaa1dwSlZKeGNVT0JmZWxzazhnVzJSMDF0V2VjSFRDdldPWEowclJRNmhCT3NZQU5YZms5c0Z5bWRXaVFWQ3NOS1FvcEpBZXNhbGgtVG9mb0htMG9sY0tFczFQSlVvNnNUVWpHS1haTFJ6QmRncWdscWpTZDR1cUlqbXptNjA3WV8za0U4UUQtWUxOdkgzSXNHV2Y5UW1scTExWGlQSE51U3lB?oc=5)
 

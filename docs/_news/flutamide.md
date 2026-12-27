@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flutamide. 8 predicted indications."
 permalink: /news/flutamide/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-27
 ---
 
 # Flutamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Flutamide?">
-<strong>Flutamide</strong> currently has <strong>27 news articles</strong>, with 8 predicted indications.
+<strong>Flutamide</strong> currently has <strong>28 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Flutamide with the latest he
 <p><a href="{{ '/drugs/flutamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (28)
+
+### [How Sokoto State Is Fighting To Curb The Spread Of HIV/AIDS - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5)
+
+---
 
 ### [Spacecraft aids in search for seas beyond our solar system by spotting Earth's ocean glint](https://news.google.com/rss/articles/CBMidkFVX3lxTFB5czg5amlNZXVBMlJJT2ZLQmplVllvOUhzVVJ4b1lac3hDcjd0MGUwOEpyemRMcnc5STlyMWMtbEY2cHlvMHRwRVFtRUxmZEpCYnlMdzBQT3ZIakxrZnc3NjlXUjdxSXpKLVViY0FTNkx6M3dGZlE?oc=5)
 

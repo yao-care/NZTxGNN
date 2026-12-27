@@ -3,7 +3,7 @@ layout: default
 title: "monkey fever (kyasanur forest disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about monkey fever (kyasanur forest disease). 19 articles, 4 related drugs."
+description: "Health news about monkey fever (kyasanur forest disease). 21 articles, 4 related drugs."
 permalink: /news/kyasanur-forest-disease/
 last_modified_at: 2026-12-27
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about monkey fever (kyasanur forest disease)?">
-<strong>monkey fever (kyasanur forest disease)</strong> currently has <strong>19 news articles</strong> and 4 related drugs.
+<strong>monkey fever (kyasanur forest disease)</strong> currently has <strong>21 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,23 @@ This page brings together the latest health news about “monkey fever” and li
 </ul>
 </div>
 
-## Related News (19)
+## Related News (21)
+
+### [Karnataka reports suspected KFD death as monkey fever cases reach 30 in Shivamogga - The Pioneer](https://news.google.com/rss/articles/CBMiswFBVV95cUxPYWprS0F6NWJkZ3ViM2ZGY055OVlZcnd2dEpKR3R5ZzNzaTJjQXlZUGk0TEF0TTJlc2FyMWk5UWptdGhtT0RvLURrRDYyTVZ5TWdRSDN1UTRlSDVTNjBYbzNZaF9FWk0yaEUwWk00aDJjQkZBQ3dJX08wUmFhbldPUDRTbjY1MDJFWWNXd2tzOXpUMGcwMFBJbGxQQzliTHB0YXdfRzlEUjBodllwdi14V29URdIBwAFBVV95cUxOeWQxdE5XQldOODhScHk0S0lxMWsyaFd0ak9Qd1d3MHNMaEVqVkhnbTl2Z09qQ0R0UGQxWl9kUDAyQ1lzcVJvSnk2MFVLUWhaRDRsVm1FS3p0bk9EUE5wUWlrZG5xV2o5SHQtYXR4VEx1VHBQbGFmRjlYbW5UZ2RYWmZyVVNwN3BtWHNub3ZUQkE5eGZTYXVISDN1M3RtSGswOWlzMnFYd3liRHlsM1BsRTVURnpEUW1UTmEwbV9qZWs?oc=5)
+
+2026-12-27
+
+Source: [The Pioneer](https://news.google.com/rss/articles/CBMiswFBVV95cUxPYWprS0F6NWJkZ3ViM2ZGY055OVlZcnd2dEpKR3R5ZzNzaTJjQXlZUGk0TEF0TTJlc2FyMWk5UWptdGhtT0RvLURrRDYyTVZ5TWdRSDN1UTRlSDVTNjBYbzNZaF9FWk0yaEUwWk00aDJjQkZBQ3dJX08wUmFhbldPUDRTbjY1MDJFWWNXd2tzOXpUMGcwMFBJbGxQQzliTHB0YXdfRzlEUjBodllwdi14V29URdIBwAFBVV95cUxOeWQxdE5XQldOODhScHk0S0lxMWsyaFd0ak9Qd1d3MHNMaEVqVkhnbTl2Z09qQ0R0UGQxWl9kUDAyQ1lzcVJvSnk2MFVLUWhaRDRsVm1FS3p0bk9EUE5wUWlrZG5xV2o5SHQtYXR4VEx1VHBQbGFmRjlYbW5UZ2RYWmZyVVNwN3BtWHNub3ZUQkE5eGZTYXVISDN1M3RtSGswOWlzMnFYd3liRHlsM1BsRTVURnpEUW1UTmEwbV9qZWs?oc=5)
+
+---
+
+### [What is monkey fever? Karnataka reports first death in Malenadu, 26 cases - The Financial Express](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY1JnbVdHVkhFRHE2NUtlaTR5QW5MdmNfRXJDZENjaGQ1S1ZubndsWHVfY3NWQldYbnZQR1RrS1hOYVZBR0dVWnVtQnRpQlVWdlFoOTViWlFocXUyVFpITUpQU3hlXzh6Z2JCSHgwQS1xeGRwRUdCVmxSaVhkc3hLM1BEUVpoRWczVDFyR3pzVVdFcWxpdHZiS2h4QnFjeFRvTEJ6OWFBR1dSRHJIWXI0X2ZVVEJDTmtvZy1RLXBOcXNqZ9IByAFBVV95cUxPZ1hVYS1kb19CSHV0UENjTDZNc0pEZVpxS0x5a2hvdFdYekkxdmVBaWtqNWJiXzhtUGJ4aDk4dTBnaW01UHVWbmJTNWFsTFF2cWJjWmtNZ0Z5VGpLU3dfZ1dtQXFYV0xhQ0FjdHhDajRCdVh5VWtYRVhpdXRMejVhX3ZjcnBrNkhPY2k5YVVWTjdQTzZSR0Y2YnZDbUpjZUVPRlNDbGoyYWpSanJSYmlwMEVwdXp3Z0JSQ3FkOU1TVlBreV9lc2NHbg?oc=5)
+
+2026-12-27
+
+Source: [The Financial Express](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY1JnbVdHVkhFRHE2NUtlaTR5QW5MdmNfRXJDZENjaGQ1S1ZubndsWHVfY3NWQldYbnZQR1RrS1hOYVZBR0dVWnVtQnRpQlVWdlFoOTViWlFocXUyVFpITUpQU3hlXzh6Z2JCSHgwQS1xeGRwRUdCVmxSaVhkc3hLM1BEUVpoRWczVDFyR3pzVVdFcWxpdHZiS2h4QnFjeFRvTEJ6OWFBR1dSRHJIWXI0X2ZVVEJDTmtvZy1RLXBOcXNqZ9IByAFBVV95cUxPZ1hVYS1kb19CSHV0UENjTDZNc0pEZVpxS0x5a2hvdFdYekkxdmVBaWtqNWJiXzhtUGJ4aDk4dTBnaW01UHVWbmJTNWFsTFF2cWJjWmtNZ0Z5VGpLU3dfZ1dtQXFYV0xhQ0FjdHhDajRCdVh5VWtYRVhpdXRMejVhX3ZjcnBrNkhPY2k5YVVWTjdQTzZSR0Y2YnZDbUpjZUVPRlNDbGoyYWpSanJSYmlwMEVwdXp3Z0JSQ3FkOU1TVlBreV9lc2NHbg?oc=5)
+
+---
 
 ### [Karnataka On Alert After Suspected Monkey Fever Death, Fresh Cases Detected In Shivamogga - ABP Live English](https://news.google.com/rss/articles/CBMixwFBVV95cUxQXzVJM1dMV05RaUNLUjNmZ09JanFDa25PWlB1MGdvLTZ5TmpmeWFhemRGZ3N3akJqVC0zeDVFVXYydXExNmJ5aWhTdEVvdUxHQVhqUWNWVkVsSk81ZVJDYnY0bUtSNjdWYXozeW5EMEtWTGNlT3NmcXpFa2Y4aW5wS3hsT3pWbjJRbEQyLS14SkctYnc1TmUxUktGN1U3ZW1zcEtUdFQzbUdfbFRTaHZiRW9jM1dESzd4ZGhPM0NsSlFteS1KZGZ30gHMAUFVX3lxTE5xdHJaQVQtd3J1MnJHRURhZmw2M0hGZDhHNXZqaU03Q0lJRTJjdUhobk94V1JBUGlrdkR4MDB4Z3J0SzlabFNCQU1rNHBsRDI4QmZjZjVna0ZkX3RaZFVjRjNYcE41MjYxN1RoNzVMbk9adV9OaG5QcHNyMEJ4dVMwXzB3b2c3a2I5RkFkSUNyT2FHNDlaU01KZUhXR2E3Z3FjVzk2VWkzNzBuX1RzWS0wSGtwNnZRSURqbW9GZ2xrbzlsem8xbjExbHNXUg?oc=5)
 

@@ -32,19 +32,19 @@ This page brings together the latest health news about “long COVID” and list
 
 ## Related News (22)
 
+### [Canadian doctors release new guidelines for prevention of long COVID](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcWtZU3ZwRklCMHNnc0dDanB5bHUxM2VtbWg0MWw3SW1KWjlpWnZaYWI5X2lleUx0TDktWmxFWVo1TUNBbEFob0F3QVVTUDBjLUU5TExhS2dxZEVkdlpwVk5JanNnQlVFRUxzSkJpR2tJdGJaTDBUYnZVNExTMXRYN0p2OHhWX0ZIUW9xT3REbEk5eXlfSzVXYk5LWDF1VzZQalU2UWsxT0xrS2Q2a25aSldIdU5ycF9a?oc=5)
+
+2026-12-25
+
+Source: [https://unpublished.ca/](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcWtZU3ZwRklCMHNnc0dDanB5bHUxM2VtbWg0MWw3SW1KWjlpWnZaYWI5X2lleUx0TDktWmxFWVo1TUNBbEFob0F3QVVTUDBjLUU5TExhS2dxZEVkdlpwVk5JanNnQlVFRUxzSkJpR2tJdGJaTDBUYnZVNExTMXRYN0p2OHhWX0ZIUW9xT3REbEk5eXlfSzVXYk5LWDF1VzZQalU2UWsxT0xrS2Q2a25aSldIdU5ycF9a?oc=5)
+
+---
+
 ### [NIH launches first large US trial to test long COVID treatment in kids - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNUQ4T0ZPVzFLejZ6Sm90cjZLdTBsaVJVNWZfcVV6dUQ2dVg2elpibUhheUFLX2MwRVUtTzY0Vkowam1FMlc1Vk5XNjlSUXBLTndUTGFfemFGT240b18zN1BuTllEd3d0YkhQaEgtUDdrNHNDc1lOc0V2ZmZTR1htTm1yX2pINHpRaU1XbzVHaXQ1OC1TWW5TRC1TM0JNeWJFV0x4U3QtZS0wT2ZFY0lIU2xFYWp5Ny1DOGZLaEZuUFp1WTNCaEtTeQ?oc=5)
 
 2026-12-24
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNUQ4T0ZPVzFLejZ6Sm90cjZLdTBsaVJVNWZfcVV6dUQ2dVg2elpibUhheUFLX2MwRVUtTzY0Vkowam1FMlc1Vk5XNjlSUXBLTndUTGFfemFGT240b18zN1BuTllEd3d0YkhQaEgtUDdrNHNDc1lOc0V2ZmZTR1htTm1yX2pINHpRaU1XbzVHaXQ1OC1TWW5TRC1TM0JNeWJFV0x4U3QtZS0wT2ZFY0lIU2xFYWp5Ny1DOGZLaEZuUFp1WTNCaEtTeQ?oc=5)
-
----
-
-### [Canadian doctors release new guidelines for prevention of long COVID](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcWtZU3ZwRklCMHNnc0dDanB5bHUxM2VtbWg0MWw3SW1KWjlpWnZaYWI5X2lleUx0TDktWmxFWVo1TUNBbEFob0F3QVVTUDBjLUU5TExhS2dxZEVkdlpwVk5JanNnQlVFRUxzSkJpR2tJdGJaTDBUYnZVNExTMXRYN0p2OHhWX0ZIUW9xT3REbEk5eXlfSzVXYk5LWDF1VzZQalU2UWsxT0xrS2Q2a25aSldIdU5ycF9a?oc=5)
-
-2026-12-24
-
-Source: [https://unpublished.ca/](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcWtZU3ZwRklCMHNnc0dDanB5bHUxM2VtbWg0MWw3SW1KWjlpWnZaYWI5X2lleUx0TDktWmxFWVo1TUNBbEFob0F3QVVTUDBjLUU5TExhS2dxZEVkdlpwVk5JanNnQlVFRUxzSkJpR2tJdGJaTDBUYnZVNExTMXRYN0p2OHhWX0ZIUW9xT3REbEk5eXlfSzVXYk5LWDF1VzZQalU2UWsxT0xrS2Q2a25aSldIdU5ycF9a?oc=5) · [Global News](https://news.google.com/rss/articles/CBMicEFVX3lxTE5RSWpTRGswNzRJeWg5OGtKWnpGd1B2aUZFQ0ZXVFpOZWs0eGZMRHAxSklLTGpkNjBCa0VYTGo4SVdkWmRHTUc5OVk0RG5vRm5BaDk1X3BSamNhcnJDRHVpbkgzSFZPWmwyMkNLbjBUczE?oc=5)
 
 ---
 

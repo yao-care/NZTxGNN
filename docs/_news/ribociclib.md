@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Ribociclib with the latest h
 
 ## Related News (50)
 
+### [Abdu Adem Yesufe Looks Back on a Year of Progress in Cancer Care and Medical Education](https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wbjFkbkgyTlhUeVpoMDVkdWJ2TXpWOUtUbTgwY1daa0ZJYWtpd1Vkc0NHZWZDdG1iR0Q1RmRoQWNEZzF3bFBZdkxwRElLMHR3NE12TWhEVlNHVWpRbUlIeTZobDU?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wbjFkbkgyTlhUeVpoMDVkdWJ2TXpWOUtUbTgwY1daa0ZJYWtpd1Vkc0NHZWZDdG1iR0Q1RmRoQWNEZzF3bFBZdkxwRElLMHR3NE12TWhEVlNHVWpRbUlIeTZobDU?oc=5)
+
+---
+
 ### [Unlocking Precision Medicine in Stomach Cancer Through Biomarker Testing - Future of Personal Health](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMkdXNnNHeDVGbjl3MVByMXFWYWNIVFpScUlrU3gyZkw4MlgtVXJsTktYdjdCSzlIdVJpek0wWThMRHJaenZNUl9vQVdQbDBzR2JBNzRCalRKVGhJUHpPQ3Q3VHdaWEJ4Nl9WM29XRVBRcF9PeHF0UGczc0JySVlGbEEzeWFuSUF1MFJJa1A1VHhpS3VQYUxnelJIY1E0M19pZ3p5cnBrU1M2VDZ1NGJXam84UERmS1hfLVRVOVhvbF9MeWJraGVlRVA5clkwa1JTbjBjbXZ4c2ZlTTg?oc=5)
 
 2026-12-27 <span class="news-indication-tag">cancer</span>
@@ -128,13 +138,13 @@ Source: [Drug Discovery News](https://news.google.com/rss/articles/CBMisAFBVV95c
 
 ---
 
-### [Blocking just one protein supercharges the immune system against cancer - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE54LW5rRm4xenl6Q3labnQ3ajMzdlNvTTExMk1zUG9GZUtiZENQQ0U3N1JCazdMUkJiMTE3WUdkcXA1S0RyLUZTNDFrbTVtTnhsdGwtNWo0NnF5eUoyY2gzVWtFTmpuRXVEemhJZG1WZw?oc=5)
+### [Blocking just one protein supercharges the immune system against cancer - Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZZzl1MFVaQlpYbC1lR0tjSkRMbkVTdXJ5TmdyZV9yRHFxMlpaczVJSzg5cmlUUnRGRG5YR215Ujg5dTFkbXhqR2ZkdERXenpnQWdkalpFUklZUFpuQkd4MjIwQ1VGYmJFUUFPUTFn?oc=5)
 
 2026-12-27 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
 
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE54LW5rRm4xenl6Q3labnQ3ajMzdlNvTTExMk1zUG9GZUtiZENQQ0U3N1JCazdMUkJiMTE3WUdkcXA1S0RyLUZTNDFrbTVtTnhsdGwtNWo0NnF5eUoyY2gzVWtFTmpuRXVEemhJZG1WZw?oc=5) · [Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZZzl1MFVaQlpYbC1lR0tjSkRMbkVTdXJ5TmdyZV9yRHFxMlpaczVJSzg5cmlUUnRGRG5YR215Ujg5dTFkbXhqR2ZkdERXenpnQWdkalpFUklZUFpuQkd4MjIwQ1VGYmJFUUFPUTFn?oc=5)
+Source: [Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZZzl1MFVaQlpYbC1lR0tjSkRMbkVTdXJ5TmdyZV9yRHFxMlpaczVJSzg5cmlUUnRGRG5YR215Ujg5dTFkbXhqR2ZkdERXenpnQWdkalpFUklZUFpuQkd4MjIwQ1VGYmJFUUFPUTFn?oc=5)
 
 ---
 
@@ -525,16 +535,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQnNiWjhoRF
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
 
 Source: [The Northern Echo](https://news.google.com/rss/articles/CBMilwFBVV95cUxOT1pfNjhSZEpWUWlJaEtOLTllUVAwbnNXbldVT1VyLWpfQk5ldmxfelFaazF6YWZvVEtpazc5U0NZMzd0SG44TVpWZFY2TU56UHJJd2pOWkprMklLZEVCWnVTdzNqN1dQcHVsSHg3QTAxLXhBNXVTTVpoV2tqRWVNeEZ3eUZNM00waXJhby03aTJNRUZSdnFR?oc=5)
-
----
-
-### [Depo jab victim suffered 8-hour migraine before brain tumour bulged out forehead - Daily Record](https://news.google.com/rss/articles/CBMijAFBVV95cUxObG1qcXlYY1N4TFRidkpuNWRpZmxGSEVKcXJISHItdjJoRC1mbVhHdGVTamdBTXFlLUlSOHoxdkRpQVg1TTJYbkJJYnIxenRPaFFYbjlGLUZoeHZHQWpidTZyb3hKMDl2VHlUejRTRGRsNXd2SDBPOFRxdEo5SXlkWjNIUHVPSVl5UzJlaQ?oc=5)
-
-2026-12-26 <span class="news-indication-tag">tumour</span> <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “tumour” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [Daily Record](https://news.google.com/rss/articles/CBMijAFBVV95cUxObG1qcXlYY1N4TFRidkpuNWRpZmxGSEVKcXJISHItdjJoRC1mbVhHdGVTamdBTXFlLUlSOHoxdkRpQVg1TTJYbkJJYnIxenRPaFFYbjlGLUZoeHZHQWpidTZyb3hKMDl2VHlUejRTRGRsNXd2SDBPOFRxdEo5SXlkWjNIUHVPSVl5UzJlaQ?oc=5)
 
 ---
 
