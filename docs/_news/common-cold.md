@@ -3,9 +3,9 @@ layout: default
 title: "common cold News"
 parent: Health News
 nav_exclude: true
-description: "Health news about common cold. 13 articles, 3 related drugs."
+description: "Health news about common cold. 14 articles, 3 related drugs."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # common cold News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about common cold?">
-<strong>common cold</strong> currently has <strong>13 news articles</strong> and 3 related drugs.
+<strong>common cold</strong> currently has <strong>14 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “common cold” and lis
 </ul>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [Early recognition of acute rhinosinusitis is crucial to avoid confusing it with the common cold.](https://news.google.com/rss/articles/CBMimwFBVV95cUxPSnV4U2pSMGgzNmNlelNsX0dmU3dxRncxd3dNMUMzcEpwQ2Yxd2ZhV3lKdmJkc0EzaUNjamFjVUYyQjA1MmROOUNiay0zb05CWnE5d3NtQkZsNm9YTER5SG5BMWFTeDVtZ0lpT0pZTThza2tLc2N2aVRCNmJrc0U1RkRXNXJCU2R1VDA1ZzRqcGNxNDZmYnJKR3ZvNA?oc=5)
+
+2026-12-25
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPSnV4U2pSMGgzNmNlelNsX0dmU3dxRncxd3dNMUMzcEpwQ2Yxd2ZhV3lKdmJkc0EzaUNjamFjVUYyQjA1MmROOUNiay0zb05CWnE5d3NtQkZsNm9YTER5SG5BMWFTeDVtZ0lpT0pZTThza2tLc2N2aVRCNmJrc0U1RkRXNXJCU2R1VDA1ZzRqcGNxNDZmYnJKR3ZvNA?oc=5)
+
+---
 
 ### [Like common cold, Covid-19 may keep playing cat-and-mouse game - The Times of India](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQbjB2dXUyc1g3WmtSNFkwWUFPSHoyMlJ5UjBrUUpmWVctd2xxazhWYTM5ODliTE56UkI5bnpILUNKcnRNbGNobFJ4cVU3di1QV0NzU3Rfc2M5dEZGemRQU3pYU05KSnltc1BKWEU2TnkxdW9pdnpIRkhKMVF1bmUzUXZfV1NMYXlRVVNyY2RiTWMxeVVMVmhQV0ZpaVNTYlhQMlpxWXdNeTVlUV9xbVRMY3liRTNra3ctVGczVVpkV1VqVWNXTnlIVUxkVWxNSUctNlVOSjNaMFBsQjIwUTBGTi1wY2FTbmFJWWphM04xWDd5SmxHc2xfdGtB?oc=5)
 

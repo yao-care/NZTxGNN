@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Natalizumab. 5 predicted indications."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Natalizumab News
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 </div>
 
 ## Related News (50)
+
+### [A Tale of Two Plaques: Cardiovascular Risk and Clinical Implications of Psoriasis in Myocardial Infarction](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbW9Ob0g1dzBLY0VzNlhZN1RzSkhaeXNBM3k3S3JsdW9UeFkwaWdCV1pSbFZqNjFCQ01ncWczN19ETnNMclpkc2lTUWNJaU9ybjhZVkJpRU1HUjFJdVZzb3phcXZwTGxXV3FzU1VwZnJMSnR5eUJZTjVQS2hiOUVpOVFoNWwtb3hQN0lyYU5WMHZNWHdxZnk3aHRZWmg1eV92alpkRDJ4Rkd5OUFZMjNNTXlNOXRKVkJDUFY4dkg2d09DcEwwTTh6SGVUUzVzd0p0ZVV1VE5wREYwUVA3?oc=5)
+
+2026-12-26 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbW9Ob0g1dzBLY0VzNlhZN1RzSkhaeXNBM3k3S3JsdW9UeFkwaWdCV1pSbFZqNjFCQ01ncWczN19ETnNMclpkc2lTUWNJaU9ybjhZVkJpRU1HUjFJdVZzb3phcXZwTGxXV3FzU1VwZnJMSnR5eUJZTjVQS2hiOUVpOVFoNWwtb3hQN0lyYU5WMHZNWHdxZnk3aHRZWmg1eV92alpkRDJ4Rkd5OUFZMjNNTXlNOXRKVkJDUFY4dkg2d09DcEwwTTh6SGVUUzVzd0p0ZVV1VE5wREYwUVA3?oc=5)
+
+---
 
 ### [Meet baby Caleb. His parents were told he would not survive before they even met him—now they just want to watch a film together in matching Christmas pyjamas ❤️‍🩹
 
@@ -538,16 +548,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMikgJBVV95cUxOT0c3d2tYSz
 <span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
 
 Source: [Labroots](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOXpQOWU3b3hlWENHeHhGQ01jel9Hc01HeUJZVmdVWjUwVm16VG9SQy1NT2RMbDhFOVk2eTVjaVFWYlhpWjZEY0tKSWQ0UzA3SDdFb18zM3h6S0dqeUFQeTJNTUJZYVpZTUxTQU5vR2N4T3VsdDVRajIzRE5DYzlxbk530gGHAUFVX3lxTE1zMEpadG9nNXJNQzRDUTh0SV9TUmhuT2ROWGdPLWw5NzhCX2tXaU5RMldlQnBiY2FVQmRvRnJvUnRQM2I1eGV0TVVYYkR0QmhpZ0hEam9ISmo5MnpCcWVjSDNtcWIyVVBGemNYeFRwR214N3hZOVB4ZjRUWmNoV0RBWXFHV1NNRQ?oc=5)
-
----
-
-### [Ustekinumab Ranks Highest for Short-Term Pediatric Plaque Psoriasis Treatment](https://news.google.com/rss/articles/CBMipAFBVV95cUxQSm15NS1MV3dWUi1ZSFhPc2NNcWZQcWxvVDJuX2MtZUZ6cTFaM19jTVNSZ2w2Mmw5ck5jSlJvbUtWQ0o0TnhvdWhuMlVSQ1NHNFRzaEdnRVQ5Z2FmSUhjLXA1VWJaQVctOUdVZHEwYmdObGdSeUtLZ2QzNDRvMkZDdWZEVVcxMzRNZ3lWa0x6cXZkenNxLVFydVdLX3BqNGxYMWl0Zw?oc=5)
-
-2026-12-08 <span class="news-drug-tag">Ustekinumab</span> <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQSm15NS1MV3dWUi1ZSFhPc2NNcWZQcWxvVDJuX2MtZUZ6cTFaM19jTVNSZ2w2Mmw5ck5jSlJvbUtWQ0o0TnhvdWhuMlVSQ1NHNFRzaEdnRVQ5Z2FmSUhjLXA1VWJaQVctOUdVZHEwYmdObGdSeUtLZ2QzNDRvMkZDdWZEVVcxMzRNZ3lWa0x6cXZkenNxLVFydVdLX3BqNGxYMWl0Zw?oc=5)
 
 ---
 

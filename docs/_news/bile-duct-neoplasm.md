@@ -3,9 +3,9 @@ layout: default
 title: "cholangiocarcinoma (bile duct neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cholangiocarcinoma (bile duct neoplasm). 32 articles, 1 related drugs."
+description: "Health news about cholangiocarcinoma (bile duct neoplasm). 33 articles, 1 related drugs."
 permalink: /news/bile-duct-neoplasm/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # cholangiocarcinoma (bile duct neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about cholangiocarcinoma (bile duct neoplasm)?">
-<strong>cholangiocarcinoma (bile duct neoplasm)</strong> currently has <strong>32 news articles</strong> and 1 related drugs.
+<strong>cholangiocarcinoma (bile duct neoplasm)</strong> currently has <strong>33 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “cholangiocarcinoma” 
 </ul>
 </div>
 
-## Related News (32)
+## Related News (33)
 
 ### [Ninth annual Jingle for Janet continues to benefit Cholangiocarcinoma Foundation - Journal Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVndieHBSZTlyS0Jzdk9JVE1OeUloM00zaExTOUtlYmtpWjZzdUh0S20teUlhME5ndFZ1aHAzZmVjOGFBZzBXMzdhOXEzZHBJZWE4R0gxNUNscUE5ajRVc1NkcGZCUUwyY29pQUZNMzdQNzBvZWgwMmNRQm5Wck9kd1FfSWdfdV83bVFLT1Jn?oc=5)
 
@@ -61,6 +61,14 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBORUg5akp
 2026-12-22
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiggFBVV95cUxQaF84Uk0yZW1fM3VmV3VQakVOZlVabTA3QnQ0cDhEX0Z1cVE5QmI0Tk43azhCYldPUlU1UlhqUGNlaUlUVzR4enlOZzZQY1QwQlVya2hDMy1DNjduMW4xZjgyUHJ1U0tzNnFzRHc4QUQ2eHpzQVFWcWt6MTNqd1lFTjZ3?oc=5)
+
+---
+
+### [Outsmarting Cholangiocarcinoma: Researchers Uncover Genetic Drivers | Newswise](https://news.google.com/rss/articles/CBMingNBVV95cUxPSldTcExEZEdQSTI3aGZQV3A2YzZyMnJGdTdNOFdUUksyT2hwa1V1R21zbm40R0dDRUo3c1NJMVQtWW1Zd0VLOHhhVkFoVllUUGw1d2JJUWEyclRVYllCRHY1bVo0VDFEUmt4SXNCNG9ZWDh4cUs2VHNyVnZULXFIYzc2c004Yndqa0dQWXhMQUtRLWotWDdKUVJZLWJUUi1xWkZGZm5CX0FybWhDQWpVUEYteU5xVmVBelE0bGx1Qkl4MF9mN21iZ0NPTHpYaVh4MFA1Tm9Jb2o1SnFBZnFIVWxrejhKYV9MR25PYXRqZmNWbVMzbkI4LVRkbEtOUVNHelNfZnVBRldTZC1pelVlVUZVZmR2X2NWb2ZYTmFCN1lEZUtjVm9fMmZMajU0aUx6b0VhR1JoZEExZWxITVEtRzFlTFBLaGRzSXhNT3ZaeTZFOS1QS0RDX0owRWZaTEIzbENueXQ1U3N3LVRPZGlSMW82UzVFbjNIUE9DM0dVM19WTlh0dmE2d1RNV0pjVzRVUTRXWDUtbEFIUDZjalHSAZ4DQVVfeXFMT0pXU3BMRGRHUEkyN2hmUFdwNmM2cjJyRnU3TThXVFJLMk9ocGtVdUdtc25uNEdHQ0VKN3NTSTFULVltWXdFSzh4YVZBaFZZVFBsNXdiSVFhMnJUVWJZQkR2NW1aNFQxRFJreElzQjRvWVg4eHFLNlRzclZ2VC1xSGM3NnNNOGJ3amtHUFl4TEFLUS1qLVg3SlFSWS1iVFItcVpGRmZuQl9Bcm1oQ0FqVVBGLXlOcVZlQXpRNGxsdUJJeDBfZjdtYmdDT0x6WGlYeDBQNU5vSW9qNUpxQWZxSFVsa3o4SmFfTEduT2F0amZjVm1TM25COC1UZGxLTlFTR3pTX2Z1QUZXU2QtaXpVZVVGVWZkdl9jVm9mWE5hQjdZRGVLY1ZvXzJmTGo1NGlMem9FYUdSaGRBMWVsSE1RLUcxZUxQS2hkc0l4TU92Wnk2RTktUEtEQ19KMEVmWkxCM2xDbnl0NVNzdy1UT2RpUjFvNlM1RW4zSFBPQzNHVTNfVk5YdHZhNndUTVdKY1c0VVE0V1g1LWxBSFA2Y2pR?oc=5)
+
+2026-12-21
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMingNBVV95cUxPSldTcExEZEdQSTI3aGZQV3A2YzZyMnJGdTdNOFdUUksyT2hwa1V1R21zbm40R0dDRUo3c1NJMVQtWW1Zd0VLOHhhVkFoVllUUGw1d2JJUWEyclRVYllCRHY1bVo0VDFEUmt4SXNCNG9ZWDh4cUs2VHNyVnZULXFIYzc2c004Yndqa0dQWXhMQUtRLWotWDdKUVJZLWJUUi1xWkZGZm5CX0FybWhDQWpVUEYteU5xVmVBelE0bGx1Qkl4MF9mN21iZ0NPTHpYaVh4MFA1Tm9Jb2o1SnFBZnFIVWxrejhKYV9MR25PYXRqZmNWbVMzbkI4LVRkbEtOUVNHelNfZnVBRldTZC1pelVlVUZVZmR2X2NWb2ZYTmFCN1lEZUtjVm9fMmZMajU0aUx6b0VhR1JoZEExZWxITVEtRzFlTFBLaGRzSXhNT3ZaeTZFOS1QS0RDX0owRWZaTEIzbENueXQ1U3N3LVRPZGlSMW82UzVFbjNIUE9DM0dVM19WTlh0dmE2d1RNV0pjVzRVUTRXWDUtbEFIUDZjalHSAZ4DQVVfeXFMT0pXU3BMRGRHUEkyN2hmUFdwNmM2cjJyRnU3TThXVFJLMk9ocGtVdUdtc25uNEdHQ0VKN3NTSTFULVltWXdFSzh4YVZBaFZZVFBsNXdiSVFhMnJUVWJZQkR2NW1aNFQxRFJreElzQjRvWVg4eHFLNlRzclZ2VC1xSGM3NnNNOGJ3amtHUFl4TEFLUS1qLVg3SlFSWS1iVFItcVpGRmZuQl9Bcm1oQ0FqVVBGLXlOcVZlQXpRNGxsdUJJeDBfZjdtYmdDT0x6WGlYeDBQNU5vSW9qNUpxQWZxSFVsa3o4SmFfTEduT2F0amZjVm1TM25COC1UZGxLTlFTR3pTX2Z1QUZXU2QtaXpVZVVGVWZkdl9jVm9mWE5hQjdZRGVLY1ZvXzJmTGo1NGlMem9FYUdSaGRBMWVsSE1RLUcxZUxQS2hkc0l4TU92Wnk2RTktUEtEQ19KMEVmWkxCM2xDbnl0NVNzdy1UT2RpUjFvNlM1RW4zSFBPQzNHVTNfVk5YdHZhNndUTVdKY1c0VVE0V1g1LWxBSFA2Y2pR?oc=5)
 
 ---
 

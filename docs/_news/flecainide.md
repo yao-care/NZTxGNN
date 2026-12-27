@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flecainide. 9 predicted indications."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Flecainide News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 </div>
 
 ## Related News (50)
+
+### [Early MRA Suggests Recanalization After Neonatal Stroke, but Cannot Confirm It](https://news.google.com/rss/articles/CBMipAFBVV95cUxOTnY1Z2huUTAyMkdEZGVabFBFWFlJTElWX2tPbEZEVndYOFdVRWFwaHZLNmhuWHBSVUVBUGllLUxNdkJoSDdUWUNURGlRbnJ2SDN3NFdKYWVUWmxlMW1lQmlaM3F2cElBSXlCNnllYkNmZi1aSnJMVEtac1gxak9xS1BqMmQxSkdmZU5MSURicmVKRUVlb0N2VGVUT04xWVByTlZWdQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxOTnY1Z2huUTAyMkdEZGVabFBFWFlJTElWX2tPbEZEVndYOFdVRWFwaHZLNmhuWHBSVUVBUGllLUxNdkJoSDdUWUNURGlRbnJ2SDN3NFdKYWVUWmxlMW1lQmlaM3F2cElBSXlCNnllYkNmZi1aSnJMVEtac1gxak9xS1BqMmQxSkdmZU5MSURicmVKRUVlb0N2VGVUT04xWVByTlZWdQ?oc=5)
+
+---
 
 ### [Person having a possible stroke at Life Revitalization Center, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQVzNJbzdxLVh6RWNIRGtYY0lieGRSeEZvOGlJZTlxU3Z6ckZjSm11NkF0OFh6MUt4TV81WXROVTEwUTZaTzlmWjhfdUFEZzBjMS04M0NndFh0UFVaejdHaE5TZGFJVW8yLXZ0eWFldU5NcXRMSTBIQTUwbE1PUW56cTU2VzluZWozOXZZOTBIWUpCeDJyMmhWU21tYkVWblFaLVl6bVNpaVpnSE9yNWpZcS1VOU9uZHl1bzFWYm16VlBMWXp4UURyNVl6XzlZbFU?oc=5)
 
@@ -230,6 +240,26 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfVkw0R1d5Q3
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [UC Davis Health](https://news.google.com/rss/articles/CBMizAFBVV95cUxNVmNNNktWNkZLMW1NeTZzRUtZRTdsd1VVRXpqSjk1bzNZWTd3dXd3S3JHVlhHV3hJa3dSSUhPcXczWDJaVkx4X0VpcWM5OXFfX1VOQnFxTDBTZkVfMDhoV29BcExWNGFIc0hvMDBKaFZTZkhEOFNRM29ndFpsSUhqZ3BxSzhlMTJNb09PZTJOejhGR3FPUlJ5UVA1V0lDUXdSMEplMFIzYm1xVjN0RWMyOFRQNVFfMFBPWlJSWGFlSVg3bUJ0LW5NZmNBQmU?oc=5)
+
+---
+
+### [Microglial Myo19 Drives Mitochondrial Fragment Transfer in Stroke Model](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSHZTRklLOEdqR2pVMzNzc3hZNk9EbHUyd2hvdE5HOUxnUm1veENNb0o5YVY3Q2ZaanlJVHppaGpNbm9vVHBBQ2dXS0xxSk1hQWpRTHZBLUFhbFJ4QzBKd0NvRVQ0djNRNmYzRG1qZjFseVBsUHBLWU1FaTQ1SnVHUERYMllQSWdRdFdKNUVSbFFXeDRiWld1Q2xDUlE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSHZTRklLOEdqR2pVMzNzc3hZNk9EbHUyd2hvdE5HOUxnUm1veENNb0o5YVY3Q2ZaanlJVHppaGpNbm9vVHBBQ2dXS0xxSk1hQWpRTHZBLUFhbFJ4QzBKd0NvRVQ0djNRNmYzRG1qZjFseVBsUHBLWU1FaTQ1SnVHUERYMllQSWdRdFdKNUVSbFFXeDRiWld1Q2xDUlE?oc=5)
+
+---
+
+### [Lower GUDCA Tracks Early Cognitive Scores After Stroke; Experiments Test Treatment](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVGxfeVAwcUdYSk5td2xGZDhBY2MzOWxxQTdRTWRRcU1FamkxOVpIb2NLWkx2UHZ6ZU9vLVFsOXpKMzFCSm5vNy1ueWJQV2JuXzI2RXlrNUY3UEY2aElCRXpPdVNCSFlwLXlPRENYdWcyRU1sY3VYUnFPekk3a1pyODQzQ3B3Q0cwNzVnUDBsSFdWRDJUY1FfUjBsaFJsZUNEZDRrQzh4eExWQQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVGxfeVAwcUdYSk5td2xGZDhBY2MzOWxxQTdRTWRRcU1FamkxOVpIb2NLWkx2UHZ6ZU9vLVFsOXpKMzFCSm5vNy1ueWJQV2JuXzI2RXlrNUY3UEY2aElCRXpPdVNCSFlwLXlPRENYdWcyRU1sY3VYUnFPekk3a1pyODQzQ3B3Q0cwNzVnUDBsSFdWRDJUY1FfUjBsaFJsZUNEZDRrQzh4eExWQQ?oc=5)
 
 ---
 
@@ -516,36 +546,6 @@ Source: [Kalinga TV](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSDg2c0
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [https://www.indiagazette.com/](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOUEzVlU3QjhlLUZSNHNXX2gwdkNCRlBrTXNMRlNoSHVmSGw4SjMyVWwtTG5ST3FZdXJkWW1Hbm9qdHVXeWNHU190N1dhN00waTlPcTBYNlN5ejRueHpaTjFIc3JsZjJLcEtzVW5kVm1kS1kweHJ3aEQwbUMzRzgzTWF1Yy1BMWIyb2dFWklTTVA2QnFpbjEyNG5Xc3pjNUctbHdRQURlam5fckFJaUFFV2FRM1VuOENZWWxGeGdwRzVEcy1aSFo0VnpUTEY0bkxEQTVhVjVPODh0dw?oc=5)
-
----
-
-### [‘I had to adjust to a life I never expected’: Newry woman who suffered stroke at 20 hails charity that helped her recover - Belfast Telegraph](https://news.google.com/rss/articles/CBMinAJBVV95cUxONTF4ZXRTdFJJRkl1czQ2Q1BrQ1JIZnlkQlpodkl0VkNxcTBaQ0xpcFFFUE5VS3liY3ZzMGpEVzdIVlRldThwSldTV0JIeEcwWkJFcGN5VHdTMTJvakdJUFVKZkVIandFYXFpX3BCcW9qeXZabE1OUjQxakFKNXJYZkd5LXQwTk1mN3owRkl3anc1QmJYdlpXdkl5V0NsUlRvaGsyZXVVaFJyaXpTbVlOT3N2eXVSVXBQeXJZcWVYS1FvRFp0TjZ0a0szN08wUS1vazdleG9BRm5ZdDU4VGpXWHVtTUlTX1JBck1BRFRpT2x2ZzBjeC1LREg3LXJQOXR6OFplYXZiVG1YTEFJTjJuZ1doenlidy13XzM3ag?oc=5)
-
-2026-12-15 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Belfast Telegraph](https://news.google.com/rss/articles/CBMinAJBVV95cUxONTF4ZXRTdFJJRkl1czQ2Q1BrQ1JIZnlkQlpodkl0VkNxcTBaQ0xpcFFFUE5VS3liY3ZzMGpEVzdIVlRldThwSldTV0JIeEcwWkJFcGN5VHdTMTJvakdJUFVKZkVIandFYXFpX3BCcW9qeXZabE1OUjQxakFKNXJYZkd5LXQwTk1mN3owRkl3anc1QmJYdlpXdkl5V0NsUlRvaGsyZXVVaFJyaXpTbVlOT3N2eXVSVXBQeXJZcWVYS1FvRFp0TjZ0a0szN08wUS1vazdleG9BRm5ZdDU4VGpXWHVtTUlTX1JBck1BRFRpT2x2ZzBjeC1LREg3LXJQOXR6OFplYXZiVG1YTEFJTjJuZ1doenlidy13XzM3ag?oc=5)
-
----
-
-### [Vinod Kambli suffers brain clot: Clotting increases brain stroke risk: 10 warning signs that need immediate... - Bhaskar English](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcXZQWEowbUpPQVlJOWJZUGtpUlJTaVRnVXFhV3VHNG1odVNkdXZMbWxDNDZKNEpBSktKRnpJb0RfbzhYN1BIbmxkWTIyMVEzSmhiMzR1RkJ0RUpoV0RvMWVZekxhVlhHeTdMS3FEUmtZRDRQejlfcDB3d19RWFQ4Ql8yd3pNdVpQNDI1eUpkOEJkUFdrcU1EUDl5U3VwRmV0S2hBVHZMQUhJemlJX1pSN2dteHVTZnVRZUg00gHAAUFVX3lxTE1kVEh2WWxNZ1NaNDdseHBQWGl0LTdLaDFmcG96bFRONm02WF9xOS1xcDYwMjJjMnpzb3VqSW9xeEozdjlZY0hYY24tMTVfLTlFUkhCTmtXMFQtd2xycWw1S3kzV3NBcmxPemstdWxlTGQyS2V0ODR1VTctTjJqcU95TEtWeENNQTdhU1plci1UMEJ6WTFUWW1rU2pHMGRHWV91V2RHM3ljcEFaSzU0ODV6ZnBWYWlPMWwxOWNVSk9Qag?oc=5)
-
-2026-12-14 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Bhaskar English](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcXZQWEowbUpPQVlJOWJZUGtpUlJTaVRnVXFhV3VHNG1odVNkdXZMbWxDNDZKNEpBSktKRnpJb0RfbzhYN1BIbmxkWTIyMVEzSmhiMzR1RkJ0RUpoV0RvMWVZekxhVlhHeTdMS3FEUmtZRDRQejlfcDB3d19RWFQ4Ql8yd3pNdVpQNDI1eUpkOEJkUFdrcU1EUDl5U3VwRmV0S2hBVHZMQUhJemlJX1pSN2dteHVTZnVRZUg00gHAAUFVX3lxTE1kVEh2WWxNZ1NaNDdseHBQWGl0LTdLaDFmcG96bFRONm02WF9xOS1xcDYwMjJjMnpzb3VqSW9xeEozdjlZY0hYY24tMTVfLTlFUkhCTmtXMFQtd2xycWw1S3kzV3NBcmxPemstdWxlTGQyS2V0ODR1VTctTjJqcU95TEtWeENNQTdhU1plci1UMEJ6WTFUWW1rU2pHMGRHWV91V2RHM3ljcEFaSzU0ODV6ZnBWYWlPMWwxOWNVSk9Qag?oc=5)
-
----
-
-### [Stroke Risk May Be Increased by This Common Activity](https://news.google.com/rss/articles/CBMikgFBVV95cUxPMV82cF82QkRzOWxMWGhSdXhWT0JidzQ1WThKM0RuSFJERmtyZEotbzdEOXBtWDE1R0MyMmg5WU5LVjFnamhBODhZVHpYUl9pTzMtbC1IaFk0UkZDclE4Q01sYmpxdDBHLVdlQkszbHBBNmt5UVdSOTR5TF9YeUFYWGFyNWRIcmNRUUZaZ0Q5RThLQQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [EatingWell](https://news.google.com/rss/articles/CBMikgFBVV95cUxPMV82cF82QkRzOWxMWGhSdXhWT0JidzQ1WThKM0RuSFJERmtyZEotbzdEOXBtWDE1R0MyMmg5WU5LVjFnamhBODhZVHpYUl9pTzMtbC1IaFk0UkZDclE4Q01sYmpxdDBHLVdlQkszbHBBNmt5UVdSOTR5TF9YeUFYWGFyNWRIcmNRUUZaZ0Q5RThLQQ?oc=5)
 
 ---
 

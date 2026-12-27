@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Venetoclax?">
-<strong>Venetoclax</strong> currently has <strong>47 news articles</strong>, with 6 predicted indications.
+<strong>Venetoclax</strong> currently has <strong>48 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Venetoclax with the latest h
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (48)
+
+### [Emre Eşkazan: Understanding TKI-Related Toxicities in Chronic Myeloid Leukemia](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zVGFCYjJ0VlZPQUc2Vkc2S09xSUlSUzJ1LWRldnpQN1BuZ2VadnNDTzNqZ19XTVZMZXB3M2pwRFpmaVlLM3dUamhud3FnRlc3R285VktEZjQ2UVRQTnc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">chronic myeloid leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “chronic myeloid leukemia” → predicted indication “chronic myelogenous leukemia, BCR-ABL1 positive” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zVGFCYjJ0VlZPQUc2Vkc2S09xSUlSUzJ1LWRldnpQN1BuZ2VadnNDTzNqZ19XTVZMZXB3M2pwRFpmaVlLM3dUamhud3FnRlc3R285VktEZjQ2UVRQTnc?oc=5)
+
+---
 
 ### [Excess Mortality Persists Among Adults Surviving Hodgkin Lymphoma - Pharmacy Practice News](https://news.google.com/rss/articles/CBMizgFBVV95cUxPOUs3WDBuWWYxdVFyd0ZZS3F1Z0FoaGVhVDJ2YzN3UG9oS0JKdldoZXNJcndsUnRFR1NZY19hTW5tdTBleEI3NWVHVktWcS1QUWVDQ0RqZEljLXBaSWdySzRaSVpQOEk5RHM2X3RZYkV6TW0tUTFIeDBWaWp4ai1zYjNGckhqWDZKUG1CaDhFUWdlaTRpaFdKbGJLX2JoTklocWFaVXlOaHhOVkwxTWZpMnlSVnh3SEs3YlNRV1ljSzRwSmQtT2JUOHNjUzdrQQ?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive). 6 articles, 2 related drugs."
+description: "Health news about chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive). 7 articles, 2 related drugs."
 permalink: /news/chronic-myelogenous-leukemia-bcr-abl1-positive/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive)?">
-<strong>chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive)</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
+<strong>chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive)</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “chronic myeloid leukem
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Emre Eşkazan: Understanding TKI-Related Toxicities in Chronic Myeloid Leukemia](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zVGFCYjJ0VlZPQUc2Vkc2S09xSUlSUzJ1LWRldnpQN1BuZ2VadnNDTzNqZ19XTVZMZXB3M2pwRFpmaVlLM3dUamhud3FnRlc3R285VktEZjQ2UVRQTnc?oc=5)
+
+2026-12-27
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zVGFCYjJ0VlZPQUc2Vkc2S09xSUlSUzJ1LWRldnpQN1BuZ2VadnNDTzNqZ19XTVZMZXB3M2pwRFpmaVlLM3dUamhud3FnRlc3R285VktEZjQ2UVRQTnc?oc=5)
+
+---
 
 ### [Longitudinal transcriptomic signatures associated with nilotinib treatment reveal pathway-level changes linked to cardiovascular toxicity in chronic myeloid leukemia](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0bFZoYzVBX3N0UmZNX294aGl5ZERJU09EM1NYTE02bkFNN2VJYzktaUdPWkx2Z0RQaHNOWlVVcV9pMjQ2WEF1QkRTaFZqanpDdzJfYjNEdHpUWVJSalRr?oc=5)
 

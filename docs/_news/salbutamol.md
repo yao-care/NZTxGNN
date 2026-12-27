@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Salbutamol. 8 predicted indications."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Salbutamol News
@@ -59,6 +59,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNVA4ZlRYT1hSSmFrUWNfVWFTUTJ0RVR4Z0l3YnZkUy1RbFF6bElzQ3BUaVhoeFBWbGgwTklIcjQ1WWloM2tMWXdBSElrMTFRLUhXOWN6NENsRzJrMEtuOG1ZMWlDVTJHTThmbGRYRVI2c2FoNU43UWoxeTUtdjkxQ3lOZDEtX25WYS02OTZJNjlFaEV0cmpEV0ZaNVhaRDF4Qjc3OUh1Q282di1sX2FLdXBYVUxIcjRPNTNfeVFYVjE0Qnc?oc=5)
+
+---
+
+### [Early recognition of acute rhinosinusitis is crucial to avoid confusing it with the common cold.](https://news.google.com/rss/articles/CBMimwFBVV95cUxPSnV4U2pSMGgzNmNlelNsX0dmU3dxRncxd3dNMUMzcEpwQ2Yxd2ZhV3lKdmJkc0EzaUNjamFjVUYyQjA1MmROOUNiay0zb05CWnE5d3NtQkZsNm9YTER5SG5BMWFTeDVtZ0lpT0pZTThza2tLc2N2aVRCNmJrc0U1RkRXNXJCU2R1VDA1ZzRqcGNxNDZmYnJKR3ZvNA?oc=5)
+
+2026-12-25 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPSnV4U2pSMGgzNmNlelNsX0dmU3dxRncxd3dNMUMzcEpwQ2Yxd2ZhV3lKdmJkc0EzaUNjamFjVUYyQjA1MmROOUNiay0zb05CWnE5d3NtQkZsNm9YTER5SG5BMWFTeDVtZ0lpT0pZTThza2tLc2N2aVRCNmJrc0U1RkRXNXJCU2R1VDA1ZzRqcGNxNDZmYnJKR3ZvNA?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Source: [Mass General Brigham](https://news.google.com/rss/articles/CBMigAFBVV95
 <span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMHFpTUV5UHl2M1ZfV0NpRW9PV283Tk5VSDl0X3hPT1JSelFianJUbVVBaDNYekhnYTZoVGdIeUxkMnZBaEdKNmFmNlg0d1VxQlpONHZ3NDMxM2tQSFhHUDdULWtmU2M1UENKRGE2R1ZyT0c4LWpLMll0LWxHNXFsYUJOOGVqM3c?oc=5)
-
----
-
-### [The 2026 Mystery Illness Is Likely Just a Nasty Common Cold](https://news.google.com/rss/articles/CBMijwFBVV95cUxOSEJYTmx3bmozUDhaRHlXeURWdXNhSUw0X3RUdV9EUEJyMW1zMDNUdDNrbnhqbjkzR3ZSUnNSdjZKaTAtQXoteTFaNkZnVEduMThIZzA1QmZIMnBPYzhMT2FpR2tjN3Jvby1sNTRKLTlCQTNFbGtHN2NHcXBUdFotME5KUHdhM3JicDBJTFFERQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">common cold</span>
-
-<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
-
-Source: [SSBCrack](https://news.google.com/rss/articles/CBMijwFBVV95cUxOSEJYTmx3bmozUDhaRHlXeURWdXNhSUw0X3RUdV9EUEJyMW1zMDNUdDNrbnhqbjkzR3ZSUnNSdjZKaTAtQXoteTFaNkZnVEduMThIZzA1QmZIMnBPYzhMT2FpR2tjN3Jvby1sNTRKLTlCQTNFbGtHN2NHcXBUdFotME5KUHdhM3JicDBJTFFERQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Epinephrine. 3 predicted indications."
 permalink: /news/epinephrine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Epinephrine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Epinephrine?">
-<strong>Epinephrine</strong> currently has <strong>31 news articles</strong>, with 3 predicted indications.
+<strong>Epinephrine</strong> currently has <strong>34 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Epinephrine with the latest 
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (34)
 
 ### [“Thought It Was Just Age...” If You Get Short of Breath Climbing Stairs, Suspect COPD](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVzhQVHdNTXdURzJYanhZWjJJTXNPRkZSVVR3MmNhcXJYUWJzUXk5NjZTOVdJMmNYcWlsRXpOcXU1MVFyblBhZkZMdTVsSFZwUTRhUktTSlVUanRKbzhtVzRTcnQzVEx3MTdreXBDVF9IODdZcDE3QmYzS0hLSVpZVA?oc=5)
 
@@ -44,6 +44,36 @@ This page combines the AI-predicted indications for Epinephrine with the latest 
 <span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
 
 Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVzhQVHdNTXdURzJYanhZWjJJTXNPRkZSVVR3MmNhcXJYUWJzUXk5NjZTOVdJMmNYcWlsRXpOcXU1MVFyblBhZkZMdTVsSFZwUTRhUktTSlVUanRKbzhtVzRTcnQzVEx3MTdreXBDVF9IODdZcDE3QmYzS0hLSVpZVA?oc=5)
+
+---
+
+### [GSK Acquires Clement Therapeutics for $1.4 Billion to Obtain COPD Antibody Treatment](https://news.google.com/rss/articles/CBMisAFBVV95cUxNQmFZVnlfY3lrWC1lZ2VnVi1lbzlZbFEtRDNyd1ZCOUhvRmJaMDM4RkFOTHdjcmpqV1JCMHBMZ1h1NGk3ZU5jdHJoMF9pNmZ3MHRNcGZkcUswSlItWHFJUEhjWi1KdTYzZjl3ZmUyWjlvbzVnTXVnb1hHZlhnZVNIX1lsX2NkemhNV1luRERRVHBhNVg4UG5CdU1fTTVJVTFRVXFCLUVSSzA3Z1l5TFBFdg?oc=5)
+
+2026-12-25 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMisAFBVV95cUxNQmFZVnlfY3lrWC1lZ2VnVi1lbzlZbFEtRDNyd1ZCOUhvRmJaMDM4RkFOTHdjcmpqV1JCMHBMZ1h1NGk3ZU5jdHJoMF9pNmZ3MHRNcGZkcUswSlItWHFJUEhjWi1KdTYzZjl3ZmUyWjlvbzVnTXVnb1hHZlhnZVNIX1lsX2NkemhNV1luRERRVHBhNVg4UG5CdU1fTTVJVTFRVXFCLUVSSzA3Z1l5TFBFdg?oc=5)
+
+---
+
+### [88-year-old man with COPD has shortness of breath, Westborough MA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMzFCRDJLd2pXTnJad2xjSldYM2hNeWhueUZMZEFwWmVlUWNXdkpXVm1LOVJ2NG9USVRNTUtxbG9jSEd5RldacDItWjlJOEJxMEp2S2E5ZHVHSjIyVkcyTDJlS3dKNjZYX2lJQy1FNTJFZUdReXJNS2laUUpyNHR1VzhCU0lQaERrV2NXTXNFZ3d1MGlZaWRRLVhYc0N0VVpfZHo5YThjdklOazEtMERSMjYyaURXd1RpMGdVeDAzQVEzRUk?oc=5)
+
+2026-12-25 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMzFCRDJLd2pXTnJad2xjSldYM2hNeWhueUZMZEFwWmVlUWNXdkpXVm1LOVJ2NG9USVRNTUtxbG9jSEd5RldacDItWjlJOEJxMEp2S2E5ZHVHSjIyVkcyTDJlS3dKNjZYX2lJQy1FNTJFZUdReXJNS2laUUpyNHR1VzhCU0lQaERrV2NXTXNFZ3d1MGlZaWRRLVhYc0N0VVpfZHo5YThjdklOazEtMERSMjYyaURXd1RpMGdVeDAzQVEzRUk?oc=5)
+
+---
+
+### [Person with COPD has difficulty speaking at Skyview Ave, Albuquerque NM - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxNbEdWWkJzNU1kLVpQR2dHcXBUYmRwNGlwai1fbGdGamhrV1lHV1RTSmpGZXJPejVUUlV5cEhYaFlCdC1obEhmR1FVQW95UjBtbm4tMzVVcWtOY3pZenZJemVDTm1WZ2ZSc0l0VkdSZkp4YVNXc0RrcEZGNHd0MlpxbENOdnhsNmUwQUR4TDY5Zk1mcnU5bVdVQld3VFlqQUZxenJWTFZvZGJkclc1SXZHMU9HWjJWZ0RTbVhSeXFIV0kzZHdQQnZuLXJ2aWtHazQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxNbEdWWkJzNU1kLVpQR2dHcXBUYmRwNGlwai1fbGdGamhrV1lHV1RTSmpGZXJPejVUUlV5cEhYaFlCdC1obEhmR1FVQW95UjBtbm4tMzVVcWtOY3pZenZJemVDTm1WZ2ZSc0l0VkdSZkp4YVNXc0RrcEZGNHd0MlpxbENOdnhsNmUwQUR4TDY5Zk1mcnU5bVdVQld3VFlqQUZxenJWTFZvZGJkclc1SXZHMU9HWjJWZ0RTbVhSeXFIV0kzZHdQQnZuLXJ2aWtHazQ?oc=5)
 
 ---
 

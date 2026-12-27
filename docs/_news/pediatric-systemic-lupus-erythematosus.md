@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about pediatric systemic lupus erythematosus. 1 articles, 1 related drugs."
 permalink: /news/pediatric-systemic-lupus-erythematosus/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # pediatric systemic lupus erythematosus News
@@ -32,11 +32,11 @@ This page brings together the latest health news about “pediatric systemic lup
 
 ## Related News (1)
 
-### [Pediatric Systemic Lupus Erythematosus: Background, Etiology, Pathophysiology - Medscape eMedicine](https://news.google.com/rss/articles/CBMiZkFVX3lxTE92VGtHMjVtcTBnRjhZelRUQnFacnQxR05RVnliZlZIRlNOMVdySHJkUXM5bk5KN3Q3YTlqektXMXpnRDdETTlaRXFlUldMTkl3Q2xSMXNPaldfTVlydVhJdGxxT2p5Zw?oc=5)
+### [Pediatric Systemic Lupus Erythematosus: Background, Etiology, Pathophysiology](https://news.google.com/rss/articles/CBMiZkFVX3lxTE92VGtHMjVtcTBnRjhZelRUQnFacnQxR05RVnliZlZIRlNOMVdySHJkUXM5bk5KN3Q3YTlqektXMXpnRDdETTlaRXFlUldMTkl3Q2xSMXNPaldfTVlydVhJdGxxT2p5Zw?oc=5)
 
 2026-12-21
 
-Source: [Medscape eMedicine](https://news.google.com/rss/articles/CBMiZkFVX3lxTE92VGtHMjVtcTBnRjhZelRUQnFacnQxR05RVnliZlZIRlNOMVdySHJkUXM5bk5KN3Q3YTlqektXMXpnRDdETTlaRXFlUldMTkl3Q2xSMXNPaldfTVlydVhJdGxxT2p5Zw?oc=5)
+Source: [Medscape](https://news.google.com/rss/articles/CBMiZkFVX3lxTE92VGtHMjVtcTBnRjhZelRUQnFacnQxR05RVnliZlZIRlNOMVdySHJkUXM5bk5KN3Q3YTlqektXMXpnRDdETTlaRXFlUldMTkl3Q2xSMXNPaldfTVlydVhJdGxxT2p5Zw?oc=5)
 
 ---
 

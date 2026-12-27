@@ -3,9 +3,9 @@ layout: default
 title: "COPD (obstructive lung disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about COPD (obstructive lung disease). 28 articles, 1 related drugs."
+description: "Health news about COPD (obstructive lung disease). 31 articles, 1 related drugs."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # COPD (obstructive lung disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about COPD (obstructive lung disease)?">
-<strong>COPD (obstructive lung disease)</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
+<strong>COPD (obstructive lung disease)</strong> currently has <strong>31 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,37 @@ This page brings together the latest health news about “COPD” and lists the 
 </ul>
 </div>
 
-## Related News (28)
+## Related News (31)
 
 ### [“Thought It Was Just Age...” If You Get Short of Breath Climbing Stairs, Suspect COPD](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVzhQVHdNTXdURzJYanhZWjJJTXNPRkZSVVR3MmNhcXJYUWJzUXk5NjZTOVdJMmNYcWlsRXpOcXU1MVFyblBhZkZMdTVsSFZwUTRhUktTSlVUanRKbzhtVzRTcnQzVEx3MTdreXBDVF9IODdZcDE3QmYzS0hLSVpZVA?oc=5)
 
 2026-12-26
 
 Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVzhQVHdNTXdURzJYanhZWjJJTXNPRkZSVVR3MmNhcXJYUWJzUXk5NjZTOVdJMmNYcWlsRXpOcXU1MVFyblBhZkZMdTVsSFZwUTRhUktTSlVUanRKbzhtVzRTcnQzVEx3MTdreXBDVF9IODdZcDE3QmYzS0hLSVpZVA?oc=5)
+
+---
+
+### [GSK Acquires Clement Therapeutics for $1.4 Billion to Obtain COPD Antibody Treatment](https://news.google.com/rss/articles/CBMisAFBVV95cUxNQmFZVnlfY3lrWC1lZ2VnVi1lbzlZbFEtRDNyd1ZCOUhvRmJaMDM4RkFOTHdjcmpqV1JCMHBMZ1h1NGk3ZU5jdHJoMF9pNmZ3MHRNcGZkcUswSlItWHFJUEhjWi1KdTYzZjl3ZmUyWjlvbzVnTXVnb1hHZlhnZVNIX1lsX2NkemhNV1luRERRVHBhNVg4UG5CdU1fTTVJVTFRVXFCLUVSSzA3Z1l5TFBFdg?oc=5)
+
+2026-12-25
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMisAFBVV95cUxNQmFZVnlfY3lrWC1lZ2VnVi1lbzlZbFEtRDNyd1ZCOUhvRmJaMDM4RkFOTHdjcmpqV1JCMHBMZ1h1NGk3ZU5jdHJoMF9pNmZ3MHRNcGZkcUswSlItWHFJUEhjWi1KdTYzZjl3ZmUyWjlvbzVnTXVnb1hHZlhnZVNIX1lsX2NkemhNV1luRERRVHBhNVg4UG5CdU1fTTVJVTFRVXFCLUVSSzA3Z1l5TFBFdg?oc=5)
+
+---
+
+### [88-year-old man with COPD has shortness of breath, Westborough MA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMzFCRDJLd2pXTnJad2xjSldYM2hNeWhueUZMZEFwWmVlUWNXdkpXVm1LOVJ2NG9USVRNTUtxbG9jSEd5RldacDItWjlJOEJxMEp2S2E5ZHVHSjIyVkcyTDJlS3dKNjZYX2lJQy1FNTJFZUdReXJNS2laUUpyNHR1VzhCU0lQaERrV2NXTXNFZ3d1MGlZaWRRLVhYc0N0VVpfZHo5YThjdklOazEtMERSMjYyaURXd1RpMGdVeDAzQVEzRUk?oc=5)
+
+2026-12-25
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMzFCRDJLd2pXTnJad2xjSldYM2hNeWhueUZMZEFwWmVlUWNXdkpXVm1LOVJ2NG9USVRNTUtxbG9jSEd5RldacDItWjlJOEJxMEp2S2E5ZHVHSjIyVkcyTDJlS3dKNjZYX2lJQy1FNTJFZUdReXJNS2laUUpyNHR1VzhCU0lQaERrV2NXTXNFZ3d1MGlZaWRRLVhYc0N0VVpfZHo5YThjdklOazEtMERSMjYyaURXd1RpMGdVeDAzQVEzRUk?oc=5)
+
+---
+
+### [Person with COPD has difficulty speaking at Skyview Ave, Albuquerque NM - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxNbEdWWkJzNU1kLVpQR2dHcXBUYmRwNGlwai1fbGdGamhrV1lHV1RTSmpGZXJPejVUUlV5cEhYaFlCdC1obEhmR1FVQW95UjBtbm4tMzVVcWtOY3pZenZJemVDTm1WZ2ZSc0l0VkdSZkp4YVNXc0RrcEZGNHd0MlpxbENOdnhsNmUwQUR4TDY5Zk1mcnU5bVdVQld3VFlqQUZxenJWTFZvZGJkclc1SXZHMU9HWjJWZ0RTbVhSeXFIV0kzZHdQQnZuLXJ2aWtHazQ?oc=5)
+
+2026-12-25
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxNbEdWWkJzNU1kLVpQR2dHcXBUYmRwNGlwai1fbGdGamhrV1lHV1RTSmpGZXJPejVUUlV5cEhYaFlCdC1obEhmR1FVQW95UjBtbm4tMzVVcWtOY3pZenZJemVDTm1WZ2ZSc0l0VkdSZkp4YVNXc0RrcEZGNHd0MlpxbENOdnhsNmUwQUR4TDY5Zk1mcnU5bVdVQld3VFlqQUZxenJWTFZvZGJkclc1SXZHMU9HWjJWZ0RTbVhSeXFIV0kzZHdQQnZuLXJ2aWtHazQ?oc=5)
 
 ---
 
