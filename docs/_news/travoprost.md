@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Travoprost News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 </div>
 
 ## Related News (50)
+
+### [92-year-old man with hypertension and low blood pressure, Binghamton NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ3RpaUxBVUFHLVhMQzJ5MzFqZFN2dWlRVzlfSDBSY3liWm05dlI5MWRwVDlQX3owcVZGRG92a3IwTk4xTy00azdsTGZzbkZCQThCbVdndDBGWXR4X1BFQ3JQYkd1ZUd5WXNPSHlIVVQxazFpMnZuZEdVSGdEc2tMc2F0N1Q5M1k5ZEczNmxSUnA3NGpYc21JQ19fWHhXTWZNY3NfM2F0ZW9JQlVyZ2RueGQ1dlhxa0NXSXBsd2RKSXJ5Yi12clFz?oc=5)
+
+2026-12-25 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ3RpaUxBVUFHLVhMQzJ5MzFqZFN2dWlRVzlfSDBSY3liWm05dlI5MWRwVDlQX3owcVZGRG92a3IwTk4xTy00azdsTGZzbkZCQThCbVdndDBGWXR4X1BFQ3JQYkd1ZUd5WXNPSHlIVVQxazFpMnZuZEdVSGdEc2tMc2F0N1Q5M1k5ZEczNmxSUnA3NGpYc21JQ19fWHhXTWZNY3NfM2F0ZW9JQlVyZ2RueGQ1dlhxa0NXSXBsd2RKSXJ5Yi12clFz?oc=5)
+
+---
 
 ### [Ten Blood Proteins Linked to Future Pulmonary Hypertension Risk, but No Test Is Ready for Patients Yet - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHJwNTEzaW9tbWNWMHY3LWl2a2hfRmgzZWQwRWVmTFlIM2xfYjY0VXNpdHQ4bDQ2VmZqanAzTVVMSzlBeERlYXJnS1RLNXFnTjlhZXY0NmdPa3lfVUlJejRkamVjeWw4a2lTNU4wNDRDTTFBd3VJTENSbE5jSldXcWY3ejloLUlXRktvOF9PN3VPUQ?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0F
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUxPajVpRDRjMFZtQTVJQ19nOU1BTVpWUzc3MTlCM0kzUXd3dS1BeFdwbEZUZEhLM285ZUhYM3FiQjY0dktvR2djeElDbmRqQTY1U1dXOHJjYWJIaUxoTjl1dnQ0Szhyc2pVT21KOUVYZnhGdDNBTGpQazRBYW42am9UZXNSeUxXTlFZS2RCaDRIZV9QY2NWZWZGRzVfMUpKdw?oc=5)
-
----
-
-### [Pulmonary Arterial Hypertension Pipeline 2026: Therapeutic](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUtzU2VYZzd3c004TTZkM2J3amNOUWNmT0lPYUJNMjk4Mm5pYmZQMG0wNEZqeHR3NVBabVQ2WGVUa0hKTUVlRzVMbjlkdTVTS1U5NFVlQTR6V1FIWEpZdzc5YkFGVVVLelBNLWdNZHBWMnBOV3liVFNhLVNYY3BxQ1NKaHBhSV9GYzhtcG93dFllSzRfdzNjSQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary arterial hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUtzU2VYZzd3c004TTZkM2J3amNOUWNmT0lPYUJNMjk4Mm5pYmZQMG0wNEZqeHR3NVBabVQ2WGVUa0hKTUVlRzVMbjlkdTVTS1U5NFVlQTR6V1FIWEpZdzc5YkFGVVVLelBNLWdNZHBWMnBOV3liVFNhLVNYY3BxQ1NKaHBhSV9GYzhtcG93dFllSzRfdzNjSQ?oc=5)
 
 ---
 

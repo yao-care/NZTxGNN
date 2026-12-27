@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Axitinib. 4 predicted indications."
 permalink: /news/axitinib/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Axitinib News
@@ -358,6 +358,16 @@ Source: [DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yS1d
 
 ---
 
+### [Young-Onset Colon Cancer: 39-Year-Old Woman Dies Two Months After Diagnosis Following Years of Back Pain](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSWRqNUpjNS1QNDhleXltZWprSEtUVkQ4LW9CQkpOLTNIVFQ4T0Zya0ZDYTFFSDdOdE42VUEyRU5uYVBNR0ZPSmQtbFl3YTkwMHdjZGdTWW0wU3RORXQ2TjBWV3lETUdNWXFJczBXX3VvUXIxanFuNUxLMVVOT00yWVNxWUlfX09iNFE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L4)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSWRqNUpjNS1QNDhleXltZWprSEtUVkQ4LW9CQkpOLTNIVFQ4T0Zya0ZDYTFFSDdOdE42VUEyRU5uYVBNR0ZPSmQtbFl3YTkwMHdjZGdTWW0wU3RORXQ2TjBWV3lETUdNWXFJczBXX3VvUXIxanFuNUxLMVVOT00yWVNxWUlfX09iNFE?oc=5)
+
+---
+
 ### [Arndt Vogel: SBRT vs RFA, Comparable Local Control in Small Hepatocellular Carcinoma](https://news.google.com/rss/articles/CBMifEFVX3lxTE9RaW1oQnZQbGl2M2FENmIzakFFdHEybzF3SXIzdXJObTI0OHZONjRsemE1cWNaNk5hemVuVkotVUdTQlJxem4tdERmdjIxcjd5MndKNXpyaU5QdVRmb1JyV29SVjBxdnVLbjU1Vk41NURPYVp4dVNJX1hZTnc?oc=5)
 
 2026-12-25 <span class="news-indication-tag">carcinoma</span>
@@ -525,16 +535,6 @@ Source: [The American Journal of Managed Care](https://news.google.com/rss/artic
 <span class="news-basis">Link: “tumor” → predicted indication “liposarcoma” (L4)</span>
 
 Source: [SelectScience](https://news.google.com/rss/articles/CBMirwFBVV95cUxQc0hxdUJSNXJvek1OUWNzY0p3VFFfTUVwRjZ4THVtUkY2MHBvTUp6T0RyQ3R1MEV4T3I5QUVDUmpxRjgxTnNGeFhMQm5GNVgtLXZ3c2c5bVlyOUFROW1XSzVkR3JFN0lWT2R3ZnEzb2RtekVJc2NXVDMwRDZteFM4dml0cTlzNUU2OHJ4X3BIV1o3Y2NaWTVUeXNVcy1LYVVaUHk3RnQ5akRjZ0JLaVln?oc=5)
-
----
-
-### [Robot-assisted prostate cancer surgery at FV: Patient walks the very next day - Bệnh viện FV](https://news.google.com/rss/articles/CBMisgFBVV95cUxQcE84VUZBVDBDTU1SQWwxOWlCaTYyMHh0TjlBTk9FMmQxZlVQdzBKTllwM0ZXNGxaUVVTNkxhTjVqcmEwUkdCM09mZ2tMVWo1bUQxTG1YS01pT1piVENiaHQyU3ZfREJSR0JfWktvQUVEa1UxUllzblQ1TVQ3ZjBWYUtPTjJPU0YzQzEwTEhCeHZVZHl4M1B5UTRkUm1JSzZTUjZsSHlrVnk2Y01QeDRZcDFR?oc=5)
-
-2026-12-25 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L4)</span>
-
-Source: [Bệnh viện FV](https://news.google.com/rss/articles/CBMisgFBVV95cUxQcE84VUZBVDBDTU1SQWwxOWlCaTYyMHh0TjlBTk9FMmQxZlVQdzBKTllwM0ZXNGxaUVVTNkxhTjVqcmEwUkdCM09mZ2tMVWo1bUQxTG1YS01pT1piVENiaHQyU3ZfREJSR0JfWktvQUVEa1UxUllzblQ1TVQ3ZjBWYUtPTjJPU0YzQzEwTEhCeHZVZHl4M1B5UTRkUm1JSzZTUjZsSHlrVnk2Y01QeDRZcDFR?oc=5)
 
 ---
 

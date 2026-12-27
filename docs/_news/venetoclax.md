@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Venetoclax. 6 predicted indications."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Venetoclax News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Venetoclax?">
-<strong>Venetoclax</strong> currently has <strong>46 news articles</strong>, with 6 predicted indications.
+<strong>Venetoclax</strong> currently has <strong>47 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Venetoclax with the latest h
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (47)
+
+### [Excess Mortality Persists Among Adults Surviving Hodgkin Lymphoma - Pharmacy Practice News](https://news.google.com/rss/articles/CBMizgFBVV95cUxPOUs3WDBuWWYxdVFyd0ZZS3F1Z0FoaGVhVDJ2YzN3UG9oS0JKdldoZXNJcndsUnRFR1NZY19hTW5tdTBleEI3NWVHVktWcS1QUWVDQ0RqZEljLXBaSWdySzRaSVpQOEk5RHM2X3RZYkV6TW0tUTFIeDBWaWp4ai1zYjNGckhqWDZKUG1CaDhFUWdlaTRpaFdKbGJLX2JoTklocWFaVXlOaHhOVkwxTWZpMnlSVnh3SEs3YlNRV1ljSzRwSmQtT2JUOHNjUzdrQQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Hodgkin lymphoma</span>
+
+<span class="news-basis">Link: “Hodgkin lymphoma” → predicted indication “Hodgkins lymphoma” (L5)</span>
+
+Source: [Pharmacy Practice News](https://news.google.com/rss/articles/CBMizgFBVV95cUxPOUs3WDBuWWYxdVFyd0ZZS3F1Z0FoaGVhVDJ2YzN3UG9oS0JKdldoZXNJcndsUnRFR1NZY19hTW5tdTBleEI3NWVHVktWcS1QUWVDQ0RqZEljLXBaSWdySzRaSVpQOEk5RHM2X3RZYkV6TW0tUTFIeDBWaWp4ai1zYjNGckhqWDZKUG1CaDhFUWdlaTRpaFdKbGJLX2JoTklocWFaVXlOaHhOVkwxTWZpMnlSVnh3SEs3YlNRV1ljSzRwSmQtT2JUOHNjUzdrQQ?oc=5)
+
+---
 
 ### [Follicular Lymphoma Market 2026: Chemotherapy-Free Options Gain Ground as Competition Moves Earlier | Thelansis](https://news.google.com/rss/articles/CBMimAFBVV95cUxOM2hXdFRRdG5adDVTUU9udEgtOGd0ZnRQUkdJVTFnTmN3ZWNUdFV6TE02XzF1V19Na2N1a0FrR3gxMXlVOWxuLU1SZUFCWDFLdVhwa2gzM2xyR2NTNDhfcnhmcjRYUk9sSFN6a291eWFiOFdaNWlEdktGbmNmUEJ1LWtWN05RbWJHQkxKS0MwMlFOTWJuR1p6ag?oc=5)
 

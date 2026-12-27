@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about high blood pressure (hypertension). 50 articles, 4 related drugs."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # high blood pressure (hypertension) News
@@ -34,6 +34,14 @@ This page brings together the latest health news about “high blood pressure”
 </div>
 
 ## Related News (50)
+
+### [92-year-old man with hypertension and low blood pressure, Binghamton NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ3RpaUxBVUFHLVhMQzJ5MzFqZFN2dWlRVzlfSDBSY3liWm05dlI5MWRwVDlQX3owcVZGRG92a3IwTk4xTy00azdsTGZzbkZCQThCbVdndDBGWXR4X1BFQ3JQYkd1ZUd5WXNPSHlIVVQxazFpMnZuZEdVSGdEc2tMc2F0N1Q5M1k5ZEczNmxSUnA3NGpYc21JQ19fWHhXTWZNY3NfM2F0ZW9JQlVyZ2RueGQ1dlhxa0NXSXBsd2RKSXJ5Yi12clFz?oc=5)
+
+2026-12-25
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ3RpaUxBVUFHLVhMQzJ5MzFqZFN2dWlRVzlfSDBSY3liWm05dlI5MWRwVDlQX3owcVZGRG92a3IwTk4xTy00azdsTGZzbkZCQThCbVdndDBGWXR4X1BFQ3JQYkd1ZUd5WXNPSHlIVVQxazFpMnZuZEdVSGdEc2tMc2F0N1Q5M1k5ZEczNmxSUnA3NGpYc21JQ19fWHhXTWZNY3NfM2F0ZW9JQlVyZ2RueGQ1dlhxa0NXSXBsd2RKSXJ5Yi12clFz?oc=5)
+
+---
 
 ### [Ten Blood Proteins Linked to Future Pulmonary Hypertension Risk, but No Test Is Ready for Patients Yet - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHJwNTEzaW9tbWNWMHY3LWl2a2hfRmgzZWQwRWVmTFlIM2xfYjY0VXNpdHQ4bDQ2VmZqanAzTVVMSzlBeERlYXJnS1RLNXFnTjlhZXY0NmdPa3lfVUlJejRkamVjeWw4a2lTNU4wNDRDTTFBd3VJTENSbE5jSldXcWY3ejloLUlXRktvOF9PN3VPUQ?oc=5)
 
@@ -424,14 +432,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUz
 2026-12-02
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOTFnXzlTZTBNTzBkMUhiMm9Gc0V4XzZ2TFJFZHlpZXM0cXhNN3VCTHNOeTh4cEpkQWNBODBhUU5yWmlaMTQzV2Vkb2g0TWg2QVQ1Tzlpc21FZUdUTXgzb3pTR3VoelEwSzVoSjBHVFNiQUViQW9ONzJaSWI5bmdBNUp0cUYyb3hRTnktTFA5My15cmJsMUJtc0s1NlJVVmoyeDFKV1c1ckdtSEU?oc=5)
-
----
-
-### [Glaucoma, Steroid Use Increase Pediatric Ocular Hypertension Risk - Optometry Advisor](https://news.google.com/rss/articles/CBMipgFBVV95cUxPN1VSbDVTX0kxczV4cjJ3Um55Ymd4NXM3QVh3YnRvbVNKcHlBdVhUZTE2OGpOVG9hVThuSXNHRHJOQXNONkc0QlUwOEV6TzhvcVdTQ2Q1RXpuRDFiUjVSRXpWMVZGWU9EdHplSXdnUG1SX1lxQ3Y4RnlaRWZHLXJvTFdvNHFIUUZOaDlDd1NjTGVFLVk2aXNhUDBxUzk0cDlxbWw2bHFn?oc=5)
-
-2026-12-01
-
-Source: [Optometry Advisor](https://news.google.com/rss/articles/CBMipgFBVV95cUxPN1VSbDVTX0kxczV4cjJ3Um55Ymd4NXM3QVh3YnRvbVNKcHlBdVhUZTE2OGpOVG9hVThuSXNHRHJOQXNONkc0QlUwOEV6TzhvcVdTQ2Q1RXpuRDFiUjVSRXpWMVZGWU9EdHplSXdnUG1SX1lxQ3Y4RnlaRWZHLXJvTFdvNHFIUUZOaDlDd1NjTGVFLVk2aXNhUDBxUzk0cDlxbWw2bHFn?oc=5)
 
 ---
 

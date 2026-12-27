@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Roxithromycin. 8 predicted indications."
 permalink: /news/roxithromycin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Roxithromycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Roxithromycin?">
-<strong>Roxithromycin</strong> currently has <strong>47 news articles</strong>, with 8 predicted indications.
+<strong>Roxithromycin</strong> currently has <strong>48 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Roxithromycin with the lates
 <p><a href="{{ '/drugs/roxithromycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (48)
+
+### [Applications Open for LRI Flagship Grant for Leprosy Research](https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtCQy1HWkw3NFlLQnNzMmp4UmlYM1I0ZTBhWnowcW5iN1gtWFBJWmFrOFdoRTZBSi1VdXk5VkcwVXM0ZjFfcnRlZzFFclQ0R3BJb2lXS1ljYkhRbE9QZkE3WFZJaUxwTk55cG9BUk5ENHlCQ25DM251ZW1zbG5nMUtfR051XzlWZjRhNzltVHRXVDd1bmlpSm5idkFXTkZabXlDLWRkUdIBrAFBVV95cUxOVl9yQVFxRWx5a3pCanhhT0lreks1bVZhVGMzWXRIVk1zc0RUM2ItVFo0WXF2V0FydEVObVZBNnBIUVVQNW5wdFVxNHdObngza2tmWno1dGlXUVluYlMtRURaQXNlSlE2OVNDNi1hNGUtemV1eG1aTmc2QU9PcXBqTnN5WjVFR21jUEtIejNmZGxBMHA1NHF2NlpMVmtIRTlsYlBmZFY5TEVuZnhJ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [fundsforNGOs](https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtCQy1HWkw3NFlLQnNzMmp4UmlYM1I0ZTBhWnowcW5iN1gtWFBJWmFrOFdoRTZBSi1VdXk5VkcwVXM0ZjFfcnRlZzFFclQ0R3BJb2lXS1ljYkhRbE9QZkE3WFZJaUxwTk55cG9BUk5ENHlCQ25DM251ZW1zbG5nMUtfR051XzlWZjRhNzltVHRXVDd1bmlpSm5idkFXTkZabXlDLWRkUdIBrAFBVV95cUxOVl9yQVFxRWx5a3pCanhhT0lreks1bVZhVGMzWXRIVk1zc0RUM2ItVFo0WXF2V0FydEVObVZBNnBIUVVQNW5wdFVxNHdObngza2tmWno1dGlXUVluYlMtRURaQXNlSlE2OVNDNi1hNGUtemV1eG1aTmc2QU9PcXBqTnN5WjVFR21jUEtIejNmZGxBMHA1NHF2NlpMVmtIRTlsYlBmZFY5TEVuZnhJ?oc=5)
+
+---
+
+### [Thieves create havoc at Shiv Mahapuran Katha in Vadodara: Couple targeted at Leprosy Ground; ₹70,000 gold c... - Bhaskar English](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcjNic0VmZnBsQTNNSlBwNTVBNkc4WEtPUFNUUXBiaVV5THdwSktrY0VSVVR4ODIwVkd1Z2VlZEJlUjI3dzVrV0pMdEo1WElxVnM4SWlhbHQyamFCTFRHZFF5SHBXNkF4djJvTTItR1A2N2RQeDhPdmkwTEhWb1Y1S2x4ZFZZdWtxbzRnNFM5Q1RWcEpXbHNoNTA0NUhLQVYtX1M1WU5MdDkxeU5aYWVEWDVRWF90eVVQQmo3VGFIMnJJSHJBRHdsZnVjcXBSOVZwOWFZUdIB2gFBVV95cUxOOXN2VnRtUUJudXdRMElzSzFTSjhWYl9hQkRGVDJRMzExczBBYUk0NFFlRHJnYlp2YllkZy1ST25WRW92WUFHS01aMU5Rc29RU0dzWUxRYm5qeXc1NmpueHV2ZkZhbml0cEZpTTlXYm9PR0VIZ2ZUY1dRT2taT3I5dFR4T1FTR092VF9lNHVaX1EtZHYtcEdaNUJ6a3JwQlhSRDZFbmQxcTRWSGdnQTQ3akZHY2pLYnh5bFJJckFwWXRfQVB0bE94R3BPanJYV0JwQ3k4cHlFWjFLQQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Bhaskar English](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcjNic0VmZnBsQTNNSlBwNTVBNkc4WEtPUFNUUXBiaVV5THdwSktrY0VSVVR4ODIwVkd1Z2VlZEJlUjI3dzVrV0pMdEo1WElxVnM4SWlhbHQyamFCTFRHZFF5SHBXNkF4djJvTTItR1A2N2RQeDhPdmkwTEhWb1Y1S2x4ZFZZdWtxbzRnNFM5Q1RWcEpXbHNoNTA0NUhLQVYtX1M1WU5MdDkxeU5aYWVEWDVRWF90eVVQQmo3VGFIMnJJSHJBRHdsZnVjcXBSOVZwOWFZUdIB2gFBVV95cUxOOXN2VnRtUUJudXdRMElzSzFTSjhWYl9hQkRGVDJRMzExczBBYUk0NFFlRHJnYlp2YllkZy1ST25WRW92WUFHS01aMU5Rc29RU0dzWUxRYm5qeXc1NmpueHV2ZkZhbml0cEZpTTlXYm9PR0VIZ2ZUY1dRT2taT3I5dFR4T1FTR092VF9lNHVaX1EtZHYtcEdaNUJ6a3JwQlhSRDZFbmQxcTRWSGdnQTQ3akZHY2pLYnh5bFJJckFwWXRfQVB0bE94R3BPanJYV0JwQ3k4cHlFWjFLQQ?oc=5)
+
+---
 
 ### [Makana Eyre: A Christmas Letter And A Family Torn Apart By Leprosy - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPaWRlWHMwUzZTQ2ltNHNMVW9xNHp2QkQ3bDdBMU5kbzFTVHpZZmIyTnoza1I0UmR5ZUlkbklzcnhLSW5PN2hSdmpWS3V4elhHMlJTWjRjenJFeG93M05MQXI1Y0MwcmxYX0QxV1l4Tl80cVc2STA1d0VheU9UOFNqelVNU1J5cGhiazg3WFBHNXk3eGJXOGpUTVNSenBVUWk0UFNXWGVuMHdtWDlMTU5nX3FabTFnTUIxbW9sbHdEWEd0aU5YUlRobVN6WkY?oc=5)
 
@@ -79,16 +99,6 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHJ
 <span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ3hMM0J4TEx1U1poVHRWTG1XanBJclRTblFYR0F4a0hOVTFSaUtXLXZtVGI0aXdEUUFyUzZ3SFdlTWNYSEl3WDhRRXdVMTRmODI0LWFvTmt2dDA4aHdOdWpmY1hBTVZLdmQwY0ZsdlgyMjJDVnUxZzd2RzRqLXp3WjFzcndYNlZRT2tuVFRuYk95Z2Fqc3gwUEQyNXA3UkV1MXVHZUVkVWlOR3dYc1FyQ253ajhtSVJJSVlJRk84QQ?oc=5)
-
----
-
-### [Applications Open for LRI Flagship Grant for Leprosy Research](https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtCQy1HWkw3NFlLQnNzMmp4UmlYM1I0ZTBhWnowcW5iN1gtWFBJWmFrOFdoRTZBSi1VdXk5VkcwVXM0ZjFfcnRlZzFFclQ0R3BJb2lXS1ljYkhRbE9QZkE3WFZJaUxwTk55cG9BUk5ENHlCQ25DM251ZW1zbG5nMUtfR051XzlWZjRhNzltVHRXVDd1bmlpSm5idkFXTkZabXlDLWRkUdIBrAFBVV95cUxOVl9yQVFxRWx5a3pCanhhT0lreks1bVZhVGMzWXRIVk1zc0RUM2ItVFo0WXF2V0FydEVObVZBNnBIUVVQNW5wdFVxNHdObngza2tmWno1dGlXUVluYlMtRURaQXNlSlE2OVNDNi1hNGUtemV1eG1aTmc2QU9PcXBqTnN5WjVFR21jUEtIejNmZGxBMHA1NHF2NlpMVmtIRTlsYlBmZFY5TEVuZnhJ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
-
-Source: [fundsforNGOs](https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtCQy1HWkw3NFlLQnNzMmp4UmlYM1I0ZTBhWnowcW5iN1gtWFBJWmFrOFdoRTZBSi1VdXk5VkcwVXM0ZjFfcnRlZzFFclQ0R3BJb2lXS1ljYkhRbE9QZkE3WFZJaUxwTk55cG9BUk5ENHlCQ25DM251ZW1zbG5nMUtfR051XzlWZjRhNzltVHRXVDd1bmlpSm5idkFXTkZabXlDLWRkUdIBrAFBVV95cUxOVl9yQVFxRWx5a3pCanhhT0lreks1bVZhVGMzWXRIVk1zc0RUM2ItVFo0WXF2V0FydEVObVZBNnBIUVVQNW5wdFVxNHdObngza2tmWno1dGlXUVluYlMtRURaQXNlSlE2OVNDNi1hNGUtemV1eG1aTmc2QU9PcXBqTnN5WjVFR21jUEtIejNmZGxBMHA1NHF2NlpMVmtIRTlsYlBmZFY5TEVuZnhJ?oc=5)
 
 ---
 

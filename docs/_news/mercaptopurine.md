@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mercaptopurine. 8 predicted indications."
 permalink: /news/mercaptopurine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Mercaptopurine News
@@ -242,6 +242,16 @@ Source: [3News](https://news.google.com/rss/articles/CBMilgFBVV95cUxON3dXSjlJRmV
 
 ---
 
+### [Excess Mortality Persists Among Adults Surviving Hodgkin Lymphoma - Pharmacy Practice News](https://news.google.com/rss/articles/CBMizgFBVV95cUxPOUs3WDBuWWYxdVFyd0ZZS3F1Z0FoaGVhVDJ2YzN3UG9oS0JKdldoZXNJcndsUnRFR1NZY19hTW5tdTBleEI3NWVHVktWcS1QUWVDQ0RqZEljLXBaSWdySzRaSVpQOEk5RHM2X3RZYkV6TW0tUTFIeDBWaWp4ai1zYjNGckhqWDZKUG1CaDhFUWdlaTRpaFdKbGJLX2JoTklocWFaVXlOaHhOVkwxTWZpMnlSVnh3SEs3YlNRV1ljSzRwSmQtT2JUOHNjUzdrQQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Hodgkin lymphoma</span>
+
+<span class="news-basis">Link: “Hodgkin lymphoma” → predicted indication “Hodgkins lymphoma” (L5)</span>
+
+Source: [Pharmacy Practice News](https://news.google.com/rss/articles/CBMizgFBVV95cUxPOUs3WDBuWWYxdVFyd0ZZS3F1Z0FoaGVhVDJ2YzN3UG9oS0JKdldoZXNJcndsUnRFR1NZY19hTW5tdTBleEI3NWVHVktWcS1QUWVDQ0RqZEljLXBaSWdySzRaSVpQOEk5RHM2X3RZYkV6TW0tUTFIeDBWaWp4ai1zYjNGckhqWDZKUG1CaDhFUWdlaTRpaFdKbGJLX2JoTklocWFaVXlOaHhOVkwxTWZpMnlSVnh3SEs3YlNRV1ljSzRwSmQtT2JUOHNjUzdrQQ?oc=5)
+
+---
+
 ### [Barrow wife’s campaign for better help after husband's rare cancer diagnosis - NW Mail](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNW03dkdxXzRHUHR1ckwwM2ZDVmM0dndmMF9rbmVMRGw4aGlwZ2J1S3QtcGFwMFAyS0ZoUC1aTW10Y0QzTURQdmt0QmtiLWh4MGpkUFZmOVZFNFoxU3pEZEVOY2kyaFlvdDBtVm04WVBHSm9DT2xiM0t5SjVUZGo0NFZHMkVyamd3WDV2Q0R2LWUtWmY3SGc?oc=5)
 
 2026-12-26 <span class="news-indication-tag">cancer</span>
@@ -359,6 +369,16 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxObUZ
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
 
 Source: [DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yS1dyY3ZmWHdDajZ0UVItWHBIRzEtbFdoaG85MVJaN3pYWjhQU1dGNk5mVXNORmJKQ2Q2TnpmUTBxanViRjJ3OG9oUUJBWXRXM0dFMg?oc=5)
+
+---
+
+### [Young-Onset Colon Cancer: 39-Year-Old Woman Dies Two Months After Diagnosis Following Years of Back Pain](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSWRqNUpjNS1QNDhleXltZWprSEtUVkQ4LW9CQkpOLTNIVFQ4T0Zya0ZDYTFFSDdOdE42VUEyRU5uYVBNR0ZPSmQtbFl3YTkwMHdjZGdTWW0wU3RORXQ2TjBWV3lETUdNWXFJczBXX3VvUXIxanFuNUxLMVVOT00yWVNxWUlfX09iNFE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSWRqNUpjNS1QNDhleXltZWprSEtUVkQ4LW9CQkpOLTNIVFQ4T0Zya0ZDYTFFSDdOdE42VUEyRU5uYVBNR0ZPSmQtbFl3YTkwMHdjZGdTWW0wU3RORXQ2TjBWV3lETUdNWXFJczBXX3VvUXIxanFuNUxLMVVOT00yWVNxWUlfX09iNFE?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ Source: [InStyle](https://news.google.com/rss/articles/CBMinwFBVV95cUxObkdKbEtoN
 <span class="news-basis">Link: “neoplasm” → predicted indication “myeloid leukemia” (L3)</span>
 
 Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTFZHR01fOEpsaDktRWcwcDgtc0Y0R2tveEFCUVdtOEpLSGtEY3BUbnFieGExX1M4Z3JBN25JUTQxTnhnNW5wYzRwTGZmTkxDUm5EZGM3c2Z0aHdoUUdrMi1uRjJLNk83Ukh3TmhSaElJbzRmQWRVZEVGb1NnWGg1WWxRczhod0IyWU4yOUlMWDBTTVJoaURpUF9rUQ?oc=5)
-
----
-
-### [OncoTrack detects tumor DNA on qPCR](https://news.google.com/rss/articles/CBMirwFBVV95cUxQc0hxdUJSNXJvek1OUWNzY0p3VFFfTUVwRjZ4THVtUkY2MHBvTUp6T0RyQ3R1MEV4T3I5QUVDUmpxRjgxTnNGeFhMQm5GNVgtLXZ3c2c5bVlyOUFROW1XSzVkR3JFN0lWT2R3ZnEzb2RtekVJc2NXVDMwRDZteFM4dml0cTlzNUU2OHJ4X3BIV1o3Y2NaWTVUeXNVcy1LYVVaUHk3RnQ5akRjZ0JLaVln?oc=5)
-
-2026-12-25 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Link: “tumor” → predicted indication “myeloid leukemia” (L3)</span>
-
-Source: [SelectScience](https://news.google.com/rss/articles/CBMirwFBVV95cUxQc0hxdUJSNXJvek1OUWNzY0p3VFFfTUVwRjZ4THVtUkY2MHBvTUp6T0RyQ3R1MEV4T3I5QUVDUmpxRjgxTnNGeFhMQm5GNVgtLXZ3c2c5bVlyOUFROW1XSzVkR3JFN0lWT2R3ZnEzb2RtekVJc2NXVDMwRDZteFM4dml0cTlzNUU2OHJ4X3BIV1o3Y2NaWTVUeXNVcy1LYVVaUHk3RnQ5akRjZ0JLaVln?oc=5)
-
----
-
-### [Robot-assisted prostate cancer surgery at FV: Patient walks the very next day - Bệnh viện FV](https://news.google.com/rss/articles/CBMisgFBVV95cUxQcE84VUZBVDBDTU1SQWwxOWlCaTYyMHh0TjlBTk9FMmQxZlVQdzBKTllwM0ZXNGxaUVVTNkxhTjVqcmEwUkdCM09mZ2tMVWo1bUQxTG1YS01pT1piVENiaHQyU3ZfREJSR0JfWktvQUVEa1UxUllzblQ1TVQ3ZjBWYUtPTjJPU0YzQzEwTEhCeHZVZHl4M1B5UTRkUm1JSzZTUjZsSHlrVnk2Y01QeDRZcDFR?oc=5)
-
-2026-12-25 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
-
-Source: [Bệnh viện FV](https://news.google.com/rss/articles/CBMisgFBVV95cUxQcE84VUZBVDBDTU1SQWwxOWlCaTYyMHh0TjlBTk9FMmQxZlVQdzBKTllwM0ZXNGxaUVVTNkxhTjVqcmEwUkdCM09mZ2tMVWo1bUQxTG1YS01pT1piVENiaHQyU3ZfREJSR0JfWktvQUVEa1UxUllzblQ1TVQ3ZjBWYUtPTjJPU0YzQzEwTEhCeHZVZHl4M1B5UTRkUm1JSzZTUjZsSHlrVnk2Y01QeDRZcDFR?oc=5)
 
 ---
 

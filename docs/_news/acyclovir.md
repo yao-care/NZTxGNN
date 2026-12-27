@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Acyclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>38 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (39)
+
+### [NIH launches first large US trial to test long COVID treatment in kids - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNUQ4T0ZPVzFLejZ6Sm90cjZLdTBsaVJVNWZfcVV6dUQ2dVg2elpibUhheUFLX2MwRVUtTzY0Vkowam1FMlc1Vk5XNjlSUXBLTndUTGFfemFGT240b18zN1BuTllEd3d0YkhQaEgtUDdrNHNDc1lOc0V2ZmZTR1htTm1yX2pINHpRaU1XbzVHaXQ1OC1TWW5TRC1TM0JNeWJFV0x4U3QtZS0wT2ZFY0lIU2xFYWp5Ny1DOGZLaEZuUFp1WTNCaEtTeQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNUQ4T0ZPVzFLejZ6Sm90cjZLdTBsaVJVNWZfcVV6dUQ2dVg2elpibUhheUFLX2MwRVUtTzY0Vkowam1FMlc1Vk5XNjlSUXBLTndUTGFfemFGT240b18zN1BuTllEd3d0YkhQaEgtUDdrNHNDc1lOc0V2ZmZTR1htTm1yX2pINHpRaU1XbzVHaXQ1OC1TWW5TRC1TM0JNeWJFV0x4U3QtZS0wT2ZFY0lIU2xFYWp5Ny1DOGZLaEZuUFp1WTNCaEtTeQ?oc=5)
+
+---
 
 ### [Canadian doctors release new guidelines for prevention of long COVID](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcWtZU3ZwRklCMHNnc0dDanB5bHUxM2VtbWg0MWw3SW1KWjlpWnZaYWI5X2lleUx0TDktWmxFWVo1TUNBbEFob0F3QVVTUDBjLUU5TExhS2dxZEVkdlpwVk5JanNnQlVFRUxzSkJpR2tJdGJaTDBUYnZVNExTMXRYN0p2OHhWX0ZIUW9xT3REbEk5eXlfSzVXYk5LWDF1VzZQalU2UWsxT0xrS2Q2a25aSldIdU5ycF9a?oc=5)
 
