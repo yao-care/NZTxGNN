@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Rivaroxaban with the latest 
 
 ## Related News (50)
 
+### [How to Lower Your Infection Risk With Rheumatoid Arthritis - Everyday Health](https://news.google.com/rss/articles/CBMipwFBVV95cUxPdjNXRVVUS3Q3Q0s1aWlZdFJhaFZsUDQ0VVNIU25WUHo1dFZSZW1va3o0Rk91WWtXM05jaXZwLVNGV3BnLU9fb05rQm83ZTE0cnc4RXY3WVpuY0VOdXZiNU93TkV1Mm9VSG9SQ2JRdXpTZmxrd2EzTi1PNzdiNG5ZZ0N5QUFCMW1LOU9mY1VnczhNVHBaeXhZUWstcjY3dERuZzVJY0oxUQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMipwFBVV95cUxPdjNXRVVUS3Q3Q0s1aWlZdFJhaFZsUDQ0VVNIU25WUHo1dFZSZW1va3o0Rk91WWtXM05jaXZwLVNGV3BnLU9fb05rQm83ZTE0cnc4RXY3WVpuY0VOdXZiNU93TkV1Mm9VSG9SQ2JRdXpTZmxrd2EzTi1PNzdiNG5ZZ0N5QUFCMW1LOU9mY1VnczhNVHBaeXhZUWstcjY3dERuZzVJY0oxUQ?oc=5)
+
+---
+
 ### [How the world’s longest-running AIDS study went from heartbreaking to hopeful - Los Angeles Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxNNzRrc0Q2S3dWTG9ZM1FHSUx3VUpZWVV5WTRWM0twSWl3Y3FULW51aEoyT3J0LXM3Qlc5dGpNVkc2NjR0RkdhVWlIRDZrUkFJaEhJR1kzc2Fhc05xRVpYc2F4dWpNUUFPclBfZ2FDOWZqT3JPVnZPTm9tamN6V01TVnZBdjdvTnlVdzd0T2lLbVA2bmVBVFhXQ1RDSFBWTk1lUVE3ZzRfWGExR2ZCUl9uMzFoTEptQkUyOExGYlF3?oc=5)
 
 2026-12-28 <span class="news-indication-tag">AIDS</span>
@@ -525,16 +535,6 @@ Source: [American Society for Biochemistry and Molecular Biology](https://news.g
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
 
 Source: [EIN News](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSW1fdE9xbF85WVZncUlMMzBkQjY5YUQ3eTAwTFdqMXRCbWplSE5CbkRoLVRoWG8zbVlnQXV4RU50X0s3ek9zOFpqOHJycGZEeEpWSTRDb1FhWWZRc093c1JXcXJCR0hoS0dUNTNjVkpzRHF0cUlQSVNLbGdXR3NyUGVlcFBCUV9xN1Z5ZGRZcnE0UW9KVXYteHEzYm5OdnNSYnRDV0ZIT3M5bUR2TEZfZGRXTGFMMjJDRDA5SU10S25hbXVUOFh5X0U5V2lvcEJhdWRJNzRIZ2dvZw?oc=5)
-
----
-
-### [Monte Rosa Therapeutics begins patient enrollment in Phase 2 gout study - Traders Union](https://news.google.com/rss/articles/CBMigAFBVV95cUxNdEN6bldaYmRZWi0wU2NhZUgzajFuZFlESlBaQjRiV0NqZXQydVpNN0xTWGExWnRxZ2NobDBOQ0kwR05CYy1JTnVDaFNuSlZNMHg2WHJBNGt4SG4wTkRrMndHYl9NVGdFV0ZzcGJzdDhsLVBYNU9UWmRqaWx5eDZqVg?oc=5)
-
-2026-12-07 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [Traders Union](https://news.google.com/rss/articles/CBMigAFBVV95cUxNdEN6bldaYmRZWi0wU2NhZUgzajFuZFlESlBaQjRiV0NqZXQydVpNN0xTWGExWnRxZ2NobDBOQ0kwR05CYy1JTnVDaFNuSlZNMHg2WHJBNGt4SG4wTkRrMndHYl9NVGdFV0ZzcGJzdDhsLVBYNU9UWmRqaWx5eDZqVg?oc=5)
 
 ---
 

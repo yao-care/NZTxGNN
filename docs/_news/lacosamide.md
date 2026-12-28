@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lacosamide. 10 predicted indications."
 permalink: /news/lacosamide/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Lacosamide News
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Lacosamide with the latest h
 
 ## Related News (50)
 
+### [Culcheth mum launches petition for tics and Tourette's national NHS care pathway - Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Tourette's</span>
+
+<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5)
+
+---
+
 ### [Depo jab victim suffered 8-hour migraine before brain tumour bulged out forehead - Daily Record](https://news.google.com/rss/articles/CBMijAFBVV95cUxObG1qcXlYY1N4TFRidkpuNWRpZmxGSEVKcXJISHItdjJoRC1mbVhHdGVTamdBTXFlLUlSOHoxdkRpQVg1TTJYbkJJYnIxenRPaFFYbjlGLUZoeHZHQWpidTZyb3hKMDl2VHlUejRTRGRsNXd2SDBPOFRxdEo5SXlkWjNIUHVPSVl5UzJlaQ?oc=5)
 
 2026-12-26 <span class="news-indication-tag">tumour</span> <span class="news-indication-tag">migraine</span>
@@ -64,6 +74,16 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMimAFBVV95cUxNaV84QmtpeUw3b
 
 ---
 
+### [A woman with Tourette syndrome is pulled over and has a warm conversation with Officer Morgan They laugh discuss their experiences with tics and brighten each others day #audit #firstamendment - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi8wJBVV95cUxPOU5ZcVRKTkVPUDdGUjdSSXpSN3JfVTV0YmV0WTE3b1RUUkdSRlVvSjNLcE5oamxqZDRzN0UyTW5MY1k4bGRkMVBiV0RGSmxKVERiZjc0UUVvb2IyYkcxbTVBRFIzX0hYVVgzX0pKVE04RGNvSWdLcm5vMHZ5UF8tRE85LWZONk1QelpfZ3ROeVpXemstMlIxcUJrVi1VTjJiR3VBcnkwbHAzSTloX3NSOVJYMUswT0Rsc3BYdnVIa3lHWm5YN2VTeFZVbGNsSFh1UHo0bUlWSUNoWFNvRDhSdVNIcXAwS0pTdklmdEtzVUpiZXR3am9xWnNiN1MwM0tmcExhNExHQTI1cFh2cXhKMS1pVTEyUkdmbFoya2EtazVIc3ZNSWljY3hUUlNoaTk5aGxtX3lFdlFrNl9aYm5iT0cyekd3eGxtSFEzb2lGc2xOaFBaNUxTQnVZb0NKa1J0aTczUnd0Q3lRQUJ2QW11cVNybw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">tourette syndrome</span>
+
+<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi8wJBVV95cUxPOU5ZcVRKTkVPUDdGUjdSSXpSN3JfVTV0YmV0WTE3b1RUUkdSRlVvSjNLcE5oamxqZDRzN0UyTW5MY1k4bGRkMVBiV0RGSmxKVERiZjc0UUVvb2IyYkcxbTVBRFIzX0hYVVgzX0pKVE04RGNvSWdLcm5vMHZ5UF8tRE85LWZONk1QelpfZ3ROeVpXemstMlIxcUJrVi1VTjJiR3VBcnkwbHAzSTloX3NSOVJYMUswT0Rsc3BYdnVIa3lHWm5YN2VTeFZVbGNsSFh1UHo0bUlWSUNoWFNvRDhSdVNIcXAwS0pTdklmdEtzVUpiZXR3am9xWnNiN1MwM0tmcExhNExHQTI1cFh2cXhKMS1pVTEyUkdmbFoya2EtazVIc3ZNSWljY3hUUlNoaTk5aGxtX3lFdlFrNl9aYm5iT0cyekd3eGxtSFEzb2lGc2xOaFBaNUxTQnVZb0NKa1J0aTczUnd0Q3lRQUJ2QW11cVNybw?oc=5)
+
+---
+
 ### [A CACNA1A Frameshift Was Linked to Ataxia and Migraine](https://news.google.com/rss/articles/CBMihgFBVV95cUxNWmRjd2RZZHNVbFlLbWQtRWN4R1J0ODc1YlI1QmNQLS1XSjg0RWZZVlVXRldBUlBFVzBEcUlwYzR1bzM5SmtoWHNadndsTFpuNkc4YkpLcnR5VHBFRjU2cXFUWWRhOG5Pamh0YURYYmJ3amZDck5sQXRwNG95aEVvMGpxQURTdw?oc=5)
 
 2026-12-24 <span class="news-indication-tag">migraine</span>
@@ -71,6 +91,16 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMimAFBVV95cUxNaV84QmtpeUw3b
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihgFBVV95cUxNWmRjd2RZZHNVbFlLbWQtRWN4R1J0ODc1YlI1QmNQLS1XSjg0RWZZVlVXRldBUlBFVzBEcUlwYzR1bzM5SmtoWHNadndsTFpuNkc4YkpLcnR5VHBFRjU2cXFUWWRhOG5Pamh0YURYYmJ3amZDck5sQXRwNG95aEVvMGpxQURTdw?oc=5)
+
+---
+
+### ["I swear to God, I'm not doing c*caine": Ethan Klein shuts down drug use allegations and addresses his Tourette syndrome](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSEFTenVVdEFYbmROclQ4V3pob204eWJsT1JpS1RuQ2NIeGtNMGZ5cURBVG5nSmxVM2lMd3pfM2NvMHM1M0tubmh5VTFJd21jYVNqRlFSNG9Za0VrSVp2aFJoZ1NxYk5DQ3Z6Vy1QVlNlc05pQnN1YzUyUmNqUkZuNktVbW80UmdDQmlBazhocjZPOGIzQVZjWC1WN2pRYVQ1REM4NVRBY3ZJOFVuQjF5RklxRGprYTdUSGpUVXUweDhZd2RlLThFaTctblFpVEkyTGc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">tourette syndrome</span>
+
+<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [Sportskeeda](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSEFTenVVdEFYbmROclQ4V3pob204eWJsT1JpS1RuQ2NIeGtNMGZ5cURBVG5nSmxVM2lMd3pfM2NvMHM1M0tubmh5VTFJd21jYVNqRlFSNG9Za0VrSVp2aFJoZ1NxYk5DQ3Z6Vy1QVlNlc05pQnN1YzUyUmNqUkZuNktVbW80UmdDQmlBazhocjZPOGIzQVZjWC1WN2pRYVQ1REM4NVRBY3ZJOFVuQjF5RklxRGprYTdUSGpUVXUweDhZd2RlLThFaTctblFpVEkyTGc?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNi1FX1h1ckFlUEoxc3ZVWjFfRXdGQ3J5VXJ6dk5TMG9Qel9nblRaektCX3JUdFhVUFM5T2F1MWVYVkhkc3NVdEE2VndsY3JYUWg5RHA3ZWJ4UjZTSFd2NTFLU2c5ekRPSGl2VmRwbi1HRnlEZFBKaWhCZzN4bFlDdmlqekZfeURIQjg4TW5JeW4xZ09tS1V5R2hnMG9Vcmw3NTRmT3JieFpoU1pKVW1nRXFRTVM4VWxFaU9PdFY4bnZmZw?oc=5)
-
----
-
-### ['I feel so alone'- Bolton girl, 13, with Tourette's speaks out - The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVkNLU1RQVUV3Q3FCVDhFSWIxSWZSZ01EdVZScU9QbjJiVUczYnlvV3prakNfTWYyd0RSVFJuR0FRT1hjOVlIVGNCbWgxNVM1d201eFpkNUlyb0dfREtoRUJEV0gxVGdJME1XUjY0NlJjNzk3SExKa3E5Vk9RaEhfcmlDMkM5WU16akhJekxJLWdQYlBkdmdZaGtNb044UEU?oc=5)
-
-2026-12-12 <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVkNLU1RQVUV3Q3FCVDhFSWIxSWZSZ01EdVZScU9QbjJiVUczYnlvV3prakNfTWYyd0RSVFJuR0FRT1hjOVlIVGNCbWgxNVM1d201eFpkNUlyb0dfREtoRUJEV0gxVGdJME1XUjY0NlJjNzk3SExKa3E5Vk9RaEhfcmlDMkM5WU16akhJekxJLWdQYlBkdmdZaGtNb044UEU?oc=5)
-
----
-
-### [AbobotulinumtoxinA reduced monthly migraine days versus placebo in adults with episodic and chronic migraine - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUWh6YkpSeHlUMEV1aEttR0Q4OXhWbmxaNFdkVVgxdHYxd2otOW1pMEszaENncVp2Tjh2eWVRZlNyWURuYkJlendQNE9oTEozWHNPQk5NdU4talZMemxjTDFCNEpqSngwdnVmTzVDSTV0a2pBdXl5REJzTllJR0tyWjBsc1JkMFJ6MUp5NzU2TWVWakZscVh3eU9HbkNXaVBIV1I5Z3Q5RERfUTdjUkpoLXRtNUlCdm9SaW51djV2cW8xU01ER3pKY2NJSmU2dG5vM3ZYS2N2RXM?oc=5)
-
-2026-12-10 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUWh6YkpSeHlUMEV1aEttR0Q4OXhWbmxaNFdkVVgxdHYxd2otOW1pMEszaENncVp2Tjh2eWVRZlNyWURuYkJlendQNE9oTEozWHNPQk5NdU4talZMemxjTDFCNEpqSngwdnVmTzVDSTV0a2pBdXl5REJzTllJR0tyWjBsc1JkMFJ6MUp5NzU2TWVWakZscVh3eU9HbkNXaVBIV1I5Z3Q5RERfUTdjUkpoLXRtNUlCdm9SaW51djV2cW8xU01ER3pKY2NJSmU2dG5vM3ZYS2N2RXM?oc=5)
-
----
-
-### [Dr. Egilius Spierings Challenges New Migraine Recommendations: 'M - The National Law Review](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbWdxRkF1NzhYcXlqSjVtSWI0LWFxSDFQdTBTOTYwSDhiam4xS2o2bmRTZEUzU0tRV0F5c3RTV1Z5dnA3SHk0S0hRTDZkTG96Q0gybGNQRi1LWFoyal9OLXFmNzNGX2RsaHpkLS0xVEtKeGp3MFdXZUJFZ2VwUFpFRUV5VjZ1bVc1NnhIdVQtZzQ2U2ZYZkoweF9rSW5TQXBkcUE4QmlySjhuMF9YeGNNUWJqNTM?oc=5)
-
-2026-12-10 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [The National Law Review](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbWdxRkF1NzhYcXlqSjVtSWI0LWFxSDFQdTBTOTYwSDhiam4xS2o2bmRTZEUzU0tRV0F5c3RTV1Z5dnA3SHk0S0hRTDZkTG96Q0gybGNQRi1LWFoyal9OLXFmNzNGX2RsaHpkLS0xVEtKeGp3MFdXZUJFZ2VwUFpFRUV5VjZ1bVc1NnhIdVQtZzQ2U2ZYZkoweF9rSW5TQXBkcUE4QmlySjhuMF9YeGNNUWJqNTM?oc=5)
 
 ---
 

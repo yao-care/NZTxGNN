@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Lisinopril with the latest h
 
 ## Related News (50)
 
+### [This Quick Scan Could Help Spot Heart Disease Risk Before Symptoms Start](https://news.google.com/rss/articles/CBMingFBVV95cUxPQTN5RUZkNHQ2aENiYm9SVlQtY3ZsampNZnRzWVFoQ20zU3BqTzBhbjFQRXVURDQxcHFWckR0SzhtbzFKR2hWWE9fVXZSLU5aeHNOYUpqa0M5SjdZRTdSUFd2N1hrbkJ3WUxRbVcwOG81N1c4WU9zTjRxYlZYMHNXOEotLVlRelBuOW5RUUFxdU9rZnNrdThvOWV0MjBCZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Prevention](https://news.google.com/rss/articles/CBMingFBVV95cUxPQTN5RUZkNHQ2aENiYm9SVlQtY3ZsampNZnRzWVFoQ20zU3BqTzBhbjFQRXVURDQxcHFWckR0SzhtbzFKR2hWWE9fVXZSLU5aeHNOYUpqa0M5SjdZRTdSUFd2N1hrbkJ3WUxRbVcwOG81N1c4WU9zTjRxYlZYMHNXOEotLVlRelBuOW5RUUFxdU9rZnNrdThvOWV0MjBCZw?oc=5)
+
+---
+
 ### [Review Maps Exercise Evidence on Ferroptosis in Diabetic Heart Disease](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVzMwV19qbDJqS0EzX0lFYjRIS2p1bGlScDYxUHpqQ0NQZVludEZ3MGpxMThfdHdVaDdoX2x6RTcwcnJucVVYX1BIclRGR2lMUGxfSjlRVWt4ek5kSWluazhUVF9veXBYTTZJamVQa3ZoSzNZVmNWRUJ4RGFtWXUxN1JtbzY4OUlhNlRzeXlPZkJlbTUtYnRBZXdTNA?oc=5)
 
 2026-12-28 <span class="news-indication-tag">heart disease</span>
@@ -545,16 +555,6 @@ Source: [The Indian Express](https://news.google.com/rss/articles/CBMizwFBVV95cU
 <span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
 
 Source: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5POUIwSWNDeTExVGhQWGJWWlhQQUNOVVM2VDd0dU9XRG9kN0Jvc09UYWdLTlIydnVrTl9USDZ3OUoyRGtYWHdFMVdxNWR5dC1KRUE?oc=5)
-
----
-
-### [Protecting Patients from Cardiovascular Disease Over the Life-Course, With Viet Le, DMSc, PA-C](https://news.google.com/rss/articles/CBMivAFBVV95cUxOVF9SOTBWUzN1ZEMtUm1MR25sU1g5WnA2dXhXRWxxY002WmdFY1NoaE1NS3NvcktlMlBobENHTEMtVUJTYV8tZVlRaHo2ajhOSzJuTGM5NWluUllJODhxdElKX2FHM3Q1SUZOSnZhUTRLR01DWEtlQ2w3OXoyRy1wOWw2QWxfVlVJMkc3dG9rb09WRDBqa2tzektFSWswb2JnalRGWjZZTU5wQnJTT0NuN1dvWVNSOHZPcWQ5OQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cardiovascular disease</span>
-
-<span class="news-basis">Link: “cardiovascular disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
-
-Source: [HCPLive](https://news.google.com/rss/articles/CBMivAFBVV95cUxOVF9SOTBWUzN1ZEMtUm1MR25sU1g5WnA2dXhXRWxxY002WmdFY1NoaE1NS3NvcktlMlBobENHTEMtVUJTYV8tZVlRaHo2ajhOSzJuTGM5NWluUllJODhxdElKX2FHM3Q1SUZOSnZhUTRLR01DWEtlQ2w3OXoyRy1wOWw2QWxfVlVJMkc3dG9rb09WRDBqa2tzektFSWswb2JnalRGWjZZTU5wQnJTT0NuN1dvWVNSOHZPcWQ5OQ?oc=5)
 
 ---
 

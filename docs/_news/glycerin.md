@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Glycerin. 10 predicted indications."
 permalink: /news/glycerin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Glycerin News
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Glycerin with the latest hea
 <li class="indication-matched">irritable bowel syndrome<span class="indication-tag">📰 irritable bowel syndrome</span></li>
 <li>hypotrichosis simplex of the scalp</li>
 <li>diffuse alopecia areata</li>
-<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
+<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
 <li>migraine with brainstem aura</li>
 </ul></li>
 </ul>
@@ -191,6 +191,16 @@ Source: [Inquisitr](https://news.google.com/rss/articles/CBMidEFVX3lxTE91RXplbzR
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [IMDb](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JS1UtdXhvSnI1WWVZaGQ0NjB6QUZUTmIxRHRMSjd2OHpoRnN1UUtCQ01aOWd2UUJ6THdZUnpZaHFXZkRiSWlYMW51RmF6cHRXZ01LcGo2alByM3k4MGR6S2VJeHdBUQ?oc=5) · [Just Jared](https://news.google.com/rss/articles/CBMizAFBVV95cUxOeHBHVF84NVVUQzhHc3BqblFvTFYwOHBMckg4WUpNY2Z3SkJDVXpOTlROQVVIUmlYN2xPNUxiUm80c0w0dGMtb2FYMlVMZkQ0S3VHQVJfV0Vka3dDWEVtSVlaRE1pTmVtVGJJZTAwUEtmNnR6M1lPVEdQTzcxeWV6NTRBaTRUcnkyeFFxcS1yZHhlQ0R2cmMtUE1CdmducmxPWUV0M2N5clNSRG94T3BtejczR25IbnVCMnNfSUViOFAyV0NLZURldTZMaUg?oc=5)
+
+---
+
+### [Health Talk: Winter Hair Loss May Stem From Events Three Months Earlier](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZbHVhNV9HTVRSVTVfand5RV9TMUhCWHJ0ZjliUkFsNXFTSTFPV1pILVRQMU12blduLXdHRHBJOXlZQ2Z0V1ZCNXU5NEkyTkNwM1ZSY3BYYlE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZbHVhNV9HTVRSVTVfand5RV9TMUhCWHJ0ZjliUkFsNXFTSTFPV1pILVRQMU12blduLXdHRHBJOXlZQ2Z0V1ZCNXU5NEkyTkNwM1ZSY3BYYlE?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/article
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [The Independent](https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTV0Q2xwN0tpWDFiZTA2U01SQTc5WFl3dmwxVG11d0MtV0ZpbzRmTmdKNHhobVNVa0RRbHdDSjdOVXZjdWdoU1VUcHY4N0tFM0plNE5zWUlVRHhxcDRtRWxHSktfSXZPYjVxcEpHYUlwTGZjVHBzMnRyS2gxN0JjQ2FyRWEwVTg?oc=5)
-
----
-
-### [Pregnant woman has severe migraines and blurry vision, Paxton IL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYjM0WWtyUEdmbXZDTFdFeWExZ2dZTnkxS0pUaFgyUXhyTEkxc2xEdGJRYUR0ZVBERXNsSjhzTUJ6Y0lDb2pKLUZObnZqeVdQWnBFdk82cHQ0R2JDb1h2ekZ5Qll0YUtrV1VqOTNSVGlrdURYd2hEY3hJeWY4LXRhQ3dfUnBJWXpTZ1B3QXo4M3lnYnN3RHdRR0phdWw4Nnh4X2ttQ2FwSGlLRzJpclFISml3WEtPU3hBMG85TU1VMmlvazg?oc=5)
-
-2026-12-21 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYjM0WWtyUEdmbXZDTFdFeWExZ2dZTnkxS0pUaFgyUXhyTEkxc2xEdGJRYUR0ZVBERXNsSjhzTUJ6Y0lDb2pKLUZObnZqeVdQWnBFdk82cHQ0R2JDb1h2ekZ5Qll0YUtrV1VqOTNSVGlrdURYd2hEY3hJeWY4LXRhQ3dfUnBJWXpTZ1B3QXo4M3lnYnN3RHdRR0phdWw4Nnh4X2ttQ2FwSGlLRzJpclFISml3WEtPU3hBMG85TU1VMmlvazg?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPZzU4UVFyWVZ6SzB1WE1TNXJtZS13ZkFIbndYZXBxSXZ4SW83Z3g4NU1YRnBSRHE5LURVSnh6UjhlTkRVbTdaTkJfTWc3bkdLdm4wMkFJc3p4X041UkRXc1BldWowNHJzcWFRcVEzZVFiNW0ySjlkdGdZd3ZXZkxOWFU2ZDFIQ21NakdQLWlPVUp2MGJCRzhEbXdlN0d0bEwxS2VwS2dyN3B6NFhKUjZrUmVFSXZjQVZoWEF2UDZwTERFZ0pyNmNSdU13?oc=5)
 
 ---
 

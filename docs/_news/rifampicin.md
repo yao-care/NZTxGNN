@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Rifampicin with the latest h
 
 ## Related News (50)
 
+### [How to Lower Your Infection Risk With Rheumatoid Arthritis - Everyday Health](https://news.google.com/rss/articles/CBMipwFBVV95cUxPdjNXRVVUS3Q3Q0s1aWlZdFJhaFZsUDQ0VVNIU25WUHo1dFZSZW1va3o0Rk91WWtXM05jaXZwLVNGV3BnLU9fb05rQm83ZTE0cnc4RXY3WVpuY0VOdXZiNU93TkV1Mm9VSG9SQ2JRdXpTZmxrd2EzTi1PNzdiNG5ZZ0N5QUFCMW1LOU9mY1VnczhNVHBaeXhZUWstcjY3dERuZzVJY0oxUQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMipwFBVV95cUxPdjNXRVVUS3Q3Q0s1aWlZdFJhaFZsUDQ0VVNIU25WUHo1dFZSZW1va3o0Rk91WWtXM05jaXZwLVNGV3BnLU9fb05rQm83ZTE0cnc4RXY3WVpuY0VOdXZiNU93TkV1Mm9VSG9SQ2JRdXpTZmxrd2EzTi1PNzdiNG5ZZ0N5QUFCMW1LOU9mY1VnczhNVHBaeXhZUWstcjY3dERuZzVJY0oxUQ?oc=5)
+
+---
+
 ### [How the world’s longest-running AIDS study went from heartbreaking to hopeful - Los Angeles Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxNNzRrc0Q2S3dWTG9ZM1FHSUx3VUpZWVV5WTRWM0twSWl3Y3FULW51aEoyT3J0LXM3Qlc5dGpNVkc2NjR0RkdhVWlIRDZrUkFJaEhJR1kzc2Fhc05xRVpYc2F4dWpNUUFPclBfZ2FDOWZqT3JPVnZPTm9tamN6V01TVnZBdjdvTnlVdzd0T2lLbVA2bmVBVFhXQ1RDSFBWTk1lUVE3ZzRfWGExR2ZCUl9uMzFoTEptQkUyOExGYlF3?oc=5)
 
 2026-12-28 <span class="news-indication-tag">AIDS</span>
@@ -531,16 +541,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QZUxLVl9
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [American Council on Science and Health](https://news.google.com/rss/articles/CBMic0FVX3lxTFBUTGtucXJEUlIwU2haTVQwS0R4Z09ZN05nQ1lZbnBlNHk0MGpXajR4RllnZGROMXZkaDdoVkY5Q19IZTBmV0RrVll6YXJpRHFpTmtnTVc2OVJwQUxIWXIxdm9RWkJaQ3BaQmRBWWxsRkVHNlE?oc=5)
-
----
-
-### [World AIDS Day 2026: India Has Free HIV Treatment. Why Do Patients Still Reach Hospitals Late?](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNUN3RHJNT2ppeThyTkpWUVJGQnRVNEpGVk5XcDBGSEJnUDdQN0VtYWdwUXBRU2ZzaWxZc2tLZHIzaHJLQzFTaVU4cWprcm5mMzJDejlvUmUwQnduTHZiV3hmM2MyeUk2UkF2eVdqQmo4Sm9SMFFxSFJCVVFiTXNtaE5uLVRkYmhLZ3h2MXItVnN5QkhWcVE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [NDTV](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNUN3RHJNT2ppeThyTkpWUVJGQnRVNEpGVk5XcDBGSEJnUDdQN0VtYWdwUXBRU2ZzaWxZc2tLZHIzaHJLQzFTaVU4cWprcm5mMzJDejlvUmUwQnduTHZiV3hmM2MyeUk2UkF2eVdqQmo4Sm9SMFFxSFJCVVFiTXNtaE5uLVRkYmhLZ3h2MXItVnN5QkhWcVE?oc=5)
 
 ---
 

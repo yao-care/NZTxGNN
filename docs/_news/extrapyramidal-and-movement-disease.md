@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "movement disorders (extrapyramidal and movement disease) News"
+title: "movement disorder (extrapyramidal and movement disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about movement disorders (extrapyramidal and movement disease). 9 articles, 2 related drugs."
+description: "Health news about movement disorder (extrapyramidal and movement disease). 10 articles, 2 related drugs."
 permalink: /news/extrapyramidal-and-movement-disease/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-28
 ---
 
-# movement disorders (extrapyramidal and movement disease) News
+# movement disorder (extrapyramidal and movement disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about movement disorders (extrapyramidal and movement disease)?">
-<strong>movement disorders (extrapyramidal and movement disease)</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about movement disorder (extrapyramidal and movement disease)?">
+<strong>movement disorder (extrapyramidal and movement disease)</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “movement disorders” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “movement disorder” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “movement disorders” 
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [A Review Tracks Seven Decades of Tardive Movement Disorder Research](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ3hTNjk1RVZpM1FxSFEtb0Iwa1o0ZTFWcTdYVWFCRkQ1V2VUU0x1bUhBaDJHbjJJOUE5UkZrc3BPb3dhbzVyVW80aDh2Y0lQUThlazJnZUpVWkctcmF6QlY4elN6VF9UUGdoa0V3ck1Zazk1Rnp5WWJYWEdBN253X3hDekF4Nk0tamZqSG9MUU4tOGVTd1pN?oc=5)
+
+2026-12-24
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ3hTNjk1RVZpM1FxSFEtb0Iwa1o0ZTFWcTdYVWFCRkQ1V2VUU0x1bUhBaDJHbjJJOUE5UkZrc3BPb3dhbzVyVW80aDh2Y0lQUThlazJnZUpVWkctcmF6QlY4elN6VF9UUGdoa0V3ck1Zazk1Rnp5WWJYWEdBN253X3hDekF4Nk0tamZqSG9MUU4tOGVTd1pN?oc=5)
+
+---
 
 ### [TMS Research in Functional Movement Disorders Has Shifted Toward Treatment](https://news.google.com/rss/articles/CBMioAFBVV95cUxOb09rRHVwT0sxMkZhUlctcVI4ZGJSQ2hJZUJEUHc2UERJXy15MUVOOEFWSjdIcjNNc0dQRWh3cnhUSXF2YnJ3QnhyalFPRlpiNFJKS05sank3OWF5bG92cnJOVE9peHNsYm1NSzBXOU51bTN5bkZIczVQNFR0YmViUHcwTy1iTGlkd2ppYkhUYVZiZkpBV1VyMlJnMUg3V09Q?oc=5)
 

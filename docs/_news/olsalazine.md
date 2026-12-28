@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Olsalazine. 10 predicted indications."
 permalink: /news/olsalazine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Olsalazine News
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Olsalazine with the latest h
 <li class="indication-matched">myelodysplastic syndrome<span class="indication-tag">📰 myelodysplastic syndrome</span></li>
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
 <li>diffuse alopecia areata</li>
 <li>partial deletion of the long arm of chromosome 5</li>
 <li>unclassified myelodysplastic syndrome</li>
@@ -151,6 +151,16 @@ Source: [Inquisitr](https://news.google.com/rss/articles/CBMidEFVX3lxTE91RXplbzR
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [IMDb](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JS1UtdXhvSnI1WWVZaGQ0NjB6QUZUTmIxRHRMSjd2OHpoRnN1UUtCQ01aOWd2UUJ6THdZUnpZaHFXZkRiSWlYMW51RmF6cHRXZ01LcGo2alByM3k4MGR6S2VJeHdBUQ?oc=5) · [Just Jared](https://news.google.com/rss/articles/CBMizAFBVV95cUxOeHBHVF84NVVUQzhHc3BqblFvTFYwOHBMckg4WUpNY2Z3SkJDVXpOTlROQVVIUmlYN2xPNUxiUm80c0w0dGMtb2FYMlVMZkQ0S3VHQVJfV0Vka3dDWEVtSVlaRE1pTmVtVGJJZTAwUEtmNnR6M1lPVEdQTzcxeWV6NTRBaTRUcnkyeFFxcS1yZHhlQ0R2cmMtUE1CdmducmxPWUV0M2N5clNSRG94T3BtejczR25IbnVCMnNfSUViOFAyV0NLZURldTZMaUg?oc=5)
+
+---
+
+### [Health Talk: Winter Hair Loss May Stem From Events Three Months Earlier](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZbHVhNV9HTVRSVTVfand5RV9TMUhCWHJ0ZjliUkFsNXFTSTFPV1pILVRQMU12blduLXdHRHBJOXlZQ2Z0V1ZCNXU5NEkyTkNwM1ZSY3BYYlE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZbHVhNV9HTVRSVTVfand5RV9TMUhCWHJ0ZjliUkFsNXFTSTFPV1pILVRQMU12blduLXdHRHBJOXlZQ2Z0V1ZCNXU5NEkyTkNwM1ZSY3BYYlE?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [The American Journal of Managed Care](https://news.google.com/rss/artic
 <span class="news-basis">Link: “myelodysplastic syndrome” → predicted indication “myelodysplastic syndrome” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxNcndiN3VDNFJfSDRMTGs5Y191OTBvcm9FVWJ6R1R2VkZ4ZjJfU1A0SERTOVBoSGJvOU83YUZoSllSQVZBT2huam5wUW54ei1vcTZjVmh1STNpWHZCRjQ0WEhmM3k3ZXpFWV9UbEc1eEVvUEdJbFRSekk2bXVMVl9EOWhYWS1sbWhvU0NjWGtMUzJ2YkJhdmlUNXFUNzdJZm8?oc=5)
-
----
-
-### [Hair loss at age 24](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DMWVmNko1YkVPZjhaTHV2N3lYOG9oUkJuY0ZXbFFMZ1djeFlENmdsam9mcE5WSW94MWctTVpKSzJjWE0wSXY3YXNLUUZJT085RF9nbEJ3?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DMWVmNko1YkVPZjhaTHV2N3lYOG9oUkJuY0ZXbFFMZ1djeFlENmdsam9mcE5WSW94MWctTVpKSzJjWE0wSXY3YXNLUUZJT085RF9nbEJ3?oc=5)
 
 ---
 

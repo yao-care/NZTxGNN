@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Doxorubicin with the latest 
 
 ## Related News (50)
 
+### [Vitamin D could cut cancer deaths by 13%, but only for certain people - Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE5INE9SbjFsWHgwZmR5MlFLWk56aVhwcG1tenN4Wm5HLUhFY1N2QW9fTmNMNjBKWHZmSU8tdzNNUk5PMFFlNXkwek9WRFpTY2lfOXBzRzA0YXFXSGJKMm9HVmtfN3hkUE1WUTVfLVVn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE5INE9SbjFsWHgwZmR5MlFLWk56aVhwcG1tenN4Wm5HLUhFY1N2QW9fTmNMNjBKWHZmSU8tdzNNUk5PMFFlNXkwek9WRFpTY2lfOXBzRzA0YXFXSGJKMm9HVmtfN3hkUE1WUTVfLVVn?oc=5)
+
+---
+
 ### [Vitamin D could cut cancer deaths by 13%, but only for certain people - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE90Y1dZbXpzOGxtWmZzUkVLd1hlbFlDeEFnTE9YT0wwclkxMG1MZC0wR0FQc050cFdNeG9yNGU5Y2k2ZlduOGpIZ2RSd0FEOXZFN215dl94WmZGam1YMWUyek05RHk1Vm1TM3BFRTlXdw?oc=5)
 
 2026-12-28 <span class="news-indication-tag">cancer</span>
@@ -59,6 +69,26 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE90Y1d
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSVB0ZDg5cllnSXlBSTFhWS0xcjhiNnRNY1B3WEVKWUZ6Z3E5YmtiQUlHR01aRGt0cjhzejRWUW05TmM1Wl8tVzhnMW9Gc1FkWVRjSG44MzhaUGNIdVcxdDVjdFVfM1ZhYlR1dDNiR014Yjk5RndrRTQ3MTlkcnB6VlUxaFdpN1l2TlE?oc=5)
+
+---
+
+### [Kokomo teen shares life with a rare tumor - Kokomo Tribune](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQ0YwS0NRYTI4Z0lxbUNTWDg3VjZZUWVpNXFuc0JTNjY0NTZ3M0o0dHBzRWwxdzh4YmtJZEZvZ3lxX3E1RDhNQUpQNEIxckZ4UXBNdGpsb1dNY1hYOC1zdEh6ZlNDbVNPRmtWNm53MFVnSzlmaEk3V0d1aUZjU0dhOWxMN1o5WUZnUUFZNC1DWGhYY3ExR3pfUWZEbnZnNWJOVTJIREhQTS1wbVAtaGNSZldLVGhSanZ3LXF5dzRaUzZod3poYm9fRktZSTh0UW1fUGc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [Kokomo Tribune](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQ0YwS0NRYTI4Z0lxbUNTWDg3VjZZUWVpNXFuc0JTNjY0NTZ3M0o0dHBzRWwxdzh4YmtJZEZvZ3lxX3E1RDhNQUpQNEIxckZ4UXBNdGpsb1dNY1hYOC1zdEh6ZlNDbVNPRmtWNm53MFVnSzlmaEk3V0d1aUZjU0dhOWxMN1o5WUZnUUFZNC1DWGhYY3ExR3pfUWZEbnZnNWJOVTJIREhQTS1wbVAtaGNSZldLVGhSanZ3LXF5dzRaUzZod3poYm9fRktZSTh0UW1fUGc?oc=5)
+
+---
+
+### [Kokomo teen lives life with rare tumor - Greensburg Daily News](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZm5WcllhLVp3cGphMlQwYkNmVS1LNjZJZFNPU2JYSlhnUmRuUUowblozdlhCSXpUbFpuTHdLekJaVUtCQ19JLTNxeGhXUDc0RjltUHV0b2hCdGpWZXlfd3FJWUZCclgweU5qMUVtWTMtd1lnb2p2YlB5dzVrdHNJMlp5OEpfZTMxaldEc3ZZaW1XZkgtY3RCN19rUjBabzZ3Z3FmT0FEZUJVV3VuU3JNdU5EOHRtSXg1UXNxV0pJMnFBZDc2Tmw0N1hNa1RKSFh6RTJv?oc=5)
+
+2026-12-28 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [Greensburg Daily News](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZm5WcllhLVp3cGphMlQwYkNmVS1LNjZJZFNPU2JYSlhnUmRuUUowblozdlhCSXpUbFpuTHdLekJaVUtCQ19JLTNxeGhXUDc0RjltUHV0b2hCdGpWZXlfd3FJWUZCclgweU5qMUVtWTMtd1lnb2p2YlB5dzVrdHNJMlp5OEpfZTMxaldEc3ZZaW1XZkgtY3RCN19rUjBabzZ3Z3FmT0FEZUJVV3VuU3JNdU5EOHRtSXg1UXNxV0pJMnFBZDc2Tmw0N1hNa1RKSFh6RTJv?oc=5)
 
 ---
 
@@ -332,6 +362,16 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMiygFBVV95cU
 
 ---
 
+### [LD26293: Suffering from bone marrow tumor, orphaned boy anxiously waits for a miracle in a dilapidated house](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQV2xPbXRsN1pIdFdtU2JGZ1VwUVhYS0tRbmdGa1RLRV9oVmdLMnZtWThHdGhNcHRrY0Z1VnJzLUFGZTVqNi00NlRtYnFHYTc2MVJTcVdyelF6Q2IxbUozSDlYNllBdFd3RXJYaEtfdEtPWUZqb1BkZUZ2Tm44bDAwdUpOSkpzeGQ3UVVsWlVBYkticjU2aUtuTGhKMmpYTHY4VVhkUHVncGhWT3JPdENIV2hRQ2ZVcExKeEstbWpQM29IZw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQV2xPbXRsN1pIdFdtU2JGZ1VwUVhYS0tRbmdGa1RLRV9oVmdLMnZtWThHdGhNcHRrY0Z1VnJzLUFGZTVqNi00NlRtYnFHYTc2MVJTcVdyelF6Q2IxbUozSDlYNllBdFd3RXJYaEtfdEtPWUZqb1BkZUZ2Tm44bDAwdUpOSkpzeGQ3UVVsWlVBYkticjU2aUtuTGhKMmpYTHY4VVhkUHVncGhWT3JPdENIV2hRQ2ZVcExKeEstbWpQM29IZw?oc=5)
+
+---
+
 ### [A new pancreatic cancer drug puts the Swiss healthcare system to the test - SWI swissinfo.ch](https://news.google.com/rss/articles/CBMizgFBVV95cUxOTjRGUzVHeGlmaFR1d0RMYmZDem5XaHk1TE9VT1VkWDYxQktfaDJ6ZWpKZ05MUF9TSURRQ01LM0psakpaVC1aLVpQaDZua3ZKZ252WVUxdmctM1N2Vmp4Ni01S3JjeEdTY3hqUFNRR3U4V1ZhakRIc0QtNWhCV01KdHBueHd2RGJxRlJrb2Q1bWVMSVpaT2dETEczdUM5NXN1allBOVNmdmpKS0xiWDJ3cGJxMVJEYlo5aDNZazlKWkVwOUVhUE9pMlU1VE0wQQ?oc=5)
 
 2026-12-27 <span class="news-indication-tag">cancer</span>
@@ -499,46 +539,6 @@ Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxQT
 <span class="news-basis">Link: “tumour” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
 
 Source: [Shields Gazette](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZjh3QWNBbkxpTzA1SHJlWHIwMmtObTI4TzJMcWRWLWNOdlpBQUZFaXg3RVgwOGVxQ3BGd1lWeldjOXdueXlUZG1iWGctZVptOU8wRFgwekNBUC11bXgtUTlUOGpjeFM3YzRJQVJGcjRXR1lBZWREemRDNVZrZ1JsVEpJMDd6T0UyT3YxWnV0ZU1fSmJvMC1VS19MUXFtV0xDQnZ6cUllVjZXckE?oc=5)
-
----
-
-### [Dietrich Highlights Improved Targeting and Biomarkers in Lung Cancer - Targeted Oncology](https://news.google.com/rss/articles/CBMihgFBVV95cUxNNmxnTWFIMjZrb3FqNU1WdU5ZRmU0Yk1MYmhHclNtLWZiQS1MMWNvMXkxR3RtRVVYaVNpdm1tMXhLUXk1WUprUEhPMEJyZzl1Rmx2WFlYN29JSHpZZmVuRmMyeEhLbjBpeDVieEYzQjlxcktDWnJEaEw0Tkt3cGdoYXdSODkydw?oc=5)
-
-2026-12-26 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
-
-Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMihgFBVV95cUxNNmxnTWFIMjZrb3FqNU1WdU5ZRmU0Yk1MYmhHclNtLWZiQS1MMWNvMXkxR3RtRVVYaVNpdm1tMXhLUXk1WUprUEhPMEJyZzl1Rmx2WFlYN29JSHpZZmVuRmMyeEhLbjBpeDVieEYzQjlxcktDWnJEaEw0Tkt3cGdoYXdSODkydw?oc=5)
-
----
-
-### [2026 prostate cancer highlights: Top 10 most-read stories - Urology Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxQdFBDQ1FZZ2M4clVWQzRoUG45MjdiMFlEcFBRUk5ERFFFaHd2UFdhbWVJbTdQTC0yME9ScnR1N29GclZUWlJTYmNrQ2VoWl9naFRPQ0hweVlPLTR2dHd2Uy1CUVBITmxIZXJxekMwWVpSOFZLNGhESGhELVRPR0JJVWZfVmp6S0NyMmhjY295RHNYZjdn?oc=5)
-
-2026-12-26 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
-
-Source: [Urology Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxQdFBDQ1FZZ2M4clVWQzRoUG45MjdiMFlEcFBRUk5ERFFFaHd2UFdhbWVJbTdQTC0yME9ScnR1N29GclZUWlJTYmNrQ2VoWl9naFRPQ0hweVlPLTR2dHd2Uy1CUVBITmxIZXJxekMwWVpSOFZLNGhESGhELVRPR0JJVWZfVmp6S0NyMmhjY295RHNYZjdn?oc=5) · [Urology Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQVnI5dDBSQ2dPdkMyenFNa1FRak8tVmRHWFN0ZW5TVU5HUzZsRC1qNkRZTTZHT3hDbnRFS2VKaEZkcFF0bk5aN3pkZDBDWVlYUnJFNDlIb2w1aGxkbTNpM2ptM1VmUHMza2loM0V6SnVYRXRKQldvZWxWcUFUN0x1Sk9ubERxaGVvbVFSRm1qelYwaHM?oc=5)
-
----
-
-### [Rare Chest Cancer Drug HLX43 Wins FDA Breakthrough Status After Tumors Shrank in 15 of 33 Patients - Medical Daily](https://news.google.com/rss/articles/CBMimwFBVV95cUxPaU5IbDNPV1F5UGRHX2ttaEJNUmhQeFozS2ZzME41cnFlRzZ4MG1sUmR1RVNkOGF2eXpTb2xqQzJJUUx1U2xXN0gxMzJpOWJSeUg1NkwwSTFPQlZSZWtuMTJXS01keXN1ZE5aNGNrMU1aT21va3llbmxMejlheWNTeUVhYmVwanl5a0g0U0E1eXdjeXZVem1PTWxWOA?oc=5)
-
-2026-12-26 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMimwFBVV95cUxPaU5IbDNPV1F5UGRHX2ttaEJNUmhQeFozS2ZzME41cnFlRzZ4MG1sUmR1RVNkOGF2eXpTb2xqQzJJUUx1U2xXN0gxMzJpOWJSeUg1NkwwSTFPQlZSZWtuMTJXS01keXN1ZE5aNGNrMU1aT21va3llbmxMejlheWNTeUVhYmVwanl5a0g0U0E1eXdjeXZVem1PTWxWOA?oc=5)
-
----
-
-### [No colonoscopy needed? New stool test detects 90% of colorectal cancer cases - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE8xQ0YwcWlPNWFwanRxekNZcDY2TXVqdTNUeGc5U2N0dE1nVncyUjdkYWdjXzkxcERxQkhhVVJUZDZ1UDltRkNYbWlzbDd4bndyWjVVcUs4Y1JWU004R0xPdDFBem5fOFNMaHNodkRPZw?oc=5)
-
-2026-12-26 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “pulmonary blastoma” (L4)</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE8xQ0YwcWlPNWFwanRxekNZcDY2TXVqdTNUeGc5U2N0dE1nVncyUjdkYWdjXzkxcERxQkhhVVJUZDZ1UDltRkNYbWlzbDd4bndyWjVVcUs4Y1JWU004R0xPdDFBem5fOFNMaHNodkRPZw?oc=5)
 
 ---
 

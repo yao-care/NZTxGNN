@@ -3,9 +3,9 @@ layout: default
 title: "FIRES (febrile infection-related epilepsy syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about FIRES (febrile infection-related epilepsy syndrome). 10 articles, 1 related drugs."
+description: "Health news about FIRES (febrile infection-related epilepsy syndrome). 11 articles, 1 related drugs."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-28
 ---
 
 # FIRES (febrile infection-related epilepsy syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “FIRES” and lists the
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [UCLA Experts Available on the Physical, Mental and Public Health Impacts Two Years After the Los Angeles Fires | Newswise](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMng4OVI4N2FDMElfal9PaXhqZ3RPNHNLU05HWmxjSXBUa2w4OGROdTlhMVVVcU93T2lWZWpCay11eVlKUC1NcC1TNlB4X1U0VHRsV1VyX3ZyTUlDejNzRGVZMHluRWQzc1dXcXRpeVpkRnYtWk9EQmJqekxjWXZTRHU5SU5TaXZLVmVCNmlqaTF5NHQ3c3M4S2ZGNmpHOF94dVIydHJCeEg1UGRkeWlRRkhBZHJxanpDcDRsMlVKcHRzalV6SndXc0lzMnp2VXV2cEliQ2xoS3dBSGvSAdsBQVVfeXFMTjJ4ODlSODdhQzBJX2pfT2l4amd0TzRzS1NOR1psY0lwVGtsODhkTnU5YTFVVXFPd09pVmVqQmstdXlZSlAtTXAtUzZQeF9VNFR0bFdVcl92ck1JQ3ozc0RlWTB5bkVkM3NXV3F0aXlaZEZ2LVpPREJianpMY1l2U0R1OUlOU2l2S1ZlQjZpamkxeTR0N3NzOEtmRjZqRzhfeHVSMnRyQnhINVBkZHlpUUZIQWRycWp6Q3A0bDJVSnB0c2pVekp3V3NJczJ6dlV1dnBJYkNsaEt3QUhr?oc=5)
+
+2026-12-28
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMng4OVI4N2FDMElfal9PaXhqZ3RPNHNLU05HWmxjSXBUa2w4OGROdTlhMVVVcU93T2lWZWpCay11eVlKUC1NcC1TNlB4X1U0VHRsV1VyX3ZyTUlDejNzRGVZMHluRWQzc1dXcXRpeVpkRnYtWk9EQmJqekxjWXZTRHU5SU5TaXZLVmVCNmlqaTF5NHQ3c3M4S2ZGNmpHOF94dVIydHJCeEg1UGRkeWlRRkhBZHJxanpDcDRsMlVKcHRzalV6SndXc0lzMnp2VXV2cEliQ2xoS3dBSGvSAdsBQVVfeXFMTjJ4ODlSODdhQzBJX2pfT2l4amd0TzRzS1NOR1psY0lwVGtsODhkTnU5YTFVVXFPd09pVmVqQmstdXlZSlAtTXAtUzZQeF9VNFR0bFdVcl92ck1JQ3ozc0RlWTB5bkVkM3NXV3F0aXlaZEZ2LVpPREJianpMY1l2U0R1OUlOU2l2S1ZlQjZpamkxeTR0N3NzOEtmRjZqRzhfeHVSMnRyQnhINVBkZHlpUUZIQWRycWp6Q3A0bDJVSnB0c2pVekp3V3NJczJ6dlV1dnBJYkNsaEt3QUhr?oc=5)
+
+---
 
 ### [NYC hospital fires doctor after dozens of pregnant patients were prescribed drugs without consent - Los Angeles Times](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeWZpNUkyQjZEeWdocE5xNnVuQWJFcVZQMnhmZmIzT1FsdUFIeENXVTIteDhCQkVHc2JzUmg1S0dOUnhSTC01RU84NERkc1YyUzd5dk82YktfX202M0s1MGRpdnRjQnJUUWFyZ1ZXdXhYdmY5Qm82VW5FdENwU2VwSGdXQm1TMjEwOGlzYUJuNXJMWktFdGdweEdVTGhqRDhldlZON0tqUXFsbllETWszeEJTc2lSeksyckhJYUViTHBDZWpDcEFEaFBTdk5KMVJ1NnZENWhzTEVuMmxXWXY4TnhVckRXZw?oc=5)
 

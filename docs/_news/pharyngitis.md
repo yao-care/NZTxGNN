@@ -3,7 +3,7 @@ layout: default
 title: "sore throat (pharyngitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sore throat (pharyngitis). 2 articles, 5 related drugs."
+description: "Health news about sore throat (pharyngitis). 5 articles, 5 related drugs."
 permalink: /news/pharyngitis/
 last_modified_at: 2026-12-28
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about sore throat (pharyngitis)?">
-<strong>sore throat (pharyngitis)</strong> currently has <strong>2 news articles</strong> and 5 related drugs.
+<strong>sore throat (pharyngitis)</strong> currently has <strong>5 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,31 @@ This page brings together the latest health news about “sore throat” and lis
 </ul>
 </div>
 
-## Related News (2)
+## Related News (5)
+
+### [Woman with sore throat, cough, and fever at Brower Rd apartment, Lima OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS0drd1ktQTBpam0tUjlCbnFhbTN5NTNlZGR6eWVaSURDWF9IbW05ZHFqQVpUN3BwT0tWcVVtMF9RVWVyc2Y4VWk1a185M092dXI4ajhyUFNVSFY5RVZ6V0xDY29sVFRFWkUzSVFoVWl5VE1CT1pTN0xaa05waDdJaDJNeUFDRkZaMTJBYmpZU1ZQemRYV0JNM1BIbGdSSTltT3FHUjJFYnljTFhkTGVtb20za0RNTnJuYVZ3TVVEdlc2dUk?oc=5)
+
+2026-12-28
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS0drd1ktQTBpam0tUjlCbnFhbTN5NTNlZGR6eWVaSURDWF9IbW05ZHFqQVpUN3BwT0tWcVVtMF9RVWVyc2Y4VWk1a185M092dXI4ajhyUFNVSFY5RVZ6V0xDY29sVFRFWkUzSVFoVWl5VE1CT1pTN0xaa05waDdJaDJNeUFDRkZaMTJBYmpZU1ZQemRYV0JNM1BIbGdSSTltT3FHUjJFYnljTFhkTGVtb20za0RNTnJuYVZ3TVVEdlc2dUk?oc=5)
+
+---
+
+### [Sore throat bothering you? 5 kitchen spices that may offer relief](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV002eU5PSmUyU2ZfU2dLTEp3bklBMG9RSmNid29wRUsyNnNHRzBqaGhGcU10SkdMSjE1UDVXaXIyTF85ei1fVXNQVEVvcG5vVzNzYnZZMEpUZ0RjYlRfMGlPQm84VURjb2pPcXFYYzNLT2R1TGdZNW82TjlrbUEzcjN3bHR3ZzBmeG1uZHoyUExaOEN0Wm1Gb1ZxUVNYTXVscXhEZkZwVVcyZHV5b1JOMEZxRUhEZml6WWNpTnV3aFl6QUh5eXBVM9IByAFBVV95cUxQV002eU5PSmUyU2ZfU2dLTEp3bklBMG9RSmNid29wRUsyNnNHRzBqaGhGcU10SkdMSjE1UDVXaXIyTF85ei1fVXNQVEVvcG5vVzNzYnZZMEpUZ0RjYlRfMGlPQm84VURjb2pPcXFYYzNLT2R1TGdZNW82TjlrbUEzcjN3bHR3ZzBmeG1uZHoyUExaOEN0Wm1Gb1ZxUVNYTXVscXhEZkZwVVcyZHV5b1JOMEZxRUhEZml6WWNpTnV3aFl6QUh5eXBVMw?oc=5)
+
+2026-12-28
+
+Source: [IndulgExpress](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV002eU5PSmUyU2ZfU2dLTEp3bklBMG9RSmNid29wRUsyNnNHRzBqaGhGcU10SkdMSjE1UDVXaXIyTF85ei1fVXNQVEVvcG5vVzNzYnZZMEpUZ0RjYlRfMGlPQm84VURjb2pPcXFYYzNLT2R1TGdZNW82TjlrbUEzcjN3bHR3ZzBmeG1uZHoyUExaOEN0Wm1Gb1ZxUVNYTXVscXhEZkZwVVcyZHV5b1JOMEZxRUhEZml6WWNpTnV3aFl6QUh5eXBVM9IByAFBVV95cUxQV002eU5PSmUyU2ZfU2dLTEp3bklBMG9RSmNid29wRUsyNnNHRzBqaGhGcU10SkdMSjE1UDVXaXIyTF85ei1fVXNQVEVvcG5vVzNzYnZZMEpUZ0RjYlRfMGlPQm84VURjb2pPcXFYYzNLT2R1TGdZNW82TjlrbUEzcjN3bHR3ZzBmeG1uZHoyUExaOEN0Wm1Gb1ZxUVNYTXVscXhEZkZwVVcyZHV5b1JOMEZxRUhEZml6WWNpTnV3aFl6QUh5eXBVMw?oc=5)
+
+---
+
+### [Patient with congestion, sore throat transported to GBMC, Essex MD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd0RmZGs5NlpodlhNbmJybG9ORmZSU1JNRjNHdURtcXNPQWl4bTE4cTluNVFYRFhjWWJEU1ZmYXBLaGpEd3lRT05IZXFnbmx3c0ZRbUU1Nko0bV8wYTcyZ0UyaFozV3hvdVBRbGtxSkEteUhJTzNCaTNuVk95UzNZLU9DekppZDRIMVA4NFlMbEk2X2RlMWZUWHJWYjlzd0NIUnM4Ri1HOHlnTjYzdkZ5UjNSUzd2ZzZaZ3c5LTZYcjY4NHc?oc=5)
+
+2026-12-27
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd0RmZGs5NlpodlhNbmJybG9ORmZSU1JNRjNHdURtcXNPQWl4bTE4cTluNVFYRFhjWWJEU1ZmYXBLaGpEd3lRT05IZXFnbmx3c0ZRbUU1Nko0bV8wYTcyZ0UyaFozV3hvdVBRbGtxSkEteUhJTzNCaTNuVk95UzNZLU9DekppZDRIMVA4NFlMbEk2X2RlMWZUWHJWYjlzd0NIUnM4Ri1HOHlnTjYzdkZ5UjNSUzd2ZzZaZ3c5LTZYcjY4NHc?oc=5)
+
+---
 
 ### [10 Foods To Eat for a Sore Throat and What To Avoid](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSzByQUZrdFpSX2Z0RS1XSVpnR1daYVVqZnF0MEFuOUwyYWFqTGhSbXlIQjdyUnZHZUFUVHlLWEFGOVBBLUxWRTNpQndsSFNPbm0weHR6SGhsRVRPSHdtNmRFdWZjYm9leFVUampiZkI2QlB6TW1jQmc3T0dLNFFtOFZlU1Yzbnc?oc=5)
 
