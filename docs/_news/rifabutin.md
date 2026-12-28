@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Rifabutin with the latest he
 
 ## Related News (50)
 
+### [How the world’s longest-running AIDS study went from heartbreaking to hopeful - Los Angeles Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxNNzRrc0Q2S3dWTG9ZM1FHSUx3VUpZWVV5WTRWM0twSWl3Y3FULW51aEoyT3J0LXM3Qlc5dGpNVkc2NjR0RkdhVWlIRDZrUkFJaEhJR1kzc2Fhc05xRVpYc2F4dWpNUUFPclBfZ2FDOWZqT3JPVnZPTm9tamN6V01TVnZBdjdvTnlVdzd0T2lLbVA2bmVBVFhXQ1RDSFBWTk1lUVE3ZzRfWGExR2ZCUl9uMzFoTEptQkUyOExGYlF3?oc=5)
+
+2026-12-28 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Los Angeles Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxNNzRrc0Q2S3dWTG9ZM1FHSUx3VUpZWVV5WTRWM0twSWl3Y3FULW51aEoyT3J0LXM3Qlc5dGpNVkc2NjR0RkdhVWlIRDZrUkFJaEhJR1kzc2Fhc05xRVpYc2F4dWpNUUFPclBfZ2FDOWZqT3JPVnZPTm9tamN6V01TVnZBdjdvTnlVdzd0T2lLbVA2bmVBVFhXQ1RDSFBWTk1lUVE3ZzRfWGExR2ZCUl9uMzFoTEptQkUyOExGYlF3?oc=5)
+
+---
+
 ### [Leprosy Village - A place where memories linger.](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTb0dwcU5aZ2w5aTZCbjBjQUgzX3F5aDNod3o1czhBU1h3cmRDOGxjN1kwQi1FcWl1MFJnXzU5N3ktWnB4TlI1clJLYkJmTlZJRnA5bmRkbnFkbmh4NlJxcDNLcjFzUGR5?oc=5)
 
 2026-12-27 <span class="news-indication-tag">leprosy</span>
@@ -531,16 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxNd
 <span class="news-basis">Link: “endocarditis” → predicted indication “endocarditis” (L5)</span>
 
 Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaVlPVFp3Uzg0WVpraEhCSngyMWY4a0NxOTBhZXBIUFhtWjFWZmNTalN0b19hcXZUMDRicUM2dC1zMXNpZ3hKX0pmaXdEajZSYU9sRFhJRkR4TXdCR1dUbjJHSTZSV0JKV1hGaGJqQ2sxN2l5czE3VmdJVjMzTWlhU3JVcTB5dUJSbVJZaGE2ZjVJYWRCaldFX2prOTdsaFpxa2cwNEQ0M1IxUQ?oc=5)
-
----
-
-### ["Soon after I was born, I had very bad jaundice..": Ibrahim Ali Khan on using hearing aids; all...](https://news.google.com/rss/articles/CBMimAJBVV95cUxORllINnZnZUhMekg0SmRUTGl6blR4UzgwYmc2UGtFTDh0cXdSSWhPRFRQMXRVZzNpUWF2d0d2Mm1SUXJTa1ktaE5XNWdvVFVGaDZpVGNoM3V4T1FrcHU4dThqWm5sSV8yTFhrTTRibHlkUjRrd3M2MlhOSGgwTm1wNUdJTFVGQ3pPcDNBLVFaOUktWFFzZjczY1hUQkJNRW9PZ0twcWZzdXVyMWdaV2JqNmxNM29PWHlzTkpBZEFDTmx1TzNDUnRKekdRZWFPQjhZTTZCMzZBX3Y2TF9SNnF3c0xMNXd3NWJaeWstYjIwczlSZU1HeVlHOVFlY2hNR1ZidzBUQVpOQ3FoWFNocHYtbTlNODNfOUxz0gGeAkFVX3lxTE11LWlnejFMTnBGWHVuajVEbzJFdTM0WGxuSTZ6bGZYVzU1bFpodnNSQkxfNHVMclgyZDRaaUQyQkdZdjJYdVRiN0VGbXZYNEtVWTlQNGEwZzJGX2Nkb21Gay05V2pJTXRaaTdOLS1yQlJkdVJzSGx0cFpCaHJibHFGeVV2TWhkcjdoQ0pGSDN2RHVjUjF2ZVFtX1JwNlFsaW9acXpvcm1sbF9HYjE3RlJnMFJ6V1ZQX0ZEMEwtZUZYWmhWaF8yWVdld3QzSmpTVEhicEx2OXFjQWJvdHFGbVkzUE1XWjhJeENtczNPRUNxc3g1RncxOU9YOFNHM1B3d0duVU5DSzZsN2pNMDBsc2NOQkdfYmZBdURDeVFmamc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Moneycontrol.com](https://news.google.com/rss/articles/CBMimAJBVV95cUxORllINnZnZUhMekg0SmRUTGl6blR4UzgwYmc2UGtFTDh0cXdSSWhPRFRQMXRVZzNpUWF2d0d2Mm1SUXJTa1ktaE5XNWdvVFVGaDZpVGNoM3V4T1FrcHU4dThqWm5sSV8yTFhrTTRibHlkUjRrd3M2MlhOSGgwTm1wNUdJTFVGQ3pPcDNBLVFaOUktWFFzZjczY1hUQkJNRW9PZ0twcWZzdXVyMWdaV2JqNmxNM29PWHlzTkpBZEFDTmx1TzNDUnRKekdRZWFPQjhZTTZCMzZBX3Y2TF9SNnF3c0xMNXd3NWJaeWstYjIwczlSZU1HeVlHOVFlY2hNR1ZidzBUQVpOQ3FoWFNocHYtbTlNODNfOUxz0gGeAkFVX3lxTE11LWlnejFMTnBGWHVuajVEbzJFdTM0WGxuSTZ6bGZYVzU1bFpodnNSQkxfNHVMclgyZDRaaUQyQkdZdjJYdVRiN0VGbXZYNEtVWTlQNGEwZzJGX2Nkb21Gay05V2pJTXRaaTdOLS1yQlJkdVJzSGx0cFpCaHJibHFGeVV2TWhkcjdoQ0pGSDN2RHVjUjF2ZVFtX1JwNlFsaW9acXpvcm1sbF9HYjE3RlJnMFJ6V1ZQX0ZEMEwtZUZYWmhWaF8yWVdld3QzSmpTVEhicEx2OXFjQWJvdHFGbVkzUE1XWjhJeENtczNPRUNxc3g1RncxOU9YOFNHM1B3d0duVU5DSzZsN2pNMDBsc2NOQkdfYmZBdURDeVFmamc?oc=5)
 
 ---
 

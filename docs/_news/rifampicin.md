@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifampicin. 10 predicted indications."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Rifampicin News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Rifampicin with the latest h
 </div>
 
 ## Related News (50)
+
+### [How the world’s longest-running AIDS study went from heartbreaking to hopeful - Los Angeles Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxNNzRrc0Q2S3dWTG9ZM1FHSUx3VUpZWVV5WTRWM0twSWl3Y3FULW51aEoyT3J0LXM3Qlc5dGpNVkc2NjR0RkdhVWlIRDZrUkFJaEhJR1kzc2Fhc05xRVpYc2F4dWpNUUFPclBfZ2FDOWZqT3JPVnZPTm9tamN6V01TVnZBdjdvTnlVdzd0T2lLbVA2bmVBVFhXQ1RDSFBWTk1lUVE3ZzRfWGExR2ZCUl9uMzFoTEptQkUyOExGYlF3?oc=5)
+
+2026-12-28 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Los Angeles Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxNNzRrc0Q2S3dWTG9ZM1FHSUx3VUpZWVV5WTRWM0twSWl3Y3FULW51aEoyT3J0LXM3Qlc5dGpNVkc2NjR0RkdhVWlIRDZrUkFJaEhJR1kzc2Fhc05xRVpYc2F4dWpNUUFPclBfZ2FDOWZqT3JPVnZPTm9tamN6V01TVnZBdjdvTnlVdzd0T2lLbVA2bmVBVFhXQ1RDSFBWTk1lUVE3ZzRfWGExR2ZCUl9uMzFoTEptQkUyOExGYlF3?oc=5)
+
+---
 
 ### [How Sokoto State Is Fighting To Curb The Spread Of HIV/AIDS - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5)
 
@@ -531,16 +541,6 @@ Source: [American Council on Science and Health](https://news.google.com/rss/art
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [NDTV](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNUN3RHJNT2ppeThyTkpWUVJGQnRVNEpGVk5XcDBGSEJnUDdQN0VtYWdwUXBRU2ZzaWxZc2tLZHIzaHJLQzFTaVU4cWprcm5mMzJDejlvUmUwQnduTHZiV3hmM2MyeUk2UkF2eVdqQmo4Sm9SMFFxSFJCVVFiTXNtaE5uLVRkYmhLZ3h2MXItVnN5QkhWcVE?oc=5)
-
----
-
-### [World AIDS Day : Why stigma remains a problem despite progress in prevention, treatment - The Kashmir Monitor](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdl9Vc25vZFNremVLeFNnWklGMEREaVNTZUZyelN3b25OVUdFc0tSN1pFakViSmlMdkdrRy0yTE5rTjJqVm1TOHcxa1pnU21CVE1DTW44VXZHQTY3dXVxWUNKc2w4WFdTMFFJaG9SOEVGdzE1WDRCcEo0S3lFVkRwSjBsRDBGNXByZWhhVzU1Umc5enhGTWE4cEszRzVrQVVlWVlwNWJJSTQ5c3lxYlFlek9zUE1lbWJsU3o0?oc=5)
-
-2026-11-30 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [The Kashmir Monitor](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdl9Vc25vZFNremVLeFNnWklGMEREaVNTZUZyelN3b25OVUdFc0tSN1pFakViSmlMdkdrRy0yTE5rTjJqVm1TOHcxa1pnU21CVE1DTW44VXZHQTY3dXVxWUNKc2w4WFdTMFFJaG9SOEVGdzE1WDRCcEo0S3lFVkRwSjBsRDBGNXByZWhhVzU1Umc5enhGTWE4cEszRzVrQVVlWVlwNWJJSTQ5c3lxYlFlek9zUE1lbWJsU3o0?oc=5)
 
 ---
 

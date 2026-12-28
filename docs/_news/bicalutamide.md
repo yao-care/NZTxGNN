@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Bicalutamide with the latest
 
 ## Related News (50)
 
+### [Our 2026 research highlights - Breast Cancer Now](https://news.google.com/rss/articles/CBMihgFBVV95cUxPUzhTOEpwc3hQWkR4RGZNYi1iOE5xZ01SREpiNVlOY2JxdXlMY296ZVpIN3A3SjI4V3Jvc2l4M3NtM1ZFcVFWUlQ4NHZjRnhoODJUMl9EOTFjRmlzd0FiaGVaTW9hYUoyQldNbmdRVkJpNlFEb2Zxb3pwTmZxRmhhQTlNM09mZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Breast Cancer Now](https://news.google.com/rss/articles/CBMihgFBVV95cUxPUzhTOEpwc3hQWkR4RGZNYi1iOE5xZ01SREpiNVlOY2JxdXlMY296ZVpIN3A3SjI4V3Jvc2l4M3NtM1ZFcVFWUlQ4NHZjRnhoODJUMl9EOTFjRmlzd0FiaGVaTW9hYUoyQldNbmdRVkJpNlFEb2Zxb3pwTmZxRmhhQTlNM09mZw?oc=5)
+
+---
+
 ### [Leprosy Village - A place where memories linger.](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTb0dwcU5aZ2w5aTZCbjBjQUgzX3F5aDNod3o1czhBU1h3cmRDOGxjN1kwQi1FcWl1MFJnXzU5N3ktWnB4TlI1clJLYkJmTlZJRnA5bmRkbnFkbmh4NlJxcDNLcjFzUGR5?oc=5)
 
 2026-12-27 <span class="news-indication-tag">leprosy</span>
@@ -531,16 +541,6 @@ Source: [Newswise](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNjRPcGtQ
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Targeted Onc](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSDdEYzFSbmdseF9rdTlIRW1kRGRnNENhU1Z5dVhwLVJDYXM3WUFzQkVaS3dIWGVZRzlURkVuMWdGN3N2aGVWeDFwSFJqUkNoY19KRnhYWG80YXFpb25jaktWTTVBZEl4MGJiRkFiU2RBT2lveXp0R3dfa1RrcDZmT0Q1TUxqVm9o?oc=5)
-
----
-
-### [Decoding the mechanism of anti-hormonal resistance: A new treatment direction for advanced breast cancer.](https://news.google.com/rss/articles/CBMingFBVV95cUxQdUNJX0RLb2lWR2xHa0d5ZDBoT1pHckEzUzNUVmpRZzRjeXJzcFJITlJwSDRndnRjQTZLWGdqRnd5bjNlZm1yVDQzWUh3d0h4UXRqdE53OGFYX1ZrS1NUdkgwc1dMTGxzUENtSUkzUzVCcnFRVEd4Z3JMZFQtTDhTWTNnQlFhS0tKc0lBVG1HNHFjOWwwRFMyQkJCTUhPZw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQdUNJX0RLb2lWR2xHa0d5ZDBoT1pHckEzUzNUVmpRZzRjeXJzcFJITlJwSDRndnRjQTZLWGdqRnd5bjNlZm1yVDQzWUh3d0h4UXRqdE53OGFYX1ZrS1NUdkgwc1dMTGxzUENtSUkzUzVCcnFRVEd4Z3JMZFQtTDhTWTNnQlFhS0tKc0lBVG1HNHFjOWwwRFMyQkJCTUhPZw?oc=5)
 
 ---
 

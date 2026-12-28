@@ -3,9 +3,9 @@ layout: default
 title: "enlarged heart (cardiomyopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about enlarged heart (cardiomyopathy). 14 articles, 1 related drugs."
+description: "Health news about enlarged heart (cardiomyopathy). 15 articles, 1 related drugs."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # enlarged heart (cardiomyopathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about enlarged heart (cardiomyopathy)?">
-<strong>enlarged heart (cardiomyopathy)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
+<strong>enlarged heart (cardiomyopathy)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,33 @@ This page brings together the latest health news about “enlarged heart” and 
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [This is Roxy Davies. She was told she had stage four heart failure at 36 weeks pregnant, just one day before she was due to give birth 💔 Doctors previously told her she was infertile, then they said a C-section could kill her. 😢
+
+At 23, Roxy Davies was told she was infertile.
+
+After spending more than 10 years not using birth control, she unexpectedly fell pregnant at 36.
+
+"It was positive before I put the cap back on to the test," she said.
+
+But during her pregnancy, she became severely unwell.
+
+She was puffy, swollen, had chest pain, and could not say a full sentence without struggling to breathe.
+
+She kept going to triage because she was in a lot of pain, but everyone told her it was just pregnancy and that it would be ok once the baby arrived.
+
+At her 36-week scan, a consultant told her she might have preeclampsia.
+
+Doctors immediately moved her to cardiac intensive care with peripartum cardiomyopathy and stage four heart failure.
+
+"They looked me straight in the eye and told me th](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUxFSE5mN2hjZlU4T1hMMGVkY3F3MTc0WWtWTnN6QTItZG1seW5LaU8xQWZ2enRCaHRpMkExTXJ3VnpzRzBZbXNWWWZhVjVBbFZVeFF5TG9SSERzYXhIVXQ5VE9yNEpzVlRUd3lsN3plMEJCbGt4NGJ5R1ktcmhNNVI4M2ZCeTBJMXJXeUU5ZjJPbVZKc0tuQ25nRnhvZWJ4eFo0aU5DY19lSkVBU0VIeTJrektfSDdyR2RSSnhma0FsSjFfRFhRZkpMeV81TGxFM2pVbHVxa2xRNV9sY2JxVw?oc=5)
+
+2026-12-28
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUxFSE5mN2hjZlU4T1hMMGVkY3F3MTc0WWtWTnN6QTItZG1seW5LaU8xQWZ2enRCaHRpMkExTXJ3VnpzRzBZbXNWWWZhVjVBbFZVeFF5TG9SSERzYXhIVXQ5VE9yNEpzVlRUd3lsN3plMEJCbGt4NGJ5R1ktcmhNNVI4M2ZCeTBJMXJXeUU5ZjJPbVZKc0tuQ25nRnhvZWJ4eFo0aU5DY19lSkVBU0VIeTJrektfSDdyR2RSSnhma0FsSjFfRFhRZkpMeV81TGxFM2pVbHVxa2xRNV9sY2JxVw?oc=5)
+
+---
 
 ### [Acute Ischaemic Stroke During Hospitalisation for Recurrent Takotsubo Cardiomyopathy: A Case Report](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMTVuZjVOSWZqYkIyN3k0UjFZdEttZkxkRlkwRkFUemRZaTVxSjNWNXVKYWlNdmpuM1p4cmI4OVloM3FCMlN4cWpreUZxMDBtUE1ETWtDang5YWpjWm53Sjl4VzR0UWRWS05VWmdVaTBaMndSWXBxYTNJUy1BV0VqUWdENWpWQ1FNN09PSGZ0djI1WnZsTE9VdXh5Ui02eGxqVWYyX0xZUEEyZTg1cnNKeHYtMmZNVjRPTXVRbDc1N1dERG1RLUZzU21WOFpEMG5RbUpB?oc=5)
 

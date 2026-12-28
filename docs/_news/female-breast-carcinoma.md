@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about breast cancer (female breast carcinoma). 50 articles, 4 related drugs."
 permalink: /news/female-breast-carcinoma/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # breast cancer (female breast carcinoma) News
@@ -34,6 +34,14 @@ This page brings together the latest health news about “breast cancer” and l
 </div>
 
 ## Related News (50)
+
+### [Our 2026 research highlights - Breast Cancer Now](https://news.google.com/rss/articles/CBMihgFBVV95cUxPUzhTOEpwc3hQWkR4RGZNYi1iOE5xZ01SREpiNVlOY2JxdXlMY296ZVpIN3A3SjI4V3Jvc2l4M3NtM1ZFcVFWUlQ4NHZjRnhoODJUMl9EOTFjRmlzd0FiaGVaTW9hYUoyQldNbmdRVkJpNlFEb2Zxb3pwTmZxRmhhQTlNM09mZw?oc=5)
+
+2026-12-28
+
+Source: [Breast Cancer Now](https://news.google.com/rss/articles/CBMihgFBVV95cUxPUzhTOEpwc3hQWkR4RGZNYi1iOE5xZ01SREpiNVlOY2JxdXlMY296ZVpIN3A3SjI4V3Jvc2l4M3NtM1ZFcVFWUlQ4NHZjRnhoODJUMl9EOTFjRmlzd0FiaGVaTW9hYUoyQldNbmdRVkJpNlFEb2Zxb3pwTmZxRmhhQTlNM09mZw?oc=5)
+
+---
 
 ### [Breast Cancer Case Links Extreme Leukocytosis to Tumor Burden](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTmF3XzRSV1YyM0ozZEtNUEVSNDhpaXE4ZHczRkdCdEVpeDFyTmREUXJ5SjJYcVBpTG5IWUhDQkNoUUpIQ1FTWi1HVzJLU1p4NW5SWHY4ZkhLNnhpcU5RMTlwaHdDYkpDanBKSEd6WFV6dmc1MjZBWXlzOHVNejRzVWNuN0F5ck9SQTE3dVV2QQ?oc=5)
 
@@ -424,14 +432,6 @@ Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMitAFBVV9
 2026-12-14
 
 Source: [Endpoints News](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcWlpLThUYy1OdUxrTENDQVhKZXdUZkVtZVRtbmM2a0dUVTY0VDRJTjNhbkNXTEJFQkVSOHRGYXpmMW80a25qS0xzS0dWaWYzTHRtT0VYWHBfQTVKUVpuS2ZoS0MxWUVfdjZmVXJiS3B6UGUtVXhFNk9qMXBVM080dmlzSjJZT2x4QVYwN05ialJ4MXgyY3Y1ay1ucS1qUjk1MDNtbm4xT1FELWRXSk5JVEExaVBNRjZTZ1RHVHg2Ym43UG5NV2JkYWRmU3I1b2NHOWotaA?oc=5)
-
----
-
-### [Some Women Treated for Early HER2 Breast Cancer May Not Need Surgery - Cancer Health](https://news.google.com/rss/articles/CBMilwFBVV95cUxPb2J3bTA4TkdpeFZhVUtJYzNTeHZFcDR0UURBdnJVX2dtX2RWZE9KcVhJVzBQNTRTV01kVEZPeFd2MDFhZ3Zkd05HT3ZXX3BuYkF0blBDRnlPWVhDRzRubFRDLUJYa1p0Zl9lNFM5YWNpaWFGZm9OZ1l2YkdwYmFXR2F1ckxEajFpcC0tdllIMXpOM0NGT2hR?oc=5)
-
-2026-12-14
-
-Source: [Cancer Health](https://news.google.com/rss/articles/CBMilwFBVV95cUxPb2J3bTA4TkdpeFZhVUtJYzNTeHZFcDR0UURBdnJVX2dtX2RWZE9KcVhJVzBQNTRTV01kVEZPeFd2MDFhZ3Zkd05HT3ZXX3BuYkF0blBDRnlPWVhDRzRubFRDLUJYa1p0Zl9lNFM5YWNpaWFGZm9OZ1l2YkdwYmFXR2F1ckxEajFpcC0tdllIMXpOM0NGT2hR?oc=5)
 
 ---
 

@@ -40,6 +40,64 @@ This page combines the AI-predicted indications for Lisinopril with the latest h
 
 ## Related News (50)
 
+### [Review Maps Exercise Evidence on Ferroptosis in Diabetic Heart Disease](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVzMwV19qbDJqS0EzX0lFYjRIS2p1bGlScDYxUHpqQ0NQZVludEZ3MGpxMThfdHdVaDdoX2x6RTcwcnJucVVYX1BIclRGR2lMUGxfSjlRVWt4ek5kSWluazhUVF9veXBYTTZJamVQa3ZoSzNZVmNWRUJ4RGFtWXUxN1JtbzY4OUlhNlRzeXlPZkJlbTUtYnRBZXdTNA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVzMwV19qbDJqS0EzX0lFYjRIS2p1bGlScDYxUHpqQ0NQZVludEZ3MGpxMThfdHdVaDdoX2x6RTcwcnJucVVYX1BIclRGR2lMUGxfSjlRVWt4ek5kSWluazhUVF9veXBYTTZJamVQa3ZoSzNZVmNWRUJ4RGFtWXUxN1JtbzY4OUlhNlRzeXlPZkJlbTUtYnRBZXdTNA?oc=5)
+
+---
+
+### [This is Roxy Davies. She was told she had stage four heart failure at 36 weeks pregnant, just one day before she was due to give birth 💔 Doctors previously told her she was infertile, then they said a C-section could kill her. 😢
+
+At 23, Roxy Davies was told she was infertile.
+
+After spending more than 10 years not using birth control, she unexpectedly fell pregnant at 36.
+
+"It was positive before I put the cap back on to the test," she said.
+
+But during her pregnancy, she became severely unwell.
+
+She was puffy, swollen, had chest pain, and could not say a full sentence without struggling to breathe.
+
+She kept going to triage because she was in a lot of pain, but everyone told her it was just pregnancy and that it would be ok once the baby arrived.
+
+At her 36-week scan, a consultant told her she might have preeclampsia.
+
+Doctors immediately moved her to cardiac intensive care with peripartum cardiomyopathy and stage four heart failure.
+
+"They looked me straight in the eye and told me th](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUxFSE5mN2hjZlU4T1hMMGVkY3F3MTc0WWtWTnN6QTItZG1seW5LaU8xQWZ2enRCaHRpMkExTXJ3VnpzRzBZbXNWWWZhVjVBbFZVeFF5TG9SSERzYXhIVXQ5VE9yNEpzVlRUd3lsN3plMEJCbGt4NGJ5R1ktcmhNNVI4M2ZCeTBJMXJXeUU5ZjJPbVZKc0tuQ25nRnhvZWJ4eFo0aU5DY19lSkVBU0VIeTJrektfSDdyR2RSSnhma0FsSjFfRFhRZkpMeV81TGxFM2pVbHVxa2xRNV9sY2JxVw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUxFSE5mN2hjZlU4T1hMMGVkY3F3MTc0WWtWTnN6QTItZG1seW5LaU8xQWZ2enRCaHRpMkExTXJ3VnpzRzBZbXNWWWZhVjVBbFZVeFF5TG9SSERzYXhIVXQ5VE9yNEpzVlRUd3lsN3plMEJCbGt4NGJ5R1ktcmhNNVI4M2ZCeTBJMXJXeUU5ZjJPbVZKc0tuQ25nRnhvZWJ4eFo0aU5DY19lSkVBU0VIeTJrektfSDdyR2RSSnhma0FsSjFfRFhRZkpMeV81TGxFM2pVbHVxa2xRNV9sY2JxVw?oc=5)
+
+---
+
+### [Heart disease: New guidelines change how doctors calculate risk - DT Next](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNk9felNlajl1TFZ6aHB6OExVcXp3c1NKbUZJUjNodVU1UU5SUnNFZzdCdmR2M0ZQa1Q2UEpBS1ZpeVRDX1JEejhIUFpDRlNIaWtpZGtWVzNMWWFnamZuYkxTb1Y2NXdGeURpSVU1eDRnR3k5aTN4cGZqTUhJazRNa3g0cmpwSFg0UW1WUi1VVkw4aWxzb09LUUFYTmJuczZEdGNmUHpkb9IBtAFBVV95cUxONmU3M1RPT192UGFxR05oN0wtaE54cEU3d0U4UG9WRkVpRWxVQnBNZmNrcXNJXzNseWg3SVJiWUVCV3hxOW4wdW9IcDJwUl9QRzM5UnVGNFB4SUM5enpFblU4UHRKbjllUS1XSXlRS09Yb1BEX1ZYUmpLUHVLY1RZUjNiYzZUR21lNndPOHduMnkycTY1OWx3OHFWVXhzSDV3SnhtYV9aLUhFcVVyTzVEcFotWWs?oc=5)
+
+2026-12-28 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [DT Next](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNk9felNlajl1TFZ6aHB6OExVcXp3c1NKbUZJUjNodVU1UU5SUnNFZzdCdmR2M0ZQa1Q2UEpBS1ZpeVRDX1JEejhIUFpDRlNIaWtpZGtWVzNMWWFnamZuYkxTb1Y2NXdGeURpSVU1eDRnR3k5aTN4cGZqTUhJazRNa3g0cmpwSFg0UW1WUi1VVkw4aWxzb09LUUFYTmJuczZEdGNmUHpkb9IBtAFBVV95cUxONmU3M1RPT192UGFxR05oN0wtaE54cEU3d0U4UG9WRkVpRWxVQnBNZmNrcXNJXzNseWg3SVJiWUVCV3hxOW4wdW9IcDJwUl9QRzM5UnVGNFB4SUM5enpFblU4UHRKbjllUS1XSXlRS09Yb1BEX1ZYUmpLUHVLY1RZUjNiYzZUR21lNndPOHduMnkycTY1OWx3OHFWVXhzSDV3SnhtYV9aLUhFcVVyTzVEcFotWWs?oc=5)
+
+---
+
+### [Climbing Stairs Daily Can Reduce Heart Disease Death Risk by 39% - Yahoo Health](https://news.google.com/rss/articles/CBMirgFBVV95cUxOMTZYUG1aSm1QT3NwdmpDY3YyLVpkR21qRHptaDJJSDRfUWhkeVZnTXJ3NFlXOXhhWnhTaHV4OGh4a1E0MHJtWFpwa2M5S19MQ0pGQmlQN0lZc09OX2d2VkotQ2xpbnRQTGplX0I0bXhuWWViRGlKSE5VYy1UTTVHbFoyYnlFS2oxYWhrbEpZSGRQZ3RMQTloQTdoQUlCQ3MyVVRnb3pvQm9zdENNX3c?oc=5)
+
+2026-12-27 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMirgFBVV95cUxOMTZYUG1aSm1QT3NwdmpDY3YyLVpkR21qRHptaDJJSDRfUWhkeVZnTXJ3NFlXOXhhWnhTaHV4OGh4a1E0MHJtWFpwa2M5S19MQ0pGQmlQN0lZc09OX2d2VkotQ2xpbnRQTGplX0I0bXhuWWViRGlKSE5VYy1UTTVHbFoyYnlFS2oxYWhrbEpZSGRQZ3RMQTloQTdoQUlCQ3MyVVRnb3pvQm9zdENNX3c?oc=5)
+
+---
+
 ### [CHOP and Penn opened new research institutes with major gifts in 2026, from brain cancer to heart disease](https://news.google.com/rss/articles/CBMipgFBVV95cUxOZmI3VXc3dDVYY3dNY2NCcHVxeDY4OXVKYUR1bGszVHlZXzRpNnJWM3d3T3dsWlVSM21LVGp0N1BkR3ZSclU3aWpJY2ljdVBJTE5XOHFJaVUtRWlYWWREZmU4cWUxcWZxSlJ5b1Yxajh1NTQ4bmNTQUx5SmdkVmZTNDNVSXJmejdJUEh1OXVRNFZZRkFxSUtkZlgxWkR0R1lFdnpJU0hn?oc=5)
 
 2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span>
@@ -67,6 +125,16 @@ Source: [PhillyVoice](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JZzd0c
 <span class="news-basis">Link: “cardiovascular disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZmtlWlJHMHdidXNOaHh3eUlPS1ZGYmJZX3RJTHZUdC1fQTEtVEpNV2RjZDZ1Y3dXYURXOVNVZWprQXhWc04xX1NTb0RtQnJUWHF0M05RbVU4Zl9NWWhZNXZrVDRjdUhXT2xDYnpaZDQtVHpzTHQ2YmVvX3ByRHJmQ1VSTW4xaFdzeFA5cmRJMVB3QQ?oc=5)
+
+---
+
+### [Cardiovascular Disease And L Arginine: What The Evidence Actually Says About Heart Health, Ginger Increase Sex Drive [nbrBD63LR5o]](https://news.google.com/rss/articles/CBMiogFBVV95cUxQZmVGZ3QyVktYS2tCQ2FmamlyMlB1RU9SU21VRUFEajJJeXRMU0RKdHdZZndlN0d1UjdWR0R3TVE4MWpIQnFIRXZ6Y1ZtQWVLR0VuN1FGZUJRcHNOcHUtRmJsZjhiUXpfNnBCOU1BZV9Rd3BidmtRXzFNWmZIRVVxY3dqcDctQnd6MG5GSmE5S3cybDFTSFRsOUpEOVp0U1o5SUE?oc=5)
+
+2026-12-27 <span class="news-drug-tag">Arginine</span> <span class="news-indication-tag">cardiovascular disease</span>
+
+<span class="news-basis">Link: “cardiovascular disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMiogFBVV95cUxQZmVGZ3QyVktYS2tCQ2FmamlyMlB1RU9SU21VRUFEajJJeXRMU0RKdHdZZndlN0d1UjdWR0R3TVE4MWpIQnFIRXZ6Y1ZtQWVLR0VuN1FGZUJRcHNOcHUtRmJsZjhiUXpfNnBCOU1BZV9Rd3BidmtRXzFNWmZIRVVxY3dqcDctQnd6MG5GSmE5S3cybDFTSFRsOUpEOVp0U1o5SUE?oc=5)
 
 ---
 
@@ -487,56 +555,6 @@ Source: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5POUIwSWN
 <span class="news-basis">Link: “cardiovascular disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
 
 Source: [HCPLive](https://news.google.com/rss/articles/CBMivAFBVV95cUxOVF9SOTBWUzN1ZEMtUm1MR25sU1g5WnA2dXhXRWxxY002WmdFY1NoaE1NS3NvcktlMlBobENHTEMtVUJTYV8tZVlRaHo2ajhOSzJuTGM5NWluUllJODhxdElKX2FHM3Q1SUZOSnZhUTRLR01DWEtlQ2w3OXoyRy1wOWw2QWxfVlVJMkc3dG9rb09WRDBqa2tzektFSWswb2JnalRGWjZZTU5wQnJTT0NuN1dvWVNSOHZPcWQ5OQ?oc=5)
-
----
-
-### [Heart Failure Iron Deficiency Care Lags After First Dose, Faculty Say - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdkNWdDEyUUxnazA0X1dBd0NxdTViS1A0OGxKVm5oZ1g5Rm04dGd5bVpQSXNuZ3JrdHVtMXg0TGJVem9GUjF0TXFwdkZYbGhRQi1KazZVNXVsM0JaRDhJRDJoelB0bDhoc2ZYbDd3R3VHVm1lbnNnWUc2WVA2NFBGM3BBcWppQXhuU2pWWEwzZzB2TGdmdHdiZFRR?oc=5)
-
-2026-12-18 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
-
-Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdkNWdDEyUUxnazA0X1dBd0NxdTViS1A0OGxKVm5oZ1g5Rm04dGd5bVpQSXNuZ3JrdHVtMXg0TGJVem9GUjF0TXFwdkZYbGhRQi1KazZVNXVsM0JaRDhJRDJoelB0bDhoc2ZYbDd3R3VHVm1lbnNnWUc2WVA2NFBGM3BBcWppQXhuU2pWWEwzZzB2TGdmdHdiZFRR?oc=5)
-
----
-
-### [Potential new treatment strategy for pregnancy-related heart failure - Medical Xpress](https://news.google.com/rss/articles/CBMikgFBVV95cUxNd3lpVGw5bGpLNkdxUGRGQXloM1FMcWpNNW9nSzF3bmVjWUFwNnNseVZrQ3p0bUFEbFlLMmlZVUFZWXI2aElvUl9mYWpRZE1tQjVuYnpaMnN4cEFzM0ZyaE1tdnhwb256MnhzclhKMXFtUTFJSk0wWGRCYzQwZlV2WDc4X0FHcmhVX2RtZ0dkdU9yQQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMikgFBVV95cUxNd3lpVGw5bGpLNkdxUGRGQXloM1FMcWpNNW9nSzF3bmVjWUFwNnNseVZrQ3p0bUFEbFlLMmlZVUFZWXI2aElvUl9mYWpRZE1tQjVuYnpaMnN4cEFzM0ZyaE1tdnhwb256MnhzclhKMXFtUTFJSk0wWGRCYzQwZlV2WDc4X0FHcmhVX2RtZ0dkdU9yQQ?oc=5)
-
----
-
-### [Nanotechnology Enables Smartphone-Based Heart Failure Testing - Clinical Lab Products](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeXJGakNPUm1VbTZRd0RWVGUtT2JwSHJzSldNU3h6cHFxaUxkUUdsUHZYVnRMM2czU3J6d2ZOYXM5MWo4YWR6QVBjaWxRZDFsQ3NybXY2RkU4dGJYc0xHNlhXdWU2VDdqNElUZlFCaUQwbTFCejlKc1dHZHhKLWRRMlpDMFAyanBidTkzbkQwVC1hTmV1RmwwN0ptMG1IVmdJSWNuRDhEc0M?oc=5)
-
-2026-12-18 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
-
-Source: [Clinical Lab Products](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeXJGakNPUm1VbTZRd0RWVGUtT2JwSHJzSldNU3h6cHFxaUxkUUdsUHZYVnRMM2czU3J6d2ZOYXM5MWo4YWR6QVBjaWxRZDFsQ3NybXY2RkU4dGJYc0xHNlhXdWU2VDdqNElUZlFCaUQwbTFCejlKc1dHZHhKLWRRMlpDMFAyanBidTkzbkQwVC1hTmV1RmwwN0ptMG1IVmdJSWNuRDhEc0M?oc=5)
-
----
-
-### [Medical AI’s ‘Smartwatch Heart Failure Screening AI’ Study Published in JACC](https://news.google.com/rss/articles/CBMidEFVX3lxTE9pVFp3eUpTMV83UWphcGlsMXk5YlVlcFZmVnFldzF3VjFxSEFPa3ZUTEthMWZjLVJDalBOUlAyNjBESzFxSWJjTWtFdUZHTkVickVfNW95YjZrblFnSHU4SV82U244YXlQVFJqTHdWaW9tTlJM?oc=5)
-
-2026-12-18 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
-
-Source: [Businesskorea](https://news.google.com/rss/articles/CBMidEFVX3lxTE9pVFp3eUpTMV83UWphcGlsMXk5YlVlcFZmVnFldzF3VjFxSEFPa3ZUTEthMWZjLVJDalBOUlAyNjBESzFxSWJjTWtFdUZHTkVickVfNW95YjZrblFnSHU4SV82U244YXlQVFJqTHdWaW9tTlJM?oc=5)
-
----
-
-### [Person with congestive heart failure and chest pain, Mashpee MA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNEdEUUN5Q3JmbEtXXzJIMTF0X3pIS3FidlRJZ1BJZVpKVTZ1RVE5RmxQeXlwMHdYU2owZUtncm1XMjF3eDhtWV9ua3lpLUc0TVZIWGlBemQxcGNtamtUSXdEcmF2REJoS0VXRkg4T1FxcVA3Z0ZDR252YTh2elU3MVpad2F1VDVFTkR3eFE1TFl1TUVMS2RiLXJRWUQ0U0s5eGNjTDhUTTZac0hycXNGang2SkZHSldTLVAwM0U2ck9TQQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">congestive heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNEdEUUN5Q3JmbEtXXzJIMTF0X3pIS3FidlRJZ1BJZVpKVTZ1RVE5RmxQeXlwMHdYU2owZUtncm1XMjF3eDhtWV9ua3lpLUc0TVZIWGlBemQxcGNtamtUSXdEcmF2REJoS0VXRkg4T1FxcVA3Z0ZDR252YTh2elU3MVpad2F1VDVFTkR3eFE1TFl1TUVMS2RiLXJRWUQ0U0s5eGNjTDhUTTZac0hycXNGang2SkZHSldTLVAwM0U2ck9TQQ?oc=5)
 
 ---
 

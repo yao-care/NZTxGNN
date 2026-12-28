@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lactulose. 8 predicted indications."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Lactulose News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Lactulose with the latest he
 </div>
 
 ## Related News (50)
+
+### [PLOD2 Marks Poorer Cholangiocarcinoma Outcomes in Multi-Cohort Study](https://news.google.com/rss/articles/CBMimAFBVV95cUxNX2N1Qy1UWVJodzRkazFCWWl4QkdyZDhjQWN0bF9TUkoyc0lLRlJ4WEpDdTgwU0pIN3dFOXNRcmkySWRVVTF3aUVYanpTUXBZTjBvak9iaV9ObHVibkR3Vk1uSlg3SHNfbTU4aXNFOXBOUkxHdDJZcnNscFJJOUszMmJiOG5nWnVLQ3dwME5qTW10SnV4MUZoYQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cholangiocarcinoma</span>
+
+<span class="news-basis">Link: “cholangiocarcinoma” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNX2N1Qy1UWVJodzRkazFCWWl4QkdyZDhjQWN0bF9TUkoyc0lLRlJ4WEpDdTgwU0pIN3dFOXNRcmkySWRVVTF3aUVYanpTUXBZTjBvak9iaV9ObHVibkR3Vk1uSlg3SHNfbTU4aXNFOXBOUkxHdDJZcnNscFJJOUszMmJiOG5nWnVLQ3dwME5qTW10SnV4MUZoYQ?oc=5)
+
+---
 
 ### [Lower water intake in winter may increase kidney stone risk | Tap to know more | Inshorts](https://news.google.com/rss/articles/CBMipAFBVV95cUxPZHFvS3RTdUMxbE50Nl9LN3lKRUlpUkxWMDNZdktYLWZCTXhPbFMwVXExbzZuaVFZT3ZJdFNOYzBjdlpZZzNlMlNZSUpHRWd4R1k1bDdTb2FzbXZqTW9VSkVtTU1veXYxYTB0MU5HM2Y0LThnRU5xR1I1WnZTUTlPdW5HNy1TRVlmaGplbzQwSTJ4aXp3SG02R0ptWkRwTTQ1S3EtUtIBqgFBVV95cUxOUFlLTXNXRGhVRUpVVjlvOEJlcEUtdWY5bDczVDJJWVFDOWJsT1BoazMwZ3owa29PYXdyOXhzTmpycF85M2c5US1wV2syUXJ0V045WjdXNmZiSTNza2tVVFM4NXYyNzhxaWt1dVV3ZkVOU2lwOWU2dVNXZDlqSGlGY2k0Y1AzejRvQ19YSkMxT3dEVTRWNVd1RDVtLWFfcldncFBhX1JNXzg1QQ?oc=5)
 
@@ -529,16 +539,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “kidney stone” → predicted indication “nephrolithiasis” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxQdHhJNnRHYTFBRW5CWm5remlUSVl6UmZCTWowN2thV0x2aU0xZy1KRUpNb0NNa3I5WnV3SGxCTmNpOEhuWnBGQllhQ0JXSnhJdU5NWWZGejN5ekE3UVJqelp3MHlUT0sxWG95N2g1dHQtNEhVUnduSFoyaFZBNGptLXdXWndNU3EtanE3Y1ZNcEVUaHZfUTdOSnBpUGVvM2pTOVRyQUs4Zw?oc=5)
-
----
-
-### [High-Protein Diets and Kidney Stone Risk](https://news.google.com/rss/articles/CBMilAFBVV95cUxQOEVoTk03S2s4X0JyNkF0ZHFkRmk0YWN2TjJVYy1CY3pkUkxVaEV1Q195Y3l4UDNIaENESU1qVUwwQVpYcTIzajhMRHlsT3pwbWtiNUU3TVlRWXVmS2Z4MVZaRjRNVXVaRjFDZk1HekxFc20zbzlHVm5JMFlGOXA4eVU1RnVOd1FtSDd5a1hqTDJQc3FP?oc=5)
-
-2026-12-17 <span class="news-indication-tag">kidney stone</span>
-
-<span class="news-basis">Link: “kidney stone” → predicted indication “nephrolithiasis” (L5)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMilAFBVV95cUxQOEVoTk03S2s4X0JyNkF0ZHFkRmk0YWN2TjJVYy1CY3pkUkxVaEV1Q195Y3l4UDNIaENESU1qVUwwQVpYcTIzajhMRHlsT3pwbWtiNUU3TVlRWXVmS2Z4MVZaRjRNVXVaRjFDZk1HekxFc20zbzlHVm5JMFlGOXA4eVU1RnVOd1FtSDd5a1hqTDJQc3FP?oc=5)
 
 ---
 

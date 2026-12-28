@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flecainide. 9 predicted indications."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Flecainide News
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 </div>
 
 ## Related News (50)
+
+### [Brain Cooling in Stroke: Promising, but Is It Ready?](https://news.google.com/rss/articles/CBMikwFBVV95cUxNOHprUk04SGNLS09PZEs0WXBNVkh2cHRRZWJUQWFUNlBlYmRiZWtpX3JqdV9rLXFoZTZkTktwREJJYmpkRDBsUldMaEgwandmQkk4VHlodlpFOXlTUFBMeVVqcmdKQ3RWdnpHczlxWDZVQWlXVG9ibHNtZHJVMkhiNU9TS0NpaXBYa2VTQk5KWnNIaEU?oc=5)
+
+2026-12-28 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMikwFBVV95cUxNOHprUk04SGNLS09PZEs0WXBNVkh2cHRRZWJUQWFUNlBlYmRiZWtpX3JqdV9rLXFoZTZkTktwREJJYmpkRDBsUldMaEgwandmQkk4VHlodlpFOXlTUFBMeVVqcmdKQ3RWdnpHczlxWDZVQWlXVG9ibHNtZHJVMkhiNU9TS0NpaXBYa2VTQk5KWnNIaEU?oc=5)
+
+---
+
+### [Heart attack and stroke: a cholesterol drug cuts cardiovascular risk by 39% in certain frail patients](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaDdvSTZYWkJQUi1MNloxd1NDRzlhV3Y4ZFE5QlJSMkphQ1RxYzBiMkxGWWQxSUxwVkd6ZE9wSXp5ajdXSXd0RUlnbS01S20weVQ4TU82OU5OeE1HamRqQUFrWFVTSU1xcnRBSTd3ODE0a3Q3bE5jTnBnTkM0Njg3T05RYkQ3c0laSHp5Z0JDV2V1bDVkUEx4NUJuM3BnWDc1alB1TzBMSG4?oc=5)
+
+2026-12-27 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Entrevue.fr](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaDdvSTZYWkJQUi1MNloxd1NDRzlhV3Y4ZFE5QlJSMkphQ1RxYzBiMkxGWWQxSUxwVkd6ZE9wSXp5ajdXSXd0RUlnbS01S20weVQ4TU82OU5OeE1HamRqQUFrWFVTSU1xcnRBSTd3ODE0a3Q3bE5jTnBnTkM0Njg3T05RYkQ3c0laSHp5Z0JDV2V1bDVkUEx4NUJuM3BnWDc1alB1TzBMSG4?oc=5)
+
+---
 
 ### [Early MRA Suggests Recanalization After Neonatal Stroke, but Cannot Confirm It](https://news.google.com/rss/articles/CBMipAFBVV95cUxOTnY1Z2huUTAyMkdEZGVabFBFWFlJTElWX2tPbEZEVndYOFdVRWFwaHZLNmhuWHBSVUVBUGllLUxNdkJoSDdUWUNURGlRbnJ2SDN3NFdKYWVUWmxlMW1lQmlaM3F2cElBSXlCNnllYkNmZi1aSnJMVEtac1gxak9xS1BqMmQxSkdmZU5MSURicmVKRUVlb0N2VGVUT04xWVByTlZWdQ?oc=5)
 
@@ -260,6 +280,16 @@ Source: [UC Davis Health](https://news.google.com/rss/articles/CBMizAFBVV95cUxNV
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSHZTRklLOEdqR2pVMzNzc3hZNk9EbHUyd2hvdE5HOUxnUm1veENNb0o5YVY3Q2ZaanlJVHppaGpNbm9vVHBBQ2dXS0xxSk1hQWpRTHZBLUFhbFJ4QzBKd0NvRVQ0djNRNmYzRG1qZjFseVBsUHBLWU1FaTQ1SnVHUERYMllQSWdRdFdKNUVSbFFXeDRiWld1Q2xDUlE?oc=5)
+
+---
+
+### [Myo19-dependent mitochondrial fragments transfer from microglia promotes neuronal death in ischemic stroke](https://news.google.com/rss/articles/CBMiX0FVX3lxTE40OGtheXZ3QndKemNQZXMtX2tmVjMyX0VvZklrNV93ZVRyNloxd29lUktKaGRqeHJGRTg5dDZuaWVENlZoLWhpNFFzOHV0QXVjTTk5VnprWEFXeHpHNFdv?oc=5)
+
+2026-12-22 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE40OGtheXZ3QndKemNQZXMtX2tmVjMyX0VvZklrNV93ZVRyNloxd29lUktKaGRqeHJGRTg5dDZuaWVENlZoLWhpNFFzOHV0QXVjTTk5VnprWEFXeHpHNFdv?oc=5)
 
 ---
 
@@ -516,36 +546,6 @@ Source: [UAMS News](https://news.google.com/rss/articles/CBMixAFBVV95cUxNcFBMMVE
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [The Press](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNS1phTkl4bFp1Ym84emN2T2FVNWxscmVhSHlpdTB2VXRtdXJJVUJxQXh0ejZCYTlpUmFWU1hpVTdNOU13dDZnMHFLck1aenNyU3BodC1KNFhZcGtjeGl6ekw5Mk01LU1JVEh4akhEaW1faWI0dlRiSXlfRFAyZEs1UE40d3owc2F2NVFLYnY0RmNHYXE4bjVWQW1DSzBzRFpmLTdMbkdBc3YtRllOZVlpOVM4M3k5NVB0c0JON0tLVUJsV1hPR3RydjNDWmxuVWlwQU16NF8zd25fZ2xKX3c?oc=5)
-
----
-
-### [Low blood sodium alters heart's electrical activity in patients taking flecainide](https://news.google.com/rss/articles/CBMixwFBVV95cUxQYUFaSGNyaVNWSzlST0JvMjUtNGV0cGw1eE5CNm85VUZSRVpHMmVOb2dOS3hhYTlEaDZZcUpjeERIRkFFdUtOQ2JBM0ppNFFjMHRUS3Vqd0swRm5RNGtTV0FpNmFTOU5hWXBDb24tc2JtSUpncEhxYUpoY2JkOFhwSDNwWWsyc2NWODUwa04xZE5lcGZZeGdocnM4MV9STDZ1SlE4V0YzaGc3NTRIRU1BNnQ4V1hLbVN2dXJNNGZKNEFPZWFPQkY4?oc=5)
-
-2026-12-16 <span class="news-drug-tag">Flecainide</span>
-
-<span class="news-basis">Link: “flecainide” → the news mentions this drug</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxQYUFaSGNyaVNWSzlST0JvMjUtNGV0cGw1eE5CNm85VUZSRVpHMmVOb2dOS3hhYTlEaDZZcUpjeERIRkFFdUtOQ2JBM0ppNFFjMHRUS3Vqd0swRm5RNGtTV0FpNmFTOU5hWXBDb24tc2JtSUpncEhxYUpoY2JkOFhwSDNwWWsyc2NWODUwa04xZE5lcGZZeGdocnM4MV9STDZ1SlE4V0YzaGc3NTRIRU1BNnQ4V1hLbVN2dXJNNGZKNEFPZWFPQkY4?oc=5)
-
----
-
-### [India records over 12 lakh new stroke cases annually - The News Mill](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUU9CdVhNNXZFYV9rQlNDRkNhaVlOdVVpLTM1UEI3UFR0QXZ6a0txbjVCRFpwTUp5V0d1XzR5TTQ5ajBRQTFDdmxuQjdndlowNkxzRTRZZC1TNllGMV9pNC1lUDcyZEt6SG5uZWNnaU52NFlQcndaYUdUeHA2SkloLWpyX3Y2eVdOV2xrcVB3?oc=5)
-
-2026-12-16 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [The News Mill](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUU9CdVhNNXZFYV9rQlNDRkNhaVlOdVVpLTM1UEI3UFR0QXZ6a0txbjVCRFpwTUp5V0d1XzR5TTQ5ajBRQTFDdmxuQjdndlowNkxzRTRZZC1TNllGMV9pNC1lUDcyZEt6SG5uZWNnaU52NFlQcndaYUdUeHA2SkloLWpyX3Y2eVdOV2xrcVB3?oc=5)
-
----
-
-### [Why Winter Raises Stroke Risk and Key Tests Doctors Recommend - Kalinga TV](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSDg2c0stSTVOLWVLcjVzM1RKMlZZVGVUb2NPOXlPVUl2TGdleTA1Z3JqMFgwNVh2ZU1GekVhWUYzNUhEeEdCNzBGNS1XU1EyWC15UXpIM05EZUZXeURWNmZEZHFsMWg1b2VkM0xLLS1EQ09aTGlnZ09pRktiS0FTLVVvN21zdmp2eHoyUEZqUFBlZkNLRmcxRg?oc=5)
-
-2026-12-16 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Kalinga TV](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSDg2c0stSTVOLWVLcjVzM1RKMlZZVGVUb2NPOXlPVUl2TGdleTA1Z3JqMFgwNVh2ZU1GekVhWUYzNUhEeEdCNzBGNS1XU1EyWC15UXpIM05EZUZXeURWNmZEZHFsMWg1b2VkM0xLLS1EQ09aTGlnZ09pRktiS0FTLVVvN21zdmp2eHoyUEZqUFBlZkNLRmcxRg?oc=5)
 
 ---
 
