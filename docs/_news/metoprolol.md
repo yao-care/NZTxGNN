@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Metoprolol. 6 predicted indications."
 permalink: /news/metoprolol/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Metoprolol News
@@ -50,7 +50,17 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
-### [Ten Blood Proteins Linked to Future Pulmonary Hypertension Risk, but No Test Is Ready for Patients Yet - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHJwNTEzaW9tbWNWMHY3LWl2a2hfRmgzZWQwRWVmTFlIM2xfYjY0VXNpdHQ4bDQ2VmZqanAzTVVMSzlBeERlYXJnS1RLNXFnTjlhZXY0NmdPa3lfVUlJejRkamVjeWw4a2lTNU4wNDRDTTFBd3VJTENSbE5jSldXcWY3ejloLUlXRktvOF9PN3VPUQ?oc=5)
+### [Sildenafil for PAH: Pulmonary Arterial Hypertension Review - View UM66xPPFC](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbkZkaXU1TnFGd3l0X2d2bjNFM2tLVDZzRkNQbXFYRjNCeFVzUG5PZUNlSmowV2hoMm8yUlhqZ0xOUlRNd05FQXgtb0lBY0hTTnpmbzZJS0c0dkpsNjRIYVZnMTVzLXk4R2JITlZGaXZIdW1RN3ZhNER2R3JQZU83UUs4Wk9BVXlJY0pTb0dyX3U5cVRQVDE4?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary arterial hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbkZkaXU1TnFGd3l0X2d2bjNFM2tLVDZzRkNQbXFYRjNCeFVzUG5PZUNlSmowV2hoMm8yUlhqZ0xOUlRNd05FQXgtb0lBY0hTTnpmbzZJS0c0dkpsNjRIYVZnMTVzLXk4R2JITlZGaXZIdW1RN3ZhNER2R3JQZU83UUs4Wk9BVXlJY0pTb0dyX3U5cVRQVDE4?oc=5)
+
+---
+
+### [A study linked 10 blood proteins to future pulmonary hypertension—but the test is not ready for patients - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHJwNTEzaW9tbWNWMHY3LWl2a2hfRmgzZWQwRWVmTFlIM2xfYjY0VXNpdHQ4bDQ2VmZqanAzTVVMSzlBeERlYXJnS1RLNXFnTjlhZXY0NmdPa3lfVUlJejRkamVjeWw4a2lTNU4wNDRDTTFBd3VJTENSbE5jSldXcWY3ejloLUlXRktvOF9PN3VPUQ?oc=5)
 
 2026-12-24 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
 
@@ -527,16 +537,6 @@ Source: [The Week](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTEUtQURU
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [Labroots](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdWNzV1F6RHVBeE9Gb3VNVnFUdUs3T3pISzk4aGZXSlRUdVdTTmxMX3BvaTdRaFlmSm1rRFNUWEN4SXBCVHY5clRZdERjRkVPMnpzSjlzd2QxMUxFbTlLWnM2MDlNOE9ibHRxaEpYSDZUa3JDbkRINFNiQlphZlY5NFN5YklERDBCWXJ1OVNyVWFtRHNsOWd4dWZuUk1KNlBabHlGOFJTNC12SEtTbmJ1Q1ZRRVBsalVsa3AtRHZ1TU94VlBmay1xUnZPZjhUWlBL?oc=5)
-
----
-
-### [Elevated blood pressure linked to arterial damage below hypertension threshold - Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUzVaMVVlS1dINVowanpuZGN0TkE5MW9ZakNDLXFsVnBodVZaOTNUUmNwNTBIdUZCUDVDc0phUm96Wmw2c3Ewb21Oci0xeWtGVGhfZzc4Zm9PREFvdG5MS3VEN2pUY1VMY1BnYi01T1JRUW9DeEFfSXNJa1B1YWJVb3BCbFJhTlNlNmxF?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUzVaMVVlS1dINVowanpuZGN0TkE5MW9ZakNDLXFsVnBodVZaOTNUUmNwNTBIdUZCUDVDc0phUm96Wmw2c3Ewb21Oci0xeWtGVGhfZzc4Zm9PREFvdG5MS3VEN2pUY1VMY1BnYi01T1JRUW9DeEFfSXNJa1B1YWJVb3BCbFJhTlNlNmxF?oc=5)
 
 ---
 

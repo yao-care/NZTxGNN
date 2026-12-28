@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Phenol. 8 predicted indications."
 permalink: /news/phenol/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
 # Phenol News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Phenol with the latest healt
 </div>
 
 ## Related News (50)
+
+### [Seborrhoeic Dermatitis Linked to Higher Odds of Rosacea and Dry Eye](https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">dry eye</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5); “dermatitis” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5)
+
+---
 
 ### [Top 5 pediatric atopic dermatitis videos of 2026: Diagnosis, topicals, and escalation - Contemporary Pediatrics](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOEwzNHFJcndjTjVIdEhrTUR3S0o4MjYxWHNENzR2MDlCUVNLV3YtZGxQZFhNU1BvbWgzVWlkM0xqbVotX3Bsd2JYVk50djUtU1Y1M29GNGFleFptVUdzZnlfNEJxNGtOOVlxU25na1dldXZPUEVJNjVESVdyZ3NVWEs4MHc0eXAzQ3ByYkltUDlYRVl4RU40?oc=5)
 
@@ -529,16 +539,6 @@ Source: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb2hw
 <span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxOOHBnVlk2MWFPSldxUVpaT016OTBxLWhNTEVOdGU1MDB4ZzMtdmN5cWJJanB1REVwNkJQUDNRUkZkRmMtMDZ0RXpnMHZEaFhBdHBxbFR5NXozR0s1U0JSbEtWSmg1TWZGNFl5dnBNR0JGNjJOWTBrdjNENHpLdnBoMFFjTGZZMFB3QW5GeWdVaVMwNDIxUk9xbXVISkVGdw?oc=5)
-
----
-
-### [Accessing solutions to support the management of atopic dermatitis in children.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQRHlmZkszM243Z3N5dEZmS1Z6UnJyamZWWmhXZUxOOF9Hc1NuZTNRbWZURmFpeHBEVXZURzFudFVyMFhsZkx2SGQyRktSc29NRC1IR2NzVWxIZ2lwWnVBWEdQMmM5bXoyeHhDTGZDN0NoYXdPeFh2dlplSFhYNDNkZjExV2RVNDBzZ0lhT3Z1ZWFxVUE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQRHlmZkszM243Z3N5dEZmS1Z6UnJyamZWWmhXZUxOOF9Hc1NuZTNRbWZURmFpeHBEVXZURzFudFVyMFhsZkx2SGQyRktSc29NRC1IR2NzVWxIZ2lwWnVBWEdQMmM5bXoyeHhDTGZDN0NoYXdPeFh2dlplSFhYNDNkZjExV2RVNDBzZ0lhT3Z1ZWFxVUE?oc=5)
 
 ---
 

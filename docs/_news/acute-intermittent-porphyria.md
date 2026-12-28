@@ -3,9 +3,9 @@ layout: default
 title: "porphyria (acute intermittent porphyria) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about porphyria (acute intermittent porphyria). 4 articles, 2 related drugs."
+description: "Health news about porphyria (acute intermittent porphyria). 5 articles, 2 related drugs."
 permalink: /news/acute-intermittent-porphyria/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-28
 ---
 
 # porphyria (acute intermittent porphyria) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about porphyria (acute intermittent porphyria)?">
-<strong>porphyria (acute intermittent porphyria)</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
+<strong>porphyria (acute intermittent porphyria)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “porphyria” and lists
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Why is the diagnosis of porphyria for George III disputed by some medical experts?](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdzFfX2hDSE1SUC05eXhwVWU4UzJ0T2RxSmFBeVZHZEVpUlV3VDJzM21FZTEyQk1JeVQ3NHd1Ym96elNmZFZUNy05Y2JNUFZ5NWJydkdQd3ZJSEZSMkl2N0RFR1hqd08tUkJrOFNod0ZNT3AzZW1LcmFzSk1HVlVWQnBpUUJMS2pKd0RCajQ4c2FSRkZDQ012OGVkX1BSWEtCbElWak90WDJ0T0p0dDJnSjEwQ0syWjBPYkE?oc=5)
+
+2026-12-21
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdzFfX2hDSE1SUC05eXhwVWU4UzJ0T2RxSmFBeVZHZEVpUlV3VDJzM21FZTEyQk1JeVQ3NHd1Ym96elNmZFZUNy05Y2JNUFZ5NWJydkdQd3ZJSEZSMkl2N0RFR1hqd08tUkJrOFNod0ZNT3AzZW1LcmFzSk1HVlVWQnBpUUJMS2pKd0RCajQ4c2FSRkZDQ012OGVkX1BSWEtCbElWak90WDJ0T0p0dDJnSjEwQ0syWjBPYkE?oc=5)
+
+---
 
 ### [On our anniversary, I’m grateful for my partner’s tender care - Porphyria News](https://news.google.com/rss/articles/CBMiggFBVV95cUxPeUExRDJLekNPcjVVenRSNW9yLWlFc2ZWM0l2X1Zvak8tSWdLZ3RhZkd3aFdYSDAxX0tVZktNYi1nOGFQWGNvWjJFMEUtV3dtUUdwdUUzWEJETGl5RWFwS0d4QXNienRteHM5aHZjYUZac0YtM2lJVERMdUYxV1FQOVF3?oc=5)
 

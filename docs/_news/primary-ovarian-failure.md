@@ -3,9 +3,9 @@ layout: default
 title: "early menopause (primary ovarian failure) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about early menopause (primary ovarian failure). 7 articles, 1 related drugs."
+description: "Health news about early menopause (primary ovarian failure). 8 articles, 1 related drugs."
 permalink: /news/primary-ovarian-failure/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-28
 ---
 
 # early menopause (primary ovarian failure) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about early menopause (primary ovarian failure)?">
-<strong>early menopause (primary ovarian failure)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
+<strong>early menopause (primary ovarian failure)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “early menopause” and
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Late Menarche and Early Menopause Raise Osteoporosis Risk... A Reproductive Span of 40 Years or More Lowers It by 18%](https://news.google.com/rss/articles/CBMigAFBVV95cUxQTXU3TUR3eDVrM0kzSWdNcDByN3A4YWhTXzh3TldBS1dqSjhvT3FWUzlpQjhaMERFdXhmLXpfUC1oWTNXNFQyTUN3S1VyQjhXd2lLRHdWVjg1LU1sMDB3WVRTVW1XTGxRY3ZyU0JmU1dkLXdkbk5CWmN0NXlVX1hnSA?oc=5)
+
+2026-12-27
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxQTXU3TUR3eDVrM0kzSWdNcDByN3A4YWhTXzh3TldBS1dqSjhvT3FWUzlpQjhaMERFdXhmLXpfUC1oWTNXNFQyTUN3S1VyQjhXd2lLRHdWVjg1LU1sMDB3WVRTVW1XTGxRY3ZyU0JmU1dkLXdkbk5CWmN0NXlVX1hnSA?oc=5)
+
+---
 
 ### [Spike in early menopause worries Ugandan medics](https://news.google.com/rss/articles/CBMipwFBVV95cUxOUGZVWURqOU5LSVdKWjFRaC1USXFrZ2tLV3liRFB0ci11bjNCLWN6UFUwNDBBcjRtS0R5UzRfV0hjTE9nOHptU0YybC1qVThCdG5VSE5qaHNtaUFkT3hYd3lRZWFTdmJmYXNyMzlKTDFQV1pvUEF6elA1ZHNabHdyeDk3V1g5NkZuMDFuV2RhRHFSQXJqWXY4U1hkOHNGQkdZbEJtb2lhTQ?oc=5)
 

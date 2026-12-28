@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Natalizumab. 5 predicted indications."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Natalizumab News
@@ -38,6 +38,36 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 </div>
 
 ## Related News (50)
+
+### [Simcere Pharmaceutical Pays CNY 1.5 Billion for Greater China Rights to InventisBio's Psoriasis Drug - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBOSkFRVjQ2d1FJZDlJWnBMQW9mUUR5M0NPbGJXa2o0Uk45MTl1TUtLbHVKcHpXajd2SVgzQ2luYlZCdHpRamozZVpvRmdiWXhvc3RYbnZWbUtheGVEeEJoMm5CQ2pSamR2b2RiZkFTRDVrMW52bmc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBOSkFRVjQ2d1FJZDlJWnBMQW9mUUR5M0NPbGJXa2o0Uk45MTl1TUtLbHVKcHpXajd2SVgzQ2luYlZCdHpRamozZVpvRmdiWXhvc3RYbnZWbUtheGVEeEJoMm5CQ2pSamR2b2RiZkFTRDVrMW52bmc?oc=5)
+
+---
+
+### [Psoriasis Dosing and Drug Access: What to Watch in 2027 Dermatology - Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOS29UdXhqRWxfY0RfbDZoVkRlWkNKTVZ0OExEZVVZZEJlZk13MzltdU5GMGxVTzVha3FoVE55QUFEOG5iRWgzTVZxdmE1Ylo5dWdEYVZwN3pubWNNak02cDlyNFVJUll2eU5HVVNXZTNmTmpvaFVNQ3M1UjBUUEx2RWpXdjdrNlBzRnFMcUpUc3NFOC1ZWEhQaFo0cUQ4Zw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOS29UdXhqRWxfY0RfbDZoVkRlWkNKTVZ0OExEZVVZZEJlZk13MzltdU5GMGxVTzVha3FoVE55QUFEOG5iRWgzTVZxdmE1Ylo5dWdEYVZwN3pubWNNak02cDlyNFVJUll2eU5HVVNXZTNmTmpvaFVNQ3M1UjBUUEx2RWpXdjdrNlBzRnFMcUpUc3NFOC1ZWEhQaFo0cUQ4Zw?oc=5)
+
+---
+
+### [Top 5 Psoriasis Content of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iV2JkMmNGejlOcXJsbS1Mb0p4RXZINmcteXVtdl9ndGhVZGViN2N1YzBKZ0ZwWFJYczh2UHlnWkJXRGV1LUw2Q1ZmUUNEY0JuS21pUG41azZTdmRxdEl6enVOVnpnOVlj?oc=5)
+
+2026-12-27 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iV2JkMmNGejlOcXJsbS1Mb0p4RXZINmcteXVtdl9ndGhVZGViN2N1YzBKZ0ZwWFJYczh2UHlnWkJXRGV1LUw2Q1ZmUUNEY0JuS21pUG41azZTdmRxdEl6enVOVnpnOVlj?oc=5)
+
+---
 
 ### [A Tale of Two Plaques: Cardiovascular Risk and Clinical Implications of Psoriasis in Myocardial Infarction](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbW9Ob0g1dzBLY0VzNlhZN1RzSkhaeXNBM3k3S3JsdW9UeFkwaWdCV1pSbFZqNjFCQ01ncWczN19ETnNMclpkc2lTUWNJaU9ybjhZVkJpRU1HUjFJdVZzb3phcXZwTGxXV3FzU1VwZnJMSnR5eUJZTjVQS2hiOUVpOVFoNWwtb3hQN0lyYU5WMHZNWHdxZnk3aHRZWmg1eV92alpkRDJ4Rkd5OUFZMjNNTXlNOXRKVkJDUFY4dkg2d09DcEwwTTh6SGVUUzVzd0p0ZVV1VE5wREYwUVA3?oc=5)
 
@@ -518,36 +548,6 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUx
 <span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
 
 Source: [The Brighter Side of News](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNnBtREFhTWhnelFKUktLTEMwdEo2YWNHbm8zWGltYTI3TXFLZ295c1JTNXBYbWtfUmdJV21ybU82b3NIWk1pVF80b0RYVjdnYnZhelpYaGNIcnpaYWc1QUJsaUhiMEVseTJlMFhvbHppN29jZVFUT3I1Y1ZFR2RtRE9ZT0xvbDBycDRRWXdLR2hKMzl0TXBBX2NMYi1nVTg?oc=5)
-
----
-
-### [Psoriasis: Can AI like ChatGPT support clinical decision-making? - Medical News Today](https://news.google.com/rss/articles/CBMipwFBVV95cUxNeThXY2M1anBDNlF4aGRtUmxkLWFaUU5JVTNydEJWSl9ZaGF2SW5LV2VUbEVTVzdaNHkxS1BQSDl1aUxyVlFTSVlKdG9yTzVIRjd3amp3SXEtN2RDZ29raGtyMzdKREZobmdILXpvNDc0RDZOckxxMzhZYnYxak9FNFBRemZNMy15el84dVJjaHNoV08yOE56YTM5bHVqSklISm1TN1V0RQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
-
-Source: [Medical News Today](https://news.google.com/rss/articles/CBMipwFBVV95cUxNeThXY2M1anBDNlF4aGRtUmxkLWFaUU5JVTNydEJWSl9ZaGF2SW5LV2VUbEVTVzdaNHkxS1BQSDl1aUxyVlFTSVlKdG9yTzVIRjd3amp3SXEtN2RDZ29raGtyMzdKREZobmdILXpvNDc0RDZOckxxMzhZYnYxak9FNFBRemZNMy15el84dVJjaHNoV08yOE56YTM5bHVqSklISm1TN1V0RQ?oc=5)
-
----
-
-### [Baseline Neutrophil-to-Lymphocyte Ratio and Subsequent Development of Psoriatic Arthritis in Patients With Psoriasis: A Retrospective Cohort Study](https://news.google.com/rss/articles/CBMikgJBVV95cUxOT0c3d2tYSzhLSmZUQllxaDZhSDdFemQ5emoxS1NmSGttNHNDN3d6bGtXVF93M3o1THNzcV9xSE1OTTJxVGItT0c0MzZ2STU2SDRWaWJpMW1zX0tnSy1hWHNPVkpzTXo1WHQyWEpHSjJlRTd1MHYxY18tVVZKNy1YZk83eTFFcnVKQWRNdENndHd6UjFFbWZUcXZ2UDdha2VackwyLTV4Q29GZUhCbFJ1VTg5M1Z4NUxPLTJxYUt1VTgzWlJhOEZYOTdNUGVvb2xtMjNYZXBnRlFkbGt0T0VFZ1BPNWVEZ0hURkRUVERHM2tEdnRPbHh5WVpCQ1dldWVZNTFOM0NUdUFPM0h6SVNuejRn?oc=5)
-
-2026-12-08 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMikgJBVV95cUxOT0c3d2tYSzhLSmZUQllxaDZhSDdFemQ5emoxS1NmSGttNHNDN3d6bGtXVF93M3o1THNzcV9xSE1OTTJxVGItT0c0MzZ2STU2SDRWaWJpMW1zX0tnSy1hWHNPVkpzTXo1WHQyWEpHSjJlRTd1MHYxY18tVVZKNy1YZk83eTFFcnVKQWRNdENndHd6UjFFbWZUcXZ2UDdha2VackwyLTV4Q29GZUhCbFJ1VTg5M1Z4NUxPLTJxYUt1VTgzWlJhOEZYOTdNUGVvb2xtMjNYZXBnRlFkbGt0T0VFZ1BPNWVEZ0hURkRUVERHM2tEdnRPbHh5WVpCQ1dldWVZNTFOM0NUdUFPM0h6SVNuejRn?oc=5)
-
----
-
-### [New Treatment for Psoriasis Being Studied](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOXpQOWU3b3hlWENHeHhGQ01jel9Hc01HeUJZVmdVWjUwVm16VG9SQy1NT2RMbDhFOVk2eTVjaVFWYlhpWjZEY0tKSWQ0UzA3SDdFb18zM3h6S0dqeUFQeTJNTUJZYVpZTUxTQU5vR2N4T3VsdDVRajIzRE5DYzlxbk530gGHAUFVX3lxTE1zMEpadG9nNXJNQzRDUTh0SV9TUmhuT2ROWGdPLWw5NzhCX2tXaU5RMldlQnBiY2FVQmRvRnJvUnRQM2I1eGV0TVVYYkR0QmhpZ0hEam9ISmo5MnpCcWVjSDNtcWIyVVBGemNYeFRwR214N3hZOVB4ZjRUWmNoV0RBWXFHV1NNRQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
-
-Source: [Labroots](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOXpQOWU3b3hlWENHeHhGQ01jel9Hc01HeUJZVmdVWjUwVm16VG9SQy1NT2RMbDhFOVk2eTVjaVFWYlhpWjZEY0tKSWQ0UzA3SDdFb18zM3h6S0dqeUFQeTJNTUJZYVpZTUxTQU5vR2N4T3VsdDVRajIzRE5DYzlxbk530gGHAUFVX3lxTE1zMEpadG9nNXJNQzRDUTh0SV9TUmhuT2ROWGdPLWw5NzhCX2tXaU5RMldlQnBiY2FVQmRvRnJvUnRQM2I1eGV0TVVYYkR0QmhpZ0hEam9ISmo5MnpCcWVjSDNtcWIyVVBGemNYeFRwR214N3hZOVB4ZjRUWmNoV0RBWXFHV1NNRQ?oc=5)
 
 ---
 

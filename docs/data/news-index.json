@@ -1,31 +1,52 @@
 {
-  "generated": "2026-12-27T23:07:38.478710+00:00",
-  "count": 2987,
+  "generated": "2026-12-28T03:04:17.351622+00:00",
+  "count": 3006,
   "news": [
     {
-      "id": "8bcfad0bdcd0",
-      "title": "Winter dehydration may raise kidney stone risk, warn docs - The Hans India",
-      "published": "2026-12-27T09:45:08+00:00",
+      "id": "c23fca2defa7",
+      "title": "Simcere Pharmaceutical Pays CNY 1.5 Billion for Greater China Rights to InventisBio's Psoriasis Drug - BigGo Finance",
+      "published": "2026-12-28T01:55:00+00:00",
       "sources": [
         {
-          "name": "The Hans India",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNHpIQjF4QTh3VWtEdU5uVF9HMWQ5VVM4c0NZbDYwb3JXeTRuS1k0QXVXNTFQV3JuYVVOaFh3UllJVUdMZmtUeWpZSnYwbUltRVVyVW1pS0FSMVg1RWo0V2tkUGRCWjBibUpBOGdzbHJzaDE1Z2hPbnA5THNGM1lqbl92Qzh2YndpYVh4NUpTekVHSnQwQzlONV9IS0FLOUZfOXdxem1tdW1LbWR1R1UzOG1lNGVMUdIBuwFBVV95cUxPcWJySERoMTdLbEl5d2RwQzdWbjkxaUdycXdNUEVrb1M0V3UzNW9jSnNJQ2NiSEVnRHU2bksydU9tdGhJbzg0YjVCZmFfbVdoQV9TOEFpakJVdHdQcEQ1YUFEQmRHMm9uWVJnNTJFRmc0MGVKYXMxNGlHdDRTNUpEWGlWRi1oUzJ3Zl9qWTFiRWVQLUhLeXEzMi05VC1jbEMzY1lqcG1OUmNELUdRUmRodFIzN2tZM0lzSV80?oc=5"
-        },
-        {
-          "name": "The Week",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNlpxaHo2UUQ4SVh2Sl9GVnl6cXQwb2dVMW02b2lQQ1E0VHI3LTlBUDNWSmg2dThEVFRWQjZqOG5GZ3ZRbTQ0VTlzU0ZKVlZVbGxDYXdLeGdUY0JidTNKcEhPaGtZcjJVQk1CZ2Y0bUZaTUJ6NkhvcC1nckJOejc3djNVaGNqb1FOX2VkT1VaYTZxbVYwZzQtZ0luMkItRGZHLVprYnA5aDA3MEJJc1A1WGVxR1R2N0dwUTVxNDdueEgzZ9IBwgFBVV95cUxNNlpxaHo2UUQ4SVh2Sl9GVnl6cXQwb2dVMW02b2lQQ1E0VHI3LTlBUDNWSmg2dThEVFRWQjZqOG5GZ3ZRbTQ0VTlzU0ZKVlZVbGxDYXdLeGdUY0JidTNKcEhPaGtZcjJVQk1CZ2Y0bUZaTUJ6NkhvcC1nckJOejc3djNVaGNqb1FOX2VkT1VaYTZxbVYwZzQtZ0luMkItRGZHLVprYnA5aDA3MEJJc1A1WGVxR1R2N0dwUTVxNDdueEgzZw?oc=5"
+          "name": "BigGo Finance",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOSkFRVjQ2d1FJZDlJWnBMQW9mUUR5M0NPbGJXa2o0Uk45MTl1TUtLbHVKcHpXajd2SVgzQ2luYlZCdHpRamozZVpvRmdiWXhvc3RYbnZWbUtheGVEeEJoMm5CQ2pSamR2b2RiZkFTRDVrMW52bmc?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "nephrolithiasis",
-          "keyword": "kidney stone",
+          "name": "psoriasis",
+          "keyword": "psoriasis",
           "related_drugs": [
             {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "047bd8326de6",
+      "title": "Late Menarche and Early Menopause Raise Osteoporosis Risk... A Reproductive Span of 40 Years or More Lowers It by 18%",
+      "published": "2026-12-27T22:19:34+00:00",
+      "sources": [
+        {
+          "name": "스포츠조선",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTXU3TUR3eDVrM0kzSWdNcDByN3A4YWhTXzh3TldBS1dqSjhvT3FWUzlpQjhaMERFdXhmLXpfUC1oWTNXNFQyTUN3S1VyQjhXd2lLRHdWVjg1LU1sMDB3WVRTVW1XTGxRY3ZyU0JmU1dkLXdkbk5CWmN0NXlVX1hnSA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "primary ovarian failure",
+          "keyword": "early menopause",
+          "related_drugs": [
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
             }
           ]
         }
@@ -142,6 +163,31 @@
       ]
     },
     {
+      "id": "5dec00e73e63",
+      "title": "Psoriasis Dosing and Drug Access: What to Watch in 2027 Dermatology - Dermatology Times",
+      "published": "2026-12-27T19:05:48+00:00",
+      "sources": [
+        {
+          "name": "Dermatology Times",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS29UdXhqRWxfY0RfbDZoVkRlWkNKTVZ0OExEZVVZZEJlZk13MzltdU5GMGxVTzVha3FoVE55QUFEOG5iRWgzTVZxdmE1Ylo5dWdEYVZwN3pubWNNak02cDlyNFVJUll2eU5HVVNXZTNmTmpvaFVNQ3M1UjBUUEx2RWpXdjdrNlBzRnFMcUpUc3NFOC1ZWEhQaFo0cUQ4Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "psoriasis",
+          "related_drugs": [
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "723a1f34a512",
       "title": "Unlocking Precision Medicine in Stomach Cancer Through Biomarker Testing - Future of Personal Health",
       "published": "2026-12-27T18:03:10+00:00",
@@ -252,75 +298,25 @@
       ]
     },
     {
-      "id": "2a09878bf177",
-      "title": "Karnataka reports suspected KFD death as monkey fever cases reach 30 in Shivamogga - The Pioneer",
-      "published": "2026-12-27T16:59:47+00:00",
+      "id": "58d3ff5e4b35",
+      "title": "Top 5 Psoriasis Content of 2026 - The American Journal of Managed Care",
+      "published": "2026-12-27T17:57:55+00:00",
       "sources": [
         {
-          "name": "The Pioneer",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYWprS0F6NWJkZ3ViM2ZGY055OVlZcnd2dEpKR3R5ZzNzaTJjQXlZUGk0TEF0TTJlc2FyMWk5UWptdGhtT0RvLURrRDYyTVZ5TWdRSDN1UTRlSDVTNjBYbzNZaF9FWk0yaEUwWk00aDJjQkZBQ3dJX08wUmFhbldPUDRTbjY1MDJFWWNXd2tzOXpUMGcwMFBJbGxQQzliTHB0YXdfRzlEUjBodllwdi14V29URdIBwAFBVV95cUxOeWQxdE5XQldOODhScHk0S0lxMWsyaFd0ak9Qd1d3MHNMaEVqVkhnbTl2Z09qQ0R0UGQxWl9kUDAyQ1lzcVJvSnk2MFVLUWhaRDRsVm1FS3p0bk9EUE5wUWlrZG5xV2o5SHQtYXR4VEx1VHBQbGFmRjlYbW5UZ2RYWmZyVVNwN3BtWHNub3ZUQkE5eGZTYXVISDN1M3RtSGswOWlzMnFYd3liRHlsM1BsRTVURnpEUW1UTmEwbV9qZWs?oc=5"
+          "name": "The American Journal of Managed Care",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iV2JkMmNGejlOcXJsbS1Mb0p4RXZINmcteXVtdl9ndGhVZGViN2N1YzBKZ0ZwWFJYczh2UHlnWkJXRGV1LUw2Q1ZmUUNEY0JuS21pUG41azZTdmRxdEl6enVOVnpnOVlj?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "kyasanur forest disease",
-          "keyword": "monkey fever",
+          "name": "psoriasis",
+          "keyword": "psoriasis",
           "related_drugs": [
             {
-              "slug": "glecaprevir",
-              "name": "Glecaprevir",
-              "url": "/drugs/glecaprevir/"
-            },
-            {
-              "slug": "ledipasvir",
-              "name": "Ledipasvir",
-              "url": "/drugs/ledipasvir/"
-            },
-            {
-              "slug": "pibrentasvir",
-              "name": "Pibrentasvir",
-              "url": "/drugs/pibrentasvir/"
-            },
-            {
-              "slug": "sofosbuvir",
-              "name": "Sofosbuvir",
-              "url": "/drugs/sofosbuvir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "10435831c60f",
-      "title": "70-year-old woman with laryngitis at North Cole St, Lima OH - NewsBreak: Local News & Alerts",
-      "published": "2026-12-27T16:24:06+00:00",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTVlVdXJ4bTRjUHVtZGhaN3JELXN4Qmp2SXB1QTlYZXJLS3RiQUlrb2VHVDQ4X0tpZE8tLVBTbzNhcUNFaTR6YldUTjFJSk9EbWVzWnZBZHZHNWpnUGxrUzEyRDZQc2xYZGJmU3VPcVR6dGIxdUtKUFNocTEwcDFvRndNNE93d0RTTlN0eW5rREc0OUxmd20wdEVQZGFIRVNNWUozaURHaFhhLTZNOU1LaWY0TDhNN1FWenlTVw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "laryngitis",
-          "keyword": "laryngitis",
-          "related_drugs": [
-            {
-              "slug": "ethambutol",
-              "name": "Ethambutol",
-              "url": "/drugs/ethambutol/"
-            },
-            {
-              "slug": "fosfomycin",
-              "name": "Fosfomycin",
-              "url": "/drugs/fosfomycin/"
-            },
-            {
-              "slug": "phenoxymethylpenicillin",
-              "name": "Phenoxymethylpenicillin",
-              "url": "/drugs/phenoxymethylpenicillin/"
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
             }
           ]
         }
@@ -431,171 +427,6 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9ea48e41387e",
-      "title": "Lower water intake in winter may increase kidney stone risk | Tap to know more | Inshorts",
-      "published": "2026-12-27T12:53:47+00:00",
-      "sources": [
-        {
-          "name": "Inshorts",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZHFvS3RTdUMxbE50Nl9LN3lKRUlpUkxWMDNZdktYLWZCTXhPbFMwVXExbzZuaVFZT3ZJdFNOYzBjdlpZZzNlMlNZSUpHRWd4R1k1bDdTb2FzbXZqTW9VSkVtTU1veXYxYTB0MU5HM2Y0LThnRU5xR1I1WnZTUTlPdW5HNy1TRVlmaGplbzQwSTJ4aXp3SG02R0ptWkRwTTQ1S3EtUtIBqgFBVV95cUxOUFlLTXNXRGhVRUpVVjlvOEJlcEUtdWY5bDczVDJJWVFDOWJsT1BoazMwZ3owa29PYXdyOXhzTmpycF85M2c5US1wV2syUXJ0V045WjdXNmZiSTNza2tVVFM4NXYyNzhxaWt1dVV3ZkVOU2lwOWU2dVNXZDlqSGlGY2k0Y1AzejRvQ19YSkMxT3dEVTRWNVd1RDVtLWFfcldncFBhX1JNXzg1QQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "nephrolithiasis",
-          "keyword": "kidney stone",
-          "related_drugs": [
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "46ee5ecbe688",
-      "title": "Lower water intake in winter may increase kidney stone risk, warn doctors - News Karnataka",
-      "published": "2026-12-27T12:49:20+00:00",
-      "sources": [
-        {
-          "name": "News Karnataka",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSmRXRFl3V1daMTlUWENBbm40Tk5idGJoVlFjc24zYTUwbjNJY0x3N1BtVWc1Njg5ZnprR3h2eS1tVEJQeW8tcUxJRDVORTh3N3ZXR3d2NVFwT21yZnJNb1ExLUNyc2Y1SmhaSTNtYU5Eb3MxSHk0YXZ0MlBVSHRSOHVFNTlkT2R1dzBLLTVsaGVFUElmbUZpVUtpU3gzOTJZZDdPMWJhMC1ZRGdBd3FXeUtfRlRDZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "nephrolithiasis",
-          "keyword": "kidney stone",
-          "related_drugs": [
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "004846202b73",
-      "title": "Winter dehydration: How low fluid intake can lead to kidney stones - CNBC TV18",
-      "published": "2026-12-27T11:45:03+00:00",
-      "sources": [
-        {
-          "name": "CNBC TV18",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdXdZbWVOODFzMElxYnhERFNqTzh4QWZPTWxZTmMwV2JYM05yRFIwX2xuUzFYbGVGdGlZano1Zi0yam9ici1ZOXJ1ZDVxVjJFQlRnZ3JNNmxXaFdjY2FKaDBfeUlRUDl1c2ZvYXZSaHRGLTNYQW9iYkJ5T3J1YWEtVGdhYXhCLWtJcXF6dXk5QkxsTVVqMzdHR1RKbVc1NWFydXFKQjBzanhkUU9IekF5SVdjZGxfaFR6Snd30gHAAUFVX3lxTFBoODR3a2FwMkxiMVhyY19FbG9hdExnY3l6V01RcjZXSGVGUEhnRkhMTkM1bXFKRUV1VFlBZG9xcXBUelNCTW5IQmNHVS1RQm10aF9mNHpEeTVGdEpITkxMRXRJbTQ1N1JHQjN5QlJHR0tjUU10bUdJbzE4OFBiYUlWc09MLVVhQ2N4RkRVRHJoaFR2U1F1LUNWX3VLeEVmSHZjYVdjeHotalhpaEsyWW5idkZZSlR2TGFsOEc4Tm9hNg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "nephrolithiasis",
-          "keyword": "kidney stones",
-          "related_drugs": [
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "42bc78f5f9d7",
-      "title": "Not Feeling Thirsty In Winter? Doctors Warn Of Kidney Stone Risk - Mena FN",
-      "published": "2026-12-27T11:15:11+00:00",
-      "sources": [
-        {
-          "name": "Mena FN",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX1VnQmxuODhEdlp4MzhxODZIb3RrREt5TkVUOWpONTgxZUFHUjlpVDNhazh0S2JRZlMwelZTUzZjdmJ4OUp5dUpxZ211VjVmOVdlcWM2WUVwOXZpTkdLa1J1Mk9McVJic0U1cTdrMWRrMGRlUVZVVWNnR3B3R2pkbXZKbzRrUm5LdWVWaFFyb0ZOcmZnMm5XSQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "nephrolithiasis",
-          "keyword": "kidney stone",
-          "related_drugs": [
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8d8fc5d2310e",
-      "title": "Winter dehydration may increase kidney stone risk as people drink less water - Business Upturn",
-      "published": "2026-12-27T11:14:29+00:00",
-      "sources": [
-        {
-          "name": "Business Upturn",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVldlQlBuWW9mMXNVZy1VblhVc2ZXbGJXNm5CZzdZSm9IMEh2Zm9Hamt5eF9rMS1BWXZITVlmVEltbUxLZ3VxTTY5Nzdlckdnazl2b1lISlRNckdWOWxHZzh4RXkyVUgzMmFheE1aQ0Z5emFwSmlxbldJSnladUp3bllQRDA2NzRscFBSeERGYTdGYUdvWGc1NUNLYWU2eGtEZVNZeDJUeURhdUtValphNG9zRnI3NXNVbWJJ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "nephrolithiasis",
-          "keyword": "kidney stone",
-          "related_drugs": [
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "19939428b927",
-      "title": "What is monkey fever? Karnataka reports first death in Malenadu, 26 cases - The Financial Express",
-      "published": "2026-12-27T11:11:59+00:00",
-      "sources": [
-        {
-          "name": "The Financial Express",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY1JnbVdHVkhFRHE2NUtlaTR5QW5MdmNfRXJDZENjaGQ1S1ZubndsWHVfY3NWQldYbnZQR1RrS1hOYVZBR0dVWnVtQnRpQlVWdlFoOTViWlFocXUyVFpITUpQU3hlXzh6Z2JCSHgwQS1xeGRwRUdCVmxSaVhkc3hLM1BEUVpoRWczVDFyR3pzVVdFcWxpdHZiS2h4QnFjeFRvTEJ6OWFBR1dSRHJIWXI0X2ZVVEJDTmtvZy1RLXBOcXNqZ9IByAFBVV95cUxPZ1hVYS1kb19CSHV0UENjTDZNc0pEZVpxS0x5a2hvdFdYekkxdmVBaWtqNWJiXzhtUGJ4aDk4dTBnaW01UHVWbmJTNWFsTFF2cWJjWmtNZ0Z5VGpLU3dfZ1dtQXFYV0xhQ0FjdHhDajRCdVh5VWtYRVhpdXRMejVhX3ZjcnBrNkhPY2k5YVVWTjdQTzZSR0Y2YnZDbUpjZUVPRlNDbGoyYWpSanJSYmlwMEVwdXp3Z0JSQ3FkOU1TVlBreV9lc2NHbg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "kyasanur forest disease",
-          "keyword": "monkey fever",
-          "related_drugs": [
-            {
-              "slug": "glecaprevir",
-              "name": "Glecaprevir",
-              "url": "/drugs/glecaprevir/"
-            },
-            {
-              "slug": "ledipasvir",
-              "name": "Ledipasvir",
-              "url": "/drugs/ledipasvir/"
-            },
-            {
-              "slug": "pibrentasvir",
-              "name": "Pibrentasvir",
-              "url": "/drugs/pibrentasvir/"
-            },
-            {
-              "slug": "sofosbuvir",
-              "name": "Sofosbuvir",
-              "url": "/drugs/sofosbuvir/"
             }
           ]
         }
@@ -834,71 +665,6 @@
       ]
     },
     {
-      "id": "a1238027eedd",
-      "title": "Ketamine Shows Promise in Pilot Trial for Long COVID Symptoms",
-      "published": "2026-12-27T10:35:23+00:00",
-      "sources": [
-        {
-          "name": "SSBCrack",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQnIyT1FPUkptOWdhU21MclZXZmFPaTZ0clRVeFZab3pLRDJYbHhKbk9LUmtDTlNBZHBBMkVyMEwyMzJSNjF5cldvZlcyU0JDbGRVRFh6S0dVVnVIMXdYc3FNOGlFNmRXZW5odlByNVNNOGNRcHVKOHpRY0F6TjZuekprV2ZXTUUzQ2h6WUx0VmNtUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "ketamine",
-          "name": "Ketamine",
-          "slug": "ketamine",
-          "url": "/drugs/ketamine/"
-        }
-      ]
-    },
-    {
-      "id": "164391ae88a6",
-      "title": "Patient admitted with low blood pressure and heart block, Overland Park KS - NewsBreak: Local News & Alerts",
-      "published": "2026-12-27T10:10:57+00:00",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMEZyMkk0WWVwcV8xY1JQMFJuQ3A0cERKenVlRS1EZWI3M2pKWnpuZjlYRE1YLUdRZXVZWU9YZmo1ZU4yUjZ4cjhEOXQ3WGtjZEVOVjl3d0xhRHJja2lCVzBpaWhkckpERzFZWWxtVkJtY1daeTFPZ0pwWWVwYWdFMHVFaFBtYVBqUmdmd0FjZ19Ga3YyZl9kd3AtaWVCS0JMRl96d0V5UzlNWVN2MVl4YXVWQXZzQUhuN3NrT2VNb3RMd25vNHI2NG02MG1ibmFWX0E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypotensive disorder",
-          "keyword": "low blood pressure",
-          "related_drugs": [
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6dd6818728c0",
-      "title": "Ketamine eases Long COVID brain fog in 70% of early trial patients",
-      "published": "2026-12-27T09:39:56+00:00",
-      "sources": [
-        {
-          "name": "MLQ.ai",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeVBzb0llOXNaczdJNmlGYm5SS2M4S3pPbmxwV2YyNDFHd2lhaXR0NXloWmhUaGgyeW9NSm1sYTdPc0FuNmlJTHVJbW9wX0ZWaGdCU2dBcEJ5WmpQZjVOM2wwbVRyOTVhT0RTWklBMjRnY1BLd1I3R1pBT2dRUFlwV05fbDI3SVRWSkhaUFRodw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "ketamine",
-          "name": "Ketamine",
-          "slug": "ketamine",
-          "url": "/drugs/ketamine/"
-        }
-      ]
-    },
-    {
       "id": "f4e4c32fa8d3",
       "title": "A new pancreatic cancer drug puts the Swiss healthcare system to the test - SWI swissinfo.ch",
       "published": "2026-12-27T09:00:00+00:00",
@@ -1005,6 +771,1637 @@
               "url": "/drugs/vinorelbine/"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "7f4e5196d8b1",
+      "title": "Heart Failure Device Therapies Show Mixed Evidence Across Patient Groups",
+      "published": "2026-12-26T23:58:50+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaHM4cnI3QmVnQlZ1RDRqc1IyMTgzNHh5R3FIdXBUcVctMGxVemViNWFLMlRWV1I1c0t6R0ZILXpBaWk2eVBVUVBfOVVBRU9yQjFjbWl0U2pCVWJtRWdidEs3U3RqREpGSUJPQ3ZYSG9KMS1DTVdHQ0ZienZLTUpseVBiWE9zWjNTdHp0OXNZckdOb2ZibHlfUXg0b3VzZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "heart failure",
+          "related_drugs": [
+            {
+              "slug": "lisinopril",
+              "name": "Lisinopril",
+              "url": "/drugs/lisinopril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7fb40147cb50",
+      "title": "Patient Satisfaction With Cervical Cancer Screening Consultation at a Portuguese University Hospital: A Cross-Sectional Study",
+      "published": "2026-12-26T18:33:56+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTkxjZWRJdTRTUV83cUl1UVI4RTZTandpdHY4YnNOczlfcm93SG53NUZPWEdtMlJnWWdrSWZTNDVhWlRXZWUzeXk5MWpMYTZLLTZoMzFMTXJIbDNmZEJKYm94WTU5WFpzemc4YV9UQmJ4TlVfNE9CRjlCUkhqb1FPTjVVZVhPLU40OEpvTjBrODllb0ZpdzJEaW9mY2Y4VngzNldYTXdXWUFac0E2dllOZzgzUzRwY2NXUnhPTU04TGZIbkRFYS16SWJCdnRCMjBpUmhCY0JVWlBwLV94UnZNQVVYRjVHWVNXbE1zTTd5RUpUTVlIZnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eefd6544b53c",
+      "title": "A Tale of Two Plaques: Cardiovascular Risk and Clinical Implications of Psoriasis in Myocardial Infarction",
+      "published": "2026-12-26T15:53:56+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbW9Ob0g1dzBLY0VzNlhZN1RzSkhaeXNBM3k3S3JsdW9UeFkwaWdCV1pSbFZqNjFCQ01ncWczN19ETnNMclpkc2lTUWNJaU9ybjhZVkJpRU1HUjFJdVZzb3phcXZwTGxXV3FzU1VwZnJMSnR5eUJZTjVQS2hiOUVpOVFoNWwtb3hQN0lyYU5WMHZNWHdxZnk3aHRZWmg1eV92alpkRDJ4Rkd5OUFZMjNNTXlNOXRKVkJDUFY4dkg2d09DcEwwTTh6SGVUUzVzd0p0ZVV1VE5wREYwUVA3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "psoriasis",
+          "related_drugs": [
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7dcbaf634919",
+      "title": "Seborrhoeic Dermatitis Linked to Higher Odds of Rosacea and Dry Eye",
+      "published": "2026-12-26T14:14:49+00:00",
+      "sources": [
+        {
+          "name": "EMJ",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "ustekinumab",
+              "name": "Ustekinumab",
+              "url": "/drugs/ustekinumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4a9e81969d0f",
+      "title": "Scientists develop $60 blood test that detects lung cancer with remarkable accuracy - Science Daily",
+      "published": "2026-12-26T12:07:25+00:00",
+      "sources": [
+        {
+          "name": "Science Daily",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zNnVHSk5QWjZXX1l4emphOHhQLTlsOG51QmxHNERVWjE1LVQ2amM5QjNtNTIzTDJiaHJTTjN0UlpSYkhMYzg3dndzRW9mM0ZFVHc2eXVBU2NoUnJ1U1llaTdRbzJWVkN1Q1ZYMVlPTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "465d2961b6db",
+      "title": "Right Heart Thrombus in Transit Revealed by Echocardiography in Bilateral Pulmonary Embolism: Echocardiographic Resolution During Anticoagulation Alone",
+      "published": "2026-12-25T21:58:56+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPekdpVVYyb0NYMUQ2RGVyM0FMeEVfamV3dHhxX1E2QjJSY3NoUmJsNTlqZUpMS1lTUzZxdE5uWl8xRFJpQ0NFbDRSZWtBdnYtUjNRanpCekJ4bGtJY3NrV3U3Mmh1VlJEZThuSm0xM1VPaldfWnJBX3RHZnlWbGJWeHR1Q054WHNNeFpSaVpyT0R6ZWZycXJ5RklqaXJlNk1pZFpibS1JcVM3aDV0MVRadUsxQlJtTTNTNzZTVFFzenI2UlItSVdlWFhOcTlNZWV6a2F1dXpGY05UOGRLaGVvWENWRExtdEo1ejM2TWlKVW13aGQ3M3VLeDM1UzJVdHlxUXNXUjVGN3Jodl9aRDZuOUk4MTdISlFo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "venous thromboembolism",
+          "keyword": "pulmonary embolism",
+          "related_drugs": [
+            {
+              "slug": "papaverine",
+              "name": "Papaverine",
+              "url": "/drugs/papaverine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "729f1426e4a3",
+      "title": "Primary Central Nervous System Burkitt Lymphoma: From Uveitis With Normal Neuroimaging to Complete Remission and Fatal Pulmonary Embolism",
+      "published": "2026-12-25T14:34:02+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPcUZyczNUWkpBSmtaY0ktZTRuUVlDQ3lVSXM4NWkwZHdrWEgyQnpGd2UtUnR5LVUxUmYxQmczeWQxOHgySjJfZUlQVTlBa1RHSS1GeFg2NlRMNDVLRWtMN1pNQnM5dnVmeUhMcExHRWpyS01lV3ZQVlAxZ2w0VEJaYlc3NTJsVzZhYlR3VnpBT1ZkVV83YlNSVmRtRVF5SHFVR0lzOVpRa3pNQW5lTW5WWk9UTmNFaVJBbTA0Z0NBSUpJNWpQUmx5aGR5STFxRTJSaVBNOXBMbE1JR2VJNzQ5LVA4WHJha2sxVkRvMXdzdGdCemUwSVpsUDRveWtHbXRIVDFJOHJlZzl1ZDFCTTRWODMzbC1STmQtM1RqT25paw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "venous thromboembolism",
+          "keyword": "pulmonary embolism",
+          "related_drugs": [
+            {
+              "slug": "papaverine",
+              "name": "Papaverine",
+              "url": "/drugs/papaverine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "110ea01ec9c2",
+      "title": "Sildenafil for PAH: Pulmonary Arterial Hypertension Review - View UM66xPPFC",
+      "published": "2026-12-24T22:59:40+00:00",
+      "sources": [
+        {
+          "name": "NTNU",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbkZkaXU1TnFGd3l0X2d2bjNFM2tLVDZzRkNQbXFYRjNCeFVzUG5PZUNlSmowV2hoMm8yUlhqZ0xOUlRNd05FQXgtb0lBY0hTTnpmbzZJS0c0dkpsNjRIYVZnMTVzLXk4R2JITlZGaXZIdW1RN3ZhNER2R3JQZU83UUs4Wk9BVXlJY0pTb0dyX3U5cVRQVDE4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary arterial hypertension",
+          "keyword": "pulmonary arterial hypertension",
+          "related_drugs": [
+            {
+              "slug": "minoxidil",
+              "name": "Minoxidil",
+              "url": "/drugs/minoxidil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a40d01765112",
+      "title": "A study linked 10 blood proteins to future pulmonary hypertension—but the test is not ready for patients - Medical Daily",
+      "published": "2026-12-24T19:00:24+00:00",
+      "sources": [
+        {
+          "name": "Medical Daily",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHJwNTEzaW9tbWNWMHY3LWl2a2hfRmgzZWQwRWVmTFlIM2xfYjY0VXNpdHQ4bDQ2VmZqanAzTVVMSzlBeERlYXJnS1RLNXFnTjlhZXY0NmdPa3lfVUlJejRkamVjeWw4a2lTNU4wNDRDTTFBd3VJTENSbE5jSldXcWY3ejloLUlXRktvOF9PN3VPUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "pulmonary hypertension",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2c0b9377156e",
+      "title": "Repurposed antiviral drug reverses pulmonary hypertension in animal models",
+      "published": "2026-12-24T18:54:00+00:00",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ3hMM0J4TEx1U1poVHRWTG1XanBJclRTblFYR0F4a0hOVTFSaUtXLXZtVGI0aXdEUUFyUzZ3SFdlTWNYSEl3WDhRRXdVMTRmODI0LWFvTmt2dDA4aHdOdWpmY1hBTVZLdmQwY0ZsdlgyMjJDVnUxZzd2RzRqLXp3WjFzcndYNlZRT2tuVFRuYk95Z2Fqc3gwUEQyNXA3UkV1MXVHZUVkVWlOR3dYc1FyQ253ajhtSVJJSVlJRk84QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "pulmonary hypertension",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cb12525935d8",
+      "title": "Man with possible pulmonary embolism transported to hospital, Frederick MD - NewsBreak: Local News & Alerts",
+      "published": "2026-12-24T18:45:11+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbWljc1RGUlc2Y0dmMjFHa3lzdjBEQ3NpdlFiVnhsSFA2azdHUFFSSnRsNmdyYzJMU1Y0YWtEOW41VHpycl9sV2ZCQlBpM1FJOXNlOEstcTdtLWNCd1dWQnNRVkdfWHFaOU9JM0VyVjE4TEVPQzNNTVRHOEFLT2tJb3FzQzQ5SGpjQkI3NDlVMk1GcWthWktKQjlsZEcwOGFUN1Rnc3N2NG1ic2JWRWpqaG5yYUZ3QUt6RFFVS2dyeTh6R0hoeUxuT2hLTGszVmtP?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "venous thromboembolism",
+          "keyword": "pulmonary embolism",
+          "related_drugs": [
+            {
+              "slug": "papaverine",
+              "name": "Papaverine",
+              "url": "/drugs/papaverine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1e9e9fece665",
+      "title": "Elderly man with pulmonary embolism at infusion clinic, Worcester MA - NewsBreak: Local News & Alerts",
+      "published": "2026-12-24T18:38:58+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeE9Ldkc2Ym9fTVN0S1ZWYUx2b0pvZnp0YjdnZEY2a3FiSUdmUVRpX25WYkZqZWZxZG83TlZYVXJ3Ul95Z25nMjRDWExUaHprM3p5bUI3SWtGZFNzdmhFNmllMHJzMnRhQURwTHFWc0s2MUpDRU9SY0hNb2JTdExQOTZzTGNwUFBESFQ4Y0lNajlYc2I1dE05a3FZSFVFTFVKUDQ1dGdITk9ra0RhM2hVN2VzTVFUd0Q4T285SzFIMlpWaHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "venous thromboembolism",
+          "keyword": "pulmonary embolism",
+          "related_drugs": [
+            {
+              "slug": "papaverine",
+              "name": "Papaverine",
+              "url": "/drugs/papaverine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c896f435b6a9",
+      "title": "Q&A: The challenge of developing oral cancer vaccines - Medical Xpress",
+      "published": "2026-12-24T17:00:04+00:00",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tMnpPVWRJajNaVWp5NjB3OEtLVnExY3VwZXUtOW53bTFyZk9pMWFiV21WOFB3aXQ4TmZMd2RZa3M2bS1LcnpXNy1pV1otSjdCLVJNZWpSWTRmR2g0Tjl1SWdKSG4wTUlEV3lITjNOai1XczMzbWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c232a7a5287b",
+      "title": "Clinically Silent Bilateral Pulmonary Embolism With Early Right Ventricular Strain Incidentally Detected on Abdominal Computed Tomography in a Woman With Suspected Diverticulitis",
+      "published": "2026-12-24T15:57:44+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNWDQzMHNJamxDYmdaNUtUZ3JDdlhtMU5GX3NDUktPVXNXdjRNVmlXSXA1S0dSVDZIdFcyVWlMRnFXNGZBVndaRnRscGFzb0R2N1pnV05RaF9Ecjl5Q0xUQnV0OG1WUUhVLWVZQW1Pcmt1MEREbFZIZUt0ZUVsMmlTNWp2REQybUY2U3VzTlg2WllZZTFoT3ZzcmRMNnJDbDR5WExEdjBmN1FvdGxGRnF0VVY3T2tvd0RMZHpWQ0gxRTh1NFdoWngyQ1JDa2VUMk1PY0JqWmwwZVZ4QnZWUTdjQVpqYlRuR0YybjFQeEVKNWgxelVtNG1YaTJEUXZGb3B6RFZqRUhJTlhXT2FLZHd1VFFyYVhBWjNHbHU3LUVPN0JYWFVoWlJyNmZhSVRKMlFqS0NZZndOVkMwOGNuOVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "venous thromboembolism",
+          "keyword": "pulmonary embolism",
+          "related_drugs": [
+            {
+              "slug": "papaverine",
+              "name": "Papaverine",
+              "url": "/drugs/papaverine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2b7139a27c0d",
+      "title": "New Blood Test May Predict Pulmonary Hypertension",
+      "published": "2026-12-24T14:00:00+00:00",
+      "sources": [
+        {
+          "name": "Labroots",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTktYUTVld0JOY0F2aXpnSmVCOHpfNnBrek1zYnpRRHZoSUQ5TUtYblpRU2tNOEdyT2tmUm4yOEp6OWM4X2toZl9wdkVLNTg0SjJWc0pFWG1JVG9MUXNfemtMQzNYV19QX0cweHZoNWktblNaQ25tdzNmV0pPSnVBMGdYUGdPUmdIOC1XNVJKZC1VbHk0MjJsQlVWRDBrWE1rai1KcUF0RnJMZzN2VDdlZEVIRjBzejA4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "pulmonary hypertension",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0bb21ea21423",
+      "title": "Viagra and Asthma: Understanding the Clinical Intersection and Safety Realities - View Yz9h5lKxT",
+      "published": "2026-12-24T04:47:08+00:00",
+      "sources": [
+        {
+          "name": "NTNU",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3BaT3lJeWE2MHdIQkhRcTZOSUp3c0dQZkNmVjVtdnNpODZDUDY1eENRcmVqNzgyWjBGT3NzOFNSRDZMSmJ3dzZTdzVMbGtlOEp6MjludjRld3VtLTAxdVd1YzFJcFdmWEtxZFZjVWQxV1Rkb0w2ZWJYekFFei0tYmhDNjdTWE1mOUdxOTRyYUJCTzkwd3Q4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "asthma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e08138f33aa6",
+      "title": "Good Syndrome Diagnosed Following Probable Pneumocystis Pneumonia Two Years After Thymectomy During Maintenance Prednisolone Therapy for Pure Red Cell Aplasia: A Case Report",
+      "published": "2026-12-23T11:41:36+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNX0JOY04zaGw0eGZpeWxtcUV2RV9UNTFZazZtdnlGU3doLUIxN3Z5WElXcDN4TVJiS2xrZGg1c0wzSGVkQXV5T0hPUE1Dd2MzdlhRWWFLY1p5VFRNODNEbUpQT1JvcjEyd3ZtWWM4OFJnN3FKWV96VFczSTBCdkJKMExPZ1paX19TN3pGdEFRZmhWUWlIaUhGQjBDdEtZblBfa2JQa0xyaDZEb21jN2pNTzdEOWU4YjRlX09fUWxaal9XUVB1NUtHSDdBQzhqai1kM1QwYXlVRE4xeDRtTnFjVmpyU3VLQ0g5bWVoellJY0dMcV9ZWndIZ0RMa2tVNUt6ZnJxLWJreUJrVTJnR2pFc1hGeFhyRHdHUWlaTV9oUGhqcHdLMFpGYzd2ODhWdnp0NUI0YUJB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "prednisolone",
+          "name": "Prednisolone",
+          "slug": "prednisolone",
+          "url": "/drugs/prednisolone/"
+        },
+        {
+          "type": "indication",
+          "name": "pneumocystosis",
+          "keyword": "pneumocystis pneumonia",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            },
+            {
+              "slug": "dapsone",
+              "name": "Dapsone",
+              "url": "/drugs/dapsone/"
+            },
+            {
+              "slug": "itraconazole",
+              "name": "Itraconazole",
+              "url": "/drugs/itraconazole/"
+            },
+            {
+              "slug": "metronidazole",
+              "name": "Metronidazole",
+              "url": "/drugs/metronidazole/"
+            },
+            {
+              "slug": "posaconazole",
+              "name": "Posaconazole",
+              "url": "/drugs/posaconazole/"
+            },
+            {
+              "slug": "primaquine",
+              "name": "Primaquine",
+              "url": "/drugs/primaquine/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "sulfadiazine",
+              "name": "Sulfadiazine",
+              "url": "/drugs/sulfadiazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d80ac88f22e4",
+      "title": "Scientists Discover Protein Switch That Helps Mesothelioma Cancer Grow",
+      "published": "2026-12-23T04:02:38+00:00",
+      "sources": [
+        {
+          "name": "Medtruth",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRHVkMTVwWmduR1h1eEFwTUZXMGpFeUxfa0tGeXB2Q3JVTW9MUmZaTm9SYkg5bnZZME9CeU4wTUpRWlBieTNjZVVxQWoxcG1wN2hWWmlpcnBpampzTWZWWm4zSmxYcTdTYjVFSTZXY1pzMklGdGxNSU1EQ3JJdzR1TGx0dllqNFdDQ0ow?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e9367951761e",
+      "title": "Volrustomig Development Is Discontinued Across HNSCC, Cervical Cancer, and Mesothelioma",
+      "published": "2026-12-22T16:56:44+00:00",
+      "sources": [
+        {
+          "name": "OncLive",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOUdrY25BN29VTmxrSGljQklUUFFRNFoxZTNGOEgtLS0wbEVSNTJZNm1LVUtNOC1LYjc0bHZMT2ZrNHZDWVo1RzUzeU04U1FVYzJITklnczFXSHU0a0dBQ0VvbjBlVGFoeXlZU05ITGdUall4TGk0ZUI2eGhEczNsa3lEXzh2em42ZlRROENGMlgzaFdFYnFNYjR5WUU2MlpSXzRhZDZuc2NBOGlJbjVSY3ZVWUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02aefe003ed1",
+      "title": "AstraZeneca Discontinues Volrustomig Clinical Development Programme, Including Phase III Trials in HNSCC, Cervical Cancer and Mesothelioma",
+      "published": "2026-12-22T14:07:00+00:00",
+      "sources": [
+        {
+          "name": "Minichart",
+          "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPSEhDUEZZeWM2bUVVcld2QTJyVXVPQkt3M09iNHFHWXVSczJzOFpBek5CT1lQTzk2Mi1rQUJTTUlPT1UxYlpWU3VkVWNIdVI2eW0wMy16YXBOWWMzWm1QVkNfTl93QnBZUmdQa3E1SDBmTWwyQzVDdGI2UGZlNHlyWldsZ2Z3UTE5ZUpYODNFY293YUVrSFBIeTdOR3hNRUJSTy1fZHdxYXpxcUpDRE0xelV1VzdIVWkwRHNJTURLaWFJVVRsOGxtYmdfY0pNZGZNVExXWFBSM3oyTWU3SU9YRFVjZ2VxdFJsRF9VMzVyVVMtWVJqY1B3QWRPOUtCSm1oZnVYSmoxTUZDU1F5ODFaQmg2TWJ3MElubDdkRw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2f0f786c42a",
+      "title": "AstraZeneca drops cancer bispecific volrustomig",
+      "published": "2026-12-22T13:31:19+00:00",
+      "sources": [
+        {
+          "name": "pharmaphorum",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWTVhSFlEd3VRSy1fc3N2am9yVTZlY1FBdlRwZFdWWVA0NU45anBYNzBLSjdZcXh4V241REVMc2FTV0NPSXlzaGNiYmZoXzVrTHBJOVN0RW9BTno5bFUxTmV2aVQ0RzhPMXUwZ3lITnoyS041RjM2X0h1eEVaWTFURkFrQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e65656dc6627",
+      "title": "Why is the diagnosis of porphyria for George III disputed by some medical experts?",
+      "published": "2026-12-21T11:21:50+00:00",
+      "sources": [
+        {
+          "name": "Britannica",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdzFfX2hDSE1SUC05eXhwVWU4UzJ0T2RxSmFBeVZHZEVpUlV3VDJzM21FZTEyQk1JeVQ3NHd1Ym96elNmZFZUNy05Y2JNUFZ5NWJydkdQd3ZJSEZSMkl2N0RFR1hqd08tUkJrOFNod0ZNT3AzZW1LcmFzSk1HVlVWQnBpUUJMS2pKd0RCajQ4c2FSRkZDQ012OGVkX1BSWEtCbElWak90WDJ0T0p0dDJnSjEwQ0syWjBPYkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acute intermittent porphyria",
+          "keyword": "porphyria",
+          "related_drugs": [
+            {
+              "slug": "buprenorphine",
+              "name": "Buprenorphine",
+              "url": "/drugs/buprenorphine/"
+            },
+            {
+              "slug": "tetrabenazine",
+              "name": "Tetrabenazine",
+              "url": "/drugs/tetrabenazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8bcfad0bdcd0",
+      "title": "Winter dehydration may raise kidney stone risk, warn docs - The Hans India",
+      "published": "2026-12-27T09:45:08+00:00",
+      "sources": [
+        {
+          "name": "The Hans India",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNHpIQjF4QTh3VWtEdU5uVF9HMWQ5VVM4c0NZbDYwb3JXeTRuS1k0QXVXNTFQV3JuYVVOaFh3UllJVUdMZmtUeWpZSnYwbUltRVVyVW1pS0FSMVg1RWo0V2tkUGRCWjBibUpBOGdzbHJzaDE1Z2hPbnA5THNGM1lqbl92Qzh2YndpYVh4NUpTekVHSnQwQzlONV9IS0FLOUZfOXdxem1tdW1LbWR1R1UzOG1lNGVMUdIBuwFBVV95cUxPcWJySERoMTdLbEl5d2RwQzdWbjkxaUdycXdNUEVrb1M0V3UzNW9jSnNJQ2NiSEVnRHU2bksydU9tdGhJbzg0YjVCZmFfbVdoQV9TOEFpakJVdHdQcEQ1YUFEQmRHMm9uWVJnNTJFRmc0MGVKYXMxNGlHdDRTNUpEWGlWRi1oUzJ3Zl9qWTFiRWVQLUhLeXEzMi05VC1jbEMzY1lqcG1OUmNELUdRUmRodFIzN2tZM0lzSV80?oc=5"
+        },
+        {
+          "name": "The Week",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNlpxaHo2UUQ4SVh2Sl9GVnl6cXQwb2dVMW02b2lQQ1E0VHI3LTlBUDNWSmg2dThEVFRWQjZqOG5GZ3ZRbTQ0VTlzU0ZKVlZVbGxDYXdLeGdUY0JidTNKcEhPaGtZcjJVQk1CZ2Y0bUZaTUJ6NkhvcC1nckJOejc3djNVaGNqb1FOX2VkT1VaYTZxbVYwZzQtZ0luMkItRGZHLVprYnA5aDA3MEJJc1A1WGVxR1R2N0dwUTVxNDdueEgzZ9IBwgFBVV95cUxNNlpxaHo2UUQ4SVh2Sl9GVnl6cXQwb2dVMW02b2lQQ1E0VHI3LTlBUDNWSmg2dThEVFRWQjZqOG5GZ3ZRbTQ0VTlzU0ZKVlZVbGxDYXdLeGdUY0JidTNKcEhPaGtZcjJVQk1CZ2Y0bUZaTUJ6NkhvcC1nckJOejc3djNVaGNqb1FOX2VkT1VaYTZxbVYwZzQtZ0luMkItRGZHLVprYnA5aDA3MEJJc1A1WGVxR1R2N0dwUTVxNDdueEgzZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "kidney stone",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2a09878bf177",
+      "title": "Karnataka reports suspected KFD death as monkey fever cases reach 30 in Shivamogga - The Pioneer",
+      "published": "2026-12-27T16:59:47+00:00",
+      "sources": [
+        {
+          "name": "The Pioneer",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYWprS0F6NWJkZ3ViM2ZGY055OVlZcnd2dEpKR3R5ZzNzaTJjQXlZUGk0TEF0TTJlc2FyMWk5UWptdGhtT0RvLURrRDYyTVZ5TWdRSDN1UTRlSDVTNjBYbzNZaF9FWk0yaEUwWk00aDJjQkZBQ3dJX08wUmFhbldPUDRTbjY1MDJFWWNXd2tzOXpUMGcwMFBJbGxQQzliTHB0YXdfRzlEUjBodllwdi14V29URdIBwAFBVV95cUxOeWQxdE5XQldOODhScHk0S0lxMWsyaFd0ak9Qd1d3MHNMaEVqVkhnbTl2Z09qQ0R0UGQxWl9kUDAyQ1lzcVJvSnk2MFVLUWhaRDRsVm1FS3p0bk9EUE5wUWlrZG5xV2o5SHQtYXR4VEx1VHBQbGFmRjlYbW5UZ2RYWmZyVVNwN3BtWHNub3ZUQkE5eGZTYXVISDN1M3RtSGswOWlzMnFYd3liRHlsM1BsRTVURnpEUW1UTmEwbV9qZWs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "kyasanur forest disease",
+          "keyword": "monkey fever",
+          "related_drugs": [
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "ledipasvir",
+              "name": "Ledipasvir",
+              "url": "/drugs/ledipasvir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10435831c60f",
+      "title": "70-year-old woman with laryngitis at North Cole St, Lima OH - NewsBreak: Local News & Alerts",
+      "published": "2026-12-27T16:24:06+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTVlVdXJ4bTRjUHVtZGhaN3JELXN4Qmp2SXB1QTlYZXJLS3RiQUlrb2VHVDQ4X0tpZE8tLVBTbzNhcUNFaTR6YldUTjFJSk9EbWVzWnZBZHZHNWpnUGxrUzEyRDZQc2xYZGJmU3VPcVR6dGIxdUtKUFNocTEwcDFvRndNNE93d0RTTlN0eW5rREc0OUxmd20wdEVQZGFIRVNNWUozaURHaFhhLTZNOU1LaWY0TDhNN1FWenlTVw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "laryngitis",
+          "keyword": "laryngitis",
+          "related_drugs": [
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "fosfomycin",
+              "name": "Fosfomycin",
+              "url": "/drugs/fosfomycin/"
+            },
+            {
+              "slug": "phenoxymethylpenicillin",
+              "name": "Phenoxymethylpenicillin",
+              "url": "/drugs/phenoxymethylpenicillin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9ea48e41387e",
+      "title": "Lower water intake in winter may increase kidney stone risk | Tap to know more | Inshorts",
+      "published": "2026-12-27T12:53:47+00:00",
+      "sources": [
+        {
+          "name": "Inshorts",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZHFvS3RTdUMxbE50Nl9LN3lKRUlpUkxWMDNZdktYLWZCTXhPbFMwVXExbzZuaVFZT3ZJdFNOYzBjdlpZZzNlMlNZSUpHRWd4R1k1bDdTb2FzbXZqTW9VSkVtTU1veXYxYTB0MU5HM2Y0LThnRU5xR1I1WnZTUTlPdW5HNy1TRVlmaGplbzQwSTJ4aXp3SG02R0ptWkRwTTQ1S3EtUtIBqgFBVV95cUxOUFlLTXNXRGhVRUpVVjlvOEJlcEUtdWY5bDczVDJJWVFDOWJsT1BoazMwZ3owa29PYXdyOXhzTmpycF85M2c5US1wV2syUXJ0V045WjdXNmZiSTNza2tVVFM4NXYyNzhxaWt1dVV3ZkVOU2lwOWU2dVNXZDlqSGlGY2k0Y1AzejRvQ19YSkMxT3dEVTRWNVd1RDVtLWFfcldncFBhX1JNXzg1QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "kidney stone",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "46ee5ecbe688",
+      "title": "Lower water intake in winter may increase kidney stone risk, warn doctors - News Karnataka",
+      "published": "2026-12-27T12:49:20+00:00",
+      "sources": [
+        {
+          "name": "News Karnataka",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSmRXRFl3V1daMTlUWENBbm40Tk5idGJoVlFjc24zYTUwbjNJY0x3N1BtVWc1Njg5ZnprR3h2eS1tVEJQeW8tcUxJRDVORTh3N3ZXR3d2NVFwT21yZnJNb1ExLUNyc2Y1SmhaSTNtYU5Eb3MxSHk0YXZ0MlBVSHRSOHVFNTlkT2R1dzBLLTVsaGVFUElmbUZpVUtpU3gzOTJZZDdPMWJhMC1ZRGdBd3FXeUtfRlRDZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "kidney stone",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "004846202b73",
+      "title": "Winter dehydration: How low fluid intake can lead to kidney stones - CNBC TV18",
+      "published": "2026-12-27T11:45:03+00:00",
+      "sources": [
+        {
+          "name": "CNBC TV18",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdXdZbWVOODFzMElxYnhERFNqTzh4QWZPTWxZTmMwV2JYM05yRFIwX2xuUzFYbGVGdGlZano1Zi0yam9ici1ZOXJ1ZDVxVjJFQlRnZ3JNNmxXaFdjY2FKaDBfeUlRUDl1c2ZvYXZSaHRGLTNYQW9iYkJ5T3J1YWEtVGdhYXhCLWtJcXF6dXk5QkxsTVVqMzdHR1RKbVc1NWFydXFKQjBzanhkUU9IekF5SVdjZGxfaFR6Snd30gHAAUFVX3lxTFBoODR3a2FwMkxiMVhyY19FbG9hdExnY3l6V01RcjZXSGVGUEhnRkhMTkM1bXFKRUV1VFlBZG9xcXBUelNCTW5IQmNHVS1RQm10aF9mNHpEeTVGdEpITkxMRXRJbTQ1N1JHQjN5QlJHR0tjUU10bUdJbzE4OFBiYUlWc09MLVVhQ2N4RkRVRHJoaFR2U1F1LUNWX3VLeEVmSHZjYVdjeHotalhpaEsyWW5idkZZSlR2TGFsOEc4Tm9hNg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "kidney stones",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "42bc78f5f9d7",
+      "title": "Not Feeling Thirsty In Winter? Doctors Warn Of Kidney Stone Risk - Mena FN",
+      "published": "2026-12-27T11:15:11+00:00",
+      "sources": [
+        {
+          "name": "Mena FN",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX1VnQmxuODhEdlp4MzhxODZIb3RrREt5TkVUOWpONTgxZUFHUjlpVDNhazh0S2JRZlMwelZTUzZjdmJ4OUp5dUpxZ211VjVmOVdlcWM2WUVwOXZpTkdLa1J1Mk9McVJic0U1cTdrMWRrMGRlUVZVVWNnR3B3R2pkbXZKbzRrUm5LdWVWaFFyb0ZOcmZnMm5XSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "kidney stone",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8d8fc5d2310e",
+      "title": "Winter dehydration may increase kidney stone risk as people drink less water - Business Upturn",
+      "published": "2026-12-27T11:14:29+00:00",
+      "sources": [
+        {
+          "name": "Business Upturn",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVldlQlBuWW9mMXNVZy1VblhVc2ZXbGJXNm5CZzdZSm9IMEh2Zm9Hamt5eF9rMS1BWXZITVlmVEltbUxLZ3VxTTY5Nzdlckdnazl2b1lISlRNckdWOWxHZzh4RXkyVUgzMmFheE1aQ0Z5emFwSmlxbldJSnladUp3bllQRDA2NzRscFBSeERGYTdGYUdvWGc1NUNLYWU2eGtEZVNZeDJUeURhdUtValphNG9zRnI3NXNVbWJJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "kidney stone",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "19939428b927",
+      "title": "What is monkey fever? Karnataka reports first death in Malenadu, 26 cases - The Financial Express",
+      "published": "2026-12-27T11:11:59+00:00",
+      "sources": [
+        {
+          "name": "The Financial Express",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY1JnbVdHVkhFRHE2NUtlaTR5QW5MdmNfRXJDZENjaGQ1S1ZubndsWHVfY3NWQldYbnZQR1RrS1hOYVZBR0dVWnVtQnRpQlVWdlFoOTViWlFocXUyVFpITUpQU3hlXzh6Z2JCSHgwQS1xeGRwRUdCVmxSaVhkc3hLM1BEUVpoRWczVDFyR3pzVVdFcWxpdHZiS2h4QnFjeFRvTEJ6OWFBR1dSRHJIWXI0X2ZVVEJDTmtvZy1RLXBOcXNqZ9IByAFBVV95cUxPZ1hVYS1kb19CSHV0UENjTDZNc0pEZVpxS0x5a2hvdFdYekkxdmVBaWtqNWJiXzhtUGJ4aDk4dTBnaW01UHVWbmJTNWFsTFF2cWJjWmtNZ0Z5VGpLU3dfZ1dtQXFYV0xhQ0FjdHhDajRCdVh5VWtYRVhpdXRMejVhX3ZjcnBrNkhPY2k5YVVWTjdQTzZSR0Y2YnZDbUpjZUVPRlNDbGoyYWpSanJSYmlwMEVwdXp3Z0JSQ3FkOU1TVlBreV9lc2NHbg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "kyasanur forest disease",
+          "keyword": "monkey fever",
+          "related_drugs": [
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "ledipasvir",
+              "name": "Ledipasvir",
+              "url": "/drugs/ledipasvir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1238027eedd",
+      "title": "Ketamine Shows Promise in Pilot Trial for Long COVID Symptoms",
+      "published": "2026-12-27T10:35:23+00:00",
+      "sources": [
+        {
+          "name": "SSBCrack",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQnIyT1FPUkptOWdhU21MclZXZmFPaTZ0clRVeFZab3pLRDJYbHhKbk9LUmtDTlNBZHBBMkVyMEwyMzJSNjF5cldvZlcyU0JDbGRVRFh6S0dVVnVIMXdYc3FNOGlFNmRXZW5odlByNVNNOGNRcHVKOHpRY0F6TjZuekprV2ZXTUUzQ2h6WUx0VmNtUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "ketamine",
+          "name": "Ketamine",
+          "slug": "ketamine",
+          "url": "/drugs/ketamine/"
+        }
+      ]
+    },
+    {
+      "id": "164391ae88a6",
+      "title": "Patient admitted with low blood pressure and heart block, Overland Park KS - NewsBreak: Local News & Alerts",
+      "published": "2026-12-27T10:10:57+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMEZyMkk0WWVwcV8xY1JQMFJuQ3A0cERKenVlRS1EZWI3M2pKWnpuZjlYRE1YLUdRZXVZWU9YZmo1ZU4yUjZ4cjhEOXQ3WGtjZEVOVjl3d0xhRHJja2lCVzBpaWhkckpERzFZWWxtVkJtY1daeTFPZ0pwWWVwYWdFMHVFaFBtYVBqUmdmd0FjZ19Ga3YyZl9kd3AtaWVCS0JMRl96d0V5UzlNWVN2MVl4YXVWQXZzQUhuN3NrT2VNb3RMd25vNHI2NG02MG1ibmFWX0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypotensive disorder",
+          "keyword": "low blood pressure",
+          "related_drugs": [
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6dd6818728c0",
+      "title": "Ketamine eases Long COVID brain fog in 70% of early trial patients",
+      "published": "2026-12-27T09:39:56+00:00",
+      "sources": [
+        {
+          "name": "MLQ.ai",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeVBzb0llOXNaczdJNmlGYm5SS2M4S3pPbmxwV2YyNDFHd2lhaXR0NXloWmhUaGgyeW9NSm1sYTdPc0FuNmlJTHVJbW9wX0ZWaGdCU2dBcEJ5WmpQZjVOM2wwbVRyOTVhT0RTWklBMjRnY1BLd1I3R1pBT2dRUFlwV05fbDI3SVRWSkhaUFRodw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "ketamine",
+          "name": "Ketamine",
+          "slug": "ketamine",
+          "url": "/drugs/ketamine/"
         }
       ]
     },
@@ -1424,116 +2821,6 @@
       ]
     },
     {
-      "id": "7fb40147cb50",
-      "title": "Patient Satisfaction With Cervical Cancer Screening Consultation at a Portuguese University Hospital: A Cross-Sectional Study",
-      "published": "2026-12-26T18:33:56+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTkxjZWRJdTRTUV83cUl1UVI4RTZTandpdHY4YnNOczlfcm93SG53NUZPWEdtMlJnWWdrSWZTNDVhWlRXZWUzeXk5MWpMYTZLLTZoMzFMTXJIbDNmZEJKYm94WTU5WFpzemc4YV9UQmJ4TlVfNE9CRjlCUkhqb1FPTjVVZVhPLU40OEpvTjBrODllb0ZpdzJEaW9mY2Y4VngzNldYTXdXWUFac0E2dllOZzgzUzRwY2NXUnhPTU04TGZIbkRFYS16SWJCdnRCMjBpUmhCY0JVWlBwLV94UnZNQVVYRjVHWVNXbE1zTTd5RUpUTVlIZnc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "lomustine",
-              "name": "Lomustine",
-              "url": "/drugs/lomustine/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "methotrexate",
-              "name": "Methotrexate",
-              "url": "/drugs/methotrexate/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "5b4c1db78d0c",
       "title": "66-year-old male with kidney stone needs medical transport, Juneau AK - NewsBreak: Local News & Alerts",
       "published": "2026-12-26T17:25:02+00:00",
@@ -1763,116 +3050,6 @@
               "slug": "sofosbuvir",
               "name": "Sofosbuvir",
               "url": "/drugs/sofosbuvir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4a9e81969d0f",
-      "title": "Scientists develop $60 blood test that detects lung cancer with remarkable accuracy - Science Daily",
-      "published": "2026-12-26T12:07:25+00:00",
-      "sources": [
-        {
-          "name": "Science Daily",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zNnVHSk5QWjZXX1l4emphOHhQLTlsOG51QmxHNERVWjE1LVQ2amM5QjNtNTIzTDJiaHJTTjN0UlpSYkhMYzg3dndzRW9mM0ZFVHc2eXVBU2NoUnJ1U1llaTdRbzJWVkN1Q1ZYMVlPTQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "lomustine",
-              "name": "Lomustine",
-              "url": "/drugs/lomustine/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "methotrexate",
-              "name": "Methotrexate",
-              "url": "/drugs/methotrexate/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
             }
           ]
         }
@@ -5057,31 +6234,6 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "eefd6544b53c",
-      "title": "A Tale of Two Plaques: Cardiovascular Risk and Clinical Implications of Psoriasis in Myocardial Infarction",
-      "published": "2026-12-26T15:53:56+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbW9Ob0g1dzBLY0VzNlhZN1RzSkhaeXNBM3k3S3JsdW9UeFkwaWdCV1pSbFZqNjFCQ01ncWczN19ETnNMclpkc2lTUWNJaU9ybjhZVkJpRU1HUjFJdVZzb3phcXZwTGxXV3FzU1VwZnJMSnR5eUJZTjVQS2hiOUVpOVFoNWwtb3hQN0lyYU5WMHZNWHdxZnk3aHRZWmg1eV92alpkRDJ4Rkd5OUFZMjNNTXlNOXRKVkJDUFY4dkg2d09DcEwwTTh6SGVUUzVzd0p0ZVV1VE5wREYwUVA3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "psoriasis",
-          "keyword": "psoriasis",
-          "related_drugs": [
-            {
-              "slug": "natalizumab",
-              "name": "Natalizumab",
-              "url": "/drugs/natalizumab/"
             }
           ]
         }
@@ -21072,108 +22224,6 @@
       ]
     },
     {
-      "id": "9bd521725e58",
-      "title": "Ten Blood Proteins Linked to Future Pulmonary Hypertension Risk, but No Test Is Ready for Patients Yet - Medical Daily",
-      "published": "2026-12-24T19:00:24+00:00",
-      "sources": [
-        {
-          "name": "Medical Daily",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHJwNTEzaW9tbWNWMHY3LWl2a2hfRmgzZWQwRWVmTFlIM2xfYjY0VXNpdHQ4bDQ2VmZqanAzTVVMSzlBeERlYXJnS1RLNXFnTjlhZXY0NmdPa3lfVUlJejRkamVjeWw4a2lTNU4wNDRDTTFBd3VJTENSbE5jSldXcWY3ejloLUlXRktvOF9PN3VPUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hypertension",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "pulmonary hypertension",
-          "keyword": "pulmonary hypertension",
-          "related_drugs": [
-            {
-              "slug": "aminophylline",
-              "name": "Aminophylline",
-              "url": "/drugs/aminophylline/"
-            },
-            {
-              "slug": "aprepitant",
-              "name": "Aprepitant",
-              "url": "/drugs/aprepitant/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "nitroglycerin",
-              "name": "Nitroglycerin",
-              "url": "/drugs/nitroglycerin/"
-            },
-            {
-              "slug": "roxithromycin",
-              "name": "Roxithromycin",
-              "url": "/drugs/roxithromycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2c0b9377156e",
-      "title": "Repurposed antiviral drug reverses pulmonary hypertension in animal models",
-      "published": "2026-12-24T18:54:00+00:00",
-      "sources": [
-        {
-          "name": "News-Medical",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ3hMM0J4TEx1U1poVHRWTG1XanBJclRTblFYR0F4a0hOVTFSaUtXLXZtVGI0aXdEUUFyUzZ3SFdlTWNYSEl3WDhRRXdVMTRmODI0LWFvTmt2dDA4aHdOdWpmY1hBTVZLdmQwY0ZsdlgyMjJDVnUxZzd2RzRqLXp3WjFzcndYNlZRT2tuVFRuYk95Z2Fqc3gwUEQyNXA3UkV1MXVHZUVkVWlOR3dYc1FyQ253ajhtSVJJSVlJRk84QQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hypertension",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "pulmonary hypertension",
-          "keyword": "pulmonary hypertension",
-          "related_drugs": [
-            {
-              "slug": "aminophylline",
-              "name": "Aminophylline",
-              "url": "/drugs/aminophylline/"
-            },
-            {
-              "slug": "aprepitant",
-              "name": "Aprepitant",
-              "url": "/drugs/aprepitant/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "nitroglycerin",
-              "name": "Nitroglycerin",
-              "url": "/drugs/nitroglycerin/"
-            },
-            {
-              "slug": "roxithromycin",
-              "name": "Roxithromycin",
-              "url": "/drugs/roxithromycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "8514585a05a8",
       "title": "Perforated Diverticulitis With Normal C-reactive Protein Levels During Tocilizumab Treatment for Rheumatoid Arthritis: A Case Report",
       "published": "2026-12-24T17:46:37+00:00",
@@ -21443,57 +22493,6 @@
       ]
     },
     {
-      "id": "2b7139a27c0d",
-      "title": "New Blood Test May Predict Pulmonary Hypertension",
-      "published": "2026-12-24T14:00:00+00:00",
-      "sources": [
-        {
-          "name": "Labroots",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTktYUTVld0JOY0F2aXpnSmVCOHpfNnBrek1zYnpRRHZoSUQ5TUtYblpRU2tNOEdyT2tmUm4yOEp6OWM4X2toZl9wdkVLNTg0SjJWc0pFWG1JVG9MUXNfemtMQzNYV19QX0cweHZoNWktblNaQ25tdzNmV0pPSnVBMGdYUGdPUmdIOC1XNVJKZC1VbHk0MjJsQlVWRDBrWE1rai1KcUF0RnJMZzN2VDdlZEVIRjBzejA4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hypertension",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "pulmonary hypertension",
-          "keyword": "pulmonary hypertension",
-          "related_drugs": [
-            {
-              "slug": "aminophylline",
-              "name": "Aminophylline",
-              "url": "/drugs/aminophylline/"
-            },
-            {
-              "slug": "aprepitant",
-              "name": "Aprepitant",
-              "url": "/drugs/aprepitant/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "nitroglycerin",
-              "name": "Nitroglycerin",
-              "url": "/drugs/nitroglycerin/"
-            },
-            {
-              "slug": "roxithromycin",
-              "name": "Roxithromycin",
-              "url": "/drugs/roxithromycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "b2e7089f39f9",
       "title": "42-year-old male with respiratory failure transported, Concord NC - NewsBreak: Local News & Alerts",
       "published": "2026-12-24T13:51:53+00:00",
@@ -21716,25 +22715,6 @@
           "name": "Iron",
           "slug": "iron",
           "url": "/drugs/iron/"
-        }
-      ]
-    },
-    {
-      "id": "0bb21ea21423",
-      "title": "Viagra and Asthma: Understanding the Clinical Intersection and Safety Realities - View Yz9h5lKxT",
-      "published": "2026-12-24T04:47:08+00:00",
-      "sources": [
-        {
-          "name": "NTNU",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3BaT3lJeWE2MHdIQkhRcTZOSUp3c0dQZkNmVjVtdnNpODZDUDY1eENRcmVqNzgyWjBGT3NzOFNSRDZMSmJ3dzZTdzVMbGtlOEp6MjludjRld3VtLTAxdVd1YzFJcFdmWEtxZFZjVWQxV1Rkb0w2ZWJYekFFei0tYmhDNjdTWE1mOUdxOTRyYUJCTzkwd3Q4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "asthma",
-          "keyword": "asthma",
-          "related_drugs": []
         }
       ]
     },

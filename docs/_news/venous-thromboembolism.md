@@ -3,9 +3,9 @@ layout: default
 title: "pulmonary embolism (venous thromboembolism) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pulmonary embolism (venous thromboembolism). 26 articles, 1 related drugs."
+description: "Health news about pulmonary embolism (venous thromboembolism). 31 articles, 1 related drugs."
 permalink: /news/venous-thromboembolism/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # pulmonary embolism (venous thromboembolism) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about pulmonary embolism (venous thromboembolism)?">
-<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>26 news articles</strong> and 1 related drugs.
+<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>31 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,53 @@ This page brings together the latest health news about “pulmonary embolism” 
 </ul>
 </div>
 
-## Related News (26)
+## Related News (31)
+
+### [Right Heart Thrombus in Transit Revealed by Echocardiography in Bilateral Pulmonary Embolism: Echocardiographic Resolution During Anticoagulation Alone](https://news.google.com/rss/articles/CBMimAJBVV95cUxPekdpVVYyb0NYMUQ2RGVyM0FMeEVfamV3dHhxX1E2QjJSY3NoUmJsNTlqZUpMS1lTUzZxdE5uWl8xRFJpQ0NFbDRSZWtBdnYtUjNRanpCekJ4bGtJY3NrV3U3Mmh1VlJEZThuSm0xM1VPaldfWnJBX3RHZnlWbGJWeHR1Q054WHNNeFpSaVpyT0R6ZWZycXJ5RklqaXJlNk1pZFpibS1JcVM3aDV0MVRadUsxQlJtTTNTNzZTVFFzenI2UlItSVdlWFhOcTlNZWV6a2F1dXpGY05UOGRLaGVvWENWRExtdEo1ejM2TWlKVW13aGQ3M3VLeDM1UzJVdHlxUXNXUjVGN3Jodl9aRDZuOUk4MTdISlFo?oc=5)
+
+2026-12-25
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxPekdpVVYyb0NYMUQ2RGVyM0FMeEVfamV3dHhxX1E2QjJSY3NoUmJsNTlqZUpMS1lTUzZxdE5uWl8xRFJpQ0NFbDRSZWtBdnYtUjNRanpCekJ4bGtJY3NrV3U3Mmh1VlJEZThuSm0xM1VPaldfWnJBX3RHZnlWbGJWeHR1Q054WHNNeFpSaVpyT0R6ZWZycXJ5RklqaXJlNk1pZFpibS1JcVM3aDV0MVRadUsxQlJtTTNTNzZTVFFzenI2UlItSVdlWFhOcTlNZWV6a2F1dXpGY05UOGRLaGVvWENWRExtdEo1ejM2TWlKVW13aGQ3M3VLeDM1UzJVdHlxUXNXUjVGN3Jodl9aRDZuOUk4MTdISlFo?oc=5)
+
+---
+
+### [Primary Central Nervous System Burkitt Lymphoma: From Uveitis With Normal Neuroimaging to Complete Remission and Fatal Pulmonary Embolism](https://news.google.com/rss/articles/CBMinwJBVV95cUxPcUZyczNUWkpBSmtaY0ktZTRuUVlDQ3lVSXM4NWkwZHdrWEgyQnpGd2UtUnR5LVUxUmYxQmczeWQxOHgySjJfZUlQVTlBa1RHSS1GeFg2NlRMNDVLRWtMN1pNQnM5dnVmeUhMcExHRWpyS01lV3ZQVlAxZ2w0VEJaYlc3NTJsVzZhYlR3VnpBT1ZkVV83YlNSVmRtRVF5SHFVR0lzOVpRa3pNQW5lTW5WWk9UTmNFaVJBbTA0Z0NBSUpJNWpQUmx5aGR5STFxRTJSaVBNOXBMbE1JR2VJNzQ5LVA4WHJha2sxVkRvMXdzdGdCemUwSVpsUDRveWtHbXRIVDFJOHJlZzl1ZDFCTTRWODMzbC1STmQtM1RqT25paw?oc=5)
+
+2026-12-25
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMinwJBVV95cUxPcUZyczNUWkpBSmtaY0ktZTRuUVlDQ3lVSXM4NWkwZHdrWEgyQnpGd2UtUnR5LVUxUmYxQmczeWQxOHgySjJfZUlQVTlBa1RHSS1GeFg2NlRMNDVLRWtMN1pNQnM5dnVmeUhMcExHRWpyS01lV3ZQVlAxZ2w0VEJaYlc3NTJsVzZhYlR3VnpBT1ZkVV83YlNSVmRtRVF5SHFVR0lzOVpRa3pNQW5lTW5WWk9UTmNFaVJBbTA0Z0NBSUpJNWpQUmx5aGR5STFxRTJSaVBNOXBMbE1JR2VJNzQ5LVA4WHJha2sxVkRvMXdzdGdCemUwSVpsUDRveWtHbXRIVDFJOHJlZzl1ZDFCTTRWODMzbC1STmQtM1RqT25paw?oc=5)
+
+---
 
 ### [Primary Central Nervous System Burkitt Lymphoma: From Uveitis With Normal Neuroimaging to Complete Remission and Fatal Pulmonary Embolism](https://news.google.com/rss/articles/CBMihgJBVV95cUxNdWhuejlKY0JwODBKSmZYcHhPZ1lHbWh2cENPNU90NE93dTc3bmJLNWx4VjU3cGo3X1JaanBHNFBTN29lNnU1ZGRld0llQ3hnRnpoVzRPZkJ4VDhzT2g4ai0yT1NvczkwN055ZWU0ekdLRXJYQkE0WmdlT1h1ZHB2QmstNTlfVHpLU2xRTUNqT3V2TElTcUpUdXR3S0dMaUJXaE44MHVPNDhKelFOcTBFMk5pWTJBTE0zZzhwdk9HcW1tbFNOY2cxYVlmVmdsQjQwZW12UWwySlJENDJFeGh6NzAxYVZwNVJhWUhIR1ZoRmVLQ1d3UFJPc2Y3d1VJT3hpRnFfVkd3?oc=5)
 
 2026-12-25
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMihgJBVV95cUxNdWhuejlKY0JwODBKSmZYcHhPZ1lHbWh2cENPNU90NE93dTc3bmJLNWx4VjU3cGo3X1JaanBHNFBTN29lNnU1ZGRld0llQ3hnRnpoVzRPZkJ4VDhzT2g4ai0yT1NvczkwN055ZWU0ekdLRXJYQkE0WmdlT1h1ZHB2QmstNTlfVHpLU2xRTUNqT3V2TElTcUpUdXR3S0dMaUJXaE44MHVPNDhKelFOcTBFMk5pWTJBTE0zZzhwdk9HcW1tbFNOY2cxYVlmVmdsQjQwZW12UWwySlJENDJFeGh6NzAxYVZwNVJhWUhIR1ZoRmVLQ1d3UFJPc2Y3d1VJT3hpRnFfVkd3?oc=5)
+
+---
+
+### [Man with possible pulmonary embolism transported to hospital, Frederick MD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbWljc1RGUlc2Y0dmMjFHa3lzdjBEQ3NpdlFiVnhsSFA2azdHUFFSSnRsNmdyYzJMU1Y0YWtEOW41VHpycl9sV2ZCQlBpM1FJOXNlOEstcTdtLWNCd1dWQnNRVkdfWHFaOU9JM0VyVjE4TEVPQzNNTVRHOEFLT2tJb3FzQzQ5SGpjQkI3NDlVMk1GcWthWktKQjlsZEcwOGFUN1Rnc3N2NG1ic2JWRWpqaG5yYUZ3QUt6RFFVS2dyeTh6R0hoeUxuT2hLTGszVmtP?oc=5)
+
+2026-12-24
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbWljc1RGUlc2Y0dmMjFHa3lzdjBEQ3NpdlFiVnhsSFA2azdHUFFSSnRsNmdyYzJMU1Y0YWtEOW41VHpycl9sV2ZCQlBpM1FJOXNlOEstcTdtLWNCd1dWQnNRVkdfWHFaOU9JM0VyVjE4TEVPQzNNTVRHOEFLT2tJb3FzQzQ5SGpjQkI3NDlVMk1GcWthWktKQjlsZEcwOGFUN1Rnc3N2NG1ic2JWRWpqaG5yYUZ3QUt6RFFVS2dyeTh6R0hoeUxuT2hLTGszVmtP?oc=5)
+
+---
+
+### [Elderly man with pulmonary embolism at infusion clinic, Worcester MA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeE9Ldkc2Ym9fTVN0S1ZWYUx2b0pvZnp0YjdnZEY2a3FiSUdmUVRpX25WYkZqZWZxZG83TlZYVXJ3Ul95Z25nMjRDWExUaHprM3p5bUI3SWtGZFNzdmhFNmllMHJzMnRhQURwTHFWc0s2MUpDRU9SY0hNb2JTdExQOTZzTGNwUFBESFQ4Y0lNajlYc2I1dE05a3FZSFVFTFVKUDQ1dGdITk9ra0RhM2hVN2VzTVFUd0Q4T285SzFIMlpWaHc?oc=5)
+
+2026-12-24
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeE9Ldkc2Ym9fTVN0S1ZWYUx2b0pvZnp0YjdnZEY2a3FiSUdmUVRpX25WYkZqZWZxZG83TlZYVXJ3Ul95Z25nMjRDWExUaHprM3p5bUI3SWtGZFNzdmhFNmllMHJzMnRhQURwTHFWc0s2MUpDRU9SY0hNb2JTdExQOTZzTGNwUFBESFQ4Y0lNajlYc2I1dE05a3FZSFVFTFVKUDQ1dGdITk9ra0RhM2hVN2VzTVFUd0Q4T285SzFIMlpWaHc?oc=5)
+
+---
+
+### [Clinically Silent Bilateral Pulmonary Embolism With Early Right Ventricular Strain Incidentally Detected on Abdominal Computed Tomography in a Woman With Suspected Diverticulitis](https://news.google.com/rss/articles/CBMivgJBVV95cUxNWDQzMHNJamxDYmdaNUtUZ3JDdlhtMU5GX3NDUktPVXNXdjRNVmlXSXA1S0dSVDZIdFcyVWlMRnFXNGZBVndaRnRscGFzb0R2N1pnV05RaF9Ecjl5Q0xUQnV0OG1WUUhVLWVZQW1Pcmt1MEREbFZIZUt0ZUVsMmlTNWp2REQybUY2U3VzTlg2WllZZTFoT3ZzcmRMNnJDbDR5WExEdjBmN1FvdGxGRnF0VVY3T2tvd0RMZHpWQ0gxRTh1NFdoWngyQ1JDa2VUMk1PY0JqWmwwZVZ4QnZWUTdjQVpqYlRuR0YybjFQeEVKNWgxelVtNG1YaTJEUXZGb3B6RFZqRUhJTlhXT2FLZHd1VFFyYVhBWjNHbHU3LUVPN0JYWFVoWlJyNmZhSVRKMlFqS0NZZndOVkMwOGNuOVE?oc=5)
+
+2026-12-24
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMivgJBVV95cUxNWDQzMHNJamxDYmdaNUtUZ3JDdlhtMU5GX3NDUktPVXNXdjRNVmlXSXA1S0dSVDZIdFcyVWlMRnFXNGZBVndaRnRscGFzb0R2N1pnV05RaF9Ecjl5Q0xUQnV0OG1WUUhVLWVZQW1Pcmt1MEREbFZIZUt0ZUVsMmlTNWp2REQybUY2U3VzTlg2WllZZTFoT3ZzcmRMNnJDbDR5WExEdjBmN1FvdGxGRnF0VVY3T2tvd0RMZHpWQ0gxRTh1NFdoWngyQ1JDa2VUMk1PY0JqWmwwZVZ4QnZWUTdjQVpqYlRuR0YybjFQeEVKNWgxelVtNG1YaTJEUXZGb3B6RFZqRUhJTlhXT2FLZHd1VFFyYVhBWjNHbHU3LUVPN0JYWFVoWlJyNmZhSVRKMlFqS0NZZndOVkMwOGNuOVE?oc=5)
 
 ---
 

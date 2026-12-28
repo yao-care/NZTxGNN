@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about psoriasis. 50 articles, 1 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # psoriasis News
@@ -31,6 +31,30 @@ This page brings together the latest health news about “psoriasis” and lists
 </div>
 
 ## Related News (50)
+
+### [Simcere Pharmaceutical Pays CNY 1.5 Billion for Greater China Rights to InventisBio's Psoriasis Drug - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBOSkFRVjQ2d1FJZDlJWnBMQW9mUUR5M0NPbGJXa2o0Uk45MTl1TUtLbHVKcHpXajd2SVgzQ2luYlZCdHpRamozZVpvRmdiWXhvc3RYbnZWbUtheGVEeEJoMm5CQ2pSamR2b2RiZkFTRDVrMW52bmc?oc=5)
+
+2026-12-28
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBOSkFRVjQ2d1FJZDlJWnBMQW9mUUR5M0NPbGJXa2o0Uk45MTl1TUtLbHVKcHpXajd2SVgzQ2luYlZCdHpRamozZVpvRmdiWXhvc3RYbnZWbUtheGVEeEJoMm5CQ2pSamR2b2RiZkFTRDVrMW52bmc?oc=5)
+
+---
+
+### [Psoriasis Dosing and Drug Access: What to Watch in 2027 Dermatology - Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOS29UdXhqRWxfY0RfbDZoVkRlWkNKTVZ0OExEZVVZZEJlZk13MzltdU5GMGxVTzVha3FoVE55QUFEOG5iRWgzTVZxdmE1Ylo5dWdEYVZwN3pubWNNak02cDlyNFVJUll2eU5HVVNXZTNmTmpvaFVNQ3M1UjBUUEx2RWpXdjdrNlBzRnFMcUpUc3NFOC1ZWEhQaFo0cUQ4Zw?oc=5)
+
+2026-12-27
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOS29UdXhqRWxfY0RfbDZoVkRlWkNKTVZ0OExEZVVZZEJlZk13MzltdU5GMGxVTzVha3FoVE55QUFEOG5iRWgzTVZxdmE1Ylo5dWdEYVZwN3pubWNNak02cDlyNFVJUll2eU5HVVNXZTNmTmpvaFVNQ3M1UjBUUEx2RWpXdjdrNlBzRnFMcUpUc3NFOC1ZWEhQaFo0cUQ4Zw?oc=5)
+
+---
+
+### [Top 5 Psoriasis Content of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iV2JkMmNGejlOcXJsbS1Mb0p4RXZINmcteXVtdl9ndGhVZGViN2N1YzBKZ0ZwWFJYczh2UHlnWkJXRGV1LUw2Q1ZmUUNEY0JuS21pUG41azZTdmRxdEl6enVOVnpnOVlj?oc=5)
+
+2026-12-27
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iV2JkMmNGejlOcXJsbS1Mb0p4RXZINmcteXVtdl9ndGhVZGViN2N1YzBKZ0ZwWFJYczh2UHlnWkJXRGV1LUw2Q1ZmUUNEY0JuS21pUG41azZTdmRxdEl6enVOVnpnOVlj?oc=5)
+
+---
 
 ### [A Tale of Two Plaques: Cardiovascular Risk and Clinical Implications of Psoriasis in Myocardial Infarction](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbW9Ob0g1dzBLY0VzNlhZN1RzSkhaeXNBM3k3S3JsdW9UeFkwaWdCV1pSbFZqNjFCQ01ncWczN19ETnNMclpkc2lTUWNJaU9ybjhZVkJpRU1HUjFJdVZzb3phcXZwTGxXV3FzU1VwZnJMSnR5eUJZTjVQS2hiOUVpOVFoNWwtb3hQN0lyYU5WMHZNWHdxZnk3aHRZWmg1eV92alpkRDJ4Rkd5OUFZMjNNTXlNOXRKVkJDUFY4dkg2d09DcEwwTTh6SGVUUzVzd0p0ZVV1VE5wREYwUVA3?oc=5)
 
@@ -405,30 +429,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMikgJBVV95cUxOT0c3d2tYSz
 2026-12-08
 
 Source: [Labroots](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOXpQOWU3b3hlWENHeHhGQ01jel9Hc01HeUJZVmdVWjUwVm16VG9SQy1NT2RMbDhFOVk2eTVjaVFWYlhpWjZEY0tKSWQ0UzA3SDdFb18zM3h6S0dqeUFQeTJNTUJZYVpZTUxTQU5vR2N4T3VsdDVRajIzRE5DYzlxbk530gGHAUFVX3lxTE1zMEpadG9nNXJNQzRDUTh0SV9TUmhuT2ROWGdPLWw5NzhCX2tXaU5RMldlQnBiY2FVQmRvRnJvUnRQM2I1eGV0TVVYYkR0QmhpZ0hEam9ISmo5MnpCcWVjSDNtcWIyVVBGemNYeFRwR214N3hZOVB4ZjRUWmNoV0RBWXFHV1NNRQ?oc=5)
-
----
-
-### [Ustekinumab Ranks Highest for Short-Term Pediatric Plaque Psoriasis Treatment](https://news.google.com/rss/articles/CBMipAFBVV95cUxQSm15NS1MV3dWUi1ZSFhPc2NNcWZQcWxvVDJuX2MtZUZ6cTFaM19jTVNSZ2w2Mmw5ck5jSlJvbUtWQ0o0TnhvdWhuMlVSQ1NHNFRzaEdnRVQ5Z2FmSUhjLXA1VWJaQVctOUdVZHEwYmdObGdSeUtLZ2QzNDRvMkZDdWZEVVcxMzRNZ3lWa0x6cXZkenNxLVFydVdLX3BqNGxYMWl0Zw?oc=5)
-
-2026-12-08
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQSm15NS1MV3dWUi1ZSFhPc2NNcWZQcWxvVDJuX2MtZUZ6cTFaM19jTVNSZ2w2Mmw5ck5jSlJvbUtWQ0o0TnhvdWhuMlVSQ1NHNFRzaEdnRVQ5Z2FmSUhjLXA1VWJaQVctOUdVZHEwYmdObGdSeUtLZ2QzNDRvMkZDdWZEVVcxMzRNZ3lWa0x6cXZkenNxLVFydVdLX3BqNGxYMWl0Zw?oc=5)
-
----
-
-### [Can Health Canada's Expanded Approval of ZORYVE Cream Reach Younger Children With Psoriasis for Arcutis (Nasdaq:ARQT)?](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNT2FKbksxNl92Z1kzVXdQMC1tRmxDeHg2NEFWNjNVd1B1X0xVUTNwQjZxajNuUldCRks3NHR2enl4WDcxSEllSEpQVGFOVVBkc0VDVXdVdkRSMVhnVFd4LXBPNzFtTGhWczQ2TG1GWTJqLURZbXlKWUx4S3FCbU5GS2g5aHJPTDF4R1VwVWZyVEc3YkJlTGoyWGJvelNwZ2FWd1ZjVUpTSEFxRVMyV3cyc0RvRlhNazB3R19kM0FVVW93X2hrNnhmUnJPSXpzNXRGY1JPM0Y4ZE9UYk5HMjdGRTVBTVRWRms?oc=5)
-
-2026-12-08
-
-Source: [Kalkine](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNT2FKbksxNl92Z1kzVXdQMC1tRmxDeHg2NEFWNjNVd1B1X0xVUTNwQjZxajNuUldCRks3NHR2enl4WDcxSEllSEpQVGFOVVBkc0VDVXdVdkRSMVhnVFd4LXBPNzFtTGhWczQ2TG1GWTJqLURZbXlKWUx4S3FCbU5GS2g5aHJPTDF4R1VwVWZyVEc3YkJlTGoyWGJvelNwZ2FWd1ZjVUpTSEFxRVMyV3cyc0RvRlhNazB3R19kM0FVVW93X2hrNnhmUnJPSXpzNXRGY1JPM0Y4ZE9UYk5HMjdGRTVBTVRWRms?oc=5)
-
----
-
-### [Psoriasis Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2034 - DelveInsight](https://news.google.com/rss/articles/CBMikwFBVV95cUxPMjlQWV9BMHVSNGZhckg2TUoxMjEyLTU3UG8tSXB3X21JaVJOUGdyRVpKazg3Vlh3OG1YdUxRcnVkR0xZMkRHcG5vVXBxVF95ZzlqMU80bGI5MlhsaG1zYktZX0E3WDIxLVRmSHR1N01ubnktY2s4VEVzN3dGU1hQZmpwd29CUjMwWVBYQTVSMzNGbUU?oc=5)
-
-2026-12-08
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxPMjlQWV9BMHVSNGZhckg2TUoxMjEyLTU3UG8tSXB3X21JaVJOUGdyRVpKazg3Vlh3OG1YdUxRcnVkR0xZMkRHcG5vVXBxVF95ZzlqMU80bGI5MlhsaG1zYktZX0E3WDIxLVRmSHR1N01ubnktY2s4VEVzN3dGU1hQZmpwd29CUjMwWVBYQTVSMzNGbUU?oc=5)
 
 ---
 
