@@ -49,11 +49,27 @@ This page brings together the latest health news about “carcinoma” and lists
 
 ## Related News (50)
 
+### [Vitamin D could cut cancer deaths by 13%, but only for certain people - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE90Y1dZbXpzOGxtWmZzUkVLd1hlbFlDeEFnTE9YT0wwclkxMG1MZC0wR0FQc050cFdNeG9yNGU5Y2k2ZlduOGpIZ2RSd0FEOXZFN215dl94WmZGam1YMWUyek05RHk1Vm1TM3BFRTlXdw?oc=5)
+
+2026-12-28
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE90Y1dZbXpzOGxtWmZzUkVLd1hlbFlDeEFnTE9YT0wwclkxMG1MZC0wR0FQc050cFdNeG9yNGU5Y2k2ZlduOGpIZ2RSd0FEOXZFN215dl94WmZGam1YMWUyek05RHk1Vm1TM3BFRTlXdw?oc=5)
+
+---
+
+### [Delayed Tonsil Cancer Diagnosis After 4-Centimeter Neck Mass Raises Questions About Hospital Liability](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSVB0ZDg5cllnSXlBSTFhWS0xcjhiNnRNY1B3WEVKWUZ6Z3E5YmtiQUlHR01aRGt0cjhzejRWUW05TmM1Wl8tVzhnMW9Gc1FkWVRjSG44MzhaUGNIdVcxdDVjdFVfM1ZhYlR1dDNiR014Yjk5RndrRTQ3MTlkcnB6VlUxaFdpN1l2TlE?oc=5)
+
+2026-12-28
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSVB0ZDg5cllnSXlBSTFhWS0xcjhiNnRNY1B3WEVKWUZ6Z3E5YmtiQUlHR01aRGt0cjhzejRWUW05TmM1Wl8tVzhnMW9Gc1FkWVRjSG44MzhaUGNIdVcxdDVjdFVfM1ZhYlR1dDNiR014Yjk5RndrRTQ3MTlkcnB6VlUxaFdpN1l2TlE?oc=5)
+
+---
+
 ### [A common eye health supplement could supercharge cancer treatments - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1KZEhaajhlV0g1QXlfdzBVcWlXQWpPWXlGY2h0d2s1TUc2MUZsaGhkbnRTT0JaWGJFTU1lQlo1aHlGLVhCZGJjTC1nMGdDUklUcDlpTVFkLWlKNUxOaThrTE8tTnU1N1pJY3lVRDhrQQ?oc=5)
 
 2026-12-28
 
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1KZEhaajhlV0g1QXlfdzBVcWlXQWpPWXlGY2h0d2s1TUc2MUZsaGhkbnRTT0JaWGJFTU1lQlo1aHlGLVhCZGJjTC1nMGdDUklUcDlpTVFkLWlKNUxOaThrTE8tTnU1N1pJY3lVRDhrQQ?oc=5) · [Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE41bV9KWkNudk1Ock4wcmpYTEdJWl8zOWFtaUpyN002bEJkajhudW1hdEpib2Q4bmxNNmktWC1ZV3gxQm56T281aUYxVThETzRlNUVKVjdkb3FobldXcFBjeGNJQUdtb1U2QUtGVW9R?oc=5)
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1KZEhaajhlV0g1QXlfdzBVcWlXQWpPWXlGY2h0d2s1TUc2MUZsaGhkbnRTT0JaWGJFTU1lQlo1aHlGLVhCZGJjTC1nMGdDUklUcDlpTVFkLWlKNUxOaThrTE8tTnU1N1pJY3lVRDhrQQ?oc=5)
 
 ---
 
@@ -430,22 +446,6 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE8xQ0Y
 2026-12-26
 
 Source: [JournalArta](https://news.google.com/rss/articles/CBMizAFBVV95cUxNcVR1aklvd1FFNWhQdUdQWlVLS1JVTVp6Z3FuYlVJcWtqSG9wRGFqZW5sX0IwMUo3RXdpbFZ4VXdqM01NbDRtUXROQ3hrcUtPME1ja1BEb2JkcVRvWXdBZmE3Uk5BRFlVZ2pPMWh2bTY1RVRJa3ZpRTk0bDFyekw1TlJFTWhscGF1SHZZMkRBZUU4Umx3RUVfUzh3dW5WeTdmb0k0XzQ1am9xbmRLN1ptVlVjVFZqTXcxTjAxdjRIZno2T253cmVSZ3U1Tjc?oc=5)
-
----
-
-### [Alisa Dietl: Advancing CAR T-Cell Therapy Through Organoid-Based Tumor Models at ImmunÕ 2026](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EOFlKYmFiR2hWMUdtTUhWYXg5dWZyTkxDRG9BQ1BaMndNTy1QQkhBMmw2ZnhYZGFicjhGWnI1djNZTHFRVHkyUzdIQ3BnNmc0SnFKdjJB?oc=5)
-
-2026-12-26
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EOFlKYmFiR2hWMUdtTUhWYXg5dWZyTkxDRG9BQ1BaMndNTy1QQkhBMmw2ZnhYZGFicjhGWnI1djNZTHFRVHkyUzdIQ3BnNmc0SnFKdjJB?oc=5)
-
----
-
-### [The Top Multiple Myeloma News of 2026 - Targeted Oncology](https://news.google.com/rss/articles/CBMiekFVX3lxTE5NMV9IWm5jazc4QTRHX3EwVGRoakpxM19ERjAtcWFhRktWdlpSSEVFSkFXUktLdGRVQ1k2WnVPNlExUklCWHlXWDVVMnBNbTYtczB6UWx4U1gyWHpZTGNjRTRFeEpEd2wyM0dLQU8weW9pU3B1am8xak93?oc=5)
-
-2026-12-26
-
-Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMiekFVX3lxTE5NMV9IWm5jazc4QTRHX3EwVGRoakpxM19ERjAtcWFhRktWdlpSSEVFSkFXUktLdGRVQ1k2WnVPNlExUklCWHlXWDVVMnBNbTYtczB6UWx4U1gyWHpZTGNjRTRFeEpEd2wyM0dLQU8weW9pU3B1am8xak93?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prochlorperazine. 10 predicted indications."
 permalink: /news/prochlorperazine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Prochlorperazine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Prochlorperazine with the la
 </div>
 
 ## Related News (50)
+
+### [Top 5 schizophrenia articles of 2026 - Managed Healthcare Executive](https://news.google.com/rss/articles/CBMijAFBVV95cUxOTGpIdmhlUWhYSVdYV2JFcHREc1ljMWtBeENvT1FKNEpxSjA5M1BIck9TWWFzeFdhdGxITDIwQ1h4U2pBQUQ4eXY5bXlOeFU2eGFnVV80ZlFaU1pRSERJckJDSkRsb215QldTbEtoV0lrUHZyRWRkTHktNWFpM0RnV1J2RFRzRUItR1NucQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMijAFBVV95cUxOTGpIdmhlUWhYSVdYV2JFcHREc1ljMWtBeENvT1FKNEpxSjA5M1BIck9TWWFzeFdhdGxITDIwQ1h4U2pBQUQ4eXY5bXlOeFU2eGFnVV80ZlFaU1pRSERJckJDSkRsb215QldTbEtoV0lrUHZyRWRkTHktNWFpM0RnV1J2RFRzRUItR1NucQ?oc=5)
+
+---
 
 ### [Researchers Develop Experimental mRNA Therapy for Schizophrenia - Mount Sinai](https://news.google.com/rss/articles/CBMirwFBVV95cUxPWTN5TzZhdWlKWjZ2bEs3SzBZejJ0QXFfcW53cFFyRE1VRldhVDZGWFRWWjgydFhIdWc0NGNvWVdDVE5oSFRmZ3BmZnpVcGRVMXZOOU9uMk93aFJ3NE9CUVljeXgtX3FHWHFmeXh5bW92LTJVVV8zaHpzcHIyRDdkUDhreDM1ekhnWVprNjF6MndKZ3NnN3ZyMmY4R21KNHdTcDNkRDJGRkhKcDgySklN?oc=5)
 
@@ -531,16 +541,6 @@ Source: [The Irish Sun](https://news.google.com/rss/articles/CBMigwFBVV95cUxOdjU
 <span class="news-basis">Link: “schizophrenic” → original (approved) indication</span>
 
 Source: [MSN](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWEZMY0dRRUxuQk95eTVSdEtjTmZKUnY2WDB1b3J1cl9hejJudi1laWlsRDRnSUNKSUU2dmljNEk1d2ZUTnRBREc0cmR3eWh5MkljZ3NHWlQ4M1phd1M3WmRUR2tFX0wweXVGRDFRM2xpRl9lMzlwUlNLWEFOOHJKLTRGMElnNUNnb1RUcUg2ckZoZWpQc3JoSHFQelVIQTRlZkVtNFRCX2diaklrT2JBT1B1Z0VVLVplYXZmMmxLd1NtbHFjNVBsRkczQnJEYXRVZlY0NU02OHNxZw?oc=5)
-
----
-
-### [Hope Place channels food aid to struggling couple caring for schizophrenic son - Borneo Post](https://news.google.com/rss/articles/CBMivAFBVV95cUxPQjZ3bVktZHdPVDgzLWJhT0NCZE41clBRV2J4VnJwdk1BNTZmekxlQjlCWkZ4b0IzRVk3V0ktcGo2NllxdDhsY3RBNTRwUEM3NnB2ajU3QjRiUVBrbGVPZDJESkFLamNRYnFVRkt6Z2lBMWJLWllDdkJLNC0ycmNiX0FhRHRHb3ZraG81MldBYlVLaXpZSW1EaVRXbmNxQXN5NnhJMW9kNXh6bkFKeG55VEpQVmRCclFxXzNxTw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">schizophrenic</span>
-
-<span class="news-basis">Link: “schizophrenic” → original (approved) indication</span>
-
-Source: [Borneo Post](https://news.google.com/rss/articles/CBMivAFBVV95cUxPQjZ3bVktZHdPVDgzLWJhT0NCZE41clBRV2J4VnJwdk1BNTZmekxlQjlCWkZ4b0IzRVk3V0ktcGo2NllxdDhsY3RBNTRwUEM3NnB2ajU3QjRiUVBrbGVPZDJESkFLamNRYnFVRkt6Z2lBMWJLWllDdkJLNC0ycmNiX0FhRHRHb3ZraG81MldBYlVLaXpZSW1EaVRXbmNxQXN5NnhJMW9kNXh6bkFKeG55VEpQVmRCclFxXzNxTw?oc=5)
 
 ---
 

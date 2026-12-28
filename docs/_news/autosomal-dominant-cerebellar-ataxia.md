@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about spinocerebellar ataxia (autosomal dominant cerebellar ataxia). 1 articles, 1 related drugs."
 permalink: /news/autosomal-dominant-cerebellar-ataxia/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
 # spinocerebellar ataxia (autosomal dominant cerebellar ataxia) News
@@ -34,7 +34,7 @@ This page brings together the latest health news about “spinocerebellar ataxia
 
 ### [Equine Juvenile Spinocerebellar Ataxia - The Horse – Your Guide to Equine Health Care](https://news.google.com/rss/articles/CBMid0FVX3lxTE5wWC1hZjhRNjRleGxJVll6TGRYRWFUODlkblF2QjRhQ2l1cDZFZHVNMGZxUXJfNW5HZ2dIZjhZb1ZBeEU0QjVQc3p3dzZBN2pjWW5rVjJuWEhvMWlCOXdrMENGQmJwT3dqUkhGVDU1cGpORzVHMmlj?oc=5)
 
-2026-12-24
+2026-12-27
 
 Source: [The Horse – Your Guide to Equine Health Care](https://news.google.com/rss/articles/CBMid0FVX3lxTE5wWC1hZjhRNjRleGxJVll6TGRYRWFUODlkblF2QjRhQ2l1cDZFZHVNMGZxUXJfNW5HZ2dIZjhZb1ZBeEU0QjVQc3p3dzZBN2pjWW5rVjJuWEhvMWlCOXdrMENGQmJwT3dqUkhGVDU1cGpORzVHMmlj?oc=5)
 

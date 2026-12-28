@@ -3,9 +3,9 @@ layout: default
 title: "phelan-mcdermid syndrome News"
 parent: Health News
 nav_exclude: true
-description: "Health news about phelan-mcdermid syndrome. 2 articles, 2 related drugs."
+description: "Health news about phelan-mcdermid syndrome. 3 articles, 2 related drugs."
 permalink: /news/phelan-mcdermid-syndrome/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-28
 ---
 
 # phelan-mcdermid syndrome News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about phelan-mcdermid syndrome?">
-<strong>phelan-mcdermid syndrome</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+<strong>phelan-mcdermid syndrome</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “phelan-mcdermid syndro
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Gene therapy shows promise for Phelan-McDermid syndrome](https://news.google.com/rss/articles/CBMiigFBVV95cUxONDBWeWlZUkl3U1BQZFF3SjVWbzR6YkRHdmFaSDJ5VW5UMVBuc080dGI1QUdheGEwSjQxNjlwVFlXaDlFaGc0Zjd2Rm8zOVFFMjZCemVkSlBIbUY5VUhqalFHbnpVVnk2SGp4M011LVlDT1lEUm1kbHVZMWNiX0lGNDhSdVlzTXQ0Rnc?oc=5)
+
+2026-12-24
+
+Source: [RegMedNet](https://news.google.com/rss/articles/CBMiigFBVV95cUxONDBWeWlZUkl3U1BQZFF3SjVWbzR6YkRHdmFaSDJ5VW5UMVBuc080dGI1QUdheGEwSjQxNjlwVFlXaDlFaGc0Zjd2Rm8zOVFFMjZCemVkSlBIbUY5VUhqalFHbnpVVnk2SGp4M011LVlDT1lEUm1kbHVZMWNiX0lGNDhSdVlzTXQ0Rnc?oc=5)
+
+---
 
 ### [From Regression to Revelation: SHANK3-related Phelan-McDermid Syndrome Presenting as Lennox-Gastaut Syndrome (P3-8.008) - Neurology® Journals](https://news.google.com/rss/articles/CBMib0FVX3lxTFBFTW5BVkFHWE9jVEZPdHdOSkJlb2VVb05UMXRpOEl1YUlfd094ZkVRaDU4QVlLWjRjR1d5WUV1NmZnVk5na2x4eUlHdnNjN3gtUnlycy1rR0RSWjdWTlhRNG5yLVpLWFJ3Tmd2Vkxvbw?oc=5)
 

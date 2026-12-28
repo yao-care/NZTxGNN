@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cycloserine. 7 predicted indications."
 permalink: /news/cycloserine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Cycloserine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Cycloserine?">
-<strong>Cycloserine</strong> currently has <strong>9 news articles</strong>, with 7 predicted indications.
+<strong>Cycloserine</strong> currently has <strong>10 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Cycloserine with the latest 
 <p><a href="{{ '/drugs/cycloserine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
 
 ### [Irritable Bowel Syndrome: How Imbalanced Gut Motility Can Undermine Appetite and Reduce Sex Drive - View GeublrCFQ](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMzMza1gwNkF3cWNwazZXNDdTMlZnS2JBb09qZEQ4TDg3ZjloTWN2LS05ZmFNaHBWMFlsY0VRcEVMeWFzTXlac3VLVUJxVEY0bkU2MXh0WmZfQ2FKbkc3SVo2WjExMXhKVVFpZnFYZFNscWQ4bnlSTG02UTg2NU4wcjVKZldXNWFWZmZqYktZYUlhZGtJR0E4?oc=5)
 
@@ -48,6 +48,16 @@ This page combines the AI-predicted indications for Cycloserine with the latest 
 <span class="news-basis">Link: “irritable bowel syndrome” → predicted indication “irritable bowel syndrome” (L5)</span>
 
 Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMzMza1gwNkF3cWNwazZXNDdTMlZnS2JBb09qZEQ4TDg3ZjloTWN2LS05ZmFNaHBWMFlsY0VRcEVMeWFzTXlac3VLVUJxVEY0bkU2MXh0WmZfQ2FKbkc3SVo2WjExMXhKVVFpZnFYZFNscWQ4bnlSTG02UTg2NU4wcjVKZldXNWFWZmZqYktZYUlhZGtJR0E4?oc=5)
+
+---
+
+### [10 Foods To Eat for a Sore Throat and What To Avoid](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSzByQUZrdFpSX2Z0RS1XSVpnR1daYVVqZnF0MEFuOUwyYWFqTGhSbXlIQjdyUnZHZUFUVHlLWEFGOVBBLUxWRTNpQndsSFNPbm0weHR6SGhsRVRPSHdtNmRFdWZjYm9leFVUampiZkI2QlB6TW1jQmc3T0dLNFFtOFZlU1Yzbnc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Health.com](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSzByQUZrdFpSX2Z0RS1XSVpnR1daYVVqZnF0MEFuOUwyYWFqTGhSbXlIQjdyUnZHZUFUVHlLWEFGOVBBLUxWRTNpQndsSFNPbm0weHR6SGhsRVRPSHdtNmRFdWZjYm9leFVUampiZkI2QlB6TW1jQmc3T0dLNFFtOFZlU1Yzbnc?oc=5)
 
 ---
 
