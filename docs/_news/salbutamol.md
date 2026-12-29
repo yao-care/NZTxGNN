@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Salbutamol. 8 predicted indications."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Salbutamol News
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 <li><strong>Predicted indications (8)</strong>:<ul>
 <li>papillary conjunctivitis</li>
 <li>nasal cavity disease</li>
-<li class="indication-matched">pharyngitis<span class="indication-tag">📰 pharyngitis</span></li>
+<li class="indication-matched">pharyngitis<span class="indication-tag">📰 sore throat</span></li>
 <li>acute laryngopharyngitis</li>
 <li class="indication-matched">anaphylaxis<span class="indication-tag">📰 anaphylactic shock</span></li>
 <li class="indication-matched">common cold<span class="indication-tag">📰 common cold</span></li>
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 </div>
 
 ## Related News (50)
+
+### [To Your Health – Why antibiotics won’t help treat a common cold - CKPG Today](https://news.google.com/rss/articles/CBMimAFBVV95cUxOMjlvVWJrZ2Y5UGl2X1V6TWdjYjVpNDVBZ09vMzZHUS00SXRBeUZMTy1uZzFNajBCaHRkcGNZNmY0NGNFOVhid3RoSWlFV0VjUV9UcGlOR214alJRaDd5ckk0NjhQV2xIRnpfTkhCa2ttN1BQakZIVk5JVThHdkk2eGZqa0N2ZWphUTlyNHZJNjdsZ0h5N1FLZQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [CKPG Today](https://news.google.com/rss/articles/CBMimAFBVV95cUxOMjlvVWJrZ2Y5UGl2X1V6TWdjYjVpNDVBZ09vMzZHUS00SXRBeUZMTy1uZzFNajBCaHRkcGNZNmY0NGNFOVhid3RoSWlFV0VjUV9UcGlOR214alJRaDd5ckk0NjhQV2xIRnpfTkhCa2ttN1BQakZIVk5JVThHdkk2eGZqa0N2ZWphUTlyNHZJNjdsZ0h5N1FLZQ?oc=5)
+
+---
 
 ### [Woman with sore throat, cough, and fever at Brower Rd apartment, Lima OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS0drd1ktQTBpam0tUjlCbnFhbTN5NTNlZGR6eWVaSURDWF9IbW05ZHFqQVpUN3BwT0tWcVVtMF9RVWVyc2Y4VWk1a185M092dXI4ajhyUFNVSFY5RVZ6V0xDY29sVFRFWkUzSVFoVWl5VE1CT1pTN0xaa05waDdJaDJNeUFDRkZaMTJBYmpZU1ZQemRYV0JNM1BIbGdSSTltT3FHUjJFYnljTFhkTGVtb20za0RNTnJuYVZ3TVVEdlc2dUk?oc=5)
 
@@ -529,16 +539,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
 
 Source: [Indiatimes](https://news.google.com/rss/articles/CBMikAJBVV95cUxQZTFtMF9BZktVQy1jWHdnTlBSMEE2SmtyMlFpRVRKM25MaFRLeWQtcnVhRUFWOU5zU242eFBmT0k2d29xNjg2YWhqc1prWUJaRHhsVjNtYlV3OE1lRExvakhTaXhQNkZRM0NYMUVhM3Y0QTVmWnJMNHJ5Um9uUXhqRUpzbzhZNDJjNkJzLVplRVpJUDN6MTQ5Rk1pQ1RtVk50MUtlMmI0aEtsbF9FeFgyajRuMU9BUmZlQzJkQ0ppYzZzQ1lldzBqSENEeVRGaEM2MzhNU00wQVZFTklQMU1aLXBYU245NWlDclVFbUxBRWNGcWExU2JtZmlocEozdE5lSUlIbEtyUEkwTWxwZGN4WNIBlgJBVV95cUxQYVBqbG5HVUZROFJFSWY3N3F3bmpjTWl1U0UwUEhKeHQxYVEtekR4aXpGYnBnamcwS1BjZElYS1lrcjN1UzhtM05SWnNETS1ld1VBQ252YTdaWnZZZ2ZXc1pJbWdaWmhKeUZfak1PNktOWFo0cEJDUVkta29aNWJkNzRiM1ZJc1FWYkl4czMzN2lYSGR1MndmTUZsTkVDWC1pQnRNMGh0cVlwZjN6TldoOEpkSGVGeURaQXZLOFZqNTNfUTd1blhuTjF2UHJYWUxDY21NOURmcWdqUGZ6MGxUVlNXTktvZE1GWXNaa21QcUR4S0oyQ1kyVmZldzVlalpxdHdvVU10VjFzRHVEMkJYb3JqMk9mUQ?oc=5)
-
----
-
-### [Severe Acute Disseminated Encephalomyelitis Temporally Associated With Group A Streptococcal Pharyngitis in a Young Adult: A Case Report](https://news.google.com/rss/articles/CBMihAJBVV95cUxPUlZ2czhOYWxzd25CTHZQMXZTa182cWU4eDdRLUEtM25zWWJPSUE1MnVTcl9pT3dES2ZGWHFrZzBSWklQU0RkaU8zNW1yOXNYVU5xMW40a1dyX0pkT1BpcVFiVjJ1dUNmTU52dE1vUE81dzl5RE9HamxUSUlBWGZTamZuRC0yU1M2NFM0Mm5nZGYySThWLXpxLTVfM1pkMDBndUtKTUFDWHlUcndEMlNhTVdsRTNCZTlxTEZLSUdvdU80ZFVZMGtnbXluNjJfWTBGR0NkRjg0TkVTZTR4YlFsc0xCdEZHa2RGQ0JXZ3E1Q0RyY2QzSmNhUFJmekhzcVA1VDdtYw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">pharyngitis</span>
-
-<span class="news-basis">Link: “pharyngitis” → predicted indication “pharyngitis” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMihAJBVV95cUxPUlZ2czhOYWxzd25CTHZQMXZTa182cWU4eDdRLUEtM25zWWJPSUE1MnVTcl9pT3dES2ZGWHFrZzBSWklQU0RkaU8zNW1yOXNYVU5xMW40a1dyX0pkT1BpcVFiVjJ1dUNmTU52dE1vUE81dzl5RE9HamxUSUlBWGZTamZuRC0yU1M2NFM0Mm5nZGYySThWLXpxLTVfM1pkMDBndUtKTUFDWHlUcndEMlNhTVdsRTNCZTlxTEZLSUdvdU80ZFVZMGtnbXluNjJfWTBGR0NkRjg0TkVTZTR4YlFsc0xCdEZHa2RGQ0JXZ3E1Q0RyY2QzSmNhUFJmekhzcVA1VDdtYw?oc=5)
 
 ---
 

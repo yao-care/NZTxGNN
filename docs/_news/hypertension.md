@@ -35,6 +35,14 @@ This page brings together the latest health news about “high blood pressure”
 
 ## Related News (50)
 
+### [Chemicals Hiding in Everyday Foods Linked to Diabetes, Heart Disease, and High Blood Pressure](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMFY0dWxBZWEzOUxZYnI4cm9qZ044Mnc5a2xqVElCZ1RnVXZEYkwzaHd0LUl0UDY0Zkp3STdlSmJlaGFJNnVsQ19LUU1wMDNjTmF5STBrbHBYTEFkd0ZITWVSal9aaFgtYVgzSnZTb3VqbzM2dEs4emgxM1c1MGlGLV9ZdHF3TGZKNzhiWGVocElyRC16OVg1Y1JHMzgwSXJCYS1JWTlpWXBxZ1cyWHpfeHVTbUlaQi0x?oc=5)
+
+2026-12-29
+
+Source: [SciTechDaily](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMFY0dWxBZWEzOUxZYnI4cm9qZ044Mnc5a2xqVElCZ1RnVXZEYkwzaHd0LUl0UDY0Zkp3STdlSmJlaGFJNnVsQ19LUU1wMDNjTmF5STBrbHBYTEFkd0ZITWVSal9aaFgtYVgzSnZTb3VqbzM2dEs4emgxM1c1MGlGLV9ZdHF3TGZKNzhiWGVocElyRC16OVg1Y1JHMzgwSXJCYS1JWTlpWXBxZ1cyWHpfeHVTbUlaQi0x?oc=5)
+
+---
+
 ### [Pulmonary hypertension: Why it can be hard to diagnose - WHP Harrisburg](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdndaOVJtbVZDSThCTFFMc0hPenQtY2RXUjBkU0RKam8xOHZZN29aVlNHQ1RXTGRLQk05ZVhraUJDV0VIaV9PbkVIRXFfYVlGQmZhNzJhVXBzY3k0V0IxWjRNYkd2NEJHZlVEMU9KVnN2dUNnWlJrc3NEQ0tTbGNkekpZM1V1SUVESW9JX09DUkhfcFNDZ0xsVFJrazFOejhBTlZNMg?oc=5)
 
 2026-12-29
@@ -424,14 +432,6 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9RRlJ
 2026-12-05
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1lWVJtZ20tYmc3VFhfa29PQ1p6V0hMeFFRMkJfU1RBdzRiTFROTWN2VFlVM2VmQ3lHaUp2OFN6Y3ozdjFqb0t5d3ctVEFHem0xNHVEazg5cElFMzRlZlo2dzIxT3laREZMR3dhU093?oc=5)
-
----
-
-### [Single-Tooth Implant Rehabilitation After Blood Pressure Reassessment in a Patient With Hypertension and Dental Anxiety: A Case Report](https://news.google.com/rss/articles/CBMimwJBVV95cUxOSEJBaHowNVdxYzJvV0QwRmZaZnU5T2k2b3Jhb3dCeEhNWm9MLXdRNzJSaWlKd0NQcGd3eXFVVGF5bGZNZHZPb2dILWllNExaRkxDdDNUY1lsYUVQTVhYdUhNYjU5OTlSc25GSFNNSTNPSGZfRmtCWTBiSzg3TVBXNzhHYldYMm5QWUxRQ3NQNk9HZFk5T3FlSEFTMTdZTFZPSy1aTmJ0cnpoN3pfWG5sbmdYQnRPeVdYU1dEeGxnYWN2S0Jpc1piS2g3dGlvcVRfbzV5RklWVmIyeEJ6dEJEODhIZmtHMWpIa3dxVTJXbGJWel82UnhKWFplM05jNFZ0cDhOOERuUU1IYkEtcFFNQ3FSbGxmRm1hOHk4?oc=5)
-
-2026-12-05
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMimwJBVV95cUxOSEJBaHowNVdxYzJvV0QwRmZaZnU5T2k2b3Jhb3dCeEhNWm9MLXdRNzJSaWlKd0NQcGd3eXFVVGF5bGZNZHZPb2dILWllNExaRkxDdDNUY1lsYUVQTVhYdUhNYjU5OTlSc25GSFNNSTNPSGZfRmtCWTBiSzg3TVBXNzhHYldYMm5QWUxRQ3NQNk9HZFk5T3FlSEFTMTdZTFZPSy1aTmJ0cnpoN3pfWG5sbmdYQnRPeVdYU1dEeGxnYWN2S0Jpc1piS2g3dGlvcVRfbzV5RklWVmIyeEJ6dEJEODhIZmtHMWpIa3dxVTJXbGJWel82UnhKWFplM05jNFZ0cDhOOERuUU1IYkEtcFFNQ3FSbGxmRm1hOHk4?oc=5)
 
 ---
 

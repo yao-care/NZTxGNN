@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ipratropium. 9 predicted indications."
 permalink: /news/ipratropium/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Ipratropium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Ipratropium?">
-<strong>Ipratropium</strong> currently has <strong>45 news articles</strong>, with 9 predicted indications.
+<strong>Ipratropium</strong> currently has <strong>44 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Ipratropium with the latest 
 <p><a href="{{ '/drugs/ipratropium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (44)
 
 ### [Woman with sore throat, cough, and fever at Brower Rd apartment, Lima OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS0drd1ktQTBpam0tUjlCbnFhbTN5NTNlZGR6eWVaSURDWF9IbW05ZHFqQVpUN3BwT0tWcVVtMF9RVWVyc2Y4VWk1a185M092dXI4ajhyUFNVSFY5RVZ6V0xDY29sVFRFWkUzSVFoVWl5VE1CT1pTN0xaa05waDdJaDJNeUFDRkZaMTJBYmpZU1ZQemRYV0JNM1BIbGdSSTltT3FHUjJFYnljTFhkTGVtb20za0RNTnJuYVZ3TVVEdlc2dUk?oc=5)
 
@@ -480,16 +480,6 @@ Source: [HCPLive](https://news.google.com/rss/articles/CBMijwFBVV95cUxQMkJYRDJuV
 <span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
 
 Source: [Inkorr](https://news.google.com/rss/articles/CBMiywFBVV95cUxQSTBILVdfLWtzTDZYYkNDMzlTZXdHOEgzYXhBVm9aSXVsZnVHbEw4dG5mcXozRUR4MTk3Q2xXRjhlQXNVUHJyQ19pVEN4Ri1HRWxBcnVZbGRYUUx4VnN1dnlvd3J3YzZRQkY3bUEyYnc5TG40aU9MMUpoTUN5cFo4cW53VXg3ZVF2aXE0NU9qRGZlellrUmVBaUpONmFRR1dYV3gxaVlPQldzYnpYU1Jma20yUVdmVFNJblpMQlVXY2QzMXhNVXplTVlEa9IBywFBVV95cUxQSTBILVdfLWtzTDZYYkNDMzlTZXdHOEgzYXhBVm9aSXVsZnVHbEw4dG5mcXozRUR4MTk3Q2xXRjhlQXNVUHJyQ19pVEN4Ri1HRWxBcnVZbGRYUUx4VnN1dnlvd3J3YzZRQkY3bUEyYnc5TG40aU9MMUpoTUN5cFo4cW53VXg3ZVF2aXE0NU9qRGZlellrUmVBaUpONmFRR1dYV3gxaVlPQldzYnpYU1Jma20yUVdmVFNJblpMQlVXY2QzMXhNVXplTVlEaw?oc=5)
-
----
-
-### [Fatal Anaphylactic Shock After Pizza: The Case of Michelle Valentino - Il Mattino](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUldSeDlQYVVvNFJkV1k4Q0syWUliSHRFbnBMMUI2LXlrMWpSQWp6MV8yRUJmQmtGdHVsOGRBMjZMdDZhV01fRjZZT1d5czFESnRJZjM3TEQtbUxRMHk0a2ZuTW9lSnRkYWRKVE1vN3N6VmxhZXRYOFd5SEdDT083d0RuX0p6d242dXpydW1JcVgyU205Ti00dE9SM19fUnZrSTFWNDBjLWI0bXFP0gGyAUFVX3lxTE5HaVlEVmpSOW01MlozMFpfM19GRGlHMDZESjl4Uk15bVBlWDZ4QThXR0tMQnMyeWt3ckpYeGpLODYwMnh5TGRnV3pRRTJ0cE1PclZILTl3eG1NRnlfdFplUjB5WUMyS09pTkl6Z3ZmRnk4VHk4NVVxU1dPX3FBN1hBbjBCcDV5RjA1elY1d3pzaVhtalpERGRvd2xkSlpHd1BkelowVXlnRHBkUndaZ2NFSmc?oc=5)
-
-2026-11-29 <span class="news-indication-tag">anaphylactic shock</span>
-
-<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
-
-Source: [Il Mattino](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUldSeDlQYVVvNFJkV1k4Q0syWUliSHRFbnBMMUI2LXlrMWpSQWp6MV8yRUJmQmtGdHVsOGRBMjZMdDZhV01fRjZZT1d5czFESnRJZjM3TEQtbUxRMHk0a2ZuTW9lSnRkYWRKVE1vN3N6VmxhZXRYOFd5SEdDT083d0RuX0p6d242dXpydW1JcVgyU205Ti00dE9SM19fUnZrSTFWNDBjLWI0bXFP0gGyAUFVX3lxTE5HaVlEVmpSOW01MlozMFpfM19GRGlHMDZESjl4Uk15bVBlWDZ4QThXR0tMQnMyeWt3ckpYeGpLODYwMnh5TGRnV3pRRTJ0cE1PclZILTl3eG1NRnlfdFplUjB5WUMyS09pTkl6Z3ZmRnk4VHk4NVVxU1dPX3FBN1hBbjBCcDV5RjA1elY1d3pzaVhtalpERGRvd2xkSlpHd1BkelowVXlnRHBkUndaZ2NFSmc?oc=5)
 
 ---
 

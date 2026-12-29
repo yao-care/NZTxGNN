@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetazolamide. 10 predicted indications."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Acetazolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>36 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (39)
+
+### [Obesity-Linked Cardiomyopathy Shows Complex Mitochondrial Quality-Control Changes](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT1A4LWFqYV8wUTRxMzdxa0IyTm1RQXRXTnhWWnFNejN0UEN5ZF9sZmdPUGRjMmZDWHpROTBISC14U0x6MF90dEpYN3ZPd1kwTFh2Z1F5XzlHTXZ2MHFWUjZXOVNGVXo0ZlI1dWI2c3oxRUFMSHlycE1vZzR5NVZfeXlwbkRMUlhzYzJseXU5VW9zSWlIOWNCeEhpWFJDYW9Vc3NxYzdBVkFDQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT1A4LWFqYV8wUTRxMzdxa0IyTm1RQXRXTnhWWnFNejN0UEN5ZF9sZmdPUGRjMmZDWHpROTBISC14U0x6MF90dEpYN3ZPd1kwTFh2Z1F5XzlHTXZ2MHFWUjZXOVNGVXo0ZlI1dWI2c3oxRUFMSHlycE1vZzR5NVZfeXlwbkRMUlhzYzJseXU5VW9zSWlIOWNCeEhpWFJDYW9Vc3NxYzdBVkFDQQ?oc=5)
+
+---
+
+### [AstraZeneca pays $374M as Ionis parts ways on Wainua after cardiomyopathy stumble - Fierce Pharma](https://news.google.com/rss/articles/CBMitgFBVV95cUxOTXFETWtzdE9tQm9XZWJPM2JQNVVOeFRiWUxlRVY5NmVEWHZicmFYOXU0aXlOUTBEOEh3a2RtSHRYV3YwTnVwb0dHZlZGYmVqelNNQWZqZzVxZUM2aG85bEY3RURYUThJSmY5NTJCdXdrejVMd3J2TzhpTmoxR2lFTE9MX285SHhSWU01enllS29SRE11YzYxc3RqRG9SeUJCWEs0ZkRXZWIyRmNlZnBsNmlVUGNiZw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [Fierce Pharma](https://news.google.com/rss/articles/CBMitgFBVV95cUxOTXFETWtzdE9tQm9XZWJPM2JQNVVOeFRiWUxlRVY5NmVEWHZicmFYOXU0aXlOUTBEOEh3a2RtSHRYV3YwTnVwb0dHZlZGYmVqelNNQWZqZzVxZUM2aG85bEY3RURYUThJSmY5NTJCdXdrejVMd3J2TzhpTmoxR2lFTE9MX285SHhSWU01enllS29SRE11YzYxc3RqRG9SeUJCWEs0ZkRXZWIyRmNlZnBsNmlVUGNiZw?oc=5)
+
+---
+
+### [Alcohol-induced cardiomyopathy explained: How chronic drinking can damage the heart and affect its function | Health - Hindustan Times](https://news.google.com/rss/articles/CBMihgJBVV95cUxNXzlSamRPVnZ2VGR6ZTRQTGlJVzY1NFJVYnYzNTlRWDlEdF9xS1VLUGhVd01hLUpWTTF0VzZ2UmVZRGp1YWJTRnlLS3BwTkU3bUhxUE9EX19XRG9PY0ZxQjNkZXlkVjQ2RXFEcndNeGpLLXVYVE1GaEVTdGwtYTV1Nlk1YkdsVFhKNmk4N2lLTFdNTVVTWGlkalFuRXpQalZ3dmRpVWNackhoOWxJODhlVmFNeGU3WG00enhSdUN4TnRFa3g4TE5Ja0VlTklxSndKQVk2bE5jX0ZvNXZqelRwYTZzbVlCMlROMS1CV2ZGbGRPN05lenJuaVpiZEljcWU4dFJVY1pn0gGLAkFVX3lxTE5Db2tvTm11bTdBaWM4dzRfSk1EWVB0SUhHRS1yNXVWdmVSblh5S05JZVRzS2tvbTY3VHpSaHBuTGxUaWhlQnZSWkdxQnlZTmktUUdTdDFxOG5TSGRUc0JaREZkODNMZ3d3YnFxVC1YREd2eERoM21SY0dwVFNiT0w3WnR3RV9WU2tOczducTY4VlEtZ2lqZjdEUEtnQUxsVjdpbjNlNERCTUhIaTJpYnEybzlBRnFwMldjbUxoWUItN3VuNG5TLU92dGF2QlBWMUI0cm5rdmRuajE2dloyZEgyZHA2SldidVc3YTB0V0hmd0hTYmZ6LTVZUjQzUk9GQjNSQ1lSLWpwZHhzOA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMihgJBVV95cUxNXzlSamRPVnZ2VGR6ZTRQTGlJVzY1NFJVYnYzNTlRWDlEdF9xS1VLUGhVd01hLUpWTTF0VzZ2UmVZRGp1YWJTRnlLS3BwTkU3bUhxUE9EX19XRG9PY0ZxQjNkZXlkVjQ2RXFEcndNeGpLLXVYVE1GaEVTdGwtYTV1Nlk1YkdsVFhKNmk4N2lLTFdNTVVTWGlkalFuRXpQalZ3dmRpVWNackhoOWxJODhlVmFNeGU3WG00enhSdUN4TnRFa3g4TE5Ja0VlTklxSndKQVk2bE5jX0ZvNXZqelRwYTZzbVlCMlROMS1CV2ZGbGRPN05lenJuaVpiZEljcWU4dFJVY1pn0gGLAkFVX3lxTE5Db2tvTm11bTdBaWM4dzRfSk1EWVB0SUhHRS1yNXVWdmVSblh5S05JZVRzS2tvbTY3VHpSaHBuTGxUaWhlQnZSWkdxQnlZTmktUUdTdDFxOG5TSGRUc0JaREZkODNMZ3d3YnFxVC1YREd2eERoM21SY0dwVFNiT0w3WnR3RV9WU2tOczducTY4VlEtZ2lqZjdEUEtnQUxsVjdpbjNlNERCTUhIaTJpYnEybzlBRnFwMldjbUxoWUItN3VuNG5TLU92dGF2QlBWMUI0cm5rdmRuajE2dloyZEgyZHA2SldidVc3YTB0V0hmd0hTYmZ6LTVZUjQzUk9GQjNSQ1lSLWpwZHhzOA?oc=5)
+
+---
 
 ### [This is Roxy Davies. She was told she had stage four heart failure at 36 weeks pregnant, just one day before she was due to give birth 💔 Doctors previously told her she was infertile, then they said a C-section could kill her. 😢
 

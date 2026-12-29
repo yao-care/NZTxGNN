@@ -51,7 +51,7 @@ Source: [Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZml
 
 <span class="news-basis">Link: “childhood dementia” → predicted indication “Sanfilippo syndrome” (L5)</span>
 
-Source: [People.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxNc3dYSUY1Y2FXWU96aFFCclpVQ0ozZi1Ucmc3Rk1yYnVLaVN2UGhodFlRYVV4M2JObXMtZ19VZVp4SkE5TFVwUTc3dXFGNkMzM3RaNU1PVGxfN203QXczY2Zwc1hXMURmakVmVGJhaUFvcVpMdWFLc3YzZkxtZmh2ZjVGQnVEZE5Mb1J2bDBiY3dKLUc4bTBQcGFlR0Y4dVJwY2Fv?oc=5)
+Source: [People.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxNc3dYSUY1Y2FXWU96aFFCclpVQ0ozZi1Ucmc3Rk1yYnVLaVN2UGhodFlRYVV4M2JObXMtZ19VZVp4SkE5TFVwUTc3dXFGNkMzM3RaNU1PVGxfN203QXczY2Zwc1hXMURmakVmVGJhaUFvcVpMdWFLc3YzZkxtZmh2ZjVGQnVEZE5Mb1J2bDBiY3dKLUc4bTBQcGFlR0Y4dVJwY2Fv?oc=5) · [AOL.co.uk](https://news.google.com/rss/articles/CBMieEFVX3lxTE5ycVBtRS1pNmtqVXY4WG50S2VZX0V5R000aFNnQXZ3Wl9DM1FDOVhFcE5aOGdkZmwyWkE1VFdsZVJFeDBGc1ViZnR5empjMl9kRHE5b3plQ1FxYTRMX0lCaVZSNnJiV2M5Q0VNc25uZ3pzNWJBdnFKaw?oc=5)
 
 ---
 
