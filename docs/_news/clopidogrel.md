@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clopidogrel. 7 predicted indications."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Clopidogrel News
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 </div>
 
 ## Related News (50)
+
+### [Temporal Dissociation Between Reversible Cortical Hyperperfusion and Persistent Gyral Swelling on Serial Magnetic Resonance Imaging in Hemiplegic Migraine](https://news.google.com/rss/articles/CBMingJBVV95cUxNTEhlSFNudDZDMnQ4M19kMEJrTWFxbVlXanI4QWtLNmJUY1hTVUFrejBpMlZBWWNrSklzR0JXRUNub2F0Y1llNkFPWkxTN2dDZmU0V1ltN2R0elJ0QW4yV2x6dUJRZlZCSENNM180WjRrcHQ2UEN6ZHVwamIxRU15Z0ZpbG95SDBoLXZWNWw4VTF6bDdqNzJiZVFvNk05bWxxZ2pKWHNSMkc3SlR0eWVVdHJ5b3VoVTBiWV94QTBENE5KZDFBeHVJLWdhNFE2S010cHBFWnp4ZHdJNUhjUnMzT09IRTN0S2dSYUlUdFpZQ0ZfWEtYUk1GR2d2dlFxWHROZ1pUVDRkMXctX2pCZXh6c2FzZy1zT1BFSkl3S3dR?oc=5)
+
+2026-12-29 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMingJBVV95cUxNTEhlSFNudDZDMnQ4M19kMEJrTWFxbVlXanI4QWtLNmJUY1hTVUFrejBpMlZBWWNrSklzR0JXRUNub2F0Y1llNkFPWkxTN2dDZmU0V1ltN2R0elJ0QW4yV2x6dUJRZlZCSENNM180WjRrcHQ2UEN6ZHVwamIxRU15Z0ZpbG95SDBoLXZWNWw4VTF6bDdqNzJiZVFvNk05bWxxZ2pKWHNSMkc3SlR0eWVVdHJ5b3VoVTBiWV94QTBENE5KZDFBeHVJLWdhNFE2S010cHBFWnp4ZHdJNUhjUnMzT09IRTN0S2dSYUlUdFpZQ0ZfWEtYUk1GR2d2dlFxWHROZ1pUVDRkMXctX2pCZXh6c2FzZy1zT1BFSkl3S3dR?oc=5)
+
+---
 
 ### [How to Lower Your Infection Risk With Rheumatoid Arthritis - Everyday Health](https://news.google.com/rss/articles/CBMipwFBVV95cUxPdjNXRVVUS3Q3Q0s1aWlZdFJhaFZsUDQ0VVNIU25WUHo1dFZSZW1va3o0Rk91WWtXM05jaXZwLVNGV3BnLU9fb05rQm83ZTE0cnc4RXY3WVpuY0VOdXZiNU93TkV1Mm9VSG9SQ2JRdXpTZmxrd2EzTi1PNzdiNG5ZZ0N5QUFCMW1LOU9mY1VnczhNVHBaeXhZUWstcjY3dERuZzVJY0oxUQ?oc=5)
 
@@ -530,16 +540,6 @@ Source: [Benefits and Pensions Monitor](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Health and Me](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbGF3MHNfS3Rkc3M5ZjR0RGtBLWJYLU1TVDFodkxkVXdFdUZEYWRVbW9ISmZZYWR0Xy1mRU1uZGdIUnJVSzBEZW93VGE3eTRzSmdOQlp4Y0sxUUtqMGpHUHdkMmZEbVhLOXJVR0JJalpjTXpIQkZDM3BndGhSYUQ2S29uY0N5c0pMT0MzdW5mUDNtc2o5UENadjF0UFBOdUhYanJoNUttTkd3Y0hFUUEyanhRR3B0cHJLTE9wWXpNdEM3TjhXNk9KTjBzZVdnVXdBajExb0FqdHM?oc=5)
-
----
-
-### [COVID Patients Might Have Doubled Risk Of Rheumatoid Arthritis, Other Rheumatic Diseases - U.S. News & World Report](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaVZ2MWp0d3BXVm9aTnFpUHRTbkllR2dVUkFCeGNIZGhTb1g3aTFzT0pyZ21XMHUyd0l4WWJveE9UeGQxa0pNTm1fRW1Ba0RENGprdGdSWEl1VDNLWXNXMWFnRVZGSzluSkFyVFBFQmJsU1hHZWdORTVHZkNjMU1fREN4RnpHRGZ1UXl0RG9CNkppUVV3aEtmM1dVdkdJTUNyNVNReWRxeDFBNkV0MHNCTFlGaTdqLUNmNjBWVzM0RTRiU0c2Rkowd2hyM05ibjFTQWtTZkc2bXZGOVpJM2Zraw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [U.S. News & World Report](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaVZ2MWp0d3BXVm9aTnFpUHRTbkllR2dVUkFCeGNIZGhTb1g3aTFzT0pyZ21XMHUyd0l4WWJveE9UeGQxa0pNTm1fRW1Ba0RENGprdGdSWEl1VDNLWXNXMWFnRVZGSzluSkFyVFBFQmJsU1hHZWdORTVHZkNjMU1fREN4RnpHRGZ1UXl0RG9CNkppUVV3aEtmM1dVdkdJTUNyNVNReWRxeDFBNkV0MHNCTFlGaTdqLUNmNjBWVzM0RTRiU0c2Rkowd2hyM05ibjFTQWtTZkc2bXZGOVpJM2Zraw?oc=5)
 
 ---
 

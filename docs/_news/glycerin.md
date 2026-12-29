@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Glycerin. 10 predicted indications."
 permalink: /news/glycerin/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Glycerin News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Glycerin with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Temporal Dissociation Between Reversible Cortical Hyperperfusion and Persistent Gyral Swelling on Serial Magnetic Resonance Imaging in Hemiplegic Migraine](https://news.google.com/rss/articles/CBMingJBVV95cUxNTEhlSFNudDZDMnQ4M19kMEJrTWFxbVlXanI4QWtLNmJUY1hTVUFrejBpMlZBWWNrSklzR0JXRUNub2F0Y1llNkFPWkxTN2dDZmU0V1ltN2R0elJ0QW4yV2x6dUJRZlZCSENNM180WjRrcHQ2UEN6ZHVwamIxRU15Z0ZpbG95SDBoLXZWNWw4VTF6bDdqNzJiZVFvNk05bWxxZ2pKWHNSMkc3SlR0eWVVdHJ5b3VoVTBiWV94QTBENE5KZDFBeHVJLWdhNFE2S010cHBFWnp4ZHdJNUhjUnMzT09IRTN0S2dSYUlUdFpZQ0ZfWEtYUk1GR2d2dlFxWHROZ1pUVDRkMXctX2pCZXh6c2FzZy1zT1BFSkl3S3dR?oc=5)
+
+2026-12-29 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMingJBVV95cUxNTEhlSFNudDZDMnQ4M19kMEJrTWFxbVlXanI4QWtLNmJUY1hTVUFrejBpMlZBWWNrSklzR0JXRUNub2F0Y1llNkFPWkxTN2dDZmU0V1ltN2R0elJ0QW4yV2x6dUJRZlZCSENNM180WjRrcHQ2UEN6ZHVwamIxRU15Z0ZpbG95SDBoLXZWNWw4VTF6bDdqNzJiZVFvNk05bWxxZ2pKWHNSMkc3SlR0eWVVdHJ5b3VoVTBiWV94QTBENE5KZDFBeHVJLWdhNFE2S010cHBFWnp4ZHdJNUhjUnMzT09IRTN0S2dSYUlUdFpZQ0ZfWEtYUk1GR2d2dlFxWHROZ1pUVDRkMXctX2pCZXh6c2FzZy1zT1BFSkl3S3dR?oc=5)
+
+---
 
 ### [Irritable Bowel Syndrome: How Imbalanced Gut Motility Can Undermine Appetite and Reduce Sex Drive - View GeublrCFQ](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMzMza1gwNkF3cWNwazZXNDdTMlZnS2JBb09qZEQ4TDg3ZjloTWN2LS05ZmFNaHBWMFlsY0VRcEVMeWFzTXlac3VLVUJxVEY0bkU2MXh0WmZfQ2FKbkc3SVo2WjExMXhKVVFpZnFYZFNscWQ4bnlSTG02UTg2NU4wcjVKZldXNWFWZmZqYktZYUlhZGtJR0E4?oc=5)
 
@@ -531,16 +541,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMic0FVX3lxTFAzYVBscURCamtvYk5jdk1oX3Ezak1UeU50WFRPcmE3N2FyZmNYaTF6cDFmNG5DQkZzazEweVhTbU1tSS1lU1BQRWw4S1NfbUpONTJ1ZHpUUEc1TG9yTy1idzVqNlZMdG1OelRqcEtEbEhiV2M?oc=5)
-
----
-
-### [Scientists invent electric comb that reverses hair loss ‘nearly 100%’ - The Independent](https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTV0Q2xwN0tpWDFiZTA2U01SQTc5WFl3dmwxVG11d0MtV0ZpbzRmTmdKNHhobVNVa0RRbHdDSjdOVXZjdWdoU1VUcHY4N0tFM0plNE5zWUlVRHhxcDRtRWxHSktfSXZPYjVxcEpHYUlwTGZjVHBzMnRyS2gxN0JjQ2FyRWEwVTg?oc=5)
-
-2026-12-22 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [The Independent](https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTV0Q2xwN0tpWDFiZTA2U01SQTc5WFl3dmwxVG11d0MtV0ZpbzRmTmdKNHhobVNVa0RRbHdDSjdOVXZjdWdoU1VUcHY4N0tFM0plNE5zWUlVRHhxcDRtRWxHSktfSXZPYjVxcEpHYUlwTGZjVHBzMnRyS2gxN0JjQ2FyRWEwVTg?oc=5)
 
 ---
 

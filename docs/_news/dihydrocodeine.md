@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dihydrocodeine. 8 predicted indications."
 permalink: /news/dihydrocodeine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-29
 ---
 
 # Dihydrocodeine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Dihydrocodeine?">
-<strong>Dihydrocodeine</strong> currently has <strong>12 news articles</strong>, with 8 predicted indications.
+<strong>Dihydrocodeine</strong> currently has <strong>13 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Dihydrocodeine with the late
 <p><a href="{{ '/drugs/dihydrocodeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
 
 ### [Taking a cold shower can trigger an anaphylactic reaction in people with cold urticaria.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
 
@@ -59,6 +59,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZU
 <span class="news-basis">Link: “cold urticaria” → predicted indication “cold urticaria” (L5)</span>
 
 Source: [Coventry Telegraph](https://news.google.com/rss/articles/CBMiogFBVV95cUxQOFV2R0dQS0hhdFhUQ0VvNHhzNm5tNERMUmpOTXZQeVpUcndYckZvWXQzWEJMYkhGTEpBYkhZZFlIRUxCc3ZnNEpDMnJSdk1SOFZQNGtaUkJyOVhXNlBxUkNoeExHTktBMzdmcVNXQWVtTlE4RVVCR1N5eVMxNF92VjVjWGhGZ1E0SGhFYWN3dWlNa01FbG90Tjg3WEZUUTBzZXfSAacBQVVfeXFMTkhycnQtNVVFdGFXUVhBY3RJY1dYNUlSaDV6cXA5cURmSF8tWnl6TkdXMEIxWU80c09jZGFRa0Z4c2Y3cGlicldwZnVGX2VoQWdBNDRWTFdTVy1UdFVnUElkelVfajQ5aWpQcEpkc0JXRnhPYzVKTDZfaUh5X3dpc1RMbFhFcFh0cDRBUTN1SFJ1UG91dmhNUWtjYjF5REF5VE1CdVY3ckE?oc=5)
+
+---
+
+### [Edinburgh boy with rare cold urticaria has never met Santa at Christmas - Chronicle Live](https://news.google.com/rss/articles/CBMikAFBVV95cUxNc19NNUtEYktMZ2psbF9MckRiWFNUZTYtdUlYb1lydFlrRVBPLTg3ZGJPT3VUMzRnalNlZS1KSDdIR0I5QUlXZTNwa1FxTlZyT1FZZXlYWlgtejRlZUVMMnZHNjJSYjVVLUNRNEdqWk9tNWlsVGx5T2E5ZHFuSERzUEJRZGxydEVKcE9PT3F6R1HSAZYBQVVfeXFMUDUtdDAzYjFScG9zSlFFeUZRZHBNVmFVcFBVZ0JlZF9xb2h3bVBhZ18wZWNwQ0xVRUw0Ui1OaHdaY3pnenRZMEZtUHJJVWtmUlV0emVOTDYzTUw5RkZ6S2U4QWJsNXVtTTFIS2pCMkI4WXRfOS1RMVY4dzMzZFl2ZU56WUlDdDV0SXI0SHRsc0FWTGRudjVn?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cold urticaria</span>
+
+<span class="news-basis">Link: “cold urticaria” → predicted indication “cold urticaria” (L5)</span>
+
+Source: [Chronicle Live](https://news.google.com/rss/articles/CBMikAFBVV95cUxNc19NNUtEYktMZ2psbF9MckRiWFNUZTYtdUlYb1lydFlrRVBPLTg3ZGJPT3VUMzRnalNlZS1KSDdIR0I5QUlXZTNwa1FxTlZyT1FZZXlYWlgtejRlZUVMMnZHNjJSYjVVLUNRNEdqWk9tNWlsVGx5T2E5ZHFuSERzUEJRZGxydEVKcE9PT3F6R1HSAZYBQVVfeXFMUDUtdDAzYjFScG9zSlFFeUZRZHBNVmFVcFBVZ0JlZF9xb2h3bVBhZ18wZWNwQ0xVRUw0Ui1OaHdaY3pnenRZMEZtUHJJVWtmUlV0emVOTDYzTUw5RkZ6S2U4QWJsNXVtTTFIS2pCMkI4WXRfOS1RMVY4dzMzZFl2ZU56WUlDdDV0SXI0SHRsc0FWTGRudjVn?oc=5)
 
 ---
 

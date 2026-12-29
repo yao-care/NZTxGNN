@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prilocaine. 10 predicted indications."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Prilocaine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Temporal Dissociation Between Reversible Cortical Hyperperfusion and Persistent Gyral Swelling on Serial Magnetic Resonance Imaging in Hemiplegic Migraine](https://news.google.com/rss/articles/CBMingJBVV95cUxNTEhlSFNudDZDMnQ4M19kMEJrTWFxbVlXanI4QWtLNmJUY1hTVUFrejBpMlZBWWNrSklzR0JXRUNub2F0Y1llNkFPWkxTN2dDZmU0V1ltN2R0elJ0QW4yV2x6dUJRZlZCSENNM180WjRrcHQ2UEN6ZHVwamIxRU15Z0ZpbG95SDBoLXZWNWw4VTF6bDdqNzJiZVFvNk05bWxxZ2pKWHNSMkc3SlR0eWVVdHJ5b3VoVTBiWV94QTBENE5KZDFBeHVJLWdhNFE2S010cHBFWnp4ZHdJNUhjUnMzT09IRTN0S2dSYUlUdFpZQ0ZfWEtYUk1GR2d2dlFxWHROZ1pUVDRkMXctX2pCZXh6c2FzZy1zT1BFSkl3S3dR?oc=5)
+
+2026-12-29 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMingJBVV95cUxNTEhlSFNudDZDMnQ4M19kMEJrTWFxbVlXanI4QWtLNmJUY1hTVUFrejBpMlZBWWNrSklzR0JXRUNub2F0Y1llNkFPWkxTN2dDZmU0V1ltN2R0elJ0QW4yV2x6dUJRZlZCSENNM180WjRrcHQ2UEN6ZHVwamIxRU15Z0ZpbG95SDBoLXZWNWw4VTF6bDdqNzJiZVFvNk05bWxxZ2pKWHNSMkc3SlR0eWVVdHJ5b3VoVTBiWV94QTBENE5KZDFBeHVJLWdhNFE2S010cHBFWnp4ZHdJNUhjUnMzT09IRTN0S2dSYUlUdFpZQ0ZfWEtYUk1GR2d2dlFxWHROZ1pUVDRkMXctX2pCZXh6c2FzZy1zT1BFSkl3S3dR?oc=5)
+
+---
 
 ### [Depo jab victim suffered 8-hour migraine before brain tumour bulged out forehead - Daily Record](https://news.google.com/rss/articles/CBMijAFBVV95cUxObG1qcXlYY1N4TFRidkpuNWRpZmxGSEVKcXJISHItdjJoRC1mbVhHdGVTamdBTXFlLUlSOHoxdkRpQVg1TTJYbkJJYnIxenRPaFFYbjlGLUZoeHZHQWpidTZyb3hKMDl2VHlUejRTRGRsNXd2SDBPOFRxdEo5SXlkWjNIUHVPSVl5UzJlaQ?oc=5)
 
@@ -543,16 +553,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSTg3b1BRb3FnTWpFY0twNk5adlRmUUEyMEV0U2g2aGp0QUJWWWpsYUlaWmlqNld1LU0tSHBhcTJMTDU4c1FhcUFndjJ2dmRFOG45aGY4MWRnMVhtUTlRZ0VoWHUyYWl5bGN4NEZhRlJ4MW5JMTFMdmU2LUVtREJmYmkwY21UcGpQd2FpQ0lZYnBmS2xFZ0poeXpadDZlejdwbjZWR1B3?oc=5)
-
----
-
-### [Migraine, Smoking Both Associated With Premature Stroke - Neurology Advisor](https://news.google.com/rss/articles/CBMimAFBVV95cUxQczZlU3FsZUt3cHlhQkhiaC1MTEFNcFBjbzViZ2F4bTZJemFQQTZHSGFiejFyd0lUcGo3aFhrZUoxVnpBbm4zdGZxTmt4WVVMdUE4dmZITXcwaHNnU1pLNkFlMTVaOGh1VFVuUGtnUlc4X3FROFpxZmVYbE9uVnp6a2wwUGZNZHlrZG5rUC1oMW1PMjJ6eGU0UA?oc=5)
-
-2026-12-18 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMimAFBVV95cUxQczZlU3FsZUt3cHlhQkhiaC1MTEFNcFBjbzViZ2F4bTZJemFQQTZHSGFiejFyd0lUcGo3aFhrZUoxVnpBbm4zdGZxTmt4WVVMdUE4dmZITXcwaHNnU1pLNkFlMTVaOGh1VFVuUGtnUlc4X3FROFpxZmVYbE9uVnp6a2wwUGZNZHlrZG5rUC1oMW1PMjJ6eGU0UA?oc=5)
 
 ---
 

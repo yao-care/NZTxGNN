@@ -441,7 +441,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -511,7 +511,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -1184,12 +1184,12 @@
     {
       "url": "/news/cyclizine/",
       "title": "Cyclizine News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/cold-urticaria/",
       "title": "cold allergy (cold urticaria) News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
@@ -1258,7 +1258,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -1326,7 +1326,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -1366,12 +1366,17 @@
     {
       "url": "/news/deferasirox/",
       "title": "Deferasirox News",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "AIDS (hiv infectious disease) News",
       "count": 29
+    },
+    {
+      "url": "/news/chronic-hepatitis-c-virus-infection/",
+      "title": "chronic hepatitis C (chronic hepatitis c virus infection) News",
+      "count": 1
     }
   ],
   "/drugs/denosumab/": [
@@ -1462,12 +1467,12 @@
     {
       "url": "/news/dihydrocodeine/",
       "title": "Dihydrocodeine News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/cold-urticaria/",
       "title": "cold allergy (cold urticaria) News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
@@ -1488,7 +1493,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -1561,7 +1566,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -1703,7 +1708,7 @@
     {
       "url": "/news/entecavir/",
       "title": "Entecavir News",
-      "count": 36
+      "count": 37
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -1719,18 +1724,23 @@
       "url": "/news/hepatitis-a-virus-infection/",
       "title": "hepatitis A (hepatitis a virus infection) News",
       "count": 3
+    },
+    {
+      "url": "/news/chronic-hepatitis-c-virus-infection/",
+      "title": "chronic hepatitis C (chronic hepatitis c virus infection) News",
+      "count": 1
     }
   ],
   "/drugs/epinephrine/": [
     {
       "url": "/news/epinephrine/",
       "title": "Epinephrine News",
-      "count": 36
+      "count": 40
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "COPD (obstructive lung disease) News",
-      "count": 33
+      "count": 37
     }
   ],
   "/drugs/epirubicin/": [
@@ -1797,7 +1807,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -2111,13 +2121,13 @@
       "count": 50
     },
     {
-      "url": "/news/alopecia/",
-      "title": "hair loss (alopecia) News",
+      "url": "/news/migraine-disorder/",
+      "title": "migraine (migraine disorder) News",
       "count": 50
     },
     {
-      "url": "/news/migraine-disorder/",
-      "title": "migraine (migraine disorder) News",
+      "url": "/news/alopecia/",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
@@ -2417,12 +2427,24 @@
     },
     {
       "url": "/news/bile-duct-neoplasm/",
-      "title": "cholangiocarcinoma (bile duct neoplasm) News",
-      "count": 34
+      "title": "bile duct cancer (bile duct neoplasm) News",
+      "count": 36
     },
     {
       "url": "/news/bile-duct-disease/",
       "title": "bile duct disease News",
+      "count": 1
+    }
+  ],
+  "/drugs/lamivudine/": [
+    {
+      "url": "/news/lamivudine/",
+      "title": "Lamivudine News",
+      "count": 1
+    },
+    {
+      "url": "/news/chronic-hepatitis-c-virus-infection/",
+      "title": "chronic hepatitis C (chronic hepatitis c virus infection) News",
       "count": 1
     }
   ],
@@ -2449,12 +2471,12 @@
     {
       "url": "/news/laronidase/",
       "title": "Laronidase News",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/sanfilippo-syndrome/",
       "title": "childhood dementia (sanfilippo syndrome) News",
-      "count": 44
+      "count": 45
     }
   ],
   "/drugs/ledipasvir/": [
@@ -2497,7 +2519,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -2514,7 +2536,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -2587,7 +2609,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     }
   ],
@@ -2642,7 +2664,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -2715,7 +2737,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -2903,12 +2925,12 @@
     {
       "url": "/news/moxifloxacin/",
       "title": "Moxifloxacin News",
-      "count": 42
+      "count": 43
     },
     {
       "url": "/news/hematopoietic-and-lymphoid-system-neoplasm/",
       "title": "blood cancer (hematopoietic and lymphoid system neoplasm) News",
-      "count": 38
+      "count": 39
     },
     {
       "url": "/news/monoclonal-gammopathy/",
@@ -3202,7 +3224,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -3313,7 +3335,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -3489,6 +3511,11 @@
       "url": "/news/hepatitis-a-virus-infection/",
       "title": "hepatitis A (hepatitis a virus infection) News",
       "count": 3
+    },
+    {
+      "url": "/news/chronic-hepatitis-c-virus-infection/",
+      "title": "chronic hepatitis C (chronic hepatitis c virus infection) News",
+      "count": 1
     }
   ],
   "/drugs/pimecrolimus/": [
@@ -3688,7 +3715,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -3873,7 +3900,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -4308,7 +4335,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -4788,7 +4815,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {

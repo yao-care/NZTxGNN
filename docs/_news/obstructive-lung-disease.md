@@ -3,9 +3,9 @@ layout: default
 title: "COPD (obstructive lung disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about COPD (obstructive lung disease). 33 articles, 1 related drugs."
+description: "Health news about COPD (obstructive lung disease). 37 articles, 1 related drugs."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # COPD (obstructive lung disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about COPD (obstructive lung disease)?">
-<strong>COPD (obstructive lung disease)</strong> currently has <strong>33 news articles</strong> and 1 related drugs.
+<strong>COPD (obstructive lung disease)</strong> currently has <strong>37 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “COPD” and lists the 
 </ul>
 </div>
 
-## Related News (33)
+## Related News (37)
+
+### [Do You Know the Four Ms of COPD?](https://news.google.com/rss/articles/CBMif0FVX3lxTE9FQzdlYzNvTzJPVXRSOXFpX2dKTTA1QWJ4c3VrZ1JYdHI4S0s2NFY3YmN4cF9hUGZpZnpYaFYySHNmQzE4VW1WQWxQZWJ2Y1hpbWJnWFZDZnhacGRlVlZIZE5FSTB3M18tRkN5VExPYjFRUjZCR1ZWZFhuWmxpdzQ?oc=5)
+
+2026-12-29
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMif0FVX3lxTE9FQzdlYzNvTzJPVXRSOXFpX2dKTTA1QWJ4c3VrZ1JYdHI4S0s2NFY3YmN4cF9hUGZpZnpYaFYySHNmQzE4VW1WQWxQZWJ2Y1hpbWJnWFZDZnhacGRlVlZIZE5FSTB3M18tRkN5VExPYjFRUjZCR1ZWZFhuWmxpdzQ?oc=5)
+
+---
+
+### [Adia Med of Winter Park Receives Full Board IRB Approval for COPD Study, Completing Its 2026 Clinical Research Plan](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPN2Q0eER6WVVLeVQ3bzkxbHVSWTZ2MXctaFJQZ21rU1ljQnZHNV84NnFyV3NWSTAtWUxuYk1LNW1maS1yVkh5a3h0aFVnSkdJYk53N0tOeXJXcFhDdHhFOUgzYmVidmNHTmIta1JlYXltek9JcXRTbHhSSkZ1Zk5yWk9PS3NKX3lyTlZvcGNHaDN6UjBOdm5leUxvWTZRTXpoTkdHOHZoaXE1LUVnVHZmQlM3Y0ZRTlo4cTdTeW1IUjBLSkdUangwNkRySDZhdVM4WHFjSWFxNGxJV19lN254UnUwbGRobmJTQVdJZUNkdFVYNlpiY01mdUtRNWdSaGt6T0ozaFlFTVY?oc=5)
+
+2026-12-28
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPN2Q0eER6WVVLeVQ3bzkxbHVSWTZ2MXctaFJQZ21rU1ljQnZHNV84NnFyV3NWSTAtWUxuYk1LNW1maS1yVkh5a3h0aFVnSkdJYk53N0tOeXJXcFhDdHhFOUgzYmVidmNHTmIta1JlYXltek9JcXRTbHhSSkZ1Zk5yWk9PS3NKX3lyTlZvcGNHaDN6UjBOdm5leUxvWTZRTXpoTkdHOHZoaXE1LUVnVHZmQlM3Y0ZRTlo4cTdTeW1IUjBLSkdUangwNkRySDZhdVM4WHFjSWFxNGxJV19lN254UnUwbGRobmJTQVdJZUNkdFVYNlpiY01mdUtRNWdSaGt6T0ozaFlFTVY?oc=5)
+
+---
 
 ### [Outpatient NIV follow-up in stable COPD offers comparable outcomes and substantial cost savings - Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMimAJBVV95cUxPdExPSWJ3T1lxYUwxcVp2b3VEZlphV3paaUZLWndjVUtrVEwwcW5TcWJBeTNWSnFZMTdDTk9ReDRPYl93dnVfLUVPYXcybXcxSkJDNzdvY2lsaXh6eEZIQU0wX1hldHlJNER2dGlLZnRqalNESDhZckw3WFZmSDd6NGxUQjVhUmptSzZybFR0cVBVTUs5QnB5S1hVbTM1cUx1cWVvZndDbmQ1NXc1VEx0NGtuVENLcmU2aV9vMEFNMldvZGc5b2lzVHNJVEV3SkRIU1ZJRjBuTHNJV2w5b0JfRmFpYVlyQ0ZocUZ1Z29fMmtYWTItZDZVT1gxcWVYSlVMR1FYdVFFR1pjN2dXbTdaQ2JManVmUWVh?oc=5)
 
@@ -45,6 +61,22 @@ Source: [Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMimA
 2026-12-28
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxPbUtTaVZZY2p4Tjg3LXBHUmd4ZlhqQk4zUVdGQlRQczI4MU44WklPUnI1NmgxVGhRT0JhdC1oOXdDZ25sZU9xVlpSRFBTUjZLMWJqWDZBc3B5bTVMZnlSSmRwOUlVV0ZBb3liNGFmc0xvMkZTYXY2QVhsd1JRaUE0a2FScTNYS0xhSndkUkVIS1JKaHpvcGhpMnVQRXJyZw?oc=5)
+
+---
+
+### [70-year-old woman with COPD struggles to breathe at home, Pittsburgh PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPWlZEdmdrY29VWlAzSDVTZE9aUDNJRnZ6SVJ4eUJwaFR1QWF6dlptS2I2WEZpdGdHUzhVNjJHUDRyeXRWd1ZyejBoU2g3dUUwdUhHTHNkVnJBQ1pOMk5sc2lESzFUVzFvQkFpX0g3WC1vV0drMkZ5UTJPTklETjVZVTRkb3JyZjNTcXJJU2xQTTBTakNUb2dSbi1jX0pLazJzemZHRXJBbDJISzloNjh0X2VseUdNaXQ4TWp6b0ZGTVgwZjg3Ym9j?oc=5)
+
+2026-12-28
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPWlZEdmdrY29VWlAzSDVTZE9aUDNJRnZ6SVJ4eUJwaFR1QWF6dlptS2I2WEZpdGdHUzhVNjJHUDRyeXRWd1ZyejBoU2g3dUUwdUhHTHNkVnJBQ1pOMk5sc2lESzFUVzFvQkFpX0g3WC1vV0drMkZ5UTJPTklETjVZVTRkb3JyZjNTcXJJU2xQTTBTakNUb2dSbi1jX0pLazJzemZHRXJBbDJISzloNjh0X2VseUdNaXQ4TWp6b0ZGTVgwZjg3Ym9j?oc=5)
+
+---
+
+### [75-year-old woman treated for COPD exacerbation, Owosso MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxNRENBc1VZaU5BZzVpc1JKZVhEOFo0VWRRYXA0V3BZWXlDM3BubVBUR1V6b1hmMzc3YXRYcXBfVGRRS2hTdUY4R3Zxc3B3czUzQl95Y3NyNXp5Z083S0JsQnVJWDd5ODF2V1V2bnAzSTNCang2eC0zRWxOM1VIcjJKd1l6dUpUMFRwZXdWMVRTOUJ2TVRzVkM0d3FYM3FJQXhWanI3VWlMNFUyM3dvb0NEYk5WYkhYY2xhM1E?oc=5)
+
+2026-12-28
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxNRENBc1VZaU5BZzVpc1JKZVhEOFo0VWRRYXA0V3BZWXlDM3BubVBUR1V6b1hmMzc3YXRYcXBfVGRRS2hTdUY4R3Zxc3B3czUzQl95Y3NyNXp5Z083S0JsQnVJWDd5ODF2V1V2bnAzSTNCang2eC0zRWxOM1VIcjJKd1l6dUpUMFRwZXdWMVRTOUJ2TVRzVkM0d3FYM3FJQXhWanI3VWlMNFUyM3dvb0NEYk5WYkhYY2xhM1E?oc=5)
 
 ---
 

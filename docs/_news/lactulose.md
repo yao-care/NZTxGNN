@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lactulose. 8 predicted indications."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Lactulose News
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Lactulose with the latest he
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (8)</strong>:<ul>
 <li>acute urate nephropathy</li>
-<li class="indication-matched">nephrolithiasis<span class="indication-tag">📰 kidney stone</span></li>
+<li class="indication-matched">nephrolithiasis<span class="indication-tag">📰 kidney stones</span></li>
 <li>obstructive jaundice</li>
 <li>bile duct disease</li>
 <li>biliary tract disease</li>
@@ -41,6 +41,26 @@ This page combines the AI-predicted indications for Lactulose with the latest he
 </div>
 
 ## Related News (50)
+
+### [What is bile duct cancer, the illness behind Nora Muchanic's death? Symptoms and why it's found late](https://news.google.com/rss/articles/CBMipwFBVV95cUxPWHpPVUk3RGJYVjFnZTVGOWxCbm9zdGh5VE4waUNSb21oengxaHcyR2hwcXZsNTllRC1HVThVV0hWTXpuVXU1Tk1vZDlZM2ZXMzc4US1fQWxEOWd6QXpZam9zNVItc3VuWHlJZ3p6V1M5ZUotRU9fa2p4ZXNjNUVXYlk2akFfZXNMSlRkX1ZKZTgwOG85VDVXdEdpLVI3bHJMekRlYnpFOA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bile duct cancer</span>
+
+<span class="news-basis">Link: “bile duct cancer” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMipwFBVV95cUxPWHpPVUk3RGJYVjFnZTVGOWxCbm9zdGh5VE4waUNSb21oengxaHcyR2hwcXZsNTllRC1HVThVV0hWTXpuVXU1Tk1vZDlZM2ZXMzc4US1fQWxEOWd6QXpZam9zNVItc3VuWHlJZ3p6V1M5ZUotRU9fa2p4ZXNjNUVXYlk2akFfZXNMSlRkX1ZKZTgwOG85VDVXdEdpLVI3bHJMekRlYnpFOA?oc=5)
+
+---
+
+### [How did Nora Muchanic die? The ex-6abc reporter had bile duct cancer; visitation is January 2](https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFk5WHlpa00yak5oYXlVUkx3YjNzMHlablNqUF9nTnk0UnNLcGZsZlFvRVB5TmFLTnRtMTF1c1dCTzR3TEZZeUdNd0tiSFBybU9mU1I1Sk1xaEo0YjlNZDdNRjdaM1JpV3Z5U0ZMaG5QN01jTDlQNVo5NjhNSWh6emtLZTlfOXNoakZSU3NCRzJJbXpBSXN2Z2hlSEQ5MlE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bile duct cancer</span>
+
+<span class="news-basis">Link: “bile duct cancer” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFk5WHlpa00yak5oYXlVUkx3YjNzMHlablNqUF9nTnk0UnNLcGZsZlFvRVB5TmFLTnRtMTF1c1dCTzR3TEZZeUdNd0tiSFBybU9mU1I1Sk1xaEo0YjlNZDdNRjdaM1JpV3Z5U0ZMaG5QN01jTDlQNVo5NjhNSWh6emtLZTlfOXNoakZSU3NCRzJJbXpBSXN2Z2hlSEQ5MlE?oc=5)
+
+---
 
 ### [PLOD2 Marks Poorer Cholangiocarcinoma Outcomes in Multi-Cohort Study](https://news.google.com/rss/articles/CBMimAFBVV95cUxNX2N1Qy1UWVJodzRkazFCWWl4QkdyZDhjQWN0bF9TUkoyc0lLRlJ4WEpDdTgwU0pIN3dFOXNRcmkySWRVVTF3aUVYanpTUXBZTjBvak9iaV9ObHVibkR3Vk1uSlg3SHNfbTU4aXNFOXBOUkxHdDJZcnNscFJJOUszMmJiOG5nWnVLQ3dwME5qTW10SnV4MUZoYQ?oc=5)
 
@@ -519,26 +539,6 @@ Source: [Urology Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxQVWl
 <span class="news-basis">Link: “kidney stones” → predicted indication “nephrolithiasis” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOenR3MWFOY1NSaFgtNWtWS1hWMXhIU1Q4M0EtX0Z2S2Ntb203UFFBZDFOd0dSZXlPN2FfdU1EN2pKTlN2LVFOTHc5X1FieEhmYU5HQ252ekdXbEEtUExRdmVQZElhV0VtNVdpSG43dU9lQ2JMOFVIdUtEX2Q2ckZzX3hjNDUxOEQ2bHlZa3A1cUtCbHI5ZGFZ?oc=5)
-
----
-
-### [73-year-old female weak from UTI and kidney stones, Camden SC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxNMHM3Z05DaWdSV09BUHlzSWVxaUdVNzd3amtmMlhFNF9ybDY1c05jdVJJSDJrOUZaaHlLZjIxUDZUYmlpbE5oWDlFNG51bGlJNVM1LVEydk5iUzgxWUNQNnlzbUhtLXVRbmFiQU5iRU5vY1dhb1FNNER1WEptWkc2ekJEemZCODVodDNabUwzQ1JTd2x5d3g0WGdDOVNjN2lxOWdhd1huNXB6VTVGeF90cjBfQ2szaE0wZ1E?oc=5)
-
-2026-12-17 <span class="news-indication-tag">kidney stones</span>
-
-<span class="news-basis">Link: “kidney stones” → predicted indication “nephrolithiasis” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxNMHM3Z05DaWdSV09BUHlzSWVxaUdVNzd3amtmMlhFNF9ybDY1c05jdVJJSDJrOUZaaHlLZjIxUDZUYmlpbE5oWDlFNG51bGlJNVM1LVEydk5iUzgxWUNQNnlzbUhtLXVRbmFiQU5iRU5vY1dhb1FNNER1WEptWkc2ekJEemZCODVodDNabUwzQ1JTd2x5d3g0WGdDOVNjN2lxOWdhd1huNXB6VTVGeF90cjBfQ2szaE0wZ1E?oc=5)
-
----
-
-### [Kidney Stone Recurrence Linked to Modest Urine Volume Increases](https://news.google.com/rss/articles/CBMipwFBVV95cUxQdHhJNnRHYTFBRW5CWm5remlUSVl6UmZCTWowN2thV0x2aU0xZy1KRUpNb0NNa3I5WnV3SGxCTmNpOEhuWnBGQllhQ0JXSnhJdU5NWWZGejN5ekE3UVJqelp3MHlUT0sxWG95N2g1dHQtNEhVUnduSFoyaFZBNGptLXdXWndNU3EtanE3Y1ZNcEVUaHZfUTdOSnBpUGVvM2pTOVRyQUs4Zw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">kidney stone</span>
-
-<span class="news-basis">Link: “kidney stone” → predicted indication “nephrolithiasis” (L5)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxQdHhJNnRHYTFBRW5CWm5remlUSVl6UmZCTWowN2thV0x2aU0xZy1KRUpNb0NNa3I5WnV3SGxCTmNpOEhuWnBGQllhQ0JXSnhJdU5NWWZGejN5ekE3UVJqelp3MHlUT0sxWG95N2g1dHQtNEhVUnduSFoyaFZBNGptLXdXWndNU3EtanE3Y1ZNcEVUaHZfUTdOSnBpUGVvM2pTOVRyQUs4Zw?oc=5)
 
 ---
 
