@@ -3,7 +3,7 @@ layout: default
 title: "bile duct cancer (bile duct neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bile duct cancer (bile duct neoplasm). 36 articles, 1 related drugs."
+description: "Health news about bile duct cancer (bile duct neoplasm). 35 articles, 1 related drugs."
 permalink: /news/bile-duct-neoplasm/
 last_modified_at: 2026-12-29
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about bile duct cancer (bile duct neoplasm)?">
-<strong>bile duct cancer (bile duct neoplasm)</strong> currently has <strong>36 news articles</strong> and 1 related drugs.
+<strong>bile duct cancer (bile duct neoplasm)</strong> currently has <strong>35 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “bile duct cancer” an
 </ul>
 </div>
 
-## Related News (36)
+## Related News (35)
 
 ### [What is bile duct cancer, the illness behind Nora Muchanic's death? Symptoms and why it's found late](https://news.google.com/rss/articles/CBMipwFBVV95cUxPWHpPVUk3RGJYVjFnZTVGOWxCbm9zdGh5VE4waUNSb21oengxaHcyR2hwcXZsNTllRC1HVThVV0hWTXpuVXU1Tk1vZDlZM2ZXMzc4US1fQWxEOWd6QXpZam9zNVItc3VuWHlJZ3p6V1M5ZUotRU9fa2p4ZXNjNUVXYlk2akFfZXNMSlRkX1ZKZTgwOG85VDVXdEdpLVI3bHJMekRlYnpFOA?oc=5)
 
@@ -309,14 +309,6 @@ Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia
 2026-12-02
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxQR2RZYzd0UUlNX1BEMlFKeV82aHlDbDIzeG04ekp6Q3VVelR3QXFaaG1DVkhsSVhlYkU5OXJkYlZFVTBOcWpNdlExOWZ4R0xlVU1uZUJSQkpDNnNnQkRVVVdqekx3LS1FWUJjNnZ1ell2TVdWTk9Bb21JZ3VDMGRSdVZzdXFwdWxZOTJmQzhaOWljejdUN3daT2hrY2FyYWZxdFRDVWV2QjdHNmxpdGFJbVdrOUI0X2ZPZWJIV3Q5REFUQUl5?oc=5)
-
----
-
-### ['Dream dad' who dismissed stomach pain as pulled muscle dies of bile duct cancer - Coventry Telegraph](https://news.google.com/rss/articles/CBMimAFBVV95cUxOUFV2UzhudXNEOFlLaUt1QXdEMEVUODJhZEM2cVBsdVZZNFAyY01uV3hpY2lZdURoMTFrLUxPbExRSzY4SnhyZmZ1UlphazFjbFJlTnN6Z3JDNFE1OTVRSHNrbjE3VDlRaTJhTmVBdWJ5U18zbVg3bVUyeHcxTWVMTzkxQ1RvNUNfaFptT0ZGU1lWWFlCcV9uZQ?oc=5)
-
-2026-11-29
-
-Source: [Coventry Telegraph](https://news.google.com/rss/articles/CBMimAFBVV95cUxOUFV2UzhudXNEOFlLaUt1QXdEMEVUODJhZEM2cVBsdVZZNFAyY01uV3hpY2lZdURoMTFrLUxPbExRSzY4SnhyZmZ1UlphazFjbFJlTnN6Z3JDNFE1OTVRSHNrbjE3VDlRaTJhTmVBdWJ5U18zbVg3bVUyeHcxTWVMTzkxQ1RvNUNfaFptT0ZGU1lWWFlCcV9uZQ?oc=5)
 
 ---
 

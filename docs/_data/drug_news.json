@@ -76,12 +76,12 @@
     {
       "url": "/news/acyclovir/",
       "title": "Acyclovir News",
-      "count": 39
+      "count": 40
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "long COVID (sequela of covid-19) News",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/common-wart/",
@@ -454,12 +454,12 @@
     {
       "url": "/news/azathioprine/",
       "title": "Azathioprine News",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "osteoarthritis News",
-      "count": 21
+      "count": 22
     }
   ],
   "/drugs/azithromycin/": [
@@ -1094,7 +1094,7 @@
     {
       "url": "/news/osteoarthritis/",
       "title": "osteoarthritis News",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2379,7 +2379,7 @@
     {
       "url": "/news/ketamine/",
       "title": "Ketamine News",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/lacosamide/": [
@@ -2428,7 +2428,7 @@
     {
       "url": "/news/bile-duct-neoplasm/",
       "title": "bile duct cancer (bile duct neoplasm) News",
-      "count": 36
+      "count": 35
     },
     {
       "url": "/news/bile-duct-disease/",
@@ -2687,12 +2687,12 @@
     {
       "url": "/news/mesalazine/",
       "title": "Mesalazine News",
-      "count": 42
+      "count": 43
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "osteoarthritis News",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2767,12 +2767,12 @@
     {
       "url": "/news/metronidazole/",
       "title": "Metronidazole News",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/cryptococcal-meningitis/",
       "title": "cryptococcal meningitis News",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/pneumocystosis/",
@@ -2981,7 +2981,7 @@
     {
       "url": "/news/osteoarthritis/",
       "title": "osteoarthritis News",
-      "count": 21
+      "count": 22
     }
   ],
   "/drugs/nilotinib/": [
@@ -3290,12 +3290,12 @@
     {
       "url": "/news/papaverine/",
       "title": "Papaverine News",
-      "count": 31
+      "count": 33
     },
     {
       "url": "/news/venous-thromboembolism/",
       "title": "pulmonary embolism (venous thromboembolism) News",
-      "count": 31
+      "count": 33
     }
   ],
   "/drugs/paromomycin/": [
@@ -4319,12 +4319,12 @@
     {
       "url": "/news/sulfasalazine/",
       "title": "Sulfasalazine News",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "osteoarthritis News",
-      "count": 21
+      "count": 22
     }
   ],
   "/drugs/sunitinib/": [
@@ -4430,12 +4430,12 @@
     {
       "url": "/news/theophylline/",
       "title": "Theophylline News",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/asthma/",
       "title": "asthma News",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/pharyngitis/",
@@ -4445,6 +4445,18 @@
     {
       "url": "/news/laryngotracheitis/",
       "title": "croup (laryngotracheitis) News",
+      "count": 1
+    }
+  ],
+  "/drugs/ticagrelor/": [
+    {
+      "url": "/news/ticagrelor/",
+      "title": "Ticagrelor News",
+      "count": 1
+    },
+    {
+      "url": "/news/may-thurner-syndrome/",
+      "title": "may-thurner syndrome News",
       "count": 1
     }
   ],
@@ -4595,12 +4607,12 @@
     {
       "url": "/news/tretinoin/",
       "title": "Tretinoin News",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "osteoarthritis News",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/juvenile-idiopathic-arthritis/",

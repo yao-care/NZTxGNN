@@ -3,9 +3,9 @@ layout: default
 title: "long COVID (sequela of covid-19) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about long COVID (sequela of covid-19). 22 articles, 1 related drugs."
+description: "Health news about long COVID (sequela of covid-19). 23 articles, 1 related drugs."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # long COVID (sequela of covid-19) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about long COVID (sequela of covid-19)?">
-<strong>long COVID (sequela of covid-19)</strong> currently has <strong>22 news articles</strong> and 1 related drugs.
+<strong>long COVID (sequela of covid-19)</strong> currently has <strong>23 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “long COVID” and list
 </ul>
 </div>
 
-## Related News (22)
+## Related News (23)
+
+### [Adults with long COVID reported less brain fog after ketamine injections in a pilot trial - 2 Minute Medicine](https://news.google.com/rss/articles/CBMivwFBVV95cUxQcHM1dlEzTURiSmM4Q1NUeDJCSDc0QnFfc2lXZnQwQ0FhUXQ3RlduaDBvSGVxZ002T3RvSV9GQmNqa2M4Y3RESlp5VE9UUkhwSHVXMHotVzZTTmlRLTBTYkFDVTZjVUtpWk5YWTJuam8yd1ZLUUpUQUpJSUlyZ1NaSy11bnhtSnNPLTBsR3lJY0k4SmszNnBuMk9rUll5NkVnZGJwcFpQQzNZV2dGSmJvZ0ZZWlVXRGx4MFRMQnlOZw?oc=5)
+
+2026-12-29
+
+Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMivwFBVV95cUxQcHM1dlEzTURiSmM4Q1NUeDJCSDc0QnFfc2lXZnQwQ0FhUXQ3RlduaDBvSGVxZ002T3RvSV9GQmNqa2M4Y3RESlp5VE9UUkhwSHVXMHotVzZTTmlRLTBTYkFDVTZjVUtpWk5YWTJuam8yd1ZLUUpUQUpJSUlyZ1NaSy11bnhtSnNPLTBsR3lJY0k4SmszNnBuMk9rUll5NkVnZGJwcFpQQzNZV2dGSmJvZ0ZZWlVXRGx4MFRMQnlOZw?oc=5)
+
+---
 
 ### [Canadian doctors release new guidelines for prevention of long COVID](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcWtZU3ZwRklCMHNnc0dDanB5bHUxM2VtbWg0MWw3SW1KWjlpWnZaYWI5X2lleUx0TDktWmxFWVo1TUNBbEFob0F3QVVTUDBjLUU5TExhS2dxZEVkdlpwVk5JanNnQlVFRUxzSkJpR2tJdGJaTDBUYnZVNExTMXRYN0p2OHhWX0ZIUW9xT3REbEk5eXlfSzVXYk5LWDF1VzZQalU2UWsxT0xrS2Q2a25aSldIdU5ycF9a?oc=5)
 

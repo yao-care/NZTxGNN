@@ -3,9 +3,9 @@ layout: default
 title: "pulmonary embolism (venous thromboembolism) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pulmonary embolism (venous thromboembolism). 31 articles, 1 related drugs."
+description: "Health news about pulmonary embolism (venous thromboembolism). 33 articles, 1 related drugs."
 permalink: /news/venous-thromboembolism/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # pulmonary embolism (venous thromboembolism) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about pulmonary embolism (venous thromboembolism)?">
-<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>31 news articles</strong> and 1 related drugs.
+<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>33 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ This page brings together the latest health news about “pulmonary embolism” 
 </ul>
 </div>
 
-## Related News (31)
+## Related News (33)
+
+### [93-year-old male treated for pulmonary embolism shortness of breath, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPM1J2allRR1A4d253RmFJdWRiNTRtYTk4aElpMUF1VEt0YXljWFV4THlKRTZvVjNpZzF5eGI0U3NWeW4weVhiU2FIemxBT1ZMcUZhaGxhbFJEdGhvSlZHTXQtcWpfYVVMY05VeGt1dW9QY1pnWU5NQzdpVld6eDl3WFMwVHQ2X1RZeHFYcUVLLWV2STl4Nm5nQWJwRXBoZnU3VzRuTzNWQVk5SlpNVUZKaHdYclpuSXFRZWd1R1RMYXdJOEZyQUIwT3kwd0JHR0tob2JuT01NNW9UVEk?oc=5)
+
+2026-12-28
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPM1J2allRR1A4d253RmFJdWRiNTRtYTk4aElpMUF1VEt0YXljWFV4THlKRTZvVjNpZzF5eGI0U3NWeW4weVhiU2FIemxBT1ZMcUZhaGxhbFJEdGhvSlZHTXQtcWpfYVVMY05VeGt1dW9QY1pnWU5NQzdpVld6eDl3WFMwVHQ2X1RZeHFYcUVLLWV2STl4Nm5nQWJwRXBoZnU3VzRuTzNWQVk5SlpNVUZKaHdYclpuSXFRZWd1R1RMYXdJOEZyQUIwT3kwd0JHR0tob2JuT01NNW9UVEk?oc=5)
+
+---
 
 ### [Right Heart Thrombus in Transit Revealed by Echocardiography in Bilateral Pulmonary Embolism: Echocardiographic Resolution During Anticoagulation Alone](https://news.google.com/rss/articles/CBMimAJBVV95cUxPekdpVVYyb0NYMUQ2RGVyM0FMeEVfamV3dHhxX1E2QjJSY3NoUmJsNTlqZUpMS1lTUzZxdE5uWl8xRFJpQ0NFbDRSZWtBdnYtUjNRanpCekJ4bGtJY3NrV3U3Mmh1VlJEZThuSm0xM1VPaldfWnJBX3RHZnlWbGJWeHR1Q054WHNNeFpSaVpyT0R6ZWZycXJ5RklqaXJlNk1pZFpibS1JcVM3aDV0MVRadUsxQlJtTTNTNzZTVFFzenI2UlItSVdlWFhOcTlNZWV6a2F1dXpGY05UOGRLaGVvWENWRExtdEo1ejM2TWlKVW13aGQ3M3VLeDM1UzJVdHlxUXNXUjVGN3Jodl9aRDZuOUk4MTdISlFo?oc=5)
 
 2026-12-25
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxPekdpVVYyb0NYMUQ2RGVyM0FMeEVfamV3dHhxX1E2QjJSY3NoUmJsNTlqZUpMS1lTUzZxdE5uWl8xRFJpQ0NFbDRSZWtBdnYtUjNRanpCekJ4bGtJY3NrV3U3Mmh1VlJEZThuSm0xM1VPaldfWnJBX3RHZnlWbGJWeHR1Q054WHNNeFpSaVpyT0R6ZWZycXJ5RklqaXJlNk1pZFpibS1JcVM3aDV0MVRadUsxQlJtTTNTNzZTVFFzenI2UlItSVdlWFhOcTlNZWV6a2F1dXpGY05UOGRLaGVvWENWRExtdEo1ejM2TWlKVW13aGQ3M3VLeDM1UzJVdHlxUXNXUjVGN3Jodl9aRDZuOUk4MTdISlFo?oc=5)
+
+---
+
+### [Primary Central Nervous System Burkitt Lymphoma: From Uveitis With Normal Neuroimaging to Complete Remission and Fatal Pulmonary Embolism](https://news.google.com/rss/articles/CBMihgJBVV95cUxNdWhuejlKY0JwODBKSmZYcHhPZ1lHbWh2cENPNU90NE93dTc3bmJLNWx4VjU3cGo3X1JaanBHNFBTN29lNnU1ZGRld0llQ3hnRnpoVzRPZkJ4VDhzT2g4ai0yT1NvczkwN055ZWU0ekdLRXJYQkE0WmdlT1h1ZHB2QmstNTlfVHpLU2xRTUNqT3V2TElTcUpUdXR3S0dMaUJXaE44MHVPNDhKelFOcTBFMk5pWTJBTE0zZzhwdk9HcW1tbFNOY2cxYVlmVmdsQjQwZW12UWwySlJENDJFeGh6NzAxYVZwNVJhWUhIR1ZoRmVLQ1d3UFJPc2Y3d1VJT3hpRnFfVkd3?oc=5)
+
+2026-12-25
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMihgJBVV95cUxNdWhuejlKY0JwODBKSmZYcHhPZ1lHbWh2cENPNU90NE93dTc3bmJLNWx4VjU3cGo3X1JaanBHNFBTN29lNnU1ZGRld0llQ3hnRnpoVzRPZkJ4VDhzT2g4ai0yT1NvczkwN055ZWU0ekdLRXJYQkE0WmdlT1h1ZHB2QmstNTlfVHpLU2xRTUNqT3V2TElTcUpUdXR3S0dMaUJXaE44MHVPNDhKelFOcTBFMk5pWTJBTE0zZzhwdk9HcW1tbFNOY2cxYVlmVmdsQjQwZW12UWwySlJENDJFeGh6NzAxYVZwNVJhWUhIR1ZoRmVLQ1d3UFJPc2Y3d1VJT3hpRnFfVkd3?oc=5)
 
 ---
 
@@ -48,11 +64,11 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMinwJBVV95cUxPcUZyczNUWk
 
 ---
 
-### [Primary Central Nervous System Burkitt Lymphoma: From Uveitis With Normal Neuroimaging to Complete Remission and Fatal Pulmonary Embolism](https://news.google.com/rss/articles/CBMihgJBVV95cUxNdWhuejlKY0JwODBKSmZYcHhPZ1lHbWh2cENPNU90NE93dTc3bmJLNWx4VjU3cGo3X1JaanBHNFBTN29lNnU1ZGRld0llQ3hnRnpoVzRPZkJ4VDhzT2g4ai0yT1NvczkwN055ZWU0ekdLRXJYQkE0WmdlT1h1ZHB2QmstNTlfVHpLU2xRTUNqT3V2TElTcUpUdXR3S0dMaUJXaE44MHVPNDhKelFOcTBFMk5pWTJBTE0zZzhwdk9HcW1tbFNOY2cxYVlmVmdsQjQwZW12UWwySlJENDJFeGh6NzAxYVZwNVJhWUhIR1ZoRmVLQ1d3UFJPc2Y3d1VJT3hpRnFfVkd3?oc=5)
+### [Patient transfer for pulmonary embolism and heart issue, Wynne AR - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxQSUw1WUFtTXFabEhfTFJ4dnBpRXhxY0x4UnlMbDIxUDBjUEFtVGV1NERadXlrLUhUM2VhNEctc3pwR0UxYy0zU2VpSmpBTWloVGMxWlYxMjllOG1HMmxzZldtemtra0VEUWtJYzZ0Zy12T1k5SDJ3Y2tDSUY4SFZFUmp6ZlI1UUI1UUFLZk1wTnNjaTZZMmdvTnBabDRHdXRTSFdfWmo0M3ZzM3FBeTRqWlc3aUdRNEh6SVFHMXVNZw?oc=5)
 
 2026-12-25
 
-Source: [Cureus](https://news.google.com/rss/articles/CBMihgJBVV95cUxNdWhuejlKY0JwODBKSmZYcHhPZ1lHbWh2cENPNU90NE93dTc3bmJLNWx4VjU3cGo3X1JaanBHNFBTN29lNnU1ZGRld0llQ3hnRnpoVzRPZkJ4VDhzT2g4ai0yT1NvczkwN055ZWU0ekdLRXJYQkE0WmdlT1h1ZHB2QmstNTlfVHpLU2xRTUNqT3V2TElTcUpUdXR3S0dMaUJXaE44MHVPNDhKelFOcTBFMk5pWTJBTE0zZzhwdk9HcW1tbFNOY2cxYVlmVmdsQjQwZW12UWwySlJENDJFeGh6NzAxYVZwNVJhWUhIR1ZoRmVLQ1d3UFJPc2Y3d1VJT3hpRnFfVkd3?oc=5)
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxQSUw1WUFtTXFabEhfTFJ4dnBpRXhxY0x4UnlMbDIxUDBjUEFtVGV1NERadXlrLUhUM2VhNEctc3pwR0UxYy0zU2VpSmpBTWloVGMxWlYxMjllOG1HMmxzZldtemtra0VEUWtJYzZ0Zy12T1k5SDJ3Y2tDSUY4SFZFUmp6ZlI1UUI1UUFLZk1wTnNjaTZZMmdvTnBabDRHdXRTSFdfWmo0M3ZzM3FBeTRqWlc3aUdRNEh6SVFHMXVNZw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about psoriasis. 50 articles, 1 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # psoriasis News
@@ -31,6 +31,22 @@ This page brings together the latest health news about “psoriasis” and lists
 </div>
 
 ## Related News (50)
+
+### [Eczema and Psoriasis Itch Eased in Mice When a Nerve Sensor Tied to Dietary Fat Was Shut Off](https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ3YydlV0WjExMmhVSEdJaWw1dDhJSGpqeUVhOVVjUGcxOEVNNmFMY0NiZmEtSW5iR2JBSWNucnNkRzBPWV91YWZDMDU5RW9KN0lieWNLem9Wd3RoQThBVmE4VlJKNG5BRmxhckNSRWd2ZjlvekdiQkNCX09oUVAtYlZ0UXIwQVZicHVGNUk5a1B4dVhYRnR4RVNyRm5LNWx3YlVpVU9YdUpYQ3hmM0lfb21NSXNaZmhPWHc?oc=5)
+
+2026-12-29
+
+Source: [inkl](https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ3YydlV0WjExMmhVSEdJaWw1dDhJSGpqeUVhOVVjUGcxOEVNNmFMY0NiZmEtSW5iR2JBSWNucnNkRzBPWV91YWZDMDU5RW9KN0lieWNLem9Wd3RoQThBVmE4VlJKNG5BRmxhckNSRWd2ZjlvekdiQkNCX09oUVAtYlZ0UXIwQVZicHVGNUk5a1B4dVhYRnR4RVNyRm5LNWx3YlVpVU9YdUpYQ3hmM0lfb21NSXNaZmhPWHc?oc=5)
+
+---
+
+### [Psoriasis at Night: How to Make Your Bedtime Routine More Comfortable - Black Doctor](https://news.google.com/rss/articles/CBMifEFVX3lxTE1tMFBNQk0tMk50U3VCY0ZCVnIxSEdia05mUDdvWWZDSHpiVVNTLUg4MUN2QUJCbjFPSWYwM3VNNjdoS3ktTkJ6d1hSQ2tKOVhVem5lTmZYemw1Z09GRXFqRWhud19yMlIxc1B1RERVMWMya0JRa0FJcjh1eG0?oc=5)
+
+2026-12-28
+
+Source: [Black Doctor](https://news.google.com/rss/articles/CBMifEFVX3lxTE1tMFBNQk0tMk50U3VCY0ZCVnIxSEdia05mUDdvWWZDSHpiVVNTLUg4MUN2QUJCbjFPSWYwM3VNNjdoS3ktTkJ6d1hSQ2tKOVhVem5lTmZYemw1Z09GRXFqRWhud19yMlIxc1B1RERVMWMya0JRa0FJcjh1eG0?oc=5)
+
+---
 
 ### [Beyond Skin Clearance: Addressing Residual Inflammation in Psoriasis - Physicians Weekly](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaU8xZloyZFluRFNiemNLSEk2ZFV5YlJUR3BOUDlzVTFXSUV1Vzg0NnltOTk2UlM4b0xLdFh6a0dXbWktUUF3NWhxaHVybVpfUW50MWdBc2g3TmZLekNRUjNxSXg1NUR4ZlZhY19QRVRtY082WXRCeWVwTU1lcy0wUlZzVWdwOGhm?oc=5)
 
@@ -413,22 +429,6 @@ Source: [Судово-юридична газета](https://news.google.com/rss
 2026-12-14
 
 Source: [The Business Journals](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM0ZQdGltZTk2cEdpTTVGTkpRZUh3b2NxNnFZSDBMREpzVmVHR0pYUzZFQjVsWGZZU0JwNDFsVjQtNktBdWZodlliUkF3MUlCNFEtVVlMaTNOTjc2ZkRaN0NIY01TNV9xU2xyLU1IU19ScXlIRGtlZW80UVVJemExMHpPQUI4VDFiRkptZXpDNEFOZ2Q1NktBNllwdmlqTlZ3VGJlQUs3SzE?oc=5)
-
----
-
-### [Oruka launches $500M stock offering after strong psoriasis trial data](https://news.google.com/rss/articles/CBMipAFBVV95cUxPd3JTaG93SENWNGhyQ0JpQnNSeWRhR1lnNlRnQ3Z5OVZYSjZ6OGRhXzJnTl9qc1NDY0lzVEtkUWZ2WXB4dVlyUWNmdEZwbEtSSVNqdF9FNk5ZNzhRYTgyWWNGSWYxTWFTOUsyVUthTmI4aEpyamVLYXJlMXlRMHJQT1FoLVlKS1pWUGFLbVVTTjFSdmdYbnpsTkZnTVVlbm5MSkdZYw?oc=5)
-
-2026-12-14
-
-Source: [Dealroom](https://news.google.com/rss/articles/CBMipAFBVV95cUxPd3JTaG93SENWNGhyQ0JpQnNSeWRhR1lnNlRnQ3Z5OVZYSjZ6OGRhXzJnTl9qc1NDY0lzVEtkUWZ2WXB4dVlyUWNmdEZwbEtSSVNqdF9FNk5ZNzhRYTgyWWNGSWYxTWFTOUsyVUthTmI4aEpyamVLYXJlMXlRMHJQT1FoLVlKS1pWUGFLbVVTTjFSdmdYbnpsTkZnTVVlbm5MSkdZYw?oc=5)
-
----
-
-### [Oruka's psoriasis drug heads to Phase III after durability data boost - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmWnNuSy1OTnIxU3JqWHB4UE5pWG5WY0VzOG9GNElBZW43NFFyVVRXRWs5bnBnSWJSeFlNMl9CelZZbDRTckgzdVM0d1dubzVtZmNZ?oc=5)
-
-2026-12-14
-
-Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmWnNuSy1OTnIxU3JqWHB4UE5pWG5WY0VzOG9GNElBZW43NFFyVVRXRWs5bnBnSWJSeFlNMl9CelZZbDRTckgzdVM0d1dubzVtZmNZ?oc=5)
 
 ---
 

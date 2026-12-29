@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mesalazine. 6 predicted indications."
 permalink: /news/mesalazine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Mesalazine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Mesalazine?">
-<strong>Mesalazine</strong> currently has <strong>42 news articles</strong>, with 6 predicted indications.
+<strong>Mesalazine</strong> currently has <strong>43 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Mesalazine with the latest h
 <p><a href="{{ '/drugs/mesalazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (42)
+## Related News (43)
+
+### [A bone-building signal can worsen osteoarthritis as the disease advances](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ubzl4TE5tSnJDLUg1OUNrYzFac3VuVE4zS0I3VlRFazliV2tFdmtyQVhQLWV2SG5BdEtYQm44V0F3WW1XeFl2S1RiLVhZN01QTWVITHdUa1BfUlRV?oc=5)
+
+2026-12-29 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ubzl4TE5tSnJDLUg1OUNrYzFac3VuVE4zS0I3VlRFazliV2tFdmtyQVhQLWV2SG5BdEtYQm44V0F3WW1XeFl2S1RiLVhZN01QTWVITHdUa1BfUlRV?oc=5)
+
+---
 
 ### [How to Lower Your Infection Risk With Rheumatoid Arthritis - Everyday Health](https://news.google.com/rss/articles/CBMipwFBVV95cUxPdjNXRVVUS3Q3Q0s1aWlZdFJhaFZsUDQ0VVNIU25WUHo1dFZSZW1va3o0Rk91WWtXM05jaXZwLVNGV3BnLU9fb05rQm83ZTE0cnc4RXY3WVpuY0VOdXZiNU93TkV1Mm9VSG9SQ2JRdXpTZmxrd2EzTi1PNzdiNG5ZZ0N5QUFCMW1LOU9mY1VnczhNVHBaeXhZUWstcjY3dERuZzVJY0oxUQ?oc=5)
 

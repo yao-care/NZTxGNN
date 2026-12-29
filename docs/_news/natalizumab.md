@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Natalizumab. 5 predicted indications."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Natalizumab News
@@ -38,6 +38,26 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 </div>
 
 ## Related News (50)
+
+### [Eczema and Psoriasis Itch Eased in Mice When a Nerve Sensor Tied to Dietary Fat Was Shut Off](https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ3YydlV0WjExMmhVSEdJaWw1dDhJSGpqeUVhOVVjUGcxOEVNNmFMY0NiZmEtSW5iR2JBSWNucnNkRzBPWV91YWZDMDU5RW9KN0lieWNLem9Wd3RoQThBVmE4VlJKNG5BRmxhckNSRWd2ZjlvekdiQkNCX09oUVAtYlZ0UXIwQVZicHVGNUk5a1B4dVhYRnR4RVNyRm5LNWx3YlVpVU9YdUpYQ3hmM0lfb21NSXNaZmhPWHc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [inkl](https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ3YydlV0WjExMmhVSEdJaWw1dDhJSGpqeUVhOVVjUGcxOEVNNmFMY0NiZmEtSW5iR2JBSWNucnNkRzBPWV91YWZDMDU5RW9KN0lieWNLem9Wd3RoQThBVmE4VlJKNG5BRmxhckNSRWd2ZjlvekdiQkNCX09oUVAtYlZ0UXIwQVZicHVGNUk5a1B4dVhYRnR4RVNyRm5LNWx3YlVpVU9YdUpYQ3hmM0lfb21NSXNaZmhPWHc?oc=5)
+
+---
+
+### [Psoriasis at Night: How to Make Your Bedtime Routine More Comfortable - Black Doctor](https://news.google.com/rss/articles/CBMifEFVX3lxTE1tMFBNQk0tMk50U3VCY0ZCVnIxSEdia05mUDdvWWZDSHpiVVNTLUg4MUN2QUJCbjFPSWYwM3VNNjdoS3ktTkJ6d1hSQ2tKOVhVem5lTmZYemw1Z09GRXFqRWhud19yMlIxc1B1RERVMWMya0JRa0FJcjh1eG0?oc=5)
+
+2026-12-28 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [Black Doctor](https://news.google.com/rss/articles/CBMifEFVX3lxTE1tMFBNQk0tMk50U3VCY0ZCVnIxSEdia05mUDdvWWZDSHpiVVNTLUg4MUN2QUJCbjFPSWYwM3VNNjdoS3ktTkJ6d1hSQ2tKOVhVem5lTmZYemw1Z09GRXFqRWhud19yMlIxc1B1RERVMWMya0JRa0FJcjh1eG0?oc=5)
+
+---
 
 ### [Beyond Skin Clearance: Addressing Residual Inflammation in Psoriasis - Physicians Weekly](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaU8xZloyZFluRFNiemNLSEk2ZFV5YlJUR3BOUDlzVTFXSUV1Vzg0NnltOTk2UlM4b0xLdFh6a0dXbWktUUF3NWhxaHVybVpfUW50MWdBc2g3TmZLekNRUjNxSXg1NUR4ZlZhY19QRVRtY082WXRCeWVwTU1lcy0wUlZzVWdwOGhm?oc=5)
 
@@ -528,26 +548,6 @@ Source: [Nasdaq](https://news.google.com/rss/articles/CBMimgFBVV95cUxPN2pUM3JBeX
 <span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
 
 Source: [Kalkine](https://news.google.com/rss/articles/CBMiygFBVV95cUxPNkJxUUM3VEc1cnl3NG9nUzF2REtlS0hSb2c0WmNPWTc5OVdjc3RobGdzTmgtZi1sd2kzekRqOXp1U2ZzenltZ1EwR0dvdWpZQXNKMjM4cjhwWWNhN0ppX3VNTEpLSUE3N3VPM2hUQi1FQ2Z6LVFaUVF2ZnY1WGpkRGVmZEd2MExDTUNFWVFVbG5VS09JLWdfTkdlTl9hSVNtTzYzeDJVWEZCbndoVUpfZUgxeGFLUGFFWWU2YXJkRm5GRkNhNy1tbGZn?oc=5)
-
----
-
-### [Is Oruka Therapeutics (NASDAQ:ORKA) Positioned to Hold Monday's 16.26% Gain After Week 52 Psoriasis Results?](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUU1PWFlEeDAxc3c0RmljV3hrb01UUkppSnM2X3pOT28wdnFHRVFqZTJRdk9UVTVxVXc1c2o5RkpIRWhVbDlOeUk4NmdOUTZmaldIc181b0I0SnhTb3hsSDdmSzFVbTZVYzRzLUFPc19YMTV3RFJyOU9yVTFoTmliYVpCZDNKRzk4VmZIY04zQy0zSGY5aU52ajVkanduTFNSWWk2dEk3dGdrLXZxVEZvT3ZtSTNiOUp1Ukt1Z0xnNUhtaWNhdFdyeWhvMlFIbFdFQVE?oc=5)
-
-2026-12-15 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
-
-Source: [kalkine.ca](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUU1PWFlEeDAxc3c0RmljV3hrb01UUkppSnM2X3pOT28wdnFHRVFqZTJRdk9UVTVxVXc1c2o5RkpIRWhVbDlOeUk4NmdOUTZmaldIc181b0I0SnhTb3hsSDdmSzFVbTZVYzRzLUFPc19YMTV3RFJyOU9yVTFoTmliYVpCZDNKRzk4VmZIY04zQy0zSGY5aU52ajVkanduTFNSWWk2dEk3dGdrLXZxVEZvT3ZtSTNiOUp1Ukt1Z0xnNUhtaWNhdFdyeWhvMlFIbFdFQVE?oc=5)
-
----
-
-### [A soldier was diagnosed with psoriasis affecting over 70% of the skin, but the medical commission twice declared him fit: what the court decided - Судово-юридична газета](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVFBWQ3A5UjlkQzN2TmpPS3JzWXNyT0ZkTHZwLVRxR0U5b2RMX3ZrZUVtWHRKSDFDMXNUQ25wUzNJS3ZmN2o2OVhXU29MQ0ZLWENHWXJMNzI5QkFKOXhRZHRqbWUxcU1ybGE5SDlZZ2ktczhOZnNuTHF5b1FkQWRIYktvR3gxcTFxcXlHRW5JZnprNEJleHRLVTdBZVdzREhXdFdMYl9ITllTNjN4bXZFSmVXTzZzOVJTN3hvUmxScjB0NWpKMnVGa01xa0Q1MU5qNklUS3d5WnFUb1M5TlctTnNtSEJnM3M1RmhkTDhRQkV1TGZLZ3EtOA?oc=5)
-
-2026-12-15 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
-
-Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVFBWQ3A5UjlkQzN2TmpPS3JzWXNyT0ZkTHZwLVRxR0U5b2RMX3ZrZUVtWHRKSDFDMXNUQ25wUzNJS3ZmN2o2OVhXU29MQ0ZLWENHWXJMNzI5QkFKOXhRZHRqbWUxcU1ybGE5SDlZZ2ktczhOZnNuTHF5b1FkQWRIYktvR3gxcTFxcXlHRW5JZnprNEJleHRLVTdBZVdzREhXdFdMYl9ITllTNjN4bXZFSmVXTzZzOVJTN3hvUmxScjB0NWpKMnVGa01xa0Q1MU5qNklUS3d5WnFUb1M5TlctTnNtSEJnM3M1RmhkTDhRQkV1TGZLZ3EtOA?oc=5)
 
 ---
 

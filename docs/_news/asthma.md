@@ -3,9 +3,9 @@ layout: default
 title: "asthma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about asthma. 26 articles, 1 related drugs."
+description: "Health news about asthma. 27 articles, 1 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # asthma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about asthma?">
-<strong>asthma</strong> currently has <strong>26 news articles</strong> and 1 related drugs.
+<strong>asthma</strong> currently has <strong>27 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “asthma” and lists th
 </ul>
 </div>
 
-## Related News (26)
+## Related News (27)
+
+### [Airway Profiles Tied to Severity of Asthma Flares in Kids](https://news.google.com/rss/articles/CBMipwFBVV95cUxObnA5LUM1SkJjNFptc25neFVfMGtzYVNGZGRYbUFQWHJIVEItYW1DYThhOF9nZzNQVFNWRjJJLUNxcVJhTkFhVGI4WXNmSTVTOTN2Rk02dUgwLVU2T1VPaXJvdmFxTDc1cHZjeTl2Rzhob0Z5ZGxCRk10bUkxVW5rU3dWRHlWaXVZR3NOazh6UTNSTTdTXy16ZjJBQlhDWVpLY1JXQjdMUQ?oc=5)
+
+2026-12-29
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipwFBVV95cUxObnA5LUM1SkJjNFptc25neFVfMGtzYVNGZGRYbUFQWHJIVEItYW1DYThhOF9nZzNQVFNWRjJJLUNxcVJhTkFhVGI4WXNmSTVTOTN2Rk02dUgwLVU2T1VPaXJvdmFxTDc1cHZjeTl2Rzhob0Z5ZGxCRk10bUkxVW5rU3dWRHlWaXVZR3NOazh6UTNSTTdTXy16ZjJBQlhDWVpLY1JXQjdMUQ?oc=5)
+
+---
 
 ### [Animal Review Finds Luteolin Effects Vary Across Asthma Measures](https://news.google.com/rss/articles/CBMikwFBVV95cUxOVkR6Q1BGTFA2SjhPTzFPYTRNWUxFNURyYkc4UGRob0FIVjNZc1V4UXFFNlplN0JYZi1Pc1VZRnZGOHZCdXZzOVFWY2VxQ0p4Mm91MU1kcHlCWkpTbk1Hc0t4Rk5hcGN6UXVMNlVlcmRjQUU2eGVMYWVnOTRYSXVFSm1PV3d5VGR4U3NaQTJBWjZ3b28?oc=5)
 
