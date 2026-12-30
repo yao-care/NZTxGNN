@@ -3,9 +3,9 @@ layout: default
 title: "porphyria (acute intermittent porphyria) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about porphyria (acute intermittent porphyria). 5 articles, 2 related drugs."
+description: "Health news about porphyria (acute intermittent porphyria). 6 articles, 2 related drugs."
 permalink: /news/acute-intermittent-porphyria/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # porphyria (acute intermittent porphyria) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about porphyria (acute intermittent porphyria)?">
-<strong>porphyria (acute intermittent porphyria)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<strong>porphyria (acute intermittent porphyria)</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “porphyria” and lists
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Oral Estrogen Therapy Associated with Increased Risk of Porphyria Cutanea Tarda: JAMA - Medical Dialogues](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTzN0Y3llM3hJejBtMHktMW1tVWZDeEd3UjZKR245dG9aaUthTWRDZ3BqN3dRWmRBXzAybGszdTB5ZXMyeWZOSnBlb2J3VVVPazdfdU1tRm1lQ3FBbm1PRnFLUjJXOE5vekVKRjMxNU8zcnl6X2hqbFBpc2xIMHM1MlFneUtJaHhZM2JNR2hQY0FJRHNXMFFaY0thV1FSREtjSC1rTjZsZEpmSE5xcWNJeDJNZmVtenlfWVZfTEQwbVloRlRfb05mWHBqd1lTSU5FRkE?oc=5)
+
+2026-12-29
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTzN0Y3llM3hJejBtMHktMW1tVWZDeEd3UjZKR245dG9aaUthTWRDZ3BqN3dRWmRBXzAybGszdTB5ZXMyeWZOSnBlb2J3VVVPazdfdU1tRm1lQ3FBbm1PRnFLUjJXOE5vekVKRjMxNU8zcnl6X2hqbFBpc2xIMHM1MlFneUtJaHhZM2JNR2hQY0FJRHNXMFFaY0thV1FSREtjSC1rTjZsZEpmSE5xcWNJeDJNZmVtenlfWVZfTEQwbVloRlRfb05mWHBqd1lTSU5FRkE?oc=5)
+
+---
 
 ### [Why is the diagnosis of porphyria for George III disputed by some medical experts?](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdzFfX2hDSE1SUC05eXhwVWU4UzJ0T2RxSmFBeVZHZEVpUlV3VDJzM21FZTEyQk1JeVQ3NHd1Ym96elNmZFZUNy05Y2JNUFZ5NWJydkdQd3ZJSEZSMkl2N0RFR1hqd08tUkJrOFNod0ZNT3AzZW1LcmFzSk1HVlVWQnBpUUJMS2pKd0RCajQ4c2FSRkZDQ012OGVkX1BSWEtCbElWak90WDJ0T0p0dDJnSjEwQ0syWjBPYkE?oc=5)
 

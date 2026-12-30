@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Ramipril?">
-<strong>Ramipril</strong> currently has <strong>35 news articles</strong>, with 9 predicted indications.
+<strong>Ramipril</strong> currently has <strong>36 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Ramipril with the latest hea
 <p><a href="{{ '/drugs/ramipril/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (36)
+
+### [Recombinant activated factor VII associated with less hematoma expansion after intracerebral hemorrhage, particularly among patients taking antiplatelets - 2 Minute Medicine](https://news.google.com/rss/articles/CBMiwgJBVV95cUxQaEh1TVpJRjVKM2ZOYkxTYzhGbV9HTlE0ZXRRYmg5QndwUml3Y1BiSGtZT2l2TUFHc3FCNzJpN0RLempkN2pWOWw5Z05lVHN6VmtCTTBTRVc1NzJaRllVTUxYTHZhcHVQM3BNMy1HVUttb3ExVnlIejBnUDVfYm5kOURwSllWZ2d6cGpianl2a3lXM2R6TDZfb21wclA4UkZFSWRMdEZuczNhU1NmRWFBNVBybEhHZGtWRWt0VHJOaENPeEQyTHJlRElZaDN4aTY1OGFnZVY0WFhuVkp4ZDZPN1kzNWVHczRtR0dDdVB5bDVGQ2NlOHdTREpGcGRZOHhzblZ5eVNYemYwWXRrTFYyYy1OZ3RpMW5pUjJjN1RkN20tUlV2WEhEUENGWm1qaWpEdmZ1UkVQY2JLc2hCY3JJZ3dn?oc=5)
+
+2026-12-30 <span class="news-indication-tag">intracerebral hemorrhage</span>
+
+<span class="news-basis">Link: “intracerebral hemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMiwgJBVV95cUxQaEh1TVpJRjVKM2ZOYkxTYzhGbV9HTlE0ZXRRYmg5QndwUml3Y1BiSGtZT2l2TUFHc3FCNzJpN0RLempkN2pWOWw5Z05lVHN6VmtCTTBTRVc1NzJaRllVTUxYTHZhcHVQM3BNMy1HVUttb3ExVnlIejBnUDVfYm5kOURwSllWZ2d6cGpianl2a3lXM2R6TDZfb21wclA4UkZFSWRMdEZuczNhU1NmRWFBNVBybEhHZGtWRWt0VHJOaENPeEQyTHJlRElZaDN4aTY1OGFnZVY0WFhuVkp4ZDZPN1kzNWVHczRtR0dDdVB5bDVGQ2NlOHdTREpGcGRZOHhzblZ5eVNYemYwWXRrTFYyYy1OZ3RpMW5pUjJjN1RkN20tUlV2WEhEUENGWm1qaWpEdmZ1UkVQY2JLc2hCY3JJZ3dn?oc=5)
+
+---
 
 ### [NHS blood pressure medicine alert issued to anyone on amlodipine and ramipril - Daily Express](https://news.google.com/rss/articles/CBMioAFBVV95cUxNOTZ3V21ncFE3cHlRa19xVWpfeVFrSjVGbzFITDBBaFNrTG9KdVVzbElmdEtIOXJqY0o0OEZjR1V1U0dKbEh2Y0N4RDlaTnRzdGMydE94S3lIdjcxOTRJMzBhN29oRVhfU1FhWVJlZVhHeFN2WGtQQ09ka0VVUkRfQXZ6Nk5vNHBXQU5jQzJnU21tSzQxT3Q3WVhFZGF6b3hr0gGmAUFVX3lxTE9idDR0UjlsU1dUUGJPRUNUUzFOa3pvZjdiTEtzb0RXVjJ5Z21Qb0pvSVJMYWRyQ0FCRlNwcWRmZVJPSWxHZGdWem9hZGp1QUZEMHZVZU5nWFpSYlFfWnRVSm5EWm1Dc1lvMG9hSHRXTTFXVUo0T056WGFEa05Sclk2dGdqbkJ5VGRWNEN0bzdraXZGd1dJYjdSUVFKY1l2SXF0Rk5GaUE?oc=5)
 

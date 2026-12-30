@@ -64,6 +64,16 @@ Source: [Hiru News](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMUJESGp
 
 ---
 
+### [Avecho (ASX:AVE) Resumes Final Insomnia Trial Recruitment - Kalkine Media](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZ3ZkRGNvVGY5RVNQMlN5aThPdmVZOWJzUlh3OG9HeF9qZjc2dUtQa0FIdHBFTy0wWmJ1RDJlQWNmZFZDUTRocXNYVFVJZGM4VGxsVlRIT0hkcm1RZC1KMkZ3UXN2SmFyb0lWZUdLR085ZS0yZjEyeERKa24ybE5lVUprcm5QVk9fNHIxVlQ5Y1c1MmluY1MzbzJXdmQ4TE0?oc=5)
+
+2026-12-30 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [Kalkine Media](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZ3ZkRGNvVGY5RVNQMlN5aThPdmVZOWJzUlh3OG9HeF9qZjc2dUtQa0FIdHBFTy0wWmJ1RDJlQWNmZFZDUTRocXNYVFVJZGM4VGxsVlRIT0hkcm1RZC1KMkZ3UXN2SmFyb0lWZUdLR085ZS0yZjEyeERKa24ybE5lVUprcm5QVk9fNHIxVlQ5Y1c1MmluY1MzbzJXdmQ4TE0?oc=5)
+
+---
+
 ### [Toddlers with autism or ADHD took longer to fall asleep but slept just as long overall, study finds](https://news.google.com/rss/articles/CBMihwFBVV95cUxOYVNKZkFXMmdaaVRNZlVPR18tMFEtZnZmTUdJbFpja2l0T0ZqMjhPLWxoZjliTWVtbVNTUlFrNGpwU3FGdTRYaFNXUUxKZFBfYjNuclA5NnpoQjlLdGR2bk9JejJHeUxIdEJWVUI1akwyekRUWmFaSFhXUkR4akk5X3RUREdQbUU?oc=5)
 
 2026-12-30 <span class="news-indication-tag">ADHD</span>
@@ -71,6 +81,16 @@ Source: [Hiru News](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMUJESGp
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [MadeForMums](https://news.google.com/rss/articles/CBMihwFBVV95cUxOYVNKZkFXMmdaaVRNZlVPR18tMFEtZnZmTUdJbFpja2l0T0ZqMjhPLWxoZjliTWVtbVNTUlFrNGpwU3FGdTRYaFNXUUxKZFBfYjNuclA5NnpoQjlLdGR2bk9JejJHeUxIdEJWVUI1akwyekRUWmFaSFhXUkR4akk5X3RUREdQbUU?oc=5)
+
+---
+
+### [Can Insomnia Cookies Bake Up More Growth? - QSR Magazine](https://news.google.com/rss/articles/CBMigAFBVV95cUxOMUZjY045MDVVaThWS3g3bHZ5YzR4MmE2cTM2XzA0R3hxLXMweE5yQ25MMFlEblMzRjhISWxiekhRbmFpXzhQLWh1VTA4UFFXay0yRlNxT1JfVTktRW4zcUk2RTRPYldhY3RDRUtNR0hRaXc4YURPM0xNV2JFV0E1TA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [QSR Magazine](https://news.google.com/rss/articles/CBMigAFBVV95cUxOMUZjY045MDVVaThWS3g3bHZ5YzR4MmE2cTM2XzA0R3hxLXMweE5yQ25MMFlEblMzRjhISWxiekhRbmFpXzhQLWh1VTA4UFFXay0yRlNxT1JfVTktRW4zcUk2RTRPYldhY3RDRUtNR0hRaXc4YURPM0xNV2JFV0E1TA?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQ
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Royal Australian College of General Practitioners (RACGP)](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZUwta1FDcEIteVlDU1NSUEc3cEYtdEppa1g3SmhTWlR6cUVZcUE2RXFZcS1kRC1meW5ob3NQaEpIdzF4c3VfZ3JFRXZ6R2hDRmhaamgyR3R2ZmxnMy1uV0lKSHJNWjNlLTBBZVliNXJFSXVScW9NUEE5LWc5N0NTSG54bmpWeGFkMC1mTWlkczJjb2w3ckZOY3RyZw?oc=5)
-
----
-
-### [Wastewater Exposes Hidden Toll of ADHD Medicine Shortages | Newswise](https://news.google.com/rss/articles/CBMilgFBVV95cUxQNWVMSmpKU25YYXVBNkZmZjQ3Zl9CTXFHRmYzdENyZmZvOTdBci1GTTlobXpNT01CMGlnYmZrbWg0d0tVLVRmOXpIYkxTb01Tbk9ZZFVzVHIyNDNWdnlMbk5LUjdWM0N5ajIwb0lZRmpqMnp6M1pOcjhLY2c3a0hPcDVjNDhYNDJrYUdpWHdmbUl5Mjgta3fSAZYBQVVfeXFMUDVlTEpqSlNuWGF1QTZGZmY0N2ZfQk1xR0ZmM3RDcmZmbzk3QXItRk05aG16TU9NQjBpZ2Jma21oNHdLVS1UZjl6SGJMU29NU25PWWRVc1RyMjQzVnZ5TG5OS1I3VjNDeWoyMG9JWUZqajJ6ejNaTnI4S2NnN2tIT3A1YzQ4WDQya2FHaVh3Zm1JeTI4LWt3?oc=5)
-
-2026-12-16 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Newswise](https://news.google.com/rss/articles/CBMilgFBVV95cUxQNWVMSmpKU25YYXVBNkZmZjQ3Zl9CTXFHRmYzdENyZmZvOTdBci1GTTlobXpNT01CMGlnYmZrbWg0d0tVLVRmOXpIYkxTb01Tbk9ZZFVzVHIyNDNWdnlMbk5LUjdWM0N5ajIwb0lZRmpqMnp6M1pOcjhLY2c3a0hPcDVjNDhYNDJrYUdpWHdmbUl5Mjgta3fSAZYBQVVfeXFMUDVlTEpqSlNuWGF1QTZGZmY0N2ZfQk1xR0ZmM3RDcmZmbzk3QXItRk05aG16TU9NQjBpZ2Jma21oNHdLVS1UZjl6SGJMU29NU25PWWRVc1RyMjQzVnZ5TG5OS1I3VjNDeWoyMG9JWUZqajJ6ejNaTnI4S2NnN2tIT3A1YzQ4WDQya2FHaVh3Zm1JeTI4LWt3?oc=5)
-
----
-
-### [Genetic predisposition to depression and insomnia is linked to a more severe course of viral illness](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9sQkt4ZzgtWi1ya251MFc4dkNKMkxJT2t4aUo4ZVV0VHplb2xtMUw2ZkVYTS15dFN4OTNNOFVrRWZ0ekFVQTV1STUzVDZRSFRMWFJkZWktYjJyc2Zu?oc=5)
-
-2026-12-16 <span class="news-indication-tag">insomnia</span>
-
-<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9sQkt4ZzgtWi1ya251MFc4dkNKMkxJT2t4aUo4ZVV0VHplb2xtMUw2ZkVYTS15dFN4OTNNOFVrRWZ0ekFVQTV1STUzVDZRSFRMWFJkZWktYjJyc2Zu?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "phobia (phobic disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about phobia (phobic disorder). 19 articles, 1 related drugs."
+description: "Health news about phobia (phobic disorder). 18 articles, 1 related drugs."
 permalink: /news/phobic-disorder/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # phobia (phobic disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about phobia (phobic disorder)?">
-<strong>phobia (phobic disorder)</strong> currently has <strong>19 news articles</strong> and 1 related drugs.
+<strong>phobia (phobic disorder)</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “phobia” and lists th
 </ul>
 </div>
 
-## Related News (19)
+## Related News (18)
 
 ### [From Natural Fear to Phobia… Dr. Ferial Abdallah Explains the Causes,...](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSVRxbWhKMXRwQjRlNUVMbWNadTlCaGY5Z2VZWDNDVXBwaEUyUVhuU1NrSV9tQ0FfWnRFclotMU9PVEdNTGppd2VBM1FadmJPTGFJbGVUNThsTm1zbWpublhIa1F1RnFqOEtweHhiRkxMWjNlZU5ZWTVvSEU0d1drVHlmRHpGeVZzNi02YXlMaFBuMTNGSnBXY0pZcVhjMDNwRmpaV1Ntek81eEEwcnVIa3BoX0EwSURIcGhsTEZXSUs?oc=5)
 
@@ -173,14 +173,6 @@ Source: [Shetland Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQan
 2026-12-01
 
 Source: [98 Rock Baltimore](https://news.google.com/rss/articles/CBMigwFBVV95cUxPTm9IcE5MMTlmV3RGaFpTMF9LdGhGdTNpLVFMWWxHUWl0OVpBcUh6dEZzRzNWQ2FwTmk4Uno2ZGV5cVZYcUZFbTBQREdXT1lrRHVBdENVVDl0bS1NS0pxaEJhUlg5OGNRTEJpd0R1eDROZjFBTm1QQmpiYnVqMmV2dzdDMA?oc=5)
-
----
-
-### [Horror Books that Target Common Phobias - The Lineup](https://news.google.com/rss/articles/CBMicEFVX3lxTE0zQThaQmVsMUZuNHk1UGZ4MmpYd213c3ltQjdiN1FOMExlNTJnXy14bWF6cTlhcGpXNW9sS2Q0bWVMUW5UbVJ4Nm5QQVktb0dIRmlSQjI5Y2x4YkF6TmNULW5UWFpEV05odjZmYWF6ejY?oc=5)
-
-2026-11-30
-
-Source: [The Lineup](https://news.google.com/rss/articles/CBMicEFVX3lxTE0zQThaQmVsMUZuNHk1UGZ4MmpYd213c3ltQjdiN1FOMExlNTJnXy14bWF6cTlhcGpXNW9sS2Q0bWVMUW5UbVJ4Nm5QQVktb0dIRmlSQjI5Y2x4YkF6TmNULW5UWFpEV05odjZmYWF6ejY?oc=5)
 
 ---
 

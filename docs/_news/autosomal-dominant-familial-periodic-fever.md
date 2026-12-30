@@ -3,9 +3,9 @@ layout: default
 title: "TRAPS (autosomal dominant familial periodic fever) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about TRAPS (autosomal dominant familial periodic fever). 49 articles, 1 related drugs."
+description: "Health news about TRAPS (autosomal dominant familial periodic fever). 50 articles, 1 related drugs."
 permalink: /news/autosomal-dominant-familial-periodic-fever/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-30
 ---
 
 # TRAPS (autosomal dominant familial periodic fever) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about TRAPS (autosomal dominant familial periodic fever)?">
-<strong>TRAPS (autosomal dominant familial periodic fever)</strong> currently has <strong>49 news articles</strong> and 1 related drugs.
+<strong>TRAPS (autosomal dominant familial periodic fever)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “TRAPS” and lists the
 </ul>
 </div>
 
-## Related News (49)
+## Related News (50)
+
+### [Neutrophil extracellular traps contribute to endothelial dysfunction and glycocalyx degradation in brain arteriovenous malformat](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNekVVd3dzR1k5SmI0MUY0c2RtNXhBWVBMRXFNb2lKSUdLUjJoUzlZQUNReUtRQ202eGctMHY5ZHBLeDhfZmdhVng1R0Q0enJlM0I3a0RuZ013MDUtS2FLWnFkeWFuMnNSb0pWRV84Y2lEU2JKYXg3cENZX19YSWlNX3pXd1dCV3ZtS1BJY0p6VkluUGhrOFExRmMtN3B1dkEtZWdvS2lXT0Z6MGgyblhmbFowYlBkU0QzVzBBR2NFTzZucHRaUXJjdF8xME5JckhFRnJDTUVaS1JyZ2NuM1ZPLVZNWVZYdGFfanJsQXln?oc=5)
+
+2026-12-29
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNekVVd3dzR1k5SmI0MUY0c2RtNXhBWVBMRXFNb2lKSUdLUjJoUzlZQUNReUtRQ202eGctMHY5ZHBLeDhfZmdhVng1R0Q0enJlM0I3a0RuZ013MDUtS2FLWnFkeWFuMnNSb0pWRV84Y2lEU2JKYXg3cENZX19YSWlNX3pXd1dCV3ZtS1BJY0p6VkluUGhrOFExRmMtN3B1dkEtZWdvS2lXT0Z6MGgyblhmbFowYlBkU0QzVzBBR2NFTzZucHRaUXJjdF8xME5JckhFRnJDTUVaS1JyZ2NuM1ZPLVZNWVZYdGFfanJsQXln?oc=5)
+
+---
 
 ### [Path of Exile 2's 1.0.1 Patch Notes buff Traps, Swords, Daggers](https://news.google.com/rss/articles/CBMikwFBVV95cUxQNFlxd2VUTXJ3U2FjZGZVNklfUnR3QnM5b1FkTWpaalRDMmJWU0VQUkpwNlhoZzhHeFpYZGdzRHBtNUxCVzNQOWhKaHdDWlExNjNmUm9nMFZqRGg0aUxsVlFUQUxUV1VSTWZTSGF3cEpEOWNaSmI4MmhkZ3VCSnROUHFGYVQ0b1JHcS1mMWx2NnZ4VjQ?oc=5)
 

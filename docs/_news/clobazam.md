@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Clobazam?">
-<strong>Clobazam</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
+<strong>Clobazam</strong> currently has <strong>25 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,14 @@ This page combines the AI-predicted indications for Clobazam with the latest hea
 <li>childhood onset epileptic encephalopathy</li>
 <li>benign occipital epilepsy</li>
 <li>early-onset epileptic encephalopathy and intellectual disability due to GRIN2A mutation</li>
-<li class="indication-matched">restless legs syndrome<span class="indication-tag">📰 restless legs</span></li>
+<li class="indication-matched">restless legs syndrome<span class="indication-tag">📰 restless legs syndrome</span></li>
 <li>polymicrogyria with optic nerve hypoplasia</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (25)
 
 ### [Fantastic Freney fires Glory to impressive away win over Brisbane Roar](https://news.google.com/rss/articles/CBMifkFVX3lxTE1TbmhrQ1Flakt0Ym1FWXVadkIyREZoaF9HcFFseklMdWM1Q0tIZThzenVzUXhQM0ZsMG9iZ3dJWnVoRC00cXZjREpjSWhuR0FoT2N2djMybkFQSFVodkdaZHdSc1F6YUc5eThOcktpQUM5ak9sZkd2ck04REhjUQ?oc=5)
 
@@ -291,26 +291,6 @@ Source: [practicalneurology.com](https://news.google.com/rss/articles/CBMixwFBVV
 <span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
 
 Source: [SEScoops](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXR2dkl6OEhMZjF6cVd4UmJVazZyNzIxYjNOV3Q1VS1uRW82NUJNT3UxU3NfMUJqa000OGVZSG1QT2VBVWlTZnNPNE9jTlFQZ2ZIZmZtX25TYlEzdjJRbTREWXJySjdUSm5GLXB3NjZwWjREM1pIdk5vRHdqckl2ZQ?oc=5)
-
----
-
-### [RLStop, founded by a man who has lived with restless legs since 16, opens its website to Spanish speaking customers - WBOC TV](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQVlEybjNkbm9vOXI1Rk5BVUVFNHAweVdNamdfMDJ1Y3RrQVdpcVBFMUJ6ckhhMVRfUlkzWGExM0p1XzV4WmRadWpiRWN2Q0hSQVhGbkE4VVEyXzlVOHR2WDBRMzBlUjhoTFNERkczSlB4ZmNrX1piZ3NrUWMxM1lDdTZhQTlqYkZyMEdJOFBFbTZ0Q19CUUtGWjNnLW9WT1FnOVNkVUIxRlo4RFlkSk5lLVg3U2JoWGhiaElZUEtscC10QzBMSGRjSm9MNGNSNlp1bVNDbjhCUmpiWlZVamc0N3hnT1pZNERKVEhBVXpiang5enpMcm9WNmFVSDhfUmlBZnFBekFjZzg?oc=5)
-
-2026-11-30 <span class="news-indication-tag">restless legs</span>
-
-<span class="news-basis">Link: “restless legs” → predicted indication “restless legs syndrome” (L5)</span>
-
-Source: [WBOC TV](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQVlEybjNkbm9vOXI1Rk5BVUVFNHAweVdNamdfMDJ1Y3RrQVdpcVBFMUJ6ckhhMVRfUlkzWGExM0p1XzV4WmRadWpiRWN2Q0hSQVhGbkE4VVEyXzlVOHR2WDBRMzBlUjhoTFNERkczSlB4ZmNrX1piZ3NrUWMxM1lDdTZhQTlqYkZyMEdJOFBFbTZ0Q19CUUtGWjNnLW9WT1FnOVNkVUIxRlo4RFlkSk5lLVg3U2JoWGhiaElZUEtscC10QzBMSGRjSm9MNGNSNlp1bVNDbjhCUmpiWlZVamc0N3hnT1pZNERKVEhBVXpiang5enpMcm9WNmFVSDhfUmlBZnFBekFjZzg?oc=5)
-
----
-
-### [Founder who has lived with restless legs since age 16 releases RLStrap, an adjustable foot wrap worn in bed](https://news.google.com/rss/articles/CBMinwFBVV95cUxQX2RNczlXSHhQMU5SY3N0YkZnMWJ0N1RqTXZUWXRneWdUTFlKcTBma2FQV1V1VlByVmFWMVVZYlBUQnE0ZTJyQVJzc3A2N1o3WlhnZXVrSllXR0ZsUzhaZXlxMFNsZEdzclI5SWswUkpTVDZuakxSa3VodG1ZQks1Nm9nbmhmYmpIMWJlN3dOMDJRYzFDMTRGZnc0N3hyQXM?oc=5)
-
-2026-11-30 <span class="news-indication-tag">restless legs</span>
-
-<span class="news-basis">Link: “restless legs” → predicted indication “restless legs syndrome” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQX2RNczlXSHhQMU5SY3N0YkZnMWJ0N1RqTXZUWXRneWdUTFlKcTBma2FQV1V1VlByVmFWMVVZYlBUQnE0ZTJyQVJzc3A2N1o3WlhnZXVrSllXR0ZsUzhaZXlxMFNsZEdzclI5SWswUkpTVDZuakxSa3VodG1ZQks1Nm9nbmhmYmpIMWJlN3dOMDJRYzFDMTRGZnc0N3hyQXM?oc=5)
 
 ---
 

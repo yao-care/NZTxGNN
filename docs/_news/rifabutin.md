@@ -144,6 +144,16 @@ Source: [Startup Fortune](https://news.google.com/rss/articles/CBMikwFBVV95cUxOS
 
 ---
 
+### [Valve PCR Found Few New Causes of Surgically Treated Endocarditis](https://news.google.com/rss/articles/CBMilAFBVV95cUxQQVhnQzV0a1JKYTgycm1qOGU3Tm9nc0ROcFJQX0czYTRuRE5vNjNfdlotQUxzTFhLWWxuN2xUUzV4WlBTTW82MGYtcXJIcG1ESmtsWF9Rbzl5dUNZSS12NGZtdWJ6U3BkcmVvNmZNcGhkNUJnb185VEQ3WnFiUU80bkNGYkRFQ2JzLXZZR2FaTU0zU3Vw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">endocarditis</span>
+
+<span class="news-basis">Link: “endocarditis” → predicted indication “endocarditis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxQQVhnQzV0a1JKYTgycm1qOGU3Tm9nc0ROcFJQX0czYTRuRE5vNjNfdlotQUxzTFhLWWxuN2xUUzV4WlBTTW82MGYtcXJIcG1ESmtsWF9Rbzl5dUNZSS12NGZtdWJ6U3BkcmVvNmZNcGhkNUJnb185VEQ3WnFiUU80bkNGYkRFQ2JzLXZZR2FaTU0zU3Vw?oc=5)
+
+---
+
 ### [Leprosy cases in J&K jump 62% in two years - Daily Excelsior](https://news.google.com/rss/articles/CBMifEFVX3lxTE1ONnZRNGtPMDRYak1VRkYyR2NldTNHbXo2Y3hVMF95Y1FrU0UxaHBBc1JBWjA5LXhoSVpiMTlHYU1OeTc1WGZpYTVtSGhxdjJnMlM2ZlpiZ2R2SzBqWGpSVW9SVDV2MEFlQUo2VElmY1VLa0R1QlNxVXdkdkXSAYABQVVfeXFMT1VJYnRRRC1TbTg5bUQydmdpU1JXajVuUDZ5cW9DWFFYT3dkLTRDOXR2S214em9zV0NZUmVDZmpsMzd3MXV3dEctRjR1NHFEeVlpajg2Q3RENktRdG9XUkptcnMxTmtWWmN3QmpqeFVUSXNOeFJGaUllVVVaakFjdU8?oc=5)
 
 2026-12-29 <span class="news-indication-tag">leprosy</span>
@@ -531,16 +541,6 @@ Source: [American Animal Hospital Association - AAHA](https://news.google.com/rs
 <span class="news-basis">Link: “endocarditis” → predicted indication “endocarditis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMisAFBVV95cUxORXl0c25vbkpwTzRYTWtmRVpSZWJKZnRPYkZiWjRtdHlUREJBMGgtc1VvQWl3Q2N1VDFyc0pub1FwZHFPbDQxWHhzVHYyZlNSYm82dTI1bE1ZREY5UWFpQU52ZXZNS1FOZlktWjM4V0xEUWNESVhxVFJMSkMzbjk5aXBWNGtsRDZkR0w2QWhLTlZObEsxR2pCcHZZVG5Ua29JaWRTZWFncjJRVWN3UTN3ZA?oc=5)
-
----
-
-### [Indolent Presentation of Cardiobacterium Endocarditis](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMklmVWt0VkF2LWFLT3FodUJva24ySW5fWVJwMjdvZ0JNM21uZnFkOGdfbEtrLXBseEJJOXplWGFLVVZ5ZjU5QU5QSnZUY0llMWY1bTF4aF9kRkhQQlg3Vk5xWWRQMFpfdi1IWUlzNE83b0M2em84VHlVXzV4R3RYOEI3dHZnY09mZUl3bGNoRkVWNkN4eGxV?oc=5)
-
-2026-12-15 <span class="news-indication-tag">endocarditis</span>
-
-<span class="news-basis">Link: “endocarditis” → predicted indication “endocarditis” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMklmVWt0VkF2LWFLT3FodUJva24ySW5fWVJwMjdvZ0JNM21uZnFkOGdfbEtrLXBseEJJOXplWGFLVVZ5ZjU5QU5QSnZUY0llMWY1bTF4aF9kRkhQQlg3Vk5xWWRQMFpfdi1IWUlzNE83b0M2em84VHlVXzV4R3RYOEI3dHZnY09mZUl3bGNoRkVWNkN4eGxV?oc=5)
 
 ---
 

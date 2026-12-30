@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Indacaterol. 10 predicted indications."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # Indacaterol News
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>nephrogenic syndrome of inappropriate antidiuresis</li>
 <li>headache disorder</li>
-<li class="indication-matched">trigeminal autonomic cephalalgia<span class="indication-tag">📰 cluster headache</span></li>
+<li>trigeminal autonomic cephalalgia</li>
 <li>paratenonitis</li>
 <li>calcific tendinitis</li>
 <li>hypertrichosis (disease)</li>
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 </div>
 
 ## Related News (50)
+
+### [Autoimmune Myositis: Advances and Unmet Needs | Rare Diseases Today](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWFLU0tTdUFWY3djRERBZEtoU01VbklyZlJ6REltZlVEemw2WTVWN283T1NvSElnOHp3UmxIc1l4cldlTzZWT0tiUFRsVVB2MDVVclUtUERDYmhUX0FrMlpkczZNSDBBbmI4eEVnYUNxZFk1VzZCOGt0NzVySTNqSnRqY196d0N1NGx5MU1ONFJZXy1YbzVvSURHbWNKU2JoVVlidzFVUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">myositis</span>
+
+<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWFLU0tTdUFWY3djRERBZEtoU01VbklyZlJ6REltZlVEemw2WTVWN283T1NvSElnOHp3UmxIc1l4cldlTzZWT0tiUFRsVVB2MDVVclUtUERDYmhUX0FrMlpkczZNSDBBbmI4eEVnYUNxZFk1VzZCOGt0NzVySTNqSnRqY196d0N1NGx5MU1ONFJZXy1YbzVvSURHbWNKU2JoVVlidzFVUQ?oc=5)
+
+---
 
 ### [Person suffers anaphylactic shock near Carver Blvd, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZlJsZEJndmkyV2pmbWo1SDBHTDhfUV9RQkhtWWpRVHhvaldrR1F2V0VjTGhtRTFUc2s5bDBMRWRfT3hnMXdzbzVQS2pNSW9oVnFIdHJsSlNHTWc1ay1yVXMydHhNZ2daYmNRY1ZGamxpRlZjWjlraTFfcFp3NWpiaDE1TTFaWWxOamEtQzZQcWpDblZSUlBWSWZFRnc2bUgzYTNra2NJNjFIdktLY0ZqS0pFSmY2dUdpSWJSODB0WGc?oc=5)
 
@@ -531,16 +541,6 @@ Source: [HCPLive](https://news.google.com/rss/articles/CBMijwFBVV95cUxQMkJYRDJuV
 <span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
 
 Source: [Inkorr](https://news.google.com/rss/articles/CBMiywFBVV95cUxQSTBILVdfLWtzTDZYYkNDMzlTZXdHOEgzYXhBVm9aSXVsZnVHbEw4dG5mcXozRUR4MTk3Q2xXRjhlQXNVUHJyQ19pVEN4Ri1HRWxBcnVZbGRYUUx4VnN1dnlvd3J3YzZRQkY3bUEyYnc5TG40aU9MMUpoTUN5cFo4cW53VXg3ZVF2aXE0NU9qRGZlellrUmVBaUpONmFRR1dYV3gxaVlPQldzYnpYU1Jma20yUVdmVFNJblpMQlVXY2QzMXhNVXplTVlEa9IBywFBVV95cUxQSTBILVdfLWtzTDZYYkNDMzlTZXdHOEgzYXhBVm9aSXVsZnVHbEw4dG5mcXozRUR4MTk3Q2xXRjhlQXNVUHJyQ19pVEN4Ri1HRWxBcnVZbGRYUUx4VnN1dnlvd3J3YzZRQkY3bUEyYnc5TG40aU9MMUpoTUN5cFo4cW53VXg3ZVF2aXE0NU9qRGZlellrUmVBaUpONmFRR1dYV3gxaVlPQldzYnpYU1Jma20yUVdmVFNJblpMQlVXY2QzMXhNVXplTVlEaw?oc=5)
-
----
-
-### [Cluster Headache Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZmVWZzE5Q3p6dVUxU0pzclBRaWp1WjBTY25FV09GMHl4RU5tSmt6ZFNkVkVONkhSdnE0MDNzd1hYZ2o2U3Nvb1JwOVdXdTdTTE5zTldlc3BIRGZ5SHJuMHRSM1ltOUE2THNpNkN0Y3BGUmtPTUZpNFByZGtsRHB0cmQ5WkVlekdZZkZCcTliYw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cluster headache</span>
-
-<span class="news-basis">Link: “cluster headache” → predicted indication “trigeminal autonomic cephalalgia” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZmVWZzE5Q3p6dVUxU0pzclBRaWp1WjBTY25FV09GMHl4RU5tSmt6ZFNkVkVONkhSdnE0MDNzd1hYZ2o2U3Nvb1JwOVdXdTdTTE5zTldlc3BIRGZ5SHJuMHRSM1ltOUE2THNpNkN0Y3BGUmtPTUZpNFByZGtsRHB0cmQ5WkVlekdZZkZCcTliYw?oc=5)
 
 ---
 

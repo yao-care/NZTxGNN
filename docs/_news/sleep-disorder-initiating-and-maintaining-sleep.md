@@ -3,9 +3,9 @@ layout: default
 title: "insomnia (sleep disorder, initiating and maintaining sleep) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about insomnia (sleep disorder, initiating and maintaining sleep). 22 articles, 1 related drugs."
+description: "Health news about insomnia (sleep disorder, initiating and maintaining sleep). 24 articles, 1 related drugs."
 permalink: /news/sleep-disorder-initiating-and-maintaining-sleep/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-30
 ---
 
 # insomnia (sleep disorder, initiating and maintaining sleep) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about insomnia (sleep disorder, initiating and maintaining sleep)?">
-<strong>insomnia (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>22 news articles</strong> and 1 related drugs.
+<strong>insomnia (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>24 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “insomnia” and lists 
 </ul>
 </div>
 
-## Related News (22)
+## Related News (24)
+
+### [Avecho (ASX:AVE) Resumes Final Insomnia Trial Recruitment - Kalkine Media](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZ3ZkRGNvVGY5RVNQMlN5aThPdmVZOWJzUlh3OG9HeF9qZjc2dUtQa0FIdHBFTy0wWmJ1RDJlQWNmZFZDUTRocXNYVFVJZGM4VGxsVlRIT0hkcm1RZC1KMkZ3UXN2SmFyb0lWZUdLR085ZS0yZjEyeERKa24ybE5lVUprcm5QVk9fNHIxVlQ5Y1c1MmluY1MzbzJXdmQ4TE0?oc=5)
+
+2026-12-30
+
+Source: [Kalkine Media](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZ3ZkRGNvVGY5RVNQMlN5aThPdmVZOWJzUlh3OG9HeF9qZjc2dUtQa0FIdHBFTy0wWmJ1RDJlQWNmZFZDUTRocXNYVFVJZGM4VGxsVlRIT0hkcm1RZC1KMkZ3UXN2SmFyb0lWZUdLR085ZS0yZjEyeERKa24ybE5lVUprcm5QVk9fNHIxVlQ5Y1c1MmluY1MzbzJXdmQ4TE0?oc=5)
+
+---
+
+### [Can Insomnia Cookies Bake Up More Growth? - QSR Magazine](https://news.google.com/rss/articles/CBMigAFBVV95cUxOMUZjY045MDVVaThWS3g3bHZ5YzR4MmE2cTM2XzA0R3hxLXMweE5yQ25MMFlEblMzRjhISWxiekhRbmFpXzhQLWh1VTA4UFFXay0yRlNxT1JfVTktRW4zcUk2RTRPYldhY3RDRUtNR0hRaXc4YURPM0xNV2JFV0E1TA?oc=5)
+
+2026-12-30
+
+Source: [QSR Magazine](https://news.google.com/rss/articles/CBMigAFBVV95cUxOMUZjY045MDVVaThWS3g3bHZ5YzR4MmE2cTM2XzA0R3hxLXMweE5yQ25MMFlEblMzRjhISWxiekhRbmFpXzhQLWh1VTA4UFFXay0yRlNxT1JfVTktRW4zcUk2RTRPYldhY3RDRUtNR0hRaXc4YURPM0xNV2JFV0E1TA?oc=5)
+
+---
 
 ### [From Insomnia to Fargo: 6 Best Winter Noir Movies of All Time, Ranked](https://news.google.com/rss/articles/CBMieEFVX3lxTE14RXNhdV9PR2VSbThMdnFhQmltOWlWRjdIZ0pLQ2JDSktranliRkNYZ29TdUFKUWxhSW8wQnVWM3c2bllMMFNlYzM5VGNHemZVb1R4YjVpYXVvRlpiRktVRnhWS1JJMkNEOUczejAtLUhyS3FEb2JQZQ?oc=5)
 

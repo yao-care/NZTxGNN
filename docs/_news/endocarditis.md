@@ -3,9 +3,9 @@ layout: default
 title: "endocarditis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about endocarditis. 7 articles, 1 related drugs."
+description: "Health news about endocarditis. 8 articles, 1 related drugs."
 permalink: /news/endocarditis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-30
 ---
 
 # endocarditis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about endocarditis?">
-<strong>endocarditis</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
+<strong>endocarditis</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “endocarditis” and li
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Valve PCR Found Few New Causes of Surgically Treated Endocarditis](https://news.google.com/rss/articles/CBMilAFBVV95cUxQQVhnQzV0a1JKYTgycm1qOGU3Tm9nc0ROcFJQX0czYTRuRE5vNjNfdlotQUxzTFhLWWxuN2xUUzV4WlBTTW82MGYtcXJIcG1ESmtsWF9Rbzl5dUNZSS12NGZtdWJ6U3BkcmVvNmZNcGhkNUJnb185VEQ3WnFiUU80bkNGYkRFQ2JzLXZZR2FaTU0zU3Vw?oc=5)
+
+2026-12-29
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxQQVhnQzV0a1JKYTgycm1qOGU3Tm9nc0ROcFJQX0czYTRuRE5vNjNfdlotQUxzTFhLWWxuN2xUUzV4WlBTTW82MGYtcXJIcG1ESmtsWF9Rbzl5dUNZSS12NGZtdWJ6U3BkcmVvNmZNcGhkNUJnb185VEQ3WnFiUU80bkNGYkRFQ2JzLXZZR2FaTU0zU3Vw?oc=5)
+
+---
 
 ### [Restarting the Clock: Valve Cultures and Antibiotic Duration After Endocarditis Surgery](https://news.google.com/rss/articles/CBMizgFBVV95cUxONEZ2c2hQTDhtZlV5Q3RucWw3T1h3NTRtZGJ3U21lU1dPdC1LQ0l1REd5bThsQXdXaWxuVlVOenZYQnJpclpXZXJaWUxGYkd2bFF0LWxlYUNmVG9uazlJX2hpLVl1ZDhpQS1fWmZUeUp2Ui1wQkNBQ2REWTJNTHJLLWRLczU0M0g1MGhpd2lGdkZpM1hBVjFfX0MwaW9Tc2tnWC1adjM2N2s3N0FKMkdDZ2gxOFNZM0VRa185YlNRNU44cHppTXFQMXU4d2s5UQ?oc=5)
 
