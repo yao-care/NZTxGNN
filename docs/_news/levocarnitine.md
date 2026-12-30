@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Levocarnitine. 10 predicted indications."
 permalink: /news/levocarnitine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Levocarnitine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Levocarnitine with the lates
 </div>
 
 ## Related News (50)
+
+### [UH medical students uncover gaps in gout care on Oʻahu - University of Hawaii System](https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5cjdyR0dCNzRfa0ZsUTRHYklTZkdIdzd4RFh2TFlhLThKM09ISWNoMXl2bi1sbTR0RVlPZ1lSbTNMNE9adk1fOWVtcHA5YmNDV3ExTUt3N0FmNmdNM1FNbzhFcFRoSWM0?oc=5)
+
+2026-12-29 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [University of Hawaii System](https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5cjdyR0dCNzRfa0ZsUTRHYklTZkdIdzd4RFh2TFlhLThKM09ISWNoMXl2bi1sbTR0RVlPZ1lSbTNMNE9adk1fOWVtcHA5YmNDV3ExTUt3N0FmNmdNM1FNbzhFcFRoSWM0?oc=5)
+
+---
 
 ### [How to Lower Your Infection Risk With Rheumatoid Arthritis - Everyday Health](https://news.google.com/rss/articles/CBMipwFBVV95cUxPdjNXRVVUS3Q3Q0s1aWlZdFJhaFZsUDQ0VVNIU25WUHo1dFZSZW1va3o0Rk91WWtXM05jaXZwLVNGV3BnLU9fb05rQm83ZTE0cnc4RXY3WVpuY0VOdXZiNU93TkV1Mm9VSG9SQ2JRdXpTZmxrd2EzTi1PNzdiNG5ZZ0N5QUFCMW1LOU9mY1VnczhNVHBaeXhZUWstcjY3dERuZzVJY0oxUQ?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVVlTd0
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNVU5Z2JnSDRmQ3RScUVRSzM0S25pVmtCQWVlQTVVZURabFA4NFAwVC1RX0ZrMlRYVTVCUWlLenVXUlBIdERBb1pJckVlRVgxWjVtVjdBUU1sMEc1TTRaMnNRdHVGeG5jZy1GeW5YZW5rY085WTRGN09uNXBkWnpWd09tbG5DT2dpNlk3N0tkVjJTdVhDTDNmUWhzREo?oc=5)
-
----
-
-### [Cold weather, what to eat for people with gout to avoid joint pain?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZGFjWXRzeEUzY3ViNE0ybXZVdWZ1S3QwVl9UMXdTWlhNTlF4Rm15R29lNm1Jalh3S1FPS09qdGFnSHFnNUh5SjFtbGRab0ZydHlJM1p0dnhSS1hkSjllSTg2dXRWMGhhTFQtMlZseG1ZZVExMHNsVHNpVDV3SmRacnpUUmFOMnljNU1zeTFROGtDbDN2bjRCbTBrWEdtcWlxaWdyV0hESXJnLUU?oc=5)
-
-2026-12-10 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZGFjWXRzeEUzY3ViNE0ybXZVdWZ1S3QwVl9UMXdTWlhNTlF4Rm15R29lNm1Jalh3S1FPS09qdGFnSHFnNUh5SjFtbGRab0ZydHlJM1p0dnhSS1hkSjllSTg2dXRWMGhhTFQtMlZseG1ZZVExMHNsVHNpVDV3SmRacnpUUmFOMnljNU1zeTFROGtDbDN2bjRCbTBrWEdtcWlxaWdyV0hESXJnLUU?oc=5)
 
 ---
 

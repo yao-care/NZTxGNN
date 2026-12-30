@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sofosbuvir. 8 predicted indications."
 permalink: /news/sofosbuvir/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Sofosbuvir News
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Sofosbuvir with the latest h
 
 ## Related News (50)
 
+### [Suspected monkey fever death in Karnataka: How the tick-borne infection spreads and who is at risk - The Indian Express](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOTg4czVqSkJxc291ZVFpZVM1UHlxeHBiMTBPQWpwRFQ2NkxWRk9nRXVNNkxYN2hJangxSXd4akY5SXhtYkt4Mi1TSlF4RXZIdjNUdjE0dmR1TVZRdmJ4UVVqdmJkdjZmWGxWT3lIbDAwTGgzODZjVV90VTZUdXRoaGhKUG1EUkhhWkxGeGxxdmpEZzBZQTMyRWFNWE5WNVVfdzZnNVQ1TTNFR3pGZUp5SkJrQjhJU1VVSjVTLXltanp4eFRmaXIwUXZsY0Nod043ZHFN0gHaAUFVX3lxTE11WnZHejBhbGNpTEVMQkF3c0RQbTdQRFNpWDJxb2xnREpUN2FaYUxZdnFBa3pLOWlUTTlEdnlHRm1Nd0RIaWZGY0NBbUZZZFBRNGp0ZWZyRTR1bTVEdVVZSnZ4Qmc3NzFPeElvcUhQY3NMNWtSVmM2ejBFTjg4VjZhaUVIci1XUDB0VEMtYXo1MXVkc0tGZnc5UDBpX0JPZV8zNm5BUThua2VxakotSmJ3RHpEbmxEOWNNd1ZxX256NUNIdTFOOXNDV0tKV2hoQkY1SHFfSTNrR3JR?oc=5)
+
+2026-12-29 <span class="news-indication-tag">monkey fever</span>
+
+<span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOTg4czVqSkJxc291ZVFpZVM1UHlxeHBiMTBPQWpwRFQ2NkxWRk9nRXVNNkxYN2hJangxSXd4akY5SXhtYkt4Mi1TSlF4RXZIdjNUdjE0dmR1TVZRdmJ4UVVqdmJkdjZmWGxWT3lIbDAwTGgzODZjVV90VTZUdXRoaGhKUG1EUkhhWkxGeGxxdmpEZzBZQTMyRWFNWE5WNVVfdzZnNVQ1TTNFR3pGZUp5SkJrQjhJU1VVSjVTLXltanp4eFRmaXIwUXZsY0Nod043ZHFN0gHaAUFVX3lxTE11WnZHejBhbGNpTEVMQkF3c0RQbTdQRFNpWDJxb2xnREpUN2FaYUxZdnFBa3pLOWlUTTlEdnlHRm1Nd0RIaWZGY0NBbUZZZFBRNGp0ZWZyRTR1bTVEdVVZSnZ4Qmc3NzFPeElvcUhQY3NMNWtSVmM2ejBFTjg4VjZhaUVIci1XUDB0VEMtYXo1MXVkc0tGZnc5UDBpX0JPZV8zNm5BUThua2VxakotSmJ3RHpEbmxEOWNNd1ZxX256NUNIdTFOOXNDV0tKV2hoQkY1SHFfSTNrR3JR?oc=5)
+
+---
+
+### [Six decades later, Monkey Fever remains a threat - Bangalore Mirror](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbE9vSTVmNU9tSFdKYkdVYnFxOXJwZDZMeHV4MlNtZktXMS1CWGhTd1liR24zZ2ZsZ2diU2FIeWtBd0QtV2Z2YTBBYTd6cnpBbnVoTHlkWHZ1ZHVEVEc3UjNRUS1VRTQ0Z3ZjWW9QeVJjVm5lR0J5T3RDbXVUT3ZHOTRvUXlLT1kwWXVGNzVwa3JBUnlUS29NRFF1VlpkQ3lLV3BKeEJFaFlGaDVHa1k5UFAxSkFCVThSbmRrcU1JSHljWGw3dHZIMdIBzgFBVV95cUxNVi1hWTJsRHNtRFlVcGNzSlZISm1zeUUycm1qVkVJZmJtOERYSkllYldzaWF1R3JONHhSeFdYSHloM2hTTHhWLVh5YS1hV0JRd0pYMEl2MklyMDlXOFJ1VHI3TzNKemxtSzVVdENHdFJTdVZ1b2pIUEpoUlJmMG1PdFZ1aGZxZ1JMTGQ4akxPZ2lBVkRsZ0ZyNG1HZkRiSUQwbnpSYWxmVGNfUjBjODFBMGk4aFdSZXhSb1Y5NFpERzEzY2RMNjgxcUtkeUllQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">monkey fever</span>
+
+<span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [Bangalore Mirror](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbE9vSTVmNU9tSFdKYkdVYnFxOXJwZDZMeHV4MlNtZktXMS1CWGhTd1liR24zZ2ZsZ2diU2FIeWtBd0QtV2Z2YTBBYTd6cnpBbnVoTHlkWHZ1ZHVEVEc3UjNRUS1VRTQ0Z3ZjWW9QeVJjVm5lR0J5T3RDbXVUT3ZHOTRvUXlLT1kwWXVGNzVwa3JBUnlUS29NRFF1VlpkQ3lLV3BKeEJFaFlGaDVHa1k5UFAxSkFCVThSbmRrcU1JSHljWGw3dHZIMdIBzgFBVV95cUxNVi1hWTJsRHNtRFlVcGNzSlZISm1zeUUycm1qVkVJZmJtOERYSkllYldzaWF1R3JONHhSeFdYSHloM2hTTHhWLVh5YS1hV0JRd0pYMEl2MklyMDlXOFJ1VHI3TzNKemxtSzVVdENHdFJTdVZ1b2pIUEpoUlJmMG1PdFZ1aGZxZ1JMTGQ4akxPZ2lBVkRsZ0ZyNG1HZkRiSUQwbnpSYWxmVGNfUjBjODFBMGk4aFdSZXhSb1Y5NFpERzEzY2RMNjgxcUtkeUllQQ?oc=5)
+
+---
+
 ### [How the world’s longest-running AIDS study went from heartbreaking to hopeful - Los Angeles Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxNNzRrc0Q2S3dWTG9ZM1FHSUx3VUpZWVV5WTRWM0twSWl3Y3FULW51aEoyT3J0LXM3Qlc5dGpNVkc2NjR0RkdhVWlIRDZrUkFJaEhJR1kzc2Fhc05xRVpYc2F4dWpNUUFPclBfZ2FDOWZqT3JPVnZPTm9tamN6V01TVnZBdjdvTnlVdzd0T2lLbVA2bmVBVFhXQ1RDSFBWTk1lUVE3ZzRfWGExR2ZCUl9uMzFoTEptQkUyOExGYlF3?oc=5)
 
 2026-12-28 <span class="news-indication-tag">AIDS</span>
@@ -49,6 +69,26 @@ This page combines the AI-predicted indications for Sofosbuvir with the latest h
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Los Angeles Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxNNzRrc0Q2S3dWTG9ZM1FHSUx3VUpZWVV5WTRWM0twSWl3Y3FULW51aEoyT3J0LXM3Qlc5dGpNVkc2NjR0RkdhVWlIRDZrUkFJaEhJR1kzc2Fhc05xRVpYc2F4dWpNUUFPclBfZ2FDOWZqT3JPVnZPTm9tamN6V01TVnZBdjdvTnlVdzd0T2lLbVA2bmVBVFhXQ1RDSFBWTk1lUVE3ZzRfWGExR2ZCUl9uMzFoTEptQkUyOExGYlF3?oc=5)
+
+---
+
+### [Monkey Fever in Karnataka: 26 Cases Reported, Woman Dies](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaHh3akxaRFNldVE5eklfUVBCNVowdTNlSXh6NjUzOE5UbUJ2SmFxRnd1blFzUlRhaVgtSTJYblR6WlBuZ3FGRWtYTXZpbEZmNmNncUxCanBkdnBiVzJlbUU5TGx4WDdSeG1lQl9WdHBYUVdEM01lemZIb09fOWRVV0JfM3BtelQ0X0dJ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">monkey fever</span>
+
+<span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [NewsBricks](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaHh3akxaRFNldVE5eklfUVBCNVowdTNlSXh6NjUzOE5UbUJ2SmFxRnd1blFzUlRhaVgtSTJYblR6WlBuZ3FGRWtYTXZpbEZmNmNncUxCanBkdnBiVzJlbUU5TGx4WDdSeG1lQl9WdHBYUVdEM01lemZIb09fOWRVV0JfM3BtelQ0X0dJ?oc=5)
+
+---
+
+### [Monkey fever symptoms: What infectious disease specialist says about signs that resemble dengue](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcHVBdndWNDAtTHlucXpheTU2WUYzWTl1alRiWUdJVVZIUzJYak5kSDM2VzJGbTVkdmlLUjFhN0wzTkVUVWlOQjhpMjg3V2lxNWstZGRndTZLeWJrN1RBSVlrWHA5WS1LWUZGdXRsaGVIMEFtemNBWGVnRDc4NjBwbUJZVkRiQUtkVTlPUmQtNEpUUzNKRXN2TmxUTVpoWTZmcWpWX00wa2RMSG5TajJNRmFqX2ttdlB3RWl4TkNHNWFiaVJwX2dHSkFiemE2ZDgy0gHWAUFVX3lxTE9WZHlMTXpzbEN4aEp3cDFyYTNtMWQtTF9laUNkLTE2VHVMRTQ1TVFqSE9QWHBwR3dWMDAyY1RRazlORkNPQTlSeUNQTDNXTFJ5dy05VlFLczJtNWJ5SVFSYWw1WTV3UnlFTzZ6YXFmVVQ5OUhwd3p6a3kxSnpMSVgtTHg1N2g2aWJ4WkNMdmVwdEZIdklRbTlIRUxHS1VtNS1ualhnSG9hNS10QVVlTmpQS3lQeHNOcFpGcXdFUFhtdHhKWVBHRGRXZ3dyVHRCSWJFemxGLWc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">monkey fever</span>
+
+<span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [News9live](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcHVBdndWNDAtTHlucXpheTU2WUYzWTl1alRiWUdJVVZIUzJYak5kSDM2VzJGbTVkdmlLUjFhN0wzTkVUVWlOQjhpMjg3V2lxNWstZGRndTZLeWJrN1RBSVlrWHA5WS1LWUZGdXRsaGVIMEFtemNBWGVnRDc4NjBwbUJZVkRiQUtkVTlPUmQtNEpUUzNKRXN2TmxUTVpoWTZmcWpWX00wa2RMSG5TajJNRmFqX2ttdlB3RWl4TkNHNWFiaVJwX2dHSkFiemE2ZDgy0gHWAUFVX3lxTE9WZHlMTXpzbEN4aEp3cDFyYTNtMWQtTF9laUNkLTE2VHVMRTQ1TVFqSE9QWHBwR3dWMDAyY1RRazlORkNPQTlSeUNQTDNXTFJ5dy05VlFLczJtNWJ5SVFSYWw1WTV3UnlFTzZ6YXFmVVQ5OUhwd3p6a3kxSnpMSVgtTHg1N2g2aWJ4WkNMdmVwdEZIdklRbTlIRUxHS1VtNS1ualhnSG9hNS10QVVlTmpQS3lQeHNOcFpGcXdFUFhtdHhKWVBHRGRXZ3dyVHRCSWJFemxGLWc?oc=5)
 
 ---
 
@@ -69,6 +109,16 @@ Source: [The Pioneer](https://news.google.com/rss/articles/CBMiswFBVV95cUxPYWprS
 <span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
 
 Source: [The Financial Express](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY1JnbVdHVkhFRHE2NUtlaTR5QW5MdmNfRXJDZENjaGQ1S1ZubndsWHVfY3NWQldYbnZQR1RrS1hOYVZBR0dVWnVtQnRpQlVWdlFoOTViWlFocXUyVFpITUpQU3hlXzh6Z2JCSHgwQS1xeGRwRUdCVmxSaVhkc3hLM1BEUVpoRWczVDFyR3pzVVdFcWxpdHZiS2h4QnFjeFRvTEJ6OWFBR1dSRHJIWXI0X2ZVVEJDTmtvZy1RLXBOcXNqZ9IByAFBVV95cUxPZ1hVYS1kb19CSHV0UENjTDZNc0pEZVpxS0x5a2hvdFdYekkxdmVBaWtqNWJiXzhtUGJ4aDk4dTBnaW01UHVWbmJTNWFsTFF2cWJjWmtNZ0Z5VGpLU3dfZ1dtQXFYV0xhQ0FjdHhDajRCdVh5VWtYRVhpdXRMejVhX3ZjcnBrNkhPY2k5YVVWTjdQTzZSR0Y2YnZDbUpjZUVPRlNDbGoyYWpSanJSYmlwMEVwdXp3Z0JSQ3FkOU1TVlBreV9lc2NHbg?oc=5)
+
+---
+
+### [First suspected death from Kyasanur Forest Disease in Karnataka. - Atlas Global de Riesgo](https://news.google.com/rss/articles/CBMimwFBVV95cUxQUHgxbEVYQ0dNNS0xTGZlT19EWmxBX09iOXd0TTk3UTc3a0M1OW14djYxU2s0OVBnbU45RjluTUp2cEJNTjI5bjl2dy1kWVVCWnZ1cnhUd0FhTGpHalItTUQwVU5BNm5femNyeGJWdThwMjZWUTZIZ2M2RW0tOGZHbFQ3QjE3d0wwcjJxcjN6Rk9hS2M0aHladWNESQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">kyasanur forest disease</span>
+
+<span class="news-basis">Link: “kyasanur forest disease” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [Atlas Global de Riesgo](https://news.google.com/rss/articles/CBMimwFBVV95cUxQUHgxbEVYQ0dNNS0xTGZlT19EWmxBX09iOXd0TTk3UTc3a0M1OW14djYxU2s0OVBnbU45RjluTUp2cEJNTjI5bjl2dy1kWVVCWnZ1cnhUd0FhTGpHalItTUQwVU5BNm5femNyeGJWdThwMjZWUTZIZ2M2RW0tOGZHbFQ3QjE3d0wwcjJxcjN6Rk9hS2M0aHladWNESQ?oc=5)
 
 ---
 
@@ -489,56 +539,6 @@ Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Wallpaper*](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOejF0bzlJTGhsbmtlbWwtbHctX1VhSmtNY0s4X3h5aE5zQXMtaVFvYlgxTEhweFN1cll2M3l0V3RIc0VZYnZnZ2dUUmdhM3lOTEFEby0yU24xdmJSQUZoeGQ2dHIySXU0dHdsNGwxYTZ4eEhad2NyMm5Sd28zTjFNM2w1RXFCaVB6MV9ZRGk2M2NOQ2dyOXQwLVlIOWFpSVlWeUF3ZUdUQVR0TF9KTHJLMUs3TnVTZ1d0dEgyQlo1TkZodkk?oc=5)
-
----
-
-### [The Lancet | World AIDS Day 2026: ending preventable deaths from advanced HIV disease - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiswFBVV95cUxORmFIeTA5WWxlaHd6V1NhOXVIazZaVVkyNkJFSHVaNC1meEtMeWFwUDJjcF9lMmkwMmlfbFFXZjJnZVYyRXZoSzFTYXpENVFESWtMVXB3TDFsZmZmckRvTUhjVldIbDFoLWhRRjJ4WEFXcm93SHlsU1BqbnNjQnEwQkJMX2xNcHRTR05KSjE1Y0lxQkV6RjFEMS1fLXdvelBFeHRzVG5rT1g2QTQwUFVVeEc3WQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiswFBVV95cUxORmFIeTA5WWxlaHd6V1NhOXVIazZaVVkyNkJFSHVaNC1meEtMeWFwUDJjcF9lMmkwMmlfbFFXZjJnZVYyRXZoSzFTYXpENVFESWtMVXB3TDFsZmZmckRvTUhjVldIbDFoLWhRRjJ4WEFXcm93SHlsU1BqbnNjQnEwQkJMX2xNcHRTR05KSjE1Y0lxQkV6RjFEMS1fLXdvelBFeHRzVG5rT1g2QTQwUFVVeEc3WQ?oc=5)
-
----
-
-### [DIFFA marks World AIDS Day with health care awards - Windy City Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQbTUwT0lXb1FmYkpTVWNBMzJRS244dFRaMWRJcEQ5eDREMHJrQWhLTTJRdFZkOEIzNl8zbTAwdzdhOWR0enZ3b2VBX25Rd1RoR3ZXNTIyN3VJV21XSHp2YXNvU090MEJGNWZOdnhRZmhpWE9TbnZ6V21aVjFEWGVPay1ZckhoYnIxOWxTNllxWWlKZVk?oc=5)
-
-2026-12-05 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Windy City Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQbTUwT0lXb1FmYkpTVWNBMzJRS244dFRaMWRJcEQ5eDREMHJrQWhLTTJRdFZkOEIzNl8zbTAwdzdhOWR0enZ3b2VBX25Rd1RoR3ZXNTIyN3VJV21XSHp2YXNvU090MEJGNWZOdnhRZmhpWE9TbnZ6V21aVjFEWGVPay1ZckhoYnIxOWxTNllxWWlKZVk?oc=5)
-
----
-
-### [Vivent Health + TPAN commemorates World AIDS Day with community gathering - Windy City Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxOWl9SU3JhdUxSUWtWX0lwbXN2MElST1FxZm1mV191cjVSbHVheUI0OXdQVUxDS1FDUWR5RmFzMjBRX285WkF1aTJGcWRqVlB6WHRJdUxhYWNTZXI4MFc2R1dQb3BRbkpKVEEtYWhxemczS3ZpXzA1bm9fVk9LYjQ4dWowVVpsYUxiMDZneUpQZUtuWkt4bVVPX01kd0FPakNwUXZDd2VjYUhhS2NKbE5V?oc=5)
-
-2026-12-05 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Windy City Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxOWl9SU3JhdUxSUWtWX0lwbXN2MElST1FxZm1mV191cjVSbHVheUI0OXdQVUxDS1FDUWR5RmFzMjBRX285WkF1aTJGcWRqVlB6WHRJdUxhYWNTZXI4MFc2R1dQb3BRbkpKVEEtYWhxemczS3ZpXzA1bm9fVk9LYjQ4dWowVVpsYUxiMDZneUpQZUtuWkt4bVVPX01kd0FPakNwUXZDd2VjYUhhS2NKbE5V?oc=5)
-
----
-
-### [McKibben | AIDS: Why global health cuts threaten millions of lives - Tallahassee Democrat](https://news.google.com/rss/articles/CBMixwFBVV95cUxPeHc4LW9ySVI2LV83eUl2dzFPMXhRV1FiOEZ1RnFIa1ZnbjF0YXJYeHFmN2l3ZVBJZWs3eGEtSldwUmNMUDlmM0FxbnQzRnJmNllPNHBLX2FxU0VKUDNSN0lhVzFEMkVhR0NXTlczY1VpS2pjUVNWSjlnODZQRmR5QXp3dVpBb2VENTJEbU9IYzNsUDV2bzl6T0RsamxsMWpuWXl2eG9RZmRQbUlCUnl3QjMtYlFDU2p4MTZHaDZMelpUVlZLNTU4?oc=5)
-
-2026-12-05 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Tallahassee Democrat](https://news.google.com/rss/articles/CBMixwFBVV95cUxPeHc4LW9ySVI2LV83eUl2dzFPMXhRV1FiOEZ1RnFIa1ZnbjF0YXJYeHFmN2l3ZVBJZWs3eGEtSldwUmNMUDlmM0FxbnQzRnJmNllPNHBLX2FxU0VKUDNSN0lhVzFEMkVhR0NXTlczY1VpS2pjUVNWSjlnODZQRmR5QXp3dVpBb2VENTJEbU9IYzNsUDV2bzl6T0RsamxsMWpuWXl2eG9RZmRQbUlCUnl3QjMtYlFDU2p4MTZHaDZMelpUVlZLNTU4?oc=5)
-
----
-
-### [JIAS viewpoint for World AIDS Day | The end of AIDS exceptionalism: What must survive? - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSjJybXhiTHdPdE1xQlJBRVFMZ2ZmcUVRTzh2V3NWTXd5Y29TLU82SzQyaGt4bXlyeU5fVWp6UnZZSzJTWkVWU0c5UkZ6N3JFN1ktYnpNNkNJQW5ka3JRbTNsNm10NnlidWQwOHkxcDRGV25JTlVhbGdrT2RFVUFPOTBsZURXSHlqamRldkpMdEJaMEtPb0YtUWxCZm5kVnhVQndxZGhXY203UFFpT0xTV2hEOA?oc=5)
-
-2026-12-05 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSjJybXhiTHdPdE1xQlJBRVFMZ2ZmcUVRTzh2V3NWTXd5Y29TLU82SzQyaGt4bXlyeU5fVWp6UnZZSzJTWkVWU0c5UkZ6N3JFN1ktYnpNNkNJQW5ka3JRbTNsNm10NnlidWQwOHkxcDRGV25JTlVhbGdrT2RFVUFPOTBsZURXSHlqamRldkpMdEJaMEtPb0YtUWxCZm5kVnhVQndxZGhXY203UFFpT0xTV2hEOA?oc=5)
 
 ---
 

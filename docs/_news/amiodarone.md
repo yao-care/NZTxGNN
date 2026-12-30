@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amiodarone. 9 predicted indications."
 permalink: /news/amiodarone/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Amiodarone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Amiodarone?">
-<strong>Amiodarone</strong> currently has <strong>43 news articles</strong>, with 9 predicted indications.
+<strong>Amiodarone</strong> currently has <strong>44 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Amiodarone with the latest h
 <p><a href="{{ '/drugs/amiodarone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (43)
+## Related News (44)
+
+### [UH medical students uncover gaps in gout care on Oʻahu - University of Hawaii System](https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5cjdyR0dCNzRfa0ZsUTRHYklTZkdIdzd4RFh2TFlhLThKM09ISWNoMXl2bi1sbTR0RVlPZ1lSbTNMNE9adk1fOWVtcHA5YmNDV3ExTUt3N0FmNmdNM1FNbzhFcFRoSWM0?oc=5)
+
+2026-12-29 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [University of Hawaii System](https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5cjdyR0dCNzRfa0ZsUTRHYklTZkdIdzd4RFh2TFlhLThKM09ISWNoMXl2bi1sbTR0RVlPZ1lSbTNMNE9adk1fOWVtcHA5YmNDV3ExTUt3N0FmNmdNM1FNbzhFcFRoSWM0?oc=5)
+
+---
 
 ### [How to Lower Your Infection Risk With Rheumatoid Arthritis - Everyday Health](https://news.google.com/rss/articles/CBMipwFBVV95cUxPdjNXRVVUS3Q3Q0s1aWlZdFJhaFZsUDQ0VVNIU25WUHo1dFZSZW1va3o0Rk91WWtXM05jaXZwLVNGV3BnLU9fb05rQm83ZTE0cnc4RXY3WVpuY0VOdXZiNU93TkV1Mm9VSG9SQ2JRdXpTZmxrd2EzTi1PNzdiNG5ZZ0N5QUFCMW1LOU9mY1VnczhNVHBaeXhZUWstcjY3dERuZzVJY0oxUQ?oc=5)
 

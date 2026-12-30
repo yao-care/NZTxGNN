@@ -3,9 +3,9 @@ layout: default
 title: "leprosy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about leprosy. 26 articles, 8 related drugs."
+description: "Health news about leprosy. 29 articles, 8 related drugs."
 permalink: /news/leprosy/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # leprosy News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about leprosy?">
-<strong>leprosy</strong> currently has <strong>26 news articles</strong> and 8 related drugs.
+<strong>leprosy</strong> currently has <strong>29 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,31 @@ This page brings together the latest health news about “leprosy” and lists t
 </ul>
 </div>
 
-## Related News (26)
+## Related News (29)
+
+### [Leprosy cases in J&K jump 62% in two years - Daily Excelsior](https://news.google.com/rss/articles/CBMifEFVX3lxTE1ONnZRNGtPMDRYak1VRkYyR2NldTNHbXo2Y3hVMF95Y1FrU0UxaHBBc1JBWjA5LXhoSVpiMTlHYU1OeTc1WGZpYTVtSGhxdjJnMlM2ZlpiZ2R2SzBqWGpSVW9SVDV2MEFlQUo2VElmY1VLa0R1QlNxVXdkdkXSAYABQVVfeXFMT1VJYnRRRC1TbTg5bUQydmdpU1JXajVuUDZ5cW9DWFFYT3dkLTRDOXR2S214em9zV0NZUmVDZmpsMzd3MXV3dEctRjR1NHFEeVlpajg2Q3RENktRdG9XUkptcnMxTmtWWmN3QmpqeFVUSXNOeFJGaUllVVVaakFjdU8?oc=5)
+
+2026-12-29
+
+Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMifEFVX3lxTE1ONnZRNGtPMDRYak1VRkYyR2NldTNHbXo2Y3hVMF95Y1FrU0UxaHBBc1JBWjA5LXhoSVpiMTlHYU1OeTc1WGZpYTVtSGhxdjJnMlM2ZlpiZ2R2SzBqWGpSVW9SVDV2MEFlQUo2VElmY1VLa0R1QlNxVXdkdkXSAYABQVVfeXFMT1VJYnRRRC1TbTg5bUQydmdpU1JXajVuUDZ5cW9DWFFYT3dkLTRDOXR2S214em9zV0NZUmVDZmpsMzd3MXV3dEctRjR1NHFEeVlpajg2Q3RENktRdG9XUkptcnMxTmtWWmN3QmpqeFVUSXNOeFJGaUllVVVaakFjdU8?oc=5)
+
+---
+
+### [Jammu Kashmir Reports 290 Leprosy Cases in Three Years, One Among Children - Kashmir Life](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQay04UFo2N2tBM3pzXy16Q0pUcXJKbnIzLUJwSTFCT3JWVHkwc1JxX2VuRTBiMFJKTU5HVUpYVUJ5TExhN3R2RXEtaVJIcEFFLW5NYUdDVDdWX1ZIQjlJQ196ekZrWEV6U2tDdTlMZFk1YmpjYTl2YmwwbjZYdEw1Z3VzdmF6Y1ZkSUExM3BlRmJiQWJ4OU9CS3FBOEdNWVZsaUtJTXhmbHI?oc=5)
+
+2026-12-29
+
+Source: [Kashmir Life](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQay04UFo2N2tBM3pzXy16Q0pUcXJKbnIzLUJwSTFCT3JWVHkwc1JxX2VuRTBiMFJKTU5HVUpYVUJ5TExhN3R2RXEtaVJIcEFFLW5NYUdDVDdWX1ZIQjlJQ196ekZrWEV6U2tDdTlMZFk1YmpjYTl2YmwwbjZYdEw1Z3VzdmF6Y1ZkSUExM3BlRmJiQWJ4OU9CS3FBOEdNWVZsaUtJTXhmbHI?oc=5)
+
+---
+
+### [Bagerhat remains leprosy hotspot as detection, rehabilitation efforts face hurdles - Dhaka Tribune](https://news.google.com/rss/articles/CBMioAFBVV95cUxPSEt6WkxSbVBEX0s4WGNYYkREQmRHblNRV2ltT3hYOHdJcnJIVlc5STJYRGwxNjZDbmZpTWpMSThsdTdtamNic1BFOWNfSENvSzRJN0RLamNkQS1NRkw3UzlkYjNBSWxsNmF4WEE0cmNKX19WSGh6OHNWVm42cXJnRHdBc1VYdkRXb0RnQTd1d3lPb2w2Mm5BNE9UQXVXYTlR0gGmAUFVX3lxTE94eVRNOGU5SExPWmd1OTMxNlR0X0tyS1gwZThQTWF5R1BqV2RFamU2UVdoeE5xNlQyRVB4cUR3aFlSS0NzcWZuSW5SNlhzUFNETTNGSUs4Wm5DRUYtR21KMXF4OVdzVDZIeFZCNlhBbDRPbENNWGV6YnBNTkgxTWwxVm95NGNLSUpYWm9Hd3F1Y093Mjh5YXluM01xOV94VG9qYTVhZWc?oc=5)
+
+2026-12-29
+
+Source: [Dhaka Tribune](https://news.google.com/rss/articles/CBMioAFBVV95cUxPSEt6WkxSbVBEX0s4WGNYYkREQmRHblNRV2ltT3hYOHdJcnJIVlc5STJYRGwxNjZDbmZpTWpMSThsdTdtamNic1BFOWNfSENvSzRJN0RLamNkQS1NRkw3UzlkYjNBSWxsNmF4WEE0cmNKX19WSGh6OHNWVm42cXJnRHdBc1VYdkRXb0RnQTd1d3lPb2w2Mm5BNE9UQXVXYTlR0gGmAUFVX3lxTE94eVRNOGU5SExPWmd1OTMxNlR0X0tyS1gwZThQTWF5R1BqV2RFamU2UVdoeE5xNlQyRVB4cUR3aFlSS0NzcWZuSW5SNlhzUFNETTNGSUs4Wm5DRUYtR21KMXF4OVdzVDZIeFZCNlhBbDRPbENNWGV6YnBNTkgxTWwxVm95NGNLSUpYWm9Hd3F1Y093Mjh5YXluM01xOV94VG9qYTVhZWc?oc=5)
+
+---
 
 ### [Leprosy Village - A place where memories linger.](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTb0dwcU5aZ2w5aTZCbjBjQUgzX3F5aDNod3o1czhBU1h3cmRDOGxjN1kwQi1FcWl1MFJnXzU5N3ktWnB4TlI1clJLYkJmTlZJRnA5bmRkbnFkbmh4NlJxcDNLcjFzUGR5?oc=5)
 

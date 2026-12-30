@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bicalutamide. 10 predicted indications."
 permalink: /news/bicalutamide/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Bicalutamide News
@@ -43,6 +43,36 @@ This page combines the AI-predicted indications for Bicalutamide with the latest
 </div>
 
 ## Related News (50)
+
+### [Leprosy cases in J&K jump 62% in two years - Daily Excelsior](https://news.google.com/rss/articles/CBMifEFVX3lxTE1ONnZRNGtPMDRYak1VRkYyR2NldTNHbXo2Y3hVMF95Y1FrU0UxaHBBc1JBWjA5LXhoSVpiMTlHYU1OeTc1WGZpYTVtSGhxdjJnMlM2ZlpiZ2R2SzBqWGpSVW9SVDV2MEFlQUo2VElmY1VLa0R1QlNxVXdkdkXSAYABQVVfeXFMT1VJYnRRRC1TbTg5bUQydmdpU1JXajVuUDZ5cW9DWFFYT3dkLTRDOXR2S214em9zV0NZUmVDZmpsMzd3MXV3dEctRjR1NHFEeVlpajg2Q3RENktRdG9XUkptcnMxTmtWWmN3QmpqeFVUSXNOeFJGaUllVVVaakFjdU8?oc=5)
+
+2026-12-29 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMifEFVX3lxTE1ONnZRNGtPMDRYak1VRkYyR2NldTNHbXo2Y3hVMF95Y1FrU0UxaHBBc1JBWjA5LXhoSVpiMTlHYU1OeTc1WGZpYTVtSGhxdjJnMlM2ZlpiZ2R2SzBqWGpSVW9SVDV2MEFlQUo2VElmY1VLa0R1QlNxVXdkdkXSAYABQVVfeXFMT1VJYnRRRC1TbTg5bUQydmdpU1JXajVuUDZ5cW9DWFFYT3dkLTRDOXR2S214em9zV0NZUmVDZmpsMzd3MXV3dEctRjR1NHFEeVlpajg2Q3RENktRdG9XUkptcnMxTmtWWmN3QmpqeFVUSXNOeFJGaUllVVVaakFjdU8?oc=5)
+
+---
+
+### [Jammu Kashmir Reports 290 Leprosy Cases in Three Years, One Among Children - Kashmir Life](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQay04UFo2N2tBM3pzXy16Q0pUcXJKbnIzLUJwSTFCT3JWVHkwc1JxX2VuRTBiMFJKTU5HVUpYVUJ5TExhN3R2RXEtaVJIcEFFLW5NYUdDVDdWX1ZIQjlJQ196ekZrWEV6U2tDdTlMZFk1YmpjYTl2YmwwbjZYdEw1Z3VzdmF6Y1ZkSUExM3BlRmJiQWJ4OU9CS3FBOEdNWVZsaUtJTXhmbHI?oc=5)
+
+2026-12-29 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Kashmir Life](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQay04UFo2N2tBM3pzXy16Q0pUcXJKbnIzLUJwSTFCT3JWVHkwc1JxX2VuRTBiMFJKTU5HVUpYVUJ5TExhN3R2RXEtaVJIcEFFLW5NYUdDVDdWX1ZIQjlJQ196ekZrWEV6U2tDdTlMZFk1YmpjYTl2YmwwbjZYdEw1Z3VzdmF6Y1ZkSUExM3BlRmJiQWJ4OU9CS3FBOEdNWVZsaUtJTXhmbHI?oc=5)
+
+---
+
+### [Bagerhat remains leprosy hotspot as detection, rehabilitation efforts face hurdles - Dhaka Tribune](https://news.google.com/rss/articles/CBMioAFBVV95cUxPSEt6WkxSbVBEX0s4WGNYYkREQmRHblNRV2ltT3hYOHdJcnJIVlc5STJYRGwxNjZDbmZpTWpMSThsdTdtamNic1BFOWNfSENvSzRJN0RLamNkQS1NRkw3UzlkYjNBSWxsNmF4WEE0cmNKX19WSGh6OHNWVm42cXJnRHdBc1VYdkRXb0RnQTd1d3lPb2w2Mm5BNE9UQXVXYTlR0gGmAUFVX3lxTE94eVRNOGU5SExPWmd1OTMxNlR0X0tyS1gwZThQTWF5R1BqV2RFamU2UVdoeE5xNlQyRVB4cUR3aFlSS0NzcWZuSW5SNlhzUFNETTNGSUs4Wm5DRUYtR21KMXF4OVdzVDZIeFZCNlhBbDRPbENNWGV6YnBNTkgxTWwxVm95NGNLSUpYWm9Hd3F1Y093Mjh5YXluM01xOV94VG9qYTVhZWc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Dhaka Tribune](https://news.google.com/rss/articles/CBMioAFBVV95cUxPSEt6WkxSbVBEX0s4WGNYYkREQmRHblNRV2ltT3hYOHdJcnJIVlc5STJYRGwxNjZDbmZpTWpMSThsdTdtamNic1BFOWNfSENvSzRJN0RLamNkQS1NRkw3UzlkYjNBSWxsNmF4WEE0cmNKX19WSGh6OHNWVm42cXJnRHdBc1VYdkRXb0RnQTd1d3lPb2w2Mm5BNE9UQXVXYTlR0gGmAUFVX3lxTE94eVRNOGU5SExPWmd1OTMxNlR0X0tyS1gwZThQTWF5R1BqV2RFamU2UVdoeE5xNlQyRVB4cUR3aFlSS0NzcWZuSW5SNlhzUFNETTNGSUs4Wm5DRUYtR21KMXF4OVdzVDZIeFZCNlhBbDRPbENNWGV6YnBNTkgxTWwxVm95NGNLSUpYWm9Hd3F1Y093Mjh5YXluM01xOV94VG9qYTVhZWc?oc=5)
+
+---
 
 ### [Pulmonary hypertension: Why it can be hard to diagnose - WHP Harrisburg](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdndaOVJtbVZDSThCTFFMc0hPenQtY2RXUjBkU0RKam8xOHZZN29aVlNHQ1RXTGRLQk05ZVhraUJDV0VIaV9PbkVIRXFfYVlGQmZhNzJhVXBzY3k0V0IxWjRNYkd2NEJHZlVEMU9KVnN2dUNnWlJrc3NEQ0tTbGNkekpZM1V1SUVESW9JX09DUkhfcFNDZ0xsVFJrazFOejhBTlZNMg?oc=5)
 
@@ -511,36 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQc
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [Graphic Online](https://news.google.com/rss/articles/CBMisAFBVV95cUxNUHJDOVBUV2xJWFlabVBTWHdxemktTjZ3LW5Da19vQi0tYWlkVWhEWWVYeGplcjAtcHFtRkZ1R2F6ZmFibHBZckFPZGpNeF9OYTNnOGtvR2V5QjZ3T29JU2s2QTZvM3EwdVBSeEc1TzU5X3I4d0sxYTEtcURQY3ZVbE9yemZ3UktUOUFfQXVTX2dDcDVsN0w4N0NyMXZHeHpVVnlQMzg2SGxnS2N2UHAzOQ?oc=5)
-
----
-
-### [Olubukola Ayodele: Stage 4 Is Not a Prognosis – Rethinking Metastatic Breast Cancer](https://news.google.com/rss/articles/CBMidkFVX3lxTE5FY01HZUhyMTlQLWJ1bk1wWVJCai1zTk84SWNFd3U4YnphVm5pdTFKZGtiaGk3U2FkbkI2RllYUHY1b1FDYWxTZ2hLd2R1OFlFeTIwOUlaekFWbFJob1RRNE95N3NfZDJfQXZTeld0cm93b181Qnc?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMidkFVX3lxTE5FY01HZUhyMTlQLWJ1bk1wWVJCai1zTk84SWNFd3U4YnphVm5pdTFKZGtiaGk3U2FkbkI2RllYUHY1b1FDYWxTZ2hLd2R1OFlFeTIwOUlaekFWbFJob1RRNE95N3NfZDJfQXZTeld0cm93b181Qnc?oc=5)
-
----
-
-### [RELM-β Treatment Worsened Hypoxic Pulmonary Hypertension in Mice](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzNNeEFqZFBkNUdEVWpaLXZoZWc2WmdUQzVVUEFpZ05iTTFrNUFET3FaSWhRSmpVV1ZmVXJuVDlGcFBKNkt2akZIU3c2cFpfcDRULXU2bm9BOW1aa296dEMxRlZpQUo4VGZUa2VNWXlGQmM0MEd0VjRMN0dJMkhTbmhXWnFnQ2owY2h0U1pnT1lFVGExbzA5TDBB?oc=5)
-
-2026-12-18 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzNNeEFqZFBkNUdEVWpaLXZoZWc2WmdUQzVVUEFpZ05iTTFrNUFET3FaSWhRSmpVV1ZmVXJuVDlGcFBKNkt2akZIU3c2cFpfcDRULXU2bm9BOW1aa296dEMxRlZpQUo4VGZUa2VNWXlGQmM0MEd0VjRMN0dJMkhTbmhXWnFnQ2owY2h0U1pnT1lFVGExbzA5TDBB?oc=5)
-
----
-
-### [Florida Leprosy Cases Surge: Brevard County Leads Amid Declining Vaccination Rates](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFE2X2NGUWxJN3lyNW1wemozM0dfLXEzS2NqbjF5cXZiejBSQl9PTmxLcmNjd3RGN2F4RlNQaUwzUWxZcmZqdERHT3pfajAyY3NBRGxNUURHZEdyUGE4Y3NxX2dLTWpSeUg5aDBROWZFcHlFdGZnYzhIMFE4TVQ5UkJERHFoUTNPcW5raUdjTlZWekxqczFqeXRST25qSGg0VWE1VEhJTnhHMi1jelhINDEzWC1ITzQtUWdYY3ZkeWpPaHM1dVE?oc=5)
-
-2026-12-18 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
-
-Source: [Medium](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFE2X2NGUWxJN3lyNW1wemozM0dfLXEzS2NqbjF5cXZiejBSQl9PTmxLcmNjd3RGN2F4RlNQaUwzUWxZcmZqdERHT3pfajAyY3NBRGxNUURHZEdyUGE4Y3NxX2dLTWpSeUg5aDBROWZFcHlFdGZnYzhIMFE4TVQ5UkJERHFoUTNPcW5raUdjTlZWekxqczFqeXRST25qSGg0VWE1VEhJTnhHMi1jelhINDEzWC1ITzQtUWdYY3ZkeWpPaHM1dVE?oc=5)
 
 ---
 

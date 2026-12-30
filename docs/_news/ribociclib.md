@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ribociclib. 4 predicted indications."
 permalink: /news/ribociclib/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Ribociclib News
@@ -38,16 +38,6 @@ This page combines the AI-predicted indications for Ribociclib with the latest h
 
 ## Related News (50)
 
-### [Small Study Finds Surgery Associated With Longer Survival in ICI-Treated Kidney Cancer](https://news.google.com/rss/articles/CBMisAFBVV95cUxNaXBOWDVBNzBnbGNZTmdMU2tTakw3d2d1aUROYmhqa0l1cllpRWlJQkF4WnNuWjhKV1NXVmZiODRRRDVSRTRub1ZPRHZNQ0R2OTlSbWVfLVBFT3ExSlZ5ZW5SVEIxUzBCOUdGc1lRT1ZUQ2hveGpISUpXWERCNVRMaVRMSWR6UnJmODdsc0xRNlBqWHhrdGdZZ2xFVUpzXzk3a2dzN0RrX09CdnkxOV9EZA?oc=5)
-
-2026-12-29 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxNaXBOWDVBNzBnbGNZTmdMU2tTakw3d2d1aUROYmhqa0l1cllpRWlJQkF4WnNuWjhKV1NXVmZiODRRRDVSRTRub1ZPRHZNQ0R2OTlSbWVfLVBFT3ExSlZ5ZW5SVEIxUzBCOUdGc1lRT1ZUQ2hveGpISUpXWERCNVRMaVRMSWR6UnJmODdsc0xRNlBqWHhrdGdZZ2xFVUpzXzk3a2dzN0RrX09CdnkxOV9EZA?oc=5)
-
----
-
 ### [Higher endoscopist adenoma detection rate may be associated with lower colorectal cancer incidence across colonoscopy findings - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOE5jZHhoSHlEcUtVWHdWcUxoSlNaZHBNTm5TVkJqcXFXSjJmYW95ZVBvVlhRdDFWR3ZIYUN1RUVDb3BNbTBUd2trWXo2SzBJWHJHdzRBTS1PaWU3ZmlIeEgwV0NFTjNSNzd1TTU2ZS1qdnZjdTVTd29jbkpna3BsY2ZSYXR1Q3JCd05US0NZZVBRRUZsdG90Qkc1VmdjUmtvWWFaNFhFS0ZJZlh1OF9oQ0o3UE1GYng0LWxXWlNpT004bU95R3dtSTlQV285TXd1dGV3dFVvOHJVWEJvanhiaGJxSFhrV1FEZlVmLXhpOVM?oc=5)
 
 2026-12-29 <span class="news-indication-tag">cancer</span>
@@ -55,6 +45,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxNa
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
 
 Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOE5jZHhoSHlEcUtVWHdWcUxoSlNaZHBNTm5TVkJqcXFXSjJmYW95ZVBvVlhRdDFWR3ZIYUN1RUVDb3BNbTBUd2trWXo2SzBJWHJHdzRBTS1PaWU3ZmlIeEgwV0NFTjNSNzd1TTU2ZS1qdnZjdTVTd29jbkpna3BsY2ZSYXR1Q3JCd05US0NZZVBRRUZsdG90Qkc1VmdjUmtvWWFaNFhFS0ZJZlh1OF9oQ0o3UE1GYng0LWxXWlNpT004bU95R3dtSTlQV285TXd1dGV3dFVvOHJVWEJvanhiaGJxSFhrV1FEZlVmLXhpOVM?oc=5)
+
+---
+
+### [Small Study Finds Surgery Associated With Longer Survival in ICI-Treated Kidney Cancer](https://news.google.com/rss/articles/CBMisAFBVV95cUxNaXBOWDVBNzBnbGNZTmdMU2tTakw3d2d1aUROYmhqa0l1cllpRWlJQkF4WnNuWjhKV1NXVmZiODRRRDVSRTRub1ZPRHZNQ0R2OTlSbWVfLVBFT3ExSlZ5ZW5SVEIxUzBCOUdGc1lRT1ZUQ2hveGpISUpXWERCNVRMaVRMSWR6UnJmODdsc0xRNlBqWHhrdGdZZ2xFVUpzXzk3a2dzN0RrX09CdnkxOV9EZA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxNaXBOWDVBNzBnbGNZTmdMU2tTakw3d2d1aUROYmhqa0l1cllpRWlJQkF4WnNuWjhKV1NXVmZiODRRRDVSRTRub1ZPRHZNQ0R2OTlSbWVfLVBFT3ExSlZ5ZW5SVEIxUzBCOUdGc1lRT1ZUQ2hveGpISUpXWERCNVRMaVRMSWR6UnJmODdsc0xRNlBqWHhrdGdZZ2xFVUpzXzk3a2dzN0RrX09CdnkxOV9EZA?oc=5)
 
 ---
 
@@ -528,13 +528,13 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQklS
 
 ---
 
-### [Hepaclin-4 and Hepatocellular Carcinoma: A Critical Appraisal of Preclinical Evidence and Translational Gaps](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZU8wVmFCOE1vVXFvb3VHRnJaRDV3VXlxT1B1TGZ0WkdJYTh1YlIwY3o2aGluNmF5LVJkeWNnenRzWDBfMkstZTZZdjdYa2g4LXRuYlIzdjVMM0NsbEdVMG5HQXRNSjJCbU9jem5xR1c1WEZxbFZ3cmQzOF9EM1dYR3VVT3pLUnhLVWFhaExvaTczeUxucTcwU0x3ZF9DX0gxd2lLbzNpeVhZNVpEUVlCakl5QzlEYVZfMi05UF8yR3FZa0kwNVNNU3lORG0xc2dlTmtpN053algtc2tYX3N3?oc=5)
+### [Diane Rehm says she plans medically assisted death after cancer diagnosis](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGMnZqRnJTS2dlZHBvZEtVcno5TnZyX3I0N0ZMYUlBengyd1BoeFpRZVFSSndHWmpTdDVKMG03alhaUHBUb1F5MkcwWHZjWmh1?oc=5)
 
-2026-12-27 <span class="news-indication-tag">carcinoma</span>
+2026-12-27 <span class="news-indication-tag">cancer</span>
 
-<span class="news-basis">Link: “carcinoma” → predicted indication “myeloid leukemia” (L4)</span>
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
 
-Source: [Cureus](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZU8wVmFCOE1vVXFvb3VHRnJaRDV3VXlxT1B1TGZ0WkdJYTh1YlIwY3o2aGluNmF5LVJkeWNnenRzWDBfMkstZTZZdjdYa2g4LXRuYlIzdjVMM0NsbEdVMG5HQXRNSjJCbU9jem5xR1c1WEZxbFZ3cmQzOF9EM1dYR3VVT3pLUnhLVWFhaExvaTczeUxucTcwU0x3ZF9DX0gxd2lLbzNpeVhZNVpEUVlCakl5QzlEYVZfMi05UF8yR3FZa0kwNVNNU3lORG0xc2dlTmtpN053algtc2tYX3N3?oc=5)
+Source: [Digg](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGMnZqRnJTS2dlZHBvZEtVcno5TnZyX3I0N0ZMYUlBengyd1BoeFpRZVFSSndHWmpTdDVKMG03alhaUHBUb1F5MkcwWHZjWmh1?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "low blood pressure (hypotensive disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about low blood pressure (hypotensive disorder). 20 articles, 1 related drugs."
+description: "Health news about low blood pressure (hypotensive disorder). 27 articles, 1 related drugs."
 permalink: /news/hypotensive-disorder/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # low blood pressure (hypotensive disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about low blood pressure (hypotensive disorder)?">
-<strong>low blood pressure (hypotensive disorder)</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
+<strong>low blood pressure (hypotensive disorder)</strong> currently has <strong>27 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,63 @@ This page brings together the latest health news about “low blood pressure” 
 </ul>
 </div>
 
-## Related News (20)
+## Related News (27)
+
+### [66-year-old woman with low blood pressure at medical center, Westborough MA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPWGdZTkhxSFVBWk1tNXVWWjhYdEJ1MVM3Y21BajUzbmxGbkt2UDQwMmd2dzhXVzZicHRuczZLeGhFak5BNHJyT2kyMTA0TEZfRGl5SFN2NHJ5eUZaUlB3cVlHX2xMcTBDeTAwWkh5aldXZHgtZkRsOEVLZE5ZV0x2RW1QYTdXR1VudEdtMmx4c0ptQlc5SlFVallZR3lzcnZqUWVNUlpfY1VGT0RLeGJzaVlZQnAwcUczaWhPcHU0OTdwQ09YN3Y4QmZGcGU?oc=5)
+
+2026-12-29
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPWGdZTkhxSFVBWk1tNXVWWjhYdEJ1MVM3Y21BajUzbmxGbkt2UDQwMmd2dzhXVzZicHRuczZLeGhFak5BNHJyT2kyMTA0TEZfRGl5SFN2NHJ5eUZaUlB3cVlHX2xMcTBDeTAwWkh5aldXZHgtZkRsOEVLZE5ZV0x2RW1QYTdXR1VudEdtMmx4c0ptQlc5SlFVallZR3lzcnZqUWVNUlpfY1VGT0RLeGJzaVlZQnAwcUczaWhPcHU0OTdwQ09YN3Y4QmZGcGU?oc=5)
+
+---
+
+### [Low Blood Pressure: When It's a Problem and When It's You - YouTube](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5pWExIcVhNZllTQ0tBc2EtTFl4OG85aWtBUWZQX1oxeDRCTHhKbzY0T2ozVC1jUXFIQ1pF?oc=5)
+
+2026-12-29
+
+Source: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5pWExIcVhNZllTQ0tBc2EtTFl4OG85aWtBUWZQX1oxeDRCTHhKbzY0T2ozVC1jUXFIQ1pF?oc=5)
+
+---
+
+### [Older man treated for low blood pressure and weakness, Columbia SC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxOcU53R012MHpYWC1vMV9weVFRalA0Um5CZlBtYThNckpXT1lpZlZIM2NYc2dTTmdkZ3E1UW1RSUxvWjQtOEI0ektFWm5mWkJCNkhsRTFnTVM5ZmE4M0NQT3h6bk9lQU9aUjFVLTdkQVFNRDN5a0RpU21lbHNsM1RVeEM2QTBZdm1YaVlod3pkR1ZLUWtSaGk0YjZTNUZkY1NzTEtPbmtHanBXc2stUDBQV0FCN0NraFlSdGFsVE5BZzljeEt4SGlZ?oc=5)
+
+2026-12-29
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxOcU53R012MHpYWC1vMV9weVFRalA0Um5CZlBtYThNckpXT1lpZlZIM2NYc2dTTmdkZ3E1UW1RSUxvWjQtOEI0ektFWm5mWkJCNkhsRTFnTVM5ZmE4M0NQT3h6bk9lQU9aUjFVLTdkQVFNRDN5a0RpU21lbHNsM1RVeEM2QTBZdm1YaVlod3pkR1ZLUWtSaGk0YjZTNUZkY1NzTEtPbmtHanBXc2stUDBQV0FCN0NraFlSdGFsVE5BZzljeEt4SGlZ?oc=5)
+
+---
+
+### [Man with low blood pressure near University Ave, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxQNExuN216ZUJOU2EzRTY2bGZ3NDJGTGhSTTBDdHV1S1I3RGJKT3E0OV9oX3hYUGkyODVzQ1NTNTEwdHRuZ1FjMWVKandoVFJzY0hCbXNOeVZaTktYR2g5RUtwLWF6ZGJZVk9iTFdTVTZRTElrdF9MS3JndXZCM3ZqVlJxMlRoejB1SDZNbmg0NFFpbnljU0EyLVhXZEQwanoyTFBfeUdIb1ZSeFVxbUlPcHFLQW8yZl9oOW14WA?oc=5)
+
+2026-12-28
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxQNExuN216ZUJOU2EzRTY2bGZ3NDJGTGhSTTBDdHV1S1I3RGJKT3E0OV9oX3hYUGkyODVzQ1NTNTEwdHRuZ1FjMWVKandoVFJzY0hCbXNOeVZaTktYR2g5RUtwLWF6ZGJZVk9iTFdTVTZRTElrdF9MS3JndXZCM3ZqVlJxMlRoejB1SDZNbmg0NFFpbnljU0EyLVhXZEQwanoyTFBfeUdIb1ZSeFVxbUlPcHFLQW8yZl9oOW14WA?oc=5)
+
+---
+
+### [Low blood pressure medical call at residential building, Philadelphia PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPcjhpek5aUHNfQXBuU1V0S2Y5NndwQldua25uY0VBVXhXT1YyUmhkUWV6QWkwMDlLQlNPM3padWVROHJ0cWwtdUZtUzBZNmtMRXdfRlVzc1JHYW5lSzVGWDg4LUpocUk5dU9fNUxhd3k3NUJEdjBNMW9XVUFiczlyeGlOX0twR3loT2hqRjItd3VlVnVGTm9WZ2R3STdWMkZ4elJpNXg5dmRyR09ZTFpvaHV1UWY4cUZSQVhzRzNBV0YydVlGRDl0bEdGbXU?oc=5)
+
+2026-12-28
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPcjhpek5aUHNfQXBuU1V0S2Y5NndwQldua25uY0VBVXhXT1YyUmhkUWV6QWkwMDlLQlNPM3padWVROHJ0cWwtdUZtUzBZNmtMRXdfRlVzc1JHYW5lSzVGWDg4LUpocUk5dU9fNUxhd3k3NUJEdjBNMW9XVUFiczlyeGlOX0twR3loT2hqRjItd3VlVnVGTm9WZ2R3STdWMkZ4elJpNXg5dmRyR09ZTFpvaHV1UWY4cUZSQVhzRzNBV0YydVlGRDl0bEdGbXU?oc=5)
+
+---
+
+### [Elderly woman with low blood pressure and high heart rate, Streator IL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxQa2Z2Z3d2dzRTMTdxTnRvZWhTTnI3c1BsaThQdHNHVGNXR3NQY3FKbkh5b3FkemVkaWhxSzRWWWxQZy1aZEhmY0ZqZm1qc3JZZXhtOG9JLW40U1oyalI1aG03S3g5OTZ6NWdyN0FCUGlJTFBkQWhFV1k4dU5ybGQ4ZFkyUW1MLWRfV3l6bl81NGZkT2g0QXQzS3RWY0tXWHVoVVNSdjBDRGVzaWh2X1QzYW5oY1NBLWtqT3NZY0pLZWxJOFd1RGc?oc=5)
+
+2026-12-28
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxQa2Z2Z3d2dzRTMTdxTnRvZWhTTnI3c1BsaThQdHNHVGNXR3NQY3FKbkh5b3FkemVkaWhxSzRWWWxQZy1aZEhmY0ZqZm1qc3JZZXhtOG9JLW40U1oyalI1aG03S3g5OTZ6NWdyN0FCUGlJTFBkQWhFV1k4dU5ybGQ4ZFkyUW1MLWRfV3l6bl81NGZkT2g0QXQzS3RWY0tXWHVoVVNSdjBDRGVzaWh2X1QzYW5oY1NBLWtqT3NZY0pLZWxJOFd1RGc?oc=5)
+
+---
+
+### [50-year-old man with low blood pressure at group home, Ashburn VA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxOSWRDOElTbERwTmpFbkpfMHhlM3N0d1VISVEzN3ljU2FkMU1GSTZqc0p5Q2laVXItUFZWZmRwWE55bnFqNGl5Tl9HcFJET2oyaGxIVmMxU0xfcFRoeXBoZy1jTW0xN2xycjd3cEYxWndKWGVYbk5GTFljU3hIYnNsZGdJS2VObS1rSWpCT0l6RUQwcnVCTzJOc1VRVEMxRU5IdjFXZHBkZGgxUVpkUDdodWZhSGdLeDNtd2VPQzhvU0NWQ2ZL?oc=5)
+
+2026-12-28
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxOSWRDOElTbERwTmpFbkpfMHhlM3N0d1VISVEzN3ljU2FkMU1GSTZqc0p5Q2laVXItUFZWZmRwWE55bnFqNGl5Tl9HcFJET2oyaGxIVmMxU0xfcFRoeXBoZy1jTW0xN2xycjd3cEYxWndKWGVYbk5GTFljU3hIYnNsZGdJS2VObS1rSWpCT0l6RUQwcnVCTzJOc1VRVEMxRU5IdjFXZHBkZGgxUVpkUDdodWZhSGdLeDNtd2VPQzhvU0NWQ2ZL?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNZlBLWHV1cXplWEsxSUJCbm5VSTJQanQ3Z0g3VzNkUGpIanRnTFhzb0ZDVk9JbDhacXVRc2Z2RVFGQjNsT2dXczZZOGdRZVByR0pKdWU2LUVMSmlRSlpoVHBFQ3hTdUlpLTNjVEs2VW9VdTlBVG1TVjhzRVFIZU1aemFRLWV3NkpmaXEzSnk0dUU0alR4TC1BMUo2aGlDN0JoaTZYUEUwYWpLWUZqcDYyU2ZKekpMM25jWWFlTlNhSlAyMGYzVjZjRUZR?oc=5)
+
+---
 
 ### [Patient admitted with low blood pressure and heart block, Overland Park KS - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMEZyMkk0WWVwcV8xY1JQMFJuQ3A0cERKenVlRS1EZWI3M2pKWnpuZjlYRE1YLUdRZXVZWU9YZmo1ZU4yUjZ4cjhEOXQ3WGtjZEVOVjl3d0xhRHJja2lCVzBpaWhkckpERzFZWWxtVkJtY1daeTFPZ0pwWWVwYWdFMHVFaFBtYVBqUmdmd0FjZ19Ga3YyZl9kd3AtaWVCS0JMRl96d0V5UzlNWVN2MVl4YXVWQXZzQUhuN3NrT2VNb3RMd25vNHI2NG02MG1ibmFWX0E?oc=5)
 

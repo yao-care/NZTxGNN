@@ -3,9 +3,9 @@ layout: default
 title: "long COVID (sequela of covid-19) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about long COVID (sequela of covid-19). 23 articles, 1 related drugs."
+description: "Health news about long COVID (sequela of covid-19). 26 articles, 1 related drugs."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # long COVID (sequela of covid-19) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about long COVID (sequela of covid-19)?">
-<strong>long COVID (sequela of covid-19)</strong> currently has <strong>23 news articles</strong> and 1 related drugs.
+<strong>long COVID (sequela of covid-19)</strong> currently has <strong>26 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,37 @@ This page brings together the latest health news about “long COVID” and list
 </ul>
 </div>
 
-## Related News (23)
+## Related News (26)
 
 ### [Adults with long COVID reported less brain fog after ketamine injections in a pilot trial - 2 Minute Medicine](https://news.google.com/rss/articles/CBMivwFBVV95cUxQcHM1dlEzTURiSmM4Q1NUeDJCSDc0QnFfc2lXZnQwQ0FhUXQ3RlduaDBvSGVxZ002T3RvSV9GQmNqa2M4Y3RESlp5VE9UUkhwSHVXMHotVzZTTmlRLTBTYkFDVTZjVUtpWk5YWTJuam8yd1ZLUUpUQUpJSUlyZ1NaSy11bnhtSnNPLTBsR3lJY0k4SmszNnBuMk9rUll5NkVnZGJwcFpQQzNZV2dGSmJvZ0ZZWlVXRGx4MFRMQnlOZw?oc=5)
 
 2026-12-29
 
-Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMivwFBVV95cUxQcHM1dlEzTURiSmM4Q1NUeDJCSDc0QnFfc2lXZnQwQ0FhUXQ3RlduaDBvSGVxZ002T3RvSV9GQmNqa2M4Y3RESlp5VE9UUkhwSHVXMHotVzZTTmlRLTBTYkFDVTZjVUtpWk5YWTJuam8yd1ZLUUpUQUpJSUlyZ1NaSy11bnhtSnNPLTBsR3lJY0k4SmszNnBuMk9rUll5NkVnZGJwcFpQQzNZV2dGSmJvZ0ZZWlVXRGx4MFRMQnlOZw?oc=5)
+Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMivwFBVV95cUxQcHM1dlEzTURiSmM4Q1NUeDJCSDc0QnFfc2lXZnQwQ0FhUXQ3RlduaDBvSGVxZ002T3RvSV9GQmNqa2M4Y3RESlp5VE9UUkhwSHVXMHotVzZTTmlRLTBTYkFDVTZjVUtpWk5YWTJuam8yd1ZLUUpUQUpJSUlyZ1NaSy11bnhtSnNPLTBsR3lJY0k4SmszNnBuMk9rUll5NkVnZGJwcFpQQzNZV2dGSmJvZ0ZZWlVXRGx4MFRMQnlOZw?oc=5) · [2 Minute Medicine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTFNMVU92TmFGbVMxUnZLbXR6ZDl6ajVHdnV6RnFGRllnYThDaHJTOF9EUHBMRkdJMDJCNjFnTzBEcWhPcUFQMXZYYW9QbFYyV0dfaVN0WFZfZnRXVUI5YnBHSnltb0ZMVUxsNnpYUFQ3aW9ibDMySFNlX29EWXBrdGNQSVdmSnVfekNoSW5oQTdTM2RhNTQ3VU9yNlAyNUpScHhGMHZoQ0RQblRKNkpjLWk5Y0NLdFJrdngzMU1xdE05Zw?oc=5)
+
+---
+
+### [Defining long COVID and its prevalence today - Managed Healthcare Executive](https://news.google.com/rss/articles/CBMilwFBVV95cUxQN2RiS1kwQm9idk05X21QdVVRcDhHV09fUVZoTEticFMzMmE2WDhEY09vVW5uc2RJbmtYWjlzWENiMWVJWnM3SFRYejd1LWtDZ09qRG5TOGJUVjBwRUtYVXhvcVJaU19maHpWRWYtazgwVDdNWGlFbjJRbGRvRnF4WWRDV1NhWUQ3MTh3S25KR3J0V0FMT1Nn?oc=5)
+
+2026-12-29
+
+Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMilwFBVV95cUxQN2RiS1kwQm9idk05X21QdVVRcDhHV09fUVZoTEticFMzMmE2WDhEY09vVW5uc2RJbmtYWjlzWENiMWVJWnM3SFRYejd1LWtDZ09qRG5TOGJUVjBwRUtYVXhvcVJaU19maHpWRWYtazgwVDdNWGlFbjJRbGRvRnF4WWRDV1NhWUQ3MTh3S25KR3J0V0FMT1Nn?oc=5)
+
+---
+
+### [A popular 1990s party drug may have a surprising new use in treating long COVID symptoms - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYV85cWdhT3BjM3lhN3Baa0xRVzBMenFqWWttMk9kQ3pnbGhoM2l2NXJvQTJ3UWNnRUwwSEhiLUE3ZEZuNDVXZVNxS2xlb19EVHM1SnQ0X0s5aGtCVXBwODM3a1VQcXRabzFMQ3JtdC1aeG03RlFaZzVSaVQxVDAtYmV4SDZFLW5iWVpBU29FYlJfU1YtcDNIZnU2bDBiYk41SERJYmlDdmE2VkF4ZHNzWkZ4VjZBYWZocnp1Smd4a0NYV0c0RngxTUI1a3FCZ080SjVLR2w2d3k?oc=5)
+
+2026-12-29
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYV85cWdhT3BjM3lhN3Baa0xRVzBMenFqWWttMk9kQ3pnbGhoM2l2NXJvQTJ3UWNnRUwwSEhiLUE3ZEZuNDVXZVNxS2xlb19EVHM1SnQ0X0s5aGtCVXBwODM3a1VQcXRabzFMQ3JtdC1aeG03RlFaZzVSaVQxVDAtYmV4SDZFLW5iWVpBU29FYlJfU1YtcDNIZnU2bDBiYk41SERJYmlDdmE2VkF4ZHNzWkZ4VjZBYWZocnp1Smd4a0NYV0c0RngxTUI1a3FCZ080SjVLR2w2d3k?oc=5)
+
+---
+
+### [Could a popular 1990s party drug help treat long COVID? What researchers are exploring](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRVlVSEQ5UjNSdk1RQXA0NFc1NmRqa0xHbWpLN3VLX0ZpN2RQZHRoM3N0cUdTTDQ5elpvcHliaU9zNjlPT0VoMENtTndTMXh2YnppZDhCQWlBckhSNlpoaHVHRWdRYVdiel82SjVIQ0RfeXNwOVJRMld3ejUzSXZBU3ZBRktOTGIwQm5mV19qdzNBMk4tZ0hyVzdtSThlQzVxSDVmWGNIZmg0d0hkcVNxY1lkZDlaMmJrcjE2bktwdGRpR1hTVHhjQdIB3AFBVV95cUxQUkJiOGRlMjRsQ3ROVHZoZURlVEsxaUk4b0owMlBuOFZsN1BIVW04SmtaM1Zod0RzZ0FHQkwzZUxpY2Nsc201djdESHdnMFlNREp3TnN1VUthdVFKaGxjSFExZ2ZBSnNDYl9odDRKclNRM2FTWnpGVXhjTVRxNVFwVktpc3lDNU55NFlGdnR5OVA5emdLSmdTLTdmT0xqWEVLZERxZzZ2bFpSVXVOMkJwMFJpdTg0Q1NjTUt2ZXBRem85bDRqT19jeHhNaDFhWkw1OUsyeTR6cDJKVFJV?oc=5)
+
+2026-12-29
+
+Source: [Cleveland.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRVlVSEQ5UjNSdk1RQXA0NFc1NmRqa0xHbWpLN3VLX0ZpN2RQZHRoM3N0cUdTTDQ5elpvcHliaU9zNjlPT0VoMENtTndTMXh2YnppZDhCQWlBckhSNlpoaHVHRWdRYVdiel82SjVIQ0RfeXNwOVJRMld3ejUzSXZBU3ZBRktOTGIwQm5mV19qdzNBMk4tZ0hyVzdtSThlQzVxSDVmWGNIZmg0d0hkcVNxY1lkZDlaMmJrcjE2bktwdGRpR1hTVHhjQdIB3AFBVV95cUxQUkJiOGRlMjRsQ3ROVHZoZURlVEsxaUk4b0owMlBuOFZsN1BIVW04SmtaM1Zod0RzZ0FHQkwzZUxpY2Nsc201djdESHdnMFlNREp3TnN1VUthdVFKaGxjSFExZ2ZBSnNDYl9odDRKclNRM2FTWnpGVXhjTVRxNVFwVktpc3lDNU55NFlGdnR5OVA5emdLSmdTLTdmT0xqWEVLZERxZzZ2bFpSVXVOMkJwMFJpdTg0Q1NjTUt2ZXBRem85bDRqT19jeHhNaDFhWkw1OUsyeTR6cDJKVFJV?oc=5)
 
 ---
 

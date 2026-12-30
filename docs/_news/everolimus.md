@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Everolimus. 8 predicted indications."
 permalink: /news/everolimus/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Everolimus News
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Everolimus with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L2</li>
 <li><strong>Predicted indications (8)</strong>:<ul>
-<li>liposarcoma</li>
+<li class="indication-matched">liposarcoma<span class="indication-tag">📰 liposarcoma</span></li>
 <li>ovarian myxoid liposarcoma</li>
 <li>dermatofibrosarcoma protuberans</li>
 <li>parameningeal embryonal rhabdomyosarcoma</li>
@@ -42,16 +42,6 @@ This page combines the AI-predicted indications for Everolimus with the latest h
 
 ## Related News (50)
 
-### [Small Study Finds Surgery Associated With Longer Survival in ICI-Treated Kidney Cancer](https://news.google.com/rss/articles/CBMisAFBVV95cUxNaXBOWDVBNzBnbGNZTmdMU2tTakw3d2d1aUROYmhqa0l1cllpRWlJQkF4WnNuWjhKV1NXVmZiODRRRDVSRTRub1ZPRHZNQ0R2OTlSbWVfLVBFT3ExSlZ5ZW5SVEIxUzBCOUdGc1lRT1ZUQ2hveGpISUpXWERCNVRMaVRMSWR6UnJmODdsc0xRNlBqWHhrdGdZZ2xFVUpzXzk3a2dzN0RrX09CdnkxOV9EZA?oc=5)
-
-2026-12-29 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxNaXBOWDVBNzBnbGNZTmdMU2tTakw3d2d1aUROYmhqa0l1cllpRWlJQkF4WnNuWjhKV1NXVmZiODRRRDVSRTRub1ZPRHZNQ0R2OTlSbWVfLVBFT3ExSlZ5ZW5SVEIxUzBCOUdGc1lRT1ZUQ2hveGpISUpXWERCNVRMaVRMSWR6UnJmODdsc0xRNlBqWHhrdGdZZ2xFVUpzXzk3a2dzN0RrX09CdnkxOV9EZA?oc=5)
-
----
-
 ### [Higher endoscopist adenoma detection rate may be associated with lower colorectal cancer incidence across colonoscopy findings - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOE5jZHhoSHlEcUtVWHdWcUxoSlNaZHBNTm5TVkJqcXFXSjJmYW95ZVBvVlhRdDFWR3ZIYUN1RUVDb3BNbTBUd2trWXo2SzBJWHJHdzRBTS1PaWU3ZmlIeEgwV0NFTjNSNzd1TTU2ZS1qdnZjdTVTd29jbkpna3BsY2ZSYXR1Q3JCd05US0NZZVBRRUZsdG90Qkc1VmdjUmtvWWFaNFhFS0ZJZlh1OF9oQ0o3UE1GYng0LWxXWlNpT004bU95R3dtSTlQV285TXd1dGV3dFVvOHJVWEJvanhiaGJxSFhrV1FEZlVmLXhpOVM?oc=5)
 
 2026-12-29 <span class="news-indication-tag">cancer</span>
@@ -59,6 +49,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxNa
 <span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
 
 Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOE5jZHhoSHlEcUtVWHdWcUxoSlNaZHBNTm5TVkJqcXFXSjJmYW95ZVBvVlhRdDFWR3ZIYUN1RUVDb3BNbTBUd2trWXo2SzBJWHJHdzRBTS1PaWU3ZmlIeEgwV0NFTjNSNzd1TTU2ZS1qdnZjdTVTd29jbkpna3BsY2ZSYXR1Q3JCd05US0NZZVBRRUZsdG90Qkc1VmdjUmtvWWFaNFhFS0ZJZlh1OF9oQ0o3UE1GYng0LWxXWlNpT004bU95R3dtSTlQV285TXd1dGV3dFVvOHJVWEJvanhiaGJxSFhrV1FEZlVmLXhpOVM?oc=5)
+
+---
+
+### [Small Study Finds Surgery Associated With Longer Survival in ICI-Treated Kidney Cancer](https://news.google.com/rss/articles/CBMisAFBVV95cUxNaXBOWDVBNzBnbGNZTmdMU2tTakw3d2d1aUROYmhqa0l1cllpRWlJQkF4WnNuWjhKV1NXVmZiODRRRDVSRTRub1ZPRHZNQ0R2OTlSbWVfLVBFT3ExSlZ5ZW5SVEIxUzBCOUdGc1lRT1ZUQ2hveGpISUpXWERCNVRMaVRMSWR6UnJmODdsc0xRNlBqWHhrdGdZZ2xFVUpzXzk3a2dzN0RrX09CdnkxOV9EZA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxNaXBOWDVBNzBnbGNZTmdMU2tTakw3d2d1aUROYmhqa0l1cllpRWlJQkF4WnNuWjhKV1NXVmZiODRRRDVSRTRub1ZPRHZNQ0R2OTlSbWVfLVBFT3ExSlZ5ZW5SVEIxUzBCOUdGc1lRT1ZUQ2hveGpISUpXWERCNVRMaVRMSWR6UnJmODdsc0xRNlBqWHhrdGdZZ2xFVUpzXzk3a2dzN0RrX09CdnkxOV9EZA?oc=5)
 
 ---
 
@@ -352,6 +352,16 @@ Source: [The Guardian](https://news.google.com/rss/articles/CBMiowFBVV95cUxQRE10
 
 ---
 
+### [Lifileucel Shows 50% Response Rate in Refractory UPS and Liposarcoma - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">liposarcoma</span>
+
+<span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
+
+---
+
 ### [2026 kidney cancer highlights: Top 10 most-read stories - Urology Times](https://news.google.com/rss/articles/CBMikgFBVV95cUxPZzFJeGN5SE1YbFhGckViMUg3bWs3ZVJSSm1Zb2staVRaUWhUSGhTbVlRclFSYnhCT0tpT2ZOOE82UTdrNWlFWE4wSTFmVkRIWXBQRVI2OVNYblFkTHU1eVRKd21VZXlzU3JGUEE2S2VQb29PeVNGcTZfZzIxVzhOdTR2aGZ6UmUyMnNya0w4SExBZw?oc=5)
 
 2026-12-28 <span class="news-indication-tag">cancer</span>
@@ -522,23 +532,13 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQklS
 
 ---
 
-### [Hepaclin-4 and Hepatocellular Carcinoma: A Critical Appraisal of Preclinical Evidence and Translational Gaps](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZU8wVmFCOE1vVXFvb3VHRnJaRDV3VXlxT1B1TGZ0WkdJYTh1YlIwY3o2aGluNmF5LVJkeWNnenRzWDBfMkstZTZZdjdYa2g4LXRuYlIzdjVMM0NsbEdVMG5HQXRNSjJCbU9jem5xR1c1WEZxbFZ3cmQzOF9EM1dYR3VVT3pLUnhLVWFhaExvaTczeUxucTcwU0x3ZF9DX0gxd2lLbzNpeVhZNVpEUVlCakl5QzlEYVZfMi05UF8yR3FZa0kwNVNNU3lORG0xc2dlTmtpN053algtc2tYX3N3?oc=5)
-
-2026-12-27 <span class="news-indication-tag">carcinoma</span>
-
-<span class="news-basis">Link: “carcinoma” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZU8wVmFCOE1vVXFvb3VHRnJaRDV3VXlxT1B1TGZ0WkdJYTh1YlIwY3o2aGluNmF5LVJkeWNnenRzWDBfMkstZTZZdjdYa2g4LXRuYlIzdjVMM0NsbEdVMG5HQXRNSjJCbU9jem5xR1c1WEZxbFZ3cmQzOF9EM1dYR3VVT3pLUnhLVWFhaExvaTczeUxucTcwU0x3ZF9DX0gxd2lLbzNpeVhZNVpEUVlCakl5QzlEYVZfMi05UF8yR3FZa0kwNVNNU3lORG0xc2dlTmtpN053algtc2tYX3N3?oc=5)
-
----
-
-### [Abdu Adem Yesufe Looks Back on a Year of Progress in Cancer Care and Medical Education](https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wbjFkbkgyTlhUeVpoMDVkdWJ2TXpWOUtUbTgwY1daa0ZJYWtpd1Vkc0NHZWZDdG1iR0Q1RmRoQWNEZzF3bFBZdkxwRElLMHR3NE12TWhEVlNHVWpRbUlIeTZobDU?oc=5)
+### [Diane Rehm says she plans medically assisted death after cancer diagnosis](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGMnZqRnJTS2dlZHBvZEtVcno5TnZyX3I0N0ZMYUlBengyd1BoeFpRZVFSSndHWmpTdDVKMG03alhaUHBUb1F5MkcwWHZjWmh1?oc=5)
 
 2026-12-27 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
 
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wbjFkbkgyTlhUeVpoMDVkdWJ2TXpWOUtUbTgwY1daa0ZJYWtpd1Vkc0NHZWZDdG1iR0Q1RmRoQWNEZzF3bFBZdkxwRElLMHR3NE12TWhEVlNHVWpRbUlIeTZobDU?oc=5)
+Source: [Digg](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGMnZqRnJTS2dlZHBvZEtVcno5TnZyX3I0N0ZMYUlBengyd1BoeFpRZVFSSndHWmpTdDVKMG03alhaUHBUb1F5MkcwWHZjWmh1?oc=5)
 
 ---
 

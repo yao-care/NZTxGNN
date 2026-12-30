@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about high blood pressure (hypertension). 50 articles, 4 related drugs."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # high blood pressure (hypertension) News
@@ -48,6 +48,14 @@ Source: [SciTechDaily](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMFY0
 2026-12-29
 
 Source: [WHP Harrisburg](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdndaOVJtbVZDSThCTFFMc0hPenQtY2RXUjBkU0RKam8xOHZZN29aVlNHQ1RXTGRLQk05ZVhraUJDV0VIaV9PbkVIRXFfYVlGQmZhNzJhVXBzY3k0V0IxWjRNYkd2NEJHZlVEMU9KVnN2dUNnWlJrc3NEQ0tTbGNkekpZM1V1SUVESW9JX09DUkhfcFNDZ0xsVFJrazFOejhBTlZNMg?oc=5)
+
+---
+
+### [What if you take high blood pressure medication when you have low BP? - The Indian Express](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdTFWU3BDOTRqbTBUdHRzVnM2OXRXdmF5dFZmNGpka3NPWGZIdTM4UlpDT3FCaGRFLWhJMlR6OFpRQVVlQWNLQjdJTGgtV0c2VmFrUHlFaE5NLXQ1UVdqRjFiejFMLXhxY3NNSkNZblQ3djVVckNLOHNOVmR1LU9iWExVTXEyVDRUSXRsRVNoQ0dKZHlKWFZ4YU9HYVlzS2tfNXhJSHNyemt5aDJpWWplZ1c2emo3MkFDcGtneGYxMGpRS05rLXVrUNIBzwFBVV95cUxOR2YxYVFJS0c5SEgxVVlnNld4Y29VSkxCU3I2QVZua09qQURob3VhN0lvVUZDWHhOMVluQ0U1dUNFclNFczdhSG1Xb01iNXlyck9ObTdJYkVGWVZWVHdFWENocmtYLW13UmVvQ2t5SkwxMXA3ajFhakhQRDZHMU4tY0RwcVFXMFR5WDNzUEtsZjMyekNPd2pfdWg4Z0VOVHIwZ0RjRmJ3SzVQUl9td3BKa1JRblh5ODVYN2E5VEx0Q1A4eUVUNXZQNDJDNk1MZWs?oc=5)
+
+2026-12-29
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdTFWU3BDOTRqbTBUdHRzVnM2OXRXdmF5dFZmNGpka3NPWGZIdTM4UlpDT3FCaGRFLWhJMlR6OFpRQVVlQWNLQjdJTGgtV0c2VmFrUHlFaE5NLXQ1UVdqRjFiejFMLXhxY3NNSkNZblQ3djVVckNLOHNOVmR1LU9iWExVTXEyVDRUSXRsRVNoQ0dKZHlKWFZ4YU9HYVlzS2tfNXhJSHNyemt5aDJpWWplZ1c2emo3MkFDcGtneGYxMGpRS05rLXVrUNIBzwFBVV95cUxOR2YxYVFJS0c5SEgxVVlnNld4Y29VSkxCU3I2QVZua09qQURob3VhN0lvVUZDWHhOMVluQ0U1dUNFclNFczdhSG1Xb01iNXlyck9ObTdJYkVGWVZWVHdFWENocmtYLW13UmVvQ2t5SkwxMXA3ajFhakhQRDZHMU4tY0RwcVFXMFR5WDNzUEtsZjMyekNPd2pfdWg4Z0VOVHIwZ0RjRmJ3SzVQUl9td3BKa1JRblh5ODVYN2E5VEx0Q1A4eUVUNXZQNDJDNk1MZWs?oc=5)
 
 ---
 
@@ -424,14 +432,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY
 2026-12-05
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9RRlJxazVNZkNRMnVfU3FZY2VmZURFVWVGaTFrY2tCWFlmVHE5QlBsOHZta1lKV01SY0FNbFhUR3ExbE1FS2dGMmdFcUVpX2VyWjhOc3ItX0tjeWdkS3BWazQ5bHBmU0h3M3hfeC13OA?oc=5)
-
----
-
-### [A hidden and potentially curable cause of high blood pressure may affect millions - Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1lWVJtZ20tYmc3VFhfa29PQ1p6V0hMeFFRMkJfU1RBdzRiTFROTWN2VFlVM2VmQ3lHaUp2OFN6Y3ozdjFqb0t5d3ctVEFHem0xNHVEazg5cElFMzRlZlo2dzIxT3laREZMR3dhU093?oc=5)
-
-2026-12-05
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1lWVJtZ20tYmc3VFhfa29PQ1p6V0hMeFFRMkJfU1RBdzRiTFROTWN2VFlVM2VmQ3lHaUp2OFN6Y3ozdjFqb0t5d3ctVEFHem0xNHVEazg5cElFMzRlZlo2dzIxT3laREZMR3dhU093?oc=5)
 
 ---
 

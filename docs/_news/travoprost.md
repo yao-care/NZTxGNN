@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Travoprost News
@@ -61,6 +61,16 @@ Source: [SciTechDaily](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMFY0
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [WHP Harrisburg](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdndaOVJtbVZDSThCTFFMc0hPenQtY2RXUjBkU0RKam8xOHZZN29aVlNHQ1RXTGRLQk05ZVhraUJDV0VIaV9PbkVIRXFfYVlGQmZhNzJhVXBzY3k0V0IxWjRNYkd2NEJHZlVEMU9KVnN2dUNnWlJrc3NEQ0tTbGNkekpZM1V1SUVESW9JX09DUkhfcFNDZ0xsVFJrazFOejhBTlZNMg?oc=5)
+
+---
+
+### [What if you take high blood pressure medication when you have low BP? - The Indian Express](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdTFWU3BDOTRqbTBUdHRzVnM2OXRXdmF5dFZmNGpka3NPWGZIdTM4UlpDT3FCaGRFLWhJMlR6OFpRQVVlQWNLQjdJTGgtV0c2VmFrUHlFaE5NLXQ1UVdqRjFiejFMLXhxY3NNSkNZblQ3djVVckNLOHNOVmR1LU9iWExVTXEyVDRUSXRsRVNoQ0dKZHlKWFZ4YU9HYVlzS2tfNXhJSHNyemt5aDJpWWplZ1c2emo3MkFDcGtneGYxMGpRS05rLXVrUNIBzwFBVV95cUxOR2YxYVFJS0c5SEgxVVlnNld4Y29VSkxCU3I2QVZua09qQURob3VhN0lvVUZDWHhOMVluQ0U1dUNFclNFczdhSG1Xb01iNXlyck9ObTdJYkVGWVZWVHdFWENocmtYLW13UmVvQ2t5SkwxMXA3ajFhakhQRDZHMU4tY0RwcVFXMFR5WDNzUEtsZjMyekNPd2pfdWg4Z0VOVHIwZ0RjRmJ3SzVQUl9td3BKa1JRblh5ODVYN2E5VEx0Q1A4eUVUNXZQNDJDNk1MZWs?oc=5)
+
+2026-12-29 <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdTFWU3BDOTRqbTBUdHRzVnM2OXRXdmF5dFZmNGpka3NPWGZIdTM4UlpDT3FCaGRFLWhJMlR6OFpRQVVlQWNLQjdJTGgtV0c2VmFrUHlFaE5NLXQ1UVdqRjFiejFMLXhxY3NNSkNZblQ3djVVckNLOHNOVmR1LU9iWExVTXEyVDRUSXRsRVNoQ0dKZHlKWFZ4YU9HYVlzS2tfNXhJSHNyemt5aDJpWWplZ1c2emo3MkFDcGtneGYxMGpRS05rLXVrUNIBzwFBVV95cUxOR2YxYVFJS0c5SEgxVVlnNld4Y29VSkxCU3I2QVZua09qQURob3VhN0lvVUZDWHhOMVluQ0U1dUNFclNFczdhSG1Xb01iNXlyck9ObTdJYkVGWVZWVHdFWENocmtYLW13UmVvQ2t5SkwxMXA3ajFhakhQRDZHMU4tY0RwcVFXMFR5WDNzUEtsZjMyekNPd2pfdWg4Z0VOVHIwZ0RjRmJ3SzVQUl9td3BKa1JRblh5ODVYN2E5VEx0Q1A4eUVUNXZQNDJDNk1MZWs?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [London Evening Standard](https://news.google.com/rss/articles/CBMiuAFBV
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [Engineerine](https://news.google.com/rss/articles/CBMicEFVX3lxTE93Wm5GRml0cTlkTEVoLVd0MXNTZF9acFJQMVJuWmRLdW44Mm5EREE2ZFBQdnpmc2NSdWM4TS1oajBWcUNpd205eDZPdElfTGVCLW1rcG5MeHZFdjZUWGkzc1JkOEV3N050aGFESnUxTXg?oc=5)
-
----
-
-### [First UK patients given laser procedure that could slash glaucoma treatment time - Yahoo News UK](https://news.google.com/rss/articles/CBMiekFVX3lxTE1GVjFQS3dJdWFuMkl0MUhCYmRXVk9mWklPbnFWWG04Z3NhX1gzY0Y3WVQ3VmtBYzV3OHNrV3pTSUJ3Zy1WenBEQUJsTF9FMTF2R2plQzVsRnY0SkxzTGFQN3FsYlNQUW1OM0N0cTBUZDl2Ukh3X3g5My1B?oc=5)
-
-2026-12-18 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Yahoo News UK](https://news.google.com/rss/articles/CBMiekFVX3lxTE1GVjFQS3dJdWFuMkl0MUhCYmRXVk9mWklPbnFWWG04Z3NhX1gzY0Y3WVQ3VmtBYzV3OHNrV3pTSUJ3Zy1WenBEQUJsTF9FMTF2R2plQzVsRnY0SkxzTGFQN3FsYlNQUW1OM0N0cTBUZDl2Ukh3X3g5My1B?oc=5) · [Southend Echo](https://news.google.com/rss/articles/CBMimAFBVV95cUxPRHNPZmM5c3FZTXRWRzZiQ2tqU1o4XzNfQ3ZBcGFrcmdkdk5TQjYtaVljZm5JUFVpbW1WSndvYXN5SEdWOERUQ0JuanZtQ3JsU19uTm1vQVpERVYxT2JKY2RVWk53R1dvTDBHQldsS0Zab05MVFdjMXlhRUFUalpMZlhxTTVwc3M3M3h6bGEyT0lMdmFDLXgtSA?oc=5)
 
 ---
 
