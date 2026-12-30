@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Palbociclib. 4 predicted indications."
 permalink: /news/palbociclib/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Palbociclib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Palbociclib?">
-<strong>Palbociclib</strong> currently has <strong>25 news articles</strong>, with 4 predicted indications.
+<strong>Palbociclib</strong> currently has <strong>27 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ This page combines the AI-predicted indications for Palbociclib with the latest 
 <p><a href="{{ '/drugs/palbociclib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (27)
+
+### [After Palbociclib or Ribociclib, Who Should Switch to Abemaciclib? A Closer Look at the Final postMONARCH Results](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kRmRWQThWZmZEanJNWGhCbWtlaVBfT0xIV2UtemZ4NE10V09HRmZtUWpOQ1Y0X3RabmJ3d1ZUZ295bjZIdUIyOUQtdmtxU0I5bmJ0TlY1bG5YcEk1cGpPaWRpbDQ1dw?oc=5)
+
+2026-12-29 <span class="news-drug-tag">Palbociclib</span> <span class="news-drug-tag">Ribociclib</span>
+
+<span class="news-basis">Link: “palbociclib” → the news mentions this drug</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kRmRWQThWZmZEanJNWGhCbWtlaVBfT0xIV2UtemZ4NE10V09HRmZtUWpOQ1Y0X3RabmJ3d1ZUZ295bjZIdUIyOUQtdmtxU0I5bmJ0TlY1bG5YcEk1cGpPaWRpbDQ1dw?oc=5)
+
+---
+
+### [Palbociclib (Ibrance): Mechanism of Action, Dosage, Clinical Uses, Trials, and Side Effects](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UVkxORFY4cm1FcU9iMzRweWVwc3NvQXBEb2xHM1NJSF9XSWo0WnMyR0JpQS1qbS1UbFhNV1ZLNG9PLUxzRVZuQzlsaDFSbnFUZWlvamFpeVYyb09HWC1JMA?oc=5)
+
+2026-12-29 <span class="news-drug-tag">Palbociclib</span>
+
+<span class="news-basis">Link: “palbociclib” → the news mentions this drug</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UVkxORFY4cm1FcU9iMzRweWVwc3NvQXBEb2xHM1NJSF9XSWo0WnMyR0JpQS1qbS1UbFhNV1ZLNG9PLUxzRVZuQzlsaDFSbnFUZWlvamFpeVYyb09HWC1JMA?oc=5)
+
+---
 
 ### [How to Lower Your Infection Risk With Rheumatoid Arthritis - Everyday Health](https://news.google.com/rss/articles/CBMipwFBVV95cUxPdjNXRVVUS3Q3Q0s1aWlZdFJhaFZsUDQ0VVNIU25WUHo1dFZSZW1va3o0Rk91WWtXM05jaXZwLVNGV3BnLU9fb05rQm83ZTE0cnc4RXY3WVpuY0VOdXZiNU93TkV1Mm9VSG9SQ2JRdXpTZmxrd2EzTi1PNzdiNG5ZZ0N5QUFCMW1LOU9mY1VnczhNVHBaeXhZUWstcjY3dERuZzVJY0oxUQ?oc=5)
 

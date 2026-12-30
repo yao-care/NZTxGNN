@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Omalizumab. 9 predicted indications."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Omalizumab News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Omalizumab with the latest h
 </div>
 
 ## Related News (50)
+
+### [What Happened to OX40 Inhibitors in Atopic Dermatitis in 2026? - HCP Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxQeWhOemc1N1NFSVBkU0o3TFdtSHU1ZW9TbjVYZjRWU2NDb0syYWxTcWJ1bThWcWJkUlEzWVB3SzFnV2k2cGFUN1M3dXltVDdMVWtUV1BnS1JxeEdPRkpDSUgyMzhaMFFvWE45OC1CQVh2bFc3STVhSFlYQnFFemxPY3pfR0NPNnhBd2c?oc=5)
+
+2026-12-29 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5); “dermatitis” → predicted indication “dermatitis” (L5)</span>
+
+Source: [HCP Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxQeWhOemc1N1NFSVBkU0o3TFdtSHU1ZW9TbjVYZjRWU2NDb0syYWxTcWJ1bThWcWJkUlEzWVB3SzFnV2k2cGFUN1M3dXltVDdMVWtUV1BnS1JxeEdPRkpDSUgyMzhaMFFvWE45OC1CQVh2bFc3STVhSFlYQnFFemxPY3pfR0NPNnhBd2c?oc=5)
+
+---
 
 ### [Seborrhoeic Dermatitis Linked to Higher Odds of Rosacea and Dry Eye](https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5)
 
@@ -542,16 +552,6 @@ Source: [AJMC](https://news.google.com/rss/articles/CBMioAFBVV95cUxOM0NyUTJ3dzRS
 <span class="news-basis">Link: “omalizumab” → the news mentions this drug</span>
 
 Source: [Legal 500](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRTJtUmZCdlMtVU9zNGZtbHRPSHRoN0Vyc0JJeTdfOFQ4TER2V0dvbDZFbWNLX29kSC1maDNXd00zXy1JaFpVdzNPRmhvNHdOZGJBOGhKSWxiaHVYUUlFSk5mWWYtVEdqUl82aWVRWnJINkxnSDFuME9nbXVraWczLUhqSC1ZeWpCby1mLVlUX0RqaXpjNk41U281RkRhc3VncXI3eHBLQ2NxN2J6M0RaZmR1NlhLdWlNWjRvNGw0N29aUGU1OVNhcjEwY0pYQnlPb1pROGNXZmxwVkdmNkx0SXV0VkRCbTJVdGt0U2xSNDV2SzQ2R2FVZ1ZJazE?oc=5)
-
----
-
-### [Tralokinumab Clears Hand Eczema in Phase III Trial of Atopic Dermatitis](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQjR6WGFSTGZCVktBZ2x3RF9xc1E4NTVIcm5SYnltRGxPSWJya3NQWklmZkk2OXRzNVpnNVlwUUVUNjlpbEdzQWxwRV96M1VXX0puLWZNUXpHN2ttSGZHNlNhSmllcTFoOGNPYlp4cld3czRxUVpsMTdJTFZZYWZhd0wxVC1ydFFMVFBoMHA5bHVHUC0yYkNaTWNsa0Q?oc=5)
-
-2026-12-07 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5); “dermatitis” → predicted indication “dermatitis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQjR6WGFSTGZCVktBZ2x3RF9xc1E4NTVIcm5SYnltRGxPSWJya3NQWklmZkk2OXRzNVpnNVlwUUVUNjlpbEdzQWxwRV96M1VXX0puLWZNUXpHN2ttSGZHNlNhSmllcTFoOGNPYlp4cld3czRxUVpsMTdJTFZZYWZhd0wxVC1ydFFMVFBoMHA5bHVHUC0yYkNaTWNsa0Q?oc=5)
 
 ---
 

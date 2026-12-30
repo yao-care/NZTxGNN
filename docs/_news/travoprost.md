@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 
 ## Related News (50)
 
+### [The FDA lists 61 novel drug approvals in 2026, including treatments for weight management and hypertension - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQLThvRF9VLW1sNkc3U1FhZXpqbGNWWVlBT2xOQnNZVVkwZk5XOWtMVktkTkVvUTEtSl9CVFJRNHRvOXFLLVpib0JrR211WUhjVENhUWF6SFhQdTlTb0xtTkM5V250dEUyTUJUbVpmcWVXS2E2RDVxS2d3LXB5M0xfb3JVbE1XRDJaX3lHQlBCbDNteW10OTdYZXBKUWxwTmJWTERkbXEySVpiQ1VMckFGeEkzaEdXUXNCNnJ6di1ST0hZcHR1VW5OYzROQUlXRm9DbVc2Zg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQLThvRF9VLW1sNkc3U1FhZXpqbGNWWVlBT2xOQnNZVVkwZk5XOWtMVktkTkVvUTEtSl9CVFJRNHRvOXFLLVpib0JrR211WUhjVENhUWF6SFhQdTlTb0xtTkM5V250dEUyTUJUbVpmcWVXS2E2RDVxS2d3LXB5M0xfb3JVbE1XRDJaX3lHQlBCbDNteW10OTdYZXBKUWxwTmJWTERkbXEySVpiQ1VMckFGeEkzaEdXUXNCNnJ6di1ST0hZcHR1VW5OYzROQUlXRm9DbVc2Zg?oc=5)
+
+---
+
+### [Call to return recalled heart failure and high blood pressure medication - South African Government News Agency](https://news.google.com/rss/articles/CBMirAFBVV95cUxOcXRSYllLR09wajBweG9SNEZ4dWhva18zT1RQcVlkX3FqVXM5SlA5V0l2Z1ZPZWZ2WWpVdW5tSkJtbURjYmpOaWJyclRSS3RuRkpjY1U4S1A2UGNOWmNpNkc3RXROdG1la2JUQWN1X1p6WFpqTWVFVUl0UmtCVHRxV0ljOFd2Qzh5cmJ2aG81amJYNmFZSDMwUm9Hc19rRm54YVZMT2JOMGRoOWNO?oc=5)
+
+2026-12-30 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [South African Government News Agency](https://news.google.com/rss/articles/CBMirAFBVV95cUxOcXRSYllLR09wajBweG9SNEZ4dWhva18zT1RQcVlkX3FqVXM5SlA5V0l2Z1ZPZWZ2WWpVdW5tSkJtbURjYmpOaWJyclRSS3RuRkpjY1U4S1A2UGNOWmNpNkc3RXROdG1la2JUQWN1X1p6WFpqTWVFVUl0UmtCVHRxV0ljOFd2Qzh5cmJ2aG81amJYNmFZSDMwUm9Hc19rRm54YVZMT2JOMGRoOWNO?oc=5)
+
+---
+
 ### [Chemicals Hiding in Everyday Foods Linked to Diabetes, Heart Disease, and High Blood Pressure](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMFY0dWxBZWEzOUxZYnI4cm9qZ044Mnc5a2xqVElCZ1RnVXZEYkwzaHd0LUl0UDY0Zkp3STdlSmJlaGFJNnVsQ19LUU1wMDNjTmF5STBrbHBYTEFkd0ZITWVSal9aaFgtYVgzSnZTb3VqbzM2dEs4emgxM1c1MGlGLV9ZdHF3TGZKNzhiWGVocElyRC16OVg1Y1JHMzgwSXJCYS1JWTlpWXBxZ1cyWHpfeHVTbUlaQi0x?oc=5)
 
 2026-12-29 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart disease</span>
@@ -521,26 +541,6 @@ Source: [Nacionale](https://news.google.com/rss/articles/CBMirwFBVV95cUxNYWRJdkx
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [The University of Alabama at Birmingham](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTl9WVWJ2Zzl0YjExZ0ZTX092QVJ5VDZJbHpqMGVjbU5mR2xVUFFlVGhGX19sSjBMeXI1MkFOb1J2eUhtMnllUmxnakxhV1Q1WXZsTUV4R0FUQ3pEZC1xbEZxTi1qdmNKMGpmSWRKOE44Wnk4Tzh2WFR4dXlwZjRfSjhGT2k1aUVyWFE1MWpiUUlwUHVESHVZXzhqWTBQczJtdDE1OV9BT3lFakRoR1hhb2poYUkxbnBfVjRLV3Y5cU9KcVFTR0VORkVja21CRW1wV0RXOWtLV2I0SmFTQ2RBLWppMVc?oc=5)
-
----
-
-### [First UK patients given laser procedure that could slash glaucoma treatment time - London Evening Standard](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYXZ1S0NtV3RGQWdObllxR1hjVjhEc0VvV0wtb28wcDhNcXkyb2RVdzJQbUN0NnNXRDhBTGNPRGpOSzFkQUM1RndzNzA4VzVZU0VWd2o4U2hCT04xaW5CWW9rRlE4VGM4WThHY0lib1BlNnBrY29EX0R2RVo3cXM1TldENEdzVmV1cE4ydUhBU2RfNnV2amxKbUxJOEVnNWJtZ0dZTkpCMUVudlJHRzF0RUpxdnp4akFR?oc=5)
-
-2026-12-18 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [London Evening Standard](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYXZ1S0NtV3RGQWdObllxR1hjVjhEc0VvV0wtb28wcDhNcXkyb2RVdzJQbUN0NnNXRDhBTGNPRGpOSzFkQUM1RndzNzA4VzVZU0VWd2o4U2hCT04xaW5CWW9rRlE4VGM4WThHY0lib1BlNnBrY29EX0R2RVo3cXM1TldENEdzVmV1cE4ydUhBU2RfNnV2amxKbUxJOEVnNWJtZ0dZTkpCMUVudlJHRzF0RUpxdnp4akFR?oc=5)
-
----
-
-### [How a New Contactless Glaucoma Laser in the UK Treats Eyes in Under a Minute Without Eye Drops](https://news.google.com/rss/articles/CBMicEFVX3lxTE93Wm5GRml0cTlkTEVoLVd0MXNTZF9acFJQMVJuWmRLdW44Mm5EREE2ZFBQdnpmc2NSdWM4TS1oajBWcUNpd205eDZPdElfTGVCLW1rcG5MeHZFdjZUWGkzc1JkOEV3N050aGFESnUxTXg?oc=5)
-
-2026-12-18 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Engineerine](https://news.google.com/rss/articles/CBMicEFVX3lxTE93Wm5GRml0cTlkTEVoLVd0MXNTZF9acFJQMVJuWmRLdW44Mm5EREE2ZFBQdnpmc2NSdWM4TS1oajBWcUNpd205eDZPdElfTGVCLW1rcG5MeHZFdjZUWGkzc1JkOEV3N050aGFESnUxTXg?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Eltrombopag. 1 predicted indications."
 permalink: /news/eltrombopag/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Eltrombopag News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Eltrombopag?">
-<strong>Eltrombopag</strong> currently has <strong>30 news articles</strong>, with 1 predicted indications.
+<strong>Eltrombopag</strong> currently has <strong>45 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,157 @@ This page combines the AI-predicted indications for Eltrombopag with the latest 
 <p><a href="{{ '/drugs/eltrombopag/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (45)
+
+### [Altered video misrepresents World AIDS Day event at Pakistan university - AFP Fact Check](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QNVo0U2NwTXdsa2VBdm5hdlU5OXdmMXR1QWZCN3VHaTNKZEFjS1lvdm10VmdSVVhVeXZGVlRFaVh3eGdrTFByRTBfby1mY1FMSlZMS0JuNW8?oc=5)
+
+2026-12-30 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L3)</span>
+
+Source: [AFP Fact Check](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QNVo0U2NwTXdsa2VBdm5hdlU5OXdmMXR1QWZCN3VHaTNKZEFjS1lvdm10VmdSVVhVeXZGVlRFaVh3eGdrTFByRTBfby1mY1FMSlZMS0JuNW8?oc=5)
+
+---
+
+### [Galaxy Buds 4 Pro Will Be Classified as Hearing Aids in the U.S. - Basic Tutorials](https://news.google.com/rss/articles/CBMingFBVV95cUxQcmdPRFVWdkVBZ1ZaMkQ2bjFMMi1ReDJiS0xNUVFTSGhnQWEtSjd2Q2k2dGxST3BEU2JkTnVBSmVuRjFhMUpkNTZRdlBLSWJLUUsySVZWdHpncnliNTRudEMzODBadjZYNlVjeXo2TEhhdHNaTi1mczJJS1p4TWJTTTgtZGJyaVRyWUJoT0gzdzJEMEVFMDRYUHM3anNHdw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L3)</span>
+
+Source: [Basic Tutorials](https://news.google.com/rss/articles/CBMingFBVV95cUxQcmdPRFVWdkVBZ1ZaMkQ2bjFMMi1ReDJiS0xNUVFTSGhnQWEtSjd2Q2k2dGxST3BEU2JkTnVBSmVuRjFhMUpkNTZRdlBLSWJLUUsySVZWdHpncnliNTRudEMzODBadjZYNlVjeXo2TEhhdHNaTi1mczJJS1p4TWJTTTgtZGJyaVRyWUJoT0gzdzJEMEVFMDRYUHM3anNHdw?oc=5)
+
+---
+
+### [Can Galaxy Buds be used as hearing aids? Yes, the Buds 4 Pro and Buds 3 Pro in the US. How to turn it on](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUDZZb0M4M2UwOHJWTFFXWkFMVUR3R2NzQ1A3Q2pnODdRZnpZc1hscmR1LVVQNmkyMkpCclRYZTRrQll1WGNnRE9MQmNTb0JXcnRuOVlVRUJnbVI2QXZjalViMGhGcmhDUzI0ZGwzMDhVYURkWDI4cGtMRkNzeHZiek1CdDdKQWNqNjlsdmN5ZEpza0tWSHZHS3lmV1lHT0sxRV8yT0pacFU0SWVCeGZ3RUw4T1k?oc=5)
+
+2026-12-30 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L3)</span>
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUDZZb0M4M2UwOHJWTFFXWkFMVUR3R2NzQ1A3Q2pnODdRZnpZc1hscmR1LVVQNmkyMkpCclRYZTRrQll1WGNnRE9MQmNTb0JXcnRuOVlVRUJnbVI2QXZjalViMGhGcmhDUzI0ZGwzMDhVYURkWDI4cGtMRkNzeHZiek1CdDdKQWNqNjlsdmN5ZEpza0tWSHZHS3lmV1lHT0sxRV8yT0pacFU0SWVCeGZ3RUw4T1k?oc=5)
+
+---
+
+### [FSA/HSA Amazon deal: Save on Tylenol, Cetaphil, and Band-Aids](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FQmNCaXRRaHdjYS1ZS3RaakdIUHRPV0laT29INGlpazBsOW1Bc2UwSDYwMGp3eFlSY2wxRkxfUmlIQlJuUWFiVldXbW02QVh4RXZFUzFyb3p6M1A3dFJVNVFn?oc=5)
+
+2026-12-30 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L3)</span>
+
+Source: [Mashable](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FQmNCaXRRaHdjYS1ZS3RaakdIUHRPV0laT29INGlpazBsOW1Bc2UwSDYwMGp3eFlSY2wxRkxfUmlIQlJuUWFiVldXbW02QVh4RXZFUzFyb3p6M1A3dFJVNVFn?oc=5)
+
+---
+
+### [World AIDS Day concert highlights risks of funding cuts to HIV care](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMmNNbThTLV9KdFpPMlVGdklQMk92ekRkY3VTSE5oQWVGU0w3WXhzSkJmSlZLYmV1Mk12RVRNY2dQZmxfM21aNS14Uk9XNG1wOGc0UHNLN2d2UWM5dmFfRlVFck9pTXl3S0VFT09mNmVuUDNhUjFudVZob3E5N09DUnFnZjZETGdOMXRTWllfWHlndHNPRHZaMlpsMXl4RXFKOWM3N3JUdFN1ZV85bUljTw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L3)</span>
+
+Source: [IOL](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMmNNbThTLV9KdFpPMlVGdklQMk92ekRkY3VTSE5oQWVGU0w3WXhzSkJmSlZLYmV1Mk12RVRNY2dQZmxfM21aNS14Uk9XNG1wOGc0UHNLN2d2UWM5dmFfRlVFck9pTXl3S0VFT09mNmVuUDNhUjFudVZob3E5N09DUnFnZjZETGdOMXRTWllfWHlndHNPRHZaMlpsMXl4RXFKOWM3N3JUdFN1ZV85bUljTw?oc=5)
+
+---
+
+### [NYT: Nvidia Once Actively Aids Megaspeed to Expand; Alibaba Deeply Involved in Chip Procurement](https://news.google.com/rss/articles/CBMihgFBVV95cUxPTk5XdHJLRVY5dWxtTkFiWjY5MzR4Qi1HR20tU3k1R3RzU21EcGVIdEI2LVBKLS1maWtDT0thNEczREJFLVMwZlRiOFI4RzBRay0ydUhmMVBLZWRkQWJHN0JqZkdMTy1mVXY3QnVUUmI4cnZiZ2dvVG5iaVVfYTdiZUgzZWhGQQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L3)</span>
+
+Source: [AASTOCKS.com](https://news.google.com/rss/articles/CBMihgFBVV95cUxPTk5XdHJLRVY5dWxtTkFiWjY5MzR4Qi1HR20tU3k1R3RzU21EcGVIdEI2LVBKLS1maWtDT0thNEczREJFLVMwZlRiOFI4RzBRay0ydUhmMVBLZWRkQWJHN0JqZkdMTy1mVXY3QnVUUmI4cnZiZ2dvVG5iaVVfYTdiZUgzZWhGQQ?oc=5)
+
+---
+
+### [Samsung’s Galaxy Buds Pro can finally double as hearing aids in the US - Digital Trends](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdld0QmZLRlFCUXR4bmhMZnc5QkFDdkc2ei1aNDhDWG1QQUZCRU9leU5HNTBfaTZRMU96T0k4amdXS2ViZF9FcWs1bXFycC1jNk50SHpmandNQzF0THZIbWVYampRNEtKYUdJZlVOTzdXT2VOTi1Kd2ZnWjlkQ1VDYkVnS293WjgtX01F?oc=5)
+
+2026-12-30 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L3)</span>
+
+Source: [Digital Trends](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdld0QmZLRlFCUXR4bmhMZnc5QkFDdkc2ei1aNDhDWG1QQUZCRU9leU5HNTBfaTZRMU96T0k4amdXS2ViZF9FcWs1bXFycC1jNk50SHpmandNQzF0THZIbWVYampRNEtKYUdJZlVOTzdXT2VOTi1Kd2ZnWjlkQ1VDYkVnS293WjgtX01F?oc=5)
+
+---
+
+### [Galaxy Buds4 Pro and Buds3 Pro can now work as hearing aids in the US - GSMArena.com news](https://news.google.com/rss/articles/CBMirgFBVV95cUxPRkxpb3A1WFgwUzEzN1lTSGxkLWt2UVZ0MTVvNFBuZE40YWpDSHJBanlZVWNGSFgwRDVNczFRSUY3SFZ0ZGhNcU9aRkxjZzBjYTI2MFl5YTN2eWxuVU1BdmZDSjVsbnM3Ny05WGdXT1k5TzU5M0ZEWTFVbmQyNUd0cTdOYnJMZmw2ckdnVk5uRlVWalcxRUxKOG9oUFpsOFpuaUstVTBlVjh1YXlSYVHSAaoBQVVfeXFMT3lHY09HYzM2bkV3UDl1X3d5LXlrMzFkY2ItSldhNEFiaUJvRk10WGc0d19OR2FtLXZ3V29GN3RIUnhjNUVhRHE2TXRxeEhFM20wNDZVNE5zNFJBeU5YT0czcEI1N2tncUFNZThZSEx3Sngxc0hlLTRTdzdySWktb0F2ZFJZdjYwNTFUdHRSbTVIcTFtZlJrcEkwOUVoSm5remJDUzMyeG9hUlE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L3)</span>
+
+Source: [GSMArena.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxPRkxpb3A1WFgwUzEzN1lTSGxkLWt2UVZ0MTVvNFBuZE40YWpDSHJBanlZVWNGSFgwRDVNczFRSUY3SFZ0ZGhNcU9aRkxjZzBjYTI2MFl5YTN2eWxuVU1BdmZDSjVsbnM3Ny05WGdXT1k5TzU5M0ZEWTFVbmQyNUd0cTdOYnJMZmw2ckdnVk5uRlVWalcxRUxKOG9oUFpsOFpuaUstVTBlVjh1YXlSYVHSAaoBQVVfeXFMT3lHY09HYzM2bkV3UDl1X3d5LXlrMzFkY2ItSldhNEFiaUJvRk10WGc0d19OR2FtLXZ3V29GN3RIUnhjNUVhRHE2TXRxeEhFM20wNDZVNE5zNFJBeU5YT0czcEI1N2tncUFNZThZSEx3Sngxc0hlLTRTdzdySWktb0F2ZFJZdjYwNTFUdHRSbTVIcTFtZlJrcEkwOUVoSm5remJDUzMyeG9hUlE?oc=5)
+
+---
+
+### [HIV/AIDS prevention: Anambra AIDS agency honours outstanding personnel - Punch Newspapers](https://news.google.com/rss/articles/CBMilAFBVV95cUxOaHgxclBraDVkdmZGR0Rja201aE9kbVBxYlVTbXpmVkVyaEk5Yzl4RGR4SzgtQi1WT2M1RmM1Zk85aDBmcm5JZ3NGUlJFckc2Y1lkN1BuZllOSFh0OVhqUEFJZHNIRW9zeXJJWlJaWk03emNaZUNSU1VGMzEzT252dGRudGw2OEVkVjZRRjU4Tkt1M0Qw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L3)</span>
+
+Source: [Punch Newspapers](https://news.google.com/rss/articles/CBMilAFBVV95cUxOaHgxclBraDVkdmZGR0Rja201aE9kbVBxYlVTbXpmVkVyaEk5Yzl4RGR4SzgtQi1WT2M1RmM1Zk85aDBmcm5JZ3NGUlJFckc2Y1lkN1BuZllOSFh0OVhqUEFJZHNIRW9zeXJJWlJaWk03emNaZUNSU1VGMzEzT252dGRudGw2OEVkVjZRRjU4Tkt1M0Qw?oc=5)
+
+---
+
+### [Samsung turns Galaxy Buds Pro into hearing aids for US owners - Startup Fortune](https://news.google.com/rss/articles/CBMikwFBVV95cUxOSGhNbGE1cEZ2MncwNEVwb2hseGVIUUhpV0pUUnRuZVYwb09oR2g0RzVhNXJFWG9VSGQ1NzdWSjhxT2F6MmlVWGpHMFp3WVYxZ2poZ3Y2THlTQzN1djFjSmxnTkt2Z3UyTWl1aEhhMUxBMVhEakw0VnN3Tk5aQ3c0MThLcHV1bmE3ZFFnd0h6X3liMk0?oc=5)
+
+2026-12-30 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L3)</span>
+
+Source: [Startup Fortune](https://news.google.com/rss/articles/CBMikwFBVV95cUxOSGhNbGE1cEZ2MncwNEVwb2hseGVIUUhpV0pUUnRuZVYwb09oR2g0RzVhNXJFWG9VSGQ1NzdWSjhxT2F6MmlVWGpHMFp3WVYxZ2poZ3Y2THlTQzN1djFjSmxnTkt2Z3UyTWl1aEhhMUxBMVhEakw0VnN3Tk5aQ3c0MThLcHV1bmE3ZFFnd0h6X3liMk0?oc=5)
+
+---
+
+### [Laos faces rising HIV infection rate - Vietnam+ (VietnamPlus)](https://news.google.com/rss/articles/CBMigwFBVV95cUxOdC1oRUphbEtMX1VEbElNS0I5YXdIRF8zeTl5dy1DRDlvYWVob3d2NEdlZWp2STJ3d0pGbUVjUDRMc1hYX2dXRlJHN1h1Q1VfaUlKWF9QTUQxNlpLYi1XSTdwcXk2Y2RvUkMyYktmejIxY2lxUEd6cUlaUmYxaU5ON0IyYw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L3)</span>
+
+Source: [Vietnam+ (VietnamPlus)](https://news.google.com/rss/articles/CBMigwFBVV95cUxOdC1oRUphbEtMX1VEbElNS0I5YXdIRF8zeTl5dy1DRDlvYWVob3d2NEdlZWp2STJ3d0pGbUVjUDRMc1hYX2dXRlJHN1h1Q1VfaUlKWF9QTUQxNlpLYi1XSTdwcXk2Y2RvUkMyYktmejIxY2lxUEd6cUlaUmYxaU5ON0IyYw?oc=5)
+
+---
+
+### [Action for AIDS Singapore warns of data breach; test results, sexual history offered for sale online - The Straits Times](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYl9kSUozdVNQVDZ4NDJIWUE5ODZVOTFoNUg4V3VpUTl1NHFrS241N3ZWc2dOSTQtZ2NaQU9wQlFYVWtwc0xfT2R6dWxmT3kxeW5HOEM3UHFKVXAwcVRGci03RmRZZ085ZUg1azlVcXNVX2FGaHh5T0VQT3lUOTRhdG9VMTZOR3lXMkE4aG13TnF5Y3U4WU5rX2poVkdwSWVBUjlBcG1TQXhLUkFEdkxQSWtNMmtRajBFTFRacTBnZ043NWlHQ3VOX0hUaEhSUlhSTVFj?oc=5)
+
+2026-12-29 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L3)</span>
+
+Source: [The Straits Times](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYl9kSUozdVNQVDZ4NDJIWUE5ODZVOTFoNUg4V3VpUTl1NHFrS241N3ZWc2dOSTQtZ2NaQU9wQlFYVWtwc0xfT2R6dWxmT3kxeW5HOEM3UHFKVXAwcVRGci03RmRZZ085ZUg1azlVcXNVX2FGaHh5T0VQT3lUOTRhdG9VMTZOR3lXMkE4aG13TnF5Y3U4WU5rX2poVkdwSWVBUjlBcG1TQXhLUkFEdkxQSWtNMmtRajBFTFRacTBnZ043NWlHQ3VOX0hUaEhSUlhSTVFj?oc=5)
+
+---
+
+### [Andrew Scott Portrays Ian Charleson in AIDS-Era Drama Elsinore](https://news.google.com/rss/articles/CBMimwFBVV95cUxOYi1kTXlPdGNjME1SdWllNVBCeWtxZ2M4LTk3SmIzRnV2cGJZOTRZU1M1VlE3dFc2OTlsZ04xa3hPaWl6cURPSVhsR21BRkY2M1ZqSnN6TVcwdjhWekhRNTFjNTc3NlA0d05JN2NlYUZldXBQWGhCazExSTRUSEFZaVBiVVhHTHo2aFZfNWNCeE5SODR1WXJiZGJSdw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L3)</span>
+
+Source: [www.suaralandak.co.id](https://news.google.com/rss/articles/CBMimwFBVV95cUxOYi1kTXlPdGNjME1SdWllNVBCeWtxZ2M4LTk3SmIzRnV2cGJZOTRZU1M1VlE3dFc2OTlsZ04xa3hPaWl6cURPSVhsR21BRkY2M1ZqSnN6TVcwdjhWekhRNTFjNTc3NlA0d05JN2NlYUZldXBQWGhCazExSTRUSEFZaVBiVVhHTHo2aFZfNWNCeE5SODR1WXJiZGJSdw?oc=5)
+
+---
+
+### [A Landmark AIDS Study Is Now Exploring Something Few Expected — Growing Old With HIV](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2aDFtMjFyZjJtVkxNaHZnTFU3Y0I4dmloTVZ1U1hTRVNzd3oyQTlnTlRSRmRVaDlQMFQzQ0dKUFVWNVpOay1BeEFQWUQ2d1loTTFQQ0dVYmFHVUJmMjV0dlVfaTY?oc=5)
+
+2026-12-29 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L3)</span>
+
+Source: [WEHOonline.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2aDFtMjFyZjJtVkxNaHZnTFU3Y0I4dmloTVZ1U1hTRVNzd3oyQTlnTlRSRmRVaDlQMFQzQ0dKUFVWNVpOay1BeEFQWUQ2d1loTTFQQ0dVYmFHVUJmMjV0dlVfaTY?oc=5)
+
+---
+
+### [STI Rates Rise Faster Than Population Aging Among Older Adults, Raising HIV/AIDS and Genital Wart Risks](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">wart</span> <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L3)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5)
+
+---
 
 ### [How the world’s longest-running AIDS study went from heartbreaking to hopeful - Los Angeles Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxNNzRrc0Q2S3dWTG9ZM1FHSUx3VUpZWVV5WTRWM0twSWl3Y3FULW51aEoyT3J0LXM3Qlc5dGpNVkc2NjR0RkdhVWlIRDZrUkFJaEhJR1kzc2Fhc05xRVpYc2F4dWpNUUFPclBfZ2FDOWZqT3JPVnZPTm9tamN6V01TVnZBdjdvTnlVdzd0T2lLbVA2bmVBVFhXQ1RDSFBWTk1lUVE3ZzRfWGExR2ZCUl9uMzFoTEptQkUyOExGYlF3?oc=5)
 
@@ -42,6 +192,16 @@ This page combines the AI-predicted indications for Eltrombopag with the latest 
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L3)</span>
 
 Source: [Los Angeles Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxNNzRrc0Q2S3dWTG9ZM1FHSUx3VUpZWVV5WTRWM0twSWl3Y3FULW51aEoyT3J0LXM3Qlc5dGpNVkc2NjR0RkdhVWlIRDZrUkFJaEhJR1kzc2Fhc05xRVpYc2F4dWpNUUFPclBfZ2FDOWZqT3JPVnZPTm9tamN6V01TVnZBdjdvTnlVdzd0T2lLbVA2bmVBVFhXQ1RDSFBWTk1lUVE3ZzRfWGExR2ZCUl9uMzFoTEptQkUyOExGYlF3?oc=5)
+
+---
+
+### [Police are searching for participants in a private sexual encounter due to a possible HIV infection - blue News](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPODlfVjByZVpUU3NzSkFtaUk1QWNOdl9jWlJlYkg4QnZCa01lb2pBN2dEWHZTS3ZpNDRaQ3ZOTVNFbENTa0dlNlNKVVZRRXJYOWdPZVhKc1lSdWpDWFQzWVNYTmhzbVJTbFpycHA2MlJGYnFULXdHLWFOMDg1dXdwMVdZMjNBNzE3ejVya3ZuekthVmpDQy1PbGZqU20yLUtpd2V4dmxhZ3hRZXVIVWlwWUR0eFlxX09KYnNrQXVxM1lzcHE0OGFyWTVXZEVPN2tRbWphQnd0V0c?oc=5)
+
+2026-12-27 <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L3)</span>
+
+Source: [blue News](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPODlfVjByZVpUU3NzSkFtaUk1QWNOdl9jWlJlYkg4QnZCa01lb2pBN2dEWHZTS3ZpNDRaQ3ZOTVNFbENTa0dlNlNKVVZRRXJYOWdPZVhKc1lSdWpDWFQzWVNYTmhzbVJTbFpycHA2MlJGYnFULXdHLWFOMDg1dXdwMVdZMjNBNzE3ejVya3ZuekthVmpDQy1PbGZqU20yLUtpd2V4dmxhZ3hRZXVIVWlwWUR0eFlxX09KYnNrQXVxM1lzcHE0OGFyWTVXZEVPN2tRbWphQnd0V0c?oc=5)
 
 ---
 
@@ -322,16 +482,6 @@ Source: [American Council on Science and Health](https://news.google.com/rss/art
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L3)</span>
 
 Source: [NDTV](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNUN3RHJNT2ppeThyTkpWUVJGQnRVNEpGVk5XcDBGSEJnUDdQN0VtYWdwUXBRU2ZzaWxZc2tLZHIzaHJLQzFTaVU4cWprcm5mMzJDejlvUmUwQnduTHZiV3hmM2MyeUk2UkF2eVdqQmo4Sm9SMFFxSFJCVVFiTXNtaE5uLVRkYmhLZ3h2MXItVnN5QkhWcVE?oc=5)
-
----
-
-### [World AIDS Day : Why stigma remains a problem despite progress in prevention, treatment - The Kashmir Monitor](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdl9Vc25vZFNremVLeFNnWklGMEREaVNTZUZyelN3b25OVUdFc0tSN1pFakViSmlMdkdrRy0yTE5rTjJqVm1TOHcxa1pnU21CVE1DTW44VXZHQTY3dXVxWUNKc2w4WFdTMFFJaG9SOEVGdzE1WDRCcEo0S3lFVkRwSjBsRDBGNXByZWhhVzU1Umc5enhGTWE4cEszRzVrQVVlWVlwNWJJSTQ5c3lxYlFlek9zUE1lbWJsU3o0?oc=5)
-
-2026-11-30 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L3)</span>
-
-Source: [The Kashmir Monitor](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdl9Vc25vZFNremVLeFNnWklGMEREaVNTZUZyelN3b25OVUdFc0tSN1pFakViSmlMdkdrRy0yTE5rTjJqVm1TOHcxa1pnU21CVE1DTW44VXZHQTY3dXVxWUNKc2w4WFdTMFFJaG9SOEVGdzE1WDRCcEo0S3lFVkRwSjBsRDBGNXByZWhhVzU1Umc5enhGTWE4cEszRzVrQVVlWVlwNWJJSTQ5c3lxYlFlek9zUE1lbWJsU3o0?oc=5)
 
 ---
 

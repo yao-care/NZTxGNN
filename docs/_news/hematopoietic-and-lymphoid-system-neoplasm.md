@@ -3,9 +3,9 @@ layout: default
 title: "blood cancer (hematopoietic and lymphoid system neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 39 articles, 1 related drugs."
+description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 41 articles, 1 related drugs."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # blood cancer (hematopoietic and lymphoid system neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (hematopoietic and lymphoid system neoplasm)?">
-<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>39 news articles</strong> and 1 related drugs.
+<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>41 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (39)
+## Related News (41)
+
+### [India approves third CAR-T therapy for blood cancer](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNmUyX2dBUGFLVmZHa0JlWjVxLVdJZzdLODdwMlpBeUZLUDRoUDVlcXdQOE5xLUJ6OUJ1MWFna2R4RkpBbVBESmszYk5NWEFGcjRCenY2U21ISVZWX21vVDFFWERJWDFpZ2toYkVfZ0EwZUhwNF9IbE5ueERHdkt1T2VOcHV3UW1mRHpCVTJySUxLal9RMXlyS194RHBlLTJzV2FRR01DZloxSmU4SkRKakVlTzVFM210ZFFjYnduVlJmUWxXRFRBQmJfdVRMaFFrcXlNYtIB2gFBVV95cUxPWDQweW83ZlUyUWswYjZOZDQwazBJYzNsLWhUb29oTmh5UTZCQnRIbU1RTXB5Y1dYYUU5Nzd1VlJieENaN3I2REx3bk85akhmVzI1aF8wdW5LRWxkNF9NZEdBMHNUM2pWSkFTdXZLb1pHY0E4RDNCc0l5eW90Zk5UMlVCaXRTaVhDZUNnN2NpbkQ5UGRTcXFJZUh2amZ6SjZ6R19yakdsME1ua3BPLXRrd3FsWHJMb0dnMVRYSURoRmVaSGx6M2tpZEI5cmFzVEhoT0t6QWRMRlZ4Zw?oc=5)
+
+2026-12-30
+
+Source: [ETPharma](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNmUyX2dBUGFLVmZHa0JlWjVxLVdJZzdLODdwMlpBeUZLUDRoUDVlcXdQOE5xLUJ6OUJ1MWFna2R4RkpBbVBESmszYk5NWEFGcjRCenY2U21ISVZWX21vVDFFWERJWDFpZ2toYkVfZ0EwZUhwNF9IbE5ueERHdkt1T2VOcHV3UW1mRHpCVTJySUxLal9RMXlyS194RHBlLTJzV2FRR01DZloxSmU4SkRKakVlTzVFM210ZFFjYnduVlJmUWxXRFRBQmJfdVRMaFFrcXlNYtIB2gFBVV95cUxPWDQweW83ZlUyUWswYjZOZDQwazBJYzNsLWhUb29oTmh5UTZCQnRIbU1RTXB5Y1dYYUU5Nzd1VlJieENaN3I2REx3bk85akhmVzI1aF8wdW5LRWxkNF9NZEdBMHNUM2pWSkFTdXZLb1pHY0E4RDNCc0l5eW90Zk5UMlVCaXRTaVhDZUNnN2NpbkQ5UGRTcXFJZUh2amZ6SjZ6R19yakdsME1ua3BPLXRrd3FsWHJMb0dnMVRYSURoRmVaSGx6M2tpZEI5cmFzVEhoT0t6QWRMRlZ4Zw?oc=5)
+
+---
 
 ### [Workload Barriers Limit Training and Support for Blood Cancer Nurses - Cancer Nursing Today](https://news.google.com/rss/articles/CBMirAFBVV95cUxQd1pBb05heTVlcVZTYXJOWXRIdHNjOV9QWHBDVUgzVldoRWlVTVU1Q0NUc2x2dFBlVUpleWNaUXNYMng2LTdWUDJCYVlvTk1paXBvbHlIOXJ5Vm5va3FiX2VYaFgxVmVnSkJUdDFqczg4Z24zeHdLUHRoX3pRX3piNk1UUkVWOHViMG1weHBkYml5Nlh3TmxJaHREbWZIYVM4VTA2b3JCNDNuZ015?oc=5)
 
 2026-12-28
 
 Source: [Cancer Nursing Today](https://news.google.com/rss/articles/CBMirAFBVV95cUxQd1pBb05heTVlcVZTYXJOWXRIdHNjOV9QWHBDVUgzVldoRWlVTVU1Q0NUc2x2dFBlVUpleWNaUXNYMng2LTdWUDJCYVlvTk1paXBvbHlIOXJ5Vm5va3FiX2VYaFgxVmVnSkJUdDFqczg4Z24zeHdLUHRoX3pRX3piNk1UUkVWOHViMG1weHBkYml5Nlh3TmxJaHREbWZIYVM4VTA2b3JCNDNuZ015?oc=5)
+
+---
+
+### [South Korea's Celltrion Wins Japanese Approval for Blood Cancer Drug Truxima, Completing Oncology Portfolio After Solid Tumors - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE91dExTazFoWS1sMmJHMUI1U1VtcDF3cnZ2ZXR1Mm1yeUZyLTNHNnNOcE1ZelpSZUlWNEN2Y0RJOTVfaGxpYmd1cVk3c1NFUmpUZG85bjRPeG10UEItMW1wSHd4RzJQSW5pX0hXNjJST1MzSi1RVVE?oc=5)
+
+2026-12-28
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE91dExTazFoWS1sMmJHMUI1U1VtcDF3cnZ2ZXR1Mm1yeUZyLTNHNnNOcE1ZelpSZUlWNEN2Y0RJOTVfaGxpYmd1cVk3c1NFUmpUZG85bjRPeG10UEItMW1wSHd4RzJQSW5pX0hXNjJST1MzSi1RVVE?oc=5)
 
 ---
 

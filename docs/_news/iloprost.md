@@ -38,6 +38,26 @@ This page combines the AI-predicted indications for Iloprost with the latest hea
 
 ## Related News (50)
 
+### [The FDA lists 61 novel drug approvals in 2026, including treatments for weight management and hypertension - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQLThvRF9VLW1sNkc3U1FhZXpqbGNWWVlBT2xOQnNZVVkwZk5XOWtMVktkTkVvUTEtSl9CVFJRNHRvOXFLLVpib0JrR211WUhjVENhUWF6SFhQdTlTb0xtTkM5V250dEUyTUJUbVpmcWVXS2E2RDVxS2d3LXB5M0xfb3JVbE1XRDJaX3lHQlBCbDNteW10OTdYZXBKUWxwTmJWTERkbXEySVpiQ1VMckFGeEkzaEdXUXNCNnJ6di1ST0hZcHR1VW5OYzROQUlXRm9DbVc2Zg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQLThvRF9VLW1sNkc3U1FhZXpqbGNWWVlBT2xOQnNZVVkwZk5XOWtMVktkTkVvUTEtSl9CVFJRNHRvOXFLLVpib0JrR211WUhjVENhUWF6SFhQdTlTb0xtTkM5V250dEUyTUJUbVpmcWVXS2E2RDVxS2d3LXB5M0xfb3JVbE1XRDJaX3lHQlBCbDNteW10OTdYZXBKUWxwTmJWTERkbXEySVpiQ1VMckFGeEkzaEdXUXNCNnJ6di1ST0hZcHR1VW5OYzROQUlXRm9DbVc2Zg?oc=5)
+
+---
+
+### [Call to return recalled heart failure and high blood pressure medication - South African Government News Agency](https://news.google.com/rss/articles/CBMirAFBVV95cUxOcXRSYllLR09wajBweG9SNEZ4dWhva18zT1RQcVlkX3FqVXM5SlA5V0l2Z1ZPZWZ2WWpVdW5tSkJtbURjYmpOaWJyclRSS3RuRkpjY1U4S1A2UGNOWmNpNkc3RXROdG1la2JUQWN1X1p6WFpqTWVFVUl0UmtCVHRxV0ljOFd2Qzh5cmJ2aG81amJYNmFZSDMwUm9Hc19rRm54YVZMT2JOMGRoOWNO?oc=5)
+
+2026-12-30 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [South African Government News Agency](https://news.google.com/rss/articles/CBMirAFBVV95cUxOcXRSYllLR09wajBweG9SNEZ4dWhva18zT1RQcVlkX3FqVXM5SlA5V0l2Z1ZPZWZ2WWpVdW5tSkJtbURjYmpOaWJyclRSS3RuRkpjY1U4S1A2UGNOWmNpNkc3RXROdG1la2JUQWN1X1p6WFpqTWVFVUl0UmtCVHRxV0ljOFd2Qzh5cmJ2aG81amJYNmFZSDMwUm9Hc19rRm54YVZMT2JOMGRoOWNO?oc=5)
+
+---
+
 ### [Chemicals Hiding in Everyday Foods Linked to Diabetes, Heart Disease, and High Blood Pressure](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMFY0dWxBZWEzOUxZYnI4cm9qZ044Mnc5a2xqVElCZ1RnVXZEYkwzaHd0LUl0UDY0Zkp3STdlSmJlaGFJNnVsQ19LUU1wMDNjTmF5STBrbHBYTEFkd0ZITWVSal9aaFgtYVgzSnZTb3VqbzM2dEs4emgxM1c1MGlGLV9ZdHF3TGZKNzhiWGVocElyRC16OVg1Y1JHMzgwSXJCYS1JWTlpWXBxZ1cyWHpfeHVTbUlaQi0x?oc=5)
 
 2026-12-29 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart disease</span>
@@ -515,26 +535,6 @@ Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMiekFVX3lxT
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzg0bHJ6TzRMenV0Q3BmVll3YXE3Q0dhcHdZTUVIenhoS21LSURIcm1xUTNDVzFrQUJCZXlUbEJuZURkOWU4Yk81UE92RGtGYW1hRkUxSHRmRDBaNmQ3dEhhbDhvUVBmb3MtUGFJRWFfcnZtT29BejNiYnJPRDFhSVk3d0FfMVBlS3NwLU1jaVBvaXBvREtmVG5KRF85bDRpYVBN?oc=5)
-
----
-
-### [TRPM6 variant rs3750425 linked to pulmonary hypertension risk in exploratory study](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYkVYVGVZLUNTX21JeW1LRlRlWmJnb3haRE1lYjdBbU1OOVVCSHQ4WmduS3V3c0lWSm9memY2T2xKbVgxemlrYmtKTkVGdlZVaGlXSEFJY1VYaHNwTnEtNXpoYjJZNXcxNWxjMEZzbXlKLWIxV2FybVFEOTVhSHFGS3BYcWZXNjZxZW5xdldxMFk4QXFyemQ4dWduV3RGV2xCYzhlcDZ1WWdXdDQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYkVYVGVZLUNTX21JeW1LRlRlWmJnb3haRE1lYjdBbU1OOVVCSHQ4WmduS3V3c0lWSm9memY2T2xKbVgxemlrYmtKTkVGdlZVaGlXSEFJY1VYaHNwTnEtNXpoYjJZNXcxNWxjMEZzbXlKLWIxV2FybVFEOTVhSHFGS3BYcWZXNjZxZW5xdldxMFk4QXFyemQ4dWduV3RGV2xCYzhlcDZ1WWdXdDQ?oc=5)
-
----
-
-### [A hidden and potentially curable cause of high blood pressure may affect millions - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9RRlJxazVNZkNRMnVfU3FZY2VmZURFVWVGaTFrY2tCWFlmVHE5QlBsOHZta1lKV01SY0FNbFhUR3ExbE1FS2dGMmdFcUVpX2VyWjhOc3ItX0tjeWdkS3BWazQ5bHBmU0h3M3hfeC13OA?oc=5)
-
-2026-12-05 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9RRlJxazVNZkNRMnVfU3FZY2VmZURFVWVGaTFrY2tCWFlmVHE5QlBsOHZta1lKV01SY0FNbFhUR3ExbE1FS2dGMmdFcUVpX2VyWjhOc3ItX0tjeWdkS3BWazQ5bHBmU0h3M3hfeC13OA?oc=5)
 
 ---
 

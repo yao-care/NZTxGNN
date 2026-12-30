@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tobramycin. 10 predicted indications."
 permalink: /news/tobramycin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-30
 ---
 
 # Tobramycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Tobramycin?">
-<strong>Tobramycin</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Tobramycin</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Tobramycin with the latest h
 <p><a href="{{ '/drugs/tobramycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [From heartbreak to purpose: Raising awareness about Chagas disease in canines](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQN1RyODV0TGVRMnp6ZzM1M254aERlWWZYOTVWYXRGRnlJMkY0SzJhMlAyOWlFcEo5eXYwdk9IN1VvcnZxaGpYTzFFcDlzb3l2TVkxQkNzZ29mSWRiWGQ0bDVMYnNIM3NncG9nN1Q4WWVvZERYSlk4Uk9peW1YTjRGejZSQ1ZSc3pUbUYzTzgwelVJUy1MQ0gwdzFQNnpjVG1VZlVUcHpQSjhNbjJ0LUQ5QUNWQTMzOTNzYnAwekJhRmVzRnlJVzVwVngwcG9XeklyOXF3NXpRX3NRc2x6VFJYNGM5WVFjT05yV2hNcTJSWjdZS2J5OEhLdnBMdFZTU28?oc=5)
+
+2026-12-29 <span class="news-indication-tag">Chagas disease</span>
+
+<span class="news-basis">Link: “Chagas disease” → predicted indication “Chagas cardiomyopathy” (L5)</span>
+
+Source: [SouthTexasNews.com](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQN1RyODV0TGVRMnp6ZzM1M254aERlWWZYOTVWYXRGRnlJMkY0SzJhMlAyOWlFcEo5eXYwdk9IN1VvcnZxaGpYTzFFcDlzb3l2TVkxQkNzZ29mSWRiWGQ0bDVMYnNIM3NncG9nN1Q4WWVvZERYSlk4Uk9peW1YTjRGejZSQ1ZSc3pUbUYzTzgwelVJUy1MQ0gwdzFQNnpjVG1VZlVUcHpQSjhNbjJ0LUQ5QUNWQTMzOTNzYnAwekJhRmVzRnlJVzVwVngwcG9XeklyOXF3NXpRX3NRc2x6VFJYNGM5WVFjT05yV2hNcTJSWjdZS2J5OEhLdnBMdFZTU28?oc=5)
+
+---
 
 ### [Persistent Ear Itching Reveals Ear Mites in 63-Year-Old Man, Raising Otitis Externa Risk](https://news.google.com/rss/articles/CBMiigFBVV95cUxNcHFTWlBndlFvZjJobnF4NkQzaWl3Vmg0M1Vvc2tJRHM2UjdTTlA2eE9wSDRMYXFjaWJvb2MxcTFuTUlBTGF2Qjh3T3BJdlU4RmcyNTRydUVnSExrVVQtWWJfVUp6cGxLenV6WGw4ejR1dzE0N09pV3RmcjdULXdnWDFlS0ZqVzBid0E?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Moxifloxacin. 9 predicted indications."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Moxifloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Moxifloxacin?">
-<strong>Moxifloxacin</strong> currently has <strong>43 news articles</strong>, with 9 predicted indications.
+<strong>Moxifloxacin</strong> currently has <strong>45 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Moxifloxacin with the latest
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (43)
+## Related News (45)
+
+### [India approves third CAR-T therapy for blood cancer](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNmUyX2dBUGFLVmZHa0JlWjVxLVdJZzdLODdwMlpBeUZLUDRoUDVlcXdQOE5xLUJ6OUJ1MWFna2R4RkpBbVBESmszYk5NWEFGcjRCenY2U21ISVZWX21vVDFFWERJWDFpZ2toYkVfZ0EwZUhwNF9IbE5ueERHdkt1T2VOcHV3UW1mRHpCVTJySUxLal9RMXlyS194RHBlLTJzV2FRR01DZloxSmU4SkRKakVlTzVFM210ZFFjYnduVlJmUWxXRFRBQmJfdVRMaFFrcXlNYtIB2gFBVV95cUxPWDQweW83ZlUyUWswYjZOZDQwazBJYzNsLWhUb29oTmh5UTZCQnRIbU1RTXB5Y1dYYUU5Nzd1VlJieENaN3I2REx3bk85akhmVzI1aF8wdW5LRWxkNF9NZEdBMHNUM2pWSkFTdXZLb1pHY0E4RDNCc0l5eW90Zk5UMlVCaXRTaVhDZUNnN2NpbkQ5UGRTcXFJZUh2amZ6SjZ6R19yakdsME1ua3BPLXRrd3FsWHJMb0dnMVRYSURoRmVaSGx6M2tpZEI5cmFzVEhoT0t6QWRMRlZ4Zw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [ETPharma](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNmUyX2dBUGFLVmZHa0JlWjVxLVdJZzdLODdwMlpBeUZLUDRoUDVlcXdQOE5xLUJ6OUJ1MWFna2R4RkpBbVBESmszYk5NWEFGcjRCenY2U21ISVZWX21vVDFFWERJWDFpZ2toYkVfZ0EwZUhwNF9IbE5ueERHdkt1T2VOcHV3UW1mRHpCVTJySUxLal9RMXlyS194RHBlLTJzV2FRR01DZloxSmU4SkRKakVlTzVFM210ZFFjYnduVlJmUWxXRFRBQmJfdVRMaFFrcXlNYtIB2gFBVV95cUxPWDQweW83ZlUyUWswYjZOZDQwazBJYzNsLWhUb29oTmh5UTZCQnRIbU1RTXB5Y1dYYUU5Nzd1VlJieENaN3I2REx3bk85akhmVzI1aF8wdW5LRWxkNF9NZEdBMHNUM2pWSkFTdXZLb1pHY0E4RDNCc0l5eW90Zk5UMlVCaXRTaVhDZUNnN2NpbkQ5UGRTcXFJZUh2amZ6SjZ6R19yakdsME1ua3BPLXRrd3FsWHJMb0dnMVRYSURoRmVaSGx6M2tpZEI5cmFzVEhoT0t6QWRMRlZ4Zw?oc=5)
+
+---
 
 ### [Workload Barriers Limit Training and Support for Blood Cancer Nurses - Cancer Nursing Today](https://news.google.com/rss/articles/CBMirAFBVV95cUxQd1pBb05heTVlcVZTYXJOWXRIdHNjOV9QWHBDVUgzVldoRWlVTVU1Q0NUc2x2dFBlVUpleWNaUXNYMng2LTdWUDJCYVlvTk1paXBvbHlIOXJ5Vm5va3FiX2VYaFgxVmVnSkJUdDFqczg4Z24zeHdLUHRoX3pRX3piNk1UUkVWOHViMG1weHBkYml5Nlh3TmxJaHREbWZIYVM4VTA2b3JCNDNuZ015?oc=5)
 
@@ -50,6 +60,16 @@ This page combines the AI-predicted indications for Moxifloxacin with the latest
 <span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
 
 Source: [Cancer Nursing Today](https://news.google.com/rss/articles/CBMirAFBVV95cUxQd1pBb05heTVlcVZTYXJOWXRIdHNjOV9QWHBDVUgzVldoRWlVTVU1Q0NUc2x2dFBlVUpleWNaUXNYMng2LTdWUDJCYVlvTk1paXBvbHlIOXJ5Vm5va3FiX2VYaFgxVmVnSkJUdDFqczg4Z24zeHdLUHRoX3pRX3piNk1UUkVWOHViMG1weHBkYml5Nlh3TmxJaHREbWZIYVM4VTA2b3JCNDNuZ015?oc=5)
+
+---
+
+### [South Korea's Celltrion Wins Japanese Approval for Blood Cancer Drug Truxima, Completing Oncology Portfolio After Solid Tumors - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE91dExTazFoWS1sMmJHMUI1U1VtcDF3cnZ2ZXR1Mm1yeUZyLTNHNnNOcE1ZelpSZUlWNEN2Y0RJOTVfaGxpYmd1cVk3c1NFUmpUZG85bjRPeG10UEItMW1wSHd4RzJQSW5pX0hXNjJST1MzSi1RVVE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE91dExTazFoWS1sMmJHMUI1U1VtcDF3cnZ2ZXR1Mm1yeUZyLTNHNnNOcE1ZelpSZUlWNEN2Y0RJOTVfaGxpYmd1cVk3c1NFUmpUZG85bjRPeG10UEItMW1wSHd4RzJQSW5pX0hXNjJST1MzSi1RVVE?oc=5)
 
 ---
 

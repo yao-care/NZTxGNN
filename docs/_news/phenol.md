@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Phenol. 8 predicted indications."
 permalink: /news/phenol/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Phenol News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Phenol with the latest healt
 </div>
 
 ## Related News (50)
+
+### [What Happened to OX40 Inhibitors in Atopic Dermatitis in 2026? - HCP Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxQeWhOemc1N1NFSVBkU0o3TFdtSHU1ZW9TbjVYZjRWU2NDb0syYWxTcWJ1bThWcWJkUlEzWVB3SzFnV2k2cGFUN1M3dXltVDdMVWtUV1BnS1JxeEdPRkpDSUgyMzhaMFFvWE45OC1CQVh2bFc3STVhSFlYQnFFemxPY3pfR0NPNnhBd2c?oc=5)
+
+2026-12-29 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
+
+Source: [HCP Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxQeWhOemc1N1NFSVBkU0o3TFdtSHU1ZW9TbjVYZjRWU2NDb0syYWxTcWJ1bThWcWJkUlEzWVB3SzFnV2k2cGFUN1M3dXltVDdMVWtUV1BnS1JxeEdPRkpDSUgyMzhaMFFvWE45OC1CQVh2bFc3STVhSFlYQnFFemxPY3pfR0NPNnhBd2c?oc=5)
+
+---
 
 ### [Seborrhoeic Dermatitis Linked to Higher Odds of Rosacea and Dry Eye](https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5)
 
@@ -529,16 +539,6 @@ Source: [BioWorld News](https://news.google.com/rss/articles/CBMipAFBVV95cUxNVE4
 <span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
 
 Source: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb2hwRjlhN1JWWld0NzloMm50TklycE0tRXBsTGFQbFc0aWNaUGhjZnRPLWVwbUhBSk5EMU9CZ1BzZmN2RFFkYzlTcw?oc=5)
-
----
-
-### [Atopic Dermatitis Market to Reach US$33.86 Billion by 2033 as](https://news.google.com/rss/articles/CBMingFBVV95cUxOOHBnVlk2MWFPSldxUVpaT016OTBxLWhNTEVOdGU1MDB4ZzMtdmN5cWJJanB1REVwNkJQUDNRUkZkRmMtMDZ0RXpnMHZEaFhBdHBxbFR5NXozR0s1U0JSbEtWSmg1TWZGNFl5dnBNR0JGNjJOWTBrdjNENHpLdnBoMFFjTGZZMFB3QW5GeWdVaVMwNDIxUk9xbXVISkVGdw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxOOHBnVlk2MWFPSldxUVpaT016OTBxLWhNTEVOdGU1MDB4ZzMtdmN5cWJJanB1REVwNkJQUDNRUkZkRmMtMDZ0RXpnMHZEaFhBdHBxbFR5NXozR0s1U0JSbEtWSmg1TWZGNFl5dnBNR0JGNjJOWTBrdjNENHpLdnBoMFFjTGZZMFB3QW5GeWdVaVMwNDIxUk9xbXVISkVGdw?oc=5)
 
 ---
 

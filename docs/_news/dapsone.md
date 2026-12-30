@@ -45,6 +45,16 @@ Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMifEFVX3lxTE1ON
 
 ---
 
+### [What Happened to OX40 Inhibitors in Atopic Dermatitis in 2026? - HCP Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxQeWhOemc1N1NFSVBkU0o3TFdtSHU1ZW9TbjVYZjRWU2NDb0syYWxTcWJ1bThWcWJkUlEzWVB3SzFnV2k2cGFUN1M3dXltVDdMVWtUV1BnS1JxeEdPRkpDSUgyMzhaMFFvWE45OC1CQVh2bFc3STVhSFlYQnFFemxPY3pfR0NPNnhBd2c?oc=5)
+
+2026-12-29 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
+
+Source: [HCP Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxQeWhOemc1N1NFSVBkU0o3TFdtSHU1ZW9TbjVYZjRWU2NDb0syYWxTcWJ1bThWcWJkUlEzWVB3SzFnV2k2cGFUN1M3dXltVDdMVWtUV1BnS1JxeEdPRkpDSUgyMzhaMFFvWE45OC1CQVh2bFc3STVhSFlYQnFFemxPY3pfR0NPNnhBd2c?oc=5)
+
+---
+
 ### [Jammu Kashmir Reports 290 Leprosy Cases in Three Years, One Among Children - Kashmir Life](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQay04UFo2N2tBM3pzXy16Q0pUcXJKbnIzLUJwSTFCT3JWVHkwc1JxX2VuRTBiMFJKTU5HVUpYVUJ5TExhN3R2RXEtaVJIcEFFLW5NYUdDVDdWX1ZIQjlJQ196ekZrWEV6U2tDdTlMZFk1YmpjYTl2YmwwbjZYdEw1Z3VzdmF6Y1ZkSUExM3BlRmJiQWJ4OU9CS3FBOEdNWVZsaUtJTXhmbHI?oc=5)
 
 2026-12-29 <span class="news-indication-tag">leprosy</span>
@@ -522,16 +532,6 @@ Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdC1
 <span class="news-basis">Link: “leprosy” → original (approved) indication</span>
 
 Source: [Oherald](https://news.google.com/rss/articles/CBMisAFBVV95cUxQaUgycU1QZjFvZ28xNVdaWjNOeDNoUjFsY2gyOGtjLUQwWm85T3V5SGIzbV9oSV9UYzdvSWVzeGlmclBxVko2X09UTmpaTllzdzZrckgtOUNpLTQ1TzR3aE9URkp2LWs1UFBhcWJpY3RzMURfX29xLVlNY29qbFJTZk53RkJjT1VhMkhNWU1GMm9HNlhDTlM2QnlDXzlsTXdlSHprc1pmYi1OeGtPakZ6WA?oc=5)
-
----
-
-### [Atopic Dermatitis Pipeline Insight 2026: Emerging Drugs, Key Companies, Clinical Trials, and Latest Developments](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZl9hSlFnZFFIRU90aXhmWWFyUnNNY0dCdFFQRE4tcUU5MFk5RXR1djhSdTNmMHBmQWVBSUYyMUYzakl4WDBnVnFna28wbVRtN19iLS1hbWhzdVR0Qk5mbW9IcUlGUXNQd2V0UGZubWM4bWRUWUQ3TmZ3LVZFcU9fZkFQdVBQdnFBdTdHXzN4YkU5WjFsTHZ6cGd3?oc=5)
-
-2026-12-17 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZl9hSlFnZFFIRU90aXhmWWFyUnNNY0dCdFFQRE4tcUU5MFk5RXR1djhSdTNmMHBmQWVBSUYyMUYzakl4WDBnVnFna28wbVRtN19iLS1hbWhzdVR0Qk5mbW9IcUlGUXNQd2V0UGZubWM4bWRUWUQ3TmZ3LVZFcU9fZkFQdVBQdnFBdTdHXzN4YkU5WjFsTHZ6cGd3?oc=5)
 
 ---
 

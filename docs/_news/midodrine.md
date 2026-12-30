@@ -44,6 +44,106 @@ This page combines the AI-predicted indications for Midodrine with the latest he
 
 ## Related News (50)
 
+### [There might be 3 different types of ADHD, new brain study suggests - Hiru News](https://news.google.com/rss/articles/CBMipgFBVV95cUxPUDRDdUJSYk5IcS04UndYN3VMNHdIMkxTeEx3S2ZXemNlUDd6cmdLVEtVMnZKZzBranBLak9EdHVpSVFERUJpdVByZHJqRmZ2YWRQb01aWG8tb3FQbmxnUnRaczNDWXVnUGRKbnQwY2R4TDZhSzlpbHdMbVEtcTNzTE50Y09YY3R6dmNMcVFCX3ptdE1KVk5FU3Mza2p2QUloY1RIc0lB?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Hiru News](https://news.google.com/rss/articles/CBMipgFBVV95cUxPUDRDdUJSYk5IcS04UndYN3VMNHdIMkxTeEx3S2ZXemNlUDd6cmdLVEtVMnZKZzBranBLak9EdHVpSVFERUJpdVByZHJqRmZ2YWRQb01aWG8tb3FQbmxnUnRaczNDWXVnUGRKbnQwY2R4TDZhSzlpbHdMbVEtcTNzTE50Y09YY3R6dmNMcVFCX3ptdE1KVk5FU3Mza2p2QUloY1RIc0lB?oc=5)
+
+---
+
+### [Brain study identifies three possible ADHD subtypes, offering new clues for treatment - Hiru News](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMUJESGp5QmZ6TGU2QUtrUHNGdFhjUDB2U09XRmllbEdKZDM0d0J5T3BvR1IzbDltVWRnanVPVnphdHUtcTZZSTVtNWg1R1JqRlloRzJMQWN5NWFSNVNfd0M4UmhTWTFBYnprdmw3QTlmOGkwUnMxZlRiYlNRdC14MmFmanFaVG1sVml6QlVlWXZHSVc5ZFVWZ3FxM3YxVnJuZDFqMlRHWi1yYndoc0ozZC1rMjh6a1lIelJWUXZidw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Hiru News](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMUJESGp5QmZ6TGU2QUtrUHNGdFhjUDB2U09XRmllbEdKZDM0d0J5T3BvR1IzbDltVWRnanVPVnphdHUtcTZZSTVtNWg1R1JqRlloRzJMQWN5NWFSNVNfd0M4UmhTWTFBYnprdmw3QTlmOGkwUnMxZlRiYlNRdC14MmFmanFaVG1sVml6QlVlWXZHSVc5ZFVWZ3FxM3YxVnJuZDFqMlRHWi1yYndoc0ozZC1rMjh6a1lIelJWUXZidw?oc=5)
+
+---
+
+### [Toddlers with autism or ADHD took longer to fall asleep but slept just as long overall, study finds](https://news.google.com/rss/articles/CBMihwFBVV95cUxOYVNKZkFXMmdaaVRNZlVPR18tMFEtZnZmTUdJbFpja2l0T0ZqMjhPLWxoZjliTWVtbVNTUlFrNGpwU3FGdTRYaFNXUUxKZFBfYjNuclA5NnpoQjlLdGR2bk9JejJHeUxIdEJWVUI1akwyekRUWmFaSFhXUkR4akk5X3RUREdQbUU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [MadeForMums](https://news.google.com/rss/articles/CBMihwFBVV95cUxOYVNKZkFXMmdaaVRNZlVPR18tMFEtZnZmTUdJbFpja2l0T0ZqMjhPLWxoZjliTWVtbVNTUlFrNGpwU3FGdTRYaFNXUUxKZFBfYjNuclA5NnpoQjlLdGR2bk9JejJHeUxIdEJWVUI1akwyekRUWmFaSFhXUkR4akk5X3RUREdQbUU?oc=5)
+
+---
+
+### [Jewel Mary confirms she has been diagnosed with ADHD](https://news.google.com/rss/articles/CBMirwFBVV95cUxPR3FzenFZOUYwV1pRbXo5bHczVUZ1MmV2N0tlV0hwOHZFYXhmTm5RcklFSEtFSndidVpPc3hUTGdyclNIZ2Z4TVZsSUNtUXpkdkJKRlhEZDlpWnZjdnc0aTZsbFdwYlFHNUpMUFE2dkRXdGkwbS1fNHJLUHVSTHpjZDFyNjlzMDdORkl4Tzd0b29rSXh3N19uSjJUeWVKNWdCX3d1UzJzQTdqQzQ0ZkRn?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Onmanorama](https://news.google.com/rss/articles/CBMirwFBVV95cUxPR3FzenFZOUYwV1pRbXo5bHczVUZ1MmV2N0tlV0hwOHZFYXhmTm5RcklFSEtFSndidVpPc3hUTGdyclNIZ2Z4TVZsSUNtUXpkdkJKRlhEZDlpWnZjdnc0aTZsbFdwYlFHNUpMUFE2dkRXdGkwbS1fNHJLUHVSTHpjZDFyNjlzMDdORkl4Tzd0b29rSXh3N19uSjJUeWVKNWdCX3d1UzJzQTdqQzQ0ZkRn?oc=5)
+
+---
+
+### [Why 2026 was a good year for those with autism and ADHD - The Times](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSGotcWdlc3Qtam0zUTNQSC1lYnFjTldId2VXT0VzVEtCRnNyMXdUN0Nnc21ud2dpWW03N0pxbDZNU1Q1UnZkMWdlaUpLMjViejhQdUNlbGxESWcycFZxZ1R5TUFmQjA3TjJBb3VGUldqd3FjZ1Awa281MUlmTndNczF2YmgyNW9DUTBMZDZkVEFmT00tYl9KMjhrQ1Z4UUwwTFZjQ0lfVDhlNjAyTlJwXzY0QTBISkJ0bWNJ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [The Times](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSGotcWdlc3Qtam0zUTNQSC1lYnFjTldId2VXT0VzVEtCRnNyMXdUN0Nnc21ud2dpWW03N0pxbDZNU1Q1UnZkMWdlaUpLMjViejhQdUNlbGxESWcycFZxZ1R5TUFmQjA3TjJBb3VGUldqd3FjZ1Awa281MUlmTndNczF2YmgyNW9DUTBMZDZkVEFmT00tYl9KMjhrQ1Z4UUwwTFZjQ0lfVDhlNjAyTlJwXzY0QTBISkJ0bWNJ?oc=5)
+
+---
+
+### [Simtriyo is now available in most U.S. states, but adults are still waiting for national ADHD guidelines - Medical Daily](https://news.google.com/rss/articles/CBMijwFBVV95cUxQV3ljazFUNDVtN2JRekktU0JiSFlHTXdaWFcxN3ZUdzNSTDBkNS1HODVuNEV2WFlLOE9zUUttTmVfR0twaHlGaTB3Q2tla2lpdDV4LXJwbDI3OXU1UGhSR01vUVlNM3p3eWxqbkIzeG96NGlhS0ZsVklmZWlyam9NRDRENGdHMURaM1FkYlJfMA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMijwFBVV95cUxQV3ljazFUNDVtN2JRekktU0JiSFlHTXdaWFcxN3ZUdzNSTDBkNS1HODVuNEV2WFlLOE9zUUttTmVfR0twaHlGaTB3Q2tla2lpdDV4LXJwbDI3OXU1UGhSR01vUVlNM3p3eWxqbkIzeG96NGlhS0ZsVklmZWlyam9NRDRENGdHMURaM1FkYlJfMA?oc=5)
+
+---
+
+### [Small Trial Reports Greater Gains With Vetiver During ADHD Therapy](https://news.google.com/rss/articles/CBMilgFBVV95cUxOV2ttRmpVemc3WGNDSGhJQy1FSkV1dDBUOGEwS1V5MXlhb2Y3SlpGTi1UX1FzdmgzTmR1YVpLSS1WNzgzSW5tVS16UEl2SVRpWERwdUxER2dtNUNXUGUwQjlEdWRsTkd2RXkyYlB3cV9Nbm1pQ1R2eTZFN084aUZ6V3VfOGlZc0t5ajRSRXZqSVNoSXQwWmc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOV2ttRmpVemc3WGNDSGhJQy1FSkV1dDBUOGEwS1V5MXlhb2Y3SlpGTi1UX1FzdmgzTmR1YVpLSS1WNzgzSW5tVS16UEl2SVRpWERwdUxER2dtNUNXUGUwQjlEdWRsTkd2RXkyYlB3cV9Nbm1pQ1R2eTZFN084aUZ6V3VfOGlZc0t5ajRSRXZqSVNoSXQwWmc?oc=5)
+
+---
+
+### [How can we deal with ADHD overdiagnosis? - The Critic](https://news.google.com/rss/articles/CBMickFVX3lxTE52VFFoMmUzNC1uT2tzSXE4Nk1BbkJkUk9uM0FkWW1SUmc5NUtveWVBaDJiNEpwcnd1elRma3J4T1NHTDE5QmlXMi1aUjVidjBucklqY2NYU3RLVnF3VUxJTjdIY0d4SVJRdjMzRmVRZl82Zw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [The Critic](https://news.google.com/rss/articles/CBMickFVX3lxTE52VFFoMmUzNC1uT2tzSXE4Nk1BbkJkUk9uM0FkWW1SUmc5NUtveWVBaDJiNEpwcnd1elRma3J4T1NHTDE5QmlXMi1aUjVidjBucklqY2NYU3RLVnF3VUxJTjdIY0d4SVJRdjMzRmVRZl82Zw?oc=5)
+
+---
+
+### [Family bonds predict how children with ADHD recover from earthquake trauma](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTlI3RW9pSEx5NkNlZW1KQ0JtUEhOVFFUbnZ2MUp5TmZfUFdFX0NkMTVQc3BIZXhRU0pSb3JqQzVCb1RBTkxhX0V6OUVZSHRabnd0bUVjTmpmR21oY1A2V0ZKX3B3YXoyQm5VSFJnU0dCZUNCVHZ3ckl1V0xLbTBqVHhQeDlwdEk2aFY0OWROSlhiVW85TlVoYUdFS2hRS1d5?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTlI3RW9pSEx5NkNlZW1KQ0JtUEhOVFFUbnZ2MUp5TmZfUFdFX0NkMTVQc3BIZXhRU0pSb3JqQzVCb1RBTkxhX0V6OUVZSHRabnd0bUVjTmpmR21oY1A2V0ZKX3B3YXoyQm5VSFJnU0dCZUNCVHZ3ckl1V0xLbTBqVHhQeDlwdEk2aFY0OWROSlhiVW85TlVoYUdFS2hRS1d5?oc=5)
+
+---
+
+### [700 children move to GP-led ADHD care in northern NSW - The Indian Sun](https://news.google.com/rss/articles/CBMingFBVV95cUxNQ0stQkpNWU1xM2lPd05tV0Faa0N6UGR6THBqcDlHTDllbFJtcWNnYW54R0VfcGRqMHltWGFUYU9MVzBvTmxjeFVqYy1BNWZYb0xKbzJmY284MWcwZDNUQl9JcDVHbWg5OTBmQW9weVVGdjMxbGZuWElLTlp4X3Z4eTdsb3ZwcVVTOFpHck50Q2Vmakd6bWx4blRRZUZIQQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [The Indian Sun](https://news.google.com/rss/articles/CBMingFBVV95cUxNQ0stQkpNWU1xM2lPd05tV0Faa0N6UGR6THBqcDlHTDllbFJtcWNnYW54R0VfcGRqMHltWGFUYU9MVzBvTmxjeFVqYy1BNWZYb0xKbzJmY284MWcwZDNUQl9JcDVHbWg5OTBmQW9weVVGdjMxbGZuWElLTlp4X3Z4eTdsb3ZwcVVTOFpHck50Q2Vmakd6bWx4blRRZUZIQQ?oc=5)
+
+---
+
 ### [66-year-old woman with low blood pressure at medical center, Westborough MA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPWGdZTkhxSFVBWk1tNXVWWjhYdEJ1MVM3Y21BajUzbmxGbkt2UDQwMmd2dzhXVzZicHRuczZLeGhFak5BNHJyT2kyMTA0TEZfRGl5SFN2NHJ5eUZaUlB3cVlHX2xMcTBDeTAwWkh5aldXZHgtZkRsOEVLZE5ZV0x2RW1QYTdXR1VudEdtMmx4c0ptQlc5SlFVallZR3lzcnZqUWVNUlpfY1VGT0RLeGJzaVlZQnAwcUczaWhPcHU0OTdwQ09YN3Y4QmZGcGU?oc=5)
 
 2026-12-29 <span class="news-indication-tag">low blood pressure</span>
@@ -441,106 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNa
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [The Good Men Project](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTmJVUUIwZDhpSWlJSW5VRU9KT0JpLUo1WmI4djNVWXh6MU03VlZtY0tRLUJuYm9EMTNIQ1B2TV9BQnZpMlZxMXlLX0ZINHhZS1BXY1ZRMC1RRWJfMzdUT1pKczlnX3RYbDRtamtVVnRGbnFhdW4zSVNBMWZYQXdnU1lpeGdtR3VVXzFfaVJHRUZkMmNWdkZBQ0s0N25oTTVGOGVsWDItZGNRVkVNbEE?oc=5)
-
----
-
-### [Haryana minister Anil Vij hospitalised due to low blood pressure](https://news.google.com/rss/articles/CBMioAFBVV95cUxOY3ZPUGpDM0lKUEJZeEx1XzNUYVl6Tm4yZ0pNRDZjZG5iY29yMlBOblNQSzdiMHJGYWE0VUVZdDFuUTNUdjdXNUExeEtINDNSYW1yYy1qcmdkNzlZajJyX2NuVEItVGhNcjJfN2I5cmNZanVNbzZjV2t1Vmg0bWY3OWwxRUVib05ydWxLR1M0amxiZ3V1Vko1ZTNlalVzYmdw0gGmAUFVX3lxTE02SE9vOTZUYkxWb1RNeHVuTjg5Rk5uZTBUa21IZ1ZGZV9MU3RCc0x2YU8zOHlhRDFCU2k5MzJfbDF6bG9Eejg4amhORFZtdTZtTjEyX3cxajU5dG5SMXhqWnJCejg1bnA1QTJ4LXBEWlFpVkxlTGM4bkhNMlZabk1fc3lJX1F1ajFJQ3ZlMmt3VXJXOVBtdXZnc0k2dWNNd1FodUhNTVE?oc=5)
-
-2026-12-16 <span class="news-indication-tag">low blood pressure</span>
-
-<span class="news-basis">Link: “low blood pressure” → predicted indication “hypotensive disorder” (L5)</span>
-
-Source: [ThePrint](https://news.google.com/rss/articles/CBMioAFBVV95cUxOY3ZPUGpDM0lKUEJZeEx1XzNUYVl6Tm4yZ0pNRDZjZG5iY29yMlBOblNQSzdiMHJGYWE0VUVZdDFuUTNUdjdXNUExeEtINDNSYW1yYy1qcmdkNzlZajJyX2NuVEItVGhNcjJfN2I5cmNZanVNbzZjV2t1Vmg0bWY3OWwxRUVib05ydWxLR1M0amxiZ3V1Vko1ZTNlalVzYmdw0gGmAUFVX3lxTE02SE9vOTZUYkxWb1RNeHVuTjg5Rk5uZTBUa21IZ1ZGZV9MU3RCc0x2YU8zOHlhRDFCU2k5MzJfbDF6bG9Eejg4amhORFZtdTZtTjEyX3cxajU5dG5SMXhqWnJCejg1bnA1QTJ4LXBEWlFpVkxlTGM4bkhNMlZabk1fc3lJX1F1ajFJQ3ZlMmt3VXJXOVBtdXZnc0k2dWNNd1FodUhNTVE?oc=5)
-
----
-
-### [Wastewater exposes hidden toll of ADHD medicine shortages - Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxNekhOTHNfT2hvQWppdkkxZFB6ZmdsejJtTjBYcWg1dS1JOW4yUUVrNklYOTB3Z2x2R3JIQUxCQkdFRnhySXJHM0J5WUFmcGlBS2M5ZElWSnVvMktSMFFsZkNud1Vsd0FfcHdGVExOajBvaEEwd05BVEJUWkZDeG5HZDNMMUxSdw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxNekhOTHNfT2hvQWppdkkxZFB6ZmdsejJtTjBYcWg1dS1JOW4yUUVrNklYOTB3Z2x2R3JIQUxCQkdFRnhySXJHM0J5WUFmcGlBS2M5ZElWSnVvMktSMFFsZkNud1Vsd0FfcHdGVExOajBvaEEwd05BVEJUWkZDeG5HZDNMMUxSdw?oc=5)
-
----
-
-### [​ADHD in law: we encourage lawyers to disclose. Then what? - The Law Society Gazette](https://news.google.com/rss/articles/CBMivwFBVV95cUxPUlhSTXRBcWdNYkMtdUJRU1VXam1URXpiUWVoUlJDRk5PVXk2QWhscktRLUxPLVpuRUxncTJmaW9QZGd1OHRKTnYwSUowOWgxcU01RjVZUTdqS3NwZDQwcTF6ekdnN2VlVXVOd1plLWlrMGNvaWZwNVpwRlMzUWhzVXVqV2wxeHdtWHNaNHZmX2hDWXR5Z2hKRHZjWV9OSmR2RDZzaGZrWHFrM2RiRmpmQnk5S1p6WTNFdUQ2ckgzZw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [The Law Society Gazette](https://news.google.com/rss/articles/CBMivwFBVV95cUxPUlhSTXRBcWdNYkMtdUJRU1VXam1URXpiUWVoUlJDRk5PVXk2QWhscktRLUxPLVpuRUxncTJmaW9QZGd1OHRKTnYwSUowOWgxcU01RjVZUTdqS3NwZDQwcTF6ekdnN2VlVXVOd1plLWlrMGNvaWZwNVpwRlMzUWhzVXVqV2wxeHdtWHNaNHZmX2hDWXR5Z2hKRHZjWV9OSmR2RDZzaGZrWHFrM2RiRmpmQnk5S1p6WTNFdUQ2ckgzZw?oc=5)
-
----
-
-### [72-year-old male with altered mental status and low blood pressure, Seymour CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPNklUdHlMeGRfbG9Keng2TXBCOUM3Z2pEeVRYZy1qWE1RZzFoUF9Yb0FUcW9NaUEtYzFhNGZKaU8tRlcyX09oOHNteU9mc0JTakttS0FQLUY3bVRqYlBsdEhJQVAyZHpjSDQ4cVBsMFptbGNpQUpNM0tJTE1uQ3owMW41Q2FxQmY3UkxZaFdxLUZWMlJncFhSV09OZ0x5Nl9OWWZoa29aellWQUpTZlJTSGxMYkNWRWo5WVRsaEdOa3pSZFQtWkdSSVpsb0NZdFE?oc=5)
-
-2026-12-16 <span class="news-indication-tag">low blood pressure</span>
-
-<span class="news-basis">Link: “low blood pressure” → predicted indication “hypotensive disorder” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPNklUdHlMeGRfbG9Keng2TXBCOUM3Z2pEeVRYZy1qWE1RZzFoUF9Yb0FUcW9NaUEtYzFhNGZKaU8tRlcyX09oOHNteU9mc0JTakttS0FQLUY3bVRqYlBsdEhJQVAyZHpjSDQ4cVBsMFptbGNpQUpNM0tJTE1uQ3owMW41Q2FxQmY3UkxZaFdxLUZWMlJncFhSV09OZ0x5Nl9OWWZoa29aellWQUpTZlJTSGxMYkNWRWo5WVRsaEdOa3pSZFQtWkdSSVpsb0NZdFE?oc=5)
-
----
-
-### [New ADHD Graphic Novel Fidget Started Close to Home for Author Abigail Hing Wen — See Inside! (Exclusive)](https://news.google.com/rss/articles/CBMikgFBVV95cUxNei0wbi1Sem9pUU5FNHNrOW84ck9KSy1kX2lnNzVScHk2TW93b19tUF9fVVFQQ3hza2ZDaVpTTG9IUTU4MDhfbDNhMmpiMDBoM2luejVYSDJkZDJJajZ5RjdJUVBNaGlMTzVKbTdidzV2OERBeEI1MkdvNlp0NlFlZERmYW9Za2Z5d19zUDYtV2Fzdw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [People.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxNei0wbi1Sem9pUU5FNHNrOW84ck9KSy1kX2lnNzVScHk2TW93b19tUF9fVVFQQ3hza2ZDaVpTTG9IUTU4MDhfbDNhMmpiMDBoM2luejVYSDJkZDJJajZ5RjdJUVBNaGlMTzVKbTdidzV2OERBeEI1MkdvNlp0NlFlZERmYW9Za2Z5d19zUDYtV2Fzdw?oc=5)
-
----
-
-### [Person with afib and low blood pressure at jail, Griffin GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxOdUktQk9fN2oyR1N1UUxmV0FtWWpEeFZlTFgtZUdsSnpsMTh3WDJwa2REU2gxblFFZG94UHlkaWJJOTlPc1VNZ1BHU1NrWkxCTFRBT0Y3NFZBZlRLQnZFXzI0MEZmRG9LX0szWUVQMmtWUnBUa0NubHhwZEdoTG1JSFpmZVFKUk12bXN5a1BjcVg1ZGVleHEwREl0eGV0ampfQS1KdTZxeDdsWEZudEZKbmN0d1NZVE0?oc=5)
-
-2026-12-16 <span class="news-indication-tag">low blood pressure</span>
-
-<span class="news-basis">Link: “low blood pressure” → predicted indication “hypotensive disorder” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxOdUktQk9fN2oyR1N1UUxmV0FtWWpEeFZlTFgtZUdsSnpsMTh3WDJwa2REU2gxblFFZG94UHlkaWJJOTlPc1VNZ1BHU1NrWkxCTFRBT0Y3NFZBZlRLQnZFXzI0MEZmRG9LX0szWUVQMmtWUnBUa0NubHhwZEdoTG1JSFpmZVFKUk12bXN5a1BjcVg1ZGVleHEwREl0eGV0ampfQS1KdTZxeDdsWEZudEZKbmN0d1NZVE0?oc=5)
-
----
-
-### [Far-right activist Tommy Robinson spared jail after court told ‘reckless behaviour’ is due to ADHD - Yahoo News New Zealand](https://news.google.com/rss/articles/CBMigAFBVV95cUxNUllPa3N5bXAyTE9CYkpxOVBFS0hieDZfT3RLX1JPMXpjTmpzdFYzSjljWklNQ0NSUURkM2hGc0pjLU1wU1BkMkZkSUR6TEpJdEVfSmI5Uk5BNEt6R3ZzZmxkcFJrZ1NmNjhybFVhcUI4a0VPRE9iVVBFVTI3d2lUaQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Yahoo News New Zealand](https://news.google.com/rss/articles/CBMigAFBVV95cUxNUllPa3N5bXAyTE9CYkpxOVBFS0hieDZfT3RLX1JPMXpjTmpzdFYzSjljWklNQ0NSUURkM2hGc0pjLU1wU1BkMkZkSUR6TEpJdEVfSmI5Uk5BNEt6R3ZzZmxkcFJrZ1NmNjhybFVhcUI4a0VPRE9iVVBFVTI3d2lUaQ?oc=5)
-
----
-
-### ['Couldn't Shut My Brain Down': Alia Bhatt On ADHD Diagnosis After Raha's Birth](https://news.google.com/rss/articles/CBMiswFBVV95cUxPU3JFMS1vc1FFUlhCc2ljTDdwRFlaZHNFeWViZ19VVEJUQnlEZ3hkWk4xbFRPZElJNVVmZExuWW12a1VJQ0tnMGk5MUxuRkhyV2VwZjdoUThGLWt2cFd5NW9sOV96SDRva1BmU1d3eDdYQUc2S09xZW9LcHpVRk9PNlkwWjR0bmtWOTlrRmhudmFCWi1uVklZb0hNNXZSOGFZMVZmeVNnTU5BRlRGczBhZ0lvTdIBuwFBVV95cUxQU2VpYklpLVJ2Rm9CRjVSeUNhRGdiZWxVaUl4WDl1ZVRiM3d0QkZhcDhNUkVUaXIxWUZJUHp5dGlLMWtudTN0RjhoRXE5RWtMQlFIam5LeFM2S2VNVmdtZFpWSGtKNUdWZDdHcnBIQ21VOTE3M0NySnBqcExWUTdoemRBWTQtTHRHSmtrWHBUaTJrWUdYT1JOemUxNlFzeHJjU2ppTWdTR3VlWU1WUEphQy1BTFZOY3piOVBJ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [NDTV](https://news.google.com/rss/articles/CBMiswFBVV95cUxPU3JFMS1vc1FFUlhCc2ljTDdwRFlaZHNFeWViZ19VVEJUQnlEZ3hkWk4xbFRPZElJNVVmZExuWW12a1VJQ0tnMGk5MUxuRkhyV2VwZjdoUThGLWt2cFd5NW9sOV96SDRva1BmU1d3eDdYQUc2S09xZW9LcHpVRk9PNlkwWjR0bmtWOTlrRmhudmFCWi1uVklZb0hNNXZSOGFZMVZmeVNnTU5BRlRGczBhZ0lvTdIBuwFBVV95cUxQU2VpYklpLVJ2Rm9CRjVSeUNhRGdiZWxVaUl4WDl1ZVRiM3d0QkZhcDhNUkVUaXIxWUZJUHp5dGlLMWtudTN0RjhoRXE5RWtMQlFIam5LeFM2S2VNVmdtZFpWSGtKNUdWZDdHcnBIQ21VOTE3M0NySnBqcExWUTdoemRBWTQtTHRHSmtrWHBUaTJrWUdYT1JOemUxNlFzeHJjU2ppTWdTR3VlWU1WUEphQy1BTFZOY3piOVBJ?oc=5)
-
----
-
-### [Mums with ADHD traits more likely to experience symptoms of depression during pregnancy and after birth, study finds](https://news.google.com/rss/articles/CBMiigFBVV95cUxPWWFzNDYtNzZBMDZuT3JGUnhHeV9jVlNGeU92S0JTWHEzYXptdWt0QXVMTjRQWk5rUjI4SENGc0VzdDdQNzRmUjY4bGNGYk5HMmFva3YweV90MWxkdERfYUZ1bUdRSk5lOXF3U0NrLUlzTVRaZjRpVFl4dnNoRWVWN3hhd0ZnNldsM3c?oc=5)
-
-2026-12-16 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [MadeForMums](https://news.google.com/rss/articles/CBMiigFBVV95cUxPWWFzNDYtNzZBMDZuT3JGUnhHeV9jVlNGeU92S0JTWHEzYXptdWt0QXVMTjRQWk5rUjI4SENGc0VzdDdQNzRmUjY4bGNGYk5HMmFva3YweV90MWxkdERfYUZ1bUdRSk5lOXF3U0NrLUlzTVRaZjRpVFl4dnNoRWVWN3hhd0ZnNldsM3c?oc=5)
-
----
-
-### [Lalal Stopped ADHD Medication and Tried to Tough It Out, but Eventually... Doctor’s Prescription: ‘Take It Every Day and Live a Long Life’](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQks0RGdTdXo4M1FES2JPbVB0OTBHSHZhdmY2Z09OTTJUemxtSlZWeEZCaXh6Z045RzhiTzFwYzFweWlTWUE2RDlIbmVNV1dWYzZ1OFFnT3NJcjJibG50blkwLTlsQl9NU2ZmM1p3TUdMNE9sTWZuX1NCeDZOcDMtMWRNMA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQks0RGdTdXo4M1FES2JPbVB0OTBHSHZhdmY2Z09OTTJUemxtSlZWeEZCaXh6Z045RzhiTzFwYzFweWlTWUE2RDlIbmVNV1dWYzZ1OFFnT3NJcjJibG50blkwLTlsQl9NU2ZmM1p3TUdMNE9sTWZuX1NCeDZOcDMtMWRNMA?oc=5)
 
 ---
 

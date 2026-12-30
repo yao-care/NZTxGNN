@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trastuzumab. 6 predicted indications."
 permalink: /news/trastuzumab/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-30
 ---
 
 # Trastuzumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Trastuzumab?">
-<strong>Trastuzumab</strong> currently has <strong>1 news articles</strong>, with 6 predicted indications.
+<strong>Trastuzumab</strong> currently has <strong>2 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Trastuzumab with the latest 
 <p><a href="{{ '/drugs/trastuzumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Can Rilvegostomig Plus Trastuzumab Deruxtecan Reduce Chemotherapy Exposure in HER2-Negative Early Breast Cancer?](https://news.google.com/rss/articles/CBMif0FVX3lxTE5xRGlPclByMGlXTEFiU3RPRk93UU9EMFR6WHRGbHBXM2IzeFE5RTlNNmtSMUJtUnFLYjFEeXd2QU93OXY0N3I5OHNCLUkzRUg4X19Mdk56bHJreVdJUGRGUXZMeEpoeF9rZmpFTDdhcVJpa1dlR2lTcVZnN3hHZlU?oc=5)
+
+2026-12-28 <span class="news-drug-tag">Trastuzumab</span> <span class="news-drug-tag">Trastuzumab Deruxtecan</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “trastuzumab” → the news mentions this drug</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMif0FVX3lxTE5xRGlPclByMGlXTEFiU3RPRk93UU9EMFR6WHRGbHBXM2IzeFE5RTlNNmtSMUJtUnFLYjFEeXd2QU93OXY0N3I5OHNCLUkzRUg4X19Mdk56bHJreVdJUGRGUXZMeEpoeF9rZmpFTDdhcVJpa1dlR2lTcVZnN3hHZlU?oc=5)
+
+---
 
 ### [Airway-Threatening Multifocal Kaposi Sarcoma of the Tonsil, Epiglottis, and Supraglottis as the First Presentation of Undiagnosed HIV Infection: A Case Report](https://news.google.com/rss/articles/CBMinwJBVV95cUxQeW16dmJIMzBzME9obTl6WVNaVFBFWTkzemNZYjh1YjdPRDZNX3FzSTdVYWpQUWwxX1kxdFppUmVnbDV0MThDZjljVnk3bU1WdFNaMms1ampsUG13SjVzY0E5X0RINW1nVXlSUWM2Wm5JVmZEYWprdjlxdnhEdWs2dGYybmZOY3hGZlJ6dDd5RUx4VTdmdjlCMklzczlGNEEtUDgtNkRRRHkzNlpaNnhJQnphckRCdTBuNHZFeFk2T21acnRibUlvUTE3WUFJVF96X04tZm50NXEyWTlscTZyR0tHdi14czdSeUt2b09qSlRISUE0MklpWEg3aGJlcXl4TmNxR3U1QXVWMUJBaGRucmtqTWVCb3NaaFNsMG1zOA?oc=5)
 

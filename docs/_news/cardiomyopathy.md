@@ -3,9 +3,9 @@ layout: default
 title: "enlarged heart (cardiomyopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about enlarged heart (cardiomyopathy). 18 articles, 1 related drugs."
+description: "Health news about enlarged heart (cardiomyopathy). 19 articles, 1 related drugs."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # enlarged heart (cardiomyopathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about enlarged heart (cardiomyopathy)?">
-<strong>enlarged heart (cardiomyopathy)</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
+<strong>enlarged heart (cardiomyopathy)</strong> currently has <strong>19 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “enlarged heart” and 
 </ul>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [Cardiomyopathy Case Ends Before Doctors Can Confirm Its Cause](https://news.google.com/rss/articles/CBMijwFBVV95cUxOMDkwYmpYRkJpZVQyVEhwQmhna2pWanE4RXI5ak5vd0VoT29aQjhIMGMtMTlqRHVBQnQ2RzFGWXdFZWJxSUk5ZEZNUU5KdkZUM1U1YWRwTVk2d0VfclhKR1VCSmtvb0hQd3E5RUNqcmFlSkxsQ1hJQnd5TEYyY1dZU2ZxVVF6SnZiYm5LZXltTQ?oc=5)
+
+2026-12-29
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxOMDkwYmpYRkJpZVQyVEhwQmhna2pWanE4RXI5ak5vd0VoT29aQjhIMGMtMTlqRHVBQnQ2RzFGWXdFZWJxSUk5ZEZNUU5KdkZUM1U1YWRwTVk2d0VfclhKR1VCSmtvb0hQd3E5RUNqcmFlSkxsQ1hJQnd5TEYyY1dZU2ZxVVF6SnZiYm5LZXltTQ?oc=5)
+
+---
 
 ### [Obesity-Linked Cardiomyopathy Shows Complex Mitochondrial Quality-Control Changes](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT1A4LWFqYV8wUTRxMzdxa0IyTm1RQXRXTnhWWnFNejN0UEN5ZF9sZmdPUGRjMmZDWHpROTBISC14U0x6MF90dEpYN3ZPd1kwTFh2Z1F5XzlHTXZ2MHFWUjZXOVNGVXo0ZlI1dWI2c3oxRUFMSHlycE1vZzR5NVZfeXlwbkRMUlhzYzJseXU5VW9zSWlIOWNCeEhpWFJDYW9Vc3NxYzdBVkFDQQ?oc=5)
 

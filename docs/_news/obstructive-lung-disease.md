@@ -3,9 +3,9 @@ layout: default
 title: "COPD (obstructive lung disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about COPD (obstructive lung disease). 37 articles, 1 related drugs."
+description: "Health news about COPD (obstructive lung disease). 42 articles, 1 related drugs."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # COPD (obstructive lung disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about COPD (obstructive lung disease)?">
-<strong>COPD (obstructive lung disease)</strong> currently has <strong>37 news articles</strong> and 1 related drugs.
+<strong>COPD (obstructive lung disease)</strong> currently has <strong>42 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ This page brings together the latest health news about “COPD” and lists the 
 </ul>
 </div>
 
-## Related News (37)
+## Related News (42)
+
+### [China COPD Trial Protocol Recasts Tele-Rehabilitation as an Exploratory Pilot](https://news.google.com/rss/articles/CBMipAFBVV95cUxNV1NNdUZJQ2xSTlpocUZjMzlDd1FZX0tNdHBESVc2Qm5hcWtaWkVUejljeFZ4QUlaaTA5R3prSEpzYURBdHUydzc4Vk9JMFJ1T0dVaUktQk9ETThoeUV0aUJQdlhKSGNjUFFSRUxMRS1wZ3hoTVpwTEhtakNpdWZJeThncWhnRlNTR3ZzSDYtZmhzbTVvSDIzU3g2c05QQlFKN2tSYw?oc=5)
+
+2026-12-30
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxNV1NNdUZJQ2xSTlpocUZjMzlDd1FZX0tNdHBESVc2Qm5hcWtaWkVUejljeFZ4QUlaaTA5R3prSEpzYURBdHUydzc4Vk9JMFJ1T0dVaUktQk9ETThoeUV0aUJQdlhKSGNjUFFSRUxMRS1wZ3hoTVpwTEhtakNpdWZJeThncWhnRlNTR3ZzSDYtZmhzbTVvSDIzU3g2c05QQlFKN2tSYw?oc=5)
+
+---
+
+### [Person with COPD has difficulty breathing at downtown Atlanta, Atlanta GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ0dkd2VJT3FCZlRTQVl6RkRkcktpMkMtOHBlaVN3T1hpQkszV2JNRms2bXFfVTlJXzlMa1B1WUhfR1VCSnhxQXY4azlrRW4zcGI5MHZrb1Zsb0l6TkJPb3VsU0E1VmcxTHlKb0ZOeVVOQ05ud01iY25zeEhoVVlkcmZsRUkwR2FYeFZDallaaGFZV1VGYzZIVmpXN1drUk5ScTRpbkk1SzgxTXQ0YkplTlVBamFtSzN1MmRSaUJublBzWUdhWS1Ld2F3?oc=5)
+
+2026-12-30
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ0dkd2VJT3FCZlRTQVl6RkRkcktpMkMtOHBlaVN3T1hpQkszV2JNRms2bXFfVTlJXzlMa1B1WUhfR1VCSnhxQXY4azlrRW4zcGI5MHZrb1Zsb0l6TkJPb3VsU0E1VmcxTHlKb0ZOeVVOQ05ud01iY25zeEhoVVlkcmZsRUkwR2FYeFZDallaaGFZV1VGYzZIVmpXN1drUk5ScTRpbkk1SzgxTXQ0YkplTlVBamFtSzN1MmRSaUJublBzWUdhWS1Ld2F3?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQeEZRNEQwQldFQU1JQnlOSC12R01Rc3hJZWJzbWRSOUx1R2pId3k4TzVIQldSV3RvUTR3bkp1SFlGREZ3cGFUMWpBYXlkVGJ2OWdrSEt5Tll2TUFQTlNIX0VvWnptTXVCVFlGMkdYX21kc2lqR3Z1bHczcTF3VndkSzl5WkRHSktrTEtUVUhSSlRFWUxmRWxBRmYtRy16RTlxYmh1YkJoY2F0ZFVweFE1Qm10cWxhMjEyZkNhNGlNT3FJN2tsdWFad1ZYS2p0c2s?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxPOEhmR01xZVU0NmxyUkRMYTBQS04xQmVFM21qaVN0c2xqdVpFWTBXVkp3Y0lZWWRXTVNCbkhScHpBeVQyaTU1Yk9QY3Nkb21ySHk1Y1RNemlIZjhjWkU4Zi1uM095QmM0blJVSWNLc0I3R1VxNzhPWVlBYncteEtNXzFocVhBS0s0UlViaEp4MzJSS29KdV9vdU1Fc1U3WGdFZ21YSHZ1SjJGV2FnOFd1djBVeXlRTThzaDF1UTY1WTBZZkZJ?oc=5)
+
+---
+
+### [Chronic obstructive pulmonary disease (COPD) causes an economic burden of 2.6 trillion VND annually.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPT0p2V3g3YVBfWkJtWjZaQVNrWlpoU3NBRWF1Rzg4c3VuSGdjSnRWdmk1cTlUYko1S2FlcmpRMHRveTk3NWlHb29YdGVkdjIyZlhGZ0F0alRQRGZDUXB3U1R3bldDVjd0RldZMmt4cWRlN3diaFJxdnV1ZTdTN0ZMQ25HYllxZXk0Y0t3dnZqOE8zNWJvY2JkYVFWOGg3UHc?oc=5)
+
+2026-12-30
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPT0p2V3g3YVBfWkJtWjZaQVNrWlpoU3NBRWF1Rzg4c3VuSGdjSnRWdmk1cTlUYko1S2FlcmpRMHRveTk3NWlHb29YdGVkdjIyZlhGZ0F0alRQRGZDUXB3U1R3bldDVjd0RldZMmt4cWRlN3diaFJxdnV1ZTdTN0ZMQ25HYllxZXk0Y0t3dnZqOE8zNWJvY2JkYVFWOGg3UHc?oc=5)
+
+---
+
+### [Power outage drives over 200 COPD patients to hospitals in Kupwara - Greater Kashmir](https://news.google.com/rss/articles/CBMitAFBVV95cUxPNVdoY296MjAwZHBKcGtiZ1hxeTdjV1hSdEpQNVhVN2hqWkFScGlUeURtTFNreGUyRjNwblhnczJrT0Itc1hLcHlKM3F3cjAtazFmWm5tWU1fM3pwb3owUXlvRlVYNkQtZUVlU3pNTG1sZERVcXpQcmVfcGRURWtwRG1kWW44Ym12V0c3bFRINTRvR09OeXNmWGZtU3NsVkp5VGJjQXlTQm9kTUdiTFMtelhpNG_SAboBQVVfeXFMT1lLLTRJWlJQX1lGWUR5em0wUFpjWnJWSThrRDcxa09kd293ek10SmQ5STl4S21Eci1OcXNvdkRsRW4tVU9fQ3d0NTY2SVRnYkU4UHpWcjlGOXEzY21XNUQ5aTVrZTU3NVB1bFNRaUlVV3JrbDFJcUJMSzVQTEhDSzFaZmhjeF9OcWFkNklZLWpTWEI5eThCdGt2NkE1eFpqZ0MzalhwVkVqb2JrOWVHRDFuMmVYR0FWaFJn?oc=5)
+
+2026-12-30
+
+Source: [Greater Kashmir](https://news.google.com/rss/articles/CBMitAFBVV95cUxPNVdoY296MjAwZHBKcGtiZ1hxeTdjV1hSdEpQNVhVN2hqWkFScGlUeURtTFNreGUyRjNwblhnczJrT0Itc1hLcHlKM3F3cjAtazFmWm5tWU1fM3pwb3owUXlvRlVYNkQtZUVlU3pNTG1sZERVcXpQcmVfcGRURWtwRG1kWW44Ym12V0c3bFRINTRvR09OeXNmWGZtU3NsVkp5VGJjQXlTQm9kTUdiTFMtelhpNG_SAboBQVVfeXFMT1lLLTRJWlJQX1lGWUR5em0wUFpjWnJWSThrRDcxa09kd293ek10SmQ5STl4S21Eci1OcXNvdkRsRW4tVU9fQ3d0NTY2SVRnYkU4UHpWcjlGOXEzY21XNUQ5aTVrZTU3NVB1bFNRaUlVV3JrbDFJcUJMSzVQTEhDSzFaZmhjeF9OcWFkNklZLWpTWEI5eThCdGt2NkE1eFpqZ0MzalhwVkVqb2JrOWVHRDFuMmVYR0FWaFJn?oc=5)
+
+---
+
+### [70-year-old male treated for COPD exacerbation, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxONEd2U29nNlZXclduc2IwV0RzN3U1MjlvdXlna2tpMXYyWE0tQ1lwc0R1eWRteXp1alZkXzhBU2dVNmxRcXFjckxJUG9naHpiZk5VV1JRQ2xsSEhHMW1wQURiM1FNMGFtWjE0VTFsVXVIQUp1bVNqcXlLZEhIOTY0ZFhmeGEwQXVPekMxUFZmX0JDODBNTEZmejRWSVlLTU94WndNWlBKVFdXemlUejNTY0wxNjg0eGpjczY5N2w5VQ?oc=5)
+
+2026-12-29
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxONEd2U29nNlZXclduc2IwV0RzN3U1MjlvdXlna2tpMXYyWE0tQ1lwc0R1eWRteXp1alZkXzhBU2dVNmxRcXFjckxJUG9naHpiZk5VV1JRQ2xsSEhHMW1wQURiM1FNMGFtWjE0VTFsVXVIQUp1bVNqcXlLZEhIOTY0ZFhmeGEwQXVPekMxUFZmX0JDODBNTEZmejRWSVlLTU94WndNWlBKVFdXemlUejNTY0wxNjg0eGpjczY5N2w5VQ?oc=5)
+
+---
 
 ### [Do You Know the Four Ms of COPD?](https://news.google.com/rss/articles/CBMif0FVX3lxTE9FQzdlYzNvTzJPVXRSOXFpX2dKTTA1QWJ4c3VrZ1JYdHI4S0s2NFY3YmN4cF9hUGZpZnpYaFYySHNmQzE4VW1WQWxQZWJ2Y1hpbWJnWFZDZnhacGRlVlZIZE5FSTB3M18tRkN5VExPYjFRUjZCR1ZWZFhuWmxpdzQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ramipril. 9 predicted indications."
 permalink: /news/ramipril/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Ramipril News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Ramipril?">
-<strong>Ramipril</strong> currently has <strong>36 news articles</strong>, with 9 predicted indications.
+<strong>Ramipril</strong> currently has <strong>35 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Ramipril with the latest hea
 <p><a href="{{ '/drugs/ramipril/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (35)
 
 ### [NHS blood pressure medicine alert issued to anyone on amlodipine and ramipril - Daily Express](https://news.google.com/rss/articles/CBMioAFBVV95cUxNOTZ3V21ncFE3cHlRa19xVWpfeVFrSjVGbzFITDBBaFNrTG9KdVVzbElmdEtIOXJqY0o0OEZjR1V1U0dKbEh2Y0N4RDlaTnRzdGMydE94S3lIdjcxOTRJMzBhN29oRVhfU1FhWVJlZVhHeFN2WGtQQ09ka0VVUkRfQXZ6Nk5vNHBXQU5jQzJnU21tSzQxT3Q3WVhFZGF6b3hr0gGmAUFVX3lxTE9idDR0UjlsU1dUUGJPRUNUUzFOa3pvZjdiTEtzb0RXVjJ5Z21Qb0pvSVJMYWRyQ0FCRlNwcWRmZVJPSWxHZGdWem9hZGp1QUZEMHZVZU5nWFpSYlFfWnRVSm5EWm1Dc1lvMG9hSHRXTTFXVUo0T056WGFEa05Sclk2dGdqbkJ5VGRWNEN0bzdraXZGd1dJYjdSUVFKY1l2SXF0Rk5GaUE?oc=5)
 
@@ -390,16 +390,6 @@ Source: [Distilled Post](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUG
 <span class="news-basis">Link: “brainstem stroke” → predicted indication “brain stem infarction” (L5)</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMiggFBVV95cUxPRDk4OTFiZ1hWT1gxN2hzbFg4bzE3T21fQTVtQUlWSUJ2OHUxcnVKYTJkemMybnZoaEJmNHc2MzFvX1ZBT29BZ25Jem5saWg0U2FwdzEyVU5RcWVlSm9OYnl6RUpGZjJjNWx0ajJQQXd6emNsQm8tZkNlTVV5ZE1ZZF9B?oc=5)
-
----
-
-### [Daily Compression Stocking Duration Linked to Reduced Clot Risk After Brain Bleed](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNGNfRzZQQ0ZfR0JzdEdKa1BYV0N5RUVwUFMxRkxTWk5lVXhIcEFtdTM1VlRLUFdqVURsS0E1QzduWWlCaHRCb0h6dW9iTGUtSlY3OE1MTDQ3a1ZKc1ZpcVlsSmxIbmRYOXNvRERLdy1YTld5b1k4NlkxeGtMa2RxX0pCT0RyUjN0ZjBZRVBRdGpkVFlLR3lHRVA2cE5hbXZvMEtYY3JzLWtoZw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">brain bleed</span>
-
-<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNGNfRzZQQ0ZfR0JzdEdKa1BYV0N5RUVwUFMxRkxTWk5lVXhIcEFtdTM1VlRLUFdqVURsS0E1QzduWWlCaHRCb0h6dW9iTGUtSlY3OE1MTDQ3a1ZKc1ZpcVlsSmxIbmRYOXNvRERLdy1YTld5b1k4NlkxeGtMa2RxX0pCT0RyUjN0ZjBZRVBRdGpkVFlLR3lHRVA2cE5hbXZvMEtYY3JzLWtoZw?oc=5)
 
 ---
 

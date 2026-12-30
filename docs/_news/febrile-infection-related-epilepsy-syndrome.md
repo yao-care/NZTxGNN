@@ -3,9 +3,9 @@ layout: default
 title: "FIRES (febrile infection-related epilepsy syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about FIRES (febrile infection-related epilepsy syndrome). 11 articles, 1 related drugs."
+description: "Health news about FIRES (febrile infection-related epilepsy syndrome). 18 articles, 1 related drugs."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # FIRES (febrile infection-related epilepsy syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,63 @@ This page brings together the latest health news about “FIRES” and lists the
 </ul>
 </div>
 
-## Related News (11)
+## Related News (18)
+
+### [Fantastic Freney fires Glory to impressive away win over Brisbane Roar](https://news.google.com/rss/articles/CBMifkFVX3lxTE1TbmhrQ1Flakt0Ym1FWXVadkIyREZoaF9HcFFseklMdWM1Q0tIZThzenVzUXhQM0ZsMG9iZ3dJWnVoRC00cXZjREpjSWhuR0FoT2N2djMybkFQSFVodkdaZHdSc1F6YUc5eThOcktpQUM5ak9sZkd2ck04REhjUQ?oc=5)
+
+2026-12-30
+
+Source: [A-Leagues](https://news.google.com/rss/articles/CBMifkFVX3lxTE1TbmhrQ1Flakt0Ym1FWXVadkIyREZoaF9HcFFseklMdWM1Q0tIZThzenVzUXhQM0ZsMG9iZ3dJWnVoRC00cXZjREpjSWhuR0FoT2N2djMybkFQSFVodkdaZHdSc1F6YUc5eThOcktpQUM5ak9sZkd2ck04REhjUQ?oc=5)
+
+---
+
+### [Russia fires missiles on Kyiv hours before New Year truce - Le Monde.fr](https://news.google.com/rss/articles/CBMiywFBVV95cUxOd2pKbjhoTHlvWHJmMHFKZGdUd0lxSkVoUDU1cElleGlaT2IzSDlCcmlYSjlQVlQ4Y2V2dl9USGkwU3NIZXltUWJnWUZGRUo3QlJ2QVJubVNNRTZkSUxsWEpjVnd0Ml9aRU9iWnlqR3llS0wxNFFYekxETFE4dTNQTk5zTXJMeFhWSGVfaTNzX19BZFlYOTRXejl0cjUwWkRXbEJLZTNwaXh2eUd6cVNadV9rMXBLUHg2dW1sNkFPTHYtNElUOEVDSUVXTQ?oc=5)
+
+2026-12-30
+
+Source: [Le Monde.fr](https://news.google.com/rss/articles/CBMiywFBVV95cUxOd2pKbjhoTHlvWHJmMHFKZGdUd0lxSkVoUDU1cElleGlaT2IzSDlCcmlYSjlQVlQ4Y2V2dl9USGkwU3NIZXltUWJnWUZGRUo3QlJ2QVJubVNNRTZkSUxsWEpjVnd0Ml9aRU9iWnlqR3llS0wxNFFYekxETFE4dTNQTk5zTXJMeFhWSGVfaTNzX19BZFlYOTRXejl0cjUwWkRXbEJLZTNwaXh2eUd6cVNadV9rMXBLUHg2dW1sNkFPTHYtNElUOEVDSUVXTQ?oc=5)
+
+---
+
+### [Floods and fires: NZ hit a record 27 states of emergency this year](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQTZMZ2toWmhDSkk2YVpHaFhselFEaUpzdFVXQ1RWeUJ3RFloYkVXN2VIWWw0dGNGdnRiU1VpbjYwSG9PeFJXdi04anNVU0R0dDRlamVkM0dXODZwdzU0aU9KUFZQTEc2Yk03S3FVU05GLVlPaDlicVpsY21wVnY3MnRoUnliaktyaWw4T0xqTUxvSExMNDdkbVRaWkE4SFdnZ1dF?oc=5)
+
+2026-12-30
+
+Source: [1News](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQTZMZ2toWmhDSkk2YVpHaFhselFEaUpzdFVXQ1RWeUJ3RFloYkVXN2VIWWw0dGNGdnRiU1VpbjYwSG9PeFJXdi04anNVU0R0dDRlamVkM0dXODZwdzU0aU9KUFZQTEc2Yk03S3FVU05GLVlPaDlicVpsY21wVnY3MnRoUnliaktyaWw4T0xqTUxvSExMNDdkbVRaWkE4SFdnZ1dF?oc=5)
+
+---
+
+### [Outdoor fires restricted in Tāmaki Makaurau Auckland](https://news.google.com/rss/articles/CBMirwFBVV95cUxNM2QzSUFwTXFha01nQjMydDZUQUZzNFRhQXlTU1B2eUFnbVNfVlFYQ2xmLUFwTm5tbHhzeExfU0FiMEIyU25qRTdhTnI0UnlaQ25mVDdWUlhlTnViUmdLZ0JHUG4tcVRoYmtjaWRfQ0MtUGhwV0FNdkZQRlZVRzNsTTRtUVdSZVVzNk5YaE9kRTRKNGl4MmRWdGd0VmJCZjdBTUlaN2VvTC05SUV3aG1n?oc=5)
+
+2026-12-30
+
+Source: [OurAuckland](https://news.google.com/rss/articles/CBMirwFBVV95cUxNM2QzSUFwTXFha01nQjMydDZUQUZzNFRhQXlTU1B2eUFnbVNfVlFYQ2xmLUFwTm5tbHhzeExfU0FiMEIyU25qRTdhTnI0UnlaQ25mVDdWUlhlTnViUmdLZ0JHUG4tcVRoYmtjaWRfQ0MtUGhwV0FNdkZQRlZVRzNsTTRtUVdSZVVzNk5YaE9kRTRKNGl4MmRWdGd0VmJCZjdBTUlaN2VvTC05SUV3aG1n?oc=5)
+
+---
+
+### [Explosions rock Ukraine's capital as Russia fires missiles ahead of New Year truce](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQak5lVG9tcldDSG5FSFQ3bEx2QTNTX2FzSkZPaWZWMThCYkpWMjdfNVVlZXFySE5maS0xYkJwSVcwcGdKTkd6SmhkMW5MNXM1REVud01KM0NfM2VZaHY5dkNqS08zOUxYYjFKSkkyZ05lcWRkZ2ZBVXVxMlFLQWU3OW5zWWpmbHJUTWhPUnpHckNsVDMwWE9YN0pqYlltTHpueS00Z2NYc2lndWxKeTVxZkVIOHVCVHhs?oc=5)
+
+2026-12-30
+
+Source: [Euronews](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQak5lVG9tcldDSG5FSFQ3bEx2QTNTX2FzSkZPaWZWMThCYkpWMjdfNVVlZXFySE5maS0xYkJwSVcwcGdKTkd6SmhkMW5MNXM1REVud01KM0NfM2VZaHY5dkNqS08zOUxYYjFKSkkyZ05lcWRkZ2ZBVXVxMlFLQWU3OW5zWWpmbHJUTWhPUnpHckNsVDMwWE9YN0pqYlltTHpueS00Z2NYc2lndWxKeTVxZkVIOHVCVHhs?oc=5)
+
+---
+
+### [Basildon heat-seeking drone helps detect battery fires](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Td29LM1FIQlA2SU9hM2N1RFp0akZISEp4dDZqamhaNUdMZG9ieXJpM0t6dFJWa3hwQ2dMX1piYWFZQzNwWEhSbmxlXzl0WGoxbmNZakk1WVItZzA?oc=5)
+
+2026-12-30
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Td29LM1FIQlA2SU9hM2N1RFp0akZISEp4dDZqamhaNUdMZG9ieXJpM0t6dFJWa3hwQ2dMX1piYWFZQzNwWEhSbmxlXzl0WGoxbmNZakk1WVItZzA?oc=5)
+
+---
+
+### [Jamel Gainey | Man charged with arson in Fayetteville fires at church, mortuary - ABC11 News](https://news.google.com/rss/articles/CBMinwFBVV95cUxPaVFrNGRsdnQxUmdZMlRrSnlWVklUbXlkMkRkS2FMUUxhNEhqZTJFazhKbTl6WXJScTZxMkdPS09xdmFGbFIyamxjczZ3ckpWX2p0aEZmVlpBY1p5ZjN6UE9WQnc5YW9GYTNBcF9VTkktWlU2MUZrREJtVDRveHJuYWQzSzcxX19kQ0IzTVpKcmdfLTZHRDVBdXZJSVd5ajTSAaQBQVVfeXFMT2RPeHBCaDloRnZySmtWLUNlN1Nnbk5kTlBDc0YtcHNCbTN4bFNqcUhqTDJJbE1XenJJOTRuc3VzSnBMUGVpd2QwVlkwQXlJNTdjOXpvcjlNbEFWSEVDRmpUZlVmZEVZbi0yclg3ck1ORHZDWElJcEo3dUJaZTRINHBnbmZIYk0xZ2VQTi1DY2ZTOEttU09ld05Xcmc4ckk0cFhnNU4?oc=5)
+
+2026-12-30
+
+Source: [ABC11 News](https://news.google.com/rss/articles/CBMinwFBVV95cUxPaVFrNGRsdnQxUmdZMlRrSnlWVklUbXlkMkRkS2FMUUxhNEhqZTJFazhKbTl6WXJScTZxMkdPS09xdmFGbFIyamxjczZ3ckpWX2p0aEZmVlpBY1p5ZjN6UE9WQnc5YW9GYTNBcF9VTkktWlU2MUZrREJtVDRveHJuYWQzSzcxX19kQ0IzTVpKcmdfLTZHRDVBdXZJSVd5ajTSAaQBQVVfeXFMT2RPeHBCaDloRnZySmtWLUNlN1Nnbk5kTlBDc0YtcHNCbTN4bFNqcUhqTDJJbE1XenJJOTRuc3VzSnBMUGVpd2QwVlkwQXlJNTdjOXpvcjlNbEFWSEVDRmpUZlVmZEVZbi0yclg3ck1ORHZDWElJcEo3dUJaZTRINHBnbmZIYk0xZ2VQTi1DY2ZTOEttU09ld05Xcmc4ckk0cFhnNU4?oc=5)
+
+---
 
 ### [UCLA Experts Available on the Physical, Mental and Public Health Impacts Two Years After the Los Angeles Fires | Newswise](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMng4OVI4N2FDMElfal9PaXhqZ3RPNHNLU05HWmxjSXBUa2w4OGROdTlhMVVVcU93T2lWZWpCay11eVlKUC1NcC1TNlB4X1U0VHRsV1VyX3ZyTUlDejNzRGVZMHluRWQzc1dXcXRpeVpkRnYtWk9EQmJqekxjWXZTRHU5SU5TaXZLVmVCNmlqaTF5NHQ3c3M4S2ZGNmpHOF94dVIydHJCeEg1UGRkeWlRRkhBZHJxanpDcDRsMlVKcHRzalV6SndXc0lzMnp2VXV2cEliQ2xoS3dBSGvSAdsBQVVfeXFMTjJ4ODlSODdhQzBJX2pfT2l4amd0TzRzS1NOR1psY0lwVGtsODhkTnU5YTFVVXFPd09pVmVqQmstdXlZSlAtTXAtUzZQeF9VNFR0bFdVcl92ck1JQ3ozc0RlWTB5bkVkM3NXV3F0aXlaZEZ2LVpPREJianpMY1l2U0R1OUlOU2l2S1ZlQjZpamkxeTR0N3NzOEtmRjZqRzhfeHVSMnRyQnhINVBkZHlpUUZIQWRycWp6Q3A0bDJVSnB0c2pVekp3V3NJczJ6dlV1dnBJYkNsaEt3QUhr?oc=5)
 
