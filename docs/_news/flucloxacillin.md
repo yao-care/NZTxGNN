@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flucloxacillin. 10 predicted indications."
 permalink: /news/flucloxacillin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Flucloxacillin News
@@ -44,6 +44,36 @@ This page combines the AI-predicted indications for Flucloxacillin with the late
 
 ## Related News (50)
 
+### [More than a symptom: multisite chronic pain reveals neuro–immune–metabolic links between rheumatoid arthritis and depression](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
+
+2026-12-30 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
+
+---
+
+### [Gut Bacteria Linked to Recorded Eye Involvement in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWjhYVmJ6cmlTVDQxeTJxd1o2Y2xnMXhZd3BadFdhWnFfQUV4d2F1MFpCZExBR19mR094M081a1dwWVRudUEtSkR3OS1XcVF4Q3lpWWtvZjF5WjNsOExRV3BqUXFWSmhSRTYwTUNURkpTMmktR0RVcFRzTjVVemJjd2tmNHNnOFpoWjVjaHNxNmRQUUhnNmJPUDhuc28?oc=5)
+
+2026-12-30 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWjhYVmJ6cmlTVDQxeTJxd1o2Y2xnMXhZd3BadFdhWnFfQUV4d2F1MFpCZExBR19mR094M081a1dwWVRudUEtSkR3OS1XcVF4Q3lpWWtvZjF5WjNsOExRV3BqUXFWSmhSRTYwTUNURkpTMmktR0RVcFRzTjVVemJjd2tmNHNnOFpoWjVjaHNxNmRQUUhnNmJPUDhuc28?oc=5)
+
+---
+
+### [Case Report Documents Still’s Disease Following Established Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMipwFBVV95cUxQTGtYRkZ1Z1hhQzhZREhKRXlGN0NsY1d4NDBNXzdGOVcxR0JoRDNyMjBCNmI1dF9RY0tPUDlURmF2UVFMZjNCRnp0bkVvVndQcE92b0pyVnNPMHZzaTNMNmhLRHN4UVdtWFotNVl5MUk3dXR2YzdGVDVkWWRoZ1IyTzd3ZDl6SFRncVUwRWRDc1N3aGd5UmJ4VUZRS2ZmbzlGU3Z4SUNFMA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxQTGtYRkZ1Z1hhQzhZREhKRXlGN0NsY1d4NDBNXzdGOVcxR0JoRDNyMjBCNmI1dF9RY0tPUDlURmF2UVFMZjNCRnp0bkVvVndQcE92b0pyVnNPMHZzaTNMNmhLRHN4UVdtWFotNVl5MUk3dXR2YzdGVDVkWWRoZ1IyTzd3ZDl6SFRncVUwRWRDc1N3aGd5UmJ4VUZRS2ZmbzlGU3Z4SUNFMA?oc=5)
+
+---
+
 ### [Leprosy cases in J&K jump 62% in two years - Daily Excelsior](https://news.google.com/rss/articles/CBMifEFVX3lxTE1ONnZRNGtPMDRYak1VRkYyR2NldTNHbXo2Y3hVMF95Y1FrU0UxaHBBc1JBWjA5LXhoSVpiMTlHYU1OeTc1WGZpYTVtSGhxdjJnMlM2ZlpiZ2R2SzBqWGpSVW9SVDV2MEFlQUo2VElmY1VLa0R1QlNxVXdkdkXSAYABQVVfeXFMT1VJYnRRRC1TbTg5bUQydmdpU1JXajVuUDZ5cW9DWFFYT3dkLTRDOXR2S214em9zV0NZUmVDZmpsMzd3MXV3dEctRjR1NHFEeVlpajg2Q3RENktRdG9XUkptcnMxTmtWWmN3QmpqeFVUSXNOeFJGaUllVVVaakFjdU8?oc=5)
 
 2026-12-29 <span class="news-indication-tag">leprosy</span>
@@ -51,6 +81,26 @@ This page combines the AI-predicted indications for Flucloxacillin with the late
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMifEFVX3lxTE1ONnZRNGtPMDRYak1VRkYyR2NldTNHbXo2Y3hVMF95Y1FrU0UxaHBBc1JBWjA5LXhoSVpiMTlHYU1OeTc1WGZpYTVtSGhxdjJnMlM2ZlpiZ2R2SzBqWGpSVW9SVDV2MEFlQUo2VElmY1VLa0R1QlNxVXdkdkXSAYABQVVfeXFMT1VJYnRRRC1TbTg5bUQydmdpU1JXajVuUDZ5cW9DWFFYT3dkLTRDOXR2S214em9zV0NZUmVDZmpsMzd3MXV3dEctRjR1NHFEeVlpajg2Q3RENktRdG9XUkptcnMxTmtWWmN3QmpqeFVUSXNOeFJGaUllVVVaakFjdU8?oc=5)
+
+---
+
+### [Rheumatoid Arthritis: Targeted Therapies Not Created Equal for Infection Risk - MedPage Today](https://news.google.com/rss/articles/CBMiakFVX3lxTE9aOG9QUElfUVozZXlaWDkta21rVEhubWFIb1ZzT2luSURMcTBqRmRvdEk0cHR0QjVoTmlUQnlxTlhTejRoN0c1czc0WnVFLXc5UlF2MVJiM3g3S1k0SVVORnpDcFp2eWE4WXc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMiakFVX3lxTE9aOG9QUElfUVozZXlaWDkta21rVEhubWFIb1ZzT2luSURMcTBqRmRvdEk0cHR0QjVoTmlUQnlxTlhTejRoN0c1czc0WnVFLXc5UlF2MVJiM3g3S1k0SVVORnpDcFp2eWE4WXc?oc=5)
+
+---
+
+### [Adverse Childhood Experiences Linked to Self-Reported Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMizAFBVV95cUxObVV6Y3Y3bFdFTGk3OGgtR2d2Z1ZxX0FGV3lObFliSzI1ZUlxaWJRUkczc0doRElZZkstaU12bS10UDQwRWdXLW5MZG15N01HdE4zRWdXdnU0R1BGV0pIbFd2V3NnbmdHS3RRNWFwWTl0MkxyS0s2S2ZJR3RERHBZelpoN3Y1Tk9WSTFQMzlpUkdCWTNwX0xJZXNhUzJrdnVfN3ZuV0szY255R1h5Y1oyNHJxeW1mRFZTaUpwZEVoMHdvMFZBbVVMdW8xVkE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [HealthDay](https://news.google.com/rss/articles/CBMizAFBVV95cUxObVV6Y3Y3bFdFTGk3OGgtR2d2Z1ZxX0FGV3lObFliSzI1ZUlxaWJRUkczc0doRElZZkstaU12bS10UDQwRWdXLW5MZG15N01HdE4zRWdXdnU0R1BGV0pIbFd2V3NnbmdHS3RRNWFwWTl0MkxyS0s2S2ZJR3RERHBZelpoN3Y1Tk9WSTFQMzlpUkdCWTNwX0xJZXNhUzJrdnVfN3ZuV0szY255R1h5Y1oyNHJxeW1mRFZTaUpwZEVoMHdvMFZBbVVMdW8xVkE?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Source: [India Today](https://news.google.com/rss/articles/CBMixAFBVV95cUxPWnlYb
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [The Statesman](https://news.google.com/rss/articles/CBMingFBVV95cUxOaXd3cDNpdEItcC02QUFuQl9BVzhiUFkzbmtBOXA4Sk12VHY5Q21fTTRRSmZuN20yQjlYM0pBVVZxVElGM2xQWVZHYkNPMlVsRTJIdnVTTWFyUWF2RWJyTDNMVHY4d2E0VFBMQVZRaHd5RWZ2Znh0a1ZyRUdjRl9HQTNXanQ5OTZuVDJjR0tIRFQzTTFkVVlMczZ0MVpTZ9IBowFBVV95cUxOZ0hhRkdMVDI5TUFsNlZRWWVBaUEwMy00aEdfRlFfXzJqWXpxTkVrYXM1LVR2aE9IM0RtRUp1RjlnZzc5QmxFOFk5LXVQUmVZQ0tOWUhWX3ZFMXBmbkhTYmZicWhRelJnaTczcjRZVVNMZzFHY1RjcXQ3VE9LZHp1NFdlVms2SEQtTXdSNUtFT1VhdzdGOE5mRXdIbC1Ub3EzMTI4?oc=5)
-
----
-
-### [Delhi govt makes reporting of leprosy cases mandatory, launches active case searches](https://news.google.com/rss/articles/CBMiswFBVV95cUxPR21MeFRaMG92UDRxV05IU2dkcXYxYUxuZzVWYVFYelA3MmpnaFNzRmFhbnlpSHhiYTgxdFB4NklJWnlBMzFwZVgxRnhHMFo5eG95cEloaWFySVFRZDd6cTA4OU1CODZ5UllXNklzWWlDcEV0VERPTEpYOFpaSE9LMHlMcWJzX0NGaTJNdXBiNkRPMVdfb25CRHJzRmVZY29TbjlNeUNLMm1zVm02U21WODF6RQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
-
-Source: [thesamaja.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxPR21MeFRaMG92UDRxV05IU2dkcXYxYUxuZzVWYVFYelA3MmpnaFNzRmFhbnlpSHhiYTgxdFB4NklJWnlBMzFwZVgxRnhHMFo5eG95cEloaWFySVFRZDd6cTA4OU1CODZ5UllXNklzWWlDcEV0VERPTEpYOFpaSE9LMHlMcWJzX0NGaTJNdXBiNkRPMVdfb25CRHJzRmVZY29TbjlNeUNLMm1zVm02U21WODF6RQ?oc=5)
-
----
-
-### [Khunti Leprosy Screening to Reach 6.43 Lakh People](https://news.google.com/rss/articles/CBMiekFVX3lxTE5jdHZCZDRMU0NPWlkzYWFJT0xOcXRiQzdxOXZlZW5qTWxiZkRTMThxRWwzZmpIMkd2aktlb281UmZtZlZqWVBCanhTS2theWdSUmtZbldjeWFia2pybkxoU2NvMzc2dkVORm5hUUJYRlVxalpGSEZBU213?oc=5)
-
-2026-12-09 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
-
-Source: [urbanacres.in](https://news.google.com/rss/articles/CBMiekFVX3lxTE5jdHZCZDRMU0NPWlkzYWFJT0xOcXRiQzdxOXZlZW5qTWxiZkRTMThxRWwzZmpIMkd2aktlb281UmZtZlZqWVBCanhTS2theWdSUmtZbldjeWFia2pybkxoU2NvMzc2dkVORm5hUUJYRlVxalpGSEZBU213?oc=5)
-
----
-
-### [Interleukin-6 promotes blood clotting in rheumatoid arthritis - American Society for Biochemistry and Molecular Biology](https://news.google.com/rss/articles/CBMinwFBVV95cUxNRUdQR2xOMG0wc0tpQlZOT2tvTDlEbWxvTmR3YTlGU0NxUjl5dTlpWXJPclhMQll3SGh1Z01UMjN2UHI2OGhDS0VFY0xYUmZQV1pvWEdWLTc4VjhpVEE4bzh1a0MyaHVWa0tkcHo1b0Z3anBWelBwWkN2SkJQS0pHZVdKbHRVbUZJN2pVOTc5WmtESmk5VjV2b0xXTVo5eG8?oc=5)
-
-2026-12-08 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [American Society for Biochemistry and Molecular Biology](https://news.google.com/rss/articles/CBMinwFBVV95cUxNRUdQR2xOMG0wc0tpQlZOT2tvTDlEbWxvTmR3YTlGU0NxUjl5dTlpWXJPclhMQll3SGh1Z01UMjN2UHI2OGhDS0VFY0xYUmZQV1pvWEdWLTc4VjhpVEE4bzh1a0MyaHVWa0tkcHo1b0Z3anBWelBwWkN2SkJQS0pHZVdKbHRVbUZJN2pVOTc5WmtESmk5VjV2b0xXTVo5eG8?oc=5)
-
----
-
-### [Mistaking it for common dermatitis, the man contracted leprosy for two years.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQWxfNUxXcjMybTFlRUhrdHMwMzF1TlR1dENkQzlQSktuMFFPenpicW9NSlREcEptX3RMME5hWU9yTXB0SER1b09uZ0JBMUxCdkdlaTRCWEVFYm9mSXZVSE1YMzlVX3ctUFAzRUItZ1dnQlhUdWl6eVgzTGVmaEZvRHVYYkpQcXNWbWlZX0lFZGRMXzcwVl9n?oc=5)
-
-2026-12-03 <span class="news-indication-tag">leprosy</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQWxfNUxXcjMybTFlRUhrdHMwMzF1TlR1dENkQzlQSktuMFFPenpicW9NSlREcEptX3RMME5hWU9yTXB0SER1b09uZ0JBMUxCdkdlaTRCWEVFYm9mSXZVSE1YMzlVX3ctUFAzRUItZ1dnQlhUdWl6eVgzTGVmaEZvRHVYYkpQcXNWbWlZX0lFZGRMXzcwVl9n?oc=5)
-
----
-
-### [Gilead and Eisai update on Jyseleca development in rheumatoid arthritis - The Pharma Letter](https://news.google.com/rss/articles/CBMitgFBVV95cUxPejVWeHYxMEVkRXRhZUFHVWZUektOYkxnejBxOTNreGktN1dnTnlpemdQaU9ocUx1eVAtcjZBSXg0U1lERXVIQmlQSFlYU0ZxNHE0TWk4djJ1OFJTakFTSjJVazhtRVVNb1A3dGtDOUs0NUhYTTdPWHNrMF9kMjBjU0lOa01TajEwNXA3Qmdxb0RuUUFaRUk2TXRVQnJ2QXdRekFzb0lUeFVzUnZmb1RyVENUODVMQQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMitgFBVV95cUxPejVWeHYxMEVkRXRhZUFHVWZUektOYkxnejBxOTNreGktN1dnTnlpemdQaU9ocUx1eVAtcjZBSXg0U1lERXVIQmlQSFlYU0ZxNHE0TWk4djJ1OFJTakFTSjJVazhtRVVNb1A3dGtDOUs0NUhYTTdPWHNrMF9kMjBjU0lOa01TajEwNXA3Qmdxb0RuUUFaRUk2TXRVQnJ2QXdRekFzb0lUeFVzUnZmb1RyVENUODVMQQ?oc=5)
 
 ---
 

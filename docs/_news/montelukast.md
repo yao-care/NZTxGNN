@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Montelukast. 2 predicted indications."
 permalink: /news/montelukast/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Montelukast News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Montelukast?">
-<strong>Montelukast</strong> currently has <strong>47 news articles</strong>, with 2 predicted indications.
+<strong>Montelukast</strong> currently has <strong>48 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Montelukast with the latest 
 <p><a href="{{ '/drugs/montelukast/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (48)
+
+### [Preserving Bone Health in Pediatric Atopic Dermatitis](https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2NqLUdrWHF0a0w4dDU1d3pGY3Q0Z08ySExyNHVacjFCTmYwX0FqS3NLWkRmQjdhOHlTMzBlM0ZrWHc5VHduVnUyM0ZPR0FYRFp5S0NiZVBLWENiRTJfVS1zRGxKazdkTDlseDRnRF9pVlRDTXpzV0J5RzlWYXFncG5zM3puSm5CRk0zT2tRUm1Idw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2NqLUdrWHF0a0w4dDU1d3pGY3Q0Z08ySExyNHVacjFCTmYwX0FqS3NLWkRmQjdhOHlTMzBlM0ZrWHc5VHduVnUyM0ZPR0FYRFp5S0NiZVBLWENiRTJfVS1zRGxKazdkTDlseDRnRF9pVlRDTXpzV0J5RzlWYXFncG5zM3puSm5CRk0zT2tRUm1Idw?oc=5)
+
+---
 
 ### [What Happened to OX40 Inhibitors in Atopic Dermatitis in 2026? - HCP Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxQeWhOemc1N1NFSVBkU0o3TFdtSHU1ZW9TbjVYZjRWU2NDb0syYWxTcWJ1bThWcWJkUlEzWVB3SzFnV2k2cGFUN1M3dXltVDdMVWtUV1BnS1JxeEdPRkpDSUgyMzhaMFFvWE45OC1CQVh2bFc3STVhSFlYQnFFemxPY3pfR0NPNnhBd2c?oc=5)
 

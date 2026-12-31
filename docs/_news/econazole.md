@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Econazole. 2 predicted indications."
 permalink: /news/econazole/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-31
 ---
 
 # Econazole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Econazole?">
-<strong>Econazole</strong> currently has <strong>5 news articles</strong>, with 2 predicted indications.
+<strong>Econazole</strong> currently has <strong>6 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Econazole with the latest he
 <p><a href="{{ '/drugs/econazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Cornish hedgehog recovering from severe ringworm grows back fur and prickles - Falmouth Packet](https://news.google.com/rss/articles/CBMinAFBVV95cUxPenJmdFlCSzJZdjhBcXE1LXpwMmZVYWRrMEpXc2RRbjhKTHJmTkUyMzBIVDQ5RU5tekw1YXRkdWVKdktMWTl6by1PSEtKUWtQMjBpY1pHOTBUbjM1cnY1ZXdCUnpDMGNmYUNPMjdMMUJYS3JUMWxFODJ3Ym5odGMzR1RkMEZJWWgxeUFTbnRnX1hRQ0dCSDlOWENTZGc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ringworm</span>
+
+<span class="news-basis">Link: “ringworm” → original (approved) indication</span>
+
+Source: [Falmouth Packet](https://news.google.com/rss/articles/CBMinAFBVV95cUxPenJmdFlCSzJZdjhBcXE1LXpwMmZVYWRrMEpXc2RRbjhKTHJmTkUyMzBIVDQ5RU5tekw1YXRkdWVKdktMWTl6by1PSEtKUWtQMjBpY1pHOTBUbjM1cnY1ZXdCUnpDMGNmYUNPMjdMMUJYS3JUMWxFODJ3Ym5odGMzR1RkMEZJWWgxeUFTbnRnX1hRQ0dCSDlOWENTZGc?oc=5)
+
+---
 
 ### [Sapphire the Helston hedgehog’s battle with stubborn ringworm](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbG15bDF5SlB5NV9YR1ZJTEhSMFk0WmFRVnhGYk9tQU45ZkRrSGVaVldYN1hJaTFUWGNZUE85ZUZCbndQajNORmJDMzAtS1pYWWhmbHJFQl9ZZ0haWGtSblFhV2ktWThDN3NFd0pIQ1BGXy1INzNOUG5vZDdOYzFuSlNpQXVxeDlmQzdIX09wZVNOWGx0cXFGcVln?oc=5)
 

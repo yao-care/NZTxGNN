@@ -3,9 +3,9 @@ layout: default
 title: "insomnia (sleep disorder, initiating and maintaining sleep) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about insomnia (sleep disorder, initiating and maintaining sleep). 24 articles, 1 related drugs."
+description: "Health news about insomnia (sleep disorder, initiating and maintaining sleep). 25 articles, 1 related drugs."
 permalink: /news/sleep-disorder-initiating-and-maintaining-sleep/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # insomnia (sleep disorder, initiating and maintaining sleep) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about insomnia (sleep disorder, initiating and maintaining sleep)?">
-<strong>insomnia (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>24 news articles</strong> and 1 related drugs.
+<strong>insomnia (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>25 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “insomnia” and lists 
 </ul>
 </div>
 
-## Related News (24)
+## Related News (25)
 
 ### [Avecho (ASX:AVE) Resumes Final Insomnia Trial Recruitment - Kalkine Media](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZ3ZkRGNvVGY5RVNQMlN5aThPdmVZOWJzUlh3OG9HeF9qZjc2dUtQa0FIdHBFTy0wWmJ1RDJlQWNmZFZDUTRocXNYVFVJZGM4VGxsVlRIT0hkcm1RZC1KMkZ3UXN2SmFyb0lWZUdLR085ZS0yZjEyeERKa24ybE5lVUprcm5QVk9fNHIxVlQ5Y1c1MmluY1MzbzJXdmQ4TE0?oc=5)
 
@@ -45,6 +45,14 @@ Source: [Kalkine Media](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZ3Z
 2026-12-30
 
 Source: [QSR Magazine](https://news.google.com/rss/articles/CBMigAFBVV95cUxOMUZjY045MDVVaThWS3g3bHZ5YzR4MmE2cTM2XzA0R3hxLXMweE5yQ25MMFlEblMzRjhISWxiekhRbmFpXzhQLWh1VTA4UFFXay0yRlNxT1JfVTktRW4zcUk2RTRPYldhY3RDRUtNR0hRaXc4YURPM0xNV2JFV0E1TA?oc=5)
+
+---
+
+### [Man reports blackouts and sleeplessness at gas station, Kansas City KS - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxOLXc5OWtTZV9mdEZrZUJBNUxsZU1YLW5KcHRFNnRVRWswZGQwOUNqNTNpZE51dFBoUTFnZ2ZGZ0dMNXVydWZrX1FYRkoyTzRRTFc3Mll1LWJGNXBXc1NPRHBDc1ZISWotUU9RaWhUYzFYVVU4WGhTVkMxakFKMUJ4VWhwbGhQY2lmZXM3TFNpczlMVFFUVUdqanV5b2JHTHlXQzEyWDExSExJd2M1TW1RR0h3SjFzQTA2MUZPendXeXVBUXhpclBsSkNTbFQ?oc=5)
+
+2026-12-27
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxOLXc5OWtTZV9mdEZrZUJBNUxsZU1YLW5KcHRFNnRVRWswZGQwOUNqNTNpZE51dFBoUTFnZ2ZGZ0dMNXVydWZrX1FYRkoyTzRRTFc3Mll1LWJGNXBXc1NPRHBDc1ZISWotUU9RaWhUYzFYVVU4WGhTVkMxakFKMUJ4VWhwbGhQY2lmZXM3TFNpczlMVFFUVUdqanV5b2JHTHlXQzEyWDExSExJd2M1TW1RR0h3SjFzQTA2MUZPendXeXVBUXhpclBsSkNTbFQ?oc=5)
 
 ---
 

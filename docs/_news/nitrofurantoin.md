@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nitrofurantoin. 10 predicted indications."
 permalink: /news/nitrofurantoin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Nitrofurantoin News
@@ -44,6 +44,46 @@ This page combines the AI-predicted indications for Nitrofurantoin with the late
 
 ## Related News (50)
 
+### [More than a symptom: multisite chronic pain reveals neuro–immune–metabolic links between rheumatoid arthritis and depression](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
+
+2026-12-30 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
+
+---
+
+### [Gut Bacteria Linked to Recorded Eye Involvement in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWjhYVmJ6cmlTVDQxeTJxd1o2Y2xnMXhZd3BadFdhWnFfQUV4d2F1MFpCZExBR19mR094M081a1dwWVRudUEtSkR3OS1XcVF4Q3lpWWtvZjF5WjNsOExRV3BqUXFWSmhSRTYwTUNURkpTMmktR0RVcFRzTjVVemJjd2tmNHNnOFpoWjVjaHNxNmRQUUhnNmJPUDhuc28?oc=5)
+
+2026-12-30 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWjhYVmJ6cmlTVDQxeTJxd1o2Y2xnMXhZd3BadFdhWnFfQUV4d2F1MFpCZExBR19mR094M081a1dwWVRudUEtSkR3OS1XcVF4Q3lpWWtvZjF5WjNsOExRV3BqUXFWSmhSRTYwTUNURkpTMmktR0RVcFRzTjVVemJjd2tmNHNnOFpoWjVjaHNxNmRQUUhnNmJPUDhuc28?oc=5)
+
+---
+
+### [Case Report Documents Still’s Disease Following Established Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMipwFBVV95cUxQTGtYRkZ1Z1hhQzhZREhKRXlGN0NsY1d4NDBNXzdGOVcxR0JoRDNyMjBCNmI1dF9RY0tPUDlURmF2UVFMZjNCRnp0bkVvVndQcE92b0pyVnNPMHZzaTNMNmhLRHN4UVdtWFotNVl5MUk3dXR2YzdGVDVkWWRoZ1IyTzd3ZDl6SFRncVUwRWRDc1N3aGd5UmJ4VUZRS2ZmbzlGU3Z4SUNFMA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxQTGtYRkZ1Z1hhQzhZREhKRXlGN0NsY1d4NDBNXzdGOVcxR0JoRDNyMjBCNmI1dF9RY0tPUDlURmF2UVFMZjNCRnp0bkVvVndQcE92b0pyVnNPMHZzaTNMNmhLRHN4UVdtWFotNVl5MUk3dXR2YzdGVDVkWWRoZ1IyTzd3ZDl6SFRncVUwRWRDc1N3aGd5UmJ4VUZRS2ZmbzlGU3Z4SUNFMA?oc=5)
+
+---
+
+### [Rheumatoid Arthritis: Targeted Therapies Not Created Equal for Infection Risk - MedPage Today](https://news.google.com/rss/articles/CBMiakFVX3lxTE9aOG9QUElfUVozZXlaWDkta21rVEhubWFIb1ZzT2luSURMcTBqRmRvdEk0cHR0QjVoTmlUQnlxTlhTejRoN0c1czc0WnVFLXc5UlF2MVJiM3g3S1k0SVVORnpDcFp2eWE4WXc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMiakFVX3lxTE9aOG9QUElfUVozZXlaWDkta21rVEhubWFIb1ZzT2luSURMcTBqRmRvdEk0cHR0QjVoTmlUQnlxTlhTejRoN0c1czc0WnVFLXc5UlF2MVJiM3g3S1k0SVVORnpDcFp2eWE4WXc?oc=5)
+
+---
+
 ### [UH medical students uncover gaps in gout care on Oʻahu - University of Hawaii System](https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5cjdyR0dCNzRfa0ZsUTRHYklTZkdIdzd4RFh2TFlhLThKM09ISWNoMXl2bi1sbTR0RVlPZ1lSbTNMNE9adk1fOWVtcHA5YmNDV3ExTUt3N0FmNmdNM1FNbzhFcFRoSWM0?oc=5)
 
 2026-12-29 <span class="news-indication-tag">gout</span>
@@ -51,6 +91,16 @@ This page combines the AI-predicted indications for Nitrofurantoin with the late
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
 
 Source: [University of Hawaii System](https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5cjdyR0dCNzRfa0ZsUTRHYklTZkdIdzd4RFh2TFlhLThKM09ISWNoMXl2bi1sbTR0RVlPZ1lSbTNMNE9adk1fOWVtcHA5YmNDV3ExTUt3N0FmNmdNM1FNbzhFcFRoSWM0?oc=5)
+
+---
+
+### [Adverse Childhood Experiences Linked to Self-Reported Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMizAFBVV95cUxObVV6Y3Y3bFdFTGk3OGgtR2d2Z1ZxX0FGV3lObFliSzI1ZUlxaWJRUkczc0doRElZZkstaU12bS10UDQwRWdXLW5MZG15N01HdE4zRWdXdnU0R1BGV0pIbFd2V3NnbmdHS3RRNWFwWTl0MkxyS0s2S2ZJR3RERHBZelpoN3Y1Tk9WSTFQMzlpUkdCWTNwX0xJZXNhUzJrdnVfN3ZuV0szY255R1h5Y1oyNHJxeW1mRFZTaUpwZEVoMHdvMFZBbVVMdW8xVkE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [HealthDay](https://news.google.com/rss/articles/CBMizAFBVV95cUxObVV6Y3Y3bFdFTGk3OGgtR2d2Z1ZxX0FGV3lObFliSzI1ZUlxaWJRUkczc0doRElZZkstaU12bS10UDQwRWdXLW5MZG15N01HdE4zRWdXdnU0R1BGV0pIbFd2V3NnbmdHS3RRNWFwWTl0MkxyS0s2S2ZJR3RERHBZelpoN3Y1Tk9WSTFQMzlpUkdCWTNwX0xJZXNhUzJrdnVfN3ZuV0szY255R1h5Y1oyNHJxeW1mRFZTaUpwZEVoMHdvMFZBbVVMdW8xVkE?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPUU9Lam
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVVlTd0FKU0d5ZnJrVnNuSUg0Z05zbDk1alVrTHVMM2Q4X0lFQ2kzc0hBbWRubDBwZlJlblNHNW1JYzlMMV9UWXkzOE9hYzgzWEZIckNWWEhDOGxwNlJXeHJhNjBWYjJDdDQ1alBZY2RHdGNHX2g3RjVNXzhRUkh6RTNQUEdKZzcyNV9mT1ZfZUZxci03Rll6ZmxLZlo?oc=5)
-
----
-
-### [Hands and feet deformed after 10 years of taking traditional gout medicine bought online.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNVU5Z2JnSDRmQ3RScUVRSzM0S25pVmtCQWVlQTVVZURabFA4NFAwVC1RX0ZrMlRYVTVCUWlLenVXUlBIdERBb1pJckVlRVgxWjVtVjdBUU1sMEc1TTRaMnNRdHVGeG5jZy1GeW5YZW5rY085WTRGN09uNXBkWnpWd09tbG5DT2dpNlk3N0tkVjJTdVhDTDNmUWhzREo?oc=5)
-
-2026-12-11 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNVU5Z2JnSDRmQ3RScUVRSzM0S25pVmtCQWVlQTVVZURabFA4NFAwVC1RX0ZrMlRYVTVCUWlLenVXUlBIdERBb1pJckVlRVgxWjVtVjdBUU1sMEc1TTRaMnNRdHVGeG5jZy1GeW5YZW5rY085WTRGN09uNXBkWnpWd09tbG5DT2dpNlk3N0tkVjJTdVhDTDNmUWhzREo?oc=5)
-
----
-
-### [Cold weather, what to eat for people with gout to avoid joint pain?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZGFjWXRzeEUzY3ViNE0ybXZVdWZ1S3QwVl9UMXdTWlhNTlF4Rm15R29lNm1Jalh3S1FPS09qdGFnSHFnNUh5SjFtbGRab0ZydHlJM1p0dnhSS1hkSjllSTg2dXRWMGhhTFQtMlZseG1ZZVExMHNsVHNpVDV3SmRacnpUUmFOMnljNU1zeTFROGtDbDN2bjRCbTBrWEdtcWlxaWdyV0hESXJnLUU?oc=5)
-
-2026-12-10 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZGFjWXRzeEUzY3ViNE0ybXZVdWZ1S3QwVl9UMXdTWlhNTlF4Rm15R29lNm1Jalh3S1FPS09qdGFnSHFnNUh5SjFtbGRab0ZydHlJM1p0dnhSS1hkSjllSTg2dXRWMGhhTFQtMlZseG1ZZVExMHNsVHNpVDV3SmRacnpUUmFOMnljNU1zeTFROGtDbDN2bjRCbTBrWEdtcWlxaWdyV0hESXJnLUU?oc=5)
-
----
-
-### [Monte Rosa Therapeutics (GLUE) Stock Is Soaring 15.4% Today: Gout Trial Begins Enrolling](https://news.google.com/rss/articles/CBMivwFBVV95cUxORVBoc3FuSm1ONjN0RjI0T1pPX3YwUXdTUDBUaGoyUlRDSjFvUE5XUkM2Q0YxVjRzUzF0Y0VPNzZEc3g4QThubkE5SnJBWGx2TDNvLWlkalVTd0Y0MzR2ZGVFMlJfbXI5cE5SbTZxNlNBMVU0RzlfWlhvSXByYm9uMXRnSm1RYklsZ1lJSkZybVJQMHVIc2F0dW9RWlFSam9zQm5feHgxbmVuN09SNU5URkcwLV9YblpWMnlrUkNKMA?oc=5)
-
-2026-12-10 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [GuruFocus](https://news.google.com/rss/articles/CBMivwFBVV95cUxORVBoc3FuSm1ONjN0RjI0T1pPX3YwUXdTUDBUaGoyUlRDSjFvUE5XUkM2Q0YxVjRzUzF0Y0VPNzZEc3g4QThubkE5SnJBWGx2TDNvLWlkalVTd0Y0MzR2ZGVFMlJfbXI5cE5SbTZxNlNBMVU0RzlfWlhvSXByYm9uMXRnSm1RYklsZ1lJSkZybVJQMHVIc2F0dW9RWlFSam9zQm5feHgxbmVuN09SNU5URkcwLV9YblpWMnlrUkNKMA?oc=5)
-
----
-
-### [Monte Rosa Therapeutics (GLUE) Jumps 17% as GEMINI-1 Gout Trial Enrolls First Patients](https://news.google.com/rss/articles/CBMivgFBVV95cUxOWDliLTBpbWhoN3V1WTg0UnBNY0NMcEZzSFJOS3FMZ1haYnRxNTFDcWRDZzY5UklxY1ROSzZzTDdyTzNUWlVkR1pCdGJBSGhQRlpkckh3UU1GRDMwOE9ISkxQeVRMalY2NHIta2N5MDRTcDl2T000UkZweW5JNWVDQUl2eEpYU183eUtCbGc3dmJJSGhodF9FbXFLaVV6WU5rVjV3UFo3SExZUno2cVlXS0FSbmVmR2gtT09jNFln?oc=5)
-
-2026-12-10 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [GuruFocus](https://news.google.com/rss/articles/CBMivgFBVV95cUxOWDliLTBpbWhoN3V1WTg0UnBNY0NMcEZzSFJOS3FMZ1haYnRxNTFDcWRDZzY5UklxY1ROSzZzTDdyTzNUWlVkR1pCdGJBSGhQRlpkckh3UU1GRDMwOE9ISkxQeVRMalY2NHIta2N5MDRTcDl2T000UkZweW5JNWVDQUl2eEpYU183eUtCbGc3dmJJSGhodF9FbXFLaVV6WU5rVjV3UFo3SExZUno2cVlXS0FSbmVmR2gtT09jNFln?oc=5)
-
----
-
-### [Allopurinol Dose Escalation Safe Despite Mild Liver Enzyme Elevation in Gout: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeFBsVmlnS2ZrRUNaX1A0Z3BWNnp5UEE4U1M3UWtHd3gyRkdacXplX0VXZ2h3Tk11VlhoTEtZMlA3YnFBaVcteU0xcktfWkxVY0FQNTFSUkRiMW1RbWRCSjZGZVNIYUhrSnpaYkIzU3o0TnpRRDE2QXgzN0E5alR2QmNHajdlZWNBLVBtcTA4TjJuRXBGc2dRTjdGTDFQcVUtYTA1N19Fd3hBZnFjdi1CT3ZFejhGOVNyRkw1T2hlWnV6dHFmczVrTWE3R252aW5F0gHWAUFVX3lxTE5MN1ZhYnMwVzhGei1Xb0JMSGtPaVI4VEJ2RGY3ZE5SZXJ4bHdQSmloYlgxOWd3eENwYkd5Z004SkZIdm04bjRndDlRd0Z3LUFPNkROZU1FYUp1MUNXVlpKSzI4RU50SkMxMkVoWUdVdXZ2LWdKb3RYRGZSLVJIWWpfT19MbjNzeEFPRjdvSDJ1MGpjWnpEZlZwSHFzWHNFbmI5azgtZ1dpN3RfdXJxSVJiUWMwT3NRbWNkbG1adlZNb0I0NmZnNEVEUWlkdnlkLUxxZWpqNlE?oc=5)
-
-2026-12-10 <span class="news-drug-tag">Allopurinol</span> <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeFBsVmlnS2ZrRUNaX1A0Z3BWNnp5UEE4U1M3UWtHd3gyRkdacXplX0VXZ2h3Tk11VlhoTEtZMlA3YnFBaVcteU0xcktfWkxVY0FQNTFSUkRiMW1RbWRCSjZGZVNIYUhrSnpaYkIzU3o0TnpRRDE2QXgzN0E5alR2QmNHajdlZWNBLVBtcTA4TjJuRXBGc2dRTjdGTDFQcVUtYTA1N19Fd3hBZnFjdi1CT3ZFejhGOVNyRkw1T2hlWnV6dHFmczVrTWE3R252aW5F0gHWAUFVX3lxTE5MN1ZhYnMwVzhGei1Xb0JMSGtPaVI4VEJ2RGY3ZE5SZXJ4bHdQSmloYlgxOWd3eENwYkd5Z004SkZIdm04bjRndDlRd0Z3LUFPNkROZU1FYUp1MUNXVlpKSzI4RU50SkMxMkVoWUdVdXZ2LWdKb3RYRGZSLVJIWWpfT19MbjNzeEFPRjdvSDJ1MGpjWnpEZlZwSHFzWHNFbmI5azgtZ1dpN3RfdXJxSVJiUWMwT3NRbWNkbG1adlZNb0I0NmZnNEVEUWlkdnlkLUxxZWpqNlE?oc=5)
 
 ---
 

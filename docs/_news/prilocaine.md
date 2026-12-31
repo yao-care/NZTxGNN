@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prilocaine. 10 predicted indications."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Prilocaine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Preserving Bone Health in Pediatric Atopic Dermatitis](https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2NqLUdrWHF0a0w4dDU1d3pGY3Q0Z08ySExyNHVacjFCTmYwX0FqS3NLWkRmQjdhOHlTMzBlM0ZrWHc5VHduVnUyM0ZPR0FYRFp5S0NiZVBLWENiRTJfVS1zRGxKazdkTDlseDRnRF9pVlRDTXpzV0J5RzlWYXFncG5zM3puSm5CRk0zT2tRUm1Idw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2NqLUdrWHF0a0w4dDU1d3pGY3Q0Z08ySExyNHVacjFCTmYwX0FqS3NLWkRmQjdhOHlTMzBlM0ZrWHc5VHduVnUyM0ZPR0FYRFp5S0NiZVBLWENiRTJfVS1zRGxKazdkTDlseDRnRF9pVlRDTXpzV0J5RzlWYXFncG5zM3puSm5CRk0zT2tRUm1Idw?oc=5)
+
+---
 
 ### [What Happened to OX40 Inhibitors in Atopic Dermatitis in 2026? - HCP Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxQeWhOemc1N1NFSVBkU0o3TFdtSHU1ZW9TbjVYZjRWU2NDb0syYWxTcWJ1bThWcWJkUlEzWVB3SzFnV2k2cGFUN1M3dXltVDdMVWtUV1BnS1JxeEdPRkpDSUgyMzhaMFFvWE45OC1CQVh2bFc3STVhSFlYQnFFemxPY3pfR0NPNnhBd2c?oc=5)
 
@@ -543,16 +553,6 @@ Source: [The American Journal of Managed Care](https://news.google.com/rss/artic
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxNWTEzMXdDMHVTZjRwZW1LSzY4VUZRVklfNUZNSWtYVVo5SlNMRUdmTDFnSHVac1lfWUY5eXlmMDFiYXROUDk5MFRjT3FBUXh1eU9IUGtibXhKQXV2aWg1M3hiTnVZdlhBYTFKQTNzRi14M2plUFlBYldtZmtFemxLamVhM3Q4QVE4dFRvNnJB?oc=5)
-
----
-
-### [Female experiencing migraine at residential address, Newburgh NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWjRwUTBMMk9aLUV0U21CNXEwY1BpOEcyUHpnbldnMU8yWFFWZ2piUTdhUHBIYXdKTkQ4d3V1Z1poS1VZTjRDT0VPMFhOV0Z0bHRiZGJpc3VIZlZwUGg4MkRNZHZZM21mNmxsb2VZcTFfVmFwVWxLWUp0UmU3UjRQTXNoa3hGajZpQklHMkFubmQ1Y1h2VUIyRUo4cHIzWnp2QWhxVktxYjZ6Vm1xcWVxcG9ERlo5MnNTX2xGc2pILWowZ3c?oc=5)
-
-2026-12-18 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWjRwUTBMMk9aLUV0U21CNXEwY1BpOEcyUHpnbldnMU8yWFFWZ2piUTdhUHBIYXdKTkQ4d3V1Z1poS1VZTjRDT0VPMFhOV0Z0bHRiZGJpc3VIZlZwUGg4MkRNZHZZM21mNmxsb2VZcTFfVmFwVWxLWUp0UmU3UjRQTXNoa3hGajZpQklHMkFubmQ1Y1h2VUIyRUo4cHIzWnp2QWhxVktxYjZ6Vm1xcWVxcG9ERlo5MnNTX2xGc2pILWowZ3c?oc=5)
 
 ---
 

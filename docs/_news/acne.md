@@ -3,9 +3,9 @@ layout: default
 title: "zits (acne) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about zits (acne). 11 articles, 1 related drugs."
+description: "Health news about zits (acne). 12 articles, 1 related drugs."
 permalink: /news/acne/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # zits (acne) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about zits (acne)?">
-<strong>zits (acne)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
+<strong>zits (acne)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “zits” and lists the 
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Why Squeezing Pimples Makes Acne Worse, Per Dermatologists](https://news.google.com/rss/articles/CBMifkFVX3lxTFBsWE9lN2xodTktNGl1RzFrQlFCVVNDNkJJLUJxbTlDaGZrRjBYY2JoRzdaTDZLbTdTaE9MNUhrMnVUTFlzdzhSUUU0OUVzVk9KTERhZTVJUDFQUm5CVzNQT2pIeVFFOU5KOVk2SW1BbkwtZ0ZaMURfOWtkZHVjQQ?oc=5)
+
+2026-12-29
+
+Source: [Reporteri.net](https://news.google.com/rss/articles/CBMifkFVX3lxTFBsWE9lN2xodTktNGl1RzFrQlFCVVNDNkJJLUJxbTlDaGZrRjBYY2JoRzdaTDZLbTdTaE9MNUhrMnVUTFlzdzhSUUU0OUVzVk9KTERhZTVJUDFQUm5CVzNQT2pIeVFFOU5KOVk2SW1BbkwtZ0ZaMURfOWtkZHVjQQ?oc=5)
+
+---
 
 ### [Woman buys acne cream at hair salon, her face breaks out in acne.](https://news.google.com/rss/articles/CBMihwFBVV95cUxQa19hTWdWZ3VsS3NhQnE5eW9ocldlNGlZenRab1U2akFRWXRCZjN0UW9CU0lpNi1vTDdPM3pKelRWcTluQW5ZWkRpc2g2WlpDeEFmZnR6d3Flc1ZqUjdwV0t6NjMyY1FJajcwaDZXSGEySjRSOGJqdGFsckZ4c2lGMkx4b1JyNWc?oc=5)
 

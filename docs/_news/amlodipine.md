@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amlodipine. 9 predicted indications."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Amlodipine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Amlodipine?">
-<strong>Amlodipine</strong> currently has <strong>36 news articles</strong>, with 9 predicted indications.
+<strong>Amlodipine</strong> currently has <strong>35 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
-<li class="indication-matched">brain stem infarction<span class="indication-tag">📰 brainstem stroke</span></li>
+<li>brain stem infarction</li>
 <li>pulmonary hypertension with unclear multifactorial mechanism</li>
 <li>pulmonary hypertension owing to lung disease and/or hypoxia</li>
 <li>malignant hypertensive renal disease</li>
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (35)
 
 ### [Recombinant activated factor VII associated with less hematoma expansion after intracerebral hemorrhage, particularly among patients taking antiplatelets - 2 Minute Medicine](https://news.google.com/rss/articles/CBMiwgJBVV95cUxQaEh1TVpJRjVKM2ZOYkxTYzhGbV9HTlE0ZXRRYmg5QndwUml3Y1BiSGtZT2l2TUFHc3FCNzJpN0RLempkN2pWOWw5Z05lVHN6VmtCTTBTRVc1NzJaRllVTUxYTHZhcHVQM3BNMy1HVUttb3ExVnlIejBnUDVfYm5kOURwSllWZ2d6cGpianl2a3lXM2R6TDZfb21wclA4UkZFSWRMdEZuczNhU1NmRWFBNVBybEhHZGtWRWt0VHJOaENPeEQyTHJlRElZaDN4aTY1OGFnZVY0WFhuVkp4ZDZPN1kzNWVHczRtR0dDdVB5bDVGQ2NlOHdTREpGcGRZOHhzblZ5eVNYemYwWXRrTFYyYy1OZ3RpMW5pUjJjN1RkN20tUlV2WEhEUENGWm1qaWpEdmZ1UkVQY2JLc2hCY3JJZ3dn?oc=5)
 
@@ -390,16 +390,6 @@ Source: [North Wales Live](https://news.google.com/rss/articles/CBMimAFBVV95cUxQ
 <span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [Distilled Post](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUGtlSzNSRnpScjNfUFVWS0pab2E5cVFJeWtrWWViYVdRZFc0VHo3RXhYa0oxSmhESGtSZC1RNGYzb3lzY2lrUDVaU09jZjNaTndrWFFQN0JpUmp3anU0TU1ZdnFEOHJDd3dBcWRpNkFVTXFyQWxPaVc3MS1neFVGOUxRWDVOd01aNEw2WUVpNG55NWc?oc=5)
-
----
-
-### [A Massage Gun Aimed at a Sore Neck for 2 Hours Preceded a 25-Year-Old's Brainstem Stroke - Medical Daily](https://news.google.com/rss/articles/CBMiggFBVV95cUxPRDk4OTFiZ1hWT1gxN2hzbFg4bzE3T21fQTVtQUlWSUJ2OHUxcnVKYTJkemMybnZoaEJmNHc2MzFvX1ZBT29BZ25Jem5saWg0U2FwdzEyVU5RcWVlSm9OYnl6RUpGZjJjNWx0ajJQQXd6emNsQm8tZkNlTVV5ZE1ZZF9B?oc=5)
-
-2026-11-30 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">brainstem stroke</span>
-
-<span class="news-basis">Link: “brainstem stroke” → predicted indication “brain stem infarction” (L5)</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMiggFBVV95cUxPRDk4OTFiZ1hWT1gxN2hzbFg4bzE3T21fQTVtQUlWSUJ2OHUxcnVKYTJkemMybnZoaEJmNHc2MzFvX1ZBT29BZ25Jem5saWg0U2FwdzEyVU5RcWVlSm9OYnl6RUpGZjJjNWx0ajJQQXd6emNsQm8tZkNlTVV5ZE1ZZF9B?oc=5)
 
 ---
 

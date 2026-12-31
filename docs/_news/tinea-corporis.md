@@ -3,9 +3,9 @@ layout: default
 title: "ringworm (tinea corporis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ringworm (tinea corporis). 5 articles, 2 related drugs."
+description: "Health news about ringworm (tinea corporis). 6 articles, 2 related drugs."
 permalink: /news/tinea-corporis/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-31
 ---
 
 # ringworm (tinea corporis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about ringworm (tinea corporis)?">
-<strong>ringworm (tinea corporis)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<strong>ringworm (tinea corporis)</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “ringworm” and lists 
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Cornish hedgehog recovering from severe ringworm grows back fur and prickles - Falmouth Packet](https://news.google.com/rss/articles/CBMinAFBVV95cUxPenJmdFlCSzJZdjhBcXE1LXpwMmZVYWRrMEpXc2RRbjhKTHJmTkUyMzBIVDQ5RU5tekw1YXRkdWVKdktMWTl6by1PSEtKUWtQMjBpY1pHOTBUbjM1cnY1ZXdCUnpDMGNmYUNPMjdMMUJYS3JUMWxFODJ3Ym5odGMzR1RkMEZJWWgxeUFTbnRnX1hRQ0dCSDlOWENTZGc?oc=5)
+
+2026-12-30
+
+Source: [Falmouth Packet](https://news.google.com/rss/articles/CBMinAFBVV95cUxPenJmdFlCSzJZdjhBcXE1LXpwMmZVYWRrMEpXc2RRbjhKTHJmTkUyMzBIVDQ5RU5tekw1YXRkdWVKdktMWTl6by1PSEtKUWtQMjBpY1pHOTBUbjM1cnY1ZXdCUnpDMGNmYUNPMjdMMUJYS3JUMWxFODJ3Ym5odGMzR1RkMEZJWWgxeUFTbnRnX1hRQ0dCSDlOWENTZGc?oc=5)
+
+---
 
 ### [Sapphire the Helston hedgehog’s battle with stubborn ringworm](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbG15bDF5SlB5NV9YR1ZJTEhSMFk0WmFRVnhGYk9tQU45ZkRrSGVaVldYN1hJaTFUWGNZUE85ZUZCbndQajNORmJDMzAtS1pYWWhmbHJFQl9ZZ0haWGtSblFhV2ktWThDN3NFd0pIQ1BGXy1INzNOUG5vZDdOYzFuSlNpQXVxeDlmQzdIX09wZVNOWGx0cXFGcVln?oc=5)
 

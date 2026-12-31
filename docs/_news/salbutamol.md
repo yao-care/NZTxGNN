@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Salbutamol. 8 predicted indications."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Salbutamol News
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 <li>nasal cavity disease</li>
 <li class="indication-matched">pharyngitis<span class="indication-tag">📰 sore throat</span></li>
 <li>acute laryngopharyngitis</li>
-<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 anaphylactic shock</span></li>
+<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 anaphylaxis</span></li>
 <li class="indication-matched">common cold<span class="indication-tag">📰 common cold</span></li>
 <li>atopic conjunctivitis</li>
 <li>anorectal stricture</li>
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 </div>
 
 ## Related News (50)
+
+### [Here’s how you can tell the latest COVID-19 variant from the common cold - Egypt Independent](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT29vS1JYWnF4QXJzeml5b1hJSXpqNGp6X0ZDa1RSTXlCYnZPekNkMGx1MGdWQzJWdXpsS184NVFDbk9LLVItWjIwSWtiVzZVZ2ZsdGYtSm1PRVBnMm5HNkF5N2FDWW8zTmJxZmdZa01XQ212OXlUS3JFeUZyMUtpZDV0c3Y0OFpQa05XNmRsX0tuaHkzNy1QQWRSaXprOThLQ1paVnFOTlE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [Egypt Independent](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT29vS1JYWnF4QXJzeml5b1hJSXpqNGp6X0ZDa1RSTXlCYnZPekNkMGx1MGdWQzJWdXpsS184NVFDbk9LLVItWjIwSWtiVzZVZ2ZsdGYtSm1PRVBnMm5HNkF5N2FDWW8zTmJxZmdZa01XQ212OXlUS3JFeUZyMUtpZDV0c3Y0OFpQa05XNmRsX0tuaHkzNy1QQWRSaXprOThLQ1paVnFOTlE?oc=5)
+
+---
 
 ### [To Your Health – Why antibiotics won’t help treat a common cold - CKPG Today](https://news.google.com/rss/articles/CBMimAFBVV95cUxOMjlvVWJrZ2Y5UGl2X1V6TWdjYjVpNDVBZ09vMzZHUS00SXRBeUZMTy1uZzFNajBCaHRkcGNZNmY0NGNFOVhid3RoSWlFV0VjUV9UcGlOR214alJRaDd5ckk0NjhQV2xIRnpfTkhCa2ttN1BQakZIVk5JVThHdkk2eGZqa0N2ZWphUTlyNHZJNjdsZ0h5N1FLZQ?oc=5)
 
@@ -529,16 +539,6 @@ Source: [HCPLive](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hczcyZ241V
 <span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxNX1g2VWowYThwdFBienUteC1KSkI4U2NFMzgxV3JiOTEwVFRMcUtydzJWc0pvVHhDRHdOT1BYOHBiUjcwV0l2T2l6czNUV1A1YkU3QWlHdGV1UnR3azV6SXlQZnp4bTZqcWlvaVlPZlU3RUZ3b0hNa2dJVEJaLUxEc1FDNkhja3gxQ2dUeU5hMlh5bFBTNXVOTi01UF9LM2VmdmlWeXZxbnAxTTVZSEFaZzRXeWprSUI2bXdKWmFmWDE0UlJLSVNjUmpRc3ZEdEU?oc=5)
-
----
-
-### [Can GTA 6 makeup send Lucia into anaphylactic shock? Viral Fade gameplay clip shows face rashes and comical swelling](https://news.google.com/rss/articles/CBMikAJBVV95cUxQZTFtMF9BZktVQy1jWHdnTlBSMEE2SmtyMlFpRVRKM25MaFRLeWQtcnVhRUFWOU5zU242eFBmT0k2d29xNjg2YWhqc1prWUJaRHhsVjNtYlV3OE1lRExvakhTaXhQNkZRM0NYMUVhM3Y0QTVmWnJMNHJ5Um9uUXhqRUpzbzhZNDJjNkJzLVplRVpJUDN6MTQ5Rk1pQ1RtVk50MUtlMmI0aEtsbF9FeFgyajRuMU9BUmZlQzJkQ0ppYzZzQ1lldzBqSENEeVRGaEM2MzhNU00wQVZFTklQMU1aLXBYU245NWlDclVFbUxBRWNGcWExU2JtZmlocEozdE5lSUlIbEtyUEkwTWxwZGN4WNIBlgJBVV95cUxQYVBqbG5HVUZROFJFSWY3N3F3bmpjTWl1U0UwUEhKeHQxYVEtekR4aXpGYnBnamcwS1BjZElYS1lrcjN1UzhtM05SWnNETS1ld1VBQ252YTdaWnZZZ2ZXc1pJbWdaWmhKeUZfak1PNktOWFo0cEJDUVkta29aNWJkNzRiM1ZJc1FWYkl4czMzN2lYSGR1MndmTUZsTkVDWC1pQnRNMGh0cVlwZjN6TldoOEpkSGVGeURaQXZLOFZqNTNfUTd1blhuTjF2UHJYWUxDY21NOURmcWdqUGZ6MGxUVlNXTktvZE1GWXNaa21QcUR4S0oyQ1kyVmZldzVlalpxdHdvVU10VjFzRHVEMkJYb3JqMk9mUQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">anaphylactic shock</span>
-
-<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
-
-Source: [Indiatimes](https://news.google.com/rss/articles/CBMikAJBVV95cUxQZTFtMF9BZktVQy1jWHdnTlBSMEE2SmtyMlFpRVRKM25MaFRLeWQtcnVhRUFWOU5zU242eFBmT0k2d29xNjg2YWhqc1prWUJaRHhsVjNtYlV3OE1lRExvakhTaXhQNkZRM0NYMUVhM3Y0QTVmWnJMNHJ5Um9uUXhqRUpzbzhZNDJjNkJzLVplRVpJUDN6MTQ5Rk1pQ1RtVk50MUtlMmI0aEtsbF9FeFgyajRuMU9BUmZlQzJkQ0ppYzZzQ1lldzBqSENEeVRGaEM2MzhNU00wQVZFTklQMU1aLXBYU245NWlDclVFbUxBRWNGcWExU2JtZmlocEozdE5lSUlIbEtyUEkwTWxwZGN4WNIBlgJBVV95cUxQYVBqbG5HVUZROFJFSWY3N3F3bmpjTWl1U0UwUEhKeHQxYVEtekR4aXpGYnBnamcwS1BjZElYS1lrcjN1UzhtM05SWnNETS1ld1VBQ252YTdaWnZZZ2ZXc1pJbWdaWmhKeUZfak1PNktOWFo0cEJDUVkta29aNWJkNzRiM1ZJc1FWYkl4czMzN2lYSGR1MndmTUZsTkVDWC1pQnRNMGh0cVlwZjN6TldoOEpkSGVGeURaQXZLOFZqNTNfUTd1blhuTjF2UHJYWUxDY21NOURmcWdqUGZ6MGxUVlNXTktvZE1GWXNaa21QcUR4S0oyQ1kyVmZldzVlalpxdHdvVU10VjFzRHVEMkJYb3JqMk9mUQ?oc=5)
 
 ---
 

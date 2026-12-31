@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Diazepam. 10 predicted indications."
 permalink: /news/diazepam/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Diazepam News
@@ -161,6 +161,16 @@ Source: [PsyPost](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTlI3RW9pS
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [The Indian Sun](https://news.google.com/rss/articles/CBMingFBVV95cUxNQ0stQkpNWU1xM2lPd05tV0Faa0N6UGR6THBqcDlHTDllbFJtcWNnYW54R0VfcGRqMHltWGFUYU9MVzBvTmxjeFVqYy1BNWZYb0xKbzJmY284MWcwZDNUQl9JcDVHbWg5OTBmQW9weVVGdjMxbGZuWElLTlp4X3Z4eTdsb3ZwcVVTOFpHck50Q2Vmakd6bWx4blRRZUZIQQ?oc=5)
+
+---
+
+### [Man reports blackouts and sleeplessness at gas station, Kansas City KS - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxOLXc5OWtTZV9mdEZrZUJBNUxsZU1YLW5KcHRFNnRVRWswZGQwOUNqNTNpZE51dFBoUTFnZ2ZGZ0dMNXVydWZrX1FYRkoyTzRRTFc3Mll1LWJGNXBXc1NPRHBDc1ZISWotUU9RaWhUYzFYVVU4WGhTVkMxakFKMUJ4VWhwbGhQY2lmZXM3TFNpczlMVFFUVUdqanV5b2JHTHlXQzEyWDExSExJd2M1TW1RR0h3SjFzQTA2MUZPendXeXVBUXhpclBsSkNTbFQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">sleeplessness</span>
+
+<span class="news-basis">Link: “sleeplessness” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxOLXc5OWtTZV9mdEZrZUJBNUxsZU1YLW5KcHRFNnRVRWswZGQwOUNqNTNpZE51dFBoUTFnZ2ZGZ0dMNXVydWZrX1FYRkoyTzRRTFc3Mll1LWJGNXBXc1NPRHBDc1ZISWotUU9RaWhUYzFYVVU4WGhTVkMxakFKMUJ4VWhwbGhQY2lmZXM3TFNpczlMVFFUVUdqanV5b2JHTHlXQzEyWDExSExJd2M1TW1RR0h3SjFzQTA2MUZPendXeXVBUXhpclBsSkNTbFQ?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [MadeForMums](https://news.google.com/rss/articles/CBMiigFBVV95cUxPWWFzN
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQks0RGdTdXo4M1FES2JPbVB0OTBHSHZhdmY2Z09OTTJUemxtSlZWeEZCaXh6Z045RzhiTzFwYzFweWlTWUE2RDlIbmVNV1dWYzZ1OFFnT3NJcjJibG50blkwLTlsQl9NU2ZmM1p3TUdMNE9sTWZuX1NCeDZOcDMtMWRNMA?oc=5)
-
----
-
-### [newsGP - Wastewater offers clear view into ADHD medication shortage impact - Royal Australian College of General Practitioners (RACGP)](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZUwta1FDcEIteVlDU1NSUEc3cEYtdEppa1g3SmhTWlR6cUVZcUE2RXFZcS1kRC1meW5ob3NQaEpIdzF4c3VfZ3JFRXZ6R2hDRmhaamgyR3R2ZmxnMy1uV0lKSHJNWjNlLTBBZVliNXJFSXVScW9NUEE5LWc5N0NTSG54bmpWeGFkMC1mTWlkczJjb2w3ckZOY3RyZw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Royal Australian College of General Practitioners (RACGP)](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZUwta1FDcEIteVlDU1NSUEc3cEYtdEppa1g3SmhTWlR6cUVZcUE2RXFZcS1kRC1meW5ob3NQaEpIdzF4c3VfZ3JFRXZ6R2hDRmhaamgyR3R2ZmxnMy1uV0lKSHJNWjNlLTBBZVliNXJFSXVScW9NUEE5LWc5N0NTSG54bmpWeGFkMC1mTWlkczJjb2w3ckZOY3RyZw?oc=5)
 
 ---
 

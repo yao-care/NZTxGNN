@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>31 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>32 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (32)
+
+### [Harmattan Dust May Worsen Asthma, Doctor Warns - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMibkFVX3lxTE9pSkJac0pHSlhOaGZTSE5zQ21LbXdoaHY3Uy1YaVU5UHVZTFJSZ1BUREV1U3JUTWZxMC1ScHh2RFliN013QXZIUFV6U01kcktyay1RN1hndk0yYVVHOFR1MUtDaHVFYWJCWXVnTkF3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMibkFVX3lxTE9pSkJac0pHSlhOaGZTSE5zQ21LbXdoaHY3Uy1YaVU5UHVZTFJSZ1BUREV1U3JUTWZxMC1ScHh2RFliN013QXZIUFV6U01kcktyay1RN1hndk0yYVVHOFR1MUtDaHVFYWJCWXVnTkF3?oc=5)
+
+---
 
 ### [Airway Profiles Tied to Severity of Asthma Flares in Kids](https://news.google.com/rss/articles/CBMipwFBVV95cUxObnA5LUM1SkJjNFptc25neFVfMGtzYVNGZGRYbUFQWHJIVEItYW1DYThhOF9nZzNQVFNWRjJJLUNxcVJhTkFhVGI4WXNmSTVTOTN2Rk02dUgwLVU2T1VPaXJvdmFxTDc1cHZjeTl2Rzhob0Z5ZGxCRk10bUkxVW5rU3dWRHlWaXVZR3NOazh6UTNSTTdTXy16ZjJBQlhDWVpLY1JXQjdMUQ?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "common cold News"
 parent: Health News
 nav_exclude: true
-description: "Health news about common cold. 14 articles, 3 related drugs."
+description: "Health news about common cold. 15 articles, 3 related drugs."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # common cold News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about common cold?">
-<strong>common cold</strong> currently has <strong>14 news articles</strong> and 3 related drugs.
+<strong>common cold</strong> currently has <strong>15 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “common cold” and lis
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [Here’s how you can tell the latest COVID-19 variant from the common cold - Egypt Independent](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT29vS1JYWnF4QXJzeml5b1hJSXpqNGp6X0ZDa1RSTXlCYnZPekNkMGx1MGdWQzJWdXpsS184NVFDbk9LLVItWjIwSWtiVzZVZ2ZsdGYtSm1PRVBnMm5HNkF5N2FDWW8zTmJxZmdZa01XQ212OXlUS3JFeUZyMUtpZDV0c3Y0OFpQa05XNmRsX0tuaHkzNy1QQWRSaXprOThLQ1paVnFOTlE?oc=5)
+
+2026-12-30
+
+Source: [Egypt Independent](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT29vS1JYWnF4QXJzeml5b1hJSXpqNGp6X0ZDa1RSTXlCYnZPekNkMGx1MGdWQzJWdXpsS184NVFDbk9LLVItWjIwSWtiVzZVZ2ZsdGYtSm1PRVBnMm5HNkF5N2FDWW8zTmJxZmdZa01XQ212OXlUS3JFeUZyMUtpZDV0c3Y0OFpQa05XNmRsX0tuaHkzNy1QQWRSaXprOThLQ1paVnFOTlE?oc=5)
+
+---
 
 ### [To Your Health – Why antibiotics won’t help treat a common cold - CKPG Today](https://news.google.com/rss/articles/CBMimAFBVV95cUxOMjlvVWJrZ2Y5UGl2X1V6TWdjYjVpNDVBZ09vMzZHUS00SXRBeUZMTy1uZzFNajBCaHRkcGNZNmY0NGNFOVhid3RoSWlFV0VjUV9UcGlOR214alJRaDd5ckk0NjhQV2xIRnpfTkhCa2ttN1BQakZIVk5JVThHdkk2eGZqa0N2ZWphUTlyNHZJNjdsZ0h5N1FLZQ?oc=5)
 

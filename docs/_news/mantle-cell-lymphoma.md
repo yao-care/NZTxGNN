@@ -3,9 +3,9 @@ layout: default
 title: "mantle cell lymphoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mantle cell lymphoma. 23 articles, 2 related drugs."
+description: "Health news about mantle cell lymphoma. 22 articles, 2 related drugs."
 permalink: /news/mantle-cell-lymphoma/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-31
 ---
 
 # mantle cell lymphoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about mantle cell lymphoma?">
-<strong>mantle cell lymphoma</strong> currently has <strong>23 news articles</strong> and 2 related drugs.
+<strong>mantle cell lymphoma</strong> currently has <strong>22 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about â€œmantle cell lymphomaâ€
 </ul>
 </div>
 
-## Related News (23)
+## Related News (22)
 
 ### [Mantle Cell Lymphoma Market to Reach USD 4.53 Billion by 2035 as](https://news.google.com/rss/articles/CBMiogFBVV95cUxPUmlXMThDYzVWYlJFNXZkNGs2aFZTUTUzX0xWbGI4c1EzQklUSlFIdXdSVjFBcVVqcmVRelotaHZuR1Y3ODB5ck9KV3l5c2plc1Z0cF9PdkwzNUE0bjBwZXc3QXFVQnlxRDUySVRjc2F5OGdmNnNRYTl4YjdJZTY3X01KcHdJUk5hdzduUGtKei01eWZZZGtOUm94QmlQT21xeUE?oc=5)
 
@@ -205,14 +205,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiygFBVV95cUxPUGRYUlBDem
 2026-12-03
 
 Source: [Kalkine](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeVc2MXVnNzAtVk00VDFFRE51VnBnRDZCeTFucFRfdnNpa2ZiT19rZ0FDSzJfbThWSjNhWFJTZ2FCOFctRzF0cE9OWEdYY2hCWDVxSV9lR2Z5N2NRWEt5cU1OMmJNSFlPVE5QdDFYb2Fqa3picy1yLXdVeTlWNXg1N3VWX0FidFZEZW52RlpwVV9fNDdGdU13UE8waVh0Z0p0VFVIS0dZWnIzQW93U1l0WjYxekk3aXROVmdEdloxMVppdjBBYVBxLVBHaUV5SXdPcHIwWl9iSnIxOGZ6bmc?oc=5)
-
----
-
-### [Active Surveillance for Mantle Cell Lymphoma: What to Know - Everyday Health](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ2ZyMmpqaUdPMVdMM1lQbWZTRENzbXZhdTl4Z2QxXzJuMDlxRktIellsOHg1dW9uSDFtSEZtc3ktV2J4WVJiMC1fS3huVGdvZDJwMTR2ZlozaU5zSDltS1RsY3VrSkVYcHlJMlNIY0FUTWxzN1pjTlBfR3JkSVdLcG5ZSnJKcUk2MDlR?oc=5)
-
-2026-11-30
-
-Source: [Everyday Health](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ2ZyMmpqaUdPMVdMM1lQbWZTRENzbXZhdTl4Z2QxXzJuMDlxRktIellsOHg1dW9uSDFtSEZtc3ktV2J4WVJiMC1fS3huVGdvZDJwMTR2ZlozaU5zSDltS1RsY3VrSkVYcHlJMlNIY0FUTWxzN1pjTlBfR3JkSVdLcG5ZSnJKcUk2MDlR?oc=5)
 
 ---
 

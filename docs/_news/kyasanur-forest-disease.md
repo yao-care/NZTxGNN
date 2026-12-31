@@ -3,9 +3,9 @@ layout: default
 title: "monkey fever (kyasanur forest disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about monkey fever (kyasanur forest disease). 26 articles, 4 related drugs."
+description: "Health news about monkey fever (kyasanur forest disease). 25 articles, 4 related drugs."
 permalink: /news/kyasanur-forest-disease/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # monkey fever (kyasanur forest disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about monkey fever (kyasanur forest disease)?">
-<strong>monkey fever (kyasanur forest disease)</strong> currently has <strong>26 news articles</strong> and 4 related drugs.
+<strong>monkey fever (kyasanur forest disease)</strong> currently has <strong>25 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page brings together the latest health news about “monkey fever” and li
 </ul>
 </div>
 
-## Related News (26)
+## Related News (25)
 
 ### [Suspected monkey fever death in Karnataka: How the tick-borne infection spreads and who is at risk - The Indian Express](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOTg4czVqSkJxc291ZVFpZVM1UHlxeHBiMTBPQWpwRFQ2NkxWRk9nRXVNNkxYN2hJangxSXd4akY5SXhtYkt4Mi1TSlF4RXZIdjNUdjE0dmR1TVZRdmJ4UVVqdmJkdjZmWGxWT3lIbDAwTGgzODZjVV90VTZUdXRoaGhKUG1EUkhhWkxGeGxxdmpEZzBZQTMyRWFNWE5WNVVfdzZnNVQ1TTNFR3pGZUp5SkJrQjhJU1VVSjVTLXltanp4eFRmaXIwUXZsY0Nod043ZHFN0gHaAUFVX3lxTE11WnZHejBhbGNpTEVMQkF3c0RQbTdQRFNpWDJxb2xnREpUN2FaYUxZdnFBa3pLOWlUTTlEdnlHRm1Nd0RIaWZGY0NBbUZZZFBRNGp0ZWZyRTR1bTVEdVVZSnZ4Qmc3NzFPeElvcUhQY3NMNWtSVmM2ejBFTjg4VjZhaUVIci1XUDB0VEMtYXo1MXVkc0tGZnc5UDBpX0JPZV8zNm5BUThua2VxakotSmJ3RHpEbmxEOWNNd1ZxX256NUNIdTFOOXNDV0tKV2hoQkY1SHFfSTNrR3JR?oc=5)
 
@@ -232,14 +232,6 @@ Source: [Udayavani](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUGFNbDZ
 2026-12-11
 
 Source: [GK Today](https://news.google.com/rss/articles/CBMimAFBVV95cUxNUndDX1plYUhqOFlIcHNLNlpsc1BuczFpTnNQYUtqNDA5SVQtRGwtaWtmVHE4SV91Ri1SdnhRcGNaVXRVN21veGZpRGNwNU1lRU5ZMkp4eWY3NElEZ2REWEFzMFEtaVlYaDZDXzlZTzBvTHl2UzRjT0ZRYlptSldkZERSN1BwTzBrdUR1RUZuemxyM2psVTJKMw?oc=5)
-
----
-
-### [DC calls for joint action to stop monkey fever from advancing - The Hans India](https://news.google.com/rss/articles/CBMivAFBVV95cUxPMHJMdVJ5Ymx1M3JkRjAxMExjZEZOTDE0OHBTZklSckw3SXI3SFBHX2NyT0MtME1uT1VxSnVHLXRZTndmSGRvQzhXSElwQ2IwdVZzUnB4R0dMVHVzamJadkREaXlGVUhqQzM0SlZrd3NQVVNhV3BVdWRsV01WaVlpZ1BSMURtV2hhRzJDaVUwYVozU19Gbm5WQVo2Qk9WcFYwT18zZTBkdUdtVHk0dE1HN0Q1T0xWQnpHNTUxMtIBwgFBVV95cUxOYXFKQ1lXRlZsN3pNTURRdWh0SF9mYVloWWpraFZaSmtvSElsT01Ja0lJeXVuWW1QQWE2WXQxZUE1c2piUGpvV1JBOWk4eXJMbXNHZTRZR1E3UlNRUHE1TjVQaWJxX2l5cWVka1pBSFgyblNLSDRiZV9qM1ctRFR5aWdsWEpRb0UxWmZVRW9JdGdCT3BNdVZDcHZvMmdBaV9ZZkU2YW9tU09qVFRmTWNtSEJwQXQ2YXVnUjJxVzU0cGlIdw?oc=5)
-
-2026-11-30
-
-Source: [The Hans India](https://news.google.com/rss/articles/CBMivAFBVV95cUxPMHJMdVJ5Ymx1M3JkRjAxMExjZEZOTDE0OHBTZklSckw3SXI3SFBHX2NyT0MtME1uT1VxSnVHLXRZTndmSGRvQzhXSElwQ2IwdVZzUnB4R0dMVHVzamJadkREaXlGVUhqQzM0SlZrd3NQVVNhV3BVdWRsV01WaVlpZ1BSMURtV2hhRzJDaVUwYVozU19Gbm5WQVo2Qk9WcFYwT18zZTBkdUdtVHk0dE1HN0Q1T0xWQnpHNTUxMtIBwgFBVV95cUxOYXFKQ1lXRlZsN3pNTURRdWh0SF9mYVloWWpraFZaSmtvSElsT01Ja0lJeXVuWW1QQWE2WXQxZUE1c2piUGpvV1JBOWk4eXJMbXNHZTRZR1E3UlNRUHE1TjVQaWJxX2l5cWVka1pBSFgyblNLSDRiZV9qM1ctRFR5aWdsWEpRb0UxWmZVRW9JdGdCT3BNdVZDcHZvMmdBaV9ZZkU2YW9tU09qVFRmTWNtSEJwQXQ2YXVnUjJxVzU0cGlIdw?oc=5)
 
 ---
 
