@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Icatibant. 6 predicted indications."
 permalink: /news/icatibant/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Icatibant News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Icatibant?">
-<strong>Icatibant</strong> currently has <strong>16 news articles</strong>, with 6 predicted indications.
+<strong>Icatibant</strong> currently has <strong>17 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,14 +31,14 @@ This page combines the AI-predicted indications for Icatibant with the latest he
 <li>pseudo-von Willebrand disease</li>
 <li>primary release disorder of platelets</li>
 <li class="indication-matched">immune-mediated necrotizing myopathy<span class="indication-tag">📰 IMNM</span></li>
-<li>antisynthetase syndrome</li>
+<li class="indication-matched">antisynthetase syndrome<span class="indication-tag">📰 antisynthetase syndrome</span></li>
 <li>Glanzmann thrombasthenia</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/icatibant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (17)
 
 ### [IMNM,CABA,PFX,TRIN,FFIN,ELUT,ZBIO,HYPD,ALT,BLCO,FRST,TSLX,ENTX,GRNT,BLIN,SSP,PCF,GAIA,SPMC,GEF-B,APCX,IRIX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbzR4SU1GT0lQRHl5b3ZSRkt2Z3Q5dUtlMUNHcmJSSkpXUTJQTEJHTXpBcGgyQXBzSDdLR3ZlSEcwWFIyaldpSG9oNkhWSmM5UUZuNGJPRTZzdFF5UG95d2VQX2FSNEJtV2hNVVBkMTh3eW5TZEtPUnBQZThCczgzeGVZMUhOZmVEWHFRVWhINHVLRXRVSEJycFA2R0oxeWlFQjg5Z3ZkY2dfQlhYX1N6a21RRkFtR0hQM2trNVlSMEtMRUo0MVItQl9nREl1aUtkdDFSZk9oQTBDenhBcFg2NQ?oc=5)
 
@@ -67,6 +67,16 @@ Source: [TradingView](https://news.google.com/rss/articles/CBMimgFBVV95cUxOakNCT
 <span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
 
 Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOM1YxTG96Smp2T1VId00yZXVkbjVndWJPeVBvY1E5MmpSN3NJb2ZUeFVNV3pVZEdZdXNwelplRWdtem8yVXJjT2hiZmk3OEJaSkNpV3diYUVEZDliQ201cHNFVGIwN2Y0dFdyNU1zYnlaM0Z2WGlJMm5wbWlocVJWNko2T0haeG8ycEtWa3BLMHdVRUxWVWlfQ1R6R2ljU1FDQnMzMHc2NlVhWGlvVVdIMmRNelVKbjNZTkdJX2xnWlRxdzJHdWpIS0l3UDh3VFVtQ1JvTncyVWhpRERkek9tZg?oc=5)
+
+---
+
+### [Anti-Jo-1-Positive Antisynthetase Syndrome Coexisting With Palmoplantar Psoriasis: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQaWNhSDBQeGVCOTRibUVJMThIYVoyXzZrdkItV2h5amlmZlhHUlB4ZDB6UFByNm5nbUFScmJjYlJJZFdEa29NamN1bk92Vk9jTDA5akZUZTdGQWdraWhJeWl3eEVleHJPT1FiV0NuT3VzS0paSHhSTWZxMGstX2NpVnVfV0F0RUE3azdCTjBsU0NfYWRlQjctekRsbzdWeWpER2hOejZSQm1vVVdTRVpVNWRQcGFNSlV5MkV6WGRaSTFBeVRZY2s1QUctWHhBLS1wN3htNmhQWjJBYko4MHk5OTJWOG45V1QwZy13Sjh5eUpNaFpy?oc=5)
+
+2026-12-28 <span class="news-indication-tag">antisynthetase syndrome</span> <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “antisynthetase syndrome” → predicted indication “antisynthetase syndrome” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQaWNhSDBQeGVCOTRibUVJMThIYVoyXzZrdkItV2h5amlmZlhHUlB4ZDB6UFByNm5nbUFScmJjYlJJZFdEa29NamN1bk92Vk9jTDA5akZUZTdGQWdraWhJeWl3eEVleHJPT1FiV0NuT3VzS0paSHhSTWZxMGstX2NpVnVfV0F0RUE3azdCTjBsU0NfYWRlQjctekRsbzdWeWpER2hOejZSQm1vVVdTRVpVNWRQcGFNSlV5MkV6WGRaSTFBeVRZY2s1QUctWHhBLS1wN3htNmhQWjJBYko4MHk5OTJWOG45V1QwZy13Sjh5eUpNaFpy?oc=5)
 
 ---
 

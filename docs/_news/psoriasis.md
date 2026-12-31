@@ -48,6 +48,22 @@ Source: [somerset-kentucky.com](https://news.google.com/rss/articles/CBMi5gFBVV9
 
 ---
 
+### [Balancing Psoriasis Control and Third-Trimester Biologic Use in Pregnancy - Dermatology Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxPV0Qwa1VsbS1Cd1RrRlQyc25TWEVfVjF3WnF4NWZabWg0ZVJKQkJhLUNzeVNpbV9TamxsRzZnM3N0WHE0OWp4RjVYc2lEVVFFZzZSenlwaWRMTnlhTUdVcjVydFRuZTBPUUJIa1ByWDJmVlkxVmhwcWlSNjBYSlJJUmlCT2hPTzVRR3lEVXUwOVYzVWtOdFpYSWZGenJDSnV6cWM2RGRRR0FRc2JBbV9IbQ?oc=5)
+
+2026-12-30
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxPV0Qwa1VsbS1Cd1RrRlQyc25TWEVfVjF3WnF4NWZabWg0ZVJKQkJhLUNzeVNpbV9TamxsRzZnM3N0WHE0OWp4RjVYc2lEVVFFZzZSenlwaWRMTnlhTUdVcjVydFRuZTBPUUJIa1ByWDJmVlkxVmhwcWlSNjBYSlJJUmlCT2hPTzVRR3lEVXUwOVYzVWtOdFpYSWZGenJDSnV6cWM2RGRRR0FRc2JBbV9IbQ?oc=5)
+
+---
+
+### [Preconception Counseling for Patients With Psoriasis Receiving Biologics - Dermatology Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxOOUtsdzkyWTE5UVItcGdoYjVxTHJhazZyV0hfMVQwak5sZjVuMHRmV051RnVzc2NnUDVjaWY5ZVlUTmZGYU5iRHNvQmZjZFNiNHRhM0dWS1Z4bnNHbU1CSGhINGd4TElBNnVXblZycjNFRy1XRm9TQ0FETDdkSlFXazVHclptSVJxcV9FV2REaVQtX3FYRGhZa3NmODMxYWFhc1g4SHFUdVR3Qi0zU29N?oc=5)
+
+2026-12-30
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxOOUtsdzkyWTE5UVItcGdoYjVxTHJhazZyV0hfMVQwak5sZjVuMHRmV051RnVzc2NnUDVjaWY5ZVlUTmZGYU5iRHNvQmZjZFNiNHRhM0dWS1Z4bnNHbU1CSGhINGd4TElBNnVXblZycjNFRy1XRm9TQ0FETDdkSlFXazVHclptSVJxcV9FV2REaVQtX3FYRGhZa3NmODMxYWFhc1g4SHFUdVR3Qi0zU29N?oc=5)
+
+---
+
 ### [Eczema and Psoriasis Itch Eased in Mice When a Nerve Sensor Tied to Dietary Fat Was Shut Off](https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ3YydlV0WjExMmhVSEdJaWw1dDhJSGpqeUVhOVVjUGcxOEVNNmFMY0NiZmEtSW5iR2JBSWNucnNkRzBPWV91YWZDMDU5RW9KN0lieWNLem9Wd3RoQThBVmE4VlJKNG5BRmxhckNSRWd2ZjlvekdiQkNCX09oUVAtYlZ0UXIwQVZicHVGNUk5a1B4dVhYRnR4RVNyRm5LNWx3YlVpVU9YdUpYQ3hmM0lfb21NSXNaZmhPWHc?oc=5)
 
 2026-12-29
@@ -85,6 +101,14 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMihAJBVV95cUxNQXhJSHVKMW
 2026-12-28
 
 Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iV2JkMmNGejlOcXJsbS1Mb0p4RXZINmcteXVtdl9ndGhVZGViN2N1YzBKZ0ZwWFJYczh2UHlnWkJXRGV1LUw2Q1ZmUUNEY0JuS21pUG41azZTdmRxdEl6enVOVnpnOVlj?oc=5)
+
+---
+
+### [Anti-Jo-1-Positive Antisynthetase Syndrome Coexisting With Palmoplantar Psoriasis: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQaWNhSDBQeGVCOTRibUVJMThIYVoyXzZrdkItV2h5amlmZlhHUlB4ZDB6UFByNm5nbUFScmJjYlJJZFdEa29NamN1bk92Vk9jTDA5akZUZTdGQWdraWhJeWl3eEVleHJPT1FiV0NuT3VzS0paSHhSTWZxMGstX2NpVnVfV0F0RUE3azdCTjBsU0NfYWRlQjctekRsbzdWeWpER2hOejZSQm1vVVdTRVpVNWRQcGFNSlV5MkV6WGRaSTFBeVRZY2s1QUctWHhBLS1wN3htNmhQWjJBYko4MHk5OTJWOG45V1QwZy13Sjh5eUpNaFpy?oc=5)
+
+2026-12-28
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQaWNhSDBQeGVCOTRibUVJMThIYVoyXzZrdkItV2h5amlmZlhHUlB4ZDB6UFByNm5nbUFScmJjYlJJZFdEa29NamN1bk92Vk9jTDA5akZUZTdGQWdraWhJeWl3eEVleHJPT1FiV0NuT3VzS0paSHhSTWZxMGstX2NpVnVfV0F0RUE3azdCTjBsU0NfYWRlQjctekRsbzdWeWpER2hOejZSQm1vVVdTRVpVNWRQcGFNSlV5MkV6WGRaSTFBeVRZY2s1QUctWHhBLS1wN3htNmhQWjJBYko4MHk5OTJWOG45V1QwZy13Sjh5eUpNaFpy?oc=5)
 
 ---
 
@@ -405,30 +429,6 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiwgFBVV95cUx
 2026-12-15
 
 Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSFlDdnE1Yzh2MjJDMmxFUWJMRWR0V0FvWXFKaGpaQ0VabDVPRTZUSnF1WmxFdmVwRTVudkRqa3Q0Zk5BQkl1aS11ZzMzbVlRM0pxM2ZCVUhsazlGNXF0OHdDTXFHb1ZMN0FWdG9zQ0M2UzdfOFBCQjlsTkMyNVNHRklEeDMwQmswdFdQRXhueGFNT3FQejd1VWVKdXh4UEttbDMxcHVQUVRWcDJ1WHU3LWZPOTZ2YjNKMkN5YWdPWm4tSXA1MldDWW9VZEVHQWZwOFNhX1BHcFZzOUE?oc=5)
-
----
-
-### [Oruka Stock Rallies 16% on Positive Psoriasis Data as Phase III Nears](https://news.google.com/rss/articles/CBMimgFBVV95cUxPN2pUM3JBeXF0SjdZRVNBR3NhekVFSGpXWHJGLXAxeWwzVEl4ZV9LVUt0T2xEUFhQWGUzb3ZBQm5yNU9sQ3BmWHVYeEhjUFYyOTItMGt3dzhOUmlQSmxEM2p1WldPRzQ4eVRGQ295UkdTd29KcXVOSjFzV0U3QndKQnVIX1pWMC1teG5NR2lCOVBJcWRMVElfMXdB?oc=5)
-
-2026-12-15
-
-Source: [Nasdaq](https://news.google.com/rss/articles/CBMimgFBVV95cUxPN2pUM3JBeXF0SjdZRVNBR3NhekVFSGpXWHJGLXAxeWwzVEl4ZV9LVUt0T2xEUFhQWGUzb3ZBQm5yNU9sQ3BmWHVYeEhjUFYyOTItMGt3dzhOUmlQSmxEM2p1WldPRzQ4eVRGQ295UkdTd29KcXVOSjFzV0U3QndKQnVIX1pWMC1teG5NR2lCOVBJcWRMVElfMXdB?oc=5)
-
----
-
-### [Did Oruka Therapeutics (NASDAQ:ORKA) Earn Its 16.26% Lift From Week 52 Psoriasis Durability Data?](https://news.google.com/rss/articles/CBMiygFBVV95cUxPNkJxUUM3VEc1cnl3NG9nUzF2REtlS0hSb2c0WmNPWTc5OVdjc3RobGdzTmgtZi1sd2kzekRqOXp1U2ZzenltZ1EwR0dvdWpZQXNKMjM4cjhwWWNhN0ppX3VNTEpLSUE3N3VPM2hUQi1FQ2Z6LVFaUVF2ZnY1WGpkRGVmZEd2MExDTUNFWVFVbG5VS09JLWdfTkdlTl9hSVNtTzYzeDJVWEZCbndoVUpfZUgxeGFLUGFFWWU2YXJkRm5GRkNhNy1tbGZn?oc=5)
-
-2026-12-15
-
-Source: [Kalkine](https://news.google.com/rss/articles/CBMiygFBVV95cUxPNkJxUUM3VEc1cnl3NG9nUzF2REtlS0hSb2c0WmNPWTc5OVdjc3RobGdzTmgtZi1sd2kzekRqOXp1U2ZzenltZ1EwR0dvdWpZQXNKMjM4cjhwWWNhN0ppX3VNTEpLSUE3N3VPM2hUQi1FQ2Z6LVFaUVF2ZnY1WGpkRGVmZEd2MExDTUNFWVFVbG5VS09JLWdfTkdlTl9hSVNtTzYzeDJVWEZCbndoVUpfZUgxeGFLUGFFWWU2YXJkRm5GRkNhNy1tbGZn?oc=5)
-
----
-
-### [Is Oruka Therapeutics (NASDAQ:ORKA) Positioned to Hold Monday's 16.26% Gain After Week 52 Psoriasis Results?](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUU1PWFlEeDAxc3c0RmljV3hrb01UUkppSnM2X3pOT28wdnFHRVFqZTJRdk9UVTVxVXc1c2o5RkpIRWhVbDlOeUk4NmdOUTZmaldIc181b0I0SnhTb3hsSDdmSzFVbTZVYzRzLUFPc19YMTV3RFJyOU9yVTFoTmliYVpCZDNKRzk4VmZIY04zQy0zSGY5aU52ajVkanduTFNSWWk2dEk3dGdrLXZxVEZvT3ZtSTNiOUp1Ukt1Z0xnNUhtaWNhdFdyeWhvMlFIbFdFQVE?oc=5)
-
-2026-12-15
-
-Source: [kalkine.ca](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUU1PWFlEeDAxc3c0RmljV3hrb01UUkppSnM2X3pOT28wdnFHRVFqZTJRdk9UVTVxVXc1c2o5RkpIRWhVbDlOeUk4NmdOUTZmaldIc181b0I0SnhTb3hsSDdmSzFVbTZVYzRzLUFPc19YMTV3RFJyOU9yVTFoTmliYVpCZDNKRzk4VmZIY04zQy0zSGY5aU52ajVkanduTFNSWWk2dEk3dGdrLXZxVEZvT3ZtSTNiOUp1Ukt1Z0xnNUhtaWNhdFdyeWhvMlFIbFdFQVE?oc=5)
 
 ---
 

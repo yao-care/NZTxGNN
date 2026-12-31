@@ -123,6 +123,16 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMikwFBVV95cUxNOHprUk04
 
 ---
 
+### [Person reported with possible stroke at Pelham Manor, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxObi1ON3o5WU12emxKbGxsYXM1anZCY2NibHl6R09ISjZPa3NkVDlraEd5d3AyUmlaSThhUDFOVV9MR1BpQ3pMUFR2aGZqTXpHeGlheXNXa2s0SmVCOFZDdmNsTEZCNFQwN00xRjJKbU5sNG1CdG9CYmdOUG5CZDd6OWlpem5renVBaUgwZUczLW5ZTnpDTVFadThoaHdDLVN2NG5LMlpPblAwR3BDQW13RXZWcklabkQwWFU5cA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxObi1ON3o5WU12emxKbGxsYXM1anZCY2NibHl6R09ISjZPa3NkVDlraEd5d3AyUmlaSThhUDFOVV9MR1BpQ3pMUFR2aGZqTXpHeGlheXNXa2s0SmVCOFZDdmNsTEZCNFQwN00xRjJKbU5sNG1CdG9CYmdOUG5CZDd6OWlpem5renVBaUgwZUczLW5ZTnpDTVFadThoaHdDLVN2NG5LMlpPblAwR3BDQW13RXZWcklabkQwWFU5cA?oc=5)
+
+---
+
 ### [Heart attack and stroke: a cholesterol drug cuts cardiovascular risk by 39% in certain frail patients](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaDdvSTZYWkJQUi1MNloxd1NDRzlhV3Y4ZFE5QlJSMkphQ1RxYzBiMkxGWWQxSUxwVkd6ZE9wSXp5ajdXSXd0RUlnbS01S20weVQ4TU82OU5OeE1HamRqQUFrWFVTSU1xcnRBSTd3ODE0a3Q3bE5jTnBnTkM0Njg3T05RYkQ3c0laSHp5Z0JDV2V1bDVkUEx4NUJuM3BnWDc1alB1TzBMSG4?oc=5)
 
 2026-12-27 <span class="news-indication-tag">stroke</span>
@@ -140,6 +150,16 @@ Source: [Entrevue.fr](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaDdvS
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxOTnY1Z2huUTAyMkdEZGVabFBFWFlJTElWX2tPbEZEVndYOFdVRWFwaHZLNmhuWHBSVUVBUGllLUxNdkJoSDdUWUNURGlRbnJ2SDN3NFdKYWVUWmxlMW1lQmlaM3F2cElBSXlCNnllYkNmZi1aSnJMVEtac1gxak9xS1BqMmQxSkdmZU5MSURicmVKRUVlb0N2VGVUT04xWVByTlZWdQ?oc=5)
+
+---
+
+### [Person possibly having a stroke at Life Revitalization Center, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcFNkZmhWbUhpaDdXUnh3S0NSQXBOWWdBT0lVRHhreUJxUmViUWFzWVFISlFiRnRyUU41ei1Hb0VJbnpjb21JN2dxMEFtRk1sbFU0ZnpYOVlzNVdjNkdQWmtmY0Z6RzFrZGJoWC1UZmNBUUlYTVA2TWJlX3c4M2t0WkpKN2tvUVh6T2xQa0hPZVdaWE1LR25KRG5tM3VRSTNvMGg4Q3dXdU5kUVlENnJRQkZWOTN3Z3g2Y2UxWXBlQ0V3WDUzNFV4bw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcFNkZmhWbUhpaDdXUnh3S0NSQXBOWWdBT0lVRHhreUJxUmViUWFzWVFISlFiRnRyUU41ei1Hb0VJbnpjb21JN2dxMEFtRk1sbFU0ZnpYOVlzNVdjNkdQWmtmY0Z6RzFrZGJoWC1UZmNBUUlYTVA2TWJlX3c4M2t0WkpKN2tvUVh6T2xQa0hPZVdaWE1LR25KRG5tM3VRSTNvMGg4Q3dXdU5kUVlENnJRQkZWOTN3Z3g2Y2UxWXBlQ0V3WDUzNFV4bw?oc=5)
 
 ---
 
@@ -526,26 +546,6 @@ Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMimAFBVV95cUx
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Radiology Business](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUGpTc2lPaEVCVGJBYV9vRXFYTmtmU1JlYVVWLW8xTWNUeV9mYmoydXk2ZmJFWlVTYnAyanZUYmdkcDdfR1diVmQ3azYwdlhWT29YUUE2dVV0ZmFWNEZocGVtZkFBQmJyOFNDNFdVWC1VU28xRDNUNEZpTU5zQ0NlS0JTZzdybE9Qc2Z1cTJrcnQzaFlnM21qZjB4OEZ2eXpyMHF5dDFXdHJad3pfRGxFSWt6cV9tazMzSk4xV0xYd1NrRktpdEVjU3hPNXJXdC1LSTVLNnFjS0tfdjR6dFl0Mm1mTDJ0bHJfeWxNREJ3?oc=5)
-
----
-
-### [New stroke guidelines urge faster hospital response for intracerebral hemorrhage](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmt4VFM4TEV5Z193TU5hWjJuR2tBd3lzM2xFblh6SjcxZmZHMWQ5T2JXWUYtSlRwX0ZUdjFVR191VTN3M0RfQ05GV0hRMldMZlI5WmVOdDZHaEpuUFBqVmp6ZXNJQXNVcXVEQk5lc1lGcFZvbFlCeVZLdmxKS0xMRktmUFAzeU4zak5lWXBvTnNpWmw0bkRnU1hSMmpfbTREUlVZS0pPdEtROWRwbk1XZGZIVG54cVZINjZhOVJMZUhsSmpjVE0w?oc=5)
-
-2026-12-17 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">intracerebral hemorrhage</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmt4VFM4TEV5Z193TU5hWjJuR2tBd3lzM2xFblh6SjcxZmZHMWQ5T2JXWUYtSlRwX0ZUdjFVR191VTN3M0RfQ05GV0hRMldMZlI5WmVOdDZHaEpuUFBqVmp6ZXNJQXNVcXVEQk5lc1lGcFZvbFlCeVZLdmxKS0xMRktmUFAzeU4zak5lWXBvTnNpWmw0bkRnU1hSMmpfbTREUlVZS0pPdEtROWRwbk1XZGZIVG54cVZINjZhOVJMZUhsSmpjVE0w?oc=5)
-
----
-
-### [ECU Health expands stroke recovery options with Vivistim® Therapy - ECU Health](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeEtQSThlRVpNN2hmOGotYXYwQWdyTGNsb0NqRm01MHpONkcxNVNNaDlsZW9DRmw4VGxZYjJTMGQzX1kwLXotNnZtVDMzUmFsWWRWaFRaLVUxMWxpV0oyV1o5TmYtQl9MNDEtbUptYlYzVkt3X0xYTTZrMi1keURvU25QU2tFYnJydWFZdTJwR3o1SVk2Y1E?oc=5)
-
-2026-12-17 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [ECU Health](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeEtQSThlRVpNN2hmOGotYXYwQWdyTGNsb0NqRm01MHpONkcxNVNNaDlsZW9DRmw4VGxZYjJTMGQzX1kwLXotNnZtVDMzUmFsWWRWaFRaLVUxMWxpV0oyV1o5TmYtQl9MNDEtbUptYlYzVkt3X0xYTTZrMi1keURvU25QU2tFYnJydWFZdTJwR3o1SVk2Y1E?oc=5)
 
 ---
 

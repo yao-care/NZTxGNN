@@ -3,9 +3,9 @@ layout: default
 title: "bile duct cancer (bile duct neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bile duct cancer (bile duct neoplasm). 35 articles, 1 related drugs."
+description: "Health news about bile duct cancer (bile duct neoplasm). 37 articles, 1 related drugs."
 permalink: /news/bile-duct-neoplasm/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # bile duct cancer (bile duct neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about bile duct cancer (bile duct neoplasm)?">
-<strong>bile duct cancer (bile duct neoplasm)</strong> currently has <strong>35 news articles</strong> and 1 related drugs.
+<strong>bile duct cancer (bile duct neoplasm)</strong> currently has <strong>37 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “bile duct cancer” an
 </ul>
 </div>
 
-## Related News (35)
+## Related News (37)
+
+### [Fat distribution linked to immunotherapy for bile duct cancer — News-Medical](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUnQ4Y1dkZ1J2QVNKY3g3b0tySkNVbHNBM1B2UWgxckdOTmhSdlF0MklkRGcyZGs2TDVaUThWY3ZGNnEwbnFHMXU1VW5RVlNtbC1HN0ZPMlJNS3N4V3NtSXBjUENIWWowZmItM2prUWtGRzJBZm13YmpJZHFwS1dpTjdPOTVQZDBlaXNuazYyemdUbGlwU1E4bHJYaTVxd21iLVRqbk9pVEUzOHpsaVlLbA?oc=5)
+
+2026-12-31
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUnQ4Y1dkZ1J2QVNKY3g3b0tySkNVbHNBM1B2UWgxckdOTmhSdlF0MklkRGcyZGs2TDVaUThWY3ZGNnEwbnFHMXU1VW5RVlNtbC1HN0ZPMlJNS3N4V3NtSXBjUENIWWowZmItM2prUWtGRzJBZm13YmpJZHFwS1dpTjdPOTVQZDBlaXNuazYyemdUbGlwU1E4bHJYaTVxd21iLVRqbk9pVEUzOHpsaVlLbA?oc=5)
+
+---
+
+### [Body fat distribution may help predict immunotherapy outcomes in patients with advanced bile duct cancer](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Tb0tSRkd3R2QtV0FUX1Q5b2ZmZUVUNFdUdUZPU01pdDlMMTRrdml2eXVmZ1JuOFVoNTBTeTZ0MUV3UHRucTFYNDl2cjdWbDhzMkVkNTB0WGc3OHRS?oc=5)
+
+2026-12-30
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Tb0tSRkd3R2QtV0FUX1Q5b2ZmZUVUNFdUdUZPU01pdDlMMTRrdml2eXVmZ1JuOFVoNTBTeTZ0MUV3UHRucTFYNDl2cjdWbDhzMkVkNTB0WGc3OHRS?oc=5)
+
+---
 
 ### [What is bile duct cancer, the illness behind Nora Muchanic's death? Symptoms and why it's found late](https://news.google.com/rss/articles/CBMipwFBVV95cUxPWHpPVUk3RGJYVjFnZTVGOWxCbm9zdGh5VE4waUNSb21oengxaHcyR2hwcXZsNTllRC1HVThVV0hWTXpuVXU1Tk1vZDlZM2ZXMzc4US1fQWxEOWd6QXpZam9zNVItc3VuWHlJZ3p6V1M5ZUotRU9fa2p4ZXNjNUVXYlk2akFfZXNMSlRkX1ZKZTgwOG85VDVXdEdpLVI3bHJMekRlYnpFOA?oc=5)
 

@@ -59,6 +59,26 @@ Source: [somerset-kentucky.com](https://news.google.com/rss/articles/CBMi5gFBVV9
 
 ---
 
+### [Balancing Psoriasis Control and Third-Trimester Biologic Use in Pregnancy - Dermatology Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxPV0Qwa1VsbS1Cd1RrRlQyc25TWEVfVjF3WnF4NWZabWg0ZVJKQkJhLUNzeVNpbV9TamxsRzZnM3N0WHE0OWp4RjVYc2lEVVFFZzZSenlwaWRMTnlhTUdVcjVydFRuZTBPUUJIa1ByWDJmVlkxVmhwcWlSNjBYSlJJUmlCT2hPTzVRR3lEVXUwOVYzVWtOdFpYSWZGenJDSnV6cWM2RGRRR0FRc2JBbV9IbQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxPV0Qwa1VsbS1Cd1RrRlQyc25TWEVfVjF3WnF4NWZabWg0ZVJKQkJhLUNzeVNpbV9TamxsRzZnM3N0WHE0OWp4RjVYc2lEVVFFZzZSenlwaWRMTnlhTUdVcjVydFRuZTBPUUJIa1ByWDJmVlkxVmhwcWlSNjBYSlJJUmlCT2hPTzVRR3lEVXUwOVYzVWtOdFpYSWZGenJDSnV6cWM2RGRRR0FRc2JBbV9IbQ?oc=5)
+
+---
+
+### [Preconception Counseling for Patients With Psoriasis Receiving Biologics - Dermatology Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxOOUtsdzkyWTE5UVItcGdoYjVxTHJhazZyV0hfMVQwak5sZjVuMHRmV051RnVzc2NnUDVjaWY5ZVlUTmZGYU5iRHNvQmZjZFNiNHRhM0dWS1Z4bnNHbU1CSGhINGd4TElBNnVXblZycjNFRy1XRm9TQ0FETDdkSlFXazVHclptSVJxcV9FV2REaVQtX3FYRGhZa3NmODMxYWFhc1g4SHFUdVR3Qi0zU29N?oc=5)
+
+2026-12-30 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxOOUtsdzkyWTE5UVItcGdoYjVxTHJhazZyV0hfMVQwak5sZjVuMHRmV051RnVzc2NnUDVjaWY5ZVlUTmZGYU5iRHNvQmZjZFNiNHRhM0dWS1Z4bnNHbU1CSGhINGd4TElBNnVXblZycjNFRy1XRm9TQ0FETDdkSlFXazVHclptSVJxcV9FV2REaVQtX3FYRGhZa3NmODMxYWFhc1g4SHFUdVR3Qi0zU29N?oc=5)
+
+---
+
 ### [Eczema and Psoriasis Itch Eased in Mice When a Nerve Sensor Tied to Dietary Fat Was Shut Off](https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ3YydlV0WjExMmhVSEdJaWw1dDhJSGpqeUVhOVVjUGcxOEVNNmFMY0NiZmEtSW5iR2JBSWNucnNkRzBPWV91YWZDMDU5RW9KN0lieWNLem9Wd3RoQThBVmE4VlJKNG5BRmxhckNSRWd2ZjlvekdiQkNCX09oUVAtYlZ0UXIwQVZicHVGNUk5a1B4dVhYRnR4RVNyRm5LNWx3YlVpVU9YdUpYQ3hmM0lfb21NSXNaZmhPWHc?oc=5)
 
 2026-12-29 <span class="news-indication-tag">psoriasis</span>
@@ -106,6 +126,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMihAJBVV95cUxNQXhJSHVKMW
 <span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
 
 Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iV2JkMmNGejlOcXJsbS1Mb0p4RXZINmcteXVtdl9ndGhVZGViN2N1YzBKZ0ZwWFJYczh2UHlnWkJXRGV1LUw2Q1ZmUUNEY0JuS21pUG41azZTdmRxdEl6enVOVnpnOVlj?oc=5)
+
+---
+
+### [Anti-Jo-1-Positive Antisynthetase Syndrome Coexisting With Palmoplantar Psoriasis: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQaWNhSDBQeGVCOTRibUVJMThIYVoyXzZrdkItV2h5amlmZlhHUlB4ZDB6UFByNm5nbUFScmJjYlJJZFdEa29NamN1bk92Vk9jTDA5akZUZTdGQWdraWhJeWl3eEVleHJPT1FiV0NuT3VzS0paSHhSTWZxMGstX2NpVnVfV0F0RUE3azdCTjBsU0NfYWRlQjctekRsbzdWeWpER2hOejZSQm1vVVdTRVpVNWRQcGFNSlV5MkV6WGRaSTFBeVRZY2s1QUctWHhBLS1wN3htNmhQWjJBYko4MHk5OTJWOG45V1QwZy13Sjh5eUpNaFpy?oc=5)
+
+2026-12-28 <span class="news-indication-tag">antisynthetase syndrome</span> <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQaWNhSDBQeGVCOTRibUVJMThIYVoyXzZrdkItV2h5amlmZlhHUlB4ZDB6UFByNm5nbUFScmJjYlJJZFdEa29NamN1bk92Vk9jTDA5akZUZTdGQWdraWhJeWl3eEVleHJPT1FiV0NuT3VzS0paSHhSTWZxMGstX2NpVnVfV0F0RUE3azdCTjBsU0NfYWRlQjctekRsbzdWeWpER2hOejZSQm1vVVdTRVpVNWRQcGFNSlV5MkV6WGRaSTFBeVRZY2s1QUctWHhBLS1wN3htNmhQWjJBYko4MHk5OTJWOG45V1QwZy13Sjh5eUpNaFpy?oc=5)
 
 ---
 
@@ -518,36 +548,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc
 <span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
 
 Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMisAFBVV95cUxNNUhOSnRFcWJWNGtlcldRendEcjg3aUJrYXJPQjlmVXJkcklkdTFIelBpaGNQeTQ4M1JmYnFQRWI2dkU1dlRfdDRFcU5VTmZRS3NXOGNsd3dXMS1rSWdkMnJTQUN6dXVJWkdmZzFyaG5OVGtPWHRhSFR2SVVqNW5xalVPcF82UWY2VW81YzlUZE91SXVHdzBFM1NUYlJHbTJwQWZmS3EzVGpxZ2xwaEF3aw?oc=5)
-
----
-
-### [Does What You Eat Affect Psoriasis?](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QMWMzeHlJTXNwMWtOYVlmZHJxMnMzYTFabHlMZ2o5WXdRY3F6bjBfcjFNaDdjVGVKOFNNQVg1ZjEzMTFLRnVLRmpDdmFCam9NcEZKTWhuTQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
-
-Source: [Glamour](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QMWMzeHlJTXNwMWtOYVlmZHJxMnMzYTFabHlMZ2o5WXdRY3F6bjBfcjFNaDdjVGVKOFNNQVg1ZjEzMTFLRnVLRmpDdmFCam9NcEZKTWhuTQ?oc=5)
-
----
-
-### [Caloric Restriction and Keto Diet May Improve Psoriasis, Reports Research - Medical Dialogues](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb3pBeVpUdUhGOXRyazNZRXBCNld3WXJHS3FvLXlJQkQtM1BLQ3lBX1BmcFRMZHA1WWQwOC1Qa3dXZWFjUXBYRzg1YWsxT0VDaUNqN2RnNlBrYzhFeEhzcHI4bTNOdW9nZm8wSkhRTVdkRzlZUmZYY2pKc01ScjdrTGx1U2hyeTRQLWp6MjE5azZDc05fdkgybVloc294TFdZaktyNGRibW9DYmxJa1I0U1BwVXN5cWxqeWFLNGJKUXUtZ9IBxwFBVV95cUxOYVFmckliSWR0TElGd1hsd3NGdVF5aUR6aGhCUWYtMHk5TGFKTnFjM0NiNERHdjBSTWRzWGZIUkdkdElVNVR6cG53bmxjVzRQd2VUblpKZ3BXRHpRVjFZTlZIaXdwY0Izc3JtZlQ2OEdGXzNNVFp5RXlaSTdhRkFqOVVvYzlrdm8wYXUtNU9yQWxMZUphNURTbGhkRGhhZFZlNFMwdWxiMXlObkpDN0M3cXNSZmhpaVdaTW9nUy1xQldXLU1ENVdF?oc=5)
-
-2026-12-15 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb3pBeVpUdUhGOXRyazNZRXBCNld3WXJHS3FvLXlJQkQtM1BLQ3lBX1BmcFRMZHA1WWQwOC1Qa3dXZWFjUXBYRzg1YWsxT0VDaUNqN2RnNlBrYzhFeEhzcHI4bTNOdW9nZm8wSkhRTVdkRzlZUmZYY2pKc01ScjdrTGx1U2hyeTRQLWp6MjE5azZDc05fdkgybVloc294TFdZaktyNGRibW9DYmxJa1I0U1BwVXN5cWxqeWFLNGJKUXUtZ9IBxwFBVV95cUxOYVFmckliSWR0TElGd1hsd3NGdVF5aUR6aGhCUWYtMHk5TGFKTnFjM0NiNERHdjBSTWRzWGZIUkdkdElVNVR6cG53bmxjVzRQd2VUblpKZ3BXRHpRVjFZTlZIaXdwY0Izc3JtZlQ2OEdGXzNNVFp5RXlaSTdhRkFqOVVvYzlrdm8wYXUtNU9yQWxMZUphNURTbGhkRGhhZFZlNFMwdWxiMXlObkpDN0M3cXNSZmhpaVdaTW9nUy1xQldXLU1ENVdF?oc=5)
-
----
-
-### [Oruka's ORKA-001 holds psoriasis clearance at one year, supporting annual dosing and Phase III start - The Pharma Letter](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSFlDdnE1Yzh2MjJDMmxFUWJMRWR0V0FvWXFKaGpaQ0VabDVPRTZUSnF1WmxFdmVwRTVudkRqa3Q0Zk5BQkl1aS11ZzMzbVlRM0pxM2ZCVUhsazlGNXF0OHdDTXFHb1ZMN0FWdG9zQ0M2UzdfOFBCQjlsTkMyNVNHRklEeDMwQmswdFdQRXhueGFNT3FQejd1VWVKdXh4UEttbDMxcHVQUVRWcDJ1WHU3LWZPOTZ2YjNKMkN5YWdPWm4tSXA1MldDWW9VZEVHQWZwOFNhX1BHcFZzOUE?oc=5)
-
-2026-12-15 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
-
-Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSFlDdnE1Yzh2MjJDMmxFUWJMRWR0V0FvWXFKaGpaQ0VabDVPRTZUSnF1WmxFdmVwRTVudkRqa3Q0Zk5BQkl1aS11ZzMzbVlRM0pxM2ZCVUhsazlGNXF0OHdDTXFHb1ZMN0FWdG9zQ0M2UzdfOFBCQjlsTkMyNVNHRklEeDMwQmswdFdQRXhueGFNT3FQejd1VWVKdXh4UEttbDMxcHVQUVRWcDJ1WHU3LWZPOTZ2YjNKMkN5YWdPWm4tSXA1MldDWW9VZEVHQWZwOFNhX1BHcFZzOUE?oc=5)
 
 ---
 

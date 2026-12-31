@@ -3,9 +3,9 @@ layout: default
 title: "liver fluke (fascioliasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about liver fluke (fascioliasis). 7 articles, 1 related drugs."
+description: "Health news about liver fluke (fascioliasis). 8 articles, 1 related drugs."
 permalink: /news/fascioliasis/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-31
 ---
 
 # liver fluke (fascioliasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about liver fluke (fascioliasis)?">
-<strong>liver fluke (fascioliasis)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
+<strong>liver fluke (fascioliasis)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “liver fluke” and lis
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [The woman's preference for eating raw food led to her contracting liver fluke infection.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSzdmcDJHSEl3V1U2S3ZQYmoxZDl5ZTdsTzNpc0xZMWxHSGFMZ184Tnk0bDJDTWRoc3lId25HNFpibFh0dmU1WndxbkZzQURRc0ZGdjlmdkNqbjAzTVdUSkxwUEpyMjJhX04tendJVGRnYUZicGY3Y2t3TFdaMk5ZcU8xNU9JWG02OENR?oc=5)
+
+2026-12-30
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSzdmcDJHSEl3V1U2S3ZQYmoxZDl5ZTdsTzNpc0xZMWxHSGFMZ184Tnk0bDJDTWRoc3lId25HNFpibFh0dmU1WndxbkZzQURRc0ZGdjlmdkNqbjAzTVdUSkxwUEpyMjJhX04tendJVGRnYUZicGY3Y2t3TFdaMk5ZcU8xNU9JWG02OENR?oc=5)
+
+---
 
 ### [Models Map Uneven Adult Liver Fluke Infection Risk Across Laos](https://news.google.com/rss/articles/CBMikAFBVV95cUxNTXNiemptTE9xamRQUWVabGU2MXhvbnptb1M3OGhmN3ZDUURhU2dsM0wxVWx2M092N09vTDBVek1QQ09YQmItWGN5dHdsSmU2cjdXRVJaMFJTLTladzJ2VFFKRkFwc3MxXzRsSWlYTXpHaDhPbGo1amxQeDFma3dQblhYUXVuY2dDdW1Qcmk2bXM?oc=5)
 
