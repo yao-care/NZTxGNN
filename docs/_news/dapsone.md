@@ -45,6 +45,36 @@ Source: [DocWireNews](https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2NqL
 
 ---
 
+### [Late-Stage Atopic Dermatitis Program and Third Quarter Results: Nektar (NASDAQ:NKTR) Stock Trades on Heavy Volume](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTlNNVUVONUUtNDgxckxKWFlfVjFCMm9fN05XdTc0ck0zLWNrTks3SW94eDRXTXVoOGdDaVRJNlo0aVZwc3JEM1BVdjFhVUpzblhZZXk4Z2p1RFpCcUc1bklzRFF1cFVsaWZwTDc4Mi0xTFpUanlEQnRCQl9ZdVhuVi03WXUwRk1yTGFGRWphbVpCTk5NTV9PLV9NQnNTMlJCaXE2REVPNzNVMjdBYk9ITWZNN0JTdl9GZE1hR2VTM1ZXRGpUWllQMUl2bHFqQnp1Q3JxeTRyRXlOZTVqdHc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
+
+Source: [kalkine.com](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTlNNVUVONUUtNDgxckxKWFlfVjFCMm9fN05XdTc0ck0zLWNrTks3SW94eDRXTXVoOGdDaVRJNlo0aVZwc3JEM1BVdjFhVUpzblhZZXk4Z2p1RFpCcUc1bklzRFF1cFVsaWZwTDc4Mi0xTFpUanlEQnRCQl9ZdVhuVi03WXUwRk1yTGFGRWphbVpCTk5NTV9PLV9NQnNTMlJCaXE2REVPNzNVMjdBYk9ITWZNN0JTdl9GZE1hR2VTM1ZXRGpUWllQMUl2bHFqQnp1Q3JxeTRyRXlOZTVqdHc?oc=5)
+
+---
+
+### [When Topicals Fall Short: Signs Atopic Dermatitis Needs Escalation - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxNamFDU1pMbU1KRkZGTmc1ZlN2TDhncURFNmVtdTBuQTAzU041Rm9uelItemlwSUdnUDVtUldqODk3ejVNekJTMkpEQmZndkFCZjZDeFdCUUd2U0pwZ2R2cGI1NlRrRFJHV2ljckZlQnpUc2dKTDYwS1poMzdqZHR3Q2ExeVVHRnJtbTczcU9XaHBYb1A2Ul9mNg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxNamFDU1pMbU1KRkZGTmc1ZlN2TDhncURFNmVtdTBuQTAzU041Rm9uelItemlwSUdnUDVtUldqODk3ejVNekJTMkpEQmZndkFCZjZDeFdCUUd2U0pwZ2R2cGI1NlRrRFJHV2ljckZlQnpUc2dKTDYwS1poMzdqZHR3Q2ExeVVHRnJtbTczcU9XaHBYb1A2Ul9mNg?oc=5)
+
+---
+
+### [Lower Omentin-Eosinophil Ratios Associated With Atopic Dermatitis Severity in Children](https://news.google.com/rss/articles/CBMisAFBVV95cUxQakIwQ1lka2VyNXBkVVJPRm44ZmlZOXZNNE9XdURNY3kzZGZIcG9nU3ZsZ0hWT2ppUGZMSXVSdUNhbV9YaE1QcklZSWRrTlZHWWdSdzNFQ2ZrNUFIUmVDMGhYRVVLaXUyTzg4LTRNdHBJQm1RV1EyZDVvSDhVaFRHNWE3WjNwZURMR3hZRWlpbWJqbDQ3NFE4SWw2ODBvcF8xcWdoNGNCTVZJb3VPMDN5WQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxQakIwQ1lka2VyNXBkVVJPRm44ZmlZOXZNNE9XdURNY3kzZGZIcG9nU3ZsZ0hWT2ppUGZMSXVSdUNhbV9YaE1QcklZSWRrTlZHWWdSdzNFQ2ZrNUFIUmVDMGhYRVVLaXUyTzg4LTRNdHBJQm1RV1EyZDVvSDhVaFRHNWE3WjNwZURMR3hZRWlpbWJqbDQ3NFE4SWw2ODBvcF8xcWdoNGNCTVZJb3VPMDN5WQ?oc=5)
+
+---
+
 ### [Leprosy cases in J&K jump 62% in two years - Daily Excelsior](https://news.google.com/rss/articles/CBMifEFVX3lxTE1ONnZRNGtPMDRYak1VRkYyR2NldTNHbXo2Y3hVMF95Y1FrU0UxaHBBc1JBWjA5LXhoSVpiMTlHYU1OeTc1WGZpYTVtSGhxdjJnMlM2ZlpiZ2R2SzBqWGpSVW9SVDV2MEFlQUo2VElmY1VLa0R1QlNxVXdkdkXSAYABQVVfeXFMT1VJYnRRRC1TbTg5bUQydmdpU1JXajVuUDZ5cW9DWFFYT3dkLTRDOXR2S214em9zV0NZUmVDZmpsMzd3MXV3dEctRjR1NHFEeVlpajg2Q3RENktRdG9XUkptcnMxTmtWWmN3QmpqeFVUSXNOeFJGaUllVVVaakFjdU8?oc=5)
 
 2026-12-29 <span class="news-indication-tag">leprosy</span>
@@ -52,6 +82,16 @@ Source: [DocWireNews](https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2NqL
 <span class="news-basis">Link: “leprosy” → original (approved) indication</span>
 
 Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMifEFVX3lxTE1ONnZRNGtPMDRYak1VRkYyR2NldTNHbXo2Y3hVMF95Y1FrU0UxaHBBc1JBWjA5LXhoSVpiMTlHYU1OeTc1WGZpYTVtSGhxdjJnMlM2ZlpiZ2R2SzBqWGpSVW9SVDV2MEFlQUo2VElmY1VLa0R1QlNxVXdkdkXSAYABQVVfeXFMT1VJYnRRRC1TbTg5bUQydmdpU1JXajVuUDZ5cW9DWFFYT3dkLTRDOXR2S214em9zV0NZUmVDZmpsMzd3MXV3dEctRjR1NHFEeVlpajg2Q3RENktRdG9XUkptcnMxTmtWWmN3QmpqeFVUSXNOeFJGaUllVVVaakFjdU8?oc=5)
+
+---
+
+### [Atopic Dermatitis in 2026: Expanding Treatment Options and Redefining Disease Management - Dermatology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdURyU05XeGhkcWxicnlQcnhpT2Jva0dnakZGLU10ODdiRFVnWHN1WDQ2TFgybEp0WjkxbHJWRE5FTVdOUlBDRVpMVWFjRUowTnV0eWJjYjFncE5QYU1SbjNXVnBCRDhSZFZxTTNWc0duMWJEYVI4anFfS0FKTldSM3dRaXNUMWlGVGZkZTN5ek5ZMVRVM3RndE93ZDdOYUZxZmMwNHhPV1dvMGpUeHlOS2E0ZjhvZXFMWXI1UkFwV0dwRmc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdURyU05XeGhkcWxicnlQcnhpT2Jva0dnakZGLU10ODdiRFVnWHN1WDQ2TFgybEp0WjkxbHJWRE5FTVdOUlBDRVpMVWFjRUowTnV0eWJjYjFncE5QYU1SbjNXVnBCRDhSZFZxTTNWc0duMWJEYVI4anFfS0FKTldSM3dRaXNUMWlGVGZkZTN5ek5ZMVRVM3RndE93ZDdOYUZxZmMwNHhPV1dvMGpUeHlOS2E0ZjhvZXFMWXI1UkFwV0dwRmc?oc=5)
 
 ---
 
@@ -492,46 +532,6 @@ Source: [CIDRAP](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaDZSOTczaj
 <span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxOOXE4d1ZnaTZKdXdxTHhZS1JkM3RUVGhuWHMzdmZyN1VOU1ZPdVI0NmlGWlZNMjR3OUw4Z0E4cVVwbmgtVXcwa0VtQk5HX2VYcWZfSkMtMUxKZEpKanR2M1FRaVNIWDBCWFh4RHBlSDlELWMyZ2tWZGtjQU0xa09RWEZUbWFmak5sbzBDeVpCbDNqSVlDbnVfWA?oc=5)
-
----
-
-### [Gold Allergy Common in Dermatitis Patients, but Not Linked to Autoimmune Disease: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNlVVclV5YkdsOTJEV21wVnduVUpCRllPeTgtMktoYVFHc2tuVWFyOUpHM2E1OWY2Tnd6bDRMd3BTMF9WQWJ2MlhVV0Nyd1J6M3NVS2NYZ0VrS0h5VFJtMXdHUE1RSDR4RkxMVDVaOWswUXZRUXJxQ251X045T2tVRmZyVE9JWWg3WjBTZDdnZGRRSUE0R2Nrbk9BZWxnc01DOVdSS3h0QnBRWklXSU5QMUlCOU96SDFUcE5oR1h5VjVtVG5sOEpFa19Cd2dJRk1nYnlj0gHYAUFVX3lxTE5OeENIWk1UU3ZmYWNXdFNfTlNvYjFEb1dUTUtkallwQ0hmMzRzMjExXzZxa3RNb2JTbGVPT29Scm1EQ2lKS3ZzUS04dlBHSjdpVGVmRFB1a3FhWjE0Z2tnZDhkdXNVVnJEVGJJb0ctd1JvRXBXejhEVmZPeVFwbjl4djRzRjJtV2ZqSldxcUZhYjNhcmxuallEOF9nQlJ1YmJJeW5uZ2VBbjk3bUxfTDVjU0wzMWYxZVVfSlBPck56amlWb0lpRTVDTmJQV0ZtaHpXWGZzQW9CRg?oc=5)
-
-2026-12-18 <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNlVVclV5YkdsOTJEV21wVnduVUpCRllPeTgtMktoYVFHc2tuVWFyOUpHM2E1OWY2Tnd6bDRMd3BTMF9WQWJ2MlhVV0Nyd1J6M3NVS2NYZ0VrS0h5VFJtMXdHUE1RSDR4RkxMVDVaOWswUXZRUXJxQ251X045T2tVRmZyVE9JWWg3WjBTZDdnZGRRSUE0R2Nrbk9BZWxnc01DOVdSS3h0QnBRWklXSU5QMUlCOU96SDFUcE5oR1h5VjVtVG5sOEpFa19Cd2dJRk1nYnlj0gHYAUFVX3lxTE5OeENIWk1UU3ZmYWNXdFNfTlNvYjFEb1dUTUtkallwQ0hmMzRzMjExXzZxa3RNb2JTbGVPT29Scm1EQ2lKS3ZzUS04dlBHSjdpVGVmRFB1a3FhWjE0Z2tnZDhkdXNVVnJEVGJJb0ctd1JvRXBXejhEVmZPeVFwbjl4djRzRjJtV2ZqSldxcUZhYjNhcmxuallEOF9nQlJ1YmJJeW5uZ2VBbjk3bUxfTDVjU0wzMWYxZVVfSlBPck56amlWb0lpRTVDTmJQV0ZtaHpXWGZzQW9CRg?oc=5)
-
----
-
-### [Fresh canine atopic dermatitis guidelines issued - Vet Times](https://news.google.com/rss/articles/CBMipgFBVV95cUxNeTgzX2R0RlNleTcwS3pDQll0REZzbzc4dHJyTWEyWm91YWVrLTVFRHpua0h3Uy1LUHpSZUloSlZ5VW5nRFRKYklZYVBYMm9lbzFNakdmeU93bU5QaERzaUpxVEstYnpCOG9uNTV6eEQyaXN2V1JfV1Z3YlkwZDdmX3JoYnpTUDlyaWN4dUVseHp0dF9NWi13NmswSkJicDV3dTdLX2xB?oc=5)
-
-2026-12-17 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
-
-Source: [Vet Times](https://news.google.com/rss/articles/CBMipgFBVV95cUxNeTgzX2R0RlNleTcwS3pDQll0REZzbzc4dHJyTWEyWm91YWVrLTVFRHpua0h3Uy1LUHpSZUloSlZ5VW5nRFRKYklZYVBYMm9lbzFNakdmeU93bU5QaERzaUpxVEstYnpCOG9uNTV6eEQyaXN2V1JfV1Z3YlkwZDdmX3JoYnpTUDlyaWN4dUVseHp0dF9NWi13NmswSkJicDV3dTdLX2xB?oc=5)
-
----
-
-### [Atopic Dermatitis in 2026: Therapeutic Advances, Unexpected Setbacks, and the Evolving Definition of Disease Control - Dermatology Times](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUVI2QkFKbDR1MGZSd0NmZGVSM3ZTdFlxMGJzdlhFeWFtQTRndUc5MVdDOGliVy04NWdjcElrMG5hb00xd0NfTmxSQ2dTQjhXMk1maEVXczJ5Zi1iUlZWdUdELURGYU56b2haTFRBWE5NazRGZzg0dXM2M0tqNHBSQTBHQUdzR2xkN1FOOExSOVpaSDFhQk5FTTk1UlpUMlYwZU9IazVzV2k3WWljaXFLNTd2M2JOb1Jsem9oak54YnJDTWNvdkRYa3JuX1pkd0N3LXcwSndXdXFsdTdLRzFZdUhXaXBXdw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUVI2QkFKbDR1MGZSd0NmZGVSM3ZTdFlxMGJzdlhFeWFtQTRndUc5MVdDOGliVy04NWdjcElrMG5hb00xd0NfTmxSQ2dTQjhXMk1maEVXczJ5Zi1iUlZWdUdELURGYU56b2haTFRBWE5NazRGZzg0dXM2M0tqNHBSQTBHQUdzR2xkN1FOOExSOVpaSDFhQk5FTTk1UlpUMlYwZU9IazVzV2k3WWljaXFLNTd2M2JOb1Jsem9oak54YnJDTWNvdkRYa3JuX1pkd0N3LXcwSndXdXFsdTdLRzFZdUhXaXBXdw?oc=5)
-
----
-
-### [Egle Therapeutics Doses First Patient in Phase 1b Study of EGL-003 in Atopic Dermatitis and Announces Approximately €20 Million Financing from Existing Investors - The Manila Times](https://news.google.com/rss/articles/CBMi1AJBVV95cUxOR05sbnppNGtFbXV3eDgyR0RUc2FyZE5IT3M5anNuRk5QaUNoSUFkdHNwNXpVbHJHYTlqcUVGTXA4bVNiRnh6RHZCWl9JZVJoUkdmVTVGNFFtQ2hQYzBRZVUyakJxb3JWTTRXX29JcXh4SVJtVTh3bVNDMHkyeURtNVV5TTJ4c1A1RTlsWjFYclVLWXp0UWVuT1hRRl9XZkE3UzZEckdOWDh1eXlJMGFsbExBRzFfU29fZWJRSks1Y2JKNk5vSmxTRk9WQjdWOFZGRzVVSXJ2dksydWZCSGJWUk12MzB1bkxHTFIyejJPczhQTmI2X3YzSU81WTBhN0hfdHhQWXcyS09RTFNOaGd1b3oyakVocEFEdzluUkUxdXJSak5rQ1pQT3RHN1R4R1lDQl9xX1dubnVOOTVabnU0MFphb3dKTHlINHpHY0EtbEpkcmdq0gHaAkFVX3lxTE1BaEppWVVieWRKdlVEREk4SDFiY0hxb2JvbG9FYVVzc2RNcmEtYkE2MkpoZGlrTTE1ZkxIamhLZWxraGRrUHdTeWM0YnRUbkVHZ0RYUDI0WmhCNU51cWRtaWg3OE9iazBaXzZENVlNRWVIeGc2VldCbGtGSzlWOHhxTk9UVlhlakFONjBSTzdfOTV6RFdrc0s4U3RYbjBGblhqenF2MGN6dlhrNkhzOWlpdVFRU1Z4NGx0OE9lZXItN1JtQnk2bDJHeGIzOGJvN0ota0gtYXU1SjV3UDQtZFJ3M0JqUnEwQ2FwMjF3ODJFaDVpVW9LbjQ4WjZnd1F5WmdaQ0JTNE0zTDdkY01XX3JQX1RvbGcxUGVwTFkyVzBQOGJDQThRWUlZSGY0VEtZUHBaOS12a0NqUjRzcjNWYm5TN2k1QVVId0dDY2E1dGM5cEdSZV9KaFFSbHc?oc=5)
-
-2026-12-17 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMi1AJBVV95cUxOR05sbnppNGtFbXV3eDgyR0RUc2FyZE5IT3M5anNuRk5QaUNoSUFkdHNwNXpVbHJHYTlqcUVGTXA4bVNiRnh6RHZCWl9JZVJoUkdmVTVGNFFtQ2hQYzBRZVUyakJxb3JWTTRXX29JcXh4SVJtVTh3bVNDMHkyeURtNVV5TTJ4c1A1RTlsWjFYclVLWXp0UWVuT1hRRl9XZkE3UzZEckdOWDh1eXlJMGFsbExBRzFfU29fZWJRSks1Y2JKNk5vSmxTRk9WQjdWOFZGRzVVSXJ2dksydWZCSGJWUk12MzB1bkxHTFIyejJPczhQTmI2X3YzSU81WTBhN0hfdHhQWXcyS09RTFNOaGd1b3oyakVocEFEdzluUkUxdXJSak5rQ1pQT3RHN1R4R1lDQl9xX1dubnVOOTVabnU0MFphb3dKTHlINHpHY0EtbEpkcmdq0gHaAkFVX3lxTE1BaEppWVVieWRKdlVEREk4SDFiY0hxb2JvbG9FYVVzc2RNcmEtYkE2MkpoZGlrTTE1ZkxIamhLZWxraGRrUHdTeWM0YnRUbkVHZ0RYUDI0WmhCNU51cWRtaWg3OE9iazBaXzZENVlNRWVIeGc2VldCbGtGSzlWOHhxTk9UVlhlakFONjBSTzdfOTV6RFdrc0s4U3RYbjBGblhqenF2MGN6dlhrNkhzOWlpdVFRU1Z4NGx0OE9lZXItN1JtQnk2bDJHeGIzOGJvN0ota0gtYXU1SjV3UDQtZFJ3M0JqUnEwQ2FwMjF3ODJFaDVpVW9LbjQ4WjZnd1F5WmdaQ0JTNE0zTDdkY01XX3JQX1RvbGcxUGVwTFkyVzBQOGJDQThRWUlZSGY0VEtZUHBaOS12a0NqUjRzcjNWYm5TN2k1QVVId0dDY2E1dGM5cEdSZV9KaFFSbHc?oc=5)
 
 ---
 

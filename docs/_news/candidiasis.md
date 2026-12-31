@@ -3,9 +3,9 @@ layout: default
 title: "thrush (candidiasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about thrush (candidiasis). 12 articles, 1 related drugs."
+description: "Health news about thrush (candidiasis). 11 articles, 1 related drugs."
 permalink: /news/candidiasis/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # thrush (candidiasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about thrush (candidiasis)?">
-<strong>thrush (candidiasis)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<strong>thrush (candidiasis)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “thrush” and lists th
 </ul>
 </div>
 
-## Related News (12)
+## Related News (11)
 
 ### [Person found unconscious near Thrush Avenue, Fairfield OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQi1fSm5KNlRFckF6T1lQR3cwbng5ekdMclVtTDdmaHJyRXNDWk1PdEtfcXp6emlQc1FUR1NjZmdtS3BCZVZ3NDh4NUZPa2EyMDB3VjZHaExBUnA2XzlJeGJfaGJodmlzb2RPZXZqbktmUmJqOHZlOHRLbG1EMHRyaW1rUTEzX3NTeFI1UUlBdmdMNlNuTmRBRmtJV00yeWc2Vklwbm1VZHdJaUdaYVdpdGhkTmZjcHpzcHc?oc=5)
 
@@ -117,14 +117,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 2026-12-14
 
 Source: [Elfenomeno.com](https://news.google.com/rss/articles/CBMid0FVX3lxTE8zZE9CS044Q21KbGlaU2Rkd3hLeFNuaFlCT0FXU2V1TGx6NXRNNGpxeXZTVFdReFc5bXVvRl9FWVJlay13T292bEpHSUQ0a242M1hfZXdDMU1Oc2FjSjNOZVBPcDNTQ2JrYjVVajNiV1k0VFFma2tR?oc=5)
-
----
-
-### [Safety and efficacy of amphotericin B cholesteryl sulfate complex in Chinese patients with invasive candidiasis and invasive aspergillosis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yamNrOEZnYXlnYjRId3lPYkdMZDd4VGhGR25UYjhXSUNDYnl6ZGxqMzIzelFSOHNacUdVQUhPaWo2LWZfZ3BydXN6TlVqUzBYMnIzWHJSR3hiQU1MSlZN?oc=5)
-
-2026-12-01
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yamNrOEZnYXlnYjRId3lPYkdMZDd4VGhGR25UYjhXSUNDYnl6ZGxqMzIzelFSOHNacUdVQUhPaWo2LWZfZ3BydXN6TlVqUzBYMnIzWHJSR3hiQU1MSlZN?oc=5)
 
 ---
 

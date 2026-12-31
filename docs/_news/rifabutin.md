@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifabutin. 10 predicted indications."
 permalink: /news/rifabutin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Rifabutin News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Rifabutin with the latest he
 </div>
 
 ## Related News (50)
+
+### [Case Report Links Klebsiella Endocarditis to Atrial Septal Occluder](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ2twV3dHSkJrVVVhTmJvcE45cDk5X3pxMjV3ekJtTEpFY2FSMUlyQnpDU2R6R01fdU5mZmdKODV6MXVYZUdMaTZyWl96WTN2cmxSU1FOMHF0b3FtYWlKc0E2NVJfdEFOMXFLRGE1SjhiUnVUY09sZUtoZ05TOFVFS3VYanppM2ZxV0xUT2p4MTVodVZ4em9F?oc=5)
+
+2026-12-30 <span class="news-indication-tag">endocarditis</span>
+
+<span class="news-basis">Link: “endocarditis” → predicted indication “endocarditis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ2twV3dHSkJrVVVhTmJvcE45cDk5X3pxMjV3ekJtTEpFY2FSMUlyQnpDU2R6R01fdU5mZmdKODV6MXVYZUdMaTZyWl96WTN2cmxSU1FOMHF0b3FtYWlKc0E2NVJfdEFOMXFLRGE1SjhiUnVUY09sZUtoZ05TOFVFS3VYanppM2ZxV0xUT2p4MTVodVZ4em9F?oc=5)
+
+---
 
 ### [Altered video misrepresents World AIDS Day event at Pakistan university - AFP Fact Check](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QNVo0U2NwTXdsa2VBdm5hdlU5OXdmMXR1QWZCN3VHaTNKZEFjS1lvdm10VmdSVVhVeXZGVlRFaVh3eGdrTFByRTBfby1mY1FMSlZMS0JuNW8?oc=5)
 
@@ -531,16 +541,6 @@ Source: [KFF](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQlRhRzhWd2xwS
 <span class="news-basis">Link: “endocarditis” → predicted indication “endocarditis” (L5)</span>
 
 Source: [American Animal Hospital Association - AAHA](https://news.google.com/rss/articles/CBMivgFBVV95cUxPLW9lWUd1eDVkek1QcGNNX3pYTzQ0c2JlWjFCY21sSGdtemNSQndTQjFaYmFFdWp1OVNPVVl6VVVmaHQtUjlTS096bmVhRHB6a0oxVkx3OW8tZm5qanpBR1VMV1RRMjM1amZ6dG52cU83VnhvdVgtVEVPbUE0ZTFBaXk2akF3QnNpYjIyeGphbjZQOUoxS25BT3VGaTRIMWNUVlNzc3ZVQkNxNk9YSmZIaTh5UDI0dTVjQXFXdmh3?oc=5)
-
----
-
-### [Indolent Presentation of Cardiobacterium Endocarditis](https://news.google.com/rss/articles/CBMisAFBVV95cUxORXl0c25vbkpwTzRYTWtmRVpSZWJKZnRPYkZiWjRtdHlUREJBMGgtc1VvQWl3Q2N1VDFyc0pub1FwZHFPbDQxWHhzVHYyZlNSYm82dTI1bE1ZREY5UWFpQU52ZXZNS1FOZlktWjM4V0xEUWNESVhxVFJMSkMzbjk5aXBWNGtsRDZkR0w2QWhLTlZObEsxR2pCcHZZVG5Ua29JaWRTZWFncjJRVWN3UTN3ZA?oc=5)
-
-2026-12-15 <span class="news-indication-tag">endocarditis</span>
-
-<span class="news-basis">Link: “endocarditis” → predicted indication “endocarditis” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMisAFBVV95cUxORXl0c25vbkpwTzRYTWtmRVpSZWJKZnRPYkZiWjRtdHlUREJBMGgtc1VvQWl3Q2N1VDFyc0pub1FwZHFPbDQxWHhzVHYyZlNSYm82dTI1bE1ZREY5UWFpQU52ZXZNS1FOZlktWjM4V0xEUWNESVhxVFJMSkMzbjk5aXBWNGtsRDZkR0w2QWhLTlZObEsxR2pCcHZZVG5Ua29JaWRTZWFncjJRVWN3UTN3ZA?oc=5)
 
 ---
 

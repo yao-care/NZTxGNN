@@ -3,7 +3,7 @@ layout: default
 title: "atopic dermatitis (atopic eczema) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about atopic dermatitis (atopic eczema). 45 articles, 7 related drugs."
+description: "Health news about atopic dermatitis (atopic eczema). 48 articles, 7 related drugs."
 permalink: /news/atopic-eczema/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about atopic dermatitis (atopic eczema)?">
-<strong>atopic dermatitis (atopic eczema)</strong> currently has <strong>45 news articles</strong> and 7 related drugs.
+<strong>atopic dermatitis (atopic eczema)</strong> currently has <strong>48 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,13 +34,45 @@ This page brings together the latest health news about “atopic dermatitis” a
 </ul>
 </div>
 
-## Related News (45)
+## Related News (48)
 
 ### [Preserving Bone Health in Pediatric Atopic Dermatitis](https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2NqLUdrWHF0a0w4dDU1d3pGY3Q0Z08ySExyNHVacjFCTmYwX0FqS3NLWkRmQjdhOHlTMzBlM0ZrWHc5VHduVnUyM0ZPR0FYRFp5S0NiZVBLWENiRTJfVS1zRGxKazdkTDlseDRnRF9pVlRDTXpzV0J5RzlWYXFncG5zM3puSm5CRk0zT2tRUm1Idw?oc=5)
 
 2026-12-30
 
 Source: [DocWireNews](https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2NqLUdrWHF0a0w4dDU1d3pGY3Q0Z08ySExyNHVacjFCTmYwX0FqS3NLWkRmQjdhOHlTMzBlM0ZrWHc5VHduVnUyM0ZPR0FYRFp5S0NiZVBLWENiRTJfVS1zRGxKazdkTDlseDRnRF9pVlRDTXpzV0J5RzlWYXFncG5zM3puSm5CRk0zT2tRUm1Idw?oc=5)
+
+---
+
+### [Late-Stage Atopic Dermatitis Program and Third Quarter Results: Nektar (NASDAQ:NKTR) Stock Trades on Heavy Volume](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTlNNVUVONUUtNDgxckxKWFlfVjFCMm9fN05XdTc0ck0zLWNrTks3SW94eDRXTXVoOGdDaVRJNlo0aVZwc3JEM1BVdjFhVUpzblhZZXk4Z2p1RFpCcUc1bklzRFF1cFVsaWZwTDc4Mi0xTFpUanlEQnRCQl9ZdVhuVi03WXUwRk1yTGFGRWphbVpCTk5NTV9PLV9NQnNTMlJCaXE2REVPNzNVMjdBYk9ITWZNN0JTdl9GZE1hR2VTM1ZXRGpUWllQMUl2bHFqQnp1Q3JxeTRyRXlOZTVqdHc?oc=5)
+
+2026-12-30
+
+Source: [kalkine.com](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTlNNVUVONUUtNDgxckxKWFlfVjFCMm9fN05XdTc0ck0zLWNrTks3SW94eDRXTXVoOGdDaVRJNlo0aVZwc3JEM1BVdjFhVUpzblhZZXk4Z2p1RFpCcUc1bklzRFF1cFVsaWZwTDc4Mi0xTFpUanlEQnRCQl9ZdVhuVi03WXUwRk1yTGFGRWphbVpCTk5NTV9PLV9NQnNTMlJCaXE2REVPNzNVMjdBYk9ITWZNN0JTdl9GZE1hR2VTM1ZXRGpUWllQMUl2bHFqQnp1Q3JxeTRyRXlOZTVqdHc?oc=5)
+
+---
+
+### [When Topicals Fall Short: Signs Atopic Dermatitis Needs Escalation - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxNamFDU1pMbU1KRkZGTmc1ZlN2TDhncURFNmVtdTBuQTAzU041Rm9uelItemlwSUdnUDVtUldqODk3ejVNekJTMkpEQmZndkFCZjZDeFdCUUd2U0pwZ2R2cGI1NlRrRFJHV2ljckZlQnpUc2dKTDYwS1poMzdqZHR3Q2ExeVVHRnJtbTczcU9XaHBYb1A2Ul9mNg?oc=5)
+
+2026-12-30
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxNamFDU1pMbU1KRkZGTmc1ZlN2TDhncURFNmVtdTBuQTAzU041Rm9uelItemlwSUdnUDVtUldqODk3ejVNekJTMkpEQmZndkFCZjZDeFdCUUd2U0pwZ2R2cGI1NlRrRFJHV2ljckZlQnpUc2dKTDYwS1poMzdqZHR3Q2ExeVVHRnJtbTczcU9XaHBYb1A2Ul9mNg?oc=5)
+
+---
+
+### [Lower Omentin-Eosinophil Ratios Associated With Atopic Dermatitis Severity in Children](https://news.google.com/rss/articles/CBMisAFBVV95cUxQakIwQ1lka2VyNXBkVVJPRm44ZmlZOXZNNE9XdURNY3kzZGZIcG9nU3ZsZ0hWT2ppUGZMSXVSdUNhbV9YaE1QcklZSWRrTlZHWWdSdzNFQ2ZrNUFIUmVDMGhYRVVLaXUyTzg4LTRNdHBJQm1RV1EyZDVvSDhVaFRHNWE3WjNwZURMR3hZRWlpbWJqbDQ3NFE4SWw2ODBvcF8xcWdoNGNCTVZJb3VPMDN5WQ?oc=5)
+
+2026-12-30
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxQakIwQ1lka2VyNXBkVVJPRm44ZmlZOXZNNE9XdURNY3kzZGZIcG9nU3ZsZ0hWT2ppUGZMSXVSdUNhbV9YaE1QcklZSWRrTlZHWWdSdzNFQ2ZrNUFIUmVDMGhYRVVLaXUyTzg4LTRNdHBJQm1RV1EyZDVvSDhVaFRHNWE3WjNwZURMR3hZRWlpbWJqbDQ3NFE4SWw2ODBvcF8xcWdoNGNCTVZJb3VPMDN5WQ?oc=5)
+
+---
+
+### [Atopic Dermatitis in 2026: Expanding Treatment Options and Redefining Disease Management - Dermatology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdURyU05XeGhkcWxicnlQcnhpT2Jva0dnakZGLU10ODdiRFVnWHN1WDQ2TFgybEp0WjkxbHJWRE5FTVdOUlBDRVpMVWFjRUowTnV0eWJjYjFncE5QYU1SbjNXVnBCRDhSZFZxTTNWc0duMWJEYVI4anFfS0FKTldSM3dRaXNUMWlGVGZkZTN5ek5ZMVRVM3RndE93ZDdOYUZxZmMwNHhPV1dvMGpUeHlOS2E0ZjhvZXFMWXI1UkFwV0dwRmc?oc=5)
+
+2026-12-29
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdURyU05XeGhkcWxicnlQcnhpT2Jva0dnakZGLU10ODdiRFVnWHN1WDQ2TFgybEp0WjkxbHJWRE5FTVdOUlBDRVpMVWFjRUowTnV0eWJjYjFncE5QYU1SbjNXVnBCRDhSZFZxTTNWc0duMWJEYVI4anFfS0FKTldSM3dRaXNUMWlGVGZkZTN5ek5ZMVRVM3RndE93ZDdOYUZxZmMwNHhPV1dvMGpUeHlOS2E0ZjhvZXFMWXI1UkFwV0dwRmc?oc=5)
 
 ---
 
@@ -385,14 +417,6 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMirAFBVV95cUx
 2026-12-03
 
 Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOZGpzLWNzaHhrVFNMYVAzbmw0dFVVTjkxMXJkYkY3emtraWZLa2plN0p0WFZ0QXJVYm1NVWJLSWdJWXkxdkkyYUpkcHlaM2dpQ2ZsZWMxSWdhRGNpWW9PR0E2RTIzbmNGTmVVXzhfazRQZnNyaXgxWHBZTTF0UUd1YkQ4ckZXSFUyY2tHb3BKV2JNMmJKTWJHU1ZXMjBTdw?oc=5)
-
----
-
-### [Long-term responses to abrocitinib in atopic dermatitis may be shaped by baseline disease severity - Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQT2g5WU5UNFN6U3BRbmgteDVIdTd2TW1lUFdTeWRuMW91eEw0VzlPUC1SLXNHcENqYVVLdHF2NnNuSXM1Z1IxS3F2RERyVXNZQlNjem15bW01WEF4eUNaTWpfZWpVOE9fcjRMVVh1RWtGYjJ3ZjkydDRRaWl2OXNwMktOek1sRVhfWC1CU3EwZ3ZwM1lXUjZ4OWFBRDN4UlQ1RVowYmlCampIWFItWWRndE95UHBYcThwT0pBQ1NhVlh1OG9yTjhJbndfbW1oOFlEOTJjU1c0NldsUThBbThNQmxpN3lXU3dUZ3c?oc=5)
-
-2026-12-01
-
-Source: [Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQT2g5WU5UNFN6U3BRbmgteDVIdTd2TW1lUFdTeWRuMW91eEw0VzlPUC1SLXNHcENqYVVLdHF2NnNuSXM1Z1IxS3F2RERyVXNZQlNjem15bW01WEF4eUNaTWpfZWpVOE9fcjRMVVh1RWtGYjJ3ZjkydDRRaWl2OXNwMktOek1sRVhfWC1CU3EwZ3ZwM1lXUjZ4OWFBRDN4UlQ1RVowYmlCampIWFItWWRndE95UHBYcThwT0pBQ1NhVlh1OG9yTjhJbndfbW1oOFlEOTJjU1c0NldsUThBbThNQmxpN3lXU3dUZ3c?oc=5)
 
 ---
 

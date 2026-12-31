@@ -54,6 +54,46 @@ Source: [DocWireNews](https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2NqL
 
 ---
 
+### [Late-Stage Atopic Dermatitis Program and Third Quarter Results: Nektar (NASDAQ:NKTR) Stock Trades on Heavy Volume](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTlNNVUVONUUtNDgxckxKWFlfVjFCMm9fN05XdTc0ck0zLWNrTks3SW94eDRXTXVoOGdDaVRJNlo0aVZwc3JEM1BVdjFhVUpzblhZZXk4Z2p1RFpCcUc1bklzRFF1cFVsaWZwTDc4Mi0xTFpUanlEQnRCQl9ZdVhuVi03WXUwRk1yTGFGRWphbVpCTk5NTV9PLV9NQnNTMlJCaXE2REVPNzNVMjdBYk9ITWZNN0JTdl9GZE1hR2VTM1ZXRGpUWllQMUl2bHFqQnp1Q3JxeTRyRXlOZTVqdHc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [kalkine.com](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTlNNVUVONUUtNDgxckxKWFlfVjFCMm9fN05XdTc0ck0zLWNrTks3SW94eDRXTXVoOGdDaVRJNlo0aVZwc3JEM1BVdjFhVUpzblhZZXk4Z2p1RFpCcUc1bklzRFF1cFVsaWZwTDc4Mi0xTFpUanlEQnRCQl9ZdVhuVi03WXUwRk1yTGFGRWphbVpCTk5NTV9PLV9NQnNTMlJCaXE2REVPNzNVMjdBYk9ITWZNN0JTdl9GZE1hR2VTM1ZXRGpUWllQMUl2bHFqQnp1Q3JxeTRyRXlOZTVqdHc?oc=5)
+
+---
+
+### [When Topicals Fall Short: Signs Atopic Dermatitis Needs Escalation - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxNamFDU1pMbU1KRkZGTmc1ZlN2TDhncURFNmVtdTBuQTAzU041Rm9uelItemlwSUdnUDVtUldqODk3ejVNekJTMkpEQmZndkFCZjZDeFdCUUd2U0pwZ2R2cGI1NlRrRFJHV2ljckZlQnpUc2dKTDYwS1poMzdqZHR3Q2ExeVVHRnJtbTczcU9XaHBYb1A2Ul9mNg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxNamFDU1pMbU1KRkZGTmc1ZlN2TDhncURFNmVtdTBuQTAzU041Rm9uelItemlwSUdnUDVtUldqODk3ejVNekJTMkpEQmZndkFCZjZDeFdCUUd2U0pwZ2R2cGI1NlRrRFJHV2ljckZlQnpUc2dKTDYwS1poMzdqZHR3Q2ExeVVHRnJtbTczcU9XaHBYb1A2Ul9mNg?oc=5)
+
+---
+
+### [Lower Omentin-Eosinophil Ratios Associated With Atopic Dermatitis Severity in Children](https://news.google.com/rss/articles/CBMisAFBVV95cUxQakIwQ1lka2VyNXBkVVJPRm44ZmlZOXZNNE9XdURNY3kzZGZIcG9nU3ZsZ0hWT2ppUGZMSXVSdUNhbV9YaE1QcklZSWRrTlZHWWdSdzNFQ2ZrNUFIUmVDMGhYRVVLaXUyTzg4LTRNdHBJQm1RV1EyZDVvSDhVaFRHNWE3WjNwZURMR3hZRWlpbWJqbDQ3NFE4SWw2ODBvcF8xcWdoNGNCTVZJb3VPMDN5WQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxQakIwQ1lka2VyNXBkVVJPRm44ZmlZOXZNNE9XdURNY3kzZGZIcG9nU3ZsZ0hWT2ppUGZMSXVSdUNhbV9YaE1QcklZSWRrTlZHWWdSdzNFQ2ZrNUFIUmVDMGhYRVVLaXUyTzg4LTRNdHBJQm1RV1EyZDVvSDhVaFRHNWE3WjNwZURMR3hZRWlpbWJqbDQ3NFE4SWw2ODBvcF8xcWdoNGNCTVZJb3VPMDN5WQ?oc=5)
+
+---
+
+### [Atopic Dermatitis in 2026: Expanding Treatment Options and Redefining Disease Management - Dermatology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdURyU05XeGhkcWxicnlQcnhpT2Jva0dnakZGLU10ODdiRFVnWHN1WDQ2TFgybEp0WjkxbHJWRE5FTVdOUlBDRVpMVWFjRUowTnV0eWJjYjFncE5QYU1SbjNXVnBCRDhSZFZxTTNWc0duMWJEYVI4anFfS0FKTldSM3dRaXNUMWlGVGZkZTN5ek5ZMVRVM3RndE93ZDdOYUZxZmMwNHhPV1dvMGpUeHlOS2E0ZjhvZXFMWXI1UkFwV0dwRmc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdURyU05XeGhkcWxicnlQcnhpT2Jva0dnakZGLU10ODdiRFVnWHN1WDQ2TFgybEp0WjkxbHJWRE5FTVdOUlBDRVpMVWFjRUowTnV0eWJjYjFncE5QYU1SbjNXVnBCRDhSZFZxTTNWc0duMWJEYVI4anFfS0FKTldSM3dRaXNUMWlGVGZkZTN5ek5ZMVRVM3RndE93ZDdOYUZxZmMwNHhPV1dvMGpUeHlOS2E0ZjhvZXFMWXI1UkFwV0dwRmc?oc=5)
+
+---
+
 ### [What Happened to OX40 Inhibitors in Atopic Dermatitis in 2026? - HCP Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxQeWhOemc1N1NFSVBkU0o3TFdtSHU1ZW9TbjVYZjRWU2NDb0syYWxTcWJ1bThWcWJkUlEzWVB3SzFnV2k2cGFUN1M3dXltVDdMVWtUV1BnS1JxeEdPRkpDSUgyMzhaMFFvWE45OC1CQVh2bFc3STVhSFlYQnFFemxPY3pfR0NPNnhBd2c?oc=5)
 
 2026-12-29 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
@@ -513,46 +553,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Women's Health](https://news.google.com/rss/articles/CBMihgFBVV95cUxPR1I3MkIxd2haU04taExIX0hjU09VTW4ydUtJb3d2ZnBYekplWkJpdW5JSlhIUkFrTjFKSHhXaG9idGVuSW9ONlFvVUtyQjg5d1BablREMUg0Y3lvT3dQNVZlTEhZRjlpQUllZFpTU1Roa0hpYzBidkdsalQyVnZPY3VZVHFCZw?oc=5)
-
----
-
-### [Review Finds Limited Direct Evidence on Vestibular Migraine in Older Adults](https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ01qM0kyTFZzQVZOaUM2Z2IzOGlKaDhhQ3ktOWhORm1fcnR6N3laUnFLMEVsZWNnQmhTMWI3YUxUelFncHJmOGlsem84MjlMQWJHdjZwSXRlTmtDdHgtNm5Tbm1teVBQQ1BiOXVKcVlJNk5KRFdjQVZfdkkxNmtTOGV6R2RYdFh3ZS1hWVRVNGNYVlhEdXJvbHZMTElMU3Jxa2c?oc=5)
-
-2026-12-19 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ01qM0kyTFZzQVZOaUM2Z2IzOGlKaDhhQ3ktOWhORm1fcnR6N3laUnFLMEVsZWNnQmhTMWI3YUxUelFncHJmOGlsem84MjlMQWJHdjZwSXRlTmtDdHgtNm5Tbm1teVBQQ1BiOXVKcVlJNk5KRFdjQVZfdkkxNmtTOGV6R2RYdFh3ZS1hWVRVNGNYVlhEdXJvbHZMTElMU3Jxa2c?oc=5)
-
----
-
-### [Person having a manic episode with suicidal thoughts, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNWUwMC1fbENOaWZQTFhGN2RuY3BoYTRkV19XSmhqUVJEbWdoVEVpR1FzVTZSME9NMkEwaVBkUWRybmtkR2RVNjlvMThVOGRjZGNhcFp4Z25VVTgyd2JVY3BxMEhRQzVKLW9PcGFaODZ6U2RBVmhXc0JlRU5HZjY4c0I3bUdlNFpsdjZCNWRjYlF2cGtKdnBjSmQ3MHNJZVBGX3ZsMjQ5am1DQktBQWJTNjczM2R4amlKWGMydHpNV1Y4bDg?oc=5)
-
-2026-12-18 <span class="news-indication-tag">manic episode</span>
-
-<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNWUwMC1fbENOaWZQTFhGN2RuY3BoYTRkV19XSmhqUVJEbWdoVEVpR1FzVTZSME9NMkEwaVBkUWRybmtkR2RVNjlvMThVOGRjZGNhcFp4Z25VVTgyd2JVY3BxMEhRQzVKLW9PcGFaODZ6U2RBVmhXc0JlRU5HZjY4c0I3bUdlNFpsdjZCNWRjYlF2cGtKdnBjSmQ3MHNJZVBGX3ZsMjQ5am1DQktBQWJTNjczM2R4amlKWGMydHpNV1Y4bDg?oc=5)
-
----
-
-### [Coordinators, Pharmacy Teams, and Dashboards Offer Practical Routes Around Atopic Dermatitis Access Barriers - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMizAFBVV95cUxNeVBzVGk1TmdkbnBDbnJkdmlwZjJrR29JN09lTzBCLXp5NWhGY1pvWFRJNlc1ZzhBQVA3enZMMGNaWHVyRE5SSkN0Vjdlby0xcnZCYzVaeHhKaFFielBxYjlrTXpVS0NZak5GRFlpUDVBYVZKUUpLZU1wcmhPUmZSckZGU2JMdDEwVVBUT05wbFRZRldEVWNqMldGN2ZWazdSQmp6dXJoQ0VfdWJ1cFF5TzZRUXdOVlNIVkJ5LWR5Nk80X1YzVTVNRWlwMlQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
-
-Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMizAFBVV95cUxNeVBzVGk1TmdkbnBDbnJkdmlwZjJrR29JN09lTzBCLXp5NWhGY1pvWFRJNlc1ZzhBQVA3enZMMGNaWHVyRE5SSkN0Vjdlby0xcnZCYzVaeHhKaFFielBxYjlrTXpVS0NZak5GRFlpUDVBYVZKUUpLZU1wcmhPUmZSckZGU2JMdDEwVVBUT05wbFRZRldEVWNqMldGN2ZWazdSQmp6dXJoQ0VfdWJ1cFF5TzZRUXdOVlNIVkJ5LWR5Nk80X1YzVTVNRWlwMlQ?oc=5)
-
----
-
-### [Review Maps Migraine Treatment Choices Across Mood Disorders](https://news.google.com/rss/articles/CBMijgFBVV95cUxNWTEzMXdDMHVTZjRwZW1LSzY4VUZRVklfNUZNSWtYVVo5SlNMRUdmTDFnSHVac1lfWUY5eXlmMDFiYXROUDk5MFRjT3FBUXh1eU9IUGtibXhKQXV2aWg1M3hiTnVZdlhBYTFKQTNzRi14M2plUFlBYldtZmtFemxLamVhM3Q4QVE4dFRvNnJB?oc=5)
-
-2026-12-18 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxNWTEzMXdDMHVTZjRwZW1LSzY4VUZRVklfNUZNSWtYVVo5SlNMRUdmTDFnSHVac1lfWUY5eXlmMDFiYXROUDk5MFRjT3FBUXh1eU9IUGtibXhKQXV2aWg1M3hiTnVZdlhBYTFKQTNzRi14M2plUFlBYldtZmtFemxLamVhM3Q4QVE4dFRvNnJB?oc=5)
 
 ---
 

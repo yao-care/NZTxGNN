@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Siltuximab. 8 predicted indications."
 permalink: /news/siltuximab/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Siltuximab News
@@ -49,6 +49,16 @@ This page combines the AI-predicted indications for Siltuximab with the latest h
 <span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNekVVd3dzR1k5SmI0MUY0c2RtNXhBWVBMRXFNb2lKSUdLUjJoUzlZQUNReUtRQ202eGctMHY5ZHBLeDhfZmdhVng1R0Q0enJlM0I3a0RuZ013MDUtS2FLWnFkeWFuMnNSb0pWRV84Y2lEU2JKYXg3cENZX19YSWlNX3pXd1dCV3ZtS1BJY0p6VkluUGhrOFExRmMtN3B1dkEtZWdvS2lXT0Z6MGgyblhmbFowYlBkU0QzVzBBR2NFTzZucHRaUXJjdF8xME5JckhFRnJDTUVaS1JyZ2NuM1ZPLVZNWVZYdGFfanJsQXln?oc=5)
+
+---
+
+### [‘Death-traps for our children’: Kilifi residents cry out over dangers of sand harvesting - Daily Nation](https://news.google.com/rss/articles/CBMiygFBVV95cUxOazBJLU1iVkRLaVNEbGd0YkFRb3Uxc0J0VElQN3FCR3JxZDdQdU9rWUw0ck1EaUw5RFZsOUJEZV9Fc1dxOVIxVHJaQS1ESVVyYkF4UTFkVXdKUmhJWDhjRjJ0b2VxOGJ3eGZtZW1qbk1Ca20za0tnX3hIY0FsemZobWkyaUlpLXY3cXgyLW45Rm13d3lVdzFLS0t4N3BVMUhGSXN4MHRwbWNLbjNXVWJlQmJYSU9lTmhSdTBoTnRVbWUxei1GWXJaU0h3?oc=5)
+
+2026-12-27 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [Daily Nation](https://news.google.com/rss/articles/CBMiygFBVV95cUxOazBJLU1iVkRLaVNEbGd0YkFRb3Uxc0J0VElQN3FCR3JxZDdQdU9rWUw0ck1EaUw5RFZsOUJEZV9Fc1dxOVIxVHJaQS1ESVVyYkF4UTFkVXdKUmhJWDhjRjJ0b2VxOGJ3eGZtZW1qbk1Ca20za0tnX3hIY0FsemZobWkyaUlpLXY3cXgyLW45Rm13d3lVdzFLS0t4N3BVMUhGSXN4MHRwbWNLbjNXVWJlQmJYSU9lTmhSdTBoTnRVbWUxei1GWXJaU0h3?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Source: [Minnesota Spokesman-Recorder](https://news.google.com/rss/articles/CBMi
 <span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
 
 Source: [WFLA](https://news.google.com/rss/articles/CBMivAFBVV95cUxQOE5OVlFCZnlLSl9HYVJmQ3QxOS02ZFJ5Uks5TEVONGhjUWtsOEhRZENhQWlPb29xWV9qZ1RIVkpZOFBtcDRqbXAzMlN2U3A3MEVNRlN2QklsdFBsWDdqd2R5UmhUcnNBUGhyanRUamJaVmlibmdja2ZpQlBFa19Zb04zM2xaRG1XMnBmVTdSRlkzQy1oTVhFSGlQcC1Tb1lLOV9kRjhuNTYzWDZPd3RBSzYwR2lPRmxVaFVlatIBwgFBVV95cUxOVENfa1ZfeGVNU0xuRlo5d3NlTmhUb0FjZm9lRkZPblBORU12YndMQVVBRElkRi1GY25Qcnd6aXVBaEFCTnpqaEs1b05OSW9SRVhac0tBOGpad015a3owNVl1Zk9ZWV9BaU5Tb015Ukt0cTE0YThwbklJcEVmVnVqTDRocnEwZnZ5LXhCN05qbGFYRTdtclEzdHNJcGg2X195SnRkTHRVbjF6dnNlb3dYTzcwVVpYTHRSd1p6aG9qRE5MZw?oc=5)
-
----
-
-### [6,756 camera traps captured this elusive animal just 12 times in 25 years - What Digital Camera](https://news.google.com/rss/articles/CBMiwAFBVV95cUxObEVScktCTGNsaFd0cGpWbVBZY2V4UlVCUVlDekN4eFZPSHRtUFJEelRjZmVUYlNMclc1SzZRYW1pc3RIZk1UNWMyOUJ2Y21abVlIY0JPM2ZWMEdDMzhWQ0pETUV5VlY5UUdxTHkxRVoxVldGOHNlN1kycXFXWHFQLVpZV215T0V4b1VDR2NpYm0xekYtRU9VZmlfSlpVTkx2MDU5QlNfTkg1ZE5QTkstUWtoQkVhYWF4UkZHemVFLWw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">TRAPS</span>
-
-<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
-
-Source: [What Digital Camera](https://news.google.com/rss/articles/CBMiwAFBVV95cUxObEVScktCTGNsaFd0cGpWbVBZY2V4UlVCUVlDekN4eFZPSHRtUFJEelRjZmVUYlNMclc1SzZRYW1pc3RIZk1UNWMyOUJ2Y21abVlIY0JPM2ZWMEdDMzhWQ0pETUV5VlY5UUdxTHkxRVoxVldGOHNlN1kycXFXWHFQLVpZV215T0V4b1VDR2NpYm0xekYtRU9VZmlfSlpVTkx2MDU5QlNfTkg1ZE5QTkstUWtoQkVhYWF4UkZHemVFLWw?oc=5)
 
 ---
 

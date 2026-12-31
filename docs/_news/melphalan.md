@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Melphalan. 6 predicted indications."
 permalink: /news/melphalan/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Melphalan News
@@ -117,6 +117,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9EOWh6ZG9
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [inkl](https://news.google.com/rss/articles/CBMixgFBVV95cUxPd3lubmItanlzNDFPNS04eHRvUHJhV0psMnFwdk56azlEWmprZk9uaUdiTVpuYjlaSWMyVk12eS1sZTYwZklzTTloRnlPZWVKaHhyLVFhb19aNEFnejVHR3gzUEhKdktlamRHMHJKckUzQ2J1MVFtYmZnVWJJYWlnc2szdTNvaEVNTm1fSWs0cVN1aEh0bmpSWVotZUNFakZIVG83cFZPY3Zva1c5MWtHZTJmOHVpakwzQVRIckFFakRhRG1aT0E?oc=5)
+
+---
+
+### [Tumor Gene Test Let Two-Thirds of Higher-Risk Breast Cancer Patients Skip Chemo With Less Early Distress - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxONTRSYlg3YjBsQ1hOOUV4dWxCaThoWkI1RzdxMndlcVpOSlJ2cENOYmJrU003clo2Y2JEM3VxUEx3Vk9PUjFwNF8wWlJTUHpXcS0yNldUaktKaDlyTmJXaWZBRThScVVBdW9mZHRaUDJaTkZyT3J3T2R1eUU5X2pZdmdoYWl6LXgyZmh2V1NyenRCdw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxONTRSYlg3YjBsQ1hOOUV4dWxCaThoWkI1RzdxMndlcVpOSlJ2cENOYmJrU003clo2Y2JEM3VxUEx3Vk9PUjFwNF8wWlJTUHpXcS0yNldUaktKaDlyTmJXaWZBRThScVVBdW9mZHRaUDJaTkZyT3J3T2R1eUU5X2pZdmdoYWl6LXgyZmh2V1NyenRCdw?oc=5)
 
 ---
 
@@ -527,16 +537,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBCQ2wzdnE
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [GreaterGood](https://news.google.com/rss/articles/CBMilAFBVV95cUxQNjdrdkRCRHRsYktSWDA5Z0dxNlBQd3R0bnk5OEJJRExjcF9Bb1lfN2hmSEhLQ0VVVWlPbG04RnhieV9tU1ktd1daN2dWRGNXTE5INDk2aGs0Q2lkZ2pUaXh3Q1NfRm5zbFJvakkyYndVMmFLZy02SnNFTXJoVGdJek82dnl0Z0UzZXRINU1BRWNUSm40?oc=5)
-
----
-
-### [Navigating breast cancer while pregnant: Fighting for two - Michigan Medicine](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVVYtS0tpVjdSY29xc2NFeTdyakdlS1duWHA1R3lmVHp6azhTWDZTY0lLQVp5SzJhV21yYUlKOFhKR1dIQmMyNjlXWVVSVy1nQlRWaktXZXR1cDNHN3NaNnRCMC1ZTExtZEFVVXpZdkpsUjZmOVVFTXJDbFhvYkpjbWE5X1JOV1BlckRtSlVHYnRaUUc3bUYzbjhNMnQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Michigan Medicine](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVVYtS0tpVjdSY29xc2NFeTdyakdlS1duWHA1R3lmVHp6azhTWDZTY0lLQVp5SzJhV21yYUlKOFhKR1dIQmMyNjlXWVVSVy1nQlRWaktXZXR1cDNHN3NaNnRCMC1ZTExtZEFVVXpZdkpsUjZmOVVFTXJDbFhvYkpjbWE5X1JOV1BlckRtSlVHYnRaUUc3bUYzbjhNMnQ?oc=5)
 
 ---
 

@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Procarbazine with the latest
 
 ## Related News (50)
 
+### [Where you live could influence your chances of surviving cancer](https://news.google.com/rss/articles/CBMisAFBVV95cUxNYWF1OTVwQ0hiQU1KSEJfRU5QMGd3Uk9nT2F3ZlRkNDl1Q3hSdldQZFpJbTI1YzVXMmQ3RDZPNS1qSjQ4MXFYNWNUREp6QktkSExrR3B6X0E0cWFuZGlpTjFMNkExajdlbUR0NmdScVlUbFhCZlEwWGU4YzU5eGViOWF0cFlBZ1dxbW51emJ6UzQ2YnpMWXlua3dlRkI3czF3d1gxelFxUkZxRVNtckp5MQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMisAFBVV95cUxNYWF1OTVwQ0hiQU1KSEJfRU5QMGd3Uk9nT2F3ZlRkNDl1Q3hSdldQZFpJbTI1YzVXMmQ3RDZPNS1qSjQ4MXFYNWNUREp6QktkSExrR3B6X0E0cWFuZGlpTjFMNkExajdlbUR0NmdScVlUbFhCZlEwWGU4YzU5eGViOWF0cFlBZ1dxbW51emJ6UzQ2YnpMWXlua3dlRkI3czF3d1gxelFxUkZxRVNtckp5MQ?oc=5)
+
+---
+
 ### [American Brain Tumor Association Grants: Up to $1,000 - Low Income Relief](https://news.google.com/rss/articles/CBMiigFBVV95cUxQVmJWdUFwWTlLWFI2VEtnejhCSF9YQ016UXBKNU9oMWliYUZFbEZsQndvRkVmZ0wxQ1JtRVJlMFZOTzlLSU5mZlFiS1Fpdm5uZWtuRWczVXg4TmxrQzFtSjZCWHVxai1HZGZaT0RSanAtRVo4OGItZ2RqY2Z5VVA3VEdkOE5RaDU5V0E?oc=5)
 
 2026-12-30 <span class="news-indication-tag">tumor</span>
@@ -46,6 +56,16 @@ This page combines the AI-predicted indications for Procarbazine with the latest
 <span class="news-basis">Link: “tumor” → predicted indication “follicular lymphoma” (L3)</span>
 
 Source: [Low Income Relief](https://news.google.com/rss/articles/CBMiigFBVV95cUxQVmJWdUFwWTlLWFI2VEtnejhCSF9YQ016UXBKNU9oMWliYUZFbEZsQndvRkVmZ0wxQ1JtRVJlMFZOTzlLSU5mZlFiS1Fpdm5uZWtuRWczVXg4TmxrQzFtSjZCWHVxai1HZGZaT0RSanAtRVo4OGItZ2RqY2Z5VVA3VEdkOE5RaDU5V0E?oc=5)
+
+---
+
+### [Illinois College basketball coach grateful after battle with cancer - The State Journal](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMDVNbFh1b3FWel9KTmxYV3NtTncyOGhWZGloNmNzNzY0ZkJyM3ltYmQzYXU1WDgzZUIxTDF3SWotamRGUGQ0cWdpSzFWblZrWG9GaklmUTg2V2dIYTg5ZklhTUR2VkVlQ2F3Qk5HQzM1QVBiRXJwRURYeFFscXZlZHR6TllJR3lZZ0FpQWU0cnoxdDh2NkVQX1pHMUpJN0RPWS1lR3FWbU0xRE1wZmxHUk5QbzdkRXZYbGxBUHM3RlFsQXdIeVdTWjk4M25HanNEdEdtVTdQU0NRNDh2MnRZ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
+
+Source: [The State Journal-Register](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMDVNbFh1b3FWel9KTmxYV3NtTncyOGhWZGloNmNzNzY0ZkJyM3ltYmQzYXU1WDgzZUIxTDF3SWotamRGUGQ0cWdpSzFWblZrWG9GaklmUTg2V2dIYTg5ZklhTUR2VkVlQ2F3Qk5HQzM1QVBiRXJwRURYeFFscXZlZHR6TllJR3lZZ0FpQWU0cnoxdDh2NkVQX1pHMUpJN0RPWS1lR3FWbU0xRE1wZmxHUk5QbzdkRXZYbGxBUHM3RlFsQXdIeVdTWjk4M25HanNEdEdtVTdQU0NRNDh2MnRZ?oc=5)
 
 ---
 
@@ -399,6 +419,16 @@ Source: [inkl](https://news.google.com/rss/articles/CBMixgFBVV95cUxPd3lubmItanlz
 
 ---
 
+### [Tumor Gene Test Let Two-Thirds of Higher-Risk Breast Cancer Patients Skip Chemo With Less Early Distress - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxONTRSYlg3YjBsQ1hOOUV4dWxCaThoWkI1RzdxMndlcVpOSlJ2cENOYmJrU003clo2Y2JEM3VxUEx3Vk9PUjFwNF8wWlJTUHpXcS0yNldUaktKaDlyTmJXaWZBRThScVVBdW9mZHRaUDJaTkZyT3J3T2R1eUU5X2pZdmdoYWl6LXgyZmh2V1NyenRCdw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxONTRSYlg3YjBsQ1hOOUV4dWxCaThoWkI1RzdxMndlcVpOSlJ2cENOYmJrU003clo2Y2JEM3VxUEx3Vk9PUjFwNF8wWlJTUHpXcS0yNldUaktKaDlyTmJXaWZBRThScVVBdW9mZHRaUDJaTkZyT3J3T2R1eUU5X2pZdmdoYWl6LXgyZmh2V1NyenRCdw?oc=5)
+
+---
+
 ### [The Standard of Care in Heart Disease Prediction May Downplay Risk Among Breast Cancer Survivors - Cancer Health](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVhGNXFGQlVyT2tTMlZrandHRDlKVlJfOTJlc0s1Y1EwYUJXejYxcTNzbUVHVEdhTUdZcEVfeE1WWmdXMjRfSEg0dWVlLWxfS2ZpWHdFT1RzM000UnlvX0lRZFIxQVZSTmJqNWxhMktFUlRKREczM1lQblFMZi1HZ2tlYm1lUlBBcEc3ZW5zU0dmdm1wV21OVWlnSXk5SmQ0YUxsU1h3T3pzbkFrZHkzZGpGNXM1TnpNLUNDcExNYlY?oc=5)
 
 2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">breast cancer</span>
@@ -506,36 +536,6 @@ Source: [Clinical Oncology News](https://news.google.com/rss/articles/CBMivwFBVV
 <span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
 
 Source: [People.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxQcG5YMkFBU3BfUU10ek1IcVUyV3J3b1VmaXNhWVFJZWpWWXpWcHp0SldOS3VUNDRBaElZZE9ZbUpwX1I4cjR1YzI1T1BWdEdTalVsVk8yV19YQlRZTU94LTRYeWhIdndGR0huTVpNU1lCdVMtUjd0dVA5bzlTOXAwNldKQlQ?oc=5)
-
----
-
-### [PLOD2 Linked to Poorer Liver Cancer Survival in New Study - Dosya Haber](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVjVNRllSMkx3LXVVYUIwQ25pSzA5Yi1YdmJSdS1ub0NaQlFpU2Yzd0dPYjlkZ2hUd2lacXlzYm9pLWQzaUVQb1Q4R3BPcDAxYi01R3A0M0tCaUxhX2wxT0RYelpCMjlJamx6dm1adzJxcjhWZmFRZjhTSDZHNEtuY3dsV0lFNUJIdGhQVG85aEtxMHB0M1VsQXdoOGpvZE45UUE?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
-
-Source: [Dosya Haber](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVjVNRllSMkx3LXVVYUIwQ25pSzA5Yi1YdmJSdS1ub0NaQlFpU2Yzd0dPYjlkZ2hUd2lacXlzYm9pLWQzaUVQb1Q4R3BPcDAxYi01R3A0M0tCaUxhX2wxT0RYelpCMjlJamx6dm1adzJxcjhWZmFRZjhTSDZHNEtuY3dsV0lFNUJIdGhQVG85aEtxMHB0M1VsQXdoOGpvZE45UUE?oc=5)
-
----
-
-### [How did Nora Muchanic die? The ex-6abc reporter had bile duct cancer; visitation is January 2](https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFk5WHlpa00yak5oYXlVUkx3YjNzMHlablNqUF9nTnk0UnNLcGZsZlFvRVB5TmFLTnRtMTF1c1dCTzR3TEZZeUdNd0tiSFBybU9mU1I1Sk1xaEo0YjlNZDdNRjdaM1JpV3Z5U0ZMaG5QN01jTDlQNVo5NjhNSWh6emtLZTlfOXNoakZSU3NCRzJJbXpBSXN2Z2hlSEQ5MlE?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bile duct cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
-
-Source: [Nacionale](https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFk5WHlpa00yak5oYXlVUkx3YjNzMHlablNqUF9nTnk0UnNLcGZsZlFvRVB5TmFLTnRtMTF1c1dCTzR3TEZZeUdNd0tiSFBybU9mU1I1Sk1xaEo0YjlNZDdNRjdaM1JpV3Z5U0ZMaG5QN01jTDlQNVo5NjhNSWh6emtLZTlfOXNoakZSU3NCRzJJbXpBSXN2Z2hlSEQ5MlE?oc=5)
-
----
-
-### [BREST-AI Outperforms Mirai in 3-Year Breast Cancer Risk Prediction - Targeted Oncology](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ3B4RVJVMVQtYS1uMmxnMnhzQ3FzZ3BMRk9LQ01CMEQwQldwaTl5SFluQTFzQ0pvRWFKV2lKVDhYUXVyY1BEcS11VF96c043ZTVGRzJnbzRQcXNTeGdKdHg4V2xPZEJ1NGx1LXVyUXJ0QjdSSnRBdUdzVURrU3owUFpMQTFIRVFKb05FdW5fcDlOTU1FUjJj?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
-
-Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ3B4RVJVMVQtYS1uMmxnMnhzQ3FzZ3BMRk9LQ01CMEQwQldwaTl5SFluQTFzQ0pvRWFKV2lKVDhYUXVyY1BEcS11VF96c043ZTVGRzJnbzRQcXNTeGdKdHg4V2xPZEJ1NGx1LXVyUXJ0QjdSSnRBdUdzVURrU3owUFpMQTFIRVFKb05FdW5fcDlOTU1FUjJj?oc=5)
 
 ---
 

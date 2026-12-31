@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "peptic ulcer (peptic ulcer disease) News"
+title: "duodenal ulcer (peptic ulcer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about peptic ulcer (peptic ulcer disease). 3 articles, 3 related drugs."
+description: "Health news about duodenal ulcer (peptic ulcer disease). 4 articles, 3 related drugs."
 permalink: /news/peptic-ulcer-disease/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
-# peptic ulcer (peptic ulcer disease) News
+# duodenal ulcer (peptic ulcer disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about peptic ulcer (peptic ulcer disease)?">
-<strong>peptic ulcer (peptic ulcer disease)</strong> currently has <strong>3 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about duodenal ulcer (peptic ulcer disease)?">
+<strong>duodenal ulcer (peptic ulcer disease)</strong> currently has <strong>4 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “peptic ulcer” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “duodenal ulcer” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -38,7 +38,15 @@ This page brings together the latest health news about “peptic ulcer” and li
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Large Genetic Study Maps Duodenal Ulcer Risk, With Caveats](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdHo2ZEd5b1FzUkpDSHVUdzAxWTBiOENZSjZYR2E1QjVWb1h3SmQ4UHpHRkY0MVF2bXBJLXAxTm1JUG5RSnRuZ25hbC1TZ0Iwdkg1a3ItcFRtVlJUbDVtd1ZUY0t4dW9PVVpCY3BNVjZGUUcwdE1GN29EQjVJN1RjUm5kQzNtSHUwWXc?oc=5)
+
+2026-12-29
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdHo2ZEd5b1FzUkpDSHVUdzAxWTBiOENZSjZYR2E1QjVWb1h3SmQ4UHpHRkY0MVF2bXBJLXAxTm1JUG5RSnRuZ25hbC1TZ0Iwdkg1a3ItcFRtVlJUbDVtd1ZUY0t4dW9PVVpCY3BNVjZGUUcwdE1GN29EQjVJN1RjUm5kQzNtSHUwWXc?oc=5)
+
+---
 
 ### [Ildong Pharmaceutical seeks approval for new peptic ulcer drug Curazan, moves toward commercialization](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TSHlQbVpMUjk1cThmMDVJc2JtRjVYZTZuVHYwRW5xMXk1WjhzWExvVFpOOXc5TlhUdENpd0xsOVA1TXNmVGJ6TVJ4clRqVTd6NXVmMlQ2WG1vUl9oUjMtOVo0TnFYYjdUUEJxSEZn?oc=5)
 

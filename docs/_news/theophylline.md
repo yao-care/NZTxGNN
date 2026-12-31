@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>32 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>34 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (34)
 
 ### [Harmattan Dust May Worsen Asthma, Doctor Warns - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMibkFVX3lxTE9pSkJac0pHSlhOaGZTSE5zQ21LbXdoaHY3Uy1YaVU5UHVZTFJSZ1BUREV1U3JUTWZxMC1ScHh2RFliN013QXZIUFV6U01kcktyay1RN1hndk0yYVVHOFR1MUtDaHVFYWJCWXVnTkF3?oc=5)
 
@@ -47,6 +47,16 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 
 Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMibkFVX3lxTE9pSkJac0pHSlhOaGZTSE5zQ21LbXdoaHY3Uy1YaVU5UHVZTFJSZ1BUREV1U3JUTWZxMC1ScHh2RFliN013QXZIUFV6U01kcktyay1RN1hndk0yYVVHOFR1MUtDaHVFYWJCWXVnTkF3?oc=5)
+
+---
+
+### [Toddler with suspected croup and mild breathing issues, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPbHEzbVNlaWhfMGFDbWtIcDZZOUxpVFdyeUZ5QzhLbkpHa1ZURy15SGZrWWlGMHRZeFdyeE1jTzkzaE9tT2xFdUxJRXpXdXRmWGV1eUdkUGtHT3ZIQzJabll5cEFPWGdyWTJsdDdWWUZXcUpwWFI3aFpFZmZmYU5HWkZkVjdvUUEwZGVLU3RVRFJHUVN1QkhibU5sa2x5V2JyVDB0cHAtSjAyZ3lOM1hpbTE0OVljYlczM2pqM20zS0pJSWkyX3Y2bFZB?oc=5)
+
+2026-12-29 <span class="news-indication-tag">croup</span>
+
+<span class="news-basis">Link: “croup” → predicted indication “laryngotracheitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPbHEzbVNlaWhfMGFDbWtIcDZZOUxpVFdyeUZ5QzhLbkpHa1ZURy15SGZrWWlGMHRZeFdyeE1jTzkzaE9tT2xFdUxJRXpXdXRmWGV1eUdkUGtHT3ZIQzJabll5cEFPWGdyWTJsdDdWWUZXcUpwWFI3aFpFZmZmYU5HWkZkVjdvUUEwZGVLU3RVRFJHUVN1QkhibU5sa2x5V2JyVDB0cHAtSjAyZ3lOM1hpbTE0OVljYlczM2pqM20zS0pJSWkyX3Y2bFZB?oc=5)
 
 ---
 
@@ -77,6 +87,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
 
 Source: [IndulgExpress](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV002eU5PSmUyU2ZfU2dLTEp3bklBMG9RSmNid29wRUsyNnNHRzBqaGhGcU10SkdMSjE1UDVXaXIyTF85ei1fVXNQVEVvcG5vVzNzYnZZMEpUZ0RjYlRfMGlPQm84VURjb2pPcXFYYzNLT2R1TGdZNW82TjlrbUEzcjN3bHR3ZzBmeG1uZHoyUExaOEN0Wm1Gb1ZxUVNYTXVscXhEZkZwVVcyZHV5b1JOMEZxRUhEZml6WWNpTnV3aFl6QUh5eXBVM9IByAFBVV95cUxQV002eU5PSmUyU2ZfU2dLTEp3bklBMG9RSmNid29wRUsyNnNHRzBqaGhGcU10SkdMSjE1UDVXaXIyTF85ei1fVXNQVEVvcG5vVzNzYnZZMEpUZ0RjYlRfMGlPQm84VURjb2pPcXFYYzNLT2R1TGdZNW82TjlrbUEzcjN3bHR3ZzBmeG1uZHoyUExaOEN0Wm1Gb1ZxUVNYTXVscXhEZkZwVVcyZHV5b1JOMEZxRUhEZml6WWNpTnV3aFl6QUh5eXBVMw?oc=5)
+
+---
+
+### [Young girl with croup and flu A transported to hospital, Greeley CO - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdUw0bFk3YXM1TTlTWTVCTUlOUDRJYzZsUThzOWZqUUszT0lBbk5lWW0tZXNWVDVlSW9JUVVjV0NvTGd1ZWZQRGlFNElGTkF0LVd4TzUyc01oZXJQZ0xUM2lIOXQ0MU40V1BNeXpYbW10UDc3eml3MTZPVDc0UnBkcTB1NFctWWpxemtTMmpBM2ROSEFsb0RSMXVHZUZUejBBNDhZeFUwT25Sbjl1ZUdEcU1HczgyV0JCdXM4TG9Uaks?oc=5)
+
+2026-12-27 <span class="news-indication-tag">croup</span>
+
+<span class="news-basis">Link: “croup” → predicted indication “laryngotracheitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdUw0bFk3YXM1TTlTWTVCTUlOUDRJYzZsUThzOWZqUUszT0lBbk5lWW0tZXNWVDVlSW9JUVVjV0NvTGd1ZWZQRGlFNElGTkF0LVd4TzUyc01oZXJQZ0xUM2lIOXQ0MU40V1BNeXpYbW10UDc3eml3MTZPVDc0UnBkcTB1NFctWWpxemtTMmpBM2ROSEFsb0RSMXVHZUZUejBBNDhZeFUwT25Sbjl1ZUdEcU1HczgyV0JCdXM4TG9Uaks?oc=5)
 
 ---
 

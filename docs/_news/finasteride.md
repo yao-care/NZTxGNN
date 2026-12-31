@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Finasteride. 6 predicted indications."
 permalink: /news/finasteride/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Finasteride News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Finasteride?">
-<strong>Finasteride</strong> currently has <strong>4 news articles</strong>, with 6 predicted indications.
+<strong>Finasteride</strong> currently has <strong>3 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Finasteride with the latest 
 <p><a href="{{ '/drugs/finasteride/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (3)
 
 ### [Finasteride and Viagra interaction: what men need to know before combining them - View mYgiRVdP7](https://news.google.com/rss/articles/CBMilwFBVV95cUxQUm5Wb1psZnJHdzI0WlhCSENxdDNrY2o4ZGxfX1h1NlR6UlNVOTlrOVBjNklZV2t0YkVzNHJwQ3JEZVRRYmotUGhJOUFDU0w3UmdrT0ZHT0dPYlNhVnA4V0NGT3lqMGYyeTBWVnl5bHByOV8wUzVqNHJMV09Fb2xRSlZOem1MMUZuRWVDcjlDbm5sWXlvTUpV?oc=5)
 
@@ -67,16 +67,6 @@ Source: [Top Class Actions](https://news.google.com/rss/articles/CBMiugFBVV95cUx
 <span class="news-basis">Link: “finasteride” → the news mentions this drug</span>
 
 Source: [Daily Mail](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTGg4R2d4SEI4UU9xSFNMbDZ2LXRBaDRZQkZJT2x5cVJ1T2ViVl9hcDV2cG5Fam5SNGVjSlMxSE1RSU1yVWR2WG1jd2xjODFWYlp0Y2FWRjg0MFNlc0FuSHlUUjhidDN3WHFvVUhLZzVzbG1oRXNZZ1VpdnI1RDlQRmFOaEp5VGY5TlI4ejVDOVhSOU9ham1KaUU1U29QZklWRFJqcUIwV1R2OG5kNlcyQTQ4c3B3N3JMYmttbWpUaTU3eC1CTjN4Ums1VUJhUEJocTFIZjkxONIB3AFBVV95cUxQbnkzSlJndExTUDI5Z2VZVU9nUnUxUFpmemhDZ1owcklzWWVwU2l6Vko3RDJWUG5YOWNpN1pOLW4tYnp1TGFRd0VYZ0JsZ3M3cUFyMlFPb05iVi03U1VTVmhlZW95bER4SG16eHJoUy1wWkVlR083OHlTLUhMcjFvOFFvM1B3dzI5NU5OTlhEQi1CNnNiWGh2Ym9sTDN0R1hpam9xZzVNSS1QTk15UWtQcDZkTUhWTTZmUEM1MHpCS2MwX21OTHZuQXAzbkFNbEhnOEJObVE2NTNIMFdr?oc=5)
-
----
-
-### [Suicide warning for men’s baldness, prostate medications: finasteride and dutasteride](https://news.google.com/rss/articles/CBMirwFBVV95cUxOTWVnOGxIWlNsS3FLeGpHc09DcWd3Y09IUGF2SlZwdmFrTHJ5dEFFdjF0VjJPYTN4LTRsY2dBc2NQeGc3Mnphakw0OUpNUTk5YWtuWUlsbk5PcmVBaUVCRjJvSkF2SGQzdmhEemZCTzBvckFYV2piN041QTNTYXQ3N2hSa1Z1Z29YSlFtN0tpTGJJZURCTE1iR081bVFSckloR2RuNE1ZLUI0V0N1TFVR?oc=5)
-
-2026-12-01 <span class="news-drug-tag">Finasteride</span> <span class="news-indication-tag">baldness</span>
-
-<span class="news-basis">Link: “finasteride” → the news mentions this drug</span>
-
-Source: [SMH.com.au](https://news.google.com/rss/articles/CBMirwFBVV95cUxOTWVnOGxIWlNsS3FLeGpHc09DcWd3Y09IUGF2SlZwdmFrTHJ5dEFFdjF0VjJPYTN4LTRsY2dBc2NQeGc3Mnphakw0OUpNUTk5YWtuWUlsbk5PcmVBaUVCRjJvSkF2SGQzdmhEemZCTzBvckFYV2piN041QTNTYXQ3N2hSa1Z1Z29YSlFtN0tpTGJJZURCTE1iR081bVFSckloR2RuNE1ZLUI0V0N1TFVR?oc=5) · [The Age](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNXJTeDE3TUVsZjA1TmFzQW1rNkJkbm43NUNYb2FIVDBvZzdZSWJUZy04TFdLZG9oYTY2VURIVm8tV2I3czB4Q0pEeTJ0NkpmRTJBVjBaSFJHbF9JN1Jyd3RVMjNHNHlXNFVZR0JsMXVna29LNUhSM3BtYWJBblRBSFM4azE2Sk5rODBIcGgyYktPSEhxeUhtQ18tdFdrNnk0NFJZclNTbWlka3V5a2xPSFViRQ?oc=5)
 
 ---
 

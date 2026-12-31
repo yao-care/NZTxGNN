@@ -3,9 +3,9 @@ layout: default
 title: "pulmonary embolism (venous thromboembolism) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pulmonary embolism (venous thromboembolism). 34 articles, 1 related drugs."
+description: "Health news about pulmonary embolism (venous thromboembolism). 35 articles, 1 related drugs."
 permalink: /news/venous-thromboembolism/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # pulmonary embolism (venous thromboembolism) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about pulmonary embolism (venous thromboembolism)?">
-<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>34 news articles</strong> and 1 related drugs.
+<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>35 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “pulmonary embolism” 
 </ul>
 </div>
 
-## Related News (34)
+## Related News (35)
 
 ### [New 2026 Acute Pulmonary Embolism Guidelines Explained - OC Academy](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZOV9ZUUNKZDN2eE5ocFo0RG9GLWJNblU3UEhpbkltbXN2TkZveHJLN09ib0M3cGN6VDBrNEVoekFMV0kxRDFUVGJwLUlqeUdFcWNMVkRYR2gyeTREMzlQS0liTlN0VG1nR2VNWVFObkxnSVJ0MnQ1ZjN4QQ?oc=5)
 
@@ -45,6 +45,14 @@ Source: [OC Academy](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZOV9ZUU
 2026-12-28
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPM1J2allRR1A4d253RmFJdWRiNTRtYTk4aElpMUF1VEt0YXljWFV4THlKRTZvVjNpZzF5eGI0U3NWeW4weVhiU2FIemxBT1ZMcUZhaGxhbFJEdGhvSlZHTXQtcWpfYVVMY05VeGt1dW9QY1pnWU5NQzdpVld6eDl3WFMwVHQ2X1RZeHFYcUVLLWV2STl4Nm5nQWJwRXBoZnU3VzRuTzNWQVk5SlpNVUZKaHdYclpuSXFRZWd1R1RMYXdJOEZyQUIwT3kwd0JHR0tob2JuT01NNW9UVEk?oc=5)
+
+---
+
+### [Female with deep vein thrombosis on 14th Street, Niles OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd0MweW11SUVQQ3VlZm53UXBEcnZBWmE2VmVxc3dtY3NtVjZxTGtZNnhHOFJSZF94U194RWJiTDRMVjYxa1A0d1ZQSVg0ejRBcEt5cWYzVXliRXY0LWZLR0RHMFplUGNrdmg0T19rTjVjWDJyNnVINGM0dGQwM3FVaTM3RTJ3QV9IUGlrNW0tYXZ3SDJ4eXprMlV3Sk9taXUxbHlCMktsSkhoaUo1S0ZNbWtIcVZWQ0EtdDdV?oc=5)
+
+2026-12-28
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd0MweW11SUVQQ3VlZm53UXBEcnZBWmE2VmVxc3dtY3NtVjZxTGtZNnhHOFJSZF94U194RWJiTDRMVjYxa1A0d1ZQSVg0ejRBcEt5cWYzVXliRXY0LWZLR0RHMFplUGNrdmg0T19rTjVjWDJyNnVINGM0dGQwM3FVaTM3RTJ3QV9IUGlrNW0tYXZ3SDJ4eXprMlV3Sk9taXUxbHlCMktsSkhoaUo1S0ZNbWtIcVZWQ0EtdDdV?oc=5)
 
 ---
 

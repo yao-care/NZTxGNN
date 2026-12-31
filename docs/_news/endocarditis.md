@@ -3,9 +3,9 @@ layout: default
 title: "endocarditis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about endocarditis. 8 articles, 1 related drugs."
+description: "Health news about endocarditis. 9 articles, 1 related drugs."
 permalink: /news/endocarditis/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # endocarditis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about endocarditis?">
-<strong>endocarditis</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
+<strong>endocarditis</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “endocarditis” and li
 </ul>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Case Report Links Klebsiella Endocarditis to Atrial Septal Occluder](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ2twV3dHSkJrVVVhTmJvcE45cDk5X3pxMjV3ekJtTEpFY2FSMUlyQnpDU2R6R01fdU5mZmdKODV6MXVYZUdMaTZyWl96WTN2cmxSU1FOMHF0b3FtYWlKc0E2NVJfdEFOMXFLRGE1SjhiUnVUY09sZUtoZ05TOFVFS3VYanppM2ZxV0xUT2p4MTVodVZ4em9F?oc=5)
+
+2026-12-30
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ2twV3dHSkJrVVVhTmJvcE45cDk5X3pxMjV3ekJtTEpFY2FSMUlyQnpDU2R6R01fdU5mZmdKODV6MXVYZUdMaTZyWl96WTN2cmxSU1FOMHF0b3FtYWlKc0E2NVJfdEFOMXFLRGE1SjhiUnVUY09sZUtoZ05TOFVFS3VYanppM2ZxV0xUT2p4MTVodVZ4em9F?oc=5)
+
+---
 
 ### [Valve PCR Found Few New Causes of Surgically Treated Endocarditis](https://news.google.com/rss/articles/CBMilAFBVV95cUxQQVhnQzV0a1JKYTgycm1qOGU3Tm9nc0ROcFJQX0czYTRuRE5vNjNfdlotQUxzTFhLWWxuN2xUUzV4WlBTTW82MGYtcXJIcG1ESmtsWF9Rbzl5dUNZSS12NGZtdWJ6U3BkcmVvNmZNcGhkNUJnb185VEQ3WnFiUU80bkNGYkRFQ2JzLXZZR2FaTU0zU3Vw?oc=5)
 
