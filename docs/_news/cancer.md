@@ -49,6 +49,14 @@ This page brings together the latest health news about “tumor” and lists the
 
 ## Related News (50)
 
+### [A tiny chip reveals a hidden weakness in a rare kidney cancer - Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE5VVGFKRHlQUzFPanc0Mk9JdUdndzhNd0NfekMzQXVlZHpUeUFwdTNSX1JoS1IxZFFTcWUweFZtZUJVNlJIY04tb0ptejdfT0ZMMkFQQTk4eFpBNmVDbEMydUZnYzc1NUtST1oxSUVR?oc=5)
+
+2026-12-31
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE5VVGFKRHlQUzFPanc0Mk9JdUdndzhNd0NfekMzQXVlZHpUeUFwdTNSX1JoS1IxZFFTcWUweFZtZUJVNlJIY04tb0ptejdfT0ZMMkFQQTk4eFpBNmVDbEMydUZnYzc1NUtST1oxSUVR?oc=5)
+
+---
+
 ### [Where you live could influence your chances of surviving cancer](https://news.google.com/rss/articles/CBMisAFBVV95cUxNYWF1OTVwQ0hiQU1KSEJfRU5QMGd3Uk9nT2F3ZlRkNDl1Q3hSdldQZFpJbTI1YzVXMmQ3RDZPNS1qSjQ4MXFYNWNUREp6QktkSExrR3B6X0E0cWFuZGlpTjFMNkExajdlbUR0NmdScVlUbFhCZlEwWGU4YzU5eGViOWF0cFlBZ1dxbW51emJ6UzQ2YnpMWXlua3dlRkI3czF3d1gxelFxUkZxRVNtckp5MQ?oc=5)
 
 2026-12-31
@@ -145,11 +153,27 @@ Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMi
 
 ---
 
+### [Vietnam Spotlight Podcast: 4-day-old baby has 2.1kg facial tumor removed, exit bans lifted for 250,000-plus people - Tuoi Tre News | The News Gateway to Vietnam](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUnBPNXRFVzRuY2p3aVFFSHV0YUxRbDRfUVRwVWVVSTN6SWx3azUxWlIyQy1YSG00YnVpOS03MEUzOXlDWGJ2b3RocVM4ODZxcl9WanJrUTJVblZiVV90a3gwcldhS0NMM0lGYWpUUlJTQWM4QXdSOWZ4aWRYOHdXT2htb3JRbDloUUcyMms0MWZfc2Z6UzdLNVZ4dkhFUDJjaFBWRktEUWxYT3pOalExR21sM0pUZUVCN3FXZW94ZG9obG1fVzhwWnBOTk5aTTR5OEkydkF0ZlBmaHBvOVd2ejUxa2t0ci1hekEyellR?oc=5)
+
+2026-12-30
+
+Source: [Tuoi Tre News | The News Gateway to Vietnam](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUnBPNXRFVzRuY2p3aVFFSHV0YUxRbDRfUVRwVWVVSTN6SWx3azUxWlIyQy1YSG00YnVpOS03MEUzOXlDWGJ2b3RocVM4ODZxcl9WanJrUTJVblZiVV90a3gwcldhS0NMM0lGYWpUUlJTQWM4QXdSOWZ4aWRYOHdXT2htb3JRbDloUUcyMms0MWZfc2Z6UzdLNVZ4dkhFUDJjaFBWRktEUWxYT3pOalExR21sM0pUZUVCN3FXZW94ZG9obG1fVzhwWnBOTk5aTTR5OEkydkF0ZlBmaHBvOVd2ejUxa2t0ci1hekEyellR?oc=5)
+
+---
+
 ### ['Bachelorette' Star Katie Thurston, 35, Closes Out 2026 by Reclaiming the Hawaii Trip Breast Cancer Took From Her](https://news.google.com/rss/articles/CBMiogFBVV95cUxPMThxWXlyWERoU3h6aURYQzA5QW9oZ1RQeU5DMXgwaW5qZ0xQYWZ6YXVUalpXSFU4UkV3N2p1aFJLekltUzZDLWZOVllMbDNsOU4welBqMDg3d0hBbnMtenVheFpWdDZzX3dVWUdlSzJ5ZlNkQ1JCQkJLS1ZlT3R0RWIyOTZKSmh3X2hMMmtxQzFtQ0FEQ2ZOYnMtTGF5MWVsSUE?oc=5)
 
 2026-12-30
 
 Source: [SurvivorNet](https://news.google.com/rss/articles/CBMiogFBVV95cUxPMThxWXlyWERoU3h6aURYQzA5QW9oZ1RQeU5DMXgwaW5qZ0xQYWZ6YXVUalpXSFU4UkV3N2p1aFJLekltUzZDLWZOVllMbDNsOU4welBqMDg3d0hBbnMtenVheFpWdDZzX3dVWUdlSzJ5ZlNkQ1JCQkJLS1ZlT3R0RWIyOTZKSmh3X2hMMmtxQzFtQ0FEQ2ZOYnMtTGF5MWVsSUE?oc=5)
+
+---
+
+### [A miraculous rescue: 4-day-old baby boy with a 2.1 kg tumor.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUzR4YV9GZnRHRTl6LXk5NnBWUlkzLTJ0NmREdjBCbXNtSG5qRms5U3JQdklVSDNXay02X1FQLWlFb045LWlRRm5LeTdWcmxVUkdwN3Uwb3F6TkRFVk5SSVQ3OW5BRmsxRjRWaTFiVlFkbWNBam5aYjZZRU5qWlpCM3FaRWZwNXp6?oc=5)
+
+2026-12-30
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUzR4YV9GZnRHRTl6LXk5NnBWUlkzLTJ0NmREdjBCbXNtSG5qRms5U3JQdklVSDNXay02X1FQLWlFb045LWlRRm5LeTdWcmxVUkdwN3Uwb3F6TkRFVk5SSVQ3OW5BRmsxRjRWaTFiVlFkbWNBam5aYjZZRU5qWlpCM3FaRWZwNXp6?oc=5)
 
 ---
 
@@ -422,30 +446,6 @@ Source: [Yahoo Life UK](https://news.google.com/rss/articles/CBMifEFVX3lxTFA0eGJ
 2026-12-28
 
 Source: [Limapagi](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDcWZZLTd4RGlGM0hOV0tHdDllV0ctMjREbFRiQnA5cjBmZUZJM21PTDhuY0pPNVRteVNBUTR6WmdLcUh1YmIwSy04cEpZNWt2ZzZ5UUZIVmpxTEJwV3N1YXpmM3Y1QzQ?oc=5)
-
----
-
-### [Charitable Support for Pediatric Cancer Care in Nigeria: An Exploratory Qualitative Study and Proposed Implementation Framework](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdW1fRDI3YWcxbWUyM2hmblpEQU1GM2lEQW5GbUJ3dVdFLU1iUDgwV1FJVHlhZ3U3ZUU0TWp2UDZQd2ZyUUdoZEF1cWthNEVocVdUVVpRV1Rpa1ZIWGxtMG00bFNTZEJMZjRqbURvczZNdWUyS2tRc3gzSHlwOVVjR1o5ZnZrRjlRbnBWZ2JSQW9aa2dibWMzelhIYXBreGNEZFR3cHJ0a1IzZWF2N2M5Q1VveFF0TC1acGRSSENaV2E3RUZ6UGliVnpPb3B4blN1QkxnU0ZEWDlaUTYxRFI1NzJhSGhQNUYwdWpHb3pJVnV2dTRYNkY3RQ?oc=5)
-
-2026-12-28
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdW1fRDI3YWcxbWUyM2hmblpEQU1GM2lEQW5GbUJ3dVdFLU1iUDgwV1FJVHlhZ3U3ZUU0TWp2UDZQd2ZyUUdoZEF1cWthNEVocVdUVVpRV1Rpa1ZIWGxtMG00bFNTZEJMZjRqbURvczZNdWUyS2tRc3gzSHlwOVVjR1o5ZnZrRjlRbnBWZ2JSQW9aa2dibWMzelhIYXBreGNEZFR3cHJ0a1IzZWF2N2M5Q1VveFF0TC1acGRSSENaV2E3RUZ6UGliVnpPb3B4blN1QkxnU0ZEWDlaUTYxRFI1NzJhSGhQNUYwdWpHb3pJVnV2dTRYNkY3RQ?oc=5)
-
----
-
-### [Studies Advance Prevention, Early Detection of Pancreatic Cancer - Clinical Oncology News](https://news.google.com/rss/articles/CBMivwFBVV95cUxOLVJHM20yQVNvT0ZXVVYyMUIxbFItX2lIMkxuQXRfdXhjbXdoZDFFTnFuMU5UVEh3eHlNWnYwb3pPQ1ZWTTBuNnZ6YjdXcXF1bldTbXZfam1GamhfWFRtdVBiVWdVVUFrcjBMOHB6LS1lX25yTExIZGRNU0dYX1hIVldtWTV3Vm1XdXo5a2N2UW1IRW5iVU1tMFNNVmZCVzE2YlFCZ0xLM0d5UFhHM3VEcnFlRlRlY3ZRREx6V1ZUTQ?oc=5)
-
-2026-12-28
-
-Source: [Clinical Oncology News](https://news.google.com/rss/articles/CBMivwFBVV95cUxOLVJHM20yQVNvT0ZXVVYyMUIxbFItX2lIMkxuQXRfdXhjbXdoZDFFTnFuMU5UVEh3eHlNWnYwb3pPQ1ZWTTBuNnZ6YjdXcXF1bldTbXZfam1GamhfWFRtdVBiVWdVVUFrcjBMOHB6LS1lX25yTExIZGRNU0dYX1hIVldtWTV3Vm1XdXo5a2N2UW1IRW5iVU1tMFNNVmZCVzE2YlFCZ0xLM0d5UFhHM3VEcnFlRlRlY3ZRREx6V1ZUTQ?oc=5)
-
----
-
-### [Nora Muchanic, Longtime TV News Reporter in New Jersey, Dies of Cancer at 69](https://news.google.com/rss/articles/CBMihAFBVV95cUxQcG5YMkFBU3BfUU10ek1IcVUyV3J3b1VmaXNhWVFJZWpWWXpWcHp0SldOS3VUNDRBaElZZE9ZbUpwX1I4cjR1YzI1T1BWdEdTalVsVk8yV19YQlRZTU94LTRYeWhIdndGR0huTVpNU1lCdVMtUjd0dVA5bzlTOXAwNldKQlQ?oc=5)
-
-2026-12-28
-
-Source: [People.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxQcG5YMkFBU3BfUU10ek1IcVUyV3J3b1VmaXNhWVFJZWpWWXpWcHp0SldOS3VUNDRBaElZZE9ZbUpwX1I4cjR1YzI1T1BWdEdTalVsVk8yV19YQlRZTU94LTRYeWhIdndGR0huTVpNU1lCdVMtUjd0dVA5bzlTOXAwNldKQlQ?oc=5)
 
 ---
 

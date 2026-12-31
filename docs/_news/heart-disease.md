@@ -40,6 +40,22 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxQY1pfWjZqT0
 
 ---
 
+### [Study Links Right Atrial Strain With Heart Failure in Dogs](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaGFiVHJrR2Jfd0hhWVlUeWNqZDBodjkxbDdTaWozeW83X2V0YlU5dUQyTFhZcGNtMi12bllNai10bXJVOEVzYjRJbWY1UDVXU201ZElMOVMyN1NwNTdjOWt4Rjdpa3l1dXhyTHRLZ3JtRXlodXFBcDNCTnpMSXIxbkpTd0NEMTlHLWtr?oc=5)
+
+2026-12-31
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaGFiVHJrR2Jfd0hhWVlUeWNqZDBodjkxbDdTaWozeW83X2V0YlU5dUQyTFhZcGNtMi12bllNai10bXJVOEVzYjRJbWY1UDVXU201ZElMOVMyN1NwNTdjOWt4Rjdpa3l1dXhyTHRLZ3JtRXlodXFBcDNCTnpMSXIxbkpTd0NEMTlHLWtr?oc=5)
+
+---
+
+### [TK Carter cause of death: Systolic heart failure at 69, examiner reported](https://news.google.com/rss/articles/CBMingFBVV95cUxNSTNnQ2laVVBydDM1NjJCakhGUUJDQ19uc1JCeE5LMzFqZzA5Z2VndTlyc1BXVXB1SmR5LTBXLXhqZmZoTjl4WVNTal9Wd3BiSFRrOXR3NDlPX2JUcllDMDdFMFhmeC01cG0weEROVUhzSUVlVnBXbkMzVGJGMnpmX0JtbmhnOTVGYWRQUU9TSkMtbGFDVFBnYTNuSU5WUQ?oc=5)
+
+2026-12-30
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMingFBVV95cUxNSTNnQ2laVVBydDM1NjJCakhGUUJDQ19uc1JCeE5LMzFqZzA5Z2VndTlyc1BXVXB1SmR5LTBXLXhqZmZoTjl4WVNTal9Wd3BiSFRrOXR3NDlPX2JUcllDMDdFMFhmeC01cG0weEROVUhzSUVlVnBXbkMzVGJGMnpmX0JtbmhnOTVGYWRQUU9TSkMtbGFDVFBnYTNuSU5WUQ?oc=5)
+
+---
+
 ### [Call to return recalled heart failure and high blood pressure medication - South African Government News Agency](https://news.google.com/rss/articles/CBMirAFBVV95cUxOcXRSYllLR09wajBweG9SNEZ4dWhva18zT1RQcVlkX3FqVXM5SlA5V0l2Z1ZPZWZ2WWpVdW5tSkJtbURjYmpOaWJyclRSS3RuRkpjY1U4S1A2UGNOWmNpNkc3RXROdG1la2JUQWN1X1p6WFpqTWVFVUl0UmtCVHRxV0ljOFd2Qzh5cmJ2aG81amJYNmFZSDMwUm9Hc19rRm54YVZMT2JOMGRoOWNO?oc=5)
 
 2026-12-30
@@ -431,22 +447,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMitwJBVV95cUxPdlFzRlFDMz
 2026-12-20
 
 Source: [Inkorr](https://news.google.com/rss/articles/CBMivwFBVV95cUxOVG9yQVlMMVpHLW1WMmR2NjMxU3pfOEVIcGdtTG1NLV9JNTFBM2RkNnAwV2V4SE5WZEVQbHdNTUVaMUp0bUdkd1ZHTExOTXhqOHp4WGdKNncwVXZnQjJTVUxCYy1KZFFNNzNwb3V2SU5oR2E2SFI1Undrc3M5c2lrd0lwX0FndnpaalJoMlJ3ZkZTTkZhLWZsMmRlLTJmNDRralYzT3N6bUFoUFZ2U3VSaGdaMHI4T3BqaEF4dngwVdIBxAFBVV95cUxOQi1nam00ZjNCSllPWi1Pa1NHY2wtQzh6ZENkOVdkUzNhemIxZ1F0TzBiTDJLZ2FPcm1KX2tfZUJ0NUNyOWZ0My1wWXJSUmRZQXdTWUVYSVNHSE1FUEpRa1ZSMzJjd2N0TjNZcXhyV2g2MEN5NGswSmxERUROVm54S01FVkM0WHNUaEVXeGROQmF2MnF0UDBxNHZUVW9waWNEbHFFY2R1ODA4N0pqY0lPVlNaT015azVUZ1JxbUE3X3hoSUk1?oc=5)
-
----
-
-### [Canadian Emergency Physicians Publish Acute Heart Failure Checklist](https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ1pUd0dFeWY4WjExeUIxM3pEN01EaVJqcVJVazFEWVhvMU9IMXh6X0RYbU5mekdQTHA5b1ZTRzB4ZUIxdU1GTllRSDJ6SUFyU2NsaHpia0NJbnI4YUEtcy13TlVuajdHRGtOazBBcE5sREsyZlhjV1VUOTM4X3ExbkdsTHllOTMtYkJmTEVSci0yNlU4bmVn?oc=5)
-
-2026-12-20
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ1pUd0dFeWY4WjExeUIxM3pEN01EaVJqcVJVazFEWVhvMU9IMXh6X0RYbU5mekdQTHA5b1ZTRzB4ZUIxdU1GTllRSDJ6SUFyU2NsaHpia0NJbnI4YUEtcy13TlVuajdHRGtOazBBcE5sREsyZlhjV1VUOTM4X3ExbkdsTHllOTMtYkJmTEVSci0yNlU4bmVn?oc=5)
-
----
-
-### [From Screening to Treatment: Unmet Needs in Iron Deficiency Management in Heart Failure](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbGpWdGQ4V0RYM0xfSDA3NXY0OFRDdEJSQTJkbDJVaHlNNEJNOGRRN1lSMzk3cW1tRC1vWENLOHpCcTdodmk0SXdYQnhIUmJna0tVMnEtbFh4MzJUU2FTd2lWbzhRc0hySHdHZU4xYkp5NDE2V3NIQWM0WWtXQVRZd0tVU1ZPdUh4cFpqZHNHU29WX2pkVDdyVTBIT2FMeV9HSmlxRmhZWHpZelhXZnRheU9SQmlqcUZPblROS1Z5a0VaZlk?oc=5)
-
-2026-12-19
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbGpWdGQ4V0RYM0xfSDA3NXY0OFRDdEJSQTJkbDJVaHlNNEJNOGRRN1lSMzk3cW1tRC1vWENLOHpCcTdodmk0SXdYQnhIUmJna0tVMnEtbFh4MzJUU2FTd2lWbzhRc0hySHdHZU4xYkp5NDE2V3NIQWM0WWtXQVRZd0tVU1ZPdUh4cFpqZHNHU29WX2pkVDdyVTBIT2FMeV9HSmlxRmhZWHpZelhXZnRheU9SQmlqcUZPblROS1Z5a0VaZlk?oc=5)
 
 ---
 

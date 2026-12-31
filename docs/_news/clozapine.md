@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clozapine. 9 predicted indications."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Clozapine News
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Clozapine with the latest he
 </div>
 
 ## Related News (50)
+
+### [GMA News. . Food as Medicine — Van Gogh is Bipolar founder Jetro Vin Rafael on choosing life 
+
+“Bipolar is no longer a curse for me—it’s a gift.” 
+
+Can the food on your plate actually help heal your mind? 
+
+Howie Severino speaks with artist and chef Jetro Vin Rafael, founder of Quezon City's iconic restaurant, Van Gogh is Bipolar. 
+
+Jetro opens up about his struggle with clinical depression, his decision to move away from conventional medication, and his exploration of what he calls “mood-healing nutrition.” 
+
+He recounts how his relationship with food, together with his journey alongside his late partner, Robert Alejandro, helped transform personal crisis into a sanctuary of healing for others.](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX0hBMThiTko0eDkwWFZ6ckdpSDdTLWd5Y0V6bklUZTV1dWhPdW9YaVZYSTZVZjE2TnJOanVlMWVXc29xT3NUNlE2UzlfdUZVeWpCd3Z6akFaYWJ1emQ3RmRtRjJtUkpEaF8taGtOOWdyay1Zem5CNE9XQzM0eEd0LW1UbEFGWU10OC1IcVZaai1wbk5zaEN6OTlkYzdGM0lmWGZWTGt2WGthSVEtLW5QTERFbGVab1FDb0ZtNWNqdC12Sm85Y1FFaHdIb1VEVGFXT2tQQQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX0hBMThiTko0eDkwWFZ6ckdpSDdTLWd5Y0V6bklUZTV1dWhPdW9YaVZYSTZVZjE2TnJOanVlMWVXc29xT3NUNlE2UzlfdUZVeWpCd3Z6akFaYWJ1emQ3RmRtRjJtUkpEaF8taGtOOWdyay1Zem5CNE9XQzM0eEd0LW1UbEFGWU10OC1IcVZaai1wbk5zaEN6OTlkYzdGM0lmWGZWTGt2WGthSVEtLW5QTERFbGVab1FDb0ZtNWNqdC12Sm85Y1FFaHdIb1VEVGFXT2tQQQ?oc=5)
+
+---
 
 ### [There might be 3 different types of ADHD, new brain study suggests - Hiru News](https://news.google.com/rss/articles/CBMipgFBVV95cUxPUDRDdUJSYk5IcS04UndYN3VMNHdIMkxTeEx3S2ZXemNlUDd6cmdLVEtVMnZKZzBranBLak9EdHVpSVFERUJpdVByZHJqRmZ2YWRQb01aWG8tb3FQbmxnUnRaczNDWXVnUGRKbnQwY2R4TDZhSzlpbHdMbVEtcTNzTE50Y09YY3R6dmNMcVFCX3ptdE1KVk5FU3Mza2p2QUloY1RIc0lB?oc=5)
 
@@ -530,16 +550,6 @@ Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMikwFBVV95cUx
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Contemporary Pediatrics](https://news.google.com/rss/articles/CBMitAFBVV95cUxNd1dfbk1mZm85VTJTeFhVcnBlb0VYMHNyaW9UeHZKR1FTUkRzczFUdElYNW83TVdLdXU1VGhBQ3FxOVFnVWpBWWFXZjF5aUZoTFJMaG1vbVpwdno2V0lNeGp0Y0xnV1ktZFZzY3YzalRkSFVEWTI0aF9QY0NsRHM2VGFLaWV2M0tkNWJnd1dyYzNCOTgyQklaSUcwSFJUY0NNLUZGYXF1ei1CS09pWEtnTTV0dXk?oc=5)
-
----
-
-### [What to know about new ADHD medication](https://news.google.com/rss/articles/CBMib0FVX3lxTE9nc3ZUVFVfYWpfU3YwcVdOVzdMMmwxaFVCSmdrZ28zb2dBZmNJbC1sc20yYkpsQ09VZHVmd1lfU0ZZVVVydlkyZDY3ODFTbUFrQzhVYzFWb3VJSkRzdElPQUozMlJZWE5IWU10eTY4VQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [WBUR](https://news.google.com/rss/articles/CBMib0FVX3lxTE9nc3ZUVFVfYWpfU3YwcVdOVzdMMmwxaFVCSmdrZ28zb2dBZmNJbC1sc20yYkpsQ09VZHVmd1lfU0ZZVVVydlkyZDY3ODFTbUFrQzhVYzFWb3VJSkRzdElPQUozMlJZWE5IWU10eTY4VQ?oc=5)
 
 ---
 

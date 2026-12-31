@@ -3,7 +3,7 @@ layout: default
 title: "myelodysplastic syndrome News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myelodysplastic syndrome. 7 articles, 5 related drugs."
+description: "Health news about myelodysplastic syndrome. 6 articles, 5 related drugs."
 permalink: /news/myelodysplastic-syndrome/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about myelodysplastic syndrome?">
-<strong>myelodysplastic syndrome</strong> currently has <strong>7 news articles</strong> and 5 related drugs.
+<strong>myelodysplastic syndrome</strong> currently has <strong>6 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “myelodysplastic syndro
 </ul>
 </div>
 
-## Related News (7)
+## Related News (6)
 
 ### [Analysis of outcomes in acute myeloid leukemia or myelodysplastic syndrome (IMAGE)](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wX0VOSnVEMUQ5VjY5a3VBSFNCU2F4Um5NN1pMZlNWWVUtX3lvN2d2ZF9FbTN6cHlWaEtFVFFtbnYwbWRnRExyRDlkZk1nV1BNMWN5cHZIVWk?oc=5)
 
@@ -79,14 +79,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxNY3RZOX
 2026-12-08
 
 Source: [BMT InfoNet](https://news.google.com/rss/articles/CBMieEFVX3lxTE1TNVA5dTNSSlVYTmNESUZhVnJiYjloUFMtbWFWMnMtS0NqLTBXbnp5WmFnS2dINlVseHZ2dHpXb3UwV05fckxWTGJOUFdZTElOOE5aQ1RXbVZSY3o4WmpDem1uUTdHNHpvUWVleUxvN1VsVV85eFZZUA?oc=5)
-
----
-
-### [FDA Grants Orphan Drug Designation to Lisaftoclax for Myelodysplastic Syndrome](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQlNLWFVQd0g5T0JxekNRLWpnaW5fZTNRTjFXM3ZVUHNBdHo2cUU2WERuNDdzRUxNUFVpMmJWWkdLSE4wX2V2WkVVdjRRdk1pZGNSem1aNTVKMUlFbks4MDl5TkdaWFZ4WmVxd1A4RnpDM0xtN2owZ1UwbFpTNC1EQjIzUVAxNXhiTFZmcTdSWU1Lbnlfam44RDlDemUwOWlLVWFnTHRXT3VvRWM?oc=5)
-
-2026-12-01
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQlNLWFVQd0g5T0JxekNRLWpnaW5fZTNRTjFXM3ZVUHNBdHo2cUU2WERuNDdzRUxNUFVpMmJWWkdLSE4wX2V2WkVVdjRRdk1pZGNSem1aNTVKMUlFbks4MDl5TkdaWFZ4WmVxd1A4RnpDM0xtN2owZ1UwbFpTNC1EQjIzUVAxNXhiTFZmcTdSWU1Lbnlfam44RDlDemUwOWlLVWFnTHRXT3VvRWM?oc=5)
 
 ---
 

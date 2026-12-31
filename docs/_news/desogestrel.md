@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Desogestrel?">
-<strong>Desogestrel</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Desogestrel</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Desogestrel with the latest 
 <p><a href="{{ '/drugs/desogestrel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Watch: Jung Kyung Ho Gets Defensive As Jeon Yeo Been Suspects Him Of Premature Menopause In New Drama “Synaptic Romance” Teasers](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPLWZLZ3d4TF9CM1l4THpEbjB1NmRzaDU0RHYyS1FkMFZnOWdhdWRsX18zeXc2SVVZMFZiYjZ2SGpyeHZDTjRKcXp5QUo0Um5xcnIwZEhCQmcxb1NlWUlub194aHphOE9MSVNZM0I0ZjhrNDNteDdBSExCSWVaVGNHV3BwRERUTlNtZVkxMUN0a2lVZXBoRkQwd01MQ0xJRFNRZVg1alpPYW5rNEg4LUJxSmlma3BiYmZUb3RjQ3IyUWdaejNmdFhBTWhyLTloLWlLY3NuWk01cU5JNkNwQmhGekg2bUlBempDM0x5NjRyeEtUNE9GMjJfOTFjSQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">premature menopause</span>
+
+<span class="news-basis">Link: “premature menopause” → predicted indication “primary ovarian failure” (L5)</span>
+
+Source: [Soompi](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPLWZLZ3d4TF9CM1l4THpEbjB1NmRzaDU0RHYyS1FkMFZnOWdhdWRsX18zeXc2SVVZMFZiYjZ2SGpyeHZDTjRKcXp5QUo0Um5xcnIwZEhCQmcxb1NlWUlub194aHphOE9MSVNZM0I0ZjhrNDNteDdBSExCSWVaVGNHV3BwRERUTlNtZVkxMUN0a2lVZXBoRkQwd01MQ0xJRFNRZVg1alpPYW5rNEg4LUJxSmlma3BiYmZUb3RjQ3IyUWdaejNmdFhBTWhyLTloLWlLY3NuWk01cU5JNkNwQmhGekg2bUlBempDM0x5NjRyeEtUNE9GMjJfOTFjSQ?oc=5)
+
+---
 
 ### [Jung Kyung Ho Battles Early Menopause in "Synaptic Romance" Teaser - MyDramaList News](https://news.google.com/rss/articles/CBMimAFBVV95cUxQWmttc3djbDZFdzNMZmN2YktFdWtSTzVuNklnXzhRRGl5ZDNnWnF1QVNWTkI2a2lBQXYyOFVCRy1VVTZKcm5aZmlkZmplT2RicmxYUWRRZDFCeS1nZVVVb1ZwOVY3QnJueTNXMWR1MG9FVWJ2aXhVMmthZkN0Y3FkOXIwc0hZUDdZVFVwd1dLdnZNbWlNOW9IOA?oc=5)
 

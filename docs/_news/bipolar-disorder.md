@@ -3,7 +3,7 @@ layout: default
 title: "bipolar (bipolar disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bipolar (bipolar disorder). 25 articles, 1 related drugs."
+description: "Health news about bipolar (bipolar disorder). 26 articles, 1 related drugs."
 permalink: /news/bipolar-disorder/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about bipolar (bipolar disorder)?">
-<strong>bipolar (bipolar disorder)</strong> currently has <strong>25 news articles</strong> and 1 related drugs.
+<strong>bipolar (bipolar disorder)</strong> currently has <strong>26 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,25 @@ This page brings together the latest health news about “bipolar” and lists t
 </ul>
 </div>
 
-## Related News (25)
+## Related News (26)
+
+### [GMA News. . Food as Medicine — Van Gogh is Bipolar founder Jetro Vin Rafael on choosing life 
+
+“Bipolar is no longer a curse for me—it’s a gift.” 
+
+Can the food on your plate actually help heal your mind? 
+
+Howie Severino speaks with artist and chef Jetro Vin Rafael, founder of Quezon City's iconic restaurant, Van Gogh is Bipolar. 
+
+Jetro opens up about his struggle with clinical depression, his decision to move away from conventional medication, and his exploration of what he calls “mood-healing nutrition.” 
+
+He recounts how his relationship with food, together with his journey alongside his late partner, Robert Alejandro, helped transform personal crisis into a sanctuary of healing for others.](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX0hBMThiTko0eDkwWFZ6ckdpSDdTLWd5Y0V6bklUZTV1dWhPdW9YaVZYSTZVZjE2TnJOanVlMWVXc29xT3NUNlE2UzlfdUZVeWpCd3Z6akFaYWJ1emQ3RmRtRjJtUkpEaF8taGtOOWdyay1Zem5CNE9XQzM0eEd0LW1UbEFGWU10OC1IcVZaai1wbk5zaEN6OTlkYzdGM0lmWGZWTGt2WGthSVEtLW5QTERFbGVab1FDb0ZtNWNqdC12Sm85Y1FFaHdIb1VEVGFXT2tQQQ?oc=5)
+
+2026-12-31
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX0hBMThiTko0eDkwWFZ6ckdpSDdTLWd5Y0V6bklUZTV1dWhPdW9YaVZYSTZVZjE2TnJOanVlMWVXc29xT3NUNlE2UzlfdUZVeWpCd3Z6akFaYWJ1emQ3RmRtRjJtUkpEaF8taGtOOWdyay1Zem5CNE9XQzM0eEd0LW1UbEFGWU10OC1IcVZaai1wbk5zaEN6OTlkYzdGM0lmWGZWTGt2WGthSVEtLW5QTERFbGVab1FDb0ZtNWNqdC12Sm85Y1FFaHdIb1VEVGFXT2tQQQ?oc=5)
+
+---
 
 ### [‘In Sickness and in Health’: What Kanye West’s Bipolar Crisis Asked of Wife Bianca Censori - EEW Magazine](https://news.google.com/rss/articles/CBMirAFBVV95cUxQcFc2RkhESWZRd3pRTkgxU0d5RkJ2VV9hUjlab0Mwc2ZDdG56N04zem5OMnA4V2g4akthR09raW00a1hwWU9hYjZyVXRCWktGX1Jvd2Z3UVo3SmlDWmk2NzlCR3pSd0VBYnNGdzdaMXc2YklDZHJVMzhHOXhBUVE3TW5icDFuVldRQ3RCYktMMzUtR3FEeVdpRjBUSS1mWHp3WndnYkNRanQ0TVBs?oc=5)
 

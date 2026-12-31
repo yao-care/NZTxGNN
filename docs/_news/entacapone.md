@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Entacapone. 10 predicted indications."
 permalink: /news/entacapone/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Entacapone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Entacapone?">
-<strong>Entacapone</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Entacapone</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Entacapone with the latest h
 <p><a href="{{ '/drugs/entacapone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (10)
 
 ### [Thalamic MRI Study Finds Region-Specific Changes in Lewy Body Dementia](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQnRxaE5jTlRKWWo1RXFUR1p0RGp2aHhybTM3MmFOYkF6Nll2MWFkdjJPWWdOYlctZGZKSEZ4Z2dMYUMzVUZRcWxtcEhLUXdKbmdqQjNlMTJCaEU0cGJLLWtJelB1TDRvemc3cGRUNGE2ZFBrMjNoMEZ3WFhJc0ZmYWNUNlpfbVBYdkhpOVdyWkpteDdPLW5TeUVTSQ?oc=5)
 
@@ -141,16 +141,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxQRlNoV2
 <span class="news-basis">Link: “lewy body dementia” → predicted indication “Lewy body dementia” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMm1vejJqVHBDMWEyV1pUMWtleUVmT2ROMFMzSERHTjhkWnJVempJbzd3aEY2QU1DaFFXWnQ3MjNNbFhXVTVaRnRzcVFIUTlhV3hSdjNudkxCVVEwZnF3eDZINFVPaDk2OUU1RFIydGR2QjFUSS1xR2tEbm5YLUd6Y3FBVWZKY1ZmMHRvc0FTNWg?oc=5)
-
----
-
-### [Why Do Some People With Lewy Body Dementia Decline Faster? - Technology Networks](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSG0wd0d0LThkTUNHQnE2anI4VGZBdEk2V2pKSVdCeldiRkZ0YlA2NlJhSEphTnNULThILTVnR3RZR3NzWFo0YWRUSnlCb2NWMElKbDc4SEExdWduSVFuS1Q3SG1BWmtha21ITnNTcmpBTlMyNEhRUGhyV3FQY04wTzFvRmVZcUYxajFBNXU4by1LYkhWTWJMd2VDUE9QU1RRM0pyQjNEM01rNnc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">lewy body dementia</span>
-
-<span class="news-basis">Link: “lewy body dementia” → predicted indication “Lewy body dementia” (L5)</span>
-
-Source: [Technology Networks](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSG0wd0d0LThkTUNHQnE2anI4VGZBdEk2V2pKSVdCeldiRkZ0YlA2NlJhSEphTnNULThILTVnR3RZR3NzWFo0YWRUSnlCb2NWMElKbDc4SEExdWduSVFuS1Q3SG1BWmtha21ITnNTcmpBTlMyNEhRUGhyV3FQY04wTzFvRmVZcUYxajFBNXU4by1LYkhWTWJMd2VDUE9QU1RRM0pyQjNEM01rNnc?oc=5)
 
 ---
 

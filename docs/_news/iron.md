@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Iron News
@@ -56,6 +56,16 @@ Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMioAJBVV95cUx
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
 Source: [GeneOnline](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbl9SRm9SWm5PWXNHWkc3WGEyQUI0QjFQLTRyRThWMVJ0c0JQdXNjTWZjb3VsU0g4MTRVdzFTZjlSckZNY2dzLThjb0ozMVJDUHRHQ1JfUXRZcUdZWnZDT2wtRFhSdVZCbDdfY0daU3VBYk1QOE9pM1dHREtCZTJXTVBJQ2VoSWhFNWRwVE5qdXJZMUZIX0luRGZtOXlPVGRsMkxzaXdOTXVlSUE5TFdqMg?oc=5)
+
+---
+
+### [‘Ferritin Face’ Might Be a Sign of Iron Deficiency - Verywell Health](https://news.google.com/rss/articles/CBMieEFVX3lxTFBfenBRbnZMN1JJamhKV1BJNUFHLUNaa3N4dXFMd1dEMHpmVVI2ZG9PeUJ4NzdLeEwyMDNTLXZPQklJemhjWWxGb0ROZ0ZpaGtkOW56dGQxbWVzeTExWXpJYkF5Xy0tQ3JPcjYtTmFrNTA1TGs0eHV6Nw?oc=5)
+
+2026-12-25 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Verywell Health](https://news.google.com/rss/articles/CBMieEFVX3lxTFBfenBRbnZMN1JJamhKV1BJNUFHLUNaa3N4dXFMd1dEMHpmVVI2ZG9PeUJ4NzdLeEwyMDNTLXZPQklJemhjWWxGb0ROZ0ZpaGtkOW56dGQxbWVzeTExWXpJYkF5Xy0tQ3JPcjYtTmFrNTA1TGs0eHV6Nw?oc=5)
 
 ---
 
@@ -406,16 +416,6 @@ Source: [University of Missouri School of Medicine](https://news.google.com/rss/
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdW5RbloyVDdfYmtNbVVIazBiOGRPdllYNFBVV2pVUl95LWh2b0dISG5yMnFsM2NjVjZZU0lrVS04a2k5SmYtellERDBRcFI1d0E3WFpnOVVBUzV6ajBGYnlOajhIMk12VWU1a29TQUI1ZnJOUHQzOTBJQUZYNklZeUNkcTZBV09kVFB1aXY3UTlFNjNpUENudmlkYWJjRUdXQllSMGV0Z3Y0UnBGbEVFZUlJQWJ3M0hPbUFzbDd3YjdaSk1mcXJrX0pnc1NwZHYwSGhLTzFn0gHbAUFVX3lxTFBFVzE4QUdOcUJZNnVrbXZYNi1wUW1WYWRzazZDZFBLNGhlbnNQeFJELVhEczdvakxjMlV1dUdIdXdFdDRXaGNJRUhEYVl5TTBsWi1UYUI0OEdGNE1iMVJIeVZGWFdyNkFMM2tiZ1BwUHYwTmZBckRpd191MlpDaTZvXzVQakJXWkZkOWM3bms3RGZqVy1zYXBXMURXSWJJc1pJM3BialJ4YlhYa2FYeG9hd3ZyWC11OW9uMnRYNDZoTkdpSEVqQ241SVNBMlI3VlVLOFdTT0NtVkRCYw?oc=5)
-
----
-
-### [Excess iron weakens brain neuron defences: Study](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZzZyOFZibUVaMGlYeTJWczdDZEVwU3hldXBleDJpaDVEYlprSGdySEpxUmxvREFtNU1xWkRuZklRb3MwYWs0R0J1cmdXRkw4c3l3a0FCblQxNkloUWhMLTZhYzNESm14TmgybDI0UUppMVpnQXFFUTFpV056U25xMThFelhodjNYaVREZlduUXotZXlURTM5QWMySkZPTkM0ZGc?oc=5)
-
-2026-12-01 <span class="news-drug-tag">Iron</span>
-
-<span class="news-basis">Link: “iron” → the news mentions this drug</span>
-
-Source: [mahamedianews](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZzZyOFZibUVaMGlYeTJWczdDZEVwU3hldXBleDJpaDVEYlprSGdySEpxUmxvREFtNU1xWkRuZklRb3MwYWs0R0J1cmdXRkw4c3l3a0FCblQxNkloUWhMLTZhYzNESm14TmgybDI0UUppMVpnQXFFUTFpV056U25xMThFelhodjNYaVREZlduUXotZXlURTM5QWMySkZPTkM0ZGc?oc=5)
 
 ---
 

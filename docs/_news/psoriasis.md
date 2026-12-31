@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about psoriasis. 50 articles, 1 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # psoriasis News
@@ -31,6 +31,22 @@ This page brings together the latest health news about “psoriasis” and lists
 </div>
 
 ## Related News (50)
+
+### [Genuine Virgin Aloe Corporation Updates TriDerma Psoriasis Control Labeling to Include Salicylic Acid Specifications](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVTJGeEtNc2h0MmotTlBxeXFUdjV3UkZfcy1XNXJSWUhEZVdUbEIzbGVwUGNMNXIwRDIyQnBLdG5rMFlFd3Q0QzBTcEFRYmg0X2FhTXFhYmNIUzZvb2RjNlFRN09ma3ljMHhYbHN4YVRRdTBZNlBFVzZTbVNrYlhld21SREE1aXpTOFNLM1A0TDl6RTh2R1FNSlRjckRTSjJueHIyWVd2QUZmWWVDYThrdTlFYjVjTktCS0FvQ3JsY0dBRWJGODFiYXdlMU1mSDBabDZWMmhYUm8xS3dv?oc=5)
+
+2026-12-31
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVTJGeEtNc2h0MmotTlBxeXFUdjV3UkZfcy1XNXJSWUhEZVdUbEIzbGVwUGNMNXIwRDIyQnBLdG5rMFlFd3Q0QzBTcEFRYmg0X2FhTXFhYmNIUzZvb2RjNlFRN09ma3ljMHhYbHN4YVRRdTBZNlBFVzZTbVNrYlhld21SREE1aXpTOFNLM1A0TDl6RTh2R1FNSlRjckRTSjJueHIyWVd2QUZmWWVDYThrdTlFYjVjTktCS0FvQ3JsY0dBRWJGODFiYXdlMU1mSDBabDZWMmhYUm8xS3dv?oc=5)
+
+---
+
+### [CHAMBER RIBBON-CUTTING: Psoriasis & Eczema Centers of Kentucky](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNzQzY1hIc29GSVlBLUhsZkl3OWE2dHVGLUFMa0RDOXNUNC16U1lLTTVsZlZGMFd0NWNMVlRaNlRTRG9DMEhUUTc5enN0VVN6bnpYdUJ3ZjJVbUVCeEYxV2tjaXdjekNzRmRCZS1lQW9LeE5Qc3B1QUNuS2VqVDd1NDg3Q2hVcVJOZUtnY2psQmwzVzJsUzNHNGZqRndTZXB1UkFYdnV3ZUZHV1BYWGZEVWNPSW1vYS1wSFNoUmtZejN3YzNxQnJOSFprVTlleUdhUlVDRmFQU2hVUmQzVnNrZWdfcUhCZw?oc=5)
+
+2026-12-31
+
+Source: [somerset-kentucky.com](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNzQzY1hIc29GSVlBLUhsZkl3OWE2dHVGLUFMa0RDOXNUNC16U1lLTTVsZlZGMFd0NWNMVlRaNlRTRG9DMEhUUTc5enN0VVN6bnpYdUJ3ZjJVbUVCeEYxV2tjaXdjekNzRmRCZS1lQW9LeE5Qc3B1QUNuS2VqVDd1NDg3Q2hVcVJOZUtnY2psQmwzVzJsUzNHNGZqRndTZXB1UkFYdnV3ZUZHV1BYWGZEVWNPSW1vYS1wSFNoUmtZejN3YzNxQnJOSFprVTlleUdhUlVDRmFQU2hVUmQzVnNrZWdfcUhCZw?oc=5)
+
+---
 
 ### [Eczema and Psoriasis Itch Eased in Mice When a Nerve Sensor Tied to Dietary Fat Was Shut Off](https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ3YydlV0WjExMmhVSEdJaWw1dDhJSGpqeUVhOVVjUGcxOEVNNmFMY0NiZmEtSW5iR2JBSWNucnNkRzBPWV91YWZDMDU5RW9KN0lieWNLem9Wd3RoQThBVmE4VlJKNG5BRmxhckNSRWd2ZjlvekdiQkNCX09oUVAtYlZ0UXIwQVZicHVGNUk5a1B4dVhYRnR4RVNyRm5LNWx3YlVpVU9YdUpYQ3hmM0lfb21NSXNaZmhPWHc?oc=5)
 
@@ -413,22 +429,6 @@ Source: [Kalkine](https://news.google.com/rss/articles/CBMiygFBVV95cUxPNkJxUUM3V
 2026-12-15
 
 Source: [kalkine.ca](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUU1PWFlEeDAxc3c0RmljV3hrb01UUkppSnM2X3pOT28wdnFHRVFqZTJRdk9UVTVxVXc1c2o5RkpIRWhVbDlOeUk4NmdOUTZmaldIc181b0I0SnhTb3hsSDdmSzFVbTZVYzRzLUFPc19YMTV3RFJyOU9yVTFoTmliYVpCZDNKRzk4VmZIY04zQy0zSGY5aU52ajVkanduTFNSWWk2dEk3dGdrLXZxVEZvT3ZtSTNiOUp1Ukt1Z0xnNUhtaWNhdFdyeWhvMlFIbFdFQVE?oc=5)
-
----
-
-### [A soldier was diagnosed with psoriasis affecting over 70% of the skin, but the medical commission twice declared him fit: what the court decided - Судово-юридична газета](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVFBWQ3A5UjlkQzN2TmpPS3JzWXNyT0ZkTHZwLVRxR0U5b2RMX3ZrZUVtWHRKSDFDMXNUQ25wUzNJS3ZmN2o2OVhXU29MQ0ZLWENHWXJMNzI5QkFKOXhRZHRqbWUxcU1ybGE5SDlZZ2ktczhOZnNuTHF5b1FkQWRIYktvR3gxcTFxcXlHRW5JZnprNEJleHRLVTdBZVdzREhXdFdMYl9ITllTNjN4bXZFSmVXTzZzOVJTN3hvUmxScjB0NWpKMnVGa01xa0Q1MU5qNklUS3d5WnFUb1M5TlctTnNtSEJnM3M1RmhkTDhRQkV1TGZLZ3EtOA?oc=5)
-
-2026-12-15
-
-Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVFBWQ3A5UjlkQzN2TmpPS3JzWXNyT0ZkTHZwLVRxR0U5b2RMX3ZrZUVtWHRKSDFDMXNUQ25wUzNJS3ZmN2o2OVhXU29MQ0ZLWENHWXJMNzI5QkFKOXhRZHRqbWUxcU1ybGE5SDlZZ2ktczhOZnNuTHF5b1FkQWRIYktvR3gxcTFxcXlHRW5JZnprNEJleHRLVTdBZVdzREhXdFdMYl9ITllTNjN4bXZFSmVXTzZzOVJTN3hvUmxScjB0NWpKMnVGa01xa0Q1MU5qNklUS3d5WnFUb1M5TlctTnNtSEJnM3M1RmhkTDhRQkV1TGZLZ3EtOA?oc=5)
-
----
-
-### [Oruka Therapeutics stock soars as drug trial puts it on path to compete in crowded psoriasis space - The Business Journals](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM0ZQdGltZTk2cEdpTTVGTkpRZUh3b2NxNnFZSDBMREpzVmVHR0pYUzZFQjVsWGZZU0JwNDFsVjQtNktBdWZodlliUkF3MUlCNFEtVVlMaTNOTjc2ZkRaN0NIY01TNV9xU2xyLU1IU19ScXlIRGtlZW80UVVJemExMHpPQUI4VDFiRkptZXpDNEFOZ2Q1NktBNllwdmlqTlZ3VGJlQUs3SzE?oc=5)
-
-2026-12-14
-
-Source: [The Business Journals](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM0ZQdGltZTk2cEdpTTVGTkpRZUh3b2NxNnFZSDBMREpzVmVHR0pYUzZFQjVsWGZZU0JwNDFsVjQtNktBdWZodlliUkF3MUlCNFEtVVlMaTNOTjc2ZkRaN0NIY01TNV9xU2xyLU1IU19ScXlIRGtlZW80UVVJemExMHpPQUI4VDFiRkptZXpDNEFOZ2Q1NktBNllwdmlqTlZ3VGJlQUs3SzE?oc=5)
 
 ---
 

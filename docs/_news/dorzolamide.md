@@ -41,6 +41,26 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 
 ## Related News (50)
 
+### [66-year-old woman hospitalized for respiratory failure, La Mesa CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWHJuRU8yUlY0dlVCT0d0cU94Ul9oRmh0YnRlT2FBNHJTbUJzbXR0bVJ4WWQzbEhrMWZPT2dLVHVyd3pXbklLOEdNRXlpLWRrWW5EMEl3blpDc1RiZEloUHczQllsUVBWSVU5SFUxZHZTcDBWU3JLcmFNRWhpT1pEVS1MTzY5UFRYQkd6ZjlSNW1TVEFjYXI5dGJBc2dhSGktcWlOM0g1ZXhtbGJGYlBKVm1MR1pPek5oMVVOMElzWUlhSTRTcXFEaQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWHJuRU8yUlY0dlVCT0d0cU94Ul9oRmh0YnRlT2FBNHJTbUJzbXR0bVJ4WWQzbEhrMWZPT2dLVHVyd3pXbklLOEdNRXlpLWRrWW5EMEl3blpDc1RiZEloUHczQllsUVBWSVU5SFUxZHZTcDBWU3JLcmFNRWhpT1pEVS1MTzY5UFRYQkd6ZjlSNW1TVEFjYXI5dGJBc2dhSGktcWlOM0g1ZXhtbGJGYlBKVm1MR1pPek5oMVVOMElzWUlhSTRTcXFEaQ?oc=5)
+
+---
+
+### [Man with respiratory failure transported in Tucson hospital, Tucson AZ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPbmZkei1KbDl0djVtZEczQVVyS21mMWd4VVg2SFo0eG5yWHQ1UmJObUtXcXpvSlc0R1FhMllwNFhib1EwYWpUcU9EaXZIWDlpM0ZLc0Z1Qk4wLU4wOVc3TEpybTVkellyNS15YnVHbWV4YkpfNXpkSHNiQXFETi1ucGo2aG5DU0dCRzh5NGFaUW12WkhUc1JCWmZyNG82czRmaU5VTGhKbjJlVzZfM2U3cHFJUUUtM1JZVGQ4SnZId2dqOWNMMmo1OXZGSk0?oc=5)
+
+2026-12-30 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPbmZkei1KbDl0djVtZEczQVVyS21mMWd4VVg2SFo0eG5yWHQ1UmJObUtXcXpvSlc0R1FhMllwNFhib1EwYWpUcU9EaXZIWDlpM0ZLc0Z1Qk4wLU4wOVc3TEpybTVkellyNS15YnVHbWV4YkpfNXpkSHNiQXFETi1ucGo2aG5DU0dCRzh5NGFaUW12WkhUc1JCWmZyNG82czRmaU5VTGhKbjJlVzZfM2U3cHFJUUUtM1JZVGQ4SnZId2dqOWNMMmo1OXZGSk0?oc=5)
+
+---
+
 ### [Male pattern baldness and mental health: why hair loss can be more than a cosmetic concern - ATV Today](https://news.google.com/rss/articles/CBMiWkFVX3lxTE41bk55MjU1YlBBOXpVY1F5ZVU5RzVfY0Q5M1lSZWZRWkljWW0xV2VwMENZQVVWQXNYRUNTcFVJQ3FiWGxPMnlHMjQzY3ktT1pXNVltT1lFNWt1UQ?oc=5)
 
 2026-12-28 <span class="news-indication-tag">hair loss</span> <span class="news-indication-tag">male pattern baldness</span>
@@ -518,26 +538,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JY0FHZk
 <span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTkt2d0RiQTNpZ1E5djJQQ015cFhaRU5ZSDRVZFVaZHcwOG1MNjFuU1VCdEpjX2pSSFprc3BnRGxNZDRTd25oTThJTWMwRUhUNDJzYS0zcXNzcVVnOEx0d1ljaHlYN19WQUVLbTdQSURTTEwzRDlSU3AxMG11cjV0QUEwMUtDRUI0bmZaVUxUM0syODZzUkJuRzd4bXdmWTVKbjBlR3p4RFFNa2dTZHhodFZpV0RHTWRGeU9uZlM5Nmd4TDRvbWZTVm5pMDRGQXNURGtvWk5wN1pyRTA?oc=5)
-
----
-
-### [Warning: RSV virus causes pneumonia and severe respiratory failure: Over 80% of children are susceptible.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOVjFINEV6MEYyOHZtS1lPTEZUT2E5d1NDNDRDb2JueUlicWNFVUc2b3hVdXpxcmdWVDVsMHlycTFSTXNWcXVHUGdfbHJfbGw0cGpyR2Q1YllkQmZLVzBpYVZfX0xTb1FpU3BESWxmLTRfTmF6RGJVZWsyZll1SUJITWxwZkRjWXlKNUh6eFRkcXdGMU1PaVJV?oc=5)
-
-2026-12-19 <span class="news-indication-tag">respiratory failure</span>
-
-<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOVjFINEV6MEYyOHZtS1lPTEZUT2E5d1NDNDRDb2JueUlicWNFVUc2b3hVdXpxcmdWVDVsMHlycTFSTXNWcXVHUGdfbHJfbGw0cGpyR2Q1YllkQmZLVzBpYVZfX0xTb1FpU3BESWxmLTRfTmF6RGJVZWsyZll1SUJITWxwZkRjWXlKNUh6eFRkcXdGMU1PaVJV?oc=5)
-
----
-
-### [124,000+ Reviews! Shoppers 40+ With Hair Loss Say This $10 Rosemary Oil Works ‘Like Magic’](https://news.google.com/rss/articles/CBMilAFBVV95cUxOLTd2MmEzY1hPdS13MEg5aVUzRkY0OV9fUE9KLUN3dWc0UmYyaE1COEJIcktMNEt4eGF3bkp4UXBia1BjZlE2NWRpdlQzRUlvUXpBaUtwZWczNWFlYk1NRjFQajRhNEdxbWhaM1gzZlhabXVOYTJWSzBLVmdHRGVnQ0dQc3NqS3ZWdWFOR1pDWDFxVDh2?oc=5)
-
-2026-12-19 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMilAFBVV95cUxOLTd2MmEzY1hPdS13MEg5aVUzRkY0OV9fUE9KLUN3dWc0UmYyaE1COEJIcktMNEt4eGF3bkp4UXBia1BjZlE2NWRpdlQzRUlvUXpBaUtwZWczNWFlYk1NRjFQajRhNEdxbWhaM1gzZlhabXVOYTJWSzBLVmdHRGVnQ0dQc3NqS3ZWdWFOR1pDWDFxVDh2?oc=5)
 
 ---
 

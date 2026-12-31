@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Natalizumab. 5 predicted indications."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Natalizumab News
@@ -38,6 +38,26 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 </div>
 
 ## Related News (50)
+
+### [Genuine Virgin Aloe Corporation Updates TriDerma Psoriasis Control Labeling to Include Salicylic Acid Specifications](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVTJGeEtNc2h0MmotTlBxeXFUdjV3UkZfcy1XNXJSWUhEZVdUbEIzbGVwUGNMNXIwRDIyQnBLdG5rMFlFd3Q0QzBTcEFRYmg0X2FhTXFhYmNIUzZvb2RjNlFRN09ma3ljMHhYbHN4YVRRdTBZNlBFVzZTbVNrYlhld21SREE1aXpTOFNLM1A0TDl6RTh2R1FNSlRjckRTSjJueHIyWVd2QUZmWWVDYThrdTlFYjVjTktCS0FvQ3JsY0dBRWJGODFiYXdlMU1mSDBabDZWMmhYUm8xS3dv?oc=5)
+
+2026-12-31 <span class="news-drug-tag">Salicylic Acid</span> <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVTJGeEtNc2h0MmotTlBxeXFUdjV3UkZfcy1XNXJSWUhEZVdUbEIzbGVwUGNMNXIwRDIyQnBLdG5rMFlFd3Q0QzBTcEFRYmg0X2FhTXFhYmNIUzZvb2RjNlFRN09ma3ljMHhYbHN4YVRRdTBZNlBFVzZTbVNrYlhld21SREE1aXpTOFNLM1A0TDl6RTh2R1FNSlRjckRTSjJueHIyWVd2QUZmWWVDYThrdTlFYjVjTktCS0FvQ3JsY0dBRWJGODFiYXdlMU1mSDBabDZWMmhYUm8xS3dv?oc=5)
+
+---
+
+### [CHAMBER RIBBON-CUTTING: Psoriasis & Eczema Centers of Kentucky](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNzQzY1hIc29GSVlBLUhsZkl3OWE2dHVGLUFMa0RDOXNUNC16U1lLTTVsZlZGMFd0NWNMVlRaNlRTRG9DMEhUUTc5enN0VVN6bnpYdUJ3ZjJVbUVCeEYxV2tjaXdjekNzRmRCZS1lQW9LeE5Qc3B1QUNuS2VqVDd1NDg3Q2hVcVJOZUtnY2psQmwzVzJsUzNHNGZqRndTZXB1UkFYdnV3ZUZHV1BYWGZEVWNPSW1vYS1wSFNoUmtZejN3YzNxQnJOSFprVTlleUdhUlVDRmFQU2hVUmQzVnNrZWdfcUhCZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [somerset-kentucky.com](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNzQzY1hIc29GSVlBLUhsZkl3OWE2dHVGLUFMa0RDOXNUNC16U1lLTTVsZlZGMFd0NWNMVlRaNlRTRG9DMEhUUTc5enN0VVN6bnpYdUJ3ZjJVbUVCeEYxV2tjaXdjekNzRmRCZS1lQW9LeE5Qc3B1QUNuS2VqVDd1NDg3Q2hVcVJOZUtnY2psQmwzVzJsUzNHNGZqRndTZXB1UkFYdnV3ZUZHV1BYWGZEVWNPSW1vYS1wSFNoUmtZejN3YzNxQnJOSFprVTlleUdhUlVDRmFQU2hVUmQzVnNrZWdfcUhCZw?oc=5)
+
+---
 
 ### [Eczema and Psoriasis Itch Eased in Mice When a Nerve Sensor Tied to Dietary Fat Was Shut Off](https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ3YydlV0WjExMmhVSEdJaWw1dDhJSGpqeUVhOVVjUGcxOEVNNmFMY0NiZmEtSW5iR2JBSWNucnNkRzBPWV91YWZDMDU5RW9KN0lieWNLem9Wd3RoQThBVmE4VlJKNG5BRmxhckNSRWd2ZjlvekdiQkNCX09oUVAtYlZ0UXIwQVZicHVGNUk5a1B4dVhYRnR4RVNyRm5LNWx3YlVpVU9YdUpYQ3hmM0lfb21NSXNaZmhPWHc?oc=5)
 
@@ -528,26 +548,6 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiwgFBVV95cUx
 <span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
 
 Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSFlDdnE1Yzh2MjJDMmxFUWJMRWR0V0FvWXFKaGpaQ0VabDVPRTZUSnF1WmxFdmVwRTVudkRqa3Q0Zk5BQkl1aS11ZzMzbVlRM0pxM2ZCVUhsazlGNXF0OHdDTXFHb1ZMN0FWdG9zQ0M2UzdfOFBCQjlsTkMyNVNHRklEeDMwQmswdFdQRXhueGFNT3FQejd1VWVKdXh4UEttbDMxcHVQUVRWcDJ1WHU3LWZPOTZ2YjNKMkN5YWdPWm4tSXA1MldDWW9VZEVHQWZwOFNhX1BHcFZzOUE?oc=5)
-
----
-
-### [Oruka Stock Rallies 16% on Positive Psoriasis Data as Phase III Nears](https://news.google.com/rss/articles/CBMimgFBVV95cUxPN2pUM3JBeXF0SjdZRVNBR3NhekVFSGpXWHJGLXAxeWwzVEl4ZV9LVUt0T2xEUFhQWGUzb3ZBQm5yNU9sQ3BmWHVYeEhjUFYyOTItMGt3dzhOUmlQSmxEM2p1WldPRzQ4eVRGQ295UkdTd29KcXVOSjFzV0U3QndKQnVIX1pWMC1teG5NR2lCOVBJcWRMVElfMXdB?oc=5)
-
-2026-12-15 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
-
-Source: [Nasdaq](https://news.google.com/rss/articles/CBMimgFBVV95cUxPN2pUM3JBeXF0SjdZRVNBR3NhekVFSGpXWHJGLXAxeWwzVEl4ZV9LVUt0T2xEUFhQWGUzb3ZBQm5yNU9sQ3BmWHVYeEhjUFYyOTItMGt3dzhOUmlQSmxEM2p1WldPRzQ4eVRGQ295UkdTd29KcXVOSjFzV0U3QndKQnVIX1pWMC1teG5NR2lCOVBJcWRMVElfMXdB?oc=5)
-
----
-
-### [Did Oruka Therapeutics (NASDAQ:ORKA) Earn Its 16.26% Lift From Week 52 Psoriasis Durability Data?](https://news.google.com/rss/articles/CBMiygFBVV95cUxPNkJxUUM3VEc1cnl3NG9nUzF2REtlS0hSb2c0WmNPWTc5OVdjc3RobGdzTmgtZi1sd2kzekRqOXp1U2ZzenltZ1EwR0dvdWpZQXNKMjM4cjhwWWNhN0ppX3VNTEpLSUE3N3VPM2hUQi1FQ2Z6LVFaUVF2ZnY1WGpkRGVmZEd2MExDTUNFWVFVbG5VS09JLWdfTkdlTl9hSVNtTzYzeDJVWEZCbndoVUpfZUgxeGFLUGFFWWU2YXJkRm5GRkNhNy1tbGZn?oc=5)
-
-2026-12-15 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
-
-Source: [Kalkine](https://news.google.com/rss/articles/CBMiygFBVV95cUxPNkJxUUM3VEc1cnl3NG9nUzF2REtlS0hSb2c0WmNPWTc5OVdjc3RobGdzTmgtZi1sd2kzekRqOXp1U2ZzenltZ1EwR0dvdWpZQXNKMjM4cjhwWWNhN0ppX3VNTEpLSUE3N3VPM2hUQi1FQ2Z6LVFaUVF2ZnY1WGpkRGVmZEd2MExDTUNFWVFVbG5VS09JLWdfTkdlTl9hSVNtTzYzeDJVWEZCbndoVUpfZUgxeGFLUGFFWWU2YXJkRm5GRkNhNy1tbGZn?oc=5)
 
 ---
 

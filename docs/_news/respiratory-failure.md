@@ -3,9 +3,9 @@ layout: default
 title: "respiratory failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about respiratory failure. 16 articles, 1 related drugs."
+description: "Health news about respiratory failure. 18 articles, 1 related drugs."
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-31
 ---
 
 # respiratory failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about respiratory failure?">
-<strong>respiratory failure</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
+<strong>respiratory failure</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “respiratory failure”
 </ul>
 </div>
 
-## Related News (16)
+## Related News (18)
+
+### [66-year-old woman hospitalized for respiratory failure, La Mesa CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWHJuRU8yUlY0dlVCT0d0cU94Ul9oRmh0YnRlT2FBNHJTbUJzbXR0bVJ4WWQzbEhrMWZPT2dLVHVyd3pXbklLOEdNRXlpLWRrWW5EMEl3blpDc1RiZEloUHczQllsUVBWSVU5SFUxZHZTcDBWU3JLcmFNRWhpT1pEVS1MTzY5UFRYQkd6ZjlSNW1TVEFjYXI5dGJBc2dhSGktcWlOM0g1ZXhtbGJGYlBKVm1MR1pPek5oMVVOMElzWUlhSTRTcXFEaQ?oc=5)
+
+2026-12-31
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWHJuRU8yUlY0dlVCT0d0cU94Ul9oRmh0YnRlT2FBNHJTbUJzbXR0bVJ4WWQzbEhrMWZPT2dLVHVyd3pXbklLOEdNRXlpLWRrWW5EMEl3blpDc1RiZEloUHczQllsUVBWSVU5SFUxZHZTcDBWU3JLcmFNRWhpT1pEVS1MTzY5UFRYQkd6ZjlSNW1TVEFjYXI5dGJBc2dhSGktcWlOM0g1ZXhtbGJGYlBKVm1MR1pPek5oMVVOMElzWUlhSTRTcXFEaQ?oc=5)
+
+---
+
+### [Man with respiratory failure transported in Tucson hospital, Tucson AZ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPbmZkei1KbDl0djVtZEczQVVyS21mMWd4VVg2SFo0eG5yWHQ1UmJObUtXcXpvSlc0R1FhMllwNFhib1EwYWpUcU9EaXZIWDlpM0ZLc0Z1Qk4wLU4wOVc3TEpybTVkellyNS15YnVHbWV4YkpfNXpkSHNiQXFETi1ucGo2aG5DU0dCRzh5NGFaUW12WkhUc1JCWmZyNG82czRmaU5VTGhKbjJlVzZfM2U3cHFJUUUtM1JZVGQ4SnZId2dqOWNMMmo1OXZGSk0?oc=5)
+
+2026-12-30
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPbmZkei1KbDl0djVtZEczQVVyS21mMWd4VVg2SFo0eG5yWHQ1UmJObUtXcXpvSlc0R1FhMllwNFhib1EwYWpUcU9EaXZIWDlpM0ZLc0Z1Qk4wLU4wOVc3TEpybTVkellyNS15YnVHbWV4YkpfNXpkSHNiQXFETi1ucGo2aG5DU0dCRzh5NGFaUW12WkhUc1JCWmZyNG82czRmaU5VTGhKbjJlVzZfM2U3cHFJUUUtM1JZVGQ4SnZId2dqOWNMMmo1OXZGSk0?oc=5)
+
+---
 
 ### [4-story house fire in Ho Chi Minh City, one victim suffered severe respiratory failure complications](https://news.google.com/rss/articles/CBMitAFBVV95cUxPaWotcVZwR3prelN6MkN4bXpXRXBtLVhhamxNMFprMkszVlNRWF9lWi1LaTNqdGZxWWFZNzdvMnk0cG1WWGRZRF8xY3ZWb2RmUmhERE13ejJvbW5RZ0E0M25sOXBYd1BpTkx5NWc1ZE9Edlk3Qmt6Y2pOZTE5Zml5OExFai1ndGUzQXEydWZxZTh3NVQ2a1dHV0VRTU9Xc25GUW1NM3hTQlVrUnYtNGlSZFlvSUk?oc=5)
 

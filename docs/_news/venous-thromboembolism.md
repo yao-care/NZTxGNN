@@ -3,7 +3,7 @@ layout: default
 title: "pulmonary embolism (venous thromboembolism) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pulmonary embolism (venous thromboembolism). 35 articles, 1 related drugs."
+description: "Health news about pulmonary embolism (venous thromboembolism). 38 articles, 1 related drugs."
 permalink: /news/venous-thromboembolism/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about pulmonary embolism (venous thromboembolism)?">
-<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>35 news articles</strong> and 1 related drugs.
+<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>38 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,37 @@ This page brings together the latest health news about “pulmonary embolism” 
 </ul>
 </div>
 
-## Related News (35)
+## Related News (38)
+
+### [A Three-Diagnosis Model Found Pulmonary Embolism Hardest to Detect](https://news.google.com/rss/articles/CBMilgFBVV95cUxQV1hrdzRqRk5wdDlJd3llYmYxNHdmYS02QmpreHc5ZFlrNWpieWpqRmJxV3RuVERPaUoyWVpqaG52aERXNUFycWZyY0hDMUFxTEpvamlLQndUQ0lXcnFJdDdHLW1NQm5NcFhTVzBWNnBhWUd3Z1lkVE9Bel9OV19fejZTdXV4dEJGN3lNQlVEMGhiYkVQWnc?oc=5)
+
+2026-12-31
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQV1hrdzRqRk5wdDlJd3llYmYxNHdmYS02QmpreHc5ZFlrNWpieWpqRmJxV3RuVERPaUoyWVpqaG52aERXNUFycWZyY0hDMUFxTEpvamlLQndUQ0lXcnFJdDdHLW1NQm5NcFhTVzBWNnBhWUd3Z1lkVE9Bel9OV19fejZTdXV4dEJGN3lNQlVEMGhiYkVQWnc?oc=5)
+
+---
 
 ### [New 2026 Acute Pulmonary Embolism Guidelines Explained - OC Academy](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZOV9ZUUNKZDN2eE5ocFo0RG9GLWJNblU3UEhpbkltbXN2TkZveHJLN09ib0M3cGN6VDBrNEVoekFMV0kxRDFUVGJwLUlqeUdFcWNMVkRYR2gyeTREMzlQS0liTlN0VG1nR2VNWVFObkxnSVJ0MnQ1ZjN4QQ?oc=5)
 
 2026-12-29
 
 Source: [OC Academy](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZOV9ZUUNKZDN2eE5ocFo0RG9GLWJNblU3UEhpbkltbXN2TkZveHJLN09ib0M3cGN6VDBrNEVoekFMV0kxRDFUVGJwLUlqeUdFcWNMVkRYR2gyeTREMzlQS0liTlN0VG1nR2VNWVFObkxnSVJ0MnQ1ZjN4QQ?oc=5)
+
+---
+
+### [Patient transported for bilateral pulmonary embolism, Raeford NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxOak5qaWZhczRCdE9iQzdKQkFpYVdhd1plSHFVTkFBbnVia21CS24yOXZmT0FMSVAxcFNXcFhyRDROa2g5Z2g0VzJSRm1EUWVkRmdnRVJsWGlLSXcxRDBKTTg5MmZmY0d4UDZuTldvYlVRQmNmdjhXN1pMNFQxTld4NE5SZHNpUU1IX2c3anQzNnNENDNBNFpYanBhR3JaVzVadHBOUlVtRTBBa25oUzVLNnQ1ZjJkQmtIdWlPSDQyQllsSy1Y?oc=5)
+
+2026-12-29
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxOak5qaWZhczRCdE9iQzdKQkFpYVdhd1plSHFVTkFBbnVia21CS24yOXZmT0FMSVAxcFNXcFhyRDROa2g5Z2g0VzJSRm1EUWVkRmdnRVJsWGlLSXcxRDBKTTg5MmZmY0d4UDZuTldvYlVRQmNmdjhXN1pMNFQxTld4NE5SZHNpUU1IX2c3anQzNnNENDNBNFpYanBhR3JaVzVadHBOUlVtRTBBa25oUzVLNnQ1ZjJkQmtIdWlPSDQyQllsSy1Y?oc=5)
+
+---
+
+### [Woman with chest pain possibly having pulmonary embolism, Lake Butler FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOX2dIaFJsUEJjdVptSUQ4VDBtelIyWm1Vem5GQmpNVUxwSDFYUlVlOHN1YWp5OVJ5XzQtX096WmpUc0xGQjZpeVRDbzVZYmpxYUtqUURaS0RsbkJ1Z0dNMDBZUGI1SERUZ091Xzd6V3ZvSmlHczNYNjREZ2FNRGJHQXJjYUt0SDkxSDNHUlhGYmRsVDlMVHZubHBLcENMTFhmVkphdDl6NWNQdFFVU0t4QnBKaEFfbnc0dHQ5ZXo4a2ZsNmZab3JySw?oc=5)
+
+2026-12-28
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOX2dIaFJsUEJjdVptSUQ4VDBtelIyWm1Vem5GQmpNVUxwSDFYUlVlOHN1YWp5OVJ5XzQtX096WmpUc0xGQjZpeVRDbzVZYmpxYUtqUURaS0RsbkJ1Z0dNMDBZUGI1SERUZ091Xzd6V3ZvSmlHczNYNjREZ2FNRGJHQXJjYUt0SDkxSDNHUlhGYmRsVDlMVHZubHBLcENMTFhmVkphdDl6NWNQdFFVU0t4QnBKaEFfbnc0dHQ5ZXo4a2ZsNmZab3JySw?oc=5)
 
 ---
 
