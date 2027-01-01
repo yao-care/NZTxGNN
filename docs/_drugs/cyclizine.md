@@ -9,7 +9,7 @@ indication_count: 7
 monitor_inn: "Cyclizine"
 predicted_indications: ["allergic urticaria", "nasal cavity disease", "cold urticaria", "rosacea conjunctivitis", "headache disorder", "trigeminal autonomic cephalalgia", "recalcitrant atopic dermatitis"]
 last_modified_at: 2026-11-12
-description: "Cyclizine: predicted new indication allergic urticaria (過敏性蕁麻疹) (evidence level L5). In New Zealand: 3 Pharmac Schedule items"
+description: "Cyclizine: predicted new indication allergic urticaria (evidence level L5). In New Zealand: 3 Pharmac Schedule items"
 ---
 
 # Cyclizine
@@ -34,24 +34,42 @@ Evidence Level: **L5** | Predicted Indications: **7**
 
 </div>
 
-## Cyclizine: first-generation H1 antihistamine → 過敏性蕁麻疹 (allergic urticaria)
+## Cyclizine: first-generation H1 antihistamine → allergic urticaria
 {: .text-alpha }
+
+<!-- review:begin nz-lang-20270101-cyclizine-2 -->
+
+> **Review correction (2027-01-01)**: Originally stated: "## Cyclizine: first-generation H1 antihistamine → 過敏性蕁麻疹 (allergic urticaria)" Corrected: the text contained wording in another language, introduced when the report was generated. Only the wording was changed; the facts, the model prediction, the evidence level and the decision are unchanged. Source: [本站語言設定 NZTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/NZTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end nz-lang-20270101-cyclizine-2 -->
 
 ## One-Sentence Summary
 
-Cyclizine is a first-generation H1 antihistamine with antiemetic use. The TxGNN model predicts it may be useful for **allergic urticaria (過敏性蕁麻疹)**, with a score of **0.9998**. Currently there are **no clinical trials** and **no publications** supporting this specific direction, so the prediction rests on model output and pharmacological plausibility alone.
+Cyclizine is a first-generation H1 antihistamine with antiemetic use. The TxGNN model predicts it may be useful for **allergic urticaria**, with a score of **0.9998**. Currently there are **no clinical trials** and **no publications** supporting this specific direction, so the prediction rests on model output and pharmacological plausibility alone.
+
+<!-- review:begin nz-lang-20270101-cyclizine-3 -->
+
+> **Review correction (2027-01-01)**: Originally stated: "Cyclizine is a first-generation H1 antihistamine with antiemetic use. The TxGNN model predicts it may be useful for **allergic urticaria (過敏性蕁麻疹)**, with a score of **0.9998**. Currently there are **no clinical trials** and **no publications** supporting this specific direction, so the prediction rests on model output and pharmacological plausibility alone." Corrected: the text contained wording in another language, introduced when the report was generated. Only the wording was changed; the facts, the model prediction, the evidence level and the decision are unchanged. Source: [本站語言設定 NZTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/NZTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end nz-lang-20270101-cyclizine-3 -->
 
 ## Quick Overview
 
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | allergic urticaria (過敏性蕁麻疹) |
+| Predicted New Indication | allergic urticaria |
 | TxGNN Prediction Score | 0.9998 |
 | Evidence Level | L5 |
 | New Zealand Market Status | Listed on the Pharmac Pharmaceutical Schedule (3 Community Medicines items) – Medsafe licence status is not included in this data |
 | Number of Pharmac Schedule Items | 3 |
 | Recommended Decision | Hold |
+
+<!-- review:begin nz-lang-20270101-cyclizine-4 -->
+
+> **Review correction (2027-01-01)**: Originally stated: "Predicted New Indication / allergic urticaria (過敏性蕁麻疹)" Corrected: the text contained wording in another language, introduced when the report was generated. Only the wording was changed; the facts, the model prediction, the evidence level and the decision are unchanged. Source: [本站語言設定 NZTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/NZTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end nz-lang-20270101-cyclizine-4 -->
 
 ## Why is This Prediction Reasonable?
 
@@ -105,11 +123,15 @@ The prediction score is very high (0.9998), and H1 blockade is mechanistically p
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Pharmac data (the New Zealand Pharmaceutical Schedule). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200497 (cyclizine lactate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200497) |
+| 2027-01-01 | 過敏性蕁麻疹) (evidence level L5). In New Zealand: 3 Pharmac Schedule items" | Corrected | [本站語言設定 NZTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/NZTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
+| 2027-01-01 | ## Cyclizine: first-generation H1 antihistamine → 過敏性蕁麻疹 (allergic urticaria) | Corrected | [本站語言設定 NZTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/NZTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
+| 2027-01-01 | Cyclizine is a first-generation H1 antihistamine with antiemetic use. The TxGNN model predicts it may be useful for **allergic urticaria (過敏性蕁麻疹)**, with a score of **0.9998**. Currently there are **no clinical trials** and **no publications** supporting this specific direction, so the prediction rests on model output and pharmacological plausibility alone. | Corrected | [本站語言設定 NZTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/NZTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
+| 2027-01-01 | Predicted New Indication / allergic urticaria (過敏性蕁麻疹) | Corrected | [本站語言設定 NZTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/NZTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
 
 <!-- review:end log -->
 

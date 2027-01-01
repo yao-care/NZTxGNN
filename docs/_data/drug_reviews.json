@@ -77741,6 +77741,122 @@
    ],
    "checked": "2026-12-25",
    "method": "scripts/build_local_smpc_reviews.py（2026-12-25 建；共用程式 tools/txgnn/.claude/local_smpc_lib.py＋adapter local_smpc_medsafe.py，商品名完全相符且唯一才收）"
+  },
+  {
+   "id": "nz-lang-20270101-cyclizine-1",
+   "drug": "cyclizine",
+   "file": "cyclizine.md",
+   "action": "correct",
+   "claim": "過敏性蕁麻疹) (evidence level L5). In New Zealand: 3 Pharmac Schedule items\"",
+   "replacement": "evidence level L5). In New Zealand: 3 Pharmac Schedule items\"",
+   "note": "Corrected: the text contained wording in another language, introduced when the report was generated. Only the wording was changed; the facts, the model prediction, the evidence level and the decision are unchanged.",
+   "finding": "2027-01-01 以兩條獨立規則全量掃 44 站公開藥物頁：A 整頁語言投票、B 書寫系統純度（本站不該出現的漢字／假名／諺文／西里爾字母）；命中 58 頁 104 處，逐處對照上下文後更正。",
+   "checked": "2027-01-01",
+   "sources": [
+    {
+     "title": "本站語言設定 NZTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）",
+     "url": "https://github.com/yao-care/NZTxGNN/blob/main/docs/_config.yml",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）",
+     "url": "https://github.com/yao-care/txgnn",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "field": "description"
+  },
+  {
+   "id": "nz-lang-20270101-cyclizine-2",
+   "drug": "cyclizine",
+   "file": "cyclizine.md",
+   "action": "correct",
+   "claim": "## Cyclizine: first-generation H1 antihistamine → 過敏性蕁麻疹 (allergic urticaria)",
+   "replacement": "## Cyclizine: first-generation H1 antihistamine → allergic urticaria",
+   "note": "Corrected: the text contained wording in another language, introduced when the report was generated. Only the wording was changed; the facts, the model prediction, the evidence level and the decision are unchanged.",
+   "finding": "2027-01-01 以兩條獨立規則全量掃 44 站公開藥物頁：A 整頁語言投票、B 書寫系統純度（本站不該出現的漢字／假名／諺文／西里爾字母）；命中 58 頁 104 處，逐處對照上下文後更正。",
+   "checked": "2027-01-01",
+   "sources": [
+    {
+     "title": "本站語言設定 NZTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）",
+     "url": "https://github.com/yao-care/NZTxGNN/blob/main/docs/_config.yml",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）",
+     "url": "https://github.com/yao-care/txgnn",
+     "accessed": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "nz-lang-20270101-cyclizine-3",
+   "drug": "cyclizine",
+   "file": "cyclizine.md",
+   "action": "correct",
+   "claim": "Cyclizine is a first-generation H1 antihistamine with antiemetic use. The TxGNN model predicts it may be useful for **allergic urticaria (過敏性蕁麻疹)**, with a score of **0.9998**. Currently there are **no clinical trials** and **no publications** supporting this specific direction, so the prediction rests on model output and pharmacological plausibility alone.",
+   "replacement": "Cyclizine is a first-generation H1 antihistamine with antiemetic use. The TxGNN model predicts it may be useful for **allergic urticaria**, with a score of **0.9998**. Currently there are **no clinical trials** and **no publications** supporting this specific direction, so the prediction rests on model output and pharmacological plausibility alone.",
+   "note": "Corrected: the text contained wording in another language, introduced when the report was generated. Only the wording was changed; the facts, the model prediction, the evidence level and the decision are unchanged.",
+   "finding": "2027-01-01 以兩條獨立規則全量掃 44 站公開藥物頁：A 整頁語言投票、B 書寫系統純度（本站不該出現的漢字／假名／諺文／西里爾字母）；命中 58 頁 104 處，逐處對照上下文後更正。",
+   "checked": "2027-01-01",
+   "sources": [
+    {
+     "title": "本站語言設定 NZTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）",
+     "url": "https://github.com/yao-care/NZTxGNN/blob/main/docs/_config.yml",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）",
+     "url": "https://github.com/yao-care/txgnn",
+     "accessed": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "nz-lang-20270101-cyclizine-4",
+   "drug": "cyclizine",
+   "file": "cyclizine.md",
+   "action": "correct",
+   "claim": "| Predicted New Indication | allergic urticaria (過敏性蕁麻疹) |",
+   "replacement": "| Predicted New Indication | allergic urticaria |",
+   "note": "Corrected: the text contained wording in another language, introduced when the report was generated. Only the wording was changed; the facts, the model prediction, the evidence level and the decision are unchanged.",
+   "finding": "2027-01-01 以兩條獨立規則全量掃 44 站公開藥物頁：A 整頁語言投票、B 書寫系統純度（本站不該出現的漢字／假名／諺文／西里爾字母）；命中 58 頁 104 處，逐處對照上下文後更正。",
+   "checked": "2027-01-01",
+   "sources": [
+    {
+     "title": "本站語言設定 NZTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）",
+     "url": "https://github.com/yao-care/NZTxGNN/blob/main/docs/_config.yml",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）",
+     "url": "https://github.com/yao-care/txgnn",
+     "accessed": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "nz-lang-20270101-perhexiline_maleate-1",
+   "drug": "perhexiline_maleate",
+   "file": "perhexiline_maleate.md",
+   "action": "correct",
+   "claim": "The TxGNN model predicts it may be effective for **偏頭痛 (migraine disorder)**, but the data compiled for this report contain **no clinical trials and no publications** supporting this direction.",
+   "replacement": "The TxGNN model predicts it may be effective for **migraine disorder**, but the data compiled for this report contain **no clinical trials and no publications** supporting this direction.",
+   "note": "Corrected: the text contained wording in another language, introduced when the report was generated. Only the wording was changed; the facts, the model prediction, the evidence level and the decision are unchanged.",
+   "finding": "2027-01-01 以兩條獨立規則全量掃 44 站公開藥物頁：A 整頁語言投票、B 書寫系統純度（本站不該出現的漢字／假名／諺文／西里爾字母）；命中 58 頁 104 處，逐處對照上下文後更正。",
+   "checked": "2027-01-01",
+   "sources": [
+    {
+     "title": "本站語言設定 NZTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）",
+     "url": "https://github.com/yao-care/NZTxGNN/blob/main/docs/_config.yml",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）",
+     "url": "https://github.com/yao-care/txgnn",
+     "accessed": "2027-01-01"
+    }
+   ]
   }
  ]
 }

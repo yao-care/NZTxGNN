@@ -169,8 +169,29 @@ def block_end(text, pos):
     return m.start() if m else len(text)
 
 
+def apply_description(text, rec, problems):
+    """front matter description 的字樣更正（2027-01-01 移植，比照 CO／Hk／Jp／Uk）：
+    只在 description 那一行把 claim 換成 replacement，不插查核框、只列在查核紀錄表，可重複執行。"""
+    rid = rec["id"]
+    m = re.match(r"---\n.*?\n---\n", text, re.S)
+    fm = m.group(0) if m else ""
+    dm = re.search(r"^description:.*$", fm, re.M)
+    if not dm:
+        problems.append(f"{rid}：front matter 沒有 description")
+        return text
+    line = dm.group(0)
+    if rec["claim"] in line:
+        line = line.replace(rec["claim"], rec["replacement"], 1)
+    elif rec["replacement"] not in line:
+        problems.append(f"{rid}：description 裡找不到「{rec['claim'][:50]}…」（頁面可能被改寫，需人工重查）")
+        return text
+    return fm[:dm.start()] + line + fm[dm.end():] + text[len(fm):]
+
+
 def apply_record(text, rec, problems):
     rid = rec["id"]
+    if rec["action"] == "correct" and rec.get("field") == "description":
+        return apply_description(text, rec, problems)
     text = strip_block(text, rid)
     act = rec["action"]
     if act == "section":

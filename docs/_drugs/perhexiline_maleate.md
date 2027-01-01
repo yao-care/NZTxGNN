@@ -40,7 +40,13 @@ Evidence Level: **L5** | Predicted Indications: **1**
 ## One-Sentence Summary
 
 Perhexiline maleate is a metabolic modulator that is currently marketed in New Zealand as a single-ingredient tablet.
-The TxGNN model predicts it may be effective for **偏頭痛 (migraine disorder)**, but the data compiled for this report contain **no clinical trials and no publications** supporting this direction.
+The TxGNN model predicts it may be effective for **migraine disorder**, but the data compiled for this report contain **no clinical trials and no publications** supporting this direction.
+
+<!-- review:begin nz-lang-20270101-perhexiline_maleate-1 -->
+
+> **Review correction (2027-01-01)**: Originally stated: "The TxGNN model predicts it may be effective for **偏頭痛 (migraine disorder)**, but the data compiled for this report contain **no clinical trials and no publications** supporting this direction." Corrected: the text contained wording in another language, introduced when the report was generated. Only the wording was changed; the facts, the model prediction, the evidence level and the decision are unchanged. Source: [本站語言設定 NZTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/NZTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end nz-lang-20270101-perhexiline_maleate-1 -->
 
 ## Quick Overview
 
@@ -123,6 +129,7 @@ Below is the review log for this page: statements checked against official Pharm
 |------|------|------|------|
 | 2026-12-21 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1334033 (perhexiline maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1334033) |
 | 2026-12-25 | Section 4.1 Therapeutic indications of the New Zealand data sheet for Pexsig added as a quotation | Added a sourced section | [Pexsig — New Zealand data sheet (Medsafe)](https://www.medsafe.govt.nz/profs/datasheet/p/pexsigtab.pdf) |
+| 2027-01-01 | The TxGNN model predicts it may be effective for **偏頭痛 (migraine disorder)**, but the data compiled for this report contain **no clinical trials and no publications** supporting this direction. | Corrected | [本站語言設定 NZTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/NZTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
 
 <!-- review:end log -->
 
