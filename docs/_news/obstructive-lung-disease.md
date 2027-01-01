@@ -3,9 +3,9 @@ layout: default
 title: "COPD (obstructive lung disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about COPD (obstructive lung disease). 42 articles, 1 related drugs."
+description: "Health news about COPD (obstructive lung disease). 41 articles, 1 related drugs."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # COPD (obstructive lung disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about COPD (obstructive lung disease)?">
-<strong>COPD (obstructive lung disease)</strong> currently has <strong>42 news articles</strong> and 1 related drugs.
+<strong>COPD (obstructive lung disease)</strong> currently has <strong>41 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “COPD” and lists the 
 </ul>
 </div>
 
-## Related News (42)
+## Related News (41)
 
 ### [China COPD Trial Protocol Recasts Tele-Rehabilitation as an Exploratory Pilot](https://news.google.com/rss/articles/CBMipAFBVV95cUxNV1NNdUZJQ2xSTlpocUZjMzlDd1FZX0tNdHBESVc2Qm5hcWtaWkVUejljeFZ4QUlaaTA5R3prSEpzYURBdHUydzc4Vk9JMFJ1T0dVaUktQk9ETThoeUV0aUJQdlhKSGNjUFFSRUxMRS1wZ3hoTVpwTEhtakNpdWZJeThncWhnRlNTR3ZzSDYtZmhzbTVvSDIzU3g2c05QQlFKN2tSYw?oc=5)
 
@@ -357,14 +357,6 @@ Source: [COPD News Today](https://news.google.com/rss/articles/CBMikwFBVV95cUxNT
 2026-12-02
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb0VuNUVCcjB0TG5kbGFlYlRnUElmaWtleUxxTk5JQ3VnR21lZVpyODV3d2R3SzZtNDRST1BKMlRXa3BhMndya09kU0tBY3J5NjZvczZ3SENmR3RLZ1Q4LVpRbHprMmZTMEpPM2RjQXREV3B5WHdKS0tHUVBxNFNZQWgta3UzZ0RtN2F2UXRtQmZ6UzY5d1ctd0taTFkwY21WdVpqUVJzY2o4NWtkNU5ZLUwyZzJyb01BMVVSMWhpV0Y2bVpVWGJWZVg1S05FcHh2ZjltYVJua3HSAd4BQVVfeXFMT09KdXBZMmM4a1NjNVozeUdSZDNnX282bE01eEx2RXhmZ0dLTkdPaWRzREtodnFWeHFodXdZa2Zkd05kdV9mZEdCZmxJNE5Eam9wV3c4YWZkR3ppTVZYMEFlRFA2SlMzUEJOOVBmeUl4Y3JXYWdsS1VIVVQzNzgwSmVPN2g4WnRWclhBd3pQbmluelBEOGtuWXRPY0x3WDBPREJaOW9YaEpFSTF4VWY2VDZFVU01XzZ3NVJEUkFjdGxoZmdyN2ZmR241WHctb0pnaXAtTWZnaEl3R3hLY3d3?oc=5)
-
----
-
-### [Cigarette Smoke Partially Mediates Harmful Substance Link to COPD and Hypertension](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOTFnXzlTZTBNTzBkMUhiMm9Gc0V4XzZ2TFJFZHlpZXM0cXhNN3VCTHNOeTh4cEpkQWNBODBhUU5yWmlaMTQzV2Vkb2g0TWg2QVQ1Tzlpc21FZUdUTXgzb3pTR3VoelEwSzVoSjBHVFNiQUViQW9ONzJaSWI5bmdBNUp0cUYyb3hRTnktTFA5My15cmJsMUJtc0s1NlJVVmoyeDFKV1c1ckdtSEU?oc=5)
-
-2026-12-02
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOTFnXzlTZTBNTzBkMUhiMm9Gc0V4XzZ2TFJFZHlpZXM0cXhNN3VCTHNOeTh4cEpkQWNBODBhUU5yWmlaMTQzV2Vkb2g0TWg2QVQ1Tzlpc21FZUdUTXgzb3pTR3VoelEwSzVoSjBHVFNiQUViQW9ONzJaSWI5bmdBNUp0cUYyb3hRTnktTFA5My15cmJsMUJtc0s1NlJVVmoyeDFKV1c1ckdtSEU?oc=5)
 
 ---
 

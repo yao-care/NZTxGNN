@@ -3,9 +3,9 @@ layout: default
 title: "glaucoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about glaucoma. 47 articles, 3 related drugs."
+description: "Health news about glaucoma. 50 articles, 3 related drugs."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # glaucoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about glaucoma?">
-<strong>glaucoma</strong> currently has <strong>47 news articles</strong> and 3 related drugs.
+<strong>glaucoma</strong> currently has <strong>50 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,47 @@ This page brings together the latest health news about “glaucoma” and lists 
 </ul>
 </div>
 
-## Related News (47)
+## Related News (50)
+
+### [Glaukos Should Beat Glaucoma Tech Countersuit, Judge Recommends - Bloomberg Law News](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTG51SW1FRzcydXZFd1ZGVDhsdldpc3FZdGFVMDlIZnRubllxSlFmXzZXcHU0VEdZSnYtRXhIc2s5Ty1Pdk9JTExiQ3pucmNUeE5yNWhuaU52NlhoT3F1UjcyNHlINFJVNXJGUUdHVmRONHFKSXBJdWZOTzRWTXNtOUQycGlLR2tRZjgteV9xM0ZSSjNmTnhIb0ZjVEhDTDVv?oc=5)
+
+2026-12-31
+
+Source: [Bloomberg Law News](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTG51SW1FRzcydXZFd1ZGVDhsdldpc3FZdGFVMDlIZnRubllxSlFmXzZXcHU0VEdZSnYtRXhIc2s5Ty1Pdk9JTExiQ3pucmNUeE5yNWhuaU52NlhoT3F1UjcyNHlINFJVNXJGUUdHVmRONHFKSXBJdWZOTzRWTXNtOUQycGlLR2tRZjgteV9xM0ZSSjNmTnhIb0ZjVEhDTDVv?oc=5)
+
+---
+
+### [Severe Tooth Loss Associated with Increased Glaucoma Risk and Retinal Thinning, Finds Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaDlZZFdRYUhEUml4N1NOSVBtMzkzNFJfZXp5UkpBT2c4YzJ4Z0xwZHI4ZTBFTm9KMmJqVWdmYlBQU25qU2tsbGZZckctMGlsbzg2aGFyTERYRlZCd0ZPUG9faERLVjhCbmdENXNwRTl3NnYybUgwTjFSV1NPZ0NDQ0s3d0FNMkVaaXRfZEVHRGw1YmswUXFnMlVPRkU4cV8weXlJRGg2NFBXNHlVYXdaemZhVTdRTVB1Uk5NOENORnNrVVlLWkZNUFEyVk95RWd6aHBEM0dTWdIB3AFBVV95cUxOek9QUWE4SEc3eW1rdlZLelJVVWVSNkNBRVlXZ3hMaWNwMVMwbENpZ19iT005b2RBTmN5cDFBVC1NaUVGcGdZdUlZVlFjTmJGcFpScEZPSzhCaXZWeTBaU0hfSG1wYUpyRTZMZ25ldjltVVBET09PQ2hUM1VObV9GXzVsUTlhYkJHY1l4eW0zOHBBNTlIVXVmLVVadDBsMWxlT1RVLWJnVGFLcnBSU2VuN25uUmJ6Z0hBSjVfNm1PVXdmNktTU3VqdURqbHlMUTRVc1c5VVlnTGtqWWNz?oc=5)
+
+2026-12-31
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaDlZZFdRYUhEUml4N1NOSVBtMzkzNFJfZXp5UkpBT2c4YzJ4Z0xwZHI4ZTBFTm9KMmJqVWdmYlBQU25qU2tsbGZZckctMGlsbzg2aGFyTERYRlZCd0ZPUG9faERLVjhCbmdENXNwRTl3NnYybUgwTjFSV1NPZ0NDQ0s3d0FNMkVaaXRfZEVHRGw1YmswUXFnMlVPRkU4cV8weXlJRGg2NFBXNHlVYXdaemZhVTdRTVB1Uk5NOENORnNrVVlLWkZNUFEyVk95RWd6aHBEM0dTWdIB3AFBVV95cUxOek9QUWE4SEc3eW1rdlZLelJVVWVSNkNBRVlXZ3hMaWNwMVMwbENpZ19iT005b2RBTmN5cDFBVC1NaUVGcGdZdUlZVlFjTmJGcFpScEZPSzhCaXZWeTBaU0hfSG1wYUpyRTZMZ25ldjltVVBET09PQ2hUM1VObV9GXzVsUTlhYkJHY1l4eW0zOHBBNTlIVXVmLVVadDBsMWxlT1RVLWJnVGFLcnBSU2VuN25uUmJ6Z0hBSjVfNm1PVXdmNktTU3VqdURqbHlMUTRVc1c5VVlnTGtqWWNz?oc=5)
+
+---
+
+### [Prevent Blindness Marks National Glaucoma Month With New Educational Resources](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTXZfQi1kUTIxZEtIczFhSUJrYmVuTTZFYXc4SnFTM2ZubE9EUEVzOEx6bEc4dkp6bEF1aXFHbnVPTG9VX0hzcXdza3lub3JndnF4LWwxX3BHd3FyOTJQVFJ6cFJjRTExdjhVM0JmeFpDVE9xYmpUZDFZZEEtQ1hhc0dxNUNUQWF2cXJNYUN0UXlkYWdwZ3A4N1IzZlZmaDAwYW1iMkYzNUtlc1RLQVBYX1B5WUFYMDRKTDYyTWJ5aG9hdw?oc=5)
+
+2026-12-31
+
+Source: [VisionMonday.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTXZfQi1kUTIxZEtIczFhSUJrYmVuTTZFYXc4SnFTM2ZubE9EUEVzOEx6bEc4dkp6bEF1aXFHbnVPTG9VX0hzcXdza3lub3JndnF4LWwxX3BHd3FyOTJQVFJ6cFJjRTExdjhVM0JmeFpDVE9xYmpUZDFZZEEtQ1hhc0dxNUNUQWF2cXJNYUN0UXlkYWdwZ3A4N1IzZlZmaDAwYW1iMkYzNUtlc1RLQVBYX1B5WUFYMDRKTDYyTWJ5aG9hdw?oc=5)
+
+---
+
+### [2026 in review: Innovations in glaucoma - Ophthalmology Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxPUUtNTF9yQU5jRHQtUFh0d284ZGJKa3gyV09EdzhCdlJQU1JCQUd0aXBPMEw5UFJyVWZGTVJSQWt3aG13UVA2Q1NOdll0OFdjWWVYVC16SUlLWEd4d0xNYU1VWEw4QldGNzdkZ3ItYWVQZFplbzZCbkhZNWIzdFVMalltM1c?oc=5)
+
+2026-12-30
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxPUUtNTF9yQU5jRHQtUFh0d284ZGJKa3gyV09EdzhCdlJQU1JCQUd0aXBPMEw5UFJyVWZGTVJSQWt3aG13UVA2Q1NOdll0OFdjWWVYVC16SUlLWEd4d0xNYU1VWEw4QldGNzdkZ3ItYWVQZFplbzZCbkhZNWIzdFVMalltM1c?oc=5)
+
+---
+
+### [Bausch + Lomb (BLCO) Wins FDA Clearance For ELIOS Glaucoma System - Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMif0FVX3lxTE1IVXcySi0wWk1QaVhHd05IMEJLc1R4bl91NGxHa1NPSVhyTGEtRzZfZ2o1N2dkUmhsNnZGd1lRRkNMMXNLRTJ6RDF0S01KQjQzNlhvRXJZQk15MGV6QnRuemxfQkV6Y1VJTlpyclJwQ2NYMVN0c0pPV2M4OElwX1U?oc=5)
+
+2026-12-30
+
+Source: [Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMif0FVX3lxTE1IVXcySi0wWk1QaVhHd05IMEJLc1R4bl91NGxHa1NPSVhyTGEtRzZfZ2o1N2dkUmhsNnZGd1lRRkNMMXNLRTJ6RDF0S01KQjQzNlhvRXJZQk15MGV6QnRuemxfQkV6Y1VJTlpyclJwQ2NYMVN0c0pPV2M4OElwX1U?oc=5)
+
+---
 
 ### [Ophthalmologists emphasize early detection for glaucoma to prevent vision loss - KTBS 3](https://news.google.com/rss/articles/CBMijgJBVV95cUxPeXlsdmo3NVBpRnhyT0ZQT2tEc1NEOUdRN1YyOGkwNkZpcDByV1J3YUt1UWZmSVlGWXFVVlR3a1c5MmhsU2h1NS1IWW9CV2dzTWNXR3BRc29ZaEl0ZThrU2xOb0p1V3BsTC1Ta0RhTUhqeTdGM0h2Y3lwWnhGWVc4c19IQ244RW1Qajk3TTRUdURaVHRKUGZ1M05iMnBySkNUNDJqMXBqN0hGM1VpUFRrc3Y0NFcwVURVdkR1MWY4SURZbFYweS1jd3NDckZlNXdUNDVReVpNWWVZam9oNXpKMkVQNjhOVk9xeGZWLUZZM3R0MzdyUnZnQzFvMG1WanlJNUlSazVaS3BNWnpDaUE?oc=5)
 
@@ -398,22 +438,6 @@ Source: [EIN News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWM3V2oy
 2026-12-07
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZVRlYnRYV0tLMmFONWl1MGRabXNhUHg2dEZ2ZlN0RGtFVWJIR2Zmc0ZiU1RFN3QzVVI2WVY4VWhkNmplRk9CcjVETXAtZjZzNEk0VjJ1amJJa2dDTk1xQUR1UW9RZG1VM1dSZzNpR2M2UEdUYURlQldHNVlFYzVVOVYydjRHY096d1NvQjduMVVBeFhmSnVSSlB0Yy1EbE84X0FOamxDRnRKQ2s?oc=5)
-
----
-
-### [The Glaucoma Market Is Projected to Grow to $10.62 Billion by 2030](https://news.google.com/rss/articles/CBMiowFBVV95cUxOVmphdU5QQjIxZHBPYmdfYjBORjRFNmJwQWFNZDVHTGpVRkhWQjBUaVRaWWZXM2x3Smx1aU9lU05BeEE3M2c2aW56eUc0U3BUN044WHluTUhoX2Nyb3hsMG82OFkza3N0bTBtWGVTUEVBZ1hOSjR2RmRPVE4yeTFJdlNEbkxTSW0waUZ6ODU1bnFFbkJUYU1qVzdFaXU1MktpamdR?oc=5)
-
-2026-12-04
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxOVmphdU5QQjIxZHBPYmdfYjBORjRFNmJwQWFNZDVHTGpVRkhWQjBUaVRaWWZXM2x3Smx1aU9lU05BeEE3M2c2aW56eUc0U3BUN044WHluTUhoX2Nyb3hsMG82OFkza3N0bTBtWGVTUEVBZ1hOSjR2RmRPVE4yeTFJdlNEbkxTSW0waUZ6ODU1bnFFbkJUYU1qVzdFaXU1MktpamdR?oc=5)
-
----
-
-### [Seonix Bio Tests Polygenic Risk Scoring for Glaucoma, Other Eye Diseases](https://news.google.com/rss/articles/CBMijgFBVV95cUxNaE00cTQ1Q2ktRmNBQVFlWS1hUTFHcVVJRi01Mmh4aElkb0JCU0NqRjJZeHh0UXJXM1JLUVMwNUdaMDdQNExXYzl1cFRZTkEyUFVxandwWUNUSElhMGdjNUZObUJoOEVodVphYjJJMW00amY1eExaX1dUbEt3OHJSazRGNHRjWDdxYzRuczFB?oc=5)
-
-2026-12-03
-
-Source: [GenomeWeb](https://news.google.com/rss/articles/CBMijgFBVV95cUxNaE00cTQ1Q2ktRmNBQVFlWS1hUTFHcVVJRi01Mmh4aElkb0JCU0NqRjJZeHh0UXJXM1JLUVMwNUdaMDdQNExXYzl1cFRZTkEyUFVxandwWUNUSElhMGdjNUZObUJoOEVodVphYjJJMW00amY1eExaX1dUbEt3OHJSazRGNHRjWDdxYzRuczFB?oc=5)
 
 ---
 

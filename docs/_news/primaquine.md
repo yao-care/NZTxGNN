@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Primaquine. 7 predicted indications."
 permalink: /news/primaquine/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 ---
 
 # Primaquine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Primaquine?">
-<strong>Primaquine</strong> currently has <strong>4 news articles</strong>, with 7 predicted indications.
+<strong>Primaquine</strong> currently has <strong>3 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Primaquine with the latest h
 <p><a href="{{ '/drugs/primaquine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (3)
 
 ### [Two Toxoplasmosis Cases Show Unusual Deposits Along Retinal Vessels](https://news.google.com/rss/articles/CBMilwFBVV95cUxQVEVaM1c0d051R0FUdENFczBUWEFzYXZtZFhLZTVORXEwanh0dXZWUzY0dkRySWpYeVBzTjU0UVJsSV8xakowV29fcGMtX1pZT2REWjlMRXZsTmdtWnAwTF82eTEwTzgxS1BXWE13MzNvMUZSWmg4eFFzb2JzX1JYM1g4OTNZbTQ2bHEyLVRnM0kwbjl2MHFF?oc=5)
 
@@ -68,16 +68,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxNX0JOY04zaG
 <span class="news-basis">Link: “toxoplasmosis” → predicted indication “toxoplasmosis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNa1QwRE5pMnpjM2lNd2FQb25aVHRUZXpzYi1lMHEzNUlJMEMzRGFHVVA5OU10bHI1OWphbVh3aEtOYkRIVkdTSEZrMWU2RERFc0kwRVlidW5SNUJmNzVHNkZqaUZfZmpiTUxBVUVvVENCamtueVMxZ2hUMllxMERKaWltU2lwdDhhNmRjMHhnVHVQZ1FieUVMM3FkamlpZGFJaXBKNERCbjR1MmFBTFJ6WFNCQnVmZnREdU5NQmFhdmw0MzVTYmFqTmw0ZTVNV3ptMDB4T3N2OXNZWGxOTjNrd0JhQ3h4ZXg1djYwczFQNnFoY1VKNEFGY3lpSzBaQQ?oc=5)
-
----
-
-### [Pneumocystis Pneumonia and Infected Air Leak Complicate ECMO in Dermatomyositis Case](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">pneumocystis pneumonia</span>
-
-<span class="news-basis">Link: “pneumocystis pneumonia” → predicted indication “pneumocystosis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
 
 ---
 

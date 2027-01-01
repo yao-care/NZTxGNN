@@ -204,17 +204,17 @@
     {
       "url": "/news/amiodarone/",
       "title": "Amiodarone News",
-      "count": 49
+      "count": 50
+    },
+    {
+      "url": "/news/gout/",
+      "title": "gout News",
+      "count": 25
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "rheumatoid arthritis News",
       "count": 25
-    },
-    {
-      "url": "/news/gout/",
-      "title": "gout News",
-      "count": 22
     },
     {
       "url": "/news/trichotillomania/",
@@ -497,12 +497,12 @@
     {
       "url": "/news/bedaquiline/",
       "title": "Bedaquiline News",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/fascioliasis/",
       "title": "liver fluke (fascioliasis) News",
-      "count": 8
+      "count": 7
     }
   ],
   "/drugs/bendamustine/": [
@@ -613,7 +613,7 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "baldness (alopecia) News",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
@@ -633,17 +633,17 @@
     {
       "url": "/news/bosentan/",
       "title": "Bosentan News",
-      "count": 48
+      "count": 50
+    },
+    {
+      "url": "/news/gout/",
+      "title": "gout News",
+      "count": 25
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "rheumatoid arthritis News",
       "count": 25
-    },
-    {
-      "url": "/news/gout/",
-      "title": "gout News",
-      "count": 22
     }
   ],
   "/drugs/budesonide/": [
@@ -723,12 +723,12 @@
     {
       "url": "/news/cabergoline/",
       "title": "Cabergoline News",
-      "count": 47
+      "count": 50
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 47
+      "count": 50
     }
   ],
   "/drugs/caffeine/": [
@@ -752,16 +752,11 @@
     {
       "url": "/news/calcipotriol/",
       "title": "Calcipotriol News",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/vulvovaginitis/",
       "title": "vaginitis (vulvovaginitis) News",
-      "count": 1
-    },
-    {
-      "url": "/news/vulvar-neoplasm/",
-      "title": "vulvar cancer (vulvar neoplasm) News",
       "count": 1
     }
   ],
@@ -986,7 +981,7 @@
     {
       "url": "/news/pneumocystosis/",
       "title": "pneumocystis pneumonia (pneumocystosis) News",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/clomifene/": [
@@ -1113,7 +1108,7 @@
     {
       "url": "/news/bipolar-disorder/",
       "title": "bipolar (bipolar disorder) News",
-      "count": 25
+      "count": 24
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -1307,7 +1302,7 @@
     {
       "url": "/news/pneumocystosis/",
       "title": "pneumocystis pneumonia (pneumocystosis) News",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/dasatinib/": [
@@ -1427,7 +1422,7 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "baldness (alopecia) News",
+      "title": "hair loss (alopecia) News",
       "count": 50
     }
   ],
@@ -1524,7 +1519,7 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "baldness (alopecia) News",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
@@ -1576,12 +1571,12 @@
     {
       "url": "/news/doxycycline/",
       "title": "Doxycycline News",
-      "count": 16
+      "count": 18
     },
     {
       "url": "/news/chronic-gingivitis/",
       "title": "gum disease (chronic gingivitis) News",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/chagas-cardiomyopathy/",
@@ -1727,12 +1722,12 @@
     {
       "url": "/news/epinephrine/",
       "title": "Epinephrine News",
-      "count": 45
+      "count": 44
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "COPD (obstructive lung disease) News",
-      "count": 42
+      "count": 41
     }
   ],
   "/drugs/epirubicin/": [
@@ -2118,13 +2113,13 @@
       "count": 50
     },
     {
-      "url": "/news/migraine-disorder/",
-      "title": "migraines (migraine disorder) News",
+      "url": "/news/alopecia/",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
-      "url": "/news/alopecia/",
-      "title": "baldness (alopecia) News",
+      "url": "/news/migraine-disorder/",
+      "title": "migraines (migraine disorder) News",
       "count": 50
     },
     {
@@ -2342,12 +2337,12 @@
     {
       "url": "/news/itraconazole/",
       "title": "Itraconazole News",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/pneumocystosis/",
       "title": "pneumocystis pneumonia (pneumocystosis) News",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/ivermectin/": [
@@ -2420,7 +2415,7 @@
     {
       "url": "/news/bile-duct-neoplasm/",
       "title": "bile duct cancer (bile duct neoplasm) News",
-      "count": 37
+      "count": 36
     },
     {
       "url": "/news/bile-duct-disease/",
@@ -2556,14 +2551,14 @@
       "count": 50
     },
     {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "rheumatoid arthritis News",
+      "url": "/news/gout/",
+      "title": "gout News",
       "count": 25
     },
     {
-      "url": "/news/gout/",
-      "title": "gout News",
-      "count": 22
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "rheumatoid arthritis News",
+      "count": 25
     },
     {
       "url": "/news/diabetic-nephropathy/",
@@ -2754,7 +2749,7 @@
     {
       "url": "/news/metronidazole/",
       "title": "Metronidazole News",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/cryptococcal-meningitis/",
@@ -2764,7 +2759,7 @@
     {
       "url": "/news/pneumocystosis/",
       "title": "pneumocystis pneumonia (pneumocystosis) News",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/metyrapone/": [
@@ -2942,18 +2937,6 @@
       "count": 3
     }
   ],
-  "/drugs/natamycin/": [
-    {
-      "url": "/news/natamycin/",
-      "title": "Natamycin News",
-      "count": 1
-    },
-    {
-      "url": "/news/vulvar-neoplasm/",
-      "title": "vulvar cancer (vulvar neoplasm) News",
-      "count": 1
-    }
-  ],
   "/drugs/nicorandil/": [
     {
       "url": "/news/nicorandil/",
@@ -2962,7 +2945,7 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "baldness (alopecia) News",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
@@ -3036,14 +3019,14 @@
       "count": 50
     },
     {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "rheumatoid arthritis News",
+      "url": "/news/gout/",
+      "title": "gout News",
       "count": 25
     },
     {
-      "url": "/news/gout/",
-      "title": "gout News",
-      "count": 22
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "rheumatoid arthritis News",
+      "count": 25
     },
     {
       "url": "/news/diabetic-nephropathy/",
@@ -3136,7 +3119,7 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "baldness (alopecia) News",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
@@ -3516,12 +3499,12 @@
     {
       "url": "/news/posaconazole/",
       "title": "Posaconazole News",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/pneumocystosis/",
       "title": "pneumocystis pneumonia (pneumocystosis) News",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/pramipexole/": [
@@ -3640,7 +3623,7 @@
     {
       "url": "/news/primaquine/",
       "title": "Primaquine News",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/toxoplasmosis/",
@@ -3650,7 +3633,7 @@
     {
       "url": "/news/pneumocystosis/",
       "title": "pneumocystis pneumonia (pneumocystosis) News",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/primidone/": [
@@ -3669,12 +3652,12 @@
     {
       "url": "/news/probenecid/",
       "title": "Probenecid News",
-      "count": 22
+      "count": 25
     },
     {
       "url": "/news/gout/",
       "title": "gout News",
-      "count": 22
+      "count": 25
     }
   ],
   "/drugs/procarbazine/": [
@@ -3918,7 +3901,7 @@
     {
       "url": "/news/pneumocystosis/",
       "title": "pneumocystis pneumonia (pneumocystosis) News",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/rifampicin/": [
@@ -3989,26 +3972,26 @@
       "count": 41
     },
     {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "rheumatoid arthritis News",
+      "url": "/news/gout/",
+      "title": "gout News",
       "count": 25
     },
     {
-      "url": "/news/gout/",
-      "title": "gout News",
-      "count": 22
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "rheumatoid arthritis News",
+      "count": 25
     }
   ],
   "/drugs/rivastigmine/": [
     {
       "url": "/news/rivastigmine/",
       "title": "Rivastigmine News",
-      "count": 47
+      "count": 50
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 47
+      "count": 50
     }
   ],
   "/drugs/ropinirole/": [
@@ -4140,7 +4123,7 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "baldness (alopecia) News",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
@@ -4262,12 +4245,12 @@
     {
       "url": "/news/sulfadiazine/",
       "title": "Sulfadiazine News",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/pneumocystosis/",
       "title": "pneumocystis pneumonia (pneumocystosis) News",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/sulfasalazine/": [
@@ -4319,7 +4302,7 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "baldness (alopecia) News",
+      "title": "hair loss (alopecia) News",
       "count": 50
     }
   ],
@@ -4331,7 +4314,7 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "baldness (alopecia) News",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
@@ -4533,14 +4516,14 @@
       "count": 50
     },
     {
-      "url": "/news/hypertension/",
-      "title": "high blood pressure (hypertension) News",
+      "url": "/news/glaucoma/",
+      "title": "glaucoma News",
       "count": 50
     },
     {
-      "url": "/news/glaucoma/",
-      "title": "glaucoma News",
-      "count": 47
+      "url": "/news/hypertension/",
+      "title": "high blood pressure (hypertension) News",
+      "count": 50
     },
     {
       "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",

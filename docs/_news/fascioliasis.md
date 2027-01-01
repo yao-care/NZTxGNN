@@ -3,9 +3,9 @@ layout: default
 title: "liver fluke (fascioliasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about liver fluke (fascioliasis). 8 articles, 1 related drugs."
+description: "Health news about liver fluke (fascioliasis). 7 articles, 1 related drugs."
 permalink: /news/fascioliasis/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # liver fluke (fascioliasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about liver fluke (fascioliasis)?">
-<strong>liver fluke (fascioliasis)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
+<strong>liver fluke (fascioliasis)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “liver fluke” and lis
 </ul>
 </div>
 
-## Related News (8)
+## Related News (7)
 
 ### [The woman's preference for eating raw food led to her contracting liver fluke infection.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSzdmcDJHSEl3V1U2S3ZQYmoxZDl5ZTdsTzNpc0xZMWxHSGFMZ184Tnk0bDJDTWRoc3lId25HNFpibFh0dmU1WndxbkZzQURRc0ZGdjlmdkNqbjAzTVdUSkxwUEpyMjJhX04tendJVGRnYUZicGY3Y2t3TFdaMk5ZcU8xNU9JWG02OENR?oc=5)
 
@@ -85,14 +85,6 @@ Source: [MyDramaList News](https://news.google.com/rss/articles/CBMitwFBVV95cUxP
 2026-12-11
 
 Source: [มหาวิทยาลัยขอนแก่น (KKU)](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nczloNHJ6WXJ6bVRsQ0QxVXBqYXI3czR0ejlRTGMyTG9IdWRGRHpvYU5MZUV2MnJwZEJndUVwMXNpVm5Hb1lj?oc=5)
-
----
-
-### [Dietary taurine reduces liver fluke fibrosis in mice by suppressing NLRP3](https://news.google.com/rss/articles/CBMinwFBVV95cUxNcFZ0VndJMkxHTU1qVXl2MFE1ZnN5ZFBfMXUtQzlfSDRjRlFqNlJ0dDZNaDBZY0w1WGpFWGJaX2dpaWFVNkpwQVhmQUxIdzJLcGQwQmFvNnNfY3dRWmk0dDJFVk5tNFNLaG9Yejh2NnFrZU5ORkRZeEluZVAxc09QdmpDSlVIYXZlZ2pnTkc0VjJHLUlITnVJNW1Qa2xPMUk?oc=5)
-
-2026-12-02
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxNcFZ0VndJMkxHTU1qVXl2MFE1ZnN5ZFBfMXUtQzlfSDRjRlFqNlJ0dDZNaDBZY0w1WGpFWGJaX2dpaWFVNkpwQVhmQUxIdzJLcGQwQmFvNnNfY3dRWmk0dDJFVk5tNFNLaG9Yejh2NnFrZU5ORkRZeEluZVAxc09QdmpDSlVIYXZlZ2pnTkc0VjJHLUlITnVJNW1Qa2xPMUk?oc=5)
 
 ---
 

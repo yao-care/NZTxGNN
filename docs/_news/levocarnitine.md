@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Levocarnitine. 10 predicted indications."
 permalink: /news/levocarnitine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Levocarnitine News
@@ -43,6 +43,36 @@ This page combines the AI-predicted indications for Levocarnitine with the lates
 </div>
 
 ## Related News (50)
+
+### [10 Best Rising Athletes to Watch in 2027: AJ Dybantsa, Fernando Mendoza, Gout Gout and Tennis' Next Big Star - International Business Times Australia](https://news.google.com/rss/articles/CBMibEFVX3lxTFB4OEV0eDlOTWJBY1hQUWZVejNCVDNYckxoTUNEb3dncmpreHNfTURYSC1ZQ1M4LUF2ZnYwbURKM3Z0Q0NvUjdzUUhhT1Z6SVNjYVpLZk5RS2hWWHdFcjhFRU90SjJDckZKMHVCcw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [International Business Times Australia](https://news.google.com/rss/articles/CBMibEFVX3lxTFB4OEV0eDlOTWJBY1hQUWZVejNCVDNYckxoTUNEb3dncmpreHNfTURYSC1ZQ1M4LUF2ZnYwbURKM3Z0Q0NvUjdzUUhhT1Z6SVNjYVpLZk5RS2hWWHdFcjhFRU90SjJDckZKMHVCcw?oc=5)
+
+---
+
+### [Man with severe gout pain and swelling treated at hospital, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPa0ptV0U2RTFFcUsydVE5NGM0VWw1WmZwbGxsbE5JWmtEbVllSVpoM2JFZVgxa09OaXY2ck8wam1RQTliaG9IR1RpVk1QSWI4aFZxZ0UzcVBVdTRRUHIwS3hTUWVBTldQWm1BckVidzFJOFFSU2U0NE9YdWFPZTlrQzYzNVRHYURQWW9hN0tWVzNFYWpzOVp3NGF0QWJEeE9UckNMOVdLOHptYzE0SG05MjlCVllRVG5BcnVuQUxzQVZtYkhjZjlIYi02RkNpcGs?oc=5)
+
+2027-01-01 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPa0ptV0U2RTFFcUsydVE5NGM0VWw1WmZwbGxsbE5JWmtEbVllSVpoM2JFZVgxa09OaXY2ck8wam1RQTliaG9IR1RpVk1QSWI4aFZxZ0UzcVBVdTRRUHIwS3hTUWVBTldQWm1BckVidzFJOFFSU2U0NE9YdWFPZTlrQzYzNVRHYURQWW9hN0tWVzNFYWpzOVp3NGF0QWJEeE9UckNMOVdLOHptYzE0SG05MjlCVllRVG5BcnVuQUxzQVZtYkhjZjlIYi02RkNpcGs?oc=5)
+
+---
+
+### [A gout-fighting enzyme that cleans up its own toxic byproduct](https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5dEdPZUE4OGRTaXB3enBsdEs5QUxMaC1CdjJlN3Y3X1ZqRjdoS29vY2FFSVFka044UmtLa1VyMmt2MHJnLXVLRFVZYmZvdWlObXRUdW94blgwYjRo?oc=5)
+
+2026-12-31 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5dEdPZUE4OGRTaXB3enBsdEs5QUxMaC1CdjJlN3Y3X1ZqRjdoS29vY2FFSVFka044UmtLa1VyMmt2MHJnLXVLRFVZYmZvdWlObXRUdW94blgwYjRo?oc=5)
+
+---
 
 ### [More than a symptom: multisite chronic pain reveals neuro–immune–metabolic links between rheumatoid arthritis and depression](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
 
@@ -511,36 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxQU
 <span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L4)</span>
 
 Source: [Idéal Investisseur](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOS3JzeXZLRTNGaWM4UXJmWWJ0aGljQVNaSEduOEtHMjJubEFSUWdBZWUxWTVFVmJWQXlVRWJtMWlyYmlGRkY3UGV4bmtNUzVDLUh3c1I5a3RqZkprUXB4TTF2Tkx1clFkQmJkQ2hab3BNYXppWmR6aUZwOWxmaktxUUNDOTJlNkFoY2JBQllXMEllX2FNSk1qV2lrSlJUOWhONDBvTE9CVFNEUU5NRVUtLVJKWGNPMHJ1MDN1bk9yVlRUREJPeWYwSTVkcDdVRnhQTG9jWmtjeV9NMTFuN0hlNWhNclFaWXFlLXFVdXd3OA?oc=5)
-
----
-
-### [Vivoryon Therapeutics Raises EUR 7.0 Million Private Placement to Fund Varoglutamstat Phase 2b Study in Diabetic Kidney Disease](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeE1ZM3hhbzlIUVU0akJRcE1PakxQSGZpa3F5SnJvN1duZkJrckkwdHNpRHVEcEM0SHpkbXdsM1lFbkJwTWdCeEVSV21RNW5LblhJaDVHblNfbXZlNzNra0kxTFdPWGxGMnhqOThnNXpQYWVoTFg1dWdWcTdyTHBISUp4QnBIWU1ieEFZV2Y1b295QmtNQ1BDc25uQjF0ZTBJMTVxcmtpUnljaWRKS2xOOWNkT28xSGpabk9LeE9BaWRoc25RQ19FRTVSMGNZMUx5cFNXckVPMllQNVBDcmVlZ3g4OEh0cGg3SVV2NF91NTRpLWhjbnM1ajk4dw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">diabetic kidney disease</span>
-
-<span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L4)</span>
-
-Source: [kalkine.co.uk](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeE1ZM3hhbzlIUVU0akJRcE1PakxQSGZpa3F5SnJvN1duZkJrckkwdHNpRHVEcEM0SHpkbXdsM1lFbkJwTWdCeEVSV21RNW5LblhJaDVHblNfbXZlNzNra0kxTFdPWGxGMnhqOThnNXpQYWVoTFg1dWdWcTdyTHBISUp4QnBIWU1ieEFZV2Y1b295QmtNQ1BDc25uQjF0ZTBJMTVxcmtpUnljaWRKS2xOOWNkT28xSGpabk9LeE9BaWRoc25RQ19FRTVSMGNZMUx5cFNXckVPMllQNVBDcmVlZ3g4OEh0cGg3SVV2NF91NTRpLWhjbnM1ajk4dw?oc=5)
-
----
-
-### [Vivoryon Therapeutics Raises approximately EUR 7.0 million in Private Placement to Fund Varoglutamstat Development in Diabetic Kidney Disease (DKD) through to Phase 2b Clinical Readout - NTB Kommunikasjon](https://news.google.com/rss/articles/CBMi-AJBVV95cUxPTVd6TFN6Z09idEhESG9ZNWVSYnBzQlkwOWdTa3lFZlUtaFhPZjZ1VC1hZVotZnRMQmRlYmZRTGF6OGp1TjNmYnVRaVlja08xblVlcENzSktGRXdlQ29yUFV1Tmh0Sk9oNWhKbFFuVjBuSllhZk9sVnNMTWVEcEZZNWswb0ZvbkVkc0xFSTNCajN2VmhLYmYxLTF4WnlZZy1LR2xNNGd5NTNNLWVoeTV1NFgySzdrOGlZWC1ab2xRR2s5X2JSQXJJazYtbTRtVW5ZcGZtMmZuY1BFa1lIQU9tUjN5VlE0bENjMGYwVmRDbnh6dmxqeWcwM1VJcDU1LVhybmtIMHByNjdFTUZoMUVqalI3M0RYSVhBa0dvWmJybm5MTGZFd1k5VVVSUFNRclVucVlpS1lvTTZrRV9YUWxkalFBRTF4MnFhdVRxaVBUSXRUa2N0Ymp5YTJwRURsVGUxcWRtOTNJaE1iZkpNTk4xUGppaF9ycEpv?oc=5)
-
-2026-12-14 <span class="news-indication-tag">diabetic kidney disease</span>
-
-<span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L4)</span>
-
-Source: [NTB Kommunikasjon](https://news.google.com/rss/articles/CBMi-AJBVV95cUxPTVd6TFN6Z09idEhESG9ZNWVSYnBzQlkwOWdTa3lFZlUtaFhPZjZ1VC1hZVotZnRMQmRlYmZRTGF6OGp1TjNmYnVRaVlja08xblVlcENzSktGRXdlQ29yUFV1Tmh0Sk9oNWhKbFFuVjBuSllhZk9sVnNMTWVEcEZZNWswb0ZvbkVkc0xFSTNCajN2VmhLYmYxLTF4WnlZZy1LR2xNNGd5NTNNLWVoeTV1NFgySzdrOGlZWC1ab2xRR2s5X2JSQXJJazYtbTRtVW5ZcGZtMmZuY1BFa1lIQU9tUjN5VlE0bENjMGYwVmRDbnh6dmxqeWcwM1VJcDU1LVhybmtIMHByNjdFTUZoMUVqalI3M0RYSVhBa0dvWmJybm5MTGZFd1k5VVVSUFNRclVucVlpS1lvTTZrRV9YUWxkalFBRTF4MnFhdVRxaVBUSXRUa2N0Ymp5YTJwRURsVGUxcWRtOTNJaE1iZkpNTk4xUGppaF9ycEpv?oc=5)
-
----
-
-### [Intensive Pharmacist Care Linked to Better Renal Function in Diabetic Kidney Disease](https://news.google.com/rss/articles/CBMirgFBVV95cUxQeGEtQ0pEZzc1a3l0U2pUZTI5ZndWRk54bVBiMm9FUDhHa1NQMDY5T09tWndIYXZRcWtjRnRFdXhiSHdkQUZBQkZ4bUp4dUY5dm1YN0FEejEtZmp5TGVvOHlMSGEtNVptcFhCbzRldTBWZDZ3UG5pYzRTR29vYU8xQ2x2eUROYUNScGw1VWQ0Q2NJQXdWWDlyMGc5UUlBeE5oMmNkbWNaYUF0UHFJZ1E?oc=5)
-
-2026-12-13 <span class="news-indication-tag">diabetic kidney disease</span>
-
-<span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L4)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQeGEtQ0pEZzc1a3l0U2pUZTI5ZndWRk54bVBiMm9FUDhHa1NQMDY5T09tWndIYXZRcWtjRnRFdXhiSHdkQUZBQkZ4bUp4dUY5dm1YN0FEejEtZmp5TGVvOHlMSGEtNVptcFhCbzRldTBWZDZ3UG5pYzRTR29vYU8xQ2x2eUROYUNScGw1VWQ0Q2NJQXdWWDlyMGc5UUlBeE5oMmNkbWNaYUF0UHFJZ1E?oc=5)
 
 ---
 

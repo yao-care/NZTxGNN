@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Doxycycline. 10 predicted indications."
 permalink: /news/doxycycline/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Doxycycline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Doxycycline?">
-<strong>Doxycycline</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
+<strong>Doxycycline</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Doxycycline with the latest 
 <p><a href="{{ '/drugs/doxycycline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (18)
+
+### [Missing 15 or More Teeth Tied to Parkinson's Risk but Gum Disease Was Not - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxOdktiWUM3VXpBVWZnSk9YR2Ntcmgzd2JXaGhVSGxXNkVrUVhRRE9xS1Y5V2Y1aEpDcV9yTU5lS1lJWV9yWEwzSEJnemtKOW05NkpzbHVGWXdBTHBPTTJJdUhwT3VNdFB1RjFsXzVuV1QxaDlMZkdoZDUzUklZQUlEM1R2NWFTeE0yNDdQYVl0X3IteTlFVXZCeHRlVFZXUXM1LU9KdUZPUlJsN3dXMmF6U3I5X0ZCRU5paUVBd1FsZnJMdkhmQU1EX1NPTlZXdw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">gum disease</span>
+
+<span class="news-basis">Link: “gum disease” → predicted indication “chronic gingivitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxOdktiWUM3VXpBVWZnSk9YR2Ntcmgzd2JXaGhVSGxXNkVrUVhRRE9xS1Y5V2Y1aEpDcV9yTU5lS1lJWV9yWEwzSEJnemtKOW05NkpzbHVGWXdBTHBPTTJJdUhwT3VNdFB1RjFsXzVuV1QxaDlMZkdoZDUzUklZQUlEM1R2NWFTeE0yNDdQYVl0X3IteTlFVXZCeHRlVFZXUXM1LU9KdUZPUlJsN3dXMmF6U3I5X0ZCRU5paUVBd1FsZnJMdkhmQU1EX1NPTlZXdw?oc=5)
+
+---
+
+### [Maternal Gum Disease Alters Offspring Brain Development and Behavior - Neuroscience News](https://news.google.com/rss/articles/CBMifkFVX3lxTFBhZzZjSHJDWHNmVmstOG9OOUo1YkdrdXhfNS0wQzlaa29pemJ3NUFqdDBQc3B5MERTZTVWYkQ0RGszcTR6cXpHNVlTOGFvWklVb0F1ZXNsVmt5UzFjZkI3ekVLUHJpVG1TWU5zelRpQU9sZ2VaTWFKSmQzTFY1dw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">gum disease</span>
+
+<span class="news-basis">Link: “gum disease” → predicted indication “chronic gingivitis” (L5)</span>
+
+Source: [Neuroscience News](https://news.google.com/rss/articles/CBMifkFVX3lxTFBhZzZjSHJDWHNmVmstOG9OOUo1YkdrdXhfNS0wQzlaa29pemJ3NUFqdDBQc3B5MERTZTVWYkQ0RGszcTR6cXpHNVlTOGFvWklVb0F1ZXNsVmt5UzFjZkI3ekVLUHJpVG1TWU5zelRpQU9sZ2VaTWFKSmQzTFY1dw?oc=5)
+
+---
 
 ### [From heartbreak to purpose: Raising awareness about Chagas disease in canines](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQN1RyODV0TGVRMnp6ZzM1M254aERlWWZYOTVWYXRGRnlJMkY0SzJhMlAyOWlFcEo5eXYwdk9IN1VvcnZxaGpYTzFFcDlzb3l2TVkxQkNzZ29mSWRiWGQ0bDVMYnNIM3NncG9nN1Q4WWVvZERYSlk4Uk9peW1YTjRGejZSQ1ZSc3pUbUYzTzgwelVJUy1MQ0gwdzFQNnpjVG1VZlVUcHpQSjhNbjJ0LUQ5QUNWQTMzOTNzYnAwekJhRmVzRnlJVzVwVngwcG9XeklyOXF3NXpRX3NRc2x6VFJYNGM5WVFjT05yV2hNcTJSWjdZS2J5OEhLdnBMdFZTU28?oc=5)
 

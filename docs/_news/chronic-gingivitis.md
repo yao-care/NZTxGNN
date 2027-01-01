@@ -3,9 +3,9 @@ layout: default
 title: "gum disease (chronic gingivitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about gum disease (chronic gingivitis). 7 articles, 1 related drugs."
+description: "Health news about gum disease (chronic gingivitis). 9 articles, 1 related drugs."
 permalink: /news/chronic-gingivitis/
-last_modified_at: 2026-12-18
+last_modified_at: 2027-01-01
 ---
 
 # gum disease (chronic gingivitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about gum disease (chronic gingivitis)?">
-<strong>gum disease (chronic gingivitis)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
+<strong>gum disease (chronic gingivitis)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “gum disease” and lis
 </ul>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [Missing 15 or More Teeth Tied to Parkinson's Risk but Gum Disease Was Not - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxOdktiWUM3VXpBVWZnSk9YR2Ntcmgzd2JXaGhVSGxXNkVrUVhRRE9xS1Y5V2Y1aEpDcV9yTU5lS1lJWV9yWEwzSEJnemtKOW05NkpzbHVGWXdBTHBPTTJJdUhwT3VNdFB1RjFsXzVuV1QxaDlMZkdoZDUzUklZQUlEM1R2NWFTeE0yNDdQYVl0X3IteTlFVXZCeHRlVFZXUXM1LU9KdUZPUlJsN3dXMmF6U3I5X0ZCRU5paUVBd1FsZnJMdkhmQU1EX1NPTlZXdw?oc=5)
+
+2026-12-30
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxOdktiWUM3VXpBVWZnSk9YR2Ntcmgzd2JXaGhVSGxXNkVrUVhRRE9xS1Y5V2Y1aEpDcV9yTU5lS1lJWV9yWEwzSEJnemtKOW05NkpzbHVGWXdBTHBPTTJJdUhwT3VNdFB1RjFsXzVuV1QxaDlMZkdoZDUzUklZQUlEM1R2NWFTeE0yNDdQYVl0X3IteTlFVXZCeHRlVFZXUXM1LU9KdUZPUlJsN3dXMmF6U3I5X0ZCRU5paUVBd1FsZnJMdkhmQU1EX1NPTlZXdw?oc=5)
+
+---
+
+### [Maternal Gum Disease Alters Offspring Brain Development and Behavior - Neuroscience News](https://news.google.com/rss/articles/CBMifkFVX3lxTFBhZzZjSHJDWHNmVmstOG9OOUo1YkdrdXhfNS0wQzlaa29pemJ3NUFqdDBQc3B5MERTZTVWYkQ0RGszcTR6cXpHNVlTOGFvWklVb0F1ZXNsVmt5UzFjZkI3ekVLUHJpVG1TWU5zelRpQU9sZ2VaTWFKSmQzTFY1dw?oc=5)
+
+2026-12-30
+
+Source: [Neuroscience News](https://news.google.com/rss/articles/CBMifkFVX3lxTFBhZzZjSHJDWHNmVmstOG9OOUo1YkdrdXhfNS0wQzlaa29pemJ3NUFqdDBQc3B5MERTZTVWYkQ0RGszcTR6cXpHNVlTOGFvWklVb0F1ZXNsVmt5UzFjZkI3ekVLUHJpVG1TWU5zelRpQU9sZ2VaTWFKSmQzTFY1dw?oc=5)
+
+---
 
 ### [How Psoriasis Raises Your Risk of Gum Disease, and What You Can Do About It - Yahoo News Singapore](https://news.google.com/rss/articles/CBMif0FVX3lxTE9tYkprM0xkVm5rTDhHMWt1bXEzTUxDUnJ1bUR6U0FPY2gyR29WUEJBcHV4WjRFSENOTVlUNEJ3V1VCUEhnTjVQcG1nQTZQcnlSNkw3QWV4cV8zaHhpdXVHZ1RTZkF2Mk9LTDk1SlZHZEJIZlU3eHpsVUtmQno2OE0?oc=5)
 
