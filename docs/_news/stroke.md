@@ -32,6 +32,14 @@ This page brings together the latest health news about “stroke” and lists th
 
 ## Related News (50)
 
+### [Constipation linked to doubled risk of heart failure, stroke and heart attacks in major health study - The Eastleigh Voice](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcmdFdXNtbnNsYndsV0tRNlNsU1hMOWIzeFVFcjhkM1Z5YkJlcjI5SEdFMTZiRkhFaUZxS3JPcExYV2k1REE2ZWVYX1h5SWV3NjZ0Z1BxTEhLeVptNjA5SnpwQW9DbnRmRjdmT2xEY01qcUxpU0w4S2dvdUVBVXQ3ZnNZU3pDeUY1cjlqbEEzdWE2Tnh2dElHelE4R1ZVeVlEOHZ0RVhicm5sZDRQQk1qYkRyMjI2S0VDRkM3a0tsc0t3OWJ6ei04aWNuTXNOVFRJUHJBdXNYd0dUZw?oc=5)
+
+2027-01-01
+
+Source: [The Eastleigh Voice](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcmdFdXNtbnNsYndsV0tRNlNsU1hMOWIzeFVFcjhkM1Z5YkJlcjI5SEdFMTZiRkhFaUZxS3JPcExYV2k1REE2ZWVYX1h5SWV3NjZ0Z1BxTEhLeVptNjA5SnpwQW9DbnRmRjdmT2xEY01qcUxpU0w4S2dvdUVBVXQ3ZnNZU3pDeUY1cjlqbEEzdWE2Tnh2dElHelE4R1ZVeVlEOHZ0RVhicm5sZDRQQk1qYkRyMjI2S0VDRkM3a0tsc0t3OWJ6ei04aWNuTXNOVFRJUHJBdXNYd0dUZw?oc=5)
+
+---
+
 ### [Multifocal Ischemic Stroke and an Aortic Valve Lesion With Negative Blood Cultures: Infective or Sterile?](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVWxUUFpPcVNGNHNWU2xVTGstdm5zWVlxZHA0Vms4ZXBRemZwcWQwZGVuNnBTbTRSNXZGQXRUXzRZWWFpWjg4SklOZmRubjJDbDh3M0FkbnZXVU9EUks1WHAwclR0R2hvZGlTbnFwMGZhOUV1Tlg5YW5lODVYaEF1UEYzZGlkVENOa0tYRGpjeHZtT0F3MmZkODd4MFViamJWUjF1WlpzODFKbW1iQXRHNkpPNzlGQkFqc3dOb21wX2RaSjI0WVdfWnZhdnAzTmRadXNaVE13NnNvUQ?oc=5)
 
 2026-12-30
@@ -427,14 +435,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPN
 2026-12-18
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaTIyZ1E3MkFwejdILWszU3hiTVpxUkRjRDBEZDhpUVJUUkV1aFZRVkdNcjdJalZoYzNCWkdtRnFoM0JjdEwwdUlDVlNXX3ZFb25NbDZ5SUYtMUpzdmRETFE0ZUhGdTg4aU1vVWJVekR0RHJsallUV1JHOFE3X0hkT1VQaXZrbXk0?oc=5)
-
----
-
-### [Shanghai doctor rewrites US and European stroke treatment guidelines](https://news.google.com/rss/articles/CBMiWEFVX3lxTE54emtjcXA2WWVnTzJCbTFQZUFzUmRMT1dETk1NMVdvalp4aWRncUE2bTRjcGd5ZnpxbFF5QVhPUE9MMENGM3didUgwWTlYZEVrZ3plMnNpbGQ?oc=5)
-
-2026-12-18
-
-Source: [chinadailyhk](https://news.google.com/rss/articles/CBMiWEFVX3lxTE54emtjcXA2WWVnTzJCbTFQZUFzUmRMT1dETk1NMVdvalp4aWRncUE2bTRjcGd5ZnpxbFF5QVhPUE9MMENGM3didUgwWTlYZEVrZ3plMnNpbGQ?oc=5)
 
 ---
 

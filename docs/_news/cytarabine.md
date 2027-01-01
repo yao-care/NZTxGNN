@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Cytarabine with the latest h
 
 ## Related News (50)
 
+### [The Guardian view on early-onset cancer: a medical mystery and a societal wake-up call | Editorial - The Guardian](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNM2RITnI1TnJfbTNhNXRzc25Ya3RDN3hUS1V5TzA1Z2p2NlQyTW05NklGYVhlSFYzdE9MdE9HNUpuSFJyU2ZjaHRiMWM3MUVQSFhwdzBYeW9VWHFaUGRUTzQzR2l4M24zZUFnVWR4WTJ0OEVBUGVUel9vUkNBRmxtcVBncFZtS2RtLWJ4TkxISHZyS2NVZEdIRFNKUjhsWEdtREhURUtsSnNuRWV0MTRVaDRyckszM3NXYWNZVlZad0NVbmtZaVo5cDVqcmtRRzVfRTZzbkJn?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L3)</span>
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNM2RITnI1TnJfbTNhNXRzc25Ya3RDN3hUS1V5TzA1Z2p2NlQyTW05NklGYVhlSFYzdE9MdE9HNUpuSFJyU2ZjaHRiMWM3MUVQSFhwdzBYeW9VWHFaUGRUTzQzR2l4M24zZUFnVWR4WTJ0OEVBUGVUel9vUkNBRmxtcVBncFZtS2RtLWJ4TkxISHZyS2NVZEdIRFNKUjhsWEdtREhURUtsSnNuRWV0MTRVaDRyckszM3NXYWNZVlZad0NVbmtZaVo5cDVqcmtRRzVfRTZzbkJn?oc=5)
+
+---
+
 ### [Breast cancer advocates advice? Keep going](https://news.google.com/rss/articles/CBMiygFBVV95cUxQcnJJOFN6MEplZzMySmdBVkgtX3JORUdlS3NaaFBXNDhaZVY3b2pFN1pVOTRfVjM4c3JpRGxiWTg2VzB3alBxWVZFUnZLbWZKc2tfcEtsTXdoWWlmall5OHRPQVZlREkwWWNObFd0b1daLW5IQlFtUGtCdnZVNm4zenpyWDBTN2l6V0tjUC1la2oyN0ZpWHVQcHpDai1UM0M4MEJNWU9hQk9rWkxEMDd0VnZHUmVXYUxIUjJsREkwX2F3TFNmS1RxeFVR?oc=5)
 
 2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -50,6 +60,16 @@ This page combines the AI-predicted indications for Cytarabine with the latest h
 <span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L3)</span>
 
 Source: [Delawareonline.com](https://news.google.com/rss/articles/CBMiygFBVV95cUxQcnJJOFN6MEplZzMySmdBVkgtX3JORUdlS3NaaFBXNDhaZVY3b2pFN1pVOTRfVjM4c3JpRGxiWTg2VzB3alBxWVZFUnZLbWZKc2tfcEtsTXdoWWlmall5OHRPQVZlREkwWWNObFd0b1daLW5IQlFtUGtCdnZVNm4zenpyWDBTN2l6V0tjUC1la2oyN0ZpWHVQcHpDai1UM0M4MEJNWU9hQk9rWkxEMDd0VnZHUmVXYUxIUjJsREkwX2F3TFNmS1RxeFVR?oc=5)
+
+---
+
+### [Four Breast Cancer Cases Show Bone Changes That Mimicked Progression](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUE12UkxCRkZCQkhXRGp5bFVrVjVwWkRyQmdiU3Z1Z3JQeGJ1QXQ0dWN4RENiSmIyZFBudmkxWHExV1BpbEU3QVROUlhVRDE4YUdCQUdPQWczVE9ZaVpVMWs0UERzZEF0NmY4b0tGeUQ2SVhSSW0zckY1R2UtMk84S0RiYWpDU0h2ZkZkazByUTJOXzNqVE5rMg?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUE12UkxCRkZCQkhXRGp5bFVrVjVwWkRyQmdiU3Z1Z3JQeGJ1QXQ0dWN4RENiSmIyZFBudmkxWHExV1BpbEU3QVROUlhVRDE4YUdCQUdPQWczVE9ZaVpVMWs0UERzZEF0NmY4b0tGeUQ2SVhSSW0zckY1R2UtMk84S0RiYWpDU0h2ZkZkazByUTJOXzNqVE5rMg?oc=5)
 
 ---
 
@@ -80,6 +100,16 @@ Source: [Cancer Health](https://news.google.com/rss/articles/CBMiaEFVX3lxTE85czF
 <span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L3)</span>
 
 Source: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE4wSko1R3FfX1hQaHVMLUpMVDNhUEExbWd1Rl9aVEJwTWNrOFp5U2tYS2JYY05heFgyXzhqQ29yYWxoQQ?oc=5)
+
+---
+
+### [Actress Park Jung-soo shares health secrets after overcoming thyroid cancer](https://news.google.com/rss/articles/CBMickFVX3lxTFBHQ003ZEhOMUFlcWk2akF3Tk5GQ3VYSXVRdXFMYjBmVVk0TDYwRFBIZUtmMndLRDVic0Z2MXRnbk1SaW54NWwyM1BTTEttam1RNGVGVjhKaDlJalFJd0FSWldkSEhpa2ZOTFFDRHZXWFNXUQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L3)</span>
+
+Source: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTFBHQ003ZEhOMUFlcWk2akF3Tk5GQ3VYSXVRdXFMYjBmVVk0TDYwRFBIZUtmMndLRDVic0Z2MXRnbk1SaW54NWwyM1BTTEttam1RNGVGVjhKaDlJalFJd0FSWldkSEhpa2ZOTFFDRHZXWFNXUQ?oc=5)
 
 ---
 
@@ -173,6 +203,16 @@ Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMinwFBVV9
 
 ---
 
+### [Hormonal changes could increase risk of breast cancer - The Citizen](https://news.google.com/rss/articles/CBMirgFBVV95cUxPYURhbUNjYUEtYVdLd2F1TE1NMUhWaWt4WmdleWdUVW92Mk50dElFTkhOTU5rYUV3MjVvM1Z2MDhCUFNhVjRxTjB4eHZlcGdqamZfS3JJenhzblFKZURjcGxJc0lfR2thVkhSb1ZLNzNBeEp6OTRlMHVuNFN0eHA5Y3JuRFU0b3gtY2NRcTJWbmVmMGpkd1Bkel9ZUkJGcWRpSHhmRTV6ejVPRGI0Qnc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L3)</span>
+
+Source: [The Citizen](https://news.google.com/rss/articles/CBMirgFBVV95cUxPYURhbUNjYUEtYVdLd2F1TE1NMUhWaWt4WmdleWdUVW92Mk50dElFTkhOTU5rYUV3MjVvM1Z2MDhCUFNhVjRxTjB4eHZlcGdqamZfS3JJenhzblFKZURjcGxJc0lfR2thVkhSb1ZLNzNBeEp6OTRlMHVuNFN0eHA5Y3JuRFU0b3gtY2NRcTJWbmVmMGpkd1Bkel9ZUkJGcWRpSHhmRTV6ejVPRGI0Qnc?oc=5)
+
+---
+
 ### [Study Links Triple-Positive Breast Cancer Response to Tumor Markers](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTGZuRktGSTdHc1VmUHNYMEZNU1FWd0VrVEs2VDZoUy1ldmpLZ0lwVE1Mc2FtLU53eVVjYzZYRW5PVGNmcG96M3hUOXlRNFFFVDF2a2xxWUp2YUY5enZOR1JxRmdFZUZfbzFvLTR6WGZBd3podnBlbU43bXBIRmxKaC15cU9RLXFFcTBzb2pLS3Y0S3M1MzZr?oc=5)
 
 2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -190,16 +230,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxNT
 <span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L3)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0lOcWFBWW5IT0daZFB3QzJvV2hqd2tGVGoyNEFRVXhlYW9FR0Y1YVI3cDRoLXpGOFd2TDJ6MVNCSkpPNnNQRndwT2ZuSm0xY3hkdDdSdWhuUXhGcjBkamZOS1ZBdDhCMi1HZG9oQXVqTTVpRFNOV1BUMWR3Mzloc25vY0tNWG42T2xCanBFdnJEZkZLU0l3?oc=5)
-
----
-
-### [Hormonal changes could increase risk of breast cancer - The Citizen](https://news.google.com/rss/articles/CBMirgFBVV95cUxPYURhbUNjYUEtYVdLd2F1TE1NMUhWaWt4WmdleWdUVW92Mk50dElFTkhOTU5rYUV3MjVvM1Z2MDhCUFNhVjRxTjB4eHZlcGdqamZfS3JJenhzblFKZURjcGxJc0lfR2thVkhSb1ZLNzNBeEp6OTRlMHVuNFN0eHA5Y3JuRFU0b3gtY2NRcTJWbmVmMGpkd1Bkel9ZUkJGcWRpSHhmRTV6ejVPRGI0Qnc?oc=5)
-
-2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L3)</span>
-
-Source: [The Citizen](https://news.google.com/rss/articles/CBMirgFBVV95cUxPYURhbUNjYUEtYVdLd2F1TE1NMUhWaWt4WmdleWdUVW92Mk50dElFTkhOTU5rYUV3MjVvM1Z2MDhCUFNhVjRxTjB4eHZlcGdqamZfS3JJenhzblFKZURjcGxJc0lfR2thVkhSb1ZLNzNBeEp6OTRlMHVuNFN0eHA5Y3JuRFU0b3gtY2NRcTJWbmVmMGpkd1Bkel9ZUkJGcWRpSHhmRTV6ejVPRGI0Qnc?oc=5)
 
 ---
 
@@ -250,6 +280,16 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMisAFBVV95cUxNYWF1
 <span class="news-basis">Link: “tumor” → predicted indication “small cell lung carcinoma” (L3)</span>
 
 Source: [Low Income Relief](https://news.google.com/rss/articles/CBMiigFBVV95cUxQVmJWdUFwWTlLWFI2VEtnejhCSF9YQ016UXBKNU9oMWliYUZFbEZsQndvRkVmZ0wxQ1JtRVJlMFZOTzlLSU5mZlFiS1Fpdm5uZWtuRWczVXg4TmxrQzFtSjZCWHVxai1HZGZaT0RSanAtRVo4OGItZ2RqY2Z5VVA3VEdkOE5RaDU5V0E?oc=5)
+
+---
+
+### [When progression seems deceptive: Exploring pseudoprogression during CDK4/6 in hormone receptor positive breast cancer](https://news.google.com/rss/articles/CBMiWEFVX3lxTE11UU5kTzB1akF1Z2NUUjI2MHBkNnUtS0FnbWljalo3RkpmNEl2alhNNGJlRWh3UkRyRjJvVldZV3gwR1JuYUtsQVBZQk5LWGJXZTh2c1JNRU4?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L3)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiWEFVX3lxTE11UU5kTzB1akF1Z2NUUjI2MHBkNnUtS0FnbWljalo3RkpmNEl2alhNNGJlRWh3UkRyRjJvVldZV3gwR1JuYUtsQVBZQk5LWGJXZTh2c1JNRU4?oc=5)
 
 ---
 
@@ -500,46 +540,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQd
 <span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L3)</span>
 
 Source: [GiveSendGo](https://news.google.com/rss/articles/CBMiXkFVX3lxTE42enRDQm1NYlhWeE1uYVg1OXVvWm03WmVtc2h1ZWo3UVZfWE5fN0lsSGN4VXpvYVR3UVZMRmxTaVhZZld0eDc0T0c3TXZWaXVoNUl5aHA4anlaWlNHN1E?oc=5)
-
----
-
-### [Cancer Naps Vary in Meaning, Review of 20 Studies Finds](https://news.google.com/rss/articles/CBMihgFBVV95cUxOR0gzLWh4Q2ZrTTdwdVNwWUVYRnI0dW9CVW4wSDVsQ2JxTEl2SzB5TFZiTXBZQmtETGlTZEZpTUN6SVJQd0hlVUpkNGl1cWlwUEVab0ZNZnBlVFBDVVlKZE95cFZBVWlIc29OM192S3diZmpTVFBOOWd6a1ZnbVI3VDJsNnFndw?oc=5)
-
-2026-12-30 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L3)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihgFBVV95cUxOR0gzLWh4Q2ZrTTdwdVNwWUVYRnI0dW9CVW4wSDVsQ2JxTEl2SzB5TFZiTXBZQmtETGlTZEZpTUN6SVJQd0hlVUpkNGl1cWlwUEVab0ZNZnBlVFBDVVlKZE95cFZBVWlIc29OM192S3diZmpTVFBOOWd6a1ZnbVI3VDJsNnFndw?oc=5)
-
----
-
-### [Higher endoscopist adenoma detection rate may be associated with lower colorectal cancer incidence across colonoscopy findings - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOE5jZHhoSHlEcUtVWHdWcUxoSlNaZHBNTm5TVkJqcXFXSjJmYW95ZVBvVlhRdDFWR3ZIYUN1RUVDb3BNbTBUd2trWXo2SzBJWHJHdzRBTS1PaWU3ZmlIeEgwV0NFTjNSNzd1TTU2ZS1qdnZjdTVTd29jbkpna3BsY2ZSYXR1Q3JCd05US0NZZVBRRUZsdG90Qkc1VmdjUmtvWWFaNFhFS0ZJZlh1OF9oQ0o3UE1GYng0LWxXWlNpT004bU95R3dtSTlQV285TXd1dGV3dFVvOHJVWEJvanhiaGJxSFhrV1FEZlVmLXhpOVM?oc=5)
-
-2026-12-29 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L3)</span>
-
-Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOE5jZHhoSHlEcUtVWHdWcUxoSlNaZHBNTm5TVkJqcXFXSjJmYW95ZVBvVlhRdDFWR3ZIYUN1RUVDb3BNbTBUd2trWXo2SzBJWHJHdzRBTS1PaWU3ZmlIeEgwV0NFTjNSNzd1TTU2ZS1qdnZjdTVTd29jbkpna3BsY2ZSYXR1Q3JCd05US0NZZVBRRUZsdG90Qkc1VmdjUmtvWWFaNFhFS0ZJZlh1OF9oQ0o3UE1GYng0LWxXWlNpT004bU95R3dtSTlQV285TXd1dGV3dFVvOHJVWEJvanhiaGJxSFhrV1FEZlVmLXhpOVM?oc=5)
-
----
-
-### [Small Study Finds Surgery Associated With Longer Survival in ICI-Treated Kidney Cancer](https://news.google.com/rss/articles/CBMisAFBVV95cUxNaXBOWDVBNzBnbGNZTmdMU2tTakw3d2d1aUROYmhqa0l1cllpRWlJQkF4WnNuWjhKV1NXVmZiODRRRDVSRTRub1ZPRHZNQ0R2OTlSbWVfLVBFT3ExSlZ5ZW5SVEIxUzBCOUdGc1lRT1ZUQ2hveGpISUpXWERCNVRMaVRMSWR6UnJmODdsc0xRNlBqWHhrdGdZZ2xFVUpzXzk3a2dzN0RrX09CdnkxOV9EZA?oc=5)
-
-2026-12-29 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L3)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxNaXBOWDVBNzBnbGNZTmdMU2tTakw3d2d1aUROYmhqa0l1cllpRWlJQkF4WnNuWjhKV1NXVmZiODRRRDVSRTRub1ZPRHZNQ0R2OTlSbWVfLVBFT3ExSlZ5ZW5SVEIxUzBCOUdGc1lRT1ZUQ2hveGpISUpXWERCNVRMaVRMSWR6UnJmODdsc0xRNlBqWHhrdGdZZ2xFVUpzXzk3a2dzN0RrX09CdnkxOV9EZA?oc=5)
-
----
-
-### [Weighing T-DXd Efficacy and Toxicity Across the HER2 Spectrum in Breast Cancer](https://news.google.com/rss/articles/CBMiswFBVV95cUxQSHVBaXZNcDk1eENiT0ZBaXFWNDlfOXZuMnVBY2h3LTJjaDVQdTBTaFdLUFBLX1NFX2JKOV9pT09ZY010cFB5SDQzX242TWlyMUhLR3RNbHcwMnBGZEFjZlRDMHlBdllCLU55bFI5WFB1azEzSFpRNXBZdEdHRUlwbFlxdUlCemREeWpubVVBemtweGtUN0otbHVzaDBrZVNEVldQdnFvTEN6QXBNLXNXQXpoZw?oc=5)
-
-2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L3)</span>
-
-Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiswFBVV95cUxQSHVBaXZNcDk1eENiT0ZBaXFWNDlfOXZuMnVBY2h3LTJjaDVQdTBTaFdLUFBLX1NFX2JKOV9pT09ZY010cFB5SDQzX242TWlyMUhLR3RNbHcwMnBGZEFjZlRDMHlBdllCLU55bFI5WFB1azEzSFpRNXBZdEdHRUlwbFlxdUlCemREeWpubVVBemtweGtUN0otbHVzaDBrZVNEVldQdnFvTEN6QXBNLXNXQXpoZw?oc=5)
 
 ---
 

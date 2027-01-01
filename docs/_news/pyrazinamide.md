@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pyrazinamide. 10 predicted indications."
 permalink: /news/pyrazinamide/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Pyrazinamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Pyrazinamide?">
-<strong>Pyrazinamide</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
+<strong>Pyrazinamide</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Pyrazinamide with the latest
 <p><a href="{{ '/drugs/pyrazinamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (13)
 
 ### [Facial paralysis due to complications from middle ear infection.](https://news.google.com/rss/articles/CBMib0FVX3lxTFBJS3dSTmNoMXd6NFE4aTRfNnFPc2RwUldvVU9TVGhQMWo0SlRBV3VIY2NTQUs4SGxBLU5sLUFZZHpOcXFrSXdHd0k5em1KOFEtc0o5WUI1M0RxbXM4V056TkFrU2wwaVZDdjMyM09jTQ?oc=5)
 
@@ -171,16 +171,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
 
 Source: [LymeDisease.org](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTVoyVVNqcE1SbVVrZENJN3pPS0dSTHVaRHN0ZTNjTWxFckJWQlBaODBDSU5yVVcyaHZYU2Z3MEoyOWtNaVBCWVRqdkplMlBGTDlkX00xcVVyaEJZV2ZjU3NBMG9SbG9xXzFxNnloMHBpV1B5TmFtbEw2ZnFySFEwQ3c4WWpwd016RjI5NjZveDd2cjZnWTdtbDNXMERicDgxaHpndFpNRzdLaTQ0RTdvMl9ldTZKSHpS?oc=5)
-
----
-
-### [Lyme disease left her unable to walk. But this triple-sport prodigy is taking on the world again](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPc2oxUElwVnAwTm5MVExzcE9NLUVXRmIxbkNtcVpkZkVLX0xnYURsS2I0WTlsVG1PUFY2N3VkLURXcXpYdEJjQktmUmFBUlZldHZ3ZjhmeHZWTXIxTXRNYXpDVURDSllwLWQxVDJMZmJJdU9oUVB0YmlhOGhNWm1DeUltY3prYjM0bHZVSTFFckp5QnM4ZWhiaENPdVI3SnNmR0w0cWFhVG43YWxSSmViWHhHN2ZQWFg1U0VyUWdmSkItWE05WV9qRWZKV0JXMEtnRkptMjBLNk44cmRla0E?oc=5)
-
-2026-12-02 <span class="news-indication-tag">lyme disease</span>
-
-<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
-
-Source: [SMH.com.au](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPc2oxUElwVnAwTm5MVExzcE9NLUVXRmIxbkNtcVpkZkVLX0xnYURsS2I0WTlsVG1PUFY2N3VkLURXcXpYdEJjQktmUmFBUlZldHZ3ZjhmeHZWTXIxTXRNYXpDVURDSllwLWQxVDJMZmJJdU9oUVB0YmlhOGhNWm1DeUltY3prYjM0bHZVSTFFckp5QnM4ZWhiaENPdVI3SnNmR0w0cWFhVG43YWxSSmViWHhHN2ZQWFg1U0VyUWdmSkItWE05WV9qRWZKV0JXMEtnRkptMjBLNk44cmRla0E?oc=5) · [The Age](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY3Z4cjhHZjkzdHdhbFZUOWdwTUlKcUx3c3EzaDdaeF9WOVJyVGc1d1d3X1puSG5Kby1WX2VjdEZPWWtVOW82Tm9IUDdxV1hkUTNZTllBX3BubFh0VGZ0c0Z5MjhxWXRkdEc4emZUdUFUanA5TTZHbzlHWnJxSXpFWFNlZF81cEcwUnpuSDhuX2tpaVVERWFtaFdicUNjcllxcFYwbHdvWkxPMlcwcFFIZm90dXZCMGozMVVjb1IweFF0emJRU2RGRVVPS1FOM0NTd1ZMREdWcE9yQUM3VGR5LW9R?oc=5)
 
 ---
 

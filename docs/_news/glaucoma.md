@@ -41,11 +41,35 @@ This page brings together the latest health news about “glaucoma” and lists 
 
 ## Related News (50)
 
+### [Ask the Expert: Who's at risk for developing glaucoma and why are routine eye exams important for catching it!](https://news.google.com/rss/articles/CBMipAFBVV95cUxQTFpkdFcwUjRFNWJiZmI1WDdvYTlEYnJBRUxXWk9mLXUxMF9ELXhRd2hBRG1vS1FyM0hSU2U2bFN5S3Fvd1ZpdW11aGU2ZUtoaVY5dWZzcXpaTkNVa01pMjhoeUswd2NkaDc3S0Z2Wmg5bjBRdDdQNy1BWmM1dV9KSWFzNWZxSGxySWVnbmxDUVkwWG5YOXBCQVdKRWZHVXBMdUtuMw?oc=5)
+
+2027-01-01
+
+Source: [nwitimes.com](https://news.google.com/rss/articles/CBMipAFBVV95cUxQTFpkdFcwUjRFNWJiZmI1WDdvYTlEYnJBRUxXWk9mLXUxMF9ELXhRd2hBRG1vS1FyM0hSU2U2bFN5S3Fvd1ZpdW11aGU2ZUtoaVY5dWZzcXpaTkNVa01pMjhoeUswd2NkaDc3S0Z2Wmg5bjBRdDdQNy1BWmM1dV9KSWFzNWZxSGxySWVnbmxDUVkwWG5YOXBCQVdKRWZHVXBMdUtuMw?oc=5)
+
+---
+
+### [BLCO Stock Drops After-Hours — Bausch + Lomb Halts Glaucoma Eye Drop Program After Trial Failure](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcVR2TktPdTV5TFB1LXBsS0FiVklodV9kZlZsc0U1QTNyQ2dvT2lXa1NIZFlVRTZORGFDS21rNll4bDM2SC1GdWlXcm45TENtQnUwcVAyd1NwVnA0V1VmM255OXBwZUNGQmItWEMyakJsYnJxaDNoWUFud25XQzdiVldkZldsaDFkWTlqazAyT0xzVDR0RkpLZXN2ZHRpRE83RTVqWk9TV2dtS1FTejhBYlBaMEpSRS1RMHl1SGlUMGNyQWp1T1JmMjVFeXNtUHJaamZQbw?oc=5)
+
+2027-01-01
+
+Source: [Stocktwits](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcVR2TktPdTV5TFB1LXBsS0FiVklodV9kZlZsc0U1QTNyQ2dvT2lXa1NIZFlVRTZORGFDS21rNll4bDM2SC1GdWlXcm45TENtQnUwcVAyd1NwVnA0V1VmM255OXBwZUNGQmItWEMyakJsYnJxaDNoWUFud25XQzdiVldkZldsaDFkWTlqazAyT0xzVDR0RkpLZXN2ZHRpRE83RTVqWk9TV2dtS1FTejhBYlBaMEpSRS1RMHl1SGlUMGNyQWp1T1JmMjVFeXNtUHJaamZQbw?oc=5)
+
+---
+
 ### [Glaukos Should Beat Glaucoma Tech Countersuit, Judge Recommends - Bloomberg Law News](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTG51SW1FRzcydXZFd1ZGVDhsdldpc3FZdGFVMDlIZnRubllxSlFmXzZXcHU0VEdZSnYtRXhIc2s5Ty1Pdk9JTExiQ3pucmNUeE5yNWhuaU52NlhoT3F1UjcyNHlINFJVNXJGUUdHVmRONHFKSXBJdWZOTzRWTXNtOUQycGlLR2tRZjgteV9xM0ZSSjNmTnhIb0ZjVEhDTDVv?oc=5)
 
 2026-12-31
 
 Source: [Bloomberg Law News](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTG51SW1FRzcydXZFd1ZGVDhsdldpc3FZdGFVMDlIZnRubllxSlFmXzZXcHU0VEdZSnYtRXhIc2s5Ty1Pdk9JTExiQ3pucmNUeE5yNWhuaU52NlhoT3F1UjcyNHlINFJVNXJGUUdHVmRONHFKSXBJdWZOTzRWTXNtOUQycGlLR2tRZjgteV9xM0ZSSjNmTnhIb0ZjVEhDTDVv?oc=5)
+
+---
+
+### [Optique Launches Noninvasive Genetic Testing for Glaucoma Risk - Banning Record Gazette](https://news.google.com/rss/articles/CBMigwJBVV95cUxOam95bFVEZzZ1SkV0bXVqRUUwZ0duMVNheVYtd2dxNjd4VEVtZFBQaWxWSFlSd1pQWEdkMUwxZW8tek5oWjRyZ0lTclZlRGliS19rRXRQNXRHMG04d01SU1FwNmQ2NC1hQkM3akFxWnpHV21fOEFkajlPMXdCRHNjbVpVckJJZmNONC1GVWNFSjIwLVptN0YwLTBRZ3lWbU5mUTdTMmQ1QUtvbjFpLUFZNW1nNlYxaTRLN0YyUW8wQWtadHdSN0VhdW1iNW9xSE52clF6UTUyNnZUUnVYTENaUWQzc3I1ekhaaUpBMm03Rkl6emIxTFEyak8zdFNmYVEtM3kw?oc=5)
+
+2026-12-31
+
+Source: [Banning Record Gazette](https://news.google.com/rss/articles/CBMigwJBVV95cUxOam95bFVEZzZ1SkV0bXVqRUUwZ0duMVNheVYtd2dxNjd4VEVtZFBQaWxWSFlSd1pQWEdkMUwxZW8tek5oWjRyZ0lTclZlRGliS19rRXRQNXRHMG04d01SU1FwNmQ2NC1hQkM3akFxWnpHV21fOEFkajlPMXdCRHNjbVpVckJJZmNONC1GVWNFSjIwLVptN0YwLTBRZ3lWbU5mUTdTMmQ1QUtvbjFpLUFZNW1nNlYxaTRLN0YyUW8wQWtadHdSN0VhdW1iNW9xSE52clF6UTUyNnZUUnVYTENaUWQzc3I1ekhaaUpBMm03Rkl6emIxTFEyak8zdFNmYVEtM3kw?oc=5)
 
 ---
 
@@ -414,30 +438,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNjFiYXV
 2026-12-07
 
 Source: [NZ Optics](https://news.google.com/rss/articles/CBMijAFBVV95cUxQbHNyaE1kUlVIQ09KQVl1WEhOX2NJeHk2bUg1WjV6QVFLX3hhNERFUjZYTHVRTkNsMFpTSjhCOXZzcU1lR0owMDkxRmZ2aWpyZ3BXcEx0R1R4V19NWnN6RGlXdjNPZmljaXJBNnFPOGtoZGJsaEJ1RzBqZElnYW1JdVFvRkZWZTJnNW9nMw?oc=5)
-
----
-
-### [Hard domestic water linked to higher glaucoma risk in UK Biobank study - Optometry Times](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZGo5YXBFUTVtX0FKbERIOUZOc0RzVHJUMUtYenR0eW1YSHhaRzlDRFRpLS1pLUVRRmlUX0dNRElRRVNIeVJHSmdXSjNwTWZITGw0RmNlaVFmVHBaWE1ReUdkSWtnUVJnTVhnUEVsU3JOMXRfN0d2bGFYU0VCS3JFNm03eDUwbGlrU0JGZExoRURyM1hfVDNxZG5vZnZjV2JfOGphVVB3MmthQQ?oc=5)
-
-2026-12-07
-
-Source: [Optometry Times](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZGo5YXBFUTVtX0FKbERIOUZOc0RzVHJUMUtYenR0eW1YSHhaRzlDRFRpLS1pLUVRRmlUX0dNRElRRVNIeVJHSmdXSjNwTWZITGw0RmNlaVFmVHBaWE1ReUdkSWtnUVJnTVhnUEVsU3JOMXRfN0d2bGFYU0VCS3JFNm03eDUwbGlrU0JGZExoRURyM1hfVDNxZG5vZnZjV2JfOGphVVB3MmthQQ?oc=5)
-
----
-
-### [Glaucoma Market Expected to Experience Steady Growth at a 5.3% CAGR Until 2030 - EIN News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWM3V2oySElXaVdEQ09ibUNkOXRXeTgwQ3JicTc5MnhGNlpUXzRXaFl3WC04NXFIRkpDVGl0RVBvanN1U0xGbFdLaHM4ampZbmxkd1JudHIxNWNHN3pjZHd0UlFSTFkwcWhYbDNTT0UyemxZQmFFU2tULTh1Q3kzd2diNTE5QmhBRF9ENUJiUFcyYkJzdnhGdDFUUk4wSlNsUy1WdTE0ZkNmY2RqcVR4WHlybkNMajJrX1hF?oc=5)
-
-2026-12-07
-
-Source: [EIN News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWM3V2oySElXaVdEQ09ibUNkOXRXeTgwQ3JicTc5MnhGNlpUXzRXaFl3WC04NXFIRkpDVGl0RVBvanN1U0xGbFdLaHM4ampZbmxkd1JudHIxNWNHN3pjZHd0UlFSTFkwcWhYbDNTT0UyemxZQmFFU2tULTh1Q3kzd2diNTE5QmhBRF9ENUJiUFcyYkJzdnhGdDFUUk4wSlNsUy1WdTE0ZkNmY2RqcVR4WHlybkNMajJrX1hF?oc=5)
-
----
-
-### [Higher Prevalence of Glaucoma in Adults with Sjögren’s Disease](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZVRlYnRYV0tLMmFONWl1MGRabXNhUHg2dEZ2ZlN0RGtFVWJIR2Zmc0ZiU1RFN3QzVVI2WVY4VWhkNmplRk9CcjVETXAtZjZzNEk0VjJ1amJJa2dDTk1xQUR1UW9RZG1VM1dSZzNpR2M2UEdUYURlQldHNVlFYzVVOVYydjRHY096d1NvQjduMVVBeFhmSnVSSlB0Yy1EbE84X0FOamxDRnRKQ2s?oc=5)
-
-2026-12-07
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZVRlYnRYV0tLMmFONWl1MGRabXNhUHg2dEZ2ZlN0RGtFVWJIR2Zmc0ZiU1RFN3QzVVI2WVY4VWhkNmplRk9CcjVETXAtZjZzNEk0VjJ1amJJa2dDTk1xQUR1UW9RZG1VM1dSZzNpR2M2UEdUYURlQldHNVlFYzVVOVYydjRHY096d1NvQjduMVVBeFhmSnVSSlB0Yy1EbE84X0FOamxDRnRKQ2s?oc=5)
 
 ---
 

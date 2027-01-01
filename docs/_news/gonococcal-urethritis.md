@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "gonorrhoea (gonococcal urethritis) News"
+title: "gonorrhea (gonococcal urethritis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about gonorrhoea (gonococcal urethritis). 7 articles, 3 related drugs."
+description: "Health news about gonorrhea (gonococcal urethritis). 8 articles, 3 related drugs."
 permalink: /news/gonococcal-urethritis/
-last_modified_at: 2026-12-19
+last_modified_at: 2027-01-01
 ---
 
-# gonorrhoea (gonococcal urethritis) News
+# gonorrhea (gonococcal urethritis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about gonorrhoea (gonococcal urethritis)?">
-<strong>gonorrhoea (gonococcal urethritis)</strong> currently has <strong>7 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about gonorrhea (gonococcal urethritis)?">
+<strong>gonorrhea (gonococcal urethritis)</strong> currently has <strong>8 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “gonorrhoea” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “gonorrhea” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “gonorrhoea” and list
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Bushwick and Williamsburg have the second-highest gonorrhea rate in NYC - Bushwick Daily](https://news.google.com/rss/articles/CBMipgFBVV95cUxNek5WQnNmb0RjTTJRNDh0MWJPa0lxclVVU19iZ2JVbnk5dGFVVDh4aFREbFJfdVlERXJNa2pHdXVSbWlPbXNCY0VGbDdEWDh6X0FTY2hOUjNDTFV1TUNIaURiamRTU0szYlRSM3FIMXpxenVFSVAyaE91a0U1LUNxakRkOUx3aXRzbWpPR2dkNV9BZGFlbHFhbExNNUYtcVNTRUpvald3?oc=5)
+
+2027-01-01
+
+Source: [Bushwick Daily](https://news.google.com/rss/articles/CBMipgFBVV95cUxNek5WQnNmb0RjTTJRNDh0MWJPa0lxclVVU19iZ2JVbnk5dGFVVDh4aFREbFJfdVlERXJNa2pHdXVSbWlPbXNCY0VGbDdEWDh6X0FTY2hOUjNDTFV1TUNIaURiamRTU0szYlRSM3FIMXpxenVFSVAyaE91a0U1LUNxakRkOUx3aXRzbWpPR2dkNV9BZGFlbHFhbExNNUYtcVNTRUpvald3?oc=5)
+
+---
 
 ### [England records five more ceftriaxone-resistant gonorrhoea cases in latest update - London Daily News](https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2NyNUFwbHJyOS03cnRkdXAzYWQtcEhpdURjSXNiWVM5VWM0T3ZYNE56Q2lfVkdNX3N1Tm9sTVhFZHd4ZHNkU0VEV1JZS1dIVUd5aFhaMlRpQTI2b2F0Q2xRVWZQYUN6al91YkFlWXR6eGp6U08xX2JSX2xibWpERzNXOTJJZ2Faek1fM3dKQ0RJZzcybnBseW01ZVB5bTRnTzRxazktOEVZcy1RQWVmcQ?oc=5)
 

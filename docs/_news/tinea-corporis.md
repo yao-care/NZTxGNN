@@ -3,9 +3,9 @@ layout: default
 title: "ringworm (tinea corporis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ringworm (tinea corporis). 6 articles, 2 related drugs."
+description: "Health news about ringworm (tinea corporis). 5 articles, 2 related drugs."
 permalink: /news/tinea-corporis/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # ringworm (tinea corporis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about ringworm (tinea corporis)?">
-<strong>ringworm (tinea corporis)</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
+<strong>ringworm (tinea corporis)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “ringworm” and lists 
 </ul>
 </div>
 
-## Related News (6)
+## Related News (5)
 
 ### [Cornish hedgehog recovering from severe ringworm grows back fur and prickles - Falmouth Packet](https://news.google.com/rss/articles/CBMinAFBVV95cUxPenJmdFlCSzJZdjhBcXE1LXpwMmZVYWRrMEpXc2RRbjhKTHJmTkUyMzBIVDQ5RU5tekw1YXRkdWVKdktMWTl6by1PSEtKUWtQMjBpY1pHOTBUbjM1cnY1ZXdCUnpDMGNmYUNPMjdMMUJYS3JUMWxFODJ3Ym5odGMzR1RkMEZJWWgxeUFTbnRnX1hRQ0dCSDlOWENTZGc?oc=5)
 
@@ -69,14 +69,6 @@ Source: [The Austin Chronicle](https://news.google.com/rss/articles/CBMixgFBVV95
 2026-12-15
 
 Source: [CornishStuff](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQVRsOVpwaWlPMlFqMTQtY3hQWDBzU0NmZnN5ZTZqYjFlUE9YVm9mVzNkd0J1Uzg1MGNxeC1KeVFfZFVWMHYwZzFoejE4dlluTGZRcmxFM1ZQTExiMXk4Tmg4VVlva1NCTTFDWElJSDhYMHFSR2t2WkkzZzE0cDl0eUR0MnNfem9VeXRGYjBmMjdmT2U0QVhONWNfbkVnU2dC?oc=5)
-
----
-
-### [From Jalen Hurts to 'Ringworm', here are the most memorable 'Abbott Elementary' guest stars and episodes](https://news.google.com/rss/articles/CBMijgFBVV95cUxPSnpRZVdLMUhLenhTaDJUbHBtYUdsVnpIZjJ4VnpWYUZqSWlBTzc1QXY2MFdQTDZ3Nm96NWNpdk1YYlJuYnNLaVhOc2JMa2xQQVN5SWVzMFNSYl8wRlEtYXVYQ2FRaXZTLTBBZFN0Wl9OM0ZTYm03VmhMZzJkdnhWMzdKejlJUkVrX2NwMUFn?oc=5)
-
-2026-12-02
-
-Source: [PhillyVoice](https://news.google.com/rss/articles/CBMijgFBVV95cUxPSnpRZVdLMUhLenhTaDJUbHBtYUdsVnpIZjJ4VnpWYUZqSWlBTzc1QXY2MFdQTDZ3Nm96NWNpdk1YYlJuYnNLaVhOc2JMa2xQQVN5SWVzMFNSYl8wRlEtYXVYQ2FRaXZTLTBBZFN0Wl9OM0ZTYm03VmhMZzJkdnhWMzdKejlJUkVrX2NwMUFn?oc=5)
 
 ---
 

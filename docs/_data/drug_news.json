@@ -653,7 +653,7 @@
     {
       "url": "/news/fibroepithelial-polyp/",
       "title": "skin tag (fibroepithelial polyp) News",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/bronchitis/",
@@ -733,7 +733,7 @@
     {
       "url": "/news/neuralgia/",
       "title": "nerve pain (neuralgia) News",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
@@ -1008,7 +1008,7 @@
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety disorders (anxiety disorder) News",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/agoraphobia/",
@@ -1222,12 +1222,12 @@
     {
       "url": "/news/cyclosporine/",
       "title": "Cyclosporine News",
-      "count": 22
+      "count": 19
     },
     {
       "url": "/news/brain-aneurysm/",
       "title": "cerebral aneurysm (brain aneurysm) News",
-      "count": 20
+      "count": 17
     }
   ],
   "/drugs/cytarabine/": [
@@ -1623,12 +1623,12 @@
     {
       "url": "/news/econazole/",
       "title": "Econazole News",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/tinea-corporis/",
       "title": "ringworm (tinea corporis) News",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/eltrombopag/": [
@@ -1641,6 +1641,18 @@
       "url": "/news/hiv-infectious-disease/",
       "title": "HIV infection (hiv infectious disease) News",
       "count": 41
+    }
+  ],
+  "/drugs/emicizumab/": [
+    {
+      "url": "/news/emicizumab/",
+      "title": "Emicizumab News",
+      "count": 1
+    },
+    {
+      "url": "/news/thrombotic-thrombocytopenic-purpura/",
+      "title": "thrombotic thrombocytopenic purpura News",
+      "count": 1
     }
   ],
   "/drugs/empagliflozin/": [
@@ -1708,12 +1720,12 @@
     {
       "url": "/news/epinephrine/",
       "title": "Epinephrine News",
-      "count": 49
+      "count": 48
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "COPD (obstructive lung disease) News",
-      "count": 46
+      "count": 45
     }
   ],
   "/drugs/epirubicin/": [
@@ -1737,12 +1749,12 @@
     {
       "url": "/news/ethambutol/",
       "title": "Ethambutol News",
-      "count": 30
+      "count": 29
     },
     {
       "url": "/news/meningococcal-infection/",
       "title": "meningococcal disease (meningococcal infection) News",
-      "count": 21
+      "count": 20
     },
     {
       "url": "/news/laryngitis/",
@@ -2016,12 +2028,12 @@
     {
       "url": "/news/framycetin/",
       "title": "Framycetin News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/gonococcal-urethritis/",
-      "title": "gonorrhoea (gonococcal urethritis) News",
-      "count": 7
+      "title": "gonorrhea (gonococcal urethritis) News",
+      "count": 8
     },
     {
       "url": "/news/sclerosing-cholangitis/",
@@ -2425,12 +2437,12 @@
     {
       "url": "/news/lamotrigine/",
       "title": "Lamotrigine News",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/trigeminal-neuralgia/",
       "title": "suicide disease (trigeminal neuralgia) News",
-      "count": 7
+      "count": 6
     }
   ],
   "/drugs/lansoprazole/": [
@@ -2481,7 +2493,7 @@
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
       "title": "chronic hepatitis B (chronic hepatitis b virus infection) News",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/lenalidomide/": [
@@ -2689,12 +2701,12 @@
     {
       "url": "/news/methenamine/",
       "title": "Methenamine News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/gonococcal-urethritis/",
-      "title": "gonorrhoea (gonococcal urethritis) News",
-      "count": 7
+      "title": "gonorrhea (gonococcal urethritis) News",
+      "count": 8
     }
   ],
   "/drugs/methotrexate/": [
@@ -3169,7 +3181,7 @@
     {
       "url": "/news/malignant-pleural-mesothelioma/",
       "title": "pleural mesothelioma (malignant pleural mesothelioma) News",
-      "count": 5
+      "count": 3
     }
   ],
   "/drugs/oxybutynin/": [
@@ -3253,17 +3265,17 @@
     {
       "url": "/news/paroxetine/",
       "title": "Paroxetine News",
-      "count": 23
+      "count": 21
     },
     {
       "url": "/news/neurotic-disorder/",
       "title": "neurosis (neurotic disorder) News",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety disorders (anxiety disorder) News",
-      "count": 7
+      "count": 6
     }
   ],
   "/drugs/pazopanib/": [
@@ -3316,7 +3328,7 @@
     {
       "url": "/news/pembrolizumab/",
       "title": "Pembrolizumab News",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/pemetrexed/": [
@@ -3417,12 +3429,12 @@
     {
       "url": "/news/phenytoin/",
       "title": "Phenytoin News",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/trigeminal-neuralgia/",
       "title": "suicide disease (trigeminal neuralgia) News",
-      "count": 7
+      "count": 6
     }
   ],
   "/drugs/pibrentasvir/": [
@@ -3582,7 +3594,7 @@
     {
       "url": "/news/neuralgia/",
       "title": "nerve pain (neuralgia) News",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/rhinitis/",
@@ -3626,12 +3638,12 @@
     {
       "url": "/news/primidone/",
       "title": "Primidone News",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/trigeminal-neuralgia/",
       "title": "suicide disease (trigeminal neuralgia) News",
-      "count": 7
+      "count": 6
     }
   ],
   "/drugs/probenecid/": [
@@ -3738,12 +3750,12 @@
     {
       "url": "/news/pyrazinamide/",
       "title": "Pyrazinamide News",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/lyme-disease/",
       "title": "lyme disease News",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/infectious-otitis-media/",
@@ -4200,7 +4212,7 @@
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
       "title": "chronic hepatitis B (chronic hepatitis b virus infection) News",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/sotalol/": [
@@ -4470,12 +4482,12 @@
     {
       "url": "/news/tranylcypromine/",
       "title": "Tranylcypromine News",
-      "count": 20
+      "count": 19
     },
     {
       "url": "/news/neurotic-disorder/",
       "title": "neurosis (neurotic disorder) News",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/agoraphobia/",
@@ -4502,13 +4514,13 @@
       "count": 50
     },
     {
-      "url": "/news/hypertension/",
-      "title": "high blood pressure (hypertension) News",
+      "url": "/news/glaucoma/",
+      "title": "glaucoma News",
       "count": 50
     },
     {
-      "url": "/news/glaucoma/",
-      "title": "glaucoma News",
+      "url": "/news/hypertension/",
+      "title": "high blood pressure (hypertension) News",
       "count": 50
     },
     {

@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 
 ## Related News (50)
 
+### [Ask the Expert: Who's at risk for developing glaucoma and why are routine eye exams important for catching it!](https://news.google.com/rss/articles/CBMipAFBVV95cUxQTFpkdFcwUjRFNWJiZmI1WDdvYTlEYnJBRUxXWk9mLXUxMF9ELXhRd2hBRG1vS1FyM0hSU2U2bFN5S3Fvd1ZpdW11aGU2ZUtoaVY5dWZzcXpaTkNVa01pMjhoeUswd2NkaDc3S0Z2Wmg5bjBRdDdQNy1BWmM1dV9KSWFzNWZxSGxySWVnbmxDUVkwWG5YOXBCQVdKRWZHVXBMdUtuMw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [nwitimes.com](https://news.google.com/rss/articles/CBMipAFBVV95cUxQTFpkdFcwUjRFNWJiZmI1WDdvYTlEYnJBRUxXWk9mLXUxMF9ELXhRd2hBRG1vS1FyM0hSU2U2bFN5S3Fvd1ZpdW11aGU2ZUtoaVY5dWZzcXpaTkNVa01pMjhoeUswd2NkaDc3S0Z2Wmg5bjBRdDdQNy1BWmM1dV9KSWFzNWZxSGxySWVnbmxDUVkwWG5YOXBCQVdKRWZHVXBMdUtuMw?oc=5)
+
+---
+
+### [BLCO Stock Drops After-Hours — Bausch + Lomb Halts Glaucoma Eye Drop Program After Trial Failure](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcVR2TktPdTV5TFB1LXBsS0FiVklodV9kZlZsc0U1QTNyQ2dvT2lXa1NIZFlVRTZORGFDS21rNll4bDM2SC1GdWlXcm45TENtQnUwcVAyd1NwVnA0V1VmM255OXBwZUNGQmItWEMyakJsYnJxaDNoWUFud25XQzdiVldkZldsaDFkWTlqazAyT0xzVDR0RkpLZXN2ZHRpRE83RTVqWk9TV2dtS1FTejhBYlBaMEpSRS1RMHl1SGlUMGNyQWp1T1JmMjVFeXNtUHJaamZQbw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Stocktwits](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcVR2TktPdTV5TFB1LXBsS0FiVklodV9kZlZsc0U1QTNyQ2dvT2lXa1NIZFlVRTZORGFDS21rNll4bDM2SC1GdWlXcm45TENtQnUwcVAyd1NwVnA0V1VmM255OXBwZUNGQmItWEMyakJsYnJxaDNoWUFud25XQzdiVldkZldsaDFkWTlqazAyT0xzVDR0RkpLZXN2ZHRpRE83RTVqWk9TV2dtS1FTejhBYlBaMEpSRS1RMHl1SGlUMGNyQWp1T1JmMjVFeXNtUHJaamZQbw?oc=5)
+
+---
+
 ### [Glaukos Should Beat Glaucoma Tech Countersuit, Judge Recommends - Bloomberg Law News](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTG51SW1FRzcydXZFd1ZGVDhsdldpc3FZdGFVMDlIZnRubllxSlFmXzZXcHU0VEdZSnYtRXhIc2s5Ty1Pdk9JTExiQ3pucmNUeE5yNWhuaU52NlhoT3F1UjcyNHlINFJVNXJGUUdHVmRONHFKSXBJdWZOTzRWTXNtOUQycGlLR2tRZjgteV9xM0ZSSjNmTnhIb0ZjVEhDTDVv?oc=5)
 
 2026-12-31 <span class="news-indication-tag">glaucoma</span>
@@ -51,6 +71,16 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [Bloomberg Law News](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTG51SW1FRzcydXZFd1ZGVDhsdldpc3FZdGFVMDlIZnRubllxSlFmXzZXcHU0VEdZSnYtRXhIc2s5Ty1Pdk9JTExiQ3pucmNUeE5yNWhuaU52NlhoT3F1UjcyNHlINFJVNXJGUUdHVmRONHFKSXBJdWZOTzRWTXNtOUQycGlLR2tRZjgteV9xM0ZSSjNmTnhIb0ZjVEhDTDVv?oc=5)
+
+---
+
+### [Optique Launches Noninvasive Genetic Testing for Glaucoma Risk - Banning Record Gazette](https://news.google.com/rss/articles/CBMigwJBVV95cUxOam95bFVEZzZ1SkV0bXVqRUUwZ0duMVNheVYtd2dxNjd4VEVtZFBQaWxWSFlSd1pQWEdkMUwxZW8tek5oWjRyZ0lTclZlRGliS19rRXRQNXRHMG04d01SU1FwNmQ2NC1hQkM3akFxWnpHV21fOEFkajlPMXdCRHNjbVpVckJJZmNONC1GVWNFSjIwLVptN0YwLTBRZ3lWbU5mUTdTMmQ1QUtvbjFpLUFZNW1nNlYxaTRLN0YyUW8wQWtadHdSN0VhdW1iNW9xSE52clF6UTUyNnZUUnVYTENaUWQzc3I1ekhaaUpBMm03Rkl6emIxTFEyak8zdFNmYVEtM3kw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Banning Record Gazette](https://news.google.com/rss/articles/CBMigwJBVV95cUxOam95bFVEZzZ1SkV0bXVqRUUwZ0duMVNheVYtd2dxNjd4VEVtZFBQaWxWSFlSd1pQWEdkMUwxZW8tek5oWjRyZ0lTclZlRGliS19rRXRQNXRHMG04d01SU1FwNmQ2NC1hQkM3akFxWnpHV21fOEFkajlPMXdCRHNjbVpVckJJZmNONC1GVWNFSjIwLVptN0YwLTBRZ3lWbU5mUTdTMmQ1QUtvbjFpLUFZNW1nNlYxaTRLN0YyUW8wQWtadHdSN0VhdW1iNW9xSE52clF6UTUyNnZUUnVYTENaUWQzc3I1ekhaaUpBMm03Rkl6emIxTFEyak8zdFNmYVEtM3kw?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [Optometry Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxPS
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlJtck42aldyNy1sTEllOTljT1gzcnBudkZZWGxvbWQ3MTJhTDNEVXJzbS16LU1zbmpIN0p4dmF0TDBKZUZCbVk1Z1FnX25oWWJHb2N3TXdXOFNZUHhIcER3VWVhT2c3bFZQWEZaWDFiRGw3QVdvQm1aRng5SWxFM3JORXlHRVhRMExqNnZieW5VbUwyNVFUSTFpOTFlaENvVFZ2M1prSDQ?oc=5)
-
----
-
-### [Bausch + Lomb Receives U.S. FDA 510(k) Clearance for the ELIOS™ System for Treatment of Glaucoma - Business Wire](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaktFN3c2Q3ViR2NxZWJGenoyN18tUU50N3ViWW9MYUVkTmExR0ZLMXF5a1VFWXRIQ1FYVUZ1ZnJDMXRuZEdqLTZFdk84WkYtTjhVQXhpMXZvZHp1SUIzVGI4SlVqTXFoRXZSczRmbUE3VmVSOFNlX1FieDAyMjA0UTJ1eGZDQzZaREp6TnlOa3VzMGZJcjdOUFNJa2dPZWcxSTdjV2tVTGVaekpJWHQ5ZFVvei0zX1UwQ3JLX3ZqR3FjcnpualgxbUdyNjBPYXpaOEpzVVpYNzcxXzVtb29hZ0Jn?oc=5)
-
-2026-12-21 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Business Wire](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaktFN3c2Q3ViR2NxZWJGenoyN18tUU50N3ViWW9MYUVkTmExR0ZLMXF5a1VFWXRIQ1FYVUZ1ZnJDMXRuZEdqLTZFdk84WkYtTjhVQXhpMXZvZHp1SUIzVGI4SlVqTXFoRXZSczRmbUE3VmVSOFNlX1FieDAyMjA0UTJ1eGZDQzZaREp6TnlOa3VzMGZJcjdOUFNJa2dPZWcxSTdjV2tVTGVaekpJWHQ5ZFVvei0zX1UwQ3JLX3ZqR3FjcnpualgxbUdyNjBPYXpaOEpzVVpYNzcxXzVtb29hZ0Jn?oc=5)
-
----
-
-### [Clinical and neurocognitive outcomes in patients with supra-arch vascular disease following transcatheter aortic valve replacement](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnR1I4NWVZM3dtWkswSi1fdWFJT0MxTFZrSTJsc1FzZmEwN0cyUm1BNnEySEpkYnZaNmNrbXY0aEotREpua0tjR1dkNjBYWVdqMUZZY0pUc25CbXFnSG1V?oc=5)
-
-2026-12-21 <span class="news-indication-tag">vascular disease</span>
-
-<span class="news-basis">Link: “vascular disease” → predicted indication “vascular disease” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnR1I4NWVZM3dtWkswSi1fdWFJT0MxTFZrSTJsc1FzZmEwN0cyUm1BNnEySEpkYnZaNmNrbXY0aEotREpua0tjR1dkNjBYWVdqMUZZY0pUc25CbXFnSG1V?oc=5)
-
----
-
-### [Local trial seeks patients whose high blood pressure persists despite medication - Texas Public Radio | TPR](https://news.google.com/rss/articles/CBMiywFBVV95cUxOR2pORi1hLVUtckZCSFZiLVJPaHN2cFJwTWFKdVE0XzdwdDRRLVhTbjVoUTU2cmtRdjJNdmJvNzRWNVBoVXdQNFZrbk5nYmtfOUk2OWI4eUhzR1BsV0VNaFctWndVT2FvRjIyMlAzNEZWeEE1VXZ0NFFVMF9IUUUtc0g0TVYxZ054dGRSVUxjR2Y4QVgteUVCbnVSQk1JY00xWWZMY2hycVk2ZXZ1Rk12aDN3Q09HelZUbHNBLW9HeFBoTnZkWjdzdnhIVQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Texas Public Radio | TPR](https://news.google.com/rss/articles/CBMiywFBVV95cUxOR2pORi1hLVUtckZCSFZiLVJPaHN2cFJwTWFKdVE0XzdwdDRRLVhTbjVoUTU2cmtRdjJNdmJvNzRWNVBoVXdQNFZrbk5nYmtfOUk2OWI4eUhzR1BsV0VNaFctWndVT2FvRjIyMlAzNEZWeEE1VXZ0NFFVMF9IUUUtc0g0TVYxZ054dGRSVUxjR2Y4QVgteUVCbnVSQk1JY00xWWZMY2hycVk2ZXZ1Rk12aDN3Q09HelZUbHNBLW9HeFBoTnZkWjdzdnhIVQ?oc=5)
 
 ---
 

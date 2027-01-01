@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclosporine?">
-<strong>Cyclosporine</strong> currently has <strong>22 news articles</strong>, with 7 predicted indications.
+<strong>Cyclosporine</strong> currently has <strong>19 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (7)</strong>:<ul>
 <li>granulomatous disease, chronic, autosomal recessive</li>
-<li class="indication-matched">brain aneurysm<span class="indication-tag">📰 brain aneurysm</span></li>
+<li class="indication-matched">brain aneurysm<span class="indication-tag">📰 intracranial aneurysm</span></li>
 <li>colobomatous microphthalmia-rhizomelic dysplasia syndrome</li>
 <li>congenital ichthyosiform erythroderma</li>
 <li>fetal erythroblastosis</li>
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (19)
 
 ### [Clinical Case Presentation Showing That Coital Cephalgia Warrants Additional Attention and May Suggest an Intracranial Process Such as a Cerebral Aneurysm](https://news.google.com/rss/articles/CBMingJBVV95cUxNUGMtNmdHeWdESWRHOGZrSFYxTnA5aVE4RG5WQmRlQzJwTEtDOEloSUFRc2EzOFd3U0lZa3RSUHVJUmY1TnYzTnVSX1NzWkxRNDRyb0E5eEs0X1E3MzNEdl9FTldjc3ZrSzlYQTNKT01JRXpfR3A1ajBIbHFqdVQ4UmE1Q2RSUkVzcEN4ZEptR2J3cDg0NmxuZy1qRWJta2piRWlLQzUxVVZHT2lQNGJxSl8xcVFsUFFvaWlvU2ZwQTA0UFZncFdTeE94R0lpaE4xU3hTR3p0TzRUS2ZvMVgwc1c0TkN0NUgtejRPcHBVcjB1Y0ZKczBXalh4b0o3U3cwYnhFSnJpZ09GRFRDQUI4YmZNNk5BTlJaZmxFUTln?oc=5)
 
@@ -228,36 +228,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMihwFBVV95cUxPMGpsVDh
 <span class="news-basis">Link: “intracranial aneurysm” → predicted indication “brain aneurysm” (L5)</span>
 
 Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMlh6bTJsbWg2SERFRGZ1ZTczYjVHRU5PV2djX2pWWkhJSHNuRUp3cF9vUVYwcTZXOTVzaFZobFY3Z3pTZmFkM2l1VU5rWWpIWVJDbTk3bTFrSlJDeWRlSDhxYlMzemhpeFlGcngtUUlGTVNPdk5yRXBKU1JEemhORUtaSmhsMVhO?oc=5)
-
----
-
-### [Penélope Cruz opens up about brain aneurysm scare - Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JQ0Q5THFzdzZZaFNxWkhSbXU2ZGVVYzB0UHZYUEN0NmlEclgxUDVXVWJlX2hTVmdnQlo2dVVlVUl5dWNpVThlQWtKUkg3bjNmWkdNbTZhWDVWTmUzamY00gFcQVVfeXFMTnA1OHc1Q1BreGJ2VGtDMUY0UEFTaklQbFNkNXVDSUQ0TDA5T2wwaDV0T3V6UDZYeXE0eWJ3dzhJMDRydlZ0UmN1QlhmWWdVZC01UXhMOVplQzRuREM?oc=5)
-
-2026-12-02 <span class="news-indication-tag">brain aneurysm</span>
-
-<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
-
-Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JQ0Q5THFzdzZZaFNxWkhSbXU2ZGVVYzB0UHZYUEN0NmlEclgxUDVXVWJlX2hTVmdnQlo2dVVlVUl5dWNpVThlQWtKUkg3bjNmWkdNbTZhWDVWTmUzamY00gFcQVVfeXFMTnA1OHc1Q1BreGJ2VGtDMUY0UEFTaklQbFNkNXVDSUQ0TDA5T2wwaDV0T3V6UDZYeXE0eWJ3dzhJMDRydlZ0UmN1QlhmWWdVZC01UXhMOVplQzRuREM?oc=5)
-
----
-
-### [Penélope Cruz opens up about brain aneurysm scare - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiTEFVX3lxTE8tSmRNM3M2QjZHbzNlcnhWQnFSZGh5RmEzVHRHdHBaT0tuS1JaeDQ0SlhLQlJYa0tFTVBPRmNBSWpkRlVkV2dBZjJwMnM?oc=5)
-
-2026-12-02 <span class="news-indication-tag">brain aneurysm</span>
-
-<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
-
-Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiTEFVX3lxTE8tSmRNM3M2QjZHbzNlcnhWQnFSZGh5RmEzVHRHdHBaT0tuS1JaeDQ0SlhLQlJYa0tFTVBPRmNBSWpkRlVkV2dBZjJwMnM?oc=5)
-
----
-
-### [Penélope Cruz Reveals She Was 'Diagnosed' With A Brain Aneurysm - Ireland's Classic Hits Radio](https://news.google.com/rss/articles/CBMifkFVX3lxTFBnQ1djb2pCVk0wMzIyZGFJRU9RMFZNTlNlYzl1R3lVQXdkOWJyeHVnT1BDUkNIR1NoQUh0azlBSkVyOW9kclktbUdMM2NlQUJXazF0RDBIQVlUeWNXTEtVajk2QTZ2ekp0ZFE1dnVmbmtCNEc5MnlNeVpMekxidw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">brain aneurysm</span>
-
-<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
-
-Source: [Ireland's Classic Hits Radio](https://news.google.com/rss/articles/CBMifkFVX3lxTFBnQ1djb2pCVk0wMzIyZGFJRU9RMFZNTlNlYzl1R3lVQXdkOWJyeHVnT1BDUkNIR1NoQUh0azlBSkVyOW9kclktbUdMM2NlQUJXazF0RDBIQVlUeWNXTEtVajk2QTZ2ekp0ZFE1dnVmbmtCNEc5MnlNeVpMekxidw?oc=5)
 
 ---
 

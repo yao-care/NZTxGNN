@@ -3,9 +3,9 @@ layout: default
 title: "lyme disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lyme disease. 12 articles, 1 related drugs."
+description: "Health news about lyme disease. 11 articles, 1 related drugs."
 permalink: /news/lyme-disease/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # lyme disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about lyme disease?">
-<strong>lyme disease</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<strong>lyme disease</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “lyme disease” and li
 </ul>
 </div>
 
-## Related News (12)
+## Related News (11)
 
 ### [Lyme Disease Research 2026: Persistent Symptoms and Treatment - Creative Loafing Charlotte](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSHMtNEY3MDB5SFFBRkJ0WWlTcXI4Mk9GZ1lQM0NQNk5yaHhKWFNmbnN2MWZxV3I2TWN5X3lyS1FxaGdLYlhFZHdncHliRXdxVDV0STNyaUt3ZHhkX2RwbDUteksxR0o2T0Z1YmR0T0JGdmhZUmtxQ3EtUVdDemx5VGlVdjN3SU5uS3pJ?oc=5)
 
@@ -117,14 +117,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 2026-12-03
 
 Source: [LymeDisease.org](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTVoyVVNqcE1SbVVrZENJN3pPS0dSTHVaRHN0ZTNjTWxFckJWQlBaODBDSU5yVVcyaHZYU2Z3MEoyOWtNaVBCWVRqdkplMlBGTDlkX00xcVVyaEJZV2ZjU3NBMG9SbG9xXzFxNnloMHBpV1B5TmFtbEw2ZnFySFEwQ3c4WWpwd016RjI5NjZveDd2cjZnWTdtbDNXMERicDgxaHpndFpNRzdLaTQ0RTdvMl9ldTZKSHpS?oc=5)
-
----
-
-### [Lyme disease left her unable to walk. But this triple-sport prodigy is taking on the world again](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPc2oxUElwVnAwTm5MVExzcE9NLUVXRmIxbkNtcVpkZkVLX0xnYURsS2I0WTlsVG1PUFY2N3VkLURXcXpYdEJjQktmUmFBUlZldHZ3ZjhmeHZWTXIxTXRNYXpDVURDSllwLWQxVDJMZmJJdU9oUVB0YmlhOGhNWm1DeUltY3prYjM0bHZVSTFFckp5QnM4ZWhiaENPdVI3SnNmR0w0cWFhVG43YWxSSmViWHhHN2ZQWFg1U0VyUWdmSkItWE05WV9qRWZKV0JXMEtnRkptMjBLNk44cmRla0E?oc=5)
-
-2026-12-02
-
-Source: [SMH.com.au](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPc2oxUElwVnAwTm5MVExzcE9NLUVXRmIxbkNtcVpkZkVLX0xnYURsS2I0WTlsVG1PUFY2N3VkLURXcXpYdEJjQktmUmFBUlZldHZ3ZjhmeHZWTXIxTXRNYXpDVURDSllwLWQxVDJMZmJJdU9oUVB0YmlhOGhNWm1DeUltY3prYjM0bHZVSTFFckp5QnM4ZWhiaENPdVI3SnNmR0w0cWFhVG43YWxSSmViWHhHN2ZQWFg1U0VyUWdmSkItWE05WV9qRWZKV0JXMEtnRkptMjBLNk44cmRla0E?oc=5) · [The Age](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY3Z4cjhHZjkzdHdhbFZUOWdwTUlKcUx3c3EzaDdaeF9WOVJyVGc1d1d3X1puSG5Kby1WX2VjdEZPWWtVOW82Tm9IUDdxV1hkUTNZTllBX3BubFh0VGZ0c0Z5MjhxWXRkdEc4emZUdUFUanA5TTZHbzlHWnJxSXpFWFNlZF81cEcwUnpuSDhuX2tpaVVERWFtaFdicUNjcllxcFYwbHdvWkxPMlcwcFFIZm90dXZCMGozMVVjb1IweFF0emJRU2RGRVVPS1FOM0NTd1ZMREdWcE9yQUM3VGR5LW9R?oc=5)
 
 ---
 
