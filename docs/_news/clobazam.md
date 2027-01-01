@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clobazam. 10 predicted indications."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Clobazam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Clobazam?">
-<strong>Clobazam</strong> currently has <strong>25 news articles</strong>, with 10 predicted indications.
+<strong>Clobazam</strong> currently has <strong>34 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,97 @@ This page combines the AI-predicted indications for Clobazam with the latest hea
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (34)
+
+### [House and container fires drop by half during first nationwide ban - NL Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMHp4ZjAxZXh3cVRuQWhnMTMzeWhWUTMwSkpKRWpBdHBCUmZ4Nk5HZ1JvTWFOV1JtLWVGdVEwNlhxOGw1a0NsdnZrR0NBa1VEM0JONlJyTndpVUFDWVJia3JFdXlBWUF4clk4VzRhaFpzamhxeDVRcDZkTE9aejVyLVZ4d0s2MXI4X3c?oc=5)
+
+2027-01-01 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [NL Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMHp4ZjAxZXh3cVRuQWhnMTMzeWhWUTMwSkpKRWpBdHBCUmZ4Nk5HZ1JvTWFOV1JtLWVGdVEwNlhxOGw1a0NsdnZrR0NBa1VEM0JONlJyTndpVUFDWVJia3JFdXlBWUF4clk4VzRhaFpzamhxeDVRcDZkTE9aejVyLVZ4d0s2MXI4X3c?oc=5)
+
+---
+
+### [Higgins Heritage Park fires up summer fun - Top South Now](https://news.google.com/rss/articles/CBMia0FVX3lxTE41bVFkVklydmUxZ2gtV2dsVGdUWnozOFRuVnJ3eW5IdUx3MW1rZHlSU29EZGV2bWgzbm0yd0FUNjV3NjZyNFRfQS1LR1BjanFkS0RUcWU3SXJBMEVfU2hGWWJvRUJCOHpOZ0xB?oc=5)
+
+2027-01-01 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Top South Now](https://news.google.com/rss/articles/CBMia0FVX3lxTE41bVFkVklydmUxZ2gtV2dsVGdUWnozOFRuVnJ3eW5IdUx3MW1rZHlSU29EZGV2bWgzbm0yd0FUNjV3NjZyNFRfQS1LR1BjanFkS0RUcWU3SXJBMEVfU2hGWWJvRUJCOHpOZ0xB?oc=5)
+
+---
+
+### [Battery fire breaks out during interview about battery fires](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZT2J5WjFzM251LWFmNC1wUnRjMm10aVdOYUhrZWthUW5tWm5EbEJnWWc4RjNESGQyVlYwUzNlVm1fUkZsMVhlRTNKV3EzRkZ6aXdHWXNybHU?oc=5)
+
+2027-01-01 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZT2J5WjFzM251LWFmNC1wUnRjMm10aVdOYUhrZWthUW5tWm5EbEJnWWc4RjNESGQyVlYwUzNlVm1fUkZsMVhlRTNKV3EzRkZ6aXdHWXNybHU?oc=5)
+
+---
+
+### [At least 76 people died in house fires last year, highest number since 2022 - Belga Share](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMTVnRUlrelI0aXV2RF9PWGFtYVhKaHJQSDZCbzEwTVl2NUxHbWJhdHBIS1VTQmJSTUl1LTVXMzZJc1pGclROMzczdGV0ZHVSM21xbjB0OEJyTDhpaVhDMVNLVkhSV2lnUEdqd3N1aUVGQUNnanQ1bTZSejNtNXRZOWNKNkVnel9TbDJvZ2pFQnlLS2ZKd19oSDUyZTJCRHJZU2QyQWlVdjBlQV96UmJuNUlaaTNOem03M3drYzhBTDgwYTFJazdIU2x4LTNvOHZjc1ZCa1RaNA?oc=5)
+
+2027-01-01 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Belga Share](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMTVnRUlrelI0aXV2RF9PWGFtYVhKaHJQSDZCbzEwTVl2NUxHbWJhdHBIS1VTQmJSTUl1LTVXMzZJc1pGclROMzczdGV0ZHVSM21xbjB0OEJyTDhpaVhDMVNLVkhSV2lnUEdqd3N1aUVGQUNnanQ1bTZSejNtNXRZOWNKNkVnel9TbDJvZ2pFQnlLS2ZKd19oSDUyZTJCRHJZU2QyQWlVdjBlQV96UmJuNUlaaTNOem03M3drYzhBTDgwYTFJazdIU2x4LTNvOHZjc1ZCa1RaNA?oc=5)
+
+---
+
+### [Turkey’s Bayraktar TB3 Naval Drone Fires TOLUN F Guided Munition for First Time - The Defense Post](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdTVfRDNpT0dLVllOWTRfZ3NhTVNDYzJONFVfWmtueW9zbzVpYnFud3pBQkg2dmJfamhxbURwN181dTN2bWZKVnVxb2xSbE0wUF9leXZ3QUFPVHFjWlVpNGhrNXBmTUNGMnFQd2VWa2VERVk1QzNtU2paSE53c1RFOEFYS0o3WTlaU1JMVXc5Rnd1SzVzN0JXZW1jTDB4UVRGRFI0WHpmTVdrVVlNcjJBdTk4bXg3bFIw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [The Defense Post](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdTVfRDNpT0dLVllOWTRfZ3NhTVNDYzJONFVfWmtueW9zbzVpYnFud3pBQkg2dmJfamhxbURwN181dTN2bWZKVnVxb2xSbE0wUF9leXZ3QUFPVHFjWlVpNGhrNXBmTUNGMnFQd2VWa2VERVk1QzNtU2paSE53c1RFOEFYS0o3WTlaU1JMVXc5Rnd1SzVzN0JXZW1jTDB4UVRGRFI0WHpmTVdrVVlNcjJBdTk4bXg3bFIw?oc=5)
+
+---
+
+### [State Department fires official who appeared with John McEntee - The Washington Post](https://news.google.com/rss/articles/CBMiugFBVV95cUxNbHpYOC1JZV9mNExFN3loLTY1TmVUMzdweHlHWWNBSXVUaGtBVkxmaHBzdmpZRTY0VFduUlBoODVrZDdrT1RPblg0d01vQWx4bV9YeXZuZXdKM2szLXhrd2kweW5xVjEwRlJSQ0dpLWJwS0dtYVMtVExlRUNoT3JuWlVsRk9TWlVLcFQ3cEtlczg4UGRmcG1DVGxjLW02M1dacURTRTVaQnRNdDEyMlY3Ym5hWWR5ZXFBWXc?oc=5)
+
+2027-01-01 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [The Washington Post](https://news.google.com/rss/articles/CBMiugFBVV95cUxNbHpYOC1JZV9mNExFN3loLTY1TmVUMzdweHlHWWNBSXVUaGtBVkxmaHBzdmpZRTY0VFduUlBoODVrZDdrT1RPblg0d01vQWx4bV9YeXZuZXdKM2szLXhrd2kweW5xVjEwRlJSQ0dpLWJwS0dtYVMtVExlRUNoT3JuWlVsRk9TWlVLcFQ3cEtlczg4UGRmcG1DVGxjLW02M1dacURTRTVaQnRNdDEyMlY3Ym5hWWR5ZXFBWXc?oc=5)
+
+---
+
+### [Man charged with starting fires at U of M clinic - CBS News](https://news.google.com/rss/articles/CBMikwFBVV95cUxPTHdRQ2pFaHplZlkwelh5WXZXTmkwV0pFdkFSYy1ka2VsYkQyQTFrcW9VSXVqdUxwVU43ZVpPUkh1MFVqSi05eDBUM19ZUmw0dFBST3Z1a1lqUEtpLWwwb1dsUzBqaWJ6MjB1MnktYTBYMWdVRnRVd0NwaUFxRkF3S0w2VXplN0RlYm5kenNxTm5USzQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [CBS News](https://news.google.com/rss/articles/CBMikwFBVV95cUxPTHdRQ2pFaHplZlkwelh5WXZXTmkwV0pFdkFSYy1ka2VsYkQyQTFrcW9VSXVqdUxwVU43ZVpPUkh1MFVqSi05eDBUM19ZUmw0dFBST3Z1a1lqUEtpLWwwb1dsUzBqaWJ6MjB1MnktYTBYMWdVRnRVd0NwaUFxRkF3S0w2VXplN0RlYm5kenNxTm5USzQ?oc=5)
+
+---
+
+### [Nostradamus’ prophecies for 2027: Financial crash, fires and political uprising](https://news.google.com/rss/articles/CBMixwFBVV95cUxOMHhDLUJNa0RyR0Q5NkFSektNWkFONmxURWRGQmp5QV9ObjdFdjdrb3dGSmRrQWZQRGIxeTY1el9UNnU0XzlVc3NPZ2ZTeUhVdkVndGhBenE4akNIV1JvMFJMUlA0eTg2NGFUR09YUHlVR2ZjVlVJMWZBekRDVGYwVmtlamoxV0k2aXZpMkpnQ3BmeVRsM1RQRy1QaGItd2J0T0RqZ01STGx2cFRoWXpZUnFJdlNGZ20zaVAyODFrang0ZVM5endR0gHbAUFVX3lxTE1PWGMtVWlyNHdtT0pLdnNBNGs1MGtWSXVxQWRQcmxxeGg5NFNJMWQxLUxnLVQ1amVzTmlKdDFmbEhIeC1WM3JsN2hsTEdoUTdEZDAtSmg1RlVBc2pldy1HWEowdzNmUzZOY0RSWDkwOHNwb0lnY2dCTy1Jd1kzeWdVcHJ3eVY4d25NUUd3Nm5RTTNNUm9kMmRGM19PMzd6N0N2U0ZnT1JWY1NEand0akp0ZjE1eUtvN3I0ZXVQMXkxUjdVZXdIRWNQQ1RBZ3dZNnNSOUk3ZkcySlJKdw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [PennLive.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxOMHhDLUJNa0RyR0Q5NkFSektNWkFONmxURWRGQmp5QV9ObjdFdjdrb3dGSmRrQWZQRGIxeTY1el9UNnU0XzlVc3NPZ2ZTeUhVdkVndGhBenE4akNIV1JvMFJMUlA0eTg2NGFUR09YUHlVR2ZjVlVJMWZBekRDVGYwVmtlamoxV0k2aXZpMkpnQ3BmeVRsM1RQRy1QaGItd2J0T0RqZ01STGx2cFRoWXpZUnFJdlNGZ20zaVAyODFrang0ZVM5endR0gHbAUFVX3lxTE1PWGMtVWlyNHdtT0pLdnNBNGs1MGtWSXVxQWRQcmxxeGg5NFNJMWQxLUxnLVQ1amVzTmlKdDFmbEhIeC1WM3JsN2hsTEdoUTdEZDAtSmg1RlVBc2pldy1HWEowdzNmUzZOY0RSWDkwOHNwb0lnY2dCTy1Jd1kzeWdVcHJ3eVY4d25NUUd3Nm5RTTNNUm9kMmRGM19PMzd6N0N2U0ZnT1JWY1NEand0akp0ZjE1eUtvN3I0ZXVQMXkxUjdVZXdIRWNQQ1RBZ3dZNnNSOUk3ZkcySlJKdw?oc=5)
+
+---
+
+### [Fire and Emergency warns of prosecution after fires reported during Canterbury ban - Chris Lynch Media](https://news.google.com/rss/articles/CBMixAFBVV95cUxObHp6Zk1YX01KMGFNaGdGaXRfWWpFSkVOdTFGeDZRQ1JYbHdkOUl5OTY3Q3BrVDV6TGczMmhmM29XUXJaSzJnOFpyWUR0TktDbGkwU1FXNE5DLWJPc1JCTUlFVlFXTjdaNDY2dUdNMEE3cjJWdlk1VlQ4dWs5OUhDcDRYZEhqdWpkNVQ2WHg5RVExWER4RXotcjk2NU1YendFc1MzX0pnRF9iUkNHelppUWI0eG9UazZhV1pYUTQ4clF2Qk1X?oc=5)
+
+2027-01-01 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Chris Lynch Media](https://news.google.com/rss/articles/CBMixAFBVV95cUxObHp6Zk1YX01KMGFNaGdGaXRfWWpFSkVOdTFGeDZRQ1JYbHdkOUl5OTY3Q3BrVDV6TGczMmhmM29XUXJaSzJnOFpyWUR0TktDbGkwU1FXNE5DLWJPc1JCTUlFVlFXTjdaNDY2dUdNMEE3cjJWdlk1VlQ4dWs5OUhDcDRYZEhqdWpkNVQ2WHg5RVExWER4RXotcjk2NU1YendFc1MzX0pnRF9iUkNHelppUWI0eG9UazZhV1pYUTQ4clF2Qk1X?oc=5)
+
+---
 
 ### [Fantastic Freney fires Glory to impressive away win over Brisbane Roar](https://news.google.com/rss/articles/CBMifkFVX3lxTE1TbmhrQ1Flakt0Ym1FWXVadkIyREZoaF9HcFFseklMdWM1Q0tIZThzenVzUXhQM0ZsMG9iZ3dJWnVoRC00cXZjREpjSWhuR0FoT2N2djMybkFQSFVodkdaZHdSc1F6YUc5eThOcktpQUM5ak9sZkd2ck04REhjUQ?oc=5)
 

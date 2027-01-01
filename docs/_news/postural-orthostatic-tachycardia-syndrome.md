@@ -3,9 +3,9 @@ layout: default
 title: "POTS (postural orthostatic tachycardia syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about POTS (postural orthostatic tachycardia syndrome). 26 articles, 1 related drugs."
+description: "Health news about POTS (postural orthostatic tachycardia syndrome). 34 articles, 1 related drugs."
 permalink: /news/postural-orthostatic-tachycardia-syndrome/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # POTS (postural orthostatic tachycardia syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about POTS (postural orthostatic tachycardia syndrome)?">
-<strong>POTS (postural orthostatic tachycardia syndrome)</strong> currently has <strong>26 news articles</strong> and 1 related drugs.
+<strong>POTS (postural orthostatic tachycardia syndrome)</strong> currently has <strong>34 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,71 @@ This page brings together the latest health news about “POTS” and lists the 
 </ul>
 </div>
 
-## Related News (26)
+## Related News (34)
+
+### [Cuba's president Miguel Díaz-Canel mocks Donald Trump over strike claiming US destroyed 'pots and pans'](https://news.google.com/rss/articles/CBMimgFBVV95cUxObXEwSS1URkFwejBGdURZUTVIUkh4MkozLVVPeHZFWWxjalUxaUVHNHEzY3J6VkNDWU8zbFNSTlhERjVLTUtUWWJia05CTVJmbzhtVGxkM0RkMDFWTXFNdUtPV2tGVXFsZUMydHRlVllXa2ZrOFdhREJiZ3B4bkVFb1lJcV90bFROOUpPcWxfT2h2eExiUlFpM0JB?oc=5)
+
+2027-01-01
+
+Source: [LADbible](https://news.google.com/rss/articles/CBMimgFBVV95cUxObXEwSS1URkFwejBGdURZUTVIUkh4MkozLVVPeHZFWWxjalUxaUVHNHEzY3J6VkNDWU8zbFNSTlhERjVLTUtUWWJia05CTVJmbzhtVGxkM0RkMDFWTXFNdUtPV2tGVXFsZUMydHRlVllXa2ZrOFdhREJiZ3B4bkVFb1lJcV90bFROOUpPcWxfT2h2eExiUlFpM0JB?oc=5)
+
+---
+
+### [Defra changes guidance so plastic plant pots must now be collected in household recycling - Horticulture Week](https://news.google.com/rss/articles/CBMivwFBVV95cUxPVEV6UFhVN0lRSHRGLUc2RUlQLWZPTkdVV0cxbzVFbmhEZnBEMWNRLUVoUzY5RjJ4bUZYQkJlMkdRVzlLbFN3cThSUGFUWmNHdUwzRjVrZFVXeWdBYVhXUjJVOXRFVXpSMUR5WkNNbXJDV3hRdFJaS3FlUll2YjdZUTRFTVRySHd6amFmUlNCZDRKTnVtWFZMOGFfM3VoT1RvOWFRb3lxNFQwMWJxemRXTTMtdDZydHZXeFFSOENrTQ?oc=5)
+
+2026-12-31
+
+Source: [Horticulture Week](https://news.google.com/rss/articles/CBMivwFBVV95cUxPVEV6UFhVN0lRSHRGLUc2RUlQLWZPTkdVV0cxbzVFbmhEZnBEMWNRLUVoUzY5RjJ4bUZYQkJlMkdRVzlLbFN3cThSUGFUWmNHdUwzRjVrZFVXeWdBYVhXUjJVOXRFVXpSMUR5WkNNbXJDV3hRdFJaS3FlUll2YjdZUTRFTVRySHd6amFmUlNCZDRKTnVtWFZMOGFfM3VoT1RvOWFRb3lxNFQwMWJxemRXTTMtdDZydHZXeFFSOENrTQ?oc=5)
+
+---
+
+### [Gone to pot? Franklin roads top for pots, council confirms](https://news.google.com/rss/articles/CBMikwFBVV95cUxPd0dBQTlTQWQ0M3BDUHdBM3ItUzBMUVdVWmFrd0hGMkVSc0RuWHhWV2tlZnd2QXJHMGhnRjRBekRpeE9rRl9obHRFREV6ajBpVHFUMFRBMDY0akFwd0hpQnBRYTNiamFseGZrOXZrQk4wcm9wVnkxS0NhR184bzlxTEdFbVo0WC01eF81VG01VzlzZzQ?oc=5)
+
+2026-12-31
+
+Source: [https://franklintimes.co.nz/](https://news.google.com/rss/articles/CBMikwFBVV95cUxPd0dBQTlTQWQ0M3BDUHdBM3ItUzBMUVdVWmFrd0hGMkVSc0RuWHhWV2tlZnd2QXJHMGhnRjRBekRpeE9rRl9obHRFREV6ajBpVHFUMFRBMDY0akFwd0hpQnBRYTNiamFseGZrOXZrQk4wcm9wVnkxS0NhR184bzlxTEdFbVo0WC01eF81VG01VzlzZzQ?oc=5)
+
+---
+
+### [‘Surrender? Never’: Cuba’s President Mocks Trump, Says U.S. Bombs Hit ‘Pots and Pans’ - Hollywood Unlocked](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb3gyaHBqRjJ1RzNSQm5YNkV1OFc1bEJZM3BGckVGSVlKaU9vbGVHV3g0VEpqTk0xS2VfNDlINmtzQmFwS1lETXFTODE0NzFGWG5RYUc0ME1uWUFIRTZNaXZ3VVAtUDhYRTZqLXVfblY2Z1JCeUJ3S1A0MDJIVl9UeUV5YW5wajhyREtxUWd2TkRoQk9jbS14QkVQUC04elV4ZDhfRXN0ZzBGZjA?oc=5)
+
+2026-12-31
+
+Source: [Hollywood Unlocked](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb3gyaHBqRjJ1RzNSQm5YNkV1OFc1bEJZM3BGckVGSVlKaU9vbGVHV3g0VEpqTk0xS2VfNDlINmtzQmFwS1lETXFTODE0NzFGWG5RYUc0ME1uWUFIRTZNaXZ3VVAtUDhYRTZqLXVfblY2Z1JCeUJ3S1A0MDJIVl9UeUV5YW5wajhyREtxUWd2TkRoQk9jbS14QkVQUC04elV4ZDhfRXN0ZzBGZjA?oc=5)
+
+---
+
+### [Cuban president mocks Trump live on radio and says he only bombed pots and pans - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSlVhY1F2TWxrV1F3cDVpNW4xcVRqTnk0ZDA5S2E5Y1V2TmlsNW4xX3E0SEd2SkxQazJnWHpnZDdoVG5VYzNzMkViRnlVTFhYeTZsemZXaWZFemxncHJEQ3pwczZ0TnZiSm52VW12a0dZbzl1X1V5S1p1Sm1LVkVaUUNqMFlza3hEQkFnSEVoQk9IM1R4RDA5NlJRMEs2XzVqc0VLQnZ3NVEwT0p5dFYzVVBXa2FuT3gyRHpJNGhwOXBGSWNBN0FfTW1OeXB2QUJ2clRISV8wM28?oc=5)
+
+2026-12-31
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSlVhY1F2TWxrV1F3cDVpNW4xcVRqTnk0ZDA5S2E5Y1V2TmlsNW4xX3E0SEd2SkxQazJnWHpnZDdoVG5VYzNzMkViRnlVTFhYeTZsemZXaWZFemxncHJEQ3pwczZ0TnZiSm52VW12a0dZbzl1X1V5S1p1Sm1LVkVaUUNqMFlza3hEQkFnSEVoQk9IM1R4RDA5NlJRMEs2XzVqc0VLQnZ3NVEwT0p5dFYzVVBXa2FuT3gyRHpJNGhwOXBGSWNBN0FfTW1OeXB2QUJ2clRISV8wM28?oc=5)
+
+---
+
+### [UK pension pots face inheritance tax from April 2027 - Daily Voice Of Asia](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTUhQLUE0bTlsdlR4aDlRQjlHUVY3dHVSMG9SWHhNVjlULUc1X0E1TXZKbUZuaXNaMEFNTGNrRlZPenF3MVpKZy1KbGoxaElXVUdxT28xQzZjcGJmYmwxMzh5VHNYYnM4R0VkNkRjNXRFdlZfVXhmZ0t5V1hXOFdiYzR2aktUR1U1dXRoVmlkcw?oc=5)
+
+2026-12-31
+
+Source: [Daily Voice Of Asia](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTUhQLUE0bTlsdlR4aDlRQjlHUVY3dHVSMG9SWHhNVjlULUc1X0E1TXZKbUZuaXNaMEFNTGNrRlZPenF3MVpKZy1KbGoxaElXVUdxT28xQzZjcGJmYmwxMzh5VHNYYnM4R0VkNkRjNXRFdlZfVXhmZ0t5V1hXOFdiYzR2aktUR1U1dXRoVmlkcw?oc=5)
+
+---
+
+### [10 Fruit Trees That Thrive in Pots and Containers, According to an Arborist and Horticulturist - Martha Stewart](https://news.google.com/rss/articles/CBMigAFBVV95cUxPTU1SVG5FQ09nWnNpNEVqU2dCMVFSZFIwN0phWlJUVzh5QzBFMHMxYWQtdVpyZ1VlYU9lS2RMcXN6UC0tbS0yZGowbkI2Mk9naXJjM1F1UzJySjhFb0xFUldncF9yeXZsalZkcVVETk9BTHZLT2NvTjkyMTNoUDhnYQ?oc=5)
+
+2026-12-31
+
+Source: [Martha Stewart](https://news.google.com/rss/articles/CBMigAFBVV95cUxPTU1SVG5FQ09nWnNpNEVqU2dCMVFSZFIwN0phWlJUVzh5QzBFMHMxYWQtdVpyZ1VlYU9lS2RMcXN6UC0tbS0yZGowbkI2Mk9naXJjM1F1UzJySjhFb0xFUldncF9yeXZsalZkcVVETk9BTHZLT2NvTjkyMTNoUDhnYQ?oc=5)
+
+---
+
+### ['Surrender? never': Cuban president mocks Trump for bombing 'pots and pans' - MEAWW News](https://news.google.com/rss/articles/CBMilwFBVV95cUxQVWxlb3oxdHJQZ2RuU080T3BMeGNIbTBHX1FZWjQ2bllvVmVHdE0xd2lVLS05WlpHM2FYRTRiRENaZzRpaVZsbXdPZGdtNU1VdGxsTkxvMm1MTFk0NzQ2WXNoaVl6YVpJM0dmOERrbjhTb04tOGQxR212Q01PN0g2N0Nrekc2NTV3d3R4YVhYSEJ5QkZvUjBB?oc=5)
+
+2026-12-31
+
+Source: [MEAWW News](https://news.google.com/rss/articles/CBMilwFBVV95cUxQVWxlb3oxdHJQZ2RuU080T3BMeGNIbTBHX1FZWjQ2bllvVmVHdE0xd2lVLS05WlpHM2FYRTRiRENaZzRpaVZsbXdPZGdtNU1VdGxsTkxvMm1MTFk0NzQ2WXNoaVl6YVpJM0dmOERrbjhTb04tOGQxR212Q01PN0g2N0Nrekc2NTV3d3R4YVhYSEJ5QkZvUjBB?oc=5)
+
+---
 
 ### [Amine-Functionalized Silica with Zinc Sulfate Raised Wheat Grain Zinc in Pots](https://news.google.com/rss/articles/CBMipAFBVV95cUxPQmkzYlhySGNHYU9fRTRkVXJJVmRxb0tnM29uNFMwY2RjZTU1bHRoanJVb1llZHF4TEhtTFlFQUhfcUM1bzdZOXRta09aMUNMR2l1VVgwdmMxUHJndkVoT3lDNEtZUEIyYUR3ZlRLQzBjZTFENHdweEk5SFd1ZmE5cVowRXZIYnRUVERUZk50S01qdFpjck5LRmpCU3lFNmlPcXJvUA?oc=5)
 

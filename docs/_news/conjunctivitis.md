@@ -3,9 +3,9 @@ layout: default
 title: "conjunctivitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about conjunctivitis. 3 articles, 7 related drugs."
+description: "Health news about conjunctivitis. 2 articles, 7 related drugs."
 permalink: /news/conjunctivitis/
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-01
 ---
 
 # conjunctivitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about conjunctivitis?">
-<strong>conjunctivitis</strong> currently has <strong>3 news articles</strong> and 7 related drugs.
+<strong>conjunctivitis</strong> currently has <strong>2 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,7 @@ This page brings together the latest health news about “conjunctivitis” and 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (2)
 
 ### [Simona Ventura takes a dig at D'Urso on *La volta buona*. And on her "bruised" eye: "I had conjunctivitis" - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSkRQaHItMUh4em90WjMyOWFvMnpTXzFCSHVILXh0Mjg0MmJyTHFpYkZ2dTdpSWJnQWFvWW80SmlWWHFjZlFTSHBlZ05OczdRdi1VZ04xVk5EV3RsYXlyVlRPTVJxVUJoejgzb3RvVXVwaC10TXNMbUNFWDRBYzhUcGcxWXo?oc=5)
 
@@ -58,14 +58,6 @@ Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSkRQaH
 2026-12-03
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxPdWdjY3FMU3NiYTlZSm45Tl9oXzA0SDFGaHlXblFpOGlSeHRiY0dMaklEanNHdENYWk9WMTRXNTR0MU9ScjNYWkxyckhxRnBlRXV6eWhJay1OUWQ2UHJ4WGdGRGRRbnZUdFBfM2hzMWhJUTVrc3BsS3hENFh5M1ozX1E5V1RSaXZzNW5HZHZoSm0wN3lPUVcyVm00RWE?oc=5)
-
----
-
-### [The Bacterial Conjunctivitis Market Is Projected to Reach $5.61 Billion by 2030](https://news.google.com/rss/articles/CBMinwFBVV95cUxOQUR6bk1Xc2tlRDE3QU02M25BaEgwOVlRSkpSMVVBVGEta0RVdFNiWDMtdnBoem9mV2V0RGtrNlh2aHlKSURFcUd5b1VKS3pSUDNfLVJFUVpzU2I2MC1DRFNWaUhSY2JCZDZzSnJjN202amNzNUlXQ2pERFZCMHNfU214WUlyc0NHRWJneW9VdE9uMVk4dHpuOEpnc2wtMnM?oc=5)
-
-2026-12-02
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxOQUR6bk1Xc2tlRDE3QU02M25BaEgwOVlRSkpSMVVBVGEta0RVdFNiWDMtdnBoem9mV2V0RGtrNlh2aHlKSURFcUd5b1VKS3pSUDNfLVJFUVpzU2I2MC1DRFNWaUhSY2JCZDZzSnJjN202amNzNUlXQ2pERFZCMHNfU214WUlyc0NHRWJneW9VdE9uMVk4dHpuOEpnc2wtMnM?oc=5)
 
 ---
 

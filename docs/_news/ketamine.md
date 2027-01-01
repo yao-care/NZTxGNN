@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ketamine. 1 predicted indications."
 permalink: /news/ketamine/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Ketamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Ketamine?">
-<strong>Ketamine</strong> currently has <strong>8 news articles</strong>, with 1 predicted indications.
+<strong>Ketamine</strong> currently has <strong>9 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Ketamine with the latest hea
 <p><a href="{{ '/drugs/ketamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Why GPs Should Ask Young Patients About Ketamine](https://news.google.com/rss/articles/CBMinwFBVV95cUxQaDZ2dU1LQmFPOUVKZFFWVDRhNVhXSnVPRXBPZGNDTHJQa21LaFFhZm1FRVJWekszOXlPSmdVTXp6Um5kMHVNZ0pGRWhHQUpaMFlmRGhsTmtNWXFQVDhSUEYxaE5NV1RkcjNRVHdRRW9DVVlMTHU4R240ZFVPc3BFVlVFaVVGY2FPUENFNkpyMV9PMEFpX3doOHdsMHY3VFU?oc=5)
+
+2027-01-01 <span class="news-drug-tag">Ketamine</span>
+
+<span class="news-basis">Link: “ketamine” → the news mentions this drug</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMinwFBVV95cUxQaDZ2dU1LQmFPOUVKZFFWVDRhNVhXSnVPRXBPZGNDTHJQa21LaFFhZm1FRVJWekszOXlPSmdVTXp6Um5kMHVNZ0pGRWhHQUpaMFlmRGhsTmtNWXFQVDhSUEYxaE5NV1RkcjNRVHdRRW9DVVlMTHU4R240ZFVPc3BFVlVFaVVGY2FPUENFNkpyMV9PMEFpX3doOHdsMHY3VFU?oc=5)
+
+---
 
 ### [Study Names Ketamine as a Potential Treatment for Long COVID](https://news.google.com/rss/articles/CBMidEFVX3lxTE1NMnpyUWFicnJ3Vmhnazk4VEFsVE4yTkZKTU5WckFNay1HempNOGdYQ2NTbTN4alZTS2R4dzZnc2R5T0dia2cxOXZyN3hXV3dVb21rWnJTN0M2VVBZWG5ScGJnM2REN2Z2ZloyZm5tREhucmVw?oc=5)
 

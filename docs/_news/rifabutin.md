@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifabutin. 10 predicted indications."
 permalink: /news/rifabutin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Rifabutin News
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Rifabutin with the latest he
 <span class="news-basis">Link: “endocarditis” → predicted indication “endocarditis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ2twV3dHSkJrVVVhTmJvcE45cDk5X3pxMjV3ekJtTEpFY2FSMUlyQnpDU2R6R01fdU5mZmdKODV6MXVYZUdMaTZyWl96WTN2cmxSU1FOMHF0b3FtYWlKc0E2NVJfdEFOMXFLRGE1SjhiUnVUY09sZUtoZ05TOFVFS3VYanppM2ZxV0xUT2p4MTVodVZ4em9F?oc=5)
+
+---
+
+### [Foreign fugitive exposing other people to the risk of HIV infection caught in Budapest – Video - Daily News Hungary](https://news.google.com/rss/articles/CBMifEFVX3lxTFBBclhSN0o3RXF3WTQ1dmFfVzYtQ1o0b0I4cUtMMVprSU85aUMxeVZqVEp4OFNDUXRNQXg3Z2lVQTd3TUFKS3VtMHVzY1I2dkkxenVUV3N5YzRFemlyZTd4WUhDZW5BdUpSeWpTN24zZW8ySVNjTi1GRTctWUU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Daily News Hungary](https://news.google.com/rss/articles/CBMifEFVX3lxTFBBclhSN0o3RXF3WTQ1dmFfVzYtQ1o0b0I4cUtMMVprSU85aUMxeVZqVEp4OFNDUXRNQXg3Z2lVQTd3TUFKS3VtMHVzY1I2dkkxenVUV3N5YzRFemlyZTd4WUhDZW5BdUpSeWpTN24zZW8ySVNjTi1GRTctWUU?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [evo India](https://news.google.com/rss/articles/CBMipgFBVV95cUxQdHRYZi0
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [KFF](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQlRhRzhWd2xwS09QTzF3ZWRGbW9KbG9EdGVhM3lQbndKMmNkcmVaTjN2Vm9zc1pKa3oxdWhXZm4tM2FwaGVoLXpPUDVVYmFVaUlVUkU5MDY1VlkxVnNMLVdqc09ZOU02M1JpZGtGX25GU2xTM3hqUkJlSi1fSXctOXhSdmlsR0VFaEx5eGtHVkk1WnFZMnQzQ2czRnB1aTNMc0tlU0hXRQ?oc=5)
-
----
-
-### [Dog survives rare case of tricuspid valve infective endocarditis - American Animal Hospital Association](https://news.google.com/rss/articles/CBMivgFBVV95cUxPLW9lWUd1eDVkek1QcGNNX3pYTzQ0c2JlWjFCY21sSGdtemNSQndTQjFaYmFFdWp1OVNPVVl6VVVmaHQtUjlTS096bmVhRHB6a0oxVkx3OW8tZm5qanpBR1VMV1RRMjM1amZ6dG52cU83VnhvdVgtVEVPbUE0ZTFBaXk2akF3QnNpYjIyeGphbjZQOUoxS25BT3VGaTRIMWNUVlNzc3ZVQkNxNk9YSmZIaTh5UDI0dTVjQXFXdmh3?oc=5)
-
-2026-12-15 <span class="news-indication-tag">endocarditis</span>
-
-<span class="news-basis">Link: “endocarditis” → predicted indication “endocarditis” (L5)</span>
-
-Source: [American Animal Hospital Association - AAHA](https://news.google.com/rss/articles/CBMivgFBVV95cUxPLW9lWUd1eDVkek1QcGNNX3pYTzQ0c2JlWjFCY21sSGdtemNSQndTQjFaYmFFdWp1OVNPVVl6VVVmaHQtUjlTS096bmVhRHB6a0oxVkx3OW8tZm5qanpBR1VMV1RRMjM1amZ6dG52cU83VnhvdVgtVEVPbUE0ZTFBaXk2akF3QnNpYjIyeGphbjZQOUoxS25BT3VGaTRIMWNUVlNzc3ZVQkNxNk9YSmZIaTh5UDI0dTVjQXFXdmh3?oc=5)
 
 ---
 

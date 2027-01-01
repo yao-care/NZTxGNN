@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Indacaterol. 10 predicted indications."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Indacaterol News
@@ -61,6 +61,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxORUNhdkdwN1VqRzNzX2JvR1REYjBIUHVWd3ZiWFU1dlI4cFIyWENTU0RWNXVKM3p6bnF6QzJMQmNCanVpMlhJWVRuVmV1bFRmb0RlMEw1Nm8tSEFmVVoyNXJwdjc3TzBjbEY4UWd6WlJYWTVSUWN1V3M4eG9yOXRKdnI3WFpFbDNmU190N2g2R2JGMV9VSVlxNWZ6OUlfY0NZSUVBWVVvQWtFVEJoSnN3bnN3OEhKeVUyUUpBeFVvUnhGdFpOZGFkVDYtQzlVYVR4?oc=5)
+
+---
+
+### [Expert Insights on New Myositis Treatment Options | Rare Diseases Today](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObHIzcFZIUWdiVTJPQ0s2d2pzaHl3VEpRRWZQSVFhbjhneGlmd3hSRlhFUl9NUDhONFdnM2ZQZ09tZVVBX3pQdHJ1bHRQeHdJYzdFQjdJVlZzMkhFZC0zbFgyZTQtdUVyVkt5T2pNTl8xSFotUFVVSUFfUVozdkVQcXA2dUYyNjkwWTBCNElYYWk1ZlV2WFNkcWgxRGpyNTlpc1FoX1lZT0pvZw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">myositis</span>
+
+<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObHIzcFZIUWdiVTJPQ0s2d2pzaHl3VEpRRWZQSVFhbjhneGlmd3hSRlhFUl9NUDhONFdnM2ZQZ09tZVVBX3pQdHJ1bHRQeHdJYzdFQjdJVlZzMkhFZC0zbFgyZTQtdUVyVkt5T2pNTl8xSFotUFVVSUFfUVozdkVQcXA2dUYyNjkwWTBCNElYYWk1ZlV2WFNkcWgxRGpyNTlpc1FoX1lZT0pvZw?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Premier Guitar](https://news.google.com/rss/articles/CBMitgFBVV95cUxNU3
 <span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
 
 Source: [HCPLive](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hczcyZ241VUU2NHFrMW93bjZteU1GUTE3RE5WZEtxVlFTeUNQcS00LU9IV2dzMkZ4TklVczEyd2hnSEt0ZjdkMndWOXNWVXlGN2JaN1I0eUVOR1Y5SHk4?oc=5)
-
----
-
-### [Exagen stock sets December 15 webcast on myositis platform](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMTNNU25naGpvMjJCT0x4eXFsUmQxakVPWmI0U29SdUdoYzBRMnVKX1cwWDB5UFhyZkhwbl91b2FhdHV3cTdyS09rSnpRVVRkTU1WZFpodTg1MGhfeTI2QmY3dmcwTGJ3a2JfbmwwaThIR1dKRFpWeTV6OHR3azd6a19GaXplc2hSdjRxU2kwb2RLYm9mVng1YjhWcV91dWNVV1F2M05qY25BSnNlcmZ3M0tZZ3VVOEt6?oc=5)
-
-2026-12-08 <span class="news-indication-tag">myositis</span>
-
-<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
-
-Source: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMTNNU25naGpvMjJCT0x4eXFsUmQxakVPWmI0U29SdUdoYzBRMnVKX1cwWDB5UFhyZkhwbl91b2FhdHV3cTdyS09rSnpRVVRkTU1WZFpodTg1MGhfeTI2QmY3dmcwTGJ3a2JfbmwwaThIR1dKRFpWeTV6OHR3azd6a19GaXplc2hSdjRxU2kwb2RLYm9mVng1YjhWcV91dWNVV1F2M05qY25BSnNlcmZ3M0tZZ3VVOEt6?oc=5)
 
 ---
 

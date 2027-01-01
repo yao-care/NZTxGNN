@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Daunorubicin. 10 predicted indications."
 permalink: /news/daunorubicin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Daunorubicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Daunorubicin?">
-<strong>Daunorubicin</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
+<strong>Daunorubicin</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Daunorubicin with the latest
 <p><a href="{{ '/drugs/daunorubicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (32)
+
+### [Top 5 Non-Hodgkin Lymphoma Content of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMid0FVX3lxTFBjdGJhTmZFcXBxTnUxMjgzZlZ1cUxZVW1leGxTRGVfanhSbk1tbGhaSm5fMUtDNW10TU5TOE5fcmNXeG5wanNKa3c4UlBLdmhqb2pmaGg5NS1Tb0h6bEVBclZUcmlocHozd3ZoQ2Nxci1sdVJlLTFR?oc=5)
+
+2026-12-31 <span class="news-indication-tag">Hodgkin lymphoma</span>
+
+<span class="news-basis">Link: “Hodgkin lymphoma” → predicted indication “Hodgkins lymphoma” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMid0FVX3lxTFBjdGJhTmZFcXBxTnUxMjgzZlZ1cUxZVW1leGxTRGVfanhSbk1tbGhaSm5fMUtDNW10TU5TOE5fcmNXeG5wanNKa3c4UlBLdmhqb2pmaGg5NS1Tb0h6bEVBclZUcmlocHozd3ZoQ2Nxci1sdVJlLTFR?oc=5)
+
+---
 
 ### [SINCE-01 Reports 29.6-Month Median PFS With Sintilimab and Concurrent Chemoradiotherapy in Limited-Stage Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5wNVM2THV6dzJmN0FVMG0xOVdDcW0yXzl4cWc4M2huZmRBOVNtN1RuVkFMdm45R0ZYOVpnZjNpaDVoNWxTS2V2OHYtQkxkUUR0NllWTjBmZw?oc=5)
 

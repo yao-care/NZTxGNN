@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sofosbuvir. 8 predicted indications."
 permalink: /news/sofosbuvir/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Sofosbuvir News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Sofosbuvir with the latest h
 </div>
 
 ## Related News (50)
+
+### [Foreign fugitive exposing other people to the risk of HIV infection caught in Budapest – Video - Daily News Hungary](https://news.google.com/rss/articles/CBMifEFVX3lxTFBBclhSN0o3RXF3WTQ1dmFfVzYtQ1o0b0I4cUtMMVprSU85aUMxeVZqVEp4OFNDUXRNQXg3Z2lVQTd3TUFKS3VtMHVzY1I2dkkxenVUV3N5YzRFemlyZTd4WUhDZW5BdUpSeWpTN24zZW8ySVNjTi1GRTctWUU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Daily News Hungary](https://news.google.com/rss/articles/CBMifEFVX3lxTFBBclhSN0o3RXF3WTQ1dmFfVzYtQ1o0b0I4cUtMMVprSU85aUMxeVZqVEp4OFNDUXRNQXg3Z2lVQTd3TUFKS3VtMHVzY1I2dkkxenVUV3N5YzRFemlyZTd4WUhDZW5BdUpSeWpTN24zZW8ySVNjTi1GRTctWUU?oc=5)
+
+---
 
 ### [Altered video misrepresents World AIDS Day event at Pakistan university - AFP Fact Check](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QNVo0U2NwTXdsa2VBdm5hdlU5OXdmMXR1QWZCN3VHaTNKZEFjS1lvdm10VmdSVVhVeXZGVlRFaVh3eGdrTFByRTBfby1mY1FMSlZMS0JuNW8?oc=5)
 
@@ -529,16 +539,6 @@ Source: [De Último Minuto](https://news.google.com/rss/articles/CBMiygFBVV95cUx
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Britannica](https://news.google.com/rss/articles/CBMifEFVX3lxTE4yVG9TSGJ2VVJGbmpEd09rSUtaOUQ3eGY1NTM5Y3BKcmgzc2JQcXlET2NSV25MWmprb0hGMjJkcFRiTVlQMDNlaDlpX1p4MER3Vjl0UXJIU0J4MUJBd2VJSW1IRDlXMi1GdGtkUkhjcTk5UXdBYkxTcTJ6QS0?oc=5)
-
----
-
-### [Many people easily overlook the early symptoms of HIV infection.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa2tnRjlMd29xTFJINGh2M2hWUkJ4YXBnR0VTWENrbU01cnZlczl3UVlqbzlJQ21EQktMU1h1eFlQQXJxSGdER2h3QzBmUUNTbTFHdWZIMzhTa3pzXzlqNzF0TGk3SEZHd19aZWtRQnNaMlJHajZCcE90MW84TFg1Rm5aZlZjLTd4M0lJ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">HIV infection</span>
-
-<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa2tnRjlMd29xTFJINGh2M2hWUkJ4YXBnR0VTWENrbU01cnZlczl3UVlqbzlJQ21EQktMU1h1eFlQQXJxSGdER2h3QzBmUUNTbTFHdWZIMzhTa3pzXzlqNzF0TGk3SEZHd19aZWtRQnNaMlJHajZCcE90MW84TFg1Rm5aZlZjLTd4M0lJ?oc=5)
 
 ---
 

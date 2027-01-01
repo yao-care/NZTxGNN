@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tezacaftor. 3 predicted indications."
 permalink: /news/tezacaftor/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Tezacaftor News
@@ -36,6 +36,16 @@ This page combines the AI-predicted indications for Tezacaftor with the latest h
 </div>
 
 ## Related News (50)
+
+### [Foreign fugitive exposing other people to the risk of HIV infection caught in Budapest – Video - Daily News Hungary](https://news.google.com/rss/articles/CBMifEFVX3lxTFBBclhSN0o3RXF3WTQ1dmFfVzYtQ1o0b0I4cUtMMVprSU85aUMxeVZqVEp4OFNDUXRNQXg3Z2lVQTd3TUFKS3VtMHVzY1I2dkkxenVUV3N5YzRFemlyZTd4WUhDZW5BdUpSeWpTN24zZW8ySVNjTi1GRTctWUU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Daily News Hungary](https://news.google.com/rss/articles/CBMifEFVX3lxTFBBclhSN0o3RXF3WTQ1dmFfVzYtQ1o0b0I4cUtMMVprSU85aUMxeVZqVEp4OFNDUXRNQXg3Z2lVQTd3TUFKS3VtMHVzY1I2dkkxenVUV3N5YzRFemlyZTd4WUhDZW5BdUpSeWpTN24zZW8ySVNjTi1GRTctWUU?oc=5)
+
+---
 
 ### [Altered video misrepresents World AIDS Day event at Pakistan university - AFP Fact Check](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QNVo0U2NwTXdsa2VBdm5hdlU5OXdmMXR1QWZCN3VHaTNKZEFjS1lvdm10VmdSVVhVeXZGVlRFaVh3eGdrTFByRTBfby1mY1FMSlZMS0JuNW8?oc=5)
 
@@ -524,16 +534,6 @@ Source: [The New Indian Express](https://news.google.com/rss/articles/CBMiyAFBVV
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTE10cDVYekNZYlFZZjdtU2JnM0MzbXI1V0dxdWNIM2ItZEY5WkxqTHNXejNObDJhUHlXODFWUThZVWhwVjlKR1lEU3JINE1ZOHctLXRGZG5rX3lHaWVUaTA1UDE5cVZGdUlBU1lzRWQyUlJMTURNc0twR0VR?oc=5)
-
----
-
-### [Govt makes reporting of leprosy cases mandatory](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMGkwaHk5dzNVQXA0alZiTm5taWtLazZYRGtDNXFxYnFfN0FFZTl0M3JMcnhocjhIRlY5S3JHRWt1c2F0aXdYQnNERHRod1p1QnlwbDUwazRYYUhWNjJfMGZMN0JaV201VXBzTkRNR0NmWGxfTlNPblJLOGVNU1FFdGs4MUxrU0FDN2JuYmVoXzk3OUd50gGaAUFVX3lxTE5wdFpObml4TTcwMmFoaGFWMmptU3FLRzRsd1o2SDJ4S2d0bHNSaDUxRGFiVkx0U1NIcUpBSXgtd2xjMmQ4SGlqTy10Mnp0amsyVFhGZVZmd0o5T2dnb0JySUJscEVMTmpBSThPT3JhdmRHSVVheTVoX3BJd0xTRWRGekFJVVdOdUVwN3JFNDAwSllKel9YSHlzQXc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
-
-Source: [MillenniumPost](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMGkwaHk5dzNVQXA0alZiTm5taWtLazZYRGtDNXFxYnFfN0FFZTl0M3JMcnhocjhIRlY5S3JHRWt1c2F0aXdYQnNERHRod1p1QnlwbDUwazRYYUhWNjJfMGZMN0JaV201VXBzTkRNR0NmWGxfTlNPblJLOGVNU1FFdGs4MUxrU0FDN2JuYmVoXzk3OUd50gGaAUFVX3lxTE5wdFpObml4TTcwMmFoaGFWMmptU3FLRzRsd1o2SDJ4S2d0bHNSaDUxRGFiVkx0U1NIcUpBSXgtd2xjMmQ4SGlqTy10Mnp0amsyVFhGZVZmd0o5T2dnb0JySUJscEVMTmpBSThPT3JhdmRHSVVheTVoX3BJd0xTRWRGekFJVVdOdUVwN3JFNDAwSllKel9YSHlzQXc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pravastatin. 6 predicted indications."
 permalink: /news/pravastatin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Pravastatin News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Pravastatin with the latest 
 </div>
 
 ## Related News (41)
+
+### [Foreign fugitive exposing other people to the risk of HIV infection caught in Budapest – Video - Daily News Hungary](https://news.google.com/rss/articles/CBMifEFVX3lxTFBBclhSN0o3RXF3WTQ1dmFfVzYtQ1o0b0I4cUtMMVprSU85aUMxeVZqVEp4OFNDUXRNQXg3Z2lVQTd3TUFKS3VtMHVzY1I2dkkxenVUV3N5YzRFemlyZTd4WUhDZW5BdUpSeWpTN24zZW8ySVNjTi1GRTctWUU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L4)</span>
+
+Source: [Daily News Hungary](https://news.google.com/rss/articles/CBMifEFVX3lxTFBBclhSN0o3RXF3WTQ1dmFfVzYtQ1o0b0I4cUtMMVprSU85aUMxeVZqVEp4OFNDUXRNQXg3Z2lVQTd3TUFKS3VtMHVzY1I2dkkxenVUV3N5YzRFemlyZTd4WUhDZW5BdUpSeWpTN24zZW8ySVNjTi1GRTctWUU?oc=5)
+
+---
 
 ### [Altered video misrepresents World AIDS Day event at Pakistan university - AFP Fact Check](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QNVo0U2NwTXdsa2VBdm5hdlU5OXdmMXR1QWZCN3VHaTNKZEFjS1lvdm10VmdSVVhVeXZGVlRFaVh3eGdrTFByRTBfby1mY1FMSlZMS0JuNW8?oc=5)
 
@@ -437,16 +447,6 @@ Source: [University of Hawaiʻi at Mānoa](https://news.google.com/rss/articles/
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L4)</span>
 
 Source: [WABE](https://news.google.com/rss/articles/CBMilAFBVV95cUxONFVlRGtWOUhzdkc0NDFOYWlTZGpfVHo3cU1FelJPR3U3S2NEV3dXVTBrNW92Z0g4U2oyZmdxbXRSQ2tOVjBLTGJXVTFZVkxiQkhoTzU1Z21zYlY4S0VodFYtT0tINmNGdnJRaEQtYjZOY3hJVVl3ZzczSGpqWVJOLXBDaHppSWpLVk1qNTFtUUxvS0tq?oc=5)
-
----
-
-### [﻿World AIDS Day: AHF raises concerns over rising HIV infection - Head Topics](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2p4VmEyUDFsYzcwM0EwMEkwc3Y4MDJ1OG42RnZrazRIVmhSdXMyMmVUbWRBWExkYVQzbEZkU1RJVmhYZDZfaFdsRkYyUWxrckVsRnlyNGtDYmhzeHNUU1RaYkdBamhkazB3cTE4SXdKLUtBZngxU2l2dDhwc0hJMWR4Mm40OWE3WGlXYWM1MXdjRkY3?oc=5)
-
-2026-12-02 <span class="news-indication-tag">HIV infection</span>
-
-<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L4)</span>
-
-Source: [Head Topics](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2p4VmEyUDFsYzcwM0EwMEkwc3Y4MDJ1OG42RnZrazRIVmhSdXMyMmVUbWRBWExkYVQzbEZkU1RJVmhYZDZfaFdsRkYyUWxrckVsRnlyNGtDYmhzeHNUU1RaYkdBamhkazB3cTE4SXdKLUtBZngxU2l2dDhwc0hJMWR4Mm40OWE3WGlXYWM1MXdjRkY3?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "COPD (obstructive lung disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about COPD (obstructive lung disease). 41 articles, 1 related drugs."
+description: "Health news about COPD (obstructive lung disease). 46 articles, 1 related drugs."
 permalink: /news/obstructive-lung-disease/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about COPD (obstructive lung disease)?">
-<strong>COPD (obstructive lung disease)</strong> currently has <strong>41 news articles</strong> and 1 related drugs.
+<strong>COPD (obstructive lung disease)</strong> currently has <strong>46 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ This page brings together the latest health news about “COPD” and lists the 
 </ul>
 </div>
 
-## Related News (41)
+## Related News (46)
+
+### [73-year-old man with COPD has difficulty breathing, Atlanta GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVVhEX1pwcDJKM1pBSjdmOWpCS05JQkVtX2otdURPZGJhRHU4ajNLbDJLLVE3VXFxM1pIdThfSllYdHhBbGRLU2t4RnZaYThrVlVxUE9kR09xLW9EWlFzeTVLa04wVXJfNXctMzBFU0tQeHI1NTNCbk5PZkVYQUd6emkxbnZTaHlkNzBGdTlWYks2WXZzYThreXJmcl9wSWVMVmR2SG5fTmliQjRUN0w4NFROUXhlQkxOMUVLSXkyNzNsQQ?oc=5)
+
+2026-12-31
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVVhEX1pwcDJKM1pBSjdmOWpCS05JQkVtX2otdURPZGJhRHU4ajNLbDJLLVE3VXFxM1pIdThfSllYdHhBbGRLU2t4RnZaYThrVlVxUE9kR09xLW9EWlFzeTVLa04wVXJfNXctMzBFU0tQeHI1NTNCbk5PZkVYQUd6emkxbnZTaHlkNzBGdTlWYks2WXZzYThreXJmcl9wSWVMVmR2SG5fTmliQjRUN0w4NFROUXhlQkxOMUVLSXkyNzNsQQ?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQV3Y1LXpDM2tUOEh6TEJQaXVtS0J4dXBCOXBaN1VUWmY0MzNIaFlCcVUxb2lteFJjZ3hxc1FUVlM0amdxbkxKMlZIYTVwaE0yenYtM2gxd0tvdFlBbUtkWTRBUVZ0NERJbW1tbkZrbV9XbXdmVGU0aVVnSTFnMlFnLTVHalVKc2ZyTXhtaEJfbjNVc1BjM2ZKNVkxenNJUm9mV09RODBtSGRzblE1ek1GVVhHZlcwRERKbjVzSEN4VGh3dw?oc=5)
+
+---
+
+### [78-year-old woman with shortness of breath and COPD, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxPNWk2MFJOaGZSUjluQXEwbFhLU05xTko0VDVmOV9jT3liU0gyOGVVRDhBanB6YXpmWElFOXhzYlJxLVhwTEc0X2Z6eUNEczJ1S0FraGp4MlNHb04xbUFfYTlwNE1HOXB5dFJKaFRlQXh6dVhLZ2pxWndHd21yUnd2dzE2UnR0cnNCaXN4SjJaYXNVVmR2Z3VVQnJvUW42N0NDb0drc3lxLVJmb29nY1hvS3R5Znkyd2E0QUlJdmV4LWo1WEdBLWc?oc=5)
+
+2026-12-31
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxPNWk2MFJOaGZSUjluQXEwbFhLU05xTko0VDVmOV9jT3liU0gyOGVVRDhBanB6YXpmWElFOXhzYlJxLVhwTEc0X2Z6eUNEczJ1S0FraGp4MlNHb04xbUFfYTlwNE1HOXB5dFJKaFRlQXh6dVhLZ2pxWndHd21yUnd2dzE2UnR0cnNCaXN4SjJaYXNVVmR2Z3VVQnJvUW42N0NDb0drc3lxLVJmb29nY1hvS3R5Znkyd2E0QUlJdmV4LWo1WEdBLWc?oc=5)
+
+---
+
+### [Elderly man with COPD has severe breathing difficulty, Portland OR - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxQMUNralZmOXR1cVJiVWZ6UzFIVlg0WThBaWFKT2t4Wkd2d2FqbXdNa2ltQmcwM0hJRGZLYWoxcVpKZzBreDlZSElzVzMtUWZySjV0Q0ttb3JrRl9Qb1N2bkdqUWVheUlYRk9QV2k4SE9FTEY2RVFpQmluVlJEWkltbWtDeXFjMEdFNW5uRHJyZWN3NEdDTWx0Q0VyVXdxVURrSXpnMU96WGhBdWxMaUdkR1JpdXZ4U0FPendIbEtSSQ?oc=5)
+
+2026-12-31
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxQMUNralZmOXR1cVJiVWZ6UzFIVlg0WThBaWFKT2t4Wkd2d2FqbXdNa2ltQmcwM0hJRGZLYWoxcVpKZzBreDlZSElzVzMtUWZySjV0Q0ttb3JrRl9Qb1N2bkdqUWVheUlYRk9QV2k4SE9FTEY2RVFpQmluVlJEWkltbWtDeXFjMEdFNW5uRHJyZWN3NEdDTWx0Q0VyVXdxVURrSXpnMU96WGhBdWxMaUdkR1JpdXZ4U0FPendIbEtSSQ?oc=5)
+
+---
+
+### [Woman with COPD treated for breathing issues at urgent care, Madison OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPT2plVjhVZ0FXeU9mZmZ5Y1Q3REhhLVltUVFlNEQ4QU1UU3JVN3Q3c3BtMzBSMm9BTXdURjZOcGIwbTZieUx4SEdRM1c1akRBNEc5RTBMdkVIbVphcHJScUo5RGFJX1pLV3ZTbDhkSXEzYjJKZHNFSjJ0WDJXaVZGTm5wLUJkeVp4by1yR2gyYTBULUhsRWVXRWRLbV9oRlhwSFNuNVpJYktvM1AwQmZvY2dUbGZ6NmctMng3QmcyQ2llNHJsZlJn?oc=5)
+
+2026-12-31
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPT2plVjhVZ0FXeU9mZmZ5Y1Q3REhhLVltUVFlNEQ4QU1UU3JVN3Q3c3BtMzBSMm9BTXdURjZOcGIwbTZieUx4SEdRM1c1akRBNEc5RTBMdkVIbVphcHJScUo5RGFJX1pLV3ZTbDhkSXEzYjJKZHNFSjJ0WDJXaVZGTm5wLUJkeVp4by1yR2gyYTBULUhsRWVXRWRLbV9oRlhwSFNuNVpJYktvM1AwQmZvY2dUbGZ6NmctMng3QmcyQ2llNHJsZlJn?oc=5)
+
+---
+
+### [CSPC Pharmaceutical Secures China Clinical Trial Approval for COPD Inhalation Drug](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSGx6c3VaTUNYTDVoa2FpZkNfS2thbW5uU1QyOVhMWUZVbEYxclM5TFpfUEZJQy12VlUyTjBYMGpHWHJ4RHNuX0l2b21pZ2ZOX2JmYVdUdktVLVRpSFkzQi1aTTR1b2ExbFFDT3l1aTRKdVNtY1lHSTlaN3hHU1hHM1c3LVRJSXF0V2dwcDBFVWQ2SExhZFRyX2dHOVhhSjdrV21HMzUwNVVueFRfTlhHbXZYaWd3WGxvR2MzdEpCUUhXakJIc293V3lBU240V0ds?oc=5)
+
+2026-12-31
+
+Source: [www.marketscreener.com](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSGx6c3VaTUNYTDVoa2FpZkNfS2thbW5uU1QyOVhMWUZVbEYxclM5TFpfUEZJQy12VlUyTjBYMGpHWHJ4RHNuX0l2b21pZ2ZOX2JmYVdUdktVLVRpSFkzQi1aTTR1b2ExbFFDT3l1aTRKdVNtY1lHSTlaN3hHU1hHM1c3LVRJSXF0V2dwcDBFVWQ2SExhZFRyX2dHOVhhSjdrV21HMzUwNVVueFRfTlhHbXZYaWd3WGxvR2MzdEpCUUhXakJIc293V3lBU240V0ds?oc=5)
+
+---
 
 ### [China COPD Trial Protocol Recasts Tele-Rehabilitation as an Exploratory Pilot](https://news.google.com/rss/articles/CBMipAFBVV95cUxNV1NNdUZJQ2xSTlpocUZjMzlDd1FZX0tNdHBESVc2Qm5hcWtaWkVUejljeFZ4QUlaaTA5R3prSEpzYURBdHUydzc4Vk9JMFJ1T0dVaUktQk9ETThoeUV0aUJQdlhKSGNjUFFSRUxMRS1wZ3hoTVpwTEhtakNpdWZJeThncWhnRlNTR3ZzSDYtZmhzbTVvSDIzU3g2c05QQlFKN2tSYw?oc=5)
 

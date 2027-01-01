@@ -3,9 +3,9 @@ layout: default
 title: "axial spondyloarthritis (ankylosing spondylitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about axial spondyloarthritis (ankylosing spondylitis). 15 articles, 1 related drugs."
+description: "Health news about axial spondyloarthritis (ankylosing spondylitis). 12 articles, 1 related drugs."
 permalink: /news/ankylosing-spondylitis/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-01
 ---
 
 # axial spondyloarthritis (ankylosing spondylitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about axial spondyloarthritis (ankylosing spondylitis)?">
-<strong>axial spondyloarthritis (ankylosing spondylitis)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
+<strong>axial spondyloarthritis (ankylosing spondylitis)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “axial spondyloarthriti
 </ul>
 </div>
 
-## Related News (15)
+## Related News (12)
 
 ### [Ankylosing Spondylitis Erectile Dysfunction: Causes and Management - View rgnIoaD5p](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUEUzbEp2VUh6ZGFCZHlobjZsVS1yM3gyRTFuVHNWSm5mRlppQWZIaVRNU1k3ZENNemlQS1pXZmQtQ05iSUFUbWc3QVFLZ0xEbXBLdlRWMXFMY0pVMkMtR2VPb3p1QVZubm4zQTIzeWtZMDJfU2FZak9Sa3VuWTJaYkxndnNZX1ZVaUhEc0dKZWhlV2MtZXRn?oc=5)
 
@@ -125,30 +125,6 @@ Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX
 2026-12-02
 
 Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMimgFBVV95cUxOZHJxendqbjFiYjhoTVNGZVpTcVhfSkVZdW9LUjdYcFJWMTJfWHBubEhBa2NTSmNoald0SGdHM25KeFR0NXI5VERyYUVVajA5ZWEwc0oyQWRwM3RQWlh5Y0ZRb3BpYW9ZVGJjRk1jN1F5azRsZjNhcHA1NVp3VVdidE1BbGZmcUN1S0J4WVZfamVieFJUd3RackFR?oc=5)
-
----
-
-### [The Axial Spondyloarthritis (axSpA) Market is Projected to Grow at an 8.5% CAGR Until 2030](https://news.google.com/rss/articles/CBMingFBVV95cUxQTkd0aWJNczZpRWlydjVWTFQ4YVdUT0pHOUpVWkRKdG1Bc2tZMzNicjFURmJISXA4aWhBY0JXRnRFV3V2TWZnekg3QVJPZEJHeW1obDg1OGNYZlVDYmYyeTZZTDNOTTh4bHpPQWRHTURQRDdvTWFWTERmeDgwNWZ0ZWROVFZ6TWgxdDhteEZXTWtuUkhpbld5cVRvUGVpUQ?oc=5)
-
-2026-12-02
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxQTkd0aWJNczZpRWlydjVWTFQ4YVdUT0pHOUpVWkRKdG1Bc2tZMzNicjFURmJISXA4aWhBY0JXRnRFV3V2TWZnekg3QVJPZEJHeW1obDg1OGNYZlVDYmYyeTZZTDNOTTh4bHpPQWRHTURQRDdvTWFWTERmeDgwNWZ0ZWROVFZ6TWgxdDhteEZXTWtuUkhpbld5cVRvUGVpUQ?oc=5)
-
----
-
-### [[Interview] ‘No reason to delay effective treatment’: EULAR chief on changing ankylosing spondylitis care - Korea Biomedical Review](https://news.google.com/rss/articles/CBMickFVX3lxTE5KSnhTNHVuTmR4dTZhRFpKanp3dE44YzNiXy1Fang0Z01iSjkxX2I1THFZd1lTc2NwSFVTem5TcDRJekMtOXlSR1dSRk5oNmFjVHJkWVByaXQ2XzFIN00tVUZLZ294SDUtX0JQck0xSnpMd9IBckFVX3lxTE5KSnhTNHVuTmR4dTZhRFpKanp3dE44YzNiXy1Fang0Z01iSjkxX2I1THFZd1lTc2NwSFVTem5TcDRJekMtOXlSR1dSRk5oNmFjVHJkWVByaXQ2XzFIN00tVUZLZ294SDUtX0JQck0xSnpMdw?oc=5)
-
-2026-12-02
-
-Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMickFVX3lxTE5KSnhTNHVuTmR4dTZhRFpKanp3dE44YzNiXy1Fang0Z01iSjkxX2I1THFZd1lTc2NwSFVTem5TcDRJekMtOXlSR1dSRk5oNmFjVHJkWVByaXQ2XzFIN00tVUZLZ294SDUtX0JQck0xSnpMd9IBckFVX3lxTE5KSnhTNHVuTmR4dTZhRFpKanp3dE44YzNiXy1Fang0Z01iSjkxX2I1THFZd1lTc2NwSFVTem5TcDRJekMtOXlSR1dSRk5oNmFjVHJkWVByaXQ2XzFIN00tVUZLZ294SDUtX0JQck0xSnpMdw?oc=5)
-
----
-
-### [[Interview] ‘No reason to delay effective treatment’: EULAR chief on changing ankylosing spondylitis care - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16cGN4ZFdxOTFiUVFud19EckNhampWZl9BMWJCV211UENXeFNqVVdsVkl4MkFSNnNJZ1EwcGplaUN3OUhtdE9rSXlKMXRWSHVSVVJIal83VERYLXhBM2NYcWZYVVh0cGVXdDVtTWh30gFyQVVfeXFMTkpKeFM0dW5OZHh1NmFEWkpqend0TjhjM2JfLUVqeDRnTWJKOTFfYjVMcVl3WVNzY3BIVVN6blNwNEl6Qy05eVJHV1JGTmg2YWNUcmRZUHJpdDZfMUg3TS1VRktnb3hINS1fQlByTTFKekx3?oc=5)
-
-2026-12-02
-
-Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16cGN4ZFdxOTFiUVFud19EckNhampWZl9BMWJCV211UENXeFNqVVdsVkl4MkFSNnNJZ1EwcGplaUN3OUhtdE9rSXlKMXRWSHVSVVJIal83VERYLXhBM2NYcWZYVVh0cGVXdDVtTWh30gFyQVVfeXFMTkpKeFM0dW5OZHh1NmFEWkpqend0TjhjM2JfLUVqeDRnTWJKOTFfYjVMcVl3WVNzY3BIVVN6blNwNEl6Qy05eVJHV1JGTmg2YWNUcmRZUHJpdDZfMUg3TS1VRktnb3hINS1fQlByTTFKekx3?oc=5)
 
 ---
 

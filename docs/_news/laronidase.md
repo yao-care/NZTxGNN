@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Laronidase. 1 predicted indications."
 permalink: /news/laronidase/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Laronidase News
@@ -34,6 +34,16 @@ This page combines the AI-predicted indications for Laronidase with the latest h
 </div>
 
 ## Related News (44)
+
+### [Nasal Peptide Eases Sanfilippo Syndrome in Mice - Technology Org](https://news.google.com/rss/articles/CBMigwFBVV95cUxQWVE5WWNyNy1Od2JnNlhVYlNxeXdYTG5OVVVlNUFFMUg4ZEFQZGpHOXhiS29YLTNkMWZoZDFFaGJxdmc1OVQwenZ4cFFOSlkwZ1Fma2FSOGJ2WUphTXYxVEx2eVFCcjBobjBMdWFHalMxTFVRdE8yOXZzenQydF9kRDd5dw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">sanfilippo syndrome</span>
+
+<span class="news-basis">Link: “sanfilippo syndrome” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [Technology Org](https://news.google.com/rss/articles/CBMigwFBVV95cUxQWVE5WWNyNy1Od2JnNlhVYlNxeXdYTG5OVVVlNUFFMUg4ZEFQZGpHOXhiS29YLTNkMWZoZDFFaGJxdmc1OVQwenZ4cFFOSlkwZ1Fma2FSOGJ2WUphTXYxVEx2eVFCcjBobjBMdWFHalMxTFVRdE8yOXZzenQydF9kRDd5dw?oc=5)
+
+---
 
 ### [8-Year-Old American Girl Diagnosed With Childhood Dementia: What Is Sanfilippo Syndrome? - Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZmlnRHhPVzFkQXJoVk40Tzg5LVJkcGNFVmtSMk5vbGZqMDNZZE9IUDBiMjBzdmdWWUpDQU9UNWdmUXFGYTZqN3hKSWptWElrYU5fVHF3OHVmZDRWdnZsQVlGMHA0MDVtbktWNWJCZlNRVkNUeGpRbkZDeTFsU19lXzB2V2s1RFRUNkgzTmVnYV9JMHZDVGVOeG5LdHFFNGh2RENlMHBiTGQxeFdaZnBwZFJ5blF2RU04ekMxcWd3UUhoYVc0YzNnMGlPSDhycG8yTjljdThUVElaZ0J2?oc=5)
 
@@ -462,16 +472,6 @@ Source: [AOL.com](https://news.google.com/rss/articles/CBMidkFVX3lxTFA4SGpXdzBnZ
 <span class="news-basis">Link: “childhood dementia” → predicted indication “Sanfilippo syndrome” (L5)</span>
 
 Source: [LADbible](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmlUYjZ5MkFKSjd6SEVZZ3BET0tJRXhlSEdKYlo0M2pUVDhPXzhuQnNzY3NYZnd0cXczSEJlakZwVTZpdEEzSVdycW9YWDV5LTljR0dTY3Z6cEp4dS0yeEZxUjNoRFdpdWRqZnRtZWl3RC15dU81LWxHZ1djekNNOEFEQUhudkZIR3Q4X0FkcU0wQl8yQWNPVjVMU3dQV0RxcHpBY1lHSFA5YTB3YXl4MjFQdw?oc=5)
-
----
-
-### [The early warning signs of my daughter's 'childhood dementia' at age 8 - Daily Mail](https://news.google.com/rss/articles/CBMioAFBVV95cUxQaHo0NGV4R19KSGpjeUNhSUN1czlWYTFXZ1J4dnZnaFFBOFpzMzVEazVuOTdaNFdtbEV3bEpGaVFBRHI1ZVdqS1hRRi1KdVRtejdyTWVqYkNaTU93aWRiWFU0dnJSdnBUNVI0bGZ1VHFuZm56RnhHMnphcXJ3MUNPZnlXMzZPUkFzVExEbWxxeDdkQURGOUNRelczQ3ZVNlpK?oc=5)
-
-2026-12-02 <span class="news-indication-tag">childhood dementia</span>
-
-<span class="news-basis">Link: “childhood dementia” → predicted indication “Sanfilippo syndrome” (L5)</span>
-
-Source: [Daily Mail](https://news.google.com/rss/articles/CBMioAFBVV95cUxQaHo0NGV4R19KSGpjeUNhSUN1czlWYTFXZ1J4dnZnaFFBOFpzMzVEazVuOTdaNFdtbEV3bEpGaVFBRHI1ZVdqS1hRRi1KdVRtejdyTWVqYkNaTU93aWRiWFU0dnJSdnBUNVI0bGZ1VHFuZm56RnhHMnphcXJ3MUNPZnlXMzZPUkFzVExEbWxxeDdkQURGOUNRelczQ3ZVNlpK?oc=5)
 
 ---
 
