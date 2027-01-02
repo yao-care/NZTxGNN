@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cyclosporine. 7 predicted indications."
 permalink: /news/cyclosporine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Cyclosporine News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclosporine?">
-<strong>Cyclosporine</strong> currently has <strong>19 news articles</strong>, with 7 predicted indications.
+<strong>Cyclosporine</strong> currently has <strong>21 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (21)
+
+### [Unconscious elderly woman with brain aneurysm at Fenwick St, Hartford CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPenoydHR6WEdCcmsxR05VV1hQdDEzWXh0cGpCZ1k5UUNHZUNleUpJdC1xTWlLRmlnX1lsQTZKY2RCdzd4aXZGSzU1VkpmeXVhYzZxSkRvR2pLYjQ2SlBTM2ttNWVtb256cnprRWRLbGdCTUh6UmQtWkNYbEN3ZXFxU0FDUmJhU1VTQ3NMRTFZR0duREZnQVBkV0dydktycDhvSWdTZHdYTzg4dUI3dTJhenY4ODRyeGIzLWtYVWxDQmRNeEJkeGczd2V2NWZBVDQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPenoydHR6WEdCcmsxR05VV1hQdDEzWXh0cGpCZ1k5UUNHZUNleUpJdC1xTWlLRmlnX1lsQTZKY2RCdzd4aXZGSzU1VkpmeXVhYzZxSkRvR2pLYjQ2SlBTM2ttNWVtb256cnprRWRLbGdCTUh6UmQtWkNYbEN3ZXFxU0FDUmJhU1VTQ3NMRTFZR0duREZnQVBkV0dydktycDhvSWdTZHdYTzg4dUI3dTJhenY4ODRyeGIzLWtYVWxDQmRNeEJkeGczd2V2NWZBVDQ?oc=5)
+
+---
+
+### [`Was praying, with fear of dying`: Penelope Cruz on Brain Aneurysm scare](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVXhQMUVtQWltZTVsUUxVY2NXM0N4endHeDNmNlZ6RWlIQTNRVE12ODE0cFpaVGdlYWVOeU5xZGVyOWhDTzh2LWpNUzlzYmM2SHVhNEZ5NjBlU2xERlNBTE1kZlNzRF9vLUxuUWNMWWxldjVhWjlDLS1FNlY2bE9OTU11Y2lGdkZOSUNXVXZtWFRlVDZVNjN6X0lfM0YwRGI1bnVUWW80NVlEMnNrdFNNQ1NaT0hlUQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [Mid-Day](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVXhQMUVtQWltZTVsUUxVY2NXM0N4endHeDNmNlZ6RWlIQTNRVE12ODE0cFpaVGdlYWVOeU5xZGVyOWhDTzh2LWpNUzlzYmM2SHVhNEZ5NjBlU2xERlNBTE1kZlNzRF9vLUxuUWNMWWxldjVhWjlDLS1FNlY2bE9OTU11Y2lGdkZOSUNXVXZtWFRlVDZVNjN6X0lfM0YwRGI1bnVUWW80NVlEMnNrdFNNQ1NaT0hlUQ?oc=5)
+
+---
 
 ### [Clinical Case Presentation Showing That Coital Cephalgia Warrants Additional Attention and May Suggest an Intracranial Process Such as a Cerebral Aneurysm](https://news.google.com/rss/articles/CBMingJBVV95cUxNUGMtNmdHeWdESWRHOGZrSFYxTnA5aVE4RG5WQmRlQzJwTEtDOEloSUFRc2EzOFd3U0lZa3RSUHVJUmY1TnYzTnVSX1NzWkxRNDRyb0E5eEs0X1E3MzNEdl9FTldjc3ZrSzlYQTNKT01JRXpfR3A1ajBIbHFqdVQ4UmE1Q2RSUkVzcEN4ZEptR2J3cDg0NmxuZy1qRWJta2piRWlLQzUxVVZHT2lQNGJxSl8xcVFsUFFvaWlvU2ZwQTA0UFZncFdTeE94R0lpaE4xU3hTR3p0TzRUS2ZvMVgwc1c0TkN0NUgtejRPcHBVcjB1Y0ZKczBXalh4b0o3U3cwYnhFSnJpZ09GRFRDQUI4YmZNNk5BTlJaZmxFUTln?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about Epinephrine?">
-<strong>Epinephrine</strong> currently has <strong>47 news articles</strong>, with 3 predicted indications.
+<strong>Epinephrine</strong> currently has <strong>46 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Epinephrine with the latest 
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (46)
 
 ### [73-year-old man with COPD has difficulty breathing, Atlanta GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVVhEX1pwcDJKM1pBSjdmOWpCS05JQkVtX2otdURPZGJhRHU4ajNLbDJLLVE3VXFxM1pIdThfSllYdHhBbGRLU2t4RnZaYThrVlVxUE9kR09xLW9EWlFzeTVLa04wVXJfNXctMzBFU0tQeHI1NTNCbk5PZkVYQUd6emkxbnZTaHlkNzBGdTlWYks2WXZzYThreXJmcl9wSWVMVmR2SG5fTmliQjRUN0w4NFROUXhlQkxOMUVLSXkyNzNsQQ?oc=5)
 
@@ -494,16 +494,6 @@ Source: [ERS - European Respiratory Society](https://news.google.com/rss/article
 <span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE90QWt5am9OQlRTSEs1UXBERFRlTnhKSzBILWZDd21CTjR6RWFGaUFrdG5RVE45TDZ1Z0NsT3IwYS0zeVh1NVh4bTlieVBfakdSRFZyWlVVSmlocS1DTVdEaW55UGhLUFFqc2Y3UDlsNXZaYmlJblhBREhvTWRfZEE?oc=5)
-
----
-
-### [2027 GOLD Report: Exacerbations Raise Cardiovascular Risk in COPD - Patient Care Online](https://news.google.com/rss/articles/CBMipgFBVV95cUxONzZCWWJ0RThERWhWaGhXNlZMaWpTbHpOS1JqaW4tQnJueklkTFBHUXVWa1IwQnhHWTlFOVpzLUJpTG1iSG9qM0hlaGJ0TjhDaDVueHNwZVBybFM5U19EcTlkTXI3ejc5WXJUajNPZTVXMjgtTXcxZFg3OUFmRGtzZDhhMjVSbXl1czFldHMyUHF2bU9PeWVlaldBUTBOMHhtaXE5d053?oc=5)
-
-2026-12-03 <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
-
-Source: [Patient Care Online](https://news.google.com/rss/articles/CBMipgFBVV95cUxONzZCWWJ0RThERWhWaGhXNlZMaWpTbHpOS1JqaW4tQnJueklkTFBHUXVWa1IwQnhHWTlFOVpzLUJpTG1iSG9qM0hlaGJ0TjhDaDVueHNwZVBybFM5U19EcTlkTXI3ejc5WXJUajNPZTVXMjgtTXcxZFg3OUFmRGtzZDhhMjVSbXl1czFldHMyUHF2bU9PeWVlaldBUTBOMHhtaXE5d053?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "bowel obstruction (intestinal obstruction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bowel obstruction (intestinal obstruction). 13 articles, 1 related drugs."
+description: "Health news about bowel obstruction (intestinal obstruction). 22 articles, 1 related drugs."
 permalink: /news/intestinal-obstruction/
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-02
 ---
 
 # bowel obstruction (intestinal obstruction) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about bowel obstruction (intestinal obstruction)?">
-<strong>bowel obstruction (intestinal obstruction)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
+<strong>bowel obstruction (intestinal obstruction)</strong> currently has <strong>22 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,79 @@ This page brings together the latest health news about “bowel obstruction” a
 </ul>
 </div>
 
-## Related News (13)
+## Related News (22)
+
+### [Management of Small Bowel Obstruction Following Laparoscopic Totally Extraperitoneal Inguinal Hernia Repair and the Importance of Closing Peritoneal Defects: A Case Study and Discussion](https://news.google.com/rss/articles/CBMixgJBVV95cUxPQU45azJRbzExV285WlNweXhaa0lRN21jYWpta3dKZTBLQlVOaUxQNV9ia2pZaXdQc2RxYWNFOTRkSTNoeHBrT05NdHBMY052ZDhGLTFEeGU2SDd6X0VEMmdJd0ZBVjB6c0syc3dFTmlMdkZMTFdMY1k4SFpncS1JVFFNcW5sbUk1S1dfMFI2REpTSExiWXpkLTY0YWJRWjByN3NLMTZ2Q3BhQWVBVVRYR0lRNXVpWTFRWmZtVUFIbDl6WTVhX05JY1puZXpxNHlVbGlFLUJsdUtGc3BCTENQZFRfbXJhNWIwMzQ4NHFqS3l3ejJORDF6OTF0YkhyYm92c19YRklZTk9tU285TW9BRnNhM3MybnRZNnpQcUhKbzJJVUxCSldJS3pvN09udkVUcGRsRDk2bzN6dEs2cktoUVgwZXVOQQ?oc=5)
+
+2026-12-31
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMixgJBVV95cUxPQU45azJRbzExV285WlNweXhaa0lRN21jYWpta3dKZTBLQlVOaUxQNV9ia2pZaXdQc2RxYWNFOTRkSTNoeHBrT05NdHBMY052ZDhGLTFEeGU2SDd6X0VEMmdJd0ZBVjB6c0syc3dFTmlMdkZMTFdMY1k4SFpncS1JVFFNcW5sbUk1S1dfMFI2REpTSExiWXpkLTY0YWJRWjByN3NLMTZ2Q3BhQWVBVVRYR0lRNXVpWTFRWmZtVUFIbDl6WTVhX05JY1puZXpxNHlVbGlFLUJsdUtGc3BCTENQZFRfbXJhNWIwMzQ4NHFqS3l3ejJORDF6OTF0YkhyYm92c19YRklZTk9tU285TW9BRnNhM3MybnRZNnpQcUhKbzJJVUxCSldJS3pvN09udkVUcGRsRDk2bzN6dEs2cktoUVgwZXVOQQ?oc=5)
+
+---
+
+### [79-year-old male with bowel obstruction at Fryeburg, Fryeburg ME - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxQVnV6WGE4dXhvR0FqVUZKV3h3bThwdTRsVThMV1VmejFCenoyMWRTSmNEVndIQzVoQ041dHVJeHBSQzE3M1RqaktSZWRQaEFsdVN4N2dKMG4tUU9vbk90WDFiaUNjVXg4ZklzclpJSTg1Ym16TFk3SHJXN3VnQXRJWXJ5ejVLVjA3bXFHeWFfNjh1dENZd3RqdHlRaG9wMmtGRUNZaWZMWENjVENUZ3J3ZFdnenpKWGxROHpGNmNn?oc=5)
+
+2026-12-31
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxQVnV6WGE4dXhvR0FqVUZKV3h3bThwdTRsVThMV1VmejFCenoyMWRTSmNEVndIQzVoQ041dHVJeHBSQzE3M1RqaktSZWRQaEFsdVN4N2dKMG4tUU9vbk90WDFiaUNjVXg4ZklzclpJSTg1Ym16TFk3SHJXN3VnQXRJWXJ5ejVLVjA3bXFHeWFfNjh1dENZd3RqdHlRaG9wMmtGRUNZaWZMWENjVENUZ3J3ZFdnenpKWGxROHpGNmNn?oc=5)
+
+---
+
+### [Elderly man en route for possible bowel obstruction evaluation, Waynesboro VA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxNeVJINGtFaWhOaUhSOW9ObjhNdmVQNWJvM1pSamFEanBDOUpvU29VMzVUOEhQVC1TckRrdE9yang4SlhzU3ZvNndXdTBQQW1SNmlkMHlFNWRUMVh1RW1PVVdJSUFsa2FULXVrSWNBODlKV2ZJdEplSmZCTWZPREVObGItcDBmZkpZMXhlOExpSmlqS2llQm8tT3liSi1yMmo0UXRESFRncjhoTFBsck1EVE02LV95MGZSaTc2cG1iMGJMN1JUcEJXYTJ0aHVoR0E?oc=5)
+
+2026-12-30
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxNeVJINGtFaWhOaUhSOW9ObjhNdmVQNWJvM1pSamFEanBDOUpvU29VMzVUOEhQVC1TckRrdE9yang4SlhzU3ZvNndXdTBQQW1SNmlkMHlFNWRUMVh1RW1PVVdJSUFsa2FULXVrSWNBODlKV2ZJdEplSmZCTWZPREVObGItcDBmZkpZMXhlOExpSmlqS2llQm8tT3liSi1yMmo0UXRESFRncjhoTFBsck1EVE02LV95MGZSaTc2cG1iMGJMN1JUcEJXYTJ0aHVoR0E?oc=5)
+
+---
+
+### [72-year-old female with possible small bowel obstruction, New Albany IN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxNaHcxUXA2eVpmV3V1bF9IU0h5NHJ6Nnc5S0ZwMFV2TWFBU2d1T19EdjhaTTNmSWtiYk0yQzc5dElXdzkyel8zU05WQkhSQnM5MDhMeVl3NVotNGFtejNyZ21GWTFjYzk2NDJiR0xoMmgyQ19NSjI5U3d0a1Z3ZHFPbVpOdlh6TnJCVk9xSG5MQ2lZeGd0MWFmTUxibVh6OE8xYW5FMkVEYXotRHpSN2ZDWGd5UUEyVGtHTmliRkw3SWE4RGlBbDM0?oc=5)
+
+2026-12-29
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxNaHcxUXA2eVpmV3V1bF9IU0h5NHJ6Nnc5S0ZwMFV2TWFBU2d1T19EdjhaTTNmSWtiYk0yQzc5dElXdzkyel8zU05WQkhSQnM5MDhMeVl3NVotNGFtejNyZ21GWTFjYzk2NDJiR0xoMmgyQ19NSjI5U3d0a1Z3ZHFPbVpOdlh6TnJCVk9xSG5MQ2lZeGd0MWFmTUxibVh6OE8xYW5FMkVEYXotRHpSN2ZDWGd5UUEyVGtHTmliRkw3SWE4RGlBbDM0?oc=5)
+
+---
+
+### [Woman vomiting with possible bowel obstruction in Atlanta, Atlanta GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxQNUlyWE1uMTFiZlNHMnF4dVBnTG02VzlZblFLa19ETGVoS2dEbHpMbUdaeXV1V1pueHY4WTl4N1BsSDZqVVJqM1BUaF84bmVZZGJ5dHV2bjB6b3l0azZkbFJkQkNRRGtLcnNmc2NNa1pQTnljeXktYldyUk13eDVYR091Q0JVRVo1ZDh0NEtqeFBVZW8tUzNRZkRGTUE4UThTa0plV1RqWV9RaV9DcndSbVV2MHZmak5rT25kajlSVVVPSFYtMzZfbjhjVQ?oc=5)
+
+2026-12-28
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxQNUlyWE1uMTFiZlNHMnF4dVBnTG02VzlZblFLa19ETGVoS2dEbHpMbUdaeXV1V1pueHY4WTl4N1BsSDZqVVJqM1BUaF84bmVZZGJ5dHV2bjB6b3l0azZkbFJkQkNRRGtLcnNmc2NNa1pQTnljeXktYldyUk13eDVYR091Q0JVRVo1ZDh0NEtqeFBVZW8tUzNRZkRGTUE4UThTa0plV1RqWV9RaV9DcndSbVV2MHZmak5rT25kajlSVVVPSFYtMzZfbjhjVQ?oc=5)
+
+---
+
+### [Woman treated for bowel obstruction near Wagner Street, Moosic PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxNRFR6OWRiRDMydnFTWElPaGpHWU9GOUhXaGI5b1J0dE5OWjBEZFMyeV9Hakg1NXJfOU04X2pVRmlJLVBoakljTmRlMHBhZHp2TE5mak9kT3daRmZtVnlLelQ4QUphYnVnWTM0N0JQUjVjQ0tpRldId0k2MUV0VWk2SC1Jb0hjd19PYzZzRWpyWjBORUVrelBqMnFXdUVOd3lhVTlaYXdBZTVkcnZHbVdSV2dCRkxsYlkzVTlxWURxQQ?oc=5)
+
+2026-12-28
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxNRFR6OWRiRDMydnFTWElPaGpHWU9GOUhXaGI5b1J0dE5OWjBEZFMyeV9Hakg1NXJfOU04X2pVRmlJLVBoakljTmRlMHBhZHp2TE5mak9kT3daRmZtVnlLelQ4QUphYnVnWTM0N0JQUjVjQ0tpRldId0k2MUV0VWk2SC1Jb0hjd19PYzZzRWpyWjBORUVrelBqMnFXdUVOd3lhVTlaYXdBZTVkcnZHbVdSV2dCRkxsYlkzVTlxWURxQQ?oc=5)
+
+---
+
+### [68-year-old woman transported for bowel obstruction, Cedar Falls IA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ0Q1eko5UGNDZzA1T2FudEdrUjdwNVRnaFZsY2RIbE43dVIxTXhHcUw2Nm5aSXJWWkRpSUJnb1dlVlc0ckhyZk5KcmxOS2F4d193eUxkekJzc1otakVqM0gxSUxMWTU2S1F2UmxpS1JPRVZMZXQ0a0tMTnFVemExN3JRS1d0YUFkc3V2OUR4SE9xUEd3VUFyVF9IUjA0NWJpZGZiWG5NMEh3ZEw1a3AxNzhVUjBEaGdCY2NsNG80VE5VUQ?oc=5)
+
+2026-12-27
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ0Q1eko5UGNDZzA1T2FudEdrUjdwNVRnaFZsY2RIbE43dVIxTXhHcUw2Nm5aSXJWWkRpSUJnb1dlVlc0ckhyZk5KcmxOS2F4d193eUxkekJzc1otakVqM0gxSUxMWTU2S1F2UmxpS1JPRVZMZXQ0a0tMTnFVemExN3JRS1d0YUFkc3V2OUR4SE9xUEd3VUFyVF9IUjA0NWJpZGZiWG5NMEh3ZEw1a3AxNzhVUjBEaGdCY2NsNG80VE5VUQ?oc=5)
+
+---
+
+### [Woman with small bowel obstruction transferred to hospital, Pittsburgh PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNYXl0Vjd0TUhnVFZKY3N5eTJObno3SVNpNW5JX2QxbDNUUk5Gemp4VEQxVllhU1FoZ0J6NHhyeGN5b1ZicnlZN1NfdzhVWGNIUmZrSG1fYmxqbnE3YmhIUzFsb29JbGhyaGt3dWtXLWdybTFkQXpVZ2hyeVZEVU9ienVHRHJWdUtYd0xNZG5FamRjWmJpaTlqWjB5Z0FaejlXMkkzaXFPSFd0YTlTREZVVlljT3JlSXhPZEFobmpmSWhDQkFCZGxFdFh3?oc=5)
+
+2026-12-27
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNYXl0Vjd0TUhnVFZKY3N5eTJObno3SVNpNW5JX2QxbDNUUk5Gemp4VEQxVllhU1FoZ0J6NHhyeGN5b1ZicnlZN1NfdzhVWGNIUmZrSG1fYmxqbnE3YmhIUzFsb29JbGhyaGt3dWtXLWdybTFkQXpVZ2hyeVZEVU9ienVHRHJWdUtYd0xNZG5FamRjWmJpaTlqWjB5Z0FaejlXMkkzaXFPSFd0YTlTREZVVlljT3JlSXhPZEFobmpmSWhDQkFCZGxFdFh3?oc=5)
+
+---
+
+### [66-year-old man with bowel obstruction and vomiting, Irwin PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxNcXhsOXBmUjRjQUc3TFhZbzFCN0pXTWFPbDNQVi1scGttTzI1TjZ1MkJ0aldpMjdiNmxtX0Zob1ZhclVsQ2RhOFU2TnBScWhzdHRDTUNNc0syMmJxWmJ1SWZwTE5hVXBrUGxYakdYV0FXQ2hXMVpEUnpHOGtWdjZ4VnlmYktKdDBseUVVeVZyQ2tHZUVLMVBNQ01Kc2hqMmhoU0h6UkNlMHRfcG03YjdPOWdtc3dfaVF2eUFCRUdB?oc=5)
+
+2026-12-27
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxNcXhsOXBmUjRjQUc3TFhZbzFCN0pXTWFPbDNQVi1scGttTzI1TjZ1MkJ0aldpMjdiNmxtX0Zob1ZhclVsQ2RhOFU2TnBScWhzdHRDTUNNc0syMmJxWmJ1SWZwTE5hVXBrUGxYakdYV0FXQ2hXMVpEUnpHOGtWdjZ4VnlmYktKdDBseUVVeVZyQ2tHZUVLMVBNQ01Kc2hqMmhoU0h6UkNlMHRfcG03YjdPOWdtc3dfaVF2eUFCRUdB?oc=5)
+
+---
 
 ### [70-year-old male with chest pain and bowel obstruction, Bay Pines FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQU0Q2LWtOMzdLQmVKR3U2S2ZzZUM4UWs1ajZwVkZCWE5hYlk4eGdXcDZWTUwxbXVRRkpxWHduS1NvdE93VnBoM0JTNFhkOHN6bkFlQU5tVTRsSmMxY3ZXNjFZcFFpQUdqWkhIeUhVVFA5MjhPZWt1T1hzeEdLLUUyWlJDU0RvTDYtaDd3bFh6SEpHd3JZTDVjWlBZa3BCT1VBVUU4dnlGUkhKRDNQZjVPanZCM0NjRWU2anJMN0lWRW9EOF90ZXk0?oc=5)
 

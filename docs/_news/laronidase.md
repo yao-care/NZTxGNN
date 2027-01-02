@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about Laronidase?">
-<strong>Laronidase</strong> currently has <strong>45 news articles</strong>, with 1 predicted indications.
+<strong>Laronidase</strong> currently has <strong>44 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Laronidase with the latest h
 <p><a href="{{ '/drugs/laronidase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (44)
 
 ### [Girl with Sanfilippo Syndrome still loves Santa and Christmas - The Detroit News](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Mb25UUXQxcEhXVkhJYXpnYzdOUDR5a29vR2NnLXp3LVlWdzI3RE5RSUNWQkN2ampBOVFJVm5UXzd2T0tuZUxmczNqNl96c0tSUGxjZjVJRmszcWxmalhRWWxR?oc=5)
 
@@ -472,16 +472,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “childhood dementia” → predicted indication “Sanfilippo syndrome” (L5)</span>
 
 Source: [AOL.com](https://news.google.com/rss/articles/CBMidkFVX3lxTFA4SGpXdzBnZWpoS3dFTVRpRU56cmtmMmdVZzRYaTlLWmFySTV6RDFWMGkyb1huSTAzWk1QQ0pvc0tma29iZTlwUWtQVXgzY3BNUFZIYkhJX24wdm1YWHRfYk5IWHdNb19fRnUtaWZaR2dlYkM3SkE?oc=5)
-
----
-
-### [Mum's desperate plea after raising £500k to save daughter, 3, from devastating childhood dementia](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmlUYjZ5MkFKSjd6SEVZZ3BET0tJRXhlSEdKYlo0M2pUVDhPXzhuQnNzY3NYZnd0cXczSEJlakZwVTZpdEEzSVdycW9YWDV5LTljR0dTY3Z6cEp4dS0yeEZxUjNoRFdpdWRqZnRtZWl3RC15dU81LWxHZ1djekNNOEFEQUhudkZIR3Q4X0FkcU0wQl8yQWNPVjVMU3dQV0RxcHpBY1lHSFA5YTB3YXl4MjFQdw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">childhood dementia</span>
-
-<span class="news-basis">Link: “childhood dementia” → predicted indication “Sanfilippo syndrome” (L5)</span>
-
-Source: [LADbible](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmlUYjZ5MkFKSjd6SEVZZ3BET0tJRXhlSEdKYlo0M2pUVDhPXzhuQnNzY3NYZnd0cXczSEJlakZwVTZpdEEzSVdycW9YWDV5LTljR0dTY3Z6cEp4dS0yeEZxUjNoRFdpdWRqZnRtZWl3RC15dU81LWxHZ1djekNNOEFEQUhudkZIR3Q4X0FkcU0wQl8yQWNPVjVMU3dQV0RxcHpBY1lHSFA5YTB3YXl4MjFQdw?oc=5)
 
 ---
 

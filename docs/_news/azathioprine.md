@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Azathioprine. 7 predicted indications."
 permalink: /news/azathioprine/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-02
 ---
 
 # Azathioprine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Azathioprine?">
-<strong>Azathioprine</strong> currently has <strong>22 news articles</strong>, with 7 predicted indications.
+<strong>Azathioprine</strong> currently has <strong>21 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Azathioprine with the latest
 <p><a href="{{ '/drugs/azathioprine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (21)
 
 ### [A bone-building signal can worsen osteoarthritis as the disease advances](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ubzl4TE5tSnJDLUg1OUNrYzFac3VuVE4zS0I3VlRFazliV2tFdmtyQVhQLWV2SG5BdEtYQm44V0F3WW1XeFl2S1RiLVhZN01QTWVITHdUa1BfUlRV?oc=5)
 
@@ -248,16 +248,6 @@ Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi1wFBVV95cUx
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYnFuUUFlM25aYmtWRTE2RFRicFlOR3VuUzAxNVNkbU9OLU5hOGZFX3Ntd3ppVTI3T0RaYWN3bUdQbFluUHNFdWU4NXBVQnczMDU5UW9DMnY1eXBQMEo5MnpzSEVMRFdnM1l4YUFUODZTREY5bVRfOWZsbHI4RTFYSFdxR1NFa2RueTZKMlIxM1QwQ1ExWlA5UVZ0U1BEOVR4Y2ZCcTQ1VjJNWDQ?oc=5)
-
----
-
-### [Groundbreaking PolyU research uncovers vascular mechanism behind osteoarthritis, opening up new therapeutic targets - The National Tribune](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQelZ0R0xuZjRjUktJd2FEMGJCOWNybWR4d2Y5Wk4xamxYT0l1bmNIWW9OWm9WLVVjRW9fX3hYajl1WHZJcU1VdWpSbko1Y3MxRmkwMzNjZG9PVzBacmF2TVpMOG9WdktGRlg0X29acHl5UjRrOGVNSkRrcXBOS1VSeDdjR2lpYm9RZDl4M0pYSjgyUFVyVmFBbHZHU19LRlRTME5VbzUya0F0S1hCYjBEb2h5Wkl3Z0I5TkRUMGFUQV9Td0dUN2Z0OFdjSnF0UTRUbDhJOWYwR0pXT3ZCdXFvVWx4RU0?oc=5)
-
-2026-12-03 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [The National Tribune](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQelZ0R0xuZjRjUktJd2FEMGJCOWNybWR4d2Y5Wk4xamxYT0l1bmNIWW9OWm9WLVVjRW9fX3hYajl1WHZJcU1VdWpSbko1Y3MxRmkwMzNjZG9PVzBacmF2TVpMOG9WdktGRlg0X29acHl5UjRrOGVNSkRrcXBOS1VSeDdjR2lpYm9RZDl4M0pYSjgyUFVyVmFBbHZHU19LRlRTME5VbzUya0F0S1hCYjBEb2h5Wkl3Z0I5TkRUMGFUQV9Td0dUN2Z0OFdjSnF0UTRUbDhJOWYwR0pXT3ZCdXFvVWx4RU0?oc=5)
 
 ---
 

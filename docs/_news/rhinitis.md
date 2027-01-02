@@ -3,7 +3,7 @@ layout: default
 title: "rhinitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about rhinitis. 8 articles, 2 related drugs."
+description: "Health news about rhinitis. 7 articles, 2 related drugs."
 permalink: /news/rhinitis/
 last_modified_at: 2027-01-02
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about rhinitis?">
-<strong>rhinitis</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
+<strong>rhinitis</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page brings together the latest health news about “rhinitis” and lists 
 </ul>
 </div>
 
-## Related News (8)
+## Related News (7)
 
 ### [Children With Allergic Rhinitis Had Higher Atopic Dermatitis Prevalence](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
 
@@ -93,14 +93,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMivwFBVV95cUxNWnRsUm8wcFNOe
 2026-12-03
 
 Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxOR1RuaUhsQ18tb2E3bTV6LU5ScFNGSFlnbjl3RjJhT3NmcW12Sk5mVEJfWTB0THdrZ0xlRDVxQjIzRlc1c215NTV2MEMzVHY4aENyVDFoX3kyVlJxelZBQS1WMUVieXdvZGtDYy1LLTBHWGlEWW5YdXBhcU11Q1FWaA?oc=5)
-
----
-
-### [Allergic Rhinitis and Nasal Irrigation: Quitting Smoking May Ease Runny Nose Symptoms](https://news.google.com/rss/articles/CBMiigFBVV95cUxOR3ZFZlI2MV9PVzF6dVZNZjZHbkVDYjhMSS1oNXFKZGliODZRQ09WWkZFZnZkaTM4YVZkSXNBRUxzbjJEWTN3bUk0OG9NUnJxXzNpZ0JkeVJ4MkR4WDE0ODBYVE9lV1NKRFV4cTZULVNIZ095OVd3N0RuNXNBUWZzQ1hJMkFlUFJBOWc?oc=5)
-
-2026-12-03
-
-Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOR3ZFZlI2MV9PVzF6dVZNZjZHbkVDYjhMSS1oNXFKZGliODZRQ09WWkZFZnZkaTM4YVZkSXNBRUxzbjJEWTN3bUk0OG9NUnJxXzNpZ0JkeVJ4MkR4WDE0ODBYVE9lV1NKRFV4cTZULVNIZ095OVd3N0RuNXNBUWZzQ1hJMkFlUFJBOWc?oc=5)
 
 ---
 

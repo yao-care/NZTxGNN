@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Acyclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>41 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>40 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (40)
 
 ### [Adults with long COVID reported less brain fog after ketamine injections in a pilot trial - 2 Minute Medicine](https://news.google.com/rss/articles/CBMivwFBVV95cUxQcHM1dlEzTURiSmM4Q1NUeDJCSDc0QnFfc2lXZnQwQ0FhUXQ3RlduaDBvSGVxZ002T3RvSV9GQmNqa2M4Y3RESlp5VE9UUkhwSHVXMHotVzZTTmlRLTBTYkFDVTZjVUtpWk5YWTJuam8yd1ZLUUpUQUpJSUlyZ1NaSy11bnhtSnNPLTBsR3lJY0k4SmszNnBuMk9rUll5NkVnZGJwcFpQQzNZV2dGSmJvZ0ZZWlVXRGx4MFRMQnlOZw?oc=5)
 
@@ -441,16 +441,6 @@ Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95
 <span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
 
 Source: [Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb0xJUlUyQ3VZMTdvUGRCR25za0tiUjJJSEdYUVRTelBHSEgtM091SDYxTkJNR0hVTWVJVHdqVm85eE5yay1Ud2VSd2xwY1lpakNYVHlUZzAwanVEaDdJVWFSRWp5R3ktUG5xTVdNNGxhNXFpQWlGZjNmYlFzbTV6bkZKSmxfVjhoR3JQSjJiMTRNVXZPTTVFMm5EcHNuQ3Y1cVRna3FXQThZVGQxTnVWRXE0dDJNU2VHbDhTUVo3eTU?oc=5)
-
----
-
-### [Common Warts Market Analysis Identifies Major Growth Factors Up to 2030](https://news.google.com/rss/articles/CBMioAFBVV95cUxQNmQxVlhuQ3pTNGFOQUNuVlNXQ2VlSEQ5ekNlY1lJTlBSWlg4bFdNWm1rQzRfQzh5VGxFbWJ2aG5ZOENxTnNGUHhxd013aThLRzBsR2l5S19DWl9yXzV4aFpUX1VwX1VaU2c3eHI3Y3FVb1QtYmxQbXhTUHIxOHNhWU9EQkxwUkRhRW1aYTB1eEtpZEZpZnBtQ1pqRk5ubUYx?oc=5)
-
-2026-12-03 <span class="news-indication-tag">warts</span>
-
-<span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxQNmQxVlhuQ3pTNGFOQUNuVlNXQ2VlSEQ5ekNlY1lJTlBSWlg4bFdNWm1rQzRfQzh5VGxFbWJ2aG5ZOENxTnNGUHhxd013aThLRzBsR2l5S19DWl9yXzV4aFpUX1VwX1VaU2c3eHI3Y3FVb1QtYmxQbXhTUHIxOHNhWU9EQkxwUkRhRW1aYTB1eEtpZEZpZnBtQ1pqRk5ubUYx?oc=5)
 
 ---
 

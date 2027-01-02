@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Omalizumab. 9 predicted indications."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Omalizumab News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Omalizumab with the latest h
 </div>
 
 ## Related News (50)
+
+### [Patient with bronchitis breathing difficulty near Jiles Rd, Kennesaw GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxORkRxNVZqWUdqdWRJTlFtOGZ1b3lsd2M1YkhodDVfRHUtakhyUFA1WUc3aWtZU0JmNTg5OWY5dkVzZDhtNXRMd1pXSHNvX0tabTlsblhlb243WGdqc19GSF9WZndZWlBiaERLSW9PRERrcFJBV2h2bzgxNEhoSzFJWVdhMEtXWVNVeXJLREFxSFNKRjllZVdMWDNaUnFWLTFCS0dBZklJN0QtX25qVmk2STh1YkxuOUtMcDZDM0RLVFk2QlFNSFlUS2pkXzBLZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxORkRxNVZqWUdqdWRJTlFtOGZ1b3lsd2M1YkhodDVfRHUtakhyUFA1WUc3aWtZU0JmNTg5OWY5dkVzZDhtNXRMd1pXSHNvX0tabTlsblhlb243WGdqc19GSF9WZndZWlBiaERLSW9PRERrcFJBV2h2bzgxNEhoSzFJWVdhMEtXWVNVeXJLREFxSFNKRjllZVdMWDNaUnFWLTFCS0dBZklJN0QtX25qVmk2STh1YkxuOUtMcDZDM0RLVFk2QlFNSFlUS2pkXzBLZw?oc=5)
+
+---
 
 ### [Preserving Bone Health in Pediatric Atopic Dermatitis](https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2NqLUdrWHF0a0w4dDU1d3pGY3Q0Z08ySExyNHVacjFCTmYwX0FqS3NLWkRmQjdhOHlTMzBlM0ZrWHc5VHduVnUyM0ZPR0FYRFp5S0NiZVBLWENiRTJfVS1zRGxKazdkTDlseDRnRF9pVlRDTXpzV0J5RzlWYXFncG5zM3puSm5CRk0zT2tRUm1Idw?oc=5)
 
@@ -542,16 +552,6 @@ Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiswFBVV95cUxQd1lI
 <span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5); “dermatitis” → predicted indication “dermatitis” (L5)</span>
 
 Source: [BioWorld News](https://news.google.com/rss/articles/CBMipAFBVV95cUxNVE41VjVHcWVXSFRkSDVOTE0yYVhNdlFpVWZHNDFvbk5ULWQxYmtkaUtZeXdjekVydncyTmprY0RaTW1qUDMwdVZMV1FlRFQ4SjZuXzd1THBqNU5rYzVQallGQWVuN1BycHF1YkdvZ0pVOEptQmxNR0tPQnJ2MlFkQ1BmT0hLTWFGTGZnZWVueUJaUk1uOGpiaDJVcHJ0a3lmTGVjeA?oc=5)
-
----
-
-### [Child Still Itching Despite Medication... Consider ‘This Condition’ Instead of Atopic Dermatitis](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb2hwRjlhN1JWWld0NzloMm50TklycE0tRXBsTGFQbFc0aWNaUGhjZnRPLWVwbUhBSk5EMU9CZ1BzZmN2RFFkYzlTcw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5); “dermatitis” → predicted indication “dermatitis” (L5)</span>
-
-Source: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb2hwRjlhN1JWWld0NzloMm50TklycE0tRXBsTGFQbFc0aWNaUGhjZnRPLWVwbUhBSk5EMU9CZ1BzZmN2RFFkYzlTcw?oc=5)
 
 ---
 

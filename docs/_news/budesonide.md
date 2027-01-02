@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Budesonide. 10 predicted indications."
 permalink: /news/budesonide/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Budesonide News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 </div>
 
 ## Related News (50)
+
+### [Patient with bronchitis breathing difficulty near Jiles Rd, Kennesaw GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxORkRxNVZqWUdqdWRJTlFtOGZ1b3lsd2M1YkhodDVfRHUtakhyUFA1WUc3aWtZU0JmNTg5OWY5dkVzZDhtNXRMd1pXSHNvX0tabTlsblhlb243WGdqc19GSF9WZndZWlBiaERLSW9PRERrcFJBV2h2bzgxNEhoSzFJWVdhMEtXWVNVeXJLREFxSFNKRjllZVdMWDNaUnFWLTFCS0dBZklJN0QtX25qVmk2STh1YkxuOUtMcDZDM0RLVFk2QlFNSFlUS2pkXzBLZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxORkRxNVZqWUdqdWRJTlFtOGZ1b3lsd2M1YkhodDVfRHUtakhyUFA1WUc3aWtZU0JmNTg5OWY5dkVzZDhtNXRMd1pXSHNvX0tabTlsblhlb243WGdqc19GSF9WZndZWlBiaERLSW9PRERrcFJBV2h2bzgxNEhoSzFJWVdhMEtXWVNVeXJLREFxSFNKRjllZVdMWDNaUnFWLTFCS0dBZklJN0QtX25qVmk2STh1YkxuOUtMcDZDM0RLVFk2QlFNSFlUS2pkXzBLZw?oc=5)
+
+---
 
 ### [Preserving Bone Health in Pediatric Atopic Dermatitis](https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2NqLUdrWHF0a0w4dDU1d3pGY3Q0Z08ySExyNHVacjFCTmYwX0FqS3NLWkRmQjdhOHlTMzBlM0ZrWHc5VHduVnUyM0ZPR0FYRFp5S0NiZVBLWENiRTJfVS1zRGxKazdkTDlseDRnRF9pVlRDTXpzV0J5RzlWYXFncG5zM3puSm5CRk0zT2tRUm1Idw?oc=5)
 
@@ -543,16 +553,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ
 <span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcjNYU0M4RC1YUjgxZjhKT2ZKVjYtY1ZLeHpjY3ZydnRVRlNNU1RfM1JZd2FrSmhscUxoSWFlQlY5Y1NqcC1zbGdFcURSRWxIOG01NEpzaEhaQWtNMnFpQlJ3NUl2bFVfRmF6bHFmRm1McjhFMW9rbkRzc2JZS1U5bllpdzhDN1hRRUZBd2s2OW1KaFJ2aGtnWkQwS0ZJOTFsU1ZncmFoRkpKakxrNHlnWVpGdkhUQUVEYVhHUmNyU0ZlME5McEhaYw?oc=5)
-
----
-
-### [Pollution-Induced Bronchitis: Why Persistent Cough During Winter Should Not Be Ignored](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRjBIX3VEV3I3djFfdEEwRWhsVWpOUlBvRGJtTDVDSnRyREVLNm9TN0NwSURCeE4wUDhmQXZFb1ZkTDZxQXA1MEdDZVd1NGZfblctOUEtaWxuTnZwY29XZnV3OHFBejdsMzNJR1g4QmxfVTFLdlJwdm5Ya3FuS21Hd09ZbXU4OUJBU3l1WXNDOXdvOE9zM1N0WEFvRFNrMXg3T09NUVI0MUlyLWJIYTZITDZfV045a2lzYVJMNUZsZlo2ODE2S0V6aE9tWmE3c2hVblY0?oc=5)
-
-2026-12-05 <span class="news-indication-tag">bronchitis</span>
-
-<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
-
-Source: [NDTV](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRjBIX3VEV3I3djFfdEEwRWhsVWpOUlBvRGJtTDVDSnRyREVLNm9TN0NwSURCeE4wUDhmQXZFb1ZkTDZxQXA1MEdDZVd1NGZfblctOUEtaWxuTnZwY29XZnV3OHFBejdsMzNJR1g4QmxfVTFLdlJwdm5Ya3FuS21Hd09ZbXU4OUJBU3l1WXNDOXdvOE9zM1N0WEFvRFNrMXg3T09NUVI0MUlyLWJIYTZITDZfV045a2lzYVJMNUZsZlo2ODE2S0V6aE9tWmE3c2hVblY0?oc=5)
 
 ---
 

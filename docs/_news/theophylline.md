@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>35 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>36 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (36)
+
+### [Equine asthma: from the first signs to treatment](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSEgxU0lTOGdrUWJXLW5iZFJQY1o5bGV5N05kN1pHcVVnS0VHcXU3bXJSdUw3QUpNZnNhWDhSUGJSclJ3OGFHRmRhT3l5OGpVeFlzY3V6TjNTTi1GMXhSQ29wV1dkTlBPSlJlbmotUmU2Vy1ESVpMOWQzejJaVTNtVEM4OU92cXhkN2dHOHlLaXU4alFycXN0WkRicnR4QjhYSjZMLWRnc1RTZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Hooforia](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSEgxU0lTOGdrUWJXLW5iZFJQY1o5bGV5N05kN1pHcVVnS0VHcXU3bXJSdUw3QUpNZnNhWDhSUGJSclJ3OGFHRmRhT3l5OGpVeFlzY3V6TjNTTi1GMXhSQ29wV1dkTlBPSlJlbmotUmU2Vy1ESVpMOWQzejJaVTNtVEM4OU92cXhkN2dHOHlLaXU4alFycXN0WkRicnR4QjhYSjZMLWRnc1RTZw?oc=5)
+
+---
 
 ### [Harmattan Dust May Worsen Asthma, Doctor Warns - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMibkFVX3lxTE9pSkJac0pHSlhOaGZTSE5zQ21LbXdoaHY3Uy1YaVU5UHVZTFJSZ1BUREV1U3JUTWZxMC1ScHh2RFliN013QXZIUFV6U01kcktyay1RN1hndk0yYVVHOFR1MUtDaHVFYWJCWXVnTkF3?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "leprosy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about leprosy. 29 articles, 8 related drugs."
+description: "Health news about leprosy. 28 articles, 8 related drugs."
 permalink: /news/leprosy/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # leprosy News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about leprosy?">
-<strong>leprosy</strong> currently has <strong>29 news articles</strong> and 8 related drugs.
+<strong>leprosy</strong> currently has <strong>28 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,7 @@ This page brings together the latest health news about “leprosy” and lists t
 </ul>
 </div>
 
-## Related News (29)
+## Related News (28)
 
 ### [Leprosy cases in J&K jump 62% in two years - Daily Excelsior](https://news.google.com/rss/articles/CBMifEFVX3lxTE1ONnZRNGtPMDRYak1VRkYyR2NldTNHbXo2Y3hVMF95Y1FrU0UxaHBBc1JBWjA5LXhoSVpiMTlHYU1OeTc1WGZpYTVtSGhxdjJnMlM2ZlpiZ2R2SzBqWGpSVW9SVDV2MEFlQUo2VElmY1VLa0R1QlNxVXdkdkXSAYABQVVfeXFMT1VJYnRRRC1TbTg5bUQydmdpU1JXajVuUDZ5cW9DWFFYT3dkLTRDOXR2S214em9zV0NZUmVDZmpsMzd3MXV3dEctRjR1NHFEeVlpajg2Q3RENktRdG9XUkptcnMxTmtWWmN3QmpqeFVUSXNOeFJGaUllVVVaakFjdU8?oc=5)
 
@@ -266,14 +266,6 @@ Source: [urbanacres.in](https://news.google.com/rss/articles/CBMiekFVX3lxTE5jdHZ
 2026-12-03
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQWxfNUxXcjMybTFlRUhrdHMwMzF1TlR1dENkQzlQSktuMFFPenpicW9NSlREcEptX3RMME5hWU9yTXB0SER1b09uZ0JBMUxCdkdlaTRCWEVFYm9mSXZVSE1YMzlVX3ctUFAzRUItZ1dnQlhUdWl6eVgzTGVmaEZvRHVYYkpQcXNWbWlZX0lFZGRMXzcwVl9n?oc=5)
-
----
-
-### [Leprosy has not completely "disappeared" and is easily mistaken for dermatitis.](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWHZyQkF4SzNUcnp1bHlHbTNmYW4wODdkeGxkU2FtN1p3cVJDREpqbFZmSDJxMDRFRWZKU2M4TUMwcUl6cGFIRXRac1V6cDQ2cTBzTEppd0E3djE5X2hidmxFVHpLTzNPUjQ3Skt5U3FmNEJGMUY1OGpEdkR2YmVZMzF6NGZIZ0k?oc=5)
-
-2026-12-03
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWHZyQkF4SzNUcnp1bHlHbTNmYW4wODdkeGxkU2FtN1p3cVJDREpqbFZmSDJxMDRFRWZKU2M4TUMwcUl6cGFIRXRac1V6cDQ2cTBzTEppd0E3djE5X2hidmxFVHpLTzNPUjQ3Skt5U3FmNEJGMUY1OGpEdkR2YmVZMzF6NGZIZ0k?oc=5)
 
 ---
 

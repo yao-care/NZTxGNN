@@ -3,7 +3,7 @@ layout: default
 title: "butterfly skin (junctional epidermolysis bullosa) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about butterfly skin (junctional epidermolysis bullosa). 2 articles, 3 related drugs."
+description: "Health news about butterfly skin (junctional epidermolysis bullosa). 1 articles, 3 related drugs."
 permalink: /news/junctional-epidermolysis-bullosa/
 last_modified_at: 2027-01-02
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about butterfly skin (junctional epidermolysis bullosa)?">
-<strong>butterfly skin (junctional epidermolysis bullosa)</strong> currently has <strong>2 news articles</strong> and 3 related drugs.
+<strong>butterfly skin (junctional epidermolysis bullosa)</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,21 +32,13 @@ This page brings together the latest health news about “butterfly skin” and 
 </ul>
 </div>
 
-## Related News (2)
+## Related News (1)
 
 ### [A Mom Says Her 4-Year-Old, Born With Butterfly Skin and Told Many Kids Don’t Survive Past 1, Asked Only for a Community Parade for His Make-A-Wish](https://news.google.com/rss/articles/CBMib0FVX3lxTE01Z2FLTmJ6UjBMVWZ5ekR1S3k2a0pQZ1hIUFotaWljTmJ0RmZWZktDMjlwQnAyOHY5d3o0SEd0NHF6ZzlXMTRTd1lwLW1jUzZidV9Ua3BwbnVNemU1RFJXOVlSNmd3WHJCQWEzM1A1Yw?oc=5)
 
 2026-12-04
 
 Source: [AOL.com](https://news.google.com/rss/articles/CBMib0FVX3lxTE01Z2FLTmJ6UjBMVWZ5ekR1S3k2a0pQZ1hIUFotaWljTmJ0RmZWZktDMjlwQnAyOHY5d3o0SEd0NHF6ZzlXMTRTd1lwLW1jUzZidV9Ua3BwbnVNemU1RFJXOVlSNmd3WHJCQWEzM1A1Yw?oc=5)
-
----
-
-### [KC rallies again for Tucker, a 4-year-old with butterfly skin condition - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRXhpa1hJcTZsbmxwbU1VeVJGS25iSXBobDQyb0dmcVV0c0YzanM5U25jZGJVRkJPQ284bWd1XzVzZ3UyYmhTSy1adml1VjRSd2E4d2t1UnJTMFU3MDlFT2RLUFBiSUhBdmZSQVpONW01Tm1Dd21SSGFXOFJZSVZJQXB4RFpaYVR4WURmRU9OV2p5M0Q0MmVtQWY4bzIwWk1HZk9fT3dNdkhzUEJPVDdPdHQ0dTJ6LTZReU16WVA3LTEwRDVldlcxaU1DN1lBSFRBRVVv?oc=5)
-
-2026-12-03
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRXhpa1hJcTZsbmxwbU1VeVJGS25iSXBobDQyb0dmcVV0c0YzanM5U25jZGJVRkJPQ284bWd1XzVzZ3UyYmhTSy1adml1VjRSd2E4d2t1UnJTMFU3MDlFT2RLUFBiSUhBdmZSQVpONW01Tm1Dd21SSGFXOFJZSVZJQXB4RFpaYVR4WURmRU9OV2p5M0Q0MmVtQWY4bzIwWk1HZk9fT3dNdkhzUEJPVDdPdHQ0dTJ6LTZReU16WVA3LTEwRDVldlcxaU1DN1lBSFRBRVVv?oc=5)
 
 ---
 

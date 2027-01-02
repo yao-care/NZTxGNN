@@ -3,9 +3,9 @@ layout: default
 title: "myeloid leukaemia (myeloid leukemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myeloid leukaemia (myeloid leukemia). 33 articles, 5 related drugs."
+description: "Health news about myeloid leukaemia (myeloid leukemia). 34 articles, 5 related drugs."
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-02
 ---
 
 # myeloid leukaemia (myeloid leukemia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about myeloid leukaemia (myeloid leukemia)?">
-<strong>myeloid leukaemia (myeloid leukemia)</strong> currently has <strong>33 news articles</strong> and 5 related drugs.
+<strong>myeloid leukaemia (myeloid leukemia)</strong> currently has <strong>34 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “myeloid leukaemia” a
 </ul>
 </div>
 
-## Related News (33)
+## Related News (34)
+
+### [Emily In Paris Star Ashley Park Was Diagnosed With Cancer At 15: What Is Acute Myeloid Leukaemia?](https://news.google.com/rss/articles/CBMizAFBVV95cUxPUlZWVVU4WUNHeElTcng1dGdvMWh4bEc5VVhUaFk5dlByOWxiLTAyb0IxY29xX1NMUmszVDd6b0Q5d2UybVpEMWQ0YW0yS0hlRHNOZ0VtNFFEWDFMM3RBOU1tWUJ1NUZWMnpvYTZpMnJlOHlfQjlXWHg3ckctcmtNcy1pU3d0S1JPRmQ2eEdPVTFBell2U0o5UThXUVhINnd5bWZsYUU3YkdwN09CYjMxYUdILVA2RVhyS0xVdFlVOXBBZ1lGMzQwX3h2VTA?oc=5)
+
+2026-12-31
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMizAFBVV95cUxPUlZWVVU4WUNHeElTcng1dGdvMWh4bEc5VVhUaFk5dlByOWxiLTAyb0IxY29xX1NMUmszVDd6b0Q5d2UybVpEMWQ0YW0yS0hlRHNOZ0VtNFFEWDFMM3RBOU1tWUJ1NUZWMnpvYTZpMnJlOHlfQjlXWHg3ckctcmtNcy1pU3d0S1JPRmQ2eEdPVTFBell2U0o5UThXUVhINnd5bWZsYUU3YkdwN09CYjMxYUdILVA2RVhyS0xVdFlVOXBBZ1lGMzQwX3h2VTA?oc=5)
+
+---
 
 ### [Emre Eşkazan: Understanding TKI-Related Toxicities in Chronic Myeloid Leukemia](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zVGFCYjJ0VlZPQUc2Vkc2S09xSUlSUzJ1LWRldnpQN1BuZ2VadnNDTzNqZ19XTVZMZXB3M2pwRFpmaVlLM3dUamhud3FnRlc3R285VktEZjQ2UVRQTnc?oc=5)
 

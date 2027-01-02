@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cycloserine. 7 predicted indications."
 permalink: /news/cycloserine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Cycloserine News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Cycloserine?">
-<strong>Cycloserine</strong> currently has <strong>12 news articles</strong>, with 7 predicted indications.
+<strong>Cycloserine</strong> currently has <strong>11 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Cycloserine with the latest 
 <p><a href="{{ '/drugs/cycloserine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (11)
 
 ### [Woman with sore throat, cough, and fever at Brower Rd apartment, Lima OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS0drd1ktQTBpam0tUjlCbnFhbTN5NTNlZGR6eWVaSURDWF9IbW05ZHFqQVpUN3BwT0tWcVVtMF9RVWVyc2Y4VWk1a185M092dXI4ajhyUFNVSFY5RVZ6V0xDY29sVFRFWkUzSVFoVWl5VE1CT1pTN0xaa05waDdJaDJNeUFDRkZaMTJBYmpZU1ZQemRYV0JNM1BIbGdSSTltT3FHUjJFYnljTFhkTGVtb20za0RNTnJuYVZ3TVVEdlc2dUk?oc=5)
 
@@ -148,16 +148,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcVAzUm
 <span class="news-basis">Link: “pharyngitis” → predicted indication “pharyngitis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMihAJBVV95cUxPUlZ2czhOYWxzd25CTHZQMXZTa182cWU4eDdRLUEtM25zWWJPSUE1MnVTcl9pT3dES2ZGWHFrZzBSWklQU0RkaU8zNW1yOXNYVU5xMW40a1dyX0pkT1BpcVFiVjJ1dUNmTU52dE1vUE81dzl5RE9HamxUSUlBWGZTamZuRC0yU1M2NFM0Mm5nZGYySThWLXpxLTVfM1pkMDBndUtKTUFDWHlUcndEMlNhTVdsRTNCZTlxTEZLSUdvdU80ZFVZMGtnbXluNjJfWTBGR0NkRjg0TkVTZTR4YlFsc0xCdEZHa2RGQ0JXZ3E1Q0RyY2QzSmNhUFJmekhzcVA1VDdtYw?oc=5)
-
----
-
-### [Overview of the Conjunctivitis Treatment Market Highlighting Major Trends and Industry Advances](https://news.google.com/rss/articles/CBMinAFBVV95cUxPdWdjY3FMU3NiYTlZSm45Tl9oXzA0SDFGaHlXblFpOGlSeHRiY0dMaklEanNHdENYWk9WMTRXNTR0MU9ScjNYWkxyckhxRnBlRXV6eWhJay1OUWQ2UHJ4WGdGRGRRbnZUdFBfM2hzMWhJUTVrc3BsS3hENFh5M1ozX1E5V1RSaXZzNW5HZHZoSm0wN3lPUVcyVm00RWE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">conjunctivitis</span>
-
-<span class="news-basis">Link: “conjunctivitis” → predicted indication “conjunctivitis” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxPdWdjY3FMU3NiYTlZSm45Tl9oXzA0SDFGaHlXblFpOGlSeHRiY0dMaklEanNHdENYWk9WMTRXNTR0MU9ScjNYWkxyckhxRnBlRXV6eWhJay1OUWQ2UHJ4WGdGRGRRbnZUdFBfM2hzMWhJUTVrc3BsS3hENFh5M1ozX1E5V1RSaXZzNW5HZHZoSm0wN3lPUVcyVm00RWE?oc=5)
 
 ---
 

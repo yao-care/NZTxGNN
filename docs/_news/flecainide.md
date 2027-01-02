@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flecainide. 9 predicted indications."
 permalink: /news/flecainide/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Flecainide News
@@ -53,6 +53,16 @@ Source: [The Eastleigh Voice](https://news.google.com/rss/articles/CBMi2gFBVV95c
 
 ---
 
+### [Person suffering cerebrovascular accident in Scottsdale, Scottsdale AZ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxPWk5iSG5QX0gzSk5VSVRYTGFiRElwUlh1VzktVU56QnVHNXBnekdoREtMVldRcXM0ZXJndEEzQWY4bXdXaERrUnptWXVVQ1I1ZUF0M2NzNGVlQmVkVUc4UzZ3XzBEUDlXbThpMWZIbjNLSEluTFdJbUx6TFQxemxQcDBpVWFza1pLRWZKSkxIZG1MMk5BRmlvSFpabEpYT2NHWm5QaWgxZ2pjOHNyWXlqZG1OazZDS0htWWV1VFVLX3B6ZnlhOFQxZkRVVQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cerebrovascular accident</span>
+
+<span class="news-basis">Link: “cerebrovascular accident” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxPWk5iSG5QX0gzSk5VSVRYTGFiRElwUlh1VzktVU56QnVHNXBnekdoREtMVldRcXM0ZXJndEEzQWY4bXdXaERrUnptWXVVQ1I1ZUF0M2NzNGVlQmVkVUc4UzZ3XzBEUDlXbThpMWZIbjNLSEluTFdJbUx6TFQxemxQcDBpVWFza1pLRWZKSkxIZG1MMk5BRmlvSFpabEpYT2NHWm5QaWgxZ2pjOHNyWXlqZG1OazZDS0htWWV1VFVLX3B6ZnlhOFQxZkRVVQ?oc=5)
+
+---
+
 ### [Multifocal Ischemic Stroke and an Aortic Valve Lesion With Negative Blood Cultures: Infective or Sterile?](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVWxUUFpPcVNGNHNWU2xVTGstdm5zWVlxZHA0Vms4ZXBRemZwcWQwZGVuNnBTbTRSNXZGQXRUXzRZWWFpWjg4SklOZmRubjJDbDh3M0FkbnZXVU9EUks1WHAwclR0R2hvZGlTbnFwMGZhOUV1Tlg5YW5lODVYaEF1UEYzZGlkVENOa0tYRGpjeHZtT0F3MmZkODd4MFViamJWUjF1WlpzODFKbW1iQXRHNkpPNzlGQkFqc3dOb21wX2RaSjI0WVdfWnZhdnAzTmRadXNaVE13NnNvUQ?oc=5)
 
 2026-12-30 <span class="news-indication-tag">stroke</span>
@@ -60,6 +70,16 @@ Source: [The Eastleigh Voice](https://news.google.com/rss/articles/CBMi2gFBVV95c
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVWxUUFpPcVNGNHNWU2xVTGstdm5zWVlxZHA0Vms4ZXBRemZwcWQwZGVuNnBTbTRSNXZGQXRUXzRZWWFpWjg4SklOZmRubjJDbDh3M0FkbnZXVU9EUks1WHAwclR0R2hvZGlTbnFwMGZhOUV1Tlg5YW5lODVYaEF1UEYzZGlkVENOa0tYRGpjeHZtT0F3MmZkODd4MFViamJWUjF1WlpzODFKbW1iQXRHNkpPNzlGQkFqc3dOb21wX2RaSjI0WVdfWnZhdnAzTmRadXNaVE13NnNvUQ?oc=5)
+
+---
+
+### [After a Brainstem Stroke at 27, Beth Murphy Lost More Than 70 Kilograms in Two Years](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMFpiVHhsam9hOEFxSW1Gem4zeTlXelhnZVN0MXdzNFNYX1JsUm5YdFBVa3V1Q1NScmxNeXowUEtLLWNfN0dlU3ZXR0RTUHcybmtVa0dlX0FtYmxlZnBPeGhjcUFrY0pFTmZOV2tQX0M3T0I3dFdIQ2k5XzhhQjNPVUQ1WWotaTJWSnc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">brainstem stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMFpiVHhsam9hOEFxSW1Gem4zeTlXelhnZVN0MXdzNFNYX1JsUm5YdFBVa3V1Q1NScmxNeXowUEtLLWNfN0dlU3ZXR0RTUHcybmtVa0dlX0FtYmxlZnBPeGhjcUFrY0pFTmZOV2tQX0M3T0I3dFdIQ2k5XzhhQjNPVUQ1WWotaTJWSnc?oc=5)
 
 ---
 
@@ -526,26 +546,6 @@ Source: [PR Newswire](https://news.google.com/rss/articles/CBMikAJBVV95cUxPNFZWS
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjVjMm9wN1VIeXdaLU9XekZfLW9EY3hDOHlPWFNFMGJZTHZueGgxWTViTXZfWWRwRnlIdW4yOW9TZVo0V0NBQnZXOFBOeGE0ZVRYTzY5enVkRFpCRjRIclVXbW1TSHlRTzRmVm5rMC1nWFRfRDREUjhOaHFnM2Z1SGwzNHBoc0tKdEpucVVlV0VIbDhlMHYzWS1vRQ?oc=5)
-
----
-
-### [Stroke Volume Index Better Tracks Functional Impairment in CHD-PAH](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNXNJMjhyeThjYXIxMnczWi1BNFNuRWlfbzV2ZjJpMEJ0S0tFcEd6T1pSLWFBamJzNWFodkx4MGtYaG9pRGhOclc5SWVtZXhYdEtmSTZLTnM3aVkxemtWUmVCa3U2b0R6NTQ0REx1WGVlNFpCWXNhMUtrNG5ibXRsSUN5NVY5Ny1WSTZUZjhnZjRBbTdDNWc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNXNJMjhyeThjYXIxMnczWi1BNFNuRWlfbzV2ZjJpMEJ0S0tFcEd6T1pSLWFBamJzNWFodkx4MGtYaG9pRGhOclc5SWVtZXhYdEtmSTZLTnM3aVkxemtWUmVCa3U2b0R6NTQ0REx1WGVlNFpCWXNhMUtrNG5ibXRsSUN5NVY5Ny1WSTZUZjhnZjRBbTdDNWc?oc=5)
-
----
-
-### [Parents give intensive stroke rehabilitation high marks for young children - Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaTIyZ1E3MkFwejdILWszU3hiTVpxUkRjRDBEZDhpUVJUUkV1aFZRVkdNcjdJalZoYzNCWkdtRnFoM0JjdEwwdUlDVlNXX3ZFb25NbDZ5SUYtMUpzdmRETFE0ZUhGdTg4aU1vVWJVekR0RHJsallUV1JHOFE3X0hkT1VQaXZrbXk0?oc=5)
-
-2026-12-18 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaTIyZ1E3MkFwejdILWszU3hiTVpxUkRjRDBEZDhpUVJUUkV1aFZRVkdNcjdJalZoYzNCWkdtRnFoM0JjdEwwdUlDVlNXX3ZFb25NbDZ5SUYtMUpzdmRETFE0ZUhGdTg4aU1vVWJVekR0RHJsallUV1JHOFE3X0hkT1VQaXZrbXk0?oc=5)
 
 ---
 

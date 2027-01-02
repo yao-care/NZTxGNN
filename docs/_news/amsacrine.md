@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amsacrine. 5 predicted indications."
 permalink: /news/amsacrine/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-02
 ---
 
 # Amsacrine News
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Amsacrine with the latest he
 </div>
 
 ## Related News (50)
+
+### [Patient with bronchitis breathing difficulty near Jiles Rd, Kennesaw GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxORkRxNVZqWUdqdWRJTlFtOGZ1b3lsd2M1YkhodDVfRHUtakhyUFA1WUc3aWtZU0JmNTg5OWY5dkVzZDhtNXRMd1pXSHNvX0tabTlsblhlb243WGdqc19GSF9WZndZWlBiaERLSW9PRERrcFJBV2h2bzgxNEhoSzFJWVdhMEtXWVNVeXJLREFxSFNKRjllZVdMWDNaUnFWLTFCS0dBZklJN0QtX25qVmk2STh1YkxuOUtMcDZDM0RLVFk2QlFNSFlUS2pkXzBLZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxORkRxNVZqWUdqdWRJTlFtOGZ1b3lsd2M1YkhodDVfRHUtakhyUFA1WUc3aWtZU0JmNTg5OWY5dkVzZDhtNXRMd1pXSHNvX0tabTlsblhlb243WGdqc19GSF9WZndZWlBiaERLSW9PRERrcFJBV2h2bzgxNEhoSzFJWVdhMEtXWVNVeXJLREFxSFNKRjllZVdMWDNaUnFWLTFCS0dBZklJN0QtX25qVmk2STh1YkxuOUtMcDZDM0RLVFk2QlFNSFlUS2pkXzBLZw?oc=5)
+
+---
 
 ### [The Top Multiple Myeloma News of 2026 - Targeted Oncology](https://news.google.com/rss/articles/CBMiekFVX3lxTE5NMV9IWm5jazc4QTRHX3EwVGRoakpxM19ERjAtcWFhRktWdlpSSEVFSkFXUktLdGRVQ1k2WnVPNlExUklCWHlXWDVVMnBNbTYtczB6UWx4U1gyWHpZTGNjRTRFeEpEd2wyM0dLQU8weW9pU3B1am8xak93?oc=5)
 
@@ -538,16 +548,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxNX0
 <span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yZWstWWgwd3haa0NfZzN2ek5LajUtdktnYm4wTTRlbTl6Wkxsc3FBVU1VSVRoUXE4NENXRmNsSEM1VVA1RVNId05BM0FKYzBQS1ZVZlNiT3gtVV95SlNN?oc=5)
-
----
-
-### [ASH 2026: Iberdomide Triplet Improves Responses in Patients With Relapsed/Refractory Multiple Myeloma - The ASCO Post](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUXB2M0lIWTJNYUdHbEtFNWlZOWRfNnhsRUpSVXRBTmVvNnJZbm1NSWpiS1pfbGszc2V5WmNTU1Z6R3NHUU5CbFdWZ2lsOEphb05JX0FDRm5WYkpQa0dDRENkdEk2aUJsV0RlbFVNYzUtdVgzLWF1U1VMUWRTYnNtVHhSYWFsQ0Z1cTJUN2FQX0Y2cU5Rbm1xeUlWVWdBZG4yMDRVbE9VbUo4V25UelRCc0NTejRhczd1SW1PMlpqeE1TQ2Q5LUNucVQ5eFlsbmNMN2VicVJn?oc=5)
-
-2026-12-14 <span class="news-indication-tag">multiple myeloma</span>
-
-<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
-
-Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUXB2M0lIWTJNYUdHbEtFNWlZOWRfNnhsRUpSVXRBTmVvNnJZbm1NSWpiS1pfbGszc2V5WmNTU1Z6R3NHUU5CbFdWZ2lsOEphb05JX0FDRm5WYkpQa0dDRENkdEk2aUJsV0RlbFVNYzUtdVgzLWF1U1VMUWRTYnNtVHhSYWFsQ0Z1cTJUN2FQX0Y2cU5Rbm1xeUlWVWdBZG4yMDRVbE9VbUo4V25UelRCc0NTejRhczd1SW1PMlpqeE1TQ2Q5LUNucVQ5eFlsbmNMN2VicVJn?oc=5)
 
 ---
 

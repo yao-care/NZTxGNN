@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about Gefitinib?">
-<strong>Gefitinib</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
+<strong>Gefitinib</strong> currently has <strong>1 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Gefitinib with the latest he
 <p><a href="{{ '/drugs/gefitinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (1)
 
 ### [A Mom Says Her 4-Year-Old, Born With Butterfly Skin and Told Many Kids Don’t Survive Past 1, Asked Only for a Community Parade for His Make-A-Wish](https://news.google.com/rss/articles/CBMib0FVX3lxTE01Z2FLTmJ6UjBMVWZ5ekR1S3k2a0pQZ1hIUFotaWljTmJ0RmZWZktDMjlwQnAyOHY5d3o0SEd0NHF6ZzlXMTRTd1lwLW1jUzZidV9Ua3BwbnVNemU1RFJXOVlSNmd3WHJCQWEzM1A1Yw?oc=5)
 
@@ -50,16 +50,6 @@ This page combines the AI-predicted indications for Gefitinib with the latest he
 <span class="news-basis">Link: “butterfly skin” → predicted indication “junctional epidermolysis bullosa” (L5)</span>
 
 Source: [AOL.com](https://news.google.com/rss/articles/CBMib0FVX3lxTE01Z2FLTmJ6UjBMVWZ5ekR1S3k2a0pQZ1hIUFotaWljTmJ0RmZWZktDMjlwQnAyOHY5d3o0SEd0NHF6ZzlXMTRTd1lwLW1jUzZidV9Ua3BwbnVNemU1RFJXOVlSNmd3WHJCQWEzM1A1Yw?oc=5)
-
----
-
-### [KC rallies again for Tucker, a 4-year-old with butterfly skin condition - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRXhpa1hJcTZsbmxwbU1VeVJGS25iSXBobDQyb0dmcVV0c0YzanM5U25jZGJVRkJPQ284bWd1XzVzZ3UyYmhTSy1adml1VjRSd2E4d2t1UnJTMFU3MDlFT2RLUFBiSUhBdmZSQVpONW01Tm1Dd21SSGFXOFJZSVZJQXB4RFpaYVR4WURmRU9OV2p5M0Q0MmVtQWY4bzIwWk1HZk9fT3dNdkhzUEJPVDdPdHQ0dTJ6LTZReU16WVA3LTEwRDVldlcxaU1DN1lBSFRBRVVv?oc=5)
-
-2026-12-03 <span class="news-indication-tag">butterfly skin</span>
-
-<span class="news-basis">Link: “butterfly skin” → predicted indication “junctional epidermolysis bullosa” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRXhpa1hJcTZsbmxwbU1VeVJGS25iSXBobDQyb0dmcVV0c0YzanM5U25jZGJVRkJPQ284bWd1XzVzZ3UyYmhTSy1adml1VjRSd2E4d2t1UnJTMFU3MDlFT2RLUFBiSUhBdmZSQVpONW01Tm1Dd21SSGFXOFJZSVZJQXB4RFpaYVR4WURmRU9OV2p5M0Q0MmVtQWY4bzIwWk1HZk9fT3dNdkhzUEJPVDdPdHQ0dTJ6LTZReU16WVA3LTEwRDVldlcxaU1DN1lBSFRBRVVv?oc=5)
 
 ---
 
