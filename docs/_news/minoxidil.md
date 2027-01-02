@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Minoxidil. 10 predicted indications."
 permalink: /news/minoxidil/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-02
 ---
 
 # Minoxidil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Minoxidil?">
-<strong>Minoxidil</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Minoxidil</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Minoxidil with the latest he
 <p><a href="{{ '/drugs/minoxidil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (8)
 
 ### [7 Best Minoxidil for Men and Women](https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yOGlNYnQ2REhGMmotQnJaSlEtb3BZamdYTVZUUzB0TDBFYV9CSVdfZ3RYdFN5bmRnS3NObGFjMUFyRWgzUUJmNkR4OVlqMS1PbWNOeVZjMWg5UzR4?oc=5)
 
@@ -121,16 +121,6 @@ Source: [Times Now](https://news.google.com/rss/articles/CBMioAFBVV95cUxOa2VVdW5
 <span class="news-basis">Link: “minoxidil” → the news mentions this drug</span>
 
 Source: [ThePrint](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPci0tS0Q2SW9NREtfSnJBSjhtQ0RPZzRVQWRjVmFWV0pST1VHNDlqY0ktX0FzTl8xUnExNW12dHc0VXpZNW9WWDN2RVVZTkxXRkttX3VqVGdXUERTV1phNmVCby04R01yakpPeG04U2JfTjhMTXZBQTdwYjIwTVpkUXhlUlp5U3l5eThCclVEcjJfWmRHa0hYczV4ZURLa0ROWE8xZFFKVndEWGdHNS1iRjRlOFNFdG1ZNDNv0gHAAUFVX3lxTE1WZlc2ekI2OWh5Qzl0SFhWUlJlaG4xWng2ZkJ1Ulc1OHg1MmJWSDZoWmtKVUt3akcxLWVIOXRfcC04YmtfTW1LTWNaZ1UtZkVoZGl3ZEtlN0dKWlRZLV9oaVRLRWVHbTZISXZPaFFORXlWSHM2MnJHcDdWSmNOc3ozLWdOWWpuYW0yaEtxeVRXNkpmWm96eHZBcE1iZE1ZYU81MUVremdKUGNJb19SUFhGZV9aNDNmWm5LYmdCdFRlZw?oc=5)
-
----
-
-### [Low-Dose Oral Minoxidil Appears Tolerated in Retrospective Topical Allergy Study](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc3p2NWw1MjJqUnpUT1ZWYW1ONFRmMEpwU3JpZWZPWVpleUpWelJoWHpfM3ppek1vb1RTM1N6emxJVlJ1NUxqZXhtakZpb1JPTTZSanJQWTlhZ0FhRVJYVVNUblZ1c3AzSDdzYjhRa2s4MXZhNjRacnhobnZXR0NjbVRDdUxyTlQ2MXhqRHZYNkVuLTUzOFF4Rm9idm9uWnhXM3FVTFBkOEw?oc=5)
-
-2026-12-03 <span class="news-drug-tag">Minoxidil</span>
-
-<span class="news-basis">Link: “minoxidil” → the news mentions this drug</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc3p2NWw1MjJqUnpUT1ZWYW1ONFRmMEpwU3JpZWZPWVpleUpWelJoWHpfM3ppek1vb1RTM1N6emxJVlJ1NUxqZXhtakZpb1JPTTZSanJQWTlhZ0FhRVJYVVNUblZ1c3AzSDdzYjhRa2s4MXZhNjRacnhobnZXR0NjbVRDdUxyTlQ2MXhqRHZYNkVuLTUzOFF4Rm9idm9uWnhXM3FVTFBkOEw?oc=5)
 
 ---
 

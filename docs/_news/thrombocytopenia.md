@@ -3,9 +3,9 @@ layout: default
 title: "thrombocytopenia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about thrombocytopenia. 9 articles, 1 related drugs."
+description: "Health news about thrombocytopenia. 10 articles, 1 related drugs."
 permalink: /news/thrombocytopenia/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # thrombocytopenia News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about thrombocytopenia?">
-<strong>thrombocytopenia</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<strong>thrombocytopenia</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “thrombocytopenia” an
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [FLI1 Variant Linked to Thrombocytopenia in a Child’s Case Report](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUHdUZlplNEhMbVRvNXVhZHdhSXhfVDMwY2ZmYWZqV1o0M0FqX3lGYU9sNVlMTGNDQ3pTNFJhQ1NQTjlRX0JLc2ZWMHdCLXJGRHd3NGhCSmNDS1U1bC1wQ0o5TzlyN293SkNaRFdFVUtubUx6MzRVR1pNOTAzU1g1eDFHLUJLMUliUE5DUU5OQnVSdw?oc=5)
+
+2026-12-31
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUHdUZlplNEhMbVRvNXVhZHdhSXhfVDMwY2ZmYWZqV1o0M0FqX3lGYU9sNVlMTGNDQ3pTNFJhQ1NQTjlRX0JLc2ZWMHdCLXJGRHd3NGhCSmNDS1U1bC1wQ0o5TzlyN293SkNaRFdFVUtubUx6MzRVR1pNOTAzU1g1eDFHLUJLMUliUE5DUU5OQnVSdw?oc=5)
+
+---
 
 ### [Metabolomics Model Flags Linezolid Thrombocytopenia Risk in 103 Patients](https://news.google.com/rss/articles/CBMingFBVV95cUxQeHppeDBpakR2LXlOeHBvMF9mQ19peHR1eFpjSzctYkJMUFlVQkpUdnJsUHBCTTgxbHZGQnVkUUhNUkhmM296LTN5QWtZMDNlRUt2TmFQMGhkX3NtZWhTVVBFRFdpTDJNV0l3WlJoeXU0MldhVG52N2daa3ZTb3dMNVBkd0RuY3FndXZWTExhdU5DR2x4UjVMOEI1Y1Bvdw?oc=5)
 

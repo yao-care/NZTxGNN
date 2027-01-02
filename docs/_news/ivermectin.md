@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ivermectin. 9 predicted indications."
 permalink: /news/ivermectin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Ivermectin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Ivermectin?">
-<strong>Ivermectin</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
+<strong>Ivermectin</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Ivermectin with the latest h
 <p><a href="{{ '/drugs/ivermectin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Can Methylene Blue, Stem Cells, Ivermectin Restore Cells?–Long COVID MD Joseph Varon - NTD News](https://news.google.com/rss/articles/CBMivwFBVV95cUxQVkNhM3k0RmVsYjJBaDFDY0dIV1V3V09lWkItVzRET0JCRkpGZ1k4Z3RQYmxSdDF0TV9uS2dGZjdvOGNIVlhGamV6Yk1wZDNBOEVhek1GN1BobUVjckdLa2FncXBZSHl2eEtGTHBxTXNqQ3g4LUwweXdfbUpyUFVQRGFZazJ5eXZfMV8tS0NyZk9fTEVicWs5YjJCWE5aMDJvSHJrd0VzdVZIeXhiVzlPODEyZTJ6aThkTFBkR1k0OA?oc=5)
+
+2026-12-30 <span class="news-drug-tag">Ivermectin</span>
+
+<span class="news-basis">Link: “ivermectin” → the news mentions this drug</span>
+
+Source: [NTD News](https://news.google.com/rss/articles/CBMivwFBVV95cUxQVkNhM3k0RmVsYjJBaDFDY0dIV1V3V09lWkItVzRET0JCRkpGZ1k4Z3RQYmxSdDF0TV9uS2dGZjdvOGNIVlhGamV6Yk1wZDNBOEVhek1GN1BobUVjckdLa2FncXBZSHl2eEtGTHBxTXNqQ3g4LUwweXdfbUpyUFVQRGFZazJ5eXZfMV8tS0NyZk9fTEVicWs5YjJCWE5aMDJvSHJrd0VzdVZIeXhiVzlPODEyZTJ6aThkTFBkR1k0OA?oc=5)
+
+---
 
 ### [BREAKING: The Most Comprehensive IVERMECTIN–MEBENDAZOLE Cancer Paper to Date Is Now PEER-REVIEWED and PUBLISHED - Science, Public Health Policy & the Law](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOc2ROanhnX2Vtc2hERHJiTUxaSlpEVEVERXJPd19Wd3oxS1pwWGF4UEh0anZjOE9xelR1TUVnM1RaS2ZxWTJSM2V1LTdZX3J4LVpMQ3VSenhPN3l4eGxtNVNBNkhmckk1QzJiWlFKM002MUplZ01naEdVaEtmVmlueDE2NW4zejRzWUM0STVTWngwcTk0bDNuZmxnbV84WG9LemRnclpzN0NiWEs2OWlTM2ZHTE0xajdBWkg1ejRBaGVtcXEtM2w4bXh0RmdBWWktbEotOFBBc0RwdEN3bnlfdFNBUQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dihydrocodeine. 8 predicted indications."
 permalink: /news/dihydrocodeine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Dihydrocodeine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Dihydrocodeine?">
-<strong>Dihydrocodeine</strong> currently has <strong>11 news articles</strong>, with 8 predicted indications.
+<strong>Dihydrocodeine</strong> currently has <strong>10 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,13 +34,23 @@ This page combines the AI-predicted indications for Dihydrocodeine with the late
 <li class="indication-matched">cervical disc degenerative disorder<span class="indication-tag">📰 degenerative disc disease</span></li>
 <li>headache disorder</li>
 <li class="indication-matched">cold urticaria<span class="indication-tag">📰 cold urticaria</span></li>
-<li class="indication-matched">trigeminal autonomic cephalalgia<span class="indication-tag">📰 cluster headache</span></li>
+<li>trigeminal autonomic cephalalgia</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/dihydrocodeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (10)
+
+### [Lyme Neuroborreliosis Presenting As Bilateral Brachial Plexopathy in an Older Adult With Cervical Degenerative Disc Disease: A Case Report](https://news.google.com/rss/articles/CBMihwJBVV95cUxPUXBpdVl6Nl92VGs4cDJJZVpBUUpVbmZ4YzIwY1o1M01CZ3dMOWhsM3d6YVlTbTVzb2lLa1ZhbWZIbDV4Sjg4QnJsallCbjBPZmVfd3FHQW9WN05wZ0NCeE5DXzRIVDlXRGEwcEpqMGtNSjlwMkRtekMxMHg2cnRuVmdDenY4OGRJSDJ0ekdzSldsakRINy1ZbXIwQU1IQ2xrSGMzSlJnM25Banp0cFdzRmFrNHdWT3MtWkxDQmpoVk9sa2p3VGNYbXhJQnlsc1R4T1pnQmxReDFzVnFJaFdWSU1PYUtYbjQzRlJZekhORUR1am9RaFlwX3NMOGRXenJGeDk2YXhKZw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">degenerative disc disease</span>
+
+<span class="news-basis">Link: “degenerative disc disease” → predicted indication “cervical disc degenerative disorder” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMihwJBVV95cUxPUXBpdVl6Nl92VGs4cDJJZVpBUUpVbmZ4YzIwY1o1M01CZ3dMOWhsM3d6YVlTbTVzb2lLa1ZhbWZIbDV4Sjg4QnJsallCbjBPZmVfd3FHQW9WN05wZ0NCeE5DXzRIVDlXRGEwcEpqMGtNSjlwMkRtekMxMHg2cnRuVmdDenY4OGRJSDJ0ekdzSldsakRINy1ZbXIwQU1IQ2xrSGMzSlJnM25Banp0cFdzRmFrNHdWT3MtWkxDQmpoVk9sa2p3VGNYbXhJQnlsc1R4T1pnQmxReDFzVnFJaFdWSU1PYUtYbjQzRlJZekhORUR1am9RaFlwX3NMOGRXenJGeDk2YXhKZw?oc=5)
+
+---
 
 ### [Taking a cold shower can trigger an anaphylactic reaction in people with cold urticaria.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
 
@@ -129,26 +139,6 @@ Source: [ThePrint](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYlRHSFdM
 <span class="news-basis">Link: “degenerative disc disease” → predicted indication “cervical disc degenerative disorder” (L5)</span>
 
 Source: [eachnight](https://news.google.com/rss/articles/CBMiigFBVV95cUxOMmxpeVFNSXpvYTZtdVowa2dJN3VrbHVlX3ktQVN1Sklxby1iWjJTdlZvNWV0WEdtY0RsaklCWHdmQmM5WlR1c2pVZTRkS3hJblByQVFTb3BvQnRTbzJvVjBaTmRlbHFaVzI5Vm9lUUk4cDRmSmtqczF1OGloUGZZQXFRNmdJbGhmOHc?oc=5)
-
----
-
-### [Cluster Headache Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZmVWZzE5Q3p6dVUxU0pzclBRaWp1WjBTY25FV09GMHl4RU5tSmt6ZFNkVkVONkhSdnE0MDNzd1hYZ2o2U3Nvb1JwOVdXdTdTTE5zTldlc3BIRGZ5SHJuMHRSM1ltOUE2THNpNkN0Y3BGUmtPTUZpNFByZGtsRHB0cmQ5WkVlekdZZkZCcTliYw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cluster headache</span>
-
-<span class="news-basis">Link: “cluster headache” → predicted indication “trigeminal autonomic cephalalgia” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZmVWZzE5Q3p6dVUxU0pzclBRaWp1WjBTY25FV09GMHl4RU5tSmt6ZFNkVkVONkhSdnE0MDNzd1hYZ2o2U3Nvb1JwOVdXdTdTTE5zTldlc3BIRGZ5SHJuMHRSM1ltOUE2THNpNkN0Y3BGUmtPTUZpNFByZGtsRHB0cmQ5WkVlekdZZkZCcTliYw?oc=5)
-
----
-
-### [Cluster Headache Syndrome Market Outlook Analyzes Growth Patterns and Business Opportunities](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWjBHOUdYcWhwOGZ4emxUMWl4S2xCcWh3VVFDQk4wbXliQU1WREJBVnFTM1RmNTNQV0NzT2JkLUxqWkNwQWo5azNDLWZzMlNDa1dZbzZMcndNLXlPNzg1N1hhX1N1Vkt2czlRSkdGcDZKYlpJbG5WU3Vfa0duN1RYUVR6dE8ycjRZVk5IWnhUdnVQZlVkLXpV?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cluster headache</span>
-
-<span class="news-basis">Link: “cluster headache” → predicted indication “trigeminal autonomic cephalalgia” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWjBHOUdYcWhwOGZ4emxUMWl4S2xCcWh3VVFDQk4wbXliQU1WREJBVnFTM1RmNTNQV0NzT2JkLUxqWkNwQWo5azNDLWZzMlNDa1dZbzZMcndNLXlPNzg1N1hhX1N1Vkt2czlRSkdGcDZKYlpJbG5WU3Vfa0duN1RYUVR6dE8ycjRZVk5IWnhUdnVQZlVkLXpV?oc=5)
 
 ---
 

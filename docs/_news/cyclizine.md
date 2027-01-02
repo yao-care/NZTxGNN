@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cyclizine. 7 predicted indications."
 permalink: /news/cyclizine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Cyclizine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclizine?">
-<strong>Cyclizine</strong> currently has <strong>10 news articles</strong>, with 7 predicted indications.
+<strong>Cyclizine</strong> currently has <strong>8 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,14 +32,14 @@ This page combines the AI-predicted indications for Cyclizine with the latest he
 <li class="indication-matched">cold urticaria<span class="indication-tag">📰 cold urticaria</span></li>
 <li>rosacea conjunctivitis</li>
 <li>headache disorder</li>
-<li class="indication-matched">trigeminal autonomic cephalalgia<span class="indication-tag">📰 cluster headache</span></li>
+<li>trigeminal autonomic cephalalgia</li>
 <li>recalcitrant atopic dermatitis</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/cyclizine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (8)
 
 ### [Taking a cold shower can trigger an anaphylactic reaction in people with cold urticaria.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
 
@@ -118,26 +118,6 @@ Source: [Bhaskar English](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ
 <span class="news-basis">Link: “cold urticaria” → predicted indication “cold urticaria” (L5)</span>
 
 Source: [ThePrint](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYlRHSFdMT19ocFRrWTR5OUVodUNiNjl4Y2NVOW91TjAydEtUX1k1UEVyLUJVZTg2X0lKQ2F0QjR1YmlvdWljNUZKZV9RSVpRcUJNZ2pRUnVSS3lJS3h0dFZ4OC0xQmZ6NGRrUDlFQkNfaU9fdTQ3NXJNVmhRckh2N3dfTnRtd3FDV1pFY25zT1ZNYlXSAZgBQVVfeXFMTkQya0FZWUVGVmh3ODR5YjM1M1c5ODItbTlXMmZBYzVtWXB4ZjVXRlVaWmRSMXVUNDNfTHZLcnR0bkFTQ2lsWG40aE5BMjdKUDZGUkZCUWtzanBtVGpSc29jeHFpbk44V1RxYXJVQ01xaHhEZTktQmJ2OE90Vk9RV0JobzNncTR6dFJnRnRTTTJoVFMzbnJoMDk?oc=5)
-
----
-
-### [Cluster Headache Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZmVWZzE5Q3p6dVUxU0pzclBRaWp1WjBTY25FV09GMHl4RU5tSmt6ZFNkVkVONkhSdnE0MDNzd1hYZ2o2U3Nvb1JwOVdXdTdTTE5zTldlc3BIRGZ5SHJuMHRSM1ltOUE2THNpNkN0Y3BGUmtPTUZpNFByZGtsRHB0cmQ5WkVlekdZZkZCcTliYw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cluster headache</span>
-
-<span class="news-basis">Link: “cluster headache” → predicted indication “trigeminal autonomic cephalalgia” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZmVWZzE5Q3p6dVUxU0pzclBRaWp1WjBTY25FV09GMHl4RU5tSmt6ZFNkVkVONkhSdnE0MDNzd1hYZ2o2U3Nvb1JwOVdXdTdTTE5zTldlc3BIRGZ5SHJuMHRSM1ltOUE2THNpNkN0Y3BGUmtPTUZpNFByZGtsRHB0cmQ5WkVlekdZZkZCcTliYw?oc=5)
-
----
-
-### [Cluster Headache Syndrome Market Outlook Analyzes Growth Patterns and Business Opportunities](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWjBHOUdYcWhwOGZ4emxUMWl4S2xCcWh3VVFDQk4wbXliQU1WREJBVnFTM1RmNTNQV0NzT2JkLUxqWkNwQWo5azNDLWZzMlNDa1dZbzZMcndNLXlPNzg1N1hhX1N1Vkt2czlRSkdGcDZKYlpJbG5WU3Vfa0duN1RYUVR6dE8ycjRZVk5IWnhUdnVQZlVkLXpV?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cluster headache</span>
-
-<span class="news-basis">Link: “cluster headache” → predicted indication “trigeminal autonomic cephalalgia” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWjBHOUdYcWhwOGZ4emxUMWl4S2xCcWh3VVFDQk4wbXliQU1WREJBVnFTM1RmNTNQV0NzT2JkLUxqWkNwQWo5azNDLWZzMlNDa1dZbzZMcndNLXlPNzg1N1hhX1N1Vkt2czlRSkdGcDZKYlpJbG5WU3Vfa0duN1RYUVR6dE8ycjRZVk5IWnhUdnVQZlVkLXpV?oc=5)
 
 ---
 

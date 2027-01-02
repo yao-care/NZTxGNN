@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Propafenone. 6 predicted indications."
 permalink: /news/propafenone/
-last_modified_at: 2026-12-24
+last_modified_at: 2027-01-02
 ---
 
 # Propafenone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Propafenone?">
-<strong>Propafenone</strong> currently has <strong>12 news articles</strong>, with 6 predicted indications.
+<strong>Propafenone</strong> currently has <strong>15 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,37 @@ This page combines the AI-predicted indications for Propafenone with the latest 
 <p><a href="{{ '/drugs/propafenone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (15)
+
+### [Daughter in manic episode armed with switchblade, Houston TX - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSWoyM1FWN0UyZnAtalRSenFXbmpqZHhvemhfTkNvc2FvLUhfUmpFb2szSUhKNjNzWGFhTDNNYVpvNkN4Tko0MXVVWG1zMm5nY2VGNkdQVWhEVjlHSUE4bUhucUhJVDRmMlgzVGFnUkVRWV9jMmFBZ0s4MVZVQkxuckZSY0xCMUhGdXpPOElTTmhWNEhoTTRtMGlxR0lWZzVYVUdUbXRtTE1RZGRKZng4WkZRUWhWOGlW?oc=5)
+
+2027-01-02 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSWoyM1FWN0UyZnAtalRSenFXbmpqZHhvemhfTkNvc2FvLUhfUmpFb2szSUhKNjNzWGFhTDNNYVpvNkN4Tko0MXVVWG1zMm5nY2VGNkdQVWhEVjlHSUE4bUhucUhJVDRmMlgzVGFnUkVRWV9jMmFBZ0s4MVZVQkxuckZSY0xCMUhGdXpPOElTTmhWNEhoTTRtMGlxR0lWZzVYVUdUbXRtTE1RZGRKZng4WkZRUWhWOGlW?oc=5)
+
+---
+
+### [Female reports manic episode after possible overdose, Lafayette IN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZmRaNWtRdDBQWVE1d1NqYjIxUXlXTk9lUzQzXzRwZkhTWGNHc3p4QjZVZGJzTkdwX1VxS3lRMHJPSjA4R0xvaHdienozSHFhYTJQaXI2ZHQ3ODJDMGVwN0hzLXpkUmZ3TXhNSWJTYTVXLWZGRmJTMjZ1M0xCajFzbXMtVExxTTBRWjlkN0FQdDJvdFd5MlBQYXlMOURaNzlFb2dTWS1WUmpoQ21XTjJZQXpvV3YtMUtEa2Vpb1otVVk?oc=5)
+
+2026-12-31 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZmRaNWtRdDBQWVE1d1NqYjIxUXlXTk9lUzQzXzRwZkhTWGNHc3p4QjZVZGJzTkdwX1VxS3lRMHJPSjA4R0xvaHdienozSHFhYTJQaXI2ZHQ3ODJDMGVwN0hzLXpkUmZ3TXhNSWJTYTVXLWZGRmJTMjZ1M0xCajFzbXMtVExxTTBRWjlkN0FQdDJvdFd5MlBQYXlMOURaNzlFb2dTWS1WUmpoQ21XTjJZQXpvV3YtMUtEa2Vpb1otVVk?oc=5)
+
+---
+
+### ['Reacher' Star Alan Ritchson's Rune King Thor Instagram Post Sparks Online Speculation About a Manic Episode](https://news.google.com/rss/articles/CBMiywFBVV95cUxNT1dFT29SYTJWSGJ1VFF5TkxlR21SdnRLMlRoeDE2SGs1cnFlUDNfdm5Cci0wM1VwTXVIREE1TjFyc2ZtVmMxQnQtWEc3LWx5eTZWVHVUb1RmRWV2aWRMNWtEOUFxb2tXdU1hQ25SdmdoWlJPLUpzU1JmLWNWSWo2QlNENHlucHZEYzh1SE0zeXFLdFZibVdFeGRMaVhkYkJyc1VIYjNDdHE5QUJya25MZ3pDa2NvdXNudFhOb0h3RmIyS0lBcUIwTElrWQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [inkl](https://news.google.com/rss/articles/CBMiywFBVV95cUxNT1dFT29SYTJWSGJ1VFF5TkxlR21SdnRLMlRoeDE2SGs1cnFlUDNfdm5Cci0wM1VwTXVIREE1TjFyc2ZtVmMxQnQtWEc3LWx5eTZWVHVUb1RmRWV2aWRMNWtEOUFxb2tXdU1hQ25SdmdoWlJPLUpzU1JmLWNWSWo2QlNENHlucHZEYzh1SE0zeXFLdFZibVdFeGRMaVhkYkJyc1VIYjNDdHE5QUJya25MZ3pDa2NvdXNudFhOb0h3RmIyS0lBcUIwTElrWQ?oc=5) · [International Business Times UK](https://news.google.com/rss/articles/CBMikwFBVV95cUxQS0RiUXhZTklrazAzMEZBdFB1cDE1TVc4MW1jM1pqWkNwZlg5RkduUDA5aG5ocGRkRkh5WkJPOTk0aDZacWpoTGpYQVZmSlZYOW9jN1ZaQ2RvanpJa1E2MV91SjMwdXFzanBNYzBwUW1yMHJjdm9od1NieUJTbGFLSGNGOXI5YTM2UGJ4azhncE13STQ?oc=5)
+
+---
 
 ### [Georgina Njenga opens up about mental breakdown and worst manic episode in 2026 - K24 Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNV8yWklZVEplOG5WMnRqcTc0Ymw5QnR3blRrWFZXSlRaTUlGcWF0RE1DcktFSUVHNm10MjRQMmJBUkI4Sm5FQjRpM1pOTHdObTVXakdxaG4tdV8ySFpDX3YtQVpiTllFeVM3QzVrM0dkanQ0VkdxdGxXSFE3elZuS3U4TllodUVldVFHM3lNVnJwcTZtQUV2b0lETmF3a0I4NXJaWmIwVTNmVTBLNkVYN0hfUUxJZGdxRzBLVDlVZ2I?oc=5)
 

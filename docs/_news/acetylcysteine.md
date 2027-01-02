@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetylcysteine. 10 predicted indications."
 permalink: /news/acetylcysteine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Acetylcysteine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Acetylcysteine?">
-<strong>Acetylcysteine</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
+<strong>Acetylcysteine</strong> currently has <strong>25 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Acetylcysteine with the late
 <li>thrombotic disease</li>
 <li>closed-angle glaucoma</li>
 <li>nasal cavity disease</li>
-<li class="indication-matched">dry eye syndrome<span class="indication-tag">📰 dry eyes</span></li>
+<li class="indication-matched">dry eye syndrome<span class="indication-tag">📰 dry eye</span></li>
 <li class="indication-matched">pharyngitis<span class="indication-tag">📰 pharyngitis</span></li>
 <li>acute laryngopharyngitis</li>
 <li>tracheal disease</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Acetylcysteine with the late
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (25)
 
 ### [Alcon's first-in-class TRPM8 agonist meets Phase III endpoint in China for dry eye disease](https://news.google.com/rss/articles/CBMikgFBVV95cUxQU2pHcE5ETnNoWlpxUVIwYTNWLTJ6b3ItalE3azQzUlZjdUJtU2dmQ25LZzZ6UTZHZUx4ekJWUTlVNGd2bUNuTEg0ak1GZXBwdDlwWjBOQnhiS2x6Um1PTU52dXc3cEFQbzJ4QjlueG9KZXQ5TUlfUUgzbTRHS1BwOE1kSzF0cHpkMFUyZmxEMl8zUQ?oc=5)
 
@@ -291,26 +291,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOM
 <span class="news-basis">Link: “pharyngitis” → predicted indication “pharyngitis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMihAJBVV95cUxPUlZ2czhOYWxzd25CTHZQMXZTa182cWU4eDdRLUEtM25zWWJPSUE1MnVTcl9pT3dES2ZGWHFrZzBSWklQU0RkaU8zNW1yOXNYVU5xMW40a1dyX0pkT1BpcVFiVjJ1dUNmTU52dE1vUE81dzl5RE9HamxUSUlBWGZTamZuRC0yU1M2NFM0Mm5nZGYySThWLXpxLTVfM1pkMDBndUtKTUFDWHlUcndEMlNhTVdsRTNCZTlxTEZLSUdvdU80ZFVZMGtnbXluNjJfWTBGR0NkRjg0TkVTZTR4YlFsc0xCdEZHa2RGQ0JXZ3E1Q0RyY2QzSmNhUFJmekhzcVA1VDdtYw?oc=5)
-
----
-
-### [Dry Eyes, Dry Mouth, and Bumpy Arms May Be One Message, Not Three Problems. The Vitamin Behind It Is One You Think You're Getting - BoxLife Magazine](https://news.google.com/rss/articles/CBMihgFBVV95cUxOakF3NXpGa3pzQzRwaGxlRHlQUm1qUVVDS0Mzd2x2aGV2ZmUxX2dVdmZhOHUySl9JU2FzTDdjRTgwYkpfbmwwcGVRaUx3dDgzMVBlaTNkWndGbG9ia3RaNGhjSG9Pa3FSSERUM2xJLXl6V0tRSXNlUlJpdEVhMHcxRnRkTWFvdw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">dry eyes</span>
-
-<span class="news-basis">Link: “dry eyes” → predicted indication “dry eye syndrome” (L5)</span>
-
-Source: [BoxLife Magazine](https://news.google.com/rss/articles/CBMihgFBVV95cUxOakF3NXpGa3pzQzRwaGxlRHlQUm1qUVVDS0Mzd2x2aGV2ZmUxX2dVdmZhOHUySl9JU2FzTDdjRTgwYkpfbmwwcGVRaUx3dDgzMVBlaTNkWndGbG9ia3RaNGhjSG9Pa3FSSERUM2xJLXl6V0tRSXNlUlJpdEVhMHcxRnRkTWFvdw?oc=5)
-
----
-
-### [What’s Going Around: Flu, COVID, croup](https://news.google.com/rss/articles/CBMif0FVX3lxTE5pODJQRXRIc0R1S194WXplSDFwN2NaZ3d4ejlqdmlVT0NPQTVaeTllalZuNm9MbTFBNDFFT3E0anhselBKVVVKN3pJVVIxY2s5cnFRRllHOGNJT1JZazgxOGRDQjZqaC1xMlFLTThFZmtqX2RfRHZwNzcxbjA2YjTSAYQBQVVfeXFMUGZhakkzN0JsS0NCZVRQa0k3V3FDV1E0NDlHbFhuMUlxaU4yVDMyYkx3UGVUS0VKZ1BJMV81RGhRS2UxLUlzb1dhSnZjMVJORXE0VERhc0FNYVh2dG9kQzJFQWhVMU5qT0ktb2ZTM0NEb0VTZ3ZNYnlhb2lpWEQ4Q0dIUkNv?oc=5)
-
-2026-12-03 <span class="news-indication-tag">croup</span>
-
-<span class="news-basis">Link: “croup” → predicted indication “laryngotracheitis” (L5)</span>
-
-Source: [ABC27](https://news.google.com/rss/articles/CBMif0FVX3lxTE5pODJQRXRIc0R1S194WXplSDFwN2NaZ3d4ejlqdmlVT0NPQTVaeTllalZuNm9MbTFBNDFFT3E0anhselBKVVVKN3pJVVIxY2s5cnFRRllHOGNJT1JZazgxOGRDQjZqaC1xMlFLTThFZmtqX2RfRHZwNzcxbjA2YjTSAYQBQVVfeXFMUGZhakkzN0JsS0NCZVRQa0k3V3FDV1E0NDlHbFhuMUlxaU4yVDMyYkx3UGVUS0VKZ1BJMV81RGhRS2UxLUlzb1dhSnZjMVJORXE0VERhc0FNYVh2dG9kQzJFQWhVMU5qT0ktb2ZTM0NEb0VTZ3ZNYnlhb2lpWEQ4Q0dIUkNv?oc=5)
 
 ---
 

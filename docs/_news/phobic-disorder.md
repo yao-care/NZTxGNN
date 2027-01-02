@@ -3,9 +3,9 @@ layout: default
 title: "phobia (phobic disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about phobia (phobic disorder). 17 articles, 1 related drugs."
+description: "Health news about phobia (phobic disorder). 16 articles, 1 related drugs."
 permalink: /news/phobic-disorder/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # phobia (phobic disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about phobia (phobic disorder)?">
-<strong>phobia (phobic disorder)</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
+<strong>phobia (phobic disorder)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “phobia” and lists th
 </ul>
 </div>
 
-## Related News (17)
+## Related News (16)
 
 ### [From Natural Fear to Phobia… Dr. Ferial Abdallah Explains the Causes,...](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSVRxbWhKMXRwQjRlNUVMbWNadTlCaGY5Z2VZWDNDVXBwaEUyUVhuU1NrSV9tQ0FfWnRFclotMU9PVEdNTGppd2VBM1FadmJPTGFJbGVUNThsTm1zbWpublhIa1F1RnFqOEtweHhiRkxMWjNlZU5ZWTVvSEU0d1drVHlmRHpGeVZzNi02YXlMaFBuMTNGSnBXY0pZcVhjMDNwRmpaV1Ntek81eEEwcnVIa3BoX0EwSURIcGhsTEZXSUs?oc=5)
 
@@ -157,14 +157,6 @@ Source: [WHUR 96.3 FM](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZU93
 2026-12-03
 
 Source: [Ajuntament de Barcelona](https://news.google.com/rss/articles/CBMixgFBVV95cUxNWjBFWjhvLVNfOUdhSnFJMlE0RThZcVppaFFmVW8xUnBDdXFJX3RNOVFxRXdhWFhYeUpORnIzQmpTNTdoMTF5VlNCNWlaZmdvVEU4VmxFU3lFemIwRjZvWGN0WVp6MEJza3pzLTkyU2hRaW9qaVlpaVIwTW1ENzdiNk9aZHgxWjBkTk9zNlkyUEkyNHl2cFVpM3VqTy1IMUpIZGZJd1ZrZUtYb09qX25MTkZyY3VGVVc1eHA1UG1ZUFBMc25wdlE?oc=5)
-
----
-
-### [Earthworm phobia drove woman to despair before self-help technique turned her life around - Shetland Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQanZ2cWV4bno4Vy1RTzNnZllCRzhhakRSbXR0OE85Wkk1SE5KSDFrOTRmbnRIek9RTHh1YWZlREZxc19zcldzOHlDQkdWUUlJa3haYzZGN1dJdEZBR3QtMjZkMzVsTGVUS0MzWmowUThMTW1GWEtpOXJJQUJKSnduMHhzdWx4bU9oWFg0VlFxRnkzYzduZWI2c2FCRmRvT1h0MGRPZnBvTzQ?oc=5)
-
-2026-12-03
-
-Source: [Shetland Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQanZ2cWV4bno4Vy1RTzNnZllCRzhhakRSbXR0OE85Wkk1SE5KSDFrOTRmbnRIek9RTHh1YWZlREZxc19zcldzOHlDQkdWUUlJa3haYzZGN1dJdEZBR3QtMjZkMzVsTGVUS0MzWmowUThMTW1GWEtpOXJJQUJKSnduMHhzdWx4bU9oWFg0VlFxRnkzYzduZWI2c2FCRmRvT1h0MGRPZnBvTzQ?oc=5) · [Shetland Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeDltMlpYLTdEZ3NNbUNaNzdHcDVZcjBXc1dHV1ljN3U5UWxjdjF2RnJ5bG9VU1VyU2lyblhHRDByMnE5NVZzekNGRVhLM3BHU29CaXZtaW9RM2RieFdjLUdMUGpVSjNTbnE5NXV1bUl5SGQwZTBab3RQSm9sR3cwM096a0k1elR2OVZfRnZ4UTFCbXozcnFYMDFYdm5Rb2NscTRXZHhRNUg?oc=5)
 
 ---
 

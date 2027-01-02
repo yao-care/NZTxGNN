@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about Ethambutol?">
-<strong>Ethambutol</strong> currently has <strong>28 news articles</strong>, with 5 predicted indications.
+<strong>Ethambutol</strong> currently has <strong>31 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Ethambutol with the latest h
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (31)
+
+### [Ichilov: Baby Dies of Suspected Meningococcal Infection](https://news.google.com/rss/articles/CBMigwFBVV95cUxQOXZTS0dFRFNSXzRCTGZSYmlycnJHZjZoZFVCcXN6bUtZVjlzN3l6ckF6UDRXYVBnYmYwMzVYZS1Nb2theGZTTlY4Rk1ySThlblFjcXJkd0xicXp6MnVRSHVBckdDbFFhRzNMSEVzUGhnSHRzWFRwWlByaFQ5LVROdzE1QQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">meningococcal infection</span>
+
+<span class="news-basis">Link: “meningococcal infection” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [JFeed](https://news.google.com/rss/articles/CBMigwFBVV95cUxQOXZTS0dFRFNSXzRCTGZSYmlycnJHZjZoZFVCcXN6bUtZVjlzN3l6ckF6UDRXYVBnYmYwMzVYZS1Nb2theGZTTlY4Rk1ySThlblFjcXJkd0xicXp6MnVRSHVBckdDbFFhRzNMSEVzUGhnSHRzWFRwWlByaFQ5LVROdzE1QQ?oc=5)
+
+---
 
 ### [Facial paralysis due to complications from middle ear infection.](https://news.google.com/rss/articles/CBMib0FVX3lxTFBJS3dSTmNoMXd6NFE4aTRfNnFPc2RwUldvVU9TVGhQMWo0SlRBV3VIY2NTQUs4SGxBLU5sLUFZZHpOcXFrSXdHd0k5em1KOFEtc0o5WUI1M0RxbXM4V056TkFrU2wwaVZDdjMyM09jTQ?oc=5)
 
@@ -46,6 +56,26 @@ This page combines the AI-predicted indications for Ethambutol with the latest h
 <span class="news-basis">Link: “middle ear infection” → predicted indication “infectious otitis media” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMib0FVX3lxTFBJS3dSTmNoMXd6NFE4aTRfNnFPc2RwUldvVU9TVGhQMWo0SlRBV3VIY2NTQUs4SGxBLU5sLUFZZHpOcXFrSXdHd0k5em1KOFEtc0o5WUI1M0RxbXM4V056TkFrU2wwaVZDdjMyM09jTQ?oc=5)
+
+---
+
+### [Returns of rabies, surge in meningococcal disease cases mark Ho Chi Minh City's 2026 health picture - Tuoi Tre News | The News Gateway to Vietnam](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbXRWbFhBVWdzanF2V2x5Y045NGVuNzR2bFUySm1kc2JQSndZZlpTQ2FGbmlVemlycmdkZXg5eFBFWEFfV19QdVdMaDBqUjZGV2FUMW1VTGNGdjF0NjhmUUQ0MFluU2lMeU50ZEVmeklDYTlDY0JhWjlRYzI4Y29heWdqX2VWVmc4ZHRzNjUwbGZLaWpwQkpxYUFTTlFCLUw2OFd0b180S2k0NkQySlU5azZTSnBWNnlLQzF3VFFISGJmWlpST3VfS0x5bDlZUUdFb3lyZllQSGt4aEU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Tuoi Tre News | The News Gateway to Vietnam](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbXRWbFhBVWdzanF2V2x5Y045NGVuNzR2bFUySm1kc2JQSndZZlpTQ2FGbmlVemlycmdkZXg5eFBFWEFfV19QdVdMaDBqUjZGV2FUMW1VTGNGdjF0NjhmUUQ0MFluU2lMeU50ZEVmeklDYTlDY0JhWjlRYzI4Y29heWdqX2VWVmc4ZHRzNjUwbGZLaWpwQkpxYUFTTlFCLUw2OFd0b180S2k0NkQySlU5azZTSnBWNnlLQzF3VFFISGJmWlpST3VfS0x5bDlZUUdFb3lyZllQSGt4aEU?oc=5)
+
+---
+
+### [Preventing the meningococcal meningitis threat through active immune defense.](https://news.google.com/rss/articles/CBMikgFBVV95cUxQa0daazZwUTRnWWFtZEliWVZkU2lUM0RNbGpsa0pJN2VqeUtFYnBxbE5qeXY3aUZrLUh1emZVRGJSTVdUdzg4a3Ftd29FcW9OYmxZaDFKYWdpN0l4cjlnTi11VEJWYzExYVRYRHR5ZXBXdVhVN1pNWUprdzE0XzNKRk00dnQxdW9nZlhoaUFWX1RMdw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">meningococcal meningitis</span>
+
+<span class="news-basis">Link: “meningococcal meningitis” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQa0daazZwUTRnWWFtZEliWVZkU2lUM0RNbGpsa0pJN2VqeUtFYnBxbE5qeXY3aUZrLUh1emZVRGJSTVdUdzg4a3Ftd29FcW9OYmxZaDFKYWdpN0l4cjlnTi11VEJWYzExYVRYRHR5ZXBXdVhVN1pNWUprdzE0XzNKRk00dnQxdW9nZlhoaUFWX1RMdw?oc=5)
 
 ---
 

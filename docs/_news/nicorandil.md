@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nicorandil. 6 predicted indications."
 permalink: /news/nicorandil/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Nicorandil News
@@ -137,6 +137,16 @@ Source: [stupidDOPE](https://news.google.com/rss/articles/CBMie0FVX3lxTE9hTkxGcD
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [San Mateo Daily Journal](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUEdkN0FVUEo5VEVGUmJsZy1pU1ZLRHBCbEd1b0VsZVd0TFNtRGVuZDZfQ0JOdWQwMTB1cF9oQlhkVWlMUzlVak5SaTViOXFNZkhUSnVLQnNpNFJqTktZcXZ0Y1JMRlc1OXV5MlVWbkNmS0tmZUNiTmhRVWFKbmdYOXoxUnRxcDRfS2hzTGtsRWpjNUgtd3ZpZGVZa2lMSUZXLVp1ZWk2VERYQmFoZUhuajNXMW01Umw0dlNfM2ppMDNaYnlUc3NCVVVpWnhpc1l2OHoyQW1PR3dIUno5OWJRZE5oakhQVkM4TnBVRjAtdmlIV0M5?oc=5)
+
+---
+
+### [Balding cure: We may finally have a simple way to reverse hair loss - BBC Science Focus Magazine](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZGVaT3dvbXRzQ0pfNlZuVzZyZXlWY2N1dGNKMWdRMWQwZFpUT3g4ZHdhcGU2RVRoZ2N0V1dRUFlIZThJRkxCcjZ1TUVlN1QtSXB2Q3pFN05OVHNQYmFKV0VwNFBGQWVXOGg4WjJDVmZlRWJmeXVSQ2lnNjBndHVLcnl0NTRScl95Zm16aE5yTzI0WXZjd09CRmJQMGxwN1k2eEtqSDlWcndCakZkdDl4SjJR?oc=5)
+
+2026-12-31 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [BBC Science Focus Magazine](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZGVaT3dvbXRzQ0pfNlZuVzZyZXlWY2N1dGNKMWdRMWQwZFpUT3g4ZHdhcGU2RVRoZ2N0V1dRUFlIZThJRkxCcjZ1TUVlN1QtSXB2Q3pFN05OVHNQYmFKV0VwNFBGQWVXOGg4WjJDVmZlRWJmeXVSQ2lnNjBndHVLcnl0NTRScl95Zm16aE5yTzI0WXZjd09CRmJQMGxwN1k2eEtqSDlWcndCakZkdDl4SjJR?oc=5)
 
 ---
 
@@ -527,16 +537,6 @@ Source: [Nasdaq](https://news.google.com/rss/articles/CBMisAFBVV95cUxQNTJlZl9wcD
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxPNS1DTG56UmNPM18xcFFVY3NOUGtoeVNYVzU5bmpwbVNBY0JNcWotTXVQZVQ2ZXlmU0MzcFlDa216WDgtZ3B2YnZYQTk4QzZScG1BUTBSYXE1blhpMnY4a09qU2xWVUFkb04wRmpKVzRnbTJZOHV5clVIX3hUNGpKQWhjd0lLS1dweE5ZYUt0eGI2RUpBWk9hQkoxaE5IQQ?oc=5)
-
----
-
-### [Nektar Therapeutics Starts Phase 3 Trial of Alopecia Areata Drug Candidate](https://news.google.com/rss/articles/CBMixgFBVV95cUxQSTV5THZrV2hnclo1MXVLUFpBUWhGcl9YTmVVRW4wWEVaSnZYZ0dQRWI1S0lXSUkzYWJPN3I3dm5VZDhDdG11WlgwV1N5eDdxc1E1SEZrT2ZuV3pxT196UTllZk5iYUdnbzhwZzVVeFpHbm5laFNfMUNUSzFOM2djQkZ0NnVhaGcxTExEU0MyaElNQUNKUENXc3V4UkxBcTdvWDZwelhNSG1iOTVoSmxna3hod3ZNLTdzN1FKZ1AxTFk1V1pmaEE?oc=5)
-
-2026-12-22 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [marketscreener.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxQSTV5THZrV2hnclo1MXVLUFpBUWhGcl9YTmVVRW4wWEVaSnZYZ0dQRWI1S0lXSUkzYWJPN3I3dm5VZDhDdG11WlgwV1N5eDdxc1E1SEZrT2ZuV3pxT196UTllZk5iYUdnbzhwZzVVeFpHbm5laFNfMUNUSzFOM2djQkZ0NnVhaGcxTExEU0MyaElNQUNKUENXc3V4UkxBcTdvWDZwelhNSG1iOTVoSmxna3hod3ZNLTdzN1FKZ1AxTFk1V1pmaEE?oc=5)
 
 ---
 

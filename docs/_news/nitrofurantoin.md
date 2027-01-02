@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nitrofurantoin. 10 predicted indications."
 permalink: /news/nitrofurantoin/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Nitrofurantoin News
@@ -141,6 +141,16 @@ Source: [HealthDay](https://news.google.com/rss/articles/CBMizAFBVV95cUxObVV6Y3Y
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Everyday Health](https://news.google.com/rss/articles/CBMipwFBVV95cUxPdjNXRVVUS3Q3Q0s1aWlZdFJhaFZsUDQ0VVNIU25WUHo1dFZSZW1va3o0Rk91WWtXM05jaXZwLVNGV3BnLU9fb05rQm83ZTE0cnc4RXY3WVpuY0VOdXZiNU93TkV1Mm9VSG9SQ2JRdXpTZmxrd2EzTi1PNzdiNG5ZZ0N5QUFCMW1LOU9mY1VnczhNVHBaeXhZUWstcjY3dERuZzVJY0oxUQ?oc=5)
+
+---
+
+### [Surviving 95.5% Methemoglobinemia: A Case Report of Severe Sodium Nitrite Poisoning](https://news.google.com/rss/articles/CBMiuwFBVV95cUxObENpSDZkb0pMR3Jra2s4dlBnWGxQa0REWGMwWDJqMFV1bHh5eWFjM0psRUoxT2dnQk1mWjl4X2hsekp6RnFwMWtweksweE94cGZYdWN5NU10XzU5eVgtVm9ONXBUajE0X3RKNjZLSkJyLVgzMjNCZzdnMENKVF91czBaUThkNElGWHZMM19NMkpBcWRMTHM2YkgtZjdrNEp4S193M2hTX01KUTZtN3Bqd296blk3QWJSbW1R?oc=5)
+
+2026-12-26 <span class="news-indication-tag">methemoglobinemia</span>
+
+<span class="news-basis">Link: “methemoglobinemia” → predicted indication “methemoglobinemia” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiuwFBVV95cUxObENpSDZkb0pMR3Jra2s4dlBnWGxQa0REWGMwWDJqMFV1bHh5eWFjM0psRUoxT2dnQk1mWjl4X2hsekp6RnFwMWtweksweE94cGZYdWN5NU10XzU5eVgtVm9ONXBUajE0X3RKNjZLSkJyLVgzMjNCZzdnMENKVF91czBaUThkNElGWHZMM19NMkpBcWRMTHM2YkgtZjdrNEp4S193M2hTX01KUTZtN3Bqd296blk3QWJSbW1R?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [NTB Kommunikasjon](https://news.google.com/rss/articles/CBMi-AJBVV95cUx
 <span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQeGEtQ0pEZzc1a3l0U2pUZTI5ZndWRk54bVBiMm9FUDhHa1NQMDY5T09tWndIYXZRcWtjRnRFdXhiSHdkQUZBQkZ4bUp4dUY5dm1YN0FEejEtZmp5TGVvOHlMSGEtNVptcFhCbzRldTBWZDZ3UG5pYzRTR29vYU8xQ2x2eUROYUNScGw1VWQ0Q2NJQXdWWDlyMGc5UUlBeE5oMmNkbWNaYUF0UHFJZ1E?oc=5)
-
----
-
-### [McAvaney’s shock Ch.9 signing to call Gout’s Olympic debut - The Australian](https://news.google.com/rss/articles/CBMihAJBVV95cUxNQUt5ckluUGtqUEZERXZDelpOQkxIbWlqSzlhektGMVE5SVBQejhRbS1oQWIwSk1mTEctQi1qQVphV1VjU1FqOFpwVXBtTFN1MVFtSHY1WWlJdVJLdkFlNnQzSW82aWVrQkt5SWo4SF83MmI4TXJLRmpSdEVUNWZHVVFUR3gwbEtoUTItZ1pVMEs4OS16N09qNDJBOEVLS25XRnVSaWZGQ0RsTWw4a0NsOTZ2OXVMTWFEZDk3R204anVTZWF1anA1ekJyTF9vUFJJcVkxZjJQQjI3SHYwZnMxakN3WGFFVnpjbVl4dGROMXlJTEJqZ0xsMGh4TVl4TFJzcEtWNg?oc=5)
-
-2026-12-11 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [The Australian](https://news.google.com/rss/articles/CBMihAJBVV95cUxNQUt5ckluUGtqUEZERXZDelpOQkxIbWlqSzlhektGMVE5SVBQejhRbS1oQWIwSk1mTEctQi1qQVphV1VjU1FqOFpwVXBtTFN1MVFtSHY1WWlJdVJLdkFlNnQzSW82aWVrQkt5SWo4SF83MmI4TXJLRmpSdEVUNWZHVVFUR3gwbEtoUTItZ1pVMEs4OS16N09qNDJBOEVLS25XRnVSaWZGQ0RsTWw4a0NsOTZ2OXVMTWFEZDk3R204anVTZWF1anA1ekJyTF9vUFJJcVkxZjJQQjI3SHYwZnMxakN3WGFFVnpjbVl4dGROMXlJTEJqZ0xsMGh4TVl4TFJzcEtWNg?oc=5)
 
 ---
 

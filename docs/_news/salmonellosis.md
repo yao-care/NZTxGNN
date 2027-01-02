@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "salmonella poisoning (salmonellosis) News"
+title: "salmonellosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about salmonella poisoning (salmonellosis). 4 articles, 1 related drugs."
+description: "Health news about salmonellosis. 3 articles, 1 related drugs."
 permalink: /news/salmonellosis/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
-# salmonella poisoning (salmonellosis) News
+# salmonellosis News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about salmonella poisoning (salmonellosis)?">
-<strong>salmonella poisoning (salmonellosis)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about salmonellosis?">
+<strong>salmonellosis</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “salmonella poisoning” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “salmonellosis” and lists the drugs in the NZTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “salmonella poisoning�
 </ul>
 </div>
 
-## Related News (4)
+## Related News (3)
 
 ### [Global Warming Raises Infection Risks, With Cryptosporidiosis, Legionellosis and Salmonellosis Most Affected](https://news.google.com/rss/articles/CBMiigFBVV95cUxQdWZmZWFtZmZMOWRoV2x5NThQMGlkSnVIcjFkM3o5TUhUbFBQR1FRdEk3WW1rc0JKRlpiSS0xNWY0QTNrWms4X0RrXzN4aTFFaXN4S1ZXSUtHSnZHQlVaQ2wtWFZYUU1lRTJjM3JBSm1zeVJaeGpacllnWEZHc0I3RjVrSnJHRm5EYnc?oc=5)
 
@@ -53,14 +53,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOb
 2026-12-16
 
 Source: [PoultryMed](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GRHZ0VG5GbElYenI2NlItZ0xvN25nM2hvRFA1SGFMNGFIU2oxZU9xcndib2ljSHlfVVB5RE04WE1GUC1fTjEtei01VGpEMnFhU0VFSA?oc=5)
-
----
-
-### [FDA upgrades recall of 19 million eggs to highest risk level for Salmonella poisoning](https://news.google.com/rss/articles/CBMi2wJBVV95cUxQdDdZWk04MHhjWFBNSVl4LS12ZFE4UGRkM1ZRZjhSQzYtLTc3VkpwZzBHYWtsMEVKUmNJWUlGVUhTNURkVzVDRDA5WEFuaU1ZcHZFa3JmbWdmTk5VUGRYNXpGS0xlTTR0WjgyM0NlUFRCbF9MMzRRM2wyaUxqekZvTjlraGQySXNEZFZyemlJeVc0WjAwMzFXVDlXYmxEMjNzQ3VVTUpqTktlRTlOaVpRYS1pZzVfVFhKMkotYzl3SmhiNkVncEcybTZoRlkzT1NvOUQ1dVdmMGFIWjRQSDFzcUlGUURMODNZSVYtSnV4c05vYzc0U241WnF2NUh6SzBSSWFyQzY2eFJ5bmdyVmVYanZhN0xaMXgxLVIzdU9yTVhMWWRNVUkyT0FVWERBUVVGLXlPbXVhWG1kdzQza01pckh3QnVvUHlDYkZYLXp5NWVxcHlLMVpkMWlKMA?oc=5)
-
-2026-12-03
-
-Source: [WPEC](https://news.google.com/rss/articles/CBMi2wJBVV95cUxQdDdZWk04MHhjWFBNSVl4LS12ZFE4UGRkM1ZRZjhSQzYtLTc3VkpwZzBHYWtsMEVKUmNJWUlGVUhTNURkVzVDRDA5WEFuaU1ZcHZFa3JmbWdmTk5VUGRYNXpGS0xlTTR0WjgyM0NlUFRCbF9MMzRRM2wyaUxqekZvTjlraGQySXNEZFZyemlJeVc0WjAwMzFXVDlXYmxEMjNzQ3VVTUpqTktlRTlOaVpRYS1pZzVfVFhKMkotYzl3SmhiNkVncEcybTZoRlkzT1NvOUQ1dVdmMGFIWjRQSDFzcUlGUURMODNZSVYtSnV4c05vYzc0U241WnF2NUh6SzBSSWFyQzY2eFJ5bmdyVmVYanZhN0xaMXgxLVIzdU9yTVhMWWRNVUkyT0FVWERBUVVGLXlPbXVhWG1kdzQza01pckh3QnVvUHlDYkZYLXp5NWVxcHlLMVpkMWlKMA?oc=5)
 
 ---
 

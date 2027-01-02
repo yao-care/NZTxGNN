@@ -235,6 +235,16 @@ Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiswFBVV95cUxQSHV
 
 ---
 
+### [Thriver, survivor, and pre-vivor: 3 sisters deal with a family history of breast cancer - 6abc Philadelphia](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGh2Z29VMGtmY1puQklNeXUyQzRwdVR0N3NEVS04VGdFSm5SRi1WdTI4UUZZdUoteTd3TW5lTy03UUY2UEljX24yTmlJeFljSFVIb0tGRzJGRVpvRkJmM1F6dnFYNTlUaEkyYVVLTEdsWGxxTXJKdFkxOVQ4XzVkazJOMWI3NFNFVnJDMnJJLXpzUHBHM0lvQ1ZWNmdxWTRYN0FuV9IBqgFBVV95cUxOQjlvbkQwMUYwNmdjd1ByOWVxdEF2cnF0X0lrOGR5cE1hQTdkcTE1RldpdUJiMjI5dldqZXJ4UFk0bzB4RzhqemNqSGpwQVJ5YmtfSUpfR3o0NmNyLUdjM3doQjFNNG5vQ2lWTDNuRWpxSndCN20wZFRjc1FPc05CRWtTbnhlZDRDYnBEanRhWEhTOEU0MUFraGsxeGJVUV9ZdGNjR0RqT3lTZw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [6abc Philadelphia](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGh2Z29VMGtmY1puQklNeXUyQzRwdVR0N3NEVS04VGdFSm5SRi1WdTI4UUZZdUoteTd3TW5lTy03UUY2UEljX24yTmlJeFljSFVIb0tGRzJGRVpvRkJmM1F6dnFYNTlUaEkyYVVLTEdsWGxxTXJKdFkxOVQ4XzVkazJOMWI3NFNFVnJDMnJJLXpzUHBHM0lvQ1ZWNmdxWTRYN0FuV9IBqgFBVV95cUxOQjlvbkQwMUYwNmdjd1ByOWVxdEF2cnF0X0lrOGR5cE1hQTdkcTE1RldpdUJiMjI5dldqZXJ4UFk0bzB4RzhqemNqSGpwQVJ5YmtfSUpfR3o0NmNyLUdjM3doQjFNNG5vQ2lWTDNuRWpxSndCN20wZFRjc1FPc05CRWtTbnhlZDRDYnBEanRhWEhTOEU0MUFraGsxeGJVUV9ZdGNjR0RqT3lTZw?oc=5)
+
+---
+
 ### [Researchers Discover a Potential New Way to Fight Treatment-Resistant Breast Cancer](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVVROQ2QxZHZ0cDMxQkFmR3pCNzB1YXNQZ2FYRDNiTV81Q2FDUlBvYXhnTVFSRTV1UUViTkJoZmFGNDU2c1R6TTlnSDlNTjQtYUphMlRFZkkyb1ZGZzR5MDVsT2R3OUVMZUw1MDVYYW9haGRGeldqMDBRRmphNUNHX2pvZnFLeGt0M05kUkZnbjVrTnpwcWxvSHVfRnY4QXk0NkFFenkzdVNVOWdHT1N6WFBsQUtNRGNSZ0FFOE5tVE91UQ?oc=5)
 
 2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -522,16 +532,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMibEFVX3lxTFB0ai1yOWV
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ1NIMGhKcU8xY2Nma2JRaWU0WkVfYXRISkc5blp1NGpCZFZWdW1vMUE4Y1hLVFRDdHdDUmdHTDlzZG5RTjdiQl8xa3pkQVFYYU55eXNrVlF3OG1obGx4MGlpYklPTWQ5SXZQMW50dUZZRzQ5MmhyZHk0bC1aOXZHVEdvdXBFVDlfQmVValBQSklPV09id2NCWUIycXctbDFDSmZIRmZTX2hDN3ZueXc?oc=5)
-
----
-
-### [Breast cancer: bras adapted after a mastectomy to be reimbursable from January 2027](https://news.google.com/rss/articles/CBMiogFBVV95cUxPVUhVR3ZaY0lPelZYQW5sckYzS05oZGxDdkFUZmpUZkUyLVlZMGRuRmIzbW9EMlBVSjN6Unc4azlGbkhSVTBkRHhNQWViS205ZWdNWmg1ZkhIbnNoZmhXSGFqUEF2aHJSMTk4TVJ6UDlvYktTZHktbmM3UVdnU3VqYXRuRTFLbWk0bENpZThHYTZ0elgxTWJSZFlTYzdycDZndlE?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Entrevue.fr](https://news.google.com/rss/articles/CBMiogFBVV95cUxPVUhVR3ZaY0lPelZYQW5sckYzS05oZGxDdkFUZmpUZkUyLVlZMGRuRmIzbW9EMlBVSjN6Unc4azlGbkhSVTBkRHhNQWViS205ZWdNWmg1ZkhIbnNoZmhXSGFqUEF2aHJSMTk4TVJ6UDlvYktTZHktbmM3UVdnU3VqYXRuRTFLbWk0bENpZThHYTZ0elgxTWJSZFlTYzdycDZndlE?oc=5)
 
 ---
 

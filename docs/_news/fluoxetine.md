@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluoxetine. 8 predicted indications."
 permalink: /news/fluoxetine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Fluoxetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Fluoxetine?">
-<strong>Fluoxetine</strong> currently has <strong>26 news articles</strong>, with 8 predicted indications.
+<strong>Fluoxetine</strong> currently has <strong>28 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ This page combines the AI-predicted indications for Fluoxetine with the latest h
 <p><a href="{{ '/drugs/fluoxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (28)
+
+### [Daughter in manic episode armed with switchblade, Houston TX - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSWoyM1FWN0UyZnAtalRSenFXbmpqZHhvemhfTkNvc2FvLUhfUmpFb2szSUhKNjNzWGFhTDNNYVpvNkN4Tko0MXVVWG1zMm5nY2VGNkdQVWhEVjlHSUE4bUhucUhJVDRmMlgzVGFnUkVRWV9jMmFBZ0s4MVZVQkxuckZSY0xCMUhGdXpPOElTTmhWNEhoTTRtMGlxR0lWZzVYVUdUbXRtTE1RZGRKZng4WkZRUWhWOGlW?oc=5)
+
+2027-01-02 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSWoyM1FWN0UyZnAtalRSenFXbmpqZHhvemhfTkNvc2FvLUhfUmpFb2szSUhKNjNzWGFhTDNNYVpvNkN4Tko0MXVVWG1zMm5nY2VGNkdQVWhEVjlHSUE4bUhucUhJVDRmMlgzVGFnUkVRWV9jMmFBZ0s4MVZVQkxuckZSY0xCMUhGdXpPOElTTmhWNEhoTTRtMGlxR0lWZzVYVUdUbXRtTE1RZGRKZng4WkZRUWhWOGlW?oc=5)
+
+---
+
+### [Female reports manic episode after possible overdose, Lafayette IN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZmRaNWtRdDBQWVE1d1NqYjIxUXlXTk9lUzQzXzRwZkhTWGNHc3p4QjZVZGJzTkdwX1VxS3lRMHJPSjA4R0xvaHdienozSHFhYTJQaXI2ZHQ3ODJDMGVwN0hzLXpkUmZ3TXhNSWJTYTVXLWZGRmJTMjZ1M0xCajFzbXMtVExxTTBRWjlkN0FQdDJvdFd5MlBQYXlMOURaNzlFb2dTWS1WUmpoQ21XTjJZQXpvV3YtMUtEa2Vpb1otVVk?oc=5)
+
+2026-12-31 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZmRaNWtRdDBQWVE1d1NqYjIxUXlXTk9lUzQzXzRwZkhTWGNHc3p4QjZVZGJzTkdwX1VxS3lRMHJPSjA4R0xvaHdienozSHFhYTJQaXI2ZHQ3ODJDMGVwN0hzLXpkUmZ3TXhNSWJTYTVXLWZGRmJTMjZ1M0xCajFzbXMtVExxTTBRWjlkN0FQdDJvdFd5MlBQYXlMOURaNzlFb2dTWS1WUmpoQ21XTjJZQXpvV3YtMUtEa2Vpb1otVVk?oc=5)
+
+---
+
+### ['Reacher' Star Alan Ritchson's Rune King Thor Instagram Post Sparks Online Speculation About a Manic Episode](https://news.google.com/rss/articles/CBMiywFBVV95cUxNT1dFT29SYTJWSGJ1VFF5TkxlR21SdnRLMlRoeDE2SGs1cnFlUDNfdm5Cci0wM1VwTXVIREE1TjFyc2ZtVmMxQnQtWEc3LWx5eTZWVHVUb1RmRWV2aWRMNWtEOUFxb2tXdU1hQ25SdmdoWlJPLUpzU1JmLWNWSWo2QlNENHlucHZEYzh1SE0zeXFLdFZibVdFeGRMaVhkYkJyc1VIYjNDdHE5QUJya25MZ3pDa2NvdXNudFhOb0h3RmIyS0lBcUIwTElrWQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [inkl](https://news.google.com/rss/articles/CBMiywFBVV95cUxNT1dFT29SYTJWSGJ1VFF5TkxlR21SdnRLMlRoeDE2SGs1cnFlUDNfdm5Cci0wM1VwTXVIREE1TjFyc2ZtVmMxQnQtWEc3LWx5eTZWVHVUb1RmRWV2aWRMNWtEOUFxb2tXdU1hQ25SdmdoWlJPLUpzU1JmLWNWSWo2QlNENHlucHZEYzh1SE0zeXFLdFZibVdFeGRMaVhkYkJyc1VIYjNDdHE5QUJya25MZ3pDa2NvdXNudFhOb0h3RmIyS0lBcUIwTElrWQ?oc=5) · [International Business Times UK](https://news.google.com/rss/articles/CBMikwFBVV95cUxQS0RiUXhZTklrazAzMEZBdFB1cDE1TVc4MW1jM1pqWkNwZlg5RkduUDA5aG5ocGRkRkh5WkJPOTk0aDZacWpoTGpYQVZmSlZYOW9jN1ZaQ2RvanpJa1E2MV91SjMwdXFzanBNYzBwUW1yMHJjdm9od1NieUJTbGFLSGNGOXI5YTM2UGJ4azhncE13STQ?oc=5)
+
+---
 
 ### [From Natural Fear to Phobia… Dr. Ferial Abdallah Explains the Causes,...](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSVRxbWhKMXRwQjRlNUVMbWNadTlCaGY5Z2VZWDNDVXBwaEUyUVhuU1NrSV9tQ0FfWnRFclotMU9PVEdNTGppd2VBM1FadmJPTGFJbGVUNThsTm1zbWpublhIa1F1RnFqOEtweHhiRkxMWjNlZU5ZWTVvSEU0d1drVHlmRHpGeVZzNi02YXlMaFBuMTNGSnBXY0pZcVhjMDNwRmpaV1Ntek81eEEwcnVIa3BoX0EwSURIcGhsTEZXSUs?oc=5)
 
@@ -289,16 +319,6 @@ Source: [WHUR 96.3 FM](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZU93
 <span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
 
 Source: [Ajuntament de Barcelona](https://news.google.com/rss/articles/CBMixgFBVV95cUxNWjBFWjhvLVNfOUdhSnFJMlE0RThZcVppaFFmVW8xUnBDdXFJX3RNOVFxRXdhWFhYeUpORnIzQmpTNTdoMTF5VlNCNWlaZmdvVEU4VmxFU3lFemIwRjZvWGN0WVp6MEJza3pzLTkyU2hRaW9qaVlpaVIwTW1ENzdiNk9aZHgxWjBkTk9zNlkyUEkyNHl2cFVpM3VqTy1IMUpIZGZJd1ZrZUtYb09qX25MTkZyY3VGVVc1eHA1UG1ZUFBMc25wdlE?oc=5)
-
----
-
-### [Earthworm phobia drove woman to despair before self-help technique turned her life around - Shetland Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQanZ2cWV4bno4Vy1RTzNnZllCRzhhakRSbXR0OE85Wkk1SE5KSDFrOTRmbnRIek9RTHh1YWZlREZxc19zcldzOHlDQkdWUUlJa3haYzZGN1dJdEZBR3QtMjZkMzVsTGVUS0MzWmowUThMTW1GWEtpOXJJQUJKSnduMHhzdWx4bU9oWFg0VlFxRnkzYzduZWI2c2FCRmRvT1h0MGRPZnBvTzQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">phobia</span>
-
-<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
-
-Source: [Shetland Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQanZ2cWV4bno4Vy1RTzNnZllCRzhhakRSbXR0OE85Wkk1SE5KSDFrOTRmbnRIek9RTHh1YWZlREZxc19zcldzOHlDQkdWUUlJa3haYzZGN1dJdEZBR3QtMjZkMzVsTGVUS0MzWmowUThMTW1GWEtpOXJJQUJKSnduMHhzdWx4bU9oWFg0VlFxRnkzYzduZWI2c2FCRmRvT1h0MGRPZnBvTzQ?oc=5) · [Shetland Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeDltMlpYLTdEZ3NNbUNaNzdHcDVZcjBXc1dHV1ljN3U5UWxjdjF2RnJ5bG9VU1VyU2lyblhHRDByMnE5NVZzekNGRVhLM3BHU29CaXZtaW9RM2RieFdjLUdMUGpVSjNTbnE5NXV1bUl5SGQwZTBab3RQSm9sR3cwM096a0k1elR2OVZfRnZ4UTFCbXozcnFYMDFYdm5Rb2NscTRXZHhRNUg?oc=5)
 
 ---
 

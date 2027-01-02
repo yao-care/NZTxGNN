@@ -3,9 +3,9 @@ layout: default
 title: "dry eye (dry eye syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dry eye (dry eye syndrome). 19 articles, 3 related drugs."
+description: "Health news about dry eye (dry eye syndrome). 18 articles, 3 related drugs."
 permalink: /news/dry-eye-syndrome/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # dry eye (dry eye syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about dry eye (dry eye syndrome)?">
-<strong>dry eye (dry eye syndrome)</strong> currently has <strong>19 news articles</strong> and 3 related drugs.
+<strong>dry eye (dry eye syndrome)</strong> currently has <strong>18 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “dry eye” and lists t
 </ul>
 </div>
 
-## Related News (19)
+## Related News (18)
 
 ### [Alcon's first-in-class TRPM8 agonist meets Phase III endpoint in China for dry eye disease](https://news.google.com/rss/articles/CBMikgFBVV95cUxQU2pHcE5ETnNoWlpxUVIwYTNWLTJ6b3ItalE3azQzUlZjdUJtU2dmQ25LZzZ6UTZHZUx4ekJWUTlVNGd2bUNuTEg0ak1GZXBwdDlwWjBOQnhiS2x6Um1PTU52dXc3cEFQbzJ4QjlueG9KZXQ5TUlfUUgzbTRHS1BwOE1kSzF0cHpkMFUyZmxEMl8zUQ?oc=5)
 
@@ -174,14 +174,6 @@ Source: [KITV](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOR25BN3VJaUJB
 2026-12-08
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOM3lxZHo5ZFM5eGNHWThCMHhmOEI3RW1CdFNjNkFrOE1zaVVCVDRhbFNJMVRCSzhMOUJuNGhydUN0MnFESXo2RW5CMVFXMWxIbHI3RW1mN3gwOV9lSVpuYzU2WlpNVXVHak4tRHZDc3RYWU5IaUtlVklBZ24xTVRtclQ2RVMwMDRNaWNTa1dCaHZTQVoyUXlTSGdwNGJfUQ?oc=5)
-
----
-
-### [Dry Eyes, Dry Mouth, and Bumpy Arms May Be One Message, Not Three Problems. The Vitamin Behind It Is One You Think You're Getting - BoxLife Magazine](https://news.google.com/rss/articles/CBMihgFBVV95cUxOakF3NXpGa3pzQzRwaGxlRHlQUm1qUVVDS0Mzd2x2aGV2ZmUxX2dVdmZhOHUySl9JU2FzTDdjRTgwYkpfbmwwcGVRaUx3dDgzMVBlaTNkWndGbG9ia3RaNGhjSG9Pa3FSSERUM2xJLXl6V0tRSXNlUlJpdEVhMHcxRnRkTWFvdw?oc=5)
-
-2026-12-03
-
-Source: [BoxLife Magazine](https://news.google.com/rss/articles/CBMihgFBVV95cUxOakF3NXpGa3pzQzRwaGxlRHlQUm1qUVVDS0Mzd2x2aGV2ZmUxX2dVdmZhOHUySl9JU2FzTDdjRTgwYkpfbmwwcGVRaUx3dDgzMVBlaTNkWndGbG9ia3RaNGhjSG9Pa3FSSERUM2xJLXl6V0tRSXNlUlJpdEVhMHcxRnRkTWFvdw?oc=5)
 
 ---
 

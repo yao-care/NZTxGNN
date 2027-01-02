@@ -294,6 +294,16 @@ Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiswFBVV95cUxQSHV
 
 ---
 
+### [Thriver, survivor, and pre-vivor: 3 sisters deal with a family history of breast cancer - 6abc Philadelphia](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGh2Z29VMGtmY1puQklNeXUyQzRwdVR0N3NEVS04VGdFSm5SRi1WdTI4UUZZdUoteTd3TW5lTy03UUY2UEljX24yTmlJeFljSFVIb0tGRzJGRVpvRkJmM1F6dnFYNTlUaEkyYVVLTEdsWGxxTXJKdFkxOVQ4XzVkazJOMWI3NFNFVnJDMnJJLXpzUHBHM0lvQ1ZWNmdxWTRYN0FuV9IBqgFBVV95cUxOQjlvbkQwMUYwNmdjd1ByOWVxdEF2cnF0X0lrOGR5cE1hQTdkcTE1RldpdUJiMjI5dldqZXJ4UFk0bzB4RzhqemNqSGpwQVJ5YmtfSUpfR3o0NmNyLUdjM3doQjFNNG5vQ2lWTDNuRWpxSndCN20wZFRjc1FPc05CRWtTbnhlZDRDYnBEanRhWEhTOEU0MUFraGsxeGJVUV9ZdGNjR0RqT3lTZw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [6abc Philadelphia](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGh2Z29VMGtmY1puQklNeXUyQzRwdVR0N3NEVS04VGdFSm5SRi1WdTI4UUZZdUoteTd3TW5lTy03UUY2UEljX24yTmlJeFljSFVIb0tGRzJGRVpvRkJmM1F6dnFYNTlUaEkyYVVLTEdsWGxxTXJKdFkxOVQ4XzVkazJOMWI3NFNFVnJDMnJJLXpzUHBHM0lvQ1ZWNmdxWTRYN0FuV9IBqgFBVV95cUxOQjlvbkQwMUYwNmdjd1ByOWVxdEF2cnF0X0lrOGR5cE1hQTdkcTE1RldpdUJiMjI5dldqZXJ4UFk0bzB4RzhqemNqSGpwQVJ5YmtfSUpfR3o0NmNyLUdjM3doQjFNNG5vQ2lWTDNuRWpxSndCN20wZFRjc1FPc05CRWtTbnhlZDRDYnBEanRhWEhTOEU0MUFraGsxeGJVUV9ZdGNjR0RqT3lTZw?oc=5)
+
+---
+
 ### [Jammu Kashmir Reports 290 Leprosy Cases in Three Years, One Among Children - Kashmir Life](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQay04UFo2N2tBM3pzXy16Q0pUcXJKbnIzLUJwSTFCT3JWVHkwc1JxX2VuRTBiMFJKTU5HVUpYVUJ5TExhN3R2RXEtaVJIcEFFLW5NYUdDVDdWX1ZIQjlJQ196ekZrWEV6U2tDdTlMZFk1YmpjYTl2YmwwbjZYdEw1Z3VzdmF6Y1ZkSUExM3BlRmJiQWJ4OU9CS3FBOEdNWVZsaUtJTXhmbHI?oc=5)
 
 2026-12-29 <span class="news-indication-tag">leprosy</span>
@@ -531,16 +541,6 @@ Source: [Breast Cancer Now](https://news.google.com/rss/articles/CBMihgFBVV95cUx
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTb0dwcU5aZ2w5aTZCbjBjQUgzX3F5aDNod3o1czhBU1h3cmRDOGxjN1kwQi1FcWl1MFJnXzU5N3ktWnB4TlI1clJLYkJmTlZJRnA5bmRkbnFkbmh4NlJxcDNLcjFzUGR5?oc=5)
-
----
-
-### [Applications Open for LRI Flagship Grant for Leprosy Research](https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtCQy1HWkw3NFlLQnNzMmp4UmlYM1I0ZTBhWnowcW5iN1gtWFBJWmFrOFdoRTZBSi1VdXk5VkcwVXM0ZjFfcnRlZzFFclQ0R3BJb2lXS1ljYkhRbE9QZkE3WFZJaUxwTk55cG9BUk5ENHlCQ25DM251ZW1zbG5nMUtfR051XzlWZjRhNzltVHRXVDd1bmlpSm5idkFXTkZabXlDLWRkUdIBrAFBVV95cUxOVl9yQVFxRWx5a3pCanhhT0lreks1bVZhVGMzWXRIVk1zc0RUM2ItVFo0WXF2V0FydEVObVZBNnBIUVVQNW5wdFVxNHdObngza2tmWno1dGlXUVluYlMtRURaQXNlSlE2OVNDNi1hNGUtemV1eG1aTmc2QU9PcXBqTnN5WjVFR21jUEtIejNmZGxBMHA1NHF2NlpMVmtIRTlsYlBmZFY5TEVuZnhJ?oc=5)
-
-2026-12-26 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
-
-Source: [fundsforNGOs](https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtCQy1HWkw3NFlLQnNzMmp4UmlYM1I0ZTBhWnowcW5iN1gtWFBJWmFrOFdoRTZBSi1VdXk5VkcwVXM0ZjFfcnRlZzFFclQ0R3BJb2lXS1ljYkhRbE9QZkE3WFZJaUxwTk55cG9BUk5ENHlCQ25DM251ZW1zbG5nMUtfR051XzlWZjRhNzltVHRXVDd1bmlpSm5idkFXTkZabXlDLWRkUdIBrAFBVV95cUxOVl9yQVFxRWx5a3pCanhhT0lreks1bVZhVGMzWXRIVk1zc0RUM2ItVFo0WXF2V0FydEVObVZBNnBIUVVQNW5wdFVxNHdObngza2tmWno1dGlXUVluYlMtRURaQXNlSlE2OVNDNi1hNGUtemV1eG1aTmc2QU9PcXBqTnN5WjVFR21jUEtIejNmZGxBMHA1NHF2NlpMVmtIRTlsYlBmZFY5TEVuZnhJ?oc=5)
 
 ---
 

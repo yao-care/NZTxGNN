@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Ribociclib with the latest h
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (4)</strong>:<ul>
 <li class="indication-matched">myeloid leukemia<span class="indication-tag">📰 myeloid leukaemia</span></li>
-<li>thrombocytopenia</li>
+<li class="indication-matched">thrombocytopenia<span class="indication-tag">📰 thrombocytopenia</span></li>
 <li>marcothrombocytopenia with mitral valve insufficiency</li>
 <li>hereditary thrombocytopenia with normal platelets</li>
 </ul></li>
@@ -37,6 +37,16 @@ This page combines the AI-predicted indications for Ribociclib with the latest h
 </div>
 
 ## Related News (50)
+
+### [Single Case Tracks Retroperitoneal Tumor’s Growth to 43 Centimeters](https://news.google.com/rss/articles/CBMilgFBVV95cUxQQzZvMDlXbHlPamRiOE1pRHRjNlA2NmxRUzNRUWZIbzZ6anlJclp5cU5zV2pIWUN5Ukw0RFUzUFprX28wZ0ZWZFRQbWtIV0JrbmNpYnFTbDNGZ1dzMDNBX090R3doLWhiS2taV0tkVE1fX1ROWHhEUjdWdC1jZnp4Ym5uMnY2eVJoc2JwN1p4R0NQVGZzcXc?oc=5)
+
+2027-01-02 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQQzZvMDlXbHlPamRiOE1pRHRjNlA2NmxRUzNRUWZIbzZ6anlJclp5cU5zV2pIWUN5Ukw0RFUzUFprX28wZ0ZWZFRQbWtIV0JrbmNpYnFTbDNGZ1dzMDNBX090R3doLWhiS2taV0tkVE1fX1ROWHhEUjdWdC1jZnp4Ym5uMnY2eVJoc2JwN1p4R0NQVGZzcXc?oc=5)
+
+---
 
 ### [Boticaria García, 44, shares breast cancer diagnosis after routine check-up](https://news.google.com/rss/articles/CBMiowFBVV95cUxON3gzRDUtOThqZVYyMVZ6T1hPdzc5T0ZjOUNUeDBmMlRBQTlHYWNaZDhvVmxCTVN4Z2Q1alo1a0ZsU0xaSjZ2NnllR3QzSEMzc2VhTGgxcklCSmRaZEhLZ0xTUWc1OGkxNTFXNUprVkF4em14VmNWY0RUam9nNjhMZk5zR0JiaUd0cmFwWFJMYmZHby13cmRWeF9jWHNlaTY2NnFn?oc=5)
 
@@ -438,6 +448,26 @@ Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMinwFBVV9
 
 ---
 
+### [Suki Ewers kept creating and making music while privately battling cancer](https://news.google.com/rss/articles/CBMikwFBVV95cUxQSjNZNjJFdEFvWlVraGpRckJVZTVCeGF0TlVnUTcyZEpNWWJnZlZ3VzFKbk9xdDBYSXFCb1FaMDhHbjdTVE1IeEVvRElBWUR6S0wxZkJSVzNGY2k3RDdYODFqalA5cmI3WmVRdkZsQW14bXlRdlY5MHdfVUlQSmZJZUZBc3VGQXB4NnduQnE4ekxweXM?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [dukagjini.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxQSjNZNjJFdEFvWlVraGpRckJVZTVCeGF0TlVnUTcyZEpNWWJnZlZ3VzFKbk9xdDBYSXFCb1FaMDhHbjdTVE1IeEVvRElBWUR6S0wxZkJSVzNGY2k3RDdYODFqalA5cmI3WmVRdkZsQW14bXlRdlY5MHdfVUlQSmZJZUZBc3VGQXB4NnduQnE4ekxweXM?oc=5)
+
+---
+
+### [Exclusive | Inside Mazzy Star founder Suki Ewers’ final years out of the spotlight as musician secretly battled cancer - Page Six](https://news.google.com/rss/articles/CBMingJBVV95cUxNT0d6YU81LTVoUTc5cGtXbkRoaGNGUHJnUmpEZ091ZVdDLXQ1RmVHZFR5YmlpUU5KMWJ4M1R5d1RMSnlRRC12REFRSi1qSktnSG1RY2tpeHpNak9aTFk1VHRTSDE2QzZ1MFlEYWZLQmlaczhxcDNsWUZsXzRibk1scUNmcDJjYW1oWk5mQU5wbjBYdUYyMXhXLVpWOXpYSGFlQ2kzczM3VV9XUi1mRVN0R3RZMVMwZHF2MVgtWUxEZjRBUjhPVTc2VUpZNkdJeHVQa2VCMGNMVGE1QjhtX1EtbEJpaVpiekdicmMzczEwWUd1Sk1QMVZFb2pvSDlLZnFURU90bWNIRzBTTnJ2cGhlMHVJYkptUUZ2S3RCWGdn?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [Page Six](https://news.google.com/rss/articles/CBMingJBVV95cUxNT0d6YU81LTVoUTc5cGtXbkRoaGNGUHJnUmpEZ091ZVdDLXQ1RmVHZFR5YmlpUU5KMWJ4M1R5d1RMSnlRRC12REFRSi1qSktnSG1RY2tpeHpNak9aTFk1VHRTSDE2QzZ1MFlEYWZLQmlaczhxcDNsWUZsXzRibk1scUNmcDJjYW1oWk5mQU5wbjBYdUYyMXhXLVpWOXpYSGFlQ2kzczM3VV9XUi1mRVN0R3RZMVMwZHF2MVgtWUxEZjRBUjhPVTc2VUpZNkdJeHVQa2VCMGNMVGE1QjhtX1EtbEJpaVpiekdicmMzczEwWUd1Sk1QMVZFb2pvSDlLZnFURU90bWNIRzBTTnJ2cGhlMHVJYkptUUZ2S3RCWGdn?oc=5)
+
+---
+
 ### [Hormonal changes could increase risk of breast cancer - The Citizen](https://news.google.com/rss/articles/CBMirgFBVV95cUxPYURhbUNjYUEtYVdLd2F1TE1NMUhWaWt4WmdleWdUVW92Mk50dElFTkhOTU5rYUV3MjVvM1Z2MDhCUFNhVjRxTjB4eHZlcGdqamZfS3JJenhzblFKZURjcGxJc0lfR2thVkhSb1ZLNzNBeEp6OTRlMHVuNFN0eHA5Y3JuRFU0b3gtY2NRcTJWbmVmMGpkd1Bkel9ZUkJGcWRpSHhmRTV6ejVPRGI0Qnc?oc=5)
 
 2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -478,6 +508,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPd
 
 ---
 
+### [FLI1 Variant Linked to Thrombocytopenia in a Child’s Case Report](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUHdUZlplNEhMbVRvNXVhZHdhSXhfVDMwY2ZmYWZqV1o0M0FqX3lGYU9sNVlMTGNDQ3pTNFJhQ1NQTjlRX0JLc2ZWMHdCLXJGRHd3NGhCSmNDS1U1bC1wQ0o5TzlyN293SkNaRFdFVUtubUx6MzRVR1pNOTAzU1g1eDFHLUJLMUliUE5DUU5OQnVSdw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">thrombocytopenia</span>
+
+<span class="news-basis">Link: “thrombocytopenia” → predicted indication “thrombocytopenia” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUHdUZlplNEhMbVRvNXVhZHdhSXhfVDMwY2ZmYWZqV1o0M0FqX3lGYU9sNVlMTGNDQ3pTNFJhQ1NQTjlRX0JLc2ZWMHdCLXJGRHd3NGhCSmNDS1U1bC1wQ0o5TzlyN293SkNaRFdFVUtubUx6MzRVR1pNOTAzU1g1eDFHLUJLMUliUE5DUU5OQnVSdw?oc=5)
+
+---
+
 ### [Emily In Paris Star Ashley Park Was Diagnosed With Cancer At 15: What Is Acute Myeloid Leukaemia?](https://news.google.com/rss/articles/CBMizAFBVV95cUxPUlZWVVU4WUNHeElTcng1dGdvMWh4bEc5VVhUaFk5dlByOWxiLTAyb0IxY29xX1NMUmszVDd6b0Q5d2UybVpEMWQ0YW0yS0hlRHNOZ0VtNFFEWDFMM3RBOU1tWUJ1NUZWMnpvYTZpMnJlOHlfQjlXWHg3ckctcmtNcy1pU3d0S1JPRmQ2eEdPVTFBell2U0o5UThXUVhINnd5bWZsYUU3YkdwN09CYjMxYUdILVA2RVhyS0xVdFlVOXBBZ1lGMzQwX3h2VTA?oc=5)
 
 2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">myeloid leukaemia</span>
@@ -488,53 +528,13 @@ Source: [NDTV](https://news.google.com/rss/articles/CBMizAFBVV95cUxPUlZWVVU4WUNH
 
 ---
 
-### [Fat distribution linked to immunotherapy for bile duct cancer — News-Medical](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUnQ4Y1dkZ1J2QVNKY3g3b0tySkNVbHNBM1B2UWgxckdOTmhSdlF0MklkRGcyZGs2TDVaUThWY3ZGNnEwbnFHMXU1VW5RVlNtbC1HN0ZPMlJNS3N4V3NtSXBjUENIWWowZmItM2prUWtGRzJBZm13YmpJZHFwS1dpTjdPOTVQZDBlaXNuazYyemdUbGlwU1E4bHJYaTVxd21iLVRqbk9pVEUzOHpsaVlLbA?oc=5)
-
-2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bile duct cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [UA.NEWS](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUnQ4Y1dkZ1J2QVNKY3g3b0tySkNVbHNBM1B2UWgxckdOTmhSdlF0MklkRGcyZGs2TDVaUThWY3ZGNnEwbnFHMXU1VW5RVlNtbC1HN0ZPMlJNS3N4V3NtSXBjUENIWWowZmItM2prUWtGRzJBZm13YmpJZHFwS1dpTjdPOTVQZDBlaXNuazYyemdUbGlwU1E4bHJYaTVxd21iLVRqbk9pVEUzOHpsaVlLbA?oc=5)
-
----
-
-### [From HER2 to TROP2... ADCs Expand Treatment Options for Breast Cancer](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YOU9PUVhvZjJvRTBUb1FYUzgtR2pKaDNwSVZpWlpIbGU0M0ZKaHNJMHlpVTdWcmZVVFBwcThqVjhwaDJhYndmQWx5cmFYLW8yR1A5MzdTSXJnOGNCUUVSSlR6c0Y?oc=5)
-
-2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [아시아경제](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YOU9PUVhvZjJvRTBUb1FYUzgtR2pKaDNwSVZpWlpIbGU0M0ZKaHNJMHlpVTdWcmZVVFBwcThqVjhwaDJhYndmQWx5cmFYLW8yR1A5MzdTSXJnOGNCUUVSSlR6c0Y?oc=5)
-
----
-
-### [When breast cancer appears to progress: recognizing pseudoprogression during treatment](https://news.google.com/rss/articles/CBMiXEFVX3lxTE00QzlEYzkyTHByeUF3Rmlkb1lJS2RIcDJHdW8wazBLWnBsWEM0ZGlRR0NRbVZiVHJnTVlScHlBYXIzbXdCdkMwYmZVVXN1QkdTSTdwQ2lORXcxcjJv?oc=5)
-
-2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE00QzlEYzkyTHByeUF3Rmlkb1lJS2RIcDJHdW8wazBLWnBsWEM0ZGlRR0NRbVZiVHJnTVlScHlBYXIzbXdCdkMwYmZVVXN1QkdTSTdwQ2lORXcxcjJv?oc=5)
-
----
-
-### [Where you live could influence your chances of surviving cancer](https://news.google.com/rss/articles/CBMisAFBVV95cUxNYWF1OTVwQ0hiQU1KSEJfRU5QMGd3Uk9nT2F3ZlRkNDl1Q3hSdldQZFpJbTI1YzVXMmQ3RDZPNS1qSjQ4MXFYNWNUREp6QktkSExrR3B6X0E0cWFuZGlpTjFMNkExajdlbUR0NmdScVlUbFhCZlEwWGU4YzU5eGViOWF0cFlBZ1dxbW51emJ6UzQ2YnpMWXlua3dlRkI3czF3d1gxelFxUkZxRVNtckp5MQ?oc=5)
+### [Q&A: What Are the Latest Daraxonrasib Results and Treatments for Pancreatic Cancer?](https://news.google.com/rss/articles/CBMipgFBVV95cUxPWG9iVWwyN2hYLWY5aUMwNDRCTU1BaDVxbnBua245UllCRDRjVnhkTkJ3WE9ZMDNPSUNHMTJURDJ0Z010WWdjeEJxTnU0ZThhbWFqZlNZRklSNnRLb2RvazhTcGtfYXhOZlFrWEprbU9YTERZcFZ2ZjE1OWdObUJpOW1BU1JqckZTdFRBUUdzVEx0MnVLOXVJenMyVHJMTjc5NEFXc3VB?oc=5)
 
 2026-12-31 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
 
-Source: [News-Medical](https://news.google.com/rss/articles/CBMisAFBVV95cUxNYWF1OTVwQ0hiQU1KSEJfRU5QMGd3Uk9nT2F3ZlRkNDl1Q3hSdldQZFpJbTI1YzVXMmQ3RDZPNS1qSjQ4MXFYNWNUREp6QktkSExrR3B6X0E0cWFuZGlpTjFMNkExajdlbUR0NmdScVlUbFhCZlEwWGU4YzU5eGViOWF0cFlBZ1dxbW51emJ6UzQ2YnpMWXlua3dlRkI3czF3d1gxelFxUkZxRVNtckp5MQ?oc=5)
-
----
-
-### [American Brain Tumor Association Grants: Up to $1,000 - Low Income Relief](https://news.google.com/rss/articles/CBMiigFBVV95cUxQVmJWdUFwWTlLWFI2VEtnejhCSF9YQ016UXBKNU9oMWliYUZFbEZsQndvRkVmZ0wxQ1JtRVJlMFZOTzlLSU5mZlFiS1Fpdm5uZWtuRWczVXg4TmxrQzFtSjZCWHVxai1HZGZaT0RSanAtRVo4OGItZ2RqY2Z5VVA3VEdkOE5RaDU5V0E?oc=5)
-
-2026-12-30 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Link: “tumor” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [Low Income Relief](https://news.google.com/rss/articles/CBMiigFBVV95cUxQVmJWdUFwWTlLWFI2VEtnejhCSF9YQ016UXBKNU9oMWliYUZFbEZsQndvRkVmZ0wxQ1JtRVJlMFZOTzlLSU5mZlFiS1Fpdm5uZWtuRWczVXg4TmxrQzFtSjZCWHVxai1HZGZaT0RSanAtRVo4OGItZ2RqY2Z5VVA3VEdkOE5RaDU5V0E?oc=5)
+Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxPWG9iVWwyN2hYLWY5aUMwNDRCTU1BaDVxbnBua245UllCRDRjVnhkTkJ3WE9ZMDNPSUNHMTJURDJ0Z010WWdjeEJxTnU0ZThhbWFqZlNZRklSNnRLb2RvazhTcGtfYXhOZlFrWEprbU9YTERZcFZ2ZjE1OWdObUJpOW1BU1JqckZTdFRBUUdzVEx0MnVLOXVJenMyVHJMTjc5NEFXc3VB?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Midodrine. 10 predicted indications."
 permalink: /news/midodrine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Midodrine News
@@ -54,6 +54,16 @@ Source: [The Korea Daily](https://news.google.com/rss/articles/CBMickFVX3lxTE9QN
 
 ---
 
+### [81-year-old man with dizziness and low blood pressure, Cabot PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ0NqYXNlaUc2bk4yeXRJWS0zNGM3ckx1Y1BxZG1WX1pjN1VLY0diOU9tUFF4YVBXMmdEejgwUkdsNV91aDh3RFBvaDR0ZjNnTzFmMHpuVUY3T1FLNThnWUVnZGhlb29GRmVlX19VdWFHVnpHRE84WmR4dm95aC1hTkF2QUxOQVhCaVFmb1lrTk1zblgxLURmeGxyLVFfcmF4RFNOOWN3SGxDaUc0a3pMbU1QRG01a2hfdkxJSUpLT2pUZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “low blood pressure” → predicted indication “hypotensive disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ0NqYXNlaUc2bk4yeXRJWS0zNGM3ckx1Y1BxZG1WX1pjN1VLY0diOU9tUFF4YVBXMmdEejgwUkdsNV91aDh3RFBvaDR0ZjNnTzFmMHpuVUY3T1FLNThnWUVnZGhlb29GRmVlX19VdWFHVnpHRE84WmR4dm95aC1hTkF2QUxOQVhCaVFmb1lrTk1zblgxLURmeGxyLVFfcmF4RFNOOWN3SGxDaUc0a3pMbU1QRG01a2hfdkxJSUpLT2pUZw?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWmdtM1l3M1BLck56dGwtNFRGdEVmR3U4TUdOdTVRdGlOLWwySnpwOFVzWTNPNGp1R183NXlfOTh1bW11UTVna3AtVGRGUnJxUVlELV95enMzMHhrcGQzVVZ3anVDaTlkX1YwM09EMWJDb2JqbWxjSXpvS2Q1SkxzVzluVktpVVgybXJGTmtwNDJYUEJYdTVEX2syc2lFZy1jQUlPSzJHNEdrZmY4MC16aGx1V203OTY2cV9fMmFXbjJsVWMzYUtHMW1CZUhKcjY0?oc=5)
+
+---
+
 ### [ADHD and Comorbid SUD: Can One Approach Treat Both?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVGNvWTZYNHRkUzJfM1c2N0NWQ1ZCa3NfbHBEWHlNb1NRNzQ0eFhhTlYtd1FxZDVhaS1RUk5uczgzc0VYSERKUEkybE9KS2FuRW00b1dfRlhsWWZBbVgtWHBSN08yZlBqNjd1dXdjWUxyZ2tqVmdveXZTcU5MNllxeXBSZmt4TU5yZHJDU1lmQjcxaWZNOGZIQ3J5WDhOYmxmSzFLY0pWckx4Qm8?oc=5)
 
 2026-12-31 <span class="news-indication-tag">ADHD</span>
@@ -64,6 +74,26 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVGNvWTZY
 
 ---
 
+### [Person with low blood pressure near Plaza Drive, Grass Valley CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxQNzRnRVBabnhXc0VWUEdzV0hnblh2TzBZT0p2b1NMUnMtTnJfZEdILWtGaFBFcUQtaHJyTjNFVHZTVjVlcDAtanFLTE5ubGRndXhNb0xUcjZjMXFOYTR4c3FvZkllZHEyUDFJcGtSamZoQVlJYjF1UTJJV0JkWnkxM0NOYXdvbDRNZ1lpa2cydHVWWFhXMzhmRGk4bmVfb1luMkZzSzBvQ3BGYWxVOExxSzd2a3BWbWg2SEpoRDdn?oc=5)
+
+2026-12-31 <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “low blood pressure” → predicted indication “hypotensive disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxQNzRnRVBabnhXc0VWUEdzV0hnblh2TzBZT0p2b1NMUnMtTnJfZEdILWtGaFBFcUQtaHJyTjNFVHZTVjVlcDAtanFLTE5ubGRndXhNb0xUcjZjMXFOYTR4c3FvZkllZHEyUDFJcGtSamZoQVlJYjF1UTJJV0JkWnkxM0NOYXdvbDRNZ1lpa2cydHVWWFhXMzhmRGk4bmVfb1luMkZzSzBvQ3BGYWxVOExxSzd2a3BWbWg2SEpoRDdn?oc=5)
+
+---
+
+### [Female patient with low blood pressure en route to hospital, Columbus OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxNWDh4a0VUelpzSDM4YkxxWnNBNFFITUJPZmMzcldieTFzbFJRM3Q2YVd1R0toaEJjY1NBTHIwUnQwQ3RIc0tQd19KLXNOTUJ6SWQxQXprOEF1WXRSbUQtb0kyejZ1QkhIdWFtTmxKc0w5emlqdURiTUdzelBiVk1saU5FNGp3c0x6RjdWWUtJNzF4OWh0ZC1GNi1KUFo5ZWdZSnpwS1JvdmRySTIzeWJ3cmJhNVRzOXlXanlEYndKa2VHaHV0ZDhtd2NDcEhVTW8?oc=5)
+
+2026-12-31 <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “low blood pressure” → predicted indication “hypotensive disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxNWDh4a0VUelpzSDM4YkxxWnNBNFFITUJPZmMzcldieTFzbFJRM3Q2YVd1R0toaEJjY1NBTHIwUnQwQ3RIc0tQd19KLXNOTUJ6SWQxQXprOEF1WXRSbUQtb0kyejZ1QkhIdWFtTmxKc0w5emlqdURiTUdzelBiVk1saU5FNGp3c0x6RjdWWUtJNzF4OWh0ZC1GNi1KUFo5ZWdZSnpwS1JvdmRySTIzeWJ3cmJhNVRzOXlXanlEYndKa2VHaHV0ZDhtd2NDcEhVTW8?oc=5)
+
+---
+
 ### [Eating a colourful diet may help ADHD, say scientists](https://news.google.com/rss/articles/CBMif0FVX3lxTE9WY08xM3VlQ1d6T3JwSkFZQ0t6TXhhUTk0Tk1NelV6UDk4bjBTdDdsVGhsWmlqYnk5T1JxWU5vWEctYXVGb0VqcFNBVVdBalRCNkVXUzI3TUV2QU1xM1BmYXhwTndXX3NZQ1BYTFNBajJEd25pTHdpeGJtNUpPQjg?oc=5)
 
 2026-12-31 <span class="news-indication-tag">ADHD</span>
@@ -71,6 +101,56 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVGNvWTZY
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [AOL.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE9WY08xM3VlQ1d6T3JwSkFZQ0t6TXhhUTk0Tk1NelV6UDk4bjBTdDdsVGhsWmlqYnk5T1JxWU5vWEctYXVGb0VqcFNBVVdBalRCNkVXUzI3TUV2QU1xM1BmYXhwTndXX3NZQ1BYTFNBajJEd25pTHdpeGJtNUpPQjg?oc=5) · [The Telegraph](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTVgxUG95Y2N0Q2JNUEgzdHo2cFBuQVhQcDBZVnZZaEd0X1BpYnlyTzFRRXhfeXdtWmZ6ZmNzd3g0MFZpZjRmWnQ0QS1NVDJ5eU90Q1cyYVBLOUdqV2tNdlBHRzFGSVRCNHZPM2s0NGdOcUdQa1JobWd2aVItSjFLOFRKMU16emtFbDZRX2ZHWEpFMEV1Y1BUYnhhUVZFVXVBTzNZ?oc=5)
+
+---
+
+### [Elderly woman with low blood pressure at apartment, Lancaster OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxNQllJai1HbWVqSWV0Wi0wMHlwcjhEQ19BM1lnb0lrTV83dTBudEVod3BkaFhSNjlsMWdIanZkODNsZ1dPQW1ZalJ6WDI2STd2bkhKbjN6SHN5V05NUmpRdjdaQnluV0VJZjM1TmhJMVF0dHpNZF9wVmZjMm1pSnVwYVZkUUxOalpDa3JWMTZ6WXFGazJLbWNCXzBRSFN3UmtZZm4wczZqU2h5aVp1MEVZZGU5eUo3d3RxaWFMNDV3?oc=5)
+
+2026-12-31 <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “low blood pressure” → predicted indication “hypotensive disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxNQllJai1HbWVqSWV0Wi0wMHlwcjhEQ19BM1lnb0lrTV83dTBudEVod3BkaFhSNjlsMWdIanZkODNsZ1dPQW1ZalJ6WDI2STd2bkhKbjN6SHN5V05NUmpRdjdaQnluV0VJZjM1TmhJMVF0dHpNZF9wVmZjMm1pSnVwYVZkUUxOalpDa3JWMTZ6WXFGazJLbWNCXzBRSFN3UmtZZm4wczZqU2h5aVp1MEVZZGU5eUo3d3RxaWFMNDV3?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPQUpaUVBLeUxlREFhRHNvVkgzNGh5VkU0Z21zU2hBVVZ3b3BaNlN0Vk5sRzJzWmZXRlBuYTUtRFNpTVdlY0FrMkZlVTFSS0x0d1RMeTYxQ0Q3NmFYeUpNbGM3SlRxUWNFcFFVdE80NUl1UktTQ00xX3JWVC03ZWYyaW52TEM4WlJGLVlpSE5oLU9jRTlVc1RvY1R2LUY1VkR5Q2hRQWxGWFEwTkNkRmRMVWg0N2tIeXZTREloeWRicUtseXZqdnFRN3hfMjBja1k?oc=5)
+
+---
+
+### [85-year-old female with low blood pressure on US-17, Elizabeth City NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPTm5OR0hTSzBmbjdaWVZqZDQ3VndrTVJLTjZta3lWRHo5MWJHMEVwX3lSNzZtMU9sYmVSMWY4VVNXVXZJTXJQa0xLWTdLWGNtTzBSaTJLcTBFSjhhTFk0WjRaYV9XaE9GRTA5ZVdEc3NmaTZiNDNlSm03OXFNNmlHZmNJNG1WcWViV1ZqY0tudkpZOGJmeVJyTUNxM0RwR2tONTJURm1mbUM4aFA2bUI3ZFBrdXpONnpVaGR0cDZ1U2J5eXZ0NzFYdjQ1MDQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “low blood pressure” → predicted indication “hypotensive disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPTm5OR0hTSzBmbjdaWVZqZDQ3VndrTVJLTjZta3lWRHo5MWJHMEVwX3lSNzZtMU9sYmVSMWY4VVNXVXZJTXJQa0xLWTdLWGNtTzBSaTJLcTBFSjhhTFk0WjRaYV9XaE9GRTA5ZVdEc3NmaTZiNDNlSm03OXFNNmlHZmNJNG1WcWViV1ZqY0tudkpZOGJmeVJyTUNxM0RwR2tONTJURm1mbUM4aFA2bUI3ZFBrdXpONnpVaGR0cDZ1U2J5eXZ0NzFYdjQ1MDQ?oc=5)
+
+---
+
+### [84-year-old male with low blood pressure and oxygen issues, Antioch CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxPWTBnOFhPckl4bW1NeEJmQkZMVmFZUDRja2pVbjd0Q1l1Sk1iNFFwMjJkVEdTWXRtMDNkU29ieXlGLXYtMnpIb3NidHVvUnhRbnFGY0dkdTlUbEVZdy03cmp4a0cydG5EZG05SUV0dnduS3NVMTBwUzB1Z2JjbV9keXlZSW0tS2tTN2FKMG40S0FlOWtqb0JYbVoxUG5rY1BXSmR6NjUwQW1jSWZlWU5tTE1KbGZVaG9WU0RwZUtNVjM0eTIxOGc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “low blood pressure” → predicted indication “hypotensive disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxPWTBnOFhPckl4bW1NeEJmQkZMVmFZUDRja2pVbjd0Q1l1Sk1iNFFwMjJkVEdTWXRtMDNkU29ieXlGLXYtMnpIb3NidHVvUnhRbnFGY0dkdTlUbEVZdy03cmp4a0cydG5EZG05SUV0dnduS3NVMTBwUzB1Z2JjbV9keXlZSW0tS2tTN2FKMG40S0FlOWtqb0JYbVoxUG5rY1BXSmR6NjUwQW1jSWZlWU5tTE1KbGZVaG9WU0RwZUtNVjM0eTIxOGc?oc=5)
+
+---
+
+### [102-year-old female with low blood pressure en route to hospital, Boynton Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUHJZcW1wYlhrc19QV1FfMC1iUWdYT3Z3dmRlck9FRUxPZ1pwNlpwZ1I2dE9wdlVzbWpPWlllS05SLXdET04wSUxJVWV6ZFo0aExub1Y5ZWFyT1VyNTQ1bl9mTzAxM2ltR1VORXNlMnNrMEt6QlNtREpaQXBCYjhPNUxsc083QnFxdDhQWTU0THZpd3VER1dfRGVydE1ROE14cjZEV3BJV2dNUHpfWE5ZVU9udm5uSjB2UU5tOVRrVWo5X051U1BjU3I5MHVEQ2xBNUd5Y3dOdEhtTjg?oc=5)
+
+2026-12-31 <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “low blood pressure” → predicted indication “hypotensive disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUHJZcW1wYlhrc19QV1FfMC1iUWdYT3Z3dmRlck9FRUxPZ1pwNlpwZ1I2dE9wdlVzbWpPWlllS05SLXdET04wSUxJVWV6ZFo0aExub1Y5ZWFyT1VyNTQ1bl9mTzAxM2ltR1VORXNlMnNrMEt6QlNtREpaQXBCYjhPNUxsc083QnFxdDhQWTU0THZpd3VER1dfRGVydE1ROE14cjZEV3BJV2dNUHpfWE5ZVU9udm5uSjB2UU5tOVRrVWo5X051U1BjU3I5MHVEQ2xBNUd5Y3dOdEhtTjg?oc=5)
+
+---
+
+### [92-year-old man with heart issues and low blood pressure, Birmingham AL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxNWEFocVFjOFBEZXk5SG5qaEZ1WXMzTWdCU3F0U1hCdlZJYmU2YUR5UHdsdEdTSkNlTFFxVnpINjhJMEtKTzJnVXF5YjdRVDhwemY1eW1HV0c3NC1xV09sOGhwR3ZzQUxFZXZDb0V4Q2NUNTV6Mkt2UWV6VTNCRHpDVmhzbmczb1BsUUxRd3JheU44WDJBVlNnbTlTYWxESzFLbnFEbjRBLVBNbTVidjlHa2dpLWtSa3Q5VkhLcXNhbFBXNldjNFNjOGRobTM?oc=5)
+
+2026-12-31 <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “low blood pressure” → predicted indication “hypotensive disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxNWEFocVFjOFBEZXk5SG5qaEZ1WXMzTWdCU3F0U1hCdlZJYmU2YUR5UHdsdEdTSkNlTFFxVnpINjhJMEtKTzJnVXF5YjdRVDhwemY1eW1HV0c3NC1xV09sOGhwR3ZzQUxFZXZDb0V4Q2NUNTV6Mkt2UWV6VTNCRHpDVmhzbmczb1BsUUxRd3JheU44WDJBVlNnbTlTYWxESzFLbnFEbjRBLVBNbTVidjlHa2dpLWtSa3Q5VkhLcXNhbFBXNldjNFNjOGRobTM?oc=5)
 
 ---
 
@@ -461,86 +541,6 @@ Source: [Magzter](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdVFaaHdLS
 <span class="news-basis">Link: “low blood pressure” → predicted indication “hypotensive disorder” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcVdXOGlkN3Y4OFNLeUVLZzFZaXlORjdVZ2UzM2o0blBoZUNkWE9iWHM4OHc1Rl80TXhHN0t4NTR0NG1IWkpaOGk0Zkd4NnRGTnc2WkJ5ODVqaVdLUzd5ZEpnWVJFUmZ2TnF5bUQ3TDBxRzk3QTdFREp1bzFBWFNyTmh2ZnRmOXBMcWdCdnlxUW4xNTJfTzEyUTIzb2s5aldtWVpxcFVnLTVYSm9QczkwRFlTX3QzSjl5S1kxak1XTDViamVBQVJaNktTMVhQRjNuaXViWjlORkZVQQ?oc=5)
-
----
-
-### [First-in-Class ADHD Therapy Simtriyo Now Available in the US - Neurology Advisor](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWl1S21vVlFLTVRTRmZ0Y0llZy1lTGJfYmJRWEFwS3FzNGZmaG4xcm5LSDZReTI2QVBLUkdCR3ZfTGktTG9YX2o2ZDZzbWVHR3pqcDg1NVBqd1JaZjVieDhZZzhOM2gzdjlveU5WT24xUEVyVDJpYkgyWXVoakRKZWdxb2hnS3FjS21abWxCcDhoZGtwY0R3?oc=5)
-
-2026-12-18 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWl1S21vVlFLTVRTRmZ0Y0llZy1lTGJfYmJRWEFwS3FzNGZmaG4xcm5LSDZReTI2QVBLUkdCR3ZfTGktTG9YX2o2ZDZzbWVHR3pqcDg1NVBqd1JaZjVieDhZZzhOM2gzdjlveU5WT24xUEVyVDJpYkgyWXVoakRKZWdxb2hnS3FjS21abWxCcDhoZGtwY0R3?oc=5)
-
----
-
-### [Arayhu Approval Offers New Liquid Atomoxetine Option for ADHD - Neurology Advisor](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYkMwWnJZeTlfWXVRVGN2ajIwNGF3VjREenUwMzk4bElUMDFRamFMS0tFeFZGN3o1NjBsbkwwRW9QN2lKamZHS0pEd3MwVHNLbG4wZGxTUWZ2U1FJYzJWcGFfUy1PRnl3Z1J6RENJV0NFZUI1cmVxTUk2UnhlSW15ZGk5SUtnZG9QMy14UGpERVoyckU?oc=5)
-
-2026-12-18 <span class="news-drug-tag">Atomoxetine</span> <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYkMwWnJZeTlfWXVRVGN2ajIwNGF3VjREenUwMzk4bElUMDFRamFMS0tFeFZGN3o1NjBsbkwwRW9QN2lKamZHS0pEd3MwVHNLbG4wZGxTUWZ2U1FJYzJWcGFfUy1PRnl3Z1J6RENJV0NFZUI1cmVxTUk2UnhlSW15ZGk5SUtnZG9QMy14UGpERVoyckU?oc=5)
-
----
-
-### [Diet, supplements, and ADHD: What helps, what doesn't, and what matters most - Contemporary Pediatrics](https://news.google.com/rss/articles/CBMitAFBVV95cUxNd1dfbk1mZm85VTJTeFhVcnBlb0VYMHNyaW9UeHZKR1FTUkRzczFUdElYNW83TVdLdXU1VGhBQ3FxOVFnVWpBWWFXZjF5aUZoTFJMaG1vbVpwdno2V0lNeGp0Y0xnV1ktZFZzY3YzalRkSFVEWTI0aF9QY0NsRHM2VGFLaWV2M0tkNWJnd1dyYzNCOTgyQklaSUcwSFJUY0NNLUZGYXF1ei1CS09pWEtnTTV0dXk?oc=5)
-
-2026-12-17 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Contemporary Pediatrics](https://news.google.com/rss/articles/CBMitAFBVV95cUxNd1dfbk1mZm85VTJTeFhVcnBlb0VYMHNyaW9UeHZKR1FTUkRzczFUdElYNW83TVdLdXU1VGhBQ3FxOVFnVWpBWWFXZjF5aUZoTFJMaG1vbVpwdno2V0lNeGp0Y0xnV1ktZFZzY3YzalRkSFVEWTI0aF9QY0NsRHM2VGFLaWV2M0tkNWJnd1dyYzNCOTgyQklaSUcwSFJUY0NNLUZGYXF1ei1CS09pWEtnTTV0dXk?oc=5)
-
----
-
-### [What to know about new ADHD medication](https://news.google.com/rss/articles/CBMib0FVX3lxTE9nc3ZUVFVfYWpfU3YwcVdOVzdMMmwxaFVCSmdrZ28zb2dBZmNJbC1sc20yYkpsQ09VZHVmd1lfU0ZZVVVydlkyZDY3ODFTbUFrQzhVYzFWb3VJSkRzdElPQUozMlJZWE5IWU10eTY4VQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [WBUR](https://news.google.com/rss/articles/CBMib0FVX3lxTE9nc3ZUVFVfYWpfU3YwcVdOVzdMMmwxaFVCSmdrZ28zb2dBZmNJbC1sc20yYkpsQ09VZHVmd1lfU0ZZVVVydlkyZDY3ODFTbUFrQzhVYzFWb3VJSkRzdElPQUozMlJZWE5IWU10eTY4VQ?oc=5)
-
----
-
-### [When Autism and ADHD Overlap: Recognizing and Treating Both](https://news.google.com/rss/articles/CBMirAFBVV95cUxNbGlnTlpNYTZRczdkQzZsNG15QUs5M3RiT3RrM2FjYUYyVmZrdzE2dnM1RWFPVUM3SnVVbzRTdGF6c29WVGswNkl6MkdrYTdDcHVtMFRKWG9EX1QxTG40ZUk0bWc0YnNIVGNjWDFUMHU3M2pPM2ZNbnZLQjBTX0JUT21IMUtzOTRtYnJDNXJOQkpOblhtWVE1akJ6bzVKbTJiRnk4em02WF9saFFt?oc=5)
-
-2026-12-17 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxNbGlnTlpNYTZRczdkQzZsNG15QUs5M3RiT3RrM2FjYUYyVmZrdzE2dnM1RWFPVUM3SnVVbzRTdGF6c29WVGswNkl6MkdrYTdDcHVtMFRKWG9EX1QxTG40ZUk0bWc0YnNIVGNjWDFUMHU3M2pPM2ZNbnZLQjBTX0JUT21IMUtzOTRtYnJDNXJOQkpOblhtWVE1akJ6bzVKbTJiRnk4em02WF9saFFt?oc=5)
-
----
-
-### [69-year-old man with low blood pressure and breathing trouble, Southington CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQbGNLclRpWE5OMkt4eUZBdU1Oa2FLVThBQVhCcUFkV1J4bG1jMFBGcDA3aFZOQTFmQmhCd3JxSDYtX3EwMjFDUEtJeWhBOF9JTW9McUhHcUFDb1BJc1UzMm5kNVNVQ0luVDhXN3lSeWxNa1FYT0xBLUdUZ2FGNnlyTnlldEhnNWtfQi1Ia3JwR0FsZGtCU2ZBWHZJMm9sbzd0clBaNXJXVXBQd1Q4eE9CakxxSFo2M1NBRVhoM2xjWVZRelpndkthb0FfRUZaWHc?oc=5)
-
-2026-12-17 <span class="news-indication-tag">low blood pressure</span>
-
-<span class="news-basis">Link: “low blood pressure” → predicted indication “hypotensive disorder” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQbGNLclRpWE5OMkt4eUZBdU1Oa2FLVThBQVhCcUFkV1J4bG1jMFBGcDA3aFZOQTFmQmhCd3JxSDYtX3EwMjFDUEtJeWhBOF9JTW9McUhHcUFDb1BJc1UzMm5kNVNVQ0luVDhXN3lSeWxNa1FYT0xBLUdUZ2FGNnlyTnlldEhnNWtfQi1Ia3JwR0FsZGtCU2ZBWHZJMm9sbzd0clBaNXJXVXBQd1Q4eE9CakxxSFo2M1NBRVhoM2xjWVZRelpndkthb0FfRUZaWHc?oc=5)
-
----
-
-### [‘ADHD Simulator’ Shows What Everyday Life With ADHD Can Feel Like - International Business Times](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrd1JwU2VSSjNWOE1fdUkwV0NERUNOeWRYV1VYYy1vVURnOXVWMHFDUDNWbGZjN0lhdm1kanRPQnlCQUJkbDVEbDN3M1NNU2ZybTdCbUJmQWNHeEpKWURDcWlTbnp2WjQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [International Business Times](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrd1JwU2VSSjNWOE1fdUkwV0NERUNOeWRYV1VYYy1vVURnOXVWMHFDUDNWbGZjN0lhdm1kanRPQnlCQUJkbDVEbDN3M1NNU2ZybTdCbUJmQWNHeEpKWURDcWlTbnp2WjQ?oc=5)
-
----
-
-### [The popular idea of ‘masked’ autism and ADHD doesn’t add up](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5)
-
-2026-12-17 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Psyche](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5)
 
 ---
 

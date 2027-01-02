@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bedaquiline. 4 predicted indications."
 permalink: /news/bedaquiline/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Bedaquiline News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Bedaquiline?">
-<strong>Bedaquiline</strong> currently has <strong>7 news articles</strong>, with 4 predicted indications.
+<strong>Bedaquiline</strong> currently has <strong>8 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Bedaquiline with the latest 
 <p><a href="{{ '/drugs/bedaquiline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Liver fluke: why treatment timing matters](https://news.google.com/rss/articles/CBMikgFBVV95cUxOeUlIOWVNREduVU9YYzc3aDlSellMWEQ3WTBCRTZMMVpoVTVCTTR4SVRSVHJvbWNuYWFKMGNQVk1BekJEQmU0aFdVWW54bjNOYTFlX09yZFJBZzNSbVZJbFhDcjQ0MklYdHlnNE4wRFE5T2RVbl9CVTFtZXBqQkhzV0RvTlJ6WURRVGstU3ZtWExMQQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">liver fluke</span>
+
+<span class="news-basis">Link: “liver fluke” → predicted indication “fascioliasis” (L5)</span>
+
+Source: [www.omaghnow.co.uk](https://news.google.com/rss/articles/CBMikgFBVV95cUxOeUlIOWVNREduVU9YYzc3aDlSellMWEQ3WTBCRTZMMVpoVTVCTTR4SVRSVHJvbWNuYWFKMGNQVk1BekJEQmU0aFdVWW54bjNOYTFlX09yZFJBZzNSbVZJbFhDcjQ0MklYdHlnNE4wRFE5T2RVbl9CVTFtZXBqQkhzV0RvTlJ6WURRVGstU3ZtWExMQQ?oc=5)
+
+---
 
 ### [The woman's preference for eating raw food led to her contracting liver fluke infection.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSzdmcDJHSEl3V1U2S3ZQYmoxZDl5ZTdsTzNpc0xZMWxHSGFMZ184Tnk0bDJDTWRoc3lId25HNFpibFh0dmU1WndxbkZzQURRc0ZGdjlmdkNqbjAzTVdUSkxwUEpyMjJhX04tendJVGRnYUZicGY3Y2t3TFdaMk5ZcU8xNU9JWG02OENR?oc=5)
 

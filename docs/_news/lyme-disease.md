@@ -3,9 +3,9 @@ layout: default
 title: "lyme disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lyme disease. 11 articles, 1 related drugs."
+description: "Health news about lyme disease. 12 articles, 1 related drugs."
 permalink: /news/lyme-disease/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # lyme disease News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about lyme disease?">
-<strong>lyme disease</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
+<strong>lyme disease</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “lyme disease” and li
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Drexel graduates create award-winning video game to teach families about tick bites, Lyme disease](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT25JX0Y5RXp5bVF0S3VudVB5V1hqbHc0a1pncTZtenpqa2Z1RTVFV09XX2w4OTlXdVhiNE1ONXdJR09zMURaTTdxWHY3MlVvcFh0S19qQzZqTE5vZzFvUGtzU29pTjF6cE9EeEx0bEk1c3hET1ZzRGx6eU9IYTRXRmZkdGl6SHo0MWlMbVdtMjl3bWRTUG1Rb1RaSzUweVdCN1VCdWRwUnRlWC03NGxnNERIdlJqa0Q4cmpKODhGalo?oc=5)
+
+2026-12-31
+
+Source: [cbs19.tv](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT25JX0Y5RXp5bVF0S3VudVB5V1hqbHc0a1pncTZtenpqa2Z1RTVFV09XX2w4OTlXdVhiNE1ONXdJR09zMURaTTdxWHY3MlVvcFh0S19qQzZqTE5vZzFvUGtzU29pTjF6cE9EeEx0bEk1c3hET1ZzRGx6eU9IYTRXRmZkdGl6SHo0MWlMbVdtMjl3bWRTUG1Rb1RaSzUweVdCN1VCdWRwUnRlWC03NGxnNERIdlJqa0Q4cmpKODhGalo?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZ3dKVU1BNGU3TVEyeFlSZld2bFA1WHNHd2loekF0dXg2Z2taeWV4bG5LUVR5RFhBaUliaTBLYVEwMGdUdDNoRU90MFVfZHVQV1NsdTNMN1hYT3p2dEhXY3UzS2E0RFhHSjlNR09pQnc3Sm9SenU5dk9uWkpsdHZmWXI5Qzh2UzJ3LUNnX3RsYWhhVGdiQ3NaeVI5MGVaN1dCODNoVU5JekVEZnlTQU40dUhEMkpEdUhPVHNlUlRCcldUN3FqSmxZX285T0dOX2ttNURmQnBlUHBBcTl5V2w2WFZmdw?oc=5)
+
+---
 
 ### [Lyme Disease Research 2026: Persistent Symptoms and Treatment - Creative Loafing Charlotte](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSHMtNEY3MDB5SFFBRkJ0WWlTcXI4Mk9GZ1lQM0NQNk5yaHhKWFNmbnN2MWZxV3I2TWN5X3lyS1FxaGdLYlhFZHdncHliRXdxVDV0STNyaUt3ZHhkX2RwbDUteksxR0o2T0Z1YmR0T0JGdmhZUmtxQ3EtUVdDemx5VGlVdjN3SU5uS3pJ?oc=5)
 

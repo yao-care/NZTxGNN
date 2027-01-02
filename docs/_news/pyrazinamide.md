@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pyrazinamide. 10 predicted indications."
 permalink: /news/pyrazinamide/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Pyrazinamide News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Pyrazinamide?">
-<strong>Pyrazinamide</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
+<strong>Pyrazinamide</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Pyrazinamide with the latest
 <p><a href="{{ '/drugs/pyrazinamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [Drexel graduates create award-winning video game to teach families about tick bites, Lyme disease](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT25JX0Y5RXp5bVF0S3VudVB5V1hqbHc0a1pncTZtenpqa2Z1RTVFV09XX2w4OTlXdVhiNE1ONXdJR09zMURaTTdxWHY3MlVvcFh0S19qQzZqTE5vZzFvUGtzU29pTjF6cE9EeEx0bEk1c3hET1ZzRGx6eU9IYTRXRmZkdGl6SHo0MWlMbVdtMjl3bWRTUG1Rb1RaSzUweVdCN1VCdWRwUnRlWC03NGxnNERIdlJqa0Q4cmpKODhGalo?oc=5)
+
+2026-12-31 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [cbs19.tv](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT25JX0Y5RXp5bVF0S3VudVB5V1hqbHc0a1pncTZtenpqa2Z1RTVFV09XX2w4OTlXdVhiNE1ONXdJR09zMURaTTdxWHY3MlVvcFh0S19qQzZqTE5vZzFvUGtzU29pTjF6cE9EeEx0bEk1c3hET1ZzRGx6eU9IYTRXRmZkdGl6SHo0MWlMbVdtMjl3bWRTUG1Rb1RaSzUweVdCN1VCdWRwUnRlWC03NGxnNERIdlJqa0Q4cmpKODhGalo?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZ3dKVU1BNGU3TVEyeFlSZld2bFA1WHNHd2loekF0dXg2Z2taeWV4bG5LUVR5RFhBaUliaTBLYVEwMGdUdDNoRU90MFVfZHVQV1NsdTNMN1hYT3p2dEhXY3UzS2E0RFhHSjlNR09pQnc3Sm9SenU5dk9uWkpsdHZmWXI5Qzh2UzJ3LUNnX3RsYWhhVGdiQ3NaeVI5MGVaN1dCODNoVU5JekVEZnlTQU40dUhEMkpEdUhPVHNlUlRCcldUN3FqSmxZX285T0dOX2ttNURmQnBlUHBBcTl5V2w2WFZmdw?oc=5)
+
+---
 
 ### [Facial paralysis due to complications from middle ear infection.](https://news.google.com/rss/articles/CBMib0FVX3lxTFBJS3dSTmNoMXd6NFE4aTRfNnFPc2RwUldvVU9TVGhQMWo0SlRBV3VIY2NTQUs4SGxBLU5sLUFZZHpOcXFrSXdHd0k5em1KOFEtc0o5WUI1M0RxbXM4V056TkFrU2wwaVZDdjMyM09jTQ?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>40 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (39)
+
+### [New “long COVID” guideline series launches in CMAJ](https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2YldIdmczYUJSTEdYTzRxZ1M2RW1yd2FFTTUxd3BaTmJnZDFZeGZzMlFsVHItX1h5dGk2YnNzMkRlR3JHcHJwRDd6NVNmallyY1plZEdXREI3OHItS3hYOGNWTmJkZw?oc=5)
+
+2027-01-02 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [www.hospitalnews.com](https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2YldIdmczYUJSTEdYTzRxZ1M2RW1yd2FFTTUxd3BaTmJnZDFZeGZzMlFsVHItX1h5dGk2YnNzMkRlR3JHcHJwRDd6NVNmallyY1plZEdXREI3OHItS3hYOGNWTmJkZw?oc=5)
+
+---
+
+### [Could ketamine ease long COVID symptoms? Texas researchers see promise - San Antonio Express](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdHNWOE9PM2dNN3dlMWx1bEYzYmJ5TVFKcXhiLURxelJMR19iZ3lnOEUtUWdISXJqTFlEcmh0N2pENEhaaXItWjJqbHl0SC12R2dGRFRuaDNFck4wOFg4M2JpTElNT2NzU21IQTd1RnVWeWZJaXdhUThZNFdadThUOEV4VzJUeGFlQXhlUThnY08zZ05oRUx4N0hoQS0zUVdVTjVwSWRFeE1zT1lMVFE?oc=5)
+
+2026-12-31 <span class="news-drug-tag">Ketamine</span> <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [San Antonio Express-News](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdHNWOE9PM2dNN3dlMWx1bEYzYmJ5TVFKcXhiLURxelJMR19iZ3lnOEUtUWdISXJqTFlEcmh0N2pENEhaaXItWjJqbHl0SC12R2dGRFRuaDNFck4wOFg4M2JpTElNT2NzU21IQTd1RnVWeWZJaXdhUThZNFdadThUOEV4VzJUeGFlQXhlUThnY08zZ05oRUx4N0hoQS0zUVdVTjVwSWRFeE1zT1lMVFE?oc=5)
+
+---
 
 ### [Adults with long COVID reported less brain fog after ketamine injections in a pilot trial - 2 Minute Medicine](https://news.google.com/rss/articles/CBMivwFBVV95cUxQcHM1dlEzTURiSmM4Q1NUeDJCSDc0QnFfc2lXZnQwQ0FhUXQ3RlduaDBvSGVxZ002T3RvSV9GQmNqa2M4Y3RESlp5VE9UUkhwSHVXMHotVzZTTmlRLTBTYkFDVTZjVUtpWk5YWTJuam8yd1ZLUUpUQUpJSUlyZ1NaSy11bnhtSnNPLTBsR3lJY0k4SmszNnBuMk9rUll5NkVnZGJwcFpQQzNZV2dGSmJvZ0ZZWlVXRGx4MFRMQnlOZw?oc=5)
 
@@ -411,36 +431,6 @@ Source: [CORDIS](https://news.google.com/rss/articles/CBMirAFBVV95cUxObjNObzFtcm
 <span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
 
 Source: [UW Medicine | Newsroom](https://news.google.com/rss/articles/CBMihwFBVV95cUxOTnpYQ2xZYVRSNENsQlhwTzRpWWZYVHdQbXRvVkxaVW8teG5GTWJDYlhxVmxhVzNKcUIzRU1UWGtPTF9pVVlXdXAzb25PdG9MVG44anhCdDhERjFobUV2T1JjTUJLSENDcU9iNUwxcllKYllQVFRfSFhjal91UU9xeGxHVU1lZ3c?oc=5)
-
----
-
-### [Verrica Pharmaceuticals Announces Completion of Enrollment in COVE-3, the Second of Two Pivotal Phase 3 Trials of YCANTH® for the Treatment of Common Warts - The Manila Times](https://news.google.com/rss/articles/CBMi0AJBVV95cUxPZkN2aEZTR3BnSDNXTGNJS04zNHRZcFRuUDBiSDNyM29nWmk0YklUMVE4TUVnNkhPNEI4SnFLRUFfNGhvZFQ3ZEl3VTZfM1pFYTBLTmVHRVdwV1ZncEdMbDJLbW9BUHZtU2pVN014VHhTTGtxd1RUM20zV19ZNFpXX3ItSGZTYTlRRU5KVHhkblIyVFZKQjFUWVNYdG1PbDVEdlljY3VhckdEbkZRSDcwamJjLUNDQVpvbWxyQy1FdV9JQ3U2M3RSTGJMMnJtbWg5U1ppVXRxR2ZJX1h4VkF1LVBOWVpCeEE4UG9JbzBWZ2tKdy1fWVpRbWVFT0dLdDNkbDdRMDEwbU1GLS1JWXliYTNiTUI1SGxDNHNzS0hjMGd1UDhFNDNkUTNmNGtXRFc3MWFvSHNfMGlMbUk4dUNqd1psU3JNTGpVTGtodHlwYkvSAdACQVVfeXFMT2ZDdmhGU0dwZ0gzV0xjSUtOMzR0WXBUblAwYkgzcjNvZ1ppNGJJVDFROE1FZzZITzRCOEpxS0VBXzRob2RUN2RJd1U2XzNaRWEwS05lR0VXcFdWZ3BHTGwyS21vQVB2bVNqVTdNeFR4U0xrcXdUVDNtM1dfWTRaV19yLUhmU2E5UUVOSlR4ZG5SMlRWSkIxVFlTWHRtT2w1RHZZY2N1YXJHRG5GUUg3MGpiYy1DQ0Fab21sckMtRXVfSUN1NjN0UkxiTDJybW1oOVNaaVV0cUdmSV9YeFZBdS1QTllaQnhBOFBvSW8wVmdrSnctX1laUW1lRU9HS3QzZGw3UTAxMG1NRi0tSVl5YmEzYk1CNUhsQzRzc0tIYzBndVA4RTQzZFEzZjRrV0RXNzFhb0hzXzBpTG1JOHVDandabFNyTUxqVUxraHR5cGJL?oc=5)
-
-2026-12-03 <span class="news-indication-tag">warts</span>
-
-<span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMi0AJBVV95cUxPZkN2aEZTR3BnSDNXTGNJS04zNHRZcFRuUDBiSDNyM29nWmk0YklUMVE4TUVnNkhPNEI4SnFLRUFfNGhvZFQ3ZEl3VTZfM1pFYTBLTmVHRVdwV1ZncEdMbDJLbW9BUHZtU2pVN014VHhTTGtxd1RUM20zV19ZNFpXX3ItSGZTYTlRRU5KVHhkblIyVFZKQjFUWVNYdG1PbDVEdlljY3VhckdEbkZRSDcwamJjLUNDQVpvbWxyQy1FdV9JQ3U2M3RSTGJMMnJtbWg5U1ppVXRxR2ZJX1h4VkF1LVBOWVpCeEE4UG9JbzBWZ2tKdy1fWVpRbWVFT0dLdDNkbDdRMDEwbU1GLS1JWXliYTNiTUI1SGxDNHNzS0hjMGd1UDhFNDNkUTNmNGtXRFc3MWFvSHNfMGlMbUk4dUNqd1psU3JNTGpVTGtodHlwYkvSAdACQVVfeXFMT2ZDdmhGU0dwZ0gzV0xjSUtOMzR0WXBUblAwYkgzcjNvZ1ppNGJJVDFROE1FZzZITzRCOEpxS0VBXzRob2RUN2RJd1U2XzNaRWEwS05lR0VXcFdWZ3BHTGwyS21vQVB2bVNqVTdNeFR4U0xrcXdUVDNtM1dfWTRaV19yLUhmU2E5UUVOSlR4ZG5SMlRWSkIxVFlTWHRtT2w1RHZZY2N1YXJHRG5GUUg3MGpiYy1DQ0Fab21sckMtRXVfSUN1NjN0UkxiTDJybW1oOVNaaVV0cUdmSV9YeFZBdS1QTllaQnhBOFBvSW8wVmdrSnctX1laUW1lRU9HS3QzZGw3UTAxMG1NRi0tSVl5YmEzYk1CNUhsQzRzc0tIYzBndVA4RTQzZFEzZjRrV0RXNzFhb0hzXzBpTG1JOHVDandabFNyTUxqVUxraHR5cGJL?oc=5)
-
----
-
-### [People’s Pharmacy: Reader says coconut oil helped deal with wart, skin tags - The Spokesman](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">wart</span> <span class="news-indication-tag">skin tags</span>
-
-<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
-
-Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
-
----
-
-### [About 22 million Americans have common warts; no FDA-approved prescription drug treats them. Both trials are fully enrolled. - Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb0xJUlUyQ3VZMTdvUGRCR25za0tiUjJJSEdYUVRTelBHSEgtM091SDYxTkJNR0hVTWVJVHdqVm85eE5yay1Ud2VSd2xwY1lpakNYVHlUZzAwanVEaDdJVWFSRWp5R3ktUG5xTVdNNGxhNXFpQWlGZjNmYlFzbTV6bkZKSmxfVjhoR3JQSjJiMTRNVXZPTTVFMm5EcHNuQ3Y1cVRna3FXQThZVGQxTnVWRXE0dDJNU2VHbDhTUVo3eTU?oc=5)
-
-2026-12-03 <span class="news-indication-tag">warts</span>
-
-<span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
-
-Source: [Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb0xJUlUyQ3VZMTdvUGRCR25za0tiUjJJSEdYUVRTelBHSEgtM091SDYxTkJNR0hVTWVJVHdqVm85eE5yay1Ud2VSd2xwY1lpakNYVHlUZzAwanVEaDdJVWFSRWp5R3ktUG5xTVdNNGxhNXFpQWlGZjNmYlFzbTV6bkZKSmxfVjhoR3JQSjJiMTRNVXZPTTVFMm5EcHNuQ3Y1cVRna3FXQThZVGQxTnVWRXE0dDJNU2VHbDhTUVo3eTU?oc=5)
 
 ---
 

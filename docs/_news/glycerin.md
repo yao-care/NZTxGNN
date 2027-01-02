@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Glycerin. 10 predicted indications."
 permalink: /news/glycerin/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Glycerin News
@@ -151,6 +151,16 @@ Source: [San Mateo Daily Journal](https://news.google.com/rss/articles/CBMi9AFBV
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [The News International](https://news.google.com/rss/articles/CBMisAFBVV95cUxObDhFVi1sSnhVWEE2cy1mamY0N0s2LUotV29KeTVaWkhmY19yc04wYmVtMVZLM203ZmF0Z0YtT0c0RUdVeDNlYkNfUzJWMlFTdl9TbXVWRy1mZGdIek0wVDBralZ1ck1oUTFoSDVHSkNCcW5fVjlRbm5wSUc2b3paUm0ySVB2MUw1MDd0YkpMRV9HRzgweWZCM21EMWJKYWJlZ3lmTE5zS24yRTFzNVBCYtIBrAFBVV95cUxQZTZ0bmpaR0x4NzJzeDNfbzcxQzhqVERQUnktWmU5UWh1TUNjMmo1dkhwejZZRW92bTBnT3I1NGpxdENKbWNUNGZsWExvUWlXLXJTdjd0MHhWTGZpS2dhMVlZak9SV2ZneFowWDVwc0tTNVBWMms2cTktV0h5WUU0OHVRcko4dWxhekNjeE9OcmE0Vk9XN05wRHRQclVnYUhSbUF4U0JMZWhVQnR6?oc=5)
+
+---
+
+### [Balding cure: We may finally have a simple way to reverse hair loss - BBC Science Focus Magazine](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZGVaT3dvbXRzQ0pfNlZuVzZyZXlWY2N1dGNKMWdRMWQwZFpUT3g4ZHdhcGU2RVRoZ2N0V1dRUFlIZThJRkxCcjZ1TUVlN1QtSXB2Q3pFN05OVHNQYmFKV0VwNFBGQWVXOGg4WjJDVmZlRWJmeXVSQ2lnNjBndHVLcnl0NTRScl95Zm16aE5yTzI0WXZjd09CRmJQMGxwN1k2eEtqSDlWcndCakZkdDl4SjJR?oc=5)
+
+2026-12-31 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [BBC Science Focus Magazine](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZGVaT3dvbXRzQ0pfNlZuVzZyZXlWY2N1dGNKMWdRMWQwZFpUT3g4ZHdhcGU2RVRoZ2N0V1dRUFlIZThJRkxCcjZ1TUVlN1QtSXB2Q3pFN05OVHNQYmFKV0VwNFBGQWVXOGg4WjJDVmZlRWJmeXVSQ2lnNjBndHVLcnl0NTRScl95Zm16aE5yTzI0WXZjd09CRmJQMGxwN1k2eEtqSDlWcndCakZkdDl4SjJR?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMiigFBVV9
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUk9yTTNuYWE3MHBYcDhHbFBjeEJoV3pTLWVhcy1QQmFyMUp4UnJDakRvT2x1T091bkRzNi1CQm1fV25JVHBkSlNNVEs1LTRFdV9BYWItX1dONnZBLXRIXzZKamVWWllZSVJkMGRPVDBicVIzVnF2VjJaWGwyX3RDc2k2eDY4eWMzdW0zUmtwTDhjQ2s0Z21KZFh3bjEtYWpOWGV4bFRTWGlqd1czYXRhX2d3NGJGVnZNbUkxZmlDM2JMblpfUXlVeU5ZN213THpU?oc=5)
-
----
-
-### [Nektar initiates Phase III trial of rezpegaldesleukin for alopecia areata](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWHdrTFZ2VHN5N3Vwa1dYRVZBNkN6MExxTlJJbVBXM0V2VUQyRzhlaHNvVkRucFBiYm8xN0ZQUDJoU2g0a1hjZ2IwUTFUVGxqc3d1eGpmVEw5QWlhZklzRHJTdU5aRk10U0tVSGduNVRzaUFvQ1J3bXpnLURlNVktdnNUUUFiSWxwYXRpWGVUWndIenB2ZEE?oc=5)
-
-2026-12-23 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWHdrTFZ2VHN5N3Vwa1dYRVZBNkN6MExxTlJJbVBXM0V2VUQyRzhlaHNvVkRucFBiYm8xN0ZQUDJoU2g0a1hjZ2IwUTFUVGxqc3d1eGpmVEw5QWlhZklzRHJTdU5aRk10U0tVSGduNVRzaUFvQ1J3bXpnLURlNVktdnNUUUFiSWxwYXRpWGVUWndIenB2ZEE?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "liver fluke (fascioliasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about liver fluke (fascioliasis). 7 articles, 1 related drugs."
+description: "Health news about liver fluke (fascioliasis). 8 articles, 1 related drugs."
 permalink: /news/fascioliasis/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # liver fluke (fascioliasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about liver fluke (fascioliasis)?">
-<strong>liver fluke (fascioliasis)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
+<strong>liver fluke (fascioliasis)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “liver fluke” and lis
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Liver fluke: why treatment timing matters](https://news.google.com/rss/articles/CBMikgFBVV95cUxOeUlIOWVNREduVU9YYzc3aDlSellMWEQ3WTBCRTZMMVpoVTVCTTR4SVRSVHJvbWNuYWFKMGNQVk1BekJEQmU0aFdVWW54bjNOYTFlX09yZFJBZzNSbVZJbFhDcjQ0MklYdHlnNE4wRFE5T2RVbl9CVTFtZXBqQkhzV0RvTlJ6WURRVGstU3ZtWExMQQ?oc=5)
+
+2026-12-31
+
+Source: [www.omaghnow.co.uk](https://news.google.com/rss/articles/CBMikgFBVV95cUxOeUlIOWVNREduVU9YYzc3aDlSellMWEQ3WTBCRTZMMVpoVTVCTTR4SVRSVHJvbWNuYWFKMGNQVk1BekJEQmU0aFdVWW54bjNOYTFlX09yZFJBZzNSbVZJbFhDcjQ0MklYdHlnNE4wRFE5T2RVbl9CVTFtZXBqQkhzV0RvTlJ6WURRVGstU3ZtWExMQQ?oc=5)
+
+---
 
 ### [The woman's preference for eating raw food led to her contracting liver fluke infection.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSzdmcDJHSEl3V1U2S3ZQYmoxZDl5ZTdsTzNpc0xZMWxHSGFMZ184Tnk0bDJDTWRoc3lId25HNFpibFh0dmU1WndxbkZzQURRc0ZGdjlmdkNqbjAzTVdUSkxwUEpyMjJhX04tendJVGRnYUZicGY3Y2t3TFdaMk5ZcU8xNU9JWG02OENR?oc=5)
 

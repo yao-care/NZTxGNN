@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ketamine. 1 predicted indications."
 permalink: /news/ketamine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Ketamine News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Ketamine?">
-<strong>Ketamine</strong> currently has <strong>9 news articles</strong>, with 1 predicted indications.
+<strong>Ketamine</strong> currently has <strong>10 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Ketamine with the latest hea
 <p><a href="{{ '/drugs/ketamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
 
 ### [Why GPs Should Ask Young Patients About Ketamine](https://news.google.com/rss/articles/CBMinwFBVV95cUxQaDZ2dU1LQmFPOUVKZFFWVDRhNVhXSnVPRXBPZGNDTHJQa21LaFFhZm1FRVJWekszOXlPSmdVTXp6Um5kMHVNZ0pGRWhHQUpaMFlmRGhsTmtNWXFQVDhSUEYxaE5NV1RkcjNRVHdRRW9DVVlMTHU4R240ZFVPc3BFVlVFaVVGY2FPUENFNkpyMV9PMEFpX3doOHdsMHY3VFU?oc=5)
 
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Ketamine with the latest hea
 <span class="news-basis">Link: “ketamine” → the news mentions this drug</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMinwFBVV95cUxQaDZ2dU1LQmFPOUVKZFFWVDRhNVhXSnVPRXBPZGNDTHJQa21LaFFhZm1FRVJWekszOXlPSmdVTXp6Um5kMHVNZ0pGRWhHQUpaMFlmRGhsTmtNWXFQVDhSUEYxaE5NV1RkcjNRVHdRRW9DVVlMTHU4R240ZFVPc3BFVlVFaVVGY2FPUENFNkpyMV9PMEFpX3doOHdsMHY3VFU?oc=5)
+
+---
+
+### [Could ketamine ease long COVID symptoms? Texas researchers see promise - San Antonio Express](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdHNWOE9PM2dNN3dlMWx1bEYzYmJ5TVFKcXhiLURxelJMR19iZ3lnOEUtUWdISXJqTFlEcmh0N2pENEhaaXItWjJqbHl0SC12R2dGRFRuaDNFck4wOFg4M2JpTElNT2NzU21IQTd1RnVWeWZJaXdhUThZNFdadThUOEV4VzJUeGFlQXhlUThnY08zZ05oRUx4N0hoQS0zUVdVTjVwSWRFeE1zT1lMVFE?oc=5)
+
+2026-12-31 <span class="news-drug-tag">Ketamine</span> <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “ketamine” → the news mentions this drug</span>
+
+Source: [San Antonio Express-News](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdHNWOE9PM2dNN3dlMWx1bEYzYmJ5TVFKcXhiLURxelJMR19iZ3lnOEUtUWdISXJqTFlEcmh0N2pENEhaaXItWjJqbHl0SC12R2dGRFRuaDNFck4wOFg4M2JpTElNT2NzU21IQTd1RnVWeWZJaXdhUThZNFdadThUOEV4VzJUeGFlQXhlUThnY08zZ05oRUx4N0hoQS0zUVdVTjVwSWRFeE1zT1lMVFE?oc=5)
 
 ---
 

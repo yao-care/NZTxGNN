@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about Venetoclax?">
-<strong>Venetoclax</strong> currently has <strong>47 news articles</strong>, with 6 predicted indications.
+<strong>Venetoclax</strong> currently has <strong>48 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Venetoclax with the latest h
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (48)
 
 ### [Top 5 Non-Hodgkin Lymphoma Content of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMid0FVX3lxTFBjdGJhTmZFcXBxTnUxMjgzZlZ1cUxZVW1leGxTRGVfanhSbk1tbGhaSm5fMUtDNW10TU5TOE5fcmNXeG5wanNKa3c4UlBLdmhqb2pmaGg5NS1Tb0h6bEVBclZUcmlocHozd3ZoQ2Nxci1sdVJlLTFR?oc=5)
 
@@ -57,6 +57,16 @@ Source: [The American Journal of Managed Care](https://news.google.com/rss/artic
 <span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQzkwbk1KY0pOdUxWU2gwZE0wUFhzWnpFVWpVaGxIX2VOUGFHcWIzM0ZXMGZfSGVUVVhzMU1oVjM1WHI3S3hrRF9NQklmRHpnZV8ySUhHenZ0TWpwNmxaa09EMTE0Sjc4aTk3Y015WmdZRDRRako1V0RkS0ZLMkY3bWRGajhZVEdiV3FLOVdnNGlCeFlJckdYU0ktTzNQYlJ2YnI1b0Q0ZVFzQQ?oc=5)
+
+---
+
+### [CCRAN Announces 4th Annual Pan-Tumour Biomarkers Conference: Proceeding Towards the Establishment of a National Strategy for Advancing Comprehensive Genomic Profiling in Metastatic Cancer Care - PR Newswire Canada](https://news.google.com/rss/articles/CBMi5gJBVV95cUxPemhma1p1WXllV2YxTTVza2JnYWp3Sno0NlZ0WjlqbFlHWVJkMHVIOG5BYmJEeXhEY05BbnhBbmVTX1NvdmdfR2lHOHE2NzFBaFhGUHhkZzA5cDZVTXVEZVNORnNKa3RSbFJ5SzFlaVVWMWJYVjNodWxJTV9sV2NfT0VBU1hnWU1UeG9ueVNkTTFCNzkxT0VkX2kwOWF4SmlGNzZzeFpMVFMyYnFPNk82ekFGYVdPcmhoYUQ5RWgwdXp4b2ZaVy0wZTFtNUdOaVNIV1hrMEpkTXphY0FjME1yNEViYV9fOG9Kd1duM3hEZHZrZXAzNHdxaWgtRnBNRHF3R3BTeEVMM0M4V2VyMllPdDZKMlJ0TzFKNzhDYUY2S3RTbkYxd0ljTVQ3S0hVdG9IekhIVnFPbkVrQ25nek1iN3lsbkpCMmZNYVlmajhxU3hzTjB0WTVxcFpzclRwWDlrUW9FTFNB?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">metastatic cancer</span>
+
+<span class="news-basis">Link: “metastatic cancer” → predicted indication “metastatic neoplasm” (L5)</span>
+
+Source: [PR Newswire Canada](https://news.google.com/rss/articles/CBMi5gJBVV95cUxPemhma1p1WXllV2YxTTVza2JnYWp3Sno0NlZ0WjlqbFlHWVJkMHVIOG5BYmJEeXhEY05BbnhBbmVTX1NvdmdfR2lHOHE2NzFBaFhGUHhkZzA5cDZVTXVEZVNORnNKa3RSbFJ5SzFlaVVWMWJYVjNodWxJTV9sV2NfT0VBU1hnWU1UeG9ueVNkTTFCNzkxT0VkX2kwOWF4SmlGNzZzeFpMVFMyYnFPNk82ekFGYVdPcmhoYUQ5RWgwdXp4b2ZaVy0wZTFtNUdOaVNIV1hrMEpkTXphY0FjME1yNEViYV9fOG9Kd1duM3hEZHZrZXAzNHdxaWgtRnBNRHF3R3BTeEVMM0M4V2VyMllPdDZKMlJ0TzFKNzhDYUY2S3RTbkYxd0ljTVQ3S0hVdG9IekhIVnFPbkVrQ25nek1iN3lsbkpCMmZNYVlmajhxU3hzTjB0WTVxcFpzclRwWDlrUW9FTFNB?oc=5)
 
 ---
 

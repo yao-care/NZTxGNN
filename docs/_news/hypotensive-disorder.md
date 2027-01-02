@@ -3,9 +3,9 @@ layout: default
 title: "low blood pressure (hypotensive disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about low blood pressure (hypotensive disorder). 27 articles, 1 related drugs."
+description: "Health news about low blood pressure (hypotensive disorder). 35 articles, 1 related drugs."
 permalink: /news/hypotensive-disorder/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # low blood pressure (hypotensive disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about low blood pressure (hypotensive disorder)?">
-<strong>low blood pressure (hypotensive disorder)</strong> currently has <strong>27 news articles</strong> and 1 related drugs.
+<strong>low blood pressure (hypotensive disorder)</strong> currently has <strong>35 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,71 @@ This page brings together the latest health news about “low blood pressure” 
 </ul>
 </div>
 
-## Related News (27)
+## Related News (35)
+
+### [81-year-old man with dizziness and low blood pressure, Cabot PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ0NqYXNlaUc2bk4yeXRJWS0zNGM3ckx1Y1BxZG1WX1pjN1VLY0diOU9tUFF4YVBXMmdEejgwUkdsNV91aDh3RFBvaDR0ZjNnTzFmMHpuVUY3T1FLNThnWUVnZGhlb29GRmVlX19VdWFHVnpHRE84WmR4dm95aC1hTkF2QUxOQVhCaVFmb1lrTk1zblgxLURmeGxyLVFfcmF4RFNOOWN3SGxDaUc0a3pMbU1QRG01a2hfdkxJSUpLT2pUZw?oc=5)
+
+2026-12-31
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ0NqYXNlaUc2bk4yeXRJWS0zNGM3ckx1Y1BxZG1WX1pjN1VLY0diOU9tUFF4YVBXMmdEejgwUkdsNV91aDh3RFBvaDR0ZjNnTzFmMHpuVUY3T1FLNThnWUVnZGhlb29GRmVlX19VdWFHVnpHRE84WmR4dm95aC1hTkF2QUxOQVhCaVFmb1lrTk1zblgxLURmeGxyLVFfcmF4RFNOOWN3SGxDaUc0a3pMbU1QRG01a2hfdkxJSUpLT2pUZw?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWmdtM1l3M1BLck56dGwtNFRGdEVmR3U4TUdOdTVRdGlOLWwySnpwOFVzWTNPNGp1R183NXlfOTh1bW11UTVna3AtVGRGUnJxUVlELV95enMzMHhrcGQzVVZ3anVDaTlkX1YwM09EMWJDb2JqbWxjSXpvS2Q1SkxzVzluVktpVVgybXJGTmtwNDJYUEJYdTVEX2syc2lFZy1jQUlPSzJHNEdrZmY4MC16aGx1V203OTY2cV9fMmFXbjJsVWMzYUtHMW1CZUhKcjY0?oc=5)
+
+---
+
+### [Person with low blood pressure near Plaza Drive, Grass Valley CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxQNzRnRVBabnhXc0VWUEdzV0hnblh2TzBZT0p2b1NMUnMtTnJfZEdILWtGaFBFcUQtaHJyTjNFVHZTVjVlcDAtanFLTE5ubGRndXhNb0xUcjZjMXFOYTR4c3FvZkllZHEyUDFJcGtSamZoQVlJYjF1UTJJV0JkWnkxM0NOYXdvbDRNZ1lpa2cydHVWWFhXMzhmRGk4bmVfb1luMkZzSzBvQ3BGYWxVOExxSzd2a3BWbWg2SEpoRDdn?oc=5)
+
+2026-12-31
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxQNzRnRVBabnhXc0VWUEdzV0hnblh2TzBZT0p2b1NMUnMtTnJfZEdILWtGaFBFcUQtaHJyTjNFVHZTVjVlcDAtanFLTE5ubGRndXhNb0xUcjZjMXFOYTR4c3FvZkllZHEyUDFJcGtSamZoQVlJYjF1UTJJV0JkWnkxM0NOYXdvbDRNZ1lpa2cydHVWWFhXMzhmRGk4bmVfb1luMkZzSzBvQ3BGYWxVOExxSzd2a3BWbWg2SEpoRDdn?oc=5)
+
+---
+
+### [Female patient with low blood pressure en route to hospital, Columbus OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxNWDh4a0VUelpzSDM4YkxxWnNBNFFITUJPZmMzcldieTFzbFJRM3Q2YVd1R0toaEJjY1NBTHIwUnQwQ3RIc0tQd19KLXNOTUJ6SWQxQXprOEF1WXRSbUQtb0kyejZ1QkhIdWFtTmxKc0w5emlqdURiTUdzelBiVk1saU5FNGp3c0x6RjdWWUtJNzF4OWh0ZC1GNi1KUFo5ZWdZSnpwS1JvdmRySTIzeWJ3cmJhNVRzOXlXanlEYndKa2VHaHV0ZDhtd2NDcEhVTW8?oc=5)
+
+2026-12-31
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxNWDh4a0VUelpzSDM4YkxxWnNBNFFITUJPZmMzcldieTFzbFJRM3Q2YVd1R0toaEJjY1NBTHIwUnQwQ3RIc0tQd19KLXNOTUJ6SWQxQXprOEF1WXRSbUQtb0kyejZ1QkhIdWFtTmxKc0w5emlqdURiTUdzelBiVk1saU5FNGp3c0x6RjdWWUtJNzF4OWh0ZC1GNi1KUFo5ZWdZSnpwS1JvdmRySTIzeWJ3cmJhNVRzOXlXanlEYndKa2VHaHV0ZDhtd2NDcEhVTW8?oc=5)
+
+---
+
+### [Elderly woman with low blood pressure at apartment, Lancaster OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxNQllJai1HbWVqSWV0Wi0wMHlwcjhEQ19BM1lnb0lrTV83dTBudEVod3BkaFhSNjlsMWdIanZkODNsZ1dPQW1ZalJ6WDI2STd2bkhKbjN6SHN5V05NUmpRdjdaQnluV0VJZjM1TmhJMVF0dHpNZF9wVmZjMm1pSnVwYVZkUUxOalpDa3JWMTZ6WXFGazJLbWNCXzBRSFN3UmtZZm4wczZqU2h5aVp1MEVZZGU5eUo3d3RxaWFMNDV3?oc=5)
+
+2026-12-31
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxNQllJai1HbWVqSWV0Wi0wMHlwcjhEQ19BM1lnb0lrTV83dTBudEVod3BkaFhSNjlsMWdIanZkODNsZ1dPQW1ZalJ6WDI2STd2bkhKbjN6SHN5V05NUmpRdjdaQnluV0VJZjM1TmhJMVF0dHpNZF9wVmZjMm1pSnVwYVZkUUxOalpDa3JWMTZ6WXFGazJLbWNCXzBRSFN3UmtZZm4wczZqU2h5aVp1MEVZZGU5eUo3d3RxaWFMNDV3?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPQUpaUVBLeUxlREFhRHNvVkgzNGh5VkU0Z21zU2hBVVZ3b3BaNlN0Vk5sRzJzWmZXRlBuYTUtRFNpTVdlY0FrMkZlVTFSS0x0d1RMeTYxQ0Q3NmFYeUpNbGM3SlRxUWNFcFFVdE80NUl1UktTQ00xX3JWVC03ZWYyaW52TEM4WlJGLVlpSE5oLU9jRTlVc1RvY1R2LUY1VkR5Q2hRQWxGWFEwTkNkRmRMVWg0N2tIeXZTREloeWRicUtseXZqdnFRN3hfMjBja1k?oc=5)
+
+---
+
+### [85-year-old female with low blood pressure on US-17, Elizabeth City NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPTm5OR0hTSzBmbjdaWVZqZDQ3VndrTVJLTjZta3lWRHo5MWJHMEVwX3lSNzZtMU9sYmVSMWY4VVNXVXZJTXJQa0xLWTdLWGNtTzBSaTJLcTBFSjhhTFk0WjRaYV9XaE9GRTA5ZVdEc3NmaTZiNDNlSm03OXFNNmlHZmNJNG1WcWViV1ZqY0tudkpZOGJmeVJyTUNxM0RwR2tONTJURm1mbUM4aFA2bUI3ZFBrdXpONnpVaGR0cDZ1U2J5eXZ0NzFYdjQ1MDQ?oc=5)
+
+2026-12-31
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPTm5OR0hTSzBmbjdaWVZqZDQ3VndrTVJLTjZta3lWRHo5MWJHMEVwX3lSNzZtMU9sYmVSMWY4VVNXVXZJTXJQa0xLWTdLWGNtTzBSaTJLcTBFSjhhTFk0WjRaYV9XaE9GRTA5ZVdEc3NmaTZiNDNlSm03OXFNNmlHZmNJNG1WcWViV1ZqY0tudkpZOGJmeVJyTUNxM0RwR2tONTJURm1mbUM4aFA2bUI3ZFBrdXpONnpVaGR0cDZ1U2J5eXZ0NzFYdjQ1MDQ?oc=5)
+
+---
+
+### [84-year-old male with low blood pressure and oxygen issues, Antioch CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxPWTBnOFhPckl4bW1NeEJmQkZMVmFZUDRja2pVbjd0Q1l1Sk1iNFFwMjJkVEdTWXRtMDNkU29ieXlGLXYtMnpIb3NidHVvUnhRbnFGY0dkdTlUbEVZdy03cmp4a0cydG5EZG05SUV0dnduS3NVMTBwUzB1Z2JjbV9keXlZSW0tS2tTN2FKMG40S0FlOWtqb0JYbVoxUG5rY1BXSmR6NjUwQW1jSWZlWU5tTE1KbGZVaG9WU0RwZUtNVjM0eTIxOGc?oc=5)
+
+2026-12-31
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxPWTBnOFhPckl4bW1NeEJmQkZMVmFZUDRja2pVbjd0Q1l1Sk1iNFFwMjJkVEdTWXRtMDNkU29ieXlGLXYtMnpIb3NidHVvUnhRbnFGY0dkdTlUbEVZdy03cmp4a0cydG5EZG05SUV0dnduS3NVMTBwUzB1Z2JjbV9keXlZSW0tS2tTN2FKMG40S0FlOWtqb0JYbVoxUG5rY1BXSmR6NjUwQW1jSWZlWU5tTE1KbGZVaG9WU0RwZUtNVjM0eTIxOGc?oc=5)
+
+---
+
+### [102-year-old female with low blood pressure en route to hospital, Boynton Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUHJZcW1wYlhrc19QV1FfMC1iUWdYT3Z3dmRlck9FRUxPZ1pwNlpwZ1I2dE9wdlVzbWpPWlllS05SLXdET04wSUxJVWV6ZFo0aExub1Y5ZWFyT1VyNTQ1bl9mTzAxM2ltR1VORXNlMnNrMEt6QlNtREpaQXBCYjhPNUxsc083QnFxdDhQWTU0THZpd3VER1dfRGVydE1ROE14cjZEV3BJV2dNUHpfWE5ZVU9udm5uSjB2UU5tOVRrVWo5X051U1BjU3I5MHVEQ2xBNUd5Y3dOdEhtTjg?oc=5)
+
+2026-12-31
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUHJZcW1wYlhrc19QV1FfMC1iUWdYT3Z3dmRlck9FRUxPZ1pwNlpwZ1I2dE9wdlVzbWpPWlllS05SLXdET04wSUxJVWV6ZFo0aExub1Y5ZWFyT1VyNTQ1bl9mTzAxM2ltR1VORXNlMnNrMEt6QlNtREpaQXBCYjhPNUxsc083QnFxdDhQWTU0THZpd3VER1dfRGVydE1ROE14cjZEV3BJV2dNUHpfWE5ZVU9udm5uSjB2UU5tOVRrVWo5X051U1BjU3I5MHVEQ2xBNUd5Y3dOdEhtTjg?oc=5)
+
+---
+
+### [92-year-old man with heart issues and low blood pressure, Birmingham AL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxNWEFocVFjOFBEZXk5SG5qaEZ1WXMzTWdCU3F0U1hCdlZJYmU2YUR5UHdsdEdTSkNlTFFxVnpINjhJMEtKTzJnVXF5YjdRVDhwemY1eW1HV0c3NC1xV09sOGhwR3ZzQUxFZXZDb0V4Q2NUNTV6Mkt2UWV6VTNCRHpDVmhzbmczb1BsUUxRd3JheU44WDJBVlNnbTlTYWxESzFLbnFEbjRBLVBNbTVidjlHa2dpLWtSa3Q5VkhLcXNhbFBXNldjNFNjOGRobTM?oc=5)
+
+2026-12-31
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxNWEFocVFjOFBEZXk5SG5qaEZ1WXMzTWdCU3F0U1hCdlZJYmU2YUR5UHdsdEdTSkNlTFFxVnpINjhJMEtKTzJnVXF5YjdRVDhwemY1eW1HV0c3NC1xV09sOGhwR3ZzQUxFZXZDb0V4Q2NUNTV6Mkt2UWV6VTNCRHpDVmhzbmczb1BsUUxRd3JheU44WDJBVlNnbTlTYWxESzFLbnFEbjRBLVBNbTVidjlHa2dpLWtSa3Q5VkhLcXNhbFBXNldjNFNjOGRobTM?oc=5)
+
+---
 
 ### [66-year-old woman with low blood pressure at medical center, Westborough MA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPWGdZTkhxSFVBWk1tNXVWWjhYdEJ1MVM3Y21BajUzbmxGbkt2UDQwMmd2dzhXVzZicHRuczZLeGhFak5BNHJyT2kyMTA0TEZfRGl5SFN2NHJ5eUZaUlB3cVlHX2xMcTBDeTAwWkh5aldXZHgtZkRsOEVLZE5ZV0x2RW1QYTdXR1VudEdtMmx4c0ptQlc5SlFVallZR3lzcnZqUWVNUlpfY1VGT0RLeGJzaVlZQnAwcUczaWhPcHU0OTdwQ09YN3Y4QmZGcGU?oc=5)
 

@@ -151,6 +151,16 @@ Source: [San Mateo Daily Journal](https://news.google.com/rss/articles/CBMi9AFBV
 
 ---
 
+### [Balding cure: We may finally have a simple way to reverse hair loss - BBC Science Focus Magazine](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZGVaT3dvbXRzQ0pfNlZuVzZyZXlWY2N1dGNKMWdRMWQwZFpUT3g4ZHdhcGU2RVRoZ2N0V1dRUFlIZThJRkxCcjZ1TUVlN1QtSXB2Q3pFN05OVHNQYmFKV0VwNFBGQWVXOGg4WjJDVmZlRWJmeXVSQ2lnNjBndHVLcnl0NTRScl95Zm16aE5yTzI0WXZjd09CRmJQMGxwN1k2eEtqSDlWcndCakZkdDl4SjJR?oc=5)
+
+2026-12-31 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [BBC Science Focus Magazine](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZGVaT3dvbXRzQ0pfNlZuVzZyZXlWY2N1dGNKMWdRMWQwZFpUT3g4ZHdhcGU2RVRoZ2N0V1dRUFlIZThJRkxCcjZ1TUVlN1QtSXB2Q3pFN05OVHNQYmFKV0VwNFBGQWVXOGg4WjJDVmZlRWJmeXVSQ2lnNjBndHVLcnl0NTRScl95Zm16aE5yTzI0WXZjd09CRmJQMGxwN1k2eEtqSDlWcndCakZkdDl4SjJR?oc=5)
+
+---
+
 ### [66-year-old woman hospitalized for respiratory failure, La Mesa CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWHJuRU8yUlY0dlVCT0d0cU94Ul9oRmh0YnRlT2FBNHJTbUJzbXR0bVJ4WWQzbEhrMWZPT2dLVHVyd3pXbklLOEdNRXlpLWRrWW5EMEl3blpDc1RiZEloUHczQllsUVBWSVU5SFUxZHZTcDBWU3JLcmFNRWhpT1pEVS1MTzY5UFRYQkd6ZjlSNW1TVEFjYXI5dGJBc2dhSGktcWlOM0g1ZXhtbGJGYlBKVm1MR1pPek5oMVVOMElzWUlhSTRTcXFEaQ?oc=5)
 
 2026-12-31 <span class="news-indication-tag">respiratory failure</span>
@@ -528,16 +538,6 @@ Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi0AFBVV95cUx
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWHdrTFZ2VHN5N3Vwa1dYRVZBNkN6MExxTlJJbVBXM0V2VUQyRzhlaHNvVkRucFBiYm8xN0ZQUDJoU2g0a1hjZ2IwUTFUVGxqc3d1eGpmVEw5QWlhZklzRHJTdU5aRk10U0tVSGduNVRzaUFvQ1J3bXpnLURlNVktdnNUUUFiSWxwYXRpWGVUWndIenB2ZEE?oc=5)
-
----
-
-### [Person with congestive heart failure and breathing trouble, Fort Wayne IN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPNWxWX2E2ME5USkR4SDBWS0VZT0VpcnBXWV9LekoyMzN2U3Y2Ukw1ZTNob3BhamMwR01oMzlHN18tcFdkZnVHUXBnaUlCcndabUg2RGNlaEowQ1dYMUZHOEh4WUZpSE9VZHdYSi1LNWU5QTVVc1BsRWN5R2FLaDZfdzdVSVpfY1Y2aFg1emVLRlNCSWRrdW9jN3NZUkVLRm8yYXFIRUV3NHJMNEdsendfSUx3OHBtZDlwMEd2VjBKQVpEV3VRZ1ZIenJ3?oc=5)
-
-2026-12-23 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">congestive heart failure</span>
-
-<span class="news-basis">Link: “congestive heart failure” → predicted indication “congestive heart failure” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPNWxWX2E2ME5USkR4SDBWS0VZT0VpcnBXWV9LekoyMzN2U3Y2Ukw1ZTNob3BhamMwR01oMzlHN18tcFdkZnVHUXBnaUlCcndabUg2RGNlaEowQ1dYMUZHOEh4WUZpSE9VZHdYSi1LNWU5QTVVc1BsRWN5R2FLaDZfdzdVSVpfY1Y2aFg1emVLRlNCSWRrdW9jN3NZUkVLRm8yYXFIRUV3NHJMNEdsendfSUx3OHBtZDlwMEd2VjBKQVpEV3VRZ1ZIenJ3?oc=5)
 
 ---
 
