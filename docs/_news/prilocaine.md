@@ -30,12 +30,12 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <li>papillary conjunctivitis</li>
 <li class="indication-matched">manic bipolar affective disorder<span class="indication-tag">📰 manic episode</span></li>
 <li class="indication-matched">bronchitis<span class="indication-tag">📰 bronchitis</span></li>
-<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
-<li class="indication-matched">neuralgia<span class="indication-tag">📰 neuralgia</span></li>
+<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
+<li class="indication-matched">neuralgia<span class="indication-tag">📰 nerve pain</span></li>
 <li>migraine with brainstem aura</li>
 <li class="indication-matched">atopic eczema<span class="indication-tag">📰 atopic dermatitis</span></li>
-<li class="indication-matched">allergic asthma<span class="indication-tag">📰 allergic asthma</span></li>
-<li class="indication-matched">rhinitis<span class="indication-tag">📰 rhinitis</span></li>
+<li>allergic asthma</li>
+<li>rhinitis</li>
 <li>rosacea conjunctivitis</li>
 </ul></li>
 </ul>
@@ -44,6 +44,56 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 
 ## Related News (50)
 
+### [Mom’s $235 Spa Gift Turns Into Hair-Pulling Nightmare. She Says Electric Tool Rips Out Her Hair, Fakes a Migraine to Escape and Still Lets Staff Keep Every Penny - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAJBVV95cUxPdlB2eF9GSUNaRnlFOHNMdnRnaGpmM0dYbFQ2VWlvenRqU0hVeFY3VVROZlpzQnIwTlhFV0JRc2ROSkR5VjktQm4zX0Q1UnZYLUlfMklhVTQ0WnFBTldPQlR6a2lFMDM5MnFMemQ5bVNtVUpRekJiZHVEU0NCSTVTZjMteEJib1VKaWN0aUZJckNaSU1vci1nYVgtSVprRGh3aVNjb3JWSng3V1drMEthTEtXTEZMZURZX1BNcXA4MXpSOEpJcFVVdlFuY24taEJtOTJuRVBiVUQwMDdaUkg4RkdKN2VBRC1ZazRfSjk2NUI5RUw4aHBfRkFFVjd6XzJNSzRiMjRtQzVUMWlHY25BeUh2TmRNWm1SQVUtSTExSXFtR0VHQ1RfUldPNGtic2NXZVA4RXdFSkxYemJnTjBCbWJGTW8?oc=5)
+
+2027-01-02 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAJBVV95cUxPdlB2eF9GSUNaRnlFOHNMdnRnaGpmM0dYbFQ2VWlvenRqU0hVeFY3VVROZlpzQnIwTlhFV0JRc2ROSkR5VjktQm4zX0Q1UnZYLUlfMklhVTQ0WnFBTldPQlR6a2lFMDM5MnFMemQ5bVNtVUpRekJiZHVEU0NCSTVTZjMteEJib1VKaWN0aUZJckNaSU1vci1nYVgtSVprRGh3aVNjb3JWSng3V1drMEthTEtXTEZMZURZX1BNcXA4MXpSOEpJcFVVdlFuY24taEJtOTJuRVBiVUQwMDdaUkg4RkdKN2VBRC1ZazRfSjk2NUI5RUw4aHBfRkFFVjd6XzJNSzRiMjRtQzVUMWlHY25BeUh2TmRNWm1SQVUtSTExSXFtR0VHQ1RfUldPNGtic2NXZVA4RXdFSkxYemJnTjBCbWJGTW8?oc=5)
+
+---
+
+### [Moss Talks Migraine As Broncos Isssue Injury Report](https://news.google.com/rss/articles/CBMingFBVV95cUxNczNTRzM2V0d3d0tYVU9HaE03TU5fdjRIN3dHWV9WejNJaW1fYWVRRjVuWEdDN2dBaVJoLVRid3pXZFZYc1ZMNlgzYnhpcWtrZnFfVEZRQ21aS0lJQTk5V0Nld2d1WHRmQVhsUjgtUTBiNVczX2Q5QzJ4bklPR2F0UkphX2VhMFBBRWVjYW1KZnJiVlRvSWFYdTlPWmhOUQ?oc=5)
+
+2027-01-02 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [roundtable.io](https://news.google.com/rss/articles/CBMingFBVV95cUxNczNTRzM2V0d3d0tYVU9HaE03TU5fdjRIN3dHWV9WejNJaW1fYWVRRjVuWEdDN2dBaVJoLVRid3pXZFZYc1ZMNlgzYnhpcWtrZnFfVEZRQ21aS0lJQTk5V0Nld2d1WHRmQVhsUjgtUTBiNVczX2Q5QzJ4bklPR2F0UkphX2VhMFBBRWVjYW1KZnJiVlRvSWFYdTlPWmhOUQ?oc=5)
+
+---
+
+### [Broncos Star Reveals Migraine Scare That Affected His Vision and Forced Him Out of Bills Game](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMFNKekhwSVlPX3o0dmZYdWN3UEphcDJIMzh2cTA4bHhrem1aNzlVaU5xWUpvU2V0dVVfaDRrSmYwOHJwYzFTUGFZRjQ0aGlxQm81T3BGNE1tS2NKNHVkbldPY05Ec3FXS2xZc0RtZUYzS0VkaENrQlBYNkw5aGZ2NC1hRlpVbkxwbUxPWGIxM0ZJVXFzaGFER002LWJoVW1SaDI0TU5jVEdPMGhBeTVaaXpMT3AwNHdXU0FlYWFVRHNnLU5EdGVwWmlEYjR5eTQ0U2J1aGlQby1uN1FN?oc=5)
+
+2027-01-02 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [EssentiallySports](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMFNKekhwSVlPX3o0dmZYdWN3UEphcDJIMzh2cTA4bHhrem1aNzlVaU5xWUpvU2V0dVVfaDRrSmYwOHJwYzFTUGFZRjQ0aGlxQm81T3BGNE1tS2NKNHVkbldPY05Ec3FXS2xZc0RtZUYzS0VkaENrQlBYNkw5aGZ2NC1hRlpVbkxwbUxPWGIxM0ZJVXFzaGFER002LWJoVW1SaDI0TU5jVEdPMGhBeTVaaXpMT3AwNHdXU0FlYWFVRHNnLU5EdGVwWmlEYjR5eTQ0U2J1aGlQby1uN1FN?oc=5)
+
+---
+
+### [Broncos’ Riley Moss reveals scary symptoms of migraine vs. Bills - Yahoo Sports](https://news.google.com/rss/articles/CBMijgFBVV95cUxOc3ZpSmtib2djc055YnlTbER0ZFlaS0s1TmlsU3UzNXFZZ1FGdlNnYWhzTzdnLXlyeThQUmZHOURBTG5HVVZOSkxFSEFLQkhPQzdIWlNESXJaM2dreE9md0pwWU9GUHVTLTB2SzhwNzlkWnljN3ZuMVFSSjgxQmVwczJ4QkJOM0dpWDVGSkZn?oc=5)
+
+2027-01-02 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMijgFBVV95cUxOc3ZpSmtib2djc055YnlTbER0ZFlaS0s1TmlsU3UzNXFZZ1FGdlNnYWhzTzdnLXlyeThQUmZHOURBTG5HVVZOSkxFSEFLQkhPQzdIWlNESXJaM2dreE9md0pwWU9GUHVTLTB2SzhwNzlkWnljN3ZuMVFSSjgxQmVwczJ4QkJOM0dpWDVGSkZn?oc=5)
+
+---
+
+### [Migraine Disability Tied to Mood and Pain Catastrophizing - Pain Medicine News](https://news.google.com/rss/articles/CBMizgFBVV95cUxPSjBfVVJ2MEt2U00yVWs5djRTdDJhcnV4XzJwMUpVLTB2TC12dDN1aWE1NlJraHZxSjY4aVZPVFlmYmdFcXFnYUhCTzh2MFBOU1dmMm1Jb3p3LUJsdmlWbnlMLVlXRGhQU0NNTUVGN1YtYmdtc09CTlZ6T1R1X2hpNjBfVlNUU2ozaFk1YWpTa2hKd0p2WjdpbmZLdHdIRnNCeDRYb3hxUzJoX0xrQlRwemFVenhQN3Vsb0o3NHJIZVVBWjdRQzZOUkEwaEkwQQ?oc=5)
+
+2027-01-02 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMizgFBVV95cUxPSjBfVVJ2MEt2U00yVWs5djRTdDJhcnV4XzJwMUpVLTB2TC12dDN1aWE1NlJraHZxSjY4aVZPVFlmYmdFcXFnYUhCTzh2MFBOU1dmMm1Jb3p3LUJsdmlWbnlMLVlXRGhQU0NNTUVGN1YtYmdtc09CTlZ6T1R1X2hpNjBfVlNUU2ozaFk1YWpTa2hKd0p2WjdpbmZLdHdIRnNCeDRYb3hxUzJoX0xrQlRwemFVenhQN3Vsb0o3NHJIZVVBWjdRQzZOUkEwaEkwQQ?oc=5)
+
+---
+
 ### [Daughter in manic episode armed with switchblade, Houston TX - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSWoyM1FWN0UyZnAtalRSenFXbmpqZHhvemhfTkNvc2FvLUhfUmpFb2szSUhKNjNzWGFhTDNNYVpvNkN4Tko0MXVVWG1zMm5nY2VGNkdQVWhEVjlHSUE4bUhucUhJVDRmMlgzVGFnUkVRWV9jMmFBZ0s4MVZVQkxuckZSY0xCMUhGdXpPOElTTmhWNEhoTTRtMGlxR0lWZzVYVUdUbXRtTE1RZGRKZng4WkZRUWhWOGlW?oc=5)
 
 2027-01-02 <span class="news-indication-tag">manic episode</span>
@@ -51,6 +101,56 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSWoyM1FWN0UyZnAtalRSenFXbmpqZHhvemhfTkNvc2FvLUhfUmpFb2szSUhKNjNzWGFhTDNNYVpvNkN4Tko0MXVVWG1zMm5nY2VGNkdQVWhEVjlHSUE4bUhucUhJVDRmMlgzVGFnUkVRWV9jMmFBZ0s4MVZVQkxuckZSY0xCMUhGdXpPOElTTmhWNEhoTTRtMGlxR0lWZzVYVUdUbXRtTE1RZGRKZng4WkZRUWhWOGlW?oc=5)
+
+---
+
+### [Moss shakes off first migraine to face Patriots | Broncos notebook - Colorado Springs Gazette](https://news.google.com/rss/articles/CBMic0FVX3lxTE9mN2FsTjlBa0dwdm5tYVJwalNTSzRQc0U0SG1PaURJRE5TUWdtVFpqVzE1Nm5IOUI3Ymd5TmZEckFDb1pGbmdpOEhuT2x3bWZfOHp6a2luTFpwZExFWVNOcWFNUDgxR2M0bU81ckQ2WUlzSDg?oc=5)
+
+2027-01-01 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Colorado Springs Gazette](https://news.google.com/rss/articles/CBMic0FVX3lxTE9mN2FsTjlBa0dwdm5tYVJwalNTSzRQc0U0SG1PaURJRE5TUWdtVFpqVzE1Nm5IOUI3Ymd5TmZEckFDb1pGbmdpOEhuT2x3bWZfOHp6a2luTFpwZExFWVNOcWFNUDgxR2M0bU81ckQ2WUlzSDg?oc=5)
+
+---
+
+### [Broncos nearly fully healthy entering Patriots game, Riley Moss speaks on migraine injury - The Denver Post](https://news.google.com/rss/articles/CBMihAFBVV95cUxQbGJzRGhlcklzNEQ4dnhqMUpaTEtYY3lCdmxpOXJqYUpyRVhQS3UybDlQdjlrNlVHNVRYZTZtSnp3aGo3bE9TN052V0dZZW82TUZYcTRwTEQ3MWhRdGFBTlVraGU2SEFURGVDbUFjdEk1ZzA0RVV1TVQyU0pDVElHazZPMUU?oc=5)
+
+2027-01-01 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [The Denver Post](https://news.google.com/rss/articles/CBMihAFBVV95cUxQbGJzRGhlcklzNEQ4dnhqMUpaTEtYY3lCdmxpOXJqYUpyRVhQS3UybDlQdjlrNlVHNVRYZTZtSnp3aGo3bE9TN052V0dZZW82TUZYcTRwTEQ3MWhRdGFBTlVraGU2SEFURGVDbUFjdEk1ZzA0RVV1TVQyU0pDVElHazZPMUU?oc=5)
+
+---
+
+### [Riley Moss opens up about the migraine that "throttled" him midway through the Broncos-Bills game](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV2t5RVB6RmhuUlpoZTNVMmlvYzQwczJwYXFUbmU0YnJDOHppVS0tcmdFMVFkc3p1cEY2VThxeXF0Z3pvMDdzaHVYVDN1MU5LdjM5bnRQMjlQWENUdE1XQWhmcmZpdGFnZlp1a0plSnFZWGZMWkIzNnd5cVEtZEtEZHA5cUNYLWpIYjA4?oc=5)
+
+2027-01-01 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [DNVR](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV2t5RVB6RmhuUlpoZTNVMmlvYzQwczJwYXFUbmU0YnJDOHppVS0tcmdFMVFkc3p1cEY2VThxeXF0Z3pvMDdzaHVYVDN1MU5LdjM5bnRQMjlQWENUdE1XQWhmcmZpdGFnZlp1a0plSnFZWGZMWkIzNnd5cVEtZEtEZHA5cUNYLWpIYjA4?oc=5)
+
+---
+
+### [37-year-old man with severe migraine unrelieved by meds, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPc3pPbHpCOG16NExMUDVHTjVMU1QtZVNiYWotRHRJZy1zeVduMUVXZUNXRnhSWDlWRVlsWUZjNU9FS1kwVFJIbktPTlZ4eHZiNHU3Y1BfZzJmOHpPaTlxNEZ0NmdLTms4dUVCSTR5V2xKX0QzSVZ3bUNtRDBSTTVwNTRrd19TNEEza1FoMjRKMGkxX0RMdFZua0pVQjdaQ3RkV0hiRlRhREhQY092WE9EWmF0X2c3eDd0QVY4cXU4OHV3NkRLWjJyYnpLSUU?oc=5)
+
+2027-01-01 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPc3pPbHpCOG16NExMUDVHTjVMU1QtZVNiYWotRHRJZy1zeVduMUVXZUNXRnhSWDlWRVlsWUZjNU9FS1kwVFJIbktPTlZ4eHZiNHU3Y1BfZzJmOHpPaTlxNEZ0NmdLTms4dUVCSTR5V2xKX0QzSVZ3bUNtRDBSTTVwNTRrd19TNEEza1FoMjRKMGkxX0RMdFZua0pVQjdaQ3RkV0hiRlRhREhQY092WE9EWmF0X2c3eDd0QVY4cXU4OHV3NkRLWjJyYnpLSUU?oc=5)
+
+---
+
+### [Thé et migraine : le lien observé parmi cinq boissons - Presse Santé](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV3RiNE1VelN2TWZvdFdGTDNUV2NtT3piWEZSUTQ3bXZtRFNxUjdwdkNEby04cnFhU29Jcm9jMUpnR3lpcC05TnZWaVd3dHJYZnFSb3pvT2RUUVZqLUJOTnlMa0VwRmdQRHFoVGE0aFVYSnhUeXA4M3FwSHRlRE5nYnJ3SWstWm8?oc=5)
+
+2026-12-31 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Presse Santé](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV3RiNE1VelN2TWZvdFdGTDNUV2NtT3piWEZSUTQ3bXZtRFNxUjdwdkNEby04cnFhU29Jcm9jMUpnR3lpcC05TnZWaVd3dHJYZnFSb3pvT2RUUVZqLUJOTnlMa0VwRmdQRHFoVGE0aFVYSnhUeXA4M3FwSHRlRE5nYnJ3SWstWm8?oc=5)
 
 ---
 
@@ -144,6 +244,16 @@ Source: [The American Journal of Managed Care](https://news.google.com/rss/artic
 
 ---
 
+### [PET Study Links Lower SV2A Binding to Drug-Refractory Classical Trigeminal Neuralgia](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcDFjVks0c1ZNRERlclQ1VXRHMXJXUXN1d2R1dnN5azIxOWxQc3NoODhsR0NGSUtPX01SQW9mbnlzbmJHZXBiVnlEVVo4eTRvXzdFR21wTWMyZEcyYkNXRHVoemE2TUt4NmE4VU8xYnlsTzZvSGtNUlpTVmJMR0NDM0Z1TjBBYS1vQldDcWZiVUNzVF9xWmdySEx0RHNQMGhpYmpSTjhZTmE2ZGtkeVE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">trigeminal neuralgia</span>
+
+<span class="news-basis">Link: “neuralgia” → predicted indication “neuralgia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcDFjVks0c1ZNRERlclQ1VXRHMXJXUXN1d2R1dnN5azIxOWxQc3NoODhsR0NGSUtPX01SQW9mbnlzbmJHZXBiVnlEVVo4eTRvXzdFR21wTWMyZEcyYkNXRHVoemE2TUt4NmE4VU8xYnlsTzZvSGtNUlpTVmJMR0NDM0Z1TjBBYS1vQldDcWZiVUNzVF9xWmdySEx0RHNQMGhpYmpSTjhZTmE2ZGtkeVE?oc=5)
+
+---
+
 ### [Lower Omentin-Eosinophil Ratios Associated With Atopic Dermatitis Severity in Children](https://news.google.com/rss/articles/CBMisAFBVV95cUxQakIwQ1lka2VyNXBkVVJPRm44ZmlZOXZNNE9XdURNY3kzZGZIcG9nU3ZsZ0hWT2ppUGZMSXVSdUNhbV9YaE1QcklZSWRrTlZHWWdSdzNFQ2ZrNUFIUmVDMGhYRVVLaXUyTzg4LTRNdHBJQm1RV1EyZDVvSDhVaFRHNWE3WjNwZURMR3hZRWlpbWJqbDQ3NFE4SWw2ODBvcF8xcWdoNGNCTVZJb3VPMDN5WQ?oc=5)
 
 2026-12-30 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
@@ -151,6 +261,16 @@ Source: [The American Journal of Managed Care](https://news.google.com/rss/artic
 <span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxQakIwQ1lka2VyNXBkVVJPRm44ZmlZOXZNNE9XdURNY3kzZGZIcG9nU3ZsZ0hWT2ppUGZMSXVSdUNhbV9YaE1QcklZSWRrTlZHWWdSdzNFQ2ZrNUFIUmVDMGhYRVVLaXUyTzg4LTRNdHBJQm1RV1EyZDVvSDhVaFRHNWE3WjNwZURMR3hZRWlpbWJqbDQ3NFE4SWw2ODBvcF8xcWdoNGNCTVZJb3VPMDN5WQ?oc=5)
+
+---
+
+### [Refractory Postherpetic Neuralgia in an Immunocompromised Patient With Immune Thrombocytopenia: Treatment Response to Sequential Intravenous Neuromodulation and Dorsal Root Ganglion Intervention](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQSXpvVXBRc2RmbndlZ3JoR1pJU1hGbVBBbXRDTUNCUjVOYVpra0k1allVaUxDdGl4bF9Vb185MnkwX2wyTFRlb0RsYUNKMzVUSE5vTDk0amI2Y0N2UXZ2QlhIbWpVaDRPWklUSUZRUWlOenI5SmNYUzdIWUJKbnJVWEtRMU9YSGJGaVdPUFVhVUFUdTUwdFhiNkcwMkpRcWo2ZkpTSGJrSlRSNzlFMlBxMzVrUS1YZ1A2a0dzRjMxRHVqUGRqUEF6alB2TnIxbVNDOW1sSHR1U2FFdDNCX1h4U2ZVdEdQVHUtZjEtWkotR29OOV9BR0Z0NHVSLU81ZUZuc3ZnLV9GbERJRXFKOXVzVkFEQUFuaU5UdEVSUTNELWNMM2h4U0NJZFY3cWtGWFlaeHBnc1dUTFFFOUUxRkV2Y3kybmQ1c3UxaFhZYUlEVlNuUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">thrombocytopenia</span>
+
+<span class="news-basis">Link: “neuralgia” → predicted indication “neuralgia” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQSXpvVXBRc2RmbndlZ3JoR1pJU1hGbVBBbXRDTUNCUjVOYVpra0k1allVaUxDdGl4bF9Vb185MnkwX2wyTFRlb0RsYUNKMzVUSE5vTDk0amI2Y0N2UXZ2QlhIbWpVaDRPWklUSUZRUWlOenI5SmNYUzdIWUJKbnJVWEtRMU9YSGJGaVdPUFVhVUFUdTUwdFhiNkcwMkpRcWo2ZkpTSGJrSlRSNzlFMlBxMzVrUS1YZ1A2a0dzRjMxRHVqUGRqUEF6alB2TnIxbVNDOW1sSHR1U2FFdDNCX1h4U2ZVdEdQVHUtZjEtWkotR29OOV9BR0Z0NHVSLU81ZUZuc3ZnLV9GbERJRXFKOXVzVkFEQUFuaU5UdEVSUTNELWNMM2h4U0NJZFY3cWtGWFlaeHBnc1dUTFFFOUUxRkV2Y3kybmQ1c3UxaFhZYUlEVlNuUQ?oc=5)
 
 ---
 
@@ -433,126 +553,6 @@ Source: [DocWireNews](https://news.google.com/rss/articles/CBMigwFBVV95cUxOMTJIV
 <span class="news-basis">Link: “nerve pain” → predicted indication “neuralgia” (L5)</span>
 
 Source: [The Marijuana Herald](https://news.google.com/rss/articles/CBMihwFBVV95cUxNRGUway1PbmhmMXQyam1ua19KSXRieVFIQzZhN3ZrcG5LbW9ySndCTkdDbmJ3aFFsTWlWd0xPUVhBbFJacy1FZnFoLWctS0lQalJnX2Z1MlJERFFXYjE5dkVBdmZnRXJjV1Z5ZllvQUV5LTNnRVBTaWUya01xZmF0TGx1SmktSEE?oc=5)
-
----
-
-### [Christa Pike update: Sister says death row prisoner "can't bathe herself" and suffers severe nerve pain after failed execution](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQb01iWFhRQWZfazVwbDBDOHk5SWJmMG0yenEzel92bWJhZnMxYkJ1WF9yb3ltR3d5eFROV1VTQjVweGhQMlNQdXRUMjVBNDItTDNqalc2ZmFpSTBjZ3d2X2EycF9QWS1jR09pSjNFZlZQOHBLS2ROd2tpcFNQVG1TSXF3VnFYODFFVlNLR3V0SVBfbDEwTkJ0YWh2b0ZFeUpHa2tyUTVIcDB1RmxZdWhBUGlidkFHX0IzY2J3T1BtcERma2hDQnJPOUE1MjktZDFuN2ZDYy1laHlMZWNadDRhSElnTnpxaFNzRmc?oc=5)
-
-2026-12-22 <span class="news-indication-tag">nerve pain</span>
-
-<span class="news-basis">Link: “nerve pain” → predicted indication “neuralgia” (L5)</span>
-
-Source: [primetimer.com](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQb01iWFhRQWZfazVwbDBDOHk5SWJmMG0yenEzel92bWJhZnMxYkJ1WF9yb3ltR3d5eFROV1VTQjVweGhQMlNQdXRUMjVBNDItTDNqalc2ZmFpSTBjZ3d2X2EycF9QWS1jR09pSjNFZlZQOHBLS2ROd2tpcFNQVG1TSXF3VnFYODFFVlNLR3V0SVBfbDEwTkJ0YWh2b0ZFeUpHa2tyUTVIcDB1RmxZdWhBUGlidkFHX0IzY2J3T1BtcERma2hDQnJPOUE1MjktZDFuN2ZDYy1laHlMZWNadDRhSElnTnpxaFNzRmc?oc=5)
-
----
-
-### [Do cooling eye masks provide migraine relief? Here's what experts say - Philstar Life](https://news.google.com/rss/articles/CBMilgFBVV95cUxOc3pzZEJlY1lEdjJkM0J1M3JISDhxYWY1d0ZiX3ZsM1hobHdFRmktREp0UnB0VHVzQmp3aW1oUDF0V3NhLXJPUmRZQ2xvcktLbHdwMEp5V0RRclRUS1ZQTEZzLS01U1ZORWI0cUhJc3FzRm02NnQ3WFZ6Um80b3hpdlB0SFl3ODhKTmJpWllTTFoyYnRKaVHSAZ8BQVVfeXFMTVluQkZYRXdfcWY1aFVNSTN6R2ExUGZwenlUMFhIdEZMd1psREJtQk5FLUdScURKdklyTXZDaE5FZmszTjdtdUZFUkFwQkp0bDZOZHF4MWpSSVE3WGpNMU5WLXo2cktjelpHdUJKUnh3LWwzWkVLbGxxS1JTM2E3VzhVYXNMZlJGZHBRTVpHbU4wRHNrcExtZ0o4dmRfbWRj?oc=5)
-
-2026-12-22 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Philstar Life](https://news.google.com/rss/articles/CBMilgFBVV95cUxOc3pzZEJlY1lEdjJkM0J1M3JISDhxYWY1d0ZiX3ZsM1hobHdFRmktREp0UnB0VHVzQmp3aW1oUDF0V3NhLXJPUmRZQ2xvcktLbHdwMEp5V0RRclRUS1ZQTEZzLS01U1ZORWI0cUhJc3FzRm02NnQ3WFZ6Um80b3hpdlB0SFl3ODhKTmJpWllTTFoyYnRKaVHSAZ8BQVVfeXFMTVluQkZYRXdfcWY1aFVNSTN6R2ExUGZwenlUMFhIdEZMd1psREJtQk5FLUdScURKdklyTXZDaE5FZmszTjdtdUZFUkFwQkp0bDZOZHF4MWpSSVE3WGpNMU5WLXo2cktjelpHdUJKUnh3LWwzWkVLbGxxS1JTM2E3VzhVYXNMZlJGZHBRTVpHbU4wRHNrcExtZ0o4dmRfbWRj?oc=5)
-
----
-
-### [Stop Chronic Headaches: Dr. Oz’s Breakthrough Tips for Migraine Relief | Oz Health - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNei1ER09hQjJzQ2t6TW9lMl95b3NKcEdmMEZYT2Z1TFlpc2JHaW5ON3BxUlkxLU5kNTZDWkxqTXRjTzFucTB5a2hCU2NMY3lPRUxUbDMtMHJfX1A2clBhY1kwMFl4NHdjUjVLekloeHptMFQ3SGJ1SU1yZ002MUJFNUlSclluVEJiMTJLdmY0WkdxU0h1Sk1Ya1JPLU9NQVRLV29tTkM3Z2NJWHB0SHRqR1ZEVGIyUXNXeXFDcElIenJvcGxwTDBDUHk1TzFuX2ZSVFVJ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNei1ER09hQjJzQ2t6TW9lMl95b3NKcEdmMEZYT2Z1TFlpc2JHaW5ON3BxUlkxLU5kNTZDWkxqTXRjTzFucTB5a2hCU2NMY3lPRUxUbDMtMHJfX1A2clBhY1kwMFl4NHdjUjVLekloeHptMFQ3SGJ1SU1yZ002MUJFNUlSclluVEJiMTJLdmY0WkdxU0h1Sk1Ya1JPLU9NQVRLV29tTkM3Z2NJWHB0SHRqR1ZEVGIyUXNXeXFDcElIenJvcGxwTDBDUHk1TzFuX2ZSVFVJ?oc=5)
-
----
-
-### [Pregnant woman has severe migraines and blurry vision, Paxton IL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYjM0WWtyUEdmbXZDTFdFeWExZ2dZTnkxS0pUaFgyUXhyTEkxc2xEdGJRYUR0ZVBERXNsSjhzTUJ6Y0lDb2pKLUZObnZqeVdQWnBFdk82cHQ0R2JDb1h2ekZ5Qll0YUtrV1VqOTNSVGlrdURYd2hEY3hJeWY4LXRhQ3dfUnBJWXpTZ1B3QXo4M3lnYnN3RHdRR0phdWw4Nnh4X2ttQ2FwSGlLRzJpclFISml3WEtPU3hBMG85TU1VMmlvazg?oc=5)
-
-2026-12-21 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYjM0WWtyUEdmbXZDTFdFeWExZ2dZTnkxS0pUaFgyUXhyTEkxc2xEdGJRYUR0ZVBERXNsSjhzTUJ6Y0lDb2pKLUZObnZqeVdQWnBFdk82cHQ0R2JDb1h2ekZ5Qll0YUtrV1VqOTNSVGlrdURYd2hEY3hJeWY4LXRhQ3dfUnBJWXpTZ1B3QXo4M3lnYnN3RHdRR0phdWw4Nnh4X2ttQ2FwSGlLRzJpclFISml3WEtPU3hBMG85TU1VMmlvazg?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPZzU4UVFyWVZ6SzB1WE1TNXJtZS13ZkFIbndYZXBxSXZ4SW83Z3g4NU1YRnBSRHE5LURVSnh6UjhlTkRVbTdaTkJfTWc3bkdLdm4wMkFJc3p4X041UkRXc1BldWowNHJzcWFRcVEzZVFiNW0ySjlkdGdZd3ZXZkxOWFU2ZDFIQ21NakdQLWlPVUp2MGJCRzhEbXdlN0d0bEwxS2VwS2dyN3B6NFhKUjZrUmVFSXZjQVZoWEF2UDZwTERFZ0pyNmNSdU13?oc=5)
-
----
-
-### [Anxiety-Related Complaints in Adolescents With Atopic Dermatitis During the COVID-19 Pandemic: A Descriptive Cross-Sectional Report](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzckMxRjcwNTBYSE9DOVZEMTBxNVhxNkF5WFhrTDhzOXRBN05weUVIUXBLS0lUemc2MDlScEt4Qmk5MTczVzlzUk5Hb1pLZWVCbWxSYWJfSE0xTTVEMUN3R2FVR0tKZXdJemQ4UUtKcHdJb1dlcmFSdDZoZkhCQTdCelFlNTFNX1ROYUNrdTlNR1d4S3JLVWtvT0tnWVRMaVgzX2d6RjBVcnhPUHU0NWQwREFLS19qSHF5MFp1Qy1JYVQzRzk2cEJ3VTgzaFhWSGNHZTYyelhVQi1YM2lxM0pDbXlUcUFOODNVbHJHMkU2U0ZOeUFGSk9IUQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzckMxRjcwNTBYSE9DOVZEMTBxNVhxNkF5WFhrTDhzOXRBN05weUVIUXBLS0lUemc2MDlScEt4Qmk5MTczVzlzUk5Hb1pLZWVCbWxSYWJfSE0xTTVEMUN3R2FVR0tKZXdJemQ4UUtKcHdJb1dlcmFSdDZoZkhCQTdCelFlNTFNX1ROYUNrdTlNR1d4S3JLVWtvT0tnWVRMaVgzX2d6RjBVcnhPUHU0NWQwREFLS19qSHF5MFp1Qy1JYVQzRzk2cEJ3VTgzaFhWSGNHZTYyelhVQi1YM2lxM0pDbXlUcUFOODNVbHJHMkU2U0ZOeUFGSk9IUQ?oc=5)
-
----
-
-### [Individualizing Atopic Dermatitis Treatment Across Age Groups - Dermatology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcktSRFVzLUR1RmZEbWIzSUdwOTh6Yk9OWkQ4TmJFNEpyVDlONEcxM2tNNDdBcUJFQTJKaG5SeGR5SHN5SWJWUHphbHNEVHpJMVZJeGZnS0lxbklJVUZpZXRuajE1NnZDVnFPSzViWVI3UHktU3JZeXY5MzZfdWxoQWFac2lxV3locU1FY3lvWE9vTXhJdDFIaDBlYkFYSGJ0?oc=5)
-
-2026-12-21 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcktSRFVzLUR1RmZEbWIzSUdwOTh6Yk9OWkQ4TmJFNEpyVDlONEcxM2tNNDdBcUJFQTJKaG5SeGR5SHN5SWJWUHphbHNEVHpJMVZJeGZnS0lxbklJVUZpZXRuajE1NnZDVnFPSzViWVI3UHktU3JZeXY5MzZfdWxoQWFac2lxV3locU1FY3lvWE9vTXhJdDFIaDBlYkFYSGJ0?oc=5)
-
----
-
-### [JAK Inhibitor Acne in Atopic Dermatitis: Diego Ruiz Dasilva, MD](https://news.google.com/rss/articles/CBMilAFBVV95cUxNY3lsNzhjWGdiSVNjM2xnc0J1ZjByOGJlVG9iS2s1SlEzYWFBUDZ2SnZLTkdlZXpPNFU2d2Z4TjRIZGhRTjdWZHNnd1VsbG5iTzItNHJlZHFBd3BscFBodDR5V2tFdzhDalpzMWZrNmJlSU00MlU5ZVRQZERqUnBsSmp4QU9KeVhNT2xhTE5obW8zcXdU?oc=5)
-
-2026-12-21 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">acne</span>
-
-<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
-
-Source: [HCPLive](https://news.google.com/rss/articles/CBMilAFBVV95cUxNY3lsNzhjWGdiSVNjM2xnc0J1ZjByOGJlVG9iS2s1SlEzYWFBUDZ2SnZLTkdlZXpPNFU2d2Z4TjRIZGhRTjdWZHNnd1VsbG5iTzItNHJlZHFBd3BscFBodDR5V2tFdzhDalpzMWZrNmJlSU00MlU5ZVRQZERqUnBsSmp4QU9KeVhNT2xhTE5obW8zcXdU?oc=5)
-
----
-
-### [Long-Term JAK Inhibitor Selection in Moderate-to-Severe Atopic Dermatitis](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPelQwd2N3d0lNTDA5NUt0UVRtYngxQzVleVItRnM3SEhpQ252b2E3OFc4d04yZ19TVnZ0UXRPa2dMQ19MRUtUeGN6akg5VkZkQ0VpbnFLXzRsUDZfQkRsMll0YUZCUlVXdDFrWGx6blBnZmhPdUw1TjdzN0dZZHl6U29KTFhSR1h1VnpuYnUwejVKcm5NOGNydlpTWHE5bkYxeEdoZW0yWGZkdw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
-
-Source: [HCPLive](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPelQwd2N3d0lNTDA5NUt0UVRtYngxQzVleVItRnM3SEhpQ252b2E3OFc4d04yZ19TVnZ0UXRPa2dMQ19MRUtUeGN6akg5VkZkQ0VpbnFLXzRsUDZfQkRsMll0YUZCUlVXdDFrWGx6blBnZmhPdUw1TjdzN0dZZHl6U29KTFhSR1h1VnpuYnUwejVKcm5NOGNydlpTWHE5bkYxeEdoZW0yWGZkdw?oc=5)
-
----
-
-### [Johnson & Johnson announces positive top-line results for atopic dermatitis](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWG8ybmc3eGtlM0FYUnM5YjBzbjBlSUdrSXZXa3JkdEYwdEU0QnVOYUxMR0lFX1Y1djdrT1Q2Mk13S2ZfX0dKdTNZNlhPckVNNXpjUkpySFFZZktPb0poQ2lkaERCV1hmVWRJUUhrZTJtRW9Gbk5kZnUzZjVXblZMUkRVcFV4OGNQdWhsLVdKb0I0ZXd6U0FiSUdfQVZEbWVTMnhlVjQ3STc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
-
-Source: [PMLiVE](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWG8ybmc3eGtlM0FYUnM5YjBzbjBlSUdrSXZXa3JkdEYwdEU0QnVOYUxMR0lFX1Y1djdrT1Q2Mk13S2ZfX0dKdTNZNlhPckVNNXpjUkpySFFZZktPb0poQ2lkaERCV1hmVWRJUUhrZTJtRW9Gbk5kZnUzZjVXblZMUkRVcFV4OGNQdWhsLVdKb0I0ZXd6U0FiSUdfQVZEbWVTMnhlVjQ3STc?oc=5)
-
----
-
-### [Colon-to-lung migration of IgA plasma cells drives a mucosal immune trade-off in allergic asthma](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oU3lfaWF0LV9iLTZQY0FidkdfN0otV1Z1Vll0MndZNlFlMDd0eFpnc21Zbk0wT3FvRmdpaFJFVmJ3cmNNMUF1cklSY3hLdGpmZ2plY0JtNjdnMmtWdGxz?oc=5)
-
-2026-12-21 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">allergic asthma</span>
-
-<span class="news-basis">Link: “allergic asthma” → predicted indication “allergic asthma” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oU3lfaWF0LV9iLTZQY0FidkdfN0otV1Z1Vll0MndZNlFlMDd0eFpnc21Zbk0wT3FvRmdpaFJFVmJ3cmNNMUF1cklSY3hLdGpmZ2plY0JtNjdnMmtWdGxz?oc=5)
-
----
-
-### [Children With Allergic Rhinitis Had Higher Atopic Dermatitis Prevalence](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">rhinitis</span>
-
-<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5); “rhinitis” → predicted indication “rhinitis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
-
----
-
-### [TachoSil-Assisted Vascular Transposition in Microvascular Decompression for Trigeminal Neuralgia Associated With Vertebrobasilar Dolichoectasia: A Retrospective Case Series](https://news.google.com/rss/articles/CBMitAJBVV95cUxNYVdGdGItdTZMcUFmSDFoblVnLXhSaVZfckl1TkNnZ2hyS084cG44UExwbVljNXhSa0JtT1pidkw4dE5tZi1kSm51SWgwSjhqei15NlRra1h6cVM5MFhXQ2kzdVZLUHRfS1gzNmhNUi16aHdiZTdmaGdVaFJMZExsYVRxVmZPWFVnYndwbHF5ODFfN1BLdDNGY0kyRE8zSE1xUnZWZjFBdGxadzlodjctd2J0Wm9LTGpobENLeUpGUkFUMGMzR3NDVnVBSEZlM216MGtwMVVuaEotVTBYOE9fZjFxallpcGh0enNrMDFJcGdqaGJkbTBGSURfQi1CUXRtSDlsLU16VjZsbG9qUW1WY1NiMDdocUY5TWdQZFF4UVlKaWFkOWFSNnJqTGRiUkg5c3dRMA?oc=5)
-
-2026-12-21 <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">trigeminal neuralgia</span>
-
-<span class="news-basis">Link: “neuralgia” → predicted indication “neuralgia” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMitAJBVV95cUxNYVdGdGItdTZMcUFmSDFoblVnLXhSaVZfckl1TkNnZ2hyS084cG44UExwbVljNXhSa0JtT1pidkw4dE5tZi1kSm51SWgwSjhqei15NlRra1h6cVM5MFhXQ2kzdVZLUHRfS1gzNmhNUi16aHdiZTdmaGdVaFJMZExsYVRxVmZPWFVnYndwbHF5ODFfN1BLdDNGY0kyRE8zSE1xUnZWZjFBdGxadzlodjctd2J0Wm9LTGpobENLeUpGUkFUMGMzR3NDVnVBSEZlM216MGtwMVVuaEotVTBYOE9fZjFxallpcGh0enNrMDFJcGdqaGJkbTBGSURfQi1CUXRtSDlsLU16VjZsbG9qUW1WY1NiMDdocUY5TWdQZFF4UVlKaWFkOWFSNnJqTGRiUkg5c3dRMA?oc=5)
 
 ---
 

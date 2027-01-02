@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about Ethambutol?">
-<strong>Ethambutol</strong> currently has <strong>31 news articles</strong>, with 5 predicted indications.
+<strong>Ethambutol</strong> currently has <strong>32 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Ethambutol with the latest h
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (32)
 
 ### [Ichilov: Baby Dies of Suspected Meningococcal Infection](https://news.google.com/rss/articles/CBMigwFBVV95cUxQOXZTS0dFRFNSXzRCTGZSYmlycnJHZjZoZFVCcXN6bUtZVjlzN3l6ckF6UDRXYVBnYmYwMzVYZS1Nb2theGZTTlY4Rk1ySThlblFjcXJkd0xicXp6MnVRSHVBckdDbFFhRzNMSEVzUGhnSHRzWFRwWlByaFQ5LVROdzE1QQ?oc=5)
 
@@ -76,6 +76,16 @@ Source: [Tuoi Tre News | The News Gateway to Vietnam](https://news.google.com/rs
 <span class="news-basis">Link: “meningococcal meningitis” → predicted indication “meningococcal infection” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQa0daazZwUTRnWWFtZEliWVZkU2lUM0RNbGpsa0pJN2VqeUtFYnBxbE5qeXY3aUZrLUh1emZVRGJSTVdUdzg4a3Ftd29FcW9OYmxZaDFKYWdpN0l4cjlnTi11VEJWYzExYVRYRHR5ZXBXdVhVN1pNWUprdzE0XzNKRk00dnQxdW9nZlhoaUFWX1RMdw?oc=5)
+
+---
+
+### [Recurrent Pneumoperitoneum Without a Demonstrable Perforation: A Diagnostic Dilemma in Suspected Primary Peritonitis](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNV0dhUkJjSXpOY1NUTGctS0d3RnFkVTZhMm91Y3RpcGZnbEw4empaSllDUTRRM2VUZEdiNUxGVVktQ0prdmdURWNRV1ctVVdrcGFhNWFGSGotUkRRVk55NTBnclFWLTFqXzEwWndyT21mbFN4aWpySVpiWUpHa2M2ekVuZXhXdjFhWWZLTGlwUXBzVFl6em5iSWhjZnVPbHVvSUdTTGZJR0VDUGpiNEsycjNId0dSMlFsVVRkMF9Fb3ZpLW5veEJKcmZCR2I1bGhJekUxaXhxeDBOSmJkUl9rVERhWUx6NXZSYmc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">peritonitis</span>
+
+<span class="news-basis">Link: “peritonitis” → predicted indication “peritonitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNV0dhUkJjSXpOY1NUTGctS0d3RnFkVTZhMm91Y3RpcGZnbEw4empaSllDUTRRM2VUZEdiNUxGVVktQ0prdmdURWNRV1ctVVdrcGFhNWFGSGotUkRRVk55NTBnclFWLTFqXzEwWndyT21mbFN4aWpySVpiWUpHa2M2ekVuZXhXdjFhWWZLTGlwUXBzVFl6em5iSWhjZnVPbHVvSUdTTGZJR0VDUGpiNEsycjNId0dSMlFsVVRkMF9Fb3ZpLW5veEJKcmZCR2I1bGhJekUxaXhxeDBOSmJkUl9rVERhWUx6NXZSYmc?oc=5)
 
 ---
 

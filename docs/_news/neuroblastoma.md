@@ -3,9 +3,9 @@ layout: default
 title: "neuroblastoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about neuroblastoma. 17 articles, 5 related drugs."
+description: "Health news about neuroblastoma. 20 articles, 5 related drugs."
 permalink: /news/neuroblastoma/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-02
 ---
 
 # neuroblastoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about neuroblastoma?">
-<strong>neuroblastoma</strong> currently has <strong>17 news articles</strong> and 5 related drugs.
+<strong>neuroblastoma</strong> currently has <strong>20 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,31 @@ This page brings together the latest health news about “neuroblastoma” and l
 </ul>
 </div>
 
-## Related News (17)
+## Related News (20)
+
+### [Residual Disease Testing May Refine Neuroblastoma Prognosis](https://news.google.com/rss/articles/CBMiowFBVV95cUxOUUFIdHN6d2xtNERnNm1zSkpQOTJ2aU8wQUM0ZFAxYjBKZkRqMXNaMllyZi1aczNGZlQyaHFMS1pUV2N6YTVtenpHUHlrb21TX1hTNDFuWTVGaGg5M1pmQkJrR0tOU3psbkoxUmZ1ZkJYZ3NXUXBTU1pkQ2h6YnNYbXQxbWRLa1YxUGJGdTdWVGxldkpfYm9XZENJQVhMQk5Zdnhz?oc=5)
+
+2026-12-31
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiowFBVV95cUxOUUFIdHN6d2xtNERnNm1zSkpQOTJ2aU8wQUM0ZFAxYjBKZkRqMXNaMllyZi1aczNGZlQyaHFMS1pUV2N6YTVtenpHUHlrb21TX1hTNDFuWTVGaGg5M1pmQkJrR0tOU3psbkoxUmZ1ZkJYZ3NXUXBTU1pkQ2h6YnNYbXQxbWRLa1YxUGJGdTdWVGxldkpfYm9XZENJQVhMQk5Zdnhz?oc=5)
+
+---
+
+### [Most Selected Infants Avoided Treatment During Neuroblastoma Surveillance](https://news.google.com/rss/articles/CBMinwFBVV95cUxOeWdvQ2R5V2R4TFV0ZjNzbFI1OWhOa1hna1BDLVBQbGVNdndISUUwdURTZG52eW0zb3hHU0hmMGVFTVhkdU5HX19zcHppWXJyUGFzNHV1LU5oeE5ZSkU4VVVWWVJ6MWNTS0lrOTMzOFQ0aUtPODVSY3VtWTRCWHNKQndjNFBwRlVDaGlkbmdwVHFPa3VQTEZ6dmp4QW14ZE0?oc=5)
+
+2026-12-31
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxOeWdvQ2R5V2R4TFV0ZjNzbFI1OWhOa1hna1BDLVBQbGVNdndISUUwdURTZG52eW0zb3hHU0hmMGVFTVhkdU5HX19zcHppWXJyUGFzNHV1LU5oeE5ZSkU4VVVWWVJ6MWNTS0lrOTMzOFQ0aUtPODVSY3VtWTRCWHNKQndjNFBwRlVDaGlkbmdwVHFPa3VQTEZ6dmp4QW14ZE0?oc=5)
+
+---
+
+### [Cyprus mother asks health minister to let son with neuroblastoma go to Barcelona - Cyprus Inform](https://news.google.com/rss/articles/CBMitwFBVV95cUxPeWtiUFF0anNDR3d0dVdlMjgxRThHSW81WlNKSDAzY3VoM3ExSHh1akMxSy1BcmV6Zm5NN09KSlZlLUNZaThkV3FCajNqNmhZX1RPRnFjNmJIVTd6RzBXc29zb05jRmdxdkF4X3djLXNNMVU3aUJ0NTNnMFVNNTRGcjNQbExnQk9ncmMyNHNMeFJWYVhzWlBWYTdhLVdVYnh0SUIwdHlQdEl3ODFESUhtWlpsUFZmWW8?oc=5)
+
+2026-12-30
+
+Source: [Cyprus Inform](https://news.google.com/rss/articles/CBMitwFBVV95cUxPeWtiUFF0anNDR3d0dVdlMjgxRThHSW81WlNKSDAzY3VoM3ExSHh1akMxSy1BcmV6Zm5NN09KSlZlLUNZaThkV3FCajNqNmhZX1RPRnFjNmJIVTd6RzBXc29zb05jRmdxdkF4X3djLXNNMVU3aUJ0NTNnMFVNNTRGcjNQbExnQk9ncmMyNHNMeFJWYVhzWlBWYTdhLVdVYnh0SUIwdHlQdEl3ODFESUhtWlpsUFZmWW8?oc=5)
+
+---
 
 ### [‘We are so grateful for the support of our church family’ - Concert raises over £6000 for Neuroblastoma UK - Inverness Courier](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ3pZb2c4eW00V1VTRWNzUktRSmUxdF9UNVFEMUFhSjg2X0hDVHBoaEthVWU0V0FzQVhTZkRoZm5ueUZLUHM4YjhSNFdGTld2enNkTEpOcDlHVlBFTFlUbTdBb3JkNERKenVjS2d4S1ZlU0RKVmFtSnE1RGNEUTJsMXFQR0JpTE9QNUgwX3luSnNPRVpwVzlDbXJOOVduNk9pMWNPNEVrcw?oc=5)
 

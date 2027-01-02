@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Warfarin. 7 predicted indications."
 permalink: /news/warfarin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Warfarin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Warfarin?">
-<strong>Warfarin</strong> currently has <strong>25 news articles</strong>, with 7 predicted indications.
+<strong>Warfarin</strong> currently has <strong>24 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Warfarin with the latest hea
 <p><a href="{{ '/drugs/warfarin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (24)
 
 ### [More than a symptom: multisite chronic pain reveals neuro–immune–metabolic links between rheumatoid arthritis and depression](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
 
@@ -278,16 +278,6 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBfRW4
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
 
 Source: [American Society for Biochemistry and Molecular Biology](https://news.google.com/rss/articles/CBMinwFBVV95cUxNRUdQR2xOMG0wc0tpQlZOT2tvTDlEbWxvTmR3YTlGU0NxUjl5dTlpWXJPclhMQll3SGh1Z01UMjN2UHI2OGhDS0VFY0xYUmZQV1pvWEdWLTc4VjhpVEE4bzh1a0MyaHVWa0tkcHo1b0Z3anBWelBwWkN2SkJQS0pHZVdKbHRVbUZJN2pVOTc5WmtESmk5VjV2b0xXTVo5eG8?oc=5)
-
----
-
-### [Gilead and Eisai update on Jyseleca development in rheumatoid arthritis - The Pharma Letter](https://news.google.com/rss/articles/CBMitgFBVV95cUxPejVWeHYxMEVkRXRhZUFHVWZUektOYkxnejBxOTNreGktN1dnTnlpemdQaU9ocUx1eVAtcjZBSXg0U1lERXVIQmlQSFlYU0ZxNHE0TWk4djJ1OFJTakFTSjJVazhtRVVNb1A3dGtDOUs0NUhYTTdPWHNrMF9kMjBjU0lOa01TajEwNXA3Qmdxb0RuUUFaRUk2TXRVQnJ2QXdRekFzb0lUeFVzUnZmb1RyVENUODVMQQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
-
-Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMitgFBVV95cUxPejVWeHYxMEVkRXRhZUFHVWZUektOYkxnejBxOTNreGktN1dnTnlpemdQaU9ocUx1eVAtcjZBSXg0U1lERXVIQmlQSFlYU0ZxNHE0TWk4djJ1OFJTakFTSjJVazhtRVVNb1A3dGtDOUs0NUhYTTdPWHNrMF9kMjBjU0lOa01TajEwNXA3Qmdxb0RuUUFaRUk2TXRVQnJ2QXdRekFzb0lUeFVzUnZmb1RyVENUODVMQQ?oc=5)
 
 ---
 

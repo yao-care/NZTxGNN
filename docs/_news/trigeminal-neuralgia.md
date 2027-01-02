@@ -3,9 +3,9 @@ layout: default
 title: "suicide disease (trigeminal neuralgia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about suicide disease (trigeminal neuralgia). 6 articles, 3 related drugs."
+description: "Health news about suicide disease (trigeminal neuralgia). 7 articles, 3 related drugs."
 permalink: /news/trigeminal-neuralgia/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # suicide disease (trigeminal neuralgia) News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about suicide disease (trigeminal neuralgia)?">
-<strong>suicide disease (trigeminal neuralgia)</strong> currently has <strong>6 news articles</strong> and 3 related drugs.
+<strong>suicide disease (trigeminal neuralgia)</strong> currently has <strong>7 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “suicide disease” and
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [PET Study Links Lower SV2A Binding to Drug-Refractory Classical Trigeminal Neuralgia](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcDFjVks0c1ZNRERlclQ1VXRHMXJXUXN1d2R1dnN5azIxOWxQc3NoODhsR0NGSUtPX01SQW9mbnlzbmJHZXBiVnlEVVo4eTRvXzdFR21wTWMyZEcyYkNXRHVoemE2TUt4NmE4VU8xYnlsTzZvSGtNUlpTVmJMR0NDM0Z1TjBBYS1vQldDcWZiVUNzVF9xWmdySEx0RHNQMGhpYmpSTjhZTmE2ZGtkeVE?oc=5)
+
+2026-12-30
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcDFjVks0c1ZNRERlclQ1VXRHMXJXUXN1d2R1dnN5azIxOWxQc3NoODhsR0NGSUtPX01SQW9mbnlzbmJHZXBiVnlEVVo4eTRvXzdFR21wTWMyZEcyYkNXRHVoemE2TUt4NmE4VU8xYnlsTzZvSGtNUlpTVmJMR0NDM0Z1TjBBYS1vQldDcWZiVUNzVF9xWmdySEx0RHNQMGhpYmpSTjhZTmE2ZGtkeVE?oc=5)
+
+---
 
 ### [TachoSil-Assisted Vascular Transposition in Microvascular Decompression for Trigeminal Neuralgia Associated With Vertebrobasilar Dolichoectasia: A Retrospective Case Series](https://news.google.com/rss/articles/CBMitAJBVV95cUxNYVdGdGItdTZMcUFmSDFoblVnLXhSaVZfckl1TkNnZ2hyS084cG44UExwbVljNXhSa0JtT1pidkw4dE5tZi1kSm51SWgwSjhqei15NlRra1h6cVM5MFhXQ2kzdVZLUHRfS1gzNmhNUi16aHdiZTdmaGdVaFJMZExsYVRxVmZPWFVnYndwbHF5ODFfN1BLdDNGY0kyRE8zSE1xUnZWZjFBdGxadzlodjctd2J0Wm9LTGpobENLeUpGUkFUMGMzR3NDVnVBSEZlM216MGtwMVVuaEotVTBYOE9fZjFxallpcGh0enNrMDFJcGdqaGJkbTBGSURfQi1CUXRtSDlsLU16VjZsbG9qUW1WY1NiMDdocUY5TWdQZFF4UVlKaWFkOWFSNnJqTGRiUkg5c3dRMA?oc=5)
 

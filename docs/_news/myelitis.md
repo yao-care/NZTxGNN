@@ -3,9 +3,9 @@ layout: default
 title: "myelitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myelitis. 4 articles, 5 related drugs."
+description: "Health news about myelitis. 5 articles, 5 related drugs."
 permalink: /news/myelitis/
-last_modified_at: 2026-12-23
+last_modified_at: 2027-01-02
 ---
 
 # myelitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about myelitis?">
-<strong>myelitis</strong> currently has <strong>4 news articles</strong> and 5 related drugs.
+<strong>myelitis</strong> currently has <strong>5 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ This page brings together the latest health news about “myelitis” and lists 
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Teaching NeuroImage: The Dorsal Horn Signature of Varicella Zoster Virus Myelitis - Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5kYWx0X3V4RlBuZHIyUnZsaVMtck9oLU5ITUVOQ3RDeEVYV0pxWWNqREJOaEJBZEJiQXFkcVdaOXRfZWZOcTU3RFlxLVFadFY0OWtQbzFiaDNCVHd6YklkNnRTR0lhTV9vbnc?oc=5)
+
+2027-01-02
+
+Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5kYWx0X3V4RlBuZHIyUnZsaVMtck9oLU5ITUVOQ3RDeEVYV0pxWWNqREJOaEJBZEJiQXFkcVdaOXRfZWZOcTU3RFlxLVFadFY0OWtQbzFiaDNCVHd6YklkNnRTR0lhTV9vbnc?oc=5)
+
+---
 
 ### [How did transverse myelitis affect Yinka Shonibare’s life and career?](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRnBSSHFMbTFTeXB6OWtxYnY3UEoxOUIxbzBzNjZmS3o0cS1GUTlZOU91TzcwUUpwS2R0SEJ4V0p1NllJdWVfZ1RSNDhVV3puMmI4VnRmNFk5R3dmMUF2Rnp4aU1QcG8wcWt1cjhOZ0w5dXFVUzhBQmtZYUJNdVlHZzZBS0RGQUF0eUJPaXFyQmpwdWRYc3FWSDVlZ0hBRXg5NVZOaVlJQQ?oc=5)
 

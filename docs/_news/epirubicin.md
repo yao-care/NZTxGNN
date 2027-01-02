@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about Epirubicin?">
-<strong>Epirubicin</strong> currently has <strong>39 news articles</strong>, with 7 predicted indications.
+<strong>Epirubicin</strong> currently has <strong>41 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Epirubicin with the latest h
 <p><a href="{{ '/drugs/epirubicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (41)
+
+### [De Novo Megakaryoblastic Blast Crisis in Chronic Myeloid Leukemia With Grade 3 Marrow Fibrosis: A Case Report](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNXzIxOE9Hdml2eFZvWDNTZW8zS3RsVnp0VDIwZ2tXRHZZdFZVd0p0SjBVaE5wNXhXLWIzNjFLRXhJUXVGN2NWWEV1eWhiVTE2RXRkSkU1RHJLYnUtSkpzc2RmWWNMZzdLWjNTSFFCRjBtMzJKMGY0cllqd3FyTkk4STd4bU15bWtIUG5ma1AzZ1ZqSEtiMEE4MnBqYnNQa1JxckxoQzNmR2xTVGNLUXhKWENwNnJ2ZFBUMlRCQUZKNXhjQlRnZHlyX3VsMXBqdjM1dkdxSlpHd2I3LUNaaUhvYw?oc=5)
+
+2027-01-02 <span class="news-indication-tag">chronic myeloid leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNXzIxOE9Hdml2eFZvWDNTZW8zS3RsVnp0VDIwZ2tXRHZZdFZVd0p0SjBVaE5wNXhXLWIzNjFLRXhJUXVGN2NWWEV1eWhiVTE2RXRkSkU1RHJLYnUtSkpzc2RmWWNMZzdLWjNTSFFCRjBtMzJKMGY0cllqd3FyTkk4STd4bU15bWtIUG5ma1AzZ1ZqSEtiMEE4MnBqYnNQa1JxckxoQzNmR2xTVGNLUXhKWENwNnJ2ZFBUMlRCQUZKNXhjQlRnZHlyX3VsMXBqdjM1dkdxSlpHd2I3LUNaaUhvYw?oc=5)
+
+---
 
 ### [Emily In Paris Star Ashley Park Was Diagnosed With Cancer At 15: What Is Acute Myeloid Leukaemia?](https://news.google.com/rss/articles/CBMizAFBVV95cUxPUlZWVVU4WUNHeElTcng1dGdvMWh4bEc5VVhUaFk5dlByOWxiLTAyb0IxY29xX1NMUmszVDd6b0Q5d2UybVpEMWQ0YW0yS0hlRHNOZ0VtNFFEWDFMM3RBOU1tWUJ1NUZWMnpvYTZpMnJlOHlfQjlXWHg3ckctcmtNcy1pU3d0S1JPRmQ2eEdPVTFBell2U0o5UThXUVhINnd5bWZsYUU3YkdwN09CYjMxYUdILVA2RVhyS0xVdFlVOXBBZ1lGMzQwX3h2VTA?oc=5)
 
@@ -48,6 +58,16 @@ This page combines the AI-predicted indications for Epirubicin with the latest h
 <span class="news-basis">Link: “myeloid leukaemia” → predicted indication “myeloid leukemia” (L5)</span>
 
 Source: [NDTV](https://news.google.com/rss/articles/CBMizAFBVV95cUxPUlZWVVU4WUNHeElTcng1dGdvMWh4bEc5VVhUaFk5dlByOWxiLTAyb0IxY29xX1NMUmszVDd6b0Q5d2UybVpEMWQ0YW0yS0hlRHNOZ0VtNFFEWDFMM3RBOU1tWUJ1NUZWMnpvYTZpMnJlOHlfQjlXWHg3ckctcmtNcy1pU3d0S1JPRmQ2eEdPVTFBell2U0o5UThXUVhINnd5bWZsYUU3YkdwN09CYjMxYUdILVA2RVhyS0xVdFlVOXBBZ1lGMzQwX3h2VTA?oc=5)
+
+---
+
+### [CD123-targeted antibodies in acute myeloid leukemia | Jankowska | Hematology in Clinical Practice - Via Medica Journals](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ1E5MlQ1bDc1cE03SXhkcTdqVTRMTV9Ecjd2Y1hjcGphTGo3NVBSM2JKWF9PcGJjWFBwS0tDVktScWZzQjdBV01OTmJ1X3I3QjBRNFY2a2RMdVIwWHZwdy12WHBnS0JYejVPOXljSGdoQWtfQUZzMkQ5bnAtQnlMYlBNS2drZEUy?oc=5)
+
+2026-12-31 <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ1E5MlQ1bDc1cE03SXhkcTdqVTRMTV9Ecjd2Y1hjcGphTGo3NVBSM2JKWF9PcGJjWFBwS0tDVktScWZzQjdBV01OTmJ1X3I3QjBRNFY2a2RMdVIwWHZwdy12WHBnS0JYejVPOXljSGdoQWtfQUZzMkQ5bnAtQnlMYlBNS2drZEUy?oc=5)
 
 ---
 

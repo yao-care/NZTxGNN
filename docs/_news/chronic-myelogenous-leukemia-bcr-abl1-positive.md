@@ -3,9 +3,9 @@ layout: default
 title: "chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive). 7 articles, 2 related drugs."
+description: "Health news about chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive). 8 articles, 2 related drugs."
 permalink: /news/chronic-myelogenous-leukemia-bcr-abl1-positive/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-02
 ---
 
 # chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive)?">
-<strong>chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive)</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
+<strong>chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “chronic myeloid leukem
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [De Novo Megakaryoblastic Blast Crisis in Chronic Myeloid Leukemia With Grade 3 Marrow Fibrosis: A Case Report](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNXzIxOE9Hdml2eFZvWDNTZW8zS3RsVnp0VDIwZ2tXRHZZdFZVd0p0SjBVaE5wNXhXLWIzNjFLRXhJUXVGN2NWWEV1eWhiVTE2RXRkSkU1RHJLYnUtSkpzc2RmWWNMZzdLWjNTSFFCRjBtMzJKMGY0cllqd3FyTkk4STd4bU15bWtIUG5ma1AzZ1ZqSEtiMEE4MnBqYnNQa1JxckxoQzNmR2xTVGNLUXhKWENwNnJ2ZFBUMlRCQUZKNXhjQlRnZHlyX3VsMXBqdjM1dkdxSlpHd2I3LUNaaUhvYw?oc=5)
+
+2027-01-02
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNXzIxOE9Hdml2eFZvWDNTZW8zS3RsVnp0VDIwZ2tXRHZZdFZVd0p0SjBVaE5wNXhXLWIzNjFLRXhJUXVGN2NWWEV1eWhiVTE2RXRkSkU1RHJLYnUtSkpzc2RmWWNMZzdLWjNTSFFCRjBtMzJKMGY0cllqd3FyTkk4STd4bU15bWtIUG5ma1AzZ1ZqSEtiMEE4MnBqYnNQa1JxckxoQzNmR2xTVGNLUXhKWENwNnJ2ZFBUMlRCQUZKNXhjQlRnZHlyX3VsMXBqdjM1dkdxSlpHd2I3LUNaaUhvYw?oc=5)
+
+---
 
 ### [Emre Eşkazan: Understanding TKI-Related Toxicities in Chronic Myeloid Leukemia](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zVGFCYjJ0VlZPQUc2Vkc2S09xSUlSUzJ1LWRldnpQN1BuZ2VadnNDTzNqZ19XTVZMZXB3M2pwRFpmaVlLM3dUamhud3FnRlc3R285VktEZjQ2UVRQTnc?oc=5)
 

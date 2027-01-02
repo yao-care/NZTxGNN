@@ -3,7 +3,7 @@ layout: default
 title: "diabetic eye disease (diabetic retinopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetic eye disease (diabetic retinopathy). 10 articles, 3 related drugs."
+description: "Health news about diabetic eye disease (diabetic retinopathy). 9 articles, 3 related drugs."
 permalink: /news/diabetic-retinopathy/
 last_modified_at: 2027-01-02
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about diabetic eye disease (diabetic retinopathy)?">
-<strong>diabetic eye disease (diabetic retinopathy)</strong> currently has <strong>10 news articles</strong> and 3 related drugs.
+<strong>diabetic eye disease (diabetic retinopathy)</strong> currently has <strong>9 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about â€œdiabetic eye diseaseâ€
 </ul>
 </div>
 
-## Related News (10)
+## Related News (9)
 
 ### [Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
 
@@ -102,14 +102,6 @@ Source: [The Hindu](https://news.google.com/rss/articles/CBMizgFBVV95cUxQSGJiQ2J
 2026-12-13
 
 Source: [Health and Me](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHNCWW14aW0wR0pxY3lDNlY5SmxZTXE3Z0Z0UDVvd2V1aXdxeWRDaU5jdmdwc2NUdXhfZ0ZjUG9EZHdLc05MYmJQd3VIN1NtQURVUEoyZGlsSTBaME5RY3p6cm5nbnd6Vi1HdERzRVRvQnlvYnNWTFpTOWNWOTY0d0lMa2JSNHBDMGQ0YW5yYW9pZ2JsZ3ZrYWlLUmJBOUxTdlJSZy05TkxtZw?oc=5)
-
----
-
-### [Annexin Reports Vanexin Results in 3 Patients With Diabetic Retinopathy](https://news.google.com/rss/articles/CBMingFBVV95cUxOak1iUjlnVFdiSExwbUF0ZWw4NkwzcDlnckJwOVB2VEtVN1dpMlFfRW5hOUlVbDVoV01tdmk2eWFMcjY3dUlIa1pZemVCNElHNi1TRWNMb053b0Q3UHNndHMyMWZpYVRlemJQQUhBbFpaODlGbUVMVzdzR0gwN2V5Y3haWEluOWNmWVpXTGw4aG13V2JHT2c1QlB1THlXdw?oc=5)
-
-2026-12-03
-
-Source: [Eyewire+](https://news.google.com/rss/articles/CBMingFBVV95cUxOak1iUjlnVFdiSExwbUF0ZWw4NkwzcDlnckJwOVB2VEtVN1dpMlFfRW5hOUlVbDVoV01tdmk2eWFMcjY3dUlIa1pZemVCNElHNi1TRWNMb053b0Q3UHNndHMyMWZpYVRlemJQQUhBbFpaODlGbUVMVzdzR0gwN2V5Y3haWEluOWNmWVpXTGw4aG13V2JHT2c1QlB1THlXdw?oc=5)
 
 ---
 

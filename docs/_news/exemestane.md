@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Exemestane. 7 predicted indications."
 permalink: /news/exemestane/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Exemestane News
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Exemestane with the latest h
 <li>factor 5 excess with spontaneous thrombosis</li>
 <li>heparin cofactor 2 deficiency</li>
 <li>thrombophilia</li>
-<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
+<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
 <li>migraine with brainstem aura</li>
 </ul></li>
 </ul>
@@ -40,6 +40,106 @@ This page combines the AI-predicted indications for Exemestane with the latest h
 </div>
 
 ## Related News (50)
+
+### [Mom’s $235 Spa Gift Turns Into Hair-Pulling Nightmare. She Says Electric Tool Rips Out Her Hair, Fakes a Migraine to Escape and Still Lets Staff Keep Every Penny - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAJBVV95cUxPdlB2eF9GSUNaRnlFOHNMdnRnaGpmM0dYbFQ2VWlvenRqU0hVeFY3VVROZlpzQnIwTlhFV0JRc2ROSkR5VjktQm4zX0Q1UnZYLUlfMklhVTQ0WnFBTldPQlR6a2lFMDM5MnFMemQ5bVNtVUpRekJiZHVEU0NCSTVTZjMteEJib1VKaWN0aUZJckNaSU1vci1nYVgtSVprRGh3aVNjb3JWSng3V1drMEthTEtXTEZMZURZX1BNcXA4MXpSOEpJcFVVdlFuY24taEJtOTJuRVBiVUQwMDdaUkg4RkdKN2VBRC1ZazRfSjk2NUI5RUw4aHBfRkFFVjd6XzJNSzRiMjRtQzVUMWlHY25BeUh2TmRNWm1SQVUtSTExSXFtR0VHQ1RfUldPNGtic2NXZVA4RXdFSkxYemJnTjBCbWJGTW8?oc=5)
+
+2027-01-02 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAJBVV95cUxPdlB2eF9GSUNaRnlFOHNMdnRnaGpmM0dYbFQ2VWlvenRqU0hVeFY3VVROZlpzQnIwTlhFV0JRc2ROSkR5VjktQm4zX0Q1UnZYLUlfMklhVTQ0WnFBTldPQlR6a2lFMDM5MnFMemQ5bVNtVUpRekJiZHVEU0NCSTVTZjMteEJib1VKaWN0aUZJckNaSU1vci1nYVgtSVprRGh3aVNjb3JWSng3V1drMEthTEtXTEZMZURZX1BNcXA4MXpSOEpJcFVVdlFuY24taEJtOTJuRVBiVUQwMDdaUkg4RkdKN2VBRC1ZazRfSjk2NUI5RUw4aHBfRkFFVjd6XzJNSzRiMjRtQzVUMWlHY25BeUh2TmRNWm1SQVUtSTExSXFtR0VHQ1RfUldPNGtic2NXZVA4RXdFSkxYemJnTjBCbWJGTW8?oc=5)
+
+---
+
+### [Moss Talks Migraine As Broncos Isssue Injury Report](https://news.google.com/rss/articles/CBMingFBVV95cUxNczNTRzM2V0d3d0tYVU9HaE03TU5fdjRIN3dHWV9WejNJaW1fYWVRRjVuWEdDN2dBaVJoLVRid3pXZFZYc1ZMNlgzYnhpcWtrZnFfVEZRQ21aS0lJQTk5V0Nld2d1WHRmQVhsUjgtUTBiNVczX2Q5QzJ4bklPR2F0UkphX2VhMFBBRWVjYW1KZnJiVlRvSWFYdTlPWmhOUQ?oc=5)
+
+2027-01-02 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [roundtable.io](https://news.google.com/rss/articles/CBMingFBVV95cUxNczNTRzM2V0d3d0tYVU9HaE03TU5fdjRIN3dHWV9WejNJaW1fYWVRRjVuWEdDN2dBaVJoLVRid3pXZFZYc1ZMNlgzYnhpcWtrZnFfVEZRQ21aS0lJQTk5V0Nld2d1WHRmQVhsUjgtUTBiNVczX2Q5QzJ4bklPR2F0UkphX2VhMFBBRWVjYW1KZnJiVlRvSWFYdTlPWmhOUQ?oc=5)
+
+---
+
+### [Broncos Star Reveals Migraine Scare That Affected His Vision and Forced Him Out of Bills Game](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMFNKekhwSVlPX3o0dmZYdWN3UEphcDJIMzh2cTA4bHhrem1aNzlVaU5xWUpvU2V0dVVfaDRrSmYwOHJwYzFTUGFZRjQ0aGlxQm81T3BGNE1tS2NKNHVkbldPY05Ec3FXS2xZc0RtZUYzS0VkaENrQlBYNkw5aGZ2NC1hRlpVbkxwbUxPWGIxM0ZJVXFzaGFER002LWJoVW1SaDI0TU5jVEdPMGhBeTVaaXpMT3AwNHdXU0FlYWFVRHNnLU5EdGVwWmlEYjR5eTQ0U2J1aGlQby1uN1FN?oc=5)
+
+2027-01-02 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [EssentiallySports](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMFNKekhwSVlPX3o0dmZYdWN3UEphcDJIMzh2cTA4bHhrem1aNzlVaU5xWUpvU2V0dVVfaDRrSmYwOHJwYzFTUGFZRjQ0aGlxQm81T3BGNE1tS2NKNHVkbldPY05Ec3FXS2xZc0RtZUYzS0VkaENrQlBYNkw5aGZ2NC1hRlpVbkxwbUxPWGIxM0ZJVXFzaGFER002LWJoVW1SaDI0TU5jVEdPMGhBeTVaaXpMT3AwNHdXU0FlYWFVRHNnLU5EdGVwWmlEYjR5eTQ0U2J1aGlQby1uN1FN?oc=5)
+
+---
+
+### [Broncos’ Riley Moss reveals scary symptoms of migraine vs. Bills - Yahoo Sports](https://news.google.com/rss/articles/CBMijgFBVV95cUxOc3ZpSmtib2djc055YnlTbER0ZFlaS0s1TmlsU3UzNXFZZ1FGdlNnYWhzTzdnLXlyeThQUmZHOURBTG5HVVZOSkxFSEFLQkhPQzdIWlNESXJaM2dreE9md0pwWU9GUHVTLTB2SzhwNzlkWnljN3ZuMVFSSjgxQmVwczJ4QkJOM0dpWDVGSkZn?oc=5)
+
+2027-01-02 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMijgFBVV95cUxOc3ZpSmtib2djc055YnlTbER0ZFlaS0s1TmlsU3UzNXFZZ1FGdlNnYWhzTzdnLXlyeThQUmZHOURBTG5HVVZOSkxFSEFLQkhPQzdIWlNESXJaM2dreE9md0pwWU9GUHVTLTB2SzhwNzlkWnljN3ZuMVFSSjgxQmVwczJ4QkJOM0dpWDVGSkZn?oc=5)
+
+---
+
+### [Migraine Disability Tied to Mood and Pain Catastrophizing - Pain Medicine News](https://news.google.com/rss/articles/CBMizgFBVV95cUxPSjBfVVJ2MEt2U00yVWs5djRTdDJhcnV4XzJwMUpVLTB2TC12dDN1aWE1NlJraHZxSjY4aVZPVFlmYmdFcXFnYUhCTzh2MFBOU1dmMm1Jb3p3LUJsdmlWbnlMLVlXRGhQU0NNTUVGN1YtYmdtc09CTlZ6T1R1X2hpNjBfVlNUU2ozaFk1YWpTa2hKd0p2WjdpbmZLdHdIRnNCeDRYb3hxUzJoX0xrQlRwemFVenhQN3Vsb0o3NHJIZVVBWjdRQzZOUkEwaEkwQQ?oc=5)
+
+2027-01-02 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMizgFBVV95cUxPSjBfVVJ2MEt2U00yVWs5djRTdDJhcnV4XzJwMUpVLTB2TC12dDN1aWE1NlJraHZxSjY4aVZPVFlmYmdFcXFnYUhCTzh2MFBOU1dmMm1Jb3p3LUJsdmlWbnlMLVlXRGhQU0NNTUVGN1YtYmdtc09CTlZ6T1R1X2hpNjBfVlNUU2ozaFk1YWpTa2hKd0p2WjdpbmZLdHdIRnNCeDRYb3hxUzJoX0xrQlRwemFVenhQN3Vsb0o3NHJIZVVBWjdRQzZOUkEwaEkwQQ?oc=5)
+
+---
+
+### [Moss shakes off first migraine to face Patriots | Broncos notebook - Colorado Springs Gazette](https://news.google.com/rss/articles/CBMic0FVX3lxTE9mN2FsTjlBa0dwdm5tYVJwalNTSzRQc0U0SG1PaURJRE5TUWdtVFpqVzE1Nm5IOUI3Ymd5TmZEckFDb1pGbmdpOEhuT2x3bWZfOHp6a2luTFpwZExFWVNOcWFNUDgxR2M0bU81ckQ2WUlzSDg?oc=5)
+
+2027-01-01 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Colorado Springs Gazette](https://news.google.com/rss/articles/CBMic0FVX3lxTE9mN2FsTjlBa0dwdm5tYVJwalNTSzRQc0U0SG1PaURJRE5TUWdtVFpqVzE1Nm5IOUI3Ymd5TmZEckFDb1pGbmdpOEhuT2x3bWZfOHp6a2luTFpwZExFWVNOcWFNUDgxR2M0bU81ckQ2WUlzSDg?oc=5)
+
+---
+
+### [Broncos nearly fully healthy entering Patriots game, Riley Moss speaks on migraine injury - The Denver Post](https://news.google.com/rss/articles/CBMihAFBVV95cUxQbGJzRGhlcklzNEQ4dnhqMUpaTEtYY3lCdmxpOXJqYUpyRVhQS3UybDlQdjlrNlVHNVRYZTZtSnp3aGo3bE9TN052V0dZZW82TUZYcTRwTEQ3MWhRdGFBTlVraGU2SEFURGVDbUFjdEk1ZzA0RVV1TVQyU0pDVElHazZPMUU?oc=5)
+
+2027-01-01 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [The Denver Post](https://news.google.com/rss/articles/CBMihAFBVV95cUxQbGJzRGhlcklzNEQ4dnhqMUpaTEtYY3lCdmxpOXJqYUpyRVhQS3UybDlQdjlrNlVHNVRYZTZtSnp3aGo3bE9TN052V0dZZW82TUZYcTRwTEQ3MWhRdGFBTlVraGU2SEFURGVDbUFjdEk1ZzA0RVV1TVQyU0pDVElHazZPMUU?oc=5)
+
+---
+
+### [Riley Moss opens up about the migraine that "throttled" him midway through the Broncos-Bills game](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV2t5RVB6RmhuUlpoZTNVMmlvYzQwczJwYXFUbmU0YnJDOHppVS0tcmdFMVFkc3p1cEY2VThxeXF0Z3pvMDdzaHVYVDN1MU5LdjM5bnRQMjlQWENUdE1XQWhmcmZpdGFnZlp1a0plSnFZWGZMWkIzNnd5cVEtZEtEZHA5cUNYLWpIYjA4?oc=5)
+
+2027-01-01 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [DNVR](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV2t5RVB6RmhuUlpoZTNVMmlvYzQwczJwYXFUbmU0YnJDOHppVS0tcmdFMVFkc3p1cEY2VThxeXF0Z3pvMDdzaHVYVDN1MU5LdjM5bnRQMjlQWENUdE1XQWhmcmZpdGFnZlp1a0plSnFZWGZMWkIzNnd5cVEtZEtEZHA5cUNYLWpIYjA4?oc=5)
+
+---
+
+### [37-year-old man with severe migraine unrelieved by meds, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPc3pPbHpCOG16NExMUDVHTjVMU1QtZVNiYWotRHRJZy1zeVduMUVXZUNXRnhSWDlWRVlsWUZjNU9FS1kwVFJIbktPTlZ4eHZiNHU3Y1BfZzJmOHpPaTlxNEZ0NmdLTms4dUVCSTR5V2xKX0QzSVZ3bUNtRDBSTTVwNTRrd19TNEEza1FoMjRKMGkxX0RMdFZua0pVQjdaQ3RkV0hiRlRhREhQY092WE9EWmF0X2c3eDd0QVY4cXU4OHV3NkRLWjJyYnpLSUU?oc=5)
+
+2027-01-01 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPc3pPbHpCOG16NExMUDVHTjVMU1QtZVNiYWotRHRJZy1zeVduMUVXZUNXRnhSWDlWRVlsWUZjNU9FS1kwVFJIbktPTlZ4eHZiNHU3Y1BfZzJmOHpPaTlxNEZ0NmdLTms4dUVCSTR5V2xKX0QzSVZ3bUNtRDBSTTVwNTRrd19TNEEza1FoMjRKMGkxX0RMdFZua0pVQjdaQ3RkV0hiRlRhREhQY092WE9EWmF0X2c3eDd0QVY4cXU4OHV3NkRLWjJyYnpLSUU?oc=5)
+
+---
+
+### [Thé et migraine : le lien observé parmi cinq boissons - Presse Santé](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV3RiNE1VelN2TWZvdFdGTDNUV2NtT3piWEZSUTQ3bXZtRFNxUjdwdkNEby04cnFhU29Jcm9jMUpnR3lpcC05TnZWaVd3dHJYZnFSb3pvT2RUUVZqLUJOTnlMa0VwRmdQRHFoVGE0aFVYSnhUeXA4M3FwSHRlRE5nYnJ3SWstWm8?oc=5)
+
+2026-12-31 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Presse Santé](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV3RiNE1VelN2TWZvdFdGTDNUV2NtT3piWEZSUTQ3bXZtRFNxUjdwdkNEby04cnFhU29Jcm9jMUpnR3lpcC05TnZWaVd3dHJYZnFSb3pvT2RUUVZqLUJOTnlMa0VwRmdQRHFoVGE0aFVYSnhUeXA4M3FwSHRlRE5nYnJ3SWstWm8?oc=5)
+
+---
 
 ### [Major genetic study uncovers shocking link between migraines and PTSD - The News International](https://news.google.com/rss/articles/CBMisAFBVV95cUxObDhFVi1sSnhVWEE2cy1mamY0N0s2LUotV29KeTVaWkhmY19yc04wYmVtMVZLM203ZmF0Z0YtT0c0RUdVeDNlYkNfUzJWMlFTdl9TbXVWRy1mZGdIek0wVDBralZ1ck1oUTFoSDVHSkNCcW5fVjlRbm5wSUc2b3paUm0ySVB2MUw1MDd0YkpMRV9HRzgweWZCM21EMWJKYWJlZ3lmTE5zS24yRTFzNVBCYtIBrAFBVV95cUxQZTZ0bmpaR0x4NzJzeDNfbzcxQzhqVERQUnktWmU5UWh1TUNjMmo1dkhwejZZRW92bTBnT3I1NGpxdENKbWNUNGZsWExvUWlXLXJTdjd0MHhWTGZpS2dhMVlZak9SV2ZneFowWDVwc0tTNVBWMms2cTktV0h5WUU0OHVRcko4dWxhekNjeE9OcmE0Vk9XN05wRHRQclVnYUhSbUF4U0JMZWhVQnR6?oc=5)
 
@@ -438,106 +538,6 @@ Source: [Demócrata](https://news.google.com/rss/articles/CBMizwFBVV95cUxOU3JVVW
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Inshorts](https://news.google.com/rss/articles/CBMiogFBVV95cUxNSEZUbl81VTNIcHgyaVlzNUZ2cUI5N2lMV1JZdlJVa3FPcTVZR2ZrZTMzZHFyRVpWNkxrcWNQRHZDWFR6eUZKRDN6cGdYa0lYcmhlc096Z3I4Z0J6ZUZrUTI4S0RWTXVxMWI0UlJ3SHhyeWFEZUk1Wmp4UUhjekUyLUg4Vk9WYk9VcHQzZXFvWTdGQ0RGUTJFNk0xMXIzM3Vqbmc?oc=5)
-
----
-
-### [Can Jalebi and Rabri Cure Migraine? Doctors Explain The Truth - Asianet Newsable](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRGU1WDJOVjhPVDF1UDBET2pPeHVIT09IUmhIVGZXblBrXzZPZHVnaW5ycktLT1N1dTFmZEN5RVJZM1pONm0xbHRPeGVNcGMwMDhZb1FnOEVTZHozRldwOEFwZHAxM3JqVXB4Y1ZvYlhPcWQtcl9fN3NvRmhCbnZrRGtXWko3R2p0M3R2WVhHOHlDQ01NalY4OTdBME5lS0VMLXk3Ui1XSXNoYS1yX2ktLXZib3gzVVJiaDBfcnRLR2VoT2VRdWJ4amVXOExQYzBMZ09HSEgxNmdqU2NIOGtWTkd5TFhWR0JqQ3fSAe8BQVVfeXFMTWxfSFc1Q2stVjhFLTdVTFZWVVhJb0JyVkZ3UHVWN1RQOWJ1M0h0Vy1CeUgzQlVFN28yMWlINHRkRHhKTVo4X0J0bF9aVGx0NTBzMG9YaDNKV0tGME5aNVNjbTY5RU9TTnU5aDNNSEh5UGRDUXAwWkl0SGk2b1FzR0M3MlJGQkl6S1RwS19Pd2dfWVEzVzNxaHRfSkh5QV9SV1MzWkNrdEZrQTAzMkk0RC1iMElkb3lTLW1PYk5XTzNCSUZobGJsWjM1Z1BtcHNBOGpIYWRPYjZqNVF5Ym9MN2Q0UzZSSDhqRFBNWVQ1SlU?oc=5)
-
-2026-12-14 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Asianet Newsable](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRGU1WDJOVjhPVDF1UDBET2pPeHVIT09IUmhIVGZXblBrXzZPZHVnaW5ycktLT1N1dTFmZEN5RVJZM1pONm0xbHRPeGVNcGMwMDhZb1FnOEVTZHozRldwOEFwZHAxM3JqVXB4Y1ZvYlhPcWQtcl9fN3NvRmhCbnZrRGtXWko3R2p0M3R2WVhHOHlDQ01NalY4OTdBME5lS0VMLXk3Ui1XSXNoYS1yX2ktLXZib3gzVVJiaDBfcnRLR2VoT2VRdWJ4amVXOExQYzBMZ09HSEgxNmdqU2NIOGtWTkd5TFhWR0JqQ3fSAe8BQVVfeXFMTWxfSFc1Q2stVjhFLTdVTFZWVVhJb0JyVkZ3UHVWN1RQOWJ1M0h0Vy1CeUgzQlVFN28yMWlINHRkRHhKTVo4X0J0bF9aVGx0NTBzMG9YaDNKV0tGME5aNVNjbTY5RU9TTnU5aDNNSEh5UGRDUXAwWkl0SGk2b1FzR0M3MlJGQkl6S1RwS19Pd2dfWVEzVzNxaHRfSkh5QV9SV1MzWkNrdEZrQTAzMkk0RC1iMElkb3lTLW1PYk5XTzNCSUZobGJsWjM1Z1BtcHNBOGpIYWRPYjZqNVF5Ym9MN2Q0UzZSSDhqRFBNWVQ1SlU?oc=5)
-
----
-
-### [Swami Ramdev Calls Jalebi A Migraine Remedy: Does It Really Relieve Headaches? - ABP Live English](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdklnOFNVLUkwYjdDenI3R1MtNGdXX25aLXJ3NncyMW5YNDlDT3lzdWlzVnE5Sk1KMFA4blJpcjRpVjN0bk9KaWVvZ1ZHMnRpemNHTDc0VHY4a3kzY2VYaHROTnROMHhUbFZPV0NZX3ZMdW4tWVZPem9BODBiSktKU3R6djk1Tzd5VG1lMER4anZBRjZvUzR5Sm5jMHRCakhtMzUxNzVRLXlFdC1yeVEyQnh6bklPWkt0SlVNS9IBvAFBVV95cUxNdklnOFNVLUkwYjdDenI3R1MtNGdXX25aLXJ3NncyMW5YNDlDT3lzdWlzVnE5Sk1KMFA4blJpcjRpVjN0bk9KaWVvZ1ZHMnRpemNHTDc0VHY4a3kzY2VYaHROTnROMHhUbFZPV0NZX3ZMdW4tWVZPem9BODBiSktKU3R6djk1Tzd5VG1lMER4anZBRjZvUzR5Sm5jMHRCakhtMzUxNzVRLXlFdC1yeVEyQnh6bklPWkt0SlVNSw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [ABP Live English](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdklnOFNVLUkwYjdDenI3R1MtNGdXX25aLXJ3NncyMW5YNDlDT3lzdWlzVnE5Sk1KMFA4blJpcjRpVjN0bk9KaWVvZ1ZHMnRpemNHTDc0VHY4a3kzY2VYaHROTnROMHhUbFZPV0NZX3ZMdW4tWVZPem9BODBiSktKU3R6djk1Tzd5VG1lMER4anZBRjZvUzR5Sm5jMHRCakhtMzUxNzVRLXlFdC1yeVEyQnh6bklPWkt0SlVNS9IBvAFBVV95cUxNdklnOFNVLUkwYjdDenI3R1MtNGdXX25aLXJ3NncyMW5YNDlDT3lzdWlzVnE5Sk1KMFA4blJpcjRpVjN0bk9KaWVvZ1ZHMnRpemNHTDc0VHY4a3kzY2VYaHROTnROMHhUbFZPV0NZX3ZMdW4tWVZPem9BODBiSktKU3R6djk1Tzd5VG1lMER4anZBRjZvUzR5Sm5jMHRCakhtMzUxNzVRLXlFdC1yeVEyQnh6bklPWkt0SlVNSw?oc=5)
-
----
-
-### [AbobotulinumtoxinA reduced monthly migraine days versus placebo in adults with episodic and chronic migraine - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUWh6YkpSeHlUMEV1aEttR0Q4OXhWbmxaNFdkVVgxdHYxd2otOW1pMEszaENncVp2Tjh2eWVRZlNyWURuYkJlendQNE9oTEozWHNPQk5NdU4talZMemxjTDFCNEpqSngwdnVmTzVDSTV0a2pBdXl5REJzTllJR0tyWjBsc1JkMFJ6MUp5NzU2TWVWakZscVh3eU9HbkNXaVBIV1I5Z3Q5RERfUTdjUkpoLXRtNUlCdm9SaW51djV2cW8xU01ER3pKY2NJSmU2dG5vM3ZYS2N2RXM?oc=5)
-
-2026-12-10 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUWh6YkpSeHlUMEV1aEttR0Q4OXhWbmxaNFdkVVgxdHYxd2otOW1pMEszaENncVp2Tjh2eWVRZlNyWURuYkJlendQNE9oTEozWHNPQk5NdU4talZMemxjTDFCNEpqSngwdnVmTzVDSTV0a2pBdXl5REJzTllJR0tyWjBsc1JkMFJ6MUp5NzU2TWVWakZscVh3eU9HbkNXaVBIV1I5Z3Q5RERfUTdjUkpoLXRtNUlCdm9SaW51djV2cW8xU01ER3pKY2NJSmU2dG5vM3ZYS2N2RXM?oc=5)
-
----
-
-### [Dr. Egilius Spierings Challenges New Migraine Recommendations: 'M - The National Law Review](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbWdxRkF1NzhYcXlqSjVtSWI0LWFxSDFQdTBTOTYwSDhiam4xS2o2bmRTZEUzU0tRV0F5c3RTV1Z5dnA3SHk0S0hRTDZkTG96Q0gybGNQRi1LWFoyal9OLXFmNzNGX2RsaHpkLS0xVEtKeGp3MFdXZUJFZ2VwUFpFRUV5VjZ1bVc1NnhIdVQtZzQ2U2ZYZkoweF9rSW5TQXBkcUE4QmlySjhuMF9YeGNNUWJqNTM?oc=5)
-
-2026-12-10 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [The National Law Review](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbWdxRkF1NzhYcXlqSjVtSWI0LWFxSDFQdTBTOTYwSDhiam4xS2o2bmRTZEUzU0tRV0F5c3RTV1Z5dnA3SHk0S0hRTDZkTG96Q0gybGNQRi1LWFoyal9OLXFmNzNGX2RsaHpkLS0xVEtKeGp3MFdXZUJFZ2VwUFpFRUV5VjZ1bVc1NnhIdVQtZzQ2U2ZYZkoweF9rSW5TQXBkcUE4QmlySjhuMF9YeGNNUWJqNTM?oc=5)
-
----
-
-### [New Canadian Real-World Evidence at EHC 2026 Finds Approximately Half of Patients Reported Normal Functioning Four Hours After Acute Migraine Treatment with Ubrogepant - Investing News Network](https://news.google.com/rss/articles/CBMinwJBVV95cUxNRTVpVlhQNThmQTVYOXpzZW9JTzI5THF3Qm84M0pJZk1odnM5RFNldVNoSkR0SWZ6YUpXQ0R3dkNJdC1vQVZVbVUzVGFJUzJfcGcxeDdYY042Zldib0M4bHR5ejBiRjBWVlItRGx0bE52RXVIb3N6WElyNU1kWmFxd1VfNmRCR2dUQ0RyMGpIUDRvRHJleVkxS29ka3NMTnhIUThPUVVoWDJuZzNCUHNaOU1CZ1N1NHBDLTFpWTVRdkZ6SXRURkh2Y25vUHNXNGhtdXBMYTR6bFpDRmhWWk12WjV4V0J6azFWUU5RQ3RfS0RMdkxmYXN0TjJuM3hBbnA3ODRrMDJtVG1vclBKaTFEV3kxRTB0RlNhQkhzTGtDMA?oc=5)
-
-2026-12-10 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Investing News Network](https://news.google.com/rss/articles/CBMinwJBVV95cUxNRTVpVlhQNThmQTVYOXpzZW9JTzI5THF3Qm84M0pJZk1odnM5RFNldVNoSkR0SWZ6YUpXQ0R3dkNJdC1vQVZVbVUzVGFJUzJfcGcxeDdYY042Zldib0M4bHR5ejBiRjBWVlItRGx0bE52RXVIb3N6WElyNU1kWmFxd1VfNmRCR2dUQ0RyMGpIUDRvRHJleVkxS29ka3NMTnhIUThPUVVoWDJuZzNCUHNaOU1CZ1N1NHBDLTFpWTVRdkZ6SXRURkh2Y25vUHNXNGhtdXBMYTR6bFpDRmhWWk12WjV4V0J6azFWUU5RQ3RfS0RMdkxmYXN0TjJuM3hBbnA3ODRrMDJtVG1vclBKaTFEV3kxRTB0RlNhQkhzTGtDMA?oc=5)
-
----
-
-### [AbbVie (NYSE:ABBV) Puts Menstrual Migraine Relief In The Spotlight With New Data - Kalkine Media](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRFdidDJxQTZQdDJhV3VwS2VRQ092d1VtZ0RJb3ZtSDl2b3V2WTVYSFZFeEpEN0VCYVNRT2pmSDM3OGgwLXRvLTBNSW0yc3Z3VVc4Ty1JRENUVzUwTTd5cW1NN1RRc1g1amIzSlN4RGFfXzZoVVlrM1E3Y2VVZkZjNUU4ZDFqcTktdHVtaUlfa05MU0ppZ181M2tuVll5bmdPQnFmbDhEUm9kZk8tRjJBMzdxU1BzNUNMV1Z0LUtyRWc?oc=5)
-
-2026-12-10 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Kalkine Media](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRFdidDJxQTZQdDJhV3VwS2VRQ092d1VtZ0RJb3ZtSDl2b3V2WTVYSFZFeEpEN0VCYVNRT2pmSDM3OGgwLXRvLTBNSW0yc3Z3VVc4Ty1JRENUVzUwTTd5cW1NN1RRc1g1amIzSlN4RGFfXzZoVVlrM1E3Y2VVZkZjNUU4ZDFqcTktdHVtaUlfa05MU0ppZ181M2tuVll5bmdPQnFmbDhEUm9kZk8tRjJBMzdxU1BzNUNMV1Z0LUtyRWc?oc=5)
-
----
-
-### [Anti-CGRP antibodies show strongest evidence for treating migraine with aura](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTWpPamdHZUIzeTJETGhKM3JwNkQzTXNrdzJfMGVZSFB4WHpxbEJQTkZ4MU54MWx2V01WSjlWYTIteFZ6SGpzeXEwN0dJVFc2cm1udDFyWUpQYWNpMlIwYUM3TTY3ZHdTRW5DUXpSeGY3S3V1NjhfdVhtU09MUzRENE53YmVEUmxLWGxab2NTaWQzaGZ0M2d5SUE3NnU1cXNHdWln?oc=5)
-
-2026-12-10 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTWpPamdHZUIzeTJETGhKM3JwNkQzTXNrdzJfMGVZSFB4WHpxbEJQTkZ4MU54MWx2V01WSjlWYTIteFZ6SGpzeXEwN0dJVFc2cm1udDFyWUpQYWNpMlIwYUM3TTY3ZHdTRW5DUXpSeGY3S3V1NjhfdVhtU09MUzRENE53YmVEUmxLWGxab2NTaWQzaGZ0M2d5SUE3NnU1cXNHdWln?oc=5)
-
----
-
-### [AbbVie Updates Phase 3 Menstrual Migraine Study as Investors Await Results](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcXFLMUt0WGFwN1BPcE5JZl9pZUt2Zm54SzUtcmVFZXUyUmZ2UU1YNHVXbHEzSW4wSXRuclZvbmlUYklmckJYRVVoMmpIeEpUcFlwYjNoYjdFOVpsNXNSQmIxQzVCTV82emx6c0pyUlJ0NHE1MENjcVo0eVVDSm5CREszemZIT2x2RXJCMlFmXy03SFFJUlEwYTctNWdteEJCWGxSdXpoLW5oelZsdFhma3dpbktMTmhneHJyblQ1cGtEbERT?oc=5)
-
-2026-12-10 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [TipRanks](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcXFLMUt0WGFwN1BPcE5JZl9pZUt2Zm54SzUtcmVFZXUyUmZ2UU1YNHVXbHEzSW4wSXRuclZvbmlUYklmckJYRVVoMmpIeEpUcFlwYjNoYjdFOVpsNXNSQmIxQzVCTV82emx6c0pyUlJ0NHE1MENjcVo0eVVDSm5CREszemZIT2x2RXJCMlFmXy03SFFJUlEwYTctNWdteEJCWGxSdXpoLW5oelZsdFhma3dpbktMTmhneHJyblQ1cGtEbERT?oc=5)
-
----
-
-### [Ubrogepant May Reduce Menstrual Migraine Days, reveals phase 3 data - Medical Dialogues](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQUhVS3VJVklUb0JXa0NjdG51bXAwNUZTRnJaNWc0a3U2MzFfRTNXYnJZbWdWaHE5NEMtNXdZUWE1OXV3SnZaa2V5emdUYmlFVExxOExCam8tSGswNGxsQ05yNXlsdVZfRDlnWHBKNms2TTI1QW55dF9SWC0wakFtRW5HcVh6UXR6Qlo2QTlKbFlYeTZ6czlrZGZ4ZXJvQWc2NHJBRzZPMHhRc1ZOd3JzT25oNTUxNUtGQjZLQlpzbmMweEhVNmxqSdIBzgFBVV95cUxOYnpEVDVVbEJyR0pWbDdNRENERTBab3RxTjNlS1FmNkc1UDBGUzloS290cWgwZHZOZ1JVOVZhcllaLWlOVUlpS1NocTFKLXRNbFdZN3JvdjlwcFFOSkQ2V1BuVlVEczU3X2VfTnZkT05XdHJPVU5sTUlHd29la09zbVE4SjdTZE9jUzBfcE9qNnFfdnE5bXZRR3dmdXhqR194c1kyMjdraGQ3TnRTV1ZuZVF4d1B0ZUVpamlYNjdLdkdyYkNoQzlGd0hvYnNDdw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQUhVS3VJVklUb0JXa0NjdG51bXAwNUZTRnJaNWc0a3U2MzFfRTNXYnJZbWdWaHE5NEMtNXdZUWE1OXV3SnZaa2V5emdUYmlFVExxOExCam8tSGswNGxsQ05yNXlsdVZfRDlnWHBKNms2TTI1QW55dF9SWC0wakFtRW5HcVh6UXR6Qlo2QTlKbFlYeTZ6czlrZGZ4ZXJvQWc2NHJBRzZPMHhRc1ZOd3JzT25oNTUxNUtGQjZLQlpzbmMweEhVNmxqSdIBzgFBVV95cUxOYnpEVDVVbEJyR0pWbDdNRENERTBab3RxTjNlS1FmNkc1UDBGUzloS290cWgwZHZOZ1JVOVZhcllaLWlOVUlpS1NocTFKLXRNbFdZN3JvdjlwcFFOSkQ2V1BuVlVEczU3X2VfTnZkT05XdHJPVU5sTUlHd29la09zbVE4SjdTZE9jUzBfcE9qNnFfdnE5bXZRR3dmdXhqR194c1kyMjdraGQ3TnRTV1ZuZVF4d1B0ZUVpamlYNjdLdkdyYkNoQzlGd0hvYnNDdw?oc=5)
-
----
-
-### [Women Who Smoke and Have Migraines Face Highest Stroke Risk, Study Finds](https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXh1S3U1NEdPQ3hZZTg3Q1hyNW43dURYSy1MSFZuWUROaWxUajRwa3hoakQ2RkxQWWs3SWlLajNwc2JlaHZOLUpBTkoxSkJYS2tRQjlvVUllYzlxRkxJdzFMZU5zS0ExQ3otSkJheUlJbVRPZzZkTDNMOXQwbjdIeXJjYWRDeHM?oc=5)
-
-2026-12-10 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXh1S3U1NEdPQ3hZZTg3Q1hyNW43dURYSy1MSFZuWUROaWxUajRwa3hoakQ2RkxQWWs3SWlLajNwc2JlaHZOLUpBTkoxSkJYS2tRQjlvVUllYzlxRkxJdzFMZU5zS0ExQ3otSkJheUlJbVRPZzZkTDNMOXQwbjdIeXJjYWRDeHM?oc=5)
 
 ---
 

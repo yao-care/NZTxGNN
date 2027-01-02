@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Glycerin with the latest hea
 <li class="indication-matched">irritable bowel syndrome<span class="indication-tag">📰 irritable bowel syndrome</span></li>
 <li>hypotrichosis simplex of the scalp</li>
 <li>diffuse alopecia areata</li>
-<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
+<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
 <li>migraine with brainstem aura</li>
 </ul></li>
 </ul>
@@ -43,6 +43,96 @@ This page combines the AI-predicted indications for Glycerin with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Mom’s $235 Spa Gift Turns Into Hair-Pulling Nightmare. She Says Electric Tool Rips Out Her Hair, Fakes a Migraine to Escape and Still Lets Staff Keep Every Penny - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAJBVV95cUxPdlB2eF9GSUNaRnlFOHNMdnRnaGpmM0dYbFQ2VWlvenRqU0hVeFY3VVROZlpzQnIwTlhFV0JRc2ROSkR5VjktQm4zX0Q1UnZYLUlfMklhVTQ0WnFBTldPQlR6a2lFMDM5MnFMemQ5bVNtVUpRekJiZHVEU0NCSTVTZjMteEJib1VKaWN0aUZJckNaSU1vci1nYVgtSVprRGh3aVNjb3JWSng3V1drMEthTEtXTEZMZURZX1BNcXA4MXpSOEpJcFVVdlFuY24taEJtOTJuRVBiVUQwMDdaUkg4RkdKN2VBRC1ZazRfSjk2NUI5RUw4aHBfRkFFVjd6XzJNSzRiMjRtQzVUMWlHY25BeUh2TmRNWm1SQVUtSTExSXFtR0VHQ1RfUldPNGtic2NXZVA4RXdFSkxYemJnTjBCbWJGTW8?oc=5)
+
+2027-01-02 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAJBVV95cUxPdlB2eF9GSUNaRnlFOHNMdnRnaGpmM0dYbFQ2VWlvenRqU0hVeFY3VVROZlpzQnIwTlhFV0JRc2ROSkR5VjktQm4zX0Q1UnZYLUlfMklhVTQ0WnFBTldPQlR6a2lFMDM5MnFMemQ5bVNtVUpRekJiZHVEU0NCSTVTZjMteEJib1VKaWN0aUZJckNaSU1vci1nYVgtSVprRGh3aVNjb3JWSng3V1drMEthTEtXTEZMZURZX1BNcXA4MXpSOEpJcFVVdlFuY24taEJtOTJuRVBiVUQwMDdaUkg4RkdKN2VBRC1ZazRfSjk2NUI5RUw4aHBfRkFFVjd6XzJNSzRiMjRtQzVUMWlHY25BeUh2TmRNWm1SQVUtSTExSXFtR0VHQ1RfUldPNGtic2NXZVA4RXdFSkxYemJnTjBCbWJGTW8?oc=5)
+
+---
+
+### [Moss Talks Migraine As Broncos Isssue Injury Report](https://news.google.com/rss/articles/CBMingFBVV95cUxNczNTRzM2V0d3d0tYVU9HaE03TU5fdjRIN3dHWV9WejNJaW1fYWVRRjVuWEdDN2dBaVJoLVRid3pXZFZYc1ZMNlgzYnhpcWtrZnFfVEZRQ21aS0lJQTk5V0Nld2d1WHRmQVhsUjgtUTBiNVczX2Q5QzJ4bklPR2F0UkphX2VhMFBBRWVjYW1KZnJiVlRvSWFYdTlPWmhOUQ?oc=5)
+
+2027-01-02 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [roundtable.io](https://news.google.com/rss/articles/CBMingFBVV95cUxNczNTRzM2V0d3d0tYVU9HaE03TU5fdjRIN3dHWV9WejNJaW1fYWVRRjVuWEdDN2dBaVJoLVRid3pXZFZYc1ZMNlgzYnhpcWtrZnFfVEZRQ21aS0lJQTk5V0Nld2d1WHRmQVhsUjgtUTBiNVczX2Q5QzJ4bklPR2F0UkphX2VhMFBBRWVjYW1KZnJiVlRvSWFYdTlPWmhOUQ?oc=5)
+
+---
+
+### [Broncos Star Reveals Migraine Scare That Affected His Vision and Forced Him Out of Bills Game](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMFNKekhwSVlPX3o0dmZYdWN3UEphcDJIMzh2cTA4bHhrem1aNzlVaU5xWUpvU2V0dVVfaDRrSmYwOHJwYzFTUGFZRjQ0aGlxQm81T3BGNE1tS2NKNHVkbldPY05Ec3FXS2xZc0RtZUYzS0VkaENrQlBYNkw5aGZ2NC1hRlpVbkxwbUxPWGIxM0ZJVXFzaGFER002LWJoVW1SaDI0TU5jVEdPMGhBeTVaaXpMT3AwNHdXU0FlYWFVRHNnLU5EdGVwWmlEYjR5eTQ0U2J1aGlQby1uN1FN?oc=5)
+
+2027-01-02 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [EssentiallySports](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMFNKekhwSVlPX3o0dmZYdWN3UEphcDJIMzh2cTA4bHhrem1aNzlVaU5xWUpvU2V0dVVfaDRrSmYwOHJwYzFTUGFZRjQ0aGlxQm81T3BGNE1tS2NKNHVkbldPY05Ec3FXS2xZc0RtZUYzS0VkaENrQlBYNkw5aGZ2NC1hRlpVbkxwbUxPWGIxM0ZJVXFzaGFER002LWJoVW1SaDI0TU5jVEdPMGhBeTVaaXpMT3AwNHdXU0FlYWFVRHNnLU5EdGVwWmlEYjR5eTQ0U2J1aGlQby1uN1FN?oc=5)
+
+---
+
+### [Broncos’ Riley Moss reveals scary symptoms of migraine vs. Bills - Yahoo Sports](https://news.google.com/rss/articles/CBMijgFBVV95cUxOc3ZpSmtib2djc055YnlTbER0ZFlaS0s1TmlsU3UzNXFZZ1FGdlNnYWhzTzdnLXlyeThQUmZHOURBTG5HVVZOSkxFSEFLQkhPQzdIWlNESXJaM2dreE9md0pwWU9GUHVTLTB2SzhwNzlkWnljN3ZuMVFSSjgxQmVwczJ4QkJOM0dpWDVGSkZn?oc=5)
+
+2027-01-02 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMijgFBVV95cUxOc3ZpSmtib2djc055YnlTbER0ZFlaS0s1TmlsU3UzNXFZZ1FGdlNnYWhzTzdnLXlyeThQUmZHOURBTG5HVVZOSkxFSEFLQkhPQzdIWlNESXJaM2dreE9md0pwWU9GUHVTLTB2SzhwNzlkWnljN3ZuMVFSSjgxQmVwczJ4QkJOM0dpWDVGSkZn?oc=5)
+
+---
+
+### [Migraine Disability Tied to Mood and Pain Catastrophizing - Pain Medicine News](https://news.google.com/rss/articles/CBMizgFBVV95cUxPSjBfVVJ2MEt2U00yVWs5djRTdDJhcnV4XzJwMUpVLTB2TC12dDN1aWE1NlJraHZxSjY4aVZPVFlmYmdFcXFnYUhCTzh2MFBOU1dmMm1Jb3p3LUJsdmlWbnlMLVlXRGhQU0NNTUVGN1YtYmdtc09CTlZ6T1R1X2hpNjBfVlNUU2ozaFk1YWpTa2hKd0p2WjdpbmZLdHdIRnNCeDRYb3hxUzJoX0xrQlRwemFVenhQN3Vsb0o3NHJIZVVBWjdRQzZOUkEwaEkwQQ?oc=5)
+
+2027-01-02 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMizgFBVV95cUxPSjBfVVJ2MEt2U00yVWs5djRTdDJhcnV4XzJwMUpVLTB2TC12dDN1aWE1NlJraHZxSjY4aVZPVFlmYmdFcXFnYUhCTzh2MFBOU1dmMm1Jb3p3LUJsdmlWbnlMLVlXRGhQU0NNTUVGN1YtYmdtc09CTlZ6T1R1X2hpNjBfVlNUU2ozaFk1YWpTa2hKd0p2WjdpbmZLdHdIRnNCeDRYb3hxUzJoX0xrQlRwemFVenhQN3Vsb0o3NHJIZVVBWjdRQzZOUkEwaEkwQQ?oc=5)
+
+---
+
+### [Moss shakes off first migraine to face Patriots | Broncos notebook - Colorado Springs Gazette](https://news.google.com/rss/articles/CBMic0FVX3lxTE9mN2FsTjlBa0dwdm5tYVJwalNTSzRQc0U0SG1PaURJRE5TUWdtVFpqVzE1Nm5IOUI3Ymd5TmZEckFDb1pGbmdpOEhuT2x3bWZfOHp6a2luTFpwZExFWVNOcWFNUDgxR2M0bU81ckQ2WUlzSDg?oc=5)
+
+2027-01-01 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Colorado Springs Gazette](https://news.google.com/rss/articles/CBMic0FVX3lxTE9mN2FsTjlBa0dwdm5tYVJwalNTSzRQc0U0SG1PaURJRE5TUWdtVFpqVzE1Nm5IOUI3Ymd5TmZEckFDb1pGbmdpOEhuT2x3bWZfOHp6a2luTFpwZExFWVNOcWFNUDgxR2M0bU81ckQ2WUlzSDg?oc=5)
+
+---
+
+### [Broncos nearly fully healthy entering Patriots game, Riley Moss speaks on migraine injury - The Denver Post](https://news.google.com/rss/articles/CBMihAFBVV95cUxQbGJzRGhlcklzNEQ4dnhqMUpaTEtYY3lCdmxpOXJqYUpyRVhQS3UybDlQdjlrNlVHNVRYZTZtSnp3aGo3bE9TN052V0dZZW82TUZYcTRwTEQ3MWhRdGFBTlVraGU2SEFURGVDbUFjdEk1ZzA0RVV1TVQyU0pDVElHazZPMUU?oc=5)
+
+2027-01-01 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [The Denver Post](https://news.google.com/rss/articles/CBMihAFBVV95cUxQbGJzRGhlcklzNEQ4dnhqMUpaTEtYY3lCdmxpOXJqYUpyRVhQS3UybDlQdjlrNlVHNVRYZTZtSnp3aGo3bE9TN052V0dZZW82TUZYcTRwTEQ3MWhRdGFBTlVraGU2SEFURGVDbUFjdEk1ZzA0RVV1TVQyU0pDVElHazZPMUU?oc=5)
+
+---
+
+### [Riley Moss opens up about the migraine that "throttled" him midway through the Broncos-Bills game](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV2t5RVB6RmhuUlpoZTNVMmlvYzQwczJwYXFUbmU0YnJDOHppVS0tcmdFMVFkc3p1cEY2VThxeXF0Z3pvMDdzaHVYVDN1MU5LdjM5bnRQMjlQWENUdE1XQWhmcmZpdGFnZlp1a0plSnFZWGZMWkIzNnd5cVEtZEtEZHA5cUNYLWpIYjA4?oc=5)
+
+2027-01-01 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [DNVR](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV2t5RVB6RmhuUlpoZTNVMmlvYzQwczJwYXFUbmU0YnJDOHppVS0tcmdFMVFkc3p1cEY2VThxeXF0Z3pvMDdzaHVYVDN1MU5LdjM5bnRQMjlQWENUdE1XQWhmcmZpdGFnZlp1a0plSnFZWGZMWkIzNnd5cVEtZEtEZHA5cUNYLWpIYjA4?oc=5)
+
+---
+
+### [37-year-old man with severe migraine unrelieved by meds, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPc3pPbHpCOG16NExMUDVHTjVMU1QtZVNiYWotRHRJZy1zeVduMUVXZUNXRnhSWDlWRVlsWUZjNU9FS1kwVFJIbktPTlZ4eHZiNHU3Y1BfZzJmOHpPaTlxNEZ0NmdLTms4dUVCSTR5V2xKX0QzSVZ3bUNtRDBSTTVwNTRrd19TNEEza1FoMjRKMGkxX0RMdFZua0pVQjdaQ3RkV0hiRlRhREhQY092WE9EWmF0X2c3eDd0QVY4cXU4OHV3NkRLWjJyYnpLSUU?oc=5)
+
+2027-01-01 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPc3pPbHpCOG16NExMUDVHTjVMU1QtZVNiYWotRHRJZy1zeVduMUVXZUNXRnhSWDlWRVlsWUZjNU9FS1kwVFJIbktPTlZ4eHZiNHU3Y1BfZzJmOHpPaTlxNEZ0NmdLTms4dUVCSTR5V2xKX0QzSVZ3bUNtRDBSTTVwNTRrd19TNEEza1FoMjRKMGkxX0RMdFZua0pVQjdaQ3RkV0hiRlRhREhQY092WE9EWmF0X2c3eDd0QVY4cXU4OHV3NkRLWjJyYnpLSUU?oc=5)
+
+---
 
 ### [How a Wigan hair salon charity and wig business are making life better for women suffering hair loss - Wigan Today](https://news.google.com/rss/articles/CBMixAFBVV95cUxQLTBVWHhkNTJmVlhEblRaUUxXOGptQm5XNU1XaWxFT2YzTlBkVWxIM28wUXg2TURxcTNONm80bXZtMUNqVXk5ZVJBTVhzajhLNXp5ck1jZEdJOUVRZ2RyUTVDQThMNHVxd3hkckdSbGotN01JTnViZnQ5aHhpejdEVUhxVW5oRXZNbG5iUVJTWmhaWlBzdHMyak0wZGVHT0VaUlJnZkZjY09maV8tYWVablRlcy15dnUtak5NOGJJLU5IRVN0?oc=5)
 
@@ -121,6 +211,16 @@ Source: [The Blast](https://news.google.com/rss/articles/CBMijAFBVV95cUxQQVNpYmp
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Yahoo News UK](https://news.google.com/rss/articles/CBMihwFBVV95cUxOclVtNk92X0VFdkV2MWo0aVdnTlFwZmk4TUNYZExQdUdlaEwyTzFLblRrLXVoZHRxaWJocWlqNnUwTlZKLU01QkRiSEJFNmVqVVJXUnFrZHphVFk1VU5KQmNxTEl5YVV1R21LNG1xVkpMOU1KWklSSlE3M1E3TDJDT0xCLWlHOE0?oc=5)
+
+---
+
+### [Thé et migraine : le lien observé parmi cinq boissons - Presse Santé](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV3RiNE1VelN2TWZvdFdGTDNUV2NtT3piWEZSUTQ3bXZtRFNxUjdwdkNEby04cnFhU29Jcm9jMUpnR3lpcC05TnZWaVd3dHJYZnFSb3pvT2RUUVZqLUJOTnlMa0VwRmdQRHFoVGE0aFVYSnhUeXA4M3FwSHRlRE5nYnJ3SWstWm8?oc=5)
+
+2026-12-31 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Presse Santé](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV3RiNE1VelN2TWZvdFdGTDNUV2NtT3piWEZSUTQ3bXZtRFNxUjdwdkNEby04cnFhU29Jcm9jMUpnR3lpcC05TnZWaVd3dHJYZnFSb3pvT2RUUVZqLUJOTnlMa0VwRmdQRHFoVGE0aFVYSnhUeXA4M3FwSHRlRE5nYnJ3SWstWm8?oc=5)
 
 ---
 
@@ -441,106 +541,6 @@ Source: [That Grape Juice](https://news.google.com/rss/articles/CBMinwFBVV95cUxQ
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi8AFBVV95cUxORmwtczE1U2M5SVFyMENfcFlNd09MclpQdmE3elBEc1JiaWpqMjZDdWctQ0s1Nl9ydXNKT2tNNU1ySnlua2RBZUVRTVQwSzhDUExsTHFDczhwR01sSHEzRzhUXzlqWklBY25PWGpJcFdzNnBwMUFCVzhldy1mNkc0Q21hMjBRWHBLS3RVczMwQlNTNjFLS0UyMFZ4R1FJVktxbjd2ZGtsYjdHYVdVaVNrX1h4UzBlb1NBd2lGcG0xeUhzOGFMV19lcmc0RUZHeW1lYW1sbXU5MzZZWGZHWUVfVnotMDJPdVR6dFNCWW5saEHSAfYBQVVfeXFMTU1JX1VoWUU1T21pcXFjUzVIVllud2ljdDBYUk92RGNQOHVlakRYU000Qm96b3BDN2lPb0tqU29EWFE4Z1U1WEJZZ3Zrc084eDhHUVZ6Uy1Xc20wNjQ5MnlBeG05cGoyOGo4VW9OdWI2Zk9WcG5HZFhvb3NCanNrWWZRaUFlZ2ItanA2WTJsUTdOSmlnZE9NdFdqMkhEai1KbzctZ1J5M0lXdnRjYjFGYTctRjRWbXpjUmdpYUd5NHhEajRzLUpKcTRGOXA0Qms2dXZZaU9vWjBJanNPQlU3MlFBQ0dsSk9QRVAzdFlzZEYzX1lzYnlB?oc=5)
-
----
-
-### [Lizzo Reveals She Underwent Hair Transplant for Traction Alopecia](https://news.google.com/rss/articles/CBMimgFBVV95cUxPQU9JcWdZV3ZXanFtX05zZXZNNmtHXzRhbzJmOVVkQk5UYkJ1Y3EzREhzUHlwX3FDa25qQjFKaHVraDFsZ3dBWUQtQjB1S2NnUi1wS2FLdElBMldVR29JOEZQYVBFT3FuNmFQMWhxQlVRTzk5cVd3cTd2VjBFRzkxaTdMUnBxZEZfUE5hNEszQ1J6SEIxbHJ6S2VB?oc=5)
-
-2026-12-24 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Billboard](https://news.google.com/rss/articles/CBMimgFBVV95cUxPQU9JcWdZV3ZXanFtX05zZXZNNmtHXzRhbzJmOVVkQk5UYkJ1Y3EzREhzUHlwX3FDa25qQjFKaHVraDFsZ3dBWUQtQjB1S2NnUi1wS2FLdElBMldVR29JOEZQYVBFT3FuNmFQMWhxQlVRTzk5cVd3cTd2VjBFRzkxaTdMUnBxZEZfUE5hNEszQ1J6SEIxbHJ6S2VB?oc=5)
-
----
-
-### [Lizzo undergoes 'hair surgery' after struggles with traction alopecia](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbWdoUTV5dlRaTmd1c21CZUVBSTg2LWhpenNtWGZEYzlzMGlBdUVIRUIxRE5GRlNKVXlHcGtHckloZGJvc0pRRk9hNldjZy1aRWVKZzhhMzBpNGxJOGtuWFd2V2J1RjN5bm9acWlkbWFLX2F2ejhHT2tWcmNkdV9Xdmg4UndsWllEYlZ2ZVY4dXFOb2JySmlyXzlhNHg?oc=5)
-
-2026-12-24 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [rova](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbWdoUTV5dlRaTmd1c21CZUVBSTg2LWhpenNtWGZEYzlzMGlBdUVIRUIxRE5GRlNKVXlHcGtHckloZGJvc0pRRk9hNldjZy1aRWVKZzhhMzBpNGxJOGtuWFd2V2J1RjN5bm9acWlkbWFLX2F2ejhHT2tWcmNkdV9Xdmg4UndsWllEYlZ2ZVY4dXFOb2JySmlyXzlhNHg?oc=5)
-
----
-
-### [#PressPlay: #Lizzo opened up about her hair journey and spoke about having traction alopecia around her hairline, which she says was caused by an “irresponsible hairstylist.” She documented the procedure she underwent to help fill her edges in. ✍🏾: #TSR](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4ZkF6LTV2bFU1SnBYajd4MjA5RHlWaDhlYmtNVkMxYTlLdTItUWZ5UTI0M0JMU1pjUXE4US1zeXhxb05yV0RsZklaSE41V3dHMF94eFdn?oc=5)
-
-2026-12-24 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4ZkF6LTV2bFU1SnBYajd4MjA5RHlWaDhlYmtNVkMxYTlLdTItUWZ5UTI0M0JMU1pjUXE4US1zeXhxb05yV0RsZklaSE41V3dHMF94eFdn?oc=5)
-
----
-
-### [Elderly female with migraines at airport requests transport, West Palm Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeGdxLUFmemMwc1luMVg5MHQzem9Fbi1adWtVNnE2TDdsLXhvcjNnQUdGZzBOTmZFNlBSeXBzSVJtclRhM3k2NkZlMGVOREVLdzJXREhKSkJuVlppUnpPelJTYnJ5RGpMVVBXNWFuZVIzNllDdkxneDNMOHkyQjNaY3lmVVVnMF9ySWdtbGMtTTNmcnloSWhhNFNkOXlrdWdEN1BVZW4ySXoweDJXYnl2dThPNVc4RTFvSUNCM09DNU9EaU1GWk92RDNyU0hUNXNPTG1QZWVEdw?oc=5)
-
-2026-12-23 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeGdxLUFmemMwc1luMVg5MHQzem9Fbi1adWtVNnE2TDdsLXhvcjNnQUdGZzBOTmZFNlBSeXBzSVJtclRhM3k2NkZlMGVOREVLdzJXREhKSkJuVlppUnpPelJTYnJ5RGpMVVBXNWFuZVIzNllDdkxneDNMOHkyQjNaY3lmVVVnMF9ySWdtbGMtTTNmcnloSWhhNFNkOXlrdWdEN1BVZW4ySXoweDJXYnl2dThPNVc4RTFvSUNCM09DNU9EaU1GWk92RDNyU0hUNXNPTG1QZWVEdw?oc=5)
-
----
-
-### [Lizzo Undergoes Hair Transplant After Struggles With Traction Alopecia](https://news.google.com/rss/articles/CBMioAFBVV95cUxNMW5KcDRBaV9jeVVSZ2x0RG5IQXhEZHdXdWd5bmxudkxFYnNkVlVLazJGSFkyN3pKS3k0LS1ROXdtVmFSYlVkM0lCc1dRaWgxME9CMWhzc1FWTVVXODN2cTBZRTl3SXREdlpIbW1HZUV2Y2xKXzVTdDVaUTJmWEFHNlFjUGJpemg1OWlrUTNIRUt5al9FUTFoZnZrN2ZyTWVm?oc=5)
-
-2026-12-23 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMioAFBVV95cUxNMW5KcDRBaV9jeVVSZ2x0RG5IQXhEZHdXdWd5bmxudkxFYnNkVlVLazJGSFkyN3pKS3k0LS1ROXdtVmFSYlVkM0lCc1dRaWgxME9CMWhzc1FWTVVXODN2cTBZRTl3SXREdlpIbW1HZUV2Y2xKXzVTdDVaUTJmWEFHNlFjUGJpemg1OWlrUTNIRUt5al9FUTFoZnZrN2ZyTWVm?oc=5) · [E! News](https://news.google.com/rss/articles/CBMilAFBVV95cUxPcVN3TXFsbjdKQmRVYmhxd3E5RE5tMWN2aEhUdnZMbjd6MnBfQ0VYRENyX3pIbGhFSy1SWVU1ejI3TTlpSTF4Vk1lTTgwVDI0eWtwMW5HSnJFbnJGbTE3T2k1QmlNU3hhdUdPVHJTbTg2Ry1HcEFHWEFmek1lR0tqbklZbUQ4MEFZWnVFZk92VnpFZ05o?oc=5)
-
----
-
-### [Survey Finds Reported Regrowth Across Hair Sites in Severe Alopecia](https://news.google.com/rss/articles/CBMilwFBVV95cUxQa0VpNkxhazAzc0w4bWxvSnpwRWo4RHhWMzRIekhuOVROQkNwTDljVE5vRVBUdWt0VF9COENVY0s5MkoydE5LTlJQZ0dzMlB6S3g0V1hDakVNWHVHOHl2TmVzUzdzZFBSMVA1dTQybzNzMjZaWG9qMmdtOWlUWUVPbHo0RXQxOEtlVG9WakxvMXV2YXNocDJN?oc=5)
-
-2026-12-23 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQa0VpNkxhazAzc0w4bWxvSnpwRWo4RHhWMzRIekhuOVROQkNwTDljVE5vRVBUdWt0VF9COENVY0s5MkoydE5LTlJQZ0dzMlB6S3g0V1hDakVNWHVHOHl2TmVzUzdzZFBSMVA1dTQybzNzMjZaWG9qMmdtOWlUWUVPbHo0RXQxOEtlVG9WakxvMXV2YXNocDJN?oc=5)
-
----
-
-### [Migraines & challenges for kids to have illnesses taken seriously (Enable: The Disability Podcast)](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMTQxbFU0WUg0SGpWb1lsUi1fb1R4LTZhdU50UWp5RkpVSy1qUXlRY04xZ0dVaFdteXJMVWFSeU94RHdPVk12QnZuZUtPa3E3eTZoU0JOaEdFSlR2dUxtOXRWOUM5QmtYY2Z1ZG1wcVhhY1RmdEMxeVNGRThtQ1BieEtzbGs5VDRITXY1cFF4eUFnSV9oa0hhdXI5RGs0YThBTUg5UTc5c1hYRjNFc2IzTURXSDEtMHZBcUZLekVucUtJV0ppSndzbzgxVFQ2RTF2aXc?oc=5)
-
-2026-12-23 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Syracuse.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMTQxbFU0WUg0SGpWb1lsUi1fb1R4LTZhdU50UWp5RkpVSy1qUXlRY04xZ0dVaFdteXJMVWFSeU94RHdPVk12QnZuZUtPa3E3eTZoU0JOaEdFSlR2dUxtOXRWOUM5QmtYY2Z1ZG1wcVhhY1RmdEMxeVNGRThtQ1BieEtzbGs5VDRITXY1cFF4eUFnSV9oa0hhdXI5RGs0YThBTUg5UTc5c1hYRjNFc2IzTURXSDEtMHZBcUZLekVucUtJV0ppSndzbzgxVFQ2RTF2aXc?oc=5)
-
----
-
-### [RuneScape: Dragonwilds outlines January plans for new side quests and the end of hat baldness - Massively Overpowered](https://news.google.com/rss/articles/CBMixwFBVV95cUxNX1FrbUw0UFc1VVVTR25hVmNkVjlodmNVajJHRE1aMzI2YURUcDIyRmg5ZVJ3MlplRGd6NWloYUFtUzJJblhKNjUwQ1JvTVgxYnhINUpNa2lUX0R3dXVDandBbEFWTFB6aWxJR2EyT1NyZ1F4aERlSzNEdXQ0d1l3eDRvZmlCZEZPSnZmeFJDem9Td3plU0lpUEZ3SVRvZGZXOEZoeUJsRzF2RGx1emdjQ0VWNVk5S2hKM2NrVzBsa3VyOVNzdk9N?oc=5)
-
-2026-12-23 <span class="news-indication-tag">baldness</span>
-
-<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
-
-Source: [Massively Overpowered](https://news.google.com/rss/articles/CBMixwFBVV95cUxNX1FrbUw0UFc1VVVTR25hVmNkVjlodmNVajJHRE1aMzI2YURUcDIyRmg5ZVJ3MlplRGd6NWloYUFtUzJJblhKNjUwQ1JvTVgxYnhINUpNa2lUX0R3dXVDandBbEFWTFB6aWxJR2EyT1NyZ1F4aERlSzNEdXQ0d1l3eDRvZmlCZEZPSnZmeFJDem9Td3plU0lpUEZ3SVRvZGZXOEZoeUJsRzF2RGx1emdjQ0VWNVk5S2hKM2NrVzBsa3VyOVNzdk9N?oc=5)
-
----
-
-### [Nektar initiates Phase III trial of rezpegaldesleukin for alopecia areata - Clinical Trials Arena](https://news.google.com/rss/articles/CBMiigFBVV95cUxPeTN3SWRVNzBPdEpFWG55TDJ5MjE0dU9lYUJRSUU5d1Q4d1NFYnhMWWsyQURqUnJiM0FCaGVweURENjVJalZzU002MVJZRXFycThLaDBYNDhHOHJZdlBrbWpyXzRhYVZvVnYzLXpkM1hSamh5LXgyZUM3bV9Fa2wxZnRUc0hnZGE4a1E?oc=5)
-
-2026-12-23 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMiigFBVV95cUxPeTN3SWRVNzBPdEpFWG55TDJ5MjE0dU9lYUJRSUU5d1Q4d1NFYnhMWWsyQURqUnJiM0FCaGVweURENjVJalZzU002MVJZRXFycThLaDBYNDhHOHJZdlBrbWpyXzRhYVZvVnYzLXpkM1hSamh5LXgyZUM3bV9Fa2wxZnRUc0hnZGE4a1E?oc=5)
-
----
-
-### [Nektar’s rezpegaldesleukin enters the phase 3 ZENITH AA trial for severe-to-very-severe alopecia areata - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUk9yTTNuYWE3MHBYcDhHbFBjeEJoV3pTLWVhcy1QQmFyMUp4UnJDakRvT2x1T091bkRzNi1CQm1fV25JVHBkSlNNVEs1LTRFdV9BYWItX1dONnZBLXRIXzZKamVWWllZSVJkMGRPVDBicVIzVnF2VjJaWGwyX3RDc2k2eDY4eWMzdW0zUmtwTDhjQ2s0Z21KZFh3bjEtYWpOWGV4bFRTWGlqd1czYXRhX2d3NGJGVnZNbUkxZmlDM2JMblpfUXlVeU5ZN213THpU?oc=5)
-
-2026-12-23 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUk9yTTNuYWE3MHBYcDhHbFBjeEJoV3pTLWVhcy1QQmFyMUp4UnJDakRvT2x1T091bkRzNi1CQm1fV25JVHBkSlNNVEs1LTRFdV9BYWItX1dONnZBLXRIXzZKamVWWllZSVJkMGRPVDBicVIzVnF2VjJaWGwyX3RDc2k2eDY4eWMzdW0zUmtwTDhjQ2s0Z21KZFh3bjEtYWpOWGV4bFRTWGlqd1czYXRhX2d3NGJGVnZNbUkxZmlDM2JMblpfUXlVeU5ZN213THpU?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about Epinephrine?">
-<strong>Epinephrine</strong> currently has <strong>46 news articles</strong>, with 3 predicted indications.
+<strong>Epinephrine</strong> currently has <strong>47 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Epinephrine with the latest 
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (47)
+
+### [Aetna Final Expense Insurance Review – Sold to Age 89, Even With COPD - Money Crashers](https://news.google.com/rss/articles/CBMidkFVX3lxTE1TWnlLZzRreWhEcGRZb1lFckRXa25YZVgxRmVURHRzUjYzeVJfVVFCSGlhazJYVFctdVRtWVlfMTNJYklScjdHZjZKT0ZuV2IzVDJONS1DV2R2RkxNMlVGVmV2dHRCdEs1THYyaUZWbkZUSFV0WUE?oc=5)
+
+2027-01-01 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
+
+Source: [Money Crashers](https://news.google.com/rss/articles/CBMidkFVX3lxTE1TWnlLZzRreWhEcGRZb1lFckRXa25YZVgxRmVURHRzUjYzeVJfVVFCSGlhazJYVFctdVRtWVlfMTNJYklScjdHZjZKT0ZuV2IzVDJONS1DV2R2RkxNMlVGVmV2dHRCdEs1THYyaUZWbkZUSFV0WUE?oc=5)
+
+---
 
 ### [73-year-old man with COPD has difficulty breathing, Atlanta GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVVhEX1pwcDJKM1pBSjdmOWpCS05JQkVtX2otdURPZGJhRHU4ajNLbDJLLVE3VXFxM1pIdThfSllYdHhBbGRLU2t4RnZaYThrVlVxUE9kR09xLW9EWlFzeTVLa04wVXJfNXctMzBFU0tQeHI1NTNCbk5PZkVYQUd6emkxbnZTaHlkNzBGdTlWYks2WXZzYThreXJmcl9wSWVMVmR2SG5fTmliQjRUN0w4NFROUXhlQkxOMUVLSXkyNzNsQQ?oc=5)
 

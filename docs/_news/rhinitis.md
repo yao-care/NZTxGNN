@@ -3,7 +3,7 @@ layout: default
 title: "rhinitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about rhinitis. 7 articles, 2 related drugs."
+description: "Health news about rhinitis. 6 articles, 2 related drugs."
 permalink: /news/rhinitis/
 last_modified_at: 2027-01-02
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about rhinitis?">
-<strong>rhinitis</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
+<strong>rhinitis</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page brings together the latest health news about “rhinitis” and lists 
 </ul>
 </div>
 
-## Related News (7)
+## Related News (6)
 
 ### [Children With Allergic Rhinitis Had Higher Atopic Dermatitis Prevalence](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
 
@@ -85,14 +85,6 @@ Source: [IMDb](https://news.google.com/rss/articles/CBMiggFBVV95cUxNenYyVUl5aGN3
 2026-12-04
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMivwFBVV95cUxNWnRsUm8wcFNOeldmV3hwcFk2dDdKS21QSXRrY2dReTBhZ21LVTkyaUlSTVlBbWJTOGNKb0M2TnpNUXJJbmJiUHEtci12bElkcmhSbmEtLTRSTG1PRVpESmY1X2JmQS01NkZCcThKZ3BFQm1rYUpRRHdkQ0x1cG4zYkU5VFhCVFpBa0twaUtxblU0NVExbXZHU2xEZnB5Vy01WDFzeWduMlFURGFDWTI5aUtQUDBxRjE3X1hHNGNpQQ?oc=5)
-
----
-
-### [South Korean Study Links Dual Smoking to Up to 2.37-Fold Rhinitis Risk](https://news.google.com/rss/articles/CBMigAFBVV95cUxOR1RuaUhsQ18tb2E3bTV6LU5ScFNGSFlnbjl3RjJhT3NmcW12Sk5mVEJfWTB0THdrZ0xlRDVxQjIzRlc1c215NTV2MEMzVHY4aENyVDFoX3kyVlJxelZBQS1WMUVieXdvZGtDYy1LLTBHWGlEWW5YdXBhcU11Q1FWaA?oc=5)
-
-2026-12-03
-
-Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxOR1RuaUhsQ18tb2E3bTV6LU5ScFNGSFlnbjl3RjJhT3NmcW12Sk5mVEJfWTB0THdrZ0xlRDVxQjIzRlc1c215NTV2MEMzVHY4aENyVDFoX3kyVlJxelZBQS1WMUVieXdvZGtDYy1LLTBHWGlEWW5YdXBhcU11Q1FWaA?oc=5)
 
 ---
 

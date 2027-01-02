@@ -3,9 +3,9 @@ layout: default
 title: "narcissistic personality disorder News"
 parent: Health News
 nav_exclude: true
-description: "Health news about narcissistic personality disorder. 5 articles, 1 related drugs."
+description: "Health news about narcissistic personality disorder. 6 articles, 1 related drugs."
 permalink: /news/narcissistic-personality-disorder/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-02
 ---
 
 # narcissistic personality disorder News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about narcissistic personality disorder?">
-<strong>narcissistic personality disorder</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>narcissistic personality disorder</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “narcissistic personali
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Father of 12 Nick Cannon makes honest admission about narcissistic personality disorder diagnosis](https://news.google.com/rss/articles/CBMivAFBVV95cUxPcE5pZDl6ckVDbWUwYS00YUpKVG95NXhnOWhqNENHSk91d0EyRlpNWlpzM1E3YWJ1YkN6VDNjZzk1TVhiM0FOVnE5RUlCWnhQMjFzcHJ2VGZQU2R0OTVwaHZQMTI4R1BveXJ0UjRBRWRxTy1IUDRlRlF0VW1GdlVyR2U4LWY0SWlzenBNcGtvdV9iOWxieTk0QlV4X1ZoTUx1Mk10ckVXTVFuTjZXYVJKOTVTd2I2cWc2aHF5dg?oc=5)
+
+2026-12-28
+
+Source: [LADbible](https://news.google.com/rss/articles/CBMivAFBVV95cUxPcE5pZDl6ckVDbWUwYS00YUpKVG95NXhnOWhqNENHSk91d0EyRlpNWlpzM1E3YWJ1YkN6VDNjZzk1TVhiM0FOVnE5RUlCWnhQMjFzcHJ2VGZQU2R0OTVwaHZQMTI4R1BveXJ0UjRBRWRxTy1IUDRlRlF0VW1GdlVyR2U4LWY0SWlzenBNcGtvdV9iOWxieTk0QlV4X1ZoTUx1Mk10ckVXTVFuTjZXYVJKOTVTd2I2cWc2aHF5dg?oc=5)
+
+---
 
 ### [Nick Cannon gets real about his narcissistic personality disorder: "I get a lot of s***" - TAG24 NEWS USA INC](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPb2N6cHNCRW1Xd0dVTnNfWmE3ZkRnblRaQS13b09oazRvZVloUVZORGFmZXdJNzdXeDJGYzlfbnM2VzA2QWIzdzFzMlJmQzhkOW85MFRNM2tDREZlWGhXbXRDUF93bDFnY0lXNGdON1NZTDNSR2hKbXhON25pbU95SFZiVndOWjMwYkFfSnZpTEVKWFFuZlhaVTdLbEtIN3RmdXM3ZEloV1VCMUxiOTFUT2MwOVFGV3FsQlRQaG5Dc3pyd9IBxwFBVV95cUxQMzV1TTFVYVFOMzJXOGpxQ2pLVkYySjducjJLUW9tVHhKUU4xaHJBV2h0UmxJQ05hWnBlNTZ4LTF0bV9haEhSTGN3SXpOaE80dDVhaG94TGxaeEJQYzY1RzVyUVkwV1RYZFFpaS0xTXNRRmR0eVVlY2JIVjhNQjRMVE9HYTJsUGY4VHVpaDVpMm1Qd1FuajlCTlg2blV5NDVlcFFRTVFybWtxRExnOFhubUlNdWZQT3M0WkJGMmRPSzh4NEVQc1JF?oc=5)
 

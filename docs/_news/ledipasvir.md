@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ledipasvir. 10 predicted indications."
 permalink: /news/ledipasvir/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Ledipasvir News
@@ -43,6 +43,56 @@ This page combines the AI-predicted indications for Ledipasvir with the latest h
 </div>
 
 ## Related News (50)
+
+### [Measures In Place To Control Monkey Fever, Vaccine Development At Advanced Stage: Karnataka Minister](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbThNbTZrMDEzYzdjdzd0U2lqRnBaQUJSMXpnZXlRNGozQWRUZV9rSThfUVpwMEpSQ1FQTmk4Z2pZZDlQMzJkdFZhN2hiaHVnZHBrNUZNUTRfcTBETXU5Y05jekJQY2xTbXNPcnZFX1l0cXF6cmU0c2JUZ01NVEpvMXpZQ3kxT2lhdTZVckg5Zjg1QnZaVFRubDZJU1pxckFiVThyOUJkdmtYQlF4UmpTc2hJY1hrQzhEUEdJYmhSUGk4MlB2LV95dFB1QVBuUGdR?oc=5)
+
+2027-01-02 <span class="news-indication-tag">monkey fever</span>
+
+<span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbThNbTZrMDEzYzdjdzd0U2lqRnBaQUJSMXpnZXlRNGozQWRUZV9rSThfUVpwMEpSQ1FQTmk4Z2pZZDlQMzJkdFZhN2hiaHVnZHBrNUZNUTRfcTBETXU5Y05jekJQY2xTbXNPcnZFX1l0cXF6cmU0c2JUZ01NVEpvMXpZQ3kxT2lhdTZVckg5Zjg1QnZaVFRubDZJU1pxckFiVThyOUJkdmtYQlF4UmpTc2hJY1hrQzhEUEdJYmhSUGk4MlB2LV95dFB1QVBuUGdR?oc=5)
+
+---
+
+### [Measures in place to control monkey fever; vaccine development at advanced stage: Karnataka minister - Social News XYZ](https://news.google.com/rss/articles/CBMikANBVV95cUxNdzM1dDRfTktDbkdFZjRfbmlrSmVab3FYNERmWWJOVWdkMURnWDQ5X0NEY3EwS3pRT0FEaUg2ZUd3QnlzMFY0SG45b1JVWDR3VjduVmdwUkZpVEo0X1oySE1Yc1VXZS0yN05pRjZUdzdOT0ppckdISl9ybVhreDZrS1dNM2VMQW54SktXOFJ0UXhzZ0ZtY2U5eF9iSVF2bTFhb1BJNEQ0X1llN1MzTHJyaDZOVjk2XzJPUUttUk5GRURHT3hJOVJNVFItaEY2NEFETjRnTGg0dG1mUmNKek1XOW9qN09UanNGZTdaR2FIMXk4VHhXTWJicWhlbGdKY1NUeFRkX0ZGaEdyRXNBQkEyNWNaMERZOXN6c1lzbkNYcmlmSTk2RlBHUDFLRE9ySklPbmVaeEpZcVhpcmtDakFyVWplb1k2SC12Q08tT2U5dWF4d2JMOXl6ZGVZT19tTWk1TXZSV214VEJXMDVicmxkUXIxYlJHMnR1NmhMSW84Q1FMYmlpZi1ReVZoNGg4T0M50gGQA0FVX3lxTE13MzV0NF9OS0NuR0VmNF9uaWtKZVpvcVg0RGZZYk5VZ2QxRGdYNDlfQ0RjcTBLelFPQURpSDZlR3dCeXMwVjRIbjlvUlVYNHdWN25WZ3BSRmlUSjRfWjJITVhzVVdlLTI3TmlGNlR3N05PSmlyR0hKX3JtWGt4NmtLV00zZUxBbnhKS1c4UnRReHNnRm1jZTl4X2JJUXZtMWFvUEk0RDRfWWU3UzNMcnJoNk5WOTZfMk9RS21STkZFREdPeEk5Uk1UUi1oRjY0QURONGdMaDR0bWZSY0p6TVc5b2o3T1Rqc0ZlN1pHYUgxeThUeFdNYmJxaGVsZ0pjU1R4VGRfRkZoR3JFc0FCQTI1Y1owRFk5c3pzWXNuQ1hyaWZJOTZGUEdQMUtET3JKSU9uZVp4SllxWGlya0NqQXJVamVvWTZILXZDTy1PZTl1YXh3Ykw5eXpkZVlPX21NaTVNdlJXbXhUQlcwNWJybGRRcjFiUkcydHU2aExJbzhDUUxiaWlmLVF5Vmg0aDhPQzk?oc=5)
+
+2027-01-02 <span class="news-indication-tag">monkey fever</span>
+
+<span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [Social News XYZ](https://news.google.com/rss/articles/CBMikANBVV95cUxNdzM1dDRfTktDbkdFZjRfbmlrSmVab3FYNERmWWJOVWdkMURnWDQ5X0NEY3EwS3pRT0FEaUg2ZUd3QnlzMFY0SG45b1JVWDR3VjduVmdwUkZpVEo0X1oySE1Yc1VXZS0yN05pRjZUdzdOT0ppckdISl9ybVhreDZrS1dNM2VMQW54SktXOFJ0UXhzZ0ZtY2U5eF9iSVF2bTFhb1BJNEQ0X1llN1MzTHJyaDZOVjk2XzJPUUttUk5GRURHT3hJOVJNVFItaEY2NEFETjRnTGg0dG1mUmNKek1XOW9qN09UanNGZTdaR2FIMXk4VHhXTWJicWhlbGdKY1NUeFRkX0ZGaEdyRXNBQkEyNWNaMERZOXN6c1lzbkNYcmlmSTk2RlBHUDFLRE9ySklPbmVaeEpZcVhpcmtDakFyVWplb1k2SC12Q08tT2U5dWF4d2JMOXl6ZGVZT19tTWk1TXZSV214VEJXMDVicmxkUXIxYlJHMnR1NmhMSW84Q1FMYmlpZi1ReVZoNGg4T0M50gGQA0FVX3lxTE13MzV0NF9OS0NuR0VmNF9uaWtKZVpvcVg0RGZZYk5VZ2QxRGdYNDlfQ0RjcTBLelFPQURpSDZlR3dCeXMwVjRIbjlvUlVYNHdWN25WZ3BSRmlUSjRfWjJITVhzVVdlLTI3TmlGNlR3N05PSmlyR0hKX3JtWGt4NmtLV00zZUxBbnhKS1c4UnRReHNnRm1jZTl4X2JJUXZtMWFvUEk0RDRfWWU3UzNMcnJoNk5WOTZfMk9RS21STkZFREdPeEk5Uk1UUi1oRjY0QURONGdMaDR0bWZSY0p6TVc5b2o3T1Rqc0ZlN1pHYUgxeThUeFdNYmJxaGVsZ0pjU1R4VGRfRkZoR3JFc0FCQTI1Y1owRFk5c3pzWXNuQ1hyaWZJOTZGUEdQMUtET3JKSU9uZVp4SllxWGlya0NqQXJVamVvWTZILXZDTy1PZTl1YXh3Ykw5eXpkZVlPX21NaTVNdlJXbXhUQlcwNWJybGRRcjFiUkcydHU2aExJbzhDUUxiaWlmLVF5Vmg0aDhPQzk?oc=5)
+
+---
+
+### [Knowledge Nugget | What is Monkey fever? The tick-borne infection raising concern in Karnataka - The Indian Express](https://news.google.com/rss/articles/CBMiywFBVV95cUxPTFFlLS1iNHc3eks0VThpZUxIa2gzN0c5VDNQeHFrZzZyVWF6NTlEYWtJZU4waUdZNldYMXY1MlFSM0ZING4zaUYyZjV1WGhlN3A5R1BtbjByYWtrNTN6WTdMMmRBc2R2VlFoRTJrMVNjYk5PY1ZqUDFiTDllM2pfc0YtbWFFekJ1VEdCTDNOOU43alJNaEE2TlBMNVVycFBVVkk4U3o4dGhwdWIyZWZPWm4ybjdKUVpOLXJiRFdUUmlpcEZSekRIbzlab9IB0gFBVV95cUxQeDBNb3d0S2JKamlDcnhoT09McjN5azFUd1hHVkFTZlNsalRONmNfeDJrbjVBM1lzWldOclZVLUxVRkJucl9EVVZtc1IxVmg1STc4aXVMLUJKOHBaV28wdnpzak43RGFZVktDcnU0dXpJRzdjU0w0UEI5bEk5WHF5cklXcHRFenJmSjlVQTRnVWNBdFhibnhmMVJQaUFDemRoaUNKRGNIUEFuVHN0cDZjQWpSQTJ1YmRDS1RGM2RHM2xVMExZS3FuWlpfcjFMV1dFRUE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">monkey fever</span>
+
+<span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMiywFBVV95cUxPTFFlLS1iNHc3eks0VThpZUxIa2gzN0c5VDNQeHFrZzZyVWF6NTlEYWtJZU4waUdZNldYMXY1MlFSM0ZING4zaUYyZjV1WGhlN3A5R1BtbjByYWtrNTN6WTdMMmRBc2R2VlFoRTJrMVNjYk5PY1ZqUDFiTDllM2pfc0YtbWFFekJ1VEdCTDNOOU43alJNaEE2TlBMNVVycFBVVkk4U3o4dGhwdWIyZWZPWm4ybjdKUVpOLXJiRFdUUmlpcEZSekRIbzlab9IB0gFBVV95cUxQeDBNb3d0S2JKamlDcnhoT09McjN5azFUd1hHVkFTZlNsalRONmNfeDJrbjVBM1lzWldOclZVLUxVRkJucl9EVVZtc1IxVmg1STc4aXVMLUJKOHBaV28wdnpzak43RGFZVktDcnU0dXpJRzdjU0w0UEI5bEk5WHF5cklXcHRFenJmSjlVQTRnVWNBdFhibnhmMVJQaUFDemRoaUNKRGNIUEFuVHN0cDZjQWpSQTJ1YmRDS1RGM2RHM2xVMExZS3FuWlpfcjFMV1dFRUE?oc=5)
+
+---
+
+### [Monkey fever in Karnataka: Beyond reactive measures - Deccan Herald](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY2wxVl9iOEhiaThQS2J6Q1Q4THhsSk9EV2VMX3VyR21lekxRdGc1LUl6N2JncTA1eEg0S0ZqbEpjT0h2VzVEVDBXazFid01uZEo0RDFzYUxjRk9jQ2luYUxsWldLYk5xWDJHRHY0UzNOT19nR3hkakVJZERmenVpNUh0NkQ4ZWNCbTdZbVdCakUyc190T2RDUHU2QjhDZjh2ZHZ2SUlhb0c?oc=5)
+
+2026-12-30 <span class="news-indication-tag">monkey fever</span>
+
+<span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [Deccan Herald](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY2wxVl9iOEhiaThQS2J6Q1Q4THhsSk9EV2VMX3VyR21lekxRdGc1LUl6N2JncTA1eEg0S0ZqbEpjT0h2VzVEVDBXazFid01uZEo0RDFzYUxjRk9jQ2luYUxsWldLYk5xWDJHRHY0UzNOT19nR3hkakVJZERmenVpNUh0NkQ4ZWNCbTdZbVdCakUyc190T2RDUHU2QjhDZjh2ZHZ2SUlhb0c?oc=5)
+
+---
+
+### [As Kyasanur Forest Disease claims first life this season in Karnataka, vaccine rollout timeline remains u - The Times of India](https://news.google.com/rss/articles/CBMimAJBVV95cUxPYUtueWI0YXFVNDN2bHVMSVQxUkJsM1ZBUi03RHh6R1BEQTdERDJuYmFnZ1RnVC1TZTdlbzZHc0FXQ3hvOFV2bEgySENEMGg5R21ILWJVUjhHQjhLT0RLc1hPaXhuUjhycnp0emhwWEdXN1JoZ0gwTFhwU3Y4MlRBQ1padUJfdXJicEowNlhfM0tnZmd4Si1nVU5zVEdXWC1UZ3dseVdudzdOT1l5eEhoNDFydmszaGpUNnVsN1g0V3pFcDhjSVR1T3BwNERzb1JYUTNJN2kwc0RwTmZYTEp3NTYzVW5XRG5xeWpJc0tjbmFaWF9OS1ZaSVJLRVRiUFZvZ1IzSXlTV1BDOHhOQm9sQjhJQnA4aTJl0gGeAkFVX3lxTE80eVZPVDhHVEZaMXByMFNjTnFISktjRGc2emJKWHEzMnVVdU82b0FrbXItWlBpQlV2VjVPYnFGQWpYaEptdWdQVmJxeGt2MXNDMzBNMFVwQnF4RkVsNUEzVnVNdGFIWDZ6ektITlRpTDVEZFBBVElfLXB2MG9ILXpvdmhEWldOMENpWXRsS09pbGtDSXlobU9Qa0pmUG1SY3BhTVN2OThGSDNDR1VnNlJ0U0NYM1VnREJwdUpteGxhZHlIS2QwWDVDWnZEa2NhV1hwUlBOSnBnQVAwSkcwMUNiemJOYXRoQkU4VnBtUzBBWXVZaEdzR3N2NGwtWUdSZTJoUlFycXZjOExaTGx4LS1QUFpQMDUxYVpIOWJ2U3c?oc=5)
+
+2026-12-30 <span class="news-indication-tag">kyasanur forest disease</span>
+
+<span class="news-basis">Link: “kyasanur forest disease” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMimAJBVV95cUxPYUtueWI0YXFVNDN2bHVMSVQxUkJsM1ZBUi03RHh6R1BEQTdERDJuYmFnZ1RnVC1TZTdlbzZHc0FXQ3hvOFV2bEgySENEMGg5R21ILWJVUjhHQjhLT0RLc1hPaXhuUjhycnp0emhwWEdXN1JoZ0gwTFhwU3Y4MlRBQ1padUJfdXJicEowNlhfM0tnZmd4Si1nVU5zVEdXWC1UZ3dseVdudzdOT1l5eEhoNDFydmszaGpUNnVsN1g0V3pFcDhjSVR1T3BwNERzb1JYUTNJN2kwc0RwTmZYTEp3NTYzVW5XRG5xeWpJc0tjbmFaWF9OS1ZaSVJLRVRiUFZvZ1IzSXlTV1BDOHhOQm9sQjhJQnA4aTJl0gGeAkFVX3lxTE80eVZPVDhHVEZaMXByMFNjTnFISktjRGc2emJKWHEzMnVVdU82b0FrbXItWlBpQlV2VjVPYnFGQWpYaEptdWdQVmJxeGt2MXNDMzBNMFVwQnF4RkVsNUEzVnVNdGFIWDZ6ektITlRpTDVEZFBBVElfLXB2MG9ILXpvdmhEWldOMENpWXRsS09pbGtDSXlobU9Qa0pmUG1SY3BhTVN2OThGSDNDR1VnNlJ0U0NYM1VnREJwdUpteGxhZHlIS2QwWDVDWnZEa2NhV1hwUlBOSnBnQVAwSkcwMUNiemJOYXRoQkU4VnBtUzBBWXVZaEdzR3N2NGwtWUdSZTJoUlFycXZjOExaTGx4LS1QUFpQMDUxYVpIOWJ2U3c?oc=5)
+
+---
 
 ### [Foreign fugitive exposing other people to the risk of HIV infection caught in Budapest – Video - Daily News Hungary](https://news.google.com/rss/articles/CBMifEFVX3lxTFBBclhSN0o3RXF3WTQ1dmFfVzYtQ1o0b0I4cUtMMVprSU85aUMxeVZqVEp4OFNDUXRNQXg3Z2lVQTd3TUFKS3VtMHVzY1I2dkkxenVUV3N5YzRFemlyZTd4WUhDZW5BdUpSeWpTN24zZW8ySVNjTi1GRTctWUU?oc=5)
 
@@ -491,56 +541,6 @@ Source: [The Hearing Review](https://news.google.com/rss/articles/CBMivwFBVV95cU
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQU9KdFFxRFlsRVFjRGtCSTNSVlE1U1l2WFl1QWJrMzQ3a200QXROV1lxNExzZ1ZXUzV4d2dHeE1BQzlsSHNGQUkwLWNucTJPV2hrWE10cUcxdTJtNHpQa1hIYkN1dHRheFI0S2RLTFVTRnFxVUVVUEp2eEsyR013cG9qRFVudm9OSTFz?oc=5)
-
----
-
-### [Community foundation aids three Northwest Missouri youth projects](https://news.google.com/rss/articles/CBMikAFBVV95cUxNakV6VUFadENfcGlFeTk5UjI3bElCbUdZRjNJNW9ZMS1Dd1FxbUVES0g0WFJjVmlZdmxZMHpvMGJpODU4TlVDZ1pzWFdGM1E1eENKQUg1TGsyX3NqWk5CR2txbVdXcUNQM0hRdzNlcjZUM1p5bEdFWHFvZndfek94a1E0eUxxY1NBaUdFRHpZYU0?oc=5)
-
-2026-12-16 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [KTTN](https://news.google.com/rss/articles/CBMikAFBVV95cUxNakV6VUFadENfcGlFeTk5UjI3bElCbUdZRjNJNW9ZMS1Dd1FxbUVES0g0WFJjVmlZdmxZMHpvMGJpODU4TlVDZ1pzWFdGM1E1eENKQUg1TGsyX3NqWk5CR2txbVdXcUNQM0hRdzNlcjZUM1p5bEdFWHFvZndfek94a1E0eUxxY1NBaUdFRHpZYU0?oc=5)
-
----
-
-### [2027 Triumph Tiger 900 unveiled with 108bhp and radar-based rider aids - evo India](https://news.google.com/rss/articles/CBMipgFBVV95cUxQdHRYZi00UEJXcEV1d2RNekpndEZhd2xHSGpjNm5YRENtSXlGYURtb19DaVFKVS05UlQ2X2VCNWZZYTNSd2pmZFlPN0FqNWx6WWZSZmp5Y2piZmk2dFFUWklUcFoydkdRMEpoOHpMdmxvd25vdmRaRkl1MnpKYlZxUWRFMU9WaDdWSzNwVHNobFZBNThrUjRXUVcxNURXT3dXZGJ5TUln?oc=5)
-
-2026-12-16 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [evo India](https://news.google.com/rss/articles/CBMipgFBVV95cUxQdHRYZi00UEJXcEV1d2RNekpndEZhd2xHSGpjNm5YRENtSXlGYURtb19DaVFKVS05UlQ2X2VCNWZZYTNSd2pmZFlPN0FqNWx6WWZSZmp5Y2piZmk2dFFUWklUcFoydkdRMEpoOHpMdmxvd25vdmRaRkl1MnpKYlZxUWRFMU9WaDdWSzNwVHNobFZBNThrUjRXUVcxNURXT3dXZGJ5TUln?oc=5)
-
----
-
-### [The U.S. & The Global Fund to Fight AIDS, Tuberculosis and Malaria](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQlRhRzhWd2xwS09QTzF3ZWRGbW9KbG9EdGVhM3lQbndKMmNkcmVaTjN2Vm9zc1pKa3oxdWhXZm4tM2FwaGVoLXpPUDVVYmFVaUlVUkU5MDY1VlkxVnNMLVdqc09ZOU02M1JpZGtGX25GU2xTM3hqUkJlSi1fSXctOXhSdmlsR0VFaEx5eGtHVkk1WnFZMnQzQ2czRnB1aTNMc0tlU0hXRQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [KFF](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQlRhRzhWd2xwS09QTzF3ZWRGbW9KbG9EdGVhM3lQbndKMmNkcmVaTjN2Vm9zc1pKa3oxdWhXZm4tM2FwaGVoLXpPUDVVYmFVaUlVUkU5MDY1VlkxVnNMLVdqc09ZOU02M1JpZGtGX25GU2xTM3hqUkJlSi1fSXctOXhSdmlsR0VFaEx5eGtHVkk1WnFZMnQzQ2czRnB1aTNMc0tlU0hXRQ?oc=5)
-
----
-
-### [New York reports first decline in chronic hepatitis B cases in five years - De Último Minuto](https://news.google.com/rss/articles/CBMiygFBVV95cUxPZExIcmRrVUluWFpXdmZ2TUdzMUh2ckwwTHptWTVXa193cXR2c0RSSUE0S05vOFk2YmIycWZtMHpvWkhRcFNQOGxnOGN0VWl5TkU2WmhHNEZtZlRFczdBa1dpRVJUSHBnMzVZaDhQcW5fVFZzenpJblhRTHhFMzFMbEJNNnNNMWhWSlN1ZkVBVFpjbEY5OVBHVC0tSWVFc1dMb1dLeXlsdV9fQ3dWei10MFljY3d3azkydV9wRHFtWTVZdWRWX19QRDZR?oc=5)
-
-2026-12-15 <span class="news-indication-tag">chronic hepatitis B</span>
-
-<span class="news-basis">Link: “chronic hepatitis B” → predicted indication “chronic hepatitis B virus infection” (L5)</span>
-
-Source: [De Último Minuto](https://news.google.com/rss/articles/CBMiygFBVV95cUxPZExIcmRrVUluWFpXdmZ2TUdzMUh2ckwwTHptWTVXa193cXR2c0RSSUE0S05vOFk2YmIycWZtMHpvWkhRcFNQOGxnOGN0VWl5TkU2WmhHNEZtZlRFczdBa1dpRVJUSHBnMzVZaDhQcW5fVFZzenpJblhRTHhFMzFMbEJNNnNNMWhWSlN1ZkVBVFpjbEY5OVBHVC0tSWVFc1dMb1dLeXlsdV9fQ3dWei10MFljY3d3azkydV9wRHFtWTVZdWRWX19QRDZR?oc=5)
-
----
-
-### [History of the AIDS Crisis: A Timeline | Emergence, AZT, World AIDS Day, PrEP, PEPFAR, UNAIDS, HAART, Prevention, & Facts](https://news.google.com/rss/articles/CBMifEFVX3lxTE4yVG9TSGJ2VVJGbmpEd09rSUtaOUQ3eGY1NTM5Y3BKcmgzc2JQcXlET2NSV25MWmprb0hGMjJkcFRiTVlQMDNlaDlpX1p4MER3Vjl0UXJIU0J4MUJBd2VJSW1IRDlXMi1GdGtkUkhjcTk5UXdBYkxTcTJ6QS0?oc=5)
-
-2026-12-15 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Britannica](https://news.google.com/rss/articles/CBMifEFVX3lxTE4yVG9TSGJ2VVJGbmpEd09rSUtaOUQ3eGY1NTM5Y3BKcmgzc2JQcXlET2NSV25MWmprb0hGMjJkcFRiTVlQMDNlaDlpX1p4MER3Vjl0UXJIU0J4MUJBd2VJSW1IRDlXMi1GdGtkUkhjcTk5UXdBYkxTcTJ6QS0?oc=5)
 
 ---
 

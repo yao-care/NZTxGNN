@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about Venetoclax?">
-<strong>Venetoclax</strong> currently has <strong>48 news articles</strong>, with 6 predicted indications.
+<strong>Venetoclax</strong> currently has <strong>49 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Venetoclax with the latest h
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (49)
+
+### [De Novo Megakaryoblastic Blast Crisis in Chronic Myeloid Leukemia With Grade 3 Marrow Fibrosis: A Case Report](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNXzIxOE9Hdml2eFZvWDNTZW8zS3RsVnp0VDIwZ2tXRHZZdFZVd0p0SjBVaE5wNXhXLWIzNjFLRXhJUXVGN2NWWEV1eWhiVTE2RXRkSkU1RHJLYnUtSkpzc2RmWWNMZzdLWjNTSFFCRjBtMzJKMGY0cllqd3FyTkk4STd4bU15bWtIUG5ma1AzZ1ZqSEtiMEE4MnBqYnNQa1JxckxoQzNmR2xTVGNLUXhKWENwNnJ2ZFBUMlRCQUZKNXhjQlRnZHlyX3VsMXBqdjM1dkdxSlpHd2I3LUNaaUhvYw?oc=5)
+
+2027-01-02 <span class="news-indication-tag">chronic myeloid leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “chronic myeloid leukemia” → predicted indication “chronic myelogenous leukemia, BCR-ABL1 positive” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNXzIxOE9Hdml2eFZvWDNTZW8zS3RsVnp0VDIwZ2tXRHZZdFZVd0p0SjBVaE5wNXhXLWIzNjFLRXhJUXVGN2NWWEV1eWhiVTE2RXRkSkU1RHJLYnUtSkpzc2RmWWNMZzdLWjNTSFFCRjBtMzJKMGY0cllqd3FyTkk4STd4bU15bWtIUG5ma1AzZ1ZqSEtiMEE4MnBqYnNQa1JxckxoQzNmR2xTVGNLUXhKWENwNnJ2ZFBUMlRCQUZKNXhjQlRnZHlyX3VsMXBqdjM1dkdxSlpHd2I3LUNaaUhvYw?oc=5)
+
+---
 
 ### [Top 5 Non-Hodgkin Lymphoma Content of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMid0FVX3lxTFBjdGJhTmZFcXBxTnUxMjgzZlZ1cUxZVW1leGxTRGVfanhSbk1tbGhaSm5fMUtDNW10TU5TOE5fcmNXeG5wanNKa3c4UlBLdmhqb2pmaGg5NS1Tb0h6bEVBclZUcmlocHozd3ZoQ2Nxci1sdVJlLTFR?oc=5)
 

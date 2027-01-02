@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about Tolcapone?">
-<strong>Tolcapone</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
+<strong>Tolcapone</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Tolcapone with the latest he
 <p><a href="{{ '/drugs/tolcapone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Teaching NeuroImage: The Dorsal Horn Signature of Varicella Zoster Virus Myelitis - Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5kYWx0X3V4RlBuZHIyUnZsaVMtck9oLU5ITUVOQ3RDeEVYV0pxWWNqREJOaEJBZEJiQXFkcVdaOXRfZWZOcTU3RFlxLVFadFY0OWtQbzFiaDNCVHd6YklkNnRTR0lhTV9vbnc?oc=5)
+
+2027-01-02 <span class="news-indication-tag">myelitis</span>
+
+<span class="news-basis">Link: “myelitis” → predicted indication “myelitis” (L5)</span>
+
+Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5kYWx0X3V4RlBuZHIyUnZsaVMtck9oLU5ITUVOQ3RDeEVYV0pxWWNqREJOaEJBZEJiQXFkcVdaOXRfZWZOcTU3RFlxLVFadFY0OWtQbzFiaDNCVHd6YklkNnRTR0lhTV9vbnc?oc=5)
+
+---
 
 ### [Robin Williams Cause of Death: Suicide at 63 and the Lewy Body Dementia Nobody Diagnosed](https://news.google.com/rss/articles/CBMiswFBVV95cUxOWDRIUmVVOFBkbmVjSVZiMF8wanRZUmRsTW5icWJDcy1LY29sTTNWNk02YkVzSVJEUjJUa2g2bXdnQ1BVcjZyUjliSDFmWVpTRFlDZ2pGUW93NEhZRmUtenhwMGdWOFo2MGtLSmNIcXVHSEtNYnhfSzB4OUU2WXEzdmVtR2paSHZFZzVoUTlSNkhVMmxyb2VrV0llNHA3cmlrSXhYZ0gxOHBUWFBpZ1hIeFcwbw?oc=5)
 

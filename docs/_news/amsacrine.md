@@ -39,6 +39,36 @@ This page combines the AI-predicted indications for Amsacrine with the latest he
 
 ## Related News (50)
 
+### [FDA Approves New CAR T-Cell Therapy for Multiple Myeloma](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbFoyVGVOUHRLTDFSTWlHM3BiVlNwekxzY1JKQzVYcHdKc0tTOF81c3A2WXlhS3BPUDNRamtqMEc3bDhBdURoYmkyejE4NXpibDZWU1h6cmdqN2NjdzY1N2k4REhadDNBNGc2bnNTcjFBYy1OeWxWLTZBTGdobXBUZGlPdmx3RGczc3BnMzdKRm9lcm1YV1ZyOUpEdU1IcWRhYkIwN3R1NGNudW_SAbABQVVfeXFMTUlfZ3FDdXd3b2wyS1VxbkpuVEpSM29ZN19WdTU0T2xpQ0syc2J2RU9WUVVMN0JSZVFtWUdWMElrWDJQYXBBZ2VKUmRDQlNBWXpqc1RPQ3d0Nm1aeGlyblVOSF8tZndwYkZKVGV0NDRQc3JBY2VqdGE1VG5sR1l1SWR4cGlKT0hLd19Oa0o0VUxRX1NkeEF0cXNGODJraU51RjlTaEptM1JxUjh2ekMxRjc?oc=5)
+
+2027-01-01 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
+
+Source: [Labroots](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbFoyVGVOUHRLTDFSTWlHM3BiVlNwekxzY1JKQzVYcHdKc0tTOF81c3A2WXlhS3BPUDNRamtqMEc3bDhBdURoYmkyejE4NXpibDZWU1h6cmdqN2NjdzY1N2k4REhadDNBNGc2bnNTcjFBYy1OeWxWLTZBTGdobXBUZGlPdmx3RGczc3BnMzdKRm9lcm1YV1ZyOUpEdU1IcWRhYkIwN3R1NGNudW_SAbABQVVfeXFMTUlfZ3FDdXd3b2wyS1VxbkpuVEpSM29ZN19WdTU0T2xpQ0syc2J2RU9WUVVMN0JSZVFtWUdWMElrWDJQYXBBZ2VKUmRDQlNBWXpqc1RPQ3d0Nm1aeGlyblVOSF8tZndwYkZKVGV0NDRQc3JBY2VqdGE1VG5sR1l1SWR4cGlKT0hLd19Oa0o0VUxRX1NkeEF0cXNGODJraU51RjlTaEptM1JxUjh2ekMxRjc?oc=5)
+
+---
+
+### [Targeting a better future for underserved multiple myeloma patients](https://news.google.com/rss/articles/CBMiiwFBVV95cUxONThKeUV1S21aMk9ZYnh1WG5HSTJITUFsVVVScVVBbXoxWXp6eXB3elZZU0FiZUd6NDk0cW4weXdPVkxEV0VwcGFLRXp4dElUTWMzQkctZmFSTkpSSEtFY20yQWlkc09LTDRqU2s0aTJlU2czOW9uQkkxYlV2T1V5RjJTUlEwZThRd3ow?oc=5)
+
+2027-01-01 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiiwFBVV95cUxONThKeUV1S21aMk9ZYnh1WG5HSTJITUFsVVVScVVBbXoxWXp6eXB3elZZU0FiZUd6NDk0cW4weXdPVkxEV0VwcGFLRXp4dElUTWMzQkctZmFSTkpSSEtFY20yQWlkc09LTDRqU2s0aTJlU2czOW9uQkkxYlV2T1V5RjJTUlEwZThRd3ow?oc=5)
+
+---
+
+### [SOHO holds webinar on antibody-drug conjugate therapies for multiple myeloma - PR Newswire](https://news.google.com/rss/articles/CBMizAFBVV95cUxQN1VlbjIydEN4WldOdjdodXZPeGppRzZIS2FOVFlrQTVlMlFoYnJFdW5Delc3SzA0WEVieVRCY2pnS0NWVVYwNXpHV2dQOG05NDM4UEFYY1NlZW1feV9YVFBHVTM0Rm9waWgzb1pzSFk3cTN6OGFXSy1kcFIxLVRNdTVXbU85czBpMWZBWXVqU2hTNFNTU0tKWGJCNlFFS3dEd0NnMjA1SU5rYl9FN2NsZ1lyMUdXOHo3OTh5TzhXaU5iaUxpNDc3UThyblA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMizAFBVV95cUxQN1VlbjIydEN4WldOdjdodXZPeGppRzZIS2FOVFlrQTVlMlFoYnJFdW5Delc3SzA0WEVieVRCY2pnS0NWVVYwNXpHV2dQOG05NDM4UEFYY1NlZW1feV9YVFBHVTM0Rm9waWgzb1pzSFk3cTN6OGFXSy1kcFIxLVRNdTVXbU85czBpMWZBWXVqU2hTNFNTU0tKWGJCNlFFS3dEd0NnMjA1SU5rYl9FN2NsZ1lyMUdXOHo3OTh5TzhXaU5iaUxpNDc3UThyblA?oc=5)
+
+---
+
 ### [Patient with bronchitis breathing difficulty near Jiles Rd, Kennesaw GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxORkRxNVZqWUdqdWRJTlFtOGZ1b3lsd2M1YkhodDVfRHUtakhyUFA1WUc3aWtZU0JmNTg5OWY5dkVzZDhtNXRMd1pXSHNvX0tabTlsblhlb243WGdqc19GSF9WZndZWlBiaERLSW9PRERrcFJBV2h2bzgxNEhoSzFJWVdhMEtXWVNVeXJLREFxSFNKRjllZVdMWDNaUnFWLTFCS0dBZklJN0QtX25qVmk2STh1YkxuOUtMcDZDM0RLVFk2QlFNSFlUS2pkXzBLZw?oc=5)
 
 2026-12-31 <span class="news-indication-tag">bronchitis</span>
@@ -46,6 +76,16 @@ This page combines the AI-predicted indications for Amsacrine with the latest he
 <span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxORkRxNVZqWUdqdWRJTlFtOGZ1b3lsd2M1YkhodDVfRHUtakhyUFA1WUc3aWtZU0JmNTg5OWY5dkVzZDhtNXRMd1pXSHNvX0tabTlsblhlb243WGdqc19GSF9WZndZWlBiaERLSW9PRERrcFJBV2h2bzgxNEhoSzFJWVdhMEtXWVNVeXJLREFxSFNKRjllZVdMWDNaUnFWLTFCS0dBZklJN0QtX25qVmk2STh1YkxuOUtMcDZDM0RLVFk2QlFNSFlUS2pkXzBLZw?oc=5)
+
+---
+
+### [Non-ICANS Neurotoxicity Is Rare but Severe After Ide-Cel in Relapsed/Refractory Multiple Myeloma](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSHBJS3NaZklPdkJxcUw0Y2QyWGwtQndIQ1JSSEgybkR6QnloWldtUXlmTDVhYjNfWE5BS3lyekhwSUlEVWRhSFVFbkhIcGJyS0ZmcXJkMjhac0VoelhpWDFfUDdkTHY0dlFwQll3Y2ljN3A1anVkVEJydGRXZ2FaVzVsRzQyX2tBUGh3OXJ3dXdLd3lKckhZaVJDLTQzM3RIWHgxV2VkZl9yQVpBQXc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSHBJS3NaZklPdkJxcUw0Y2QyWGwtQndIQ1JSSEgybkR6QnloWldtUXlmTDVhYjNfWE5BS3lyekhwSUlEVWRhSFVFbkhIcGJyS0ZmcXJkMjhac0VoelhpWDFfUDdkTHY0dlFwQll3Y2ljN3A1anVkVEJydGRXZ2FaVzVsRzQyX2tBUGh3OXJ3dXdLd3lKckhZaVJDLTQzM3RIWHgxV2VkZl9yQVpBQXc?oc=5)
 
 ---
 
@@ -248,16 +288,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNXZDU0ZZ
 <span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMingFBVV95cUxQVlRHT1Fib0lnTmJNWXgtaGE3NUtjUDJwNmQxaWdzSGlCaWN1WXVaa3A3bE5vVV9tajRwQXpkUDZpcm1NaERfSUJqT1NSY2FSZkZtMEhrRWdNQ3g4QjQ5cGxaOEVfeVJhMmRrclhoWDlkRk1sR3hNem53a2ZfMGh5RnZEdFJFeVRNZ2M3czNCdDlQYXNWa2dfV3FmUEhtUQ?oc=5) · [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmlDdl9EeHdtWVZ1bVFmc044dEhGN3VHcm5oYWFqMFFIOXQteEdoVHJxMU9XZ0dqRHFDNk9JZkg2b2tYdmZsdTl1MmY0UDR6SV9WdnlSNkpUUkJPMXhiQ3FLdUc1M0ZPQkFCeXZxNEx1dHotOTFqeU1PYkRJVmYwcVpTZS16eWtRNzc1cXhSOUpXNVhBNFNlOUNORWx2Y2hPcWdWSW1VVXM?oc=5)
-
----
-
-### [Targeting a better future for underserved multiple myeloma patients](https://news.google.com/rss/articles/CBMiiwFBVV95cUxONThKeUV1S21aMk9ZYnh1WG5HSTJITUFsVVVScVVBbXoxWXp6eXB3elZZU0FiZUd6NDk0cW4weXdPVkxEV0VwcGFLRXp4dElUTWMzQkctZmFSTkpSSEtFY20yQWlkc09LTDRqU2s0aTJlU2czOW9uQkkxYlV2T1V5RjJTUlEwZThRd3ow?oc=5)
-
-2026-12-19 <span class="news-indication-tag">multiple myeloma</span>
-
-<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiiwFBVV95cUxONThKeUV1S21aMk9ZYnh1WG5HSTJITUFsVVVScVVBbXoxWXp6eXB3elZZU0FiZUd6NDk0cW4weXdPVkxEV0VwcGFLRXp4dElUTWMzQkctZmFSTkpSSEtFY20yQWlkc09LTDRqU2s0aTJlU2czOW9uQkkxYlV2T1V5RjJTUlEwZThRd3ow?oc=5)
 
 ---
 
@@ -518,36 +548,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiYkFVX3lxTE00eXNJNVl
 <span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMimwFBVV95cUxQanRrSUUzdENYeW5yTjFRMmRZNVZLZTFkaktqUWFyWmdEbDZHdGllSjl5R3NTU1hEZ3BrNnZwaTRKVXVUbzRRUU5FTHhNR0xPekM0aTl1TGhxcG4wTHpzRHhiV041c1I3blVLS1JUcHRNWUQ4eEZTTFRtcG9sb1RDeHVtM1FCZ1hWM084Q1NVemg2Q3l2bUNSOC1OUQ?oc=5)
-
----
-
-### [More Than 1 in 5 Patients With Multiple Myeloma Stayed Out of the Hospital - City of Hope](https://news.google.com/rss/articles/CBMipAFBVV95cUxNVFp6RlJVWVJlcGF3Wk40QnhacTZ2cEdudm80NmpQb1NGcllqR212N2pDVXRVamFMcjRJRS1PaGpvVkpKQmFJQ01ZUWJMczkzbFNqUHZmSG9jMUZDNjQ3bEZEa3BabGFxaV9lV3I2VjhjREowN0hUOGgzV3lra3dJMG9pcldYV3ItQnctS0lLdGZFaVN3bE5uRWtqUjZ6bVdWbEx5RQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">multiple myeloma</span>
-
-<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
-
-Source: [City of Hope](https://news.google.com/rss/articles/CBMipAFBVV95cUxNVFp6RlJVWVJlcGF3Wk40QnhacTZ2cEdudm80NmpQb1NGcllqR212N2pDVXRVamFMcjRJRS1PaGpvVkpKQmFJQ01ZUWJMczkzbFNqUHZmSG9jMUZDNjQ3bEZEa3BabGFxaV9lV3I2VjhjREowN0hUOGgzV3lra3dJMG9pcldYV3ItQnctS0lLdGZFaVN3bE5uRWtqUjZ6bVdWbEx5RQ?oc=5)
-
----
-
-### [Ramantamig drug combination shows early signs of safety and efficacy in newly diagnosed multiple myeloma - Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxNX0h6ZWhlUTFteDBMSHBaSzBzakdfVEVrUWNoRzEzY2pLeVA5cUJmZEJHSjFpRlJra3RncGlEQ2FlcDg2U2g5WHZINldUb08zN0VROHEwYzRWczZLbHFhYVROWEE1T1ZjSTZWM2lMS3dXLWdPMVdSa1RJQkFTcXZOWTV1cFN2VklOWnBYbQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">multiple myeloma</span>
-
-<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxNX0h6ZWhlUTFteDBMSHBaSzBzakdfVEVrUWNoRzEzY2pLeVA5cUJmZEJHSjFpRlJra3RncGlEQ2FlcDg2U2g5WHZINldUb08zN0VROHEwYzRWczZLbHFhYVROWEE1T1ZjSTZWM2lMS3dXLWdPMVdSa1RJQkFTcXZOWTV1cFN2VklOWnBYbQ?oc=5)
-
----
-
-### [Duffy-null genotype, African genetic similarity, and autologous transplant outcomes in multiple myeloma](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yZWstWWgwd3haa0NfZzN2ek5LajUtdktnYm4wTTRlbTl6Wkxsc3FBVU1VSVRoUXE4NENXRmNsSEM1VVA1RVNId05BM0FKYzBQS1ZVZlNiT3gtVV95SlNN?oc=5)
-
-2026-12-14 <span class="news-indication-tag">multiple myeloma</span>
-
-<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yZWstWWgwd3haa0NfZzN2ek5LajUtdktnYm4wTTRlbTl6Wkxsc3FBVU1VSVRoUXE4NENXRmNsSEM1VVA1RVNId05BM0FKYzBQS1ZVZlNiT3gtVV95SlNN?oc=5)
 
 ---
 
