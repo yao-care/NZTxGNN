@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dorzolamide. 7 predicted indications."
 permalink: /news/dorzolamide/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Dorzolamide News
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 </div>
 
 ## Related News (50)
+
+### [47-year-old woman with respiratory failure transported, Concord NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQODlIVEcyY0Z6RzdWaDMxbGVzUVEyN1ZXV21kRzV5UmdfNFhZWE12VjYxUU9lLWN0U1g3bnUwUEthTF9jQ3NTYk5fUFFpVGZHZ09zajNxc2JtUHg2S2FEN1M4clVOajRVQmE4YWJfNW93aVk4STZ3M25FTldaS21sb2NRYkhBekRXMFNUMGJxNmJ0RkdtZnNoODdqMlRDQXB1ZnljVG5XYUl3c0h6YzF4bFBDeHRjZnU2Mnd4YWhTS1RjN0RQeGV3?oc=5)
+
+2027-01-01 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQODlIVEcyY0Z6RzdWaDMxbGVzUVEyN1ZXV21kRzV5UmdfNFhZWE12VjYxUU9lLWN0U1g3bnUwUEthTF9jQ3NTYk5fUFFpVGZHZ09zajNxc2JtUHg2S2FEN1M4clVOajRVQmE4YWJfNW93aVk4STZ3M25FTldaS21sb2NRYkhBekRXMFNUMGJxNmJ0RkdtZnNoODdqMlRDQXB1ZnljVG5XYUl3c0h6YzF4bFBDeHRjZnU2Mnd4YWhTS1RjN0RQeGV3?oc=5)
+
+---
 
 ### [How a Wigan hair salon charity and wig business are making life better for women suffering hair loss - Wigan Today](https://news.google.com/rss/articles/CBMixAFBVV95cUxQLTBVWHhkNTJmVlhEblRaUUxXOGptQm5XNU1XaWxFT2YzTlBkVWxIM28wUXg2TURxcTNONm80bXZtMUNqVXk5ZVJBTVhzajhLNXp5ck1jZEdJOUVRZ2RyUTVDQThMNHVxd3hkckdSbGotN01JTnViZnQ5aHhpejdEVUhxVW5oRXZNbG5iUVJTWmhaWlBzdHMyak0wZGVHT0VaUlJnZkZjY09maV8tYWVablRlcy15dnUtak5NOGJJLU5IRVN0?oc=5)
 
@@ -158,6 +168,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPemtRX213LWh4Ny10SktvTloyaWdIOXd1SXB5WUlmYUxvOFF5T1IyclBqTXV1UndDNjExQ05jVW5VX2NCRUo3M2U1Mzh2aXVDVXZsQ1ZWRWpudUN6WW5rS1pGSjk5TFMxYmhKTmphTEFmb1JLTjFiMnFYdG9RTWJwYmd2Z1RnTTUxMS1kRHJUeHdERDZJcFpsdGlRMHFSeXF4NFhHdElhUmIzMHRQUTFZRm9HZS1MMVZHN3JmaFNuRVZvV2hhdEhUT2hIMkxxVElTSndQZDB2WXNub0lfZENTV3l5LW5fQ1U?oc=5)
+
+---
+
+### [79-year-old woman with respiratory failure flown to hospital, Dalton GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQVTdQV0F3cnpZaHhxamxjVDZqbDRoRXYtWEM1N2pLaUx2Y0w1NHFHYnk2elRkZ0tubmRKYTc3U2dIY2pJM3ZRbm82ZWR3aWgydUxuc3NQMHdsM245SmljdEg4RUl2RmRUYjBGRThFTDNKZW14b2lGMHdzWGotdjlQUW9kV0k0UEZxNVVlMDJvRTNHb1djWHhra2N5bVpwNURfYUs5U2NuaTVIZC14WEsybFZsZEx0YjVCTHl3ekxxU3RDaUdXWHZV?oc=5)
+
+2026-12-31 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQVTdQV0F3cnpZaHhxamxjVDZqbDRoRXYtWEM1N2pLaUx2Y0w1NHFHYnk2elRkZ0tubmRKYTc3U2dIY2pJM3ZRbm82ZWR3aWgydUxuc3NQMHdsM245SmljdEg4RUl2RmRUYjBGRThFTDNKZW14b2lGMHdzWGotdjlQUW9kV0k0UEZxNVVlMDJvRTNHb1djWHhra2N5bVpwNURfYUs5U2NuaTVIZC14WEsybFZsZEx0YjVCTHl3ekxxU3RDaUdXWHZV?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUlRuZlRDbDZZVTBSa040TmlzU2RlME5tUS1CWjktUkJYNEI0bzA5eHNrQ0Q1Slg5NUsyaGZUX3ZQYk81QV92WElKSkV5eFJqSXFxLWJPcVBLazBLNzlGY3hMUTMxX0xHc0ZxWEVsNzg2NS1ZOU1vN2ZDSzZIaDh6dEVULU5UT2c4NFZydG4yN280MVVMb0swWVQ1SXRkbVhtY0dGWmRoU2lCcDkyaGl2MllORmVma1JTeWY4bUdhVms?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ Source: [Yahoo](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWHdrTFZ2VHN
 <span class="news-basis">Link: “congestive heart failure” → predicted indication “congestive heart failure” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPNWxWX2E2ME5USkR4SDBWS0VZT0VpcnBXWV9LekoyMzN2U3Y2Ukw1ZTNob3BhamMwR01oMzlHN18tcFdkZnVHUXBnaUlCcndabUg2RGNlaEowQ1dYMUZHOEh4WUZpSE9VZHdYSi1LNWU5QTVVc1BsRWN5R2FLaDZfdzdVSVpfY1Y2aFg1emVLRlNCSWRrdW9jN3NZUkVLRm8yYXFIRUV3NHJMNEdsendfSUx3OHBtZDlwMEd2VjBKQVpEV3VRZ1ZIenJ3?oc=5)
-
----
-
-### [Frankie Valli, the legendary frontman of The Four Seasons, died from pneumonia due to respiratory failure, his representative has confirmed. The singer passed away on December 20 at the age of 92, following a hospital admission... - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMikgNBVV95cUxNR29DNDdsQ3pXOXItN2MtU0lqZGFmNzFKOXluZzFwUzNmZHhFcWlWVkpjRHJNX1lrdEx1TWpKVWg3WjhYRUsxWXdldE1CLTVDcUFUZzdGb19tVTZrdlIyMXBtWFh5TTU5c2FqSkdYbkUycVM3cl8wUUVGX1V3blY5Q2tScGNJUDdzZ0w4ZWpyR3FZRlJtbGRPTEg2YWJncGwycWZPcmxzWGRySnFiMEdiYlNNcHhST1lYNDVZZ2YyTjJGVWhhRHFHNEozS1FNOGFweEJmVW85N2x5aWhQaTltNzNKbk5mcHFMaGlqLTJoWFREblRlVXZTQm9jYS10OC1Nb1Z3V1EteE0zUUVwcUlFdWE0MUhselMzRlRHOF9ObHlyVlNNQTBTOVEtU0pNSC1qbF9nVy0zbUZKNzlnS2k5RUh0bUpEUlpFcVF5ME5GLUpSM29iODJRNGZpQjRteTE0bWFsZzZWazAtYkZhbEItT1lRRVFDeDY2YXdnU2wyNThXMTFvOWtSQW1jT2ZLaWN0Qnc?oc=5)
-
-2026-12-23 <span class="news-indication-tag">respiratory failure</span>
-
-<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMikgNBVV95cUxNR29DNDdsQ3pXOXItN2MtU0lqZGFmNzFKOXluZzFwUzNmZHhFcWlWVkpjRHJNX1lrdEx1TWpKVWg3WjhYRUsxWXdldE1CLTVDcUFUZzdGb19tVTZrdlIyMXBtWFh5TTU5c2FqSkdYbkUycVM3cl8wUUVGX1V3blY5Q2tScGNJUDdzZ0w4ZWpyR3FZRlJtbGRPTEg2YWJncGwycWZPcmxzWGRySnFiMEdiYlNNcHhST1lYNDVZZ2YyTjJGVWhhRHFHNEozS1FNOGFweEJmVW85N2x5aWhQaTltNzNKbk5mcHFMaGlqLTJoWFREblRlVXZTQm9jYS10OC1Nb1Z3V1EteE0zUUVwcUlFdWE0MUhselMzRlRHOF9ObHlyVlNNQTBTOVEtU0pNSC1qbF9nVy0zbUZKNzlnS2k5RUh0bUpEUlpFcVF5ME5GLUpSM29iODJRNGZpQjRteTE0bWFsZzZWazAtYkZhbEItT1lRRVFDeDY2YXdnU2wyNThXMTFvOWtSQW1jT2ZLaWN0Qnc?oc=5)
-
----
-
-### [Patient with respiratory failure transported from Greenview, Bowling Green KY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPRW5VcWVQN0lSVEFKT1pCU3ktMzBkZnBlcjAzYXdXaENqSWt1ZGQ0NlZIbzJsVU1uU2JNMEdjSkI2NlV5ckVIM21HclNmM19ncTBLdThGLTJIVHVNSWJ6NHNtOHNtQ29hRE05S0haS3RSdXJEcWtEekQ3MXRTYjJIQ1hVdG10cW1Ec2JxLVRCTUhwRzNYYnFtUEdUcWhYcnBNUDFXSUJyNjlTb1Z0MXdQT1hyWFFRd0llaFQyRlNzUGIteWFxM3FtWXYwNzBLWG8?oc=5)
-
-2026-12-23 <span class="news-indication-tag">respiratory failure</span>
-
-<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPRW5VcWVQN0lSVEFKT1pCU3ktMzBkZnBlcjAzYXdXaENqSWt1ZGQ0NlZIbzJsVU1uU2JNMEdjSkI2NlV5ckVIM21HclNmM19ncTBLdThGLTJIVHVNSWJ6NHNtOHNtQ29hRE05S0haS3RSdXJEcWtEekQ3MXRTYjJIQ1hVdG10cW1Ec2JxLVRCTUhwRzNYYnFtUEdUcWhYcnBNUDFXSUJyNjlTb1Z0MXdQT1hyWFFRd0llaFQyRlNzUGIteWFxM3FtWXYwNzBLWG8?oc=5)
 
 ---
 

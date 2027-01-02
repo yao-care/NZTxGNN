@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atenolol. 5 predicted indications."
 permalink: /news/atenolol/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Atenolol News
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Blood test may help predict pulmonary hypertension risk - Medical Dialogues](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWpTTVEyTjI5TlRPWW8wM0o0U05PaG5DWW1pdHpzbktJeEJzYU03el9CSXJGTDNaLTYwSHNvY3h1cDRTVThqTTREeHRjR01fN3BRb2VZTUZrbGRvcWFSNW9pT2gxX1ZvczRhMnBDczRRVWI0SGo1MHFwZHItcHN3akRYUVBXd0pRNTdxXzdUbW5Ec1lRWHBaQUJXSkw1V1JjV29KUUlyWU5OX0HSAbABQVVfeXFMTlR4T2dyQVJwYlUyakhEVjlWRmd4UTdpTW5PVERhenpVdExuOXF6VUtJRlJfVUZ5ajdIQkhOaFlyUDZhUzkyMjdwTm8yTUFLaGgzN2RoY3AzU1l4U1JjeHJQank2dnpSd3dTbjlVakpfUEhRdjdBUWR4d2xQWUNlNVM5NTNsOXJBU04yRkVsUWdWU2ItdDhnREM3eWlsbjhjSWE5dG1hOVhVTk1Uc0lKRUs?oc=5)
+
+2027-01-01 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWpTTVEyTjI5TlRPWW8wM0o0U05PaG5DWW1pdHpzbktJeEJzYU03el9CSXJGTDNaLTYwSHNvY3h1cDRTVThqTTREeHRjR01fN3BRb2VZTUZrbGRvcWFSNW9pT2gxX1ZvczRhMnBDczRRVWI0SGo1MHFwZHItcHN3akRYUVBXd0pRNTdxXzdUbW5Ec1lRWHBaQUJXSkw1V1JjV29KUUlyWU5OX0HSAbABQVVfeXFMTlR4T2dyQVJwYlUyakhEVjlWRmd4UTdpTW5PVERhenpVdExuOXF6VUtJRlJfVUZ5ajdIQkhOaFlyUDZhUzkyMjdwTm8yTUFLaGgzN2RoY3AzU1l4U1JjeHJQank2dnpSd3dTbjlVakpfUEhRdjdBUWR4d2xQWUNlNVM5NTNsOXJBU04yRkVsUWdWU2ItdDhnREM3eWlsbjhjSWE5dG1hOVhVTk1Uc0lKRUs?oc=5)
+
+---
 
 ### [Diabetes Vs High Blood Pressure: Which Is a Bigger Threat To Your Kidneys? Nephrologist Explains](https://news.google.com/rss/articles/CBMivwFBVV95cUxQWktseFZIOW9IM3k5STVsUU1zZHZPQ0tvclpPSTROUWtQNlJ0ei1yRTJoSW1MV1VYYlBFc1AxS2UyWEdxcXpNRzVpTHVNaFRRSURRWHdGbmJwdFRaR05yS3BWeHpIM0ZiWUczcUxsZFdnQkdmTS1nUlFhM01ZMjZxdUFPQmhNSk53ajFjMmphSXQxVEgyOWN4aDVlSTREV3RGNlZWZVV2ZGFuZzJmVlVxQUY4VVJ3VVhQUk5hUXBoSQ?oc=5)
 
@@ -526,16 +536,6 @@ Source: [Demócrata](https://news.google.com/rss/articles/CBMivwFBVV95cUxQSmNiR3
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
-
----
-
-### [Long COVID Linked to Incident Hypertension in Nonhospitalized Adults - Infectious Disease Advisor](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUzVpazFmNGF3cnZNRGpMZ0NwSm11dDU5b1FqWUxzc3pfOHltUGxLcE5Gb0sxaW9DZGFJdC1XcWhYX0ZkQ3JNOFhHZTRBMUdFV21rd09QOXY5MHhRODZLQkZZekFnMXRoUi1oMEtyRnNsWndBLVJMWjM2RmR3VDk4RnJNNl9lYTRoaV9WVXVucm1VVkYwa25NWkNZeDJFWUFocE1Tc3RKSHo1Rm8?oc=5)
-
-2026-12-09 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Infectious Disease Advisor](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUzVpazFmNGF3cnZNRGpMZ0NwSm11dDU5b1FqWUxzc3pfOHltUGxLcE5Gb0sxaW9DZGFJdC1XcWhYX0ZkQ3JNOFhHZTRBMUdFV21rd09QOXY5MHhRODZLQkZZekFnMXRoUi1oMEtyRnNsWndBLVJMWjM2RmR3VDk4RnJNNl9lYTRoaV9WVXVucm1VVkYwa25NWkNZeDJFWUFocE1Tc3RKSHo1Rm8?oc=5)
 
 ---
 

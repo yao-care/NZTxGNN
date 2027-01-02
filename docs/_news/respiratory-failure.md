@@ -3,9 +3,9 @@ layout: default
 title: "respiratory failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about respiratory failure. 18 articles, 1 related drugs."
+description: "Health news about respiratory failure. 20 articles, 1 related drugs."
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # respiratory failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about respiratory failure?">
-<strong>respiratory failure</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
+<strong>respiratory failure</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ This page brings together the latest health news about “respiratory failure”
 </ul>
 </div>
 
-## Related News (18)
+## Related News (20)
+
+### [47-year-old woman with respiratory failure transported, Concord NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQODlIVEcyY0Z6RzdWaDMxbGVzUVEyN1ZXV21kRzV5UmdfNFhZWE12VjYxUU9lLWN0U1g3bnUwUEthTF9jQ3NTYk5fUFFpVGZHZ09zajNxc2JtUHg2S2FEN1M4clVOajRVQmE4YWJfNW93aVk4STZ3M25FTldaS21sb2NRYkhBekRXMFNUMGJxNmJ0RkdtZnNoODdqMlRDQXB1ZnljVG5XYUl3c0h6YzF4bFBDeHRjZnU2Mnd4YWhTS1RjN0RQeGV3?oc=5)
+
+2027-01-01
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQODlIVEcyY0Z6RzdWaDMxbGVzUVEyN1ZXV21kRzV5UmdfNFhZWE12VjYxUU9lLWN0U1g3bnUwUEthTF9jQ3NTYk5fUFFpVGZHZ09zajNxc2JtUHg2S2FEN1M4clVOajRVQmE4YWJfNW93aVk4STZ3M25FTldaS21sb2NRYkhBekRXMFNUMGJxNmJ0RkdtZnNoODdqMlRDQXB1ZnljVG5XYUl3c0h6YzF4bFBDeHRjZnU2Mnd4YWhTS1RjN0RQeGV3?oc=5)
+
+---
 
 ### [66-year-old woman hospitalized for respiratory failure, La Mesa CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWHJuRU8yUlY0dlVCT0d0cU94Ul9oRmh0YnRlT2FBNHJTbUJzbXR0bVJ4WWQzbEhrMWZPT2dLVHVyd3pXbklLOEdNRXlpLWRrWW5EMEl3blpDc1RiZEloUHczQllsUVBWSVU5SFUxZHZTcDBWU3JLcmFNRWhpT1pEVS1MTzY5UFRYQkd6ZjlSNW1TVEFjYXI5dGJBc2dhSGktcWlOM0g1ZXhtbGJGYlBKVm1MR1pPek5oMVVOMElzWUlhSTRTcXFEaQ?oc=5)
 
 2026-12-31
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWHJuRU8yUlY0dlVCT0d0cU94Ul9oRmh0YnRlT2FBNHJTbUJzbXR0bVJ4WWQzbEhrMWZPT2dLVHVyd3pXbklLOEdNRXlpLWRrWW5EMEl3blpDc1RiZEloUHczQllsUVBWSVU5SFUxZHZTcDBWU3JLcmFNRWhpT1pEVS1MTzY5UFRYQkd6ZjlSNW1TVEFjYXI5dGJBc2dhSGktcWlOM0g1ZXhtbGJGYlBKVm1MR1pPek5oMVVOMElzWUlhSTRTcXFEaQ?oc=5)
+
+---
+
+### [79-year-old woman with respiratory failure flown to hospital, Dalton GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQVTdQV0F3cnpZaHhxamxjVDZqbDRoRXYtWEM1N2pLaUx2Y0w1NHFHYnk2elRkZ0tubmRKYTc3U2dIY2pJM3ZRbm82ZWR3aWgydUxuc3NQMHdsM245SmljdEg4RUl2RmRUYjBGRThFTDNKZW14b2lGMHdzWGotdjlQUW9kV0k0UEZxNVVlMDJvRTNHb1djWHhra2N5bVpwNURfYUs5U2NuaTVIZC14WEsybFZsZEx0YjVCTHl3ekxxU3RDaUdXWHZV?oc=5)
+
+2026-12-31
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQVTdQV0F3cnpZaHhxamxjVDZqbDRoRXYtWEM1N2pLaUx2Y0w1NHFHYnk2elRkZ0tubmRKYTc3U2dIY2pJM3ZRbm82ZWR3aWgydUxuc3NQMHdsM245SmljdEg4RUl2RmRUYjBGRThFTDNKZW14b2lGMHdzWGotdjlQUW9kV0k0UEZxNVVlMDJvRTNHb1djWHhra2N5bVpwNURfYUs5U2NuaTVIZC14WEsybFZsZEx0YjVCTHl3ekxxU3RDaUdXWHZV?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUlRuZlRDbDZZVTBSa040TmlzU2RlME5tUS1CWjktUkJYNEI0bzA5eHNrQ0Q1Slg5NUsyaGZUX3ZQYk81QV92WElKSkV5eFJqSXFxLWJPcVBLazBLNzlGY3hMUTMxX0xHc0ZxWEVsNzg2NS1ZOU1vN2ZDSzZIaDh6dEVULU5UT2c4NFZydG4yN280MVVMb0swWVQ1SXRkbVhtY0dGWmRoU2lCcDkyaGl2MllORmVma1JTeWY4bUdhVms?oc=5)
 
 ---
 

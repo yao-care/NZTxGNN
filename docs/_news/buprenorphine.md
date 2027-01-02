@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Buprenorphine. 6 predicted indications."
 permalink: /news/buprenorphine/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # Buprenorphine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Buprenorphine?">
-<strong>Buprenorphine</strong> currently has <strong>23 news articles</strong>, with 6 predicted indications.
+<strong>Buprenorphine</strong> currently has <strong>22 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Buprenorphine with the lates
 <p><a href="{{ '/drugs/buprenorphine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (22)
 
 ### [Oral Estrogen Therapy Associated with Increased Risk of Porphyria Cutanea Tarda: JAMA - Medical Dialogues](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTzN0Y3llM3hJejBtMHktMW1tVWZDeEd3UjZKR245dG9aaUthTWRDZ3BqN3dRWmRBXzAybGszdTB5ZXMyeWZOSnBlb2J3VVVPazdfdU1tRm1lQ3FBbm1PRnFLUjJXOE5vekVKRjMxNU8zcnl6X2hqbFBpc2xIMHM1MlFneUtJaHhZM2JNR2hQY0FJRHNXMFFaY0thV1FSREtjSC1rTjZsZEpmSE5xcWNJeDJNZmVtenlfWVZfTEQwbVloRlRfb05mWHBqd1lTSU5FRkE?oc=5)
 
@@ -257,16 +257,6 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMitwFBVV95cUx
 <span class="news-basis">Link: “movement disorders” → predicted indication “extrapyramidal and movement disease” (L5)</span>
 
 Source: [ETV Bharat](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTlpKaEI3TXFqbVhwMDNBOEJjcFNFQ1BaUDY3VmZuVHFDRjRkUlJsUHBzVmNoTnlGQTBJS1hBUjRaRGxvNFAyVURYdzB0Mi1XX0ZCQ0ZuQzJ0Um9Fdm01OUZyZkhwb2gxNURaNU1YQmdmdllZdGpObWc1S1BfbGN4bXozSEJ4eFlpSmJ0UXdrMDNPNTBKY0hGamF1YkZid2Z0SlpPamh2dGxlVjdGanfSAbMBQVVfeXFMTml4SDZKRjBCVDNzS3RDOGRXS3VJS3ktSzYxVmIyZGkyeEJiR0puMW82ZDFGNXk0Z1A5QzVQSzJNNWRFenJnekFqQlAzeWNfTWdwc1JPNTZiOWJwUGRqQzl2eTgwRDBwOHFWR2dkeUpzUUdkZEcyWHBYdzZYbVNCcjVUYThJN3pudUlSa05TTUxmaWJ6WlNnNzRxcnd4aHh0Wk5MZDhIb0NEMWo4MXl0NG1IcU0?oc=5)
-
----
-
-### [Living donor liver transplant cures teen’s hard-to-treat AIP - Porphyria News](https://news.google.com/rss/articles/CBMikgFBVV95cUxOUjAzQ0tvUkc4M19CeXduMFJQY3lCSWw2X082WHd1UkNLTEV1NldacThEX0xYRF9qN2J0MHpCeTVUb1Fpb0E0ZElkbFpaZnBCNVJyRm94QmoySFV6UTJ1UmtHR3hTS0RuaTJkaTVZSDFzVDRwRXNTRGtkTUIzbE1ZRXJxUmYxRV9NSnM1amVjTG80Zw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">porphyria</span>
-
-<span class="news-basis">Link: “porphyria” → predicted indication “acute intermittent porphyria” (L5)</span>
-
-Source: [Porphyria News](https://news.google.com/rss/articles/CBMikgFBVV95cUxOUjAzQ0tvUkc4M19CeXduMFJQY3lCSWw2X082WHd1UkNLTEV1NldacThEX0xYRF9qN2J0MHpCeTVUb1Fpb0E0ZElkbFpaZnBCNVJyRm94QmoySFV6UTJ1UmtHR3hTS0RuaTJkaTVZSDFzVDRwRXNTRGtkTUIzbE1ZRXJxUmYxRV9NSnM1amVjTG80Zw?oc=5)
 
 ---
 

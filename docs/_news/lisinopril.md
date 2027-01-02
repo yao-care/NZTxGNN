@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lisinopril. 6 predicted indications."
 permalink: /news/lisinopril/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Lisinopril News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Lisinopril with the latest h
 </div>
 
 ## Related News (50)
+
+### [Study Identifies Key Predictors of Heart Failure in Patients With RA - Physicians Weekly](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZGRsVjVEX0FFMW8xTFdmMU1SU3ZUUDFYV0U2eUQ2VXFLVEczQzNyZThUcGNiLTdha3kwejUyWmtaOTNzUGZudktiZUswZnNXZmpubjdZbWQ5VzdONE9qaGVYWTRQSFQ0TzY5SmlGRXNaVE5yQ095MzdrOXpWWEpPblBsMERMa0kwVzJiSFZGaUFzNVREX191ZmZZTkVOSThNSGJlWXhaNnhUQQ?oc=5)
+
+2027-01-02 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “chronic pulmonary heart disease” (L3)</span>
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZGRsVjVEX0FFMW8xTFdmMU1SU3ZUUDFYV0U2eUQ2VXFLVEczQzNyZThUcGNiLTdha3kwejUyWmtaOTNzUGZudktiZUswZnNXZmpubjdZbWQ5VzdONE9qaGVYWTRQSFQ0TzY5SmlGRXNaVE5yQ095MzdrOXpWWEpPblBsMERMa0kwVzJiSFZGaUFzNVREX191ZmZZTkVOSThNSGJlWXhaNnhUQQ?oc=5)
+
+---
 
 ### [STUDY: Using artificial intelligence, liver scans help researchers gauge heart disease risk - Georgia Public Broadcasting](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGRjVzYxX2FURTFFcmZZVHJlM3VpdUhhUlByMG1rY3FYeFB3Qnk4TVE4emd5N2x3NWMwVDlaRThxcEJ4N2NEamc1RW5FbnoyRlduUFVpb0gzWWVyYllLbHpqZTlDc3paRmZzNnJzZVExTEpYd0g3R3VXbnBkR1BYWFdLaDN1aTRDeFlfc09rcEVicDFqLUMxOGZUUy15b2JBUGM2UjBPRm1jUE0wTTZLa2pR?oc=5)
 
@@ -545,16 +555,6 @@ Source: [SSBCrack](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWml4RkRQ
 <span class="news-basis">Link: “cardiovascular disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2VkUzN0NGM2cEd0NGZxZVYxcEV1OTJfekdRVXhrZWxhMjBJc0ZvZ1h2cW9BaVViTE94bVBpYjNQMDgxUFE1bGIxM0VMZ3BkX3c4VFlJSDQzSXRsTTV4YVBJeUlYdmF0UFV3UDluRHdIMTMyZktpbWd4UC1YRno5RE8wNmtvc08tNGxyOA?oc=5)
-
----
-
-### [Erectile Dysfunction and Subsequent Cardiovascular Disease: What the Evidence Really Shows - View HUFRMjKqg](https://news.google.com/rss/articles/CBMilwFBVV95cUxPei1CSHBDUzFTOENEUEw5RVg5NXdpVkpZeVQzdmdHdGQ0M21SeXFEU2ZkM3FkU1RheGhrbXhOMl9HV1NrTEF6Nkh4S3BfV0hvWWVZaFlOcFFkRURMUDBxakRxdklDMlhBQkJHaDV6T1lJSUV4aHRsVWltQWVQRjZaM2tXMWNnY1l0NkhxT042cTVEc3QtUDJZ?oc=5)
-
-2026-12-25 <span class="news-indication-tag">cardiovascular disease</span>
-
-<span class="news-basis">Link: “cardiovascular disease” → predicted indication “chronic pulmonary heart disease” (L3)</span>
-
-Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxPei1CSHBDUzFTOENEUEw5RVg5NXdpVkpZeVQzdmdHdGQ0M21SeXFEU2ZkM3FkU1RheGhrbXhOMl9HV1NrTEF6Nkh4S3BfV0hvWWVZaFlOcFFkRURMUDBxakRxdklDMlhBQkJHaDV6T1lJSUV4aHRsVWltQWVQRjZaM2tXMWNnY1l0NkhxT042cTVEc3QtUDJZ?oc=5)
 
 ---
 

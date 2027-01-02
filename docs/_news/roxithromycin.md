@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Roxithromycin. 8 predicted indications."
 permalink: /news/roxithromycin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Roxithromycin News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Roxithromycin with the lates
 </div>
 
 ## Related News (50)
+
+### [Blood test may help predict pulmonary hypertension risk - Medical Dialogues](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWpTTVEyTjI5TlRPWW8wM0o0U05PaG5DWW1pdHpzbktJeEJzYU03el9CSXJGTDNaLTYwSHNvY3h1cDRTVThqTTREeHRjR01fN3BRb2VZTUZrbGRvcWFSNW9pT2gxX1ZvczRhMnBDczRRVWI0SGo1MHFwZHItcHN3akRYUVBXd0pRNTdxXzdUbW5Ec1lRWHBaQUJXSkw1V1JjV29KUUlyWU5OX0HSAbABQVVfeXFMTlR4T2dyQVJwYlUyakhEVjlWRmd4UTdpTW5PVERhenpVdExuOXF6VUtJRlJfVUZ5ajdIQkhOaFlyUDZhUzkyMjdwTm8yTUFLaGgzN2RoY3AzU1l4U1JjeHJQank2dnpSd3dTbjlVakpfUEhRdjdBUWR4d2xQWUNlNVM5NTNsOXJBU04yRkVsUWdWU2ItdDhnREM3eWlsbjhjSWE5dG1hOVhVTk1Uc0lKRUs?oc=5)
+
+2027-01-01 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWpTTVEyTjI5TlRPWW8wM0o0U05PaG5DWW1pdHpzbktJeEJzYU03el9CSXJGTDNaLTYwSHNvY3h1cDRTVThqTTREeHRjR01fN3BRb2VZTUZrbGRvcWFSNW9pT2gxX1ZvczRhMnBDczRRVWI0SGo1MHFwZHItcHN3akRYUVBXd0pRNTdxXzdUbW5Ec1lRWHBaQUJXSkw1V1JjV29KUUlyWU5OX0HSAbABQVVfeXFMTlR4T2dyQVJwYlUyakhEVjlWRmd4UTdpTW5PVERhenpVdExuOXF6VUtJRlJfVUZ5ajdIQkhOaFlyUDZhUzkyMjdwTm8yTUFLaGgzN2RoY3AzU1l4U1JjeHJQank2dnpSd3dTbjlVakpfUEhRdjdBUWR4d2xQWUNlNVM5NTNsOXJBU04yRkVsUWdWU2ItdDhnREM3eWlsbjhjSWE5dG1hOVhVTk1Uc0lKRUs?oc=5)
+
+---
 
 ### [Woman with asthma and pulmonary hypertension has breathing trouble, Gettysburg PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTjl0bEFhZmVyWVhFWHVvQzBlelVPUkpwdVJ2RlF0c3dndzdlSHUycHVFcnNIYUFic2U4Rkw4SmpKUzE4bTJ5SGlyX28yRG1wQ2w2Vm9sYzdxMWVCNEVqdENjZmxBSmZmXzhXVjhjcEZJWTlnVjdPTWNfY0Z5QUhzVDJ4Ti1KeTFvSFFkX29DLXBud2w3UDBkeldRQmxQT21XWV9HeG1oNTZ1b0NiZnhUX2hWSDF6Ti1WczBmNHJCdG5STjhLTG5NakZLM1F0NFNrTkFSMWlRc1pBZms?oc=5)
 
@@ -529,16 +539,6 @@ Source: [India Today](https://news.google.com/rss/articles/CBMixAFBVV95cUxPWnlYb
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [The Statesman](https://news.google.com/rss/articles/CBMingFBVV95cUxOaXd3cDNpdEItcC02QUFuQl9BVzhiUFkzbmtBOXA4Sk12VHY5Q21fTTRRSmZuN20yQjlYM0pBVVZxVElGM2xQWVZHYkNPMlVsRTJIdnVTTWFyUWF2RWJyTDNMVHY4d2E0VFBMQVZRaHd5RWZ2Znh0a1ZyRUdjRl9HQTNXanQ5OTZuVDJjR0tIRFQzTTFkVVlMczZ0MVpTZ9IBowFBVV95cUxOZ0hhRkdMVDI5TUFsNlZRWWVBaUEwMy00aEdfRlFfXzJqWXpxTkVrYXM1LVR2aE9IM0RtRUp1RjlnZzc5QmxFOFk5LXVQUmVZQ0tOWUhWX3ZFMXBmbkhTYmZicWhRelJnaTczcjRZVVNMZzFHY1RjcXQ3VE9LZHp1NFdlVms2SEQtTXdSNUtFT1VhdzdGOE5mRXdIbC1Ub3EzMTI4?oc=5)
-
----
-
-### [Delhi govt makes reporting of leprosy cases mandatory, launches active case searches](https://news.google.com/rss/articles/CBMiswFBVV95cUxPR21MeFRaMG92UDRxV05IU2dkcXYxYUxuZzVWYVFYelA3MmpnaFNzRmFhbnlpSHhiYTgxdFB4NklJWnlBMzFwZVgxRnhHMFo5eG95cEloaWFySVFRZDd6cTA4OU1CODZ5UllXNklzWWlDcEV0VERPTEpYOFpaSE9LMHlMcWJzX0NGaTJNdXBiNkRPMVdfb25CRHJzRmVZY29TbjlNeUNLMm1zVm02U21WODF6RQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
-
-Source: [thesamaja.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxPR21MeFRaMG92UDRxV05IU2dkcXYxYUxuZzVWYVFYelA3MmpnaFNzRmFhbnlpSHhiYTgxdFB4NklJWnlBMzFwZVgxRnhHMFo5eG95cEloaWFySVFRZDd6cTA4OU1CODZ5UllXNklzWWlDcEV0VERPTEpYOFpaSE9LMHlMcWJzX0NGaTJNdXBiNkRPMVdfb25CRHJzRmVZY29TbjlNeUNLMm1zVm02U21WODF6RQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "childhood dementia (sanfilippo syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about childhood dementia (sanfilippo syndrome). 44 articles, 1 related drugs."
+description: "Health news about childhood dementia (sanfilippo syndrome). 45 articles, 1 related drugs."
 permalink: /news/sanfilippo-syndrome/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # childhood dementia (sanfilippo syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about childhood dementia (sanfilippo syndrome)?">
-<strong>childhood dementia (sanfilippo syndrome)</strong> currently has <strong>44 news articles</strong> and 1 related drugs.
+<strong>childhood dementia (sanfilippo syndrome)</strong> currently has <strong>45 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “childhood dementia” 
 </ul>
 </div>
 
-## Related News (44)
+## Related News (45)
+
+### [Girl with Sanfilippo Syndrome still loves Santa and Christmas - The Detroit News](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Mb25UUXQxcEhXVkhJYXpnYzdOUDR5a29vR2NnLXp3LVlWdzI3RE5RSUNWQkN2ampBOVFJVm5UXzd2T0tuZUxmczNqNl96c0tSUGxjZjVJRmszcWxmalhRWWxR?oc=5)
+
+2027-01-01
+
+Source: [The Detroit News](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Mb25UUXQxcEhXVkhJYXpnYzdOUDR5a29vR2NnLXp3LVlWdzI3RE5RSUNWQkN2ampBOVFJVm5UXzd2T0tuZUxmczNqNl96c0tSUGxjZjVJRmszcWxmalhRWWxR?oc=5)
+
+---
 
 ### [Nasal Peptide Eases Sanfilippo Syndrome in Mice - Technology Org](https://news.google.com/rss/articles/CBMigwFBVV95cUxQWVE5WWNyNy1Od2JnNlhVYlNxeXdYTG5OVVVlNUFFMUg4ZEFQZGpHOXhiS29YLTNkMWZoZDFFaGJxdmc1OVQwenZ4cFFOSlkwZ1Fma2FSOGJ2WUphTXYxVEx2eVFCcjBobjBMdWFHalMxTFVRdE8yOXZzenQydF9kRDd5dw?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "COPD (obstructive lung disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about COPD (obstructive lung disease). 45 articles, 1 related drugs."
+description: "Health news about COPD (obstructive lung disease). 44 articles, 1 related drugs."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # COPD (obstructive lung disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about COPD (obstructive lung disease)?">
-<strong>COPD (obstructive lung disease)</strong> currently has <strong>45 news articles</strong> and 1 related drugs.
+<strong>COPD (obstructive lung disease)</strong> currently has <strong>44 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “COPD” and lists the 
 </ul>
 </div>
 
-## Related News (45)
+## Related News (44)
 
 ### [73-year-old man with COPD has difficulty breathing, Atlanta GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVVhEX1pwcDJKM1pBSjdmOWpCS05JQkVtX2otdURPZGJhRHU4ajNLbDJLLVE3VXFxM1pIdThfSllYdHhBbGRLU2t4RnZaYThrVlVxUE9kR09xLW9EWlFzeTVLa04wVXJfNXctMzBFU0tQeHI1NTNCbk5PZkVYQUd6emkxbnZTaHlkNzBGdTlWYks2WXZzYThreXJmcl9wSWVMVmR2SG5fTmliQjRUN0w4NFROUXhlQkxOMUVLSXkyNzNsQQ?oc=5)
 
@@ -381,14 +381,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE90QW
 2026-12-03
 
 Source: [Patient Care Online](https://news.google.com/rss/articles/CBMipgFBVV95cUxONzZCWWJ0RThERWhWaGhXNlZMaWpTbHpOS1JqaW4tQnJueklkTFBHUXVWa1IwQnhHWTlFOVpzLUJpTG1iSG9qM0hlaGJ0TjhDaDVueHNwZVBybFM5U19EcTlkTXI3ejc5WXJUajNPZTVXMjgtTXcxZFg3OUFmRGtzZDhhMjVSbXl1czFldHMyUHF2bU9PeWVlaldBUTBOMHhtaXE5d053?oc=5)
-
----
-
-### [Study explains how air pollution can trigger COPD airway inflammation - COPD News Today](https://news.google.com/rss/articles/CBMikwFBVV95cUxNTXRxVUY1TTF2U09zMzUwbFdrVjFDVnd5a21xRGRJVUx0MmRTbTVkQzk1T0xmRURIbWx6bkZJWmdEa3JXN0VSaGRsTUc2dENOOGRIUG5WSzktdWJyTUltWUVtQVk2bGY3NVE4TEpzYnpIT1VPYTNnU0gwTzh5ZHNndFNKNFIwZXJCZllhY1haaHpTYkk?oc=5)
-
-2026-12-02
-
-Source: [COPD News Today](https://news.google.com/rss/articles/CBMikwFBVV95cUxNTXRxVUY1TTF2U09zMzUwbFdrVjFDVnd5a21xRGRJVUx0MmRTbTVkQzk1T0xmRURIbWx6bkZJWmdEa3JXN0VSaGRsTUc2dENOOGRIUG5WSzktdWJyTUltWUVtQVk2bGY3NVE4TEpzYnpIT1VPYTNnU0gwTzh5ZHNndFNKNFIwZXJCZllhY1haaHpTYkk?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fentanyl. 2 predicted indications."
 permalink: /news/fentanyl/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Fentanyl News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Fentanyl?">
-<strong>Fentanyl</strong> currently has <strong>10 news articles</strong>, with 2 predicted indications.
+<strong>Fentanyl</strong> currently has <strong>9 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Fentanyl with the latest hea
 <p><a href="{{ '/drugs/fentanyl/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (9)
 
 ### [Culcheth mum launches petition for tics and Tourette's national NHS care pathway - Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5)
 
@@ -123,16 +123,6 @@ Source: [Metro.co.uk](https://news.google.com/rss/articles/CBMilAFBVV95cUxQT0hjR
 <span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
 
 Source: [Daily Record](https://news.google.com/rss/articles/CBMilgFBVV95cUxOTk8tdEVJRmdZd0lBbXdTa2FLekI0akNXNW1pMHBpSmgycDFvU1N4Z0JSUEFzTl9DY1JWbmVkOG1fazI5OXUzUTUtMHh1S2dDOEt6eW1qeWVjRjhDYkhZNGhvTkV2bElhTTlsWlNTZTcyanp2MTNWNmMwRTZ2d3RlV0VJQnpTdUloRWszeEg0aG9SMHhTc0HSAZsBQVVfeXFMT3IybHlKeDBmYmhESVJRdnBuVEFGSXNtQ25INEQwMVk0QTgzS2RwaDdHZE41RldrZXQ3eTctRG43LVhmajJGVUN6cVB1NmZnV0ZDZ3ZhMFp4c0ttdHRta0dDblBqSk1paVlDd2d4RzNURk80M09yNEpYRkZLWjZIcGJ5ZjltRGJuVllISlVHWm9DYkdtRGNMR0FsNjA?oc=5)
-
----
-
-### [Ryan De Nino Died From Cocaine and Fentanyl Effects](https://news.google.com/rss/articles/CBMibEFVX3lxTE53OEhvdEo0LW9aeWpCNmFGbnVfZENhM2lfTGpQbVVEWTRwbU1yTzRILW11WEgyQXl1aG1wRE4yWmtRcHBsUm9KeUM5YXhHR0xWR2lPUVJUdkFQVndpdEh5cUgzN3FSa2xMR1hiNQ?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Fentanyl</span>
-
-<span class="news-basis">Link: “fentanyl” → the news mentions this drug</span>
-
-Source: [Demokratis.co.id](https://news.google.com/rss/articles/CBMibEFVX3lxTE53OEhvdEo0LW9aeWpCNmFGbnVfZENhM2lfTGpQbVVEWTRwbU1yTzRILW11WEgyQXl1aG1wRE4yWmtRcHBsUm9KeUM5YXhHR0xWR2lPUVJUdkFQVndpdEh5cUgzN3FSa2xMR1hiNQ?oc=5)
 
 ---
 

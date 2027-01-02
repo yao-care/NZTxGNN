@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Papaverine. 10 predicted indications."
 permalink: /news/papaverine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Papaverine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Papaverine?">
-<strong>Papaverine</strong> currently has <strong>38 news articles</strong>, with 10 predicted indications.
+<strong>Papaverine</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Papaverine with the latest h
 <li>intracranial arteriosclerosis</li>
 <li>non-inflammatory vasculopathy</li>
 <li>vascular ectasia</li>
-<li class="indication-matched">venous thromboembolism<span class="indication-tag">📰 deep vein thrombosis</span></li>
+<li class="indication-matched">venous thromboembolism<span class="indication-tag">📰 pulmonary embolism</span></li>
 <li>fibrocartilaginous embolism</li>
 <li>vascular insufficiency disorder</li>
 <li>angiodysplasia</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Papaverine with the latest h
 <p><a href="{{ '/drugs/papaverine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (39)
 
 ### [A Three-Diagnosis Model Found Pulmonary Embolism Hardest to Detect](https://news.google.com/rss/articles/CBMilgFBVV95cUxQV1hrdzRqRk5wdDlJd3llYmYxNHdmYS02QmpreHc5ZFlrNWpieWpqRmJxV3RuVERPaUoyWVpqaG52aERXNUFycWZyY0hDMUFxTEpvamlLQndUQ0lXcnFJdDdHLW1NQm5NcFhTVzBWNnBhWUd3Z1lkVE9Bel9OV19fejZTdXV4dEJGN3lNQlVEMGhiYkVQWnc?oc=5)
 
@@ -51,6 +51,26 @@ This page combines the AI-predicted indications for Papaverine with the latest h
 <span class="news-basis">Link: “pulmonary embolism” → predicted indication “venous thromboembolism” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQV1hrdzRqRk5wdDlJd3llYmYxNHdmYS02QmpreHc5ZFlrNWpieWpqRmJxV3RuVERPaUoyWVpqaG52aERXNUFycWZyY0hDMUFxTEpvamlLQndUQ0lXcnFJdDdHLW1NQm5NcFhTVzBWNnBhWUd3Z1lkVE9Bel9OV19fejZTdXV4dEJGN3lNQlVEMGhiYkVQWnc?oc=5)
+
+---
+
+### [Patient transfer for possible pulmonary embolism, Auburn AL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPRVJzNHRmUnMyVVh0UEZuQkpSTVFpdmVFQmN1TVNTS3RqYnhsU3dINWl5QlVBTzdydHhQcnZTMXByWW5SS2JOZ2d1ZTM4dlZHUlJlYkxZTlBsQldaLTJlTUpwVk5McFY5TzdjZl9tTEl4enJ3eVBJNlUzZE1VREt0VGpFMVROejZiMHRnMXJodzVNVkt0Sm1zb19aM0U0Z1JtUkhwNHM4QkptcGd3bnBLdWpSamgzdm8?oc=5)
+
+2026-12-30 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → predicted indication “venous thromboembolism” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPRVJzNHRmUnMyVVh0UEZuQkpSTVFpdmVFQmN1TVNTS3RqYnhsU3dINWl5QlVBTzdydHhQcnZTMXByWW5SS2JOZ2d1ZTM4dlZHUlJlYkxZTlBsQldaLTJlTUpwVk5McFY5TzdjZl9tTEl4enJ3eVBJNlUzZE1VREt0VGpFMVROejZiMHRnMXJodzVNVkt0Sm1zb19aM0U0Z1JtUkhwNHM4QkptcGd3bnBLdWpSamgzdm8?oc=5)
+
+---
+
+### [Trey has spent his career working with stoptheclot due to his journey with pulmonary embolism. At a recent visit to kuhospital, he surprised blood clot survivor, Cam, with tickets to Super Bowl LXI ❤️ #NFL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi9gJBVV95cUxOS1dBVTNiS19zY2NJYWJBUnBTS3g4MGJuSlhIbHVGVmd2UEstby1xTDBkb0hWdzNmVFhoYzRoTFFEZDZtSzF4eFJfbkg1VmE2WGkyaURkNWgwaDhhOTBBOHZGRUxpZEtRYVB3RVJuYUZnUEtsdDl2RmJ0d0FRQUc3VUNsRS1VWDBTX2s0bFNndmZaUjIzcjhMclF6NC1Ia2dXczdCdC1Ib3dMN2pQMHJ0V2kxdHh5UlgxWVdyRFdOb2V1UzU0LVF0cmFjZF9NVTk1eVVHYU5EUEc4am5RdHhiSDVtUm5sTjhvTkRzZE9FUExobHllVnlsbHhBellZRkJUcUNZQlBPWUk0aXU5VFZJVF9CTUJ6MjNZMjZkcTR5Z2lPLW15bGFuQ05zX3Zmdmo5dFFLczVFcl9za1dVaERkSE15WGZBdWFNXy1JaklvM1ZfQ1l6STNSTXByQ1FGSzdWOV92OEZtempROVhHenVlYjBJc05IUQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → predicted indication “venous thromboembolism” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi9gJBVV95cUxOS1dBVTNiS19zY2NJYWJBUnBTS3g4MGJuSlhIbHVGVmd2UEstby1xTDBkb0hWdzNmVFhoYzRoTFFEZDZtSzF4eFJfbkg1VmE2WGkyaURkNWgwaDhhOTBBOHZGRUxpZEtRYVB3RVJuYUZnUEtsdDl2RmJ0d0FRQUc3VUNsRS1VWDBTX2s0bFNndmZaUjIzcjhMclF6NC1Ia2dXczdCdC1Ib3dMN2pQMHJ0V2kxdHh5UlgxWVdyRFdOb2V1UzU0LVF0cmFjZF9NVTk1eVVHYU5EUEc4am5RdHhiSDVtUm5sTjhvTkRzZE9FUExobHllVnlsbHhBellZRkJUcUNZQlBPWUk0aXU5VFZJVF9CTUJ6MjNZMjZkcTR5Z2lPLW15bGFuQ05zX3Zmdmo5dFFLczVFcl9za1dVaERkSE15WGZBdWFNXy1JaklvM1ZfQ1l6STNSTXByQ1FGSzdWOV92OEZtempROVhHenVlYjBJc05IUQ?oc=5)
 
 ---
 
@@ -411,16 +431,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMixwFBVV95cUxQMzJDVmxSaG
 <span class="news-basis">Link: “pulmonary embolism” → predicted indication “venous thromboembolism” (L5)</span>
 
 Source: [AboutLawsuits.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxQdS1URVZfSUhVakFHS3VSSF93Z3lKVVc2ZnhJZ2lmMERUR1lpOVRvbU9aTFdwT1h2czNZcDlOeWdkeEl2LUdTS0hlM0dac3k4bUJta0MwR2N5NVRUQy05OTRjOEJpdkNJdG54Nzdqd3Rlb2xNX2pLcEJyc1huNzgyN1dMa0RXdjNMUFhMY2xXbXc1M3dh?oc=5)
-
----
-
-### [The Deep Vein Thrombosis Market Is Projected to Grow Steadily with a 4.7% CAGR - EIN News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLWZFRUVRdS0wRXpheEgxTnBnaWtnVmxUSk4tZTl5b1I1TDJvNzZsaEFfZW1JWVRCX1RMb1hyLWRYdUhnaWhZX0dOQ2VYOHhoRHVBVXVSSXMwc2VjbnEwV05WNDdCai1mT25LclhZWjBKbUQyekxxUFdPREJ0bC1aX0h6OHV2QTc2SFdFdTNvbFdJSW9fN2JiV0ZNZzVVOTZFN1dYei1aUmJDeFYyTUdxUmNhSnN1eTBtYU04?oc=5)
-
-2026-12-03 <span class="news-indication-tag">deep vein thrombosis</span>
-
-<span class="news-basis">Link: “deep vein thrombosis” → predicted indication “venous thromboembolism” (L5)</span>
-
-Source: [EIN News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLWZFRUVRdS0wRXpheEgxTnBnaWtnVmxUSk4tZTl5b1I1TDJvNzZsaEFfZW1JWVRCX1RMb1hyLWRYdUhnaWhZX0dOQ2VYOHhoRHVBVXVSSXMwc2VjbnEwV05WNDdCai1mT25LclhZWjBKbUQyekxxUFdPREJ0bC1aX0h6OHV2QTc2SFdFdTNvbFdJSW9fN2JiV0ZNZzVVOTZFN1dYei1aUmJDeFYyTUdxUmNhSnN1eTBtYU04?oc=5)
 
 ---
 

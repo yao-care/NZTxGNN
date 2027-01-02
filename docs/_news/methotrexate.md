@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Methotrexate. 7 predicted indications."
 permalink: /news/methotrexate/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Methotrexate News
@@ -148,6 +148,16 @@ Source: [Fashion Times UK](https://news.google.com/rss/articles/CBMilwFBVV95cUxO
 <span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L2)</span>
 
 Source: [Vanderbilt Health News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLXRaeFZqODV3RlREa29IR1RKVTZRV3N3eHVubUwzaGJBcUVMbk1qWUxqX3RwNkM5aGJrbmE1TF9PMzhnNkw1bkpRcTRZM3ZPQ3pyLWVCTjFJc3RqNWk3Y09Kc1RjWWxGRncta3pOYlVDQk85a21Qdkx2RVFhRlNYdnRoUHEyalN1Uzcwc1ZRX2JWTmhoanMtM2tTQ3lkQ2FCNWg2dW1PZHRQWVU?oc=5)
+
+---
+
+### [Sellar Lymphoma Regressed After Methotrexate Withdrawal](https://news.google.com/rss/articles/CBMihwFBVV95cUxQc0xjb2dDcnV1VWhYa0dIR056bEFZS3pYdndRQ2pPZVdfNy1TSVYzWXk3SXJTX255MnJpYW53Mkt6NFZDcjg5R0tlcUlVM1IwZ0ZySE04enc3ekRmbnB6cm5JM0xCRUVodUhjT0lDX0xQY1ZxeVBlc3lTczJjbmNFYXZHakRVeGs?oc=5)
+
+2026-12-31 <span class="news-drug-tag">Methotrexate</span>
+
+<span class="news-basis">Link: “methotrexate” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihwFBVV95cUxQc0xjb2dDcnV1VWhYa0dIR056bEFZS3pYdndRQ2pPZVdfNy1TSVYzWXk3SXJTX255MnJpYW53Mkt6NFZDcjg5R0tlcUlVM1IwZ0ZySE04enc3ekRmbnB6cm5JM0xCRUVodUhjT0lDX0xQY1ZxeVBlc3lTczJjbmNFYXZHakRVeGs?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxQS
 <span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L2)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOWGRvVFA4OWFQdTJ1QzdsSWdzVUFCalUzS3ktdWF3VXFCa2ZxMmNYYUpfOUtTS3BWbktrSHZiUVNWallDbjhGclhDNGNWdEo4UXFxb3pjOTZ0bEZMcEwxejdTRzFEWnZidldOZFFPV3pYWEkxVFYxOFplR216eERVTEhPQzFIdktiSUNzVEFla0hySVhWSlE?oc=5)
-
----
-
-### [TRIM46 Linked to Axin1 Loss and Wnt Signaling in Lung Cancer Cells](https://news.google.com/rss/articles/CBMilgFBVV95cUxQdzczWUVxZWx3YjhaUHpaaUtCOXczcldEU2E2ZHM1MnBrazc4MDNCZDROVkwxNW5OOEl2N3BjczBOSzV2emVBaUViQV9ZdlNBSGNTaHdEYTREZmpSNFYxRzhoSTFXQTFIUnI5UVhfTzRtZzNEZlUtY24zOVNvQXRQSjk2NHdJQm1PQ2M1dDRoZ1VOWFBQY3c?oc=5)
-
-2026-12-30 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L2)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQdzczWUVxZWx3YjhaUHpaaUtCOXczcldEU2E2ZHM1MnBrazc4MDNCZDROVkwxNW5OOEl2N3BjczBOSzV2emVBaUViQV9ZdlNBSGNTaHdEYTREZmpSNFYxRzhoSTFXQTFIUnI5UVhfTzRtZzNEZlUtY24zOVNvQXRQSjk2NHdJQm1PQ2M1dDRoZ1VOWFBQY3c?oc=5)
 
 ---
 

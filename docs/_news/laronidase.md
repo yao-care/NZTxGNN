@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Laronidase. 1 predicted indications."
 permalink: /news/laronidase/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Laronidase News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Laronidase?">
-<strong>Laronidase</strong> currently has <strong>44 news articles</strong>, with 1 predicted indications.
+<strong>Laronidase</strong> currently has <strong>45 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Laronidase with the latest h
 <p><a href="{{ '/drugs/laronidase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (45)
+
+### [Girl with Sanfilippo Syndrome still loves Santa and Christmas - The Detroit News](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Mb25UUXQxcEhXVkhJYXpnYzdOUDR5a29vR2NnLXp3LVlWdzI3RE5RSUNWQkN2ampBOVFJVm5UXzd2T0tuZUxmczNqNl96c0tSUGxjZjVJRmszcWxmalhRWWxR?oc=5)
+
+2027-01-01 <span class="news-indication-tag">sanfilippo syndrome</span>
+
+<span class="news-basis">Link: “sanfilippo syndrome” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [The Detroit News](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Mb25UUXQxcEhXVkhJYXpnYzdOUDR5a29vR2NnLXp3LVlWdzI3RE5RSUNWQkN2ampBOVFJVm5UXzd2T0tuZUxmczNqNl96c0tSUGxjZjVJRmszcWxmalhRWWxR?oc=5)
+
+---
 
 ### [Nasal Peptide Eases Sanfilippo Syndrome in Mice - Technology Org](https://news.google.com/rss/articles/CBMigwFBVV95cUxQWVE5WWNyNy1Od2JnNlhVYlNxeXdYTG5OVVVlNUFFMUg4ZEFQZGpHOXhiS29YLTNkMWZoZDFFaGJxdmc1OVQwenZ4cFFOSlkwZ1Fma2FSOGJ2WUphTXYxVEx2eVFCcjBobjBMdWFHalMxTFVRdE8yOXZzenQydF9kRDd5dw?oc=5)
 
